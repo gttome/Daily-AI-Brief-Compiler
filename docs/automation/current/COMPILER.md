@@ -1,5 +1,9 @@
 # Current Compiler contract
 
+## Owner-approved November 29 AAR implementation — next genuine unlocked edition
+
+Read [NOV29_APPROVED_AAR_IMPLEMENTATION.md](../NOV29_APPROVED_AAR_IMPLEMENTATION.md) before the next eligible role work and apply **all applicable fourteen actions** through this role's existing protected, ownership-safe route. Treat four formal corrective findings and ten supporting opportunities as prospective actions, not retrospective changes to November 29. Preserve existing schedules, accepted art, completed history and every quality gate. Record actual evidence, unresolved access gaps, owner provenance and next eligible action. A merged contract is not proof of improved release outcomes; the cumulative review is December 1, 2026.
+
 ## November 26 AAR — approved prelock publisher metadata check
 
 For the next eligible unlocked edition and thereafter, reconcile all six selected article records against their already reviewed original publisher pages **before selection lock**. Compare original publication date and original publisher title, not search-index timestamps, update dates or the Brief's editorial display headline. Preserve the legitimate display headline independently. If there is a discrepancy, record selected item ID, primary-source URL, draft and observed values, observation time/scope, and disposition in the existing editorial source-verification evidence and summarize exceptions in the AAR. Correct a supported mismatch while the edition is unlocked. If the original value is absent, ambiguous or inaccessible, record it as unverified and follow the existing source qualification or replacement rules, without inventing dates or altering historical work. Use the existing source and semantic checks, editorial producer, schedule and protected workflow; do not create a second producer, reopen November 26 or edit accepted images.
