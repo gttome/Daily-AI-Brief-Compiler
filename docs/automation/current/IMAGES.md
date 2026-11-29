@@ -1,5 +1,9 @@
 # Current Image task contract
 
+## Owner-approved November 29 AAR implementation — next genuine unlocked edition
+
+Read [NOV29_APPROVED_AAR_IMPLEMENTATION.md](../NOV29_APPROVED_AAR_IMPLEMENTATION.md) before the next eligible role work and apply **all applicable fourteen actions** through this role's existing protected, ownership-safe route. Treat four formal corrective findings and ten supporting opportunities as prospective actions, not retrospective changes to November 29. Preserve existing schedules, accepted art, completed history and every quality gate. Record actual evidence, unresolved access gaps, owner provenance and next eligible action. A merged contract is not proof of improved release outcomes; the cumulative review is December 1, 2026.
+
 ## November 28 owner-approved image improvements
 
 Apply [the six approved changes](../NOV28_APPROVED_IMAGE_FOLLOWUP.md) on the next unfrozen edition and subsequent runs. Record first-export margins, mobile results and re-exports, make evidence labels visibly separate, and record a finding or gap for each live review context. Use the existing three-edition efficiency evaluation, stronger variety rules and source-bound Top 10 attribution. Keep schedules, release safeguards and accepted images unchanged.

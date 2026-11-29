@@ -52,3 +52,16 @@ test('selected mappings use exact bundle ID/URL and search origin, never ordinal
   assert.throws(()=>recordSelectedTrendMapping(coverage,input,bundle,m),/TREND_RECEIPT_/);
  assert.throws(()=>recordSelectedTrendMapping(next,input,bundle,mapping),/DUPLICATE_SELECTION/);
 });
+
+test('November 29 fixes disallow empty generic search landings and a rejected candidate mapping',()=>{
+ const noQuery={...good,source_urls:['https://www.youtube.com/results']};
+ assert.throws(()=>recordTrendSearch(base(),input,noQuery),
+  /MISSING_GENUINE_SOURCE_OR_QUERY_EVIDENCE/);
+ const seeded=recordTrendSearch(base(),input,{...good,outcome:'rejected'});
+ const bundle={edition_date:input.edition_date,stories:[
+  {id:'story-123',source:{url:good.source_urls[0]}}]};
+ assert.throws(()=>recordSelectedTrendMapping(seeded,input,bundle,{
+  topic_id:'topic-1',format:'article',item_id:'story-123',url:good.source_urls[0],
+  reason:'A rejected program or document cannot be claimed as a qualified selection.'
+ }),/SEARCH_OUTCOME_CANNOT_SUPPORT_SELECTION/);
+});

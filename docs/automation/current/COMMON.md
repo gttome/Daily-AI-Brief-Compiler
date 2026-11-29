@@ -1,5 +1,9 @@
 # Current Daily Brief task contract
 
+## Owner-approved November 29 AAR implementation — next genuine unlocked edition
+
+Read [NOV29_APPROVED_AAR_IMPLEMENTATION.md](../NOV29_APPROVED_AAR_IMPLEMENTATION.md) before the next eligible role work and apply **all applicable fourteen actions** through this role's existing protected, ownership-safe route. Treat four formal corrective findings and ten supporting opportunities as prospective actions, not retrospective changes to November 29. Preserve existing schedules, accepted art, completed history and every quality gate. Record actual evidence, unresolved access gaps, owner provenance and next eligible action. A merged contract is not proof of improved release outcomes; the cumulative review is December 1, 2026.
+
 ## Owner-approved November 20 actions — current precedence
 
 Read `docs/automation/NOV20_APPROVED_AAR_IMPLEMENTATION.md` before the next genuine role checkpoint and apply its relevant actions. All twelve actions and the broader non-news video discovery are approved. Preserve current task ownership, schedules, completed bundles and accepted images. Scientific-paper cadence is now consistently one qualified paper in three editions (effective November 17); image efficiency targets are four first-pass accepts and eight total calls, advisory without an attempt cap. Truthful source/search/runtime observations and separate completion dimensions remain required. Only the explicitly authorized protected November 20 metadata/badge/source-link correction may touch that completed reader.
