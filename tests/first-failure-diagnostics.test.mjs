@@ -8,3 +8,14 @@ test('classifies only actual original protected error, never broad stage',()=>{
  assert.equal(reviewOriginalProtectedFailure({...x,original_log_excerpt:'exit code 1'}).status,'UNCLASSIFIED');
  assert.equal(reviewOriginalProtectedFailure({...x,run_url:'https://example.org/fake',original_log_excerpt:'PRESEAL_ARCHIVE_REPEAT'}).status,'UNCLASSIFIED');
 });
+
+test('November 29 original YouTube channel identity failure is classified only with literal job evidence',()=>{
+ const actual={edition_date:'2026-11-29',stage:'PRESEAL_VIDEO',
+  run_url:'https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/46211116732'};
+ const r=reviewOriginalProtectedFailure({...actual,original_log_excerpt:
+  'production_evidence:verified_youtube_channel_identity_required'});
+ assert.equal(r.root_cause_code,'PRESEAL_VIDEO_CHANNEL_IDENTITY_UNVERIFIED');
+ assert.equal(r.status,'CLASSIFIED_ORIGINAL_DIAGNOSTIC');
+ assert.equal(reviewOriginalProtectedFailure({...actual,original_log_excerpt:
+  'PRESEAL_VIDEO exited code 1 without specific cause'}).status,'UNCLASSIFIED');
+});
