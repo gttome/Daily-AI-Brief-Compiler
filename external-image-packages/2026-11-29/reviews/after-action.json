@@ -226,6 +226,11 @@
       "phase": "Local package preflight",
       "issue": "A detached local worktree failed the canonical branch-name prerequisite before package dispatch.",
       "correction": "Ran the existing preflight on the actual canonical branch at exact package head d945e4019181bc8d5a92271a6ad0d8942a640def; PRE_PR_PACKAGE_PASS and protected CI then passed."
+    },
+    {
+      "phase": "Unified report checkpoint reconciliation",
+      "issue": "The terminal worker had generation_count16 but omitted the required actual_generation_count, so the first unified closeout correctly remained PARTIAL despite verified release and24contextPASS.",
+      "correction": "Added actual_generation_count16, accepted_count6 and rejected_count10 from the existing source-bound AAR without changing any accepted image, manifest or visual receipt; validate exact final checkpoint and merge through protected reporting CI."
     }
   ],
   "human_readable_path": "external-image-packages/2026-11-29/reviews/after-action.md",
