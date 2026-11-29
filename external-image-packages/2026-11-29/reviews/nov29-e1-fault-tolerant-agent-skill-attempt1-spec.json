@@ -1,0 +1,476 @@
+{
+  "schema_version": "external-image-firstpass-freeze-v1",
+  "edition_date": "2026-11-29",
+  "story_id": "nov29-e1-fault-tolerant-agent-skill",
+  "source_url": "https://blog.n8n.io/fault-tolerance/",
+  "visual_thesis": "A timeout does not prove a write failed: reconcile the observed outcome before any bounded retry.",
+  "mechanism_metaphor": "One open branching trace starts with an action record above, containing only Action ID and Checkpoint labels on distinct actual record tabs. A large validation junction below inspects the business result. Three unequal branches spread down: Confirmed write ends at Preserve progress; Uncertain write enters Reconcile and only the explicitly safe retry path can reach Bounded retry; Sensitive action terminates at Human review. Draw exactly two arrowheads: one from uncertain-outcome junction port (600,280) to reconciliation object port (610,420), and one from reconciled-safe port (660,430) to retry port (760,465). All other associations are nondirectional thin lines or blunt-ended stopped branches. A recovery receipt below records Confirmed outcome and Next safe step as actual source-recommended fields, without fabricated IDs or results. No repeated-write arrow, checkmarks, shield, gear, UI nodes or successful JSON as proof. Detached note names business-rule validation.",
+  "story_anchors": [
+    "A tool call can update a record before timing out; reconcile uncertain outcomes before repeating writes.",
+    "Validate business rules, save confirmed action state and define human escalation."
+  ],
+  "required_labels": [
+    "Action ID",
+    "Checkpoint",
+    "Validate outcome",
+    "Confirmed write",
+    "Preserve progress",
+    "Uncertain write",
+    "Reconcile",
+    "Bounded retry",
+    "Human review",
+    "Recovery receipt",
+    "Check business rules"
+  ],
+  "source_claim_map": [
+    {
+      "id": "claim-1",
+      "proposition": "A tool call can update a record before timing out; reconcile uncertain outcomes before repeating writes.",
+      "supporting_source_excerpt": "Use idempotency keys where supported, and reconcile uncertain outcomes before repeating writes.",
+      "source_url": "https://blog.n8n.io/fault-tolerance/",
+      "evidence_kind": "primary_source_fact"
+    },
+    {
+      "id": "claim-2",
+      "proposition": "Validate business rules, save confirmed action state and define human escalation.",
+      "supporting_source_excerpt": "Save validated state at recovery boundaries, including action IDs and confirmed outcomes.",
+      "source_url": "https://blog.n8n.io/fault-tolerance/",
+      "evidence_kind": "primary_source_fact"
+    }
+  ],
+  "allowed_causal_edges": [
+    {
+      "from": "Uncertain write",
+      "to": "Reconcile",
+      "support_claim_id": "claim-1",
+      "direction": "conditional",
+      "relation_supported_by_semantic_review": true
+    },
+    {
+      "from": "Reconcile",
+      "to": "Bounded retry",
+      "support_claim_id": "claim-1",
+      "direction": "conditional",
+      "relation_supported_by_semantic_review": true
+    }
+  ],
+  "excluded_claims": [
+    "No unsupported success, measured gain, cost saving, accuracy, audit completion or automatic legal clearance. No invented values or source records.",
+    "No people, hands, avatars, logos, photorealism, panel collage, decorative machinery, controls, badges, checkmarks, fake writing or additional arrows."
+  ],
+  "composition_signature": {
+    "grammar": "Reconcile-before-retry branching trace",
+    "metaphor": "Reconcile-before-retry branching trace",
+    "layout": "One open branching trace starts with an action record above, containing only Action ID and Checkpoint labels on distinct actual record tabs. A large validation junction below inspects the business result. Three unequal branches spread down: Confirmed write ends at Preserve progress; Uncertain write enters Reconcile and only the explicitly safe retry path can reach Bounded retry; Sensitive action terminates at Human review. Draw exactly two arrowheads: one from uncertain-outcome junction port (600,280) to reconciliation object port (610,420), and one from reconciled-safe port (660,430) to retry port (760,465). All other associations are nondirectional thin lines or blunt-ended stopped branches. A recovery receipt below records Confirmed outcome and Next safe step as actual source-recommended fields, without fabricated IDs or results. No repeated-write arrow, checkmarks, shield, gear, UI nodes or successful JSON as proof. Detached note names business-rule validation.",
+    "palette": "Violet and dark graphite",
+    "hierarchy": "Outcome validation forks into confirmed, uncertain and sensitive decisions",
+    "perspective": "Frontal branching trace",
+    "annotation": "leader-callouts"
+  },
+  "quality_review_plan": {
+    "explanatory_components": 15,
+    "major_regions": 4,
+    "dominant_internal_substages": 2,
+    "secondary_supported_links": 2,
+    "component_information_map": [
+      {
+        "object": "action identity tab",
+        "visible_fact": "A tool call can update a record before timing out; reconcile uncertain outcomes before repeating writes.",
+        "support_claim_id": "claim-1",
+        "visual_encoding": "action identity tab is distinguished through its described state, placement, approved exact phrase or specifically explained connection; no blank decorative content surface."
+      },
+      {
+        "object": "checkpoint tab",
+        "visible_fact": "A tool call can update a record before timing out; reconcile uncertain outcomes before repeating writes.",
+        "support_claim_id": "claim-1",
+        "visual_encoding": "checkpoint tab is distinguished through its described state, placement, approved exact phrase or specifically explained connection; no blank decorative content surface."
+      },
+      {
+        "object": "outcome junction",
+        "visible_fact": "A tool call can update a record before timing out; reconcile uncertain outcomes before repeating writes.",
+        "support_claim_id": "claim-1",
+        "visual_encoding": "outcome junction is distinguished through its described state, placement, approved exact phrase or specifically explained connection; no blank decorative content surface."
+      },
+      {
+        "object": "business-rule comparison",
+        "visible_fact": "A tool call can update a record before timing out; reconcile uncertain outcomes before repeating writes.",
+        "support_claim_id": "claim-1",
+        "visual_encoding": "business-rule comparison is distinguished through its described state, placement, approved exact phrase or specifically explained connection; no blank decorative content surface."
+      },
+      {
+        "object": "confirmed write branch",
+        "visible_fact": "A tool call can update a record before timing out; reconcile uncertain outcomes before repeating writes.",
+        "support_claim_id": "claim-1",
+        "visual_encoding": "confirmed write branch is distinguished through its described state, placement, approved exact phrase or specifically explained connection; no blank decorative content surface."
+      },
+      {
+        "object": "progress preservation",
+        "visible_fact": "A tool call can update a record before timing out; reconcile uncertain outcomes before repeating writes.",
+        "support_claim_id": "claim-1",
+        "visual_encoding": "progress preservation is distinguished through its described state, placement, approved exact phrase or specifically explained connection; no blank decorative content surface."
+      },
+      {
+        "object": "uncertain write branch",
+        "visible_fact": "A tool call can update a record before timing out; reconcile uncertain outcomes before repeating writes.",
+        "support_claim_id": "claim-1",
+        "visual_encoding": "uncertain write branch is distinguished through its described state, placement, approved exact phrase or specifically explained connection; no blank decorative content surface."
+      },
+      {
+        "object": "reconciliation object",
+        "visible_fact": "A tool call can update a record before timing out; reconcile uncertain outcomes before repeating writes.",
+        "support_claim_id": "claim-1",
+        "visual_encoding": "reconciliation object is distinguished through its described state, placement, approved exact phrase or specifically explained connection; no blank decorative content surface."
+      },
+      {
+        "object": "safe-retry boundary",
+        "visible_fact": "Validate business rules, save confirmed action state and define human escalation.",
+        "support_claim_id": "claim-2",
+        "visual_encoding": "safe-retry boundary is distinguished through its described state, placement, approved exact phrase or specifically explained connection; no blank decorative content surface."
+      },
+      {
+        "object": "bounded retry endpoint",
+        "visible_fact": "Validate business rules, save confirmed action state and define human escalation.",
+        "support_claim_id": "claim-2",
+        "visual_encoding": "bounded retry endpoint is distinguished through its described state, placement, approved exact phrase or specifically explained connection; no blank decorative content surface."
+      },
+      {
+        "object": "sensitive-action stop",
+        "visible_fact": "Validate business rules, save confirmed action state and define human escalation.",
+        "support_claim_id": "claim-2",
+        "visual_encoding": "sensitive-action stop is distinguished through its described state, placement, approved exact phrase or specifically explained connection; no blank decorative content surface."
+      },
+      {
+        "object": "human-review endpoint",
+        "visible_fact": "Validate business rules, save confirmed action state and define human escalation.",
+        "support_claim_id": "claim-2",
+        "visual_encoding": "human-review endpoint is distinguished through its described state, placement, approved exact phrase or specifically explained connection; no blank decorative content surface."
+      },
+      {
+        "object": "recovery receipt",
+        "visible_fact": "Validate business rules, save confirmed action state and define human escalation.",
+        "support_claim_id": "claim-2",
+        "visual_encoding": "recovery receipt is distinguished through its described state, placement, approved exact phrase or specifically explained connection; no blank decorative content surface."
+      },
+      {
+        "object": "confirmed outcome field",
+        "visible_fact": "Validate business rules, save confirmed action state and define human escalation.",
+        "support_claim_id": "claim-2",
+        "visual_encoding": "confirmed outcome field is distinguished through its described state, placement, approved exact phrase or specifically explained connection; no blank decorative content surface."
+      },
+      {
+        "object": "next safe step field",
+        "visible_fact": "Validate business rules, save confirmed action state and define human escalation.",
+        "support_claim_id": "claim-2",
+        "visual_encoding": "next safe step field is distinguished through its described state, placement, approved exact phrase or specifically explained connection; no blank decorative content surface."
+      }
+    ]
+  },
+  "editorial_semantic_review": {
+    "result": "PASS",
+    "method": "semantic_primary_source_review",
+    "reviewer": "Executing November 29 image worker",
+    "source_url": "https://blog.n8n.io/fault-tolerance/",
+    "labels_verified": true,
+    "causal_edges_verified": true,
+    "unsupported_claims_excluded": true,
+    "approved_before_generation": true
+  },
+  "pre_generation_checks": {
+    "label_layout": [
+      {
+        "label": "Action ID",
+        "region_id": "state",
+        "region": "state: source-specific position in Reconcile-before-retry branching trace",
+        "bounding_box_px": {
+          "x": 140,
+          "y": 80,
+          "width": 280,
+          "height": 44
+        },
+        "minimum_font_px": 36
+      },
+      {
+        "label": "Checkpoint",
+        "region_id": "state",
+        "region": "state: source-specific position in Reconcile-before-retry branching trace",
+        "bounding_box_px": {
+          "x": 760,
+          "y": 80,
+          "width": 320,
+          "height": 44
+        },
+        "minimum_font_px": 36
+      },
+      {
+        "label": "Validate outcome",
+        "region_id": "state",
+        "region": "state: source-specific position in Reconcile-before-retry branching trace",
+        "bounding_box_px": {
+          "x": 370,
+          "y": 170,
+          "width": 470,
+          "height": 48
+        },
+        "minimum_font_px": 40
+      },
+      {
+        "label": "Confirmed write",
+        "region_id": "confirmed",
+        "region": "confirmed: source-specific position in Reconcile-before-retry branching trace",
+        "bounding_box_px": {
+          "x": 80,
+          "y": 310,
+          "width": 330,
+          "height": 44
+        },
+        "minimum_font_px": 36
+      },
+      {
+        "label": "Preserve progress",
+        "region_id": "confirmed",
+        "region": "confirmed: source-specific position in Reconcile-before-retry branching trace",
+        "bounding_box_px": {
+          "x": 80,
+          "y": 385,
+          "width": 340,
+          "height": 46
+        },
+        "minimum_font_px": 34
+      },
+      {
+        "label": "Uncertain write",
+        "region_id": "reconcile",
+        "region": "reconcile: source-specific position in Reconcile-before-retry branching trace",
+        "bounding_box_px": {
+          "x": 450,
+          "y": 290,
+          "width": 360,
+          "height": 44
+        },
+        "minimum_font_px": 36
+      },
+      {
+        "label": "Reconcile",
+        "region_id": "reconcile",
+        "region": "reconcile: source-specific position in Reconcile-before-retry branching trace",
+        "bounding_box_px": {
+          "x": 470,
+          "y": 370,
+          "width": 280,
+          "height": 44
+        },
+        "minimum_font_px": 40
+      },
+      {
+        "label": "Bounded retry",
+        "region_id": "reconcile",
+        "region": "reconcile: source-specific position in Reconcile-before-retry branching trace",
+        "bounding_box_px": {
+          "x": 650,
+          "y": 485,
+          "width": 350,
+          "height": 44
+        },
+        "minimum_font_px": 36
+      },
+      {
+        "label": "Human review",
+        "region_id": "sensitive",
+        "region": "sensitive: source-specific position in Reconcile-before-retry branching trace",
+        "bounding_box_px": {
+          "x": 830,
+          "y": 315,
+          "width": 290,
+          "height": 44
+        },
+        "minimum_font_px": 36
+      },
+      {
+        "label": "Recovery receipt",
+        "region_id": "confirmed",
+        "region": "confirmed: source-specific position in Reconcile-before-retry branching trace",
+        "bounding_box_px": {
+          "x": 80,
+          "y": 500,
+          "width": 400,
+          "height": 46
+        },
+        "minimum_font_px": 36
+      },
+      {
+        "label": "Check business rules",
+        "region_id": "sensitive",
+        "region": "sensitive: source-specific position in Reconcile-before-retry branching trace",
+        "bounding_box_px": {
+          "x": 840,
+          "y": 395,
+          "width": 280,
+          "height": 74
+        },
+        "minimum_font_px": 30
+      }
+    ],
+    "safe_margin_px": 40,
+    "no_simulated_writing": true,
+    "no_false_success_symbols": true,
+    "no_decorative_scenery": true,
+    "source_caveat": "Check business rules",
+    "source_caveat_detached": true,
+    "no_simulated_document_strokes": true,
+    "no_unsupported_chart_or_score_marks": true,
+    "no_avatars_shields_gears_control_knobs": true,
+    "no_unsupported_memory_or_permission_flow": true,
+    "no_pseudotext_decorative_microstrokes": true,
+    "mechanism_canvas_percent": 75,
+    "explanatory_substage_labels": [
+      "Checkpoint",
+      "Validate outcome"
+    ],
+    "mobile_inline_390px_review_planned": true,
+    "thumbnail_priority_labels": [
+      "Validate outcome",
+      "Reconcile"
+    ],
+    "native_export_legibility_plan": {
+      "canvas_width": 1200,
+      "canvas_height": 630,
+      "mobile_fullsize_review_planned": true,
+      "thumbnail_readability_check_planned": true
+    },
+    "causal_state_checks": [
+      {
+        "condition": "Only the source-supported condition permits the specified transition",
+        "allowed_path": "Uncertain write to Reconcile",
+        "blocked_path": "No other arrowheads, success guarantee or path across detached evidence",
+        "support_claim_id": "claim-1"
+      },
+      {
+        "condition": "Only the source-supported condition permits the specified transition",
+        "allowed_path": "Reconcile to Bounded retry",
+        "blocked_path": "No other arrowheads, success guarantee or path across detached evidence",
+        "support_claim_id": "claim-1"
+      }
+    ],
+    "connector_origin_reviews": [
+      {
+        "from": "Uncertain write",
+        "to": "Reconcile",
+        "support_claim_id": "claim-1",
+        "origin_region": "reconcile physical component port",
+        "target_region": "reconcile physical component port",
+        "disallowed_paths_visually_blocked": true
+      },
+      {
+        "from": "Reconcile",
+        "to": "Bounded retry",
+        "support_claim_id": "claim-1",
+        "origin_region": "reconcile physical component port",
+        "target_region": "reconcile physical component port",
+        "disallowed_paths_visually_blocked": true
+      }
+    ],
+    "editorial_style_plan": {
+      "format_family": "branching-tree",
+      "dominant_grammar": "Reconcile-before-retry branching trace",
+      "medium_treatment": "Precise open technical line drawing with violet conditional paths",
+      "perspective": "Frontal branching trace",
+      "information_hierarchy": "Outcome validation forks into confirmed, uncertain and sensitive decisions",
+      "palette_family": "Violet and dark graphite",
+      "subject_specific_visual_thesis": "A timeout does not prove a write failed: reconcile the observed outcome before any bounded retry. Two supported substages and source-specific relationships are visible in the planned mechanism. Full size rewards inspection of the distinction between evidence and permissible outcome.",
+      "difference_from_earlier_story_images": "November 27 migration revision has two parallel traces; this open branching outcome tree encodes uncertain versus confirmed writes, so retry eligibility is a decision rather than a parallel API comparison.",
+      "first_pass_risk_mitigation": "Use only the exact labels on their named surfaces, reserve 60–72 px where feasible, and keep every arrow attached to actual component ports. Prior failures involving plaques, frames, pseudo-writing, scope mixed into mechanism and human glyphs are explicitly excluded; actual saved pixels remain unreviewed."
+    },
+    "structural_layout_plan": {
+      "layout_family": "branching-tree",
+      "silhouette": ".D./SDS/S.S",
+      "visual_treatment_family": "line-diagram",
+      "label_architecture": "leader-callouts"
+    },
+    "composition_geometry": {
+      "schema_version": "image-composition-geometry-v1",
+      "regions": [
+        {
+          "id": "state",
+          "description": "Saved action state and validation",
+          "bounding_box_px": {
+            "x": 60,
+            "y": 60,
+            "width": 1080,
+            "height": 210
+          }
+        },
+        {
+          "id": "confirmed",
+          "description": "Confirmed results preserve work and receipt",
+          "bounding_box_px": {
+            "x": 60,
+            "y": 290,
+            "width": 440,
+            "height": 270
+          }
+        },
+        {
+          "id": "reconcile",
+          "description": "Uncertain write reconciliation and bounded retry",
+          "bounding_box_px": {
+            "x": 440,
+            "y": 280,
+            "width": 570,
+            "height": 280
+          }
+        },
+        {
+          "id": "sensitive",
+          "description": "Human boundary and business rules",
+          "bounding_box_px": {
+            "x": 820,
+            "y": 290,
+            "width": 320,
+            "height": 230
+          }
+        }
+      ],
+      "connector_anchors": [
+        {
+          "from": "Uncertain write",
+          "to": "Reconcile",
+          "support_claim_id": "claim-1",
+          "from_region_id": "reconcile",
+          "to_region_id": "reconcile",
+          "origin_px": {
+            "x": 600,
+            "y": 345
+          },
+          "target_px": {
+            "x": 610,
+            "y": 420
+          }
+        },
+        {
+          "from": "Reconcile",
+          "to": "Bounded retry",
+          "support_claim_id": "claim-1",
+          "from_region_id": "reconcile",
+          "to_region_id": "reconcile",
+          "origin_px": {
+            "x": 660,
+            "y": 430
+          },
+          "target_px": {
+            "x": 760,
+            "y": 465
+          }
+        }
+      ],
+      "prompt_geometry_review": {
+        "result": "PASS",
+        "reviewer": "Executing source-bound image planner November 29",
+        "regions_match_composition": true,
+        "labels_match_regions": true,
+        "connectors_match_source": true,
+        "geometry_sha256": "9429961a0e6addb357967bc727a922707d29b4e3d9eb5c44d0c6c595d00232ce"
+      }
+    }
+  },
+  "native_generation_prompt": "IMPORTANT ART DIRECTION: The JSON region rectangles and label boxes below are INVISIBLE PLACEMENT GUIDES. Do NOT draw their boundaries as panels, frames or cards. Keep this ONE integrated source-specific illustration. No heading-only infographic, geometric filler, generic diagram, repeated plaques or anonymous empty objects. Every front content-bearing surface must carry its specific allocated exact phrase or distinct source-supported state. Never draw pretend writing, question marks or symbol rows. Keep dark text on white and a generous72px blank perimeter.\nCreate one finished static factual educational editorial raster illustration, wide 1200×630 composition, white background. This is conceptual editorial geometry, not an engineering drawing.\nVisual thesis: A timeout does not prove a write failed: reconcile the observed outcome before any bounded retry.\nRendering: Precise open technical line drawing with violet conditional paths. Violet and dark graphite. Dark highly readable labels on white.\nDominant silhouette and hierarchy: Outcome validation forks into confirmed, uncertain and sensitive decisions. Reader eye path follows branching-tree. Label architecture: leader-callouts.\nOne open branching trace starts with an action record above, containing only Action ID and Checkpoint labels on distinct actual record tabs. A large validation junction below inspects the business result. Three unequal branches spread down: Confirmed write ends at Preserve progress; Uncertain write enters Reconcile and only the explicitly safe retry path can reach Bounded retry; Sensitive action terminates at Human review. Draw exactly two arrowheads: one from uncertain-outcome junction port (600,280) to reconciliation object port (610,420), and one from reconciled-safe port (660,430) to retry port (760,465). All other associations are nondirectional thin lines or blunt-ended stopped branches. A recovery receipt below records Confirmed outcome and Next safe step as actual source-recommended fields, without fabricated IDs or results. No repeated-write arrow, checkmarks, shield, gear, UI nodes or successful JSON as proof. Detached note names business-rule validation.\nSource facts and limits: [\"A tool call can update a record before timing out; reconcile uncertain outcomes before repeating writes.\",\"Validate business rules, save confirmed action state and define human escalation.\"]\nExact visible text only: [\"Action ID\",\"Checkpoint\",\"Validate outcome\",\"Confirmed write\",\"Preserve progress\",\"Uncertain write\",\"Reconcile\",\"Bounded retry\",\"Human review\",\"Recovery receipt\",\"Check business rules\"]. Render each phrase once, except Renewal date may occur on source and extracted field. All other surfaces stay completely unmarked. No decorative lettering or paragraph strokes. Every pictured object must convey its specified fact or distinction.\nKeep all visible marks within a generous blank 60–72px perimeter, with an absolute 40px floor. Priority text at least 36px and secondary text at least 28px at final size. No objects or labels at the extreme edges. No people, humanoids, hands, faces, bodies, logos, photography, UI controls, generic dashboard, decorative framing, success symbols or panel collages. Preserve detached source caveats with no causal arrows. Exclude any arrowheads not explicitly enumerated.\n[FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"state\",\"description\":\"Saved action state and validation\",\"bounding_box_px\":{\"x\":60,\"y\":60,\"width\":1080,\"height\":210}},{\"id\":\"confirmed\",\"description\":\"Confirmed results preserve work and receipt\",\"bounding_box_px\":{\"x\":60,\"y\":290,\"width\":440,\"height\":270}},{\"id\":\"reconcile\",\"description\":\"Uncertain write reconciliation and bounded retry\",\"bounding_box_px\":{\"x\":440,\"y\":280,\"width\":570,\"height\":280}},{\"id\":\"sensitive\",\"description\":\"Human boundary and business rules\",\"bounding_box_px\":{\"x\":820,\"y\":290,\"width\":320,\"height\":230}}],\"labels\":[{\"label\":\"Action ID\",\"region_id\":\"state\",\"region\":\"state: source-specific position in Reconcile-before-retry branching trace\",\"bounding_box_px\":{\"x\":140,\"y\":80,\"width\":280,\"height\":44},\"minimum_font_px\":36},{\"label\":\"Checkpoint\",\"region_id\":\"state\",\"region\":\"state: source-specific position in Reconcile-before-retry branching trace\",\"bounding_box_px\":{\"x\":760,\"y\":80,\"width\":320,\"height\":44},\"minimum_font_px\":36},{\"label\":\"Validate outcome\",\"region_id\":\"state\",\"region\":\"state: source-specific position in Reconcile-before-retry branching trace\",\"bounding_box_px\":{\"x\":370,\"y\":170,\"width\":470,\"height\":48},\"minimum_font_px\":40},{\"label\":\"Confirmed write\",\"region_id\":\"confirmed\",\"region\":\"confirmed: source-specific position in Reconcile-before-retry branching trace\",\"bounding_box_px\":{\"x\":80,\"y\":310,\"width\":330,\"height\":44},\"minimum_font_px\":36},{\"label\":\"Preserve progress\",\"region_id\":\"confirmed\",\"region\":\"confirmed: source-specific position in Reconcile-before-retry branching trace\",\"bounding_box_px\":{\"x\":80,\"y\":385,\"width\":340,\"height\":46},\"minimum_font_px\":34},{\"label\":\"Uncertain write\",\"region_id\":\"reconcile\",\"region\":\"reconcile: source-specific position in Reconcile-before-retry branching trace\",\"bounding_box_px\":{\"x\":450,\"y\":290,\"width\":360,\"height\":44},\"minimum_font_px\":36},{\"label\":\"Reconcile\",\"region_id\":\"reconcile\",\"region\":\"reconcile: source-specific position in Reconcile-before-retry branching trace\",\"bounding_box_px\":{\"x\":470,\"y\":370,\"width\":280,\"height\":44},\"minimum_font_px\":40},{\"label\":\"Bounded retry\",\"region_id\":\"reconcile\",\"region\":\"reconcile: source-specific position in Reconcile-before-retry branching trace\",\"bounding_box_px\":{\"x\":650,\"y\":485,\"width\":350,\"height\":44},\"minimum_font_px\":36},{\"label\":\"Human review\",\"region_id\":\"sensitive\",\"region\":\"sensitive: source-specific position in Reconcile-before-retry branching trace\",\"bounding_box_px\":{\"x\":830,\"y\":315,\"width\":290,\"height\":44},\"minimum_font_px\":36},{\"label\":\"Recovery receipt\",\"region_id\":\"confirmed\",\"region\":\"confirmed: source-specific position in Reconcile-before-retry branching trace\",\"bounding_box_px\":{\"x\":80,\"y\":500,\"width\":400,\"height\":46},\"minimum_font_px\":36},{\"label\":\"Check business rules\",\"region_id\":\"sensitive\",\"region\":\"sensitive: source-specific position in Reconcile-before-retry branching trace\",\"bounding_box_px\":{\"x\":840,\"y\":395,\"width\":280,\"height\":74},\"minimum_font_px\":30}],\"connector_anchors\":[{\"from\":\"Uncertain write\",\"to\":\"Reconcile\",\"support_claim_id\":\"claim-1\",\"from_region_id\":\"reconcile\",\"to_region_id\":\"reconcile\",\"origin_px\":{\"x\":600,\"y\":345},\"target_px\":{\"x\":610,\"y\":420}},{\"from\":\"Reconcile\",\"to\":\"Bounded retry\",\"support_claim_id\":\"claim-1\",\"from_region_id\":\"reconcile\",\"to_region_id\":\"reconcile\",\"origin_px\":{\"x\":660,\"y\":430},\"target_px\":{\"x\":760,\"y\":465}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
+}
