@@ -1,0 +1,57 @@
+{
+  "native_image_generation": {
+    "available": true,
+    "authorized": true,
+    "method": "Callable native image_gen.imagegen",
+    "evidence_ref": "same-invocation: exposed tools and local sharp check; canonical claim 1a7ecd65859c7320d614d92fe08a851cfcd4246f"
+  },
+  "saved_pixel_inspection": {
+    "available": true,
+    "authorized": true,
+    "method": "Callable view_image for actual local saved pixels",
+    "evidence_ref": "same-invocation: exposed tools and local sharp check; canonical claim 1a7ecd65859c7320d614d92fe08a851cfcd4246f"
+  },
+  "exact_1200x630_png_export": {
+    "available": true,
+    "authorized": true,
+    "method": "Available sharp 0.35.5 completed buffer plus completeImageExport",
+    "evidence_ref": "same-invocation: exposed tools and local sharp check; canonical claim 1a7ecd65859c7320d614d92fe08a851cfcd4246f"
+  },
+  "github_authenticated_binary_upload": {
+    "available": true,
+    "authorized": true,
+    "method": "Connected create_blob base64, create_tree/create_commit and expected-head update_ref",
+    "evidence_ref": "same-invocation: exposed tools and local sharp check; canonical claim 1a7ecd65859c7320d614d92fe08a851cfcd4246f"
+  },
+  "exact_commit_binary_readback": {
+    "available": true,
+    "authorized": true,
+    "method": "Connected fetch_file base64 exact SHA plus Git immutable object readback",
+    "evidence_ref": "same-invocation: exposed tools and local sharp check; canonical claim 1a7ecd65859c7320d614d92fe08a851cfcd4246f"
+  },
+  "protected_pr_merge_and_ci": {
+    "available": true,
+    "authorized": true,
+    "method": "Connected protected PR and permitted merge operations",
+    "evidence_ref": "same-invocation: exposed tools and local sharp check; canonical claim 1a7ecd65859c7320d614d92fe08a851cfcd4246f"
+  },
+  "desktop_image_region_capture": {
+    "available": true,
+    "authorized": true,
+    "method": "Existing protected image-only workflow capture artifacts; actual reviewer opens saved capture pixels",
+    "evidence_ref": "same-invocation: exposed tools and local sharp check; canonical claim 1a7ecd65859c7320d614d92fe08a851cfcd4246f"
+  },
+  "mobile_image_region_capture": {
+    "available": true,
+    "authorized": true,
+    "method": "Existing protected image-only workflow 320px capture artifacts; actual reviewer opens saved capture pixels",
+    "evidence_ref": "same-invocation: exposed tools and local sharp check; canonical claim 1a7ecd65859c7320d614d92fe08a851cfcd4246f"
+  },
+  "protected_main_package_merge_auto_release": {
+    "available": true,
+    "authorized": true,
+    "method": "protected_merged_package_manifest",
+    "workflow_path": ".github/workflows/external-image-only-replacement.yml",
+    "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/035ad1c9d5d0f27e177fd400b337fc6d0b5651b0/.github/workflows/external-image-only-replacement.yml"
+  }
+}

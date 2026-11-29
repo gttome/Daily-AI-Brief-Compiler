@@ -1,0 +1,476 @@
+{
+  "schema_version": "external-image-firstpass-freeze-v1",
+  "edition_date": "2026-11-29",
+  "story_id": "nov29-e1-fault-tolerant-agent-skill",
+  "source_url": "https://blog.n8n.io/fault-tolerance/",
+  "visual_thesis": "A timeout does not prove a write failed: reconcile the observed outcome before any bounded retry.",
+  "mechanism_metaphor": "One large oblique diagonal recovery record section descends from saved action state at upper-left through outcome validation in the middle to reconciled safe retry at lower-right. Confirmed outcomes remain in a smaller lower-left preserved-state bay; sensitive cases stop at an isolated narrow right review boundary. The diagonal sectional spine, not a top-down tree of equal nodes, dominates the silhouette. Fine violet technical linework, open direct labels and translucent contour layers expose saved-state versus uncertain-write distinctions; no box grid or plaques. Exactly two violet arrows: uncertain-write object port600350 to reconciliation port700430, then safe-reconciliation port800445 to bounded-retry port800465. All other links are nondirectional, with blunt stops at human-review boundary. Action ID, Checkpoint and Recovery receipt carry exact terms on their appropriate open record edges; no actual invented values or faux writing.",
+  "story_anchors": [
+    "A tool call can update a record before timing out; reconcile uncertain outcomes before repeating writes.",
+    "Validate business rules, save confirmed action state and define human escalation."
+  ],
+  "required_labels": [
+    "Action ID",
+    "Checkpoint",
+    "Validate outcome",
+    "Confirmed write",
+    "Preserve progress",
+    "Uncertain write",
+    "Reconcile",
+    "Bounded retry",
+    "Human review",
+    "Recovery receipt",
+    "Check business rules"
+  ],
+  "source_claim_map": [
+    {
+      "id": "claim-1",
+      "proposition": "A tool call can update a record before timing out; reconcile uncertain outcomes before repeating writes.",
+      "supporting_source_excerpt": "Use idempotency keys where supported, and reconcile uncertain outcomes before repeating writes.",
+      "source_url": "https://blog.n8n.io/fault-tolerance/",
+      "evidence_kind": "primary_source_fact"
+    },
+    {
+      "id": "claim-2",
+      "proposition": "Validate business rules, save confirmed action state and define human escalation.",
+      "supporting_source_excerpt": "Save validated state at recovery boundaries, including action IDs and confirmed outcomes.",
+      "source_url": "https://blog.n8n.io/fault-tolerance/",
+      "evidence_kind": "primary_source_fact"
+    }
+  ],
+  "allowed_causal_edges": [
+    {
+      "from": "Uncertain write",
+      "to": "Reconcile",
+      "support_claim_id": "claim-1",
+      "direction": "conditional",
+      "relation_supported_by_semantic_review": true
+    },
+    {
+      "from": "Reconcile",
+      "to": "Bounded retry",
+      "support_claim_id": "claim-1",
+      "direction": "conditional",
+      "relation_supported_by_semantic_review": true
+    }
+  ],
+  "excluded_claims": [
+    "No unsupported success, measured gain, cost saving, accuracy, audit completion or automatic legal clearance. No invented values or source records.",
+    "No people, hands, avatars, logos, photorealism, panel collage, decorative machinery, controls, badges, checkmarks, fake writing or additional arrows."
+  ],
+  "composition_signature": {
+    "grammar": "Diagonal checkpoint recovery section",
+    "metaphor": "Exposed diagonal recovery-state section",
+    "layout": "One large oblique diagonal recovery record section descends from saved action state at upper-left through outcome validation in the middle to reconciled safe retry at lower-right. Confirmed outcomes remain in a smaller lower-left preserved-state bay; sensitive cases stop at an isolated narrow right review boundary. The diagonal sectional spine, not a top-down tree of equal nodes, dominates the silhouette. Fine violet technical linework, open direct labels and translucent contour layers expose saved-state versus uncertain-write distinctions; no box grid or plaques. Exactly two violet arrows: uncertain-write object port600350 to reconciliation port700430, then safe-reconciliation port800445 to bounded-retry port800465. All other links are nondirectional, with blunt stops at human-review boundary. Action ID, Checkpoint and Recovery receipt carry exact terms on their appropriate open record edges; no actual invented values or faux writing.",
+    "palette": "Violet and dark graphite",
+    "hierarchy": "Outcome validation forks into confirmed, uncertain and sensitive decisions",
+    "perspective": "Frontal branching trace",
+    "annotation": "leader-callouts"
+  },
+  "quality_review_plan": {
+    "explanatory_components": 15,
+    "major_regions": 4,
+    "dominant_internal_substages": 2,
+    "secondary_supported_links": 2,
+    "component_information_map": [
+      {
+        "object": "action identity tab",
+        "visible_fact": "A tool call can update a record before timing out; reconcile uncertain outcomes before repeating writes.",
+        "support_claim_id": "claim-1",
+        "visual_encoding": "action identity tab is distinguished through its described state, placement, approved exact phrase or specifically explained connection; no blank decorative content surface."
+      },
+      {
+        "object": "checkpoint tab",
+        "visible_fact": "A tool call can update a record before timing out; reconcile uncertain outcomes before repeating writes.",
+        "support_claim_id": "claim-1",
+        "visual_encoding": "checkpoint tab is distinguished through its described state, placement, approved exact phrase or specifically explained connection; no blank decorative content surface."
+      },
+      {
+        "object": "outcome junction",
+        "visible_fact": "A tool call can update a record before timing out; reconcile uncertain outcomes before repeating writes.",
+        "support_claim_id": "claim-1",
+        "visual_encoding": "outcome junction is distinguished through its described state, placement, approved exact phrase or specifically explained connection; no blank decorative content surface."
+      },
+      {
+        "object": "business-rule comparison",
+        "visible_fact": "A tool call can update a record before timing out; reconcile uncertain outcomes before repeating writes.",
+        "support_claim_id": "claim-1",
+        "visual_encoding": "business-rule comparison is distinguished through its described state, placement, approved exact phrase or specifically explained connection; no blank decorative content surface."
+      },
+      {
+        "object": "confirmed write branch",
+        "visible_fact": "A tool call can update a record before timing out; reconcile uncertain outcomes before repeating writes.",
+        "support_claim_id": "claim-1",
+        "visual_encoding": "confirmed write branch is distinguished through its described state, placement, approved exact phrase or specifically explained connection; no blank decorative content surface."
+      },
+      {
+        "object": "progress preservation",
+        "visible_fact": "A tool call can update a record before timing out; reconcile uncertain outcomes before repeating writes.",
+        "support_claim_id": "claim-1",
+        "visual_encoding": "progress preservation is distinguished through its described state, placement, approved exact phrase or specifically explained connection; no blank decorative content surface."
+      },
+      {
+        "object": "uncertain write branch",
+        "visible_fact": "A tool call can update a record before timing out; reconcile uncertain outcomes before repeating writes.",
+        "support_claim_id": "claim-1",
+        "visual_encoding": "uncertain write branch is distinguished through its described state, placement, approved exact phrase or specifically explained connection; no blank decorative content surface."
+      },
+      {
+        "object": "reconciliation object",
+        "visible_fact": "A tool call can update a record before timing out; reconcile uncertain outcomes before repeating writes.",
+        "support_claim_id": "claim-1",
+        "visual_encoding": "reconciliation object is distinguished through its described state, placement, approved exact phrase or specifically explained connection; no blank decorative content surface."
+      },
+      {
+        "object": "safe-retry boundary",
+        "visible_fact": "Validate business rules, save confirmed action state and define human escalation.",
+        "support_claim_id": "claim-2",
+        "visual_encoding": "safe-retry boundary is distinguished through its described state, placement, approved exact phrase or specifically explained connection; no blank decorative content surface."
+      },
+      {
+        "object": "bounded retry endpoint",
+        "visible_fact": "Validate business rules, save confirmed action state and define human escalation.",
+        "support_claim_id": "claim-2",
+        "visual_encoding": "bounded retry endpoint is distinguished through its described state, placement, approved exact phrase or specifically explained connection; no blank decorative content surface."
+      },
+      {
+        "object": "sensitive-action stop",
+        "visible_fact": "Validate business rules, save confirmed action state and define human escalation.",
+        "support_claim_id": "claim-2",
+        "visual_encoding": "sensitive-action stop is distinguished through its described state, placement, approved exact phrase or specifically explained connection; no blank decorative content surface."
+      },
+      {
+        "object": "human-review endpoint",
+        "visible_fact": "Validate business rules, save confirmed action state and define human escalation.",
+        "support_claim_id": "claim-2",
+        "visual_encoding": "human-review endpoint is distinguished through its described state, placement, approved exact phrase or specifically explained connection; no blank decorative content surface."
+      },
+      {
+        "object": "recovery receipt",
+        "visible_fact": "Validate business rules, save confirmed action state and define human escalation.",
+        "support_claim_id": "claim-2",
+        "visual_encoding": "recovery receipt is distinguished through its described state, placement, approved exact phrase or specifically explained connection; no blank decorative content surface."
+      },
+      {
+        "object": "confirmed outcome field",
+        "visible_fact": "Validate business rules, save confirmed action state and define human escalation.",
+        "support_claim_id": "claim-2",
+        "visual_encoding": "confirmed outcome field is distinguished through its described state, placement, approved exact phrase or specifically explained connection; no blank decorative content surface."
+      },
+      {
+        "object": "next safe step field",
+        "visible_fact": "Validate business rules, save confirmed action state and define human escalation.",
+        "support_claim_id": "claim-2",
+        "visual_encoding": "next safe step field is distinguished through its described state, placement, approved exact phrase or specifically explained connection; no blank decorative content surface."
+      }
+    ]
+  },
+  "editorial_semantic_review": {
+    "result": "PASS",
+    "method": "semantic_primary_source_review",
+    "reviewer": "Executing November 29 image worker",
+    "source_url": "https://blog.n8n.io/fault-tolerance/",
+    "labels_verified": true,
+    "causal_edges_verified": true,
+    "unsupported_claims_excluded": true,
+    "approved_before_generation": true
+  },
+  "pre_generation_checks": {
+    "label_layout": [
+      {
+        "label": "Action ID",
+        "region_id": "state",
+        "region": "state: open annotation associated with the diagonal state section",
+        "bounding_box_px": {
+          "x": 90,
+          "y": 80,
+          "width": 280,
+          "height": 44
+        },
+        "minimum_font_px": 36
+      },
+      {
+        "label": "Checkpoint",
+        "region_id": "state",
+        "region": "state: open annotation associated with the diagonal state section",
+        "bounding_box_px": {
+          "x": 90,
+          "y": 140,
+          "width": 350,
+          "height": 44
+        },
+        "minimum_font_px": 36
+      },
+      {
+        "label": "Validate outcome",
+        "region_id": "reconcile",
+        "region": "reconcile: open annotation associated with the diagonal state section",
+        "bounding_box_px": {
+          "x": 400,
+          "y": 230,
+          "width": 450,
+          "height": 48
+        },
+        "minimum_font_px": 40
+      },
+      {
+        "label": "Confirmed write",
+        "region_id": "confirmed",
+        "region": "confirmed: open annotation associated with the diagonal state section",
+        "bounding_box_px": {
+          "x": 80,
+          "y": 360,
+          "width": 330,
+          "height": 44
+        },
+        "minimum_font_px": 36
+      },
+      {
+        "label": "Preserve progress",
+        "region_id": "confirmed",
+        "region": "confirmed: open annotation associated with the diagonal state section",
+        "bounding_box_px": {
+          "x": 80,
+          "y": 420,
+          "width": 350,
+          "height": 44
+        },
+        "minimum_font_px": 34
+      },
+      {
+        "label": "Uncertain write",
+        "region_id": "reconcile",
+        "region": "reconcile: open annotation associated with the diagonal state section",
+        "bounding_box_px": {
+          "x": 460,
+          "y": 300,
+          "width": 360,
+          "height": 44
+        },
+        "minimum_font_px": 36
+      },
+      {
+        "label": "Reconcile",
+        "region_id": "reconcile",
+        "region": "reconcile: open annotation associated with the diagonal state section",
+        "bounding_box_px": {
+          "x": 600,
+          "y": 370,
+          "width": 280,
+          "height": 44
+        },
+        "minimum_font_px": 40
+      },
+      {
+        "label": "Bounded retry",
+        "region_id": "reconcile",
+        "region": "reconcile: open annotation associated with the diagonal state section",
+        "bounding_box_px": {
+          "x": 660,
+          "y": 480,
+          "width": 330,
+          "height": 44
+        },
+        "minimum_font_px": 36
+      },
+      {
+        "label": "Human review",
+        "region_id": "sensitive",
+        "region": "sensitive: open annotation associated with the diagonal state section",
+        "bounding_box_px": {
+          "x": 900,
+          "y": 110,
+          "width": 220,
+          "height": 90
+        },
+        "minimum_font_px": 36
+      },
+      {
+        "label": "Recovery receipt",
+        "region_id": "confirmed",
+        "region": "confirmed: open annotation associated with the diagonal state section",
+        "bounding_box_px": {
+          "x": 80,
+          "y": 510,
+          "width": 350,
+          "height": 44
+        },
+        "minimum_font_px": 36
+      },
+      {
+        "label": "Check business rules",
+        "region_id": "sensitive",
+        "region": "sensitive: open annotation associated with the diagonal state section",
+        "bounding_box_px": {
+          "x": 920,
+          "y": 250,
+          "width": 200,
+          "height": 110
+        },
+        "minimum_font_px": 30
+      }
+    ],
+    "safe_margin_px": 40,
+    "no_simulated_writing": true,
+    "no_false_success_symbols": true,
+    "no_decorative_scenery": true,
+    "source_caveat": "Check business rules",
+    "source_caveat_detached": true,
+    "no_simulated_document_strokes": true,
+    "no_unsupported_chart_or_score_marks": true,
+    "no_avatars_shields_gears_control_knobs": true,
+    "no_unsupported_memory_or_permission_flow": true,
+    "no_pseudotext_decorative_microstrokes": true,
+    "mechanism_canvas_percent": 75,
+    "explanatory_substage_labels": [
+      "Checkpoint",
+      "Validate outcome"
+    ],
+    "mobile_inline_390px_review_planned": true,
+    "thumbnail_priority_labels": [
+      "Validate outcome",
+      "Reconcile"
+    ],
+    "native_export_legibility_plan": {
+      "canvas_width": 1200,
+      "canvas_height": 630,
+      "mobile_fullsize_review_planned": true,
+      "thumbnail_readability_check_planned": true
+    },
+    "causal_state_checks": [
+      {
+        "condition": "Only the source-supported condition permits the specified transition",
+        "allowed_path": "Uncertain write to Reconcile",
+        "blocked_path": "No other arrowheads, success guarantee or path across detached evidence",
+        "support_claim_id": "claim-1"
+      },
+      {
+        "condition": "Only the source-supported condition permits the specified transition",
+        "allowed_path": "Reconcile to Bounded retry",
+        "blocked_path": "No other arrowheads, success guarantee or path across detached evidence",
+        "support_claim_id": "claim-1"
+      }
+    ],
+    "connector_origin_reviews": [
+      {
+        "from": "Uncertain write",
+        "to": "Reconcile",
+        "support_claim_id": "claim-1",
+        "origin_region": "reconcile physical component port",
+        "target_region": "reconcile physical component port",
+        "disallowed_paths_visually_blocked": true
+      },
+      {
+        "from": "Reconcile",
+        "to": "Bounded retry",
+        "support_claim_id": "claim-1",
+        "origin_region": "reconcile physical component port",
+        "target_region": "reconcile physical component port",
+        "disallowed_paths_visually_blocked": true
+      }
+    ],
+    "editorial_style_plan": {
+      "format_family": "diagonal-depth",
+      "dominant_grammar": "Diagonal checkpoint recovery section",
+      "medium_treatment": "Fine violet technical transparency section with open annotation",
+      "perspective": "Oblique descending state section",
+      "information_hierarchy": "Large diagonal validation/reconciliation spine with subordinate preserved-state bay and narrow human boundary",
+      "palette_family": "Violet and dark graphite",
+      "subject_specific_visual_thesis": "A timeout does not prove a write failed: reconcile the observed outcome before any bounded retry. Two supported substages and source-specific relationships are visible in the planned mechanism. Full size rewards inspection of the distinction between evidence and permissible outcome.",
+      "difference_from_earlier_story_images": "Against the preceding Task typographic tree and benchmark rig, this diagonal checkpoint section exposes one sliced state artifact rather than equal branching category nodes or a vertical test fixture. Its fine transparent technical construction differs from the preceding molded communication relief.",
+      "first_pass_risk_mitigation": "Use only the exact labels on their named surfaces, reserve 60–72 px where feasible, and keep every arrow attached to actual component ports. Prior failures involving plaques, frames, pseudo-writing, scope mixed into mechanism and human glyphs are explicitly excluded; actual saved pixels remain unreviewed."
+    },
+    "structural_layout_plan": {
+      "layout_family": "diagonal-depth",
+      "silhouette": "DS./.DD/S.D",
+      "visual_treatment_family": "line-diagram",
+      "label_architecture": "leader-callouts"
+    },
+    "composition_geometry": {
+      "schema_version": "image-composition-geometry-v1",
+      "regions": [
+        {
+          "id": "state",
+          "description": "Saved action record",
+          "bounding_box_px": {
+            "x": 60,
+            "y": 60,
+            "width": 490,
+            "height": 160
+          }
+        },
+        {
+          "id": "confirmed",
+          "description": "Preserved confirmed state and receipt",
+          "bounding_box_px": {
+            "x": 60,
+            "y": 350,
+            "width": 400,
+            "height": 220
+          }
+        },
+        {
+          "id": "reconcile",
+          "description": "Diagonal validation and reconciliation spine",
+          "bounding_box_px": {
+            "x": 380,
+            "y": 220,
+            "width": 630,
+            "height": 340
+          }
+        },
+        {
+          "id": "sensitive",
+          "description": "Isolated sensitive-action review boundary",
+          "bounding_box_px": {
+            "x": 900,
+            "y": 60,
+            "width": 240,
+            "height": 500
+          }
+        }
+      ],
+      "connector_anchors": [
+        {
+          "from": "Uncertain write",
+          "to": "Reconcile",
+          "support_claim_id": "claim-1",
+          "from_region_id": "reconcile",
+          "to_region_id": "reconcile",
+          "origin_px": {
+            "x": 600,
+            "y": 350
+          },
+          "target_px": {
+            "x": 700,
+            "y": 430
+          }
+        },
+        {
+          "from": "Reconcile",
+          "to": "Bounded retry",
+          "support_claim_id": "claim-1",
+          "from_region_id": "reconcile",
+          "to_region_id": "reconcile",
+          "origin_px": {
+            "x": 800,
+            "y": 445
+          },
+          "target_px": {
+            "x": 800,
+            "y": 465
+          }
+        }
+      ],
+      "prompt_geometry_review": {
+        "result": "PASS",
+        "reviewer": "Executing source-bound image planner November 29",
+        "regions_match_composition": true,
+        "labels_match_regions": true,
+        "connectors_match_source": true,
+        "geometry_sha256": "4ed69c9dcf654c2084d6401fabe84779d857cdb54be0d1aacb5b6222c1c22d4e"
+      }
+    }
+  },
+  "native_generation_prompt": "Create one premium static factual editorial illustration on white, 1200×630. One large oblique diagonal recovery record section descends from saved action state at upper-left through outcome validation in the middle to reconciled safe retry at lower-right. Confirmed outcomes remain in a smaller lower-left preserved-state bay; sensitive cases stop at an isolated narrow right review boundary. The diagonal sectional spine, not a top-down tree of equal nodes, dominates the silhouette. Fine violet technical linework, open direct labels and translucent contour layers expose saved-state versus uncertain-write distinctions; no box grid or plaques. Exactly two violet arrows: uncertain-write object port600350 to reconciliation port700430, then safe-reconciliation port800445 to bounded-retry port800465. All other links are nondirectional, with blunt stops at human-review boundary. Action ID, Checkpoint and Recovery receipt carry exact terms on their appropriate open record edges; no actual invented values or faux writing.\nUse a source-specific sliced checkpoint artifact with meaningful exposed state relationships, not a generic workflow dashboard, sparse flowchart, machine with gears or row of labeled cards. Every content-bearing front surface carries its assigned exact phrase; all other surfaces have no writing or small marks. The reader must see that a timeout may follow a successful write: preserve a confirmed result and reconcile uncertainty before any bounded retry. No unconfirmed outcome feeds a retry. Human review is a stop boundary, never a figure or icon. Distinguish transient errors, known completed work and uncertain writes through their named distinct physical states. Keep business-rule checking separate from execution-success assumptions.\nSource facts: [\"A tool call can update a record before timing out; reconcile uncertain outcomes before repeating writes.\",\"Validate business rules, save confirmed action state and define human escalation.\"]\nExact visible text only: [\"Action ID\",\"Checkpoint\",\"Validate outcome\",\"Confirmed write\",\"Preserve progress\",\"Uncertain write\",\"Reconcile\",\"Bounded retry\",\"Human review\",\"Recovery receipt\",\"Check business rules\"]. Black/violet high-contrast type, priority36px and secondary28px minimum at1200px. Keep a generous72px blank perimeter and absolute40px floor. No people, hands, avatars, logos, UI symbols, checkmarks, shields, numbers, pseudo-writing, decorative parts or panel collage. Every connector ends on an actual supported state object; only the two declared arrows have heads. Placement rectangles below are INVISIBLE, not drawn frames.\n[FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"state\",\"description\":\"Saved action record\",\"bounding_box_px\":{\"x\":60,\"y\":60,\"width\":490,\"height\":160}},{\"id\":\"confirmed\",\"description\":\"Preserved confirmed state and receipt\",\"bounding_box_px\":{\"x\":60,\"y\":350,\"width\":400,\"height\":220}},{\"id\":\"reconcile\",\"description\":\"Diagonal validation and reconciliation spine\",\"bounding_box_px\":{\"x\":380,\"y\":220,\"width\":630,\"height\":340}},{\"id\":\"sensitive\",\"description\":\"Isolated sensitive-action review boundary\",\"bounding_box_px\":{\"x\":900,\"y\":60,\"width\":240,\"height\":500}}],\"labels\":[{\"label\":\"Action ID\",\"region_id\":\"state\",\"region\":\"state: open annotation associated with the diagonal state section\",\"bounding_box_px\":{\"x\":90,\"y\":80,\"width\":280,\"height\":44},\"minimum_font_px\":36},{\"label\":\"Checkpoint\",\"region_id\":\"state\",\"region\":\"state: open annotation associated with the diagonal state section\",\"bounding_box_px\":{\"x\":90,\"y\":140,\"width\":350,\"height\":44},\"minimum_font_px\":36},{\"label\":\"Validate outcome\",\"region_id\":\"reconcile\",\"region\":\"reconcile: open annotation associated with the diagonal state section\",\"bounding_box_px\":{\"x\":400,\"y\":230,\"width\":450,\"height\":48},\"minimum_font_px\":40},{\"label\":\"Confirmed write\",\"region_id\":\"confirmed\",\"region\":\"confirmed: open annotation associated with the diagonal state section\",\"bounding_box_px\":{\"x\":80,\"y\":360,\"width\":330,\"height\":44},\"minimum_font_px\":36},{\"label\":\"Preserve progress\",\"region_id\":\"confirmed\",\"region\":\"confirmed: open annotation associated with the diagonal state section\",\"bounding_box_px\":{\"x\":80,\"y\":420,\"width\":350,\"height\":44},\"minimum_font_px\":34},{\"label\":\"Uncertain write\",\"region_id\":\"reconcile\",\"region\":\"reconcile: open annotation associated with the diagonal state section\",\"bounding_box_px\":{\"x\":460,\"y\":300,\"width\":360,\"height\":44},\"minimum_font_px\":36},{\"label\":\"Reconcile\",\"region_id\":\"reconcile\",\"region\":\"reconcile: open annotation associated with the diagonal state section\",\"bounding_box_px\":{\"x\":600,\"y\":370,\"width\":280,\"height\":44},\"minimum_font_px\":40},{\"label\":\"Bounded retry\",\"region_id\":\"reconcile\",\"region\":\"reconcile: open annotation associated with the diagonal state section\",\"bounding_box_px\":{\"x\":660,\"y\":480,\"width\":330,\"height\":44},\"minimum_font_px\":36},{\"label\":\"Human review\",\"region_id\":\"sensitive\",\"region\":\"sensitive: open annotation associated with the diagonal state section\",\"bounding_box_px\":{\"x\":900,\"y\":110,\"width\":220,\"height\":90},\"minimum_font_px\":36},{\"label\":\"Recovery receipt\",\"region_id\":\"confirmed\",\"region\":\"confirmed: open annotation associated with the diagonal state section\",\"bounding_box_px\":{\"x\":80,\"y\":510,\"width\":350,\"height\":44},\"minimum_font_px\":36},{\"label\":\"Check business rules\",\"region_id\":\"sensitive\",\"region\":\"sensitive: open annotation associated with the diagonal state section\",\"bounding_box_px\":{\"x\":920,\"y\":250,\"width\":200,\"height\":110},\"minimum_font_px\":30}],\"connector_anchors\":[{\"from\":\"Uncertain write\",\"to\":\"Reconcile\",\"support_claim_id\":\"claim-1\",\"from_region_id\":\"reconcile\",\"to_region_id\":\"reconcile\",\"origin_px\":{\"x\":600,\"y\":350},\"target_px\":{\"x\":700,\"y\":430}},{\"from\":\"Reconcile\",\"to\":\"Bounded retry\",\"support_claim_id\":\"claim-1\",\"from_region_id\":\"reconcile\",\"to_region_id\":\"reconcile\",\"origin_px\":{\"x\":800,\"y\":445},\"target_px\":{\"x\":800,\"y\":465}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
+}
