@@ -1,0 +1,93 @@
+{
+  "schema_version": "daily-compiler-watchlist-research-v2",
+  "edition_date": "2026-11-29",
+  "reviewed_at": "2026-11-29T01:31:00.000Z",
+  "comparison_source": "Most recent verified published site/data/watchlist.json (2026-11-28)",
+  "evidence_first_pass": {
+    "sources_examined": [
+      "U.S. Census BTOS November 19 release and November 1/15 matched waves",
+      "SEAM original preprint",
+      "Vercel audited-ZDR method and canary design",
+      "Cozey operator deployment account",
+      "General Atomics NDA workflow account"
+    ],
+    "qualified_candidates": [
+      {
+        "topic_id": "dab-topic-audited-inference-data-retention",
+        "score": 72,
+        "disposition": "NEW"
+      }
+    ],
+    "announcement_only_candidates": []
+  },
+  "announcement_pass": {
+    "sources_examined": [
+      "Google Antigravity release notes",
+      "Google ADK v2.15.1 release",
+      "Thinking Machines Inkling 2 Mini release",
+      "OpenAI dots controls"
+    ],
+    "qualified_candidates": [],
+    "reason": "Useful daily leads were retained for stories or near-miss research; none added a separate Watchlist identity with stronger evidence than the audited-retention topic."
+  },
+  "new_leads_investigated": 8,
+  "source_families_examined": 7,
+  "sufficient_independent_and_longitudinal_evidence": 1,
+  "new_items": 1,
+  "updated_items": 0,
+  "items_scoring_85_plus": 0,
+  "existing_topics_rechecked": [
+    {
+      "topic_id": "dab-topic-recurring-federal-measures-of-business-ai-use",
+      "sources": [
+        "https://www.census.gov/hfp/btos/data",
+        "https://www.census.gov/hfp/btos/data_downloads"
+      ],
+      "disposition": "CARRIED",
+      "reason": "November 1 and November 15 matched observations were already incorporated on November 26; no newer wave or method change exists."
+    },
+    {
+      "topic_id": "dab-topic-agent-skills-observability",
+      "sources": [
+        "https://blog.n8n.io/fault-tolerance/"
+      ],
+      "disposition": "CARRIED",
+      "reason": "The fault-tolerance guide adds a useful procedure but not a new change to the established observability identity."
+    },
+    {
+      "topic_id": "dab-topic-consumer-agent-task-permissions",
+      "sources": [
+        "https://learn.chatgpt.com/docs/dots/controls"
+      ],
+      "disposition": "CARRIED",
+      "reason": "Current controls confirm the existing permission model without a material availability or rollout-stage change."
+    }
+  ],
+  "inherited_without_fresh_check": 76,
+  "strongest_qualified_candidate": {
+    "topic_id": "dab-topic-audited-inference-data-retention",
+    "actual_score": 72
+  },
+  "comparable_snapshot_pairs": [
+    {
+      "topic_id": "dab-topic-recurring-federal-measures-of-business-ai-use",
+      "metric": "Weighted share of U.S. employer businesses reporting SI/AI use in any business function during the prior two weeks",
+      "observations": [
+        {
+          "date": "2026-11-01",
+          "value": 24.2,
+          "unit": "percent"
+        },
+        {
+          "date": "2026-11-15",
+          "value": 25,
+          "unit": "percent"
+        }
+      ],
+      "disposition": "Already published; not double-counted as an update."
+    }
+  ],
+  "evidence_gaps": [
+    "Launch-partner audited-ZDR reports are not yet published, so independence and momentum remain limited."
+  ]
+}
