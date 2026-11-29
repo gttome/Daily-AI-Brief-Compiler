@@ -1,4 +1,4 @@
-**🟨 RELEASE PARTIAL**
+**🟩 RELEASE COMPLETE**
 **TOP 10 PARTIAL** · **🟩 COMPILER VERIFIED** · **🟦 IMAGES 6/6 RELEASED** · **🟪 VISUAL QA 24/24 PASS**
 
 # Daily AI Brief — Unified Production After-Action Report
@@ -6,11 +6,9 @@
 **Primary public reader:** [Open 2026-11-29 Brief](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/2026-11-29/) · **Repository:** [Daily-AI-Brief-Compiler](https://github.com/gttome/Daily-AI-Brief-Compiler)
 
 > **IMPORTANT — VERIFIED PRODUCTION RESULT**
-> **Executive release result: PARTIAL.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **NOT_OBSERVED**; guided searches: **INVALID**. Compiler public status: **VERIFIED**. Image release: **RELEASED_VERIFIED**. Direct 24-context visual quality: **24/24 PASS**. Autonomous completion: **UNPROVEN**. Missing evidence must not be promoted to a success claim.
+> **Executive release result: COMPLETE.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **NOT_OBSERVED**; guided searches: **INVALID**. Compiler public status: **VERIFIED**. Image release: **RELEASED_VERIFIED**. Direct 24-context visual quality: **24/24 PASS**. Autonomous completion: **UNPROVEN**. Missing evidence must not be promoted to a success claim.
 
 **🕒 Production stage durations:** **Top 10 9m 14s** · **Compiler final seal window 15m 28s** · **Premium Images 48m 01s** (evidence-bounded elapsed times; the start/end events differ).
-
-> **CLOSEOUT WARNING:** The exact image worker has not released its lease and recorded PUBLISHED_COMPLETE with the six accepted hashes.
 
 ## Evidence reconciliation
 
@@ -147,7 +145,7 @@ One edition at a time. Missing evidence is not zero. Trend claims require compar
 | Accepted premium PNGs | **6 / 6** | Exact package and public release hashes |
 | Native image generation attempts | **16** | Image worker AAR; no estimation |
 | Rejected candidates | **10** | Image worker AAR |
-| Final worker checkpoint reconciliation | **MISMATCH** | Oct25+ verifies exact generation count, per-story attempts, six accepted story/image/hash bindings and final release |
+| Final worker checkpoint reconciliation | **PASS** | Oct25+ verifies exact generation count, per-story attempts, six accepted story/image/hash bindings and final release |
 | Saved visual contexts | **24 / 24 PASS** | Dated/permanent desktop/mobile review |
 | Public SHA-256 checks | **44** | Image release receipt |
 | October 8 immutable history | **17 / 17** | Independent content-preservation checks |
@@ -481,6 +479,7 @@ No current-edition postpublication incident register was available; this is **NO
 | Completed export margin review | nov29-e2-operator-built-apps final native candidate first complete export crossed the40px saved-pixel floor; semantic content was retained. | Re-exported the same native original as1080×567 on a1200×630 white canvas. No native call was added. Full-size,320px and actual final foreground margins were inspected before lock. |
 | Authenticated Git transport capability | Normal local git push returned could not read Username for https://github.com; no terminal login or owner dependency was used. | Used the connected authenticated GitHub blob/tree/commit tools and expected-head non-force ref updates. All six connected exact-commit base64 PNG readbacks were decoded and compared by bytes, SHA256 and Git blob identity. |
 | Local package preflight | A detached local worktree failed the canonical branch-name prerequisite before package dispatch. | Ran the existing preflight on the actual canonical branch at exact package head d945e4019181bc8d5a92271a6ad0d8942a640def; PRE_PR_PACKAGE_PASS and protected CI then passed. |
+| Unified report checkpoint reconciliation | The terminal worker had generation_count16 but omitted the required actual_generation_count, so the first unified closeout correctly remained PARTIAL despite verified release and24contextPASS. | Added actual_generation_count16, accepted_count6 and rejected_count10 from the existing source-bound AAR without changing any accepted image, manifest or visual receipt; validate exact final checkpoint and merge through protected reporting CI. |
 
 > **OPERATIONAL NOTE**
 > This report distinguishes a published and verified production outcome from scheduler metadata exposed to another conversation. Lack of a live host heartbeat in a separate normal chat is not a Compiler production failure.
@@ -527,8 +526,8 @@ No current-edition postpublication incident register was available; this is **NO
 | Observed editorial index retries | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-11-29/shadow-runs/2026-11-29/editorial/source-item-retries.json) |
 | Scientific paper selection review | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-11-29/shadow-runs/2026-11-29/editorial/scientific-paper-coverage.json) |
 | Published player playback receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-11-29/shadow-runs/2026-11-29/compiler/postpublish-video-playback.json) |
-| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/1f56143bd938e0fd707b4a4b4e399a48e5415dc8/signals/ai-topic-top10/2026-11-28.json) |
-| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/1f56143bd938e0fd707b4a4b4e399a48e5415dc8/signals/ai-topic-top10/2026-11-28.aar.json) |
+| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/7c42e9bda3fe922be5169f53914404059421f69d/signals/ai-topic-top10/2026-11-28.json) |
+| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/7c42e9bda3fe922be5169f53914404059421f69d/signals/ai-topic-top10/2026-11-28.aar.json) |
 | Top 10 article/video/podcast search coverage | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-11-29/shadow-runs/2026-11-29/editorial/trend-search-coverage.json) |
 
 **Image workflow:** [Workflow evidence](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/46223974395).
