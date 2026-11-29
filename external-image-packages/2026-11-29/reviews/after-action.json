@@ -4,7 +4,7 @@
   "job_sha256": "c10e177bf16f5c70c23519c64d77b5c8d258125544b58006a6b8ba8b11c0ab60",
   "original_source_commit_sha": "6e185cf9df2daf78c581cdcd100e791ce2620d47",
   "original_bundle_sha256": "d63da22a7a55431110c985b74469bf844e9afb8c614b69b51b88aa2bc43c11a7",
-  "status": "PACKAGE_READY_PENDING_PROTECTED_RELEASE",
+  "status": "PUBLISHED_COMPLETE",
   "production": {
     "actual_generation_count": 16,
     "accepted_count": 6,
@@ -72,7 +72,7 @@
     {
       "phase": "Native saved-pixel review",
       "issue": "The second render supplies correct category wording and directional arrows but surrounds all three conceptual regions with enclosing panel outlines, leaves evidence as generic geometric filler and remains too sparse. It does not meet the source-detail and no-panel-collage requirement.",
-      "correction": "Use the paper’s visible-kite/absent-kiteboard example, expose validity filtering and frozen rule anatomy, explicitly prohibit drawing invisible geometry guides as frames.",
+      "correction": "Use the paper\u2019s visible-kite/absent-kiteboard example, expose validity filtering and frozen rule anatomy, explicitly prohibit drawing invisible geometry guides as frames.",
       "generation_rejection": {
         "story_id": "nov29-t1-adaptive-hallucination-probes",
         "attempt": 2,
@@ -182,7 +182,7 @@
     {
       "phase": "Native saved-pixel review",
       "issue": "The tiny black glyph on the upper-right red fold remains in the second native output. The edit did not establish removal; no acceptance is claimed.",
-      "correction": "Edit this image with a very local cleanup. The unwanted black glyph is on the red fold at approximately x1296,y455 in the1732×908 input, or x898,y315 on a1200×630 version. It is the tiny dark mark immediately RIGHT of the slanted dashed magnification guide and ABOVE the red fold right edge, beside the small white circle. Overpaint a small patch covering x1272–1320,y438–470 in the input with clean matching red ink color, removing the glyph completely. Preserve the nearby dotted guide and contour if they intersect the patch. No writing or dark flecks may remain in this small red patch. Do not change the large approved words, scene objects, arrow, ribbon, cost log or magnification inset. Keep all other source-factual content the same. Do not render any coordinate numbers or new symbols.",
+      "correction": "Edit this image with a very local cleanup. The unwanted black glyph is on the red fold at approximately x1296,y455 in the1732\u00d7908 input, or x898,y315 on a1200\u00d7630 version. It is the tiny dark mark immediately RIGHT of the slanted dashed magnification guide and ABOVE the red fold right edge, beside the small white circle. Overpaint a small patch covering x1272\u20131320,y438\u2013470 in the input with clean matching red ink color, removing the glyph completely. Preserve the nearby dotted guide and contour if they intersect the patch. No writing or dark flecks may remain in this small red patch. Do not change the large approved words, scene objects, arrow, ribbon, cost log or magnification inset. Keep all other source-factual content the same. Do not render any coordinate numbers or new symbols.",
       "generation_rejection": {
         "story_id": "nov29-e2-operator-built-apps",
         "attempt": 2,
@@ -195,43 +195,63 @@
     {
       "phase": "Completed export margin review",
       "issue": "nov29-t1-adaptive-hallucination-probes final native candidate first complete export crossed the40px saved-pixel floor; semantic content was retained.",
-      "correction": "Re-exported the same native original as1080×567 on a1200×630 white canvas. No native call was added. Full-size,320px and actual final foreground margins were inspected before lock."
+      "correction": "Re-exported the same native original as1080\u00d7567 on a1200\u00d7630 white canvas. No native call was added. Full-size,320px and actual final foreground margins were inspected before lock."
     },
     {
       "phase": "Completed export margin review",
       "issue": "nov29-t2-audited-zero-retention final native candidate first complete export crossed the40px saved-pixel floor; semantic content was retained.",
-      "correction": "Re-exported the same native original as1080×567 on a1200×630 white canvas. No native call was added. Full-size,320px and actual final foreground margins were inspected before lock."
+      "correction": "Re-exported the same native original as1080\u00d7567 on a1200\u00d7630 white canvas. No native call was added. Full-size,320px and actual final foreground margins were inspected before lock."
     },
     {
       "phase": "Completed export margin review",
       "issue": "nov29-a1-governed-metadata-extraction final native candidate first complete export crossed the40px saved-pixel floor; semantic content was retained.",
-      "correction": "Re-exported the same native original as1080×567 on a1200×630 white canvas. No native call was added. Full-size,320px and actual final foreground margins were inspected before lock."
+      "correction": "Re-exported the same native original as1080\u00d7567 on a1200\u00d7630 white canvas. No native call was added. Full-size,320px and actual final foreground margins were inspected before lock."
     },
     {
       "phase": "Completed export margin review",
       "issue": "nov29-e1-fault-tolerant-agent-skill final native candidate first complete export crossed the40px saved-pixel floor; semantic content was retained.",
-      "correction": "Re-exported the same native original as1080×567 on a1200×630 white canvas. No native call was added. Full-size,320px and actual final foreground margins were inspected before lock."
+      "correction": "Re-exported the same native original as1080\u00d7567 on a1200\u00d7630 white canvas. No native call was added. Full-size,320px and actual final foreground margins were inspected before lock."
     },
     {
       "phase": "Completed export margin review",
       "issue": "nov29-e2-operator-built-apps final native candidate first complete export crossed the40px saved-pixel floor; semantic content was retained.",
-      "correction": "Re-exported the same native original as1080×567 on a1200×630 white canvas. No native call was added. Full-size,320px and actual final foreground margins were inspected before lock."
+      "correction": "Re-exported the same native original as1080\u00d7567 on a1200\u00d7630 white canvas. No native call was added. Full-size,320px and actual final foreground margins were inspected before lock."
     },
     {
       "phase": "Authenticated Git transport capability",
       "issue": "Normal local git push returned could not read Username for https://github.com; no terminal login or owner dependency was used.",
       "correction": "Used the connected authenticated GitHub blob/tree/commit tools and expected-head non-force ref updates. All six connected exact-commit base64 PNG readbacks were decoded and compared by bytes, SHA256 and Git blob identity."
+    },
+    {
+      "phase": "Local package preflight",
+      "issue": "A detached local worktree failed the canonical branch-name prerequisite before package dispatch.",
+      "correction": "Ran the existing preflight on the actual canonical branch at exact package head d945e4019181bc8d5a92271a6ad0d8942a640def; PRE_PR_PACKAGE_PASS and protected CI then passed."
     }
   ],
   "human_readable_path": "external-image-packages/2026-11-29/reviews/after-action.md",
   "publication": {
-    "result": "PENDING_PROTECTED_PR_CI_AND_RELEASE",
-    "verified_at": null
+    "result": "RELEASED_VERIFIED",
+    "verified_at": "2026-11-29T04:16:45.692Z",
+    "release_path": "external-image-packages/2026-11-29/reviews/live/release.json",
+    "pull_request": 439,
+    "package_head": "d945e4019181bc8d5a92271a6ad0d8942a640def",
+    "merge_commit": "c8157ef0d287eb9bd712b73b6c3871177530f7fc",
+    "actions_run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/46223974395",
+    "protected_ci_run_id": 46223812375,
+    "six_live_hashes": "PASS",
+    "dated_permanent_pairings": 12,
+    "homepage_pairings": 6,
+    "oct8_protected_objects": 17,
+    "public_status_mirror": "PUBLIC_STATUS_VERIFIED"
   },
   "visual_review": {
-    "result": "PENDING_LIVE_CONTEXTS",
-    "reviewed_targets": 0,
-    "review_path": null
+    "result": "PASS",
+    "reviewed_targets": 24,
+    "review_path": "external-image-packages/2026-11-29/reviews/live/semantic-pixel-review.json",
+    "semantic_review_completed_at": "2026-11-29T04:22:47Z",
+    "workflow_run_id": 46223974395,
+    "artifact_id": 15295475602,
+    "commit_and_merge_timing": "Forward commit/merge timestamps will be derived by existing daily operations reporting from actual GitHub evidence; not reconstructed here."
   },
   "usage": {
     "work_usage_percent": null,
@@ -323,7 +343,7 @@
       "reviewed_edition": "2026-11-29",
       "decision": "keep",
       "result": "inconclusive",
-      "reason": "The original eligible November20–22 experiment remains14/14/16 native calls and1/1/0 first-native accepts; it was not restarted. Current run has2/6 first-native accepts and16calls, with genuine saved-pixel detail and variety observations. Long-term artistic efficacy and owner reception remain unproved; retain source and quality safeguards.",
+      "reason": "The original eligible November20\u201322 experiment remains14/14/16 native calls and1/1/0 first-native accepts; it was not restarted. Current run has2/6 first-native accepts and16calls, with genuine saved-pixel detail and variety observations. Long-term artistic efficacy and owner reception remain unproved; retain source and quality safeguards.",
       "evidence_refs": [
         "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/image-package/2026-11-29-native-primary/external-image-packages/2026-11-29/reviews/after-action.json",
         "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/035ad1c9d5d0f27e177fd400b337fc6d0b5651b0/external-image-packages/2026-11-22/reviews/after-action.json"
@@ -334,7 +354,7 @@
       "reviewed_edition": "2026-11-29",
       "decision": "keep",
       "result": "inconclusive",
-      "reason": "The original eligible November20–22 experiment remains14/14/16 native calls and1/1/0 first-native accepts; it was not restarted. Current run has2/6 first-native accepts and16calls, with genuine saved-pixel detail and variety observations. Long-term artistic efficacy and owner reception remain unproved; retain source and quality safeguards.",
+      "reason": "The original eligible November20\u201322 experiment remains14/14/16 native calls and1/1/0 first-native accepts; it was not restarted. Current run has2/6 first-native accepts and16calls, with genuine saved-pixel detail and variety observations. Long-term artistic efficacy and owner reception remain unproved; retain source and quality safeguards.",
       "evidence_refs": [
         "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/image-package/2026-11-29-native-primary/external-image-packages/2026-11-29/reviews/after-action.json",
         "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/035ad1c9d5d0f27e177fd400b337fc6d0b5651b0/external-image-packages/2026-11-22/reviews/after-action.json"
@@ -345,7 +365,7 @@
       "reviewed_edition": "2026-11-29",
       "decision": "keep",
       "result": "inconclusive",
-      "reason": "The original eligible November20–22 experiment remains14/14/16 native calls and1/1/0 first-native accepts; it was not restarted. Current run has2/6 first-native accepts and16calls, with genuine saved-pixel detail and variety observations. Long-term artistic efficacy and owner reception remain unproved; retain source and quality safeguards.",
+      "reason": "The original eligible November20\u201322 experiment remains14/14/16 native calls and1/1/0 first-native accepts; it was not restarted. Current run has2/6 first-native accepts and16calls, with genuine saved-pixel detail and variety observations. Long-term artistic efficacy and owner reception remain unproved; retain source and quality safeguards.",
       "evidence_refs": [
         "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/image-package/2026-11-29-native-primary/external-image-packages/2026-11-29/reviews/after-action.json",
         "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/035ad1c9d5d0f27e177fd400b337fc6d0b5651b0/external-image-packages/2026-11-22/reviews/after-action.json"
@@ -356,7 +376,7 @@
       "reviewed_edition": "2026-11-29",
       "decision": "keep",
       "result": "not_met",
-      "reason": "The original eligible November20–22 experiment remains14/14/16 native calls and1/1/0 first-native accepts; it was not restarted. Current run has2/6 first-native accepts and16calls, with genuine saved-pixel detail and variety observations. Long-term artistic efficacy and owner reception remain unproved; retain source and quality safeguards.",
+      "reason": "The original eligible November20\u201322 experiment remains14/14/16 native calls and1/1/0 first-native accepts; it was not restarted. Current run has2/6 first-native accepts and16calls, with genuine saved-pixel detail and variety observations. Long-term artistic efficacy and owner reception remain unproved; retain source and quality safeguards.",
       "evidence_refs": [
         "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/image-package/2026-11-29-native-primary/external-image-packages/2026-11-29/reviews/after-action.json",
         "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/035ad1c9d5d0f27e177fd400b337fc6d0b5651b0/external-image-packages/2026-11-22/reviews/after-action.json"
@@ -367,7 +387,7 @@
       "reviewed_edition": "2026-11-29",
       "decision": "keep",
       "result": "inconclusive",
-      "reason": "The original eligible November20–22 experiment remains14/14/16 native calls and1/1/0 first-native accepts; it was not restarted. Current run has2/6 first-native accepts and16calls, with genuine saved-pixel detail and variety observations. Long-term artistic efficacy and owner reception remain unproved; retain source and quality safeguards.",
+      "reason": "The original eligible November20\u201322 experiment remains14/14/16 native calls and1/1/0 first-native accepts; it was not restarted. Current run has2/6 first-native accepts and16calls, with genuine saved-pixel detail and variety observations. Long-term artistic efficacy and owner reception remain unproved; retain source and quality safeguards.",
       "evidence_refs": [
         "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/image-package/2026-11-29-native-primary/external-image-packages/2026-11-29/reviews/after-action.json",
         "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/035ad1c9d5d0f27e177fd400b337fc6d0b5651b0/external-image-packages/2026-11-22/reviews/after-action.json"
@@ -378,7 +398,7 @@
       "reviewed_edition": "2026-11-29",
       "decision": "keep",
       "result": "inconclusive",
-      "reason": "The original eligible November20–22 experiment remains14/14/16 native calls and1/1/0 first-native accepts; it was not restarted. Current run has2/6 first-native accepts and16calls, with genuine saved-pixel detail and variety observations. Long-term artistic efficacy and owner reception remain unproved; retain source and quality safeguards.",
+      "reason": "The original eligible November20\u201322 experiment remains14/14/16 native calls and1/1/0 first-native accepts; it was not restarted. Current run has2/6 first-native accepts and16calls, with genuine saved-pixel detail and variety observations. Long-term artistic efficacy and owner reception remain unproved; retain source and quality safeguards.",
       "evidence_refs": [
         "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/image-package/2026-11-29-native-primary/external-image-packages/2026-11-29/reviews/after-action.json",
         "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/035ad1c9d5d0f27e177fd400b337fc6d0b5651b0/external-image-packages/2026-11-22/reviews/after-action.json"
@@ -389,7 +409,7 @@
       "reviewed_edition": "2026-11-29",
       "decision": "keep",
       "result": "inconclusive",
-      "reason": "The original eligible November20–22 experiment remains14/14/16 native calls and1/1/0 first-native accepts; it was not restarted. Current run has2/6 first-native accepts and16calls, with genuine saved-pixel detail and variety observations. Long-term artistic efficacy and owner reception remain unproved; retain source and quality safeguards.",
+      "reason": "The original eligible November20\u201322 experiment remains14/14/16 native calls and1/1/0 first-native accepts; it was not restarted. Current run has2/6 first-native accepts and16calls, with genuine saved-pixel detail and variety observations. Long-term artistic efficacy and owner reception remain unproved; retain source and quality safeguards.",
       "evidence_refs": [
         "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/image-package/2026-11-29-native-primary/external-image-packages/2026-11-29/reviews/after-action.json",
         "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/035ad1c9d5d0f27e177fd400b337fc6d0b5651b0/external-image-packages/2026-11-22/reviews/after-action.json"
@@ -400,7 +420,7 @@
       "reviewed_edition": "2026-11-29",
       "decision": "keep",
       "result": "inconclusive",
-      "reason": "The original eligible November20–22 experiment remains14/14/16 native calls and1/1/0 first-native accepts; it was not restarted. Current run has2/6 first-native accepts and16calls, with genuine saved-pixel detail and variety observations. Long-term artistic efficacy and owner reception remain unproved; retain source and quality safeguards.",
+      "reason": "The original eligible November20\u201322 experiment remains14/14/16 native calls and1/1/0 first-native accepts; it was not restarted. Current run has2/6 first-native accepts and16calls, with genuine saved-pixel detail and variety observations. Long-term artistic efficacy and owner reception remain unproved; retain source and quality safeguards.",
       "evidence_refs": [
         "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/image-package/2026-11-29-native-primary/external-image-packages/2026-11-29/reviews/after-action.json",
         "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/035ad1c9d5d0f27e177fd400b337fc6d0b5651b0/external-image-packages/2026-11-22/reviews/after-action.json"
@@ -485,10 +505,11 @@
       "reviewed_edition": "2026-11-29",
       "decision": "keep",
       "result": "inconclusive",
-      "reason": "This is the first actual eligible November29 edition in the new three-edition window. Exact first-export observations, actual style/layout comparisons and Top10 attribution are recorded; five first-export margin failures and16calls prevent an efficiency success claim. Live context findings are still pending protected publication, and owner reception/usage remain unknown.",
+      "reason": "First eligible follow-up edition: all24saved context PNGs individually inspected,24PASS/0issues/0gaps, six served hashes exact; specific findings are in the bound semantic receipt. Three-eligible-edition efficacy remains inconclusive; do not infer owner acceptance or work usage.",
       "evidence_refs": [
         "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/image-package/2026-11-29-native-primary/external-image-packages/2026-11-29/reviews/after-action.json",
-        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/image-package/2026-11-29-native-primary/external-image-packages/2026-11-29/reviews/top10-impact.json"
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/image-package/2026-11-29-native-primary/external-image-packages/2026-11-29/reviews/top10-impact.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/ops/nov29-image-closeout/external-image-packages/2026-11-29/reviews/live/semantic-pixel-review.json"
       ]
     },
     {
@@ -508,12 +529,13 @@
     "All15within-set pairs were inspected in actual320px color and grayscale. Dominant badge/plaque labeling occurs in two images; four avoid it. Actual native recovery art is relief rather than its planned line-diagram treatment, and its observed classification is reported honestly. The final selected-generation specs are retained without reconstructing pre-call clocks; initial six-plan freeze remains atbef0f15d3607a332a8c4ca8500208d24cc39bf7a.",
     "The three most recent verified lineups were November28, latest verified November27 owner-layout-r2 revision, and November26. All18reference PNG hashes were independently checked against live reader routes. The earlier seven-edition comparison sample and the latest November25 revision were inspected read-only; no historical edition was reopened.",
     "Outcome efficiency:2/6first-native accepts,16native calls and10rejections. Advisory >=4/6first-native and<=8calls goals were missed. Five of six first completed exports failed the40px foreground floor; five same-original inset re-exports corrected final candidate margins. All ten real correction calls have authentic revised-spec validation persisted before native creation. These implementation observations do not establish sustained improvement.",
-    "Previous November28 AAR/three charts/improvement metrics were read. Its1/6first-native accepts and12calls are comparison evidence, not a success target. The original IMG19November20–22 trial remains14/14/16calls and1/1/0first-native accepts. No experiment or frozen November3 baseline was restarted.",
+    "Previous November28 AAR/three charts/improvement metrics were read. Its1/6first-native accepts and12calls are comparison evidence, not a success target. The original IMG19November20\u201322 trial remains14/14/16calls and1/1/0first-native accepts. No experiment or frozen November3 baseline was restarted.",
     "Exact Top10 report bytes matched the Compiler receipt SHA. Eight topics have searched-without-verified-selection dispositions; two have verified selections (one podcast and the exact creative article). Image story nov29-e2-operator-built-apps maps to topic claude-blender-commercial-skillleap-nov25. The other five images have no exact topic mapping recorded. See reviews/top10-impact.md for all ten topic rows and six image rows.",
     "All six complete source stories and original available publisher text were read. For the creative lesson, the full public landing page and original YouTube description/metadata were available; current captions returned empty and transcript POST returned400. The immutable Compiler full-review receipt was retained, but this image worker does not claim a new full-video/transcript review. The illustration uses explicitly conceptual revision states and source-story recommendations, excludes audited savings, creator footage and product claims, and keeps the unaudited caveat visible.",
     "Actual runtime has native Image Creation, saved-pixel inspection and connected GitHub transport. A local git write route lacked authentication, so authenticated connected Git objects and expected-head updates were used. Scheduler origin, actual billing and Work usage remain UNKNOWN. No paid API, metered service, new worker or owner-computer dependency was introduced.",
-    "Local six-up/individual pixel PASS and exact GitHub bytes are separate from protected CI, public publication and live visual QA. At this checkpoint the protected package PR and release have not run; six live hashes,12pairings,24actual contexts and17October8objects remain pending.",
-    "The third creative render was examined in a magnified crop: no readable extra characters remain in the red patch, while a tiny nontext ink variation remains in the matte print texture. This is an internal pixel judgment, not owner aesthetic acceptance. No accepted PNG has been regenerated."
+    "Final live QA is separate from local art acceptance and workflow capture count. Protected PR439 and exact-head checks passed, normal protected merge completed, existing image-only release46223974395 succeeded. All six live image bytes,12dated/permanent pairings,6homepage pairings,17protected October8 objects and public release/index mirror passed. Then all24saved desktop/mobile context PNGs were individually opened and inspected:24PASS,0issues,0gaps. Fine texture and subsidiary small type benefit from enlargement; core explanatory labels and complete mechanisms remain recognizable at the actual284px image inside the320px viewport.",
+    "The third creative render was examined in a magnified crop: no readable extra characters remain in the red patch, while a tiny nontext ink variation remains in the matte print texture. This is an internal pixel judgment, not owner aesthetic acceptance. No accepted PNG has been regenerated.",
+    "Release artifact ZIP digest matched GitHub artifact15295475602 exactly. Initial Pages artifact visibility took19seconds over8polls and metadata visibility20seconds over8polls, with0missing and0APIerror polls; both deployed. No accepted bytes or manifest changed in reporting closeout. Runtime clock observed actual semantic completion at2026-11-29T04:22:47Z; later report timing uses real commit/merge records. Owner reception and work usage remain UNKNOWN."
   ],
   "editorial_quality_review": {
     "schema_version": "image-editorial-quality-review-v1",
@@ -774,7 +796,7 @@
   },
   "rollout_observation": {
     "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/image-package/2026-11-29-native-primary/external-image-packages/2026-11-29/reviews/layout-rollout-report.json",
-    "history_commit": "add2d49bcfb3a7861d58d800631697d345c937f0",
+    "history_commit": "d16f4f77726ffc716d03fba79dbbd536e142fddd",
     "window_status": "COLLECTING",
     "eligible_editions_observed": 4,
     "november28_followup": {
@@ -811,9 +833,20 @@
           "native_attempts": 16,
           "owner_intervention": null,
           "work_usage_percent": null,
-          "image_publication": "PENDING_PROTECTED_PR_CI_AND_RELEASE",
-          "visual_contexts": 0,
-          "artifact_deployments": null,
+          "image_publication": "RELEASED_VERIFIED",
+          "visual_contexts": 24,
+          "artifact_deployments": [
+            {
+              "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/46223974395",
+              "visibility_wait_seconds": 19,
+              "deploy_outcome": "deployed"
+            },
+            {
+              "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/46223974395",
+              "visibility_wait_seconds": 20,
+              "deploy_outcome": "deployed"
+            }
+          ],
           "source_manifest": "external-image-packages/2026-11-29/manifest.json",
           "source_aar": "external-image-packages/2026-11-29/reviews/after-action.json",
           "rejected_native_candidates": 10,
@@ -824,6 +857,19 @@
       ]
     },
     "owner_intervention": "UNKNOWN",
-    "artifact_deployments": []
+    "artifact_deployments": [
+      {
+        "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/46223974395",
+        "visibility_wait_seconds": 19,
+        "deploy_outcome": "deployed",
+        "artifact_name": "image-pages-46223974395-1"
+      },
+      {
+        "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/46223974395",
+        "visibility_wait_seconds": 20,
+        "deploy_outcome": "deployed",
+        "artifact_name": "image-final-metadata-46223974395-1"
+      }
+    ]
   }
 }
