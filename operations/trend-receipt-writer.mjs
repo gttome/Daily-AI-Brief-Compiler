@@ -9,7 +9,7 @@ const https=s=>{try{const u=new URL(s);return u.protocol==='https:'&&!u.username
 const fail=why=>{throw Error('TREND_RECEIPT_'+why);};
 const bareSearchLanding=s=>{
  try{
-  const u=new URL(s),h=u.hostname.replace(/^www\\./,'').toLowerCase();
+  const u=new URL(s),h=u.hostname.replace(/^www\./,'').toLowerCase();
   return (h==='google.com'&&u.pathname==='/search'&&!u.searchParams.get('q'))||
    (h==='youtube.com'&&u.pathname==='/results'&&!u.searchParams.get('search_query'));
  }catch{return true;}
