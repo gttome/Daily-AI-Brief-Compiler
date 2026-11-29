@@ -1,6 +1,6 @@
 # 2026-11-29 premium image after-action report
 
-**Status: PACKAGE_READY_PENDING_PROTECTED_RELEASE**. This is image-lane status, not unattended certification of the editorial producer.
+**Status: PUBLISHED_COMPLETE**. This is image-lane status, not unattended certification of the editorial producer.
 
 | Metric | Observed result |
 |---|---|
@@ -11,9 +11,9 @@
 | First accepted binary commit | 293e932fa200777a28422eb43d8be93e1f3f3787 |
 | Executor observed run start | 2026-11-29T03:17:23Z (self-attested, not scheduler telemetry) |
 | First native generation clock | 2026-11-29T03:27:55Z (observed before tool call) |
-| Public release | PENDING_PROTECTED_PR_CI_AND_RELEASE |
-| Public verified time | Not recorded |
-| Final saved-context review | PENDING_LIVE_CONTEXTS; 0 targets |
+| Public release | RELEASED_VERIFIED |
+| Public verified time | 2026-11-29T04:16:45.692Z |
+| Final saved-context review | PASS; 24 targets |
 | Weekly usage | UNKNOWN |
 
 ## First export and native effort
@@ -140,6 +140,7 @@ These are source-bound reviewer observations, not computer-vision scores, an ind
 | Completed export margin review | nov29-e1-fault-tolerant-agent-skill final native candidate first complete export crossed the40px saved-pixel floor; semantic content was retained. | Re-exported the same native original as1080×567 on a1200×630 white canvas. No native call was added. Full-size,320px and actual final foreground margins were inspected before lock. |
 | Completed export margin review | nov29-e2-operator-built-apps final native candidate first complete export crossed the40px saved-pixel floor; semantic content was retained. | Re-exported the same native original as1080×567 on a1200×630 white canvas. No native call was added. Full-size,320px and actual final foreground margins were inspected before lock. |
 | Authenticated Git transport capability | Normal local git push returned could not read Username for https://github.com; no terminal login or owner dependency was used. | Used the connected authenticated GitHub blob/tree/commit tools and expected-head non-force ref updates. All six connected exact-commit base64 PNG readbacks were decoded and compared by bytes, SHA256 and Git blob identity. |
+| Local package preflight | A detached local worktree failed the canonical branch-name prerequisite before package dispatch. | Ran the existing preflight on the actual canonical branch at exact package head d945e4019181bc8d5a92271a6ad0d8942a640def; PRE_PR_PACKAGE_PASS and protected CI then passed. |
 
 ## Evidence and limitations
 
@@ -147,7 +148,7 @@ Job SHA-256: c10e177bf16f5c70c23519c64d77b5c8d258125544b58006a6b8ba8b11c0ab60. O
 
 The actual generation start is 2026-11-29T03:27:55Z; its provenance is executor_observed_before_first_native_call. No precise active native runtime is inferred.
 
-Visual review path: Not recorded. Real pixel inspection is required; neither workflow success nor screenshot counts imply visual PASS.
+Visual review path: external-image-packages/2026-11-29/reviews/live/semantic-pixel-review.json. Real pixel inspection is required; neither workflow success nor screenshot counts imply visual PASS.
 
 Current local saved-pixel set: four observed layouts (radial-loop1, asymmetric-inset2, diagonal-depth2, vertical-stack1), largest repeat2. Five observed treatment families, with relief-object used twice. Exactly three conservative changed composition-and-treatment combinations versus November28: illustrative orbit versus contour map, continuous transparent state section versus radial fiber-paper relief, and matte ribbon inset versus continuous ink contour. Reused engraving, cut-paper and editorial-type treatments are explicitly not counted as fully changed combinations.
 
@@ -165,8 +166,10 @@ All six complete source stories and original available publisher text were read.
 
 Actual runtime has native Image Creation, saved-pixel inspection and connected GitHub transport. A local git write route lacked authentication, so authenticated connected Git objects and expected-head updates were used. Scheduler origin, actual billing and Work usage remain UNKNOWN. No paid API, metered service, new worker or owner-computer dependency was introduced.
 
-Local six-up/individual pixel PASS and exact GitHub bytes are separate from protected CI, public publication and live visual QA. At this checkpoint the protected package PR and release have not run; six live hashes,12pairings,24actual contexts and17October8objects remain pending.
+Final live QA is separate from local art acceptance and workflow capture count. Protected PR439 and exact-head checks passed, normal protected merge completed, existing image-only release46223974395 succeeded. All six live image bytes,12dated/permanent pairings,6homepage pairings,17protected October8 objects and public release/index mirror passed. Then all24saved desktop/mobile context PNGs were individually opened and inspected:24PASS,0issues,0gaps. Fine texture and subsidiary small type benefit from enlargement; core explanatory labels and complete mechanisms remain recognizable at the actual284px image inside the320px viewport.
 
 The third creative render was examined in a magnified crop: no readable extra characters remain in the red patch, while a tiny nontext ink variation remains in the matte print texture. This is an internal pixel judgment, not owner aesthetic acceptance. No accepted PNG has been regenerated.
+
+Release artifact ZIP digest matched GitHub artifact15295475602 exactly. Initial Pages artifact visibility took19seconds over8polls and metadata visibility20seconds over8polls, with0missing and0APIerror polls; both deployed. No accepted bytes or manifest changed in reporting closeout. Runtime clock observed actual semantic completion at2026-11-29T04:22:47Z; later report timing uses real commit/merge records. Owner reception and work usage remain UNKNOWN.
 
 Owner personal artwork acceptance is not inferred. Preserve all accepted PNG bytes, prior receipts and existing recurrence. Unknown usage never blocks publication.
