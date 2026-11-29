@@ -7,6 +7,13 @@ const outcomes=new Set(TREND_SEARCH_OUTCOMES);
 const time=s=>typeof s==='string'&&/^\d{4}-\d\d-\d\dT.+(?:Z|[+-]\d\d:\d\d)$/.test(s)&&Number.isFinite(Date.parse(s));
 const https=s=>{try{const u=new URL(s);return u.protocol==='https:'&&!u.username&&!u.password;}catch{return false;}};
 const fail=why=>{throw Error('TREND_RECEIPT_'+why);};
+const bareSearchLanding=s=>{
+ try{
+  const u=new URL(s),h=u.hostname.replace(/^www\\./,'').toLowerCase();
+  return (h==='google.com'&&u.pathname==='/search'&&!u.searchParams.get('q'))||
+   (h==='youtube.com'&&u.pathname==='/results'&&!u.searchParams.get('search_query'));
+ }catch{return true;}
+};
 const asText=s=>typeof s==='string'&&s.trim().length>0;
 const verifiedIdentity=(coverage,input)=>coverage?.schema_version==='daily-ai-topic-top10-search-coverage-v1'&&
   isTop10InputSchema(input?.schema_version)&&
@@ -25,7 +32,7 @@ export function recordTrendSearch(coverage,input,observation,{selectionLockedAt=
    (selectionLockedAt&&(!time(selectionLockedAt)||Date.parse(observation.attempted_at)>Date.parse(selectionLockedAt))))
     fail('UNPROVEN_SEARCH_CHRONOLOGY');
  const urls=observation.source_urls,ids=observation.candidate_ids;
- if(!Array.isArray(urls)||urls.length===0||!urls.every(https)||
+ if(!Array.isArray(urls)||urls.length===0||!urls.every(u=>https(u)&&!bareSearchLanding(u))||
     new Set(urls).size!==urls.length||!Array.isArray(ids)||!ids.every(asText)||
     new Set(ids).size!==ids.length||!asText(observation.reason)||
     observation.reason.trim().length<25||
@@ -50,6 +57,9 @@ export function recordSelectedTrendMapping(coverage,input,bundle,mapping){
  const searched=coverage.searches?.find(s=>s.topic_id===mapping.topic_id&&s.format===mapping.format&&
    s.outcome!=='not_attempted'&&s.source_urls.includes(mapping.url));
  if(!searched)fail('SELECTED_URL_NOT_IN_ACTUAL_SEARCH');
+ if(!['searched','selected','qualified_not_selected'].includes(searched.outcome)||
+    !Array.isArray(searched.candidate_ids)||searched.candidate_ids.length===0)
+   fail('SEARCH_OUTCOME_CANNOT_SUPPORT_SELECTION');
  if(coverage.edition_date>='2026-11-21'&&
     !searched.candidate_ids?.includes(mapping.candidate_id??mapping.item_id))
    fail('SELECTED_ITEM_NOT_IN_RECORDED_CANDIDATES');
