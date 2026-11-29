@@ -1,5 +1,6 @@
 // Classify only original literal job diagnostics, never broad stage labels.
 const cases=[
+ ['production_evidence:verified_youtube_channel_identity_required', 'PRESEAL_VIDEO_CHANNEL_IDENTITY_UNVERIFIED'],
  ['production_evidence:video_candidate_review_incomplete:', 'PRESEAL_VIDEO_SUBSTANTIVE_REVIEW_INCOMPLETE'],
  ['production_evidence:six_prequalified_substantive_video_candidates_required', 'PRESEAL_VIDEO_POOL_INCOMPLETE'],
  ['SOURCE_READY_BLOCKED: BUNDLE_INVALID_OR_WRONG_EDITION', 'SOURCE_READY_BUNDLE_OR_EDITION_INVALID'],
