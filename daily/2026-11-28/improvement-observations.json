@@ -11,7 +11,8 @@
     "image-job.json": "c10e177bf16f5c70c23519c64d77b5c8d258125544b58006a6b8ba8b11c0ab60",
     "image-manifest.json": "8aa939828cd21d6961d22645f6e88fcd026690f0cf7e766956602e3b15643252",
     "image-recurring-assignment.json": "fce29caa8a32828970bc7ef42ab633beedb867c72a7cbc5ce52321173a3313dc",
-    "image-timing.json": "845de0ceb96ad199247649e51218ff96576e92aef8dca59788cd42d254c7b6e6",
+    "image-release.json": "8dc67c97a869702b6b087ba346ea2d31c0fcba1fb420bd71200299f7f3af6909",
+    "image-timing.json": "d7ffcb92c022a0f8ca6d15462d9ef35e8d867e5418a2afe822dc335893af8a12",
     "image-worker-state.json": "2c289b1c3960c92259b9201a4f3327298376baf3b70ca82b2558dd8baeae4ec0",
     "postpublish-integrity.json": "4d547b0aa66e49f09ee08367f049c7b024e28e9387a9e47f1aaf6cb4130a8d21",
     "postpublish-video-playback.json": "08c5a9285e27245d734e30648069884a44750fa880ec67cfa930b122907c377e",
@@ -24,16 +25,16 @@
     "top10-after-action.json": "3785a61654b3ad637a6e94a4dc1468f430a92c50c34ae3820e45cded129d5d83",
     "top10-baseline.json": "bcb0e6514cc428837f729b3590505394e8051610aa9cf8eaa8cd9544bcba2a37",
     "top10-outcome-baseline.json": "c17bf2b7b954838b40b9a8ea71ac49ebd1c7a87a802ba5909c2d5ae4b2cdc4bc",
-    "top10-previous-aar.json": "d0935cbb452a2dd3e3a54f4da2eb53ba893a01c069851ff390bcd6e64c77d72d",
+    "top10-previous-aar.json": "ac7f28069ac6576bd69f0a6e6eaf44fdde2171c032d3fbff35ee66ce4237a9cf",
     "top10-previous-report.json": "ec96ceed980bbb78f379e3d9605587d75bc4878cf162f82c7e03d6075d263524",
-    "top10-report-source.json": "fcef45da4d6a3baa72d557a479435e611be02106e6c243d043758e1f1659581b",
+    "top10-report-source.json": "56e01c71e87f4ef909ea4e1760606e010a7de2070a14f48511886aaaaab1f09d",
     "top10-report.json": "3476539784c1a462cc4b9a98bb4f4cc8a161f8db78c1ba27aa44096da65565b1",
     "trend-search-coverage.json": "b261447978964ab7590e0af5beb3e757ad9983fd3bca62c4e863b1ce8a8fb34d",
     "video-playback-failures.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
   },
   "production_state": {
     "compiler": "VERIFIED",
-    "premium_images": "RELEASE_NOT_VERIFIED",
+    "premium_images": "NOT_RECORDED",
     "top10_search": "INVALID",
     "autonomy": "UNPROVEN"
   },
@@ -228,8 +229,8 @@
     "coverage_percent": 23,
     "coverage_numerator": 42,
     "coverage_denominator": 182,
-    "first_pass_accepted": null,
-    "image_attempts": null,
+    "first_pass_accepted": 2,
+    "image_attempts": 16,
     "top10_linked_items": null,
     "publication_failures": 1
   },
@@ -462,7 +463,99 @@
   ],
   "source_reviews": null,
   "source_review_missing_resource_ids": null,
-  "image_rejections": null,
+  "image_rejections": {
+    "total": 10,
+    "classified": [
+      {
+        "story_id": "nov29-t1-adaptive-hallucination-probes",
+        "attempt": 1,
+        "defect_codes": [
+          "LAYOUT",
+          "CAUSAL_CONNECTOR"
+        ],
+        "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/image-package/2026-11-29-native-primary/external-image-packages/2026-11-29/reviews/nov29-t1-adaptive-hallucination-probes-attempt1-rejection.json"
+      },
+      {
+        "story_id": "nov29-t1-adaptive-hallucination-probes",
+        "attempt": 2,
+        "defect_codes": [
+          "LAYOUT",
+          "OTHER"
+        ],
+        "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/image-package/2026-11-29-native-primary/external-image-packages/2026-11-29/reviews/nov29-t1-adaptive-hallucination-probes-attempt2-rejection.json"
+      },
+      {
+        "story_id": "nov29-t1-adaptive-hallucination-probes",
+        "attempt": 3,
+        "defect_codes": [
+          "PSEUDO_WRITING",
+          "UNALLOWLISTED_TEXT",
+          "LAYOUT"
+        ],
+        "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/image-package/2026-11-29-native-primary/external-image-packages/2026-11-29/reviews/nov29-t1-adaptive-hallucination-probes-attempt3-rejection.json"
+      },
+      {
+        "story_id": "nov29-t2-audited-zero-retention",
+        "attempt": 1,
+        "defect_codes": [
+          "PSEUDO_WRITING",
+          "UNALLOWLISTED_TEXT",
+          "OTHER"
+        ],
+        "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/image-package/2026-11-29-native-primary/external-image-packages/2026-11-29/reviews/nov29-t2-audited-zero-retention-attempt1-rejection.json"
+      },
+      {
+        "story_id": "nov29-t2-audited-zero-retention",
+        "attempt": 2,
+        "defect_codes": [
+          "LAYOUT"
+        ],
+        "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/image-package/2026-11-29-native-primary/external-image-packages/2026-11-29/reviews/nov29-t2-audited-zero-retention-attempt2-rejection.json"
+      },
+      {
+        "story_id": "nov29-t2-audited-zero-retention",
+        "attempt": 3,
+        "defect_codes": [
+          "CAUSAL_CONNECTOR"
+        ],
+        "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/image-package/2026-11-29-native-primary/external-image-packages/2026-11-29/reviews/nov29-t2-audited-zero-retention-attempt3-rejection.json"
+      },
+      {
+        "story_id": "nov29-t2-audited-zero-retention",
+        "attempt": 4,
+        "defect_codes": [
+          "CAUSAL_CONNECTOR"
+        ],
+        "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/image-package/2026-11-29-native-primary/external-image-packages/2026-11-29/reviews/nov29-t2-audited-zero-retention-attempt4-rejection.json"
+      },
+      {
+        "story_id": "nov29-a2-nda-automation-baseline",
+        "attempt": 1,
+        "defect_codes": [
+          "CAUSAL_CONNECTOR"
+        ],
+        "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/image-package/2026-11-29-native-primary/external-image-packages/2026-11-29/reviews/nov29-a2-nda-automation-baseline-attempt1-rejection.json"
+      },
+      {
+        "story_id": "nov29-e2-operator-built-apps",
+        "attempt": 1,
+        "defect_codes": [
+          "UNALLOWLISTED_TEXT",
+          "LAYOUT"
+        ],
+        "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/image-package/2026-11-29-native-primary/external-image-packages/2026-11-29/reviews/nov29-e2-operator-built-apps-attempt1-rejection.json"
+      },
+      {
+        "story_id": "nov29-e2-operator-built-apps",
+        "attempt": 2,
+        "defect_codes": [
+          "UNALLOWLISTED_TEXT"
+        ],
+        "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/image-package/2026-11-29-native-primary/external-image-packages/2026-11-29/reviews/nov29-e2-operator-built-apps-attempt2-rejection.json"
+      }
+    ],
+    "unclassified": 0
+  },
   "resilience": {
     "status": "RECORDED",
     "reviewed_topics": 10,
