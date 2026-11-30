@@ -1,12 +1,12 @@
 **🟨 RELEASE PARTIAL**
-**TOP 10 PARTIAL** · **🟩 COMPILER VERIFIED** · **🟨 IMAGES NOT YET COMPLETE** · **🟨 VISUAL QA NOT YET VERIFIED**
+**TOP 10 PARTIAL** · **🟩 COMPILER VERIFIED** · **🟦 IMAGES 6/6 RELEASED** · **🟨 VISUAL QA NOT YET VERIFIED**
 
 # Daily AI Brief — Unified Production After-Action Report
 **Edition:** November 30, 2026 · **Production evening:** 2026-11-29 · **Timezone:** America/Chicago
 **Primary public reader:** [Open 2026-11-30 Brief](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/2026-11-30/) · **Repository:** [Daily-AI-Brief-Compiler](https://github.com/gttome/Daily-AI-Brief-Compiler)
 
 > **IMPORTANT — VERIFIED PRODUCTION RESULT**
-> **Executive release result: PARTIAL.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **RECEIPTS_OBSERVED**. Compiler public status: **VERIFIED**. Image release: **not complete**. Direct 24-context visual quality: **not yet evidenced**. Autonomous completion: **UNPROVEN**. Missing evidence must not be promoted to a success claim.
+> **Executive release result: PARTIAL.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **RECEIPTS_OBSERVED**. Compiler public status: **VERIFIED**. Image release: **RELEASED_VERIFIED**. Direct 24-context visual quality: **not yet evidenced**. Autonomous completion: **UNPROVEN**. Missing evidence must not be promoted to a success claim.
 
 **🕒 Production stage durations:** **Top 10 7m 17s** · **Compiler final seal window 12m 50s** · **Premium Images Not independently recorded** (evidence-bounded elapsed times; the start/end events differ).
 
@@ -78,9 +78,20 @@ Not inspected includes every index without a recorded editorial inspection; this
 
 ### Image attempts and rework
 
-![Image attempts and rework: not recorded](charts/image-rework.svg)
+![Image attempts and rework: recorded results](charts/image-rework.svg)
 
-**Not recorded:** current-edition evidence is missing or inconsistent.
+**12 attempts; 1 of 6 images accepted on their first attempt.**
+
+Recorded ongoing from November 8 target: at least 3/6 first-pass accepts; no more than 2 attempts per image. This is an efficiency target, not a quality cutoff.
+
+| Image | Accepted | Rejected | Total attempts |
+|---|---:|---:|---:|
+| Haru-4B puts a full-duplex voice model on a single local GPU | 1 | 0 | 1 |
+| Workday’s Jev experiment bounds agent choices before execution | 1 | 1 | 2 |
+| QM turns one agent into shared, scoped team workspaces | 1 | 1 | 2 |
+| Code-driven illustrations keep AI output editable after generation | 1 | 1 | 2 |
+| Agent Skill: test Gortex’s graph index against a no-index baseline | 1 | 1 | 2 |
+| Obsidian’s CLI makes vault permissions and change logs part of agent setup | 1 | 2 | 3 |
 
 Generation attempts measure rework, not runtime or cost. Quality and publication checks remain separate.
 
@@ -135,12 +146,12 @@ One edition at a time. Missing evidence is not zero. Trend claims require compar
 | **Image processing stage duration** | **Not independently recorded** | First accepted PNG Git checkpoint → final 24/24 review; auditable stage elapsed time |
 | Image scheduled-to-final-review window | **Not independently recorded** | Only with a saved one-cycle schedule anchor; does not attest exact generation start |
 | Executor-observed generation-to-final-review | **Not independently recorded** | Only if the worker recorded a same-execution clock before its first native call; not independently verified provider runtime |
-| Accepted premium PNGs | **Not complete / 6** | Exact package and public release hashes |
+| Accepted premium PNGs | **6 / 6** | Exact package and public release hashes |
 | Native image generation attempts | **12** | Image worker AAR; no estimation |
 | Rejected candidates | **6** | Image worker AAR |
 | Final worker checkpoint reconciliation | **MISMATCH** | Oct25+ verifies exact generation count, per-story attempts, six accepted story/image/hash bindings and final release |
 | Saved visual contexts | **Unverified** | Dated/permanent desktop/mobile review |
-| Public SHA-256 checks | **Not recorded** | Image release receipt |
+| Public SHA-256 checks | **44** | Image release receipt |
 | October 8 immutable history | **17 / 17** | Independent content-preservation checks |
 | **Owner-reported weekly Work usage for this run** | **Not reported** | No per-cycle usage supplied |
 
@@ -343,34 +354,34 @@ First-export margins measured: 6/6. Margin failures: 0.
 
 ## Per-context live image findings
 
-Live image hashes verified: Unknown / 6. Contexts: 0 passed, 0 issue(s), 24 gap(s) out of 24. Capture is not semantic inspection.
+Live image hashes verified: 6 / 6. Contexts: 0 passed, 0 issue(s), 24 gap(s) out of 24. Capture is not semantic inspection.
 
 | Exact target | Result | Finding or gap |
 |---|---|---|
-| nov30-t1-haru-full-duplex:dated_brief:desktop | GAP | Live release hashes are not verified. |
-| nov30-t1-haru-full-duplex:dated_brief:mobile | GAP | Live release hashes are not verified. |
-| nov30-t1-haru-full-duplex:permanent_story:desktop | GAP | Live release hashes are not verified. |
-| nov30-t1-haru-full-duplex:permanent_story:mobile | GAP | Live release hashes are not verified. |
-| nov30-t2-jev-actions:dated_brief:desktop | GAP | Live release hashes are not verified. |
-| nov30-t2-jev-actions:dated_brief:mobile | GAP | Live release hashes are not verified. |
-| nov30-t2-jev-actions:permanent_story:desktop | GAP | Live release hashes are not verified. |
-| nov30-t2-jev-actions:permanent_story:mobile | GAP | Live release hashes are not verified. |
-| nov30-a1-qm-workspaces:dated_brief:desktop | GAP | Live release hashes are not verified. |
-| nov30-a1-qm-workspaces:dated_brief:mobile | GAP | Live release hashes are not verified. |
-| nov30-a1-qm-workspaces:permanent_story:desktop | GAP | Live release hashes are not verified. |
-| nov30-a1-qm-workspaces:permanent_story:mobile | GAP | Live release hashes are not verified. |
-| nov30-a2-code-illustrations:dated_brief:desktop | GAP | Live release hashes are not verified. |
-| nov30-a2-code-illustrations:dated_brief:mobile | GAP | Live release hashes are not verified. |
-| nov30-a2-code-illustrations:permanent_story:desktop | GAP | Live release hashes are not verified. |
-| nov30-a2-code-illustrations:permanent_story:mobile | GAP | Live release hashes are not verified. |
-| nov30-e1-gortex-graph-skill:dated_brief:desktop | GAP | Live release hashes are not verified. |
-| nov30-e1-gortex-graph-skill:dated_brief:mobile | GAP | Live release hashes are not verified. |
-| nov30-e1-gortex-graph-skill:permanent_story:desktop | GAP | Live release hashes are not verified. |
-| nov30-e1-gortex-graph-skill:permanent_story:mobile | GAP | Live release hashes are not verified. |
-| nov30-e2-obsidian-cli:dated_brief:desktop | GAP | Live release hashes are not verified. |
-| nov30-e2-obsidian-cli:dated_brief:mobile | GAP | Live release hashes are not verified. |
-| nov30-e2-obsidian-cli:permanent_story:desktop | GAP | Live release hashes are not verified. |
-| nov30-e2-obsidian-cli:permanent_story:mobile | GAP | Live release hashes are not verified. |
+| nov30-t1-haru-full-duplex:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
+| nov30-t1-haru-full-duplex:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
+| nov30-t1-haru-full-duplex:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
+| nov30-t1-haru-full-duplex:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
+| nov30-t2-jev-actions:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
+| nov30-t2-jev-actions:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
+| nov30-t2-jev-actions:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
+| nov30-t2-jev-actions:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
+| nov30-a1-qm-workspaces:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
+| nov30-a1-qm-workspaces:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
+| nov30-a1-qm-workspaces:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
+| nov30-a1-qm-workspaces:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
+| nov30-a2-code-illustrations:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
+| nov30-a2-code-illustrations:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
+| nov30-a2-code-illustrations:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
+| nov30-a2-code-illustrations:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
+| nov30-e1-gortex-graph-skill:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
+| nov30-e1-gortex-graph-skill:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
+| nov30-e1-gortex-graph-skill:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
+| nov30-e1-gortex-graph-skill:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
+| nov30-e2-obsidian-cli:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
+| nov30-e2-obsidian-cli:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
+| nov30-e2-obsidian-cli:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
+| nov30-e2-obsidian-cli:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
 
 
 ## Track 1 — Compiler
@@ -403,7 +414,7 @@ Live image hashes verified: Unknown / 6. Contexts: 0 passed, 0 issue(s), 24 gap(
 
 ## Track 2 — Premium images
 
-**Public status:** `NOT_OBSERVED` · **Saved images:** 0/6 · **Actual generation attempts:** 12 · **Rejected candidates:** 6.
+**Public status:** `RELEASED_VERIFIED` · **Saved images:** 6/6 · **Actual generation attempts:** 12 · **Rejected candidates:** 6.
 
 ### Image production duration — Git-verified milestones
 
@@ -426,21 +437,31 @@ Live image hashes verified: Unknown / 6. Contexts: 0 passed, 0 issue(s), 24 gap(
 
 | Source-bound image | Attempts | File size | Public page |
 |---|---:|---:|---|
+| Haru-4B puts a full-duplex voice model on a single local GPU | 1 | 0.90 MiB | [View original](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-11-30/dab-edition-2026-11-30-m01.png) |
+| Workday’s Jev experiment bounds agent choices before execution | 2 | 0.45 MiB | [View original](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-11-30/dab-edition-2026-11-30-m02.png) |
+| QM turns one agent into shared, scoped team workspaces | 2 | 0.57 MiB | [View original](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-11-30/dab-edition-2026-11-30-m10.png) |
+| Code-driven illustrations keep AI output editable after generation | 2 | 0.46 MiB | [View original](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-11-30/dab-edition-2026-11-30-m11.png) |
+| Agent Skill: test Gortex’s graph index against a no-index baseline | 2 | 0.49 MiB | [View original](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-11-30/dab-edition-2026-11-30-m12.png) |
+| Obsidian’s CLI makes vault permissions and change logs part of agent setup | 3 | 0.67 MiB | [View original](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-11-30/dab-edition-2026-11-30-m14.png) |
 
 **Immutable-release and visual gates:**
 
 | Release gate | Result |
 |---|:---:|
-| Protected public image receipt | Not yet evidenced |
-| Accepted-image Git hash bindings | Not yet evidenced |
-| Six live PNGs | Not verified |
-| Dated/permanent story placements | Not verified |
+| Protected public image receipt | ✅ |
+| Accepted-image Git hash bindings | ✅ |
+| Six live PNGs | 6/6 |
+| Dated/permanent story placements | 12/12 recorded in release evidence |
 | Desktop/mobile visual inspection | Not verified |
-| Historical Oct 8 integrity | Not verified |
+| Historical Oct 8 integrity | 17/17 |
 
 ### Published premium illustrations
 
-No six-image public release gallery available yet.
+<table>
+<tr><td width="50%"><a href="https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-11-30/dab-edition-2026-11-30-m01.png"><img src="https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-11-30/dab-edition-2026-11-30-m01.png" alt="Diagram for nov30-t1-haru-full-duplex" width="420"/></a><br/><b>Haru-4B puts a full-duplex voice model on a single local GPU</b></td><td width="50%"><a href="https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-11-30/dab-edition-2026-11-30-m02.png"><img src="https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-11-30/dab-edition-2026-11-30-m02.png" alt="Diagram for nov30-t2-jev-actions" width="420"/></a><br/><b>Workday’s Jev experiment bounds agent choices before execution</b></td></tr>
+<tr><td width="50%"><a href="https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-11-30/dab-edition-2026-11-30-m10.png"><img src="https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-11-30/dab-edition-2026-11-30-m10.png" alt="Diagram for nov30-a1-qm-workspaces" width="420"/></a><br/><b>QM turns one agent into shared, scoped team workspaces</b></td><td width="50%"><a href="https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-11-30/dab-edition-2026-11-30-m11.png"><img src="https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-11-30/dab-edition-2026-11-30-m11.png" alt="Diagram for nov30-a2-code-illustrations" width="420"/></a><br/><b>Code-driven illustrations keep AI output editable after generation</b></td></tr>
+<tr><td width="50%"><a href="https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-11-30/dab-edition-2026-11-30-m12.png"><img src="https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-11-30/dab-edition-2026-11-30-m12.png" alt="Diagram for nov30-e1-gortex-graph-skill" width="420"/></a><br/><b>Agent Skill: test Gortex’s graph index against a no-index baseline</b></td><td width="50%"><a href="https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-11-30/dab-edition-2026-11-30-m14.png"><img src="https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-11-30/dab-edition-2026-11-30-m14.png" alt="Diagram for nov30-e2-obsidian-cli" width="420"/></a><br/><b>Obsidian’s CLI makes vault permissions and change logs part of agent setup</b></td></tr>
+</table>
 
 ## Incidents, corrections and learning
 
@@ -506,12 +527,12 @@ No current-edition postpublication incident register was available; this is **NO
 | Original image AAR | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-11-30/reviews/after-action.md) |
 | Observed editorial index retries | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-11-30/shadow-runs/2026-11-30/editorial/source-item-retries.json) |
 | Published player playback receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-11-30/shadow-runs/2026-11-30/compiler/postpublish-video-playback.json) |
-| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/6aed5cc9642e4de7e7ede7c86db973dd92a929cb/signals/ai-topic-top10/2026-11-29.json) |
-| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/6aed5cc9642e4de7e7ede7c86db973dd92a929cb/signals/ai-topic-top10/2026-11-29.aar.json) |
+| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/dad9bf00bb65a98d6b08b265be6e7d6dcd9a0326/signals/ai-topic-top10/2026-11-29.json) |
+| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/dad9bf00bb65a98d6b08b265be6e7d6dcd9a0326/signals/ai-topic-top10/2026-11-29.aar.json) |
 | Compiler Top 10 input snapshot | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-11-30/shadow-runs/2026-11-30/editorial/trend-input.json) |
 | Top 10 article/video/podcast search coverage | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-11-30/shadow-runs/2026-11-30/editorial/trend-search-coverage.json) |
 
-**Image workflow:** Not yet available.
+**Image workflow:** [Workflow evidence](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/46349590012).
 
 ---
 
@@ -524,11 +545,10 @@ Edition **2026-11-30**. Measurements use 7/7 recorded editions in this window. M
 
 ### Daily corrective-action review
 
-**2 evidence-based findings**; open production blockers: 1. Cumulative evaluation checkpoint: **2026-12-01**. The daily review never waits for that date to act on a safe live problem.
+**1 evidence-based findings**; open production blockers: 0. Cumulative evaluation checkpoint: **2026-12-01**. The daily review never waits for that date to act on a safe live problem.
 
 | Priority | Observed issue | Existing owner / next correction | When |
 |---|---|---|---|
-| P0 | Editorial publication is verified but the image release is not verified. | Images: Use the existing canonical image owner and protected release; do not regenerate accepted assets or create a competing worker. | Immediate, if ownership and gates allow |
 | P2 | Publication success does not independently attest the originating scheduler. | Compiler / Recovery: Capture real first-party scheduler and execution evidence if available; do not convert unknown provenance into a failure or a success. | Next genuine run |
 
 Findings are observational and do not claim a repair was executed by the reporter.
@@ -626,13 +646,13 @@ Pending: 6; overdue: 11; reviewed: 46. Implemented controls await measured resul
 | 2026-11-27 | 42/182 (23%) | 0 | 15 | 0 | 1 |
 | 2026-11-28 | 42/182 (23%) | 1 | 12 | 1 | 0 |
 | 2026-11-29 | 42/182 (23%) | 2 | 16 | 1 | Not recorded |
-| 2026-11-30 | 36/182 (20%) | Not recorded | Not recorded | 0 | 7 |
+| 2026-11-30 | 36/182 (20%) | 1 | 12 | 0 | 7 |
 
 | Measure | Recorded editions | Window median |
 |---|---:|---:|
 | coverage percent | 7 | 23 |
-| first pass accepted | 6 | 0 |
-| image attempts | 6 | 14 |
+| first pass accepted | 7 | 0 |
+| image attempts | 7 | 13 |
 | top10 linked items | 4 | 2 |
 | publication failures | 7 | 1 |
 
@@ -863,15 +883,15 @@ Only exact inspected source IDs and pre-selection review timestamps count. No ob
 
 | Recorded defect | Rejected attempts with defect | Recurred across editions |
 |---|---:|---|
-| LAYOUT | 31 | Yes |
-| OTHER | 22 | Yes |
+| LAYOUT | 35 | Yes |
+| OTHER | 24 | Yes |
+| CAUSAL_CONNECTOR | 12 | Yes |
+| PSEUDO_WRITING | 12 | Yes |
 | UNALLOWLISTED_TEXT | 12 | Yes |
-| PSEUDO_WRITING | 11 | Yes |
-| CAUSAL_CONNECTOR | 10 | Yes |
+| UNSUPPORTED_CLAIM | 2 | Yes |
 | TYPOGRAPHY | 1 | No within observed window |
-| UNSUPPORTED_CLAIM | 1 | No within observed window |
 
-Total rejected: 47; unclassified: 0. A rejected attempt can have several defect codes.
+Total rejected: 53; unclassified: 0. A rejected attempt can have several defect codes.
 
 ### Useful image detail and recent artwork comparisons
 

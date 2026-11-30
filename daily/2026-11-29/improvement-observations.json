@@ -11,7 +11,8 @@
     "image-job.json": "daae9d65bd052381ff6f0bcf26c32b100ad914bfcf369b1c24d030faf885173b",
     "image-manifest.json": "04ab2c3b8f18365e9445e854a533a2fd675eaa533300477d7cb58d467e4535c7",
     "image-recurring-assignment.json": "a6e69e0f173312333cae278f008aabde27ba84056149677745c8ae77b5d9a259",
-    "image-timing.json": "473136fa21ca2d2396e519fbffa0c19554b24251d56b963b65ef43a9326b4b4b",
+    "image-release.json": "4a7a06791efb2f432193ffc42e02de0b14edca9b8c4503f78a670b76832edf09",
+    "image-timing.json": "ebdfdbadf3e4277b433dacad55a2bcf5d060187335ca8b9bd3223fb319a59ae1",
     "image-worker-state.json": "9cb7cff6cc6b2e8261c5a5928a7915f155c9d85459e77e484969ce23720b0611",
     "postpublish-integrity.json": "4001f3f11abd2f6c9b7ab7a850fc769711838a282ab35c7eccc39132476b4da4",
     "postpublish-video-playback.json": "6b5309f0f6de0a841e54740fe9e86fc086d11f40052e2b2e95e37419b801fa5e",
@@ -23,12 +24,12 @@
     "top10-after-action.json": "d1977747876678a02b68b99da49775cef20d7f643e9e0f82bc34e7375df57f05",
     "top10-baseline.json": "bcb0e6514cc428837f729b3590505394e8051610aa9cf8eaa8cd9544bcba2a37",
     "top10-outcome-baseline.json": "c17bf2b7b954838b40b9a8ea71ac49ebd1c7a87a802ba5909c2d5ae4b2cdc4bc",
-    "top10-previous-aar.json": "049f4efc5c7c9cc015d47549d298c955ec434c418e5c9e361c65bacc1b17c929",
+    "top10-previous-aar.json": "1f39795f7d9a9d44dd8e211be333417f2ff3f7aaf4620c645dd48ebb3497229c",
     "top10-previous-report.json": "3476539784c1a462cc4b9a98bb4f4cc8a161f8db78c1ba27aa44096da65565b1",
-    "top10-report-source.json": "c506d34ccc073883bb9aaf33daac93201a6ae73d682b286a4f002a752b1f8cf1",
+    "top10-report-source.json": "7c1d91adbaad14a1585bec2e5bc9f49dad1effed953d5c1ce074ad4a8f1a24d0",
     "top10-report.json": "3c7eaaa095dd9d332ac28fd4eeae9cf97b7c902284948aacff11ec9cacfb828b",
     "trend-consumed-report.json": "3c7eaaa095dd9d332ac28fd4eeae9cf97b7c902284948aacff11ec9cacfb828b",
-    "trend-consumed-source.json": "111c6ba1430de0c57c3517bc861efac9a28b8eb6ac6d8bdb63d19aed02a58354",
+    "trend-consumed-source.json": "fb675fd2ad6787ca414d6723c2b26e6c1f7c8119b22b4170266ba3573a4c3247",
     "trend-consumed-verification.json": "5ef99f8ae32f53b5af2368c512fe79b362744634bf6448bd56aabeaf1a9095b7",
     "trend-input.json": "282910e91fce5c1109919382fa45454f5682df680c2b0389cc899716d213a898",
     "trend-search-coverage.json": "985c1761d2149f7b2feac4c6df21bec303c96d49ab8aa66ccb35b7539309dd68",
@@ -36,7 +37,7 @@
   },
   "production_state": {
     "compiler": "VERIFIED",
-    "premium_images": "RELEASE_NOT_VERIFIED",
+    "premium_images": "NOT_RECORDED",
     "top10_search": "RECEIPTS_OBSERVED",
     "autonomy": "UNPROVEN"
   },
@@ -231,8 +232,8 @@
     "coverage_percent": 20,
     "coverage_numerator": 36,
     "coverage_denominator": 182,
-    "first_pass_accepted": null,
-    "image_attempts": null,
+    "first_pass_accepted": 1,
+    "image_attempts": 12,
     "top10_linked_items": 7,
     "publication_failures": 0
   },
@@ -425,7 +426,64 @@
   ],
   "source_reviews": null,
   "source_review_missing_resource_ids": null,
-  "image_rejections": null,
+  "image_rejections": {
+    "total": 6,
+    "classified": [
+      {
+        "story_id": "nov30-a1-qm-workspaces",
+        "attempt": 1,
+        "defect_codes": [
+          "OTHER",
+          "LAYOUT"
+        ],
+        "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/47bd7a202cf65ad2dd6b5cfb7cd15cde4e3711a7/external-image-packages/2026-11-30/reviews/nov30-a1-qm-workspaces-attempt1-rejection.json"
+      },
+      {
+        "story_id": "nov30-a2-code-illustrations",
+        "attempt": 1,
+        "defect_codes": [
+          "CAUSAL_CONNECTOR"
+        ],
+        "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/021727f9fef1354c3951c365386d64e9f34aef19/external-image-packages/2026-11-30/reviews/nov30-a2-code-illustrations-attempt1-rejection.json"
+      },
+      {
+        "story_id": "nov30-e1-gortex-graph-skill",
+        "attempt": 1,
+        "defect_codes": [
+          "UNSUPPORTED_CLAIM",
+          "LAYOUT"
+        ],
+        "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/854d144bc114184d5e9e52ae776e62eaf42f91d1/external-image-packages/2026-11-30/reviews/nov30-e1-gortex-graph-skill-attempt1-rejection.json"
+      },
+      {
+        "story_id": "nov30-e2-obsidian-cli",
+        "attempt": 1,
+        "defect_codes": [
+          "CAUSAL_CONNECTOR",
+          "LAYOUT"
+        ],
+        "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/8641424e2acce45668f69ae6cfedffc8c5fbbfce/external-image-packages/2026-11-30/reviews/nov30-e2-obsidian-cli-attempt1-rejection.json"
+      },
+      {
+        "story_id": "nov30-e2-obsidian-cli",
+        "attempt": 2,
+        "defect_codes": [
+          "LAYOUT"
+        ],
+        "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/d1669bf2d7b73270ebef68eb0393e5166e57fae0/external-image-packages/2026-11-30/reviews/nov30-e2-obsidian-cli-attempt2-rejection.json"
+      },
+      {
+        "story_id": "nov30-t2-jev-actions",
+        "attempt": 1,
+        "defect_codes": [
+          "PSEUDO_WRITING",
+          "OTHER"
+        ],
+        "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/312779624acbf8fb3cfe3b5ea7179306d35c873c/external-image-packages/2026-11-30/reviews/nov30-t2-jev-actions-attempt1-rejection.json"
+      }
+    ],
+    "unclassified": 0
+  },
   "resilience": {
     "status": "RECORDED",
     "reviewed_topics": 10,
