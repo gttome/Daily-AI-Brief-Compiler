@@ -1,0 +1,484 @@
+{
+  "schema_version": "daily-ai-topic-top10-search-coverage-v1",
+  "cycle_date": "2026-11-29",
+  "edition_date": "2026-11-30",
+  "source_commit": "d1ebb2c0171ae7577b7ef913b3602119bf7e848e",
+  "report_sha256": "3c7eaaa095dd9d332ac28fd4eeae9cf97b7c902284948aacff11ec9cacfb828b",
+  "observation_contract": {
+    "writer": "operations/trend-receipt-writer.mjs",
+    "allowed_attempt_outcomes": [
+      "searched",
+      "selected",
+      "rejected",
+      "qualified_not_selected",
+      "not_found",
+      "unavailable"
+    ],
+    "source_urls_required_even_for_no_candidate": true,
+    "selected_mapping_requires_actual_candidate": true,
+    "no_automatic_outcome_conversion": true
+  },
+  "searches": [
+    {
+      "topic_id": "gemini4-neon-safety-tmp-explainer-nov27",
+      "format": "article",
+      "query": "Gemini 4 Neon Two Minute Papers November27 safety report MCC limits original methods evidence limitations",
+      "attempted_at": "2026-11-30T01:26:00Z",
+      "source_urls": [
+        "https://deepmind.google/models/model-cards/gemini-4-neon/",
+        "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Neon-Model-Card.pdf"
+      ],
+      "candidate_ids": [
+        "C30-GEMINI-CARD"
+      ],
+      "outcome": "rejected",
+      "reason": "The full model card was read, but its November 18 source date is outside the edition freshness ceiling and the promised full safety report was not independently dated and available."
+    },
+    {
+      "topic_id": "gemini4-neon-safety-tmp-explainer-nov27",
+      "format": "video",
+      "query": "Gemini 4 Neon Two Minute Papers November27 safety report MCC limits original full program demonstration",
+      "attempted_at": "2026-11-30T01:26:00Z",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=u6UYsl-KEoc"
+      ],
+      "candidate_ids": [
+        "V30-TMP-NEON"
+      ],
+      "outcome": "rejected",
+      "reason": "The exact 7:59 explainer was reviewed, but it repeats vendor benchmark framing and did not displace stronger practical programs or clear the publisher-native fallback preference."
+    },
+    {
+      "topic_id": "gemini4-neon-safety-tmp-explainer-nov27",
+      "format": "podcast",
+      "query": "Gemini 4 Neon Two Minute Papers November27 safety report MCC limits podcast interview episode transcript",
+      "attempted_at": "2026-11-30T01:26:00Z",
+      "source_urls": [
+        "https://podscan.fm/podcasts/briefly-ai/episodes/gemini-4-neon-lands-hackers-ai-agents-find-0-day-briefly-ai"
+      ],
+      "candidate_ids": [],
+      "outcome": "not_found",
+      "reason": "The format-specific search found a short synthetic news recap, not a substantive named-host interview or complete editorial episode suitable for publication."
+    },
+    {
+      "topic_id": "haru4b-sam-local-voice-walkthrough-nov28",
+      "format": "article",
+      "query": "HARU-4B Sam Witteveen November28 local full duplex voice framing latency limitations original methods evidence limitations",
+      "attempted_at": "2026-11-30T01:26:00Z",
+      "source_urls": [
+        "https://blog.higurashi.ai/melte/haru4b/",
+        "https://github.com/Higurashi-kobo/haru-4b"
+      ],
+      "candidate_ids": [
+        "C30-HARU"
+      ],
+      "outcome": "qualified_not_selected",
+      "reason": "The complete technical blog and repository were read and retained as source evidence for the selected Technical story, with framing latency and base-model quality limits kept explicit."
+    },
+    {
+      "topic_id": "haru4b-sam-local-voice-walkthrough-nov28",
+      "format": "video",
+      "query": "HARU-4B Sam Witteveen November28 local full duplex voice framing latency limitations original full program demonstration",
+      "attempted_at": "2026-11-30T01:26:00Z",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=rOOG2O3GrpE"
+      ],
+      "candidate_ids": [
+        "V30-SAM-HARU"
+      ],
+      "outcome": "qualified_not_selected",
+      "reason": "The complete 12:17 transcript and demonstration were reviewed; it is strong non-news evidence but YouTube protected playback risk and stronger publisher-native finals kept it out of the video pair."
+    },
+    {
+      "topic_id": "haru4b-sam-local-voice-walkthrough-nov28",
+      "format": "podcast",
+      "query": "HARU-4B Sam Witteveen November28 local full duplex voice framing latency limitations podcast interview episode transcript",
+      "attempted_at": "2026-11-30T01:26:00Z",
+      "source_urls": [
+        "https://blog.higurashi.ai/melte/haru4b/"
+      ],
+      "candidate_ids": [],
+      "outcome": "not_found",
+      "reason": "No exact substantive interview episode with a full item date and transcript was found; article and video evidence were kept separate rather than relabeled as a podcast."
+    },
+    {
+      "topic_id": "tao-hardfork-big-math-interview-nov27",
+      "format": "article",
+      "query": "Terence Tao Hard Fork November27 Big Math proof understanding interview original methods evidence limitations",
+      "attempted_at": "2026-11-30T01:26:00Z",
+      "source_urls": [
+        "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/"
+      ],
+      "candidate_ids": [
+        "C30-TAO-DECODER"
+      ],
+      "outcome": "qualified_not_selected",
+      "reason": "The independent November 28 report was read, but the exact interview itself was a stronger contextual item and the story slate already had higher practical marginal value."
+    },
+    {
+      "topic_id": "tao-hardfork-big-math-interview-nov27",
+      "format": "video",
+      "query": "Terence Tao Hard Fork November27 Big Math proof understanding interview original full program demonstration",
+      "attempted_at": "2026-11-30T01:26:00Z",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=sVEcpLAVykg"
+      ],
+      "candidate_ids": [
+        "V30-HARDFORK-TAO"
+      ],
+      "outcome": "rejected",
+      "reason": "The YouTube route duplicates the podcast program, carries current protected-player risk and was not admitted as a separate video candidate."
+    },
+    {
+      "topic_id": "tao-hardfork-big-math-interview-nov27",
+      "format": "podcast",
+      "query": "Terence Tao Hard Fork November27 Big Math proof understanding interview podcast interview episode transcript",
+      "attempted_at": "2026-11-30T01:26:00Z",
+      "source_urls": [
+        "https://www.nytimes.com/video/podcasts/100000011310629/how-ai-is-transforming-mathematics.html"
+      ],
+      "candidate_ids": [
+        "P30-HARDFORK-TAO"
+      ],
+      "outcome": "rejected",
+      "reason": "The exact Hard Fork episode was identified, but the show appeared in the prior three-edition cooldown window and was replaced by two archive-clear shows."
+    },
+    {
+      "topic_id": "qm-yc-multiplayer-harness-demo-nov28",
+      "format": "article",
+      "query": "QM YC Y Combinator Josh France Regan Bell November28 multiplayer coworker security original methods evidence limitations",
+      "attempted_at": "2026-11-30T01:26:00Z",
+      "source_urls": [
+        "https://github.com/yc-software/qm",
+        "https://labs.ycombinator.com/qm/index.html"
+      ],
+      "candidate_ids": [
+        "C30-QM"
+      ],
+      "outcome": "qualified_not_selected",
+      "reason": "The complete repository documentation and security modes were reviewed and retained as the source basis for the selected Applied story."
+    },
+    {
+      "topic_id": "qm-yc-multiplayer-harness-demo-nov28",
+      "format": "video",
+      "query": "QM YC Y Combinator Josh France Regan Bell November28 multiplayer coworker security original full program demonstration",
+      "attempted_at": "2026-11-30T01:26:00Z",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=2e0fJekCBxk"
+      ],
+      "candidate_ids": [
+        "V30-YC-QM"
+      ],
+      "outcome": "qualified_not_selected",
+      "reason": "The complete 13:22 transcript was reviewed; it was a strong Top 10 demonstration but protected YouTube risk and the publisher-native final pair kept it out of the selected video slots."
+    },
+    {
+      "topic_id": "qm-yc-multiplayer-harness-demo-nov28",
+      "format": "podcast",
+      "query": "QM YC Y Combinator Josh France Regan Bell November28 multiplayer coworker security podcast interview episode transcript",
+      "attempted_at": "2026-11-30T01:26:00Z",
+      "source_urls": [
+        "https://labs.ycombinator.com/qm/index.html"
+      ],
+      "candidate_ids": [],
+      "outcome": "not_found",
+      "reason": "No exact named-host podcast episode about the November 28 QM release was found; the page and video were not misclassified as a podcast."
+    },
+    {
+      "topic_id": "obsidian-eric-agent-integration-nov28",
+      "format": "article",
+      "query": "Eric Michaud Obsidian November28 every AI agent CLI vault permissions original methods evidence limitations",
+      "attempted_at": "2026-11-30T01:26:00Z",
+      "source_urls": [
+        "https://help.obsidian.md/cli"
+      ],
+      "candidate_ids": [
+        "C30-OBSIDIAN-CLI"
+      ],
+      "outcome": "qualified_not_selected",
+      "reason": "The original CLI documentation and permissions implications were read and retained for the selected Agents story, with the page date itself left unknown."
+    },
+    {
+      "topic_id": "obsidian-eric-agent-integration-nov28",
+      "format": "video",
+      "query": "Eric Michaud Obsidian November28 every AI agent CLI vault permissions original full program demonstration",
+      "attempted_at": "2026-11-30T01:26:00Z",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=R_HufH0Gfb4"
+      ],
+      "candidate_ids": [
+        "V30-ERIC-OBSIDIAN"
+      ],
+      "outcome": "qualified_not_selected",
+      "reason": "The complete 7:56 walkthrough transcript was reviewed; it supplied the fresh event date and practical evidence but was not selected for protected playback."
+    },
+    {
+      "topic_id": "obsidian-eric-agent-integration-nov28",
+      "format": "podcast",
+      "query": "Eric Michaud Obsidian November28 every AI agent CLI vault permissions podcast interview episode transcript",
+      "attempted_at": "2026-11-30T01:26:00Z",
+      "source_urls": [
+        "https://help.obsidian.md/cli"
+      ],
+      "candidate_ids": [],
+      "outcome": "not_found",
+      "reason": "No exact current podcast episode with a complete transcript was found for the Obsidian connector event; the documentation was not counted as audio."
+    },
+    {
+      "topic_id": "gortex-betterstack-token-test-nov28",
+      "format": "article",
+      "query": "Better Stack Gortex November28 94 percent fewer tokens Claude Code test protocol original methods evidence limitations",
+      "attempted_at": "2026-11-30T01:26:00Z",
+      "source_urls": [
+        "https://gortex.dev/",
+        "https://github.com/zzet/gortex"
+      ],
+      "candidate_ids": [
+        "C30-GORTEX"
+      ],
+      "outcome": "qualified_not_selected",
+      "reason": "The project documentation and measurement caveats were read and retained for the selected Agent Skills story; project estimates were not treated as audited savings."
+    },
+    {
+      "topic_id": "gortex-betterstack-token-test-nov28",
+      "format": "video",
+      "query": "Better Stack Gortex November28 94 percent fewer tokens Claude Code test protocol original full program demonstration",
+      "attempted_at": "2026-11-30T01:26:00Z",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=6qQN_xW_0rc"
+      ],
+      "candidate_ids": [
+        "V30-BETTERSTACK-GORTEX"
+      ],
+      "outcome": "qualified_not_selected",
+      "reason": "The complete 9:34 independent test transcript was reviewed; it qualified editorially but publisher-native programs were preferred for protected playback reliability."
+    },
+    {
+      "topic_id": "gortex-betterstack-token-test-nov28",
+      "format": "podcast",
+      "query": "Better Stack Gortex November28 94 percent fewer tokens Claude Code test protocol podcast interview episode transcript",
+      "attempted_at": "2026-11-30T01:26:00Z",
+      "source_urls": [
+        "https://gortex.dev/"
+      ],
+      "candidate_ids": [],
+      "outcome": "not_found",
+      "reason": "No exact current podcast interview about Gortex with a complete episode transcript was found; project pages and video evidence remained in their proper formats."
+    },
+    {
+      "topic_id": "workday-scott-roberts-actions-program-nov28",
+      "format": "article",
+      "query": "Scott Roberts Workday November28 Autocomplete for Actions Jev synthetic not production DuckDB original methods evidence limitations",
+      "attempted_at": "2026-11-30T01:26:00Z",
+      "source_urls": [
+        "https://ai.engineer/code/2026/talks/scott-roberts"
+      ],
+      "candidate_ids": [
+        "C30-WORKDAY-JEV"
+      ],
+      "outcome": "qualified_not_selected",
+      "reason": "The full 296-passage transcript and explanatory page were read and retained for the selected Applied story, explicitly preserving synthetic and non-production limitations."
+    },
+    {
+      "topic_id": "workday-scott-roberts-actions-program-nov28",
+      "format": "video",
+      "query": "Scott Roberts Workday November28 Autocomplete for Actions Jev synthetic not production DuckDB original full program demonstration",
+      "attempted_at": "2026-11-30T01:26:00Z",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=5hhlNHRVxB4"
+      ],
+      "candidate_ids": [
+        "V30-WORKDAY-JEV"
+      ],
+      "outcome": "qualified_not_selected",
+      "reason": "The complete 12:11 program transcript was reviewed; it qualified editorially but protected YouTube risk and recent AI Engineer exposure kept it out of the final video pair."
+    },
+    {
+      "topic_id": "workday-scott-roberts-actions-program-nov28",
+      "format": "podcast",
+      "query": "Scott Roberts Workday November28 Autocomplete for Actions Jev synthetic not production DuckDB podcast interview episode transcript",
+      "attempted_at": "2026-11-30T01:26:00Z",
+      "source_urls": [
+        "https://ai.engineer/code/2026/talks/scott-roberts"
+      ],
+      "candidate_ids": [],
+      "outcome": "not_found",
+      "reason": "No exact independently published podcast episode about this Workday experiment was found; the conference talk was not relabeled as a podcast."
+    },
+    {
+      "topic_id": "simon-code-driven-illustrations-nov28",
+      "format": "article",
+      "query": "Simon Willison November28 code driven AI illustrations SVG editability design original methods evidence limitations",
+      "attempted_at": "2026-11-30T01:26:00Z",
+      "source_urls": [
+        "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+      ],
+      "candidate_ids": [
+        "C30-SIMON-ILLUSTRATIONS"
+      ],
+      "outcome": "qualified_not_selected",
+      "reason": "The complete November 28 article was read and retained for the selected Applied story, with qualitative demonstrations separated from comparative evidence."
+    },
+    {
+      "topic_id": "simon-code-driven-illustrations-nov28",
+      "format": "video",
+      "query": "Simon Willison November28 code driven AI illustrations SVG editability design original full program demonstration",
+      "attempted_at": "2026-11-30T01:26:00Z",
+      "source_urls": [
+        "https://x.com/simonw/status/2126735062469370191"
+      ],
+      "candidate_ids": [],
+      "outcome": "not_found",
+      "reason": "The search found the author post and illustration demonstrations but no distinct complete original video program suitable for protected selection."
+    },
+    {
+      "topic_id": "simon-code-driven-illustrations-nov28",
+      "format": "podcast",
+      "query": "Simon Willison November28 code driven AI illustrations SVG editability design podcast interview episode transcript",
+      "attempted_at": "2026-11-30T01:26:00Z",
+      "source_urls": [
+        "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do"
+      ],
+      "candidate_ids": [
+        "P30-LENNY-SIMON"
+      ],
+      "outcome": "qualified_not_selected",
+      "reason": "The exact November 29 Lenny episode, 73:53 runtime and transcript agenda were reviewed and selected for the final podcast pair."
+    },
+    {
+      "topic_id": "clay-jeff-barg-gtm-interview-nov26",
+      "format": "article",
+      "query": "Jeff Barg Clay Latent Space November26 Sculptor Pi GTM agents evaluation routing original methods evidence limitations",
+      "attempted_at": "2026-11-30T01:26:00Z",
+      "source_urls": [
+        "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/"
+      ],
+      "candidate_ids": [
+        "C30-CLAY"
+      ],
+      "outcome": "rejected",
+      "reason": "The original page was revisited, but the item was used in the November 28 edition and could not supply new marginal reader value or archive novelty."
+    },
+    {
+      "topic_id": "clay-jeff-barg-gtm-interview-nov26",
+      "format": "video",
+      "query": "Jeff Barg Clay Latent Space November26 Sculptor Pi GTM agents evaluation routing original full program demonstration",
+      "attempted_at": "2026-11-30T01:26:00Z",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=qjPcaZf_plo"
+      ],
+      "candidate_ids": [
+        "V30-CLAY"
+      ],
+      "outcome": "rejected",
+      "reason": "The exact video is the same underlying Latent Space interview already published as a podcast and was rejected as cross-format reuse."
+    },
+    {
+      "topic_id": "clay-jeff-barg-gtm-interview-nov26",
+      "format": "podcast",
+      "query": "Jeff Barg Clay Latent Space November26 Sculptor Pi GTM agents evaluation routing podcast interview episode transcript",
+      "attempted_at": "2026-11-30T01:26:00Z",
+      "source_urls": [
+        "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/"
+      ],
+      "candidate_ids": [
+        "P30-CLAY"
+      ],
+      "outcome": "rejected",
+      "reason": "The exact episode was published in the November 28 Brief and the show remains inside its cooldown, so it was not reused."
+    },
+    {
+      "topic_id": "cole-software-factory-live-demo-nov29",
+      "format": "article",
+      "query": "Cole Medin Watch My AI Software Factory Ship Your Ideas LIVE November29 human checkpoints tests original methods evidence limitations",
+      "attempted_at": "2026-11-30T01:26:00Z",
+      "source_urls": [
+        "https://dynamous.ai/ai-software-factory-bootcamp"
+      ],
+      "candidate_ids": [],
+      "outcome": "unavailable",
+      "reason": "The original publisher fallback remained unavailable and did not provide a dated, complete nonpromotional article supporting the event."
+    },
+    {
+      "topic_id": "cole-software-factory-live-demo-nov29",
+      "format": "video",
+      "query": "Cole Medin Watch My AI Software Factory Ship Your Ideas LIVE November29 human checkpoints tests original full program demonstration",
+      "attempted_at": "2026-11-30T01:26:00Z",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=IsWEWB-Ownk"
+      ],
+      "candidate_ids": [
+        "V30-COLE-FACTORY"
+      ],
+      "outcome": "rejected",
+      "reason": "The complete program transcript showed a runtime above two hours and repeated bootcamp promotion, well beyond the current video duration and promotional-risk limits."
+    },
+    {
+      "topic_id": "cole-software-factory-live-demo-nov29",
+      "format": "podcast",
+      "query": "Cole Medin Watch My AI Software Factory Ship Your Ideas LIVE November29 human checkpoints tests podcast interview episode transcript",
+      "attempted_at": "2026-11-30T01:26:00Z",
+      "source_urls": [
+        "https://dynamous.ai/ai-software-factory-bootcamp"
+      ],
+      "candidate_ids": [],
+      "outcome": "not_found",
+      "reason": "No exact podcast episode with a complete transcript was found for this event; the promotional livestream was not relabeled as audio."
+    }
+  ],
+  "selected_mappings": [],
+  "receipt_recovery": {
+    "schema_version": "bounded-top10-recovery-v1",
+    "source": "exact_consumed_report",
+    "genuine_attempts_preserved": 0,
+    "invalid_or_duplicate_rows_discarded": 0,
+    "remaining_real_searches": 30,
+    "status": "NEEDS_REAL_SEARCH",
+    "no_fabricated_attempts": true
+  },
+  "baseline_id": "nov03-2026-v1",
+  "candidate_reviews": {
+    "method": "Complete item or source review; metadata-only hits excluded.",
+    "records": []
+  },
+  "impact_observations": {
+    "actual_unique_leads": 10,
+    "source_families_examined": 18,
+    "sufficient_independent_and_longitudinal_evidence": 0,
+    "newly_researched_items_scoring_85_plus": 0,
+    "strongest_near_miss": "Haru-4B has current independent demonstration and open technical evidence, but no comparable repeated quality metric or independent longitudinal adoption series.",
+    "publication_impact_pending": true
+  },
+  "cause_reviews": [
+    {
+      "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/46211116732",
+      "stage": "PRESEAL_VIDEO",
+      "root_cause_code": "CHANNEL_IDENTITY",
+      "reason": "Original job log reported production_evidence:verified_youtube_channel_identity_required.",
+      "evidence_ref": "original protected job 141184823866",
+      "documented_delay_seconds": null
+    }
+  ],
+  "daily_improvement": {
+    "change_evaluations": [
+      {
+        "change_id": "nov29-top10-exact-binding",
+        "implemented": true,
+        "outcome": "Thirty exact canonical topic-format queries now have genuine source dispositions; final bundle mappings remain pending until lock.",
+        "measurement_status": "partial"
+      },
+      {
+        "change_id": "nov29-literal-gate-cause",
+        "implemented": true,
+        "outcome": "The prior protected gate is classified from the original job log rather than inferred.",
+        "measurement_status": "observed"
+      },
+      {
+        "change_id": "nov27-ted-rotation",
+        "implemented": true,
+        "outcome": "Working selections and protected backup contain zero TED-family programs; production outcome remains pending protected playback.",
+        "measurement_status": "pending"
+      }
+    ]
+  }
+}
