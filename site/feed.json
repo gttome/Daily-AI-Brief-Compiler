@@ -6,128 +6,246 @@
   "description": "Six AI articles, up to two videos, and up to two podcasts selected daily.",
   "items": [
     {
+      "id": "dab-podcast-2026-11-30-1",
+      "url": "https://gttome.github.io/Daily-AI-Brief-Compiler/podcasts/2026-11-30/coding-is-solved-now-what-do-we-do-simon-willison/",
+      "title": "Coding is solved—now what do we do? | Simon Willison",
+      "summary": "Simon Willison discusses code generation, review, testing and the shift from typing code to directing and validating systems. The interview is practitioner analysis, not proof that software engineering is solved.",
+      "date_published": "2026-11-30T13:00:00-05:00",
+      "tags": [
+        "Lenny’s Podcast"
+      ]
+    },
+    {
+      "id": "dab-podcast-2026-11-30-2",
+      "url": "https://gttome.github.io/Daily-AI-Brief-Compiler/podcasts/2026-11-30/will-ai-put-economists-out-of-work-with-jason-furman/",
+      "title": "Will AI put economists out of work? With Jason Furman",
+      "summary": "Jason Furman separates what AI can automate from what organizations should delegate, including the effect of removing junior tasks that currently train future experts.",
+      "date_published": "2026-11-30T13:00:00-05:00",
+      "tags": [
+        "FT The Economics Show"
+      ]
+    },
+    {
+      "id": "dab-story-2026-11-30-m01",
+      "url": "https://gttome.github.io/Daily-AI-Brief-Compiler/stories/2026-11-30/nov30-t1-haru-full-duplex/",
+      "title": "Haru-4B puts a full-duplex voice model on a single local GPU",
+      "summary": "Haru-4B streams speech in both directions rather than waiting for a turn boundary. The open base model can run locally on roughly 12 GB of GPU memory, but the demonstration also shows confused responses and incomplete assistant behavior, so this is an architecture preview rather than a polished voice product.",
+      "image": "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-11-30/illustration-pending.svg?v=fe54b845623b",
+      "date_published": "2026-11-30T13:00:00-05:00",
+      "tags": [
+        "Local voice AI",
+        "Full-duplex audio",
+        "Open models",
+        "Higurashi AI"
+      ]
+    },
+    {
+      "id": "dab-story-2026-11-30-m02",
+      "url": "https://gttome.github.io/Daily-AI-Brief-Compiler/stories/2026-11-30/nov30-t2-jev-actions/",
+      "title": "Workday’s Jev experiment bounds agent choices before execution",
+      "summary": "Jev reframes generation as choosing among valid action cards instead of emitting arbitrary text. The synthetic demonstration narrows each decision to permitted next steps and reports low-second response times, but its 117 examples are not production evidence and do not establish accuracy, reliability or business impact.",
+      "image": "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-11-30/illustration-pending.svg?v=fe54b845623b",
+      "date_published": "2026-11-30T13:00:00-05:00",
+      "tags": [
+        "Bounded actions",
+        "Decision models",
+        "Enterprise agents",
+        "AI Engineer"
+      ]
+    },
+    {
+      "id": "dab-story-2026-11-30-m10",
+      "url": "https://gttome.github.io/Daily-AI-Brief-Compiler/stories/2026-11-30/nov30-a1-qm-workspaces/",
+      "title": "QM turns one agent into shared, scoped team workspaces",
+      "summary": "QM demonstrates a persistent coworker that can operate across shared workspaces, Slack and configured tools. Its useful mechanism is explicit scope and policy separation for each workspace. Because the evidence is a founder demonstration, its security, reliability and cross-team operating claims still need independent validation.",
+      "image": "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-11-30/illustration-pending.svg?v=fe54b845623b",
+      "date_published": "2026-11-30T13:00:00-05:00",
+      "tags": [
+        "Shared agents",
+        "Workspace scopes",
+        "Team automation",
+        "Y Combinator / QM"
+      ]
+    },
+    {
+      "id": "dab-story-2026-11-30-m11",
+      "url": "https://gttome.github.io/Daily-AI-Brief-Compiler/stories/2026-11-30/nov30-a2-code-illustrations/",
+      "title": "Code-driven illustrations keep AI output editable after generation",
+      "summary": "Simon Willison argues for generating illustrations as code so layout, labels and visual elements remain inspectable and editable. The approach makes revisions reproducible, reviewable and versionable, while still requiring human checks for accessibility, factual accuracy, visual quality and faithful exported pixels. across tools and production formats.",
+      "image": "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-11-30/illustration-pending.svg?v=fe54b845623b",
+      "date_published": "2026-11-30T13:00:00-05:00",
+      "tags": [
+        "Editable graphics",
+        "SVG workflows",
+        "Generative design",
+        "Simon Willison"
+      ]
+    },
+    {
+      "id": "dab-story-2026-11-30-m12",
+      "url": "https://gttome.github.io/Daily-AI-Brief-Compiler/stories/2026-11-30/nov30-e1-gortex-graph-skill/",
+      "title": "Agent Skill: test Gortex’s graph index against a no-index baseline",
+      "summary": "Gortex gives coding agents a graph view of symbols and relationships instead of repeatedly reading whole files. The project claims large token savings, but its comparison is an estimate and agents may ignore the graph, so the decision should be made with a matched repository test.",
+      "image": "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-11-30/illustration-pending.svg?v=fe54b845623b",
+      "date_published": "2026-11-30T13:00:00-05:00",
+      "tags": [
+        "Code graph",
+        "Agent context",
+        "Matched testing",
+        "Gortex project"
+      ]
+    },
+    {
+      "id": "dab-story-2026-11-30-m14",
+      "url": "https://gttome.github.io/Daily-AI-Brief-Compiler/stories/2026-11-30/nov30-e2-obsidian-cli/",
+      "title": "Obsidian’s CLI makes vault permissions and change logs part of agent setup",
+      "summary": "A native CLI gives agents structured access to notes while preserving Obsidian behaviors such as links, trash and history. That convenience expands the permission boundary: any read note can reach the external model, and write commands can change the vault without an obvious review screen.",
+      "image": "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-11-30/illustration-pending.svg?v=fe54b845623b",
+      "date_published": "2026-11-30T13:00:00-05:00",
+      "tags": [
+        "Obsidian CLI",
+        "Vault safety",
+        "Agent permissions",
+        "Obsidian"
+      ]
+    },
+    {
+      "id": "dab-video-2026-11-30-agent-skills",
+      "url": "https://gttome.github.io/Daily-AI-Brief-Compiler/videos/2026-11-30/agent-skills/",
+      "title": "Putting AI to work for customer service",
+      "summary": "IBM separates customer-service AI into self-service, human-agent assistance and contact-center operations. The framework is useful, but productivity and ROI claims remain vendor assertions rather than comparative evidence.",
+      "date_published": "2026-11-30T13:00:00-05:00",
+      "tags": [
+        "IBM AI Academy"
+      ]
+    },
+    {
+      "id": "dab-video-2026-11-30-general",
+      "url": "https://gttome.github.io/Daily-AI-Brief-Compiler/videos/2026-11-30/general/",
+      "title": "Reinforcement Learning #9",
+      "summary": "Crash Course explains reinforcement learning through agents, environments, rewards, policies, value, exploration and credit assignment. The durable lesson is how delayed rewards complicate learning, not a claim about a particular product.",
+      "date_published": "2026-11-30T13:00:00-05:00",
+      "tags": [
+        "Crash Course Artificial Intelligence / PBS"
+      ]
+    },
+    {
       "id": "dab-podcast-2026-11-29-1",
       "url": "https://gttome.github.io/Daily-AI-Brief-Compiler/podcasts/2026-11-29/humans-in-a-post-human-world/",
       "title": "Humans in a Post-Human World",
       "summary": "Chris Benson connects agentic software, education, job design, surveillance and human value in a solo, explicitly speculative episode. It is a practitioner argument, not an empirical labor forecast.",
-      "date_published": "2026-11-29T13:00:00-05:00",
       "tags": [
         "Practical AI"
-      ]
+      ],
+      "image": "https://gttome.github.io/Daily-AI-Brief-Compiler"
     },
     {
       "id": "dab-podcast-2026-11-29-2",
       "url": "https://gttome.github.io/Daily-AI-Brief-Compiler/podcasts/2026-11-29/why-cloudflare-became-a-neolab-michelle-chen-cloudflare/",
       "title": "Why Cloudflare Became a Neolab — Michelle Chen, Cloudflare",
       "summary": "Michelle Chen explains why Cloudflare trained small decision and extraction models, then demonstrates a CI triage pipeline that uses them to prune tools and evidence before one larger-model call. The 2× speed, 72% cost and 94% token reductions are vendor demo claims.",
-      "date_published": "2026-11-29T13:00:00-05:00",
       "tags": [
         "AI Engineer Podcast"
-      ]
+      ],
+      "image": "https://gttome.github.io/Daily-AI-Brief-Compiler"
     },
     {
       "id": "dab-story-2026-11-29-m01",
       "url": "https://gttome.github.io/Daily-AI-Brief-Compiler/stories/2026-11-29/nov29-t1-adaptive-hallucination-probes/",
       "title": "Adaptive probes can find model-specific hallucinations that static tests miss",
       "summary": "SEAM turns hallucination evaluation into an adaptive search rather than a fixed question set. Its probes evolve on held-out data and are frozen before testing, then are compared across four multimodal models and ten hallucination types. The preprint reports substantially higher valid discovery rates, but the aggregate improvement needs independent replication and clearer reconciliation with its displayed matched comparisons.",
-      "image": "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-11-29/illustration-pending.svg?v=fe54b845623b",
-      "date_published": "2026-11-29T13:00:00-05:00",
       "tags": [
         "Multimodal evaluation",
         "Hallucination testing",
         "Adaptive benchmarks",
-        "arXiv / SEAM authors"
-      ]
+        "SEAM: A Self-Evolving and Adaptive Probing Framework for Automatic MLLM Hallucination Evaluation"
+      ],
+      "image": "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-11-29/dab-edition-2026-11-29-m01.png?v=9976fbcae926"
     },
     {
       "id": "dab-story-2026-11-29-m02",
       "url": "https://gttome.github.io/Daily-AI-Brief-Compiler/stories/2026-11-29/nov29-t2-audited-zero-retention/",
       "title": "Zero-retention claims move from contracts toward code-and-traffic audits",
       "summary": "Vercel defined an audited zero-data-retention tier that asks external firms to inspect serving code and infrastructure, send marked prompts through live traffic, and search logs, caches, crash dumps and storage for traces. Canary URLs add between-audit detection. The controls are concrete, but launch-partner audit reports are still pending.",
-      "image": "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-11-29/illustration-pending.svg?v=fe54b845623b",
-      "date_published": "2026-11-29T13:00:00-05:00",
       "tags": [
         "Inference privacy",
         "Zero data retention",
         "Security audits",
-        "Vercel"
-      ]
+        "Introducing Audited ZDR on AI Gateway"
+      ],
+      "image": "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-11-29/dab-edition-2026-11-29-m02.png?v=755de50309af"
     },
     {
       "id": "dab-story-2026-11-29-m10",
       "url": "https://gttome.github.io/Daily-AI-Brief-Compiler/stories/2026-11-29/nov29-a1-governed-metadata-extraction/",
       "title": "Document extraction becomes useful when fields keep source permissions and provenance",
       "summary": "The guide separates OCR from schema-bound extraction: ingest, classify, extract, validate and act. Its strongest operational point is that fields should remain tied to the source document’s permissions, version and retention policy. Accuracy still depends on document condition, schema quality and human validation. in production practice.",
-      "image": "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-11-29/illustration-pending.svg?v=fe54b845623b",
-      "date_published": "2026-11-29T13:00:00-05:00",
       "tags": [
         "Document extraction",
         "Governed metadata",
         "Knowledge work",
-        "Box"
-      ]
+        "Metadata extraction for enterprise: A guide for CDOs and IT leaders"
+      ],
+      "image": "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-11-29/dab-edition-2026-11-29-m10.png?v=40e68d5cc2ff"
     },
     {
       "id": "dab-story-2026-11-29-m11",
       "url": "https://gttome.github.io/Daily-AI-Brief-Compiler/stories/2026-11-29/nov29-a2-nda-automation-baseline/",
       "title": "A regulated NDA workflow shows where automation should stop and legal review should begin",
       "summary": "General Atomics consolidated NDA intake, document generation, reconciliation, signing and renewal into one governed workflow. Required fields now block incomplete submissions and metadata is reused instead of recopied. The account expects cycle time to fall from days to hours, while consequential clause interpretation still routes to legal specialists.",
-      "image": "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-11-29/illustration-pending.svg?v=fe54b845623b",
-      "date_published": "2026-11-29T13:00:00-05:00",
       "tags": [
         "Legal operations",
         "Workflow automation",
         "Human review",
-        "Box / General Atomics Aeronautical Systems"
-      ]
+        "General Atomics Aeronautical reduces NDA cycles from days to hours with Box AI"
+      ],
+      "image": "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-11-29/dab-edition-2026-11-29-m11.png?v=79d3b68a5ed8"
     },
     {
       "id": "dab-story-2026-11-29-m12",
       "url": "https://gttome.github.io/Daily-AI-Brief-Compiler/stories/2026-11-29/nov29-e1-fault-tolerant-agent-skill/",
       "title": "A reusable recovery skill makes agent failures observable before retries repeat damage",
       "summary": "Agent workflows fail both loudly and silently: an API can time out after a partial write, or a model can return a plausible but wrong customer ID. A reusable recovery skill should validate outcomes, preserve confirmed state, reconcile uncertain writes and escalate sensitive actions instead of blindly retrying.",
-      "image": "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-11-29/illustration-pending.svg?v=fe54b845623b",
-      "date_published": "2026-11-29T13:00:00-05:00",
       "tags": [
         "Agent Skills",
         "Fault tolerance",
         "Recovery procedures",
-        "n8n"
-      ]
+        "How Fault Tolerance Supports Reliable AI Workflows"
+      ],
+      "image": "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-11-29/dab-edition-2026-11-29-m12.png?v=5e61dade5915"
     },
     {
       "id": "dab-story-2026-11-29-m14",
       "url": "https://gttome.github.io/Daily-AI-Brief-Compiler/stories/2026-11-29/nov29-e2-operator-built-apps/",
       "title": "A low-cost AI commercial demo still needs a shot list, revision log and rights review",
       "summary": "Skill Leap AI’s demonstration uses Claude Code, Blender and an MCP connection to build a narrated commercial through iterative scene changes. The creator reports a $15 tool cost against a hypothetical $15,000 production, but that comparison is not audited. The useful lesson is the visible shot-by-shot workflow, not the price claim.",
-      "image": "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-11-29/illustration-pending.svg?v=fe54b845623b",
-      "date_published": "2026-11-29T13:00:00-05:00",
       "tags": [
         "Creative workflow",
         "Revision controls",
         "Rights review",
-        "Skill Leap AI / AI Lounge"
-      ]
+        "Claude Made Me a $15,000 Commercial for $15"
+      ],
+      "image": "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-11-29/dab-edition-2026-11-29-m14.png?v=64ac16dc4561"
     },
     {
       "id": "dab-video-2026-11-29-agent-skills",
       "url": "https://gttome.github.io/Daily-AI-Brief-Compiler/videos/2026-11-29/agent-skills/",
       "title": "What Is AI Pair Programming? AI Coding Tools for Developers",
       "summary": "IBM explains AI pair programming as a driver-navigator workflow spanning code generation, debugging and review. The program keeps human validation, security and governance in the loop and does not present vendor performance comparisons.",
-      "date_published": "2026-11-29T13:00:00-05:00",
       "tags": [
         "IBM Technology"
-      ]
+      ],
+      "image": "https://gttome.github.io/Daily-AI-Brief-Compiler"
     },
     {
       "id": "dab-video-2026-11-29-general",
       "url": "https://gttome.github.io/Daily-AI-Brief-Compiler/videos/2026-11-29/general/",
       "title": "Debug and profile agentic app experiences with Instruments",
       "summary": "Apple demonstrates Instruments support for agentic apps, including Foundation Models events, dynamic instructions, tool calls, inference timing and failure inspection. It is a vendor session, so the lesson is the observable debugging workflow rather than proof of Apple model performance.",
-      "date_published": "2026-11-29T13:00:00-05:00",
       "tags": [
         "Apple Developer"
-      ]
+      ],
+      "image": "https://gttome.github.io/Daily-AI-Brief-Compiler"
     },
     {
       "id": "dab-podcast-2026-11-28-1",
