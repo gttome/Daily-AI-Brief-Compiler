@@ -175,7 +175,10 @@
     "package_head": "0fe422efe3eb609a762ee03c8176c7879d4c1927",
     "package_merge_sha": "6366fbeee02c3c9e767e9b3c8231270ada5dd708",
     "manifest_sha256": "04ab2c3b8f18365e9445e854a533a2fd675eaa533300477d7cb58d467e4535c7",
-    "live_review_completed_at": "2026-11-30T03:58:11Z"
+    "live_review_completed_at": "2026-11-30T03:58:11Z",
+    "verified_at": "2026-11-30T03:58:11Z",
+    "semantic_review_completed_at": "2026-11-30T03:58:11Z",
+    "semantic_receipt_first_commit": "f3b22d0dc1b394667ecfb3e6ef24eddc234701cb"
   },
   "visual_review": {
     "result": "PASS",
@@ -426,6 +429,259 @@
           "efficiency": "NOT_MET"
         }
       ]
+    }
+  },
+  "editorial_quality_review": {
+    "schema_version": "image-editorial-quality-review-v1",
+    "edition_date": "2026-11-30",
+    "method": "saved_png_fullsize_320_and_set_review",
+    "reviewed_at": "2026-11-30T03:58:11Z",
+    "reviewer": "Existing native image worker",
+    "set_observation": "Five visible structural families and six treatments across six final images. Three composition-and-treatment combinations differ from Nov29. Actual15 color/grayscale pairs and24 live contexts inspected. Source-specific detail and qualifications are visible, with the small angled workspace label benefiting from full-size view. This is not evidence of owner artistic approval or sustained improved outcomes.",
+    "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/ops/nov30-image-closeout/external-image-packages/2026-11-30/reviews/live/semantic-pixel-review.json",
+    "reference_editions": [
+      "2026-11-29",
+      "2026-11-28",
+      "2026-11-27"
+    ],
+    "stories": [
+      {
+        "story_id": "nov30-t1-haru-full-duplex",
+        "sha256": "0eea1930336816f2b44a0a3e41340a2e90685d8744da9081c7246f2db6706539",
+        "fullsize_pixels_inspected": true,
+        "mobile_320_pixels_inspected": true,
+        "assessment": "inconclusive",
+        "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/ops/nov30-image-closeout/external-image-packages/2026-11-30/reviews/nov30-t1-haru-full-duplex.json",
+        "detail_observation": "The central engraved section exposes incoming audio encoding, synchronized text and outgoing one-step audio. Two cyan arrows touch physical encoder/model/head ports. Open leaders associate Listen and Speak with distinct acoustic ribbons. The base-model caveat is detached. Fine crosshatching is section texture, not simulated writing. Source: https://blog.higurashi.ai/melte/haru4b/",
+        "text_architecture_observation": "leader-callouts: One upright central section dominates, balanced by two thin acoustic wings.",
+        "mobile_observation": "At320px all eight labels remain readable; simultaneous acoustic ribbons and the central text channel remain identifiable. Fine hatching benefits from full-size viewing.",
+        "supported_substages": [
+          {
+            "description": "Simultaneous audio and text streams are combined within one shared model.",
+            "support_claim_id": "claim-1"
+          },
+          {
+            "description": "A lightweight generation head emits continuous audio in a single sampling step.",
+            "support_claim_id": "claim-2"
+          }
+        ],
+        "secondary_relationships": [
+          {
+            "description": "Simultaneous audio and text streams are combined within one shared model.",
+            "support_claim_id": "claim-1"
+          },
+          {
+            "description": "This is a pretrained foundation, with response-quality limitations.",
+            "support_claim_id": "claim-3"
+          }
+        ],
+        "nearest_prior": {
+          "edition_date": "2026-11-29",
+          "story_id": "nov29-t2-audited-zero-retention",
+          "asset_sha256": "755de50309afc52349ac946e7a491bb3f91de0e0f3256312cdb626cc9fb01941",
+          "asset_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/ops/nov30-image-closeout/external-image-packages/2026-11-29/images/nov29-t2-audited-zero-retention.png",
+          "comparison_basis": "actual_saved_pixels",
+          "observed_difference": "The earlier serving case is a low oblique engraved box with an offset lens. This image instead puts one upright acoustic section centrally with opposing waveform wings. Engraving remains shared, so it is not counted as a changed treatment."
+        }
+      },
+      {
+        "story_id": "nov30-t2-jev-actions",
+        "sha256": "b461fd80354a55a549f025084babbacfeac0855bc5f984221f70183e240784f2",
+        "fullsize_pixels_inspected": true,
+        "mobile_320_pixels_inspected": true,
+        "assessment": "inconclusive",
+        "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/ops/nov30-image-closeout/external-image-packages/2026-11-30/reviews/nov30-t2-jev-actions.json",
+        "detail_observation": "Day off makes the request concrete. The navy decision fork chooses the Time off card while Pay, Contact and Meeting remain visibly named alternatives. The orange chat fallback is a separate route. Three directed arrows reach actual node/card boundaries; lower action guides have no arrowheads. Empty input strips and pseudo-writing were removed. Source: https://ai.engineer/code/2026/talks/scott-roberts",
+        "text_architecture_observation": "direct-type: A thin left request stem feeds a fork with a large upper-right card and separate lower-right fallback.",
+        "mobile_observation": "At320px the request, bounded choice and distinct fallback are clear. Named alternative icons and detached synthetic-demo qualification remain legible.",
+        "supported_substages": [
+          {
+            "description": "The UI demonstration first chooses an intent or domain, then populates its corresponding action card.",
+            "support_claim_id": "claim-1"
+          },
+          {
+            "description": "The experiment retains a chat fallback for cases without a prebuilt action.",
+            "support_claim_id": "claim-2"
+          }
+        ],
+        "secondary_relationships": [
+          {
+            "description": "The UI demonstration first chooses an intent or domain, then populates its corresponding action card.",
+            "support_claim_id": "claim-1"
+          },
+          {
+            "description": "The examples are synthetic demonstrations, not production deployment evidence.",
+            "support_claim_id": "claim-3"
+          }
+        ],
+        "nearest_prior": {
+          "edition_date": "2026-11-29",
+          "story_id": "nov29-a2-nda-automation-baseline",
+          "asset_sha256": "79d3b68a5ed8e41e7f4b0044ae2149cb103ed3d4856c60f4fec83aa02ae39107",
+          "asset_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/ops/nov30-image-closeout/external-image-packages/2026-11-29/images/nov29-a2-nda-automation-baseline.png",
+          "comparison_basis": "actual_saved_pixels",
+          "observed_difference": "The earlier NDA image is a narrow vertical spine of black words. The current image is a broad navy monoline request fork with one large action card, named alternative leaves and a separate orange fallback; both layout and mark-making change."
+        }
+      },
+      {
+        "story_id": "nov30-a1-qm-workspaces",
+        "sha256": "2505fb5588764e3ff307e58787392c8d706a877fb4eadd3fb0d7b6c9d12ecb45",
+        "fullsize_pixels_inspected": true,
+        "mobile_320_pixels_inspected": true,
+        "assessment": "inconclusive",
+        "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/ops/nov30-image-closeout/external-image-packages/2026-11-30/reviews/nov30-a1-qm-workspaces.json",
+        "detail_observation": "The diagonal paper anatomy makes private memory/files/tools explicit in three private layers. Separate context labels the white scope gap; the larger shared room exposes its own memory/files/tools. A single ochre arrow associates a shared-room read with an audited-read receipt. No cross-scope material transfer or security guarantee is drawn. Source: https://labs.ycombinator.com/qm/index.html",
+        "text_architecture_observation": "badges-or-plaques: A smaller lower-left private section steps upward into a larger right shared-room section; an audit plate is detached above.",
+        "mobile_observation": "At320px the two scopes and their named inner parts remain distinct. Separate context is finer angled type and benefits from enlargement; the experimental/test-isolation caution remains prominent.",
+        "supported_substages": [
+          {
+            "description": "Each person and each room has its own memory, files and associated tools.",
+            "support_claim_id": "claim-1"
+          },
+          {
+            "description": "Organization administrators can access content for operation and repair and reads are audited.",
+            "support_claim_id": "claim-2"
+          }
+        ],
+        "secondary_relationships": [
+          {
+            "description": "Each person and each room has its own memory, files and associated tools.",
+            "support_claim_id": "claim-1"
+          },
+          {
+            "description": "The product is experimental and not a hardened multi-tenant service.",
+            "support_claim_id": "claim-3"
+          }
+        ],
+        "nearest_prior": {
+          "edition_date": "2026-11-29",
+          "story_id": "nov29-a1-governed-metadata-extraction",
+          "asset_sha256": "40e68d5cc2ff9c6fa79be8462c533ec38bd3ecd6daebee90dcdf8cfd003bfffa",
+          "asset_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/ops/nov30-image-closeout/external-image-packages/2026-11-29/images/nov29-a1-governed-metadata-extraction.png",
+          "comparison_basis": "actual_saved_pixels",
+          "observed_difference": "Both editions use diagonal paper relief. This set replaces two source/derived document planes with private and shared scope interiors and a white separation cleft. It is visibly source-specific, but is not counted as a changed layout-and-treatment combination."
+        }
+      },
+      {
+        "story_id": "nov30-a2-code-illustrations",
+        "sha256": "421175b6391992fb484c75f7b906d63d9f0330cca66df81db506d9283d9dc485",
+        "fullsize_pixels_inspected": true,
+        "mobile_320_pixels_inspected": true,
+        "assessment": "inconclusive",
+        "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/ops/nov30-image-closeout/external-image-packages/2026-11-30/reviews/nov30-a2-code-illustrations.json",
+        "detail_observation": "Editable source links Text, Shapes and Layout to a vector curve with meaningful control handles. The revised curve visibly moves the Layout association into red. Two red paths now start and finish at the actual source/revised/raster objects rather than floating between headings. The pixel magnification explains why export inspection remains necessary. Source: https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+        "text_architecture_observation": "typographic-hierarchy: Unboxed dark typography descends through two slender vector curves to a lower-left raster detail.",
+        "mobile_observation": "At320px the three stages and moved red Layout association are clear. Fine vector handles and raster pixels benefit from full-size inspection; the accuracy qualification stays readable.",
+        "supported_substages": [
+          {
+            "description": "A code-defined illustration allows direct edits to individual text and visual elements.",
+            "support_claim_id": "claim-1"
+          },
+          {
+            "description": "Generated code may target multiple file-based drawing and rendering systems.",
+            "support_claim_id": "claim-2"
+          }
+        ],
+        "secondary_relationships": [
+          {
+            "description": "A code-defined illustration allows direct edits to individual text and visual elements.",
+            "support_claim_id": "claim-1"
+          },
+          {
+            "description": "Visual mistakes still require inspection and correction.",
+            "support_claim_id": "claim-3"
+          }
+        ],
+        "nearest_prior": {
+          "edition_date": "2026-11-29",
+          "story_id": "nov29-a2-nda-automation-baseline",
+          "asset_sha256": "79d3b68a5ed8e41e7f4b0044ae2149cb103ed3d4856c60f4fec83aa02ae39107",
+          "asset_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/ops/nov30-image-closeout/external-image-packages/2026-11-29/images/nov29-a2-nda-automation-baseline.png",
+          "comparison_basis": "actual_saved_pixels",
+          "observed_difference": "Both use an open vertical editorial-type hierarchy. This image adds two actual vector curves, a moved label and a raster magnification, replacing the prior legal-input spine; it is not counted as a changed combination."
+        }
+      },
+      {
+        "story_id": "nov30-e1-gortex-graph-skill",
+        "sha256": "267a63efd46c36ae1171d193741699dba7110a7e3b1b3887e184f154b95c65b7",
+        "fullsize_pixels_inspected": true,
+        "mobile_320_pixels_inspected": true,
+        "assessment": "inconclusive",
+        "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/ops/nov30-image-closeout/external-image-packages/2026-11-30/reviews/nov30-e1-gortex-graph-skill.json",
+        "detail_observation": "A file fan and a graph-query neighborhood share the same repository/task condition. Callers and Imports name specific relationships. The single query arrow reaches the caller node. One common Measure both runs bracket spans both alternatives and applies tokens, latency, correctness and tests to both; there are no invented result values or savings bars. Source: https://gortex.dev/",
+        "text_architecture_observation": "on-surface: Two heavy flat specimen masses sit laterally under one common condition and above one shared measurement band.",
+        "mobile_observation": "At320px the two retrieval representations and common measurement bracket are clear. The shared criteria and estimate caveat remain legible; no metric is assigned exclusively to one alternative.",
+        "supported_substages": [
+          {
+            "description": "The repository is indexed as a knowledge graph queried by a coding agent.",
+            "support_claim_id": "claim-1"
+          },
+          {
+            "description": "The project compares graph context with repeated file-reading context.",
+            "support_claim_id": "claim-2"
+          }
+        ],
+        "secondary_relationships": [
+          {
+            "description": "The repository is indexed as a knowledge graph queried by a coding agent.",
+            "support_claim_id": "claim-1"
+          },
+          {
+            "description": "A matched repository test should measure outcomes before adoption.",
+            "support_claim_id": "claim-3"
+          }
+        ],
+        "nearest_prior": {
+          "edition_date": "2026-11-29",
+          "story_id": "nov29-a1-governed-metadata-extraction",
+          "asset_sha256": "40e68d5cc2ff9c6fa79be8462c533ec38bd3ecd6daebee90dcdf8cfd003bfffa",
+          "asset_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/ops/nov30-image-closeout/external-image-packages/2026-11-29/images/nov29-a1-governed-metadata-extraction.png",
+          "comparison_basis": "actual_saved_pixels",
+          "observed_difference": "The earlier metadata image is diagonal cut-paper relief with source tethers and an aperture. This image uses two flat matte file/graph specimens over a common measurement bracket; both dominant topology and treatment change."
+        }
+      },
+      {
+        "story_id": "nov30-e2-obsidian-cli",
+        "sha256": "6d05d81934ce4081582652c5875d1d8de4a13424fff9363b2419e577b122a5bf",
+        "fullsize_pixels_inspected": true,
+        "mobile_320_pixels_inspected": true,
+        "assessment": "inconclusive",
+        "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/ops/nov30-image-closeout/external-image-packages/2026-11-30/reviews/nov30-e2-obsidian-cli.json",
+        "detail_observation": "A broad backed-up folder now dominates the upper center. Read-only first and Command log name the recommended working constraints. The lower common detail identifies Old version as hollow and Proposed edit as solid, then aims the sole ochre conditional path at a physical review boundary above Before writes. Recommendation and external-model disclosure stay detached. No native enforcement or automatic backup is claimed. Source: https://help.obsidian.md/cli",
+        "text_architecture_observation": "direct-type: One broad upper folder sits above the common old/proposed/review detail and detached bottom notes.",
+        "mobile_observation": "At320px the upper folder, distinct old/proposed states and before-write boundary remain recognizable. The disclosure is legible; fine stipple and smaller detail labels benefit from the full-size view.",
+        "supported_substages": [
+          {
+            "description": "CLI commands read and alter notes in a targeted vault or path.",
+            "support_claim_id": "claim-1"
+          },
+          {
+            "description": "The CLI exposes version comparison and file history.",
+            "support_claim_id": "claim-2"
+          }
+        ],
+        "secondary_relationships": [
+          {
+            "description": "CLI commands read and alter notes in a targeted vault or path.",
+            "support_claim_id": "claim-1"
+          },
+          {
+            "description": "The story recommends backup, read-only scope, command logs and review before allowing writes.",
+            "support_claim_id": "claim-3"
+          }
+        ],
+        "nearest_prior": {
+          "edition_date": "2026-11-29",
+          "story_id": "nov29-e2-operator-built-apps",
+          "asset_sha256": "64ac16dc456167601734dc7337dea1ff614118bdbccc952cfda686995ec14dfe",
+          "asset_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/ops/nov30-image-closeout/external-image-packages/2026-11-29/images/nov29-e2-operator-built-apps.png",
+          "comparison_basis": "actual_saved_pixels",
+          "observed_difference": "The preceding creative illustration uses a dominant left ribbon and upper-right magnified detail in flat matte ink. The corrected current image stacks a broad graphite-stipple folder above a common lower review detail. Both skeleton and treatment differ; its earlier asymmetric candidate was rejected."
+        }
+      }
+    ],
+    "owner_feedback": {
+      "state": "unknown"
     }
   }
 }
