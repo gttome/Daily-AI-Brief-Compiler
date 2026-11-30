@@ -1,6 +1,6 @@
 # 2026-11-30 premium image after-action report
 
-**Status: PACKAGE_READY_LIVE_PENDING**. This is image-lane status, not unattended certification of the editorial producer.
+**Status: PUBLISHED_COMPLETE**. This is image-lane status, not unattended certification of the editorial producer.
 
 | Metric | Observed result |
 |---|---|
@@ -11,9 +11,9 @@
 | First accepted binary commit | 7b21d6d4fdf1b6ea20730f2892c59b12e4a623af |
 | Executor observed run start | 2026-11-30T03:11:41Z (self-attested, not scheduler telemetry) |
 | First native generation clock | 2026-11-30T03:19:49Z (observed before tool call) |
-| Public release | PENDING_PROTECTED_PACKAGE_RELEASE |
+| Public release | RELEASED_VERIFIED |
 | Public verified time | Not recorded |
-| Final saved-context review | PENDING_LIVE_CAPTURE_REVIEW; 0 targets |
+| Final saved-context review | PASS; 24 targets |
 | Weekly usage | UNKNOWN |
 
 ## First export and native effort
@@ -130,7 +130,7 @@ Job SHA-256: daae9d65bd052381ff6f0bcf26c32b100ad914bfcf369b1c24d030faf885173b. O
 
 The actual generation start is 2026-11-30T03:19:49Z; its provenance is executor_observed_before_first_native_call. No precise active native runtime is inferred.
 
-Visual review path: external-image-packages/2026-11-30/reviews/semantic-pixel-review.json. Real pixel inspection is required; neither workflow success nor screenshot counts imply visual PASS.
+Visual review path: external-image-packages/2026-11-30/reviews/live/semantic-pixel-review.json. Real pixel inspection is required; neither workflow success nor screenshot counts imply visual PASS.
 
 Evening primary role targets Nov30 from the Nov29 cycle. Genuine scheduler origin, scheduled-for event, billing and usage remain unproved. The existing schedule/environment/task were not modified.
 
@@ -150,6 +150,8 @@ Source-date discrepancies were observed: the Haru primary page displaysNov13 and
 
 All six images map to selected article rows in the bound current Compiler Top10 receipt. The impact table preserves provisional report limitations and does not claim measured popularity or research depth from mapping alone.
 
-Live hashes,12 pairings,24 actual context reviews and17 protected October8 objects remain pending until the existing protected release runs. Technical admission is separate from source fidelity, artistic judgment, live QA and owner reception.
+Live closeout: six exact PNG hashes,12 dated/permanent pairings,6 homepage pairings,24 individual actual context reviews and17 protected October8 objects PASS. Protected package CI and image-only release succeeded. Owner artistic acceptance and usage remain UNKNOWN.
+
+Independent HTTP checker initially guessed sequential slot names and received404; corrected to actual live image/alt bindings m01,m02,m10,m11,m12,m14. This was a local verification configuration error, not a production asset failure. All six then matched exact accepted hashes.
 
 Owner personal artwork acceptance is not inferred. Preserve all accepted PNG bytes, prior receipts and existing recurrence. Unknown usage never blocks publication.
