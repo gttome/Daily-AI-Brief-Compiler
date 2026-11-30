@@ -1,0 +1,57 @@
+{
+  "native_image_generation": {
+    "available": true,
+    "authorized": true,
+    "method": "Callable native image_gen.imagegen",
+    "evidence_ref": "same-invocation: native image_gen, view_image, Pillow 13.0.0, connected GitHub create_blob/tree/commit/update_ref, protected workflow at 1ce81b1c020fa37279af67a128548a84355a0037"
+  },
+  "saved_pixel_inspection": {
+    "available": true,
+    "authorized": true,
+    "method": "Callable view_image for actual local saved pixels",
+    "evidence_ref": "same-invocation: native image_gen, view_image, Pillow 13.0.0, connected GitHub create_blob/tree/commit/update_ref, protected workflow at 1ce81b1c020fa37279af67a128548a84355a0037"
+  },
+  "exact_1200x630_png_export": {
+    "available": true,
+    "authorized": true,
+    "method": "Pillow completed RGB PNG buffer and strict complete-image-export helper",
+    "evidence_ref": "same-invocation: native image_gen, view_image, Pillow 13.0.0, connected GitHub create_blob/tree/commit/update_ref, protected workflow at 1ce81b1c020fa37279af67a128548a84355a0037"
+  },
+  "github_authenticated_binary_upload": {
+    "available": true,
+    "authorized": true,
+    "method": "Connected create_blob base64, create_tree/create_commit and expected-head update_ref",
+    "evidence_ref": "same-invocation: native image_gen, view_image, Pillow 13.0.0, connected GitHub create_blob/tree/commit/update_ref, protected workflow at 1ce81b1c020fa37279af67a128548a84355a0037"
+  },
+  "exact_commit_binary_readback": {
+    "available": true,
+    "authorized": true,
+    "method": "Connected fetch_file base64 exact SHA plus Git immutable object readback",
+    "evidence_ref": "same-invocation: native image_gen, view_image, Pillow 13.0.0, connected GitHub create_blob/tree/commit/update_ref, protected workflow at 1ce81b1c020fa37279af67a128548a84355a0037"
+  },
+  "protected_pr_merge_and_ci": {
+    "available": true,
+    "authorized": true,
+    "method": "Connected protected PR and permitted merge operations",
+    "evidence_ref": "same-invocation: native image_gen, view_image, Pillow 13.0.0, connected GitHub create_blob/tree/commit/update_ref, protected workflow at 1ce81b1c020fa37279af67a128548a84355a0037"
+  },
+  "desktop_image_region_capture": {
+    "available": true,
+    "authorized": true,
+    "method": "Existing protected image-only workflow capture artifacts; actual reviewer opens saved capture pixels",
+    "evidence_ref": "same-invocation: native image_gen, view_image, Pillow 13.0.0, connected GitHub create_blob/tree/commit/update_ref, protected workflow at 1ce81b1c020fa37279af67a128548a84355a0037"
+  },
+  "mobile_image_region_capture": {
+    "available": true,
+    "authorized": true,
+    "method": "Existing protected image-only workflow 320px capture artifacts; actual reviewer opens saved capture pixels",
+    "evidence_ref": "same-invocation: native image_gen, view_image, Pillow 13.0.0, connected GitHub create_blob/tree/commit/update_ref, protected workflow at 1ce81b1c020fa37279af67a128548a84355a0037"
+  },
+  "protected_main_package_merge_auto_release": {
+    "available": true,
+    "authorized": true,
+    "method": "protected_merged_package_manifest",
+    "workflow_path": ".github/workflows/external-image-only-replacement.yml",
+    "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/1ce81b1c020fa37279af67a128548a84355a0037/.github/workflows/external-image-only-replacement.yml"
+  }
+}

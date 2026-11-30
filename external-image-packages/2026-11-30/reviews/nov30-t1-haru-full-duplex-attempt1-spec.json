@@ -1,0 +1,437 @@
+{
+  "schema_version": "external-image-firstpass-freeze-v1",
+  "edition_date": "2026-11-30",
+  "story_id": "nov30-t1-haru-full-duplex",
+  "source_url": "https://blog.higurashi.ai/melte/haru4b/",
+  "visual_thesis": "Simultaneous incoming and outgoing audio share a model with a synchronized text stream; base-model capability is distinct from reliable assistant behavior.",
+  "mechanism_metaphor": "One dominant sculptural cross-section of the shared model in the center, with exposed synchronized ribbons entering from the left and exiting at upper right. Fine engraved hatching defines functional layers, NOT decorative circuitry. Draw meaningful incoming waveform, encoder, latent strip, embedding junction, text channel, shared state, single-step head, decoder and outgoing waveform. Paths reveal simultaneous listen/speak, not a sequential conversation-turn pipeline. Two cyan causal arrows only, from encoder port to shared model and model port to audio generation head. Other acoustic strands have no arrowheads. No chip logo, microphone, speaker icon, person, robot, magic latency number or invented hardware. Detached base-model qualification below. Labels use sparse open leaders, never plaques.",
+  "story_anchors": [
+    "Simultaneous audio and text streams are combined within one shared model.",
+    "A lightweight generation head emits continuous audio in a single sampling step."
+  ],
+  "required_labels": [
+    "Listen",
+    "Speak",
+    "Shared model",
+    "Synchronized text",
+    "Audio encoder",
+    "One-step audio",
+    "Continuous streams",
+    "Base model; verify responses"
+  ],
+  "source_claim_map": [
+    {
+      "id": "claim-1",
+      "proposition": "Simultaneous audio and text streams are combined within one shared model.",
+      "supporting_source_excerpt": "three synchronized streams",
+      "source_url": "https://blog.higurashi.ai/melte/haru4b/",
+      "evidence_kind": "primary_source_fact"
+    },
+    {
+      "id": "claim-2",
+      "proposition": "A lightweight generation head emits continuous audio in a single sampling step.",
+      "supporting_source_excerpt": "each acoustic token is generated in a single sampling step",
+      "source_url": "https://blog.higurashi.ai/melte/haru4b/",
+      "evidence_kind": "primary_source_fact"
+    },
+    {
+      "id": "claim-3",
+      "proposition": "This is a pretrained foundation, with response-quality limitations.",
+      "supporting_source_excerpt": "limits its response quality",
+      "source_url": "https://blog.higurashi.ai/melte/haru4b/",
+      "evidence_kind": "primary_source_fact"
+    }
+  ],
+  "allowed_causal_edges": [
+    {
+      "from": "Audio encoder",
+      "to": "Shared model",
+      "support_claim_id": "claim-1",
+      "direction": "conditional",
+      "relation_supported_by_semantic_review": true
+    },
+    {
+      "from": "Shared model",
+      "to": "One-step audio",
+      "support_claim_id": "claim-2",
+      "direction": "conditional",
+      "relation_supported_by_semantic_review": true
+    }
+  ],
+  "excluded_claims": [
+    "No unsupported numerical gains, guaranteed security, production readiness, invented records or product controls.",
+    "No people, faces, body parts, humanoids, logos, photorealism, panel collage, decorative writing or extra arrowheads."
+  ],
+  "composition_signature": {
+    "grammar": "Synchronized acoustic cutaway",
+    "metaphor": "Synchronized acoustic cutaway",
+    "layout": "One dominant sculptural cross-section of the shared model in the center, with exposed synchronized ribbons entering from the left and exiting at upper right. Fine engraved hatching defines functional layers, NOT decorative circuitry. Draw meaningful incoming waveform, encoder, latent strip, embedding junction, text channel, shared state, single-step head, decoder and outgoing waveform. Paths reveal simultaneous listen/speak, not a sequential conversation-turn pipeline. Two cyan causal arrows only, from encoder port to shared model and model port to audio generation head. Other acoustic strands have no arrowheads. No chip logo, microphone, speaker icon, person, robot, magic latency number or invented hardware. Detached base-model qualification below. Labels use sparse open leaders, never plaques.",
+    "palette": "Graphite and cyan",
+    "hierarchy": "Single shared model dominant with three synchronized pathways",
+    "perspective": "Oblique cutaway",
+    "annotation": "leader-callouts"
+  },
+  "quality_review_plan": {
+    "explanatory_components": 13,
+    "major_regions": 4,
+    "dominant_internal_substages": 2,
+    "secondary_supported_links": 2,
+    "component_information_map": [
+      {
+        "object": "incoming waveform",
+        "visible_fact": "Simultaneous audio and text streams are combined within one shared model.",
+        "support_claim_id": "claim-1",
+        "visual_encoding": "Specific described source-supported state or relationship in the continuous composition; no decorative anonymous content."
+      },
+      {
+        "object": "audio encoder",
+        "visible_fact": "Simultaneous audio and text streams are combined within one shared model.",
+        "support_claim_id": "claim-1",
+        "visual_encoding": "Specific described source-supported state or relationship in the continuous composition; no decorative anonymous content."
+      },
+      {
+        "object": "continuous latent strip",
+        "visible_fact": "Simultaneous audio and text streams are combined within one shared model.",
+        "support_claim_id": "claim-1",
+        "visual_encoding": "Specific described source-supported state or relationship in the continuous composition; no decorative anonymous content."
+      },
+      {
+        "object": "incoming stream port",
+        "visible_fact": "Simultaneous audio and text streams are combined within one shared model.",
+        "support_claim_id": "claim-1",
+        "visual_encoding": "Specific described source-supported state or relationship in the continuous composition; no decorative anonymous content."
+      },
+      {
+        "object": "shared language model section",
+        "visible_fact": "Simultaneous audio and text streams are combined within one shared model.",
+        "support_claim_id": "claim-1",
+        "visual_encoding": "Specific described source-supported state or relationship in the continuous composition; no decorative anonymous content."
+      },
+      {
+        "object": "combined embedding junction",
+        "visible_fact": "A lightweight generation head emits continuous audio in a single sampling step.",
+        "support_claim_id": "claim-2",
+        "visual_encoding": "Specific described source-supported state or relationship in the continuous composition; no decorative anonymous content."
+      },
+      {
+        "object": "synchronized text channel",
+        "visible_fact": "A lightweight generation head emits continuous audio in a single sampling step.",
+        "support_claim_id": "claim-2",
+        "visual_encoding": "Specific described source-supported state or relationship in the continuous composition; no decorative anonymous content."
+      },
+      {
+        "object": "hidden state plane",
+        "visible_fact": "A lightweight generation head emits continuous audio in a single sampling step.",
+        "support_claim_id": "claim-2",
+        "visual_encoding": "Specific described source-supported state or relationship in the continuous composition; no decorative anonymous content."
+      },
+      {
+        "object": "single-step head",
+        "visible_fact": "A lightweight generation head emits continuous audio in a single sampling step.",
+        "support_claim_id": "claim-2",
+        "visual_encoding": "Specific described source-supported state or relationship in the continuous composition; no decorative anonymous content."
+      },
+      {
+        "object": "outgoing continuous latent",
+        "visible_fact": "A lightweight generation head emits continuous audio in a single sampling step.",
+        "support_claim_id": "claim-2",
+        "visual_encoding": "Specific described source-supported state or relationship in the continuous composition; no decorative anonymous content."
+      },
+      {
+        "object": "audio decoder",
+        "visible_fact": "This is a pretrained foundation, with response-quality limitations.",
+        "support_claim_id": "claim-3",
+        "visual_encoding": "Specific described source-supported state or relationship in the continuous composition; no decorative anonymous content."
+      },
+      {
+        "object": "outgoing waveform",
+        "visible_fact": "This is a pretrained foundation, with response-quality limitations.",
+        "support_claim_id": "claim-3",
+        "visual_encoding": "Specific described source-supported state or relationship in the continuous composition; no decorative anonymous content."
+      },
+      {
+        "object": "detached base-model caveat",
+        "visible_fact": "This is a pretrained foundation, with response-quality limitations.",
+        "support_claim_id": "claim-3",
+        "visual_encoding": "Specific described source-supported state or relationship in the continuous composition; no decorative anonymous content."
+      }
+    ]
+  },
+  "editorial_semantic_review": {
+    "result": "PASS",
+    "method": "semantic_primary_source_review",
+    "reviewer": "Executing November 30 source-bound image worker",
+    "source_url": "https://blog.higurashi.ai/melte/haru4b/",
+    "labels_verified": true,
+    "causal_edges_verified": true,
+    "unsupported_claims_excluded": true,
+    "approved_before_generation": true
+  },
+  "pre_generation_checks": {
+    "label_layout": [
+      {
+        "label": "Listen",
+        "region_id": "input",
+        "region": "input: exact source-specific explanatory surface",
+        "bounding_box_px": {
+          "x": 90,
+          "y": 95,
+          "width": 190,
+          "height": 46
+        },
+        "minimum_font_px": 36
+      },
+      {
+        "label": "Speak",
+        "region_id": "output",
+        "region": "output: exact source-specific explanatory surface",
+        "bounding_box_px": {
+          "x": 880,
+          "y": 95,
+          "width": 220,
+          "height": 46
+        },
+        "minimum_font_px": 36
+      },
+      {
+        "label": "Shared model",
+        "region_id": "core",
+        "region": "core: exact source-specific explanatory surface",
+        "bounding_box_px": {
+          "x": 425,
+          "y": 210,
+          "width": 350,
+          "height": 50
+        },
+        "minimum_font_px": 36
+      },
+      {
+        "label": "Synchronized text",
+        "region_id": "core",
+        "region": "core: exact source-specific explanatory surface",
+        "bounding_box_px": {
+          "x": 410,
+          "y": 320,
+          "width": 400,
+          "height": 42
+        },
+        "minimum_font_px": 28
+      },
+      {
+        "label": "Audio encoder",
+        "region_id": "input",
+        "region": "input: exact source-specific explanatory surface",
+        "bounding_box_px": {
+          "x": 90,
+          "y": 265,
+          "width": 250,
+          "height": 42
+        },
+        "minimum_font_px": 28
+      },
+      {
+        "label": "One-step audio",
+        "region_id": "output",
+        "region": "output: exact source-specific explanatory surface",
+        "bounding_box_px": {
+          "x": 835,
+          "y": 265,
+          "width": 285,
+          "height": 44
+        },
+        "minimum_font_px": 36
+      },
+      {
+        "label": "Continuous streams",
+        "region_id": "core",
+        "region": "core: exact source-specific explanatory surface",
+        "bounding_box_px": {
+          "x": 400,
+          "y": 410,
+          "width": 420,
+          "height": 44
+        },
+        "minimum_font_px": 36
+      },
+      {
+        "label": "Base model; verify responses",
+        "region_id": "scope",
+        "region": "scope: exact source-specific explanatory surface",
+        "bounding_box_px": {
+          "x": 310,
+          "y": 510,
+          "width": 620,
+          "height": 42
+        },
+        "minimum_font_px": 28
+      }
+    ],
+    "safe_margin_px": 40,
+    "no_simulated_writing": true,
+    "no_false_success_symbols": true,
+    "no_decorative_scenery": true,
+    "source_caveat": "Base model; verify responses",
+    "source_caveat_detached": true,
+    "no_simulated_document_strokes": true,
+    "no_unsupported_chart_or_score_marks": true,
+    "no_avatars_shields_gears_control_knobs": true,
+    "no_unsupported_memory_or_permission_flow": true,
+    "no_pseudotext_decorative_microstrokes": true,
+    "mechanism_canvas_percent": 72,
+    "explanatory_substage_labels": [
+      "Speak",
+      "Shared model"
+    ],
+    "mobile_inline_390px_review_planned": true,
+    "thumbnail_priority_labels": [
+      "Listen",
+      "Speak",
+      "Shared model"
+    ],
+    "native_export_legibility_plan": {
+      "canvas_width": 1200,
+      "canvas_height": 630,
+      "mobile_fullsize_review_planned": true,
+      "thumbnail_readability_check_planned": true
+    },
+    "causal_state_checks": [
+      {
+        "condition": "Only the stated source-supported condition permits this transition",
+        "allowed_path": "Audio encoder to Shared model",
+        "blocked_path": "No unsupported path, approval shortcut or causal link through the detached caveat",
+        "support_claim_id": "claim-1"
+      },
+      {
+        "condition": "Only the stated source-supported condition permits this transition",
+        "allowed_path": "Shared model to One-step audio",
+        "blocked_path": "No unsupported path, approval shortcut or causal link through the detached caveat",
+        "support_claim_id": "claim-2"
+      }
+    ],
+    "connector_origin_reviews": [
+      {
+        "from": "Audio encoder",
+        "to": "Shared model",
+        "support_claim_id": "claim-1",
+        "direction": "conditional",
+        "relation_supported_by_semantic_review": true,
+        "origin_region": "Actual depicted component port outside its label",
+        "target_region": "Actual target component port outside its label",
+        "disallowed_paths_visually_blocked": true
+      },
+      {
+        "from": "Shared model",
+        "to": "One-step audio",
+        "support_claim_id": "claim-2",
+        "direction": "conditional",
+        "relation_supported_by_semantic_review": true,
+        "origin_region": "Actual depicted component port outside its label",
+        "target_region": "Actual target component port outside its label",
+        "disallowed_paths_visually_blocked": true
+      }
+    ],
+    "editorial_style_plan": {
+      "format_family": "central-cutaway",
+      "dominant_grammar": "Synchronized acoustic cutaway",
+      "medium_treatment": "Fine crosshatched scientific section with cyan acoustic paths",
+      "perspective": "Oblique cutaway",
+      "information_hierarchy": "Single shared model dominant with three synchronized pathways",
+      "palette_family": "Graphite and cyan",
+      "subject_specific_visual_thesis": "Simultaneous incoming and outgoing audio share a model with a synchronized text stream; base-model capability is distinct from reliable assistant behavior. Full-size detail rewards inspection of the two substages and distinct supported secondary relationships.",
+      "difference_from_earlier_story_images": "Nov29 audited-zero-retention cutaway has a diagonal box and detached lens; use a single upright central acoustic section with paired wave ribbons and no audit lens or request cards.",
+      "first_pass_risk_mitigation": "Review prior November 29 connector, anonymous-sheet, unallowlisted glyph and margin failures. Freeze exact label surfaces, no faux writing, physical component ports and detached caveat; require completed saved-pixel review before acceptance."
+    },
+    "structural_layout_plan": {
+      "layout_family": "central-cutaway",
+      "silhouette": "SDS/.DD/SDS",
+      "visual_treatment_family": "engraved-section",
+      "label_architecture": "leader-callouts"
+    },
+    "composition_geometry": {
+      "schema_version": "image-composition-geometry-v1",
+      "regions": [
+        {
+          "id": "input",
+          "description": "Incoming acoustic representation",
+          "bounding_box_px": {
+            "x": 72,
+            "y": 72,
+            "width": 290,
+            "height": 400
+          }
+        },
+        {
+          "id": "core",
+          "description": "Shared synchronized acoustic and text model",
+          "bounding_box_px": {
+            "x": 380,
+            "y": 72,
+            "width": 440,
+            "height": 410
+          }
+        },
+        {
+          "id": "output",
+          "description": "Continuous outgoing audio representation",
+          "bounding_box_px": {
+            "x": 830,
+            "y": 72,
+            "width": 300,
+            "height": 400
+          }
+        },
+        {
+          "id": "scope",
+          "description": "Detached foundation-model limitation",
+          "bounding_box_px": {
+            "x": 72,
+            "y": 495,
+            "width": 1056,
+            "height": 65
+          }
+        }
+      ],
+      "connector_anchors": [
+        {
+          "from": "Audio encoder",
+          "to": "Shared model",
+          "support_claim_id": "claim-1",
+          "from_region_id": "input",
+          "to_region_id": "core",
+          "origin_px": {
+            "x": 310,
+            "y": 350
+          },
+          "target_px": {
+            "x": 450,
+            "y": 290
+          }
+        },
+        {
+          "from": "Shared model",
+          "to": "One-step audio",
+          "support_claim_id": "claim-2",
+          "from_region_id": "core",
+          "to_region_id": "output",
+          "origin_px": {
+            "x": 750,
+            "y": 290
+          },
+          "target_px": {
+            "x": 880,
+            "y": 350
+          }
+        }
+      ],
+      "prompt_geometry_review": {
+        "result": "PASS",
+        "reviewer": "Executing November 30 source-bound image worker",
+        "regions_match_composition": true,
+        "labels_match_regions": true,
+        "connectors_match_source": true,
+        "geometry_sha256": "d6f827bcc1f735ce992bd0bde44736d40aefcdf9c3dd6b185fbbe64838d64d3d"
+      }
+    }
+  },
+  "native_generation_prompt": "Create one premium static factual editorial illustration, landscape 1200x630, white background. This is conceptual editorial art, not a numerically measured engineering drawing. Fine crosshatched scientific section with cyan acoustic paths. One dominant sculptural cross-section of the shared model in the center, with exposed synchronized ribbons entering from the left and exiting at upper right. Fine engraved hatching defines functional layers, NOT decorative circuitry. Draw meaningful incoming waveform, encoder, latent strip, embedding junction, text channel, shared state, single-step head, decoder and outgoing waveform. Paths reveal simultaneous listen/speak, not a sequential conversation-turn pipeline. Two cyan causal arrows only, from encoder port to shared model and model port to audio generation head. Other acoustic strands have no arrowheads. No chip logo, microphone, speaker icon, person, robot, magic latency number or invented hardware. Detached base-model qualification below. Labels use sparse open leaders, never plaques.\nTeach this relationship: Simultaneous incoming and outgoing audio share a model with a synchronized text stream; base-model capability is distinct from reliable assistant behavior.\nAll geometry below is INVISIBLE planning information, never draw region frames, coordinates or numbers. Fit all foreground and full glyph extents inside a blank 72px perimeter where feasible, with an absolute40px floor. Dark high-contrast text with priority labels at least36px and secondary at least28px at final1200px. No micro-writing, fake document strokes, extra words, people, logos, checkmarks, controls, decorative hardware or unsupported charts. All surfaces not explicitly assigned a phrase stay unmarked. Do not render source URLs, story IDs or metadata.\nApproved visible phrases only: [\"Listen\",\"Speak\",\"Shared model\",\"Synchronized text\",\"Audio encoder\",\"One-step audio\",\"Continuous streams\",\"Base model; verify responses\"]\nSource facts: [\"Simultaneous audio and text streams are combined within one shared model.\",\"A lightweight generation head emits continuous audio in a single sampling step.\",\"This is a pretrained foundation, with response-quality limitations.\"]\n[FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"input\",\"description\":\"Incoming acoustic representation\",\"bounding_box_px\":{\"x\":72,\"y\":72,\"width\":290,\"height\":400}},{\"id\":\"core\",\"description\":\"Shared synchronized acoustic and text model\",\"bounding_box_px\":{\"x\":380,\"y\":72,\"width\":440,\"height\":410}},{\"id\":\"output\",\"description\":\"Continuous outgoing audio representation\",\"bounding_box_px\":{\"x\":830,\"y\":72,\"width\":300,\"height\":400}},{\"id\":\"scope\",\"description\":\"Detached foundation-model limitation\",\"bounding_box_px\":{\"x\":72,\"y\":495,\"width\":1056,\"height\":65}}],\"labels\":[{\"label\":\"Listen\",\"region_id\":\"input\",\"region\":\"input: exact source-specific explanatory surface\",\"bounding_box_px\":{\"x\":90,\"y\":95,\"width\":190,\"height\":46},\"minimum_font_px\":36},{\"label\":\"Speak\",\"region_id\":\"output\",\"region\":\"output: exact source-specific explanatory surface\",\"bounding_box_px\":{\"x\":880,\"y\":95,\"width\":220,\"height\":46},\"minimum_font_px\":36},{\"label\":\"Shared model\",\"region_id\":\"core\",\"region\":\"core: exact source-specific explanatory surface\",\"bounding_box_px\":{\"x\":425,\"y\":210,\"width\":350,\"height\":50},\"minimum_font_px\":36},{\"label\":\"Synchronized text\",\"region_id\":\"core\",\"region\":\"core: exact source-specific explanatory surface\",\"bounding_box_px\":{\"x\":410,\"y\":320,\"width\":400,\"height\":42},\"minimum_font_px\":28},{\"label\":\"Audio encoder\",\"region_id\":\"input\",\"region\":\"input: exact source-specific explanatory surface\",\"bounding_box_px\":{\"x\":90,\"y\":265,\"width\":250,\"height\":42},\"minimum_font_px\":28},{\"label\":\"One-step audio\",\"region_id\":\"output\",\"region\":\"output: exact source-specific explanatory surface\",\"bounding_box_px\":{\"x\":835,\"y\":265,\"width\":285,\"height\":44},\"minimum_font_px\":36},{\"label\":\"Continuous streams\",\"region_id\":\"core\",\"region\":\"core: exact source-specific explanatory surface\",\"bounding_box_px\":{\"x\":400,\"y\":410,\"width\":420,\"height\":44},\"minimum_font_px\":36},{\"label\":\"Base model; verify responses\",\"region_id\":\"scope\",\"region\":\"scope: exact source-specific explanatory surface\",\"bounding_box_px\":{\"x\":310,\"y\":510,\"width\":620,\"height\":42},\"minimum_font_px\":28}],\"connector_anchors\":[{\"from\":\"Audio encoder\",\"to\":\"Shared model\",\"support_claim_id\":\"claim-1\",\"from_region_id\":\"input\",\"to_region_id\":\"core\",\"origin_px\":{\"x\":310,\"y\":350},\"target_px\":{\"x\":450,\"y\":290}},{\"from\":\"Shared model\",\"to\":\"One-step audio\",\"support_claim_id\":\"claim-2\",\"from_region_id\":\"core\",\"to_region_id\":\"output\",\"origin_px\":{\"x\":750,\"y\":290},\"target_px\":{\"x\":880,\"y\":350}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
+}
