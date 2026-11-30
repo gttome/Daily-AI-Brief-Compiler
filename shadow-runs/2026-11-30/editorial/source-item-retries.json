@@ -1,0 +1,93 @@
+{
+  "schema_version": "daily-compiler-editorial-index-retries-v1",
+  "edition_date": "2026-11-30",
+  "execution_id": "daily-ai-brief-compiler-2026-11-30",
+  "created_at": "2026-11-30T01:58:36.205Z",
+  "policy": {
+    "effective_from": "2026-10-30",
+    "max_second_attempts": 16,
+    "second_attempt_timeout_ms": 8000,
+    "second_attempt_concurrency": 3
+  },
+  "first_pass_attempted": 182,
+  "selection": "ROTATING_BOUNDED_TRANSIENT_ONLY",
+  "retries": [
+    {
+      "resource_id": "icml",
+      "first_attempt": {
+        "resource_id": "icml",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-11-30T01:58:15.156Z",
+        "source_index_url": "https://icml.cc/",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "icml",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-11-30T01:58:28.186Z",
+        "source_index_url": "https://icml.cc/",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      }
+    },
+    {
+      "resource_id": "neurips",
+      "first_attempt": {
+        "resource_id": "neurips",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-11-30T01:58:15.419Z",
+        "source_index_url": "https://neurips.cc/",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "neurips",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-11-30T01:58:28.187Z",
+        "source_index_url": "https://neurips.cc/",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      }
+    },
+    {
+      "resource_id": "iclr",
+      "first_attempt": {
+        "resource_id": "iclr",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-11-30T01:58:15.080Z",
+        "source_index_url": "https://iclr.cc/",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "iclr",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-11-30T01:58:28.187Z",
+        "source_index_url": "https://iclr.cc/",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      }
+    }
+  ],
+  "counts": {
+    "attempted": 3,
+    "recovered_to_candidate": 0,
+    "recovered_to_index_read": 0,
+    "still_unavailable": 3,
+    "editorial_content_admission": "NOT_PROVEN_FROM_INDEX_RETRIES"
+  },
+  "qualification_caveat": "INDEX_FETCH_ONLY_NOT_FULL_ARTICLE_READING_OR_MEDIA_PLAYBACK"
+}
