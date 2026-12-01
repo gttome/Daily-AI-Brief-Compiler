@@ -1,5 +1,9 @@
 # Current Image task contract
 
+## December 1 owner-approved AAR actions
+
+Read [DEC01_APPROVED_AAR_IMPLEMENTATION.md](../DEC01_APPROVED_AAR_IMPLEMENTATION.md) before the next eligible role stage and apply all relevant actions from its complete sixteen-action list. Use existing canonical receipts and validators; preserve accepted artwork, original history, ownership and protected gates. Record implementation separately from actual production outcomes.
+
 ## Owner-approved November 29 AAR implementation — next genuine unlocked edition
 
 Read [NOV29_APPROVED_AAR_IMPLEMENTATION.md](../NOV29_APPROVED_AAR_IMPLEMENTATION.md) before the next eligible role work and apply **all applicable fourteen actions** through this role's existing protected, ownership-safe route. Treat four formal corrective findings and ten supporting opportunities as prospective actions, not retrospective changes to November 29. Preserve existing schedules, accepted art, completed history and every quality gate. Record actual evidence, unresolved access gaps, owner provenance and next eligible action. A merged contract is not proof of improved release outcomes; the cumulative review is December 1, 2026.
