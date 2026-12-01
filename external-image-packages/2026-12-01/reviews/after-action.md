@@ -1,6 +1,6 @@
 # 2026-12-01 premium image after-action report
 
-**Status: READY_FOR_PROTECTED_RELEASE**. This is image-lane status, not unattended certification of the editorial producer.
+**Status: PUBLISHED_COMPLETE**. This is image-lane status, not unattended certification of the editorial producer.
 
 | Metric | Observed result |
 |---|---|
@@ -11,9 +11,9 @@
 | First accepted binary commit | 3efc9f38cc6368d2dbd99b8a47bb6fec3ff3513c |
 | Executor observed run start | 2026-12-01T14:47:08Z (self-attested, not scheduler telemetry) |
 | First native generation clock | 2026-12-01T14:57:50Z (observed before tool call) |
-| Public release | NOT_RELEASED |
-| Public verified time | Not recorded |
-| Final saved-context review | PENDING_LIVE_CONTEXTS; 0 targets |
+| Public release | RELEASED_VERIFIED |
+| Public verified time | 2026-12-01T15:40:59.360Z |
+| Final saved-context review | PASS; 24 targets |
 | Weekly usage | UNKNOWN |
 
 ## First export and native effort
@@ -138,7 +138,7 @@ Job SHA-256: 17d3d5fefffb697fdd1f9980546d024f6bd5114b7bc1c2a14acbc23681091a90. O
 
 The actual generation start is 2026-12-01T14:57:50Z; its provenance is executor_observed_before_first_native_call. No precise active native runtime is inferred.
 
-Visual review path: external-image-packages/2026-12-01/reviews/semantic-pixel-review.json. Real pixel inspection is required; neither workflow success nor screenshot counts imply visual PASS.
+Visual review path: external-image-packages/2026-12-01/reviews/live/semantic-pixel-review.json. Real pixel inspection is required; neither workflow success nor screenshot counts imply visual PASS.
 
 Morning catch-up targets the published December 1 edition from the November 30 original cycle. The exact immutable job and source bundle hashes matched. The canonical branch was absent before atomic claim; one fenced owner was retained. No task ID, recurrence, environment or ownership setting was changed. Scheduler origin, actual billing and usage remain UNKNOWN.
 
@@ -162,6 +162,16 @@ Six exact connected base64 readbacks matched local completed bytes at3efc9f38cc6
 
 The bound current Compiler Top10 receipt passed the existing30-slot and selection-mapping check. Four images map to exact selected story rows; firmware and workflow economics have no selected topic mapping. See top10-impact.md. Provisional attention evidence and mapping do not establish popularity, editorial causation or improved audience outcomes.
 
-Protected PR/CI, publication, live hashes and24 actual contexts remain pending at this checkpoint. No technical or local image PASS is called live verification.
+Protected PR446 passed exact-head CI and merged normally; image-only release46681550469 succeeded. Independent six hash checks, 12 dated/permanent pairings, six homepage pairings and17 protected October8 objects passed. Actual 24 dated/permanent desktop/mobile captures were inspected separately from automated pixel proof. All six accepted PNGs remain byte-identical.
+
+The complete85471-byte semantic receipt passed staging and exact remote byte readback (SHA2562ff5722f0cb041376539b9b475dff977d32f77fdf5764c7c9f8b1eb22c6b33a4). Actual semantic completion15:49:28Z precedes GitHub commit15:50:29Z. Protected closeout merge time is not known before merge and must be derived from its real GitHub metadata by the existing reporter.
+
+Artifact visibility receipts observed22seconds with0missing polls for initial image Pages artifact, and27seconds with1missing poll for final status metadata. Both deployed. These are observed visibility waits, not invented native runtime or scheduler timing.
+
+The original IMG19 three-eligible-edition window was not restarted. November20/21/22 retained14/14/16calls and1/1/0first accepts, each24-context QA; quality controls are retained. No improved artistic or efficiency outcome can be established. December1 cumulative review also finds efficiency unmet. The first-three November28-followup editions are November29/30/December1; see image-layout-rollout.json.
+
+The latest verified November25 owner-layout-r2 reference was additionally inspected during release waiting, after generation; this is not claimed as a pre-generation inspection and the edition was not reopened.
+
+Final Top10 impact table: [top10-impact.md](top10-impact.md). Full six-story live article/image/SHA256 mapping: [final-delivery.md](final-delivery.md). Owner artwork acceptance, actual usage, billing and scheduler origin remain UNKNOWN.
 
 Owner personal artwork acceptance is not inferred. Preserve all accepted PNG bytes, prior receipts and existing recurrence. Unknown usage never blocks publication.
