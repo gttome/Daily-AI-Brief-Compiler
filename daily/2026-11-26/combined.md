@@ -103,7 +103,7 @@ Not inspected includes every index without a recorded editorial inspection; this
 
 **15 attempts; 0 of 6 images accepted on their first attempt.**
 
-Recorded ongoing from November 8 target: at least 3/6 first-pass accepts; no more than 2 attempts per image. This is an efficiency target, not a quality cutoff.
+Recorded ongoing from November 17 target: at least 4/6 first-pass accepts; no more than 8 total native calls. This is an efficiency target, not a quality cutoff.
 
 | Image | Accepted | Rejected | Total attempts |
 |---|---:|---:|---:|
@@ -357,7 +357,7 @@ Report, source-readback and search receipts are separate observations. Snapshot 
 
 ### Scientific paper opportunity and publication evidence
 
-**Current edition:** PRODUCER_REPORTED_BUNDLE_MATCH; **paper-led stories:** 1. Editorial target: at least one genuinely qualified original-paper-based story in seven editions, with methods, limitations, and an explicit preprint/peer-review distinction. No stale or weak paper is selected solely to fill a quota.
+**Current edition:** PRODUCER_REPORTED_BUNDLE_MATCH; **paper-led stories:** 1. Editorial target: at least one genuinely qualified original-paper-based story in 3 editions, with methods, limitations, and an explicit preprint/peer-review distinction. No stale or weak paper is selected solely to fill a quota.
 - Workplace Artificial Intelligence Use in Health Care and Non–Health Care Occupations (PEER_REVIEWED): https://doi.org/10.1001/jamahealthforum.2026.4427 — linked article: nov27-e2-healthcare-workplace-ai-gap.
 
 
@@ -482,8 +482,8 @@ No current-edition postpublication incident register was available; this is **NO
 | Observed editorial index retries | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-11-27/shadow-runs/2026-11-27/editorial/source-item-retries.json) |
 | Scientific paper selection review | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-11-27/shadow-runs/2026-11-27/editorial/scientific-paper-coverage.json) |
 | Published player playback receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-11-27/shadow-runs/2026-11-27/compiler/postpublish-video-playback.json) |
-| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/8dd40d17de2c1af828b28c8c702a27d8baccea21/signals/ai-topic-top10/2026-11-26.json) |
-| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/8dd40d17de2c1af828b28c8c702a27d8baccea21/signals/ai-topic-top10/2026-11-26.aar.json) |
+| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/01d6b4e48a3e55f23d327f065adb2bc0919c9abd/signals/ai-topic-top10/2026-11-26.json) |
+| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/01d6b4e48a3e55f23d327f065adb2bc0919c9abd/signals/ai-topic-top10/2026-11-26.aar.json) |
 | Compiler Top 10 input snapshot | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-11-27/shadow-runs/2026-11-27/editorial/trend-input.json) |
 | Top 10 article/video/podcast search coverage | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-11-27/shadow-runs/2026-11-27/editorial/trend-search-coverage.json) |
 
