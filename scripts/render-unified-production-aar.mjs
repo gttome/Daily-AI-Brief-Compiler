@@ -129,7 +129,7 @@ function generateUnified(cycle,e,hashes={}) {
     "POSTPUBLICATION_REVIEW_BUNDLE_MATCH":"PRODUCER_REPORTED_BUNDLE_MATCH"):
     scientificPaperReceipt?"UNVERIFIED_RECEIPT":"NOT_RECORDED",
     paper_led_stories:paperIdentityValid?paperRows.length:null,
-    target_paper_led_stories:1,target_paper_led_stories_per_seven_editions:1,window_editions:nov20.paper_window_editions,
+    target_paper_led_stories:1,target_paper_led_stories_per_window:1,window_editions:nov20.paper_window_editions,
     selected_story_ids:paperIdentityValid?paperRows.map(x=>x.story_id):[],
     caveat:"The current paper window is an advisory quality-first target, not a release quota. Reported paper reading and peer-review status require independently inspectable original-paper evidence."};
   const watch=e["published-watchlist"]?.edition_date===edition?e["published-watchlist"]:null;
@@ -325,7 +325,7 @@ renderTop10Section(top10),
 "",
 "### Scientific paper opportunity and publication evidence",
 "",
-`**Current edition:** ${paperCoverage.status}; **paper-led stories:** ${paperCoverage.paper_led_stories??"Not recorded"}. Editorial target: at least one genuinely qualified original-paper-based story in seven editions, with methods, limitations, and an explicit preprint/peer-review distinction. No stale or weak paper is selected solely to fill a quota.`,
+`**Current edition:** ${paperCoverage.status}; **paper-led stories:** ${paperCoverage.paper_led_stories??"Not recorded"}. Editorial target: at least one genuinely qualified original-paper-based story in ${nov20.paper_window_editions} editions, with methods, limitations, and an explicit preprint/peer-review distinction. No stale or weak paper is selected solely to fill a quota.`,
 ...(paperIdentityValid?paperRows.map(p=>`- ${nice(p.title)} (${nice(p.publication_status)}): ${nice(p.original_paper_url)} — linked article: ${nice(p.story_id)}.`):[]),
 "",
 "",

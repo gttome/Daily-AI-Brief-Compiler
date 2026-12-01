@@ -80,3 +80,11 @@ test('the unified renderer emits all three dated chart assets, JSON and report r
   assert.deepEqual(JSON.parse(fs.readFileSync(path.join(output,'combined.json'))).charts,model);
  }finally{fs.rmSync(tmp,{recursive:true,force:true});}
 });
+
+test('current advisory targets agree in chart JSON and prose without changing historical targets',()=>{
+ const x=input();x.edition='2026-12-02';x.bundle.edition_date=x.edition;x.imageAar.edition_date=x.edition;
+ const m=buildAarCharts(x),t=m.charts[1].target;
+ assert.equal(t.first_pass,4);assert.equal(t.max_total_attempts,8);
+ assert.match(renderAarChartsMarkdown(m),/at least 4\/6 first-pass accepts; no more than 8 total native calls/);
+ assert.equal(buildAarCharts(input()).charts[1].target.first_pass,3);
+});

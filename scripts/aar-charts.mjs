@@ -33,7 +33,7 @@ export function buildAarCharts({edition, coverage, bundle, imageAar, imageEviden
       rejected:attempts.find(x=>x.story_id===s.id).generation_attempts-1}));
     Object.assign(rework,{status:'OBSERVED',rows,total_attempts:p.actual_generation_count,
       first_pass_accepted:rows.filter(x=>x.rejected===0).length,
-      target:edition<='2026-11-05'?{first_pass:3,max_attempts:2,window:'November 3–5, 2026'}:
+      target:edition>='2026-11-17'?{first_pass:4,max_total_attempts:8,window:'ongoing from November 17'}:edition<='2026-11-05'?{first_pass:3,max_attempts:2,window:'November 3–5, 2026'}:
         edition>='2026-11-08'?{first_pass:3,max_attempts:2,window:'ongoing from November 8'}:null});
   }
   rework.note='Generation attempts measure rework, not runtime or cost. Quality and publication checks remain separate.';
@@ -115,7 +115,7 @@ export function renderAarChartsMarkdown(model) {
     else if(c.id==='research-coverage')lines.push(`**${c.rows[0].value} of ${c.total} indexes inspected (${c.inspected_percent}%).**`,'','| Editorial inspection | Indexes |','|---|---:|',...c.rows.map(r=>`| ${cell(r.label)} | ${r.value} |`),'');
     else if(c.id==='image-rework'){
       lines.push(`**${c.total_attempts} attempts; ${c.first_pass_accepted} of ${c.rows.length} images accepted on their first attempt.**`,'');
-      if(c.target)lines.push(`Recorded ${c.target.window} target: at least ${c.target.first_pass}/6 first-pass accepts; no more than ${c.target.max_attempts} attempts per image. This is an efficiency target, not a quality cutoff.`,'');
+      if(c.target)lines.push(`Recorded ${c.target.window} target: at least ${c.target.first_pass}/6 first-pass accepts; ${c.target.max_total_attempts ? `no more than ${c.target.max_total_attempts} total native calls` : `no more than ${c.target.max_attempts} attempts per image`}. This is an efficiency target, not a quality cutoff.`,'');
       lines.push('| Image | Accepted | Rejected | Total attempts |','|---|---:|---:|---:|',...c.rows.map(r=>`| ${cell(r.label)} | ${r.accepted} | ${r.rejected} | ${r.accepted+r.rejected} |`),'');
     }else lines.push(`**${c.linked_items} of ${c.total_items} unique published items link to Top 10 topics.**`,'','| Format | Linked to Top 10 | Other items |','|---|---:|---:|',...c.rows.map(r=>`| ${r.label} | ${r.linked} | ${r.other} |`),'');
     lines.push(c.note,'');
