@@ -1,0 +1,57 @@
+{
+  "native_image_generation": {
+    "available": true,
+    "authorized": true,
+    "method": "callable native image_gen imagegen",
+    "evidence_ref": "tool:image_gen.imagegen"
+  },
+  "saved_pixel_inspection": {
+    "available": true,
+    "authorized": true,
+    "method": "view_image complete saved PNG and320px",
+    "evidence_ref": "tool:tools.view_image"
+  },
+  "exact_1200x630_png_export": {
+    "available": true,
+    "authorized": true,
+    "method": "Pillow completed RGB export plus complete-image-export validation",
+    "evidence_ref": "scripts/complete-image-export.mjs"
+  },
+  "github_authenticated_binary_upload": {
+    "available": true,
+    "authorized": true,
+    "method": "connected create_blob base64 and expected-head Git tree update",
+    "evidence_ref": "tool:github.create_blob"
+  },
+  "exact_commit_binary_readback": {
+    "available": true,
+    "authorized": true,
+    "method": "connected fetch_file base64 at immutable commit",
+    "evidence_ref": "tool:github.fetch_file"
+  },
+  "protected_pr_merge_and_ci": {
+    "available": true,
+    "authorized": true,
+    "method": "connected PR operations with exact-head required checks",
+    "evidence_ref": "tool:github.merge_pull_request"
+  },
+  "desktop_image_region_capture": {
+    "available": true,
+    "authorized": true,
+    "method": "existing protected workflow captures1440px image regions; local Chromium unavailable",
+    "evidence_ref": "scripts/capture-image-element24.mjs"
+  },
+  "mobile_image_region_capture": {
+    "available": true,
+    "authorized": true,
+    "method": "existing protected workflow captures320px image regions; inspect downloaded captures",
+    "evidence_ref": "scripts/capture-image-element24.mjs"
+  },
+  "protected_main_package_merge_auto_release": {
+    "available": true,
+    "authorized": true,
+    "method": "protected_merged_package_manifest",
+    "workflow_path": ".github/workflows/external-image-only-replacement.yml",
+    "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/df175ad9959c68a56c7e2fefff97faf20133ef08/.github/workflows/external-image-only-replacement.yml"
+  }
+}

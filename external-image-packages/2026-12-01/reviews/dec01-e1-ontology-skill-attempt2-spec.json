@@ -1,0 +1,508 @@
+{
+  "schema_version": "external-image-firstpass-freeze-v1",
+  "edition_date": "2026-12-01",
+  "story_id": "dec01-e1-ontology-skill",
+  "source_url": "https://www.youtube.com/watch?v=438fSpJ-FjE",
+  "visual_thesis": "Well-formed tool arguments still need domain-rule checks before action and state checks afterward, with explicit rejection and review paths.",
+  "mechanism_metaphor": "A broad branching black monoline tree grows from an upper-left proposed-action node through a central large precondition boundary. Its upper-right allowed branch reaches a tool-execution node, then turns downward through a postcondition boundary to a receipt node. A crimson precondition-rejection branch stops at a named review terminus on lower left. A second crimson stopped branch at the postcondition boundary ends at the same review terminus without joining the receipt. Exactly three black forward arrowheads connect proposal to precondition, precondition to tool action conditional on rule pass, and tool action to postcondition. Rejection routes are crimson blunt-ended guides, no arrowheads. Named entities and allowed relationships appear as two small domain-definition nodes tied nondirectionally to both checks. Typography is hierarchy-driven with no boxed dashboard, shields, robot or success tick. Detached limits at lower right.",
+  "story_anchors": [
+    "Guardrail opportunities lie between agent-loop steps, including before and after tools.",
+    "Validate input shape, then evaluate output semantics against domain knowledge."
+  ],
+  "required_labels": [
+    "Proposed action",
+    "Check domain rules",
+    "Tool action",
+    "Check result",
+    "Rule receipt",
+    "Reject / review",
+    "Model remains probabilistic",
+    "Customer",
+    "Orders",
+    "Product"
+  ],
+  "source_claim_map": [
+    {
+      "id": "claim-1",
+      "proposition": "Guardrail opportunities lie between agent-loop steps, including before and after tools.",
+      "supporting_source_excerpt": "between the steps",
+      "source_url": "https://www.youtube.com/watch?v=438fSpJ-FjE",
+      "evidence_kind": "primary_source_fact"
+    },
+    {
+      "id": "claim-2",
+      "proposition": "Validate input shape, then evaluate output semantics against domain knowledge.",
+      "supporting_source_excerpt": "validate the shape",
+      "source_url": "https://www.youtube.com/watch?v=438fSpJ-FjE",
+      "evidence_kind": "primary_source_fact"
+    },
+    {
+      "id": "claim-3",
+      "proposition": "Formal domain definitions constrain actions without converting the LLM into deterministic reasoning.",
+      "supporting_source_excerpt": "logical constraints on the outside",
+      "source_url": "https://www.youtube.com/watch?v=438fSpJ-FjE",
+      "evidence_kind": "primary_source_fact"
+    },
+    {
+      "id": "claim-4",
+      "proposition": "The speaker uses a Customer Orders Product triple to show named entities and an allowed relationship.",
+      "supporting_source_excerpt": "a customer orders a product",
+      "source_url": "https://www.youtube.com/watch?v=438fSpJ-FjE",
+      "evidence_kind": "primary_source_fact"
+    }
+  ],
+  "allowed_causal_edges": [
+    {
+      "to": "Check domain rules",
+      "support_claim_id": "claim-1",
+      "direction": "conditional",
+      "relation_supported_by_semantic_review": true,
+      "from": "Proposed action"
+    },
+    {
+      "to": "Tool action",
+      "support_claim_id": "claim-2",
+      "direction": "conditional",
+      "relation_supported_by_semantic_review": true,
+      "from": "Check domain rules"
+    },
+    {
+      "to": "Check result",
+      "support_claim_id": "claim-2",
+      "direction": "conditional",
+      "relation_supported_by_semantic_review": true,
+      "from": "Tool action"
+    }
+  ],
+  "excluded_claims": [
+    "No people, body parts, logos, photorealism, panel collage, false lettering or invented controls.",
+    "No unsupported numerical values, guaranteed outcomes, unlisted text, simulated paragraphs or extra arrowheads."
+  ],
+  "composition_signature": {
+    "grammar": "Domain constraint decision tree",
+    "metaphor": "Domain constraint decision tree",
+    "layout": "A broad branching black monoline tree grows from an upper-left proposed-action node through a central large precondition boundary. Its upper-right allowed branch reaches a tool-execution node, then turns downward through a postcondition boundary to a receipt node. A crimson precondition-rejection branch stops at a named review terminus on lower left. A second crimson stopped branch at the postcondition boundary ends at the same review terminus without joining the receipt. Exactly three black forward arrowheads connect proposal to precondition, precondition to tool action conditional on rule pass, and tool action to postcondition. Rejection routes are crimson blunt-ended guides, no arrowheads. Named entities and allowed relationships appear as two small domain-definition nodes tied nondirectionally to both checks. Typography is hierarchy-driven with no boxed dashboard, shields, robot or success tick. Detached limits at lower right.",
+    "palette": "Black and crimson",
+    "hierarchy": "A broad branching black monoline tree grows from an upper-left proposed-action node through a central large precondition boundary",
+    "perspective": "Planar branching dataflow",
+    "annotation": "typographic-hierarchy"
+  },
+  "quality_review_plan": {
+    "explanatory_components": 13,
+    "major_regions": 4,
+    "dominant_internal_substages": 2,
+    "secondary_supported_links": 2,
+    "component_information_map": [
+      {
+        "object": "proposed action node",
+        "visible_fact": "Guardrail opportunities lie between agent-loop steps, including before and after tools.",
+        "support_claim_id": "claim-1",
+        "visual_encoding": "Use the specifically named source-supported part and relationship described in the composition, no anonymous decorative substitutes."
+      },
+      {
+        "object": "argument-shape join",
+        "visible_fact": "Guardrail opportunities lie between agent-loop steps, including before and after tools.",
+        "support_claim_id": "claim-1",
+        "visual_encoding": "Use the specifically named source-supported part and relationship described in the composition, no anonymous decorative substitutes."
+      },
+      {
+        "object": "domain-entity node",
+        "visible_fact": "Guardrail opportunities lie between agent-loop steps, including before and after tools.",
+        "support_claim_id": "claim-1",
+        "visual_encoding": "Use the specifically named source-supported part and relationship described in the composition, no anonymous decorative substitutes."
+      },
+      {
+        "object": "allowed-relationship node",
+        "visible_fact": "Guardrail opportunities lie between agent-loop steps, including before and after tools.",
+        "support_claim_id": "claim-1",
+        "visual_encoding": "Use the specifically named source-supported part and relationship described in the composition, no anonymous decorative substitutes."
+      },
+      {
+        "object": "precondition boundary",
+        "visible_fact": "Guardrail opportunities lie between agent-loop steps, including before and after tools.",
+        "support_claim_id": "claim-1",
+        "visual_encoding": "Use the specifically named source-supported part and relationship described in the composition, no anonymous decorative substitutes."
+      },
+      {
+        "object": "allowed action branch",
+        "visible_fact": "Validate input shape, then evaluate output semantics against domain knowledge.",
+        "support_claim_id": "claim-2",
+        "visual_encoding": "Use the specifically named source-supported part and relationship described in the composition, no anonymous decorative substitutes."
+      },
+      {
+        "object": "tool action node",
+        "visible_fact": "Validate input shape, then evaluate output semantics against domain knowledge.",
+        "support_claim_id": "claim-2",
+        "visual_encoding": "Use the specifically named source-supported part and relationship described in the composition, no anonymous decorative substitutes."
+      },
+      {
+        "object": "postcondition boundary",
+        "visible_fact": "Validate input shape, then evaluate output semantics against domain knowledge.",
+        "support_claim_id": "claim-2",
+        "visual_encoding": "Use the specifically named source-supported part and relationship described in the composition, no anonymous decorative substitutes."
+      },
+      {
+        "object": "result state",
+        "visible_fact": "Validate input shape, then evaluate output semantics against domain knowledge.",
+        "support_claim_id": "claim-2",
+        "visual_encoding": "Use the specifically named source-supported part and relationship described in the composition, no anonymous decorative substitutes."
+      },
+      {
+        "object": "rule receipt node",
+        "visible_fact": "Formal domain definitions constrain actions without converting the LLM into deterministic reasoning.",
+        "support_claim_id": "claim-3",
+        "visual_encoding": "Use the specifically named source-supported part and relationship described in the composition, no anonymous decorative substitutes."
+      },
+      {
+        "object": "precondition rejection stub",
+        "visible_fact": "Formal domain definitions constrain actions without converting the LLM into deterministic reasoning.",
+        "support_claim_id": "claim-3",
+        "visual_encoding": "Use the specifically named source-supported part and relationship described in the composition, no anonymous decorative substitutes."
+      },
+      {
+        "object": "postcondition rejection stub",
+        "visible_fact": "Formal domain definitions constrain actions without converting the LLM into deterministic reasoning.",
+        "support_claim_id": "claim-3",
+        "visual_encoding": "Use the specifically named source-supported part and relationship described in the composition, no anonymous decorative substitutes."
+      },
+      {
+        "object": "shared review terminus",
+        "visible_fact": "Formal domain definitions constrain actions without converting the LLM into deterministic reasoning.",
+        "support_claim_id": "claim-3",
+        "visual_encoding": "Use the specifically named source-supported part and relationship described in the composition, no anonymous decorative substitutes."
+      }
+    ]
+  },
+  "editorial_semantic_review": {
+    "result": "PASS",
+    "method": "semantic_primary_source_review",
+    "reviewer": "Executing December 1 image worker after full source text/transcript review",
+    "source_url": "https://www.youtube.com/watch?v=438fSpJ-FjE",
+    "labels_verified": true,
+    "causal_edges_verified": true,
+    "unsupported_claims_excluded": true,
+    "approved_before_generation": true
+  },
+  "pre_generation_checks": {
+    "label_layout": [
+      {
+        "label": "Proposed action",
+        "region_id": "proposal",
+        "region": "proposal: exact source-grounded label surface",
+        "bounding_box_px": {
+          "x": 80,
+          "y": 85,
+          "width": 470,
+          "height": 48
+        },
+        "minimum_font_px": 36
+      },
+      {
+        "label": "Check domain rules",
+        "region_id": "checks",
+        "region": "checks: exact source-grounded label surface",
+        "bounding_box_px": {
+          "x": 350,
+          "y": 210,
+          "width": 590,
+          "height": 48
+        },
+        "minimum_font_px": 36
+      },
+      {
+        "label": "Tool action",
+        "region_id": "action",
+        "region": "action: exact source-grounded label surface",
+        "bounding_box_px": {
+          "x": 790,
+          "y": 90,
+          "width": 310,
+          "height": 48
+        },
+        "minimum_font_px": 36
+      },
+      {
+        "label": "Check result",
+        "region_id": "action",
+        "region": "action: exact source-grounded label surface",
+        "bounding_box_px": {
+          "x": 770,
+          "y": 330,
+          "width": 340,
+          "height": 44
+        },
+        "minimum_font_px": 36
+      },
+      {
+        "label": "Rule receipt",
+        "region_id": "action",
+        "region": "action: exact source-grounded label surface",
+        "bounding_box_px": {
+          "x": 780,
+          "y": 430,
+          "width": 320,
+          "height": 44
+        },
+        "minimum_font_px": 28
+      },
+      {
+        "label": "Reject / review",
+        "region_id": "proposal",
+        "region": "proposal: exact source-grounded label surface",
+        "bounding_box_px": {
+          "x": 80,
+          "y": 430,
+          "width": 450,
+          "height": 44
+        },
+        "minimum_font_px": 28
+      },
+      {
+        "label": "Model remains probabilistic",
+        "region_id": "scope",
+        "region": "scope: exact source-grounded label surface",
+        "bounding_box_px": {
+          "x": 480,
+          "y": 520,
+          "width": 620,
+          "height": 42
+        },
+        "minimum_font_px": 28
+      },
+      {
+        "label": "Customer",
+        "region_id": "checks",
+        "region": "checks: concrete source vocabulary triple",
+        "bounding_box_px": {
+          "x": 320,
+          "y": 155,
+          "width": 190,
+          "height": 42
+        },
+        "minimum_font_px": 28
+      },
+      {
+        "label": "Orders",
+        "region_id": "checks",
+        "region": "checks: concrete source vocabulary triple",
+        "bounding_box_px": {
+          "x": 520,
+          "y": 155,
+          "width": 155,
+          "height": 42
+        },
+        "minimum_font_px": 28
+      },
+      {
+        "label": "Product",
+        "region_id": "checks",
+        "region": "checks: concrete source vocabulary triple",
+        "bounding_box_px": {
+          "x": 690,
+          "y": 155,
+          "width": 180,
+          "height": 42
+        },
+        "minimum_font_px": 28
+      }
+    ],
+    "safe_margin_px": 40,
+    "no_simulated_writing": true,
+    "no_false_success_symbols": true,
+    "no_decorative_scenery": true,
+    "source_caveat": "Model remains probabilistic",
+    "source_caveat_detached": true,
+    "no_simulated_document_strokes": true,
+    "no_unsupported_chart_or_score_marks": true,
+    "no_avatars_shields_gears_control_knobs": true,
+    "no_unsupported_memory_or_permission_flow": true,
+    "no_pseudotext_decorative_microstrokes": true,
+    "mechanism_canvas_percent": 73,
+    "explanatory_substage_labels": [
+      "Proposed action",
+      "Check domain rules"
+    ],
+    "mobile_inline_390px_review_planned": true,
+    "thumbnail_priority_labels": [
+      "Proposed action",
+      "Check domain rules",
+      "Tool action"
+    ],
+    "native_export_legibility_plan": {
+      "canvas_width": 1200,
+      "canvas_height": 630,
+      "mobile_fullsize_review_planned": true,
+      "thumbnail_readability_check_planned": true
+    },
+    "causal_state_checks": [
+      {
+        "condition": "Only the named source-supported condition permits this transition",
+        "allowed_path": "Proposed action to Check domain rules",
+        "blocked_path": "No path through the detached caveat and no unsupported approval or security shortcut",
+        "support_claim_id": "claim-1"
+      },
+      {
+        "condition": "Only the named source-supported condition permits this transition",
+        "allowed_path": "Check domain rules to Tool action",
+        "blocked_path": "No path through the detached caveat and no unsupported approval or security shortcut",
+        "support_claim_id": "claim-2"
+      },
+      {
+        "condition": "Only the named source-supported condition permits this transition",
+        "allowed_path": "Tool action to Check result",
+        "blocked_path": "No path through the detached caveat and no unsupported approval or security shortcut",
+        "support_claim_id": "claim-2"
+      }
+    ],
+    "connector_origin_reviews": [
+      {
+        "to": "Check domain rules",
+        "support_claim_id": "claim-1",
+        "direction": "conditional",
+        "relation_supported_by_semantic_review": true,
+        "from": "Proposed action",
+        "origin_region": "Visible source object port clear of lettering",
+        "target_region": "Visible destination object port clear of lettering",
+        "disallowed_paths_visually_blocked": true
+      },
+      {
+        "to": "Tool action",
+        "support_claim_id": "claim-2",
+        "direction": "conditional",
+        "relation_supported_by_semantic_review": true,
+        "from": "Check domain rules",
+        "origin_region": "Visible source object port clear of lettering",
+        "target_region": "Visible destination object port clear of lettering",
+        "disallowed_paths_visually_blocked": true
+      },
+      {
+        "to": "Check result",
+        "support_claim_id": "claim-2",
+        "direction": "conditional",
+        "relation_supported_by_semantic_review": true,
+        "from": "Tool action",
+        "origin_region": "Visible source object port clear of lettering",
+        "target_region": "Visible destination object port clear of lettering",
+        "disallowed_paths_visually_blocked": true
+      }
+    ],
+    "editorial_style_plan": {
+      "format_family": "branching-tree",
+      "dominant_grammar": "Domain constraint decision tree",
+      "medium_treatment": "Open black monoline domain-check tree with crimson rejection stubs",
+      "perspective": "Planar branching dataflow",
+      "information_hierarchy": "A broad branching black monoline tree grows from an upper-left proposed-action node through a central large precondition boundary",
+      "palette_family": "Black and crimson",
+      "subject_specific_visual_thesis": "Well-formed tool arguments still need domain-rule checks before action and state checks afterward, with explicit rejection and review paths. Phone width must preserve the central distinction; full size exposes the two substages and their named constraints.",
+      "difference_from_earlier_story_images": "Nov30 action fork chooses among request cards and chat fallback. This uses two sequential domain-check boundaries on a wide tree, a common stopped rejection route, and large hierarchical type rather than blue rounded card outlines.",
+      "first_pass_risk_mitigation": "Prior Nov30 defects reviewed: physical object ports, fully meaningful document surfaces, common conditions, and no repeated shell. Plan 60–72px open perimeter, exact allowed words only, detached caveat and no extra arrows. Inspect complete PNG and320px before locking."
+    },
+    "structural_layout_plan": {
+      "layout_family": "branching-tree",
+      "silhouette": "DS./DDD/.SS",
+      "visual_treatment_family": "line-diagram",
+      "label_architecture": "typographic-hierarchy"
+    },
+    "composition_geometry": {
+      "schema_version": "image-composition-geometry-v1",
+      "regions": [
+        {
+          "id": "proposal",
+          "description": "Proposed tool action and stopped rejection route",
+          "bounding_box_px": {
+            "x": 72,
+            "y": 72,
+            "width": 490,
+            "height": 420
+          }
+        },
+        {
+          "id": "checks",
+          "description": "Shared domain definitions and precondition boundary",
+          "bounding_box_px": {
+            "x": 300,
+            "y": 115,
+            "width": 660,
+            "height": 180
+          }
+        },
+        {
+          "id": "action",
+          "description": "Execution and postcondition branch",
+          "bounding_box_px": {
+            "x": 750,
+            "y": 72,
+            "width": 378,
+            "height": 420
+          }
+        },
+        {
+          "id": "scope",
+          "description": "Detached qualification of the probabilistic model",
+          "bounding_box_px": {
+            "x": 450,
+            "y": 510,
+            "width": 678,
+            "height": 60
+          }
+        }
+      ],
+      "connector_anchors": [
+        {
+          "to": "Check domain rules",
+          "support_claim_id": "claim-1",
+          "from_region_id": "proposal",
+          "to_region_id": "checks",
+          "origin_px": {
+            "x": 220,
+            "y": 170
+          },
+          "target_px": {
+            "x": 410,
+            "y": 270
+          },
+          "from": "Proposed action"
+        },
+        {
+          "to": "Tool action",
+          "support_claim_id": "claim-2",
+          "from_region_id": "checks",
+          "to_region_id": "action",
+          "origin_px": {
+            "x": 700,
+            "y": 270
+          },
+          "target_px": {
+            "x": 1000,
+            "y": 175
+          },
+          "from": "Check domain rules"
+        },
+        {
+          "to": "Check result",
+          "support_claim_id": "claim-2",
+          "from_region_id": "action",
+          "to_region_id": "action",
+          "origin_px": {
+            "x": 1000,
+            "y": 240
+          },
+          "target_px": {
+            "x": 1000,
+            "y": 300
+          },
+          "from": "Tool action"
+        }
+      ],
+      "prompt_geometry_review": {
+        "result": "PASS",
+        "reviewer": "Executing December 1 source-bound image worker",
+        "regions_match_composition": true,
+        "labels_match_regions": true,
+        "connectors_match_source": true,
+        "geometry_sha256": "d993510cb3a814530416149f7e2b0c48a105e3262f9aa0dbcacf8cae317fb00d"
+      }
+    }
+  },
+  "native_generation_prompt": "Create one finished static factual editorial illustration, landscape1200×630. White background, substantial advanced textbook explanatory craft. This is a conceptual educational raster illustration, not dimensionally exact engineering source. Style: Open black monoline domain-check tree with crimson rejection stubs. A broad branching black monoline tree grows from an upper-left proposed-action node through a central large precondition boundary. Its upper-right allowed branch reaches a tool-execution node, then turns downward through a postcondition boundary to a receipt node. A crimson precondition-rejection branch stops at a named review terminus on lower left. A second crimson stopped branch at the postcondition boundary ends at the same review terminus without joining the receipt. Exactly three black forward arrowheads connect proposal to precondition, precondition to tool action conditional on rule pass, and tool action to postcondition. Rejection routes are crimson blunt-ended guides, no arrowheads. Named entities and allowed relationships appear as two small domain-definition nodes tied nondirectionally to both checks. Typography is hierarchy-driven with no boxed dashboard, shields, robot or success tick. Detached limits at lower right. What the reader learns: Well-formed tool arguments still need domain-rule checks before action and state checks afterward, with explicit rejection and review paths. Render these exact labels and no other text: [\"Proposed action\", \"Check domain rules\", \"Tool action\", \"Check result\", \"Rule receipt\", \"Reject / review\", \"Entities + relationships\", \"Model remains probabilistic\"]. Required physical components: proposed action node, argument-shape join, domain-entity node, allowed-relationship node, precondition boundary, allowed action branch, tool action node, postcondition boundary, result state, rule receipt node, precondition rejection stub, postcondition rejection stub, shared review terminus. Use dark readable lettering, priority36px minimum and secondary28px minimum at final1200×630. Plan72px perimeter wherever possible; every foreground glyph and object must remain at least40px inside edges. No heading outside the artwork, metadata, labels about production, panel borders, dashboard cards, decorative strokes or accidental extra words. The geometry block is the actual composition plan, with text boxes and object ports; it is not to be printed as text. Keep connectors clear of words. Source facts: Guardrail opportunities lie between agent-loop steps, including before and after tools. Validate input shape, then evaluate output semantics against domain knowledge. Formal domain definitions constrain actions without converting the LLM into deterministic reasoning.\n\nTARGETED CORRECTION: replace the generic Entities + relationships heading with the concrete source triple Customer — Orders — Product, using exactly the three new allowed words and thin nondirectional relation segments, no arrowheads on that triple. Remove that old heading completely. Remove all rounded capsule outlines and the empty diamond. Use an open typographic black monoline branching tree, with visible physical precondition and postcondition boundary bars; labels sit in nearby white space, never boxed as a dashboard. Three black arrowheads ONLY: proposed-action object stem to precondition boundary, precondition pass branch to actual tool-action node, and tool-action node to postcondition boundary. The missing middle arrow must now be present. Draw two separate nondirectional definition guides from the Customer-Orders-Product triple: one to each check boundary; route the postcondition guide around the far right so it crosses no action path. Crimson rejection paths have blunt ends at the common review terminus, never receipt. Leave Model remains probabilistic as detached direct text on white, no enclosing banner. Preserve exact other labels, all source constraints, and the two separate rejection routes. No invented rule outcomes or checkmarks. Keep a72px planned perimeter and large readable lettering.\n[FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"proposal\",\"description\":\"Proposed tool action and stopped rejection route\",\"bounding_box_px\":{\"x\":72,\"y\":72,\"width\":490,\"height\":420}},{\"id\":\"checks\",\"description\":\"Shared domain definitions and precondition boundary\",\"bounding_box_px\":{\"x\":300,\"y\":115,\"width\":660,\"height\":180}},{\"id\":\"action\",\"description\":\"Execution and postcondition branch\",\"bounding_box_px\":{\"x\":750,\"y\":72,\"width\":378,\"height\":420}},{\"id\":\"scope\",\"description\":\"Detached qualification of the probabilistic model\",\"bounding_box_px\":{\"x\":450,\"y\":510,\"width\":678,\"height\":60}}],\"labels\":[{\"label\":\"Proposed action\",\"region_id\":\"proposal\",\"region\":\"proposal: exact source-grounded label surface\",\"bounding_box_px\":{\"x\":80,\"y\":85,\"width\":470,\"height\":48},\"minimum_font_px\":36},{\"label\":\"Check domain rules\",\"region_id\":\"checks\",\"region\":\"checks: exact source-grounded label surface\",\"bounding_box_px\":{\"x\":350,\"y\":210,\"width\":590,\"height\":48},\"minimum_font_px\":36},{\"label\":\"Tool action\",\"region_id\":\"action\",\"region\":\"action: exact source-grounded label surface\",\"bounding_box_px\":{\"x\":790,\"y\":90,\"width\":310,\"height\":48},\"minimum_font_px\":36},{\"label\":\"Check result\",\"region_id\":\"action\",\"region\":\"action: exact source-grounded label surface\",\"bounding_box_px\":{\"x\":770,\"y\":330,\"width\":340,\"height\":44},\"minimum_font_px\":36},{\"label\":\"Rule receipt\",\"region_id\":\"action\",\"region\":\"action: exact source-grounded label surface\",\"bounding_box_px\":{\"x\":780,\"y\":430,\"width\":320,\"height\":44},\"minimum_font_px\":28},{\"label\":\"Reject / review\",\"region_id\":\"proposal\",\"region\":\"proposal: exact source-grounded label surface\",\"bounding_box_px\":{\"x\":80,\"y\":430,\"width\":450,\"height\":44},\"minimum_font_px\":28},{\"label\":\"Model remains probabilistic\",\"region_id\":\"scope\",\"region\":\"scope: exact source-grounded label surface\",\"bounding_box_px\":{\"x\":480,\"y\":520,\"width\":620,\"height\":42},\"minimum_font_px\":28},{\"label\":\"Customer\",\"region_id\":\"checks\",\"region\":\"checks: concrete source vocabulary triple\",\"bounding_box_px\":{\"x\":320,\"y\":155,\"width\":190,\"height\":42},\"minimum_font_px\":28},{\"label\":\"Orders\",\"region_id\":\"checks\",\"region\":\"checks: concrete source vocabulary triple\",\"bounding_box_px\":{\"x\":520,\"y\":155,\"width\":155,\"height\":42},\"minimum_font_px\":28},{\"label\":\"Product\",\"region_id\":\"checks\",\"region\":\"checks: concrete source vocabulary triple\",\"bounding_box_px\":{\"x\":690,\"y\":155,\"width\":180,\"height\":42},\"minimum_font_px\":28}],\"connector_anchors\":[{\"to\":\"Check domain rules\",\"support_claim_id\":\"claim-1\",\"from_region_id\":\"proposal\",\"to_region_id\":\"checks\",\"origin_px\":{\"x\":220,\"y\":170},\"target_px\":{\"x\":410,\"y\":270},\"from\":\"Proposed action\"},{\"to\":\"Tool action\",\"support_claim_id\":\"claim-2\",\"from_region_id\":\"checks\",\"to_region_id\":\"action\",\"origin_px\":{\"x\":700,\"y\":270},\"target_px\":{\"x\":1000,\"y\":175},\"from\":\"Check domain rules\"},{\"to\":\"Check result\",\"support_claim_id\":\"claim-2\",\"from_region_id\":\"action\",\"to_region_id\":\"action\",\"origin_px\":{\"x\":1000,\"y\":240},\"target_px\":{\"x\":1000,\"y\":300},\"from\":\"Tool action\"}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
+}
