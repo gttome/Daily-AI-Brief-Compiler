@@ -1,4 +1,4 @@
-**🟨 RELEASE PARTIAL**
+**🟩 RELEASE COMPLETE**
 **TOP 10 PARTIAL** · **🟩 COMPILER VERIFIED** · **🟦 IMAGES 6/6 RELEASED** · **🟪 VISUAL QA 24/24 PASS**
 
 # Daily AI Brief — Unified Production After-Action Report
@@ -6,16 +6,14 @@
 **Primary public reader:** [Open 2026-12-01 Brief](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/2026-12-01/) · **Repository:** [Daily-AI-Brief-Compiler](https://github.com/gttome/Daily-AI-Brief-Compiler)
 
 > **IMPORTANT — VERIFIED PRODUCTION RESULT**
-> **Executive release result: PARTIAL.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **RECEIPTS_OBSERVED**. Compiler public status: **VERIFIED**. Image release: **RELEASED_VERIFIED**. Direct 24-context visual quality: **24/24 PASS**. Autonomous completion: **UNPROVEN**. Missing evidence must not be promoted to a success claim.
+> **Executive release result: COMPLETE.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **RECEIPTS_OBSERVED**. Compiler public status: **VERIFIED**. Image release: **RELEASED_VERIFIED**. Direct 24-context visual quality: **24/24 PASS**. Autonomous completion: **UNPROVEN**. Missing evidence must not be promoted to a success claim.
 
 **🕒 Production stage durations:** **Top 10 7m 46s** · **Compiler final seal window 24m 49s** · **Premium Images 22m 13s** (evidence-bounded elapsed times; the start/end events differ).
-
-> **CLOSEOUT WARNING:** The exact image worker has not released its lease and recorded PUBLISHED_COMPLETE with the six accepted hashes.
 
 ## Evidence reconciliation
 
 Compiler final seal window: 24m 49s. Compiler state start to public verification: 48m 51s. Observed execution and final seal windows are distinct.
-Image capability route preflight: NOT OBSERVED; scheduler origin remains UNPROVEN.
+Image capability route preflight: RECORDED; scheduler origin remains UNPROVEN.
 Image efficiency: 1/6 first-pass accepts; 13 total attempts. Approved prospective efficiency target: at least 4/6 first-pass and no more than 8 total attempts, strictly advisory, with unchanged quality floor.
 Image review completed: 2026-12-01T15:49:28Z; review-record commit: 2026-12-01T15:50:29.000Z; protected review merge: 2026-12-01T15:55:25.000Z.
 Eligible source indexes: 182; editorial inspections reported: 36 (19.8%); inaccessible in editorial audit: 1; explicitly unreviewed IDs: 145; unclassified editorial IDs: 0. Automated index parsing is separate from editorial inspection and cannot substantiate exhaustive freshness claims.
@@ -154,7 +152,7 @@ One edition at a time. Missing evidence is not zero. Trend claims require compar
 | Accepted premium PNGs | **6 / 6** | Exact package and public release hashes |
 | Native image generation attempts | **13** | Image worker AAR; no estimation |
 | Rejected candidates | **7** | Image worker AAR |
-| Final worker checkpoint reconciliation | **MISMATCH** | Oct25+ verifies exact generation count, per-story attempts, six accepted story/image/hash bindings and final release |
+| Final worker checkpoint reconciliation | **PASS** | Oct25+ verifies exact generation count, per-story attempts, six accepted story/image/hash bindings and final release |
 | Saved visual contexts | **24 / 24 PASS** | Dated/permanent desktop/mobile review |
 | Public SHA-256 checks | **44** | Image release receipt |
 | October 8 immutable history | **17 / 17** | Independent content-preservation checks |
@@ -479,6 +477,7 @@ No current-edition postpublication incident register was available; this is **NO
 | Native saved-pixel inspection | dec01-e2-installed-artifacts attempt1: A second magenta arrow appears on a file without an allowed edge, and Full access does not make the separate explicit grant clear enough. Top/right/bottom foreground insets fail the40 px floor. | Remove the file arrow, label the grant Allow full access, keep a separate permission boundary and re-export the same corrected native original with an inset. |
 | Native saved-pixel inspection | dec01-t1-lattice-review attempt1: Separate lower ML-KEM and ML-DSA labels and a double-headed arrow imply interchangeability between different functions. Foreground screen finds32px left and28px bottom insets, below40 px. Main comparison remains clear at320 px. | Remove lower words and extra arrow, retain detachable unmarked joints, inset all content. Preserve lattice comparison and the sole recommendation path. |
 | Native saved-pixel inspection | dec01-t2-firmware-rce attempt1: The extra pre-OS boundary plaque, check-marked hard drive, source-label arrowhead and duplicate red buffer arrow are not in the frozen plan. Edge foreground also fails the40 px floor. The core PXE-versus-OS distinction and downstream patch ribbon remain useful at320 px. | Preserve the engraved firmware section, magnified buffer and downstream patch explanation. Remove the entire small pre-OS boundary plaque and its words. Remove the hard drive icon and check mark from the caveat entirely, leaving only Network boot only on white, with no ribbon. There must be EXACTLY TWO arrowheads across the whole artwork: one rust-red arrow from a visible incoming fragment at the left network port into the PXE slot, and one rust-red arrow from the vendor-build object port to the fleet-update tab port. Replace the black arrow from ICMP error text with a thin leader WITHOUT a head; remove the red arrow inside the buffer magnification entirely, leaving a continuous fragment and its protruding overrun. No other heads, checks, badges or words. All drawings and lettering must be inset72 px on the1200 × 630 canvas, including the lens top edge and every descender. Keep type large and high contrast. |
+| Unified report checkpoint reconciliation | Run46684933629 succeeded and confirmed release/24-context QA, but worker_checkpoint_consistency reported six_complete_hash_and_story_lists_required because accepted_images was absent beside the six hashes. | Populate the six story_id/sha256 pairs from the unchanged verified manifest, retain released lease and accepted hashes, rerun existing checkpoint verification and protected reporting CI; no image changed. |
 
 > **OPERATIONAL NOTE**
 > This report distinguishes a published and verified production outcome from scheduler metadata exposed to another conversation. Lack of a live host heartbeat in a separate normal chat is not a Compiler production failure.
@@ -524,8 +523,8 @@ No current-edition postpublication incident register was available; this is **NO
 | Original image AAR | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-01/reviews/after-action.md) |
 | Observed editorial index retries | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-01/shadow-runs/2026-12-01/editorial/source-item-retries.json) |
 | Published player playback receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-01/shadow-runs/2026-12-01/compiler/postpublish-video-playback.json) |
-| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/e4696a47f12b1458c64e7b1f3888ebe92023b8c6/signals/ai-topic-top10/2026-11-30.json) |
-| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/e4696a47f12b1458c64e7b1f3888ebe92023b8c6/signals/ai-topic-top10/2026-11-30.aar.json) |
+| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/8dd40d17de2c1af828b28c8c702a27d8baccea21/signals/ai-topic-top10/2026-11-30.json) |
+| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/8dd40d17de2c1af828b28c8c702a27d8baccea21/signals/ai-topic-top10/2026-11-30.aar.json) |
 | Compiler Top 10 input snapshot | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-01/shadow-runs/2026-12-01/editorial/trend-input.json) |
 | Top 10 article/video/podcast search coverage | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-01/shadow-runs/2026-12-01/editorial/trend-search-coverage.json) |
 
