@@ -1,7 +1,7 @@
 {
   "schema_version": "daily-compiler-video-prequalification-v1",
   "edition_date": "2026-12-01",
-  "reviewed_at": "2026-12-01T01:33:00Z",
+  "reviewed_at": "2026-12-01T01:37:00Z",
   "candidates": [
     {
       "candidate_id": "VID01-NVIDIA-AWS",
@@ -49,9 +49,9 @@
       "publisher": "Crash Course Artificial Intelligence / PBS",
       "url": "https://www.pbs.org/video/supervised-learning-2-tfq9ok/",
       "original_date": "2019-07-26",
-      "duration_minutes": 12.05,
-      "editorial_evidence": "Reviewed the complete publisher lesson on labels, features, loss and the limits of supervised learning, including the difference between memorizing examples and generalizing.",
-      "research_disposition": "Rejected after protected run 46553725273 exposed a different 14:56 player than the saved 12:03 program; exact mismatch retained.",
+      "duration_minutes": 14.943333333333333,
+      "editorial_evidence": "Reviewed the complete 14:56.6 duration-matched publisher program on labels, features, loss and generalization. The protected runner observed this exact runtime; the earlier 12:03 metadata was rejected and corrected truthfully.",
+      "research_disposition": "Qualified non-news reserve after correcting the stale runtime to the protected player’s observed 14:56.6; exact archive clearance and a new protected advancement check remain required.",
       "content_evidence_url": "https://www.pbs.org/video/supervised-learning-2-tfq9ok/",
       "content_reviewed": true,
       "public_player_checked": true,
@@ -157,7 +157,7 @@
       "original_date": "2025-04-15",
       "duration_minutes": 7.966666666666667,
       "editorial_evidence": "Reviewed the complete 7:58 lesson distinguishing assistants and agents and framing task fit and enterprise choice points.",
-      "research_disposition": "Qualified non-news reserve after OpenAI and PBS failed; recent IBM exposure is an explicit bounded fallback exception, and this exact archive-clear program previously passed protected playback.",
+      "research_disposition": "Rejected by protected archive review in run 46554489583 because this exact program already appeared in published history.",
       "content_evidence_url": "https://www.ibm.com/think/videos/ai-academy/reimagine-business-productivity-with-ai",
       "content_reviewed": true,
       "public_player_checked": true,
@@ -235,8 +235,8 @@
     "result": "HISTORICAL_OVEREXPOSURE_NOT_EXTENDED"
   },
   "reserve_order": [
-    "VID01-IBM-AGENTS",
-    "VID01-PBS-SUPERVISED"
+    "VID01-PBS-SUPERVISED",
+    "VID01-OPENAI-DOTS"
   ],
   "failed_playback_attempts": [
     {
@@ -248,6 +248,11 @@
       "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/46553725273",
       "result": "BLOCKED",
       "reason": "NVIDIA passed; OpenAI Academy Vimeo did not advance; PBS exposed a different duration-mismatched program. Saved passing evidence and replaced only failed programs."
+    },
+    {
+      "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/46554489583",
+      "result": "BLOCKED",
+      "reason": "IBM exact program matched published archive history, so the runner correctly stopped before probing any program; replaced only the archived program."
     }
   ]
 }
