@@ -73,8 +73,8 @@
       "coverage_percent": 20,
       "coverage_numerator": 36,
       "coverage_denominator": 182,
-      "first_pass_accepted": null,
-      "image_attempts": null,
+      "first_pass_accepted": 1,
+      "image_attempts": 13,
       "top10_linked_items": 6,
       "publication_failures": 2
     }
@@ -85,12 +85,12 @@
       "median": 23
     },
     "first_pass_accepted": {
-      "recorded_editions": 6,
-      "median": 0.5
+      "recorded_editions": 7,
+      "median": 1
     },
     "image_attempts": {
-      "recorded_editions": 6,
-      "median": 13.5
+      "recorded_editions": 7,
+      "median": 13
     },
     "top10_linked_items": {
       "recorded_editions": 5,
@@ -1433,18 +1433,9 @@
     "mode": "DAILY_EVIDENCE_LED_TRIAGE",
     "next_cumulative_review": "2026-12-01",
     "cumulative_review_due_today": true,
-    "finding_count": 3,
-    "open_production_blockers": 1,
+    "finding_count": 2,
+    "open_production_blockers": 0,
     "findings": [
-      {
-        "id": "IMAGE_RELEASE_NOT_VERIFIED",
-        "priority": "P0",
-        "owner": "Images",
-        "observation": "Editorial publication is verified but the image release is not verified.",
-        "action": "Use the existing canonical image owner and protected release; do not regenerate accepted assets or create a competing worker.",
-        "timing": "CURRENT_CYCLE_IF_OWNED",
-        "kind": "OPEN_PRODUCTION_BLOCKER"
-      },
       {
         "id": "PROTECTED_GATE_FAILURES",
         "priority": "P1",
@@ -4284,56 +4275,60 @@
     }
   ],
   "image_defects": {
-    "recorded_editions": 6,
-    "total_rejected": 46,
+    "recorded_editions": 7,
+    "total_rejected": 53,
     "unclassified": 0,
     "rows": [
       {
         "cause": "LAYOUT",
-        "rejected_attempts": 32,
+        "rejected_attempts": 37,
         "editions": [
           "2026-11-25",
           "2026-11-26",
           "2026-11-27",
           "2026-11-28",
           "2026-11-29",
-          "2026-11-30"
+          "2026-11-30",
+          "2026-12-01"
         ],
         "recurring": true
       },
       {
         "cause": "OTHER",
-        "rejected_attempts": 20,
+        "rejected_attempts": 21,
         "editions": [
           "2026-11-25",
           "2026-11-26",
           "2026-11-27",
           "2026-11-28",
           "2026-11-29",
-          "2026-11-30"
-        ],
-        "recurring": true
-      },
-      {
-        "cause": "UNALLOWLISTED_TEXT",
-        "rejected_attempts": 11,
-        "editions": [
-          "2026-11-25",
-          "2026-11-26",
-          "2026-11-27",
-          "2026-11-29"
+          "2026-11-30",
+          "2026-12-01"
         ],
         "recurring": true
       },
       {
         "cause": "CAUSAL_CONNECTOR",
-        "rejected_attempts": 10,
+        "rejected_attempts": 17,
         "editions": [
           "2026-11-25",
           "2026-11-26",
           "2026-11-27",
           "2026-11-29",
-          "2026-11-30"
+          "2026-11-30",
+          "2026-12-01"
+        ],
+        "recurring": true
+      },
+      {
+        "cause": "UNALLOWLISTED_TEXT",
+        "rejected_attempts": 13,
+        "editions": [
+          "2026-11-25",
+          "2026-11-26",
+          "2026-11-27",
+          "2026-11-29",
+          "2026-12-01"
         ],
         "recurring": true
       },
@@ -4351,10 +4346,11 @@
       },
       {
         "cause": "UNSUPPORTED_CLAIM",
-        "rejected_attempts": 2,
+        "rejected_attempts": 4,
         "editions": [
           "2026-11-28",
-          "2026-11-30"
+          "2026-11-30",
+          "2026-12-01"
         ],
         "recurring": true
       },
