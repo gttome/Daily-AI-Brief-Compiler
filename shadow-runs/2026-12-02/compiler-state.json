@@ -6,7 +6,7 @@
   "state": "RESEARCH",
   "stage": "EDITORIAL",
   "started_at": "2026-12-02T01:14:52Z",
-  "updated_at": "2026-12-02T01:29:00Z",
+  "updated_at": "2026-12-02T01:38:03Z",
   "editorial_bundle": {
     "status": "in_progress",
     "digest": null
@@ -21,13 +21,29 @@
     "status": "in_progress",
     "digest": null
   },
-  "last_error": null,
-  "retryable": false,
+  "last_error": "PRESEAL_VIDEO_PLAYBACK_UNVERIFIED: all three YouTube programs reached sign-in-gated embeds without an advancing duration-matched player in protected run 46788302805.",
+  "retryable": true,
   "selection_locked_at": null,
   "sealed_at": null,
   "base_commit": "359d15ef90dc90e8633eb86448ffeb6a42daa215",
   "bundle_path": "shadow-runs/2026-12-02/edition-bundle.json",
-  "blocker": null,
+  "blocker": {
+    "type": "VIDEO_PLAYBACK",
+    "failing_run": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/46788302805",
+    "source_head": "a68d95cf45efc1753f36f737bf4b9fc995025fd6",
+    "programs": [
+      "https://www.youtube.com/watch?v=u6UYsl-KEoc",
+      "https://www.youtube.com/watch?v=aircAruvnKk",
+      "https://www.youtube.com/watch?v=GDN649X_acE"
+    ],
+    "next_candidate_evidence": [
+      "https://www.weforum.org/videos/trust_ai_agents",
+      "https://developer.apple.com/videos/play/wwdc2026/319/",
+      "https://learn.microsoft.com/en-us/shows/ai-show/whats-new-in-azure-ai-foundry-february-2025"
+    ],
+    "ownership": "sole existing editorial task; recovery in progress",
+    "attempted_repair": "Replaced only the failed YouTube request slots with archive-clear publisher-native programs from three distinct original publishers."
+  },
   "publication": {
     "bundle_ready": false,
     "protected_workflow_dispatched": false,
@@ -41,7 +57,7 @@
   },
   "continuation": {
     "owner": "sole existing editorial task",
-    "next_action": "Obtain the protected exact-request preseal video receipt, then lock and seal this same edition.",
+    "next_action": "Run protected preseal playback against the publisher-native replacement request, then clear the blocker only on an exact-request PASS receipt.",
     "recovery_guard": null
   },
   "evidence": {
@@ -52,6 +68,6 @@
     "live_reader_2026_12_02": "HTTP 404 at entry",
     "live_reader_2026_12_01": "HTTP 200 at entry",
     "active_writer": "sole existing editorial task",
-    "original_failed_job": null
+    "original_failed_job": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/46788302805"
   }
 }
