@@ -6,128 +6,246 @@
   "description": "Six AI articles, up to two videos, and up to two podcasts selected daily.",
   "items": [
     {
+      "id": "dab-podcast-2026-12-02-1",
+      "url": "https://gttome.github.io/Daily-AI-Brief-Compiler/podcasts/2026-12-02/inside-the-ai-training-data-market-gabe-greenberg-g2i/",
+      "title": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
+      "summary": "Gabe Greenberg explains how training-data buyers separate scale, domain expertise, quality control and contributor incentives as model work moves beyond generic labeling.",
+      "date_published": "2026-12-02T13:00:00-05:00",
+      "tags": [
+        "Latent Space"
+      ]
+    },
+    {
+      "id": "dab-podcast-2026-12-02-2",
+      "url": "https://gttome.github.io/Daily-AI-Brief-Compiler/podcasts/2026-12-02/gemini-4-neon-beat-gpt-6-2-and-claude-in-my-25-task-ai-benchmark/",
+      "title": "Gemini 4 Neon beat GPT-6.2 and Claude in my 25-task AI benchmark",
+      "summary": "The host walks through a blind personal benchmark of six models across 25 tasks, highlighting how task choice, scoring and repeated trials can reverse broad model rankings.",
+      "date_published": "2026-12-02T13:00:00-05:00",
+      "tags": [
+        "How I AI"
+      ]
+    },
+    {
+      "id": "dab-story-2026-12-02-m01",
+      "url": "https://gttome.github.io/Daily-AI-Brief-Compiler/stories/2026-12-02/dec02-t1-family-reliability/",
+      "title": "A new benchmark tests whether models stay reliable across prompt families",
+      "summary": "HFE groups prompt variants so a model is judged on repeated success across a task family, not one lucky answer. Across 18 models, top prompt-level pass rates looked high, yet the four-success family measure exposed lower reliability. The benchmark is a preprint with a partially public set and AI-assisted grading, so its value is diagnostic rather than a production guarantee.",
+      "image": "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-02/illustration-pending.svg?v=fe54b845623b",
+      "date_published": "2026-12-02T13:00:00-05:00",
+      "tags": [
+        "Model evaluation",
+        "Reliability benchmarks",
+        "Prompt families",
+        "arXiv"
+      ]
+    },
+    {
+      "id": "dab-story-2026-12-02-m02",
+      "url": "https://gttome.github.io/Daily-AI-Brief-Compiler/stories/2026-12-02/dec02-t2-unlearning-stress/",
+      "title": "Stress tests find that apparent model unlearning can still leak target facts",
+      "summary": "Microsoft researchers found that several methods which suppress direct recall still expose supposedly forgotten facts when prompts change language, authority or framing. The controlled synthetic dataset and single base model limit generalization, but the result changes the review question from “did the benchmark fall?” to “what adversarial routes still recover the information?”",
+      "image": "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-02/illustration-pending.svg?v=fe54b845623b",
+      "date_published": "2026-12-02T13:00:00-05:00",
+      "tags": [
+        "Machine unlearning",
+        "Privacy testing",
+        "Adversarial evaluation",
+        "Microsoft Research"
+      ]
+    },
+    {
+      "id": "dab-story-2026-12-02-m10",
+      "url": "https://gttome.github.io/Daily-AI-Brief-Compiler/stories/2026-12-02/dec02-a1-quick-docs/",
+      "title": "AWS previews shared documents where people and agents edit with traceable sources",
+      "summary": "Quick Docs puts people and agents in the same document while preserving change and source traces. That is operationally useful only if reviewers can distinguish sourced edits from generated suggestions; the preview announcement does not establish accuracy, adoption or time savings. It also remains region-limited.",
+      "image": "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-02/illustration-pending.svg?v=fe54b845623b",
+      "date_published": "2026-12-02T13:00:00-05:00",
+      "tags": [
+        "Collaborative documents",
+        "Knowledge work",
+        "Source traceability",
+        "AWS"
+      ]
+    },
+    {
+      "id": "dab-story-2026-12-02-m11",
+      "url": "https://gttome.github.io/Daily-AI-Brief-Compiler/stories/2026-12-02/dec02-a2-open-model-shift/",
+      "title": "Hugging Face reports open-model attention shifting toward Chinese labs and robotics data",
+      "summary": "The report suggests that open-model attention is moving across both geography and workload: Chinese model families dominate platform likes while robotics and evaluation datasets grow faster. These are first-party platform observations, not independent market share or enterprise adoption estimates, and they deserve independent outcome validation later.",
+      "image": "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-02/illustration-pending.svg?v=fe54b845623b",
+      "date_published": "2026-12-02T13:00:00-05:00",
+      "tags": [
+        "Open models",
+        "Model ecosystems",
+        "Robotics datasets",
+        "Hugging Face"
+      ]
+    },
+    {
+      "id": "dab-story-2026-12-02-m12",
+      "url": "https://gttome.github.io/Daily-AI-Brief-Compiler/stories/2026-12-02/dec02-e1-zero-energy/",
+      "title": "A government cyber range shows newer agents can complete a full simulated intrusion",
+      "summary": "The independent government range adds evidence that cyber agents can chain discovery, credential use, lateral movement and objectives across a long task sequence. It does not show safe autonomous deployment or resilience under attack: the environment was simulated, defenders were absent and safeguards were turned off.",
+      "image": "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-02/illustration-pending.svg?v=fe54b845623b",
+      "date_published": "2026-12-02T13:00:00-05:00",
+      "tags": [
+        "Cyber agents",
+        "Range evaluation",
+        "Authorization controls",
+        "UK AI Security Institute"
+      ]
+    },
+    {
+      "id": "dab-story-2026-12-02-m14",
+      "url": "https://gttome.github.io/Daily-AI-Brief-Compiler/stories/2026-12-02/dec02-e2-document-skill/",
+      "title": "Agent Skill: test every page-to-answer hop before trusting document agents",
+      "summary": "The reusable lesson is not to judge a document agent only by its final answer. Test conversion, structured extraction, retrieval and answering separately, preserve page IDs and inspect tables, charts and layouts where errors accumulate. IBM’s numbers are first-party benchmark results, not independent production validation.",
+      "image": "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-02/illustration-pending.svg?v=fe54b845623b",
+      "date_published": "2026-12-02T13:00:00-05:00",
+      "tags": [
+        "Agent Skills",
+        "Document AI",
+        "Page-level verification",
+        "IBM Research"
+      ]
+    },
+    {
+      "id": "dab-video-2026-12-02-agent-skills",
+      "url": "https://gttome.github.io/Daily-AI-Brief-Compiler/videos/2026-12-02/agent-skills/",
+      "title": "Build with the new Apple Foundation Model on Private Cloud Compute",
+      "summary": "An Apple engineer demonstrates how apps can call a server foundation model through Private Cloud Compute, prepare requests and handle responses while keeping the privacy boundary visible.",
+      "date_published": "2026-12-02T13:00:00-05:00",
+      "tags": [
+        "Apple Developer"
+      ]
+    },
+    {
+      "id": "dab-video-2026-12-02-general",
+      "url": "https://gttome.github.io/Daily-AI-Brief-Compiler/videos/2026-12-02/general/",
+      "title": "AI Agents Best Practices: Monitoring, Governance, & Optimization",
+      "summary": "IBM Technology explains how agent monitoring must connect accuracy, bias and latency to governance, compliance and ongoing optimization rather than relying on a one-time benchmark.",
+      "date_published": "2026-12-02T13:00:00-05:00",
+      "tags": [
+        "IBM Technology"
+      ]
+    },
+    {
       "id": "dab-podcast-2026-12-01-1",
       "url": "https://gttome.github.io/Daily-AI-Brief-Compiler/podcasts/2026-12-01/how-a-i-is-transforming-mathematics/",
       "title": "How A.I. Is Transforming Mathematics",
       "summary": "Terence Tao explains where AI-generated proofs help, where they miss mathematical understanding and why checking remains part of discovery.",
-      "date_published": "2026-12-01T13:00:00-05:00",
       "tags": [
         "Hard Fork / The New York Times"
-      ]
+      ],
+      "image": "https://gttome.github.io/Daily-AI-Brief-Compiler"
     },
     {
       "id": "dab-podcast-2026-12-01-2",
       "url": "https://gttome.github.io/Daily-AI-Brief-Compiler/podcasts/2026-12-01/stop-hitting-try-again-on-weird-ai-answers-do-this-instead/",
       "title": "Stop Hitting Try Again on Weird AI Answers (Do This Instead)",
       "summary": "Nate Jones presents a four-step method for preserving, investigating and testing surprising AI output before regenerating it.",
-      "date_published": "2026-12-01T13:00:00-05:00",
       "tags": [
         "AI News & Strategy Daily | Nate B Jones"
-      ]
+      ],
+      "image": "https://gttome.github.io/Daily-AI-Brief-Compiler"
     },
     {
       "id": "dab-story-2026-12-01-m01",
       "url": "https://gttome.github.io/Daily-AI-Brief-Compiler/stories/2026-12-01/dec01-t1-lattice-review/",
       "title": "Cryptographers say Anthropic’s lattice result does not break today’s NIST standards",
       "summary": "Independent cryptographers reviewed four AI-discovered lattice papers and drew a narrow conclusion: the result changes asymptotic understanding of some structured lattices, but it does not make current NIST standards practically breakable. The practical response is stronger parameter choices, hybrid designs and replaceable cryptographic components—not stopping the PQC transition.",
-      "image": "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-01/illustration-pending.svg?v=fe54b845623b",
-      "date_published": "2026-12-01T13:00:00-05:00",
       "tags": [
         "Post-quantum cryptography",
         "Formal mathematics",
         "Quantum algorithms",
-        "Cryptography Incident Review Group"
-      ]
+        "Initial Assessment of Anthropic’s Findings on Lattice Cryptography"
+      ],
+      "image": "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-01/dab-edition-2026-12-01-m01.png?v=852e9ea6abd3"
     },
     {
       "id": "dab-story-2026-12-01-m02",
       "url": "https://gttome.github.io/Daily-AI-Brief-Compiler/stories/2026-12-01/dec01-t2-firmware-rce/",
       "title": "AI-assisted review found an 18-year-old pre-boot firmware flaw",
       "summary": "Anthropic used an internal research model to find, reproduce and help patch a pre-OS network-boot vulnerability that had survived audits and fuzzing since 2008. The operational risk is bounded to systems reachable during PXE boot, but the slow firmware supply chain creates a gap between reference-code repair and deployed machines.",
-      "image": "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-01/illustration-pending.svg?v=fe54b845623b",
-      "date_published": "2026-12-01T13:00:00-05:00",
       "tags": [
         "Firmware security",
         "AI code review",
         "PXE boot",
-        "Anthropic Frontier Red Team"
-      ]
+        "Finding and fixing an 18-year-old vulnerability in server firmware"
+      ],
+      "image": "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-01/dab-edition-2026-12-01-m02.png?v=d1081c19e018"
     },
     {
       "id": "dab-story-2026-12-01-m10",
       "url": "https://gttome.github.io/Daily-AI-Brief-Compiler/stories/2026-12-01/dec01-a1-workflow-economics/",
       "title": "Microsoft economists argue that workflow outcomes—not task speed—should anchor AI adoption",
       "summary": "A Microsoft convening with researchers and practitioners says adoption metrics and task benchmarks miss where value and costs land. It recommends measuring net useful output across workflows, including review, rework, judgment and learning pathways, while acknowledging that much current evidence is already aging in practice.",
-      "image": "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-01/illustration-pending.svg?v=fe54b845623b",
-      "date_published": "2026-12-01T13:00:00-05:00",
       "tags": [
         "Workplace AI",
         "Workflow measurement",
         "Organizational design",
-        "Microsoft AI Economy Institute"
-      ]
+        "Beyond adoption: How organizations shape AI’s effects on work"
+      ],
+      "image": "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-01/dab-edition-2026-12-01-m10.png?v=894ac1e51d77"
     },
     {
       "id": "dab-story-2026-12-01-m11",
       "url": "https://gttome.github.io/Daily-AI-Brief-Compiler/stories/2026-12-01/dec01-a2-previs-workflow/",
       "title": "A practitioner walkthrough turns references into an editable AI previs loop",
       "summary": "The useful part of the demo is not a claim that one model makes finished films. It is a repeatable previsualization loop: preserve references, write a shot plan, generate alternatives, inspect continuity and revise before expensive production decisions, before anyone spends money or commits a crew.",
-      "image": "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-01/illustration-pending.svg?v=fe54b845623b",
-      "date_published": "2026-12-01T13:00:00-05:00",
       "tags": [
         "Previsualization",
         "Creative workflow",
         "Human review",
-        "Dan Kieft"
-      ]
+        "Seedance + Claude Is a Crazy Good Combo for Previz"
+      ],
+      "image": "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-01/dab-edition-2026-12-01-m11.png?v=02e2d9dbc027"
     },
     {
       "id": "dab-story-2026-12-01-m12",
       "url": "https://gttome.github.io/Daily-AI-Brief-Compiler/stories/2026-12-01/dec01-e1-ontology-skill/",
       "title": "Agent Skill: put domain-rule checks around every consequential tool call",
       "summary": "The transferable skill is a small rule-checking loop: name the entities and allowed relationships, test a proposed action against those constraints, execute only after a pass, then validate the resulting state. The rule layer does not make the model deterministic; it creates explicit rejection and escalation points.",
-      "image": "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-01/illustration-pending.svg?v=fe54b845623b",
-      "date_published": "2026-12-01T13:00:00-05:00",
       "tags": [
         "Agent Skills",
         "Domain rules",
         "Tool safety",
-        "AI Engineer"
-      ]
+        "Ontologies as Guardrails for Agents — Frank Coyle, UC Berkeley"
+      ],
+      "image": "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-01/dab-edition-2026-12-01-m12.png?v=dac24453d481"
     },
     {
       "id": "dab-story-2026-12-01-m14",
       "url": "https://gttome.github.io/Daily-AI-Brief-Compiler/stories/2026-12-01/dec01-e2-installed-artifacts/",
       "title": "Installed Claude artifacts turn shared prototypes into permissioned desktop apps",
       "summary": "Claude artifacts can now move from a shared prototype into an installed desktop app. That changes the review question for an entire team from “does this page work?” to “what local capabilities, files and data can the installed artifact reach, and how is each permission revoked?”",
-      "image": "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-01/illustration-pending.svg?v=fe54b845623b",
-      "date_published": "2026-12-01T13:00:00-05:00",
       "tags": [
         "Desktop agents",
         "Artifacts",
         "Permissions",
-        "Anthropic Support"
-      ]
+        "Install an artifact as an app"
+      ],
+      "image": "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-01/dab-edition-2026-12-01-m14.png?v=5c1ed00d7b34"
     },
     {
       "id": "dab-video-2026-12-01-agent-skills",
       "url": "https://gttome.github.io/Daily-AI-Brief-Compiler/videos/2026-12-01/agent-skills/",
       "title": "What’s new in the Foundation Models framework",
       "summary": "Apple’s chaptered session covers on-device and private-cloud model access, vision inputs, profiles, evaluations, adapters and command-line tools. Availability claims remain tied to Apple platforms.",
-      "date_published": "2026-12-01T13:00:00-05:00",
       "tags": [
         "Apple Developer"
-      ]
+      ],
+      "image": "https://gttome.github.io/Daily-AI-Brief-Compiler"
     },
     {
       "id": "dab-video-2026-12-01-general",
       "url": "https://gttome.github.io/Daily-AI-Brief-Compiler/videos/2026-12-01/general/",
       "title": "Supervised Learning #2",
       "summary": "This independent educational program explains how labeled examples, feature choices, loss functions, train-test splits and generalization fit together without presenting a vendor product as the answer.",
-      "date_published": "2026-12-01T13:00:00-05:00",
       "tags": [
         "Crash Course Artificial Intelligence / PBS"
-      ]
+      ],
+      "image": "https://gttome.github.io/Daily-AI-Brief-Compiler"
     },
     {
       "id": "dab-podcast-2026-11-30-1",

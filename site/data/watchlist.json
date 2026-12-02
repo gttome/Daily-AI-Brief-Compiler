@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "edition_date": "2026-12-01",
-  "updated_at": "2026-12-01T01:38:00.000Z",
+  "edition_date": "2026-12-02",
+  "updated_at": "2026-12-02T02:13:08Z",
   "baseline_note": "Current evidence references are preserved from this edition.",
   "topics": [
     {
@@ -6802,11 +6802,11 @@
     {
       "topic_id": "dab-topic-aligned-cybersecurity-agents",
       "name": "Aligned cybersecurity agents",
-      "summary": "Aligned cybersecurity agents combine offensive research capability with scope enforcement, evidence preservation, maintainer review and restricted deployment.",
-      "why_now": "Added on November 6 because OpenAI published dated exploit, patch and out-of-scope behavior evidence for a restricted cyber model.",
-      "practical_value": "Security teams can require reproducible findings, validated patches, explicit scope controls and review logs before operational use.",
+      "summary": "Independent cyber-agent evidence now includes a government range where newer models chained reconnaissance, credential use and objectives across a 12-task simulated network.",
+      "why_now": "The UK AI Security Institute reported on December 1 that GPT-6.2 Astra completed all 12 Zero Energy tasks, while GPT-6 Astra completed 11 before an infrastructure issue affected the final task.",
+      "practical_value": "Security teams can require isolated ranges, explicit authorization, stop conditions, complete action logs and human approval before operational deployment.",
       "first_detected": "2026-11-06",
-      "updated_at": "2026-11-05T12:00:00Z",
+      "updated_at": "2026-12-02T12:00:00Z",
       "status": "early_signal",
       "confidence": "moderate",
       "audience": "Professionals using generative AI",
@@ -6840,26 +6840,36 @@
           "review_depth": "Preserved edition evidence reference.",
           "checked_at": "2026-11-27",
           "development_id": "compiler-carried_forward-42"
+        },
+        {
+          "kind": "independent_primary",
+          "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+          "title": "GPT-6 Astra and GPT-6.2 Astra solve Zero Energy",
+          "publisher": "UK AI Security Institute",
+          "publication_date": "2026-12-01",
+          "review_depth": "Complete original government range report.",
+          "checked_at": "2026-12-02",
+          "development_id": "compiler-updated-1"
         }
       ],
       "limitations": "The preserved evidence supports monitoring, not a claim of broad adoption or independent validation.",
-      "research_score": 59,
+      "research_score": 78,
       "rubric": {
         "novelty": {
           "score": 4,
           "reason": "The release combines frontier exploit research with restricted access and explicit out-of-scope behavior evaluation."
         },
         "evidence": {
-          "score": 3,
-          "reason": "OpenAI reports benchmarks and maintainer-reviewed studies, while independent replication and deployment outcomes remain unavailable."
+          "score": 5,
+          "reason": "Original vendor evidence now has a complete independent government range report with task, time, cost and environment details."
         },
         "independence": {
-          "score": 1,
-          "reason": "The reviewed capability and safety evidence comes from OpenAI, so independent corroboration remains limited."
+          "score": 4,
+          "reason": "UK AISI independently operated the Zero Energy range and reported model outcomes separately from the original vendor release."
         },
         "momentum": {
           "score": null,
-          "reason": "No comparable cyber-agent measure has two dated numeric observations, so momentum remains unestablished."
+          "reason": "No repeated observation uses the same model, task set, denominator and collection method, so numeric momentum remains unknown."
         },
         "relevance": {
           "score": 5,
@@ -6873,7 +6883,7 @@
       "momentum": {
         "classification": "baseline",
         "score": null,
-        "reason": "No comparable cyber-agent measure has two dated numeric observations, so momentum remains unestablished.",
+        "reason": "No comparable dated series uses the same metric, denominator and method.",
         "metric": null,
         "observations": []
       },
