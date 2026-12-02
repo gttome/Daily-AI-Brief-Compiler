@@ -3,13 +3,13 @@
   "edition_date": "2026-12-02",
   "execution_id": "daily-ai-brief-compiler-2026-12-02",
   "branch": "shadow/2026-12-02",
-  "state": "RESEARCH",
-  "stage": "EDITORIAL",
+  "state": "BUNDLE_READY",
+  "stage": "BUNDLE",
   "started_at": "2026-12-02T01:14:52Z",
-  "updated_at": "2026-12-02T02:08:46Z",
+  "updated_at": "2026-12-02T02:13:08Z",
   "editorial_bundle": {
-    "status": "in_progress",
-    "digest": null
+    "status": "complete",
+    "digest": "019cab88e161f1c80c3f874743b0d6bead2ca7e9fb23ce1f6f7258ec4158ae44"
   },
   "images": {
     "required": 6,
@@ -18,32 +18,18 @@
     "placeholder_id": "illustration-pending-1200x630-v1"
   },
   "bundle": {
-    "status": "in_progress",
-    "digest": null
+    "status": "BUNDLE_READY",
+    "digest": "019cab88e161f1c80c3f874743b0d6bead2ca7e9fb23ce1f6f7258ec4158ae44"
   },
-  "last_error": "PRESEAL_VIDEO_PLAYBACK_UNVERIFIED: IBM and Apple passed, but NVIDIA's actual 37:58 player did not match the indexed 18:25 candidate runtime in protected run 46792369347.",
-  "retryable": true,
-  "selection_locked_at": null,
-  "sealed_at": null,
+  "last_error": null,
+  "retryable": false,
+  "selection_locked_at": "2026-12-02T02:13:08Z",
+  "sealed_at": "2026-12-02T02:13:08Z",
   "base_commit": "359d15ef90dc90e8633eb86448ffeb6a42daa215",
   "bundle_path": "shadow-runs/2026-12-02/edition-bundle.json",
-  "blocker": {
-    "type": "VIDEO_PLAYBACK",
-    "failing_run": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/46792369347",
-    "source_head": "8f0b50908d96dac0dbc762e121fe4555a19af879",
-    "programs": [
-      "https://www.nvidia.com/en-us/on-demand/session/gtc26-s82431/"
-    ],
-    "next_candidate_evidence": [
-      "https://mediacenter.ibm.com/media/AI%2BAgents%2BBest%2BPractices:%2BMonitoring,%2BGovernance,%2B%2BOptimization/1_jysgb3d0",
-      "https://developer.apple.com/videos/play/wwdc2026/319/",
-      "https://app.media.ccc.de/v/tdf5-147--the-human-in-the-loop-ai-induced-skill-atrophy"
-    ],
-    "ownership": "sole existing editorial task; recovery in progress",
-    "attempted_repair": "Preserved the two protected PASS programs and replaced only the runtime-mismatched NVIDIA reserve with an archive-clear, non-promotional media.ccc.de conference talk from a third original publisher."
-  },
+  "blocker": null,
   "publication": {
-    "bundle_ready": false,
+    "bundle_ready": true,
     "protected_workflow_dispatched": false,
     "public_reader_verified": false
   },
@@ -55,7 +41,7 @@
   },
   "continuation": {
     "owner": "sole existing editorial task",
-    "next_action": "Run protected preseal playback against the publisher-native replacement request, then clear the blocker only on an exact-request PASS receipt.",
+    "next_action": "Run protected semantic, archive, playback and compiler gates against this exact sealed bundle, then verify live publication and the dated six-story image handoff.",
     "recovery_guard": null
   },
   "evidence": {
@@ -67,6 +53,8 @@
     "live_reader_2026_12_01": "HTTP 200 at entry",
     "active_writer": "sole existing editorial task",
     "original_failed_job": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/46788302805",
-    "latest_failed_job": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/46792369347"
+    "latest_failed_job": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/46792369347",
+    "passing_preseal_job": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/46792927315",
+    "passing_preseal_source_head": "bf80550f6bc98ca5700900a792593d0041ddafe0"
   }
 }
