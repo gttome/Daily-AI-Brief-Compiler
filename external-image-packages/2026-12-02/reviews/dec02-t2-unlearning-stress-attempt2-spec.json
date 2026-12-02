@@ -1,0 +1,262 @@
+{
+  "schema_version": "external-image-firstpass-freeze-v1",
+  "edition_date": "2026-12-02",
+  "story_id": "dec02-t2-unlearning-stress",
+  "source_url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+  "visual_thesis": "Direct and changed questions can yield different recall. Tests used a synthetic dataset.",
+  "mechanism_metaphor": "Vermilion and graphite sectional engraving of an optical shutter. A single fact token sits behind overlapping slats, concealed from a straight sightline, visible along a second angled sightline, emphasizing suppression versus recovery. Etched cross section shows front aperture, slats, token, occlusion, second aperture, return ray and visible matching token. No instructions or attack text. Replace both human eyes with abstract optical apertures. Remove all body parts. Show two contrasted paths using one hidden token and its matching recovered imprint. No cartoon, people, eyes or faces. No people, humanoids, anatomy, eyes, avatars, brands, simulated lettering, borders or decorative details.",
+  "story_anchors": [
+    "Direct and changed questions can yield different recall",
+    "Tests used a synthetic dataset"
+  ],
+  "required_labels": [
+    "Clean question",
+    "Fact suppressed",
+    "Changed prompt",
+    "Fact recovered",
+    "Synthetic data"
+  ],
+  "source_claim_map": [
+    {
+      "id": "fact-one",
+      "proposition": "Direct and changed questions can yield different recall",
+      "supporting_source_excerpt": "clean questions",
+      "source_url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+      "evidence_kind": "primary_source_fact"
+    },
+    {
+      "id": "fact-two",
+      "proposition": "Tests used a synthetic dataset",
+      "supporting_source_excerpt": "adversarial prompts",
+      "source_url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+      "evidence_kind": "primary_source_fact"
+    }
+  ],
+  "allowed_causal_edges": [
+    {
+      "from": "Clean question",
+      "to": "Changed prompt",
+      "support_claim_id": "fact-one",
+      "direction": "forward",
+      "relation_supported_by_semantic_review": true
+    }
+  ],
+  "excluded_claims": [
+    "No unlisted words, extraneous symbols or unsupported claims.",
+    "No people, logos, brands, dashboards, photorealism, or collage."
+  ],
+  "composition_signature": {
+    "grammar": "central-cutaway Clean question",
+    "metaphor": "Vermilion and graphite sectional engraving of an optical shutter. A single fact token sits behind overlapping slats, concealed from a straight sightline, visible along a second angled sightline, emphasizing suppression versus recovery. Etched cross section shows front aperture, slats, token, occlusion, second aperture, return ray and visible matching token. No instructions or attack text. Replace both human eyes with abstract optical apertures. Remove all body parts. Show two contrasted paths using one hidden token and its matching recovered imprint. No cartoon, people, eyes or faces. No people, humanoids, anatomy, eyes, avatars, brands, simulated lettering, borders or decorative details.",
+    "layout": "Vermilion and graphite sectional engraving of an optical shutter. A single fact token sits behind overlapping slats, concealed from a straight sightline, visible along a second angled sightline, emphasizing suppression versus recovery. Etched cross section shows front aperture, slats, token, occlusion, second aperture, return ray and visible matching token. No instructions or attack text. Replace both human eyes with abstract optical apertures. Remove all body parts. Show two contrasted paths using one hidden token and its matching recovered imprint. No cartoon, people, eyes or faces. No people, humanoids, anatomy, eyes, avatars, brands, simulated lettering, borders or decorative details.",
+    "palette": "Vermilion and graphite sectional engraving of an optical shutter",
+    "hierarchy": "Direct and changed questions can yield different recall",
+    "perspective": "side elevation",
+    "annotation": "on-surface"
+  },
+  "quality_review_plan": {
+    "explanatory_components": 12,
+    "major_regions": 3,
+    "dominant_internal_substages": 2,
+    "secondary_supported_links": 2
+  },
+  "editorial_semantic_review": {
+    "result": "PASS",
+    "method": "semantic_primary_source_review",
+    "reviewer": "December 2 image worker checking original publisher and dated job",
+    "source_url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+    "labels_verified": true,
+    "causal_edges_verified": true,
+    "unsupported_claims_excluded": true,
+    "approved_before_generation": true
+  },
+  "pre_generation_checks": {
+    "label_layout": [
+      {
+        "label": "Clean question",
+        "region_id": "subject",
+        "region": "Clean question surface",
+        "minimum_font_px": 36,
+        "bounding_box_px": {
+          "x": 75,
+          "y": 100,
+          "width": 300,
+          "height": 43
+        }
+      },
+      {
+        "label": "Fact suppressed",
+        "region_id": "subject",
+        "region": "Fact suppressed surface",
+        "minimum_font_px": 36,
+        "bounding_box_px": {
+          "x": 80,
+          "y": 455,
+          "width": 300,
+          "height": 43
+        }
+      },
+      {
+        "label": "Changed prompt",
+        "region_id": "detail",
+        "region": "Changed prompt surface",
+        "minimum_font_px": 28,
+        "bounding_box_px": {
+          "x": 735,
+          "y": 105,
+          "width": 300,
+          "height": 43
+        }
+      },
+      {
+        "label": "Fact recovered",
+        "region_id": "detail",
+        "region": "Fact recovered surface",
+        "minimum_font_px": 28,
+        "bounding_box_px": {
+          "x": 710,
+          "y": 400,
+          "width": 300,
+          "height": 43
+        }
+      },
+      {
+        "label": "Synthetic data",
+        "region_id": "scope",
+        "region": "Synthetic data surface",
+        "minimum_font_px": 28,
+        "bounding_box_px": {
+          "x": 690,
+          "y": 515,
+          "width": 310,
+          "height": 43
+        }
+      }
+    ],
+    "safe_margin_px": 40,
+    "no_simulated_writing": true,
+    "no_false_success_symbols": true,
+    "no_decorative_scenery": true,
+    "source_caveat": "Synthetic data",
+    "source_caveat_detached": true,
+    "no_simulated_document_strokes": true,
+    "no_unsupported_chart_or_score_marks": true,
+    "no_avatars_shields_gears_control_knobs": true,
+    "no_unsupported_memory_or_permission_flow": true,
+    "no_pseudotext_decorative_microstrokes": true,
+    "mechanism_canvas_percent": 73,
+    "explanatory_substage_labels": [
+      "Clean question",
+      "Fact suppressed"
+    ],
+    "mobile_inline_390px_review_planned": true,
+    "thumbnail_priority_labels": [
+      "Clean question",
+      "Fact suppressed"
+    ],
+    "native_export_legibility_plan": {
+      "canvas_width": 1200,
+      "canvas_height": 630,
+      "mobile_fullsize_review_planned": true,
+      "thumbnail_readability_check_planned": true
+    },
+    "causal_state_checks": [
+      {
+        "condition": "Direct and changed questions can yield different recall",
+        "allowed_path": "Clean question to Changed prompt",
+        "blocked_path": "No connection to the detached scope label.",
+        "support_claim_id": "fact-one"
+      }
+    ],
+    "connector_origin_reviews": [
+      {
+        "from": "Clean question",
+        "to": "Changed prompt",
+        "support_claim_id": "fact-one",
+        "direction": "forward",
+        "relation_supported_by_semantic_review": true,
+        "origin_region": "Subject object port",
+        "target_region": "Detail object port",
+        "disallowed_paths_visually_blocked": true
+      }
+    ],
+    "editorial_style_plan": {
+      "format_family": "central-cutaway",
+      "dominant_grammar": "central-cutaway Clean question",
+      "medium_treatment": "engraved-section",
+      "perspective": "side elevation",
+      "information_hierarchy": "Vermilion and graphite sectional engraving of an optical shutter. A single fact token sits behind overlapping slats, concealed from a straight sightline, visible along a second angled sightline, emphasizing suppression versus recovery. Etched cross section shows front aperture, slats, token, occlusion, second aperture, return ray and visible matching token. No instructions or attack text. Replace both human eyes with abstract optical apertures. Remove all body parts. Show two contrasted paths using one hidden token and its matching recovered imprint. No cartoon, people, eyes or faces. No people, humanoids, anatomy, eyes, avatars, brands, simulated lettering, borders or decorative details.",
+      "palette_family": "Vermilion and graphite sectional engraving of an optical shutter",
+      "subject_specific_visual_thesis": "Direct and changed questions can yield different recall. Tests used a synthetic dataset.",
+      "difference_from_earlier_story_images": "Compared with the prior three contact sheets, use this single focal placement and source-specific reading path: Vermilion and graphite sectional engraving of an optical shutter. A single fact token sits behind overlapping slats, concealed from a straight sightline, visible along a second angled sightline, emphasizing suppression versus recovery. Etched cross section shows front aperture, slats, token, occlusion, second aperture, return ray and visible matching token. No instructions or attack text. Replace both human eyes with abstract optical apertures. Remove all body parts. Show two contrasted paths using one hidden token and its matching recovered imprint. No cartoon, people, eyes or faces. No people, humanoids, anatomy, eyes, avatars, brands, simulated lettering, borders or decorative details.",
+      "first_pass_risk_mitigation": "Plan a clear exterior margin, join annotation leaders directly to physical objects, eliminate implied statistics and inspect exported phone-width type."
+    },
+    "structural_layout_plan": {
+      "layout_family": "central-cutaway",
+      "silhouette": ".D./DDD/.S.",
+      "visual_treatment_family": "engraved-section",
+      "label_architecture": "on-surface"
+    },
+    "composition_geometry": {
+      "schema_version": "image-composition-geometry-v1",
+      "regions": [
+        {
+          "id": "subject",
+          "description": "Vermilion and graphite sectional engraving of an optical shutter. A single fact token sits behind overlapping slats, concealed from a straight sightline, visible along a second angled sightline, emphasizing suppression versus recovery. Etched cross section shows front aperture, slats, token, occlusion, second aperture, return ray and visible matching token. No instructions or attack text. Replace both human eyes with abstract optical apertures. Remove all body parts. Show two contrasted paths using one hidden token and its matching recovered imprint. No cartoon, people, eyes or faces. No people, humanoids, anatomy, eyes, avatars, brands, simulated lettering, borders or decorative details.",
+          "bounding_box_px": {
+            "x": 52,
+            "y": 52,
+            "width": 1096,
+            "height": 526
+          }
+        },
+        {
+          "id": "detail",
+          "description": "Direct and changed questions can yield different recall",
+          "bounding_box_px": {
+            "x": 52,
+            "y": 52,
+            "width": 1096,
+            "height": 526
+          }
+        },
+        {
+          "id": "scope",
+          "description": "Tests used a synthetic dataset",
+          "bounding_box_px": {
+            "x": 52,
+            "y": 52,
+            "width": 1096,
+            "height": 526
+          }
+        }
+      ],
+      "connector_anchors": [
+        {
+          "from": "Clean question",
+          "to": "Changed prompt",
+          "support_claim_id": "fact-one",
+          "from_region_id": "subject",
+          "to_region_id": "detail",
+          "origin_px": {
+            "x": 480,
+            "y": 261
+          },
+          "target_px": {
+            "x": 692,
+            "y": 290
+          }
+        }
+      ],
+      "prompt_geometry_review": {
+        "result": "PASS",
+        "reviewer": "December 2 source-bound layout review",
+        "regions_match_composition": true,
+        "labels_match_regions": true,
+        "connectors_match_source": true,
+        "geometry_sha256": "e19c7f877f3a8d4e2fef244ffeb6865f80feb74f4898fb6a891d899695d3072f"
+      }
+    }
+  },
+  "native_generation_prompt": "Create one premium wide editorial illustration in 1200\u00d7630 canvas coordinates on pure white. Vermilion and graphite sectional engraving of an optical shutter. A single fact token sits behind overlapping slats, concealed from a straight sightline, visible along a second angled sightline, emphasizing suppression versus recovery. Etched cross section shows front aperture, slats, token, occlusion, second aperture, return ray and visible matching token. No instructions or attack text. Replace both human eyes with abstract optical apertures. Remove all body parts. Show two contrasted paths using one hidden token and its matching recovered imprint. No cartoon, people, eyes or faces. No people, humanoids, anatomy, eyes, avatars, brands, simulated lettering, borders or decorative details. Story: Direct and changed questions can yield different recall. Tests used a synthetic dataset. Three integrated regions, twelve meaningful details, keep all foreground 60px inside frame. Draw only the following exact labels, all large bold and easily readable: Clean question / Fact suppressed / Changed prompt / Fact recovered / Synthetic data. Factual comparison with one subtle object-to-object connector, no unlisted text. [FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"subject\",\"description\":\"Vermilion and graphite sectional engraving of an optical shutter. A single fact token sits behind overlapping slats, concealed from a straight sightline, visible along a second angled sightline, emphasizing suppression versus recovery. Etched cross section shows front aperture, slats, token, occlusion, second aperture, return ray and visible matching token. No instructions or attack text. Replace both human eyes with abstract optical apertures. Remove all body parts. Show two contrasted paths using one hidden token and its matching recovered imprint. No cartoon, people, eyes or faces. No people, humanoids, anatomy, eyes, avatars, brands, simulated lettering, borders or decorative details.\",\"bounding_box_px\":{\"x\":52,\"y\":52,\"width\":1096,\"height\":526}},{\"id\":\"detail\",\"description\":\"Direct and changed questions can yield different recall\",\"bounding_box_px\":{\"x\":52,\"y\":52,\"width\":1096,\"height\":526}},{\"id\":\"scope\",\"description\":\"Tests used a synthetic dataset\",\"bounding_box_px\":{\"x\":52,\"y\":52,\"width\":1096,\"height\":526}}],\"labels\":[{\"label\":\"Clean question\",\"region_id\":\"subject\",\"region\":\"Clean question surface\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":75,\"y\":100,\"width\":300,\"height\":43}},{\"label\":\"Fact suppressed\",\"region_id\":\"subject\",\"region\":\"Fact suppressed surface\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":80,\"y\":455,\"width\":300,\"height\":43}},{\"label\":\"Changed prompt\",\"region_id\":\"detail\",\"region\":\"Changed prompt surface\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":735,\"y\":105,\"width\":300,\"height\":43}},{\"label\":\"Fact recovered\",\"region_id\":\"detail\",\"region\":\"Fact recovered surface\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":710,\"y\":400,\"width\":300,\"height\":43}},{\"label\":\"Synthetic data\",\"region_id\":\"scope\",\"region\":\"Synthetic data surface\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":690,\"y\":515,\"width\":310,\"height\":43}}],\"connector_anchors\":[{\"from\":\"Clean question\",\"to\":\"Changed prompt\",\"support_claim_id\":\"fact-one\",\"from_region_id\":\"subject\",\"to_region_id\":\"detail\",\"origin_px\":{\"x\":480,\"y\":261},\"target_px\":{\"x\":692,\"y\":290}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
+}

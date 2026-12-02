@@ -1,0 +1,262 @@
+{
+  "schema_version": "external-image-firstpass-freeze-v1",
+  "edition_date": "2026-12-02",
+  "story_id": "dec02-a2-open-model-shift",
+  "source_url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+  "visual_thesis": "Likes on one model rose over time. Likes measure attention on this platform.",
+  "mechanism_metaphor": "A typographic field poster in aubergine and persimmon about Qwen3.8-27B on Hugging Face. One large continuous rising sweep connects two dated observations. First-month counter anchored near the lower start, three-month counter at the upper end. Include a heart silhouette cut from the sweep and two period markers; no extrapolation or market-share claims. Include only the specified words. Print 'Over 13,000' instead of '13,000 likes'. Do not add any words after it. Connect the first observation to the second with a tapered band ending exactly on the second marker. NO projection beyond it. Use the two observations and their period names, no browser or reaction icons. No people, humanoids, anatomy, eyes, avatars, brands, simulated lettering, borders or decorative details.",
+  "story_anchors": [
+    "Likes on one model rose over time",
+    "Likes measure attention on this platform"
+  ],
+  "required_labels": [
+    "Model likes",
+    "First month",
+    "Over 13,000",
+    "Three months",
+    "Over 18,000"
+  ],
+  "source_claim_map": [
+    {
+      "id": "fact-one",
+      "proposition": "Likes on one model rose over time",
+      "supporting_source_excerpt": "13,000",
+      "source_url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "evidence_kind": "primary_source_fact"
+    },
+    {
+      "id": "fact-two",
+      "proposition": "Likes measure attention on this platform",
+      "supporting_source_excerpt": "18,000",
+      "source_url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "evidence_kind": "primary_source_fact"
+    }
+  ],
+  "allowed_causal_edges": [
+    {
+      "from": "Model likes",
+      "to": "Over 13,000",
+      "support_claim_id": "fact-one",
+      "direction": "forward",
+      "relation_supported_by_semantic_review": true
+    }
+  ],
+  "excluded_claims": [
+    "No unlisted words, extraneous symbols or unsupported claims.",
+    "No people, logos, brands, dashboards, photorealism, or collage."
+  ],
+  "composition_signature": {
+    "grammar": "continuous-scene Model likes",
+    "metaphor": "A typographic field poster in aubergine and persimmon about Qwen3.8-27B on Hugging Face. One large continuous rising sweep connects two dated observations. First-month counter anchored near the lower start, three-month counter at the upper end. Include a heart silhouette cut from the sweep and two period markers; no extrapolation or market-share claims. Include only the specified words. Print 'Over 13,000' instead of '13,000 likes'. Do not add any words after it. Connect the first observation to the second with a tapered band ending exactly on the second marker. NO projection beyond it. Use the two observations and their period names, no browser or reaction icons. No people, humanoids, anatomy, eyes, avatars, brands, simulated lettering, borders or decorative details.",
+    "layout": "A typographic field poster in aubergine and persimmon about Qwen3.8-27B on Hugging Face. One large continuous rising sweep connects two dated observations. First-month counter anchored near the lower start, three-month counter at the upper end. Include a heart silhouette cut from the sweep and two period markers; no extrapolation or market-share claims. Include only the specified words. Print 'Over 13,000' instead of '13,000 likes'. Do not add any words after it. Connect the first observation to the second with a tapered band ending exactly on the second marker. NO projection beyond it. Use the two observations and their period names, no browser or reaction icons. No people, humanoids, anatomy, eyes, avatars, brands, simulated lettering, borders or decorative details.",
+    "palette": "A typographic field poster in aubergine and persimmon about Qwen3",
+    "hierarchy": "Likes on one model rose over time",
+    "perspective": "frontal flat print",
+    "annotation": "typographic-hierarchy"
+  },
+  "quality_review_plan": {
+    "explanatory_components": 12,
+    "major_regions": 3,
+    "dominant_internal_substages": 2,
+    "secondary_supported_links": 2
+  },
+  "editorial_semantic_review": {
+    "result": "PASS",
+    "method": "semantic_primary_source_review",
+    "reviewer": "December 2 image worker checking original publisher and dated job",
+    "source_url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+    "labels_verified": true,
+    "causal_edges_verified": true,
+    "unsupported_claims_excluded": true,
+    "approved_before_generation": true
+  },
+  "pre_generation_checks": {
+    "label_layout": [
+      {
+        "label": "Model likes",
+        "region_id": "subject",
+        "region": "Model likes surface",
+        "minimum_font_px": 36,
+        "bounding_box_px": {
+          "x": 70,
+          "y": 75,
+          "width": 300,
+          "height": 43
+        }
+      },
+      {
+        "label": "First month",
+        "region_id": "subject",
+        "region": "First month surface",
+        "minimum_font_px": 36,
+        "bounding_box_px": {
+          "x": 78,
+          "y": 375,
+          "width": 300,
+          "height": 43
+        }
+      },
+      {
+        "label": "Over 13,000",
+        "region_id": "detail",
+        "region": "Over 13,000 surface",
+        "minimum_font_px": 28,
+        "bounding_box_px": {
+          "x": 70,
+          "y": 480,
+          "width": 300,
+          "height": 43
+        }
+      },
+      {
+        "label": "Three months",
+        "region_id": "detail",
+        "region": "Three months surface",
+        "minimum_font_px": 28,
+        "bounding_box_px": {
+          "x": 730,
+          "y": 85,
+          "width": 300,
+          "height": 43
+        }
+      },
+      {
+        "label": "Over 18,000",
+        "region_id": "scope",
+        "region": "Over 18,000 surface",
+        "minimum_font_px": 28,
+        "bounding_box_px": {
+          "x": 705,
+          "y": 180,
+          "width": 310,
+          "height": 43
+        }
+      }
+    ],
+    "safe_margin_px": 40,
+    "no_simulated_writing": true,
+    "no_false_success_symbols": true,
+    "no_decorative_scenery": true,
+    "source_caveat": "Over 18,000",
+    "source_caveat_detached": true,
+    "no_simulated_document_strokes": true,
+    "no_unsupported_chart_or_score_marks": true,
+    "no_avatars_shields_gears_control_knobs": true,
+    "no_unsupported_memory_or_permission_flow": true,
+    "no_pseudotext_decorative_microstrokes": true,
+    "mechanism_canvas_percent": 73,
+    "explanatory_substage_labels": [
+      "Model likes",
+      "First month"
+    ],
+    "mobile_inline_390px_review_planned": true,
+    "thumbnail_priority_labels": [
+      "Model likes",
+      "First month"
+    ],
+    "native_export_legibility_plan": {
+      "canvas_width": 1200,
+      "canvas_height": 630,
+      "mobile_fullsize_review_planned": true,
+      "thumbnail_readability_check_planned": true
+    },
+    "causal_state_checks": [
+      {
+        "condition": "Likes on one model rose over time",
+        "allowed_path": "Model likes to Over 13,000",
+        "blocked_path": "No connection to the detached scope label.",
+        "support_claim_id": "fact-one"
+      }
+    ],
+    "connector_origin_reviews": [
+      {
+        "from": "Model likes",
+        "to": "Over 13,000",
+        "support_claim_id": "fact-one",
+        "direction": "forward",
+        "relation_supported_by_semantic_review": true,
+        "origin_region": "Subject object port",
+        "target_region": "Detail object port",
+        "disallowed_paths_visually_blocked": true
+      }
+    ],
+    "editorial_style_plan": {
+      "format_family": "continuous-scene",
+      "dominant_grammar": "continuous-scene Model likes",
+      "medium_treatment": "editorial-type",
+      "perspective": "frontal flat print",
+      "information_hierarchy": "A typographic field poster in aubergine and persimmon about Qwen3.8-27B on Hugging Face. One large continuous rising sweep connects two dated observations. First-month counter anchored near the lower start, three-month counter at the upper end. Include a heart silhouette cut from the sweep and two period markers; no extrapolation or market-share claims. Include only the specified words. Print 'Over 13,000' instead of '13,000 likes'. Do not add any words after it. Connect the first observation to the second with a tapered band ending exactly on the second marker. NO projection beyond it. Use the two observations and their period names, no browser or reaction icons. No people, humanoids, anatomy, eyes, avatars, brands, simulated lettering, borders or decorative details.",
+      "palette_family": "A typographic field poster in aubergine and persimmon about Qwen3",
+      "subject_specific_visual_thesis": "Likes on one model rose over time. Likes measure attention on this platform.",
+      "difference_from_earlier_story_images": "Compared with the prior three contact sheets, use this single focal placement and source-specific reading path: A typographic field poster in aubergine and persimmon about Qwen3.8-27B on Hugging Face. One large continuous rising sweep connects two dated observations. First-month counter anchored near the lower start, three-month counter at the upper end. Include a heart silhouette cut from the sweep and two period markers; no extrapolation or market-share claims. Include only the specified words. Print 'Over 13,000' instead of '13,000 likes'. Do not add any words after it. Connect the first observation to the second with a tapered band ending exactly on the second marker. NO projection beyond it. Use the two observations and their period names, no browser or reaction icons. No people, humanoids, anatomy, eyes, avatars, brands, simulated lettering, borders or decorative details.",
+      "first_pass_risk_mitigation": "Plan a clear exterior margin, join annotation leaders directly to physical objects, eliminate implied statistics and inspect exported phone-width type."
+    },
+    "structural_layout_plan": {
+      "layout_family": "continuous-scene",
+      "silhouette": "..D/SDD/DS.",
+      "visual_treatment_family": "editorial-type",
+      "label_architecture": "typographic-hierarchy"
+    },
+    "composition_geometry": {
+      "schema_version": "image-composition-geometry-v1",
+      "regions": [
+        {
+          "id": "subject",
+          "description": "A typographic field poster in aubergine and persimmon about Qwen3.8-27B on Hugging Face. One large continuous rising sweep connects two dated observations. First-month counter anchored near the lower start, three-month counter at the upper end. Include a heart silhouette cut from the sweep and two period markers; no extrapolation or market-share claims. Include only the specified words. Print 'Over 13,000' instead of '13,000 likes'. Do not add any words after it. Connect the first observation to the second with a tapered band ending exactly on the second marker. NO projection beyond it. Use the two observations and their period names, no browser or reaction icons. No people, humanoids, anatomy, eyes, avatars, brands, simulated lettering, borders or decorative details.",
+          "bounding_box_px": {
+            "x": 52,
+            "y": 52,
+            "width": 1096,
+            "height": 526
+          }
+        },
+        {
+          "id": "detail",
+          "description": "Likes on one model rose over time",
+          "bounding_box_px": {
+            "x": 52,
+            "y": 52,
+            "width": 1096,
+            "height": 526
+          }
+        },
+        {
+          "id": "scope",
+          "description": "Likes measure attention on this platform",
+          "bounding_box_px": {
+            "x": 52,
+            "y": 52,
+            "width": 1096,
+            "height": 526
+          }
+        }
+      ],
+      "connector_anchors": [
+        {
+          "from": "Model likes",
+          "to": "Over 13,000",
+          "support_claim_id": "fact-one",
+          "from_region_id": "subject",
+          "to_region_id": "detail",
+          "origin_px": {
+            "x": 480,
+            "y": 261
+          },
+          "target_px": {
+            "x": 692,
+            "y": 290
+          }
+        }
+      ],
+      "prompt_geometry_review": {
+        "result": "PASS",
+        "reviewer": "December 2 source-bound layout review",
+        "regions_match_composition": true,
+        "labels_match_regions": true,
+        "connectors_match_source": true,
+        "geometry_sha256": "91819093b184cb29fdb3eba5e43f090baf0e917d596de363babeec878c464ed4"
+      }
+    }
+  },
+  "native_generation_prompt": "Create one premium wide editorial illustration in 1200\u00d7630 canvas coordinates on pure white. A typographic field poster in aubergine and persimmon about Qwen3.8-27B on Hugging Face. One large continuous rising sweep connects two dated observations. First-month counter anchored near the lower start, three-month counter at the upper end. Include a heart silhouette cut from the sweep and two period markers; no extrapolation or market-share claims. Include only the specified words. Print 'Over 13,000' instead of '13,000 likes'. Do not add any words after it. Connect the first observation to the second with a tapered band ending exactly on the second marker. NO projection beyond it. Use the two observations and their period names, no browser or reaction icons. No people, humanoids, anatomy, eyes, avatars, brands, simulated lettering, borders or decorative details. Story: Likes on one model rose over time. Likes measure attention on this platform. Three integrated regions, twelve meaningful details, keep all foreground 60px inside frame. Draw only the following exact labels, all large bold and easily readable: Model likes / First month / Over 13,000 / Three months / Over 18,000. Factual comparison with one subtle object-to-object connector, no unlisted text. [FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"subject\",\"description\":\"A typographic field poster in aubergine and persimmon about Qwen3.8-27B on Hugging Face. One large continuous rising sweep connects two dated observations. First-month counter anchored near the lower start, three-month counter at the upper end. Include a heart silhouette cut from the sweep and two period markers; no extrapolation or market-share claims. Include only the specified words. Print 'Over 13,000' instead of '13,000 likes'. Do not add any words after it. Connect the first observation to the second with a tapered band ending exactly on the second marker. NO projection beyond it. Use the two observations and their period names, no browser or reaction icons. No people, humanoids, anatomy, eyes, avatars, brands, simulated lettering, borders or decorative details.\",\"bounding_box_px\":{\"x\":52,\"y\":52,\"width\":1096,\"height\":526}},{\"id\":\"detail\",\"description\":\"Likes on one model rose over time\",\"bounding_box_px\":{\"x\":52,\"y\":52,\"width\":1096,\"height\":526}},{\"id\":\"scope\",\"description\":\"Likes measure attention on this platform\",\"bounding_box_px\":{\"x\":52,\"y\":52,\"width\":1096,\"height\":526}}],\"labels\":[{\"label\":\"Model likes\",\"region_id\":\"subject\",\"region\":\"Model likes surface\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":70,\"y\":75,\"width\":300,\"height\":43}},{\"label\":\"First month\",\"region_id\":\"subject\",\"region\":\"First month surface\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":78,\"y\":375,\"width\":300,\"height\":43}},{\"label\":\"Over 13,000\",\"region_id\":\"detail\",\"region\":\"Over 13,000 surface\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":70,\"y\":480,\"width\":300,\"height\":43}},{\"label\":\"Three months\",\"region_id\":\"detail\",\"region\":\"Three months surface\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":730,\"y\":85,\"width\":300,\"height\":43}},{\"label\":\"Over 18,000\",\"region_id\":\"scope\",\"region\":\"Over 18,000 surface\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":705,\"y\":180,\"width\":310,\"height\":43}}],\"connector_anchors\":[{\"from\":\"Model likes\",\"to\":\"Over 13,000\",\"support_claim_id\":\"fact-one\",\"from_region_id\":\"subject\",\"to_region_id\":\"detail\",\"origin_px\":{\"x\":480,\"y\":261},\"target_px\":{\"x\":692,\"y\":290}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
+}

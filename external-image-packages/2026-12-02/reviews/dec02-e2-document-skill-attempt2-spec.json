@@ -1,0 +1,262 @@
+{
+  "schema_version": "external-image-firstpass-freeze-v1",
+  "edition_date": "2026-12-02",
+  "story_id": "dec02-e2-document-skill",
+  "source_url": "https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work",
+  "visual_thesis": "Page layout and cell structure can be retained. Compare the cited source page with the answer.",
+  "mechanism_metaphor": "An asymmetric editorial atlas study in moss and ultramarine pencil. One large example page holds an actual two-by-two table made of four distinctive geometric glyphs. Enlarge a single cell and its page reference in a loupe to the side; at bottom pair a citation tab with the matching glyph on the original. Show nested cell boundaries, reading-order link, citation and source locator; omit fake writing. Remove all digits, mock letters, extra arrows and approval ticks. Show four differentiated cell glyphs, enlarge the triangle and repeat it at the citation; the five exact allowed labels alone convey the review step. No people, humanoids, anatomy, eyes, avatars, brands, simulated lettering, borders or decorative details.",
+  "story_anchors": [
+    "Page layout and cell structure can be retained",
+    "Compare the cited source page with the answer"
+  ],
+  "required_labels": [
+    "Original page",
+    "Table structure",
+    "Retrieved page",
+    "Check citation",
+    "Page evidence"
+  ],
+  "source_claim_map": [
+    {
+      "id": "fact-one",
+      "proposition": "Page layout and cell structure can be retained",
+      "supporting_source_excerpt": "full cell structure",
+      "source_url": "https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work",
+      "evidence_kind": "primary_source_fact"
+    },
+    {
+      "id": "fact-two",
+      "proposition": "Compare the cited source page with the answer",
+      "supporting_source_excerpt": "compare model outputs",
+      "source_url": "https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work",
+      "evidence_kind": "primary_source_fact"
+    }
+  ],
+  "allowed_causal_edges": [
+    {
+      "from": "Original page",
+      "to": "Retrieved page",
+      "support_claim_id": "fact-one",
+      "direction": "forward",
+      "relation_supported_by_semantic_review": true
+    }
+  ],
+  "excluded_claims": [
+    "No unlisted words, extraneous symbols or unsupported claims.",
+    "No people, logos, brands, dashboards, photorealism, or collage."
+  ],
+  "composition_signature": {
+    "grammar": "asymmetric-inset Original page",
+    "metaphor": "An asymmetric editorial atlas study in moss and ultramarine pencil. One large example page holds an actual two-by-two table made of four distinctive geometric glyphs. Enlarge a single cell and its page reference in a loupe to the side; at bottom pair a citation tab with the matching glyph on the original. Show nested cell boundaries, reading-order link, citation and source locator; omit fake writing. Remove all digits, mock letters, extra arrows and approval ticks. Show four differentiated cell glyphs, enlarge the triangle and repeat it at the citation; the five exact allowed labels alone convey the review step. No people, humanoids, anatomy, eyes, avatars, brands, simulated lettering, borders or decorative details.",
+    "layout": "An asymmetric editorial atlas study in moss and ultramarine pencil. One large example page holds an actual two-by-two table made of four distinctive geometric glyphs. Enlarge a single cell and its page reference in a loupe to the side; at bottom pair a citation tab with the matching glyph on the original. Show nested cell boundaries, reading-order link, citation and source locator; omit fake writing. Remove all digits, mock letters, extra arrows and approval ticks. Show four differentiated cell glyphs, enlarge the triangle and repeat it at the citation; the five exact allowed labels alone convey the review step. No people, humanoids, anatomy, eyes, avatars, brands, simulated lettering, borders or decorative details.",
+    "palette": "An asymmetric editorial atlas study in moss and ultramarine pencil",
+    "hierarchy": "Page layout and cell structure can be retained",
+    "perspective": "macro detail",
+    "annotation": "on-surface"
+  },
+  "quality_review_plan": {
+    "explanatory_components": 12,
+    "major_regions": 3,
+    "dominant_internal_substages": 2,
+    "secondary_supported_links": 2
+  },
+  "editorial_semantic_review": {
+    "result": "PASS",
+    "method": "semantic_primary_source_review",
+    "reviewer": "December 2 image worker checking original publisher and dated job",
+    "source_url": "https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work",
+    "labels_verified": true,
+    "causal_edges_verified": true,
+    "unsupported_claims_excluded": true,
+    "approved_before_generation": true
+  },
+  "pre_generation_checks": {
+    "label_layout": [
+      {
+        "label": "Original page",
+        "region_id": "subject",
+        "region": "Original page surface",
+        "minimum_font_px": 36,
+        "bounding_box_px": {
+          "x": 70,
+          "y": 75,
+          "width": 300,
+          "height": 43
+        }
+      },
+      {
+        "label": "Table structure",
+        "region_id": "subject",
+        "region": "Table structure surface",
+        "minimum_font_px": 36,
+        "bounding_box_px": {
+          "x": 75,
+          "y": 360,
+          "width": 300,
+          "height": 43
+        }
+      },
+      {
+        "label": "Retrieved page",
+        "region_id": "detail",
+        "region": "Retrieved page surface",
+        "minimum_font_px": 28,
+        "bounding_box_px": {
+          "x": 725,
+          "y": 85,
+          "width": 300,
+          "height": 43
+        }
+      },
+      {
+        "label": "Check citation",
+        "region_id": "detail",
+        "region": "Check citation surface",
+        "minimum_font_px": 28,
+        "bounding_box_px": {
+          "x": 720,
+          "y": 330,
+          "width": 300,
+          "height": 43
+        }
+      },
+      {
+        "label": "Page evidence",
+        "region_id": "scope",
+        "region": "Page evidence surface",
+        "minimum_font_px": 28,
+        "bounding_box_px": {
+          "x": 460,
+          "y": 510,
+          "width": 310,
+          "height": 43
+        }
+      }
+    ],
+    "safe_margin_px": 40,
+    "no_simulated_writing": true,
+    "no_false_success_symbols": true,
+    "no_decorative_scenery": true,
+    "source_caveat": "Page evidence",
+    "source_caveat_detached": true,
+    "no_simulated_document_strokes": true,
+    "no_unsupported_chart_or_score_marks": true,
+    "no_avatars_shields_gears_control_knobs": true,
+    "no_unsupported_memory_or_permission_flow": true,
+    "no_pseudotext_decorative_microstrokes": true,
+    "mechanism_canvas_percent": 73,
+    "explanatory_substage_labels": [
+      "Original page",
+      "Table structure"
+    ],
+    "mobile_inline_390px_review_planned": true,
+    "thumbnail_priority_labels": [
+      "Original page",
+      "Table structure"
+    ],
+    "native_export_legibility_plan": {
+      "canvas_width": 1200,
+      "canvas_height": 630,
+      "mobile_fullsize_review_planned": true,
+      "thumbnail_readability_check_planned": true
+    },
+    "causal_state_checks": [
+      {
+        "condition": "Page layout and cell structure can be retained",
+        "allowed_path": "Original page to Retrieved page",
+        "blocked_path": "No connection to the detached scope label.",
+        "support_claim_id": "fact-one"
+      }
+    ],
+    "connector_origin_reviews": [
+      {
+        "from": "Original page",
+        "to": "Retrieved page",
+        "support_claim_id": "fact-one",
+        "direction": "forward",
+        "relation_supported_by_semantic_review": true,
+        "origin_region": "Subject object port",
+        "target_region": "Detail object port",
+        "disallowed_paths_visually_blocked": true
+      }
+    ],
+    "editorial_style_plan": {
+      "format_family": "asymmetric-inset",
+      "dominant_grammar": "asymmetric-inset Original page",
+      "medium_treatment": "field-illustration",
+      "perspective": "macro detail",
+      "information_hierarchy": "An asymmetric editorial atlas study in moss and ultramarine pencil. One large example page holds an actual two-by-two table made of four distinctive geometric glyphs. Enlarge a single cell and its page reference in a loupe to the side; at bottom pair a citation tab with the matching glyph on the original. Show nested cell boundaries, reading-order link, citation and source locator; omit fake writing. Remove all digits, mock letters, extra arrows and approval ticks. Show four differentiated cell glyphs, enlarge the triangle and repeat it at the citation; the five exact allowed labels alone convey the review step. No people, humanoids, anatomy, eyes, avatars, brands, simulated lettering, borders or decorative details.",
+      "palette_family": "An asymmetric editorial atlas study in moss and ultramarine pencil",
+      "subject_specific_visual_thesis": "Page layout and cell structure can be retained. Compare the cited source page with the answer.",
+      "difference_from_earlier_story_images": "Compared with the prior three contact sheets, use this single focal placement and source-specific reading path: An asymmetric editorial atlas study in moss and ultramarine pencil. One large example page holds an actual two-by-two table made of four distinctive geometric glyphs. Enlarge a single cell and its page reference in a loupe to the side; at bottom pair a citation tab with the matching glyph on the original. Show nested cell boundaries, reading-order link, citation and source locator; omit fake writing. Remove all digits, mock letters, extra arrows and approval ticks. Show four differentiated cell glyphs, enlarge the triangle and repeat it at the citation; the five exact allowed labels alone convey the review step. No people, humanoids, anatomy, eyes, avatars, brands, simulated lettering, borders or decorative details.",
+      "first_pass_risk_mitigation": "Plan a clear exterior margin, join annotation leaders directly to physical objects, eliminate implied statistics and inspect exported phone-width type."
+    },
+    "structural_layout_plan": {
+      "layout_family": "asymmetric-inset",
+      "silhouette": "DDS/DDD/.S.",
+      "visual_treatment_family": "field-illustration",
+      "label_architecture": "on-surface"
+    },
+    "composition_geometry": {
+      "schema_version": "image-composition-geometry-v1",
+      "regions": [
+        {
+          "id": "subject",
+          "description": "An asymmetric editorial atlas study in moss and ultramarine pencil. One large example page holds an actual two-by-two table made of four distinctive geometric glyphs. Enlarge a single cell and its page reference in a loupe to the side; at bottom pair a citation tab with the matching glyph on the original. Show nested cell boundaries, reading-order link, citation and source locator; omit fake writing. Remove all digits, mock letters, extra arrows and approval ticks. Show four differentiated cell glyphs, enlarge the triangle and repeat it at the citation; the five exact allowed labels alone convey the review step. No people, humanoids, anatomy, eyes, avatars, brands, simulated lettering, borders or decorative details.",
+          "bounding_box_px": {
+            "x": 52,
+            "y": 52,
+            "width": 1096,
+            "height": 526
+          }
+        },
+        {
+          "id": "detail",
+          "description": "Page layout and cell structure can be retained",
+          "bounding_box_px": {
+            "x": 52,
+            "y": 52,
+            "width": 1096,
+            "height": 526
+          }
+        },
+        {
+          "id": "scope",
+          "description": "Compare the cited source page with the answer",
+          "bounding_box_px": {
+            "x": 52,
+            "y": 52,
+            "width": 1096,
+            "height": 526
+          }
+        }
+      ],
+      "connector_anchors": [
+        {
+          "from": "Original page",
+          "to": "Retrieved page",
+          "support_claim_id": "fact-one",
+          "from_region_id": "subject",
+          "to_region_id": "detail",
+          "origin_px": {
+            "x": 480,
+            "y": 261
+          },
+          "target_px": {
+            "x": 692,
+            "y": 290
+          }
+        }
+      ],
+      "prompt_geometry_review": {
+        "result": "PASS",
+        "reviewer": "December 2 source-bound layout review",
+        "regions_match_composition": true,
+        "labels_match_regions": true,
+        "connectors_match_source": true,
+        "geometry_sha256": "18ca97d41a4e6e5c03cc540f16b604d4da5950b421937975ccfa71e25b8c6387"
+      }
+    }
+  },
+  "native_generation_prompt": "Create one premium wide editorial illustration in 1200\u00d7630 canvas coordinates on pure white. An asymmetric editorial atlas study in moss and ultramarine pencil. One large example page holds an actual two-by-two table made of four distinctive geometric glyphs. Enlarge a single cell and its page reference in a loupe to the side; at bottom pair a citation tab with the matching glyph on the original. Show nested cell boundaries, reading-order link, citation and source locator; omit fake writing. Remove all digits, mock letters, extra arrows and approval ticks. Show four differentiated cell glyphs, enlarge the triangle and repeat it at the citation; the five exact allowed labels alone convey the review step. No people, humanoids, anatomy, eyes, avatars, brands, simulated lettering, borders or decorative details. Story: Page layout and cell structure can be retained. Compare the cited source page with the answer. Three integrated regions, twelve meaningful details, keep all foreground 60px inside frame. Draw only the following exact labels, all large bold and easily readable: Original page / Table structure / Retrieved page / Check citation / Page evidence. Factual comparison with one subtle object-to-object connector, no unlisted text. [FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"subject\",\"description\":\"An asymmetric editorial atlas study in moss and ultramarine pencil. One large example page holds an actual two-by-two table made of four distinctive geometric glyphs. Enlarge a single cell and its page reference in a loupe to the side; at bottom pair a citation tab with the matching glyph on the original. Show nested cell boundaries, reading-order link, citation and source locator; omit fake writing. Remove all digits, mock letters, extra arrows and approval ticks. Show four differentiated cell glyphs, enlarge the triangle and repeat it at the citation; the five exact allowed labels alone convey the review step. No people, humanoids, anatomy, eyes, avatars, brands, simulated lettering, borders or decorative details.\",\"bounding_box_px\":{\"x\":52,\"y\":52,\"width\":1096,\"height\":526}},{\"id\":\"detail\",\"description\":\"Page layout and cell structure can be retained\",\"bounding_box_px\":{\"x\":52,\"y\":52,\"width\":1096,\"height\":526}},{\"id\":\"scope\",\"description\":\"Compare the cited source page with the answer\",\"bounding_box_px\":{\"x\":52,\"y\":52,\"width\":1096,\"height\":526}}],\"labels\":[{\"label\":\"Original page\",\"region_id\":\"subject\",\"region\":\"Original page surface\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":70,\"y\":75,\"width\":300,\"height\":43}},{\"label\":\"Table structure\",\"region_id\":\"subject\",\"region\":\"Table structure surface\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":75,\"y\":360,\"width\":300,\"height\":43}},{\"label\":\"Retrieved page\",\"region_id\":\"detail\",\"region\":\"Retrieved page surface\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":725,\"y\":85,\"width\":300,\"height\":43}},{\"label\":\"Check citation\",\"region_id\":\"detail\",\"region\":\"Check citation surface\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":720,\"y\":330,\"width\":300,\"height\":43}},{\"label\":\"Page evidence\",\"region_id\":\"scope\",\"region\":\"Page evidence surface\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":460,\"y\":510,\"width\":310,\"height\":43}}],\"connector_anchors\":[{\"from\":\"Original page\",\"to\":\"Retrieved page\",\"support_claim_id\":\"fact-one\",\"from_region_id\":\"subject\",\"to_region_id\":\"detail\",\"origin_px\":{\"x\":480,\"y\":261},\"target_px\":{\"x\":692,\"y\":290}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
+}
