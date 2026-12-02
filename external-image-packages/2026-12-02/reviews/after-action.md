@@ -1,6 +1,6 @@
 # 2026-12-02 premium image after-action report
 
-**Status: PACKAGE_READY**. This is image-lane status, not unattended certification of the editorial producer.
+**Status: PUBLISHED_COMPLETE**. This is image-lane status, not unattended certification of the editorial producer.
 
 | Metric | Observed result |
 |---|---|
@@ -11,9 +11,9 @@
 | First accepted binary commit | 3332f4e6822cc0943cbdd17195004727d7d7316f |
 | Executor observed run start | 2026-12-02T12:12:27Z (self-attested, not scheduler telemetry) |
 | First native generation clock | 2026-12-02T12:19:08Z (observed before tool call) |
-| Public release | PENDING |
-| Public verified time | Not recorded |
-| Final saved-context review | PENDING; 0 targets |
+| Public release | RELEASED_VERIFIED |
+| Public verified time | 2026-12-02T12:36:18.026127+00:00 |
+| Final saved-context review | PASS; 24 targets |
 | Weekly usage | UNKNOWN |
 
 ## First export and native effort
@@ -125,7 +125,7 @@ Job SHA-256: ee4184a218a6509356411332feb5dfc2b04a13e3e7c765741379035577c0dd1b. O
 
 The actual generation start is 2026-12-02T12:19:08Z; its provenance is executor_observed_before_first_native_call. No precise active native runtime is inferred.
 
-Visual review path: Not recorded. Real pixel inspection is required; neither workflow success nor screenshot counts imply visual PASS.
+Visual review path: external-image-packages/2026-12-02/reviews/live/semantic-pixel-review.json. Real pixel inspection is required; neither workflow success nor screenshot counts imply visual PASS.
 
 The scheduler does not identify the actor or reason for the pause. Owner intervention was required.
 
