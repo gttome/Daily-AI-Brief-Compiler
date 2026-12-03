@@ -6,7 +6,7 @@
 **Primary public reader:** [Open 2026-12-03 Brief](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/2026-12-03/) · **Repository:** [Daily-AI-Brief-Compiler](https://github.com/gttome/Daily-AI-Brief-Compiler)
 
 > **IMPORTANT — VERIFIED PRODUCTION RESULT**
-> **Executive release result: COMPLETE.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **NOT_OBSERVED**. Compiler public status: **VERIFIED**. Image release: **RELEASED_VERIFIED**. Direct 24-context visual quality: **24/24 PASS**. Autonomous completion: **UNPROVEN**. Missing evidence must not be promoted to a success claim.
+> **Executive release result: COMPLETE.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **RECEIPTS_OBSERVED**. Compiler public status: **VERIFIED**. Image release: **RELEASED_VERIFIED**. Direct 24-context visual quality: **24/24 PASS**. Autonomous completion: **UNPROVEN**. Missing evidence must not be promoted to a success claim.
 
 **🕒 Production stage durations:** **Top 10 14m 43s** · **Compiler final seal window 6m 04s** · **Premium Images 20m 52s** (evidence-bounded elapsed times; the start/end events differ).
 
@@ -95,9 +95,15 @@ Generation attempts measure rework, not runtime or cost. Quality and publication
 
 ### Top 10 links to published items
 
-![Top 10 links to published items: not recorded](charts/top10-selection.svg)
+![Top 10 links to published items: recorded results](charts/top10-selection.svg)
 
-**Not recorded:** current-edition evidence is missing or inconsistent.
+**2 of 10 unique published items link to Top 10 topics.**
+
+| Format | Linked to Top 10 | Other items |
+|---|---:|---:|
+| Articles | 2 | 4 |
+| Videos | 0 | 2 |
+| Podcasts | 0 | 2 |
 
 No selection quota. Topic linkage does not establish better quality, popularity or causal improvement.
 
@@ -112,7 +118,7 @@ One edition at a time. Missing evidence is not zero. Trend claims require compar
 | Entire-system evidence | **PARTIAL** | Full Top 10 list, bound Compiler input, all-format search receipts and existing release checks; separate from publication and autonomy |
 | Top 10 report | **partial · 10 topics** | Same Chicago cycle report; provisional/partial coverage remains disclosed |
 | Top 10 received by Compiler | **RECEIVED_SNAPSHOT_BOUND** | Exact report snapshot bytes; consumed commit separately corroborated: YES |
-| Top 10 guided article/video/podcast searches | **NOT_OBSERVED** | Actual source-search receipts and selected/rejected topic outcomes |
+| Top 10 guided article/video/podcast searches | **RECEIPTS_OBSERVED** | Actual source-search receipts and selected/rejected topic outcomes |
 | Top 10 stage duration | **14m 43s** | Same-cycle run receipt only; no runtime or usage estimate |
 | Editorial publication | **PASS** | State and public reader integrity receipt |
 | **Unattended autonomy (separate from publication)** | **UNPROVEN** | Owner incident receipt takes precedence over unverified producer self-attestation |
@@ -178,8 +184,8 @@ flowchart TD
 | Report status / topics | partial / 10 |
 | Freshness | FRESH\_AT\_CONSUMPTION |
 | Compiler handoff | RECEIVED\_SNAPSHOT\_BOUND |
-| Search coverage | NOT\_OBSERVED |
-| Selection mapping verification | NONE\_RECORDED |
+| Search coverage | RECEIPTS\_OBSERVED |
+| Selection mapping verification | MATCHES\_EDITION\_BUNDLE |
 | Observed start / finish | 2026-12-02T23:04:31Z / 2026-12-02T23:19:14Z |
 | Elapsed minutes | 14.72 |
 | Usage percent | Not reported |
@@ -205,32 +211,34 @@ flowchart TD
 
 | Search format | Receipt rows | Attempts recorded | Explicitly not attempted |
 |---|---:|---:|---:|
-| article | 0 | 0 | 0 |
-| video | 0 | 0 | 0 |
-| podcast | 0 | 0 | 0 |
+| article | 10 | 10 | 0 |
+| video | 10 | 10 | 0 |
+| podcast | 10 | 10 | 0 |
 
 **Selected Brief items linked to trends:**
 
 | Top 10 topic | Compiler disposition | Verified search formats |
 |---|---|---|
-| CellGemma for predicting drug responses | NOT EVIDENCED | Not evidenced |
-| Should labs release internal models before using them to build successors? | NOT EVIDENCED | Not evidenced |
-| Domain-rule checks around agent tools | NOT EVIDENCED | Not evidenced |
-| Browser and desktop tools in Codex Cloud | NOT EVIDENCED | Not evidenced |
-| Eight Claude artifact workflows in one demonstration | NOT EVIDENCED | Not evidenced |
-| Verifying an AI-assisted Rust migration | NOT EVIDENCED | Not evidenced |
-| Tao on AI answers versus mathematical understanding | NOT EVIDENCED | Not evidenced |
-| Paul Graham’s startup advice during the AI shift | NOT EVIDENCED | Not evidenced |
-| How Gemini 4 is trained for real engineering work | NOT EVIDENCED | Not evidenced |
-| Renewed attention to formally verified quantum algorithms | NOT EVIDENCED | Not evidenced |
+| CellGemma for predicting drug responses | SELECTED | article, video, podcast |
+| Should labs release internal models before using them to build successors? | SEARCHED NOT SELECTED | article, video, podcast |
+| Domain-rule checks around agent tools | SEARCHED NOT SELECTED | article, video, podcast |
+| Browser and desktop tools in Codex Cloud | SEARCHED NOT SELECTED | article, video, podcast |
+| Eight Claude artifact workflows in one demonstration | SELECTED | article, video, podcast |
+| Verifying an AI-assisted Rust migration | SEARCHED NOT SELECTED | article, video, podcast |
+| Tao on AI answers versus mathematical understanding | SEARCHED NOT SELECTED | article, video, podcast |
+| Paul Graham’s startup advice during the AI shift | SEARCHED NOT SELECTED | article, video, podcast |
+| How Gemini 4 is trained for real engineering work | SEARCHED NOT SELECTED | article, video, podcast |
+| Renewed attention to formally verified quantum algorithms | SEARCHED NOT SELECTED | article, video, podcast |
 
 A search receipt and a verified selection are separate evidence. No causal influence is inferred.
 
-No validated selection-to-topic mapping was recorded.
+| Topic | Format | Selected item | Reason |
+|---|---|---|---|
+| cellgemma-open-biological-model-dec01 | article | dec03-t1-cellgemma · [Source](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/) | Original project article and report supplied the selected held-out evaluation evidence. |
+| futurepedia-eight-artifact-types-nov30 | article | dec03-a2-claude-artifacts · [Source](https://frontiermodels.cc/video/these-8-new-features-completely-change-how-you-use-claude/) | The exact independent walkthrough supplied the selected applied artifact workflow. |
 
 **Gaps and limitations:**
 
-- No per-topic article/video/podcast search receipt was observed.
 - The report labels its research partial.
 - Research partial:44unique metadata-screened videos across24channels, zero full programs, complete transcripts or direct YouTube counter checks.
 - Ten supported discovery topics do not establish the ten globally most popular topics. Entries are unranked within evidence bands.
@@ -272,18 +280,18 @@ No validated selection-to-topic mapping was recorded.
 | broader evidence band topics | 1 | 3 | -2 | 1 |
 | limited evidence band topics | 9 | 7 | 2 | -1 |
 
-**Observed downstream measurements:** PENDING\_OR\_INCOMPLETE.
+**Observed downstream measurements:** OBSERVED.
 
 | Outcome measure | Current | Change from frozen outcome | Change from prior cycle |
 |---|---:|---:|---:|
 | expected topic format pairs | 30 | 0 | Not reported |
-| attempted topic format pairs | Not reported | Not reported | Not reported |
-| explicitly unattempted pairs | Not reported | Not reported | Not reported |
-| discovered candidate count | Not reported | Not reported | Not reported |
-| searched source host count | Not reported | Not reported | Not reported |
-| selected article count | Not reported | Not reported | Not reported |
-| selected video count | Not reported | Not reported | Not reported |
-| selected podcast count | Not reported | Not reported | Not reported |
+| attempted topic format pairs | 30 | 0 | Not reported |
+| explicitly unattempted pairs | 0 | 0 | Not reported |
+| discovered candidate count | 60 | 20 | Not reported |
+| searched source host count | 14 | -2 | Not reported |
+| selected article count | 2 | -1 | Not reported |
+| selected video count | 0 | 0 | Not reported |
+| selected podcast count | 0 | -1 | Not reported |
 
 **Source changes:** {"added":\[\],"removed":\[\]}.
 
@@ -302,14 +310,19 @@ The frozen November 3 baseline has no candidate-level review ledger; no retrospe
 
 **Method/resource review:** {"baseline\_id":"nov03-2026-v1","previous\_report\_date":"2026-12-01","method\_version":"2026-12-02-exact-event-original-depth-v1","changes":\[{"change":"Deepen exact-event originals before further metadata.","reason":"Prior AAR shows zero full original programs/transcripts and nine single-family topics.","expected\_effect":"More defensible event scope and disclosure; no promised selection benefit."},{"change":"Add directly observed community attention and preserve publisher-family sensitivity.","reason":"Tracker breadth alone repeats the same original audience.","expected\_effect":"Expose whether a second participation venue survives removal; not a numerical popularity score."}\],"resource\_candidates":\[{"url":"https://latent.space/p/how\_gemini\_4\_put\_google\_deepmind\_back\_at\_the\_frontier\_melvin\_johnson\_omar\_sanseviero/","role":"original\_episode\_notes","decision":"accepted","review\_scope":"Original notes/chapters/sponsor/rounded duration; original VTT failed.","independence":"Same original program family as its YouTube upload, not independent attention.","reason":"Improves event identity and early Compiler review without claiming playback."},{"url":"https://github.com/google-deepmind/formal-quantum-computation","role":"original\_repository","decision":"accepted","review\_scope":"README libraries, usage and limits, no code execution.","independence":"Same DeepMind research family; HN supplies separate discussion attention.","reason":"Inspectable implementation context for older research receiving fresh discussion."},{"url":"https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf","role":"original\_paper","decision":"deferred","review\_scope":"Unavailable via public search tool.","independence":"Original research, not independent validation.","reason":"Cannot claim full methods/limitations review or peer-reviewed status from failed retrieval."},{"url":"https://sozai.app/transcript/ontologies-guardrails-agents-frank-coyle/","role":"third\_party\_transcript\_candidate","decision":"rejected","review\_scope":"Indexed summary only; exact identity and conflicting reported duration not reconciled.","independence":"Derivative program content, not independent audience.","reason":"Does not resolve the missing complete original transcript."}\],"observed\_effects":{"unique\_metadata\_videos":44,"full\_program\_reviews":0,"complete\_original\_transcripts":0,"independent\_attention\_topics":1,"single\_family\_topics":9,"causal\_quality\_improvement":null,"interpretation":"CellGemma gains separate event-matched community attention. Depth remains incomplete; bigger metadata coverage alone is not quality."},"feedback":{"prior\_edition\_date":"2026-12-02","combined\_aar":"https://github.com/gttome/Daily-AI-Brief-Compiler/blob/0c0b252d3393db2359c4e8b7496504061e17bbc4/daily/2026-12-01/combined.md","charts":"https://github.com/gttome/Daily-AI-Brief-Compiler/blob/0c0b252d3393db2359c4e8b7496504061e17bbc4/daily/2026-12-01/charts.json","improvement\_metrics":"https://github.com/gttome/Daily-AI-Brief-Compiler/blob/0c0b252d3393db2359c4e8b7496504061e17bbc4/daily/2026-12-01/improvement-metrics.json","downstream\_impact\_table":"https://github.com/gttome/Daily-AI-Brief-Compiler/blob/0c0b252d3393db2359c4e8b7496504061e17bbc4/daily/2026-12-01/combined.md#daily-ai-topic-top-10-and-compiler-handoff","prior\_input\_received":"RECEIVED\_SNAPSHOT\_BOUND","prior\_consumed\_source\_independently\_verified":true,"prior\_actual\_searches":"NOT\_OBSERVED","prior\_selected\_mapping\_status":"NONE\_RECORDED","prior\_linked\_items":null,"prior\_source\_indexes":{"inspected":15,"eligible":182,"percent":8},"prior\_images":{"attempts":12,"rejected":6,"first\_pass":0,"live\_contexts":"24/24 verified"},"change\_review\_counts":{"pending":6,"overdue":11,"reviewed":46},"interpretation":"Prior input receipt is verified; missing search ledger does not prove it was ignored or that zero searches happened. Reader/image release and overall evidence are distinct. Historical edition preserved."},"change\_evaluations":\[{"change\_id":"NOV15-02","reviewed\_edition":"2026-12-03","decision":"keep","result":"inconclusive","reason":"Prior report and consumed snapshot are independently bound, but current prior-cycle canonical searches and selected mappings are absent. Current producer readback is separate from later Compiler consumption.","evidence\_refs":\["https://github.com/gttome/Daily-AI-Brief-Compiler/blob/0c0b252d3393db2359c4e8b7496504061e17bbc4/daily/2026-12-01/combined.json","https://github.com/gttome/Daily-AI-Brief-Compiler/blob/0c0b252d3393db2359c4e8b7496504061e17bbc4/daily/2026-12-01/improvement-metrics.json"\]},{"change\_id":"NOV20-01","reviewed\_edition":"2026-12-03","decision":"keep","result":"inconclusive","reason":"The prior cycle has no observed canonical search ledger. Ten identities and thirty query slots today prepare the handoff but cannot certify actual downstream searches or selection impact.","evidence\_refs":\["https://github.com/gttome/Daily-AI-Brief-Compiler/blob/0c0b252d3393db2359c4e8b7496504061e17bbc4/daily/2026-12-01/combined.json","https://github.com/gttome/Daily-AI-Brief-Compiler/blob/0c0b252d3393db2359c4e8b7496504061e17bbc4/daily/2026-12-01/improvement-metrics.json"\]},{"change\_id":"NOV03-04","reviewed\_edition":"2026-12-03","decision":"revise","result":"not\_met","reason":"No complete original program or transcript was accessible in this genuine run despite original watch and bounded publisher attempts. Preserve incomplete depth and seek free original transcripts next cycle.","evidence\_refs":\["https://latent.space/p/how\_gemini\_4\_put\_google\_deepmind\_back\_at\_the\_frontier\_melvin\_johnson\_omar\_sanseviero/","https://www.anthropic.com/research/migrating-api-to-rust"\]},{"change\_id":"AAR-10","reviewed\_edition":"2026-12-03","decision":"keep","result":"met","reason":"All ten current events have explicit publisher-family partitions and genuine removal assessments. Nine depend on a single family; this verifies bookkeeping and disclosure, not editorial quality.","evidence\_refs":\["https://deepmind.google/models/gemma/cellgemma/","https://news.ycombinator.com/item?id=50726701"\]},{"change\_id":"NOV20-03","reviewed\_edition":"2026-12-03","decision":"keep","result":"inconclusive","reason":"Actual connected research and shell capabilities are observed. Independent scheduler origin, actual billing and account usage remain unproved and are not inferred from a successful handoff.","evidence\_refs":\["https://github.com/gttome/Daily-AI-Brief-Compiler/blob/0c0b252d3393db2359c4e8b7496504061e17bbc4/daily/2026-12-01/combined.json"\]}\],"next\_improvement":"Prioritize complete free original publisher transcripts and stronger event-matched attention before increasing metadata. Compiler separately records canonical searches and final candidate-bound mappings.","limitations":\["No full original video/transcript gain established.","Only two continuing event IDs; changed sample is not rank movement.","No downstream result or improvement efficacy established."\]}.
 
-**Current reconciled conclusion:** PENDING\_OR\_INCOMPLETE; outcome baseline FROZEN\_AFTER\_VERIFIED\_PUBLICATION; candidate review ledger NOT\_RECORDED.
+**Current reconciled conclusion:** OBSERVED; outcome baseline FROZEN\_AFTER\_VERIFIED\_PUBLICATION; candidate review ledger NOT\_RECORDED.
 
 **Historical producer observations (not current status):** The following snapshot preserves what the producer reported at the time. Its pending statuses and candidate-quality claims are not independently reconciled conclusions. Use the current tables above for publication-bound measurements; an absent candidate review ledger remains unknown.
 
 <details><summary>Original producer effects and gaps — historical snapshot</summary>
 
 ```json
-null
+{
+  "timing": {
+    "selection_locked_at": "2026-12-03T02:02:16.879Z"
+  },
+  "interpretation": "Search coverage records observed discovery and mapping only; it does not prove production impact."
+}
 ```
 
 </details>
@@ -511,9 +524,10 @@ No current-edition postpublication incident register was available; this is **NO
 | Observed editorial index retries | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-03/shadow-runs/2026-12-03/editorial/source-item-retries.json) |
 | Scientific paper selection review | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-03/shadow-runs/2026-12-03/editorial/scientific-paper-coverage.json) |
 | Published player playback receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-03/shadow-runs/2026-12-03/compiler/postpublish-video-playback.json) |
-| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/056115a3848150d9d33f72e60572e6c25b0db71d/signals/ai-topic-top10/2026-12-02.json) |
-| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/056115a3848150d9d33f72e60572e6c25b0db71d/signals/ai-topic-top10/2026-12-02.aar.json) |
+| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/425c19ed131e879ce6e39188121af5da65ff65b4/signals/ai-topic-top10/2026-12-02.json) |
+| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/425c19ed131e879ce6e39188121af5da65ff65b4/signals/ai-topic-top10/2026-12-02.aar.json) |
 | Compiler Top 10 input snapshot | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-03/shadow-runs/2026-12-03/editorial/trend-input.json) |
+| Top 10 article/video/podcast search coverage | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-03/shadow-runs/2026-12-03/editorial/trend-search-coverage.json) |
 
 **Image workflow:** [Workflow evidence](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/47032662431).
 
@@ -639,15 +653,15 @@ Pending: 0; overdue: 17; reviewed: 46. Implemented controls await measured resul
 | 2026-11-29 | 42/182 (23%) | 2 | 16 | 1 | Not recorded |
 | 2026-11-30 | 36/182 (20%) | 1 | 12 | 0 | 7 |
 | 2026-12-01 | 36/182 (20%) | 1 | 13 | 2 | 6 |
-| 2026-12-02 | 15/182 (8%) | 0 | 12 | 1 | Not recorded |
-| 2026-12-03 | 11/182 (6%) | 0 | 14 | 0 | Not recorded |
+| 2026-12-02 | 15/182 (8%) | 0 | 12 | 1 | 0 |
+| 2026-12-03 | 11/182 (6%) | 0 | 14 | 0 | 2 |
 
 | Measure | Recorded editions | Window median |
 |---|---:|---:|
 | coverage percent | 7 | 20 |
 | first pass accepted | 7 | 1 |
 | image attempts | 7 | 13 |
-| top10 linked items | 4 | 3.5 |
+| top10 linked items | 6 | 1.5 |
 | publication failures | 7 | 1 |
 
 Recorded source-set identities are comparable in this window.

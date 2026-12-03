@@ -6,7 +6,7 @@
 **Primary public reader:** [Open 2026-12-02 Brief](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/2026-12-02/) · **Repository:** [Daily-AI-Brief-Compiler](https://github.com/gttome/Daily-AI-Brief-Compiler)
 
 > **IMPORTANT — VERIFIED PRODUCTION RESULT**
-> **Executive release result: COMPLETE.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **NOT_OBSERVED**. Compiler public status: **VERIFIED**. Image release: **RELEASED_VERIFIED**. Direct 24-context visual quality: **24/24 PASS**. Autonomous completion: **UNPROVEN**. Missing evidence must not be promoted to a success claim.
+> **Executive release result: COMPLETE.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **RECEIPTS_OBSERVED**. Compiler public status: **VERIFIED**. Image release: **RELEASED_VERIFIED**. Direct 24-context visual quality: **24/24 PASS**. Autonomous completion: **UNPROVEN**. Missing evidence must not be promoted to a success claim.
 
 **🕒 Production stage durations:** **Top 10 9m 30s** · **Compiler final seal window 11m 29s** · **Premium Images 10m 00s** (evidence-bounded elapsed times; the start/end events differ).
 
@@ -111,9 +111,15 @@ Generation attempts measure rework, not runtime or cost. Quality and publication
 
 ### Top 10 links to published items
 
-![Top 10 links to published items: not recorded](charts/top10-selection.svg)
+![Top 10 links to published items: recorded results](charts/top10-selection.svg)
 
-**Not recorded:** current-edition evidence is missing or inconsistent.
+**0 of 10 unique published items link to Top 10 topics.**
+
+| Format | Linked to Top 10 | Other items |
+|---|---:|---:|
+| Articles | 0 | 6 |
+| Videos | 0 | 2 |
+| Podcasts | 0 | 2 |
 
 No selection quota. Topic linkage does not establish better quality, popularity or causal improvement.
 
@@ -128,7 +134,7 @@ One edition at a time. Missing evidence is not zero. Trend claims require compar
 | Entire-system evidence | **PARTIAL** | Full Top 10 list, bound Compiler input, all-format search receipts and existing release checks; separate from publication and autonomy |
 | Top 10 report | **partial · 10 topics** | Same Chicago cycle report; provisional/partial coverage remains disclosed |
 | Top 10 received by Compiler | **RECEIVED_SNAPSHOT_BOUND** | Exact report snapshot bytes; consumed commit separately corroborated: YES |
-| Top 10 guided article/video/podcast searches | **NOT_OBSERVED** | Actual source-search receipts and selected/rejected topic outcomes |
+| Top 10 guided article/video/podcast searches | **RECEIPTS_OBSERVED** | Actual source-search receipts and selected/rejected topic outcomes |
 | Top 10 stage duration | **9m 30s** | Same-cycle run receipt only; no runtime or usage estimate |
 | Editorial publication | **PASS** | State and public reader integrity receipt |
 | **Unattended autonomy (separate from publication)** | **UNPROVEN** | Owner incident receipt takes precedence over unverified producer self-attestation |
@@ -194,7 +200,7 @@ flowchart TD
 | Report status / topics | partial / 10 |
 | Freshness | FRESH\_AT\_CONSUMPTION |
 | Compiler handoff | RECEIVED\_SNAPSHOT\_BOUND |
-| Search coverage | NOT\_OBSERVED |
+| Search coverage | RECEIPTS\_OBSERVED |
 | Selection mapping verification | NONE\_RECORDED |
 | Observed start / finish | 2026-12-01T23:02:16Z / 2026-12-01T23:11:46Z |
 | Elapsed minutes | 9.5 |
@@ -221,24 +227,24 @@ flowchart TD
 
 | Search format | Receipt rows | Attempts recorded | Explicitly not attempted |
 |---|---:|---:|---:|
-| article | 0 | 0 | 0 |
-| video | 0 | 0 | 0 |
-| podcast | 0 | 0 | 0 |
+| article | 10 | 10 | 0 |
+| video | 10 | 10 | 0 |
+| podcast | 10 | 10 | 0 |
 
 **Selected Brief items linked to trends:**
 
 | Top 10 topic | Compiler disposition | Verified search formats |
 |---|---|---|
-| Anthropic postpones frontier pretraining | NOT EVIDENCED | Not evidenced |
-| Ontology checks around agent tools | NOT EVIDENCED | Not evidenced |
-| HARU-4B local full-duplex voice | NOT EVIDENCED | Not evidenced |
-| Open-source AI business models | NOT EVIDENCED | Not evidenced |
-| Mistral Clipstral multimodal retrieval | NOT EVIDENCED | Not evidenced |
-| PixVerse ads with Codex Skills | NOT EVIDENCED | Not evidenced |
-| Verifying an AI-assisted Rust migration | NOT EVIDENCED | Not evidenced |
-| Nine Copilot workflow features | NOT EVIDENCED | Not evidenced |
-| Claude installed artifact apps | NOT EVIDENCED | Not evidenced |
-| Testing surprising AI answers | NOT EVIDENCED | Not evidenced |
+| Anthropic postpones frontier pretraining | SEARCHED NOT SELECTED | article, video, podcast |
+| Ontology checks around agent tools | SEARCHED NOT SELECTED | article, video, podcast |
+| HARU-4B local full-duplex voice | SEARCHED NOT SELECTED | article, video, podcast |
+| Open-source AI business models | SEARCHED NOT SELECTED | article, video, podcast |
+| Mistral Clipstral multimodal retrieval | SEARCHED NOT SELECTED | article, video, podcast |
+| PixVerse ads with Codex Skills | SEARCHED NOT SELECTED | article, video, podcast |
+| Verifying an AI-assisted Rust migration | SEARCHED NOT SELECTED | article, video, podcast |
+| Nine Copilot workflow features | SEARCHED NOT SELECTED | article, video, podcast |
+| Claude installed artifact apps | SEARCHED NOT SELECTED | article, video, podcast |
+| Testing surprising AI answers | SEARCHED NOT SELECTED | article, video, podcast |
 
 A search receipt and a verified selection are separate evidence. No causal influence is inferred.
 
@@ -246,7 +252,6 @@ No validated selection-to-topic mapping was recorded.
 
 **Gaps and limitations:**
 
-- No per-topic article/video/podcast search receipt was observed.
 - The report labels its research partial.
 - Incomplete research: zero full videos/complete transcripts/direct YouTube counters. Ten supported leads do not make the run complete.
 - WITL current counters checkedDecember1at06:59Eastern; AIRoundup clockunknown. Original publication is not measurement time.
@@ -285,18 +290,18 @@ No validated selection-to-topic mapping was recorded.
 | broader evidence band topics | 0 | 3 | -3 | 0 |
 | limited evidence band topics | 10 | 7 | 3 | 0 |
 
-**Observed downstream measurements:** PENDING\_OR\_INCOMPLETE.
+**Observed downstream measurements:** OBSERVED.
 
 | Outcome measure | Current | Change from frozen outcome | Change from prior cycle |
 |---|---:|---:|---:|
 | expected topic format pairs | 30 | 0 | 0 |
-| attempted topic format pairs | Not reported | Not reported | Not reported |
-| explicitly unattempted pairs | Not reported | Not reported | Not reported |
-| discovered candidate count | Not reported | Not reported | Not reported |
-| searched source host count | Not reported | Not reported | Not reported |
-| selected article count | Not reported | Not reported | Not reported |
-| selected video count | Not reported | Not reported | Not reported |
-| selected podcast count | Not reported | Not reported | Not reported |
+| attempted topic format pairs | 30 | 0 | 0 |
+| explicitly unattempted pairs | 0 | 0 | 0 |
+| discovered candidate count | 22 | -18 | -1 |
+| searched source host count | 20 | 4 | 8 |
+| selected article count | 0 | -3 | -4 |
+| selected video count | 0 | 0 | 0 |
+| selected podcast count | 0 | -1 | -2 |
 
 **Source changes:** {"added":\[\],"removed":\[\]}.
 
@@ -315,7 +320,7 @@ The frozen November 3 baseline has no candidate-level review ledger; no retrospe
 
 **Method/resource review:** {"baseline\_id":"nov03-2026-v1","previous\_report\_date":"2026-11-30","method\_version":"2026-11-03.2-event-review","changes":\[{"change":"Prioritize original migration case study and direct event-matched community discussion over additional metadata.","reason":"December1approved action12 targets original-program depth and independent attention.","expected\_effect":"More usable bounded leads; cannot establish full-video review or improved production outcomes."}\],"resource\_candidates":\[{"url":"https://www.learningatlas.us/learning/video/I2uKGtp57r8","role":"claim","decision":"deferred","access":"search\_index\_only; direct unavailable","review\_scope":"Timestamped excerpts/lesson, not complete transcript","independence":"Derived from Cole program, not independent audience evidence","reason":"Useful limited anchors but cannot provide required complete original program.","contribution":"Rank7 bounded context."},{"url":"https://news.ycombinator.com/item?id=50699609","role":"attention","decision":"accepted","access":"direct","review\_scope":"Header545points1162comments and bounded thread, not full thread","independence":"Community submitted bydenysvitali separately from news publishers","reason":"Actual event-matched community activity with genuine observation time.","contribution":"Rank1 retains evidence after any one publisher family removal."}\],"observed\_effects":{"edition\_date":"2026-12-01","charted\_aar\_url":"https://github.com/gttome/Daily-AI-Brief-Compiler/blob/deda78a9bc9344a09ef08af1bb46853507fd834e/daily/2026-11-30/combined.md","chart\_data\_url":"https://github.com/gttome/Daily-AI-Brief-Compiler/blob/deda78a9bc9344a09ef08af1bb46853507fd834e/daily/2026-11-30/charts.json","improvement\_metrics\_url":"https://github.com/gttome/Daily-AI-Brief-Compiler/blob/deda78a9bc9344a09ef08af1bb46853507fd834e/daily/2026-11-30/improvement-metrics.json","downstream\_impact\_table\_url":"https://github.com/gttome/Daily-AI-Brief-Compiler/blob/deda78a9bc9344a09ef08af1bb46853507fd834e/daily/2026-11-30/combined.md#daily-ai-topic-top-10-and-compiler-handoff","status\_dimensions":{"publication":"VERIFIED","images":"RELEASED\_AND\_24\_CONTEXTS\_VERIFIED","top10":"RECEIPTS\_OBSERVED","system":"PARTIAL","autonomy":"UNPROVEN","runtime\_policy":"DECLARED\_RESTRICTED\_EDITORIAL\_RUNTIME","usage":"UNKNOWN"},"handoff\_status":"RECEIVED\_SNAPSHOT\_BOUND","search\_counts":{"article":{"recorded":10,"attempted":10,"not\_attempted":0},"video":{"recorded":10,"attempted":10,"not\_attempted":0},"podcast":{"recorded":10,"attempted":10,"not\_attempted":0}},"selection\_mappings":\[{"topic\_id":"cirg-review-clarification-nov29","format":"article","item\_id":"dec01-t1-lattice-review","candidate\_id":"DEC01-CIRG","url":"https://cirg.org/statements/1/","reason":"The exact CIRG assessment is the selected Technical story source and its full dated evidence was reviewed."},{"topic\_id":"coyle-ontology-guardrails-program-nov29","format":"article","item\_id":"dec01-e1-ontology-skill","candidate\_id":"DEC01-COYLE","url":"https://www.youtube.com/watch?v=438fSpJ-FjE","reason":"The exact original program is the selected Agent Skills story source and was reviewed in full."},{"topic\_id":"dan-kieft-previs-seedance-claude-nov29","format":"article","item\_id":"dec01-a2-previs-workflow","candidate\_id":"DEC01-DAN","url":"https://www.youtube.com/watch?v=OBZT227BVUU","reason":"The exact practitioner walkthrough is the selected Applied story source and was reviewed in full."},{"topic\_id":"tristen-claude-installed-artifact-nov29","format":"article","item\_id":"dec01-e2-installed-artifacts","candidate\_id":"DEC01-TRISTEN","url":"https://support.claude.com/en/articles/18516354-install-an-artifact-as-an-app","reason":"The exact support article is the selected Agents story source and was reviewed completely."},{"topic\_id":"tao-hardfork-big-math-interview-nov27","format":"podcast","item\_id":"https://podcasts.apple.com/us/podcast/how-a-i-is-transforming-mathematics/id1528594034?i=1000804370450","candidate\_id":"P01-HARDFORK-TAO","url":"https://podcasts.apple.com/us/podcast/how-a-i-is-transforming-mathematics/id1528594034?i=1000804370450","reason":"The exact Hard Fork episode is in the final podcast pair after transcript and cooldown review."},{"topic\_id":"nate-jones-surprising-output-evaluation-nov29","format":"podcast","item\_id":"https://www.youtube.com/watch?v=3RthLAVII2E","candidate\_id":"P01-NATE-SURPRISE","url":"https://www.youtube.com/watch?v=3RthLAVII2E","reason":"The exact publisher program is distributed as a podcast and is in the final pair after full-transcript review."}\],"charts":{"schema\_version":"daily-ai-brief-aar-charts-v1","edition\_date":"2026-12-01","charts":\[{"id":"research-coverage","title":"Research coverage","description":"Editorial source-index inspection; automated fetches are excluded.","status":"OBSERVED","rows":\[{"label":"Inspected","value":36},{"label":"Not inspected","value":146}\],"total":182,"inspected\_percent":20,"note":"Not inspected includes every index without a recorded editorial inspection; this is not proof of missed stories."},{"id":"image-rework","title":"Image attempts and rework","description":"Accepted and rejected candidates for each final image.","status":"OBSERVED","rows":\[{"id":"dec01-t1-lattice-review","label":"Cryptographers say Anthropic’s lattice result does not break today’s NIST standards","accepted":1,"rejected":1},{"id":"dec01-t2-firmware-rce","label":"AI-assisted review found an 18-year-old pre-boot firmware flaw","accepted":1,"rejected":1},{"id":"dec01-a1-workflow-economics","label":"Microsoft economists argue that workflow outcomes—not task speed—should anchor AI adoption","accepted":1,"rejected":0},{"id":"dec01-a2-previs-workflow","label":"A practitioner walkthrough turns references into an editable AI previs loop","accepted":1,"rejected":2},{"id":"dec01-e1-ontology-skill","label":"Agent Skill: put domain-rule checks around every consequential tool call","accepted":1,"rejected":2},{"id":"dec01-e2-installed-artifacts","label":"Installed Claude artifacts turn shared prototypes into permissioned desktop apps","accepted":1,"rejected":1}\],"total\_attempts":13,"first\_pass\_accepted":1,"target":{"first\_pass":4,"max\_total\_attempts":8,"window":"ongoing from November 17"},"note":"Generation attempts measure rework, not runtime or cost. Quality and publication checks remain separate."},{"id":"top10-selection","title":"Top 10 links to published items","description":"Unique published items by format, not the number of topic mappings.","status":"OBSERVED","rows":\[{"label":"Articles","linked":4,"other":2},{"label":"Videos","linked":0,"other":2},{"label":"Podcasts","linked":2,"other":0}\],"linked\_items":6,"total\_items":10,"note":"No selection quota. Topic linkage does not establish better quality, popularity or causal improvement."}\],"interpretation":"One edition at a time. Missing evidence is not zero. Trend claims require comparable recorded cycles."},"rolling\_summary":{"coverage\_percent":{"recorded\_editions":7,"median":23},"first\_pass\_accepted":{"recorded\_editions":7,"median":1},"image\_attempts":{"recorded\_editions":7,"median":13},"top10\_linked\_items":{"recorded\_editions":5,"median":3},"publication\_failures":{"recorded\_editions":7,"median":1}},"daily\_action\_review":{"schema\_version":"daily-aar-action-review-v1","edition\_date":"2026-12-01","mode":"DAILY\_EVIDENCE\_LED\_TRIAGE","next\_cumulative\_review":"2026-12-01","cumulative\_review\_due\_today":true,"finding\_count":3,"open\_production\_blockers":0,"findings":\[{"id":"PROTECTED\_GATE\_FAILURES","priority":"P1","owner":"Compiler / Recovery","observation":"2 failed protected publication gates were recorded (2 unclassified causes).","action":"Read original failed job logs, record real causes and move the relevant existing validation before the next readiness signal; do not replay the released edition.","timing":"NEXT\_GENUINE\_CYCLE","kind":"RECURRENCE\_PREVENTION"},{"id":"PREMIUM\_IMAGE\_REWORK","priority":"P1","owner":"Images","observation":"7 rejected image candidates preceded the verified six-image release.","action":"Inspect saved rejection evidence and apply source-specific geometry, causal-arrow and label corrections before the next native generation.","timing":"NEXT\_GENUINE\_CYCLE","kind":"EFFICIENCY\_LESSON"},{"id":"SCHEDULER\_ORIGIN\_UNPROVEN","priority":"P2","owner":"Compiler / Recovery","observation":"Publication success does not independently attest the originating scheduler.","action":"Capture real first-party scheduler and execution evidence if available; do not convert unknown provenance into a failure or a success.","timing":"NEXT\_GENUINE\_CYCLE","kind":"EVIDENCE\_GAP"}\],"limitations":\["This report records findings and next actions; it does not execute corrections.","Existing owners must fix safe same-cycle faults immediately, without waiting for the cumulative review date.","A released edition remains immutable; lessons apply prospectively to the next genuine cycle.","Missing observations are not zero; no causality, autonomous recovery or effectiveness is inferred."\]},"change\_review\_counts":{"pending":6,"overdue":11,"reviewed":46},"interpretation":"Observed prior bound30searches and6linked items:4articles0videos2podcasts. Linkage is association, not causal quality benefit. Current edition downstream outcomes pending."},"change\_evaluations":\[{"change\_id":"NOV15-02","result":"met","decision":"keep","reviewed\_edition":"2026-12-01","reason":"PriorDecember1 collector verifies exact consumed report and30real searches with6selected links; currentDecember2consumption remains pending.","evidence\_refs":\["https://github.com/gttome/Daily-AI-Brief-Compiler/blob/deda78a9bc9344a09ef08af1bb46853507fd834e/daily/2026-11-30/combined.json","https://github.com/gttome/Daily-AI-Brief-Compiler/blob/deda78a9bc9344a09ef08af1bb46853507fd834e/daily/2026-11-30/improvement-metrics.json"\]},{"change\_id":"NOV20-01","result":"met","decision":"keep","reviewed\_edition":"2026-12-01","reason":"Prior canonical30search observations and4article2podcast selected mappings observed. Zero video mapping and no causal quality benefit established.","evidence\_refs":\["https://github.com/gttome/Daily-AI-Brief-Compiler/blob/deda78a9bc9344a09ef08af1bb46853507fd834e/daily/2026-11-30/combined.json","https://github.com/gttome/Daily-AI-Brief-Compiler/blob/deda78a9bc9344a09ef08af1bb46853507fd834e/daily/2026-11-30/improvement-metrics.json"\]},{"change\_id":"NOV20-03","result":"inconclusive","decision":"keep","reviewed\_edition":"2026-12-01","reason":"Runtime declaration retained; scheduler origin, independent host, actual billing and account usage remain unknown.","evidence\_refs":\["https://github.com/gttome/Daily-AI-Brief-Compiler/blob/deda78a9bc9344a09ef08af1bb46853507fd834e/daily/2026-11-30/combined.json","https://github.com/gttome/Daily-AI-Brief-Compiler/blob/deda78a9bc9344a09ef08af1bb46853507fd834e/daily/2026-11-30/improvement-metrics.json"\]},{"change\_id":"NOV20-05","result":"inconclusive","decision":"keep","reviewed\_edition":"2026-12-01","reason":"42metadata records include practical, technical, interview and creative programs, but zero full-program review; no improved final media yield established.","evidence\_refs":\["https://github.com/gttome/Daily-AI-Brief-Compiler/blob/deda78a9bc9344a09ef08af1bb46853507fd834e/daily/2026-11-30/combined.json","https://github.com/gttome/Daily-AI-Brief-Compiler/blob/deda78a9bc9344a09ef08af1bb46853507fd834e/daily/2026-11-30/improvement-metrics.json"\]},{"change\_id":"N29-06","result":"not\_met","decision":"revise","reviewed\_edition":"2026-12-01","reason":"Bounded original watch/publisher attempts still did not yield complete original programs or transcripts. Revise discovery approach without lowering quality gates.","evidence\_refs":\["https://github.com/gttome/Daily-AI-Brief-Compiler/blob/deda78a9bc9344a09ef08af1bb46853507fd834e/daily/2026-11-30/combined.json","https://github.com/gttome/Daily-AI-Brief-Compiler/blob/deda78a9bc9344a09ef08af1bb46853507fd834e/daily/2026-11-30/improvement-metrics.json"\]},{"change\_id":"N29-14","result":"inconclusive","decision":"keep","reviewed\_edition":"2026-12-01","reason":"Cumulative7edition source/image and5editionTop10linkage samples contain missing original-depth observations and changed definitions; implementation is not efficacy.","evidence\_refs":\["https://github.com/gttome/Daily-AI-Brief-Compiler/blob/deda78a9bc9344a09ef08af1bb46853507fd834e/daily/2026-11-30/combined.json","https://github.com/gttome/Daily-AI-Brief-Compiler/blob/deda78a9bc9344a09ef08af1bb46853507fd834e/daily/2026-11-30/improvement-metrics.json"\]}\],"next\_improvement":"Seek freely accessible complete original transcripts/programs from underused publishers. Existing Compiler independently reconciles current30searches and final selections.","limitations":\["42metadata vs45prior is sample change, not quality trend.","0complete transcripts today vs1edited thirdparty transcript prior; no original-program improvement proven.","Nine singlefamily events remain dependent on one audience family.","Usage, host, scheduler origin and current downstream outcomes unknown."\]}.
 
-**Current reconciled conclusion:** PENDING\_OR\_INCOMPLETE; outcome baseline FROZEN\_AFTER\_VERIFIED\_PUBLICATION; candidate review ledger NOT\_RECORDED.
+**Current reconciled conclusion:** OBSERVED; outcome baseline FROZEN\_AFTER\_VERIFIED\_PUBLICATION; candidate review ledger NOT\_RECORDED.
 
 **Historical producer observations (not current status):** The following snapshot preserves what the producer reported at the time. Its pending statuses and candidate-quality claims are not independently reconciled conclusions. Use the current tables above for publication-bound measurements; an absent candidate review ledger remains unknown.
 
@@ -517,9 +522,10 @@ No current-edition postpublication incident register was available; this is **NO
 | Original image AAR | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-02/reviews/after-action.md) |
 | Observed editorial index retries | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-02/shadow-runs/2026-12-02/editorial/source-item-retries.json) |
 | Published player playback receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-02/shadow-runs/2026-12-02/compiler/postpublish-video-playback.json) |
-| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/056115a3848150d9d33f72e60572e6c25b0db71d/signals/ai-topic-top10/2026-12-01.json) |
-| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/056115a3848150d9d33f72e60572e6c25b0db71d/signals/ai-topic-top10/2026-12-01.aar.json) |
+| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/425c19ed131e879ce6e39188121af5da65ff65b4/signals/ai-topic-top10/2026-12-01.json) |
+| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/425c19ed131e879ce6e39188121af5da65ff65b4/signals/ai-topic-top10/2026-12-01.aar.json) |
 | Compiler Top 10 input snapshot | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-02/shadow-runs/2026-12-02/editorial/trend-input.json) |
+| Top 10 article/video/podcast search coverage | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-02/shadow-runs/2026-12-02/editorial/trend-search-coverage.json) |
 
 **Image workflow:** [Workflow evidence](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/46882424078).
 
@@ -646,14 +652,14 @@ Pending: 6; overdue: 11; reviewed: 46. Implemented controls await measured resul
 | 2026-11-29 | 42/182 (23%) | 2 | 16 | 1 | Not recorded |
 | 2026-11-30 | 36/182 (20%) | 1 | 12 | 0 | 7 |
 | 2026-12-01 | 36/182 (20%) | 1 | 13 | 2 | 6 |
-| 2026-12-02 | 15/182 (8%) | 0 | 12 | 1 | Not recorded |
+| 2026-12-02 | 15/182 (8%) | 0 | 12 | 1 | 0 |
 
 | Measure | Recorded editions | Window median |
 |---|---:|---:|
 | coverage percent | 7 | 23 |
 | first pass accepted | 7 | 1 |
 | image attempts | 7 | 13 |
-| top10 linked items | 5 | 3 |
+| top10 linked items | 6 | 2 |
 | publication failures | 7 | 1 |
 
 Recorded source-set identities are comparable in this window.

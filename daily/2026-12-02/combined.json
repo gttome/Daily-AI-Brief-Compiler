@@ -1283,35 +1283,59 @@
         "Usefulness, hype, source authority and attention remain separate. No exact composite score."
       ]
     },
-    "source_commit": "056115a3848150d9d33f72e60572e6c25b0db71d",
+    "source_commit": "425c19ed131e879ce6e39188121af5da65ff65b4",
     "source_blob_sha": "3e94c2b0682f8beb925e635d7d1d4ca4101a86e1",
     "report_sha256": "43b39d79d9c58025beb8bf1f7c0ddede3fe445d45178e5b215be2fccc2b71485",
     "consumed_source_commit": "b8a228fa6e21b35b20227fb44078003eed36bc03",
     "consumed_commit_independently_verified": true,
     "handoff_status": "RECEIVED_SNAPSHOT_BOUND",
-    "search_status": "NOT_OBSERVED",
+    "search_status": "RECEIPTS_OBSERVED",
     "search_counts": {
       "article": {
-        "recorded": 0,
-        "attempted": 0,
+        "recorded": 10,
+        "attempted": 10,
         "not_attempted": 0
       },
       "video": {
-        "recorded": 0,
-        "attempted": 0,
+        "recorded": 10,
+        "attempted": 10,
         "not_attempted": 0
       },
       "podcast": {
-        "recorded": 0,
-        "attempted": 0,
+        "recorded": 10,
+        "attempted": 10,
         "not_attempted": 0
       }
     },
-    "receipt_diagnostics": null,
+    "receipt_diagnostics": {
+      "raw_search_rows": 30,
+      "raw_distinct_topic_format_pairs": 30,
+      "noncanonical_outcomes": [],
+      "raw_selected_mapping_rows": 2,
+      "noncanonical_mapping_rows": 0,
+      "interpretation": "Unverified producer rows are retained for diagnosis only; they do not count as schema-valid searches or bundle-verified selections."
+    },
     "search_identity_policy": "EXACT_CONSUMED_TOPIC_AND_FORMAT_QUERY",
-    "selection_mapping_status": "NONE_RECORDED",
-    "selection_mappings_reported": 0,
-    "selected_mappings": [],
+    "selection_mapping_status": "MATCHES_EDITION_BUNDLE",
+    "selection_mappings_reported": 2,
+    "selected_mappings": [
+      {
+        "topic_id": "cellgemma-open-biological-model-dec01",
+        "format": "article",
+        "item_id": "dec03-t1-cellgemma",
+        "candidate_id": "cellgemma-open-biological-model-dec01-article-1",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+        "reason": "Original project article and report supplied the selected held-out evaluation evidence."
+      },
+      {
+        "topic_id": "futurepedia-eight-artifact-types-nov30",
+        "format": "article",
+        "item_id": "dec03-a2-claude-artifacts",
+        "candidate_id": "futurepedia-eight-artifact-types-nov30-article-1",
+        "url": "https://frontiermodels.cc/video/these-8-new-features-completely-change-how-you-use-claude/",
+        "reason": "The exact independent walkthrough supplied the selected applied artifact workflow."
+      }
+    ],
     "end_to_end_ready": false,
     "started_at": "2026-12-02T23:04:31Z",
     "finished_at": "2026-12-02T23:19:14Z",
@@ -1747,7 +1771,6 @@
     ],
     "defects": [],
     "limitations": [
-      "No per-topic article/video/podcast search receipt was observed.",
       "The report labels its research partial.",
       "Research partial:44unique metadata-screened videos across24channels, zero full programs, complete transcripts or direct YouTube counter checks.",
       "Ten supported discovery topics do not establish the ten globally most popular topics. Entries are unranked within evidence bands.",
@@ -1762,72 +1785,112 @@
       {
         "topic_id": "cellgemma-open-biological-model-dec01",
         "name": "CellGemma for predicting drug responses",
-        "searched_formats": [],
-        "verified_selected_count": null,
-        "status": "NOT_EVIDENCED"
+        "searched_formats": [
+          "article",
+          "video",
+          "podcast"
+        ],
+        "verified_selected_count": 1,
+        "status": "SELECTED"
       },
       {
         "topic_id": "dwarkesh-public-model-before-rsi-dec02",
         "name": "Should labs release internal models before using them to build successors?",
-        "searched_formats": [],
-        "verified_selected_count": null,
-        "status": "NOT_EVIDENCED"
+        "searched_formats": [
+          "article",
+          "video",
+          "podcast"
+        ],
+        "verified_selected_count": 0,
+        "status": "SEARCHED_NOT_SELECTED"
       },
       {
         "topic_id": "coyle-ontology-guardrails-program-nov29",
         "name": "Domain-rule checks around agent tools",
-        "searched_formats": [],
-        "verified_selected_count": null,
-        "status": "NOT_EVIDENCED"
+        "searched_formats": [
+          "article",
+          "video",
+          "podcast"
+        ],
+        "verified_selected_count": 0,
+        "status": "SEARCHED_NOT_SELECTED"
       },
       {
         "topic_id": "codex-cloud-browser-desktop-nov30",
         "name": "Browser and desktop tools in Codex Cloud",
-        "searched_formats": [],
-        "verified_selected_count": null,
-        "status": "NOT_EVIDENCED"
+        "searched_formats": [
+          "article",
+          "video",
+          "podcast"
+        ],
+        "verified_selected_count": 0,
+        "status": "SEARCHED_NOT_SELECTED"
       },
       {
         "topic_id": "futurepedia-eight-artifact-types-nov30",
         "name": "Eight Claude artifact workflows in one demonstration",
-        "searched_formats": [],
-        "verified_selected_count": null,
-        "status": "NOT_EVIDENCED"
+        "searched_formats": [
+          "article",
+          "video",
+          "podcast"
+        ],
+        "verified_selected_count": 1,
+        "status": "SELECTED"
       },
       {
         "topic_id": "anthropic-rust-verification-nov25",
         "name": "Verifying an AI-assisted Rust migration",
-        "searched_formats": [],
-        "verified_selected_count": null,
-        "status": "NOT_EVIDENCED"
+        "searched_formats": [
+          "article",
+          "video",
+          "podcast"
+        ],
+        "verified_selected_count": 0,
+        "status": "SEARCHED_NOT_SELECTED"
       },
       {
         "topic_id": "tao-hardfork-big-math-interview-nov27",
         "name": "Tao on AI answers versus mathematical understanding",
-        "searched_formats": [],
-        "verified_selected_count": null,
-        "status": "NOT_EVIDENCED"
+        "searched_formats": [
+          "article",
+          "video",
+          "podcast"
+        ],
+        "verified_selected_count": 0,
+        "status": "SEARCHED_NOT_SELECTED"
       },
       {
         "topic_id": "paul-graham-startups-ai-shift-clip-dec01",
         "name": "Paul Graham’s startup advice during the AI shift",
-        "searched_formats": [],
-        "verified_selected_count": null,
-        "status": "NOT_EVIDENCED"
+        "searched_formats": [
+          "article",
+          "video",
+          "podcast"
+        ],
+        "verified_selected_count": 0,
+        "status": "SEARCHED_NOT_SELECTED"
       },
       {
         "topic_id": "latent-space-gemini4-posttraining-interview-dec01",
         "name": "How Gemini 4 is trained for real engineering work",
-        "searched_formats": [],
-        "verified_selected_count": null,
-        "status": "NOT_EVIDENCED"
+        "searched_formats": [
+          "article",
+          "video",
+          "podcast"
+        ],
+        "verified_selected_count": 0,
+        "status": "SEARCHED_NOT_SELECTED"
       },
       {
         "topic_id": "deepmind-quantum-agents-lean-nov23",
         "name": "Renewed attention to formally verified quantum algorithms",
-        "searched_formats": [],
-        "verified_selected_count": null,
-        "status": "NOT_EVIDENCED"
+        "searched_formats": [
+          "article",
+          "video",
+          "podcast"
+        ],
+        "verified_selected_count": 0,
+        "status": "SEARCHED_NOT_SELECTED"
       }
     ],
     "ranking_status": null,
@@ -1875,7 +1938,7 @@
       },
       "previous_cycle": "2026-12-01",
       "previous_report_sha256": "a5a2b646506312e255f42c269156669eecbaf491bcbf4e4839c364012599f8bc",
-      "previous_aar_sha256": "f909661da9ffd94a2403635fa06abab0812eab525ce55359bed6d8ce006abd6f",
+      "previous_aar_sha256": "536c90dacc4b123d0f5a5d553e0248972e1d8286577b811fad24073dbdc98cf4",
       "input_delta_from_previous": {
         "topic_count": 0,
         "validation_resource_count": null,
@@ -1892,28 +1955,28 @@
         "added": [],
         "removed": []
       },
-      "outcome_metrics_status": "PENDING_OR_INCOMPLETE",
+      "outcome_metrics_status": "OBSERVED",
       "outcome_metrics": {
         "expected_topic_format_pairs": 30,
-        "attempted_topic_format_pairs": null,
-        "explicitly_unattempted_pairs": null,
-        "discovered_candidate_count": null,
-        "searched_source_host_count": null,
-        "selected_article_count": null,
-        "selected_video_count": null,
-        "selected_podcast_count": null
+        "attempted_topic_format_pairs": 30,
+        "explicitly_unattempted_pairs": 0,
+        "discovered_candidate_count": 60,
+        "searched_source_host_count": 14,
+        "selected_article_count": 2,
+        "selected_video_count": 0,
+        "selected_podcast_count": 0
       },
       "outcome_baseline_status": "FROZEN_AFTER_VERIFIED_PUBLICATION",
       "outcome_baseline_sha256": "c17bf2b7b954838b40b9a8ea71ac49ebd1c7a87a802ba5909c2d5ae4b2cdc4bc",
       "outcome_delta_from_baseline": {
         "expected_topic_format_pairs": 0,
-        "attempted_topic_format_pairs": null,
-        "explicitly_unattempted_pairs": null,
-        "discovered_candidate_count": null,
-        "searched_source_host_count": null,
-        "selected_article_count": null,
-        "selected_video_count": null,
-        "selected_podcast_count": null
+        "attempted_topic_format_pairs": 0,
+        "explicitly_unattempted_pairs": 0,
+        "discovered_candidate_count": 20,
+        "searched_source_host_count": -2,
+        "selected_article_count": -1,
+        "selected_video_count": 0,
+        "selected_podcast_count": -1
       },
       "outcome_delta_from_previous": {
         "expected_topic_format_pairs": null,
@@ -2095,8 +2158,13 @@
           "No downstream result or improvement efficacy established."
         ]
       },
-      "reported_impact_observations": null,
-      "reported_impact_status": "NOT_RECORDED",
+      "reported_impact_observations": {
+        "timing": {
+          "selection_locked_at": "2026-12-03T02:02:16.879Z"
+        },
+        "interpretation": "Search coverage records observed discovery and mapping only; it does not prove production impact."
+      },
+      "reported_impact_status": "HISTORICAL_PRODUCER_SNAPSHOT_NOT_CURRENT_STATUS",
       "reported_impact_interpretation": "Preserved producer claims from the original observation time. Pending statuses may be superseded by current reconciled metrics; candidate-quality claims require the separate validated review ledger.",
       "next_improvement": "Prioritize complete free original publisher transcripts and stronger event-matched attention before increasing metadata. Compiler separately records canonical searches and final candidate-bound mappings.",
       "interpretation": "Counts show coverage and observed association, not audience popularity, source independence, candidate quality or causal uplift. Compare source/method changes before interpreting deltas. Unknown values are not zero. Publication, reader corrections, runtime and image outcomes retain their separate AAR evidence."
@@ -2195,15 +2263,19 @@
     },
     {
       "title": "Top 10 ranked topic report",
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/056115a3848150d9d33f72e60572e6c25b0db71d/signals/ai-topic-top10/2026-12-02.json"
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/425c19ed131e879ce6e39188121af5da65ff65b4/signals/ai-topic-top10/2026-12-02.json"
     },
     {
       "title": "Top 10 run after-action receipt",
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/056115a3848150d9d33f72e60572e6c25b0db71d/signals/ai-topic-top10/2026-12-02.aar.json"
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/425c19ed131e879ce6e39188121af5da65ff65b4/signals/ai-topic-top10/2026-12-02.aar.json"
     },
     {
       "title": "Compiler Top 10 input snapshot",
       "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-03/shadow-runs/2026-12-03/editorial/trend-input.json"
+    },
+    {
+      "title": "Top 10 article/video/podcast search coverage",
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-03/shadow-runs/2026-12-03/editorial/trend-search-coverage.json"
     }
   ],
   "charts": {
@@ -2285,8 +2357,26 @@
         "id": "top10-selection",
         "title": "Top 10 links to published items",
         "description": "Unique published items by format, not the number of topic mappings.",
-        "status": "NOT_RECORDED",
-        "rows": null,
+        "status": "OBSERVED",
+        "rows": [
+          {
+            "label": "Articles",
+            "linked": 2,
+            "other": 4
+          },
+          {
+            "label": "Videos",
+            "linked": 0,
+            "other": 2
+          },
+          {
+            "label": "Podcasts",
+            "linked": 0,
+            "other": 2
+          }
+        ],
+        "linked_items": 2,
+        "total_items": 10,
         "note": "No selection quota. Topic linkage does not establish better quality, popularity or causal improvement."
       }
     ],
@@ -2673,7 +2763,7 @@
   "status_dimensions": {
     "publication": "VERIFIED",
     "images": "RELEASED_AND_24_CONTEXTS_VERIFIED",
-    "top10": "NOT_OBSERVED",
+    "top10": "RECEIPTS_OBSERVED",
     "system": "PARTIAL",
     "autonomy": "UNPROVEN",
     "runtime_policy": "DECLARED_RESTRICTED_EDITORIAL_RUNTIME",
@@ -2746,7 +2836,7 @@
         "coverage_denominator": 182,
         "first_pass_accepted": 0,
         "image_attempts": 12,
-        "top10_linked_items": null,
+        "top10_linked_items": 0,
         "publication_failures": 1
       },
       {
@@ -2756,7 +2846,7 @@
         "coverage_denominator": 182,
         "first_pass_accepted": 0,
         "image_attempts": 14,
-        "top10_linked_items": null,
+        "top10_linked_items": 2,
         "publication_failures": 0
       }
     ],
@@ -2774,8 +2864,8 @@
         "median": 13
       },
       "top10_linked_items": {
-        "recorded_editions": 4,
-        "median": 3.5
+        "recorded_editions": 6,
+        "median": 1.5
       },
       "publication_failures": {
         "recorded_editions": 7,

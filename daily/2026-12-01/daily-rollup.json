@@ -2,7 +2,7 @@
   "schema_version": "daily-compiler-rollup-v1",
   "cycle_date": "2026-12-01",
   "edition_date": "2026-12-02",
-  "evidence_digest": "151be2a5bced11ca9c058c0b2c6c1bd3d17359045ee383f8aa2e2b0586975590",
+  "evidence_digest": "393ed7bd569ebd5043bec2f07b7b40127edb5c7424e22c626320f5339141e69d",
   "compiler": {
     "execution": "START_OBSERVED",
     "result": "SUCCESS",
@@ -322,31 +322,38 @@
       "notes": "45tracker metadata observations deduplicated to42videos. AUA dates not independently verified as original publication; curation dates separate. Metadata screening is not full review. November10pilot not applicable."
     },
     "ranking_basis": "YouTube-led named-event clustering using attributed creator breadth, snapshot reach, freshness and independent event-matched community attention. No exact score, pooling unlike formats, velocity or usefulness/popularity conflation.",
-    "source_commit": "056115a3848150d9d33f72e60572e6c25b0db71d",
+    "source_commit": "425c19ed131e879ce6e39188121af5da65ff65b4",
     "source_blob_sha": "335e9fae2467949bba21ea2361dc4e48b457dbdd",
     "report_sha256": "a5a2b646506312e255f42c269156669eecbaf491bcbf4e4839c364012599f8bc",
     "consumed_source_commit": "ddb8f25a309117b029fb124bdd35564d82a06839",
     "consumed_commit_independently_verified": true,
     "handoff_status": "RECEIVED_SNAPSHOT_BOUND",
-    "search_status": "NOT_OBSERVED",
+    "search_status": "RECEIPTS_OBSERVED",
     "search_counts": {
       "article": {
-        "recorded": 0,
-        "attempted": 0,
+        "recorded": 10,
+        "attempted": 10,
         "not_attempted": 0
       },
       "video": {
-        "recorded": 0,
-        "attempted": 0,
+        "recorded": 10,
+        "attempted": 10,
         "not_attempted": 0
       },
       "podcast": {
-        "recorded": 0,
-        "attempted": 0,
+        "recorded": 10,
+        "attempted": 10,
         "not_attempted": 0
       }
     },
-    "receipt_diagnostics": null,
+    "receipt_diagnostics": {
+      "raw_search_rows": 30,
+      "raw_distinct_topic_format_pairs": 30,
+      "noncanonical_outcomes": [],
+      "raw_selected_mapping_rows": 0,
+      "noncanonical_mapping_rows": 0,
+      "interpretation": "Unverified producer rows are retained for diagnosis only; they do not count as schema-valid searches or bundle-verified selections."
+    },
     "search_identity_policy": "EXACT_CONSUMED_TOPIC_AND_FORMAT_QUERY",
     "selection_mapping_status": "NONE_RECORDED",
     "selection_mappings_reported": 0,
@@ -399,7 +406,6 @@
     ],
     "defects": [],
     "limitations": [
-      "No per-topic article/video/podcast search receipt was observed.",
       "The report labels its research partial.",
       "Incomplete research: zero full videos/complete transcripts/direct YouTube counters. Ten supported leads do not make the run complete.",
       "WITL current counters checkedDecember1at06:59Eastern; AIRoundup clockunknown. Original publication is not measurement time.",
@@ -413,72 +419,112 @@
       {
         "topic_id": "anthropic-frontier-delay-nov30",
         "name": "Anthropic postpones frontier pretraining",
-        "searched_formats": [],
-        "verified_selected_count": null,
-        "status": "NOT_EVIDENCED"
+        "searched_formats": [
+          "article",
+          "video",
+          "podcast"
+        ],
+        "verified_selected_count": 0,
+        "status": "SEARCHED_NOT_SELECTED"
       },
       {
         "topic_id": "coyle-ontology-guardrails-program-nov29",
         "name": "Ontology checks around agent tools",
-        "searched_formats": [],
-        "verified_selected_count": null,
-        "status": "NOT_EVIDENCED"
+        "searched_formats": [
+          "article",
+          "video",
+          "podcast"
+        ],
+        "verified_selected_count": 0,
+        "status": "SEARCHED_NOT_SELECTED"
       },
       {
         "topic_id": "haru4b-sam-local-voice-walkthrough-nov28",
         "name": "HARU-4B local full-duplex voice",
-        "searched_formats": [],
-        "verified_selected_count": null,
-        "status": "NOT_EVIDENCED"
+        "searched_formats": [
+          "article",
+          "video",
+          "podcast"
+        ],
+        "verified_selected_count": 0,
+        "status": "SEARCHED_NOT_SELECTED"
       },
       {
         "topic_id": "greg-inboxzero-open-source-business-nov30",
         "name": "Open-source AI business models",
-        "searched_formats": [],
-        "verified_selected_count": null,
-        "status": "NOT_EVIDENCED"
+        "searched_formats": [
+          "article",
+          "video",
+          "podcast"
+        ],
+        "verified_selected_count": 0,
+        "status": "SEARCHED_NOT_SELECTED"
       },
       {
         "topic_id": "mistral-clipstral-release-nov30",
         "name": "Mistral Clipstral multimodal retrieval",
-        "searched_formats": [],
-        "verified_selected_count": null,
-        "status": "NOT_EVIDENCED"
+        "searched_formats": [
+          "article",
+          "video",
+          "podcast"
+        ],
+        "verified_selected_count": 0,
+        "status": "SEARCHED_NOT_SELECTED"
       },
       {
         "topic_id": "james-pixverse-codex-ad-demo-nov30",
         "name": "PixVerse ads with Codex Skills",
-        "searched_formats": [],
-        "verified_selected_count": null,
-        "status": "NOT_EVIDENCED"
+        "searched_formats": [
+          "article",
+          "video",
+          "podcast"
+        ],
+        "verified_selected_count": 0,
+        "status": "SEARCHED_NOT_SELECTED"
       },
       {
         "topic_id": "anthropic-rust-verification-nov25",
         "name": "Verifying an AI-assisted Rust migration",
-        "searched_formats": [],
-        "verified_selected_count": null,
-        "status": "NOT_EVIDENCED"
+        "searched_formats": [
+          "article",
+          "video",
+          "podcast"
+        ],
+        "verified_selected_count": 0,
+        "status": "SEARCHED_NOT_SELECTED"
       },
       {
         "topic_id": "tholfsen-copilot-nine-features-nov30",
         "name": "Nine Copilot workflow features",
-        "searched_formats": [],
-        "verified_selected_count": null,
-        "status": "NOT_EVIDENCED"
+        "searched_formats": [
+          "article",
+          "video",
+          "podcast"
+        ],
+        "verified_selected_count": 0,
+        "status": "SEARCHED_NOT_SELECTED"
       },
       {
         "topic_id": "tristen-claude-installed-artifact-nov29",
         "name": "Claude installed artifact apps",
-        "searched_formats": [],
-        "verified_selected_count": null,
-        "status": "NOT_EVIDENCED"
+        "searched_formats": [
+          "article",
+          "video",
+          "podcast"
+        ],
+        "verified_selected_count": 0,
+        "status": "SEARCHED_NOT_SELECTED"
       },
       {
         "topic_id": "nate-jones-surprising-output-evaluation-nov29",
         "name": "Testing surprising AI answers",
-        "searched_formats": [],
-        "verified_selected_count": null,
-        "status": "NOT_EVIDENCED"
+        "searched_formats": [
+          "article",
+          "video",
+          "podcast"
+        ],
+        "verified_selected_count": 0,
+        "status": "SEARCHED_NOT_SELECTED"
       }
     ],
     "ranking_status": null,
@@ -526,7 +572,7 @@
       },
       "previous_cycle": "2026-11-30",
       "previous_report_sha256": "c88aa9949bdc9f75f2914253ff0fa90933c799ca5cd891285a7563e1fd6915e2",
-      "previous_aar_sha256": "1110451e618a0e32ee4d74498299249f7684c28fb08be0d1f690b46906d230aa",
+      "previous_aar_sha256": "e178614246f7a5f1668f71455c0bd6d51621d5f78e6a090321996a4ac65e8cfc",
       "input_delta_from_previous": {
         "topic_count": 0,
         "validation_resource_count": null,
@@ -543,38 +589,38 @@
         "added": [],
         "removed": []
       },
-      "outcome_metrics_status": "PENDING_OR_INCOMPLETE",
+      "outcome_metrics_status": "OBSERVED",
       "outcome_metrics": {
         "expected_topic_format_pairs": 30,
-        "attempted_topic_format_pairs": null,
-        "explicitly_unattempted_pairs": null,
-        "discovered_candidate_count": null,
-        "searched_source_host_count": null,
-        "selected_article_count": null,
-        "selected_video_count": null,
-        "selected_podcast_count": null
+        "attempted_topic_format_pairs": 30,
+        "explicitly_unattempted_pairs": 0,
+        "discovered_candidate_count": 22,
+        "searched_source_host_count": 20,
+        "selected_article_count": 0,
+        "selected_video_count": 0,
+        "selected_podcast_count": 0
       },
       "outcome_baseline_status": "FROZEN_AFTER_VERIFIED_PUBLICATION",
       "outcome_baseline_sha256": "c17bf2b7b954838b40b9a8ea71ac49ebd1c7a87a802ba5909c2d5ae4b2cdc4bc",
       "outcome_delta_from_baseline": {
         "expected_topic_format_pairs": 0,
-        "attempted_topic_format_pairs": null,
-        "explicitly_unattempted_pairs": null,
-        "discovered_candidate_count": null,
-        "searched_source_host_count": null,
-        "selected_article_count": null,
-        "selected_video_count": null,
-        "selected_podcast_count": null
+        "attempted_topic_format_pairs": 0,
+        "explicitly_unattempted_pairs": 0,
+        "discovered_candidate_count": -18,
+        "searched_source_host_count": 4,
+        "selected_article_count": -3,
+        "selected_video_count": 0,
+        "selected_podcast_count": -1
       },
       "outcome_delta_from_previous": {
         "expected_topic_format_pairs": 0,
-        "attempted_topic_format_pairs": null,
-        "explicitly_unattempted_pairs": null,
-        "discovered_candidate_count": null,
-        "searched_source_host_count": null,
-        "selected_article_count": null,
-        "selected_video_count": null,
-        "selected_podcast_count": null
+        "attempted_topic_format_pairs": 0,
+        "explicitly_unattempted_pairs": 0,
+        "discovered_candidate_count": -1,
+        "searched_source_host_count": 8,
+        "selected_article_count": -4,
+        "selected_video_count": 0,
+        "selected_podcast_count": -2
       },
       "candidate_review_depth": {
         "status": "NOT_RECORDED",
@@ -981,8 +1027,8 @@
     "top10-baseline": "bcb0e6514cc428837f729b3590505394e8051610aa9cf8eaa8cd9544bcba2a37",
     "top10-outcome-baseline": "c17bf2b7b954838b40b9a8ea71ac49ebd1c7a87a802ba5909c2d5ae4b2cdc4bc",
     "top10-previous-report": "c88aa9949bdc9f75f2914253ff0fa90933c799ca5cd891285a7563e1fd6915e2",
-    "top10-previous-aar": "1110451e618a0e32ee4d74498299249f7684c28fb08be0d1f690b46906d230aa",
-    "trend-consumed-source": "4a6fe56749c0564d2319ab511218b0c467bdd4ee484cc5c83c94674fa4a2a5c3",
+    "top10-previous-aar": "e178614246f7a5f1668f71455c0bd6d51621d5f78e6a090321996a4ac65e8cfc",
+    "trend-consumed-source": "1a77d99712591d10e484b75548e60e9efd9350079dc832a1a60cf98e93efadeb",
     "trend-consumed-report": "a5a2b646506312e255f42c269156669eecbaf491bcbf4e4839c364012599f8bc",
     "compiler-state": "c6f957413bbfa6dbafc6d2f742876f925b4099aa56e6425a93d6350dae8d7e9d",
     "compile-receipt": "5f9c614c6b74d187ae14adcd825c9ad85e10a9cc909df95470fef938ad6c55fb",
@@ -1003,8 +1049,9 @@
     "postpublish-video-playback": "1132e54c980f26f00b69e93b36a51b930b874b6abbd218289630a5e6949562dc",
     "top10-report": "a5a2b646506312e255f42c269156669eecbaf491bcbf4e4839c364012599f8bc",
     "top10-after-action": "42df80b8f7fabdcbdbb0634f5175a480954c224bf443b1beb3832cbf0db4297c",
-    "top10-report-source": "1bff357959baedf57cfe94913a7ebed7430e056a790131df1f9822db881e8824",
-    "trend-input": "351b4be672a45b7dbe77674cee414bda66940c9df336572a6256da8e899d610a"
+    "top10-report-source": "3cbc0abedf19f528289194493088466beef9bbfd865979f07ca1425cdc1ed3f3",
+    "trend-input": "351b4be672a45b7dbe77674cee414bda66940c9df336572a6256da8e899d610a",
+    "trend-search-coverage": "27dc4f61f4f5a5115f943fdd3e496558d64ad4f2996628485e38e902a3bee4ab"
   },
   "oct28_source_readiness": null
 }
