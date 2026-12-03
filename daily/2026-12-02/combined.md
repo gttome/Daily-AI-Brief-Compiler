@@ -284,14 +284,14 @@ A search receipt and a verified selection are separate evidence. No causal influ
 
 | Outcome measure | Current | Change from frozen outcome | Change from prior cycle |
 |---|---:|---:|---:|
-| expected topic format pairs | 30 | 0 | Not reported |
-| attempted topic format pairs | 30 | 0 | Not reported |
-| explicitly unattempted pairs | 0 | 0 | Not reported |
-| discovered candidate count | 60 | 20 | Not reported |
-| searched source host count | 14 | -2 | Not reported |
-| selected article count | 2 | -1 | Not reported |
-| selected video count | 0 | 0 | Not reported |
-| selected podcast count | 0 | -1 | Not reported |
+| expected topic format pairs | 30 | 0 | 0 |
+| attempted topic format pairs | 30 | 0 | 0 |
+| explicitly unattempted pairs | 0 | 0 | 0 |
+| discovered candidate count | 60 | 20 | 38 |
+| searched source host count | 14 | -2 | -6 |
+| selected article count | 2 | -1 | 2 |
+| selected video count | 0 | 0 | 0 |
+| selected podcast count | 0 | -1 | 0 |
 
 **Source changes:** {"added":\[\],"removed":\[\]}.
 
@@ -524,8 +524,8 @@ No current-edition postpublication incident register was available; this is **NO
 | Observed editorial index retries | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-03/shadow-runs/2026-12-03/editorial/source-item-retries.json) |
 | Scientific paper selection review | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-03/shadow-runs/2026-12-03/editorial/scientific-paper-coverage.json) |
 | Published player playback receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-03/shadow-runs/2026-12-03/compiler/postpublish-video-playback.json) |
-| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/425c19ed131e879ce6e39188121af5da65ff65b4/signals/ai-topic-top10/2026-12-02.json) |
-| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/425c19ed131e879ce6e39188121af5da65ff65b4/signals/ai-topic-top10/2026-12-02.aar.json) |
+| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/9cfaab506b743a1bf20d736e5efbe0daa2b36eed/signals/ai-topic-top10/2026-12-02.json) |
+| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/9cfaab506b743a1bf20d736e5efbe0daa2b36eed/signals/ai-topic-top10/2026-12-02.aar.json) |
 | Compiler Top 10 input snapshot | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-03/shadow-runs/2026-12-03/editorial/trend-input.json) |
 | Top 10 article/video/podcast search coverage | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-03/shadow-runs/2026-12-03/editorial/trend-search-coverage.json) |
 

@@ -110,14 +110,14 @@ A search receipt and a verified selection are separate evidence. No causal influ
 
 | Outcome measure | Current | Change from frozen outcome | Change from prior cycle |
 |---|---:|---:|---:|
-| expected topic format pairs | 30 | 0 | Not reported |
-| attempted topic format pairs | 30 | 0 | Not reported |
-| explicitly unattempted pairs | 0 | 0 | Not reported |
-| discovered candidate count | 60 | 20 | Not reported |
-| searched source host count | 14 | -2 | Not reported |
-| selected article count | 2 | -1 | Not reported |
-| selected video count | 0 | 0 | Not reported |
-| selected podcast count | 0 | -1 | Not reported |
+| expected topic format pairs | 30 | 0 | 0 |
+| attempted topic format pairs | 30 | 0 | 0 |
+| explicitly unattempted pairs | 0 | 0 | 0 |
+| discovered candidate count | 60 | 20 | 38 |
+| searched source host count | 14 | -2 | -6 |
+| selected article count | 2 | -1 | 2 |
+| selected video count | 0 | 0 | 0 |
+| selected podcast count | 0 | -1 | 0 |
 
 **Source changes:** {"added":\[\],"removed":\[\]}.
 
