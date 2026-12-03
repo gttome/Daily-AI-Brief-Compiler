@@ -1,5 +1,9 @@
 # Current Daily Brief task contract
 
+## December 3 owner-approved AAR follow-through
+
+Read [DEC03_APPROVED_AAR_IMPLEMENTATION.md](../DEC03_APPROVED_AAR_IMPLEMENTATION.md) before each next genuine role stage. Apply all 22 relevant actions through existing owners and receipts, prioritizing the first five. Evaluate the 17 overdue register items from actual evidence; do not duplicate implemented controls or reopen released editions. PR #454 already corrected the receipt filename mismatch. Preserve all existing gates and distinguish implementation from observed effectiveness.
+
 ## December 1 owner-approved AAR actions
 
 Read [DEC01_APPROVED_AAR_IMPLEMENTATION.md](../DEC01_APPROVED_AAR_IMPLEMENTATION.md) before the next eligible role stage and apply all relevant actions from its complete sixteen-action list. Use existing canonical receipts and validators; preserve accepted artwork, original history, ownership and protected gates. Record implementation separately from actual production outcomes.
