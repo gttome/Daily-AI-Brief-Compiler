@@ -1,0 +1,841 @@
+{
+  "schema_version": "daily-aar-improvement-observations-v1",
+  "edition_date": "2026-12-03",
+  "cycle_date": "2026-12-02",
+  "evidence_hashes": {
+    "compile-receipt.json": "eb87d20e26acca76a3a6bb12eae5de7497844075ed2e02854853929b5245c473",
+    "compiler-state.json": "de02e046294e1bf3646adeb32b1a8110d9529ecc98d8fafe2e9cd0560f0959ae",
+    "edition-bundle.json": "80f7dc1c776fe2d325f2f4874329b6e33187965192c2651799691840ba7a2e61",
+    "image-after-action.json": "d608ba944cf68ca1c73a8f978776cd411456703429f68251928a5acebe732f6f",
+    "image-job.json": "7059dc8c717458925b3c1bed51d661d60bad967a9bde1c5eb8dbae0b10023b9e",
+    "image-manifest.json": "518255083b07b988e5559b287b8429fe0252bc1be97ea85e1c4aa28e29845056",
+    "image-recurring-assignment.json": "41b9e8222f876f80571002e83e1839aaeef6c800dc657d01ab5b70087e12c23a",
+    "image-timing.json": "d13c6256bc9f14137823a4c27b5e119d12da0ca61cec9f8c1f003f07a7e9ac87",
+    "image-worker-state.json": "517330f044e4bc60e1c629b1bd442204ab757f8fa7877cf9a9483550c6ea72e9",
+    "postpublish-integrity.json": "04c16fbc732020a81e494ef1c1be4b68ee522cd5fb0de00bd4b42a5916e1ad6d",
+    "postpublish-video-playback.json": "afdabc00eeff698951b56bae19079fbebb7680412db7708eb8c41ccbd3edfa4c",
+    "preseal-video-attempts.json": "ade08a72a53f56b46cc8ff72b86d8440cd7bb6fb8b2469ce14cd603c78586c33",
+    "publication-health.json": "fb71f2da574fe702f6860584ce0d639e1e2ddc918a4dd5f3442028fdc969a035",
+    "published-watchlist.json": "fe40c8e7ff3849aed2d71876ab4a92d675917d8e6f6d9c24e2aada14a77489a2",
+    "scientific-paper-coverage.json": "0f254342de99aab896efb00a40026ad8824a4c95cc8927d5cd306125898f2fc4",
+    "source-item-census.json": "ba02da6bea431aec53416769a57a199cc7672c5a7930185c9c5459f9200bc752",
+    "source-item-retries.json": "32b9383584fcc0870ee6cc58ec04fdcdeb6010c493b3f095049b68d1b75b9665",
+    "top10-after-action.json": "0a17e359a9efabd70b0fa2a66da3b7ec167acb328fbf354dd982a69933e67b03",
+    "top10-baseline.json": "bcb0e6514cc428837f729b3590505394e8051610aa9cf8eaa8cd9544bcba2a37",
+    "top10-outcome-baseline.json": "c17bf2b7b954838b40b9a8ea71ac49ebd1c7a87a802ba5909c2d5ae4b2cdc4bc",
+    "top10-previous-aar.json": "d2b948e61d903d279421025d9f9b2a858fe5eb3e7c00ccd46dcd5667b348b593",
+    "top10-previous-report.json": "a5a2b646506312e255f42c269156669eecbaf491bcbf4e4839c364012599f8bc",
+    "top10-report-source.json": "d6babae3deb9fc2ff12d7b1986868144dc94626d449f80ade21218f73eefad95",
+    "top10-report.json": "43b39d79d9c58025beb8bf1f7c0ddede3fe445d45178e5b215be2fccc2b71485",
+    "trend-consumed-report.json": "43b39d79d9c58025beb8bf1f7c0ddede3fe445d45178e5b215be2fccc2b71485",
+    "trend-consumed-source.json": "af1570d216c3230e5716a102ba3fe1816609694598c354af2d66f9fbbcd5682a",
+    "trend-consumed-verification.json": "501d3a3cd8ce0ee086d7ef265452bf65ed04f9377913e3f37e92345fc5c2f240",
+    "trend-input.json": "839da5aef82460fdb8a22e9594c34b05a86ca11abd6c9023fc651ca144c4e79a",
+    "video-playback-failures.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  },
+  "production_state": {
+    "compiler": "VERIFIED",
+    "premium_images": "RELEASE_NOT_VERIFIED",
+    "top10_search": "NOT_OBSERVED",
+    "autonomy": "UNPROVEN"
+  },
+  "registry_sha256": "4898971b63308df4a8f9a4ae3cc405fc866302a731b985ce5c14c972b7947241",
+  "source_set_sha256": "6b8bd0184d19a52675e4ed48002eead3a33b62f695bdc2e82b30e28ca68ed3f7",
+  "eligible_resource_ids": [
+    "acl-anthology",
+    "anthropic",
+    "anthropic-news",
+    "article-databricks-ai-research",
+    "article-ibm-research-ai",
+    "article-nvidia-technical-ai",
+    "arxiv-cs-ai",
+    "arxiv-cs-cl",
+    "arxiv-cs-lg",
+    "berkeley-bair",
+    "deepseek-news",
+    "github-ai-agents",
+    "github-generative-ai",
+    "github-llm",
+    "github-trending",
+    "google-deepmind-blog",
+    "hacker-news-newest",
+    "hacker-news-show",
+    "hugging-face-daily-papers",
+    "hugging-face-datasets",
+    "hugging-face-models",
+    "hugging-face-spaces",
+    "iclr",
+    "icml",
+    "meta-ai-blog",
+    "mistral-news",
+    "mit-csail",
+    "neurips",
+    "openai-news",
+    "openreview",
+    "podcast-a16z-show",
+    "podcast-agora-briefing",
+    "podcast-ai-daily-brief",
+    "podcast-ai-for-humans",
+    "podcast-ai-future-work",
+    "podcast-ai-inside",
+    "podcast-artificial-intelligence-show",
+    "podcast-cognitive-revolution",
+    "podcast-data-exchange",
+    "podcast-everyday-ai",
+    "podcast-eye-on-ai",
+    "podcast-gradient-dissent",
+    "podcast-latent-space",
+    "podcast-no-priors",
+    "podcast-nvidia-ai",
+    "podcast-practical-ai",
+    "podcast-twiml",
+    "qwen-blog",
+    "reddit-localllama",
+    "reddit-machinelearning",
+    "specialized-discords",
+    "stanford-hai",
+    "the-batch",
+    "x-research-feeds",
+    "xai-news",
+    "youtube-anthropic",
+    "youtube-google-deepmind",
+    "youtube-openai",
+    "research-20261026-a01",
+    "research-20261026-a03",
+    "research-20261026-a04",
+    "research-20261026-a05",
+    "research-20261026-a06",
+    "research-20261026-a07",
+    "research-20261026-a08",
+    "research-20261026-a09",
+    "research-20261026-a10",
+    "research-20261026-a11",
+    "research-20261026-a12",
+    "research-20261026-a13",
+    "research-20261026-a14",
+    "research-20261026-v01",
+    "research-20261026-v02",
+    "research-20261026-v03",
+    "research-20261026-v04",
+    "research-20261026-v05",
+    "research-20261026-v06",
+    "research-20261026-v07",
+    "research-20261026-p01",
+    "research-20261026-p02",
+    "research-20261026-p03",
+    "research-20261026-p04",
+    "research-20261026-p05",
+    "research-20261026-p06",
+    "research-20261026-p07",
+    "deep-20261026-a01-google-research",
+    "deep-20261026-a02-microsoft-ai",
+    "deep-20261026-a03-nvidia-news",
+    "deep-20261026-p01-lex",
+    "deep-20261026-p02-data-skeptic",
+    "deep-20261026-v01-two-minute-papers",
+    "directory-935fbe5ba89ff5f91fc8c69b",
+    "directory-411bf5f837e28f35220736eb",
+    "directory-fd36049347d409f38c9f9a67",
+    "directory-3ccc18a956cae0b1e24b5968",
+    "directory-242c2a2fc81a43d41f199129",
+    "directory-30c771704ce20d310317aee8",
+    "directory-9ad7c274f2d56274bcd5ddcc",
+    "directory-581aeefb9198185f59bfc7df",
+    "directory-6e0e32e58ba2e488ad8c4c61",
+    "directory-3c29ebc2d9cbcc9f11312e28",
+    "directory-6fc2c16051b6c5876b5c143e",
+    "directory-cc8c40e66ad241091baabb53",
+    "directory-c511698feee38a8793924c12",
+    "directory-dbb55a0c7c63ce90174a69ac",
+    "directory-bb4f514f62ba0e0a08d6af6b",
+    "directory-e645db24d69ee7a0f21d8767",
+    "directory-85ee8e554a07476bacde4af4",
+    "directory-8b0eaafedc559312fb655fc6",
+    "directory-6bb864602986d830dee61c52",
+    "directory-207b781e953be997d6f84c93",
+    "directory-22bfce3172fd5a67ebfcdde4",
+    "directory-9daf9da90f479955fe3e7700",
+    "directory-c6b8a33e7fa162cc41136fa5",
+    "directory-dbdbb37cd61bd05d3daa5975",
+    "directory-c15ce5b4a9c1e9e23b12e5c5",
+    "directory-d7d6951e0913cca8d43e64dc",
+    "directory-86ca1c8904dd91903440c2a9",
+    "directory-8ff038a44faf8336fd28b74b",
+    "directory-a74f303f4b0c39344c1314cf",
+    "directory-9c0885bdb370f69c9262b88c",
+    "directory-9d99ff8f4466a1f65bfc4917",
+    "directory-64f0886a6793aa8858a4b62d",
+    "directory-055badde01b32d19771532e7",
+    "directory-a65ed82afa514bd8b255231d",
+    "directory-88944f584a55367d3844df62",
+    "directory-76ddf221aa9a485fd35e51d6",
+    "directory-8ec4fd458a38bc0447f4cded",
+    "directory-6ea6e283349c7b62ac1ced9d",
+    "directory-3c8435418a50bbe5096c415b",
+    "directory-f333686bf009f24fa95a8068",
+    "directory-a639b4426b7c8da8a060bd66",
+    "directory-e09ae3dc4358cf271491a3ac",
+    "directory-d6cf3f9fa167b8173a35228b",
+    "directory-ffef3b45859d4601fbc60c69",
+    "directory-8df3614a9972a25fc59475ed",
+    "directory-8f73fa03dd8761b82ed67771",
+    "directory-d4bdf42a0b23db56b0e5a7b1",
+    "directory-b51c54b09007109b0ed9dd27",
+    "directory-f771d4f56ad4dbaab6f21e0e",
+    "directory-985e561bc559a1cd2b93119f",
+    "directory-64b811560a52e317d4a76b1f",
+    "directory-5e90c3904ae9e6147f058897",
+    "directory-0be5c22bd2fbf2c24835cdf8",
+    "directory-2f92b46f1e169255a4c25763",
+    "directory-1c6f5db2559c3c226a112873",
+    "directory-b93e2368e85f0f95c066463e",
+    "directory-d5428d030dfff7d4639258e3",
+    "directory-79e16cd5beb5c662c4022a9f",
+    "directory-e7b100b6b999ac748e052327",
+    "directory-4c16d138c4a736e78a68127e",
+    "directory-ecf69ec2f036e803388f40ca",
+    "directory-db682c52794328eb69ebc377",
+    "directory-8263ca4c9f560c8d9c4df0de",
+    "directory-970506fbc577e6091a33c64d",
+    "directory-4852e367f74118ff2dc1eec9",
+    "directory-3834a0112c0e3a754320b557",
+    "directory-e2f33b502b264e51983a338a",
+    "directory-9f7087ce2c030a4b9da58499",
+    "directory-5c5d3d02a420135949164552",
+    "directory-48665d874f6008894d0d9385",
+    "directory-f8085f0f6e72cfbdfde3a0f8",
+    "directory-d1527db7c06b4e83370b7546",
+    "directory-06aa5423549ae7ab03534d6d",
+    "directory-b73c74c7240ac52cda5485c4",
+    "directory-7f3807ea3e16f9a7ad5c1e52",
+    "directory-54d90ff964a74ff98851ae11",
+    "directory-d8bbfa9efb621702f6eb9672",
+    "directory-89818f9d7e6b4cd85a2537d5",
+    "directory-0dffb60aadd4ba31b5c090dc",
+    "directory-c831ea242dd43dc46401a87a",
+    "directory-d2316acd033bdfbce6d25fa2",
+    "directory-3d9b47e80ca1f30e4b17fff2",
+    "universe-20261026-every-ai-editorial",
+    "video-20261120-computerphile",
+    "video-20261120-3blue1brown",
+    "video-20261120-statquest",
+    "video-20261120-ai-coffee-break",
+    "video-20261120-mit-csail-video",
+    "video-20261120-mit-embodied-intelligence",
+    "video-20261120-pytorch-foundation",
+    "video-20261120-full-stack-deep-learning"
+  ],
+  "invalid_evidence": [],
+  "metrics": {
+    "coverage_percent": 6,
+    "coverage_numerator": 11,
+    "coverage_denominator": 182,
+    "first_pass_accepted": null,
+    "image_attempts": null,
+    "top10_linked_items": null,
+    "publication_failures": 0
+  },
+  "failures": [],
+  "recovery": {
+    "status": "NOT_RECORDED",
+    "rows": []
+  },
+  "inspections": [
+    {
+      "resource_id": "arxiv-cs-ai",
+      "reviewed_at": "2026-12-03T01:27:08Z",
+      "edition_date": "2026-12-03"
+    },
+    {
+      "resource_id": "deep-20261026-a01-google-research",
+      "reviewed_at": "2026-12-03T01:27:08Z",
+      "edition_date": "2026-12-03"
+    },
+    {
+      "resource_id": "directory-1c6f5db2559c3c226a112873",
+      "reviewed_at": "2026-12-03T01:27:08Z",
+      "edition_date": "2026-12-03"
+    },
+    {
+      "resource_id": "directory-411bf5f837e28f35220736eb",
+      "reviewed_at": "2026-12-03T01:27:08Z",
+      "edition_date": "2026-12-03"
+    },
+    {
+      "resource_id": "directory-581aeefb9198185f59bfc7df",
+      "reviewed_at": "2026-12-03T01:27:08Z",
+      "edition_date": "2026-12-03"
+    },
+    {
+      "resource_id": "directory-d5428d030dfff7d4639258e3",
+      "reviewed_at": "2026-12-03T01:27:08Z",
+      "edition_date": "2026-12-03"
+    },
+    {
+      "resource_id": "google-deepmind-blog",
+      "reviewed_at": "2026-12-03T01:27:08Z",
+      "edition_date": "2026-12-03"
+    },
+    {
+      "resource_id": "mistral-news",
+      "reviewed_at": "2026-12-03T01:27:08Z",
+      "edition_date": "2026-12-03"
+    },
+    {
+      "resource_id": "research-20261026-p07",
+      "reviewed_at": "2026-12-03T01:27:08Z",
+      "edition_date": "2026-12-03"
+    },
+    {
+      "resource_id": "research-20261026-v04",
+      "reviewed_at": "2026-12-03T01:27:08Z",
+      "edition_date": "2026-12-03"
+    },
+    {
+      "resource_id": "video-20261120-3blue1brown",
+      "reviewed_at": "2026-12-03T01:27:08Z",
+      "edition_date": "2026-12-03"
+    }
+  ],
+  "source_reviews": null,
+  "source_review_missing_resource_ids": null,
+  "image_rejections": null,
+  "resilience": {
+    "status": "RECORDED",
+    "reviewed_topics": 10,
+    "weakened_topics": 10,
+    "topics": [
+      {
+        "topic_id": "cellgemma-open-biological-model-dec01",
+        "status": "RECORDED_EDITORIAL_ASSESSMENT",
+        "attention_band": "broader",
+        "publisher_families": 2,
+        "weakened": true,
+        "removals": [
+          {
+            "family_id": "google-deepmind",
+            "remaining_evidence_urls": [
+              "https://news.ycombinator.com/item?id=50726701"
+            ],
+            "attention_band": "limited",
+            "reason": "Removal leaves a separately attributed event-matched audience observation, but eliminates the cross-venue breadth supporting the broader band."
+          },
+          {
+            "family_id": "hacker-news-community",
+            "remaining_evidence_urls": [
+              "https://www.youtube.com/watch?v=OMJP67YRNXc"
+            ],
+            "attention_band": "limited",
+            "reason": "Removal leaves a separately attributed event-matched audience observation, but eliminates the cross-venue breadth supporting the broader band."
+          }
+        ],
+        "reviewed_at": "2026-12-02T23:16:30Z"
+      },
+      {
+        "topic_id": "dwarkesh-public-model-before-rsi-dec02",
+        "status": "RECORDED_EDITORIAL_ASSESSMENT",
+        "attention_band": "limited",
+        "publisher_families": 1,
+        "weakened": true,
+        "removals": [
+          {
+            "family_id": "hacker-news-community",
+            "remaining_evidence_urls": [],
+            "attention_band": "insufficient",
+            "reason": "No qualifying event-matched attention remains after removing this family. Claim documents and repeated tracker pages cannot replace an audience observation."
+          }
+        ],
+        "reviewed_at": "2026-12-02T23:16:30Z"
+      },
+      {
+        "topic_id": "coyle-ontology-guardrails-program-nov29",
+        "status": "RECORDED_EDITORIAL_ASSESSMENT",
+        "attention_band": "limited",
+        "publisher_families": 1,
+        "weakened": true,
+        "removals": [
+          {
+            "family_id": "ai-engineer",
+            "remaining_evidence_urls": [],
+            "attention_band": "insufficient",
+            "reason": "No qualifying event-matched attention remains after removing this family. Claim documents and repeated tracker pages cannot replace an audience observation."
+          }
+        ],
+        "reviewed_at": "2026-12-02T23:16:30Z"
+      },
+      {
+        "topic_id": "codex-cloud-browser-desktop-nov30",
+        "status": "RECORDED_EDITORIAL_ASSESSMENT",
+        "attention_band": "limited",
+        "publisher_families": 1,
+        "weakened": true,
+        "removals": [
+          {
+            "family_id": "openai",
+            "remaining_evidence_urls": [],
+            "attention_band": "insufficient",
+            "reason": "No qualifying event-matched attention remains after removing this family. Claim documents and repeated tracker pages cannot replace an audience observation."
+          }
+        ],
+        "reviewed_at": "2026-12-02T23:16:30Z"
+      },
+      {
+        "topic_id": "futurepedia-eight-artifact-types-nov30",
+        "status": "RECORDED_EDITORIAL_ASSESSMENT",
+        "attention_band": "limited",
+        "publisher_families": 1,
+        "weakened": true,
+        "removals": [
+          {
+            "family_id": "futurepedia",
+            "remaining_evidence_urls": [],
+            "attention_band": "insufficient",
+            "reason": "No qualifying event-matched attention remains after removing this family. Claim documents and repeated tracker pages cannot replace an audience observation."
+          }
+        ],
+        "reviewed_at": "2026-12-02T23:16:30Z"
+      },
+      {
+        "topic_id": "anthropic-rust-verification-nov25",
+        "status": "RECORDED_EDITORIAL_ASSESSMENT",
+        "attention_band": "limited",
+        "publisher_families": 1,
+        "weakened": true,
+        "removals": [
+          {
+            "family_id": "cole-medin",
+            "remaining_evidence_urls": [],
+            "attention_band": "insufficient",
+            "reason": "No qualifying event-matched attention remains after removing this family. Claim documents and repeated tracker pages cannot replace an audience observation."
+          }
+        ],
+        "reviewed_at": "2026-12-02T23:16:30Z"
+      },
+      {
+        "topic_id": "tao-hardfork-big-math-interview-nov27",
+        "status": "RECORDED_EDITORIAL_ASSESSMENT",
+        "attention_band": "limited",
+        "publisher_families": 1,
+        "weakened": true,
+        "removals": [
+          {
+            "family_id": "new-york-times",
+            "remaining_evidence_urls": [],
+            "attention_band": "insufficient",
+            "reason": "No qualifying event-matched attention remains after removing this family. Claim documents and repeated tracker pages cannot replace an audience observation."
+          }
+        ],
+        "reviewed_at": "2026-12-02T23:16:30Z"
+      },
+      {
+        "topic_id": "paul-graham-startups-ai-shift-clip-dec01",
+        "status": "RECORDED_EDITORIAL_ASSESSMENT",
+        "attention_band": "limited",
+        "publisher_families": 1,
+        "weakened": true,
+        "removals": [
+          {
+            "family_id": "y-combinator",
+            "remaining_evidence_urls": [],
+            "attention_band": "insufficient",
+            "reason": "No qualifying event-matched attention remains after removing this family. Claim documents and repeated tracker pages cannot replace an audience observation."
+          }
+        ],
+        "reviewed_at": "2026-12-02T23:16:30Z"
+      },
+      {
+        "topic_id": "latent-space-gemini4-posttraining-interview-dec01",
+        "status": "RECORDED_EDITORIAL_ASSESSMENT",
+        "attention_band": "limited",
+        "publisher_families": 1,
+        "weakened": true,
+        "removals": [
+          {
+            "family_id": "ai-engineer-latent-space",
+            "remaining_evidence_urls": [],
+            "attention_band": "insufficient",
+            "reason": "No qualifying event-matched attention remains after removing this family. Claim documents and repeated tracker pages cannot replace an audience observation."
+          }
+        ],
+        "reviewed_at": "2026-12-02T23:16:30Z"
+      },
+      {
+        "topic_id": "deepmind-quantum-agents-lean-nov23",
+        "status": "RECORDED_EDITORIAL_ASSESSMENT",
+        "attention_band": "limited",
+        "publisher_families": 1,
+        "weakened": true,
+        "removals": [
+          {
+            "family_id": "hacker-news-community",
+            "remaining_evidence_urls": [],
+            "attention_band": "insufficient",
+            "reason": "No qualifying event-matched attention remains after removing this family. Claim documents and repeated tracker pages cannot replace an audience observation."
+          }
+        ],
+        "reviewed_at": "2026-12-02T23:16:30Z"
+      }
+    ],
+    "interpretation": "A documented editorial sensitivity check, not a popularity score or proof of publisher independence."
+  },
+  "change_evaluations": [
+    {
+      "change_id": "NOV15-02",
+      "reviewed_edition": "2026-12-03",
+      "decision": "keep",
+      "result": "inconclusive",
+      "reason": "Prior report and consumed snapshot are independently bound, but current prior-cycle canonical searches and selected mappings are absent. Current producer readback is separate from later Compiler consumption.",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/0c0b252d3393db2359c4e8b7496504061e17bbc4/daily/2026-12-01/combined.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/0c0b252d3393db2359c4e8b7496504061e17bbc4/daily/2026-12-01/improvement-metrics.json"
+      ]
+    },
+    {
+      "change_id": "NOV20-01",
+      "reviewed_edition": "2026-12-03",
+      "decision": "keep",
+      "result": "inconclusive",
+      "reason": "The prior cycle has no observed canonical search ledger. Ten identities and thirty query slots today prepare the handoff but cannot certify actual downstream searches or selection impact.",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/0c0b252d3393db2359c4e8b7496504061e17bbc4/daily/2026-12-01/combined.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/0c0b252d3393db2359c4e8b7496504061e17bbc4/daily/2026-12-01/improvement-metrics.json"
+      ]
+    },
+    {
+      "change_id": "NOV03-04",
+      "reviewed_edition": "2026-12-03",
+      "decision": "revise",
+      "result": "not_met",
+      "reason": "No complete original program or transcript was accessible in this genuine run despite original watch and bounded publisher attempts. Preserve incomplete depth and seek free original transcripts next cycle.",
+      "evidence_refs": [
+        "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/",
+        "https://www.anthropic.com/research/migrating-api-to-rust"
+      ]
+    },
+    {
+      "change_id": "AAR-10",
+      "reviewed_edition": "2026-12-03",
+      "decision": "keep",
+      "result": "met",
+      "reason": "All ten current events have explicit publisher-family partitions and genuine removal assessments. Nine depend on a single family; this verifies bookkeeping and disclosure, not editorial quality.",
+      "evidence_refs": [
+        "https://deepmind.google/models/gemma/cellgemma/",
+        "https://news.ycombinator.com/item?id=50726701"
+      ]
+    },
+    {
+      "change_id": "NOV20-03",
+      "reviewed_edition": "2026-12-03",
+      "decision": "keep",
+      "result": "inconclusive",
+      "reason": "Actual connected research and shell capabilities are observed. Independent scheduler origin, actual billing and account usage remain unproved and are not inferred from a successful handoff.",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/0c0b252d3393db2359c4e8b7496504061e17bbc4/daily/2026-12-01/combined.json"
+      ]
+    },
+    {
+      "change_id": "NOV20-06",
+      "reviewed_edition": "2026-12-03",
+      "decision": "revise",
+      "result": "not_met",
+      "reason": "All six first candidates required correction and fourteen calls were needed. Connector destination and allowlist failures persisted despite preflight; retain full QA and strengthen actual object-port wording.",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/d016e8f509e3ee7a35e5c4b76e4786815d4152ba/external-image-packages/2026-12-03/reviews/six-up-contact-sheet.png",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/55dd826dab70fbcfd8567051462064449ac37522/external-image-packages/2026-12-02/reviews/after-action.json"
+      ]
+    },
+    {
+      "change_id": "N29-14",
+      "reviewed_edition": "2026-12-03",
+      "decision": "keep",
+      "result": "inconclusive",
+      "reason": "This set has six visible layouts and five observed rendering families, but owner aesthetic feedback and final live outcome remain unobserved at this package checkpoint. One internal review is not sustained efficacy.",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/d016e8f509e3ee7a35e5c4b76e4786815d4152ba/external-image-packages/2026-12-03/reviews/six-up-contact-sheet.png"
+      ]
+    }
+  ],
+  "video_publisher_families": {
+    "status": "VERIFIED",
+    "families": [
+      "publisher-host:media.ccc.de",
+      "publisher-host:developer.apple.com"
+    ],
+    "original_programs": 2,
+    "source_urls": [
+      "https://media.ccc.de/v/kik-v01-23-resisting-surveillance-ai-causing-chaos-via-community-engagement",
+      "https://developer.apple.com/videos/play/wwdc2026/310/"
+    ],
+    "evidence": "validated_original_publisher_identity_in_selected_edition_bundle"
+  },
+  "video_discovery": {
+    "status": "RECORDED",
+    "registered": 37,
+    "attempted": 37,
+    "candidate_sources": 0,
+    "candidate_yield_percent": 0,
+    "interpretation": "Candidate-bearing discovery routes; not proof of original-program playback or editorial qualification."
+  },
+  "owner_prompt_evidence": {
+    "status": "NOT_RECORDED",
+    "required": null
+  },
+  "image_editorial_quality": {
+    "status": "RECORDED",
+    "reviewed_stories": 6,
+    "nearest_prior_comparisons": 6,
+    "reviewed_at": "2026-12-03T03:59:52.480272+00:00",
+    "reviewer": "Executing image worker",
+    "reference_editions": [
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02"
+    ],
+    "owner_feedback": "UNKNOWN",
+    "owner_feedback_evidence": null,
+    "set_observation": "Actual color and grayscale thumbnails show six different mass arrangements, five observed mark-making families and no look-alike pair across fifteen comparisons. The speech render is observed horizontal-strip rather than its planned continuous-scene; the workflow render is observed line-diagram rather than planned ink-map. Owner aesthetic acceptance remains UNKNOWN.",
+    "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/d016e8f509e3ee7a35e5c4b76e4786815d4152ba/external-image-packages/2026-12-03/reviews/six-up-contact-sheet.png",
+    "stories": [
+      {
+        "story_id": "dec03-t1-cellgemma",
+        "sha256": "a0a827137f99a6ff6674c4c112b23aa4567a54224c22f07319378eec725adefd",
+        "fullsize_pixels_inspected": true,
+        "mobile_320_pixels_inspected": true,
+        "detail_observation": "A large lavender cell section carries baseline gene ribbons at left and explicitly labeled increased/decreased activity at lower centre. The single arrow touches a real response strand. Molecular context at upper right and a separate culture well teach prediction versus laboratory validation; the detached preclinical label limits interpretation.",
+        "text_architecture_observation": "direct-type: A large lavender cell section carries baseline gene ribbons at left and explicitly labeled increased/decreased activity at lower centre. The single arrow touches a real response strand. Molecular context at upper right and a separate culture well teach prediction versus laboratory validation; the detached preclinical label limits interpretation.",
+        "mobile_observation": "At 320px Baseline genes, Treatment context and the two activity directions remain identifiable. The separate well and Preclinical evidence caveat are visible; fine cell detail rewards the full-size viewer.",
+        "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/d016e8f509e3ee7a35e5c4b76e4786815d4152ba/external-image-packages/2026-12-03/images/dec03-t1-cellgemma.png",
+        "assessment": "inconclusive",
+        "supported_substages": [
+          {
+            "description": "Starting from a baseline cell state and a given intervention, CellGemma predicts treatment-specific shifts in gene activity.",
+            "support_claim_id": "claim-0"
+          },
+          {
+            "description": "Researchers tested prioritized drugs in thyroid cancer cell lines; this is laboratory proof of concept.",
+            "support_claim_id": "claim-1"
+          }
+        ],
+        "secondary_relationships": [
+          {
+            "description": "Researchers tested prioritized drugs in thyroid cancer cell lines; this is laboratory proof of concept.",
+            "support_claim_id": "claim-1"
+          },
+          {
+            "description": "Detached Preclinical evidence constrains interpretation of the depicted relationship.",
+            "support_claim_id": "claim-1"
+          }
+        ],
+        "nearest_prior": {
+          "edition_date": "2026-12-02",
+          "story_id": "dec02-t2-unlearning-stress",
+          "asset_sha256": "92e5220a552a94f0d90b9b1d4af4f83d77918e0cd20e239176db8fa29f60e8b0",
+          "asset_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/55dd826dab70fbcfd8567051462064449ac37522/external-image-packages/2026-12-02/images/dec02-t2-unlearning-stress.png",
+          "comparison_basis": "actual_saved_pixels",
+          "observed_difference": "The prior red shutter is also centrally dominant, but this image uses a soft biological cutaway and qualitative gene ribbons instead of an engineered recall aperture."
+        }
+      },
+      {
+        "story_id": "dec03-t2-watermark-keyrings",
+        "sha256": "05b4e09c1e3a5f3b77008a03240f3fc09c40b4547e16442853ee8b08376643c3",
+        "fullsize_pixels_inspected": true,
+        "mobile_320_pixels_inspected": true,
+        "detail_observation": "A selected keyring enters the sampler through one physical port. Named prior context, keyed noise and text-token ribbon expose internal statistical roles. The separate detector lens yields conservative p-value evidence. Stippled monochrome engraving and an ascending diagonal eye path differ from the watercolor cell.",
+        "text_architecture_observation": "badges-or-plaques: A selected keyring enters the sampler through one physical port. Named prior context, keyed noise and text-token ribbon expose internal statistical roles. The separate detector lens yields conservative p-value evidence. Stippled monochrome engraving and an ascending diagonal eye path differ from the watercolor cell.",
+        "mobile_observation": "At 320px the keyring-to-sampler path, detector and distribution-preservation wording remain recognizable. Prior context and keyed-noise terms are smaller secondary detail; use the full-size viewer for close reading.",
+        "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/d016e8f509e3ee7a35e5c4b76e4786815d4152ba/external-image-packages/2026-12-03/images/dec03-t2-watermark-keyrings.png",
+        "assessment": "inconclusive",
+        "supported_substages": [
+          {
+            "description": "A hidden keyring is sampled per request and keys route the token-level Gumbel-max randomness without reweighting the model law.",
+            "support_claim_id": "claim-0"
+          },
+          {
+            "description": "TextOrca returns conservative p-values; reported detection rates are vendor- and model-specific tests.",
+            "support_claim_id": "claim-1"
+          }
+        ],
+        "secondary_relationships": [
+          {
+            "description": "TextOrca returns conservative p-values; reported detection rates are vendor- and model-specific tests.",
+            "support_claim_id": "claim-1"
+          },
+          {
+            "description": "Detached Vendor tests constrains interpretation of the depicted relationship.",
+            "support_claim_id": "claim-1"
+          }
+        ],
+        "nearest_prior": {
+          "edition_date": "2026-12-02",
+          "story_id": "dec02-t2-unlearning-stress",
+          "asset_sha256": "92e5220a552a94f0d90b9b1d4af4f83d77918e0cd20e239176db8fa29f60e8b0",
+          "asset_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/55dd826dab70fbcfd8567051462064449ac37522/external-image-packages/2026-12-02/images/dec02-t2-unlearning-stress.png",
+          "comparison_basis": "actual_saved_pixels",
+          "observed_difference": "Both expose an internal mechanism, but the prior shutter is a horizontal red cutaway. This monochrome assembly rises diagonally through key selection, sampling and detection."
+        }
+      },
+      {
+        "story_id": "dec03-a1-voxtral-transcribe",
+        "sha256": "4417f8117b96027d57f8b75f654567a4f5d56951f664263ae840d453a1b0f3e0",
+        "fullsize_pixels_inspected": true,
+        "mobile_320_pixels_inspected": true,
+        "detail_observation": "Alternating navy and vermilion speech segments align with speaker-assigned transcript states, keyed explicitly as Speaker A and Speaker B. The vocabulary leader ends in a dot on the transcript. An earlier dotted pause continues into speech, while the final boundary is marked End of turn; only one arrow joins audio to an actual transcript block.",
+        "text_architecture_observation": "badges-or-plaques: Alternating navy and vermilion speech segments align with speaker-assigned transcript states, keyed explicitly as Speaker A and Speaker B. The vocabulary leader ends in a dot on the transcript. An earlier dotted pause continues into speech, while the final boundary is marked End of turn; only one arrow joins audio to an actual transcript block.",
+        "mobile_observation": "At 320px the speaker colors, explicit A/B key, audio-to-transcript arrow and final turn boundary remain distinct. The main labels are readable and the preceding pause is visibly separate from the final boundary.",
+        "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/d016e8f509e3ee7a35e5c4b76e4786815d4152ba/external-image-packages/2026-12-03/images/dec03-a1-voxtral-transcribe.png",
+        "assessment": "inconclusive",
+        "supported_substages": [
+          {
+            "description": "Diarization predictions associate speaker identifiers, start/end timestamps and transcription.",
+            "support_claim_id": "claim-0"
+          },
+          {
+            "description": "Context biasing accepts keyphrases or free-form context; realtime semantic VAD helps distinguish a hesitation from a finished turn.",
+            "support_claim_id": "claim-1"
+          }
+        ],
+        "secondary_relationships": [
+          {
+            "description": "Context biasing accepts keyphrases or free-form context; realtime semantic VAD helps distinguish a hesitation from a finished turn.",
+            "support_claim_id": "claim-1"
+          },
+          {
+            "description": "Detached Vendor benchmarks constrains interpretation of the depicted relationship.",
+            "support_claim_id": "claim-1"
+          }
+        ],
+        "nearest_prior": {
+          "edition_date": "2026-12-02",
+          "story_id": "dec02-a2-open-model-shift",
+          "asset_sha256": "6719001bc5c6103db91e6917874b40d34e7e8edd2e721bde623a56b751fd7afa",
+          "asset_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/55dd826dab70fbcfd8567051462064449ac37522/external-image-packages/2026-12-02/images/dec02-a2-open-model-shift.png",
+          "comparison_basis": "actual_saved_pixels",
+          "observed_difference": "The earlier orange attention sweep connects two observations with oversized type; this image uses parallel continuous audio/transcript tracks with speaker-state alignment and an end boundary."
+        }
+      },
+      {
+        "story_id": "dec03-a2-claude-artifacts",
+        "sha256": "ee7c5a190b4d53d2c76c34d7d503aef2a55aea9aa49a3ceeae597a63849ee729",
+        "fullsize_pixels_inspected": true,
+        "mobile_320_pixels_inspected": true,
+        "detail_observation": "An open black-and-ochre typographic tree branches from Conversation into eight named editable output forms. The single arrow meets the physical trunk below its heading. Distinct document, slide, grid, linked-shape and motion encodings are gathered by one shared Review before sharing bracket, with a detached availability limit.",
+        "text_architecture_observation": "typographic-hierarchy: An open black-and-ochre typographic tree branches from Conversation into eight named editable output forms. The single arrow meets the physical trunk below its heading. Distinct document, slide, grid, linked-shape and motion encodings are gathered by one shared Review before sharing bracket, with a detached availability limit.",
+        "mobile_observation": "At 320px Conversation, Editable outputs and Review before sharing establish the main relationship. The eight category labels and their different shapes remain individually identifiable; fine category details can use the full-size viewer.",
+        "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/d016e8f509e3ee7a35e5c4b76e4786815d4152ba/external-image-packages/2026-12-03/images/dec03-a2-claude-artifacts.png",
+        "assessment": "inconclusive",
+        "supported_substages": [
+          {
+            "description": "The assigned walkthrough covers eight types of standalone editable artifacts created beside the conversation.",
+            "support_claim_id": "claim-0"
+          },
+          {
+            "description": "Availability and sharing differ by plan; reviewing the output before sharing is the article’s editorial recommendation.",
+            "support_claim_id": "claim-1"
+          }
+        ],
+        "secondary_relationships": [
+          {
+            "description": "Availability and sharing differ by plan; reviewing the output before sharing is the article’s editorial recommendation.",
+            "support_claim_id": "claim-1"
+          },
+          {
+            "description": "Detached Availability varies constrains interpretation of the depicted relationship.",
+            "support_claim_id": "claim-1"
+          }
+        ],
+        "nearest_prior": {
+          "edition_date": "2026-12-02",
+          "story_id": "dec02-t1-family-reliability",
+          "asset_sha256": "bd4937f499d2b866949206992380d3c24fb5c93e34b1696b7cb22286005ff5e7",
+          "asset_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/55dd826dab70fbcfd8567051462064449ac37522/external-image-packages/2026-12-02/images/dec02-t1-family-reliability.png",
+          "comparison_basis": "actual_saved_pixels",
+          "observed_difference": "The earlier prompt-family fan uses physical sheets and a clasp beside one loose page. This open typographic tree has eight unframed branches and a shared editorial-review bracket."
+        }
+      },
+      {
+        "story_id": "dec03-e1-aws-ops-agent",
+        "sha256": "bef66bd1e03373006719899fd92dbbd0be0d4b484baa156b780fe4ce93366553",
+        "fullsize_pixels_inspected": true,
+        "mobile_320_pixels_inspected": true,
+        "detail_observation": "One connected green paper runbook presents support-case provenance, reusable skills and named access/logging/guardrail/cost readiness facets. The rollback leaf remains attached to the proposed fix. A physical approval boundary precedes the applied-change sheet; the single arrow starts and ends on their edges.",
+        "text_architecture_observation": "on-surface: One connected green paper runbook presents support-case provenance, reusable skills and named access/logging/guardrail/cost readiness facets. The rollback leaf remains attached to the proposed fix. A physical approval boundary precedes the applied-change sheet; the single arrow starts and ends on their edges.",
+        "mobile_observation": "At 320px the top skills/readiness section, proposed fix, rollback leaf and approval-before-change sequence remain distinct. Smaller readiness-facet words can be checked in the full-size image.",
+        "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/d016e8f509e3ee7a35e5c4b76e4786815d4152ba/external-image-packages/2026-12-03/images/dec03-e1-aws-ops-agent.png",
+        "assessment": "inconclusive",
+        "supported_substages": [
+          {
+            "description": "AI workload operations skills and runbooks are drawn from real support cases and check configuration, permissions, logging, quotas, guardrails and cost.",
+            "support_claim_id": "claim-0"
+          },
+          {
+            "description": "AWS describes proposing a fix with rollback steps, then applying it once the user approves.",
+            "support_claim_id": "claim-1"
+          }
+        ],
+        "secondary_relationships": [
+          {
+            "description": "AWS describes proposing a fix with rollback steps, then applying it once the user approves.",
+            "support_claim_id": "claim-1"
+          },
+          {
+            "description": "Detached Vendor report constrains interpretation of the depicted relationship.",
+            "support_claim_id": "claim-1"
+          }
+        ],
+        "nearest_prior": {
+          "edition_date": "2026-12-02",
+          "story_id": "dec02-a1-quick-docs",
+          "asset_sha256": "66c41e3ab626a4022cf76285bbe3de4acb03666090c9d11404b7d952dd8723c0",
+          "asset_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/55dd826dab70fbcfd8567051462064449ac37522/external-image-packages/2026-12-02/images/dec02-a1-quick-docs.png",
+          "comparison_basis": "actual_saved_pixels",
+          "observed_difference": "Both use paper, but the prior violet document is an oblique open folio with edit/history tabs. This green runbook descends vertically through readiness, proposed fix and a mandatory approval boundary."
+        }
+      },
+      {
+        "story_id": "dec03-e2-slack-review",
+        "sha256": "c390d94471daef20f3ced5e633f727c20919be1c21a9b856e0c264a70860b5c2",
+        "fullsize_pixels_inspected": true,
+        "mobile_320_pixels_inspected": true,
+        "detail_observation": "The large left draft contains an explicitly labeled cited passage matching the cyan source-passage inset through a source link. A cyan human-review boundary governs one arrow into the continuation sheet. Notes only and the dashed No transcript state form a separate, unconnected retention control; no simulated paragraph strokes remain.",
+        "text_architecture_observation": "direct-type: The large left draft contains an explicitly labeled cited passage matching the cyan source-passage inset through a source link. A cyan human-review boundary governs one arrow into the continuation sheet. Notes only and the dashed No transcript state form a separate, unconnected retention control; no simulated paragraph strokes remain.",
+        "mobile_observation": "At 320px the highlighted evidence match, review gate, continuation sheet and separate notes/no-transcript states remain recognizable. The smaller source-passage wording is available in the full-size viewer.",
+        "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/d016e8f509e3ee7a35e5c4b76e4786815d4152ba/external-image-packages/2026-12-03/images/dec03-e2-slack-review.png",
+        "assessment": "inconclusive",
+        "supported_substages": [
+          {
+            "description": "Workflow Builder can add human review for AI-generated content; source review and richer citations are described separately.",
+            "support_claim_id": "claim-0"
+          },
+          {
+            "description": "Admins can choose AI notes only with no transcript created or searchable; feature availability depends on workspace rollout and licensing.",
+            "support_claim_id": "claim-1"
+          }
+        ],
+        "secondary_relationships": [
+          {
+            "description": "Admins can choose AI notes only with no transcript created or searchable; feature availability depends on workspace rollout and licensing.",
+            "support_claim_id": "claim-1"
+          },
+          {
+            "description": "Detached Availability varies constrains interpretation of the depicted relationship.",
+            "support_claim_id": "claim-1"
+          }
+        ],
+        "nearest_prior": {
+          "edition_date": "2026-12-02",
+          "story_id": "dec02-e2-document-skill",
+          "asset_sha256": "1406f036ac0e58b5bcc3d7408c7719f9e57c6791254d1cd797da1d6613538299",
+          "asset_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/55dd826dab70fbcfd8567051462064449ac37522/external-image-packages/2026-12-02/images/dec02-e2-document-skill.png",
+          "comparison_basis": "actual_saved_pixels",
+          "observed_difference": "Both concern source evidence, but the prior image has a matched pair of small atlas pages and a magnifier. This image has one much larger draft, a cyan review boundary and an independent retention detail."
+        }
+      }
+    ],
+    "artistic_success_not_inferred": true,
+    "source_support_independently_verified": false
+  }
+}
