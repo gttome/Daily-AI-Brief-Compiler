@@ -1636,7 +1636,10 @@
       "Review sources",
       "Notes only",
       "No transcript",
-      "Availability varies"
+      "Availability varies",
+      "Cited passage",
+      "Source passage",
+      "Source link"
     ],
     "source_claim_map": [
       {
@@ -1736,10 +1739,10 @@
           "region": "Direct association with draft object: Review sources",
           "minimum_font_px": 28,
           "bounding_box_px": {
-            "x": 100,
-            "y": 405,
+            "x": 80,
+            "y": 365,
             "width": 350,
-            "height": 45
+            "height": 40
           }
         },
         {
@@ -1775,6 +1778,42 @@
             "x": 80,
             "y": 520,
             "width": 370,
+            "height": 40
+          }
+        },
+        {
+          "label": "Cited passage",
+          "region_id": "draft",
+          "region": "Exact source/citation relationship on Cited passage surface",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 110,
+            "y": 245,
+            "width": 300,
+            "height": 40
+          }
+        },
+        {
+          "label": "Source passage",
+          "region_id": "draft",
+          "region": "Exact source/citation relationship on Source passage surface",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 80,
+            "y": 420,
+            "width": 330,
+            "height": 40
+          }
+        },
+        {
+          "label": "Source link",
+          "region_id": "draft",
+          "region": "Exact source/citation relationship on Source link surface",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 450,
+            "y": 435,
+            "width": 230,
             "height": 40
           }
         }
@@ -1852,7 +1891,7 @@
             "bounding_box_px": {
               "x": 60,
               "y": 60,
-              "width": 405,
+              "width": 640,
               "height": 425
             }
           },
@@ -1910,10 +1949,10 @@
           "regions_match_composition": true,
           "labels_match_regions": true,
           "connectors_match_source": true,
-          "geometry_sha256": "8762355a937ef0f597f8e4364c81e1e84fe507133c5e1c0fd1de2e052fcdf1a6"
+          "geometry_sha256": "775e0afc2eeac50789939b7b7747d38a64fdfa700c7ece6832f30742af7ac5c2"
         }
       }
     },
-    "native_generation_prompt": "Create exactly ONE finished static factual educational editorial raster illustration. Wide 1200×630 aspect; pure white background. A large open ink outline of a draft occupies the left, with a consequential workflow path pausing at a cyan review boundary near centre. Only after that boundary does the continuation path reach a small right-side action object. Under the draft, a source-reference trace expands into a small asymmetric detail showing a citation tied to a source fragment; use solid content blocks, no fake sentences. At lower right a separate notes-only branch has one clear notes object beside an explicitly absent transcript outline, labeled No transcript. It has no causal connector to workflow approval. Meaningful components: AI draft, review boundary, held continuation path, reviewed continuation, action object, source fragment, citation tie, review focus, meeting-note object, retention choice, absent transcript, workspace availability caveat. Fine pen-and-ink topological marks with cyan accents; no framed insets, panel borders, checkmarks, ticks, people, avatars or sliders. Exactly one conditional arrow from review boundary to continuation object; all evidence ties are nondirectional. Source-supported thesis: Human review, source inspection and transcript retention are separate controls, rather than one automatic trust guarantee. Required exact text only: \"Draft content\", \"Human review\", \"Continue workflow\", \"Review sources\", \"Notes only\", \"No transcript\", \"Availability varies\". Typography dark, crisp, minimum 36px for first two labels and 28px for remaining labels in final 1200×630 pixels. Keep all foreground and full glyphs at least 60px inset, preferably 72px. No title banner, detached framed pictures, corner cards, backing mats or panel collage; open background around one integrated mechanism. No pseudo-writing, simulated document strokes, decorative checks, extra symbols or unlisted arrowheads. Render exactly ONE source-supported causal arrowhead from the named physical source object port to the named target object port described below, with no floating endpoints and no crossing any label rectangle. All other explanatory ties have no arrowhead. Caveat is detached with no causal tie. No people, body parts, avatars, humanoids, logos, photorealism, UI chrome, charts with invented values, control knobs or gears. Respect source caveats; no fabricated product capability.  PHYSICAL PORT PRECISION: the cyan human-review boundary has a solid bottom edge at its exit. The one conditional arrow begins on that edge and ends touching the solid near edge of the continuation-sheet object, clear of both Human review and Continue workflow lettering. These are conceptual workflow objects, never a person or approval tick. Do not draw any other arrowhead. Citation ties and notes-retention associations are thin nondirectional lines. Absence of a transcript is explicitly marked with No transcript, never a blank record promising missing information. Use direct ink typography, not rounded label boxes, plaques, banners, mats or framed panels. [FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"draft\",\"description\":\"Large left-side draft and citation trace\",\"bounding_box_px\":{\"x\":60,\"y\":60,\"width\":405,\"height\":425}},{\"id\":\"workflow\",\"description\":\"Review pause and right-side workflow continuation\",\"bounding_box_px\":{\"x\":465,\"y\":60,\"width\":675,\"height\":285}},{\"id\":\"retention\",\"description\":\"Separate notes-only and absent-transcript detail\",\"bounding_box_px\":{\"x\":700,\"y\":355,\"width\":440,\"height\":150}},{\"id\":\"scope\",\"description\":\"Detached workspace availability caveat\",\"bounding_box_px\":{\"x\":60,\"y\":510,\"width\":1080,\"height\":65}}],\"labels\":[{\"label\":\"Draft content\",\"region_id\":\"draft\",\"region\":\"Direct association with draft object: Draft content\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":80,\"y\":90,\"width\":320,\"height\":45}},{\"label\":\"Human review\",\"region_id\":\"workflow\",\"region\":\"Direct association with workflow object: Human review\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":470,\"y\":200,\"width\":350,\"height\":45}},{\"label\":\"Continue workflow\",\"region_id\":\"workflow\",\"region\":\"Direct association with workflow object: Continue workflow\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":790,\"y\":120,\"width\":340,\"height\":45}},{\"label\":\"Review sources\",\"region_id\":\"draft\",\"region\":\"Direct association with draft object: Review sources\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":100,\"y\":405,\"width\":350,\"height\":45}},{\"label\":\"Notes only\",\"region_id\":\"retention\",\"region\":\"Direct association with retention object: Notes only\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":750,\"y\":380,\"width\":300,\"height\":45}},{\"label\":\"No transcript\",\"region_id\":\"retention\",\"region\":\"Direct association with retention object: No transcript\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":750,\"y\":450,\"width\":330,\"height\":45}},{\"label\":\"Availability varies\",\"region_id\":\"scope\",\"region\":\"Direct association with scope object: Availability varies\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":80,\"y\":520,\"width\":370,\"height\":40}}],\"connector_anchors\":[{\"from\":\"Human review\",\"to\":\"Continue workflow\",\"support_claim_id\":\"claim-0\",\"from_region_id\":\"workflow\",\"to_region_id\":\"workflow\",\"origin_px\":{\"x\":700,\"y\":275},\"target_px\":{\"x\":950,\"y\":240}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
+    "native_generation_prompt": "Correct the supplied workflow-review illustration while preserving the cyan review boundary, large left draft, separate source inset and single correctly attached workflow arrow. Remove EVERY simulated paragraph line or writing stroke from ALL page surfaces. On the large draft put one cyan highlighted area bearing only the exact phrase Cited passage; on the source inset put one cyan highlighted area bearing only Source passage. Their shared accent and undirected citation tie explain evidence matching; no invented quotation, sentence, paragraph or digits. Replace the extra Citation label on the small link object with Source link. Remove the entire unapproved Review focus callout and its leader above Human review. Remove the line from the review gate down to Notes only: transcript-retention choice is an INDEPENDENT control, not caused by approval. Notes only and dashed No transcript stay paired in their own lower-right area, with no connection to the review path. All labels printed directly on the objects or open white margin, no additional plaque shells or panels. Keep the sole conditional arrow from the physical review-boundary edge to the physical continuation-sheet edge, clear of all letters; no other arrowheads. Allowed exact phrases only: Draft content / Human review / Continue workflow / Review sources / Notes only / No transcript / Availability varies / Cited passage / Source passage / Source link. Every phrase large, at least 36px nominal priority and 28px other text at final 1200x630; no fine-print labels. No people, logos, checks, invented controls, pseudo-writing, decorative strokes or unsupported promise. Keep exterior clearance at least 40px, target60px. [FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"draft\",\"description\":\"Large left-side draft and citation trace\",\"bounding_box_px\":{\"x\":60,\"y\":60,\"width\":640,\"height\":425}},{\"id\":\"workflow\",\"description\":\"Review pause and right-side workflow continuation\",\"bounding_box_px\":{\"x\":465,\"y\":60,\"width\":675,\"height\":285}},{\"id\":\"retention\",\"description\":\"Separate notes-only and absent-transcript detail\",\"bounding_box_px\":{\"x\":700,\"y\":355,\"width\":440,\"height\":150}},{\"id\":\"scope\",\"description\":\"Detached workspace availability caveat\",\"bounding_box_px\":{\"x\":60,\"y\":510,\"width\":1080,\"height\":65}}],\"labels\":[{\"label\":\"Draft content\",\"region_id\":\"draft\",\"region\":\"Direct association with draft object: Draft content\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":80,\"y\":90,\"width\":320,\"height\":45}},{\"label\":\"Human review\",\"region_id\":\"workflow\",\"region\":\"Direct association with workflow object: Human review\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":470,\"y\":200,\"width\":350,\"height\":45}},{\"label\":\"Continue workflow\",\"region_id\":\"workflow\",\"region\":\"Direct association with workflow object: Continue workflow\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":790,\"y\":120,\"width\":340,\"height\":45}},{\"label\":\"Review sources\",\"region_id\":\"draft\",\"region\":\"Direct association with draft object: Review sources\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":80,\"y\":365,\"width\":350,\"height\":40}},{\"label\":\"Notes only\",\"region_id\":\"retention\",\"region\":\"Direct association with retention object: Notes only\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":750,\"y\":380,\"width\":300,\"height\":45}},{\"label\":\"No transcript\",\"region_id\":\"retention\",\"region\":\"Direct association with retention object: No transcript\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":750,\"y\":450,\"width\":330,\"height\":45}},{\"label\":\"Availability varies\",\"region_id\":\"scope\",\"region\":\"Direct association with scope object: Availability varies\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":80,\"y\":520,\"width\":370,\"height\":40}},{\"label\":\"Cited passage\",\"region_id\":\"draft\",\"region\":\"Exact source/citation relationship on Cited passage surface\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":110,\"y\":245,\"width\":300,\"height\":40}},{\"label\":\"Source passage\",\"region_id\":\"draft\",\"region\":\"Exact source/citation relationship on Source passage surface\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":80,\"y\":420,\"width\":330,\"height\":40}},{\"label\":\"Source link\",\"region_id\":\"draft\",\"region\":\"Exact source/citation relationship on Source link surface\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":450,\"y\":435,\"width\":230,\"height\":40}}],\"connector_anchors\":[{\"from\":\"Human review\",\"to\":\"Continue workflow\",\"support_claim_id\":\"claim-0\",\"from_region_id\":\"workflow\",\"to_region_id\":\"workflow\",\"origin_px\":{\"x\":700,\"y\":275},\"target_px\":{\"x\":950,\"y\":240}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
   }
 ]
