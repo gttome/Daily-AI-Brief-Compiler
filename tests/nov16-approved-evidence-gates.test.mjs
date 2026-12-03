@@ -68,6 +68,8 @@ test('report packaging keeps the collector and its transitive operations modules
  assert.match(workflow,/cp scripts\/collect-top10-consumed-report\.mjs "\$tmp\/scripts\/"/);
  assert.match(workflow,/cp operations\/top10-handoff-check\.mjs operations\/top10-input-identity\.mjs "\$tmp\/operations\/"/);
  assert.match(workflow,/cp scripts\/top10-aar\.mjs "\$tmp\/top10-aar\.mjs"/);
+ assert.match(workflow,/editorial\/trend-search-coverage\.json/);
+ assert.match(workflow,/editorial\/trend-coverage\.json/);
 });
 
 test('paper-cadence upgrade changes only prospective editions, not historical seven-edition evidence',async()=>{
