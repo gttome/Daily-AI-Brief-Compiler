@@ -1,0 +1,301 @@
+{
+  "schema_version": "external-image-firstpass-freeze-v1",
+  "edition_date": "2026-12-03",
+  "story_id": "dec03-a1-voxtral-transcribe",
+  "source_url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+  "visual_thesis": "Speech transcription separates words, speaker assignment and semantic end-of-turn decisions; domain context supplies vocabulary rather than a guarantee.",
+  "mechanism_metaphor": "One continuous long audio ribbon bends gently across the canvas without dividing into panels. Navy and vermilion waveform segments distinguish alternating speaker turns without human icons. Beneath it aligned transcript segments carry only the exact labels. A domain-vocabulary input strip joins the central decoding notch. At the right a visibly unfinished pause continues into more speech; a separate final end-of-turn bracket stops at the completed utterance. Twelve meaningful roles: audio input, acoustic waveform, first speaker segment, alternate speaker segment, diarization boundary, text segment, aligned timing interval, domain context strip, spelling context entry, semantic boundary, intermediate pause, final turn boundary. No fabricated sentences, measured times or numeric axes. Flat matte screen-print with crisp registered edges, not glossy objects. Exactly one causal arrow enters the transcript track from audio; other alignments are nondirectional brackets.",
+  "story_anchors": [
+    "Diarization predictions associate speaker identifiers, start/end timestamps and transcription.",
+    "Context biasing accepts keyphrases or free-form context; realtime semantic VAD helps distinguish a hesitation from a finished turn."
+  ],
+  "required_labels": [
+    "Audio input",
+    "Transcript",
+    "Speaker turns",
+    "Domain vocabulary",
+    "End of turn",
+    "Vendor benchmarks",
+    "Speaker A",
+    "Speaker B"
+  ],
+  "source_claim_map": [
+    {
+      "id": "claim-0",
+      "proposition": "Diarization predictions associate speaker identifiers, start/end timestamps and transcription.",
+      "supporting_source_excerpt": "Speaker ID: who was speaking. Timestamps: when it was spoken. Transcription: what was said.",
+      "source_url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+      "evidence_kind": "primary_source_fact"
+    },
+    {
+      "id": "claim-1",
+      "proposition": "Context biasing accepts keyphrases or free-form context; realtime semantic VAD helps distinguish a hesitation from a finished turn.",
+      "supporting_source_excerpt": "accounts for how the user is speaking and what they are saying",
+      "source_url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+      "evidence_kind": "primary_source_fact"
+    }
+  ],
+  "allowed_causal_edges": [
+    {
+      "from": "Audio input",
+      "to": "Transcript",
+      "support_claim_id": "claim-0",
+      "direction": "forward",
+      "relation_supported_by_semantic_review": true
+    }
+  ],
+  "excluded_claims": [
+    "No clinical efficacy, performance guarantee, universal detection claim or automatic approval.",
+    "No unlisted text, fake paragraphs, invented numbers, people, humanoids, logos, dashboards or panel collages."
+  ],
+  "composition_signature": {
+    "grammar": "continuous-scene dec03-a1-voxtral-transcribe",
+    "metaphor": "One continuous long audio ribbon bends gently across the canvas without dividing into panels. Navy and vermilion waveform segments distinguish alternating speaker turns without human icons. Beneath it aligned transcript segments carry only the exact labels. A domain-vocabulary input strip joins the central decoding notch. At the right a visibly unfinished pause continues into more speech; a separate final end-of-turn bracket stops at the completed utterance. Twelve meaningful roles: audio input, acoustic waveform, first speaker segment, alternate speaker segment, diarization boundary, text segment, aligned timing interval, domain context strip, spelling context entry, semantic boundary, intermediate pause, final turn boundary. No fabricated sentences, measured times or numeric axes. Flat matte screen-print with crisp registered edges, not glossy objects. Exactly one causal arrow enters the transcript track from audio; other alignments are nondirectional brackets.",
+    "layout": "One continuous long audio ribbon bends gently across the canvas without dividing into panels. Navy and vermilion waveform segments distinguish alternating speaker turns without human icons. Beneath it aligned transcript segments carry only the exact labels. A domain-vocabulary input strip joins the central decoding notch. At the right a visibly unfinished pause continues into more speech; a separate final end-of-turn bracket stops at the completed utterance. Twelve meaningful roles: audio input, acoustic waveform, first speaker segment, alternate speaker segment, diarization boundary, text segment, aligned timing interval, domain context strip, spelling context entry, semantic boundary, intermediate pause, final turn boundary. No fabricated sentences, measured times or numeric axes. Flat matte screen-print with crisp registered edges, not glossy objects. Exactly one causal arrow enters the transcript track from audio; other alignments are nondirectional brackets.",
+    "palette": "navy and vermilion",
+    "hierarchy": "Speech transcription separates words, speaker assignment and semantic end-of-turn decisions; domain context supplies vocabulary rather than a guarantee.",
+    "perspective": "flat continuous temporal ribbon",
+    "annotation": "on-surface"
+  },
+  "quality_review_plan": {
+    "explanatory_components": 12,
+    "major_regions": 3,
+    "dominant_internal_substages": 2,
+    "secondary_supported_links": 2
+  },
+  "editorial_semantic_review": {
+    "result": "PASS",
+    "method": "semantic_primary_source_review",
+    "reviewer": "December 3 executing image worker",
+    "source_url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+    "labels_verified": true,
+    "causal_edges_verified": true,
+    "unsupported_claims_excluded": true,
+    "approved_before_generation": true
+  },
+  "pre_generation_checks": {
+    "label_layout": [
+      {
+        "label": "Audio input",
+        "region_id": "audio",
+        "region": "Direct association with audio object: Audio input",
+        "minimum_font_px": 36,
+        "bounding_box_px": {
+          "x": 80,
+          "y": 100,
+          "width": 300,
+          "height": 45
+        }
+      },
+      {
+        "label": "Transcript",
+        "region_id": "output",
+        "region": "Direct association with output object: Transcript",
+        "minimum_font_px": 36,
+        "bounding_box_px": {
+          "x": 820,
+          "y": 300,
+          "width": 300,
+          "height": 45
+        }
+      },
+      {
+        "label": "Speaker turns",
+        "region_id": "output",
+        "region": "Direct association with output object: Speaker turns",
+        "minimum_font_px": 28,
+        "bounding_box_px": {
+          "x": 250,
+          "y": 410,
+          "width": 320,
+          "height": 45
+        }
+      },
+      {
+        "label": "Domain vocabulary",
+        "region_id": "audio",
+        "region": "Direct association with audio object: Domain vocabulary",
+        "minimum_font_px": 28,
+        "bounding_box_px": {
+          "x": 455,
+          "y": 95,
+          "width": 370,
+          "height": 45
+        }
+      },
+      {
+        "label": "End of turn",
+        "region_id": "output",
+        "region": "Direct association with output object: End of turn",
+        "minimum_font_px": 28,
+        "bounding_box_px": {
+          "x": 800,
+          "y": 420,
+          "width": 310,
+          "height": 45
+        }
+      },
+      {
+        "label": "Vendor benchmarks",
+        "region_id": "scope",
+        "region": "Direct association with scope object: Vendor benchmarks",
+        "minimum_font_px": 28,
+        "bounding_box_px": {
+          "x": 80,
+          "y": 520,
+          "width": 390,
+          "height": 40
+        }
+      },
+      {
+        "label": "Speaker A",
+        "region_id": "output",
+        "region": "Direct key to the corresponding distinct speaker-state encoding",
+        "minimum_font_px": 28,
+        "bounding_box_px": {
+          "x": 80,
+          "y": 455,
+          "width": 220,
+          "height": 40
+        }
+      },
+      {
+        "label": "Speaker B",
+        "region_id": "output",
+        "region": "Direct key to the corresponding distinct speaker-state encoding",
+        "minimum_font_px": 28,
+        "bounding_box_px": {
+          "x": 330,
+          "y": 455,
+          "width": 220,
+          "height": 40
+        }
+      }
+    ],
+    "safe_margin_px": 40,
+    "no_simulated_writing": true,
+    "no_false_success_symbols": true,
+    "no_decorative_scenery": true,
+    "source_caveat": "Vendor benchmarks",
+    "source_caveat_detached": true,
+    "no_simulated_document_strokes": true,
+    "no_unsupported_chart_or_score_marks": true,
+    "no_avatars_shields_gears_control_knobs": true,
+    "no_unsupported_memory_or_permission_flow": true,
+    "no_pseudotext_decorative_microstrokes": true,
+    "mechanism_canvas_percent": 69,
+    "explanatory_substage_labels": [
+      "Audio input",
+      "Transcript"
+    ],
+    "mobile_inline_390px_review_planned": true,
+    "thumbnail_priority_labels": [
+      "Audio input",
+      "Transcript"
+    ],
+    "native_export_legibility_plan": {
+      "canvas_width": 1200,
+      "canvas_height": 630,
+      "mobile_fullsize_review_planned": true,
+      "thumbnail_readability_check_planned": true
+    },
+    "causal_state_checks": [
+      {
+        "condition": "Diarization predictions associate speaker identifiers, start/end timestamps and transcription.",
+        "allowed_path": "Audio input to Transcript",
+        "blocked_path": "No causal link enters detached caveat; no unlisted arrow or approval bypass.",
+        "support_claim_id": "claim-0"
+      }
+    ],
+    "connector_origin_reviews": [
+      {
+        "from": "Audio input",
+        "to": "Transcript",
+        "support_claim_id": "claim-0",
+        "direction": "forward",
+        "relation_supported_by_semantic_review": true,
+        "origin_region": "Physical source object port at 320,235",
+        "target_region": "Physical target object port at 860,365",
+        "disallowed_paths_visually_blocked": true
+      }
+    ],
+    "editorial_style_plan": {
+      "format_family": "continuous-scene",
+      "dominant_grammar": "continuous-scene dec03-a1-voxtral-transcribe",
+      "medium_treatment": "matte-print",
+      "perspective": "flat continuous temporal ribbon",
+      "information_hierarchy": "Speech transcription separates words, speaker assignment and semantic end-of-turn decisions; domain context supplies vocabulary rather than a guarantee.",
+      "palette_family": "navy and vermilion",
+      "subject_specific_visual_thesis": "Speech transcription separates words, speaker assignment and semantic end-of-turn decisions; domain context supplies vocabulary rather than a guarantee. Full-size detail: One continuous long audio ribbon bends gently across the canvas without dividing into panels. Navy and vermilion waveform segments distinguish alternating speaker turns without human icons. Beneath it aligned transcript segments carry only the exact labels. A domain-vocabulary input strip joins the central decoding notch. At the right a visibly unfinished pause continues into more speech; a separate final end-of-turn bracket stops at the completed utterance. Twelve meaningful roles: audio input, acoustic waveform, first speaker segment, alternate speaker segment, diarization boundary, text segment, aligned timing interval, domain context strip, spelling context entry, semantic boundary, intermediate pause, final turn boundary. No fabricated sentences, measured times or numeric axes. Flat matte screen-print with crisp registered edges, not glossy objects. Exactly one causal arrow enters the transcript track from audio; other alignments are nondirectional brackets.",
+      "difference_from_earlier_story_images": "nov30-t1-haru-full-duplex: replace its metallic central listen/speak machine with a flat continuous audio timeline showing distinct attribution and semantic boundaries.",
+      "first_pass_risk_mitigation": "Inspect first completed export and 320px rendering; use a 60\u201372px clear perimeter and exact source labels. Check physical connector ports, blank surfaces and no detached panel shells."
+    },
+    "structural_layout_plan": {
+      "layout_family": "continuous-scene",
+      "silhouette": ".../DDD/SSS",
+      "visual_treatment_family": "matte-print",
+      "label_architecture": "on-surface"
+    },
+    "composition_geometry": {
+      "schema_version": "image-composition-geometry-v1",
+      "regions": [
+        {
+          "id": "audio",
+          "description": "Continuous upper audio waveform and vocabulary input",
+          "bounding_box_px": {
+            "x": 60,
+            "y": 60,
+            "width": 1080,
+            "height": 235
+          }
+        },
+        {
+          "id": "output",
+          "description": "Lower aligned transcription and turn boundaries",
+          "bounding_box_px": {
+            "x": 60,
+            "y": 295,
+            "width": 1080,
+            "height": 200
+          }
+        },
+        {
+          "id": "scope",
+          "description": "Detached vendor-benchmark caveat",
+          "bounding_box_px": {
+            "x": 60,
+            "y": 505,
+            "width": 1080,
+            "height": 70
+          }
+        }
+      ],
+      "connector_anchors": [
+        {
+          "from": "Audio input",
+          "to": "Transcript",
+          "support_claim_id": "claim-0",
+          "from_region_id": "audio",
+          "to_region_id": "output",
+          "origin_px": {
+            "x": 320,
+            "y": 235
+          },
+          "target_px": {
+            "x": 200,
+            "y": 380
+          }
+        }
+      ],
+      "prompt_geometry_review": {
+        "result": "PASS",
+        "reviewer": "December 3 executing source and geometry reviewer",
+        "regions_match_composition": true,
+        "labels_match_regions": true,
+        "connectors_match_source": true,
+        "geometry_sha256": "6d6053e0d6dc91acac33d0580ea52f309fc75fe0561e4f60f1ac41d63d4e3cc3"
+      }
+    }
+  },
+  "native_generation_prompt": "Correct ONLY these source and connector defects in the supplied speech illustration. Preserve the single continuous navy/vermilion audio timeline, aligned lower transcription blocks, white background and overall line/print style. The navy transcription blocks and waveform sections mean Speaker A; vermilion means Speaker B. Add a compact direct-text key with these exact phrases and matching solid swatches. No invented utterance, word, time, statistic or UI. The solid colored transcription blocks are speaker-assigned states, not blank pages. The SINGLE causal arrow must start on the actual audio waveform and end directly on the upper edge of the first lower blue transcript block; never on the Transcript label. Remove the arrowhead shape under Domain vocabulary entirely. Associate that label with the transcript track using one thin NONDIRECTIONAL leader ending in a round dot on the transcript block; it must not appear to alter the input audio. End of turn belongs at one final vertical boundary AFTER the last blue utterance, not beneath the whole segment; the earlier dotted pause continues into speech and is not an end-of-turn. Preserve the detached Vendor benchmarks caveat. Render only these exact phrases: Audio input / Transcript / Speaker turns / Domain vocabulary / End of turn / Vendor benchmarks / Speaker A / Speaker B. All labels large: at least 36px nominal priority and 28px secondary at final 1200x630, using roughly 50\u201360px native type at 1732px width. No additional arrows, framed pictures, decoration, pseudo-writing, people, logos or numbers. Keep 60px external clearance. [FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"audio\",\"description\":\"Continuous upper audio waveform and vocabulary input\",\"bounding_box_px\":{\"x\":60,\"y\":60,\"width\":1080,\"height\":235}},{\"id\":\"output\",\"description\":\"Lower aligned transcription and turn boundaries\",\"bounding_box_px\":{\"x\":60,\"y\":295,\"width\":1080,\"height\":200}},{\"id\":\"scope\",\"description\":\"Detached vendor-benchmark caveat\",\"bounding_box_px\":{\"x\":60,\"y\":505,\"width\":1080,\"height\":70}}],\"labels\":[{\"label\":\"Audio input\",\"region_id\":\"audio\",\"region\":\"Direct association with audio object: Audio input\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":80,\"y\":100,\"width\":300,\"height\":45}},{\"label\":\"Transcript\",\"region_id\":\"output\",\"region\":\"Direct association with output object: Transcript\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":820,\"y\":300,\"width\":300,\"height\":45}},{\"label\":\"Speaker turns\",\"region_id\":\"output\",\"region\":\"Direct association with output object: Speaker turns\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":250,\"y\":410,\"width\":320,\"height\":45}},{\"label\":\"Domain vocabulary\",\"region_id\":\"audio\",\"region\":\"Direct association with audio object: Domain vocabulary\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":455,\"y\":95,\"width\":370,\"height\":45}},{\"label\":\"End of turn\",\"region_id\":\"output\",\"region\":\"Direct association with output object: End of turn\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":800,\"y\":420,\"width\":310,\"height\":45}},{\"label\":\"Vendor benchmarks\",\"region_id\":\"scope\",\"region\":\"Direct association with scope object: Vendor benchmarks\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":80,\"y\":520,\"width\":390,\"height\":40}},{\"label\":\"Speaker A\",\"region_id\":\"output\",\"region\":\"Direct key to the corresponding distinct speaker-state encoding\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":80,\"y\":455,\"width\":220,\"height\":40}},{\"label\":\"Speaker B\",\"region_id\":\"output\",\"region\":\"Direct key to the corresponding distinct speaker-state encoding\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":330,\"y\":455,\"width\":220,\"height\":40}}],\"connector_anchors\":[{\"from\":\"Audio input\",\"to\":\"Transcript\",\"support_claim_id\":\"claim-0\",\"from_region_id\":\"audio\",\"to_region_id\":\"output\",\"origin_px\":{\"x\":320,\"y\":235},\"target_px\":{\"x\":200,\"y\":380}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
+}
