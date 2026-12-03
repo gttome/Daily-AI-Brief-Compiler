@@ -1,6 +1,6 @@
 # 2026-12-03 premium image after-action report
 
-**Status: PACKAGE_READY_LIVE_QA_PENDING**. This is image-lane status, not unattended certification of the editorial producer.
+**Status: PUBLISHED_COMPLETE**. This is image-lane status, not unattended certification of the editorial producer.
 
 | Metric | Observed result |
 |---|---|
@@ -11,9 +11,9 @@
 | First accepted binary commit | d016e8f509e3ee7a35e5c4b76e4786815d4152ba |
 | Executor observed run start | 2026-12-03T03:17:32Z (self-attested, not scheduler telemetry) |
 | First native generation clock | 2026-12-03T03:26:50Z (observed before tool call) |
-| Public release | PENDING |
-| Public verified time | Not recorded |
-| Final saved-context review | PENDING; 0 targets |
+| Public release | RELEASED_VERIFIED |
+| Public verified time | 2026-12-03T04:14:36.787234+00:00 |
+| Final saved-context review | PASS; 24 targets |
 | Weekly usage | UNKNOWN |
 
 ## First export and native effort
@@ -153,8 +153,10 @@ Original publisher title wording differs from several sealed source titles; artw
 
 Assigned article/source pages and relevant mechanism evidence were reviewed. The Futurepedia artifact source is the assigned full summary page, not a claim of independent full-video viewing. Some direct source GETs returned 403; connected web evidence supplied the readable publisher/assigned pages.
 
-Protected publication and all 24 live context reviews are still pending at this pre-PR checkpoint.
-
 Final Top 10 impact table: external-image-packages/2026-12-03/reviews/top10-impact.md. Only CellGemma and the artifact walkthrough have exact recorded selected topic/source matches; no selected mapping is recorded for the other four image stories.
+
+Protected exact-head package CI passed and PR 452 merged; existing image-only release 47032662431 succeeded. Independent public release/index bindings and six live hashes, six homepage pairings, dated/permanent pairings and seventeen October 8 controls passed. All 24 saved page contexts were visually inspected separately from technical capture PASS. Secondary mobile detail can use the visible enlargement control.
+
+Latest November 27 owner-layout-r2 verified revision was additionally read and hash checked for the seven-edition comparison. Accepted bytes were preserved. Scheduler origin, actual usage/billing and owner aesthetic acceptance remain unproved.
 
 Owner personal artwork acceptance is not inferred. Preserve all accepted PNG bytes, prior receipts and existing recurrence. Unknown usage never blocks publication.
