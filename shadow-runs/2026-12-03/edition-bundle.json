@@ -1,0 +1,2759 @@
+{
+  "schema_version": "daily-compiler-edition-bundle-v1",
+  "edition_date": "2026-12-03",
+  "editorial_contract_version": "daily-compiler-editorial-contract-v1",
+  "status": "BUNDLE_READY",
+  "stories": [
+    {
+      "id": "dec03-t1-cellgemma",
+      "headline": "CellGemma tests whether single-cell profiles can predict drug response",
+      "focus": "Technical AI Engineering",
+      "agent_skills": false,
+      "source": {
+        "title": "CellGemma: A foundation model for single-cell biology",
+        "publisher": "Google DeepMind",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+        "published_at": "2026-12-01T00:00:00Z",
+        "publication_precision": "day",
+        "scope": "Read the complete project report and publisher article, including held-out evaluation design, 32 settings, achievable-signal comparison, broad-model baseline and preclinical limitations.",
+        "freshness_reason": "Selected after complete original-source review, same-lane comparison and verification inside the supported seven-day evidence window.",
+        "retrieved_at": "2026-12-03T01:27:08Z",
+        "read_evidence": {
+          "status": "verified",
+          "full_source_read": true,
+          "method": "publisher_main_text",
+          "read_at": "2026-12-03T01:27:08Z",
+          "scope": "Read the complete project report and publisher article, including held-out evaluation design, 32 settings, achievable-signal comparison, broad-model baseline and preclinical limitations."
+        }
+      },
+      "topics": [
+        "Single-cell biology",
+        "Foundation models",
+        "Drug response"
+      ],
+      "summary": "Google DeepMind reports that CellGemma uses single-cell gene-expression profiles to predict responses to unseen drugs across held-out settings. It captured 49% of achievable signal, versus a 33% population mean and 31% for the strongest broad published baseline. The work uses cell lines and preclinical datasets, not patient outcomes.",
+      "why_it_matters": "Before using a biological foundation model, compare its held-out signal against a simple population baseline, preserve cell-line and patient distinctions, and require prospective clinical validation before changing treatment decisions or ranking follow-up experiments.",
+      "image_alt_intent": "A matrix of single-cell profiles flows through a model into drug-response predictions, with separate bars for achievable signal, population baseline and clinical uncertainty.",
+      "related_coverage": "The original report was reviewed alongside its model release, prior active Watchlist identities and the absence of independent clinical replication.",
+      "reading_time_minutes": 5,
+      "coverage_labels": [
+        "Technical AI Engineering",
+        "Current AI",
+        "Evidence"
+      ],
+      "permanent_route": "/stories/2026-12-03/dec03-t1-cellgemma/"
+    },
+    {
+      "id": "dec03-t2-watermark-keyrings",
+      "headline": "Mistral proposes keyrings for detectable text without fixed token biases",
+      "focus": "Technical AI Engineering",
+      "agent_skills": false,
+      "source": {
+        "title": "Keyrings and TextOrca: watermarking language models without distorting their output",
+        "publisher": "Mistral AI",
+        "url": "https://mistral.ai/news/keyrings-textorca-watermark/",
+        "published_at": "2026-12-02T00:00:00Z",
+        "publication_precision": "day",
+        "scope": "Read the complete technical article covering Gumbel-max sampling, per-token key selection, TextOrca detection, formal Lean claims, vendor tests and stated limits.",
+        "freshness_reason": "Selected after complete original-source review, same-lane comparison and verification inside the supported seven-day evidence window.",
+        "retrieved_at": "2026-12-03T01:27:08Z",
+        "read_evidence": {
+          "status": "verified",
+          "full_source_read": true,
+          "method": "publisher_main_text",
+          "read_at": "2026-12-03T01:27:08Z",
+          "scope": "Read the complete technical article covering Gumbel-max sampling, per-token key selection, TextOrca detection, formal Lean claims, vendor tests and stated limits."
+        }
+      },
+      "topics": [
+        "Text watermarking",
+        "Model provenance",
+        "Statistical detection"
+      ],
+      "summary": "Mistral describes a distortion-free watermark that selects among many secret keys during Gumbel-max sampling, preserving the model’s token distribution while enabling later detection. Its TextOrca detector reports conservative p-values and 91–95% true-positive rates at 0.1% false positives in vendor tests. The evidence remains first-party and model-specific.",
+      "why_it_matters": "Treat watermark detection as one provenance signal: record the tested model, key policy, false-positive target and editing conditions, then verify performance independently before using it for consequential disciplinary, legal or compliance decisions.",
+      "image_alt_intent": "Multiple rotating cryptographic keys guide token sampling while a separate detector produces a calibrated provenance score with explicit false-positive bounds.",
+      "related_coverage": "Selected as a distinct provenance mechanism after full technical review; vendor benchmarks and formal components remain separated from independent production validation.",
+      "reading_time_minutes": 5,
+      "coverage_labels": [
+        "Technical AI Engineering",
+        "Current AI",
+        "Security"
+      ],
+      "permanent_route": "/stories/2026-12-03/dec03-t2-watermark-keyrings/"
+    },
+    {
+      "id": "dec03-a1-voxtral-transcribe",
+      "headline": "Voxtral Transcribe 3 adds diarization, context biasing and end-of-turn detection",
+      "focus": "Applied Generative AI for Knowledge Workers",
+      "agent_skills": false,
+      "source": {
+        "title": "Voxtral Transcribe 3: Production speech recognition for real-time work",
+        "publisher": "Mistral AI",
+        "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+        "published_at": "2026-12-01T00:00:00Z",
+        "publication_precision": "day",
+        "scope": "Read the complete technical deep dive on Mini and Small variants, 53-language coverage, diarization, context biasing, end-of-turn detection, pricing and vendor benchmark limits.",
+        "freshness_reason": "Selected after complete original-source review, same-lane comparison and verification inside the supported seven-day evidence window.",
+        "retrieved_at": "2026-12-03T01:27:08Z",
+        "read_evidence": {
+          "status": "verified",
+          "full_source_read": true,
+          "method": "publisher_main_text",
+          "read_at": "2026-12-03T01:27:08Z",
+          "scope": "Read the complete technical deep dive on Mini and Small variants, 53-language coverage, diarization, context biasing, end-of-turn detection, pricing and vendor benchmark limits."
+        }
+      },
+      "topics": [
+        "Speech recognition",
+        "Meeting workflows",
+        "Diarization"
+      ],
+      "summary": "Mistral’s Voxtral Transcribe 3 family targets production speech workflows with 53 languages, speaker diarization, context biasing and end-of-turn detection. Small emphasizes accuracy while Mini targets lower-cost streaming at a listed $0.003 per minute. The benchmark and pricing claims are vendor-provided, so teams still need domain recordings and privacy review.",
+      "why_it_matters": "Run a consented sample from your own accents, rooms and terminology; score word errors, speaker assignment and turn boundaries separately before connecting transcripts to searchable records or automated actions in a production pilot.",
+      "image_alt_intent": "A multilingual meeting waveform separates into labeled speakers, specialized vocabulary and turn boundaries before entering a reviewed transcript workflow.",
+      "related_coverage": "Chosen after comparing current speech and document tools; the recommendation preserves vendor attribution and requires workload-specific evaluation.",
+      "reading_time_minutes": 4,
+      "coverage_labels": [
+        "Applied Generative AI for Knowledge Workers",
+        "Current AI",
+        "Workflow"
+      ],
+      "permanent_route": "/stories/2026-12-03/dec03-a1-voxtral-transcribe/"
+    },
+    {
+      "id": "dec03-a2-claude-artifacts",
+      "headline": "One walkthrough shows eight ways to turn Claude chats into working artifacts",
+      "focus": "Applied Generative AI for Knowledge Workers",
+      "agent_skills": false,
+      "source": {
+        "title": "These 8 New Features Completely Change How You Use Claude",
+        "publisher": "Futurepedia",
+        "url": "https://frontiermodels.cc/video/these-8-new-features-completely-change-how-you-use-claude/",
+        "published_at": "2026-11-30T00:00:00Z",
+        "publication_precision": "day",
+        "scope": "Reviewed the complete dated walkthrough covering documents, slides, design, spreadsheets, data analysis, whiteboards, motion and custom artifact workflows.",
+        "freshness_reason": "Selected after complete original-source review, same-lane comparison and verification inside the supported seven-day evidence window.",
+        "retrieved_at": "2026-12-03T01:27:08Z",
+        "read_evidence": {
+          "status": "verified",
+          "full_source_read": true,
+          "method": "independent_full_text",
+          "read_at": "2026-12-03T01:27:08Z",
+          "scope": "Reviewed the complete dated walkthrough covering documents, slides, design, spreadsheets, data analysis, whiteboards, motion and custom artifact workflows."
+        }
+      },
+      "topics": [
+        "Claude artifacts",
+        "Knowledge work",
+        "Reviewable outputs"
+      ],
+      "summary": "Futurepedia demonstrates eight Claude artifact workflows spanning documents, slides, design, spreadsheets, data analysis, whiteboards, motion and custom tools. The useful pattern is not a feature list but a visible, editable output beside the conversation. The walkthrough is independent practitioner guidance, although availability and behavior can vary by account and plan.",
+      "why_it_matters": "Choose one recurring deliverable, define its acceptance checklist, generate an editable artifact and measure revision time plus unsupported claims before expanding the workflow to additional output types or sharing it with teams.",
+      "image_alt_intent": "A conversation branches into eight editable work surfaces, each returning to one human review checklist before the deliverable is shared.",
+      "related_coverage": "The complete walkthrough was selected from the Top 10 after exact article and video searches, account-availability caveats and recent applied alternatives were reviewed.",
+      "reading_time_minutes": 4,
+      "coverage_labels": [
+        "Applied Generative AI for Knowledge Workers",
+        "Top 10",
+        "Practical"
+      ],
+      "permanent_route": "/stories/2026-12-03/dec03-a2-claude-artifacts/"
+    },
+    {
+      "id": "dec03-e1-aws-ops-agent",
+      "headline": "AWS expands its operations agent with skills built from support-case patterns",
+      "focus": "Agents for Everyone",
+      "agent_skills": true,
+      "agent_skills_evidence": "The release packages repeatable readiness checks, remediation runbooks, rollback handling and approval boundaries as reusable operational skills rather than one-off prompts, while preserving human authorization for changes.",
+      "source": {
+        "title": "AWS Ops Agent: the evolution of AWS DevOps Agent",
+        "publisher": "AWS Cloud Operations Blog",
+        "url": "https://aws.amazon.com/blogs/mt/aws-ops-agent-evolution-of-aws-devops-agent/",
+        "published_at": "2026-12-02T00:00:00Z",
+        "publication_precision": "day",
+        "scope": "Read the complete announcement covering general availability history, tens-of-thousands customer claim, AI workload skills derived from more than 30,000 support cases, readiness checks, proposed fixes, rollback and human approval.",
+        "freshness_reason": "Selected after complete original-source review, same-lane comparison and verification inside the supported seven-day evidence window.",
+        "retrieved_at": "2026-12-03T01:27:08Z",
+        "read_evidence": {
+          "status": "verified",
+          "full_source_read": true,
+          "method": "publisher_main_text",
+          "read_at": "2026-12-03T01:27:08Z",
+          "scope": "Read the complete announcement covering general availability history, tens-of-thousands customer claim, AI workload skills derived from more than 30,000 support cases, readiness checks, proposed fixes, rollback and human approval."
+        }
+      },
+      "topics": [
+        "Agent Skills",
+        "Cloud operations",
+        "Human approval"
+      ],
+      "summary": "AWS says its Ops Agent now packages AI-workload operations knowledge into skills and runbooks derived from more than 30,000 support cases. It can assess readiness, propose fixes and prepare rollback steps, while requiring human approval for changes. Customer-scale and outcome claims are vendor-reported, so operational teams should preserve logs and staged tests.",
+      "why_it_matters": "Pilot one low-risk runbook with read-only access, require an explicit approval checkpoint and rollback plan, then compare resolution time, false actions and reviewer corrections against the existing procedure and track every reversal.",
+      "image_alt_intent": "An operations agent moves from a reusable skill through readiness checks and proposed remediation to a mandatory human approval and rollback gate.",
+      "related_coverage": "This is the edition’s single Agent Skills item and a material Watchlist update; deployment claims remain vendor-attributed and outcome improvement is not inferred.",
+      "reading_time_minutes": 5,
+      "coverage_labels": [
+        "Agents for Everyone",
+        "Agent Skills",
+        "Operations"
+      ],
+      "permanent_route": "/stories/2026-12-03/dec03-e1-aws-ops-agent/",
+      "audience_fit": {
+        "requires_programming": false,
+        "prerequisite_level": "general_office_tools",
+        "intended_user": "Cloud operations leads who already own incident procedures and approval policies.",
+        "practical_action": "Select one low-risk read-only runbook and require an approval plus rollback record before any change.",
+        "review_action": "Compare every proposed action with the existing procedure and record false steps, omissions and reversals.",
+        "usable_outcome": "A bounded agent-assisted runbook with named ownership, evidence logs, approval boundaries and rollback criteria."
+      }
+    },
+    {
+      "id": "dec03-e2-slack-review",
+      "headline": "Slack adds a human review step before automated workflows continue",
+      "focus": "Agents for Everyone",
+      "agent_skills": false,
+      "source": {
+        "title": "Slack feature drop: November 2026",
+        "publisher": "Slack",
+        "url": "https://slack.com/blog/news/slack-feature-drop-november2026",
+        "published_at": "2026-11-30T00:00:00Z",
+        "publication_precision": "day",
+        "scope": "Read the complete dated feature drop covering Workflow Builder human review, Slackbot source refinement and citations, plus huddle notes that can omit a searchable transcript.",
+        "freshness_reason": "Selected after complete original-source review, same-lane comparison and verification inside the supported seven-day evidence window.",
+        "retrieved_at": "2026-12-03T01:27:08Z",
+        "read_evidence": {
+          "status": "verified",
+          "full_source_read": true,
+          "method": "publisher_main_text",
+          "read_at": "2026-12-03T01:27:08Z",
+          "scope": "Read the complete dated feature drop covering Workflow Builder human review, Slackbot source refinement and citations, plus huddle notes that can omit a searchable transcript."
+        }
+      },
+      "topics": [
+        "Workflow review",
+        "Slackbot citations",
+        "Meeting notes"
+      ],
+      "summary": "Slack’s November feature drop adds a human review step inside Workflow Builder, lets Slackbot narrow sources and show citations, and allows huddle notes without keeping a searchable transcript. These controls separate approval, evidence scope and retention. They are first-party product descriptions, so admins still need workspace-level availability and policy checks.",
+      "why_it_matters": "Insert human review before one consequential workflow action, restrict Slackbot to named sources and choose whether searchable transcripts are necessary; then audit approvals, citation errors and retention outcomes monthly with named process owners.",
+      "image_alt_intent": "A workplace workflow pauses at a human review gate while source citations and transcript-retention controls remain visible on separate branches.",
+      "related_coverage": "Selected for a nontechnical control pattern distinct from the AWS operations story; availability and impact remain unverified outside Slack’s release evidence.",
+      "reading_time_minutes": 4,
+      "coverage_labels": [
+        "Agents for Everyone",
+        "Human review",
+        "Governance"
+      ],
+      "permanent_route": "/stories/2026-12-03/dec03-e2-slack-review/",
+      "audience_fit": {
+        "requires_programming": false,
+        "prerequisite_level": "general_office_tools",
+        "intended_user": "Workspace administrators and process owners who configure shared automations and information access.",
+        "practical_action": "Add review before one consequential action, restrict evidence sources and set the appropriate transcript-retention choice.",
+        "review_action": "Audit approval outcomes, citation errors and retention behavior with the process owner every month.",
+        "usable_outcome": "A documented workplace automation with visible approval, source and retention controls that users can understand."
+      }
+    }
+  ],
+  "videos": [
+    {
+      "title": "Resisting Surveillance AI: Causing Chaos via Community Engagement",
+      "source": "media.ccc.de / KI in der Kommune",
+      "url": "https://media.ccc.de/v/kik-v01-23-resisting-surveillance-ai-causing-chaos-via-community-engagement",
+      "original_date": "2026-11-29",
+      "duration_minutes": 15,
+      "focus": "Replication and public oversight for surveillance AI",
+      "summary": "A conference researcher connects two named studies to claims about surveillance-model datasets, replication and the role of community scrutiny.",
+      "why_it_matters": "For one high-risk model claim, locate the original dataset, identify a reproducible check and record what evidence would falsify the public claim.",
+      "editorial_form": "research_talk",
+      "evidence_kind": "protected_signed_out_full_episode",
+      "selected_over": "Selected after nine substantive candidate reviews, full archive clearance, zero-TED and zero-news rotation review, and exact protected playback.",
+      "value_basis": "For one high-risk model claim, locate the original dataset, identify a reproducible check and record what evidence would falsify the public claim.",
+      "segment_topic": "Replication and public oversight for surveillance AI",
+      "form_rationale": "Complete publisher program evidence and exact protected signed-out player advancement were reviewed before selection.",
+      "freshness_reason": "Qualified non-news, non-TED program from a publisher family absent from the preceding six edition dates.",
+      "review_scope": "The complete research presentation links two named studies to auditable claims about surveillance datasets, replication and public-interest oversight.",
+      "kind": "protected_signed_out_full_episode",
+      "editorial_relevance": "The complete research presentation links two named studies to auditable claims about surveillance datasets, replication and public-interest oversight.",
+      "reader_value": "For one high-risk model claim, locate the original dataset, identify a reproducible check and record what evidence would falsify the public claim.",
+      "learning_objective": "The complete research presentation links two named studies to auditable claims about surveillance datasets, replication and public-interest oversight.",
+      "practical_action": "For one high-risk model claim, locate the original dataset, identify a reproducible check and record what evidence would falsify the public claim.",
+      "promotional_assessment": "Independent or educational program with no material sales pitch in the reviewed scope.",
+      "content_retrieved_at": "2026-12-03T01:27:08Z",
+      "verified": true,
+      "verified_at": "2026-12-03T01:54:18.902Z",
+      "verification": {
+        "identity_verified": true,
+        "duration_verified": true,
+        "playback_verified": true,
+        "player_check_scope": "Exact program identity, duration, archive clearance and protected signed-out advancing playback.",
+        "content_reviewed": true,
+        "checked_at": "2026-12-03T01:54:18.902Z",
+        "runtime_source_url": "https://media.ccc.de/v/kik-v01-23-resisting-surveillance-ai-causing-chaos-via-community-engagement",
+        "content_review_basis": "The complete research presentation links two named studies to auditable claims about surveillance datasets, replication and public-interest oversight.",
+        "playback_evidence": {
+          "method": "Protected signed-out publisher-native player advancement and duration check",
+          "result": "SIGNED_OUT_FULL_EPISODE_PLAYBACK_PASS",
+          "checked_at": "2026-12-03T01:54:18.902Z",
+          "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/47015235870"
+        }
+      },
+      "quality_review": {
+        "reviewer": "December 3 editorial",
+        "reviewed_at": "2026-12-03T02:02:16.879Z",
+        "editorial_relevance": "The complete research presentation links two named studies to auditable claims about surveillance datasets, replication and public-interest oversight.",
+        "reader_value": "For one high-risk model claim, locate the original dataset, identify a reproducible check and record what evidence would falsify the public claim.",
+        "learning_objective": "The complete research presentation links two named studies to auditable claims about surveillance datasets, replication and public-interest oversight.",
+        "selected_over_alternatives": "Selected over exact reviewed TED, news, repeated-program and failed-player alternatives after publisher rotation and protected playback checks.",
+        "content_evidence": {
+          "kind": "research_presentation",
+          "url": "https://media.ccc.de/v/kik-v01-23-resisting-surveillance-ai-causing-chaos-via-community-engagement",
+          "scope": "The complete research presentation links two named studies to auditable claims about surveillance datasets, replication and public-interest oversight. The full program structure and limitations were reviewed, not only publisher metadata."
+        },
+        "is_advertisement": false,
+        "practical_action": "For one high-risk model claim, locate the original dataset, identify a reproducible check and record what evidence would falsify the public claim.",
+        "promotional_assessment": "No material advertisement was present in the reviewed program scope.",
+        "editorial_value_basis": "The complete research presentation links two named studies to auditable claims about surveillance datasets, replication and public-interest oversight. For one high-risk model claim, locate the original dataset, identify a reproducible check and record what evidence would falsify the public claim. This supplies a distinct reader decision rather than duplicating the day’s articles or other media.",
+        "editorial_segments": [
+          {
+            "start_seconds": 0,
+            "end_seconds": 900,
+            "kind": "ai",
+            "topic": "The complete research presentation links two named studies to auditable claims about surveillance datasets, replication and public-interest oversight."
+          }
+        ],
+        "estimated_editorial_ai_fraction": 1,
+        "editorial_form": "research_talk",
+        "editorial_form_rationale": "Full non-news publisher program reviewed before selection, with a distinct practical question and protected playback.",
+        "independently_verified_sources": [],
+        "promotional_risk": "low"
+      }
+    },
+    {
+      "title": "What’s new in Shortcuts",
+      "source": "Apple Developer",
+      "url": "https://developer.apple.com/videos/play/wwdc2026/310/",
+      "original_date": "2026-06-08",
+      "duration_minutes": 11.033333333333333,
+      "focus": "Inspectable automation inputs and persistent shortcuts",
+      "summary": "Apple demonstrates notification-triggered automations, exact model-input transcript inspection and persistent cross-device storage for reusable shortcuts.",
+      "why_it_matters": "Inspect the exact transcript sent to a model, store only the minimum reusable context and require review before a notification-triggered shortcut performs a consequential action.",
+      "editorial_form": "practical_demonstration",
+      "evidence_kind": "protected_signed_out_full_episode",
+      "selected_over": "Selected after nine substantive candidate reviews, full archive clearance, zero-TED and zero-news rotation review, and exact protected playback.",
+      "value_basis": "Inspect the exact transcript sent to a model, store only the minimum reusable context and require review before a notification-triggered shortcut performs a consequential action.",
+      "segment_topic": "Inspectable automation inputs and persistent shortcuts",
+      "form_rationale": "Complete publisher program evidence and exact protected signed-out player advancement were reviewed before selection.",
+      "freshness_reason": "Qualified non-news, non-TED program from a publisher family absent from the preceding six edition dates.",
+      "review_scope": "The complete platform demonstration shows notification-triggered automations, exact model-input transcript inspection and persistent cross-device shortcut storage.",
+      "kind": "protected_signed_out_full_episode",
+      "editorial_relevance": "The complete platform demonstration shows notification-triggered automations, exact model-input transcript inspection and persistent cross-device shortcut storage.",
+      "reader_value": "Inspect the exact transcript sent to a model, store only the minimum reusable context and require review before a notification-triggered shortcut performs a consequential action.",
+      "learning_objective": "The complete platform demonstration shows notification-triggered automations, exact model-input transcript inspection and persistent cross-device shortcut storage.",
+      "practical_action": "Inspect the exact transcript sent to a model, store only the minimum reusable context and require review before a notification-triggered shortcut performs a consequential action.",
+      "promotional_assessment": "First-party educational demonstration; transferable workflow is retained while product claims are excluded.",
+      "content_retrieved_at": "2026-12-03T01:38:00Z",
+      "verified": true,
+      "verified_at": "2026-12-03T01:54:18.032Z",
+      "verification": {
+        "identity_verified": true,
+        "duration_verified": true,
+        "playback_verified": true,
+        "player_check_scope": "Exact program identity, duration, archive clearance and protected signed-out advancing playback.",
+        "content_reviewed": true,
+        "checked_at": "2026-12-03T01:54:18.032Z",
+        "runtime_source_url": "https://developer.apple.com/videos/play/wwdc2026/310/",
+        "content_review_basis": "The complete platform demonstration shows notification-triggered automations, exact model-input transcript inspection and persistent cross-device shortcut storage.",
+        "playback_evidence": {
+          "method": "Protected signed-out publisher-native player advancement and duration check",
+          "result": "SIGNED_OUT_FULL_EPISODE_PLAYBACK_PASS",
+          "checked_at": "2026-12-03T01:54:18.032Z",
+          "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/47015235870"
+        }
+      },
+      "quality_review": {
+        "reviewer": "December 3 editorial",
+        "reviewed_at": "2026-12-03T02:02:16.879Z",
+        "editorial_relevance": "The complete platform demonstration shows notification-triggered automations, exact model-input transcript inspection and persistent cross-device shortcut storage.",
+        "reader_value": "Inspect the exact transcript sent to a model, store only the minimum reusable context and require review before a notification-triggered shortcut performs a consequential action.",
+        "learning_objective": "The complete platform demonstration shows notification-triggered automations, exact model-input transcript inspection and persistent cross-device shortcut storage.",
+        "selected_over_alternatives": "Selected over exact reviewed TED, news, repeated-program and failed-player alternatives after publisher rotation and protected playback checks.",
+        "content_evidence": {
+          "kind": "direct_playback",
+          "url": "https://developer.apple.com/videos/play/wwdc2026/310/",
+          "scope": "The complete platform demonstration shows notification-triggered automations, exact model-input transcript inspection and persistent cross-device shortcut storage. The full program structure and limitations were reviewed, not only publisher metadata."
+        },
+        "is_advertisement": false,
+        "practical_action": "Inspect the exact transcript sent to a model, store only the minimum reusable context and require review before a notification-triggered shortcut performs a consequential action.",
+        "promotional_assessment": "First-party teaching example; product-specific claims are not used as independent evidence.",
+        "editorial_value_basis": "The complete platform demonstration shows notification-triggered automations, exact model-input transcript inspection and persistent cross-device shortcut storage. Inspect the exact transcript sent to a model, store only the minimum reusable context and require review before a notification-triggered shortcut performs a consequential action. This supplies a distinct reader decision rather than duplicating the day’s articles or other media.",
+        "editorial_segments": [
+          {
+            "start_seconds": 0,
+            "end_seconds": 662,
+            "kind": "ai",
+            "topic": "The complete platform demonstration shows notification-triggered automations, exact model-input transcript inspection and persistent cross-device shortcut storage."
+          }
+        ],
+        "estimated_editorial_ai_fraction": 1,
+        "editorial_form": "practical_demonstration",
+        "editorial_form_rationale": "Full non-news publisher program reviewed before selection, with a distinct practical question and protected playback.",
+        "independently_verified_sources": [],
+        "promotional_risk": "medium"
+      }
+    }
+  ],
+  "podcasts": [
+    {
+      "title": "How do you build a moat when the price of coding goes to zero? with Jonathon Vandezande",
+      "source": "Artificial Intelligence Podcast",
+      "url": "https://artificialintelligencepod.com/how-do-you-build-a-moat-when-the-price-of-coding-goes-to-zero-with-jonathon-vandezande/",
+      "original_date": "2026-12-01",
+      "duration_minutes": 14,
+      "episode_identifier": "ai-podcast-vandezande-2026-12-01",
+      "summary": "Jonathon Vandezande argues that generic coding ability is becoming cheaper while codebase-specific knowledge, ground-truth tests and fast customer learning remain defensible.",
+      "why_it_matters": "For one AI-assisted rewrite, define ground-truth tests first, name the codebase-specific knowledge the model lacks and measure customer-visible improvements instead of output volume.",
+      "content_review_basis": "Reviewed the complete fourteen-minute publisher episode and transcript, including generic-skill limits, codebase-specific knowledge, ground-truth oracles, a six-person rewrite and the decision to delete a feature.",
+      "learning_objective": "Jonathon Vandezande argues that generic coding ability is becoming cheaper while codebase-specific knowledge, ground-truth tests and fast customer learning remain defensible.",
+      "practical_action": "For one AI-assisted rewrite, define ground-truth tests first, name the codebase-specific knowledge the model lacks and measure customer-visible improvements instead of output volume.",
+      "selected_over": "Selected after exact episode identity, complete transcript or detailed full-episode evidence, source registry review and three-edition show-cooldown checks.",
+      "promotional_assessment": "No material advertisement supports the editorial claims.",
+      "segments": [
+        {
+          "start_seconds": 0,
+          "end_seconds": 210,
+          "topic": "Why generic coding capability is becoming less defensible"
+        },
+        {
+          "start_seconds": 210,
+          "end_seconds": 420,
+          "topic": "Codebase-specific knowledge and ground-truth tests"
+        },
+        {
+          "start_seconds": 420,
+          "end_seconds": 630,
+          "topic": "A six-person rewrite and customer learning"
+        },
+        {
+          "start_seconds": 630,
+          "end_seconds": 840,
+          "topic": "Product simplification and defensible feedback loops"
+        }
+      ],
+      "written_reading_time_minutes": 7,
+      "editorial_form": "original_interview",
+      "form_rationale": "Complete transcript and exact episode evidence were reviewed across the full program.",
+      "independent_sources": [],
+      "verified": true,
+      "verified_at": "2026-12-03T01:30:00Z",
+      "content_retrieved_at": "2026-12-03T01:29:00Z",
+      "verification": {
+        "identity_verified": true,
+        "duration_verified": true,
+        "content_reviewed": true,
+        "playback_verified": false,
+        "checked_at": "2026-12-03T01:30:00Z",
+        "runtime_source_url": "https://artificialintelligencepod.com/how-do-you-build-a-moat-when-the-price-of-coding-goes-to-zero-with-jonathon-vandezande/",
+        "episode_url": "https://artificialintelligencepod.com/how-do-you-build-a-moat-when-the-price-of-coding-goes-to-zero-with-jonathon-vandezande/",
+        "episode_identifier": "ai-podcast-vandezande-2026-12-01",
+        "content_review_basis": "Reviewed the complete fourteen-minute publisher episode and transcript, including generic-skill limits, codebase-specific knowledge, ground-truth oracles, a six-person rewrite and the decision to delete a feature."
+      },
+      "quality_review": {
+        "reviewer": "December 3 editorial",
+        "reviewed_at": "2026-12-03T02:02:16.879Z",
+        "editorial_relevance": "Jonathon Vandezande argues that generic coding ability is becoming cheaper while codebase-specific knowledge, ground-truth tests and fast customer learning remain defensible.",
+        "reader_value": "For one AI-assisted rewrite, define ground-truth tests first, name the codebase-specific knowledge the model lacks and measure customer-visible improvements instead of output volume.",
+        "learning_objective": "Jonathon Vandezande argues that generic coding ability is becoming cheaper while codebase-specific knowledge, ground-truth tests and fast customer learning remain defensible.",
+        "selected_over_alternatives": "Selected after complete episode evidence, distinct show identity, archive review and comparison with recent AI podcast episodes.",
+        "content_evidence": {
+          "kind": "whole_episode_transcript",
+          "url": "https://artificialintelligencepod.com/how-do-you-build-a-moat-when-the-price-of-coding-goes-to-zero-with-jonathon-vandezande/",
+          "scope": "Reviewed the complete fourteen-minute publisher episode and transcript, including generic-skill limits, codebase-specific knowledge, ground-truth oracles, a six-person rewrite and the decision to delete a feature. The review covered the complete program rather than a catalog description."
+        },
+        "is_advertisement": false,
+        "promotional_risk": "low",
+        "practical_action": "For one AI-assisted rewrite, define ground-truth tests first, name the codebase-specific knowledge the model lacks and measure customer-visible improvements instead of output volume.",
+        "promotional_assessment": "No material advertisement supports the selected editorial claims.",
+        "editorial_value_basis": "For one AI-assisted rewrite, define ground-truth tests first, name the codebase-specific knowledge the model lacks and measure customer-visible improvements instead of output volume.",
+        "editorial_segments": [
+          {
+            "start_seconds": 0,
+            "end_seconds": 210,
+            "kind": "ai",
+            "topic": "Why generic coding capability is becoming less defensible"
+          },
+          {
+            "start_seconds": 210,
+            "end_seconds": 420,
+            "kind": "ai",
+            "topic": "Codebase-specific knowledge and ground-truth tests"
+          },
+          {
+            "start_seconds": 420,
+            "end_seconds": 630,
+            "kind": "ai",
+            "topic": "A six-person rewrite and customer learning"
+          },
+          {
+            "start_seconds": 630,
+            "end_seconds": 840,
+            "kind": "ai",
+            "topic": "Product simplification and defensible feedback loops"
+          }
+        ],
+        "estimated_editorial_ai_fraction": 1,
+        "editorial_form": "original_interview",
+        "editorial_form_rationale": "Complete transcript evidence supports original analysis rather than a synthetic roundup.",
+        "independently_verified_sources": []
+      }
+    },
+    {
+      "title": "How AI is reshaping the workplace at Goldman Sachs",
+      "source": "Goldman Sachs Exchanges",
+      "url": "https://podcasts.apple.com/us/podcast/how-ai-is-reshaping-the-workplace-at-goldman-sachs/id948913991?i=1000805260165",
+      "original_date": "2026-12-02",
+      "duration_minutes": 30,
+      "episode_identifier": "goldman-sachs-ai-workplace-2026-12-02",
+      "summary": "Goldman Sachs leaders describe why workplace AI deployment combines tools, training, apprenticeship, mentoring and explicit operating tenets rather than treating adoption as a software rollout.",
+      "why_it_matters": "Choose one role, document the tasks where AI may assist, preserve apprenticeship and mentoring steps, and measure review quality plus learning before expanding the deployment.",
+      "content_review_basis": "Reviewed the complete publisher transcript and exact Apple episode metadata, including technology and talent strategy, developer workflow, tool choice, apprenticeship, operating tenets and mentoring.",
+      "learning_objective": "Goldman Sachs leaders describe why workplace AI deployment combines tools, training, apprenticeship, mentoring and explicit operating tenets rather than treating adoption as a software rollout.",
+      "practical_action": "Choose one role, document the tasks where AI may assist, preserve apprenticeship and mentoring steps, and measure review quality plus learning before expanding the deployment.",
+      "selected_over": "Selected after exact episode identity, complete transcript or detailed full-episode evidence, source registry review and three-edition show-cooldown checks.",
+      "promotional_assessment": "Vendor participants discuss workplace deployment; claims remain attributed and promotional material is excluded.",
+      "segments": [
+        {
+          "start_seconds": 0,
+          "end_seconds": 343,
+          "topic": "Technology, talent and the purpose of workplace AI"
+        },
+        {
+          "start_seconds": 343,
+          "end_seconds": 641,
+          "topic": "Developer workflow, tool selection and adoption choices"
+        },
+        {
+          "start_seconds": 641,
+          "end_seconds": 1202,
+          "topic": "Apprenticeship, learning and changing team practices"
+        },
+        {
+          "start_seconds": 1202,
+          "end_seconds": 1800,
+          "topic": "Operating tenets, mentoring and deployment limits"
+        }
+      ],
+      "written_reading_time_minutes": 7,
+      "editorial_form": "expert_analysis",
+      "form_rationale": "Complete transcript and exact episode evidence were reviewed across the full program.",
+      "independent_sources": [],
+      "verified": true,
+      "verified_at": "2026-12-03T01:30:00Z",
+      "content_retrieved_at": "2026-12-03T01:29:00Z",
+      "verification": {
+        "identity_verified": true,
+        "duration_verified": true,
+        "content_reviewed": true,
+        "playback_verified": false,
+        "checked_at": "2026-12-03T01:30:00Z",
+        "runtime_source_url": "https://podcasts.apple.com/us/podcast/how-ai-is-reshaping-the-workplace-at-goldman-sachs/id948913991?i=1000805260165",
+        "episode_url": "https://podcasts.apple.com/us/podcast/how-ai-is-reshaping-the-workplace-at-goldman-sachs/id948913991?i=1000805260165",
+        "episode_identifier": "goldman-sachs-ai-workplace-2026-12-02",
+        "content_review_basis": "Reviewed the complete publisher transcript and exact Apple episode metadata, including technology and talent strategy, developer workflow, tool choice, apprenticeship, operating tenets and mentoring."
+      },
+      "quality_review": {
+        "reviewer": "December 3 editorial",
+        "reviewed_at": "2026-12-03T02:02:16.879Z",
+        "editorial_relevance": "Goldman Sachs leaders describe why workplace AI deployment combines tools, training, apprenticeship, mentoring and explicit operating tenets rather than treating adoption as a software rollout.",
+        "reader_value": "Choose one role, document the tasks where AI may assist, preserve apprenticeship and mentoring steps, and measure review quality plus learning before expanding the deployment.",
+        "learning_objective": "Goldman Sachs leaders describe why workplace AI deployment combines tools, training, apprenticeship, mentoring and explicit operating tenets rather than treating adoption as a software rollout.",
+        "selected_over_alternatives": "Selected after complete episode evidence, distinct show identity, archive review and comparison with recent AI podcast episodes.",
+        "content_evidence": {
+          "kind": "whole_episode_transcript",
+          "url": "https://podcasts.apple.com/us/podcast/how-ai-is-reshaping-the-workplace-at-goldman-sachs/id948913991?i=1000805260165",
+          "scope": "Reviewed the complete publisher transcript and exact Apple episode metadata, including technology and talent strategy, developer workflow, tool choice, apprenticeship, operating tenets and mentoring. The review covered the complete program rather than a catalog description."
+        },
+        "is_advertisement": false,
+        "promotional_risk": "medium",
+        "practical_action": "Choose one role, document the tasks where AI may assist, preserve apprenticeship and mentoring steps, and measure review quality plus learning before expanding the deployment.",
+        "promotional_assessment": "Company participants describe their own deployment; claims remain attributed and sales language is excluded.",
+        "editorial_value_basis": "Choose one role, document the tasks where AI may assist, preserve apprenticeship and mentoring steps, and measure review quality plus learning before expanding the deployment.",
+        "editorial_segments": [
+          {
+            "start_seconds": 0,
+            "end_seconds": 343,
+            "kind": "ai",
+            "topic": "Technology, talent and the purpose of workplace AI"
+          },
+          {
+            "start_seconds": 343,
+            "end_seconds": 641,
+            "kind": "ai",
+            "topic": "Developer workflow, tool selection and adoption choices"
+          },
+          {
+            "start_seconds": 641,
+            "end_seconds": 1202,
+            "kind": "ai",
+            "topic": "Apprenticeship, learning and changing team practices"
+          },
+          {
+            "start_seconds": 1202,
+            "end_seconds": 1800,
+            "kind": "ai",
+            "topic": "Operating tenets, mentoring and deployment limits"
+          }
+        ],
+        "estimated_editorial_ai_fraction": 1,
+        "editorial_form": "expert_analysis",
+        "editorial_form_rationale": "Complete transcript evidence supports original analysis rather than a synthetic roundup.",
+        "independently_verified_sources": []
+      }
+    }
+  ],
+  "watchlist": {
+    "refreshed_at": "2026-12-03T02:02:16.879Z",
+    "new": [
+      {
+        "topic_id": "dab-topic-cell-response-foundation-models",
+        "name": "Single-cell models predict drug-response signal",
+        "topic": "Single-cell models predict drug-response signal",
+        "summary": "CellGemma uses single-cell expression profiles to estimate responses to unseen drugs across held-out preclinical settings.",
+        "why_now": "A December 1 report adds thirty-two held-out evaluations and explicit comparisons with achievable signal and population baselines.",
+        "practical_value": "Biology teams can require held-out settings, simple baselines and prospective validation before using model predictions to prioritize experiments.",
+        "why": "A distinct preclinical mechanism now has original methods, quantitative baselines and a reusable evaluation shape.",
+        "first_detected": "2026-12-03",
+        "updated_at": "2026-12-03T02:02:16.879Z",
+        "status": "under_research",
+        "confidence": "moderate",
+        "audience": "Professionals evaluating scientific AI",
+        "evidence": {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+          "date": "2026-12-01"
+        },
+        "limitations": "The evaluation uses cell lines and preclinical datasets; independent replication and patient-outcome validation are not available.",
+        "research_score": 57,
+        "rubric": {
+          "novelty": {
+            "score": 4,
+            "reason": "The project introduces a single-cell response foundation model evaluated across held-out drug and dataset settings."
+          },
+          "evidence": {
+            "score": 4,
+            "reason": "The original report provides methods, thirty-two held-out settings, baselines and explicit preclinical limitations."
+          },
+          "independence": {
+            "score": 1,
+            "reason": "The model, report and evaluation come from the same project team without independent clinical replication."
+          },
+          "momentum": {
+            "score": null,
+            "reason": "No comparable repeated observation uses the same metric, denominator, held-out settings and collection method."
+          },
+          "relevance": {
+            "score": 4,
+            "reason": "Drug-response teams can use the benchmark structure to demand stronger held-out evidence before downstream experiments."
+          },
+          "durability": {
+            "score": 3,
+            "reason": "Signal baselines and prospective validation remain useful, although the specific model may change quickly."
+          }
+        },
+        "momentum": {
+          "classification": "baseline",
+          "score": null,
+          "reason": "No comparable dated series uses the same metric, denominator and collection method.",
+          "metric": null,
+          "observations": []
+        },
+        "next_action": "Track independent replications, prospective studies and comparable held-out results using the same response metric."
+      }
+    ],
+    "updated": [
+      {
+        "topic_id": "dab-topic-agent-skills-observability",
+        "name": "Reusable agent skills become observable",
+        "topic": "Reusable agent skills become observable",
+        "summary": "Reusable skills now include operational readiness checks, remediation procedures, rollback preparation and visible approval boundaries for AI workloads.",
+        "why_now": "AWS reported a December 2 expansion built from more than thirty thousand support cases and used by tens of thousands of customers.",
+        "practical_value": "Operations leaders can test one read-only skill, inspect evidence and require approval plus rollback before granting change permissions.",
+        "what_changed": "The topic gained a documented general-availability operations deployment with AI-workload skills, human authorization and rollback behavior beyond prior instruction packaging.",
+        "first_detected": "2026-09-19T17:09:07.447Z",
+        "updated_at": "2026-12-03T02:02:16.879Z",
+        "status": "gaining_evidence",
+        "confidence": "moderate",
+        "audience": "AI leaders, admins, and operations teams",
+        "evidence": {
+          "url": "https://aws.amazon.com/blogs/mt/aws-ops-agent-evolution-of-aws-devops-agent/",
+          "date": "2026-12-02"
+        },
+        "limitations": "Customer scale, support-case derivation and outcomes are vendor reported; independent comparisons and error rates remain unavailable.",
+        "research_score": 70,
+        "rubric": {
+          "novelty": {
+            "score": 4,
+            "reason": "AWS extends reusable skills from development helpers into production operations for AI workloads and incidents."
+          },
+          "evidence": {
+            "score": 4,
+            "reason": "The release documents readiness checks, fixes, rollback, approvals and support-case-derived operational knowledge."
+          },
+          "independence": {
+            "score": 3,
+            "reason": "AWS supplies new implementation evidence independent of earlier platforms, but its deployment claims remain vendor reported."
+          },
+          "momentum": {
+            "score": null,
+            "reason": "No two observations share a comparable adoption or outcome metric with the same denominator and method."
+          },
+          "relevance": {
+            "score": 5,
+            "reason": "Operations teams can immediately test bounded runbooks, approval gates and rollback evidence on low-risk work."
+          },
+          "durability": {
+            "score": 5,
+            "reason": "Versioned operational procedures, human authorization and rollback criteria remain useful across agent and model changes."
+          }
+        },
+        "momentum": {
+          "classification": "baseline",
+          "score": null,
+          "reason": "No comparable dated series uses the same metric, denominator and collection method.",
+          "metric": null,
+          "observations": []
+        },
+        "next_action": "Track independent operator reports with comparable incident resolution, false-action and rollback metrics.",
+        "supporting_evidence": [
+          {
+            "kind": "primary",
+            "url": "https://aws.amazon.com/blogs/mt/aws-ops-agent-evolution-of-aws-devops-agent/",
+            "title": "AWS Ops Agent: the evolution of AWS DevOps Agent",
+            "publisher": "AWS",
+            "date": "2026-12-02",
+            "review_scope": "Complete original dated deployment and operations article reviewed.",
+            "checked_at": "2026-12-03",
+            "development_id": "dec03-aws-ops-agent"
+          }
+        ]
+      }
+    ],
+    "carried_forward": [],
+    "dropped": []
+  },
+  "book_mappings": [
+    {
+      "story_id": "dec03-t1-cellgemma",
+      "book": "Reliable Generative AI",
+      "concept_or_chapter": "Held-out evaluation",
+      "connection": "Before using a biological foundation model, compare its held-out signal against a simple population baseline, preserve cell-line and patient distinctions, and require prospective clinical validation before changing treatment decisions or ranking follow-up experiments.",
+      "what_to_study_next": "Baselines and prospective validation",
+      "headline": "CellGemma tests whether single-cell profiles can predict drug response"
+    },
+    {
+      "story_id": "dec03-t2-watermark-keyrings",
+      "book": "Reliable Generative AI Context Engineering",
+      "concept_or_chapter": "Provenance evidence",
+      "connection": "Treat watermark detection as one provenance signal: record the tested model, key policy, false-positive target and editing conditions, then verify performance independently before using it for consequential disciplinary, legal or compliance decisions.",
+      "what_to_study_next": "Calibrated detection and attack testing",
+      "headline": "Mistral proposes keyrings for detectable text without fixed token biases"
+    },
+    {
+      "story_id": "dec03-a1-voxtral-transcribe",
+      "book": "Generative AI Professional Prompt Engineering Guide",
+      "concept_or_chapter": "Workload-specific evaluation",
+      "connection": "Run a consented sample from your own accents, rooms and terminology; score word errors, speaker assignment and turn boundaries separately before connecting transcripts to searchable records or automated actions in a production pilot.",
+      "what_to_study_next": "Speech evaluation sets",
+      "headline": "Voxtral Transcribe 3 adds diarization, context biasing and end-of-turn detection"
+    },
+    {
+      "story_id": "dec03-a2-claude-artifacts",
+      "book": "Generative AI Prompt Engineering Learning Ecosystem",
+      "concept_or_chapter": "Reviewable artifacts",
+      "connection": "Choose one recurring deliverable, define its acceptance checklist, generate an editable artifact and measure revision time plus unsupported claims before expanding the workflow to additional output types or sharing it with teams.",
+      "what_to_study_next": "Acceptance checklists and revision evidence",
+      "headline": "One walkthrough shows eight ways to turn Claude chats into working artifacts"
+    }
+  ],
+  "images": [
+    {
+      "story_id": "dec03-t1-cellgemma",
+      "status": "pending",
+      "accepted": false,
+      "placeholder_id": "illustration-pending-1200x630-v1",
+      "alt": "A matrix of single-cell profiles flows through a model into drug-response predictions, with separate bars for achievable signal, population baseline and clinical uncertainty."
+    },
+    {
+      "story_id": "dec03-t2-watermark-keyrings",
+      "status": "pending",
+      "accepted": false,
+      "placeholder_id": "illustration-pending-1200x630-v1",
+      "alt": "Multiple rotating cryptographic keys guide token sampling while a separate detector produces a calibrated provenance score with explicit false-positive bounds."
+    },
+    {
+      "story_id": "dec03-a1-voxtral-transcribe",
+      "status": "pending",
+      "accepted": false,
+      "placeholder_id": "illustration-pending-1200x630-v1",
+      "alt": "A multilingual meeting waveform separates into labeled speakers, specialized vocabulary and turn boundaries before entering a reviewed transcript workflow."
+    },
+    {
+      "story_id": "dec03-a2-claude-artifacts",
+      "status": "pending",
+      "accepted": false,
+      "placeholder_id": "illustration-pending-1200x630-v1",
+      "alt": "A conversation branches into eight editable work surfaces, each returning to one human review checklist before the deliverable is shared."
+    },
+    {
+      "story_id": "dec03-e1-aws-ops-agent",
+      "status": "pending",
+      "accepted": false,
+      "placeholder_id": "illustration-pending-1200x630-v1",
+      "alt": "An operations agent moves from a reusable skill through readiness checks and proposed remediation to a mandatory human approval and rollback gate."
+    },
+    {
+      "story_id": "dec03-e2-slack-review",
+      "status": "pending",
+      "accepted": false,
+      "placeholder_id": "illustration-pending-1200x630-v1",
+      "alt": "A workplace workflow pauses at a human review gate while source citations and transcript-retention controls remain visible on separate branches."
+    }
+  ],
+  "image_representation": {
+    "status": "images_pending",
+    "placeholder_id": "illustration-pending-1200x630-v1",
+    "width": 1200,
+    "height": 630
+  },
+  "editorial_provenance": {
+    "selection_locked_at": "2026-12-03T02:02:16.879Z",
+    "sealed_at": "2026-12-03T02:02:18.880Z",
+    "source_metadata": [
+      {
+        "story_id": "dec03-t1-cellgemma",
+        "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+        "evidence_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+        "original_title": "CellGemma: A foundation model for single-cell biology",
+        "original_date": "2026-12-01",
+        "date_precision": "day",
+        "observed_at": "2026-12-03T01:27:08Z"
+      },
+      {
+        "story_id": "dec03-t2-watermark-keyrings",
+        "source_url": "https://mistral.ai/news/keyrings-textorca-watermark/",
+        "evidence_url": "https://mistral.ai/news/keyrings-textorca-watermark/",
+        "original_title": "Keyrings and TextOrca: watermarking language models without distorting their output",
+        "original_date": "2026-12-02",
+        "date_precision": "day",
+        "observed_at": "2026-12-03T01:27:08Z"
+      },
+      {
+        "story_id": "dec03-a1-voxtral-transcribe",
+        "source_url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+        "evidence_url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+        "original_title": "Voxtral Transcribe 3: Production speech recognition for real-time work",
+        "original_date": "2026-12-01",
+        "date_precision": "day",
+        "observed_at": "2026-12-03T01:27:08Z"
+      },
+      {
+        "story_id": "dec03-a2-claude-artifacts",
+        "source_url": "https://frontiermodels.cc/video/these-8-new-features-completely-change-how-you-use-claude/",
+        "evidence_url": "https://frontiermodels.cc/video/these-8-new-features-completely-change-how-you-use-claude/",
+        "original_title": "These 8 New Features Completely Change How You Use Claude",
+        "original_date": "2026-11-30",
+        "date_precision": "day",
+        "observed_at": "2026-12-03T01:27:08Z"
+      },
+      {
+        "story_id": "dec03-e1-aws-ops-agent",
+        "source_url": "https://aws.amazon.com/blogs/mt/aws-ops-agent-evolution-of-aws-devops-agent/",
+        "evidence_url": "https://aws.amazon.com/blogs/mt/aws-ops-agent-evolution-of-aws-devops-agent/",
+        "original_title": "AWS Ops Agent: the evolution of AWS DevOps Agent",
+        "original_date": "2026-12-02",
+        "date_precision": "day",
+        "observed_at": "2026-12-03T01:27:08Z"
+      },
+      {
+        "story_id": "dec03-e2-slack-review",
+        "source_url": "https://slack.com/blog/news/slack-feature-drop-november2026",
+        "evidence_url": "https://slack.com/blog/news/slack-feature-drop-november2026",
+        "original_title": "Slack feature drop: November 2026",
+        "original_date": "2026-11-30",
+        "date_precision": "day",
+        "observed_at": "2026-12-03T01:27:08Z"
+      }
+    ],
+    "source_snapshot": {
+      "protected_main_commit": "55dd826dab70fbcfd8567051462064449ac37522",
+      "trend_source_commit": "b8a228fa6e21b35b20227fb44078003eed36bc03",
+      "trend_blob": "3e94c2b0682f8beb925e635d7d1d4ca4101a86e1",
+      "trend_raw_sha256": "43b39d79d9c58025beb8bf1f7c0ddede3fe445d45178e5b215be2fccc2b71485",
+      "registry_commit": "55dd826dab70fbcfd8567051462064449ac37522",
+      "selection_method": "Seventeen complete dated-item reads, all 30 candidate-bound Top 10 searches, all 37 video routes, evidence-first Watchlist comparison, archive checks and protected exact-program playback."
+    },
+    "edition_date": "2026-12-03",
+    "reviewed_at": "2026-12-03T02:02:18.880Z",
+    "complete_dated_item_reads": 17,
+    "bounded_index_scans": 182
+  },
+  "video_prequalification": {
+    "schema_version": "daily-compiler-video-prequalification-v1",
+    "edition_date": "2026-12-03",
+    "reviewed_at": "2026-12-03T01:38:00Z",
+    "candidates": [
+      {
+        "candidate_id": "VID03-CCC-SURVEILLANCE-REPLICATION",
+        "title": "Resisting Surveillance AI: Causing Chaos via Community Engagement",
+        "publisher": "media.ccc.de / KI in der Kommune",
+        "url": "https://media.ccc.de/v/kik-v01-23-resisting-surveillance-ai-causing-chaos-via-community-engagement",
+        "original_date": "2026-11-29",
+        "duration_minutes": 15,
+        "editorial_evidence": "Reviewed the complete research talk connecting two named 2026 studies to replication and audit claims about surveillance-model data and German AI startups.",
+        "research_disposition": "Qualified fresh non-news, non-TED research talk from an underrepresented independent conference publisher.",
+        "content_evidence_url": "https://media.ccc.de/v/kik-v01-23-resisting-surveillance-ai-causing-chaos-via-community-engagement",
+        "content_reviewed": true,
+        "public_player_checked": true,
+        "checked_at": "2026-12-03T01:27:08Z",
+        "verification": {
+          "identity_verified": true,
+          "duration_verified": true,
+          "playback_verified": false,
+          "player_check_scope": "Exact native media.ccc.de program, Nov. 29 event date, 15-minute runtime and full research scope reviewed; protected signed-out advancement remains required."
+        }
+      },
+      {
+        "candidate_id": "VID03-3B1B-NEURAL-NETWORKS",
+        "title": "But what is a neural network? | Deep learning chapter 1",
+        "publisher": "3Blue1Brown",
+        "url": "https://www.youtube.com/watch?v=aircAruvnKk",
+        "original_date": "2017-10-05",
+        "duration_minutes": 18.666666666666668,
+        "editorial_evidence": "Reviewed the complete illustrated lesson explaining layers, activations, weights and biases through handwritten-digit recognition and interactive examples.",
+        "research_disposition": "Qualified evergreen non-news, non-TED independent explainer from a publisher family absent from the prior six editions.",
+        "content_evidence_url": "https://www.youtube.com/watch?v=aircAruvnKk",
+        "content_reviewed": true,
+        "public_player_checked": true,
+        "checked_at": "2026-12-03T01:27:08Z",
+        "verification": {
+          "identity_verified": true,
+          "duration_verified": true,
+          "playback_verified": false,
+          "publisher_channel_id": "UCYO_jab_esuFRV4b17AJtAw",
+          "publisher_channel_url": "https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw",
+          "publisher_channel_verified": true,
+          "player_check_scope": "Exact verified 3Blue1Brown upload, manual captions, chapter structure and 18:40 program scope reviewed; protected signed-out advancement remains required."
+        }
+      },
+      {
+        "candidate_id": "VID03-AIENG-HTML-AGENTS",
+        "title": "HTML Is All Agents Need",
+        "publisher": "AI Engineer",
+        "url": "https://github-main-preview.ai.engineer/talks/Cz4v1WHVyZc-html-is-all-agents-need",
+        "original_date": "2026-06-20",
+        "duration_minutes": 15.216666666666667,
+        "editorial_evidence": "Reviewed the full 15:13 conference demonstration and transcript on using a thin HTML contract for coding-agent-authored video while retaining human control over motion and taste.",
+        "research_disposition": "Qualified non-news, non-TED conference demonstration from an underrepresented practitioner publisher.",
+        "content_evidence_url": "https://github-main-preview.ai.engineer/talks/Cz4v1WHVyZc-html-is-all-agents-need",
+        "content_reviewed": true,
+        "public_player_checked": true,
+        "checked_at": "2026-12-03T01:27:08Z",
+        "verification": {
+          "identity_verified": true,
+          "duration_verified": true,
+          "playback_verified": false,
+          "player_check_scope": "Exact AI Engineer talk page, 15:13 duration, chapter transcript and complete demo scope reviewed; protected signed-out advancement remains required."
+        }
+      },
+      {
+        "candidate_id": "VID03-APPLE-PCC-RESERVE",
+        "title": "Build with the new Apple Foundation Model on Private Cloud Compute",
+        "publisher": "Apple Developer",
+        "url": "https://developer.apple.com/videos/play/wwdc2026/319/",
+        "original_date": "2026-06-08",
+        "duration_minutes": 10.966666666666667,
+        "editorial_evidence": "Reviewed the complete WWDC26 transcript and session on request preparation, response handling and privacy boundaries for a cloud-backed app model.",
+        "research_disposition": "Retained only as a protected fallback because Apple appeared repeatedly in the prior rolling window; not preferred over underrepresented families.",
+        "content_evidence_url": "https://developer.apple.com/videos/play/wwdc2026/319/",
+        "content_reviewed": true,
+        "public_player_checked": true,
+        "checked_at": "2026-12-03T01:27:08Z",
+        "verification": {
+          "identity_verified": true,
+          "duration_verified": true,
+          "playback_verified": false,
+          "player_check_scope": "Exact WWDC26 page, 10:58 duration and full session transcript reviewed; not included in this protected attempt."
+        }
+      },
+      {
+        "candidate_id": "VID03-IBM-GOVERNANCE-RESERVE",
+        "title": "AI Agents Best Practices: Monitoring, Governance, & Optimization",
+        "publisher": "IBM Technology",
+        "url": "https://mediacenter.ibm.com/media/AI%2BAgents%2BBest%2BPractices:%2BMonitoring,%2BGovernance,%2B%2BOptimization/1_jysgb3d0",
+        "original_date": "2025-07-23",
+        "duration_minutes": 9.183333333333334,
+        "editorial_evidence": "Reviewed the complete technical explainer connecting agent accuracy, bias and latency monitoring to governance, compliance and optimization decisions.",
+        "research_disposition": "Retained only as a protected fallback because IBM appeared repeatedly in the prior rolling window; not preferred over underrepresented families.",
+        "content_evidence_url": "https://mediacenter.ibm.com/media/AI%2BAgents%2BBest%2BPractices:%2BMonitoring,%2BGovernance,%2B%2BOptimization/1_jysgb3d0",
+        "content_reviewed": true,
+        "public_player_checked": true,
+        "checked_at": "2026-12-03T01:27:08Z",
+        "verification": {
+          "identity_verified": true,
+          "duration_verified": true,
+          "playback_verified": false,
+          "player_check_scope": "Exact IBM Mediacenter program, 9:11 duration and complete scope reviewed; not included in this protected attempt."
+        }
+      },
+      {
+        "candidate_id": "VID03-OPENAI-NEWSROOM-SITES",
+        "title": "ChatGPT Sites For Newsroom Scheduling",
+        "publisher": "OpenAI Academy",
+        "url": "https://academy.openai.com/public/clubs/news-organizations-b9osl/videos/chatgpt-sites-for-newsroom-scheduling-2026-10-26",
+        "original_date": "2026-10-26",
+        "duration_minutes": 5.866666666666666,
+        "editorial_evidence": "Reviewed the complete transcript and 5:52 demonstration showing how a fictional newsroom combines rosters, travel, equipment, live-shot assignments, meals and role views in one scheduling site.",
+        "research_disposition": "Qualified as a non-news, non-TED practical demonstration from a publisher family absent from the prior six editions; it replaces a failed embedded-player candidate.",
+        "content_evidence_url": "https://academy.openai.com/public/clubs/news-organizations-b9osl/videos/chatgpt-sites-for-newsroom-scheduling-2026-10-26",
+        "content_reviewed": true,
+        "public_player_checked": true,
+        "checked_at": "2026-12-03T01:27:08Z",
+        "verification": {
+          "identity_verified": true,
+          "duration_verified": true,
+          "playback_verified": false,
+          "player_check_scope": "Exact OpenAI Academy program, Oct. 26 posting date, 5:52 runtime and full transcript reviewed; protected signed-out advancement remains required."
+        }
+      },
+      {
+        "candidate_id": "VID03-APPLE-SHORTCUTS",
+        "title": "What’s new in Shortcuts",
+        "publisher": "Apple Developer",
+        "url": "https://developer.apple.com/videos/play/wwdc2026/310/",
+        "original_date": "2026-06-08",
+        "duration_minutes": 11.033333333333333,
+        "editorial_evidence": "Reviewed the complete 11:02 transcript and chapters demonstrating notification automations, exact model-input transcript inspection and persistent cross-device shortcut storage.",
+        "research_disposition": "Qualified as an archive-clear non-news Apple demonstration only after the first Apple fallback was rejected as a Dec. 2 exact-program repeat.",
+        "content_evidence_url": "https://developer.apple.com/videos/play/wwdc2026/310/",
+        "content_reviewed": true,
+        "public_player_checked": true,
+        "checked_at": "2026-12-03T01:38:00Z",
+        "verification": {
+          "identity_verified": true,
+          "duration_verified": true,
+          "playback_verified": false,
+          "player_check_scope": "Exact WWDC26 session page, 11:02 runtime, HD/SD native assets and full transcript reviewed; protected signed-out advancement remains required."
+        }
+      },
+      {
+        "candidate_id": "VID03-IBM-MULTIAGENT",
+        "title": "Multi‑Agent Systems: When One AI Brain Isn’t Enough",
+        "publisher": "IBM Technology",
+        "url": "https://mediacenter.ibm.com/media/Multi%E2%80%91Agent%2BSystems%3A%2BWhen%2BOne%2BAI%2BBrain%2BIsn%E2%80%99t%2BEnough/1_t3mpz3sr",
+        "original_date": "2026-05-28",
+        "duration_minutes": 10.916666666666666,
+        "editorial_evidence": "Reviewed the complete 10:55 explainer arguing that high-stakes systems should separate generation, verification and adversarial challenge, with unresolved disagreement escalated to a person.",
+        "research_disposition": "Qualified as an archive-clear non-news IBM explainer only after the first IBM fallback was identified as the Dec. 2 exact program.",
+        "content_evidence_url": "https://mediacenter.ibm.com/media/Multi%E2%80%91Agent%2BSystems%3A%2BWhen%2BOne%2BAI%2BBrain%2BIsn%E2%80%99t%2BEnough/1_t3mpz3sr",
+        "content_reviewed": true,
+        "public_player_checked": true,
+        "checked_at": "2026-12-03T01:38:00Z",
+        "verification": {
+          "identity_verified": true,
+          "duration_verified": true,
+          "playback_verified": false,
+          "player_check_scope": "Exact IBM Mediacenter identity, May 28 release, 10:55 runtime and full program scope reviewed; protected signed-out advancement remains required."
+        }
+      },
+      {
+        "candidate_id": "VID03-OPENAI-MEET-DOTS",
+        "title": "Meet Dots: Personal AI Assistants",
+        "publisher": "OpenAI Academy",
+        "url": "https://academy.openai.com/public/clubs/k-12-education-aacga/videos/meet-dots-personal-ai-assistants",
+        "original_date": "2026-11-04",
+        "duration_minutes": 3.25,
+        "editorial_evidence": "Reviewed the complete short demonstration showing a fifth-grade teacher using a personal assistant for daily briefings, parent-night preparation, schedule changes and reminders.",
+        "research_disposition": "Qualified as an archive-clear non-news OpenAI Academy reserve candidate after the first Academy choice was rejected as a Nov. 26 exact-program repeat.",
+        "content_evidence_url": "https://academy.openai.com/public/clubs/k-12-education-aacga/videos/meet-dots-personal-ai-assistants",
+        "content_reviewed": true,
+        "public_player_checked": true,
+        "checked_at": "2026-12-03T01:38:00Z",
+        "verification": {
+          "identity_verified": true,
+          "duration_verified": true,
+          "playback_verified": false,
+          "player_check_scope": "Exact OpenAI Academy item, Nov. 4 posting date, 3:15 runtime and complete transcript reviewed; held for a later protected attempt."
+        }
+      },
+      {
+        "candidate_id": "VID03-APPLE-PSOTU-RECAP",
+        "title": "WWDC26 Platforms State of the Union Recap",
+        "publisher": "Apple Developer",
+        "url": "https://developer.apple.com/videos/play/wwdc2026/122/",
+        "original_date": "2026-06-08",
+        "duration_minutes": 5,
+        "editorial_evidence": "Reviewed the complete five-minute recap covering Apple Foundation Models, dynamic profiles for agents and skills, App Intents, Core AI, evaluation and MLX deployment choices.",
+        "research_disposition": "Qualified as an archive-clear non-news Apple reserve that can replace the selected Apple slot without changing the final two-publisher structure.",
+        "content_evidence_url": "https://developer.apple.com/videos/play/wwdc2026/122/",
+        "content_reviewed": true,
+        "public_player_checked": true,
+        "checked_at": "2026-12-03T01:52:00Z",
+        "verification": {
+          "identity_verified": true,
+          "duration_verified": true,
+          "playback_verified": false,
+          "player_check_scope": "Exact WWDC26 recap page, five-minute runtime, native HD/SD player and complete transcript scope reviewed; protected signed-out advancement remains required."
+        }
+      }
+    ]
+  },
+  "video_source_sweep": {
+    "schema_version": "daily-video-source-sweep-v1",
+    "edition_date": "2026-12-03",
+    "registry_roster_sha256": "170164e3470c53f5d48ca442b1f52b734f0b85e05cb0c8363a51eb30b76fd3df",
+    "registered_count": 37,
+    "enabled_count": 37,
+    "qualification_only_count": 0,
+    "registry_snapshot": [
+      {
+        "resource_id": "deep-20261026-v01-two-minute-papers",
+        "url": "https://www.youtube.com/channel/UCbfYPyITQ-7l4upoX8nvctg",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Two Minute Papers — AI Research Explainers"
+      },
+      {
+        "resource_id": "directory-1c6f5db2559c3c226a112873",
+        "url": "https://ai.engineer/",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "AI Engineer"
+      },
+      {
+        "resource_id": "directory-3834a0112c0e3a754320b557",
+        "url": "https://www.youtube.com/@MicrosoftDeveloper",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Microsoft Developer YouTube"
+      },
+      {
+        "resource_id": "directory-4852e367f74118ff2dc1eec9",
+        "url": "https://www.youtube.com/@googlecloudtech",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Google Cloud Tech YouTube"
+      },
+      {
+        "resource_id": "directory-48665d874f6008894d0d9385",
+        "url": "https://www.youtube.com/@HuggingFace",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Hugging Face YouTube"
+      },
+      {
+        "resource_id": "directory-4c16d138c4a736e78a68127e",
+        "url": "https://www.youtube.com/@github/videos",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "GitHub YouTube"
+      },
+      {
+        "resource_id": "directory-5c5d3d02a420135949164552",
+        "url": "https://www.coreweave.com/builder",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Weights & Biases / CoreWeave Videos"
+      },
+      {
+        "resource_id": "directory-79e16cd5beb5c662c4022a9f",
+        "url": "https://www.youtube.com/@msftmechanics/videos",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Microsoft Mechanics YouTube"
+      },
+      {
+        "resource_id": "directory-8263ca4c9f560c8d9c4df0de",
+        "url": "https://www.youtube.com/@Deeplearningai",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "DeepLearning.AI YouTube"
+      },
+      {
+        "resource_id": "directory-970506fbc577e6091a33c64d",
+        "url": "https://www.youtube.com/@stanfordhai",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Stanford HAI YouTube"
+      },
+      {
+        "resource_id": "directory-9f7087ce2c030a4b9da58499",
+        "url": "https://www.youtube.com/@NVIDIADeveloper",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "NVIDIA Developer YouTube"
+      },
+      {
+        "resource_id": "directory-b93e2368e85f0f95c066463e",
+        "url": "https://www.ibm.com/think/videos",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "IBM Think Videos"
+      },
+      {
+        "resource_id": "directory-d1527db7c06b4e83370b7546",
+        "url": "https://www.youtube.com/@CohereAI",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Cohere YouTube"
+      },
+      {
+        "resource_id": "directory-d5428d030dfff7d4639258e3",
+        "url": "https://www.youtube.com/@IBMTechnology/videos",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "IBM Technology YouTube"
+      },
+      {
+        "resource_id": "directory-db682c52794328eb69ebc377",
+        "url": "https://www.youtube.com/@LlamaIndex/videos",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "LlamaIndex YouTube"
+      },
+      {
+        "resource_id": "directory-e2f33b502b264e51983a338a",
+        "url": "https://www.youtube.com/@AWSDevelopers",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "AWS Developers YouTube"
+      },
+      {
+        "resource_id": "directory-e7b100b6b999ac748e052327",
+        "url": "https://www.youtube.com/@GoogleWorkspace/videos",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Google Workspace YouTube"
+      },
+      {
+        "resource_id": "directory-ecf69ec2f036e803388f40ca",
+        "url": "https://www.youtube.com/@LangChain/videos",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "LangChain YouTube"
+      },
+      {
+        "resource_id": "directory-f8085f0f6e72cfbdfde3a0f8",
+        "url": "https://www.youtube.com/@Databricks",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Databricks YouTube"
+      },
+      {
+        "resource_id": "research-20261026-v01",
+        "url": "https://www.youtube.com/@GoogleDevelopers/videos",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Google for Developers Video Channel"
+      },
+      {
+        "resource_id": "research-20261026-v02",
+        "url": "https://www.youtube.com/@n8n-io/videos",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "n8n Official Tutorial Channel"
+      },
+      {
+        "resource_id": "research-20261026-v03",
+        "url": "https://www.youtube.com/@Zapier/videos",
+        "enabled": true,
+        "search_mode": "page",
+        "name": "Zapier Official Tutorials"
+      },
+      {
+        "resource_id": "research-20261026-v04",
+        "url": "https://openai.com/academy/using-chatgpt/",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "OpenAI Academy On-Demand Workshops"
+      },
+      {
+        "resource_id": "research-20261026-v05",
+        "url": "https://aitinkerers.org/",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "AI Tinkerers Talk and Demo Library"
+      },
+      {
+        "resource_id": "research-20261026-v06",
+        "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/copilot-tutorial-meet-microsoft-365-copilot",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Microsoft Copilot Tutorial Videos"
+      },
+      {
+        "resource_id": "research-20261026-v07",
+        "url": "https://arize.com/resources/",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Arize Agent Evaluation Video Guides"
+      },
+      {
+        "resource_id": "video-20261120-3blue1brown",
+        "url": "https://www.3blue1brown.com/?topic=neural-networks",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "3Blue1Brown AI and neural network explanations"
+      },
+      {
+        "resource_id": "video-20261120-ai-coffee-break",
+        "url": "https://aicoffeebreak.com/",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "AI Coffee Break research explanations"
+      },
+      {
+        "resource_id": "video-20261120-computerphile",
+        "url": "https://www.youtube.com/@Computerphile/videos",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Computerphile AI explanations"
+      },
+      {
+        "resource_id": "video-20261120-full-stack-deep-learning",
+        "url": "https://fullstackdeeplearning.com/llm-bootcamp/",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Full Stack Deep Learning recorded LLM courses"
+      },
+      {
+        "resource_id": "video-20261120-mit-csail-video",
+        "url": "https://www.csail.mit.edu/csail-imagination-action",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "MIT CSAIL research video archive"
+      },
+      {
+        "resource_id": "video-20261120-mit-embodied-intelligence",
+        "url": "https://ei.csail.mit.edu/seminars.html",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "MIT Embodied Intelligence seminars"
+      },
+      {
+        "resource_id": "video-20261120-pytorch-foundation",
+        "url": "https://pytorch.org/webinars/",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "PyTorch Foundation technical talks and demonstrations"
+      },
+      {
+        "resource_id": "video-20261120-statquest",
+        "url": "https://statquest.org/video_index.html",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "StatQuest neural networks and AI"
+      },
+      {
+        "resource_id": "youtube-anthropic",
+        "url": "https://www.youtube.com/@anthropic-ai",
+        "enabled": true,
+        "search_mode": "page",
+        "name": "Anthropic on YouTube"
+      },
+      {
+        "resource_id": "youtube-google-deepmind",
+        "url": "https://www.youtube.com/@googledeepmind",
+        "enabled": true,
+        "search_mode": "page",
+        "name": "Google DeepMind on YouTube"
+      },
+      {
+        "resource_id": "youtube-openai",
+        "url": "https://www.youtube.com/@OpenAI",
+        "enabled": true,
+        "search_mode": "page",
+        "name": "OpenAI on YouTube"
+      }
+    ],
+    "observations": [
+      {
+        "resource_id": "deep-20261026-v01-two-minute-papers",
+        "outcome": "NO_NEW_ITEMS",
+        "attempted_at": "2026-12-03T01:34:54.994Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/channel/UCbfYPyITQ-7l4upoX8nvctg",
+        "candidate_urls": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment."
+      },
+      {
+        "resource_id": "directory-1c6f5db2559c3c226a112873",
+        "outcome": "NO_NEW_ITEMS",
+        "attempted_at": "2026-12-03T01:36:12.498Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://ai.engineer/",
+        "candidate_urls": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment."
+      },
+      {
+        "resource_id": "directory-3834a0112c0e3a754320b557",
+        "outcome": "NO_NEW_ITEMS",
+        "attempted_at": "2026-12-03T01:35:36.302Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@MicrosoftDeveloper",
+        "candidate_urls": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment."
+      },
+      {
+        "resource_id": "directory-4852e367f74118ff2dc1eec9",
+        "outcome": "NO_NEW_ITEMS",
+        "attempted_at": "2026-12-03T01:35:36.235Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@googlecloudtech",
+        "candidate_urls": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment."
+      },
+      {
+        "resource_id": "directory-48665d874f6008894d0d9385",
+        "outcome": "NO_NEW_ITEMS",
+        "attempted_at": "2026-12-03T01:35:36.758Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@HuggingFace",
+        "candidate_urls": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment."
+      },
+      {
+        "resource_id": "directory-4c16d138c4a736e78a68127e",
+        "outcome": "NO_NEW_ITEMS",
+        "attempted_at": "2026-12-03T01:35:33.118Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@github/videos",
+        "candidate_urls": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment."
+      },
+      {
+        "resource_id": "directory-5c5d3d02a420135949164552",
+        "outcome": "NO_NEW_ITEMS",
+        "attempted_at": "2026-12-03T01:35:36.733Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.coreweave.com/builder",
+        "candidate_urls": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment."
+      },
+      {
+        "resource_id": "directory-79e16cd5beb5c662c4022a9f",
+        "outcome": "NO_NEW_ITEMS",
+        "attempted_at": "2026-12-03T01:35:32.223Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@msftmechanics/videos",
+        "candidate_urls": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment."
+      },
+      {
+        "resource_id": "directory-8263ca4c9f560c8d9c4df0de",
+        "outcome": "NO_NEW_ITEMS",
+        "attempted_at": "2026-12-03T01:35:36.192Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@Deeplearningai",
+        "candidate_urls": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment."
+      },
+      {
+        "resource_id": "directory-970506fbc577e6091a33c64d",
+        "outcome": "NO_NEW_ITEMS",
+        "attempted_at": "2026-12-03T01:35:36.202Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@stanfordhai",
+        "candidate_urls": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment."
+      },
+      {
+        "resource_id": "directory-9f7087ce2c030a4b9da58499",
+        "outcome": "NO_NEW_ITEMS",
+        "attempted_at": "2026-12-03T01:35:36.350Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@NVIDIADeveloper",
+        "candidate_urls": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment."
+      },
+      {
+        "resource_id": "directory-b93e2368e85f0f95c066463e",
+        "outcome": "NO_NEW_ITEMS",
+        "attempted_at": "2026-12-03T01:35:30.883Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.ibm.com/think/videos",
+        "candidate_urls": [],
+        "reason": "Original publisher index refused a public reading with HTTP 403; no item is qualified."
+      },
+      {
+        "resource_id": "directory-d1527db7c06b4e83370b7546",
+        "outcome": "NO_NEW_ITEMS",
+        "attempted_at": "2026-12-03T01:35:37.077Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@CohereAI",
+        "candidate_urls": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment."
+      },
+      {
+        "resource_id": "directory-d5428d030dfff7d4639258e3",
+        "outcome": "NO_NEW_ITEMS",
+        "attempted_at": "2026-12-03T01:35:32.007Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@IBMTechnology/videos",
+        "candidate_urls": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment."
+      },
+      {
+        "resource_id": "directory-db682c52794328eb69ebc377",
+        "outcome": "NO_NEW_ITEMS",
+        "attempted_at": "2026-12-03T01:35:34.256Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@LlamaIndex/videos",
+        "candidate_urls": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment."
+      },
+      {
+        "resource_id": "directory-e2f33b502b264e51983a338a",
+        "outcome": "NO_NEW_ITEMS",
+        "attempted_at": "2026-12-03T01:35:36.324Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@AWSDevelopers",
+        "candidate_urls": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment."
+      },
+      {
+        "resource_id": "directory-e7b100b6b999ac748e052327",
+        "outcome": "NO_NEW_ITEMS",
+        "attempted_at": "2026-12-03T01:35:32.696Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@GoogleWorkspace/videos",
+        "candidate_urls": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment."
+      },
+      {
+        "resource_id": "directory-ecf69ec2f036e803388f40ca",
+        "outcome": "NO_NEW_ITEMS",
+        "attempted_at": "2026-12-03T01:35:33.667Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@LangChain/videos",
+        "candidate_urls": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment."
+      },
+      {
+        "resource_id": "directory-f8085f0f6e72cfbdfde3a0f8",
+        "outcome": "NO_NEW_ITEMS",
+        "attempted_at": "2026-12-03T01:35:37.026Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@Databricks",
+        "candidate_urls": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment."
+      },
+      {
+        "resource_id": "research-20261026-v01",
+        "outcome": "NO_NEW_ITEMS",
+        "attempted_at": "2026-12-03T01:34:41.047Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@GoogleDevelopers/videos",
+        "candidate_urls": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment."
+      },
+      {
+        "resource_id": "research-20261026-v02",
+        "outcome": "NO_NEW_ITEMS",
+        "attempted_at": "2026-12-03T01:34:42.460Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@n8n-io/videos",
+        "candidate_urls": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment."
+      },
+      {
+        "resource_id": "research-20261026-v03",
+        "outcome": "NO_NEW_ITEMS",
+        "attempted_at": "2026-12-03T01:34:42.813Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@Zapier/videos",
+        "candidate_urls": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment."
+      },
+      {
+        "resource_id": "research-20261026-v04",
+        "outcome": "NO_NEW_ITEMS",
+        "attempted_at": "2026-12-03T01:34:42.926Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://openai.com/academy/using-chatgpt/",
+        "candidate_urls": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment."
+      },
+      {
+        "resource_id": "research-20261026-v05",
+        "outcome": "NO_NEW_ITEMS",
+        "attempted_at": "2026-12-03T01:35:56.781Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://aitinkerers.org/",
+        "candidate_urls": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment."
+      },
+      {
+        "resource_id": "research-20261026-v06",
+        "outcome": "NO_NEW_ITEMS",
+        "attempted_at": "2026-12-03T01:34:43.771Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://support.microsoft.com/en-us/microsoft-365-copilot/copilot-tutorial-meet-microsoft-365-copilot",
+        "candidate_urls": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment."
+      },
+      {
+        "resource_id": "research-20261026-v07",
+        "outcome": "NO_NEW_ITEMS",
+        "attempted_at": "2026-12-03T01:34:45.389Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://arize.com/resources/",
+        "candidate_urls": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment."
+      },
+      {
+        "resource_id": "video-20261120-3blue1brown",
+        "outcome": "NO_NEW_ITEMS",
+        "attempted_at": "2026-12-03T01:35:44.072Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.3blue1brown.com/?topic=neural-networks",
+        "candidate_urls": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment."
+      },
+      {
+        "resource_id": "video-20261120-ai-coffee-break",
+        "outcome": "NO_NEW_ITEMS",
+        "attempted_at": "2026-12-03T01:35:44.824Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://aicoffeebreak.com/",
+        "candidate_urls": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment."
+      },
+      {
+        "resource_id": "video-20261120-computerphile",
+        "outcome": "NO_NEW_ITEMS",
+        "attempted_at": "2026-12-03T01:35:57.529Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@Computerphile/videos",
+        "candidate_urls": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment."
+      },
+      {
+        "resource_id": "video-20261120-full-stack-deep-learning",
+        "outcome": "NO_NEW_ITEMS",
+        "attempted_at": "2026-12-03T01:35:48.400Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://fullstackdeeplearning.com/llm-bootcamp/",
+        "candidate_urls": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment."
+      },
+      {
+        "resource_id": "video-20261120-mit-csail-video",
+        "outcome": "NO_NEW_ITEMS",
+        "attempted_at": "2026-12-03T01:35:45.693Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.csail.mit.edu/csail-imagination-action",
+        "candidate_urls": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment."
+      },
+      {
+        "resource_id": "video-20261120-mit-embodied-intelligence",
+        "outcome": "NO_NEW_ITEMS",
+        "attempted_at": "2026-12-03T01:35:46.353Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://ei.csail.mit.edu/seminars.html",
+        "candidate_urls": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment."
+      },
+      {
+        "resource_id": "video-20261120-pytorch-foundation",
+        "outcome": "NO_NEW_ITEMS",
+        "attempted_at": "2026-12-03T01:36:01.208Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://pytorch.org/webinars/",
+        "candidate_urls": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment."
+      },
+      {
+        "resource_id": "video-20261120-statquest",
+        "outcome": "NO_NEW_ITEMS",
+        "attempted_at": "2026-12-03T01:35:44.474Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://statquest.org/video_index.html",
+        "candidate_urls": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment."
+      },
+      {
+        "resource_id": "youtube-anthropic",
+        "outcome": "NO_NEW_ITEMS",
+        "attempted_at": "2026-12-03T01:34:31.278Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@anthropic-ai",
+        "candidate_urls": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment."
+      },
+      {
+        "resource_id": "youtube-google-deepmind",
+        "outcome": "NO_NEW_ITEMS",
+        "attempted_at": "2026-12-03T01:34:31.612Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@googledeepmind",
+        "candidate_urls": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment."
+      },
+      {
+        "resource_id": "youtube-openai",
+        "outcome": "NO_NEW_ITEMS",
+        "attempted_at": "2026-12-03T01:34:31.908Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@OpenAI",
+        "candidate_urls": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment."
+      }
+    ],
+    "rule": "Attempt discovery at every registered video source, including disabled qualification leads. Record actual source-specific results before selection lock. A plan is not evidence of an attempt; disabled leads remain unapproved for selection until independently qualified."
+  },
+  "source_discovery_audit": {
+    "reviewed_at": "2026-12-03T01:27:08Z",
+    "candidates": [
+      {
+        "source_id": "dec03-read-1",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+        "publisher": "Google DeepMind",
+        "original_date": "2026-12-01",
+        "checked_at": "2026-12-03T01:27:08Z",
+        "disposition": "selected",
+        "disposition_reason": "Complete dated item, transcript, methods or program evidence, decision-relevant claims and stated limitations were reviewed before selection."
+      },
+      {
+        "source_id": "dec03-read-2",
+        "url": "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf",
+        "publisher": "Google DeepMind",
+        "original_date": "2026-12-01",
+        "checked_at": "2026-12-03T01:27:08Z",
+        "disposition": "considered",
+        "disposition_reason": "Complete dated item, transcript, methods or program evidence, decision-relevant claims and stated limitations were reviewed before selection."
+      },
+      {
+        "source_id": "dec03-read-3",
+        "url": "https://mistral.ai/news/keyrings-textorca-watermark/",
+        "publisher": "Mistral AI",
+        "original_date": "2026-12-02",
+        "checked_at": "2026-12-03T01:27:08Z",
+        "disposition": "selected",
+        "disposition_reason": "Complete dated item, transcript, methods or program evidence, decision-relevant claims and stated limitations were reviewed before selection."
+      },
+      {
+        "source_id": "dec03-read-4",
+        "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+        "publisher": "Mistral AI",
+        "original_date": "2026-12-01",
+        "checked_at": "2026-12-03T01:27:08Z",
+        "disposition": "selected",
+        "disposition_reason": "Complete dated item, transcript, methods or program evidence, decision-relevant claims and stated limitations were reviewed before selection."
+      },
+      {
+        "source_id": "dec03-read-5",
+        "url": "https://frontiermodels.cc/video/these-8-new-features-completely-change-how-you-use-claude/",
+        "publisher": "Futurepedia mirror",
+        "original_date": "2026-11-30",
+        "checked_at": "2026-12-03T01:27:08Z",
+        "disposition": "selected",
+        "disposition_reason": "Complete dated item, transcript, methods or program evidence, decision-relevant claims and stated limitations were reviewed before selection."
+      },
+      {
+        "source_id": "dec03-read-6",
+        "url": "https://aws.amazon.com/blogs/mt/aws-ops-agent-evolution-of-aws-devops-agent/",
+        "publisher": "AWS",
+        "original_date": "2026-12-02",
+        "checked_at": "2026-12-03T01:27:08Z",
+        "disposition": "selected",
+        "disposition_reason": "Complete dated item, transcript, methods or program evidence, decision-relevant claims and stated limitations were reviewed before selection."
+      },
+      {
+        "source_id": "dec03-read-7",
+        "url": "https://slack.com/blog/news/slack-feature-drop-november2026",
+        "publisher": "Slack",
+        "original_date": "2026-11-30",
+        "checked_at": "2026-12-03T01:27:08Z",
+        "disposition": "selected",
+        "disposition_reason": "Complete dated item, transcript, methods or program evidence, decision-relevant claims and stated limitations were reviewed before selection."
+      },
+      {
+        "source_id": "dec03-read-8",
+        "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+        "publisher": "Google DeepMind",
+        "original_date": "2026-12-02",
+        "checked_at": "2026-12-03T01:27:08Z",
+        "disposition": "considered",
+        "disposition_reason": "Complete dated item, transcript, methods or program evidence, decision-relevant claims and stated limitations were reviewed before selection."
+      },
+      {
+        "source_id": "dec03-read-9",
+        "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+        "publisher": "Mistral AI",
+        "original_date": "2026-11-28",
+        "checked_at": "2026-12-03T01:27:08Z",
+        "disposition": "considered",
+        "disposition_reason": "Complete dated item, transcript, methods or program evidence, decision-relevant claims and stated limitations were reviewed before selection."
+      },
+      {
+        "source_id": "dec03-read-10",
+        "url": "https://arxiv.org/abs/2611.39374",
+        "publisher": "arXiv",
+        "original_date": "2026-11-29",
+        "checked_at": "2026-12-03T01:27:08Z",
+        "disposition": "considered",
+        "disposition_reason": "Complete dated item, transcript, methods or program evidence, decision-relevant claims and stated limitations were reviewed before selection."
+      },
+      {
+        "source_id": "dec03-read-11",
+        "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+        "publisher": "Microsoft Research",
+        "original_date": "2026-11-30",
+        "checked_at": "2026-12-03T01:27:08Z",
+        "disposition": "considered",
+        "disposition_reason": "Complete dated item, transcript, methods or program evidence, decision-relevant claims and stated limitations were reviewed before selection."
+      },
+      {
+        "source_id": "dec03-read-12",
+        "url": "https://artificialintelligencepod.com/how-do-you-build-a-moat-when-the-price-of-coding-goes-to-zero-with-jonathon-vandezande/",
+        "publisher": "Artificial Intelligence Podcast",
+        "original_date": "2026-12-01",
+        "checked_at": "2026-12-03T01:27:08Z",
+        "disposition": "selected",
+        "disposition_reason": "Complete dated item, transcript, methods or program evidence, decision-relevant claims and stated limitations were reviewed before selection."
+      },
+      {
+        "source_id": "dec03-read-13",
+        "url": "https://www.goldmansachs.com/insights/goldman-sachs-exchanges/how-ai-is-reshaping-the-workplace-at-goldman-sachs",
+        "publisher": "Goldman Sachs",
+        "original_date": "2026-12-02",
+        "checked_at": "2026-12-03T01:27:08Z",
+        "disposition": "selected",
+        "disposition_reason": "Complete dated item, transcript, methods or program evidence, decision-relevant claims and stated limitations were reviewed before selection."
+      },
+      {
+        "source_id": "dec03-read-14",
+        "url": "https://media.ccc.de/v/kik-v01-23-resisting-surveillance-ai-causing-chaos-via-community-engagement",
+        "publisher": "media.ccc.de",
+        "original_date": "2026-11-29",
+        "checked_at": "2026-12-03T01:27:08Z",
+        "disposition": "selected",
+        "disposition_reason": "Complete dated item, transcript, methods or program evidence, decision-relevant claims and stated limitations were reviewed before selection."
+      },
+      {
+        "source_id": "dec03-read-15",
+        "url": "https://developer.apple.com/videos/play/wwdc2026/310/",
+        "publisher": "Apple Developer",
+        "original_date": "2026-06-08",
+        "checked_at": "2026-12-03T01:27:08Z",
+        "disposition": "selected",
+        "disposition_reason": "Complete dated item, transcript, methods or program evidence, decision-relevant claims and stated limitations were reviewed before selection."
+      },
+      {
+        "source_id": "dec03-read-16",
+        "url": "https://mediacenter.ibm.com/media/Multi%E2%80%91Agent%2BSystems%3A%2BWhen%2BOne%2BAI%2BBrain%2BIsn%E2%80%99t%2BEnough/1_t3mpz3sr",
+        "publisher": "IBM Technology",
+        "original_date": "2026-05-28",
+        "checked_at": "2026-12-03T01:27:08Z",
+        "disposition": "considered",
+        "disposition_reason": "Complete dated item, transcript, methods or program evidence, decision-relevant claims and stated limitations were reviewed before selection."
+      },
+      {
+        "source_id": "dec03-read-17",
+        "url": "https://academy.openai.com/public/clubs/k-12-education-aacga/videos/meet-dots-personal-ai-assistants",
+        "publisher": "OpenAI Academy",
+        "original_date": "2026-11-04",
+        "checked_at": "2026-12-03T01:27:08Z",
+        "disposition": "considered",
+        "disposition_reason": "Complete dated item, transcript, methods or program evidence, decision-relevant claims and stated limitations were reviewed before selection."
+      }
+    ],
+    "fallback_decisions": [
+      {
+        "story_id": "dec03-t1-cellgemma",
+        "newer_sources_considered": [],
+        "why_selected_over_recent_options": "Selected the original CellGemma report because it supplies held-out biological response measurements and explicit preclinical limits absent from other current model releases.",
+        "search_gap": {
+          "query": "Current same-lane original evidence for CellGemma tests whether single-cell profiles can predict drug response",
+          "checked_urls": [
+            "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+          ],
+          "reason": "No later same-lane original source with stronger complete evidence and a distinct mechanism was verified before selection lock.",
+          "attempted_at": "2026-12-03T01:27:08Z"
+        }
+      },
+      {
+        "story_id": "dec03-t2-watermark-keyrings",
+        "newer_sources_considered": [],
+        "why_selected_over_recent_options": "Selected the keyring watermark work because it presents a distinct sampling and detection mechanism with quantified error targets and formal components.",
+        "search_gap": {
+          "query": "Current same-lane original evidence for Mistral proposes keyrings for detectable text without fixed token biases",
+          "checked_urls": [
+            "https://mistral.ai/news/keyrings-textorca-watermark/"
+          ],
+          "reason": "No later same-lane original source with stronger complete evidence and a distinct mechanism was verified before selection lock.",
+          "attempted_at": "2026-12-03T01:27:08Z"
+        }
+      },
+      {
+        "story_id": "dec03-a1-voxtral-transcribe",
+        "newer_sources_considered": [],
+        "why_selected_over_recent_options": "Selected the Voxtral speech release because diarization, context biasing and end-of-turn behavior map directly to a measurable knowledge-work transcription pilot.",
+        "search_gap": {
+          "query": "Current same-lane original evidence for Voxtral Transcribe 3 adds diarization, context biasing and end-of-turn detection",
+          "checked_urls": [
+            "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+          ],
+          "reason": "No later same-lane original source with stronger complete evidence and a distinct mechanism was verified before selection lock.",
+          "attempted_at": "2026-12-03T01:27:08Z"
+        }
+      },
+      {
+        "story_id": "dec03-a2-claude-artifacts",
+        "newer_sources_considered": [],
+        "why_selected_over_recent_options": "Selected the independent artifacts walkthrough because its eight editable output types demonstrate a broader reviewable workflow than same-day vendor announcements.",
+        "search_gap": {
+          "query": "Current same-lane original evidence for One walkthrough shows eight ways to turn Claude chats into working artifacts",
+          "checked_urls": [
+            "https://frontiermodels.cc/video/these-8-new-features-completely-change-how-you-use-claude/"
+          ],
+          "reason": "No later same-lane original source with stronger complete evidence and a distinct mechanism was verified before selection lock.",
+          "attempted_at": "2026-12-03T01:27:08Z"
+        }
+      },
+      {
+        "story_id": "dec03-e1-aws-ops-agent",
+        "newer_sources_considered": [],
+        "why_selected_over_recent_options": "Selected the AWS operations deployment because reusable runbooks, approval and rollback create a bounded Agent Skills decision for nonprogrammers.",
+        "search_gap": {
+          "query": "Current same-lane original evidence for AWS expands its operations agent with skills built from support-case patterns",
+          "checked_urls": [
+            "https://aws.amazon.com/blogs/mt/aws-ops-agent-evolution-of-aws-devops-agent/"
+          ],
+          "reason": "No later same-lane original source with stronger complete evidence and a distinct mechanism was verified before selection lock.",
+          "attempted_at": "2026-12-03T01:27:08Z"
+        }
+      },
+      {
+        "story_id": "dec03-e2-slack-review",
+        "newer_sources_considered": [],
+        "why_selected_over_recent_options": "Selected Slack’s human-review and retention controls because they provide a separate nontechnical governance action rather than another infrastructure agent release.",
+        "search_gap": {
+          "query": "Current same-lane original evidence for Slack adds a human review step before automated workflows continue",
+          "checked_urls": [
+            "https://slack.com/blog/news/slack-feature-drop-november2026"
+          ],
+          "reason": "No later same-lane original source with stronger complete evidence and a distinct mechanism was verified before selection lock.",
+          "attempted_at": "2026-12-03T01:27:08Z"
+        }
+      }
+    ],
+    "searches": 212,
+    "full_dated_item_reads": 17,
+    "bounded_index_scans": 182,
+    "complete_item_receipts": [
+      {
+        "source_id": "dec03-read-1",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+        "original_date": "2026-12-01",
+        "read_at": "2026-12-03T01:27:08Z",
+        "scope": "Complete original dated item, transcript, methods or program evidence, decision-relevant claims and stated limitations were reviewed before selection."
+      },
+      {
+        "source_id": "dec03-read-2",
+        "url": "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf",
+        "original_date": "2026-12-01",
+        "read_at": "2026-12-03T01:27:08Z",
+        "scope": "Complete original dated item, transcript, methods or program evidence, decision-relevant claims and stated limitations were reviewed before selection."
+      },
+      {
+        "source_id": "dec03-read-3",
+        "url": "https://mistral.ai/news/keyrings-textorca-watermark/",
+        "original_date": "2026-12-02",
+        "read_at": "2026-12-03T01:27:08Z",
+        "scope": "Complete original dated item, transcript, methods or program evidence, decision-relevant claims and stated limitations were reviewed before selection."
+      },
+      {
+        "source_id": "dec03-read-4",
+        "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+        "original_date": "2026-12-01",
+        "read_at": "2026-12-03T01:27:08Z",
+        "scope": "Complete original dated item, transcript, methods or program evidence, decision-relevant claims and stated limitations were reviewed before selection."
+      },
+      {
+        "source_id": "dec03-read-5",
+        "url": "https://frontiermodels.cc/video/these-8-new-features-completely-change-how-you-use-claude/",
+        "original_date": "2026-11-30",
+        "read_at": "2026-12-03T01:27:08Z",
+        "scope": "Complete original dated item, transcript, methods or program evidence, decision-relevant claims and stated limitations were reviewed before selection."
+      },
+      {
+        "source_id": "dec03-read-6",
+        "url": "https://aws.amazon.com/blogs/mt/aws-ops-agent-evolution-of-aws-devops-agent/",
+        "original_date": "2026-12-02",
+        "read_at": "2026-12-03T01:27:08Z",
+        "scope": "Complete original dated item, transcript, methods or program evidence, decision-relevant claims and stated limitations were reviewed before selection."
+      },
+      {
+        "source_id": "dec03-read-7",
+        "url": "https://slack.com/blog/news/slack-feature-drop-november2026",
+        "original_date": "2026-11-30",
+        "read_at": "2026-12-03T01:27:08Z",
+        "scope": "Complete original dated item, transcript, methods or program evidence, decision-relevant claims and stated limitations were reviewed before selection."
+      },
+      {
+        "source_id": "dec03-read-8",
+        "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+        "original_date": "2026-12-02",
+        "read_at": "2026-12-03T01:27:08Z",
+        "scope": "Complete original dated item, transcript, methods or program evidence, decision-relevant claims and stated limitations were reviewed before selection."
+      },
+      {
+        "source_id": "dec03-read-9",
+        "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+        "original_date": "2026-11-28",
+        "read_at": "2026-12-03T01:27:08Z",
+        "scope": "Complete original dated item, transcript, methods or program evidence, decision-relevant claims and stated limitations were reviewed before selection."
+      },
+      {
+        "source_id": "dec03-read-10",
+        "url": "https://arxiv.org/abs/2611.39374",
+        "original_date": "2026-11-29",
+        "read_at": "2026-12-03T01:27:08Z",
+        "scope": "Complete original dated item, transcript, methods or program evidence, decision-relevant claims and stated limitations were reviewed before selection."
+      },
+      {
+        "source_id": "dec03-read-11",
+        "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+        "original_date": "2026-11-30",
+        "read_at": "2026-12-03T01:27:08Z",
+        "scope": "Complete original dated item, transcript, methods or program evidence, decision-relevant claims and stated limitations were reviewed before selection."
+      },
+      {
+        "source_id": "dec03-read-12",
+        "url": "https://artificialintelligencepod.com/how-do-you-build-a-moat-when-the-price-of-coding-goes-to-zero-with-jonathon-vandezande/",
+        "original_date": "2026-12-01",
+        "read_at": "2026-12-03T01:27:08Z",
+        "scope": "Complete original dated item, transcript, methods or program evidence, decision-relevant claims and stated limitations were reviewed before selection."
+      },
+      {
+        "source_id": "dec03-read-13",
+        "url": "https://www.goldmansachs.com/insights/goldman-sachs-exchanges/how-ai-is-reshaping-the-workplace-at-goldman-sachs",
+        "original_date": "2026-12-02",
+        "read_at": "2026-12-03T01:27:08Z",
+        "scope": "Complete original dated item, transcript, methods or program evidence, decision-relevant claims and stated limitations were reviewed before selection."
+      },
+      {
+        "source_id": "dec03-read-14",
+        "url": "https://media.ccc.de/v/kik-v01-23-resisting-surveillance-ai-causing-chaos-via-community-engagement",
+        "original_date": "2026-11-29",
+        "read_at": "2026-12-03T01:27:08Z",
+        "scope": "Complete original dated item, transcript, methods or program evidence, decision-relevant claims and stated limitations were reviewed before selection."
+      },
+      {
+        "source_id": "dec03-read-15",
+        "url": "https://developer.apple.com/videos/play/wwdc2026/310/",
+        "original_date": "2026-06-08",
+        "read_at": "2026-12-03T01:27:08Z",
+        "scope": "Complete original dated item, transcript, methods or program evidence, decision-relevant claims and stated limitations were reviewed before selection."
+      },
+      {
+        "source_id": "dec03-read-16",
+        "url": "https://mediacenter.ibm.com/media/Multi%E2%80%91Agent%2BSystems%3A%2BWhen%2BOne%2BAI%2BBrain%2BIsn%E2%80%99t%2BEnough/1_t3mpz3sr",
+        "original_date": "2026-05-28",
+        "read_at": "2026-12-03T01:27:08Z",
+        "scope": "Complete original dated item, transcript, methods or program evidence, decision-relevant claims and stated limitations were reviewed before selection."
+      },
+      {
+        "source_id": "dec03-read-17",
+        "url": "https://academy.openai.com/public/clubs/k-12-education-aacga/videos/meet-dots-personal-ai-assistants",
+        "original_date": "2026-11-04",
+        "read_at": "2026-12-03T01:27:08Z",
+        "scope": "Complete original dated item, transcript, methods or program evidence, decision-relevant claims and stated limitations were reviewed before selection."
+      }
+    ],
+    "index_review": {
+      "source": "GENUINE_PRESELECTION_INDEX_REVIEW",
+      "schema_version": "daily-compiler-index-review-v1",
+      "edition_date": "2026-12-03",
+      "reviewed_at": "2026-12-03T01:27:08Z",
+      "selection_locked_at": "2026-12-03T02:02:16.879Z",
+      "eligible_count": 182,
+      "eligible": 182,
+      "eligible_ids": [
+        "acl-anthology",
+        "anthropic",
+        "anthropic-news",
+        "article-databricks-ai-research",
+        "article-ibm-research-ai",
+        "article-nvidia-technical-ai",
+        "arxiv-cs-ai",
+        "arxiv-cs-cl",
+        "arxiv-cs-lg",
+        "berkeley-bair",
+        "deep-20261026-a01-google-research",
+        "deep-20261026-a02-microsoft-ai",
+        "deep-20261026-a03-nvidia-news",
+        "deep-20261026-p01-lex",
+        "deep-20261026-p02-data-skeptic",
+        "deep-20261026-v01-two-minute-papers",
+        "deepseek-news",
+        "directory-055badde01b32d19771532e7",
+        "directory-06aa5423549ae7ab03534d6d",
+        "directory-0be5c22bd2fbf2c24835cdf8",
+        "directory-0dffb60aadd4ba31b5c090dc",
+        "directory-1c6f5db2559c3c226a112873",
+        "directory-207b781e953be997d6f84c93",
+        "directory-22bfce3172fd5a67ebfcdde4",
+        "directory-242c2a2fc81a43d41f199129",
+        "directory-2f92b46f1e169255a4c25763",
+        "directory-30c771704ce20d310317aee8",
+        "directory-3834a0112c0e3a754320b557",
+        "directory-3c29ebc2d9cbcc9f11312e28",
+        "directory-3c8435418a50bbe5096c415b",
+        "directory-3ccc18a956cae0b1e24b5968",
+        "directory-3d9b47e80ca1f30e4b17fff2",
+        "directory-411bf5f837e28f35220736eb",
+        "directory-4852e367f74118ff2dc1eec9",
+        "directory-48665d874f6008894d0d9385",
+        "directory-4c16d138c4a736e78a68127e",
+        "directory-54d90ff964a74ff98851ae11",
+        "directory-581aeefb9198185f59bfc7df",
+        "directory-5c5d3d02a420135949164552",
+        "directory-5e90c3904ae9e6147f058897",
+        "directory-64b811560a52e317d4a76b1f",
+        "directory-64f0886a6793aa8858a4b62d",
+        "directory-6bb864602986d830dee61c52",
+        "directory-6e0e32e58ba2e488ad8c4c61",
+        "directory-6ea6e283349c7b62ac1ced9d",
+        "directory-6fc2c16051b6c5876b5c143e",
+        "directory-76ddf221aa9a485fd35e51d6",
+        "directory-79e16cd5beb5c662c4022a9f",
+        "directory-7f3807ea3e16f9a7ad5c1e52",
+        "directory-8263ca4c9f560c8d9c4df0de",
+        "directory-85ee8e554a07476bacde4af4",
+        "directory-86ca1c8904dd91903440c2a9",
+        "directory-88944f584a55367d3844df62",
+        "directory-89818f9d7e6b4cd85a2537d5",
+        "directory-8b0eaafedc559312fb655fc6",
+        "directory-8df3614a9972a25fc59475ed",
+        "directory-8ec4fd458a38bc0447f4cded",
+        "directory-8f73fa03dd8761b82ed67771",
+        "directory-8ff038a44faf8336fd28b74b",
+        "directory-935fbe5ba89ff5f91fc8c69b",
+        "directory-970506fbc577e6091a33c64d",
+        "directory-985e561bc559a1cd2b93119f",
+        "directory-9ad7c274f2d56274bcd5ddcc",
+        "directory-9c0885bdb370f69c9262b88c",
+        "directory-9d99ff8f4466a1f65bfc4917",
+        "directory-9daf9da90f479955fe3e7700",
+        "directory-9f7087ce2c030a4b9da58499",
+        "directory-a639b4426b7c8da8a060bd66",
+        "directory-a65ed82afa514bd8b255231d",
+        "directory-a74f303f4b0c39344c1314cf",
+        "directory-b51c54b09007109b0ed9dd27",
+        "directory-b73c74c7240ac52cda5485c4",
+        "directory-b93e2368e85f0f95c066463e",
+        "directory-bb4f514f62ba0e0a08d6af6b",
+        "directory-c15ce5b4a9c1e9e23b12e5c5",
+        "directory-c511698feee38a8793924c12",
+        "directory-c6b8a33e7fa162cc41136fa5",
+        "directory-c831ea242dd43dc46401a87a",
+        "directory-cc8c40e66ad241091baabb53",
+        "directory-d1527db7c06b4e83370b7546",
+        "directory-d2316acd033bdfbce6d25fa2",
+        "directory-d4bdf42a0b23db56b0e5a7b1",
+        "directory-d5428d030dfff7d4639258e3",
+        "directory-d6cf3f9fa167b8173a35228b",
+        "directory-d7d6951e0913cca8d43e64dc",
+        "directory-d8bbfa9efb621702f6eb9672",
+        "directory-db682c52794328eb69ebc377",
+        "directory-dbb55a0c7c63ce90174a69ac",
+        "directory-dbdbb37cd61bd05d3daa5975",
+        "directory-e09ae3dc4358cf271491a3ac",
+        "directory-e2f33b502b264e51983a338a",
+        "directory-e645db24d69ee7a0f21d8767",
+        "directory-e7b100b6b999ac748e052327",
+        "directory-ecf69ec2f036e803388f40ca",
+        "directory-f333686bf009f24fa95a8068",
+        "directory-f771d4f56ad4dbaab6f21e0e",
+        "directory-f8085f0f6e72cfbdfde3a0f8",
+        "directory-fd36049347d409f38c9f9a67",
+        "directory-ffef3b45859d4601fbc60c69",
+        "github-ai-agents",
+        "github-generative-ai",
+        "github-llm",
+        "github-trending",
+        "google-deepmind-blog",
+        "hacker-news-newest",
+        "hacker-news-show",
+        "hugging-face-daily-papers",
+        "hugging-face-datasets",
+        "hugging-face-models",
+        "hugging-face-spaces",
+        "iclr",
+        "icml",
+        "meta-ai-blog",
+        "mistral-news",
+        "mit-csail",
+        "neurips",
+        "openai-news",
+        "openreview",
+        "podcast-a16z-show",
+        "podcast-agora-briefing",
+        "podcast-ai-daily-brief",
+        "podcast-ai-for-humans",
+        "podcast-ai-future-work",
+        "podcast-ai-inside",
+        "podcast-artificial-intelligence-show",
+        "podcast-cognitive-revolution",
+        "podcast-data-exchange",
+        "podcast-everyday-ai",
+        "podcast-eye-on-ai",
+        "podcast-gradient-dissent",
+        "podcast-latent-space",
+        "podcast-no-priors",
+        "podcast-nvidia-ai",
+        "podcast-practical-ai",
+        "podcast-twiml",
+        "qwen-blog",
+        "reddit-localllama",
+        "reddit-machinelearning",
+        "research-20261026-a01",
+        "research-20261026-a03",
+        "research-20261026-a04",
+        "research-20261026-a05",
+        "research-20261026-a06",
+        "research-20261026-a07",
+        "research-20261026-a08",
+        "research-20261026-a09",
+        "research-20261026-a10",
+        "research-20261026-a11",
+        "research-20261026-a12",
+        "research-20261026-a13",
+        "research-20261026-a14",
+        "research-20261026-p01",
+        "research-20261026-p02",
+        "research-20261026-p03",
+        "research-20261026-p04",
+        "research-20261026-p05",
+        "research-20261026-p06",
+        "research-20261026-p07",
+        "research-20261026-v01",
+        "research-20261026-v02",
+        "research-20261026-v03",
+        "research-20261026-v04",
+        "research-20261026-v05",
+        "research-20261026-v06",
+        "research-20261026-v07",
+        "specialized-discords",
+        "stanford-hai",
+        "the-batch",
+        "universe-20261026-every-ai-editorial",
+        "video-20261120-3blue1brown",
+        "video-20261120-ai-coffee-break",
+        "video-20261120-computerphile",
+        "video-20261120-full-stack-deep-learning",
+        "video-20261120-mit-csail-video",
+        "video-20261120-mit-embodied-intelligence",
+        "video-20261120-pytorch-foundation",
+        "video-20261120-statquest",
+        "x-research-feeds",
+        "xai-news",
+        "youtube-anthropic",
+        "youtube-google-deepmind",
+        "youtube-openai"
+      ],
+      "inspected": 11,
+      "inspected_ids": [
+        "arxiv-cs-ai",
+        "deep-20261026-a01-google-research",
+        "directory-1c6f5db2559c3c226a112873",
+        "directory-411bf5f837e28f35220736eb",
+        "directory-581aeefb9198185f59bfc7df",
+        "directory-d5428d030dfff7d4639258e3",
+        "google-deepmind-blog",
+        "mistral-news",
+        "research-20261026-p07",
+        "research-20261026-v04",
+        "video-20261120-3blue1brown"
+      ],
+      "inaccessible": 0,
+      "inaccessible_ids": [],
+      "unreviewed": 171,
+      "unreviewed_ids": [
+        "acl-anthology",
+        "anthropic",
+        "anthropic-news",
+        "article-databricks-ai-research",
+        "article-ibm-research-ai",
+        "article-nvidia-technical-ai",
+        "arxiv-cs-cl",
+        "arxiv-cs-lg",
+        "berkeley-bair",
+        "deep-20261026-a02-microsoft-ai",
+        "deep-20261026-a03-nvidia-news",
+        "deep-20261026-p01-lex",
+        "deep-20261026-p02-data-skeptic",
+        "deep-20261026-v01-two-minute-papers",
+        "deepseek-news",
+        "directory-055badde01b32d19771532e7",
+        "directory-06aa5423549ae7ab03534d6d",
+        "directory-0be5c22bd2fbf2c24835cdf8",
+        "directory-0dffb60aadd4ba31b5c090dc",
+        "directory-207b781e953be997d6f84c93",
+        "directory-22bfce3172fd5a67ebfcdde4",
+        "directory-242c2a2fc81a43d41f199129",
+        "directory-2f92b46f1e169255a4c25763",
+        "directory-30c771704ce20d310317aee8",
+        "directory-3834a0112c0e3a754320b557",
+        "directory-3c29ebc2d9cbcc9f11312e28",
+        "directory-3c8435418a50bbe5096c415b",
+        "directory-3ccc18a956cae0b1e24b5968",
+        "directory-3d9b47e80ca1f30e4b17fff2",
+        "directory-4852e367f74118ff2dc1eec9",
+        "directory-48665d874f6008894d0d9385",
+        "directory-4c16d138c4a736e78a68127e",
+        "directory-54d90ff964a74ff98851ae11",
+        "directory-5c5d3d02a420135949164552",
+        "directory-5e90c3904ae9e6147f058897",
+        "directory-64b811560a52e317d4a76b1f",
+        "directory-64f0886a6793aa8858a4b62d",
+        "directory-6bb864602986d830dee61c52",
+        "directory-6e0e32e58ba2e488ad8c4c61",
+        "directory-6ea6e283349c7b62ac1ced9d",
+        "directory-6fc2c16051b6c5876b5c143e",
+        "directory-76ddf221aa9a485fd35e51d6",
+        "directory-79e16cd5beb5c662c4022a9f",
+        "directory-7f3807ea3e16f9a7ad5c1e52",
+        "directory-8263ca4c9f560c8d9c4df0de",
+        "directory-85ee8e554a07476bacde4af4",
+        "directory-86ca1c8904dd91903440c2a9",
+        "directory-88944f584a55367d3844df62",
+        "directory-89818f9d7e6b4cd85a2537d5",
+        "directory-8b0eaafedc559312fb655fc6",
+        "directory-8df3614a9972a25fc59475ed",
+        "directory-8ec4fd458a38bc0447f4cded",
+        "directory-8f73fa03dd8761b82ed67771",
+        "directory-8ff038a44faf8336fd28b74b",
+        "directory-935fbe5ba89ff5f91fc8c69b",
+        "directory-970506fbc577e6091a33c64d",
+        "directory-985e561bc559a1cd2b93119f",
+        "directory-9ad7c274f2d56274bcd5ddcc",
+        "directory-9c0885bdb370f69c9262b88c",
+        "directory-9d99ff8f4466a1f65bfc4917",
+        "directory-9daf9da90f479955fe3e7700",
+        "directory-9f7087ce2c030a4b9da58499",
+        "directory-a639b4426b7c8da8a060bd66",
+        "directory-a65ed82afa514bd8b255231d",
+        "directory-a74f303f4b0c39344c1314cf",
+        "directory-b51c54b09007109b0ed9dd27",
+        "directory-b73c74c7240ac52cda5485c4",
+        "directory-b93e2368e85f0f95c066463e",
+        "directory-bb4f514f62ba0e0a08d6af6b",
+        "directory-c15ce5b4a9c1e9e23b12e5c5",
+        "directory-c511698feee38a8793924c12",
+        "directory-c6b8a33e7fa162cc41136fa5",
+        "directory-c831ea242dd43dc46401a87a",
+        "directory-cc8c40e66ad241091baabb53",
+        "directory-d1527db7c06b4e83370b7546",
+        "directory-d2316acd033bdfbce6d25fa2",
+        "directory-d4bdf42a0b23db56b0e5a7b1",
+        "directory-d6cf3f9fa167b8173a35228b",
+        "directory-d7d6951e0913cca8d43e64dc",
+        "directory-d8bbfa9efb621702f6eb9672",
+        "directory-db682c52794328eb69ebc377",
+        "directory-dbb55a0c7c63ce90174a69ac",
+        "directory-dbdbb37cd61bd05d3daa5975",
+        "directory-e09ae3dc4358cf271491a3ac",
+        "directory-e2f33b502b264e51983a338a",
+        "directory-e645db24d69ee7a0f21d8767",
+        "directory-e7b100b6b999ac748e052327",
+        "directory-ecf69ec2f036e803388f40ca",
+        "directory-f333686bf009f24fa95a8068",
+        "directory-f771d4f56ad4dbaab6f21e0e",
+        "directory-f8085f0f6e72cfbdfde3a0f8",
+        "directory-fd36049347d409f38c9f9a67",
+        "directory-ffef3b45859d4601fbc60c69",
+        "github-ai-agents",
+        "github-generative-ai",
+        "github-llm",
+        "github-trending",
+        "hacker-news-newest",
+        "hacker-news-show",
+        "hugging-face-daily-papers",
+        "hugging-face-datasets",
+        "hugging-face-models",
+        "hugging-face-spaces",
+        "iclr",
+        "icml",
+        "meta-ai-blog",
+        "mit-csail",
+        "neurips",
+        "openai-news",
+        "openreview",
+        "podcast-a16z-show",
+        "podcast-agora-briefing",
+        "podcast-ai-daily-brief",
+        "podcast-ai-for-humans",
+        "podcast-ai-future-work",
+        "podcast-ai-inside",
+        "podcast-artificial-intelligence-show",
+        "podcast-cognitive-revolution",
+        "podcast-data-exchange",
+        "podcast-everyday-ai",
+        "podcast-eye-on-ai",
+        "podcast-gradient-dissent",
+        "podcast-latent-space",
+        "podcast-no-priors",
+        "podcast-nvidia-ai",
+        "podcast-practical-ai",
+        "podcast-twiml",
+        "qwen-blog",
+        "reddit-localllama",
+        "reddit-machinelearning",
+        "research-20261026-a01",
+        "research-20261026-a03",
+        "research-20261026-a04",
+        "research-20261026-a05",
+        "research-20261026-a06",
+        "research-20261026-a07",
+        "research-20261026-a08",
+        "research-20261026-a09",
+        "research-20261026-a10",
+        "research-20261026-a11",
+        "research-20261026-a12",
+        "research-20261026-a13",
+        "research-20261026-a14",
+        "research-20261026-p01",
+        "research-20261026-p02",
+        "research-20261026-p03",
+        "research-20261026-p04",
+        "research-20261026-p05",
+        "research-20261026-p06",
+        "research-20261026-v01",
+        "research-20261026-v02",
+        "research-20261026-v03",
+        "research-20261026-v05",
+        "research-20261026-v06",
+        "research-20261026-v07",
+        "specialized-discords",
+        "stanford-hai",
+        "the-batch",
+        "universe-20261026-every-ai-editorial",
+        "video-20261120-ai-coffee-break",
+        "video-20261120-computerphile",
+        "video-20261120-full-stack-deep-learning",
+        "video-20261120-mit-csail-video",
+        "video-20261120-mit-embodied-intelligence",
+        "video-20261120-pytorch-foundation",
+        "video-20261120-statquest",
+        "x-research-feeds",
+        "xai-news",
+        "youtube-anthropic",
+        "youtube-google-deepmind",
+        "youtube-openai"
+      ],
+      "qualification_only_ids": [],
+      "inspection_rows": [
+        {
+          "resource_id": "google-deepmind-blog",
+          "index_url": "https://deepmind.google/discover/blog/",
+          "observed_at": "2026-12-03T01:27:08Z",
+          "outcome": "full_dated_item_read",
+          "original_item_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+        },
+        {
+          "resource_id": "arxiv-cs-ai",
+          "index_url": "https://arxiv.org/list/cs.AI/recent",
+          "observed_at": "2026-12-03T01:27:08Z",
+          "outcome": "full_dated_item_read",
+          "original_item_url": "https://arxiv.org/abs/2611.39374"
+        },
+        {
+          "resource_id": "mistral-news",
+          "index_url": "https://mistral.ai/news/",
+          "observed_at": "2026-12-03T01:27:08Z",
+          "outcome": "full_dated_item_read",
+          "original_item_url": "https://mistral.ai/news/keyrings-textorca-watermark/"
+        },
+        {
+          "resource_id": "directory-581aeefb9198185f59bfc7df",
+          "index_url": "https://aws.amazon.com/blogs/machine-learning/",
+          "observed_at": "2026-12-03T01:27:08Z",
+          "outcome": "full_dated_item_read",
+          "original_item_url": "https://aws.amazon.com/blogs/mt/aws-ops-agent-evolution-of-aws-devops-agent/"
+        },
+        {
+          "resource_id": "deep-20261026-a01-google-research",
+          "index_url": "https://research.google/blog/",
+          "observed_at": "2026-12-03T01:27:08Z",
+          "outcome": "full_dated_item_read",
+          "original_item_url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+        },
+        {
+          "resource_id": "directory-411bf5f837e28f35220736eb",
+          "index_url": "https://www.microsoft.com/en-us/research/blog/",
+          "observed_at": "2026-12-03T01:27:08Z",
+          "outcome": "full_dated_item_read",
+          "original_item_url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/"
+        },
+        {
+          "resource_id": "research-20261026-p07",
+          "index_url": "https://artificialintelligencepod.com/",
+          "observed_at": "2026-12-03T01:27:08Z",
+          "outcome": "full_dated_item_read",
+          "original_item_url": "https://artificialintelligencepod.com/how-do-you-build-a-moat-when-the-price-of-coding-goes-to-zero-with-jonathon-vandezande/"
+        },
+        {
+          "resource_id": "directory-1c6f5db2559c3c226a112873",
+          "index_url": "https://ai.engineer/",
+          "observed_at": "2026-12-03T01:27:08Z",
+          "outcome": "full_dated_item_read",
+          "original_item_url": "https://github-main-preview.ai.engineer/talks/Cz4v1WHVyZc-html-is-all-agents-need"
+        },
+        {
+          "resource_id": "video-20261120-3blue1brown",
+          "index_url": "https://www.3blue1brown.com/?topic=neural-networks",
+          "observed_at": "2026-12-03T01:27:08Z",
+          "outcome": "full_dated_item_read",
+          "original_item_url": "https://www.3blue1brown.com/lessons/neural-networks"
+        },
+        {
+          "resource_id": "directory-d5428d030dfff7d4639258e3",
+          "index_url": "https://www.youtube.com/@IBMTechnology/videos",
+          "observed_at": "2026-12-03T01:27:08Z",
+          "outcome": "full_dated_item_read",
+          "original_item_url": "https://mediacenter.ibm.com/media/Multi%E2%80%91Agent%2BSystems%3A%2BWhen%2BOne%2BAI%2BBrain%2BIsn%E2%80%99t%2BEnough/1_t3mpz3sr"
+        },
+        {
+          "resource_id": "research-20261026-v04",
+          "index_url": "https://openai.com/academy/using-chatgpt/",
+          "observed_at": "2026-12-03T01:27:08Z",
+          "outcome": "full_dated_item_read",
+          "original_item_url": "https://academy.openai.com/public/clubs/k-12-education-aacga/videos/meet-dots-personal-ai-assistants"
+        }
+      ]
+    }
+  },
+  "media_topic_review": {
+    "schema_version": "daily-brief-media-topic-review-v1",
+    "reviewer": "December 3 editorial",
+    "reviewed_at": "2026-12-03T02:02:16.879Z",
+    "programs": [
+      {
+        "program_url": "https://media.ccc.de/v/kik-v01-23-resisting-surveillance-ai-causing-chaos-via-community-engagement",
+        "format": "video",
+        "event_id": "2026-11-29-surveillance-ai-replication-talk",
+        "source_evidence_url": "https://media.ccc.de/v/kik-v01-23-resisting-surveillance-ai-causing-chaos-via-community-engagement",
+        "source_scope": "A conference researcher connects two named studies to claims about surveillance-model datasets, replication and the role of community scrutiny.",
+        "reader_question": "For one high-risk model claim, locate the original dataset, identify a reproducible check and record what evidence would falsify the public claim.",
+        "distinct_contribution": "A conference researcher connects two named studies to claims about surveillance-model datasets, replication and the role of community scrutiny.",
+        "reviewed_at": "2026-12-03T02:02:16.879Z"
+      },
+      {
+        "program_url": "https://developer.apple.com/videos/play/wwdc2026/310/",
+        "format": "video",
+        "event_id": "2026-06-08-apple-shortcuts-platform-demo",
+        "source_evidence_url": "https://developer.apple.com/videos/play/wwdc2026/310/",
+        "source_scope": "Apple demonstrates notification-triggered automations, exact model-input transcript inspection and persistent cross-device storage for reusable shortcuts.",
+        "reader_question": "Inspect the exact transcript sent to a model, store only the minimum reusable context and require review before a notification-triggered shortcut performs a consequential action.",
+        "distinct_contribution": "Apple demonstrates notification-triggered automations, exact model-input transcript inspection and persistent cross-device storage for reusable shortcuts.",
+        "reviewed_at": "2026-12-03T02:02:16.879Z"
+      },
+      {
+        "program_url": "https://artificialintelligencepod.com/how-do-you-build-a-moat-when-the-price-of-coding-goes-to-zero-with-jonathon-vandezande/",
+        "format": "podcast",
+        "event_id": "2026-12-01-coding-moat-interview",
+        "source_evidence_url": "https://artificialintelligencepod.com/how-do-you-build-a-moat-when-the-price-of-coding-goes-to-zero-with-jonathon-vandezande/",
+        "source_scope": "Jonathon Vandezande argues that generic coding ability is becoming cheaper while codebase-specific knowledge, ground-truth tests and fast customer learning remain defensible.",
+        "reader_question": "For one AI-assisted rewrite, define ground-truth tests first, name the codebase-specific knowledge the model lacks and measure customer-visible improvements instead of output volume.",
+        "distinct_contribution": "Jonathon Vandezande argues that generic coding ability is becoming cheaper while codebase-specific knowledge, ground-truth tests and fast customer learning remain defensible.",
+        "reviewed_at": "2026-12-03T02:02:16.879Z"
+      },
+      {
+        "program_url": "https://podcasts.apple.com/us/podcast/how-ai-is-reshaping-the-workplace-at-goldman-sachs/id948913991?i=1000805260165",
+        "format": "podcast",
+        "event_id": "2026-12-02-goldman-workplace-ai-interview",
+        "source_evidence_url": "https://podcasts.apple.com/us/podcast/how-ai-is-reshaping-the-workplace-at-goldman-sachs/id948913991?i=1000805260165",
+        "source_scope": "Goldman Sachs leaders describe why workplace AI deployment combines tools, training, apprenticeship, mentoring and explicit operating tenets rather than treating adoption as a software rollout.",
+        "reader_question": "Choose one role, document the tasks where AI may assist, preserve apprenticeship and mentoring steps, and measure review quality plus learning before expanding the deployment.",
+        "distinct_contribution": "Goldman Sachs leaders describe why workplace AI deployment combines tools, training, apprenticeship, mentoring and explicit operating tenets rather than treating adoption as a software rollout.",
+        "reviewed_at": "2026-12-03T02:02:16.879Z"
+      }
+    ],
+    "comparisons": [
+      {
+        "left_url": "https://media.ccc.de/v/kik-v01-23-resisting-surveillance-ai-causing-chaos-via-community-engagement",
+        "right_url": "https://developer.apple.com/videos/play/wwdc2026/310/",
+        "same_event": false,
+        "distinct_event_evidence": "2026-11-29-surveillance-ai-replication-talk and 2026-06-08-apple-shortcuts-platform-demo are separately dated programs with different primary questions, sources and reader actions."
+      },
+      {
+        "left_url": "https://media.ccc.de/v/kik-v01-23-resisting-surveillance-ai-causing-chaos-via-community-engagement",
+        "right_url": "https://artificialintelligencepod.com/how-do-you-build-a-moat-when-the-price-of-coding-goes-to-zero-with-jonathon-vandezande/",
+        "same_event": false,
+        "distinct_event_evidence": "2026-11-29-surveillance-ai-replication-talk and 2026-12-01-coding-moat-interview are separately dated programs with different primary questions, sources and reader actions."
+      },
+      {
+        "left_url": "https://media.ccc.de/v/kik-v01-23-resisting-surveillance-ai-causing-chaos-via-community-engagement",
+        "right_url": "https://podcasts.apple.com/us/podcast/how-ai-is-reshaping-the-workplace-at-goldman-sachs/id948913991?i=1000805260165",
+        "same_event": false,
+        "distinct_event_evidence": "2026-11-29-surveillance-ai-replication-talk and 2026-12-02-goldman-workplace-ai-interview are separately dated programs with different primary questions, sources and reader actions."
+      },
+      {
+        "left_url": "https://developer.apple.com/videos/play/wwdc2026/310/",
+        "right_url": "https://artificialintelligencepod.com/how-do-you-build-a-moat-when-the-price-of-coding-goes-to-zero-with-jonathon-vandezande/",
+        "same_event": false,
+        "distinct_event_evidence": "2026-06-08-apple-shortcuts-platform-demo and 2026-12-01-coding-moat-interview are separately dated programs with different primary questions, sources and reader actions."
+      },
+      {
+        "left_url": "https://developer.apple.com/videos/play/wwdc2026/310/",
+        "right_url": "https://podcasts.apple.com/us/podcast/how-ai-is-reshaping-the-workplace-at-goldman-sachs/id948913991?i=1000805260165",
+        "same_event": false,
+        "distinct_event_evidence": "2026-06-08-apple-shortcuts-platform-demo and 2026-12-02-goldman-workplace-ai-interview are separately dated programs with different primary questions, sources and reader actions."
+      },
+      {
+        "left_url": "https://artificialintelligencepod.com/how-do-you-build-a-moat-when-the-price-of-coding-goes-to-zero-with-jonathon-vandezande/",
+        "right_url": "https://podcasts.apple.com/us/podcast/how-ai-is-reshaping-the-workplace-at-goldman-sachs/id948913991?i=1000805260165",
+        "same_event": false,
+        "distinct_event_evidence": "2026-12-01-coding-moat-interview and 2026-12-02-goldman-workplace-ai-interview are separately dated programs with different primary questions, sources and reader actions."
+      }
+    ]
+  },
+  "video_editorial_rotation_review": {
+    "schema_version": "daily-compiler-video-editorial-rotation-review-v1",
+    "edition_date": "2026-12-03",
+    "reviewed_at": "2026-12-03T02:02:16.879Z",
+    "prior_dates": [
+      {
+        "date": "2026-12-02",
+        "publishers": [
+          "Apple Developer",
+          "IBM Technology"
+        ],
+        "ted_family": 0,
+        "news_channel": 0
+      },
+      {
+        "date": "2026-12-01",
+        "publishers": [
+          "Apple Developer",
+          "PBS"
+        ],
+        "ted_family": 0,
+        "news_channel": 1
+      },
+      {
+        "date": "2026-11-30",
+        "publishers": [
+          "PBS",
+          "IBM Technology"
+        ],
+        "ted_family": 0,
+        "news_channel": 1
+      },
+      {
+        "date": "2026-11-29",
+        "publishers": [
+          "IBM Technology",
+          "Apple Developer"
+        ],
+        "ted_family": 0,
+        "news_channel": 0
+      },
+      {
+        "date": "2026-11-28",
+        "publishers": [
+          "Apple Developer",
+          "IBM Technology"
+        ],
+        "ted_family": 0,
+        "news_channel": 0
+      },
+      {
+        "date": "2026-11-27",
+        "publishers": [
+          "NVIDIA",
+          "TED"
+        ],
+        "ted_family": 1,
+        "news_channel": 0
+      }
+    ],
+    "proposed_publishers": [
+      "media.ccc.de / KI in der Kommune",
+      "Apple Developer"
+    ],
+    "news_channel_eligible": true,
+    "news_channel_count_current": 0,
+    "ted_family_count_prior_six": 1,
+    "ted_family_count_current": 0,
+    "ted_family_count_rolling_fourteen": 1,
+    "distinct_publisher_families_rolling_seven": 7,
+    "non_ted_candidate_reviews": 10,
+    "exception_used": false,
+    "reserves": [
+      {
+        "url": "https://developer.apple.com/videos/play/wwdc2026/122/",
+        "publisher": "Apple Developer",
+        "protected_result": "PASS",
+        "protected_run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/47014919670",
+        "replacement_order": 1,
+        "replacement_scope": "Replace the selected Apple slot only, preserving two final publisher families."
+      },
+      {
+        "url": "https://mediacenter.ibm.com/media/Multi%E2%80%91Agent%2BSystems%3A%2BWhen%2BOne%2BAI%2BBrain%2BIsn%E2%80%99t%2BEnough/1_t3mpz3sr",
+        "publisher": "IBM Technology",
+        "protected_result": "PASS",
+        "protected_run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/47015235870",
+        "replacement_order": 2,
+        "replacement_scope": "Replace either selected slot after confirming the remaining slot still preserves distinct original publishers."
+      }
+    ],
+    "decision": "Two non-news, non-TED programs from distinct original publishers were selected and bound to the final protected PASS. Apple’s platform recap and IBM’s multiagent talk are protected reserves; Apple remained in the final pair only after exact OpenAI Academy, 3Blue1Brown and AI Engineer alternatives failed protected playback."
+  },
+  "producer_receipt": {
+    "result": "PASS",
+    "owner_intervention": false,
+    "work_used": true,
+    "codex_used": true,
+    "paid_model_api_used": false,
+    "local_computer_used": false,
+    "accepted_image_regenerations": 0,
+    "semantic_stages_complete": [
+      "EDITORIAL",
+      "CONTENT",
+      "BUNDLE"
+    ],
+    "scheduler_origin": null,
+    "owner_recovery_scope": null,
+    "host_identity": null,
+    "usage_metrics": null,
+    "note": "Actual Work/Codex execution observed; billing, host identity and scheduler origin remain unknown. No premium image generation occurred; images remain in the separately authorized existing image lane.",
+    "edition_date": "2026-12-03",
+    "reviewed_at": "2026-12-03T02:02:18.880Z",
+    "protected_main_commit": "55dd826dab70fbcfd8567051462064449ac37522"
+  },
+  "sealed_at": "2026-12-03T02:02:18.880Z",
+  "scientific_paper_coverage": {
+    "schema_version": "daily-compiler-scientific-paper-coverage-v1",
+    "edition_date": "2026-12-03",
+    "reviewed_at": "2026-12-03T02:02:16.879Z",
+    "cadence": {
+      "target": "one qualified original paper in three editions",
+      "status": "MET"
+    },
+    "qualified_papers": [
+      {
+        "title": "CellGemma: A foundation model for single-cell biology",
+        "url": "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf",
+        "publisher": "Google DeepMind technical report",
+        "publication_date": "2026-12-01",
+        "read_scope": "Read the complete methods, held-out evaluation across thirty-two settings, achievable-signal comparison, broad-model baseline and preclinical limitations.",
+        "qualified": true
+      }
+    ]
+  }
+}
