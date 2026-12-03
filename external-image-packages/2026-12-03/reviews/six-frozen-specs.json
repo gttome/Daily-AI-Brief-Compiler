@@ -15,7 +15,9 @@
       "Treatment context",
       "Predicted response",
       "Lab validation",
-      "Preclinical evidence"
+      "Preclinical evidence",
+      "Increased activity",
+      "Decreased activity"
     ],
     "source_claim_map": [
       {
@@ -104,9 +106,9 @@
           "minimum_font_px": 28,
           "bounding_box_px": {
             "x": 430,
-            "y": 390,
+            "y": 345,
             "width": 360,
-            "height": 45
+            "height": 43
           }
         },
         {
@@ -131,6 +133,30 @@
             "y": 510,
             "width": 390,
             "height": 45
+          }
+        },
+        {
+          "label": "Increased activity",
+          "region_id": "cell",
+          "region": "Upper green response strand showing increased gene activity",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 470,
+            "y": 410,
+            "width": 310,
+            "height": 36
+          }
+        },
+        {
+          "label": "Decreased activity",
+          "region_id": "cell",
+          "region": "Lower gold response strand showing decreased gene activity",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 470,
+            "y": 465,
+            "width": 310,
+            "height": 36
           }
         }
       ],
@@ -208,7 +234,7 @@
               "x": 60,
               "y": 60,
               "width": 730,
-              "height": 440
+              "height": 450
             }
           },
           {
@@ -244,8 +270,8 @@
               "y": 220
             },
             "target_px": {
-              "x": 545,
-              "y": 350
+              "x": 650,
+              "y": 400
             }
           }
         ],
@@ -255,11 +281,11 @@
           "regions_match_composition": true,
           "labels_match_regions": true,
           "connectors_match_source": true,
-          "geometry_sha256": "07da1b978111821deac40550f3560e198af72c82675bc47c1cd67aef9b3b490b"
+          "geometry_sha256": "8eaa4df7d149337faa3cc13ae6f995149b52724367d3263528aca4cff86c6c35"
         }
       }
     },
-    "native_generation_prompt": "Create exactly ONE finished static factual educational editorial raster illustration. Wide 1200×630 aspect; pure white background. One large asymmetric cutaway cell occupies the middle and left. Its inner ordered gene ribbons expose whole-gene units, a baseline sequence, increased and decreased gene activity, and a compact predicted response. At upper right a molecular-structure silhouette is a treatment-context input. At lower right a small culture well is a separate laboratory validation endpoint. Use restrained scientific watercolor with fine dry-brush contours and translucent cellular layers, not a machine, array of cards or anthropomorphic cell. Gene ribbons are smooth colored strands without fake letters. No quantitative bars. Show baseline genes, whole-gene vocabulary, treatment molecular context, cell-context boundary, response list, upward and downward changes, candidate prioritization, culture well, tested cell line, separate laboratory evidence and clinical uncertainty as the twelve explanatory roles. Source-supported thesis: Baseline cell state and treatment context condition a prediction of changed gene activity; laboratory evidence is distinct from patient outcomes. Required exact text only: \"Baseline genes\", \"Treatment context\", \"Predicted response\", \"Lab validation\", \"Preclinical evidence\". Typography dark, crisp, minimum 36px for first two labels and 28px for remaining labels in final 1200×630 pixels. Keep all foreground and full glyphs at least 60px inset, preferably 72px. No title banner, detached framed pictures, corner cards, backing mats or panel collage; open background around one integrated mechanism. No pseudo-writing, simulated document strokes, decorative checks, extra symbols or unlisted arrowheads. Render exactly ONE source-supported causal arrowhead from the named physical source object port to the named target object port described below, with no floating endpoints and no crossing any label rectangle. All other explanatory ties have no arrowhead. Caveat is detached with no causal tie. No people, body parts, avatars, humanoids, logos, photorealism, UI chrome, charts with invented values, control knobs or gears. Respect source caveats; no fabricated product capability. [FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"cell\",\"description\":\"Dominant cell cutaway with baseline and predicted gene-change ribbons\",\"bounding_box_px\":{\"x\":60,\"y\":60,\"width\":730,\"height\":440}},{\"id\":\"context\",\"description\":\"Molecular treatment context input above the culture well\",\"bounding_box_px\":{\"x\":790,\"y\":60,\"width\":350,\"height\":280}},{\"id\":\"lab\",\"description\":\"Culture well and detached preclinical qualification\",\"bounding_box_px\":{\"x\":60,\"y\":435,\"width\":1080,\"height\":140}}],\"labels\":[{\"label\":\"Baseline genes\",\"region_id\":\"cell\",\"region\":\"Direct association with cell object: Baseline genes\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":85,\"y\":90,\"width\":320,\"height\":45}},{\"label\":\"Treatment context\",\"region_id\":\"context\",\"region\":\"Direct association with context object: Treatment context\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":800,\"y\":85,\"width\":310,\"height\":45}},{\"label\":\"Predicted response\",\"region_id\":\"cell\",\"region\":\"Direct association with cell object: Predicted response\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":430,\"y\":390,\"width\":360,\"height\":45}},{\"label\":\"Lab validation\",\"region_id\":\"lab\",\"region\":\"Direct association with lab object: Lab validation\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":800,\"y\":440,\"width\":310,\"height\":45}},{\"label\":\"Preclinical evidence\",\"region_id\":\"lab\",\"region\":\"Direct association with lab object: Preclinical evidence\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":85,\"y\":510,\"width\":390,\"height\":45}}],\"connector_anchors\":[{\"from\":\"Baseline genes\",\"to\":\"Predicted response\",\"support_claim_id\":\"claim-0\",\"from_region_id\":\"cell\",\"to_region_id\":\"cell\",\"origin_px\":{\"x\":310,\"y\":220},\"target_px\":{\"x\":545,\"y\":350}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
+    "native_generation_prompt": "Correct the referenced CellGemma editorial illustration only. Preserve its scientific watercolor cell, molecule and laboratory well. Keep a white background and enlarge required type for final 1200x630 display. In the response area, show two clearly distinguished changed-gene tracks: a more prominent green track labeled exactly Increased activity and a diminished golden track labeled exactly Decreased activity. These are qualitative gene-activity states, never quantitative measurements. Move the single arrowhead off the response heading and attach it to the actual first green response strand, with a visible physical endpoint clear of all letters. Baseline is gene-expression evidence; the changed tracks are a model prediction, not proof of patient benefit. Do not add unsupported decorative cellular machinery or words. Draw exactly these seven labels: Baseline genes / Treatment context / Predicted response / Lab validation / Preclinical evidence / Increased activity / Decreased activity. All type at least 36px for Baseline genes and Treatment context, 28px for other labels at final resolution. Keep all text and foreground 60px inside canvas, no panel frames, people, logos, fake writing, extra arrows, axes or numeric claims. Exactly one causal arrowhead from baseline strand object port to response strand object port. No connector to the preclinical caveat. [FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"cell\",\"description\":\"Dominant cell cutaway with baseline and predicted gene-change ribbons\",\"bounding_box_px\":{\"x\":60,\"y\":60,\"width\":730,\"height\":450}},{\"id\":\"context\",\"description\":\"Molecular treatment context input above the culture well\",\"bounding_box_px\":{\"x\":790,\"y\":60,\"width\":350,\"height\":280}},{\"id\":\"lab\",\"description\":\"Culture well and detached preclinical qualification\",\"bounding_box_px\":{\"x\":60,\"y\":435,\"width\":1080,\"height\":140}}],\"labels\":[{\"label\":\"Baseline genes\",\"region_id\":\"cell\",\"region\":\"Direct association with cell object: Baseline genes\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":85,\"y\":90,\"width\":320,\"height\":45}},{\"label\":\"Treatment context\",\"region_id\":\"context\",\"region\":\"Direct association with context object: Treatment context\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":800,\"y\":85,\"width\":310,\"height\":45}},{\"label\":\"Predicted response\",\"region_id\":\"cell\",\"region\":\"Direct association with cell object: Predicted response\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":430,\"y\":345,\"width\":360,\"height\":43}},{\"label\":\"Lab validation\",\"region_id\":\"lab\",\"region\":\"Direct association with lab object: Lab validation\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":800,\"y\":440,\"width\":310,\"height\":45}},{\"label\":\"Preclinical evidence\",\"region_id\":\"lab\",\"region\":\"Direct association with lab object: Preclinical evidence\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":85,\"y\":510,\"width\":390,\"height\":45}},{\"label\":\"Increased activity\",\"region_id\":\"cell\",\"region\":\"Upper green response strand showing increased gene activity\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":470,\"y\":410,\"width\":310,\"height\":36}},{\"label\":\"Decreased activity\",\"region_id\":\"cell\",\"region\":\"Lower gold response strand showing decreased gene activity\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":470,\"y\":465,\"width\":310,\"height\":36}}],\"connector_anchors\":[{\"from\":\"Baseline genes\",\"to\":\"Predicted response\",\"support_claim_id\":\"claim-0\",\"from_region_id\":\"cell\",\"to_region_id\":\"cell\",\"origin_px\":{\"x\":310,\"y\":220},\"target_px\":{\"x\":650,\"y\":400}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
   },
   {
     "schema_version": "external-image-firstpass-freeze-v1",
