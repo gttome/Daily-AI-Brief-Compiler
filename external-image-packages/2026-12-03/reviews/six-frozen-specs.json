@@ -618,7 +618,9 @@
       "Speaker turns",
       "Domain vocabulary",
       "End of turn",
-      "Vendor benchmarks"
+      "Vendor benchmarks",
+      "Speaker A",
+      "Speaker B"
     ],
     "source_claim_map": [
       {
@@ -747,6 +749,30 @@
             "width": 390,
             "height": 40
           }
+        },
+        {
+          "label": "Speaker A",
+          "region_id": "output",
+          "region": "Direct key to the corresponding distinct speaker-state encoding",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 80,
+            "y": 455,
+            "width": 220,
+            "height": 40
+          }
+        },
+        {
+          "label": "Speaker B",
+          "region_id": "output",
+          "region": "Direct key to the corresponding distinct speaker-state encoding",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 330,
+            "y": 455,
+            "width": 220,
+            "height": 40
+          }
         }
       ],
       "safe_margin_px": 40,
@@ -859,8 +885,8 @@
               "y": 235
             },
             "target_px": {
-              "x": 860,
-              "y": 365
+              "x": 200,
+              "y": 380
             }
           }
         ],
@@ -870,11 +896,11 @@
           "regions_match_composition": true,
           "labels_match_regions": true,
           "connectors_match_source": true,
-          "geometry_sha256": "bab6df86ee5038ced694bfddb352ad9ce0aab0d2e3f0f2031bac077bf8c702f7"
+          "geometry_sha256": "6d6053e0d6dc91acac33d0580ea52f309fc75fe0561e4f60f1ac41d63d4e3cc3"
         }
       }
     },
-    "native_generation_prompt": "Create exactly ONE finished static factual educational editorial raster illustration. Wide 1200×630 aspect; pure white background. One continuous long audio ribbon bends gently across the canvas without dividing into panels. Navy and vermilion waveform segments distinguish alternating speaker turns without human icons. Beneath it aligned transcript segments carry only the exact labels. A domain-vocabulary input strip joins the central decoding notch. At the right a visibly unfinished pause continues into more speech; a separate final end-of-turn bracket stops at the completed utterance. Twelve meaningful roles: audio input, acoustic waveform, first speaker segment, alternate speaker segment, diarization boundary, text segment, aligned timing interval, domain context strip, spelling context entry, semantic boundary, intermediate pause, final turn boundary. No fabricated sentences, measured times or numeric axes. Flat matte screen-print with crisp registered edges, not glossy objects. Exactly one causal arrow enters the transcript track from audio; other alignments are nondirectional brackets. Source-supported thesis: Speech transcription separates words, speaker assignment and semantic end-of-turn decisions; domain context supplies vocabulary rather than a guarantee. Required exact text only: \"Audio input\", \"Transcript\", \"Speaker turns\", \"Domain vocabulary\", \"End of turn\", \"Vendor benchmarks\". Typography dark, crisp, minimum 36px for first two labels and 28px for remaining labels in final 1200×630 pixels. Keep all foreground and full glyphs at least 60px inset, preferably 72px. No title banner, detached framed pictures, corner cards, backing mats or panel collage; open background around one integrated mechanism. No pseudo-writing, simulated document strokes, decorative checks, extra symbols or unlisted arrowheads. Render exactly ONE source-supported causal arrowhead from the named physical source object port to the named target object port described below, with no floating endpoints and no crossing any label rectangle. All other explanatory ties have no arrowhead. Caveat is detached with no causal tie. No people, body parts, avatars, humanoids, logos, photorealism, UI chrome, charts with invented values, control knobs or gears. Respect source caveats; no fabricated product capability. [FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"audio\",\"description\":\"Continuous upper audio waveform and vocabulary input\",\"bounding_box_px\":{\"x\":60,\"y\":60,\"width\":1080,\"height\":235}},{\"id\":\"output\",\"description\":\"Lower aligned transcription and turn boundaries\",\"bounding_box_px\":{\"x\":60,\"y\":295,\"width\":1080,\"height\":200}},{\"id\":\"scope\",\"description\":\"Detached vendor-benchmark caveat\",\"bounding_box_px\":{\"x\":60,\"y\":505,\"width\":1080,\"height\":70}}],\"labels\":[{\"label\":\"Audio input\",\"region_id\":\"audio\",\"region\":\"Direct association with audio object: Audio input\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":80,\"y\":100,\"width\":300,\"height\":45}},{\"label\":\"Transcript\",\"region_id\":\"output\",\"region\":\"Direct association with output object: Transcript\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":820,\"y\":300,\"width\":300,\"height\":45}},{\"label\":\"Speaker turns\",\"region_id\":\"output\",\"region\":\"Direct association with output object: Speaker turns\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":250,\"y\":410,\"width\":320,\"height\":45}},{\"label\":\"Domain vocabulary\",\"region_id\":\"audio\",\"region\":\"Direct association with audio object: Domain vocabulary\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":455,\"y\":95,\"width\":370,\"height\":45}},{\"label\":\"End of turn\",\"region_id\":\"output\",\"region\":\"Direct association with output object: End of turn\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":800,\"y\":420,\"width\":310,\"height\":45}},{\"label\":\"Vendor benchmarks\",\"region_id\":\"scope\",\"region\":\"Direct association with scope object: Vendor benchmarks\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":80,\"y\":520,\"width\":390,\"height\":40}}],\"connector_anchors\":[{\"from\":\"Audio input\",\"to\":\"Transcript\",\"support_claim_id\":\"claim-0\",\"from_region_id\":\"audio\",\"to_region_id\":\"output\",\"origin_px\":{\"x\":320,\"y\":235},\"target_px\":{\"x\":860,\"y\":365}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
+    "native_generation_prompt": "Correct ONLY these source and connector defects in the supplied speech illustration. Preserve the single continuous navy/vermilion audio timeline, aligned lower transcription blocks, white background and overall line/print style. The navy transcription blocks and waveform sections mean Speaker A; vermilion means Speaker B. Add a compact direct-text key with these exact phrases and matching solid swatches. No invented utterance, word, time, statistic or UI. The solid colored transcription blocks are speaker-assigned states, not blank pages. The SINGLE causal arrow must start on the actual audio waveform and end directly on the upper edge of the first lower blue transcript block; never on the Transcript label. Remove the arrowhead shape under Domain vocabulary entirely. Associate that label with the transcript track using one thin NONDIRECTIONAL leader ending in a round dot on the transcript block; it must not appear to alter the input audio. End of turn belongs at one final vertical boundary AFTER the last blue utterance, not beneath the whole segment; the earlier dotted pause continues into speech and is not an end-of-turn. Preserve the detached Vendor benchmarks caveat. Render only these exact phrases: Audio input / Transcript / Speaker turns / Domain vocabulary / End of turn / Vendor benchmarks / Speaker A / Speaker B. All labels large: at least 36px nominal priority and 28px secondary at final 1200x630, using roughly 50–60px native type at 1732px width. No additional arrows, framed pictures, decoration, pseudo-writing, people, logos or numbers. Keep 60px external clearance. [FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"audio\",\"description\":\"Continuous upper audio waveform and vocabulary input\",\"bounding_box_px\":{\"x\":60,\"y\":60,\"width\":1080,\"height\":235}},{\"id\":\"output\",\"description\":\"Lower aligned transcription and turn boundaries\",\"bounding_box_px\":{\"x\":60,\"y\":295,\"width\":1080,\"height\":200}},{\"id\":\"scope\",\"description\":\"Detached vendor-benchmark caveat\",\"bounding_box_px\":{\"x\":60,\"y\":505,\"width\":1080,\"height\":70}}],\"labels\":[{\"label\":\"Audio input\",\"region_id\":\"audio\",\"region\":\"Direct association with audio object: Audio input\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":80,\"y\":100,\"width\":300,\"height\":45}},{\"label\":\"Transcript\",\"region_id\":\"output\",\"region\":\"Direct association with output object: Transcript\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":820,\"y\":300,\"width\":300,\"height\":45}},{\"label\":\"Speaker turns\",\"region_id\":\"output\",\"region\":\"Direct association with output object: Speaker turns\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":250,\"y\":410,\"width\":320,\"height\":45}},{\"label\":\"Domain vocabulary\",\"region_id\":\"audio\",\"region\":\"Direct association with audio object: Domain vocabulary\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":455,\"y\":95,\"width\":370,\"height\":45}},{\"label\":\"End of turn\",\"region_id\":\"output\",\"region\":\"Direct association with output object: End of turn\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":800,\"y\":420,\"width\":310,\"height\":45}},{\"label\":\"Vendor benchmarks\",\"region_id\":\"scope\",\"region\":\"Direct association with scope object: Vendor benchmarks\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":80,\"y\":520,\"width\":390,\"height\":40}},{\"label\":\"Speaker A\",\"region_id\":\"output\",\"region\":\"Direct key to the corresponding distinct speaker-state encoding\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":80,\"y\":455,\"width\":220,\"height\":40}},{\"label\":\"Speaker B\",\"region_id\":\"output\",\"region\":\"Direct key to the corresponding distinct speaker-state encoding\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":330,\"y\":455,\"width\":220,\"height\":40}}],\"connector_anchors\":[{\"from\":\"Audio input\",\"to\":\"Transcript\",\"support_claim_id\":\"claim-0\",\"from_region_id\":\"audio\",\"to_region_id\":\"output\",\"origin_px\":{\"x\":320,\"y\":235},\"target_px\":{\"x\":200,\"y\":380}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
   },
   {
     "schema_version": "external-image-firstpass-freeze-v1",
