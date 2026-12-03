@@ -1,0 +1,288 @@
+{
+  "schema_version": "external-image-firstpass-freeze-v1",
+  "edition_date": "2026-12-03",
+  "story_id": "dec03-t1-cellgemma",
+  "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+  "visual_thesis": "Baseline cell state and treatment context condition a prediction of changed gene activity; laboratory evidence is distinct from patient outcomes.",
+  "mechanism_metaphor": "One large asymmetric cutaway cell occupies the middle and left. Its inner ordered gene ribbons expose whole-gene units, a baseline sequence, increased and decreased gene activity, and a compact predicted response. At upper right a molecular-structure silhouette is a treatment-context input. At lower right a small culture well is a separate laboratory validation endpoint. Use restrained scientific watercolor with fine dry-brush contours and translucent cellular layers, not a machine, array of cards or anthropomorphic cell. Gene ribbons are smooth colored strands without fake letters. No quantitative bars. Show baseline genes, whole-gene vocabulary, treatment molecular context, cell-context boundary, response list, upward and downward changes, candidate prioritization, culture well, tested cell line, separate laboratory evidence and clinical uncertainty as the twelve explanatory roles.",
+  "story_anchors": [
+    "Starting from a baseline cell state and a given intervention, CellGemma predicts treatment-specific shifts in gene activity.",
+    "Researchers tested prioritized drugs in thyroid cancer cell lines; this is laboratory proof of concept."
+  ],
+  "required_labels": [
+    "Baseline genes",
+    "Treatment context",
+    "Predicted response",
+    "Lab validation",
+    "Preclinical evidence",
+    "Increased activity",
+    "Decreased activity"
+  ],
+  "source_claim_map": [
+    {
+      "id": "claim-0",
+      "proposition": "Starting from a baseline cell state and a given intervention, CellGemma predicts treatment-specific shifts in gene activity.",
+      "supporting_source_excerpt": "Starting from a cell\u2019s baseline state",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "evidence_kind": "primary_source_fact"
+    },
+    {
+      "id": "claim-1",
+      "proposition": "Researchers tested prioritized drugs in thyroid cancer cell lines; this is laboratory proof of concept.",
+      "supporting_source_excerpt": "tested the drugs in thyroid cancer cell lines",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "evidence_kind": "primary_source_fact"
+    }
+  ],
+  "allowed_causal_edges": [
+    {
+      "from": "Baseline genes",
+      "to": "Predicted response",
+      "support_claim_id": "claim-0",
+      "direction": "forward",
+      "relation_supported_by_semantic_review": true
+    }
+  ],
+  "excluded_claims": [
+    "No clinical efficacy, performance guarantee, universal detection claim or automatic approval.",
+    "No unlisted text, fake paragraphs, invented numbers, people, humanoids, logos, dashboards or panel collages."
+  ],
+  "composition_signature": {
+    "grammar": "central-cutaway dec03-t1-cellgemma",
+    "metaphor": "One large asymmetric cutaway cell occupies the middle and left. Its inner ordered gene ribbons expose whole-gene units, a baseline sequence, increased and decreased gene activity, and a compact predicted response. At upper right a molecular-structure silhouette is a treatment-context input. At lower right a small culture well is a separate laboratory validation endpoint. Use restrained scientific watercolor with fine dry-brush contours and translucent cellular layers, not a machine, array of cards or anthropomorphic cell. Gene ribbons are smooth colored strands without fake letters. No quantitative bars. Show baseline genes, whole-gene vocabulary, treatment molecular context, cell-context boundary, response list, upward and downward changes, candidate prioritization, culture well, tested cell line, separate laboratory evidence and clinical uncertainty as the twelve explanatory roles.",
+    "layout": "One large asymmetric cutaway cell occupies the middle and left. Its inner ordered gene ribbons expose whole-gene units, a baseline sequence, increased and decreased gene activity, and a compact predicted response. At upper right a molecular-structure silhouette is a treatment-context input. At lower right a small culture well is a separate laboratory validation endpoint. Use restrained scientific watercolor with fine dry-brush contours and translucent cellular layers, not a machine, array of cards or anthropomorphic cell. Gene ribbons are smooth colored strands without fake letters. No quantitative bars. Show baseline genes, whole-gene vocabulary, treatment molecular context, cell-context boundary, response list, upward and downward changes, candidate prioritization, culture well, tested cell line, separate laboratory evidence and clinical uncertainty as the twelve explanatory roles.",
+    "palette": "coral and deep teal",
+    "hierarchy": "Baseline cell state and treatment context condition a prediction of changed gene activity; laboratory evidence is distinct from patient outcomes.",
+    "perspective": "oblique cellular section",
+    "annotation": "leader-callouts"
+  },
+  "quality_review_plan": {
+    "explanatory_components": 12,
+    "major_regions": 3,
+    "dominant_internal_substages": 2,
+    "secondary_supported_links": 2
+  },
+  "editorial_semantic_review": {
+    "result": "PASS",
+    "method": "semantic_primary_source_review",
+    "reviewer": "December 3 executing image worker",
+    "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+    "labels_verified": true,
+    "causal_edges_verified": true,
+    "unsupported_claims_excluded": true,
+    "approved_before_generation": true
+  },
+  "pre_generation_checks": {
+    "label_layout": [
+      {
+        "label": "Baseline genes",
+        "region_id": "cell",
+        "region": "Direct association with cell object: Baseline genes",
+        "minimum_font_px": 36,
+        "bounding_box_px": {
+          "x": 85,
+          "y": 90,
+          "width": 320,
+          "height": 45
+        }
+      },
+      {
+        "label": "Treatment context",
+        "region_id": "context",
+        "region": "Direct association with context object: Treatment context",
+        "minimum_font_px": 36,
+        "bounding_box_px": {
+          "x": 800,
+          "y": 85,
+          "width": 310,
+          "height": 45
+        }
+      },
+      {
+        "label": "Predicted response",
+        "region_id": "cell",
+        "region": "Direct association with cell object: Predicted response",
+        "minimum_font_px": 28,
+        "bounding_box_px": {
+          "x": 430,
+          "y": 345,
+          "width": 360,
+          "height": 43
+        }
+      },
+      {
+        "label": "Lab validation",
+        "region_id": "lab",
+        "region": "Direct association with lab object: Lab validation",
+        "minimum_font_px": 28,
+        "bounding_box_px": {
+          "x": 800,
+          "y": 440,
+          "width": 310,
+          "height": 45
+        }
+      },
+      {
+        "label": "Preclinical evidence",
+        "region_id": "lab",
+        "region": "Direct association with lab object: Preclinical evidence",
+        "minimum_font_px": 28,
+        "bounding_box_px": {
+          "x": 85,
+          "y": 510,
+          "width": 390,
+          "height": 45
+        }
+      },
+      {
+        "label": "Increased activity",
+        "region_id": "cell",
+        "region": "Upper green response strand showing increased gene activity",
+        "minimum_font_px": 36,
+        "bounding_box_px": {
+          "x": 430,
+          "y": 408,
+          "width": 360,
+          "height": 43
+        }
+      },
+      {
+        "label": "Decreased activity",
+        "region_id": "cell",
+        "region": "Lower gold response strand showing decreased gene activity",
+        "minimum_font_px": 36,
+        "bounding_box_px": {
+          "x": 430,
+          "y": 460,
+          "width": 360,
+          "height": 43
+        }
+      }
+    ],
+    "safe_margin_px": 40,
+    "no_simulated_writing": true,
+    "no_false_success_symbols": true,
+    "no_decorative_scenery": true,
+    "source_caveat": "Preclinical evidence",
+    "source_caveat_detached": true,
+    "no_simulated_document_strokes": true,
+    "no_unsupported_chart_or_score_marks": true,
+    "no_avatars_shields_gears_control_knobs": true,
+    "no_unsupported_memory_or_permission_flow": true,
+    "no_pseudotext_decorative_microstrokes": true,
+    "mechanism_canvas_percent": 76,
+    "explanatory_substage_labels": [
+      "Baseline genes",
+      "Treatment context"
+    ],
+    "mobile_inline_390px_review_planned": true,
+    "thumbnail_priority_labels": [
+      "Baseline genes",
+      "Treatment context"
+    ],
+    "native_export_legibility_plan": {
+      "canvas_width": 1200,
+      "canvas_height": 630,
+      "mobile_fullsize_review_planned": true,
+      "thumbnail_readability_check_planned": true
+    },
+    "causal_state_checks": [
+      {
+        "condition": "Starting from a baseline cell state and a given intervention, CellGemma predicts treatment-specific shifts in gene activity.",
+        "allowed_path": "Baseline genes to Predicted response",
+        "blocked_path": "No causal link enters detached caveat; no unlisted arrow or approval bypass.",
+        "support_claim_id": "claim-0"
+      }
+    ],
+    "connector_origin_reviews": [
+      {
+        "from": "Baseline genes",
+        "to": "Predicted response",
+        "support_claim_id": "claim-0",
+        "direction": "forward",
+        "relation_supported_by_semantic_review": true,
+        "origin_region": "Physical source object port at 310,220",
+        "target_region": "Physical target object port at 545,350",
+        "disallowed_paths_visually_blocked": true
+      }
+    ],
+    "editorial_style_plan": {
+      "format_family": "central-cutaway",
+      "dominant_grammar": "central-cutaway dec03-t1-cellgemma",
+      "medium_treatment": "field-illustration",
+      "perspective": "oblique cellular section",
+      "information_hierarchy": "Baseline cell state and treatment context condition a prediction of changed gene activity; laboratory evidence is distinct from patient outcomes.",
+      "palette_family": "coral and deep teal",
+      "subject_specific_visual_thesis": "Baseline cell state and treatment context condition a prediction of changed gene activity; laboratory evidence is distinct from patient outcomes. Full-size detail: One large asymmetric cutaway cell occupies the middle and left. Its inner ordered gene ribbons expose whole-gene units, a baseline sequence, increased and decreased gene activity, and a compact predicted response. At upper right a molecular-structure silhouette is a treatment-context input. At lower right a small culture well is a separate laboratory validation endpoint. Use restrained scientific watercolor with fine dry-brush contours and translucent cellular layers, not a machine, array of cards or anthropomorphic cell. Gene ribbons are smooth colored strands without fake letters. No quantitative bars. Show baseline genes, whole-gene vocabulary, treatment molecular context, cell-context boundary, response list, upward and downward changes, candidate prioritization, culture well, tested cell line, separate laboratory evidence and clinical uncertainty as the twelve explanatory roles.",
+      "difference_from_earlier_story_images": "dec02-e2-document-skill: replace its paired page frames and magnifier with one large biological section, fine dry-brush contours and an integrated response ribbon.",
+      "first_pass_risk_mitigation": "Inspect first completed export and 320px rendering; use a 60\u201372px clear perimeter and exact source labels. Check physical connector ports, blank surfaces and no detached panel shells."
+    },
+    "structural_layout_plan": {
+      "layout_family": "central-cutaway",
+      "silhouette": ".SS/DDD/.DS",
+      "visual_treatment_family": "field-illustration",
+      "label_architecture": "leader-callouts"
+    },
+    "composition_geometry": {
+      "schema_version": "image-composition-geometry-v1",
+      "regions": [
+        {
+          "id": "cell",
+          "description": "Dominant cell cutaway with baseline and predicted gene-change ribbons",
+          "bounding_box_px": {
+            "x": 60,
+            "y": 60,
+            "width": 730,
+            "height": 450
+          }
+        },
+        {
+          "id": "context",
+          "description": "Molecular treatment context input above the culture well",
+          "bounding_box_px": {
+            "x": 790,
+            "y": 60,
+            "width": 350,
+            "height": 280
+          }
+        },
+        {
+          "id": "lab",
+          "description": "Culture well and detached preclinical qualification",
+          "bounding_box_px": {
+            "x": 60,
+            "y": 435,
+            "width": 1080,
+            "height": 140
+          }
+        }
+      ],
+      "connector_anchors": [
+        {
+          "from": "Baseline genes",
+          "to": "Predicted response",
+          "support_claim_id": "claim-0",
+          "from_region_id": "cell",
+          "to_region_id": "cell",
+          "origin_px": {
+            "x": 310,
+            "y": 220
+          },
+          "target_px": {
+            "x": 650,
+            "y": 400
+          }
+        }
+      ],
+      "prompt_geometry_review": {
+        "result": "PASS",
+        "reviewer": "December 3 executing source and geometry reviewer",
+        "regions_match_composition": true,
+        "labels_match_regions": true,
+        "connectors_match_source": true,
+        "geometry_sha256": "2110ef3b31323f7462be1f69b421a7d62ef97882eb3e110cc2305d9c9df4aa52"
+      }
+    }
+  },
+  "native_generation_prompt": "Correct the referenced CellGemma editorial illustration only. Preserve its scientific watercolor cell, molecule and laboratory well. Keep a white background and enlarge required type for final 1200x630 display. In the response area, show two clearly distinguished changed-gene tracks: a more prominent green track labeled exactly Increased activity and a diminished golden track labeled exactly Decreased activity. These are qualitative gene-activity states, never quantitative measurements. Move the single arrowhead off the response heading and attach it to the actual first green response strand, with a visible physical endpoint clear of all letters. Baseline is gene-expression evidence; the changed tracks are a model prediction, not proof of patient benefit. Do not add unsupported decorative cellular machinery or words. Draw exactly these seven labels: Baseline genes / Treatment context / Predicted response / Lab validation / Preclinical evidence / Increased activity / Decreased activity. All type at least 36px for Baseline genes and Treatment context, 28px for other labels at final resolution. Keep all text and foreground 60px inside canvas, no panel frames, people, logos, fake writing, extra arrows, axes or numeric claims. Exactly one causal arrowhead from baseline strand object port to response strand object port. No connector to the preclinical caveat. TYPOGRAPHY CORRECTION: preserve all art and the corrected strand-attached arrow. Increase Increased activity and Decreased activity to the same prominent font size as Predicted response. Each of these two lines must use at least 36px nominal type at FINAL 1200x630 resolution, not 36px at the larger native resolution. Use about 60px nominal type if rendering at 1732px width. Place the two phrases under their matching strands and keep full words within the cell, no overlap. These two phrases are currently too small. No other changes. [FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"cell\",\"description\":\"Dominant cell cutaway with baseline and predicted gene-change ribbons\",\"bounding_box_px\":{\"x\":60,\"y\":60,\"width\":730,\"height\":450}},{\"id\":\"context\",\"description\":\"Molecular treatment context input above the culture well\",\"bounding_box_px\":{\"x\":790,\"y\":60,\"width\":350,\"height\":280}},{\"id\":\"lab\",\"description\":\"Culture well and detached preclinical qualification\",\"bounding_box_px\":{\"x\":60,\"y\":435,\"width\":1080,\"height\":140}}],\"labels\":[{\"label\":\"Baseline genes\",\"region_id\":\"cell\",\"region\":\"Direct association with cell object: Baseline genes\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":85,\"y\":90,\"width\":320,\"height\":45}},{\"label\":\"Treatment context\",\"region_id\":\"context\",\"region\":\"Direct association with context object: Treatment context\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":800,\"y\":85,\"width\":310,\"height\":45}},{\"label\":\"Predicted response\",\"region_id\":\"cell\",\"region\":\"Direct association with cell object: Predicted response\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":430,\"y\":345,\"width\":360,\"height\":43}},{\"label\":\"Lab validation\",\"region_id\":\"lab\",\"region\":\"Direct association with lab object: Lab validation\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":800,\"y\":440,\"width\":310,\"height\":45}},{\"label\":\"Preclinical evidence\",\"region_id\":\"lab\",\"region\":\"Direct association with lab object: Preclinical evidence\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":85,\"y\":510,\"width\":390,\"height\":45}},{\"label\":\"Increased activity\",\"region_id\":\"cell\",\"region\":\"Upper green response strand showing increased gene activity\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":430,\"y\":408,\"width\":360,\"height\":43}},{\"label\":\"Decreased activity\",\"region_id\":\"cell\",\"region\":\"Lower gold response strand showing decreased gene activity\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":430,\"y\":460,\"width\":360,\"height\":43}}],\"connector_anchors\":[{\"from\":\"Baseline genes\",\"to\":\"Predicted response\",\"support_claim_id\":\"claim-0\",\"from_region_id\":\"cell\",\"to_region_id\":\"cell\",\"origin_px\":{\"x\":310,\"y\":220},\"target_px\":{\"x\":650,\"y\":400}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
+}
