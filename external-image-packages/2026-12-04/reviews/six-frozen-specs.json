@@ -935,7 +935,9 @@
       "9% of reducers",
       "About 1% of adopters",
       "Self-report, not causal proof",
-      "Major AI role"
+      "Major AI role",
+      "AI minor role: 24%",
+      "No AI role: 64%"
     ],
     "source_claim_map": [
       {
@@ -949,6 +951,13 @@
         "id": "claim-1",
         "proposition": "Only nine percent of reducing employers say AI played a major role, about one percent of all adopters; closed employers cannot be surveyed.",
         "supporting_source_excerpt": "only 9% of those employers say AI played a major role",
+        "source_url": "https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en/full-report.html",
+        "evidence_kind": "primary_source_fact"
+      },
+      {
+        "id": "claim-2",
+        "proposition": "Among reducing AI-adopting employers24percent report a minor AI role and64percent no AI role. These are reported attributions, not causal proof.",
+        "supporting_source_excerpt": "minor role",
         "source_url": "https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en/full-report.html",
         "evidence_kind": "primary_source_fact"
       }
@@ -1076,6 +1085,30 @@
             "width": 380,
             "height": 45
           }
+        },
+        {
+          "label": "AI minor role: 24%",
+          "region_id": "reduction",
+          "region": "Reducing-employer attribution subcategory, distinct from the major-role subset: AI minor role: 24%",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 80,
+            "y": 350,
+            "width": 400,
+            "height": 45
+          }
+        },
+        {
+          "label": "No AI role: 64%",
+          "region_id": "reduction",
+          "region": "Reducing-employer attribution subcategory, distinct from the major-role subset: No AI role: 64%",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 80,
+            "y": 410,
+            "width": 400,
+            "height": 45
+          }
         }
       ],
       "safe_margin_px": 40,
@@ -1169,10 +1202,10 @@
             "id": "reduction",
             "description": "Reported headcount-reduction group",
             "bounding_box_px": {
-              "x": 300,
+              "x": 60,
               "y": 220,
-              "width": 500,
-              "height": 140
+              "width": 740,
+              "height": 280
             }
           },
           {
@@ -1219,11 +1252,11 @@
           "regions_match_composition": true,
           "labels_match_regions": true,
           "connectors_match_source": true,
-          "geometry_sha256": "144311f64c7bffe7adc5e03b2b39b0fd0d5139c45c8e72c0e8759899e6fb85c7"
+          "geometry_sha256": "e81b6095d3c16abc939f6e7705e615c2c8a133a15bafef91b791b921597081b5"
         }
       }
     },
-    "native_generation_prompt": "Correct this OECD employer-survey editorial illustration, keeping the exact supported percentages and nested-denominator explanation. Crucial new semantic label: Major AI role must sit immediately above9%ofreducers to explain that9percent of employers reporting reductions attribute a MAJOR role to AI. This is about1percent of all AI-adopting employers, not9percent of all adopters and not a proven causal effect. Keep Increased:39% as a separate branch of the original adopter population. Remove ALL three fake checkbox rows and horizontal writing strokes from the population area; no simulated survey questions, ticks or extra glyphs. Change the visible treatment to a flat matte ink print on white: plum direct type, restrained saffron nested contours, crisp unshaded paper-like silhouettes, no3D curled banners, folded ribbon swags, relief shadows, plaques or panel collage. The topology is branching categories, NOT a quantitative area chart: areas are unscaled conceptual categories, never proportional evidence. Exactly one curved conditional filtering arrow from the reduced-category physical boundary to the left edge of the nested major-role subset at650,370; it must not touch letters. All other joins are unheaded branching contours and one denominator bracket. All text/foreground at least72px from export edges, large high-contrast priority36px and secondary28px at final1200x630. Seven exact labels only: AI-adopting employers / Increased: 39% / Reduced: 11% / Major AI role / 9% of reducers / About 1% of adopters / Self-report, not causal proof. The last phrase is detached, direct type on white, not a full-width colored banner. No people, logos, fakewriting, icons, extra numbers, UI or causal guarantee. [FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"population\",\"description\":\"Original AI-adopting employer population\",\"bounding_box_px\":{\"x\":60,\"y\":60,\"width\":670,\"height\":150}},{\"id\":\"increase\",\"description\":\"Separate reported increased-headcount category\",\"bounding_box_px\":{\"x\":740,\"y\":120,\"width\":400,\"height\":160}},{\"id\":\"reduction\",\"description\":\"Reported headcount-reduction group\",\"bounding_box_px\":{\"x\":300,\"y\":220,\"width\":500,\"height\":140}},{\"id\":\"attribution\",\"description\":\"Nested major-role attribution subset and restored denominator\",\"bounding_box_px\":{\"x\":530,\"y\":295,\"width\":610,\"height\":205}},{\"id\":\"note\",\"description\":\"Detached self-report and causality limit\",\"bounding_box_px\":{\"x\":60,\"y\":510,\"width\":1080,\"height\":65}}],\"labels\":[{\"label\":\"AI-adopting employers\",\"region_id\":\"population\",\"region\":\"Specific population object surface or nearby direct type: AI-adopting employers\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":80,\"y\":75,\"width\":620,\"height\":52}},{\"label\":\"Increased: 39%\",\"region_id\":\"increase\",\"region\":\"Specific increase object surface or nearby direct type: Increased: 39%\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":760,\"y\":150,\"width\":360,\"height\":48}},{\"label\":\"Reduced: 11%\",\"region_id\":\"reduction\",\"region\":\"Specific reduction object surface or nearby direct type: Reduced: 11%\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":350,\"y\":240,\"width\":430,\"height\":52}},{\"label\":\"9% of reducers\",\"region_id\":\"attribution\",\"region\":\"Specific attribution object surface or nearby direct type: 9% of reducers\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":730,\"y\":355,\"width\":380,\"height\":48}},{\"label\":\"About 1% of adopters\",\"region_id\":\"attribution\",\"region\":\"Specific attribution object surface or nearby direct type: About 1% of adopters\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":560,\"y\":430,\"width\":550,\"height\":48}},{\"label\":\"Self-report, not causal proof\",\"region_id\":\"note\",\"region\":\"Specific note object surface or nearby direct type: Self-report, not causal proof\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":85,\"y\":520,\"width\":980,\"height\":45}},{\"label\":\"Major AI role\",\"region_id\":\"attribution\",\"region\":\"Direct heading naming the meaning of the9percent reducing-employer subgroup\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":730,\"y\":305,\"width\":380,\"height\":45}}],\"connector_anchors\":[{\"from\":\"Reduced: 11%\",\"to\":\"9% of reducers\",\"support_claim_id\":\"claim-0\",\"from_region_id\":\"reduction\",\"to_region_id\":\"attribution\",\"origin_px\":{\"x\":600,\"y\":325},\"target_px\":{\"x\":650,\"y\":370}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
+    "native_generation_prompt": "Improve only this employer denominator illustration with the two missing source-supported attribution distinctions. Preserve the connected flat saffron/plum category topology, exact main percentages, one reduction-to-major-role filtering arrow and detached caveat. Under the Reduced:11% parent, add two small unheaded sibling branches at LEFT carrying exactly AI minor role: 24% and No AI role: 64%. The RIGHT branch remains Major AI role / 9% of reducers and is the ONLY group summarized by About1%ofadopters below it. Do not let the about1percent brace encompass minor/no-role siblings. This reveals the second survey question rather than leaving a generic four-bubble diagram. Keep the major-role relation dominant and the two sibling attributions subordinate. Counts/areas are not proportional; no data chart, fabricated remainder or new number. The source reports11percent of AIadopting employers reduceheadcount,39percent increase; among reducers9percent report a majorAIrole,24percent minor,64percent noAIrole. All are selfreports. Exactly nine labels: AI-adopting employers / Increased: 39% / Reduced: 11% / 9% of reducers / About 1% of adopters / Self-report, not causal proof / Major AI role / AI minor role: 24% / No AI role: 64%. Matte flat ink on white, no3D folds, banners, cards, icons, fake checkbox rows, simulated writing, extra arrows, people or logos. One causal-filter arrow touches actual category boundaries outside text, from600,325 to650,370. Other category joins are unheaded. Use36px priority and28px secondary text at FINAL1200x630, keep complete foreground72px inside final edges. [FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"population\",\"description\":\"Original AI-adopting employer population\",\"bounding_box_px\":{\"x\":60,\"y\":60,\"width\":670,\"height\":150}},{\"id\":\"increase\",\"description\":\"Separate reported increased-headcount category\",\"bounding_box_px\":{\"x\":740,\"y\":120,\"width\":400,\"height\":160}},{\"id\":\"reduction\",\"description\":\"Reported headcount-reduction group\",\"bounding_box_px\":{\"x\":60,\"y\":220,\"width\":740,\"height\":280}},{\"id\":\"attribution\",\"description\":\"Nested major-role attribution subset and restored denominator\",\"bounding_box_px\":{\"x\":530,\"y\":295,\"width\":610,\"height\":205}},{\"id\":\"note\",\"description\":\"Detached self-report and causality limit\",\"bounding_box_px\":{\"x\":60,\"y\":510,\"width\":1080,\"height\":65}}],\"labels\":[{\"label\":\"AI-adopting employers\",\"region_id\":\"population\",\"region\":\"Specific population object surface or nearby direct type: AI-adopting employers\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":80,\"y\":75,\"width\":620,\"height\":52}},{\"label\":\"Increased: 39%\",\"region_id\":\"increase\",\"region\":\"Specific increase object surface or nearby direct type: Increased: 39%\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":760,\"y\":150,\"width\":360,\"height\":48}},{\"label\":\"Reduced: 11%\",\"region_id\":\"reduction\",\"region\":\"Specific reduction object surface or nearby direct type: Reduced: 11%\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":350,\"y\":240,\"width\":430,\"height\":52}},{\"label\":\"9% of reducers\",\"region_id\":\"attribution\",\"region\":\"Specific attribution object surface or nearby direct type: 9% of reducers\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":730,\"y\":355,\"width\":380,\"height\":48}},{\"label\":\"About 1% of adopters\",\"region_id\":\"attribution\",\"region\":\"Specific attribution object surface or nearby direct type: About 1% of adopters\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":560,\"y\":430,\"width\":550,\"height\":48}},{\"label\":\"Self-report, not causal proof\",\"region_id\":\"note\",\"region\":\"Specific note object surface or nearby direct type: Self-report, not causal proof\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":85,\"y\":520,\"width\":980,\"height\":45}},{\"label\":\"Major AI role\",\"region_id\":\"attribution\",\"region\":\"Direct heading naming the meaning of the9percent reducing-employer subgroup\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":730,\"y\":305,\"width\":380,\"height\":45}},{\"label\":\"AI minor role: 24%\",\"region_id\":\"reduction\",\"region\":\"Reducing-employer attribution subcategory, distinct from the major-role subset: AI minor role: 24%\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":80,\"y\":350,\"width\":400,\"height\":45}},{\"label\":\"No AI role: 64%\",\"region_id\":\"reduction\",\"region\":\"Reducing-employer attribution subcategory, distinct from the major-role subset: No AI role: 64%\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":80,\"y\":410,\"width\":400,\"height\":45}}],\"connector_anchors\":[{\"from\":\"Reduced: 11%\",\"to\":\"9% of reducers\",\"support_claim_id\":\"claim-0\",\"from_region_id\":\"reduction\",\"to_region_id\":\"attribution\",\"origin_px\":{\"x\":600,\"y\":325},\"target_px\":{\"x\":650,\"y\":370}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
   },
   {
     "schema_version": "external-image-firstpass-freeze-v1",
