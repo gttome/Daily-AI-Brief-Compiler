@@ -1,12 +1,12 @@
 **🟨 RELEASE PARTIAL**
-**TOP 10 PARTIAL** · **🟩 COMPILER VERIFIED** · **🟨 IMAGES NOT YET COMPLETE** · **🟨 VISUAL QA NOT YET VERIFIED**
+**TOP 10 PARTIAL** · **🟩 COMPILER VERIFIED** · **🟦 IMAGES 6/6 RELEASED** · **🟨 VISUAL QA NOT YET VERIFIED**
 
 # Daily AI Brief — Unified Production After-Action Report
 **Edition:** December 4, 2026 · **Production evening:** 2026-12-03 · **Timezone:** America/Chicago
 **Primary public reader:** [Open 2026-12-04 Brief](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/2026-12-04/) · **Repository:** [Daily-AI-Brief-Compiler](https://github.com/gttome/Daily-AI-Brief-Compiler)
 
 > **IMPORTANT — VERIFIED PRODUCTION RESULT**
-> **Executive release result: PARTIAL.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **RECEIPTS_OBSERVED**. Compiler public status: **VERIFIED**. Image release: **not complete**. Direct 24-context visual quality: **not yet evidenced**. Autonomous completion: **UNPROVEN**. Missing evidence must not be promoted to a success claim.
+> **Executive release result: PARTIAL.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **RECEIPTS_OBSERVED**. Compiler public status: **VERIFIED**. Image release: **RELEASED_VERIFIED**. Direct 24-context visual quality: **not yet evidenced**. Autonomous completion: **UNPROVEN**. Missing evidence must not be promoted to a success claim.
 
 **🕒 Production stage durations:** **Top 10 9m 09s** · **Compiler final seal window 17m 49s** · **Premium Images Not independently recorded** (evidence-bounded elapsed times; the start/end events differ).
 
@@ -84,9 +84,20 @@ Not inspected includes every index without a recorded editorial inspection; this
 
 ### Image attempts and rework
 
-![Image attempts and rework: not recorded](charts/image-rework.svg)
+![Image attempts and rework: recorded results](charts/image-rework.svg)
 
-**Not recorded:** current-edition evidence is missing or inconsistent.
+**13 attempts; 1 of 6 images accepted on their first attempt.**
+
+Recorded ongoing from November 17 target: at least 4/6 first-pass accepts; no more than 8 total native calls. This is an efficiency target, not a quality cutoff.
+
+| Image | Accepted | Rejected | Total attempts |
+|---|---:|---:|---:|
+| A benchmark snapshot puts the open-weight frontier months behind | 1 | 1 | 2 |
+| UK evaluators find harder model behavior is becoming less visible | 1 | 1 | 2 |
+| Google Meet cuts the opening delay for live speech translation | 1 | 0 | 1 |
+| OECD employer surveys complicate simple AI job-loss claims | 1 | 2 | 3 |
+| HPE adds a policy harness around networking agents | 1 | 2 | 3 |
+| A controlled audit finds making agent skills available is not enough | 1 | 1 | 2 |
 
 Generation attempts measure rework, not runtime or cost. Quality and publication checks remain separate.
 
@@ -141,12 +152,12 @@ One edition at a time. Missing evidence is not zero. Trend claims require compar
 | **Image processing stage duration** | **Not independently recorded** | First accepted PNG Git checkpoint → final 24/24 review; auditable stage elapsed time |
 | Image scheduled-to-final-review window | **Not independently recorded** | Only with a saved one-cycle schedule anchor; does not attest exact generation start |
 | Executor-observed generation-to-final-review | **Not independently recorded** | Only if the worker recorded a same-execution clock before its first native call; not independently verified provider runtime |
-| Accepted premium PNGs | **Not complete / 6** | Exact package and public release hashes |
+| Accepted premium PNGs | **6 / 6** | Exact package and public release hashes |
 | Native image generation attempts | **13** | Image worker AAR; no estimation |
 | Rejected candidates | **7** | Image worker AAR |
 | Final worker checkpoint reconciliation | **MISMATCH** | Oct25+ verifies exact generation count, per-story attempts, six accepted story/image/hash bindings and final release |
 | Saved visual contexts | **Unverified** | Dated/permanent desktop/mobile review |
-| Public SHA-256 checks | **Not recorded** | Image release receipt |
+| Public SHA-256 checks | **44** | Image release receipt |
 | October 8 immutable history | **17 / 17** | Independent content-preservation checks |
 | **Owner-reported weekly Work usage for this run** | **Not reported** | No per-cycle usage supplied |
 
@@ -340,34 +351,34 @@ First-export margins measured: 6/6. Margin failures: 6.
 
 ## Per-context live image findings
 
-Live image hashes verified: Unknown / 6. Contexts: 0 passed, 0 issue(s), 24 gap(s) out of 24. Capture is not semantic inspection.
+Live image hashes verified: 6 / 6. Contexts: 0 passed, 0 issue(s), 24 gap(s) out of 24. Capture is not semantic inspection.
 
 | Exact target | Result | Finding or gap |
 |---|---|---|
-| dec04-t1-open-weight-lag:dated_brief:desktop | GAP | Live release hashes are not verified. |
-| dec04-t1-open-weight-lag:dated_brief:mobile | GAP | Live release hashes are not verified. |
-| dec04-t1-open-weight-lag:permanent_story:desktop | GAP | Live release hashes are not verified. |
-| dec04-t1-open-weight-lag:permanent_story:mobile | GAP | Live release hashes are not verified. |
-| dec04-t2-monitorability:dated_brief:desktop | GAP | Live release hashes are not verified. |
-| dec04-t2-monitorability:dated_brief:mobile | GAP | Live release hashes are not verified. |
-| dec04-t2-monitorability:permanent_story:desktop | GAP | Live release hashes are not verified. |
-| dec04-t2-monitorability:permanent_story:mobile | GAP | Live release hashes are not verified. |
-| dec04-a1-meet-translation:dated_brief:desktop | GAP | Live release hashes are not verified. |
-| dec04-a1-meet-translation:dated_brief:mobile | GAP | Live release hashes are not verified. |
-| dec04-a1-meet-translation:permanent_story:desktop | GAP | Live release hashes are not verified. |
-| dec04-a1-meet-translation:permanent_story:mobile | GAP | Live release hashes are not verified. |
-| dec04-a2-oecd-employment:dated_brief:desktop | GAP | Live release hashes are not verified. |
-| dec04-a2-oecd-employment:dated_brief:mobile | GAP | Live release hashes are not verified. |
-| dec04-a2-oecd-employment:permanent_story:desktop | GAP | Live release hashes are not verified. |
-| dec04-a2-oecd-employment:permanent_story:mobile | GAP | Live release hashes are not verified. |
-| dec04-e1-marvis-harness:dated_brief:desktop | GAP | Live release hashes are not verified. |
-| dec04-e1-marvis-harness:dated_brief:mobile | GAP | Live release hashes are not verified. |
-| dec04-e1-marvis-harness:permanent_story:desktop | GAP | Live release hashes are not verified. |
-| dec04-e1-marvis-harness:permanent_story:mobile | GAP | Live release hashes are not verified. |
-| dec04-e2-skill-uptake:dated_brief:desktop | GAP | Live release hashes are not verified. |
-| dec04-e2-skill-uptake:dated_brief:mobile | GAP | Live release hashes are not verified. |
-| dec04-e2-skill-uptake:permanent_story:desktop | GAP | Live release hashes are not verified. |
-| dec04-e2-skill-uptake:permanent_story:mobile | GAP | Live release hashes are not verified. |
+| dec04-t1-open-weight-lag:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec04-t1-open-weight-lag:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec04-t1-open-weight-lag:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec04-t1-open-weight-lag:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec04-t2-monitorability:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec04-t2-monitorability:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec04-t2-monitorability:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec04-t2-monitorability:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec04-a1-meet-translation:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec04-a1-meet-translation:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec04-a1-meet-translation:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec04-a1-meet-translation:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec04-a2-oecd-employment:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec04-a2-oecd-employment:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec04-a2-oecd-employment:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec04-a2-oecd-employment:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec04-e1-marvis-harness:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec04-e1-marvis-harness:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec04-e1-marvis-harness:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec04-e1-marvis-harness:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec04-e2-skill-uptake:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec04-e2-skill-uptake:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec04-e2-skill-uptake:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec04-e2-skill-uptake:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
 
 
 ## Track 1 — Compiler
@@ -401,7 +412,7 @@ Live image hashes verified: Unknown / 6. Contexts: 0 passed, 0 issue(s), 24 gap(
 
 ## Track 2 — Premium images
 
-**Public status:** `NOT_OBSERVED` · **Saved images:** 0/6 · **Actual generation attempts:** 13 · **Rejected candidates:** 7.
+**Public status:** `RELEASED_VERIFIED` · **Saved images:** 6/6 · **Actual generation attempts:** 13 · **Rejected candidates:** 7.
 
 ### Image production duration — Git-verified milestones
 
@@ -424,21 +435,31 @@ Live image hashes verified: Unknown / 6. Contexts: 0 passed, 0 issue(s), 24 gap(
 
 | Source-bound image | Attempts | File size | Public page |
 |---|---:|---:|---|
+| A benchmark snapshot puts the open-weight frontier months behind | 2 | 0.58 MiB | [View original](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-04/dab-edition-2026-12-04-m01.png) |
+| UK evaluators find harder model behavior is becoming less visible | 2 | 0.82 MiB | [View original](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-04/dab-edition-2026-12-04-m02.png) |
+| Google Meet cuts the opening delay for live speech translation | 1 | 0.69 MiB | [View original](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-04/dab-edition-2026-12-04-m10.png) |
+| OECD employer surveys complicate simple AI job-loss claims | 3 | 0.52 MiB | [View original](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-04/dab-edition-2026-12-04-m11.png) |
+| HPE adds a policy harness around networking agents | 3 | 0.60 MiB | [View original](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-04/dab-edition-2026-12-04-m12.png) |
+| A controlled audit finds making agent skills available is not enough | 2 | 0.58 MiB | [View original](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-04/dab-edition-2026-12-04-m14.png) |
 
 **Immutable-release and visual gates:**
 
 | Release gate | Result |
 |---|:---:|
-| Protected public image receipt | Not yet evidenced |
-| Accepted-image Git hash bindings | Not yet evidenced |
-| Six live PNGs | Not verified |
-| Dated/permanent story placements | Not verified |
+| Protected public image receipt | ✅ |
+| Accepted-image Git hash bindings | ✅ |
+| Six live PNGs | 6/6 |
+| Dated/permanent story placements | 12/12 recorded in release evidence |
 | Desktop/mobile visual inspection | Not verified |
-| Historical Oct 8 integrity | Not verified |
+| Historical Oct 8 integrity | 17/17 |
 
 ### Published premium illustrations
 
-No six-image public release gallery available yet.
+<table>
+<tr><td width="50%"><a href="https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-04/dab-edition-2026-12-04-m01.png"><img src="https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-04/dab-edition-2026-12-04-m01.png" alt="Diagram for dec04-t1-open-weight-lag" width="420"/></a><br/><b>A benchmark snapshot puts the open-weight frontier months behind</b></td><td width="50%"><a href="https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-04/dab-edition-2026-12-04-m02.png"><img src="https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-04/dab-edition-2026-12-04-m02.png" alt="Diagram for dec04-t2-monitorability" width="420"/></a><br/><b>UK evaluators find harder model behavior is becoming less visible</b></td></tr>
+<tr><td width="50%"><a href="https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-04/dab-edition-2026-12-04-m10.png"><img src="https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-04/dab-edition-2026-12-04-m10.png" alt="Diagram for dec04-a1-meet-translation" width="420"/></a><br/><b>Google Meet cuts the opening delay for live speech translation</b></td><td width="50%"><a href="https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-04/dab-edition-2026-12-04-m11.png"><img src="https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-04/dab-edition-2026-12-04-m11.png" alt="Diagram for dec04-a2-oecd-employment" width="420"/></a><br/><b>OECD employer surveys complicate simple AI job-loss claims</b></td></tr>
+<tr><td width="50%"><a href="https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-04/dab-edition-2026-12-04-m12.png"><img src="https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-04/dab-edition-2026-12-04-m12.png" alt="Diagram for dec04-e1-marvis-harness" width="420"/></a><br/><b>HPE adds a policy harness around networking agents</b></td><td width="50%"><a href="https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-04/dab-edition-2026-12-04-m14.png"><img src="https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-04/dab-edition-2026-12-04-m14.png" alt="Diagram for dec04-e2-skill-uptake" width="420"/></a><br/><b>A controlled audit finds making agent skills available is not enough</b></td></tr>
+</table>
 
 ## Incidents, corrections and learning
 
@@ -505,12 +526,12 @@ No current-edition postpublication incident register was available; this is **NO
 | Observed editorial index retries | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-04/shadow-runs/2026-12-04/editorial/source-item-retries.json) |
 | Scientific paper selection review | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-04/shadow-runs/2026-12-04/editorial/scientific-paper-coverage.json) |
 | Published player playback receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-04/shadow-runs/2026-12-04/compiler/postpublish-video-playback.json) |
-| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/271afd35b969e2e1e940cbefda10017d2076e2f2/signals/ai-topic-top10/2026-12-03.json) |
-| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/271afd35b969e2e1e940cbefda10017d2076e2f2/signals/ai-topic-top10/2026-12-03.aar.json) |
+| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/35c1c1d90df7c73d0d0ef7b2d5fb17329f046df8/signals/ai-topic-top10/2026-12-03.json) |
+| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/35c1c1d90df7c73d0d0ef7b2d5fb17329f046df8/signals/ai-topic-top10/2026-12-03.aar.json) |
 | Compiler Top 10 input snapshot | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-04/shadow-runs/2026-12-04/editorial/trend-input.json) |
 | Top 10 article/video/podcast search coverage | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-04/shadow-runs/2026-12-04/editorial/trend-search-coverage.json) |
 
-**Image workflow:** Not yet available.
+**Image workflow:** [Workflow evidence](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/47264404982).
 
 ---
 
@@ -523,11 +544,10 @@ Edition **2026-12-04**. Measurements use 7/7 recorded editions in this window. M
 
 ### Daily corrective-action review
 
-**3 evidence-based findings**; open production blockers: 1. Cumulative evaluation checkpoint: **2026-12-02**. The daily review never waits for that date to act on a safe live problem.
+**2 evidence-based findings**; open production blockers: 0. Cumulative evaluation checkpoint: **2026-12-02**. The daily review never waits for that date to act on a safe live problem.
 
 | Priority | Observed issue | Existing owner / next correction | When |
 |---|---|---|---|
-| P0 | Editorial publication is verified but the image release is not verified. | Images: Use the existing canonical image owner and protected release; do not regenerate accepted assets or create a competing worker. | Immediate, if ownership and gates allow |
 | P2 | Publication success does not independently attest the originating scheduler. | Compiler / Recovery: Capture real first-party scheduler and execution evidence if available; do not convert unknown provenance into a failure or a success. | Next genuine run |
 | P0 | 4 original video publisher families filled 14 slots; largest family used 6 times in the completed seven-edition window. | Compiler: Before the next seal, review underexposed original publishers and exact playable alternatives. Keep all media-quality and signed-out playback checks. | Next genuine run |
 
@@ -626,13 +646,13 @@ Pending: 0; overdue: 0; reviewed: 63. Implemented controls await measured result
 | 2026-12-01 | 36/182 (20%) | 1 | 13 | 2 | 6 |
 | 2026-12-02 | 15/182 (8%) | 0 | 12 | 1 | 0 |
 | 2026-12-03 | 11/182 (6%) | 0 | 14 | 0 | 2 |
-| 2026-12-04 | 10/182 (5%) | Not recorded | Not recorded | 0 | 2 |
+| 2026-12-04 | 10/182 (5%) | 1 | 13 | 0 | 2 |
 
 | Measure | Recorded editions | Window median |
 |---|---:|---:|
 | coverage percent | 7 | 20 |
-| first pass accepted | 6 | 1 |
-| image attempts | 6 | 12.5 |
+| first pass accepted | 7 | 1 |
+| image attempts | 7 | 13 |
 | top10 linked items | 6 | 2 |
 | publication failures | 7 | 1 |
 
@@ -859,15 +879,15 @@ Only exact inspected source IDs and pre-selection review timestamps count. No ob
 
 | Recorded defect | Rejected attempts with defect | Recurred across editions |
 |---|---:|---|
-| CAUSAL_CONNECTOR | 18 | Yes |
-| LAYOUT | 18 | Yes |
-| OTHER | 10 | Yes |
+| LAYOUT | 25 | Yes |
+| CAUSAL_CONNECTOR | 22 | Yes |
+| OTHER | 12 | Yes |
 | UNALLOWLISTED_TEXT | 8 | Yes |
-| PSEUDO_WRITING | 4 | Yes |
-| UNSUPPORTED_CLAIM | 4 | Yes |
+| PSEUDO_WRITING | 6 | Yes |
+| UNSUPPORTED_CLAIM | 6 | Yes |
 | TYPOGRAPHY | 3 | Yes |
 
-Total rejected: 43; unclassified: 6. A rejected attempt can have several defect codes.
+Total rejected: 50; unclassified: 6. A rejected attempt can have several defect codes.
 
 ### Useful image detail and recent artwork comparisons
 

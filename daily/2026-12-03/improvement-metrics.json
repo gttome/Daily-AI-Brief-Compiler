@@ -73,8 +73,8 @@
       "coverage_percent": 5,
       "coverage_numerator": 10,
       "coverage_denominator": 182,
-      "first_pass_accepted": null,
-      "image_attempts": null,
+      "first_pass_accepted": 1,
+      "image_attempts": 13,
       "top10_linked_items": 2,
       "publication_failures": 0
     }
@@ -85,12 +85,12 @@
       "median": 20
     },
     "first_pass_accepted": {
-      "recorded_editions": 6,
+      "recorded_editions": 7,
       "median": 1
     },
     "image_attempts": {
-      "recorded_editions": 6,
-      "median": 12.5
+      "recorded_editions": 7,
+      "median": 13
     },
     "top10_linked_items": {
       "recorded_editions": 6,
@@ -1606,18 +1606,9 @@
     "mode": "DAILY_EVIDENCE_LED_TRIAGE",
     "next_cumulative_review": "2026-12-02",
     "cumulative_review_due_today": false,
-    "finding_count": 3,
-    "open_production_blockers": 1,
+    "finding_count": 2,
+    "open_production_blockers": 0,
     "findings": [
-      {
-        "id": "IMAGE_RELEASE_NOT_VERIFIED",
-        "priority": "P0",
-        "owner": "Images",
-        "observation": "Editorial publication is verified but the image release is not verified.",
-        "action": "Use the existing canonical image owner and protected release; do not regenerate accepted assets or create a competing worker.",
-        "timing": "CURRENT_CYCLE_IF_OWNED",
-        "kind": "OPEN_PRODUCTION_BLOCKER"
-      },
       {
         "id": "SCHEDULER_ORIGIN_UNPROVEN",
         "priority": "P2",
@@ -4423,41 +4414,44 @@
     }
   ],
   "image_defects": {
-    "recorded_editions": 6,
-    "total_rejected": 43,
+    "recorded_editions": 7,
+    "total_rejected": 50,
     "unclassified": 6,
     "rows": [
       {
-        "cause": "CAUSAL_CONNECTOR",
-        "rejected_attempts": 18,
-        "editions": [
-          "2026-11-29",
-          "2026-11-30",
-          "2026-12-01",
-          "2026-12-03"
-        ],
-        "recurring": true
-      },
-      {
         "cause": "LAYOUT",
-        "rejected_attempts": 18,
+        "rejected_attempts": 25,
         "editions": [
           "2026-11-28",
           "2026-11-29",
           "2026-11-30",
-          "2026-12-01"
+          "2026-12-01",
+          "2026-12-04"
+        ],
+        "recurring": true
+      },
+      {
+        "cause": "CAUSAL_CONNECTOR",
+        "rejected_attempts": 22,
+        "editions": [
+          "2026-11-29",
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-03",
+          "2026-12-04"
         ],
         "recurring": true
       },
       {
         "cause": "OTHER",
-        "rejected_attempts": 10,
+        "rejected_attempts": 12,
         "editions": [
           "2026-11-28",
           "2026-11-29",
           "2026-11-30",
           "2026-12-01",
-          "2026-12-03"
+          "2026-12-03",
+          "2026-12-04"
         ],
         "recurring": true
       },
@@ -4473,21 +4467,23 @@
       },
       {
         "cause": "PSEUDO_WRITING",
-        "rejected_attempts": 4,
+        "rejected_attempts": 6,
         "editions": [
           "2026-11-29",
           "2026-11-30",
-          "2026-12-03"
+          "2026-12-03",
+          "2026-12-04"
         ],
         "recurring": true
       },
       {
         "cause": "UNSUPPORTED_CLAIM",
-        "rejected_attempts": 4,
+        "rejected_attempts": 6,
         "editions": [
           "2026-11-28",
           "2026-11-30",
-          "2026-12-01"
+          "2026-12-01",
+          "2026-12-04"
         ],
         "recurring": true
       },

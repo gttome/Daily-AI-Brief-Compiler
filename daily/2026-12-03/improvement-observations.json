@@ -11,7 +11,8 @@
     "image-job.json": "86f265c7750a59f6298c2ea419ad015a62cb091ec8d50b5f192ff9d5bc831cbe",
     "image-manifest.json": "4ab56bcc1c9dbd368c3ce150229ac187a619503d1f3c4480a4e9f5fb051b64c8",
     "image-recurring-assignment.json": "6ec8b91c17bbae339d129da29d2521df262ceaa850cacde2036389e853a1968a",
-    "image-timing.json": "bd96a4a0496465ab7240634e857351e1ebb37bf7cd21a13a5bcd48aff3cf2b23",
+    "image-release.json": "4d7c2c291120bb642fd030f95f05e51258691c1a5cf1b206e89d100b5deedc77",
+    "image-timing.json": "805afbb2447f7f42c53be7216312b684263002270899555380a8d6dbbde83ced",
     "image-worker-state.json": "fe297350a0c5f541a49a2ad593ae32cc79fcfc50bd455222e6921b0c189243a6",
     "postpublish-integrity.json": "86615d62ff9b8ad3f047f16519a3380fd060880564444e05e287350e17bf816d",
     "postpublish-video-playback.json": "548f57f589083ac5b2c8062e5d1ba9580316398634a272a1de8b6af2338390cc",
@@ -24,12 +25,12 @@
     "top10-after-action.json": "6ef6a23832c50b16a5facac672c744890411f756e3d12c8c51f672e9d6fa5f0e",
     "top10-baseline.json": "bcb0e6514cc428837f729b3590505394e8051610aa9cf8eaa8cd9544bcba2a37",
     "top10-outcome-baseline.json": "c17bf2b7b954838b40b9a8ea71ac49ebd1c7a87a802ba5909c2d5ae4b2cdc4bc",
-    "top10-previous-aar.json": "f2535d73c8a0638c123a2b9cf12f5884c182c5923b23075e057555e7b0c94a08",
+    "top10-previous-aar.json": "614a50d97c6d2b20fc6498f581b46d747e67e6f7f56216080199e200185f258b",
     "top10-previous-report.json": "43b39d79d9c58025beb8bf1f7c0ddede3fe445d45178e5b215be2fccc2b71485",
-    "top10-report-source.json": "2b45aa79778447883377252b1fe7c35e989c74ace0cd98b1c37e7ff0e5cbab5b",
+    "top10-report-source.json": "afa2def0ac3e243186ecbe73020d3c1f87526de019fc1f21fa3fb08319eb8f55",
     "top10-report.json": "a5c1d3e5e33831d2770bdaf8a0b2a58c10a68f4e2a9349a89b36e9d7caf973da",
     "trend-consumed-report.json": "a5c1d3e5e33831d2770bdaf8a0b2a58c10a68f4e2a9349a89b36e9d7caf973da",
-    "trend-consumed-source.json": "fe04d4bc74f13d32302b6ea86bd65001a2104f588d6f582f6acc66e3e1fe4b2b",
+    "trend-consumed-source.json": "2ad641a9a97d72dc40fd162f5cd5058fa3e00915d3d4d84cd49a47519ec3c108",
     "trend-consumed-verification.json": "669d6dd9f551c3fa37d81cbbd4e78b72d677c3b39e0934d50927066106fc13c6",
     "trend-input.json": "92760fa769851de24f8a7df9316f91ce949734bc39986d66ba39f1f1161f528d",
     "trend-search-coverage.json": "3c8c2b832bbbf17169dba94c1b79592fc03e6b4196d272dffccbc321672171e9",
@@ -37,7 +38,7 @@
   },
   "production_state": {
     "compiler": "VERIFIED",
-    "premium_images": "RELEASE_NOT_VERIFIED",
+    "premium_images": "NOT_RECORDED",
     "top10_search": "RECEIPTS_OBSERVED",
     "autonomy": "UNPROVEN"
   },
@@ -232,8 +233,8 @@
     "coverage_percent": 5,
     "coverage_numerator": 10,
     "coverage_denominator": 182,
-    "first_pass_accepted": null,
-    "image_attempts": null,
+    "first_pass_accepted": 1,
+    "image_attempts": 13,
     "top10_linked_items": 2,
     "publication_failures": 0
   },
@@ -296,7 +297,78 @@
   ],
   "source_reviews": null,
   "source_review_missing_resource_ids": null,
-  "image_rejections": null,
+  "image_rejections": {
+    "total": 7,
+    "classified": [
+      {
+        "story_id": "dec04-a2-oecd-employment",
+        "attempt": 1,
+        "defect_codes": [
+          "UNSUPPORTED_CLAIM",
+          "PSEUDO_WRITING",
+          "LAYOUT"
+        ],
+        "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/b39b7531e2c12b6d394cdcd34283e1d23c429cdf/external-image-packages/2026-12-04/reviews/dec04-a2-oecd-employment-attempt1-rejection.json"
+      },
+      {
+        "story_id": "dec04-a2-oecd-employment",
+        "attempt": 2,
+        "defect_codes": [
+          "OTHER",
+          "LAYOUT"
+        ],
+        "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/b39b7531e2c12b6d394cdcd34283e1d23c429cdf/external-image-packages/2026-12-04/reviews/dec04-a2-oecd-employment-attempt2-rejection.json"
+      },
+      {
+        "story_id": "dec04-e1-marvis-harness",
+        "attempt": 1,
+        "defect_codes": [
+          "OTHER",
+          "LAYOUT"
+        ],
+        "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/b39b7531e2c12b6d394cdcd34283e1d23c429cdf/external-image-packages/2026-12-04/reviews/dec04-e1-marvis-harness-attempt1-rejection.json"
+      },
+      {
+        "story_id": "dec04-e1-marvis-harness",
+        "attempt": 2,
+        "defect_codes": [
+          "CAUSAL_CONNECTOR",
+          "LAYOUT"
+        ],
+        "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/b39b7531e2c12b6d394cdcd34283e1d23c429cdf/external-image-packages/2026-12-04/reviews/dec04-e1-marvis-harness-attempt2-rejection.json"
+      },
+      {
+        "story_id": "dec04-e2-skill-uptake",
+        "attempt": 1,
+        "defect_codes": [
+          "CAUSAL_CONNECTOR",
+          "PSEUDO_WRITING",
+          "LAYOUT"
+        ],
+        "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/b39b7531e2c12b6d394cdcd34283e1d23c429cdf/external-image-packages/2026-12-04/reviews/dec04-e2-skill-uptake-attempt1-rejection.json"
+      },
+      {
+        "story_id": "dec04-t1-open-weight-lag",
+        "attempt": 1,
+        "defect_codes": [
+          "LAYOUT",
+          "CAUSAL_CONNECTOR",
+          "UNSUPPORTED_CLAIM"
+        ],
+        "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/b39b7531e2c12b6d394cdcd34283e1d23c429cdf/external-image-packages/2026-12-04/reviews/dec04-t1-open-weight-lag-attempt1-rejection.json"
+      },
+      {
+        "story_id": "dec04-t2-monitorability",
+        "attempt": 1,
+        "defect_codes": [
+          "LAYOUT",
+          "CAUSAL_CONNECTOR"
+        ],
+        "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/b39b7531e2c12b6d394cdcd34283e1d23c429cdf/external-image-packages/2026-12-04/reviews/dec04-t2-monitorability-attempt1-rejection.json"
+      }
+    ],
+    "unclassified": 0
+  },
   "resilience": {
     "status": "RECORDED",
     "reviewed_topics": 10,
