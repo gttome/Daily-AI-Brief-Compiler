@@ -1276,7 +1276,11 @@
       "Operator approval",
       "Execute action",
       "Verify outcome",
-      "Vendor claims"
+      "Vendor claims",
+      "IP conflict",
+      "Stuck port",
+      "Unstable link",
+      "Tools"
     ],
     "source_claim_map": [
       {
@@ -1290,6 +1294,13 @@
         "id": "claim-1",
         "proposition": "Policy-based guardrails govern autonomous actions and operator approvals.",
         "supporting_source_excerpt": "Policy-based guardrails govern autonomous actions and operator approvals",
+        "source_url": "https://www.hpe.com/us/en/newsroom/press-release/2026/12/hpe-accelerates-secure-self-driving-networking-with-new-agentic-ai-and-security-innovations.html",
+        "evidence_kind": "primary_source_fact"
+      },
+      {
+        "id": "claim-2",
+        "proposition": "The release describes conflicting IP addresses, stuck ports and unstable interfaces as networking tasks addressed by self-driving capabilities. These are task examples, not names of proprietary agents.",
+        "supporting_source_excerpt": "conflicting IP addresses",
         "source_url": "https://www.hpe.com/us/en/newsroom/press-release/2026/12/hpe-accelerates-secure-self-driving-networking-with-new-agentic-ai-and-security-innovations.html",
         "evidence_kind": "primary_source_fact"
       }
@@ -1417,6 +1428,54 @@
             "width": 350,
             "height": 42
           }
+        },
+        {
+          "label": "IP conflict",
+          "region_id": "input",
+          "region": "Concrete source-supported illustrated task/component: IP conflict",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 80,
+            "y": 160,
+            "width": 300,
+            "height": 38
+          }
+        },
+        {
+          "label": "Stuck port",
+          "region_id": "input",
+          "region": "Concrete source-supported illustrated task/component: Stuck port",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 80,
+            "y": 235,
+            "width": 300,
+            "height": 38
+          }
+        },
+        {
+          "label": "Unstable link",
+          "region_id": "input",
+          "region": "Concrete source-supported illustrated task/component: Unstable link",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 80,
+            "y": 310,
+            "width": 300,
+            "height": 38
+          }
+        },
+        {
+          "label": "Tools",
+          "region_id": "core",
+          "region": "Concrete source-supported illustrated task/component: Tools",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 480,
+            "y": 245,
+            "width": 180,
+            "height": 40
+          }
         }
       ],
       "safe_margin_px": 40,
@@ -1475,13 +1534,14 @@
         "palette_family": "forest green and slate",
         "subject_specific_visual_thesis": "A networking harness coordinates agents and tools under policy, with governed operator approvals and post-action verification; vendor claims are not independent outcome evidence. Full-size detail: Draw a large integrated network harness as an open topological ink map centred on the page. Unequal unbranded network components and evidence paths enter the central bounded orchestration area, which contains distinct specialized-agent and tool junctions. A policy boundary encloses the action route. At its lower-right exit a plainly labelled operator-approval seam governs an action path when policy requires approval; only one causal arrow crosses that seam from the approval port to an actual action endpoint. A nondirectional evidence return line connects an outcome observation to the verifier, never an automatic success mark or a rollback product promise. No robotic agent, human icon, shield, gear, control panel or generic three-stage strip. Twelve roles: network input, customer context, evidence aggregation, agent selection, specialized roles, tool junction, policy boundary, approval seam, action outlet, outcome observation, verification and vendor limitation. Crisp open green ink contours and sparse direct dark type; avoid embossed plaques, paper runbooks and circular petal icons.",
         "difference_from_earlier_story_images": "dec03-e1-aws-ops-agent: replace a vertical folded runbook with one central plan-view topology and a policy-governed action outlet.",
-        "first_pass_risk_mitigation": "Use a clear 60–72px perimeter; freeze each physical connector port and exact count. Inspect first completed full-size and 320px exports. Re-export same original for an edge-only failure when readability survives. Exclude panel shells, pseudo-text and unsupported controls."
+        "first_pass_risk_mitigation": "Use a clear 60–72px perimeter; freeze each physical connector port and exact count. Inspect first completed full-size and 320px exports. Re-export same original for an edge-only failure when readability survives. Exclude panel shells, pseudo-text and unsupported controls.",
+        "annotation": "leader-callouts"
       },
       "structural_layout_plan": {
         "layout_family": "central-cutaway",
         "silhouette": ".S./DDD/.S.",
         "visual_treatment_family": "ink-map",
-        "label_architecture": "direct-type"
+        "label_architecture": "leader-callouts"
       },
       "composition_geometry": {
         "schema_version": "image-composition-geometry-v1",
@@ -1550,11 +1610,11 @@
           "regions_match_composition": true,
           "labels_match_regions": true,
           "connectors_match_source": true,
-          "geometry_sha256": "9c3bf9a222696c43192c567bb50c20742296676fc1f87f2c9e23d815b905baf9"
+          "geometry_sha256": "f2b118247a6966cf7e9505d9bd04ad56d0bb67ac52c0c7306256fca6a4cfdabf"
         }
       }
     },
-    "native_generation_prompt": "Create one static factual editorial illustration, final composition 1200x630 landscape PNG on pure white. This is conceptual editorial art, not a precise engineering drawing or quantitative chart. Story: HPE adds a policy harness around networking agents. Primary-source facts: The harness coordinates specialized agents and tools, selects actions and verifies outcomes. Policy-based guardrails govern autonomous actions and operator approvals. Visual thesis: A networking harness coordinates agents and tools under policy, with governed operator approvals and post-action verification; vendor claims are not independent outcome evidence. Composition and medium: Draw a large integrated network harness as an open topological ink map centred on the page. Unequal unbranded network components and evidence paths enter the central bounded orchestration area, which contains distinct specialized-agent and tool junctions. A policy boundary encloses the action route. At its lower-right exit a plainly labelled operator-approval seam governs an action path when policy requires approval; only one causal arrow crosses that seam from the approval port to an actual action endpoint. A nondirectional evidence return line connects an outcome observation to the verifier, never an automatic success mark or a rollback product promise. No robotic agent, human icon, shield, gear, control panel or generic three-stage strip. Twelve roles: network input, customer context, evidence aggregation, agent selection, specialized roles, tool junction, policy boundary, approval seam, action outlet, outcome observation, verification and vendor limitation. Crisp open green ink contours and sparse direct dark type; avoid embossed plaques, paper runbooks and circular petal icons. Palette: forest green and slate. Draw exactly these labels, with no extra text: \"Network evidence\" / \"Specialized agents\" / \"Policy guardrails\" / \"Operator approval\" / \"Execute action\" / \"Verify outcome\" / \"Vendor claims\". Priority labels Specialized agents and Policy guardrails must be at least 36px at FINAL 1200px width; other labels at least 28px, preferably 32px. Use large high-contrast type and all foreground at least 60–72px inside the canvas. Match the label boxes and conceptual object placement below. Text belongs only on the named surfaces; all other surfaces are smooth and unmarked. Exactly ONE arrowhead: Operator approval object port (1000,440) to Execute action object port (1090,450), under the source condition: Policy-based guardrails govern autonomous actions and operator approvals.. Arrow must touch actual illustrated object ports, stay clear of labels, and never touch a caveat. No other arrowheads; other guides are unheaded. Detached caveat Vendor claims has no causal connection. No panel collage, repeated three-station strip, detached framed pictures, backing mats, corner cards, plaques unless explicitly specified, people, faces, body parts, humanoids, logos, photography, fake writing, decorative checks, gauges, gears or UI. Every prominent content surface has the exact named explanatory job; do not invent content. [FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"input\",\"description\":\"Network evidence and independent outcome observation left of harness\",\"bounding_box_px\":{\"x\":60,\"y\":60,\"width\":440,\"height\":440}},{\"id\":\"core\",\"description\":\"Central coordinated agent/tool region and policy boundary\",\"bounding_box_px\":{\"x\":400,\"y\":145,\"width\":480,\"height\":230}},{\"id\":\"action\",\"description\":\"Governed action outlet on lower-right boundary\",\"bounding_box_px\":{\"x\":740,\"y\":375,\"width\":400,\"height\":135}},{\"id\":\"note\",\"description\":\"Detached vendor-outcome qualification\",\"bounding_box_px\":{\"x\":60,\"y\":510,\"width\":1080,\"height\":65}}],\"labels\":[{\"label\":\"Network evidence\",\"region_id\":\"input\",\"region\":\"Specific input object surface or nearby direct type: Network evidence\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":80,\"y\":90,\"width\":400,\"height\":48}},{\"label\":\"Specialized agents\",\"region_id\":\"core\",\"region\":\"Specific core object surface or nearby direct type: Specialized agents\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":420,\"y\":175,\"width\":440,\"height\":48}},{\"label\":\"Policy guardrails\",\"region_id\":\"core\",\"region\":\"Specific core object surface or nearby direct type: Policy guardrails\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":405,\"y\":310,\"width\":440,\"height\":48}},{\"label\":\"Operator approval\",\"region_id\":\"action\",\"region\":\"Specific action object surface or nearby direct type: Operator approval\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":750,\"y\":385,\"width\":370,\"height\":48}},{\"label\":\"Execute action\",\"region_id\":\"action\",\"region\":\"Specific action object surface or nearby direct type: Execute action\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":820,\"y\":460,\"width\":300,\"height\":44}},{\"label\":\"Verify outcome\",\"region_id\":\"input\",\"region\":\"Specific input object surface or nearby direct type: Verify outcome\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":80,\"y\":410,\"width\":350,\"height\":48}},{\"label\":\"Vendor claims\",\"region_id\":\"note\",\"region\":\"Specific note object surface or nearby direct type: Vendor claims\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":80,\"y\":520,\"width\":350,\"height\":42}}],\"connector_anchors\":[{\"from\":\"Operator approval\",\"to\":\"Execute action\",\"support_claim_id\":\"claim-1\",\"from_region_id\":\"action\",\"to_region_id\":\"action\",\"origin_px\":{\"x\":1000,\"y\":440},\"target_px\":{\"x\":1090,\"y\":450}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
+    "native_generation_prompt": "Redraw only the unlocked networking harness draft as a detailed GREEN INK EDITORIAL NETWORK MECHANISM, replacing the generic empty flowchart pills. Keep the source-grounded policy/approval/action/verification relationship and exact text, but remove ALL rounded-rectangle frames, blank ovals, panel shells and the giant Vendor claims container. Main image: one central open ink-map boundary encloses a small fan of distinct non-humanoid agent junctions and a tool connection assembly. On left, draw concrete unbranded network evidence objects integrated into ONE connected topology: two conflicting address routes labelled IP conflict, one physical switch socket labelled Stuck port, and one paired cable/interface join labelled Unstable link. These are examples from the release, not asserted proprietary agent identities or guaranteed outcomes. Agent junctions and tool coupling must visibly differ from network hardware. Fine technical ink line weight, port detail, cable joins and sparse stipple provide useful depth, without photorealism or UI. Along lower-right policy boundary a physical approval seam precedes a single action endpoint; exactly ONE directional arrow joins Operator approval object port to Execute action object port when policy requires approval. A nondirectional evidence return line links the changed network endpoint to an independent test probe at lower left labelled Verify outcome. No success mark, invented rollback feature or monitoring guarantee. Use sparse dot-ended leaders from text to actual named components, never to labels or whitespace. Labels on white, not plaques, cards or banners. Exactly eleven phrases: Network evidence / Specialized agents / Policy guardrails / Operator approval / Execute action / Verify outcome / Vendor claims / IP conflict / Stuck port / Unstable link / Tools. All other surfaces completely blank, no fake addresses, numbers, screen text, decorative LEDs, knobs, gears, shields, faces or people. Vendor claims is a small detached direct-text caveat at lower left, no connections. Keep final1200x630, white background,72px clear perimeter, priority36px and secondary28px final resolution. This conceptual illustration explains coordination under policy; it is not an exact engineering blueprint or literal product screenshot. [FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"input\",\"description\":\"Network evidence and independent outcome observation left of harness\",\"bounding_box_px\":{\"x\":60,\"y\":60,\"width\":440,\"height\":440}},{\"id\":\"core\",\"description\":\"Central coordinated agent/tool region and policy boundary\",\"bounding_box_px\":{\"x\":400,\"y\":145,\"width\":480,\"height\":230}},{\"id\":\"action\",\"description\":\"Governed action outlet on lower-right boundary\",\"bounding_box_px\":{\"x\":740,\"y\":375,\"width\":400,\"height\":135}},{\"id\":\"note\",\"description\":\"Detached vendor-outcome qualification\",\"bounding_box_px\":{\"x\":60,\"y\":510,\"width\":1080,\"height\":65}}],\"labels\":[{\"label\":\"Network evidence\",\"region_id\":\"input\",\"region\":\"Specific input object surface or nearby direct type: Network evidence\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":80,\"y\":90,\"width\":400,\"height\":48}},{\"label\":\"Specialized agents\",\"region_id\":\"core\",\"region\":\"Specific core object surface or nearby direct type: Specialized agents\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":420,\"y\":175,\"width\":440,\"height\":48}},{\"label\":\"Policy guardrails\",\"region_id\":\"core\",\"region\":\"Specific core object surface or nearby direct type: Policy guardrails\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":405,\"y\":310,\"width\":440,\"height\":48}},{\"label\":\"Operator approval\",\"region_id\":\"action\",\"region\":\"Specific action object surface or nearby direct type: Operator approval\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":750,\"y\":385,\"width\":370,\"height\":48}},{\"label\":\"Execute action\",\"region_id\":\"action\",\"region\":\"Specific action object surface or nearby direct type: Execute action\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":820,\"y\":460,\"width\":300,\"height\":44}},{\"label\":\"Verify outcome\",\"region_id\":\"input\",\"region\":\"Specific input object surface or nearby direct type: Verify outcome\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":80,\"y\":410,\"width\":350,\"height\":48}},{\"label\":\"Vendor claims\",\"region_id\":\"note\",\"region\":\"Specific note object surface or nearby direct type: Vendor claims\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":80,\"y\":520,\"width\":350,\"height\":42}},{\"label\":\"IP conflict\",\"region_id\":\"input\",\"region\":\"Concrete source-supported illustrated task/component: IP conflict\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":80,\"y\":160,\"width\":300,\"height\":38}},{\"label\":\"Stuck port\",\"region_id\":\"input\",\"region\":\"Concrete source-supported illustrated task/component: Stuck port\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":80,\"y\":235,\"width\":300,\"height\":38}},{\"label\":\"Unstable link\",\"region_id\":\"input\",\"region\":\"Concrete source-supported illustrated task/component: Unstable link\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":80,\"y\":310,\"width\":300,\"height\":38}},{\"label\":\"Tools\",\"region_id\":\"core\",\"region\":\"Concrete source-supported illustrated task/component: Tools\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":480,\"y\":245,\"width\":180,\"height\":40}}],\"connector_anchors\":[{\"from\":\"Operator approval\",\"to\":\"Execute action\",\"support_claim_id\":\"claim-1\",\"from_region_id\":\"action\",\"to_region_id\":\"action\",\"origin_px\":{\"x\":1000,\"y\":440},\"target_px\":{\"x\":1090,\"y\":450}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
   },
   {
     "schema_version": "external-image-firstpass-freeze-v1",
