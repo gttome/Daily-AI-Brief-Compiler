@@ -1,6 +1,6 @@
 # 2026-12-04 premium image after-action report
 
-**Status: STAGED_PENDING_PROTECTED_RELEASE**. This is image-lane status, not unattended certification of the editorial producer.
+**Status: PUBLISHED_COMPLETE**. This is image-lane status, not unattended certification of the editorial producer.
 
 | Metric | Observed result |
 |---|---|
@@ -11,9 +11,9 @@
 | First accepted binary commit | e03c659b0ffc341ae5509c041e0fe4077882e4a4 |
 | Executor observed run start | 2026-12-04T03:16:53Z (self-attested, not scheduler telemetry) |
 | First native generation clock | 2026-12-04T03:26:16Z (observed before tool call) |
-| Public release | PENDING_PROTECTED_RELEASE |
-| Public verified time | Not recorded |
-| Final saved-context review | PENDING_LIVE_CAPTURE_REVIEW; 0 targets |
+| Public release | RELEASED_VERIFIED |
+| Public verified time | 2026-12-04T04:19:04Z |
+| Final saved-context review | PASS; 24 targets |
 | Weekly usage | UNKNOWN |
 
 ## First export and native effort
@@ -115,7 +115,7 @@ Review evidence: **RECORDED**. Stories reviewed: 6; exact earlier-image comparis
 | dec04-e1-marvis-harness | Green technical ink distinguishes concrete network issue examples at left from three differently shaped agent junctions and a tool coupling inside a central policy boundary. The lower-right approval seam precedes the single arrow entering an actual network action endpoint. A separate test probe receives an unheaded outcome-evidence return. Vendor claims is detached and the formerly floating Network evidence guide is removed. | leader-callouts: Follow network issue evidence into the central coordination/policy field, then approval/action and the lower outcome test return. | 2026-12-03 / dec03-t2-watermark-keyrings: The prior monochrome keyed sampler is the closest detailed technical-object rendering. Its compact metallic assembly rises diagonally; this green ink network has a central policy field, left issue hardware and a lower outcome return. | inconclusive |
 | dec04-e2-skill-uptake | One diagonal continuous folded package links discovery, instruction reading and artifact creation to a verifier aperture. The instruction leaf has no decorative dots. A single continuous arrow starts on the created artifact and reaches the aperture without crossing text; the displaced Output mismatch label names the folded artifact corner against the dashed expected-output outline. Controlled-preprint scope is detached. | on-surface: Ascend along the folded spine from discovery to instruction reading and created artifact, ending at verifier check and mismatch note. | 2026-12-03 / dec03-e1-aws-ops-agent: Both use folded paper relief, so a medium change is NOT claimed. The earlier green runbook descends vertically through readiness and approval; this teal/terracotta package climbs diagonally through discovery, guidance, artifact and verifier mismatch. | inconclusive |
 
-Actual color and grayscale320px lineups show six layout families, maximum one per family, six visible mark-making families and three label architectures, maximum two per architecture. All15 pairs were inspected. Three conservative composition-and-treatment changes versus December3 are recorded; graphite engraving, typographic branching and paper-relief continuity are explicitly not inflated into changes. Owner aesthetic acceptance remains UNKNOWN. Live review is still pending.
+Actual color and grayscale320px lineups show six layout families, maximum one per family, six visible mark-making families and three label architectures, maximum two per architecture. All15 pairs were inspected. Three conservative composition-and-treatment changes versus December3 are recorded; graphite engraving, typographic branching and paper-relief continuity are explicitly not inflated into changes. Owner aesthetic acceptance remains UNKNOWN. Separate live semantic review passed all24 contexts; no accepted bytes changed.
 
 These are source-bound reviewer observations, not computer-vision scores, an independent source audit or owner artwork approval. Missing evidence remains unknown. See the original image AAR for exact PNG hashes, source-claim references, mobile notes and prior-image links.
 
@@ -154,7 +154,7 @@ Original source evidence was read with honest scope in source-feedback-preflight
 
 Final Top10 impact table is reviews/top10-impact.md: the only exact mapped IMAGE story is rank10 open-weight lag; rank7 also maps to a podcast. Other image stories have no recorded selected mapping; missing mapping is not proof no search occurred.
 
-Protected CI, merge, Pages deployment and24 actual live contexts remain pending at this pre-PR checkpoint. Six committed PNG byte readbacks already match. Usage, billing, scheduler origin and owner artistic acceptance are UNKNOWN; task settings unchanged.
+Protected exact-head validate passed; PR456 merged and image-only release47264404982 completed. Independent six live hashes,24 actual captured pixel reviews and17 frozen October8 objects passed. Usage, billing, scheduler origin and owner artistic acceptance are UNKNOWN; task settings unchanged.
 
 GitHub create_tree returned422 that worker checkpoint blob08aceec3d98cf2d1eca1860cba33c1f716dd2e22 was not a valid blob, while exact branch head and owner remained unchanged. Reusing accepted PNGs, writing worker JSON inline in the same expected-head tree transaction succeeded at d0ce02c1d222c91ed221b02ef13326bde15f92b0. Original rejected PNGs were preserved without altering accepted bytes.
 
