@@ -896,9 +896,9 @@
       "quality_floor_unchanged": true
     },
     "image_review": {
-      "semantic_review_completed_at": null,
-      "review_record_commit_at": null,
-      "review_merge_at": null
+      "semantic_review_completed_at": "2026-12-04T04:19:04Z",
+      "review_record_commit_at": "2026-12-04T04:20:15.000Z",
+      "review_merge_at": "2026-12-04T04:22:01.000Z"
     },
     "usage_percent": null,
     "usage_caveat": "No inferred usage or cost; use independently provided usage evidence only."
@@ -906,7 +906,7 @@
   "oct28_source_readiness": null,
   "cycle_date": "2026-12-03",
   "edition_date": "2026-12-04",
-  "result": "PARTIAL",
+  "result": "COMPLETE",
   "top10": {
     "schema_version": "daily-ai-topic-top10-aar-v1",
     "lane": "top10",
@@ -1245,7 +1245,7 @@
       "growth": "Unknown: prior format confirmation absent even when same video/source counters overlap. Views divided by age not used.",
       "editorial_value": "Brief fit, claim evidence and popularity kept separate."
     },
-    "source_commit": "35c1c1d90df7c73d0d0ef7b2d5fb17329f046df8",
+    "source_commit": "e03fb1741e32a7c266fc71231f871e72c7b1163d",
     "source_blob_sha": "46321c91447323a8a1b7fd3c4b31b97575dad528",
     "report_sha256": "a5c1d3e5e33831d2770bdaf8a0b2a58c10a68f4e2a9349a89b36e9d7caf973da",
     "consumed_source_commit": "8d7bdb5a1b3c8a591d34d6e5961e9091f2df3b4c",
@@ -1811,7 +1811,7 @@
       },
       "previous_cycle": "2026-12-02",
       "previous_report_sha256": "43b39d79d9c58025beb8bf1f7c0ddede3fe445d45178e5b215be2fccc2b71485",
-      "previous_aar_sha256": "614a50d97c6d2b20fc6498f581b46d747e67e6f7f56216080199e200185f258b",
+      "previous_aar_sha256": "11c47a6c6caad62de9389880acba7586fcb4cb917c8ef7563e71c8e821c931c0",
       "input_delta_from_previous": {
         "topic_count": 0,
         "validation_resource_count": null,
@@ -2195,10 +2195,13 @@
   "latest_publication_health": "READER_VERIFIED",
   "provenance_warnings": [],
   "image_aar_warning": null,
-  "worker_closeout_verified": false,
+  "worker_closeout_verified": true,
   "worker_checkpoint_consistency": {
-    "result": "MISMATCH",
-    "reason": "worker_not_closed_for_exact_job"
+    "result": "PASS",
+    "accepted_images": 6,
+    "actual_generations": 13,
+    "content_changed": false,
+    "first_party_scheduler_attested": false
   },
   "watchlist_title_collisions": 0,
   "postpublication_incidents_recorded": null,
@@ -2213,14 +2216,14 @@
   "postpublication_video_playback_status": "TWO_PUBLISHED_VIDEOS_PLAYBACK_PASS",
   "image_route_preflight_recorded": false,
   "ci_incomplete_staging_failures_audited": false,
-  "publication_and_visual_complete": false,
+  "publication_and_visual_complete": true,
   "compiler_verified": true,
   "images_released": true,
-  "visual_24_pass": false,
+  "visual_24_pass": true,
   "image_count": 6,
   "work_usage_percent": null,
   "work_usage_source": null,
-  "generation_start_observed_at": null,
+  "generation_start_observed_at": "2026-12-04T03:26:16.000Z",
   "scheduler_start_attested": false,
   "scientific_paper_coverage": {
     "status": "PRODUCER_REPORTED_BUNDLE_MATCH",
@@ -2258,7 +2261,7 @@
     },
     {
       "title": "Image review",
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-04/reviews/live/image-element24/semantic-reviews.json"
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-04/reviews/live/semantic-pixel-review.json"
     },
     {
       "title": "Original image AAR",
@@ -2278,11 +2281,11 @@
     },
     {
       "title": "Top 10 ranked topic report",
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/35c1c1d90df7c73d0d0ef7b2d5fb17329f046df8/signals/ai-topic-top10/2026-12-03.json"
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/e03fb1741e32a7c266fc71231f871e72c7b1163d/signals/ai-topic-top10/2026-12-03.json"
     },
     {
       "title": "Top 10 run after-action receipt",
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/35c1c1d90df7c73d0d0ef7b2d5fb17329f046df8/signals/ai-topic-top10/2026-12-03.aar.json"
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/e03fb1741e32a7c266fc71231f871e72c7b1163d/signals/ai-topic-top10/2026-12-03.aar.json"
     },
     {
       "title": "Compiler Top 10 input snapshot",
@@ -2495,153 +2498,153 @@
     "expected_targets": 24,
     "live_hashes_verified": 6,
     "unavailable_target_id_count": 0,
-    "pass_count": 0,
+    "pass_count": 24,
     "issue_count": 0,
-    "gap_count": 24,
+    "gap_count": 0,
     "targets": [
       {
         "target_id": "dec04-t1-open-weight-lag:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Two calendar pairs visibly compare 337 points/93 days with 323 points/177 days; blue earlier-private leaves and orange open-weight checkpoints have a shared key and benchmark-specific limit. Correct asset and adjacent source/story context in dated_brief. Desktop view shows the full white perimeter and complete diagram without overlap.",
+        "capture_sha256": "f0898d8e42787aead8f5a40f1a6970da8039aed8b9fe3ddd93c12dea8a63bf8f"
       },
       {
         "target_id": "dec04-t1-open-weight-lag:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Two calendar pairs visibly compare 337 points/93 days with 323 points/177 days; blue earlier-private leaves and orange open-weight checkpoints have a shared key and benchmark-specific limit. Correct asset and adjacent source/story context in dated_brief. At native320px the main relationship and primary labels remain recognizable; smaller secondary labels use the visible enlargement control.",
+        "capture_sha256": "3932177dc887a952980f8fac404e5ea5892ad3e9baf994dae241d50ef3b3f625"
       },
       {
         "target_id": "dec04-t1-open-weight-lag:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Two calendar pairs visibly compare 337 points/93 days with 323 points/177 days; blue earlier-private leaves and orange open-weight checkpoints have a shared key and benchmark-specific limit. Correct asset and adjacent source/story context in permanent_story. Desktop view shows the full white perimeter and complete diagram without overlap.",
+        "capture_sha256": "388d13c7065a051bf9ec727c7151de8ad65c31c2e607244c1ef1d20597c6867d"
       },
       {
         "target_id": "dec04-t1-open-weight-lag:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Two calendar pairs visibly compare 337 points/93 days with 323 points/177 days; blue earlier-private leaves and orange open-weight checkpoints have a shared key and benchmark-specific limit. Correct asset and adjacent source/story context in permanent_story. At native320px the main relationship and primary labels remain recognizable; smaller secondary labels use the visible enlargement control.",
+        "capture_sha256": "d62ed42655ab8fde8be5fb011d8095a088a56d079fffaff9c977d24b97c0f0a5"
       },
       {
         "target_id": "dec04-t2-monitorability:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Longer folded tasks pass behind opaque reasoning; the separate circular inset connects actions to a monitor, while coverage limits and simulated-tests wording remain distinct. Correct asset and adjacent source/story context in dated_brief. Desktop view shows the full white perimeter and complete diagram without overlap.",
+        "capture_sha256": "f1e8c850d1422093c2d9ad373d1699a3fcda4f94149a2e7df27c88d4f839c522"
       },
       {
         "target_id": "dec04-t2-monitorability:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Longer folded tasks pass behind opaque reasoning; the separate circular inset connects actions to a monitor, while coverage limits and simulated-tests wording remain distinct. Correct asset and adjacent source/story context in dated_brief. At native320px the main relationship and primary labels remain recognizable; smaller secondary labels use the visible enlargement control.",
+        "capture_sha256": "ecc3c93e251271ed3ac4be570c5cddfa94eee3f32e3c15d1c12a6da9bee1f23b"
       },
       {
         "target_id": "dec04-t2-monitorability:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Longer folded tasks pass behind opaque reasoning; the separate circular inset connects actions to a monitor, while coverage limits and simulated-tests wording remain distinct. Correct asset and adjacent source/story context in permanent_story. Desktop view shows the full white perimeter and complete diagram without overlap.",
+        "capture_sha256": "aa7e519009cd1d6aa6e18b03e1ee5d63e70eb2535ccb7552aab54e42f50eab7b"
       },
       {
         "target_id": "dec04-t2-monitorability:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Longer folded tasks pass behind opaque reasoning; the separate circular inset connects actions to a monitor, while coverage limits and simulated-tests wording remain distinct. Correct asset and adjacent source/story context in permanent_story. At native320px the main relationship and primary labels remain recognizable; smaller secondary labels use the visible enlargement control.",
+        "capture_sha256": "e430ae7a20786f5458a91b346893707fad95e436256f8b3ab4ed90196763ddcd"
       },
       {
         "target_id": "dec04-a1-meet-translation:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Blue original speech loops into coral translated speech; Under 2 seconds is explicitly an initial wait. Participant opt-in, admin controls and vendor-report limit are present. Correct asset and adjacent source/story context in dated_brief. Desktop view shows the full white perimeter and complete diagram without overlap.",
+        "capture_sha256": "90a19d839c1cbdf42c90e12ce06664c76a70ff3d30215e6a3dfe795d03394e98"
       },
       {
         "target_id": "dec04-a1-meet-translation:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Blue original speech loops into coral translated speech; Under 2 seconds is explicitly an initial wait. Participant opt-in, admin controls and vendor-report limit are present. Correct asset and adjacent source/story context in dated_brief. At native320px the main relationship and primary labels remain recognizable; smaller secondary labels use the visible enlargement control.",
+        "capture_sha256": "a08666795a6cf6463796640fd1c18b65ebbd955318ab93340fa8d11f745da0e4"
       },
       {
         "target_id": "dec04-a1-meet-translation:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Blue original speech loops into coral translated speech; Under 2 seconds is explicitly an initial wait. Participant opt-in, admin controls and vendor-report limit are present. Correct asset and adjacent source/story context in permanent_story. Desktop view shows the full white perimeter and complete diagram without overlap.",
+        "capture_sha256": "88f16fdaec6160491b21060f57c85fc4b2a3662049816cac1aa4d819c3d3a3f7"
       },
       {
         "target_id": "dec04-a1-meet-translation:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Blue original speech loops into coral translated speech; Under 2 seconds is explicitly an initial wait. Participant opt-in, admin controls and vendor-report limit are present. Correct asset and adjacent source/story context in permanent_story. At native320px the main relationship and primary labels remain recognizable; smaller secondary labels use the visible enlargement control.",
+        "capture_sha256": "4d96cff5d71e3be407310172b52527be7e6d0ab4fbf2daa1f2e4ee19a61756f9"
       },
       {
         "target_id": "dec04-a2-oecd-employment:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Nested connected contours distinguish increased39% and reduced11%; the major-AI9%-of-reducers branch leads to about1%-of-adopters, separate from minor24% and no-role64%. Self-report limit is explicit. Correct asset and adjacent source/story context in dated_brief. Desktop view shows the full white perimeter and complete diagram without overlap.",
+        "capture_sha256": "536f1760b13faa16907bfd161a6e44bce0a4c1ae7e8c566caaa44986fba0db64"
       },
       {
         "target_id": "dec04-a2-oecd-employment:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Nested connected contours distinguish increased39% and reduced11%; the major-AI9%-of-reducers branch leads to about1%-of-adopters, separate from minor24% and no-role64%. Self-report limit is explicit. Correct asset and adjacent source/story context in dated_brief. At native320px the main relationship and primary labels remain recognizable; smaller secondary labels use the visible enlargement control.",
+        "capture_sha256": "1ec7af6a1281eea47c3d6312f37452b77db90f419d7a086a805d05767c170ab4"
       },
       {
         "target_id": "dec04-a2-oecd-employment:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Nested connected contours distinguish increased39% and reduced11%; the major-AI9%-of-reducers branch leads to about1%-of-adopters, separate from minor24% and no-role64%. Self-report limit is explicit. Correct asset and adjacent source/story context in permanent_story. Desktop view shows the full white perimeter and complete diagram without overlap.",
+        "capture_sha256": "e59ae854bc29caddfdcc1188ad80a748580b88bbace7602555eae73799bdf40a"
       },
       {
         "target_id": "dec04-a2-oecd-employment:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Nested connected contours distinguish increased39% and reduced11%; the major-AI9%-of-reducers branch leads to about1%-of-adopters, separate from minor24% and no-role64%. Self-report limit is explicit. Correct asset and adjacent source/story context in permanent_story. At native320px the main relationship and primary labels remain recognizable; smaller secondary labels use the visible enlargement control.",
+        "capture_sha256": "e8faf5869c6d297f0a93ff62cb0a87ed8f8df8bdb250b4fc97dbfb48f84a4c67"
       },
       {
         "target_id": "dec04-e1-marvis-harness:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "IP conflict, stuck port and unstable link feed the bounded specialized-agent/tool region; operator approval is visibly separate from execute action and the returning outcome-verification path. Correct asset and adjacent source/story context in dated_brief. Desktop view shows the full white perimeter and complete diagram without overlap.",
+        "capture_sha256": "e399a45ec973a990056bd1d13590154b4ed80827f80c095339c4f8c01e3e8883"
       },
       {
         "target_id": "dec04-e1-marvis-harness:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "IP conflict, stuck port and unstable link feed the bounded specialized-agent/tool region; operator approval is visibly separate from execute action and the returning outcome-verification path. Correct asset and adjacent source/story context in dated_brief. At native320px the main relationship and primary labels remain recognizable; smaller secondary labels use the visible enlargement control.",
+        "capture_sha256": "c00ac77cdae4eb2a817156492c8e784245fbfb28a6635959bebe0ae12d9adef8"
       },
       {
         "target_id": "dec04-e1-marvis-harness:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "IP conflict, stuck port and unstable link feed the bounded specialized-agent/tool region; operator approval is visibly separate from execute action and the returning outcome-verification path. Correct asset and adjacent source/story context in permanent_story. Desktop view shows the full white perimeter and complete diagram without overlap.",
+        "capture_sha256": "58e5c6829973c64d6b029cbb4934de1716d77d91bd6c5998c772ba41f84438e4"
       },
       {
         "target_id": "dec04-e1-marvis-harness:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "IP conflict, stuck port and unstable link feed the bounded specialized-agent/tool region; operator approval is visibly separate from execute action and the returning outcome-verification path. Correct asset and adjacent source/story context in permanent_story. At native320px the main relationship and primary labels remain recognizable; smaller secondary labels use the visible enlargement control.",
+        "capture_sha256": "c86430780fe866869c1c4ebf2dc2d4ca01383f27a6068f5bede919df621f4241"
       },
       {
         "target_id": "dec04-e2-skill-uptake:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "A continuous folded skill package moves from discover to read instructions, create artifact and verifier check; a mismatched artifact corner and detached controlled-task preprint limit distinguish access from verified output. Correct asset and adjacent source/story context in dated_brief. Desktop view shows the full white perimeter and complete diagram without overlap.",
+        "capture_sha256": "2336db607693bea4d8fc15cc3be0edaa59eb6ae1d1f6737c64bb843b2d4a38f4"
       },
       {
         "target_id": "dec04-e2-skill-uptake:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "A continuous folded skill package moves from discover to read instructions, create artifact and verifier check; a mismatched artifact corner and detached controlled-task preprint limit distinguish access from verified output. Correct asset and adjacent source/story context in dated_brief. At native320px the main relationship and primary labels remain recognizable; smaller secondary labels use the visible enlargement control.",
+        "capture_sha256": "05f35c7135e34a259d926acacf7faf5bc6a7a0fb1379e9e6255f296158d1a872"
       },
       {
         "target_id": "dec04-e2-skill-uptake:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "A continuous folded skill package moves from discover to read instructions, create artifact and verifier check; a mismatched artifact corner and detached controlled-task preprint limit distinguish access from verified output. Correct asset and adjacent source/story context in permanent_story. Desktop view shows the full white perimeter and complete diagram without overlap.",
+        "capture_sha256": "566980fc52659d24f6e8771012a7b7fc5dae3c6a002f724a5252bba041bfb585"
       },
       {
         "target_id": "dec04-e2-skill-uptake:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "A continuous folded skill package moves from discover to read instructions, create artifact and verifier check; a mismatched artifact corner and detached controlled-task preprint limit distinguish access from verified output. Correct asset and adjacent source/story context in permanent_story. At native320px the main relationship and primary labels remain recognizable; smaller secondary labels use the visible enlargement control.",
+        "capture_sha256": "d2bf56649000907916c325c3e1d5fc8476ea2febdd19b5e40997b152a4962b19"
       }
     ]
   },
@@ -2765,7 +2768,7 @@
   },
   "status_dimensions": {
     "publication": "VERIFIED",
-    "images": "INCOMPLETE",
+    "images": "RELEASED_AND_24_CONTEXTS_VERIFIED",
     "top10": "RECEIPTS_OBSERVED",
     "system": "PARTIAL",
     "autonomy": "UNPROVEN",
@@ -2942,7 +2945,7 @@
           "reviewed_edition": "2026-12-04",
           "decision": "keep",
           "result": "inconclusive",
-          "reason": "Current six accepted source-bound PNGs and15 color/grayscale comparisons are recorded. Release and24 live-context review are still pending; owner reception, usage and scheduler origin are unknown. Preserve original experiment windows and do not infer sustained effectiveness.",
+          "reason": "Current six accepted source-bound PNGs and15 color/grayscale comparisons are recorded. Release and24 live-context review passed; owner reception, usage and scheduler origin are unknown. Preserve original experiment windows and do not infer sustained effectiveness.",
           "evidence_refs": [
             "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/image-package/2026-12-04-native-primary/external-image-packages/2026-12-04/reviews/six-up-contact-sheet.png",
             "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/9002b39ea2dfc94b3e832db1ad3ec9802a6fc1b5/external-image-packages/2026-12-03/reviews/after-action.json"
@@ -3176,7 +3179,7 @@
           "reviewed_edition": "2026-12-04",
           "decision": "keep",
           "result": "inconclusive",
-          "reason": "Current six accepted source-bound PNGs and15 color/grayscale comparisons are recorded. Release and24 live-context review are still pending; owner reception, usage and scheduler origin are unknown. Preserve original experiment windows and do not infer sustained effectiveness.",
+          "reason": "Current six accepted source-bound PNGs and15 color/grayscale comparisons are recorded. Release and24 live-context review passed; owner reception, usage and scheduler origin are unknown. Preserve original experiment windows and do not infer sustained effectiveness.",
           "evidence_refs": [
             "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/image-package/2026-12-04-native-primary/external-image-packages/2026-12-04/reviews/six-up-contact-sheet.png",
             "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/9002b39ea2dfc94b3e832db1ad3ec9802a6fc1b5/external-image-packages/2026-12-03/reviews/after-action.json"
@@ -3222,7 +3225,7 @@
           "reviewed_edition": "2026-12-04",
           "decision": "keep",
           "result": "inconclusive",
-          "reason": "Current six accepted source-bound PNGs and15 color/grayscale comparisons are recorded. Release and24 live-context review are still pending; owner reception, usage and scheduler origin are unknown. Preserve original experiment windows and do not infer sustained effectiveness.",
+          "reason": "Current six accepted source-bound PNGs and15 color/grayscale comparisons are recorded. Release and24 live-context review passed; owner reception, usage and scheduler origin are unknown. Preserve original experiment windows and do not infer sustained effectiveness.",
           "evidence_refs": [
             "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/image-package/2026-12-04-native-primary/external-image-packages/2026-12-04/reviews/six-up-contact-sheet.png",
             "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/9002b39ea2dfc94b3e832db1ad3ec9802a6fc1b5/external-image-packages/2026-12-03/reviews/after-action.json"
@@ -3487,7 +3490,7 @@
           "reviewed_edition": "2026-12-04",
           "decision": "keep",
           "result": "inconclusive",
-          "reason": "Current six accepted source-bound PNGs and15 color/grayscale comparisons are recorded. Release and24 live-context review are still pending; owner reception, usage and scheduler origin are unknown. Preserve original experiment windows and do not infer sustained effectiveness.",
+          "reason": "Current six accepted source-bound PNGs and15 color/grayscale comparisons are recorded. Release and24 live-context review passed; owner reception, usage and scheduler origin are unknown. Preserve original experiment windows and do not infer sustained effectiveness.",
           "evidence_refs": [
             "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/image-package/2026-12-04-native-primary/external-image-packages/2026-12-04/reviews/six-up-contact-sheet.png",
             "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/9002b39ea2dfc94b3e832db1ad3ec9802a6fc1b5/external-image-packages/2026-12-03/reviews/after-action.json"
@@ -3636,7 +3639,7 @@
           "reviewed_edition": "2026-12-04",
           "decision": "keep",
           "result": "inconclusive",
-          "reason": "Current six accepted source-bound PNGs and15 color/grayscale comparisons are recorded. Release and24 live-context review are still pending; owner reception, usage and scheduler origin are unknown. Preserve original experiment windows and do not infer sustained effectiveness.",
+          "reason": "Current six accepted source-bound PNGs and15 color/grayscale comparisons are recorded. Release and24 live-context review passed; owner reception, usage and scheduler origin are unknown. Preserve original experiment windows and do not infer sustained effectiveness.",
           "evidence_refs": [
             "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/image-package/2026-12-04-native-primary/external-image-packages/2026-12-04/reviews/six-up-contact-sheet.png",
             "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/9002b39ea2dfc94b3e832db1ad3ec9802a6fc1b5/external-image-packages/2026-12-03/reviews/after-action.json"
@@ -3661,7 +3664,7 @@
           "reviewed_edition": "2026-12-04",
           "decision": "keep",
           "result": "inconclusive",
-          "reason": "Current six accepted source-bound PNGs and15 color/grayscale comparisons are recorded. Release and24 live-context review are still pending; owner reception, usage and scheduler origin are unknown. Preserve original experiment windows and do not infer sustained effectiveness.",
+          "reason": "Current six accepted source-bound PNGs and15 color/grayscale comparisons are recorded. Release and24 live-context review passed; owner reception, usage and scheduler origin are unknown. Preserve original experiment windows and do not infer sustained effectiveness.",
           "evidence_refs": [
             "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/image-package/2026-12-04-native-primary/external-image-packages/2026-12-04/reviews/six-up-contact-sheet.png",
             "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/9002b39ea2dfc94b3e832db1ad3ec9802a6fc1b5/external-image-packages/2026-12-03/reviews/after-action.json"
@@ -3686,7 +3689,7 @@
           "reviewed_edition": "2026-12-04",
           "decision": "keep",
           "result": "inconclusive",
-          "reason": "Current six accepted source-bound PNGs and15 color/grayscale comparisons are recorded. Release and24 live-context review are still pending; owner reception, usage and scheduler origin are unknown. Preserve original experiment windows and do not infer sustained effectiveness.",
+          "reason": "Current six accepted source-bound PNGs and15 color/grayscale comparisons are recorded. Release and24 live-context review passed; owner reception, usage and scheduler origin are unknown. Preserve original experiment windows and do not infer sustained effectiveness.",
           "evidence_refs": [
             "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/image-package/2026-12-04-native-primary/external-image-packages/2026-12-04/reviews/six-up-contact-sheet.png",
             "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/9002b39ea2dfc94b3e832db1ad3ec9802a6fc1b5/external-image-packages/2026-12-03/reviews/after-action.json"
@@ -3761,7 +3764,7 @@
           "reviewed_edition": "2026-12-04",
           "decision": "keep",
           "result": "inconclusive",
-          "reason": "Current six accepted source-bound PNGs and15 color/grayscale comparisons are recorded. Release and24 live-context review are still pending; owner reception, usage and scheduler origin are unknown. Preserve original experiment windows and do not infer sustained effectiveness.",
+          "reason": "Current six accepted source-bound PNGs and15 color/grayscale comparisons are recorded. Release and24 live-context review passed; owner reception, usage and scheduler origin are unknown. Preserve original experiment windows and do not infer sustained effectiveness.",
           "evidence_refs": [
             "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/image-package/2026-12-04-native-primary/external-image-packages/2026-12-04/reviews/six-up-contact-sheet.png",
             "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/9002b39ea2dfc94b3e832db1ad3ec9802a6fc1b5/external-image-packages/2026-12-03/reviews/after-action.json"
@@ -3786,7 +3789,7 @@
           "reviewed_edition": "2026-12-04",
           "decision": "keep",
           "result": "inconclusive",
-          "reason": "Current six accepted source-bound PNGs and15 color/grayscale comparisons are recorded. Release and24 live-context review are still pending; owner reception, usage and scheduler origin are unknown. Preserve original experiment windows and do not infer sustained effectiveness.",
+          "reason": "Current six accepted source-bound PNGs and15 color/grayscale comparisons are recorded. Release and24 live-context review passed; owner reception, usage and scheduler origin are unknown. Preserve original experiment windows and do not infer sustained effectiveness.",
           "evidence_refs": [
             "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/image-package/2026-12-04-native-primary/external-image-packages/2026-12-04/reviews/six-up-contact-sheet.png",
             "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/9002b39ea2dfc94b3e832db1ad3ec9802a6fc1b5/external-image-packages/2026-12-03/reviews/after-action.json"
@@ -3811,7 +3814,7 @@
           "reviewed_edition": "2026-12-04",
           "decision": "keep",
           "result": "inconclusive",
-          "reason": "Current six accepted source-bound PNGs and15 color/grayscale comparisons are recorded. Release and24 live-context review are still pending; owner reception, usage and scheduler origin are unknown. Preserve original experiment windows and do not infer sustained effectiveness.",
+          "reason": "Current six accepted source-bound PNGs and15 color/grayscale comparisons are recorded. Release and24 live-context review passed; owner reception, usage and scheduler origin are unknown. Preserve original experiment windows and do not infer sustained effectiveness.",
           "evidence_refs": [
             "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/image-package/2026-12-04-native-primary/external-image-packages/2026-12-04/reviews/six-up-contact-sheet.png",
             "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/9002b39ea2dfc94b3e832db1ad3ec9802a6fc1b5/external-image-packages/2026-12-03/reviews/after-action.json"
@@ -4085,7 +4088,7 @@
           "reviewed_edition": "2026-12-04",
           "decision": "keep",
           "result": "inconclusive",
-          "reason": "Current six accepted source-bound PNGs and15 color/grayscale comparisons are recorded. Release and24 live-context review are still pending; owner reception, usage and scheduler origin are unknown. Preserve original experiment windows and do not infer sustained effectiveness.",
+          "reason": "Current six accepted source-bound PNGs and15 color/grayscale comparisons are recorded. Release and24 live-context review passed; owner reception, usage and scheduler origin are unknown. Preserve original experiment windows and do not infer sustained effectiveness.",
           "evidence_refs": [
             "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/image-package/2026-12-04-native-primary/external-image-packages/2026-12-04/reviews/six-up-contact-sheet.png",
             "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/9002b39ea2dfc94b3e832db1ad3ec9802a6fc1b5/external-image-packages/2026-12-03/reviews/after-action.json"
@@ -4154,7 +4157,7 @@
           "reviewed_edition": "2026-12-04",
           "decision": "keep",
           "result": "inconclusive",
-          "reason": "Current six accepted source-bound PNGs and15 color/grayscale comparisons are recorded. Release and24 live-context review are still pending; owner reception, usage and scheduler origin are unknown. Preserve original experiment windows and do not infer sustained effectiveness.",
+          "reason": "Current six accepted source-bound PNGs and15 color/grayscale comparisons are recorded. Release and24 live-context review passed; owner reception, usage and scheduler origin are unknown. Preserve original experiment windows and do not infer sustained effectiveness.",
           "evidence_refs": [
             "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/image-package/2026-12-04-native-primary/external-image-packages/2026-12-04/reviews/six-up-contact-sheet.png",
             "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/9002b39ea2dfc94b3e832db1ad3ec9802a6fc1b5/external-image-packages/2026-12-03/reviews/after-action.json"
@@ -4200,7 +4203,7 @@
           "reviewed_edition": "2026-12-04",
           "decision": "keep",
           "result": "inconclusive",
-          "reason": "Current six accepted source-bound PNGs and15 color/grayscale comparisons are recorded. Release and24 live-context review are still pending; owner reception, usage and scheduler origin are unknown. Preserve original experiment windows and do not infer sustained effectiveness.",
+          "reason": "Current six accepted source-bound PNGs and15 color/grayscale comparisons are recorded. Release and24 live-context review passed; owner reception, usage and scheduler origin are unknown. Preserve original experiment windows and do not infer sustained effectiveness.",
           "evidence_refs": [
             "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/image-package/2026-12-04-native-primary/external-image-packages/2026-12-04/reviews/six-up-contact-sheet.png",
             "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/9002b39ea2dfc94b3e832db1ad3ec9802a6fc1b5/external-image-packages/2026-12-03/reviews/after-action.json"
@@ -4223,7 +4226,7 @@
           "reviewed_edition": "2026-12-04",
           "decision": "keep",
           "result": "inconclusive",
-          "reason": "Current six accepted source-bound PNGs and15 color/grayscale comparisons are recorded. Release and24 live-context review are still pending; owner reception, usage and scheduler origin are unknown. Preserve original experiment windows and do not infer sustained effectiveness.",
+          "reason": "Current six accepted source-bound PNGs and15 color/grayscale comparisons are recorded. Release and24 live-context review passed; owner reception, usage and scheduler origin are unknown. Preserve original experiment windows and do not infer sustained effectiveness.",
           "evidence_refs": [
             "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/image-package/2026-12-04-native-primary/external-image-packages/2026-12-04/reviews/six-up-contact-sheet.png",
             "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/9002b39ea2dfc94b3e832db1ad3ec9802a6fc1b5/external-image-packages/2026-12-03/reviews/after-action.json"
@@ -4246,7 +4249,7 @@
           "reviewed_edition": "2026-12-04",
           "decision": "keep",
           "result": "inconclusive",
-          "reason": "Current six accepted source-bound PNGs and15 color/grayscale comparisons are recorded. Release and24 live-context review are still pending; owner reception, usage and scheduler origin are unknown. Preserve original experiment windows and do not infer sustained effectiveness.",
+          "reason": "Current six accepted source-bound PNGs and15 color/grayscale comparisons are recorded. Release and24 live-context review passed; owner reception, usage and scheduler origin are unknown. Preserve original experiment windows and do not infer sustained effectiveness.",
           "evidence_refs": [
             "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/image-package/2026-12-04-native-primary/external-image-packages/2026-12-04/reviews/six-up-contact-sheet.png",
             "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/9002b39ea2dfc94b3e832db1ad3ec9802a6fc1b5/external-image-packages/2026-12-03/reviews/after-action.json"
@@ -4292,7 +4295,7 @@
           "reviewed_edition": "2026-12-04",
           "decision": "keep",
           "result": "inconclusive",
-          "reason": "Current six accepted source-bound PNGs and15 color/grayscale comparisons are recorded. Release and24 live-context review are still pending; owner reception, usage and scheduler origin are unknown. Preserve original experiment windows and do not infer sustained effectiveness.",
+          "reason": "Current six accepted source-bound PNGs and15 color/grayscale comparisons are recorded. Release and24 live-context review passed; owner reception, usage and scheduler origin are unknown. Preserve original experiment windows and do not infer sustained effectiveness.",
           "evidence_refs": [
             "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/image-package/2026-12-04-native-primary/external-image-packages/2026-12-04/reviews/six-up-contact-sheet.png",
             "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/9002b39ea2dfc94b3e832db1ad3ec9802a6fc1b5/external-image-packages/2026-12-03/reviews/after-action.json"
@@ -4338,7 +4341,7 @@
           "reviewed_edition": "2026-12-04",
           "decision": "keep",
           "result": "inconclusive",
-          "reason": "Current six accepted source-bound PNGs and15 color/grayscale comparisons are recorded. Release and24 live-context review are still pending; owner reception, usage and scheduler origin are unknown. Preserve original experiment windows and do not infer sustained effectiveness.",
+          "reason": "Current six accepted source-bound PNGs and15 color/grayscale comparisons are recorded. Release and24 live-context review passed; owner reception, usage and scheduler origin are unknown. Preserve original experiment windows and do not infer sustained effectiveness.",
           "evidence_refs": [
             "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/image-package/2026-12-04-native-primary/external-image-packages/2026-12-04/reviews/six-up-contact-sheet.png",
             "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/9002b39ea2dfc94b3e832db1ad3ec9802a6fc1b5/external-image-packages/2026-12-03/reviews/after-action.json"
@@ -4361,7 +4364,7 @@
           "reviewed_edition": "2026-12-04",
           "decision": "keep",
           "result": "inconclusive",
-          "reason": "Current six accepted source-bound PNGs and15 color/grayscale comparisons are recorded. Release and24 live-context review are still pending; owner reception, usage and scheduler origin are unknown. Preserve original experiment windows and do not infer sustained effectiveness.",
+          "reason": "Current six accepted source-bound PNGs and15 color/grayscale comparisons are recorded. Release and24 live-context review passed; owner reception, usage and scheduler origin are unknown. Preserve original experiment windows and do not infer sustained effectiveness.",
           "evidence_refs": [
             "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/image-package/2026-12-04-native-primary/external-image-packages/2026-12-04/reviews/six-up-contact-sheet.png",
             "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/9002b39ea2dfc94b3e832db1ad3ec9802a6fc1b5/external-image-packages/2026-12-03/reviews/after-action.json"
@@ -4380,9 +4383,18 @@
       "mode": "DAILY_EVIDENCE_LED_TRIAGE",
       "next_cumulative_review": "2026-12-02",
       "cumulative_review_due_today": false,
-      "finding_count": 2,
+      "finding_count": 3,
       "open_production_blockers": 0,
       "findings": [
+        {
+          "id": "PREMIUM_IMAGE_REWORK",
+          "priority": "P1",
+          "owner": "Images",
+          "observation": "7 rejected image candidates preceded the verified six-image release.",
+          "action": "Inspect saved rejection evidence and apply source-specific geometry, causal-arrow and label corrections before the next native generation.",
+          "timing": "NEXT_GENUINE_CYCLE",
+          "kind": "EFFICIENCY_LESSON"
+        },
         {
           "id": "SCHEDULER_ORIGIN_UNPROVEN",
           "priority": "P2",
@@ -7409,7 +7421,7 @@
       ],
       "owner_feedback": "UNKNOWN",
       "owner_feedback_evidence": null,
-      "set_observation": "Actual color and grayscale320px lineups show six layout families, maximum one per family, six visible mark-making families and three label architectures, maximum two per architecture. All15 pairs were inspected. Three conservative composition-and-treatment changes versus December3 are recorded; graphite engraving, typographic branching and paper-relief continuity are explicitly not inflated into changes. Owner aesthetic acceptance remains UNKNOWN. Live review is still pending.",
+      "set_observation": "Actual color and grayscale320px lineups show six layout families, maximum one per family, six visible mark-making families and three label architectures, maximum two per architecture. All15 pairs were inspected. Three conservative composition-and-treatment changes versus December3 are recorded; graphite engraving, typographic branching and paper-relief continuity are explicitly not inflated into changes. Owner aesthetic acceptance remains UNKNOWN. Separate live semantic review passed all24 contexts; no accepted bytes changed.",
       "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/image-package/2026-12-04-native-primary/external-image-packages/2026-12-04/reviews/six-up-contact-sheet.png",
       "stories": [
         {
