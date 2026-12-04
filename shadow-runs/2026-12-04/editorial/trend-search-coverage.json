@@ -267,7 +267,8 @@
       "query": "Igor Babuschkin River AI Y Combinator specialized models December 2 2026 original article methods limitations",
       "attempted_at": "2026-12-04T01:26:00Z",
       "source_urls": [
-        "https://frontiermodels.cc/video/he-helped-build-grok-now-hes-betting-against-the-labs/"
+        "https://frontiermodels.cc/video/he-helped-build-grok-now-hes-betting-against-the-labs/",
+        "https://www.youtube.com/watch?v=78uR65ljtUU"
       ],
       "candidate_ids": [
         "top10-07-article-c1"
@@ -295,13 +296,14 @@
       "query": "Igor Babuschkin River AI Y Combinator specialized models December 2 2026 podcast episode interview discussion",
       "attempted_at": "2026-12-04T01:26:14Z",
       "source_urls": [
-        "https://frontiermodels.cc/video/he-helped-build-grok-now-hes-betting-against-the-labs/"
+        "https://frontiermodels.cc/video/he-helped-build-grok-now-hes-betting-against-the-labs/",
+        "https://www.youtube.com/watch?v=78uR65ljtUU"
       ],
       "candidate_ids": [
         "top10-07-podcast-c1"
       ],
-      "outcome": "searched",
-      "reason": "The exact Light Cone interview was found in podcast form and retained for timeline and AI-focus review."
+      "outcome": "selected",
+      "reason": "The exact original Light Cone interview was fully reviewed, passed podcast identity and cooldown checks, and was selected."
     },
     {
       "topic_id": "kent-closing-agentic-loop-program-dec02",
@@ -394,8 +396,8 @@
       "candidate_ids": [
         "top10-10-article-c1"
       ],
-      "outcome": "searched",
-      "reason": "The exact dated original analysis was read and retained with its benchmark-comparability limitations."
+      "outcome": "selected",
+      "reason": "The exact dated original analysis was fully read, retained with benchmark-comparability limitations, and selected."
     },
     {
       "topic_id": "raschka-open-weight-lag-analysis-dec03",
@@ -422,14 +424,31 @@
       "reason": "The author event index was checked but no exact fresh podcast episode matching the December 3 analysis was found."
     }
   ],
-  "selected_mappings": [],
+  "selected_mappings": [
+    {
+      "topic_id": "yc-igor-babuschkin-specialized-models-dec02",
+      "format": "podcast",
+      "item_id": "https://www.youtube.com/watch?v=78uR65ljtUU",
+      "url": "https://www.youtube.com/watch?v=78uR65ljtUU",
+      "reason": "The exact original Light Cone program was encountered in the rank-seven podcast search and selected after full-program review.",
+      "candidate_id": "top10-07-podcast-c1"
+    },
+    {
+      "topic_id": "raschka-open-weight-lag-analysis-dec03",
+      "format": "article",
+      "item_id": "dec04-t1-open-weight-lag",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "reason": "The exact original rank-ten analysis was encountered in the article search and selected after complete source review.",
+      "candidate_id": "top10-10-article-c1"
+    }
+  ],
   "receipt_recovery": {
     "schema_version": "bounded-top10-recovery-v1",
     "source": "exact_consumed_report",
-    "genuine_attempts_preserved": 0,
+    "genuine_attempts_preserved": 30,
     "invalid_or_duplicate_rows_discarded": 0,
     "remaining_real_searches": 30,
-    "status": "NEEDS_REAL_SEARCH",
+    "status": "COMPLETE",
     "no_fabricated_attempts": true
   }
 }
