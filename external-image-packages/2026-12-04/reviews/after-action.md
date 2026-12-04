@@ -158,4 +158,6 @@ Protected exact-head validate passed; PR456 merged and image-only release4726440
 
 GitHub create_tree returned422 that worker checkpoint blob08aceec3d98cf2d1eca1860cba33c1f716dd2e22 was not a valid blob, while exact branch head and owner remained unchanged. Reusing accepted PNGs, writing worker JSON inline in the same expected-head tree transaction succeeded at d0ce02c1d222c91ed221b02ef13326bde15f92b0. Original rejected PNGs were preserved without altering accepted bytes.
 
+Unified reporting verified six released images,24 actual pixel reviews and worker consistency PASS. The existing capability-route-preflight.json was copied unchanged to the reporter canonical route-preflight.json input; this is filename reconciliation, not new runtime or scheduler evidence.
+
 Owner personal artwork acceptance is not inferred. Preserve all accepted PNG bytes, prior receipts and existing recurrence. Unknown usage never blocks publication.
