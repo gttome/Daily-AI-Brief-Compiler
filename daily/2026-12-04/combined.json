@@ -1028,7 +1028,7 @@
       "independence": "The joint corporate statement counts as one vendor family. Qwen’s two outside-channel observations are metadata coverage, not verified playback or independent benchmark replication.",
       "quality": "Attention, claim review, practical usefulness and promotion are separate. Complete author transcript is an early-review advantage, not an automatic popularity boost or selection approval."
     },
-    "source_commit": "c7449da6e090566aa45a3179475380bf9e1109eb",
+    "source_commit": "b12a3e0650a19c42c7298f9d53ab3fbc626850bd",
     "source_blob_sha": "41e154a7e1e7c712c97d66ce67187d3b63fb258b",
     "report_sha256": "19a00a4aed5a1144d686156f2543a748fd5536ea79a06353e359b8e1af0c51d3",
     "consumed_source_commit": "5c61d64151b47ec3a70471406f2f792c78df3ce8",
@@ -1341,7 +1341,7 @@
       },
       "previous_cycle": "2026-12-03",
       "previous_report_sha256": "a5c1d3e5e33831d2770bdaf8a0b2a58c10a68f4e2a9349a89b36e9d7caf973da",
-      "previous_aar_sha256": "6bcc402c8529f9aac8e856c919c182286a2ad8429125f972ae3173982e55cb59",
+      "previous_aar_sha256": "829b58cf6e14247092e14d09d1236fe835a88aee11b0250dcf110166682a6138",
       "input_delta_from_previous": {
         "topic_count": 0,
         "validation_resource_count": null,
@@ -1621,9 +1621,9 @@
   "ci_incomplete_staging_failures_audited": false,
   "publication_and_visual_complete": false,
   "compiler_verified": true,
-  "images_released": false,
+  "images_released": true,
   "visual_24_pass": false,
-  "image_count": 0,
+  "image_count": 6,
   "work_usage_percent": null,
   "work_usage_source": null,
   "generation_start_observed_at": null,
@@ -1682,11 +1682,11 @@
     },
     {
       "title": "Top 10 ranked topic report",
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c7449da6e090566aa45a3179475380bf9e1109eb/signals/ai-topic-top10/2026-12-04.json"
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/b12a3e0650a19c42c7298f9d53ab3fbc626850bd/signals/ai-topic-top10/2026-12-04.json"
     },
     {
       "title": "Top 10 run after-action receipt",
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c7449da6e090566aa45a3179475380bf9e1109eb/signals/ai-topic-top10/2026-12-04.aar.json"
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/b12a3e0650a19c42c7298f9d53ab3fbc626850bd/signals/ai-topic-top10/2026-12-04.aar.json"
     },
     {
       "title": "Compiler Top 10 input snapshot",
@@ -1724,8 +1724,52 @@
         "id": "image-rework",
         "title": "Image attempts and rework",
         "description": "Accepted and rejected candidates for each final image.",
-        "status": "NOT_RECORDED",
-        "rows": null,
+        "status": "OBSERVED",
+        "rows": [
+          {
+            "id": "dec05-t1-qwen-local",
+            "label": "Qwen4’s active parameter count tells only part of the memory story",
+            "accepted": 1,
+            "rejected": 0
+          },
+          {
+            "id": "dec05-t2-model-pacing",
+            "label": "Similar training loss can hide different model capabilities",
+            "accepted": 1,
+            "rejected": 0
+          },
+          {
+            "id": "dec05-a1-intellectual-debt",
+            "label": "Can the author defend the AI-assisted recommendation?",
+            "accepted": 1,
+            "rejected": 1
+          },
+          {
+            "id": "dec05-a2-project-coordinator",
+            "label": "Claude’s project coordinator splits one assignment across threads",
+            "accepted": 1,
+            "rejected": 0
+          },
+          {
+            "id": "dec05-e1-agent-identity",
+            "label": "An audit trail can distinguish two agents that share a role",
+            "accepted": 1,
+            "rejected": 1
+          },
+          {
+            "id": "dec05-e2-clock-skill",
+            "label": "A clock-drawing skill reveals whether an agent checks its own work",
+            "accepted": 1,
+            "rejected": 2
+          }
+        ],
+        "total_attempts": 10,
+        "first_pass_accepted": 3,
+        "target": {
+          "first_pass": 4,
+          "max_total_attempts": 8,
+          "window": "ongoing from November 17"
+        },
         "note": "Generation attempts measure rework, not runtime or cost. Quality and publication checks remain separate."
       },
       {
@@ -1853,7 +1897,7 @@
   },
   "image_live_context_findings": {
     "expected_targets": 24,
-    "live_hashes_verified": null,
+    "live_hashes_verified": 6,
     "unavailable_target_id_count": 0,
     "pass_count": 0,
     "issue_count": 0,
@@ -1862,145 +1906,145 @@
       {
         "target_id": "dec05-t1-qwen-local:dated_brief:desktop",
         "result": "GAP",
-        "finding": "Live release hashes are not verified.",
+        "finding": "No semantic receipt bound to this release workflow.",
         "capture_sha256": null
       },
       {
         "target_id": "dec05-t1-qwen-local:dated_brief:mobile",
         "result": "GAP",
-        "finding": "Live release hashes are not verified.",
+        "finding": "No semantic receipt bound to this release workflow.",
         "capture_sha256": null
       },
       {
         "target_id": "dec05-t1-qwen-local:permanent_story:desktop",
         "result": "GAP",
-        "finding": "Live release hashes are not verified.",
+        "finding": "No semantic receipt bound to this release workflow.",
         "capture_sha256": null
       },
       {
         "target_id": "dec05-t1-qwen-local:permanent_story:mobile",
         "result": "GAP",
-        "finding": "Live release hashes are not verified.",
+        "finding": "No semantic receipt bound to this release workflow.",
         "capture_sha256": null
       },
       {
         "target_id": "dec05-t2-model-pacing:dated_brief:desktop",
         "result": "GAP",
-        "finding": "Live release hashes are not verified.",
+        "finding": "No semantic receipt bound to this release workflow.",
         "capture_sha256": null
       },
       {
         "target_id": "dec05-t2-model-pacing:dated_brief:mobile",
         "result": "GAP",
-        "finding": "Live release hashes are not verified.",
+        "finding": "No semantic receipt bound to this release workflow.",
         "capture_sha256": null
       },
       {
         "target_id": "dec05-t2-model-pacing:permanent_story:desktop",
         "result": "GAP",
-        "finding": "Live release hashes are not verified.",
+        "finding": "No semantic receipt bound to this release workflow.",
         "capture_sha256": null
       },
       {
         "target_id": "dec05-t2-model-pacing:permanent_story:mobile",
         "result": "GAP",
-        "finding": "Live release hashes are not verified.",
+        "finding": "No semantic receipt bound to this release workflow.",
         "capture_sha256": null
       },
       {
         "target_id": "dec05-a1-intellectual-debt:dated_brief:desktop",
         "result": "GAP",
-        "finding": "Live release hashes are not verified.",
+        "finding": "No semantic receipt bound to this release workflow.",
         "capture_sha256": null
       },
       {
         "target_id": "dec05-a1-intellectual-debt:dated_brief:mobile",
         "result": "GAP",
-        "finding": "Live release hashes are not verified.",
+        "finding": "No semantic receipt bound to this release workflow.",
         "capture_sha256": null
       },
       {
         "target_id": "dec05-a1-intellectual-debt:permanent_story:desktop",
         "result": "GAP",
-        "finding": "Live release hashes are not verified.",
+        "finding": "No semantic receipt bound to this release workflow.",
         "capture_sha256": null
       },
       {
         "target_id": "dec05-a1-intellectual-debt:permanent_story:mobile",
         "result": "GAP",
-        "finding": "Live release hashes are not verified.",
+        "finding": "No semantic receipt bound to this release workflow.",
         "capture_sha256": null
       },
       {
         "target_id": "dec05-a2-project-coordinator:dated_brief:desktop",
         "result": "GAP",
-        "finding": "Live release hashes are not verified.",
+        "finding": "No semantic receipt bound to this release workflow.",
         "capture_sha256": null
       },
       {
         "target_id": "dec05-a2-project-coordinator:dated_brief:mobile",
         "result": "GAP",
-        "finding": "Live release hashes are not verified.",
+        "finding": "No semantic receipt bound to this release workflow.",
         "capture_sha256": null
       },
       {
         "target_id": "dec05-a2-project-coordinator:permanent_story:desktop",
         "result": "GAP",
-        "finding": "Live release hashes are not verified.",
+        "finding": "No semantic receipt bound to this release workflow.",
         "capture_sha256": null
       },
       {
         "target_id": "dec05-a2-project-coordinator:permanent_story:mobile",
         "result": "GAP",
-        "finding": "Live release hashes are not verified.",
+        "finding": "No semantic receipt bound to this release workflow.",
         "capture_sha256": null
       },
       {
         "target_id": "dec05-e1-agent-identity:dated_brief:desktop",
         "result": "GAP",
-        "finding": "Live release hashes are not verified.",
+        "finding": "No semantic receipt bound to this release workflow.",
         "capture_sha256": null
       },
       {
         "target_id": "dec05-e1-agent-identity:dated_brief:mobile",
         "result": "GAP",
-        "finding": "Live release hashes are not verified.",
+        "finding": "No semantic receipt bound to this release workflow.",
         "capture_sha256": null
       },
       {
         "target_id": "dec05-e1-agent-identity:permanent_story:desktop",
         "result": "GAP",
-        "finding": "Live release hashes are not verified.",
+        "finding": "No semantic receipt bound to this release workflow.",
         "capture_sha256": null
       },
       {
         "target_id": "dec05-e1-agent-identity:permanent_story:mobile",
         "result": "GAP",
-        "finding": "Live release hashes are not verified.",
+        "finding": "No semantic receipt bound to this release workflow.",
         "capture_sha256": null
       },
       {
         "target_id": "dec05-e2-clock-skill:dated_brief:desktop",
         "result": "GAP",
-        "finding": "Live release hashes are not verified.",
+        "finding": "No semantic receipt bound to this release workflow.",
         "capture_sha256": null
       },
       {
         "target_id": "dec05-e2-clock-skill:dated_brief:mobile",
         "result": "GAP",
-        "finding": "Live release hashes are not verified.",
+        "finding": "No semantic receipt bound to this release workflow.",
         "capture_sha256": null
       },
       {
         "target_id": "dec05-e2-clock-skill:permanent_story:desktop",
         "result": "GAP",
-        "finding": "Live release hashes are not verified.",
+        "finding": "No semantic receipt bound to this release workflow.",
         "capture_sha256": null
       },
       {
         "target_id": "dec05-e2-clock-skill:permanent_story:mobile",
         "result": "GAP",
-        "finding": "Live release hashes are not verified.",
+        "finding": "No semantic receipt bound to this release workflow.",
         "capture_sha256": null
       }
     ]
@@ -2208,8 +2252,8 @@
         "coverage_percent": 10,
         "coverage_numerator": 18,
         "coverage_denominator": 182,
-        "first_pass_accepted": null,
-        "image_attempts": null,
+        "first_pass_accepted": 3,
+        "image_attempts": 10,
         "top10_linked_items": 5,
         "publication_failures": 1
       }
@@ -2220,11 +2264,11 @@
         "median": 10
       },
       "first_pass_accepted": {
-        "recorded_editions": 6,
+        "recorded_editions": 7,
         "median": 1
       },
       "image_attempts": {
-        "recorded_editions": 6,
+        "recorded_editions": 7,
         "median": 13
       },
       "top10_linked_items": {
@@ -3741,18 +3785,9 @@
       "mode": "DAILY_EVIDENCE_LED_TRIAGE",
       "next_cumulative_review": "2026-12-02",
       "cumulative_review_due_today": false,
-      "finding_count": 3,
-      "open_production_blockers": 1,
+      "finding_count": 2,
+      "open_production_blockers": 0,
       "findings": [
-        {
-          "id": "IMAGE_RELEASE_NOT_VERIFIED",
-          "priority": "P0",
-          "owner": "Images",
-          "observation": "Editorial publication is verified but the image release is not verified.",
-          "action": "Use the existing canonical image owner and protected release; do not regenerate accepted assets or create a competing worker.",
-          "timing": "CURRENT_CYCLE_IF_OWNED",
-          "kind": "OPEN_PRODUCTION_BLOCKER"
-        },
         {
           "id": "PROTECTED_GATE_FAILURES",
           "priority": "P1",
@@ -6548,9 +6583,9 @@
       }
     ],
     "image_defects": {
-      "recorded_editions": 6,
-      "total_rejected": 44,
-      "unclassified": 6,
+      "recorded_editions": 7,
+      "total_rejected": 48,
+      "unclassified": 10,
       "rows": [
         {
           "cause": "CAUSAL_CONNECTOR",
