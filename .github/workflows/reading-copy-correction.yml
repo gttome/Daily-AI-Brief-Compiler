@@ -69,6 +69,13 @@ jobs:
           mkdir -p build
           REVISION_KIND="$(node -e 'console.log(require("./"+process.env.REVISION_PATH).correction_type)')"
           case "$REVISION_KIND" in
+            DAILY_TRENDING_TOPICS)
+              date="$(jq -er '.edition_date' "$REVISION_PATH")"
+              edition_commit="$(jq -er '.edition_commit' "$REVISION_PATH")"
+              git show "$edition_commit:shadow-runs/$date/editorial/trend-input.json" > build/trend-input.json
+              cp -a history/site build/patched
+              node scripts/stage-trending-topics.mjs build/patched "$date" build/trend-input.json build/reading-copy-receipt.json
+              ;;
             DUPLICATED_READING_SUPPORT_TEXT_ONLY)
               node scripts/correct-reading-duplication.mjs \
                 "$REVISION_PATH" history/site build/patched build/reading-copy-receipt.json
@@ -147,6 +154,12 @@ jobs:
             if(r.files_changed!==13||r.repeated_blocks_removed!==34||
                 r.current_image_files_byte_preserved<1||r.canonical_summary_why_unchanged!==true)
               throw Error('October 14 text-only integrity invariants failed');
+          }else if(r.schema_version==='daily-compiler-trending-topics-v1'){
+            const date=r.edition_date;
+            const expected=['index.html','latest.html','briefs/'+date+'/index.html','sources/index.html',
+              'briefs/'+date+'/trending-topics/index.html','assets/css/trending-topics.css'];
+            if(r.files_changed!==expected.length||JSON.stringify(r.changed.map(f=>f.route))!==JSON.stringify(expected))
+              throw Error('Unexpected trending topics publication routes');
           }else if(r.schema_version==='daily-compiler-generic-related-reader-correction-v1'){
             const expected=r.homepage_latest_changed?52:49;
             if(r.files_changed!==expected||r.panels_removed!==(r.homepage_latest_changed?102:84)||

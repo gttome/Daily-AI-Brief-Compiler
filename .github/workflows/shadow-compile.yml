@@ -122,6 +122,16 @@ jobs:
         with:
           source: ./build/reader-source
           destination: ./build/current
+      - name: Add the dated research ranking to this edition
+        run: |
+          if [[ "$TARGET_DATE" < "2026-12-05" ]]; then exit 0; fi
+          input="run/shadow-runs/$TARGET_DATE/editorial/trend-input.json"
+          if [ -s "$input" ]; then
+            node scripts/stage-trending-topics.mjs build/current "$TARGET_DATE" "$input" build/trending-receipt.json
+          else
+            # Historical companion pages still need their stylesheet on editions without a report.
+            cp site-content/trending-topics.css build/current/assets/css/trending-topics.css
+          fi
       - name: Verify built reader parity surfaces
         run: node scripts/verify-built-reader.mjs build/current build/reader-source build/built-verification.json
       - id: video_playback
