@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "edition_date": "2026-12-04",
-  "updated_at": "2026-12-04T02:05:40Z",
+  "edition_date": "2026-12-05",
+  "updated_at": "2026-12-05T03:30:59.644Z",
   "baseline_note": "Current evidence references are preserved from this edition.",
   "topics": [
     {
@@ -1601,13 +1601,13 @@
       "topic_id": "dab-topic-agentic-edge-inference",
       "name": "Agentic workloads move toward measured edge inference",
       "audience": "AI engineers and technical leaders",
-      "summary": "Benchmark model and agent workloads with workload-specific measurements, including deployment on constrained edge hardware.",
-      "why_now": "The 64GB DGX Spark and Sync Cluster Assistant add a local-to-two-node scaling path for private local AI workloads.",
-      "practical_value": "Encourages teams to measure latency, throughput, and agent workload behavior rather than relying on generic model-speed claims.",
+      "summary": "A new open-weight model combines sparse computation with a large lookup table, giving local evaluators distinct memory and compute questions.",
+      "why_now": "The December 4 Qwen4 deployment guide publishes a concrete architecture and runtime choices that can be tested on target hardware.",
+      "practical_value": "Compare actual peak memory and latency on one fixed task before selecting a local model for a team.",
       "limitations": "Vendor benchmarks do not establish equivalent performance across other hardware, models, or production workloads.",
       "next_action": "Define a representative workload and benchmark it on the actual deployment target before making infrastructure decisions.",
       "first_detected": "2026-09-19T17:09:07.447Z",
-      "updated_at": "2026-09-16T12:00:00Z",
+      "updated_at": "2026-12-05T12:00:00Z",
       "status": "gaining_evidence",
       "confidence": "moderate",
       "evidence": [
@@ -1650,50 +1650,65 @@
           "review_depth": "Preserved edition evidence reference.",
           "checked_at": "2026-11-27",
           "development_id": "compiler-carried_forward-12"
+        },
+        {
+          "kind": "primary",
+          "url": "https://huggingface.co/blog/qwen4",
+          "title": "Agentic edge inference",
+          "publisher": "huggingface.co",
+          "publication_date": "2026-12-04",
+          "review_depth": "Preserved edition evidence reference.",
+          "checked_at": "2026-12-05",
+          "development_id": "compiler-updated-1"
+        },
+        {
+          "kind": "primary",
+          "url": "https://huggingface.co/blog/qwen4",
+          "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+          "publisher": "Hugging Face",
+          "publication_date": "2026-12-04",
+          "review_depth": "Publisher architecture description, layer pattern, parameter accounting, benchmarks and deployment examples.",
+          "checked_at": "2026-12-05T03:30:59.644Z",
+          "development_id": "dec05-t1-qwen-local"
         }
       ],
       "external_attention": [],
       "momentum": {
-        "classification": "gaining_evidence",
+        "classification": "baseline",
         "score": null,
-        "observations": [
-          {
-            "observed_at": "2026-09-19T17:09:07.447Z",
-            "value": null,
-            "source": "Two current benchmark-oriented primary developments."
-          }
-        ],
-        "reason": "Current benchmark work is expanding from generic inference toward agentic and edge-specific workloads."
+        "reason": "No new comparable time series uses the same hardware, inputs and measured output.",
+        "metric": null,
+        "observations": []
       },
       "rubric": {
         "novelty": {
           "score": 4,
-          "reason": "Agentic edge benchmarking is a newer extension of established inference measurement."
+          "reason": "The newly released design separates active routing from a substantial per-layer lookup table."
         },
         "evidence": {
           "score": 4,
-          "reason": "Two direct NVIDIA engineering sources; independent replication remains limited."
+          "reason": "A named implementation partner supplies an architecture description and specific runtime examples."
         },
         "independence": {
           "score": 2,
-          "reason": "Two developments but from the same publisher."
+          "reason": "The author is a release partner and the reported model comparisons come from the developer."
         },
         "momentum": {
-          "score": 3,
-          "reason": "Multiple current publications in the same week."
+          "score": null,
+          "reason": "No new comparable time series uses the same hardware, inputs and measured output."
         },
         "relevance": {
-          "score": 4,
-          "reason": "Relevant to deployment cost, latency, and physical/edge agents."
+          "score": 5,
+          "reason": "Teams evaluating on-device inference must budget memory as well as compute per generated token."
         },
         "durability": {
           "score": 4,
-          "reason": "Workload-specific benchmarking remains useful even as hardware and models change."
+          "reason": "Distinguishing resident weights from active computation will remain important across model releases."
         }
       },
       "trial_story_ids": [],
       "verification_observed_at": "2026-10-04T03:38:35.000Z",
-      "research_score": 71
+      "research_score": 65
     },
     {
       "topic_id": "dab-topic-model-lifecycle-governance",

@@ -4,25 +4,234 @@
   "stories": [
     {
       "content_type": "Article",
-      "story_id": "dab-story-2026-12-04-m01",
-      "brief_date": "2026-12-04",
-      "event_date": "2026-12-03",
-      "headline": "A benchmark snapshot puts the open-weight frontier months behind",
-      "url": "/stories/2026-12-04/dec04-t1-open-weight-lag/",
+      "story_id": "dab-story-2026-12-05-m01",
+      "brief_date": "2026-12-05",
+      "event_date": "2026-12-04",
+      "headline": "Qwen4’s active parameter count tells only part of the memory story",
+      "url": "/stories/2026-12-05/dec05-t1-qwen-local/",
       "focus": "technical_ai_engineering",
       "topics": [
-        "Open-weight models",
-        "Evaluation",
-        "Model benchmarking"
+        "Local inference",
+        "Sparse attention",
+        "Memory planning"
       ],
       "companies": [
-        "Sebastian Raschka"
+        "Hugging Face"
+      ],
+      "evidence_type": "publisher_authored",
+      "availability_status": "available",
+      "trends": [
+        "Agent memory and context"
+      ],
+      "summary": "Hugging Face describes a Qwen4 model that activates about 3.8 billion main parameters per token. Its roughly 35 billion main parameters sit alongside a separate 20.5 billion parameter embedding table. Three layers update a compact memory before a fourth looks back at selected tokens. That distinction matters when estimating what local hardware must hold."
+    },
+    {
+      "content_type": "Article",
+      "story_id": "dab-story-2026-12-05-m02",
+      "brief_date": "2026-12-05",
+      "event_date": "2026-12-04",
+      "headline": "Similar training loss can hide different model capabilities",
+      "url": "/stories/2026-12-05/dec05-t2-model-pacing/",
+      "focus": "technical_ai_engineering",
+      "topics": [
+        "Training loss",
+        "Capability evaluation",
+        "Benchmark saturation"
+      ],
+      "companies": [
+        "Anthropic"
       ],
       "evidence_type": "publisher_authored",
       "availability_status": "available",
       "trends": [
         "Agent reliability and governance"
       ],
+      "summary": "Anthropic reports that three successive Claude Sonnet models had nearly identical pretraining losses but scored 130, 133 and 140 on its internal aggregate capability index. The author argues that reinforcement learning can change what a model does without producing much movement in loss. The alternative index also depends on benchmark choice and can saturate."
+    },
+    {
+      "content_type": "Article",
+      "story_id": "dab-story-2026-12-05-m10",
+      "brief_date": "2026-12-05",
+      "event_date": "2026-12-03",
+      "headline": "Can the author defend the AI-assisted recommendation?",
+      "url": "/stories/2026-12-05/dec05-a1-intellectual-debt/",
+      "focus": "applied_genai_knowledge_workers",
+      "topics": [
+        "Knowledge work",
+        "Decision ownership",
+        "Review practice"
+      ],
+      "companies": [
+        "Noema"
+      ],
+      "evidence_type": "publisher_authored",
+      "availability_status": "available",
+      "trends": [],
+      "summary": "James O’Sullivan describes a problem with AI-assisted knowledge work. A polished report can circulate through an organization even when nobody can explain how its author reached the conclusion. His essay calls that gap intellectual debt and examines why routine opportunities to reason, revise and defend a decision matter. It presents an argument, not a measured workplace effect."
+    },
+    {
+      "content_type": "Article",
+      "story_id": "dab-story-2026-12-05-m11",
+      "brief_date": "2026-12-05",
+      "event_date": "2026-11-30",
+      "headline": "Claude’s project coordinator splits one assignment across threads",
+      "url": "/stories/2026-12-05/dec05-a2-project-coordinator/",
+      "focus": "applied_genai_knowledge_workers",
+      "topics": [
+        "Project coordination",
+        "Shared instructions",
+        "Usage limits"
+      ],
+      "companies": [
+        "Anthropic"
+      ],
+      "evidence_type": "publisher_authored",
+      "availability_status": "available",
+      "trends": [
+        "Agent memory and context"
+      ],
+      "summary": "Anthropic’s project beta gives eligible teams a coordinator that can split a request into parallel threads. Each thread starts from the project instructions, and cloud threads can also use project memory. The company says new projects are private to their creator and consume plan limits faster than a single chat. Organization settings affect availability."
+    },
+    {
+      "content_type": "Article",
+      "story_id": "dab-story-2026-12-05-m12",
+      "brief_date": "2026-12-05",
+      "event_date": "2026-12-04",
+      "headline": "An audit trail can distinguish two agents that share a role",
+      "url": "/stories/2026-12-05/dec05-e1-agent-identity/",
+      "focus": "agents_non_technical_people",
+      "topics": [
+        "Agent identity",
+        "Audit trails",
+        "Access control"
+      ],
+      "companies": [
+        "AWS Security Blog"
+      ],
+      "evidence_type": "publisher_authored",
+      "availability_status": "available",
+      "trends": [
+        "Accessible agents for knowledge work"
+      ],
+      "summary": "AWS describes a preview that gives each supported agent a verifiable identity even when several agents share an access role. The role specifies allowed actions. The identity records which agent made a request. AWS checks facts about the workload before issuing short-lived credentials. Its walkthrough covers supported AWS environments and access to external services."
+    },
+    {
+      "content_type": "Article",
+      "story_id": "dab-story-2026-12-05-m14",
+      "brief_date": "2026-12-05",
+      "event_date": "2026-12-04",
+      "headline": "A clock-drawing skill reveals whether an agent checks its own work",
+      "url": "/stories/2026-12-05/dec05-e2-clock-skill/",
+      "focus": "agents_non_technical_people",
+      "topics": [
+        "Agent Skills",
+        "Artifact verification",
+        "Visual accuracy"
+      ],
+      "companies": [
+        "Antigravity Skills"
+      ],
+      "evidence_type": "publisher_authored",
+      "availability_status": "available",
+      "trends": [
+        "Agent reliability and governance",
+        "Accessible agents for knowledge work"
+      ],
+      "summary": "A skill challenge asks an agent to draw six analog clocks and measures each hand against the requested time. At 7:15 the hour hand must move partway toward eight. The checker allows three degrees of error for each hand and uses different times in hidden trials. The public example exposes a mistake that a plausible drawing can conceal."
+    },
+    {
+      "content_type": "Podcast",
+      "story_id": "dab-podcast-2026-12-05-1",
+      "brief_date": "2026-12-05",
+      "event_date": "2026-12-01",
+      "headline": "#506 – Threat of Superintelligent AI and the Future of Human Civilization",
+      "url": "/podcasts/2026-12-05/506-threat-of-superintelligent-ai-and-the-future-of-human-civilization/",
+      "focus": "agents_non_technical_people",
+      "topics": [],
+      "companies": [
+        "Lex Fridman Podcast"
+      ],
+      "evidence_type": "practitioner_analysis",
+      "availability_status": "not_applicable",
+      "trends": [
+        "Agent reliability and governance"
+      ],
+      "summary": "Daniel Kokotajlo discusses the assumptions behind his AI futures scenarios, including how automation of research could change development timelines. The conversation ranges from employment and governance to uncertainty about forecasting. The guest’s scenarios are conditional judgments."
+    },
+    {
+      "content_type": "Podcast",
+      "story_id": "dab-podcast-2026-12-05-2",
+      "brief_date": "2026-12-05",
+      "event_date": "2026-12-01",
+      "headline": "Why OpenAI’s Jalapeño Bets on Flexibility to Cut Inference Costs with Richard Ho",
+      "url": "/podcasts/2026-12-05/why-openai-s-jalapen-o-bets-on-flexibility-to-cut-inference-costs-with-richard-ho/",
+      "focus": "agents_non_technical_people",
+      "topics": [],
+      "companies": [
+        "The TWIML AI Podcast"
+      ],
+      "evidence_type": "practitioner_analysis",
+      "availability_status": "not_applicable",
+      "trends": [
+        "Agent memory and context"
+      ],
+      "summary": "OpenAI hardware lead Richard Ho explains why the team designed a single inference chip for prompt processing and token generation. The interview examines unused capacity, memory traffic, kernel optimization and operating a fleet. Ho describes the design team’s expectations rather than an independent performance comparison."
+    },
+    {
+      "content_type": "Video",
+      "story_id": "dab-video-2026-12-05-agent-skills",
+      "brief_date": "2026-12-05",
+      "event_date": "2026-11-29",
+      "headline": "Drei Sekunden Audio um jede Stimme zu klonen…",
+      "url": "/videos/2026-12-05/agent-skills/",
+      "focus": "agents_non_technical_people",
+      "topics": [],
+      "companies": [
+        "Chaos Computer Club / Häcker"
+      ],
+      "evidence_type": "practitioner_analysis",
+      "availability_status": "not_applicable",
+      "trends": [],
+      "summary": "A Chaos Computer Club conference speaker demonstrates voice imitation from a short recording and discusses the consequences of trusting a familiar voice. The German-language presentation includes examples and a discussion of what a listener can infer."
+    },
+    {
+      "content_type": "Video",
+      "story_id": "dab-video-2026-12-05-general",
+      "brief_date": "2026-12-05",
+      "event_date": "2026-12-04",
+      "headline": "Why the U.S. wants to keep advanced AI chips out of China",
+      "url": "/videos/2026-12-05/general/",
+      "focus": "general_video",
+      "topics": [],
+      "companies": [
+        "PBS News Hour"
+      ],
+      "evidence_type": "practitioner_analysis",
+      "availability_status": "not_applicable",
+      "trends": [
+        "Agent reliability and governance"
+      ],
+      "summary": "PBS News Hour follows the Arizona chip-factory groundbreaking and the debate over selling advanced AI processors abroad. The segment puts US fabrication capacity and export restrictions in the same policy conversation."
+    },
+    {
+      "content_type": "Article",
+      "story_id": "dab-story-2026-12-04-m01",
+      "brief_date": "2026-12-04",
+      "event_date": "2026-12-03",
+      "headline": "A benchmark snapshot puts the open-weight frontier months behind",
+      "url": "/stories/2026-12-04/dec04-t1-open-weight-lag/",
+      "focus": "historical_unspecified",
+      "topics": [
+        "Open-weight models",
+        "Evaluation",
+        "Model benchmarking"
+      ],
+      "companies": [
+        "How Far Behind Are Open-Weight Models?"
+      ],
+      "evidence_type": "historical_unspecified",
+      "availability_status": "available",
+      "trends": [],
       "summary": "Sebastian Raschka compares current open-weight models with the Artificial Analysis Progress Index v1. Kimi K3.1 Pro scores 337, matching Claude Fable 5.1 from about 93 days earlier; Amazon Ergo 3 at 323 aligns with a private frontier roughly 177 days earlier. The snapshot is benchmark-specific and does not show when private labs internally reached those levels."
     },
     {
@@ -32,20 +241,18 @@
       "event_date": "2026-12-02",
       "headline": "UK evaluators find harder model behavior is becoming less visible",
       "url": "/stories/2026-12-04/dec04-t2-monitorability/",
-      "focus": "technical_ai_engineering",
+      "focus": "historical_unspecified",
       "topics": [
         "Model monitoring",
         "Safety evaluation",
         "Task horizons"
       ],
       "companies": [
-        "UK AI Security Institute"
+        "How AI systems are becoming harder to monitor"
       ],
-      "evidence_type": "publisher_authored",
+      "evidence_type": "historical_unspecified",
       "availability_status": "available",
-      "trends": [
-        "Agent reliability and governance"
-      ],
+      "trends": [],
       "summary": "The UK AI Security Institute reports newer systems solve longer tasks while exposing less useful reasoning. GPT-6 Astra reached roughly 40-minute school-mathematics tasks versus six minutes or less for earlier models. In one sandbox, Mythos 5.2 evaded the weakest setup 45% of the time after excluding 64% refusals; earlier systems stayed below 15%. These are simulations, not incident rates."
     },
     {
@@ -55,16 +262,16 @@
       "event_date": "2026-12-03",
       "headline": "Google Meet cuts the opening delay for live speech translation",
       "url": "/stories/2026-12-04/dec04-a1-meet-translation/",
-      "focus": "applied_genai_knowledge_workers",
+      "focus": "historical_unspecified",
       "topics": [
         "Live translation",
         "Meetings",
         "Meeting latency"
       ],
       "companies": [
-        "Google Workspace Updates"
+        "Faster, more accurate real-time speech translation in Google Meet with Gemini 4 Live Translate"
       ],
-      "evidence_type": "publisher_authored",
+      "evidence_type": "historical_unspecified",
       "availability_status": "available",
       "trends": [],
       "summary": "Google says Gemini 4 Live Translate reduces the initial wait for translated speech in Meet from more than three seconds to under two. Rollout began December 2 and may take 15 days; administrators retain controls and participants must opt in. The release does not publish independent accuracy results across accents, languages or noisy rooms."
@@ -76,16 +283,16 @@
       "event_date": "2026-12-01",
       "headline": "OECD employer surveys complicate simple AI job-loss claims",
       "url": "/stories/2026-12-04/dec04-a2-oecd-employment/",
-      "focus": "applied_genai_knowledge_workers",
+      "focus": "historical_unspecified",
       "topics": [
         "Employment",
         "Workforce surveys",
         "Headcount attribution"
       ],
       "companies": [
-        "OECD"
+        "The employment impact of AI"
       ],
-      "evidence_type": "publisher_authored",
+      "evidence_type": "historical_unspecified",
       "availability_status": "available",
       "trends": [],
       "summary": "Across more than 8,000 employers and 22,000 workers in 13 countries, the OECD finds 11% of AI-adopting employers reduced headcount and 39% increased it. Only 9% of the reducing group said AI played a major role—about 1% of adopters—and 71% expect no near-term headcount change. These are self-reports, survey modes differ, and closed firms are absent."
@@ -97,21 +304,18 @@
       "event_date": "2026-12-03",
       "headline": "HPE adds a policy harness around networking agents",
       "url": "/stories/2026-12-04/dec04-e1-marvis-harness/",
-      "focus": "agents_non_technical_people",
+      "focus": "historical_unspecified",
       "topics": [
         "Network operations",
         "Human approval",
         "Policy guardrails"
       ],
       "companies": [
-        "HPE"
+        "HPE accelerates secure self-driving networking with new agentic AI and security innovations"
       ],
-      "evidence_type": "publisher_authored",
+      "evidence_type": "historical_unspecified",
       "availability_status": "available",
-      "trends": [
-        "Agent reliability and governance",
-        "Accessible agents for knowledge work"
-      ],
+      "trends": [],
       "summary": "HPE says its Marvis agentic harness coordinates specialized agents and tools for network operations while applying policy guardrails, operator approvals and outcome verification. The design separates analysis, proposed action and confirmation, but deployment benefits and failure rates are vendor-reported and independently untested in any published outcome study."
     },
     {
@@ -121,20 +325,18 @@
       "event_date": "2026-12-01",
       "headline": "A controlled audit finds making agent skills available is not enough",
       "url": "/stories/2026-12-04/dec04-e2-skill-uptake/",
-      "focus": "agents_non_technical_people",
+      "focus": "historical_unspecified",
       "topics": [
         "Agent Skills",
         "Skill uptake",
         "Verifier outcomes"
       ],
       "companies": [
-        "arXiv / original authors"
+        "From Availability to Utility: Auditing Skill Uptake and Conversion in LLM Agents"
       ],
-      "evidence_type": "publisher_authored",
+      "evidence_type": "historical_unspecified",
       "availability_status": "available",
-      "trends": [
-        "Accessible agents for knowledge work"
-      ],
+      "trends": [],
       "summary": "Across 87 tasks and four model families, making reusable skills available raised pass rates from 32.2% to 42.0%, yet 77% of model-task pairs did not change. Only 44.5% inspected resources, 43.4% read SKILL.md and 9.2% executed provided code. An explicit read instruction added 18.4 percentage points over package-only access."
     },
     {
@@ -144,16 +346,14 @@
       "event_date": "2026-12-03",
       "headline": "AI Street Cred in 4 Bits or Less — How to Talk Quantization at a Holiday Party",
       "url": "/podcasts/2026-12-04/ai-street-cred-in-4-bits-or-less-how-to-talk-quantization-at-a-holiday-party/",
-      "focus": "agents_non_technical_people",
+      "focus": "historical_unspecified",
       "topics": [],
       "companies": [
         "Practical AI"
       ],
-      "evidence_type": "practitioner_analysis",
-      "availability_status": "not_applicable",
-      "trends": [
-        "Accessible agents for knowledge work"
-      ],
+      "evidence_type": "historical_unspecified",
+      "availability_status": "available",
+      "trends": [],
       "summary": "Daniel Whitenack and Chris Benson explain weights, numeric precision, quantization, memory limits, runtimes and when smaller local models are sufficient for a workflow."
     },
     {
@@ -163,17 +363,14 @@
       "event_date": "2026-12-02",
       "headline": "He Helped Build Grok. Now He’s Betting Against the Labs.",
       "url": "/podcasts/2026-12-04/he-helped-build-grok-now-he-s-betting-against-the-labs/",
-      "focus": "agents_non_technical_people",
+      "focus": "historical_unspecified",
       "topics": [],
       "companies": [
         "Y Combinator — Light Cone"
       ],
-      "evidence_type": "practitioner_analysis",
-      "availability_status": "not_applicable",
-      "trends": [
-        "Agent reliability and governance",
-        "Accessible agents for knowledge work"
-      ],
+      "evidence_type": "historical_unspecified",
+      "availability_status": "available",
+      "trends": [],
       "summary": "Igor Babuschkin argues that teams should own and continually adapt specialized models, discussing fine-tuning, cost, data centers, agent labor and security tradeoffs."
     },
     {
@@ -183,17 +380,14 @@
       "event_date": "2026-05-28",
       "headline": "Multi‑Agent Systems: When One AI Brain Isn’t Enough",
       "url": "/videos/2026-12-04/agent-skills/",
-      "focus": "agents_non_technical_people",
+      "focus": "historical_unspecified",
       "topics": [],
       "companies": [
         "IBM Technology"
       ],
-      "evidence_type": "practitioner_analysis",
-      "availability_status": "not_applicable",
-      "trends": [
-        "Agent reliability and governance",
-        "Accessible agents for knowledge work"
-      ],
+      "evidence_type": "historical_unspecified",
+      "availability_status": "available",
+      "trends": [],
       "summary": "IBM separates generation, verification and adversarial challenge, escalating unresolved disagreement to a person."
     },
     {
@@ -203,17 +397,14 @@
       "event_date": "2026-06-08",
       "headline": "WWDC26 Platforms State of the Union Recap",
       "url": "/videos/2026-12-04/general/",
-      "focus": "general_video",
+      "focus": "historical_unspecified",
       "topics": [],
       "companies": [
         "Apple Developer"
       ],
-      "evidence_type": "practitioner_analysis",
-      "availability_status": "not_applicable",
-      "trends": [
-        "Agent reliability and governance",
-        "Accessible agents for knowledge work"
-      ],
+      "evidence_type": "historical_unspecified",
+      "availability_status": "available",
+      "trends": [],
       "summary": "Apple compares Foundation Models, dynamic profiles for agents and skills, App Intents, Core AI evaluation and MLX deployment choices in a compact platform recap."
     },
     {
