@@ -208,6 +208,10 @@ jobs:
           artifact_name: daily-compiler-pages-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Verify exact live canonical reader
         run: node scripts/verify-live.mjs "${{ steps.deployment.outputs.page_url }}" "$TARGET_DATE" build/reader-source build/shadow build/live-verification.json
+      - name: Verify the dated Top 10 entry points and linked brief items
+        run: |
+          if [[ "$TARGET_DATE" < '2026-12-06' || ! -f "build/shadow/briefs/$TARGET_DATE/trending-topics/index.html" ]]; then exit 0; fi
+          node scripts/late-top10.mjs verify "$TARGET_DATE" build/shadow "$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
       - name: Advisory recheck two links actually published to readers
         # Media may become unavailable after a valid deployment. Save evidence,
         # never falsely reverse successful publication or claim metadata is playback.

@@ -1,0 +1,11 @@
+name: top10-report-ready
+on:
+  push:
+    branches: [operations-reports]
+    paths: ['signals/ai-topic-top10/[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9].json']
+permissions: {}
+jobs:
+  ready:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo 'Dated research report updated.'

@@ -1,0 +1,110 @@
+name: late-top10
+on:
+  workflow_run:
+    workflows: [top10-report-ready, shadow-compile]
+    types: [completed]
+  # Recover missed events, a transient deploy failure, or a bot-authored push.
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/late-top10.yml']
+permissions:
+  contents: read
+concurrency:
+  group: daily-compiler-top10-catchup
+  cancel-in-progress: false
+jobs:
+  discover:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.head_repository.full_name == github.repository
+    runs-on: ubuntu-latest
+    outputs:
+      dates: ${{ steps.check.outputs.dates }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: |
+            scripts
+            compiler
+      - id: check
+        run: |
+          git fetch --no-tags --depth=1 --filter=blob:none origin \
+            '+refs/heads/operations-reports:refs/remotes/origin/operations-reports' \
+            '+refs/heads/shadow-pages-history:refs/remotes/origin/shadow-pages-history'
+          dates="$(node scripts/late-top10.mjs probe)"
+          echo "dates=$dates" >> "$GITHUB_OUTPUT"
+          echo "Published editions awaiting a ready ranking: $dates" >> "$GITHUB_STEP_SUMMARY"
+  publish:
+    needs: discover
+    if: needs.discover.outputs.dates != '[]'
+    strategy:
+      max-parallel: 1
+      fail-fast: false
+      matrix:
+        date: ${{ fromJSON(needs.discover.outputs.dates) }}
+    concurrency:
+      group: daily-compiler-pages-deploy
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    environment: github-pages
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
+    env:
+      EDITION: ${{ matrix.date }}
+      ARTIFACT: late-top10-${{ matrix.date }}-${{ github.run_id }}-${{ github.run_attempt }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: |
+            scripts
+            compiler
+            site-content
+      - id: stage
+        run: |
+          git fetch --no-tags --depth=1 --filter=blob:none origin \
+            '+refs/heads/operations-reports:refs/remotes/origin/operations-reports' \
+            '+refs/heads/shadow-pages-history:refs/remotes/origin/shadow-pages-history'
+          git worktree add --no-checkout --detach history refs/remotes/origin/shadow-pages-history
+          # The Pages artifact must include the entire existing publication.
+          git -C history sparse-checkout set site
+          git -C history checkout HEAD -- site
+          node scripts/late-top10.mjs stage "$EDITION" history/site >> "$GITHUB_OUTPUT"
+      - if: steps.stage.outputs.ready == 'true'
+        name: Check live homepage and guard against stale history
+        run: |
+          test "$(git -C history rev-parse HEAD)" = "$(git ls-remote origin refs/heads/shadow-pages-history | cut -f1)"
+          git -C history show HEAD:site/index.html > old-home.html
+          curl --fail --silent --show-error --retry 3 --max-time 30 \
+            "https://gttome.github.io/Daily-AI-Brief-Compiler/?verify-before=$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT" > live-home.html
+          cmp -s live-home.html old-home.html || cmp live-home.html history/site/index.html
+      - if: steps.stage.outputs.ready == 'true'
+        uses: actions/configure-pages@v5
+      - if: steps.stage.outputs.ready == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          name: ${{ env.ARTIFACT }}
+          path: history/site
+      - if: steps.stage.outputs.ready == 'true'
+        name: Allow Pages to register the upload
+        run: sleep 20
+      - if: steps.stage.outputs.ready == 'true'
+        uses: actions/deploy-pages@v4
+        with:
+          artifact_name: ${{ env.ARTIFACT }}
+      - if: steps.stage.outputs.ready == 'true'
+        name: Verify public pages, coverage links, metric anchors and stylesheet
+        run: node scripts/late-top10.mjs verify "$EDITION" history/site "$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+      - if: steps.stage.outputs.ready == 'true'
+        name: Save only the verified reader changes to cumulative history
+        run: |
+          test "$(git -C history rev-parse HEAD)" = "$(git ls-remote origin refs/heads/shadow-pages-history | cut -f1)"
+          while read -r route; do git -C history add -- "site/$route"; done < <(jq -r '.changed[].route' late-top10-changes.json)
+          test "$(git -C history diff --cached --name-only | wc -l)" -eq "$(jq '.files_changed' late-top10-changes.json)"
+          git -C history -c user.name='Daily Compiler' -c user.email='actions@users.noreply.github.com' commit -m "Add verified late Top 10 to $EDITION"
+          git -C history push origin HEAD:shadow-pages-history
