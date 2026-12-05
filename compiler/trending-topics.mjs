@@ -109,7 +109,7 @@ export function stageTrendingTopics(root, date, input) {
   const header = home.replace(navbar, '').match(/<header\b[\s\S]*?<\/header>/)?.[0];
   const footer = home.match(/<footer class="site-footer">[\s\S]*?<\/footer>/)?.[0];
   if (!header || !footer) throw Error('Reader masthead or footer missing');
-  const styles = [...home.matchAll(/<link rel="stylesheet" href="[^"]+">/g)].map(m => m[0]).join('\n');
+  const styles = [...home.replace(cssLink, '').matchAll(/<link rel="stylesheet" href="[^"]+">/g)].map(m => m[0]).join('\n');
   const scope = report.sample_scope ?? {};
   const coverage = [['screened_source_items','source items screened'],['unique_videos','distinct videos'],['distinct_screened_channels','channels']]
     .filter(([key]) => Number.isInteger(scope[key])).map(([key,label]) => scope[key] + ' ' + label);
