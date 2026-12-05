@@ -1,0 +1,144 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {createHash} from 'node:crypto';
+
+const base = '/Daily-AI-Brief-Compiler/';
+const title = 'Top 10 Trending AI Topics';
+const sheet = 'assets/css/trending-topics.css';
+const esc = value => String(value).replace(/[&<>"']/g, char =>
+  ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'})[char]);
+const longDate = date => new Intl.DateTimeFormat('en-US', {
+  dateStyle: 'long', timeZone: 'UTC'
+}).format(new Date(date + 'T00:00:00Z'));
+const stamp = value => createHash('sha256').update(value).digest('hex');
+const emblem = '<svg aria-hidden="true" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 44 32 10 17-10M6 39l31 10 13-8M5 33l27-16 21 7-18 18zM15 32l14 4m-6-9 8 2"/><circle cx="42" cy="20" r="12"/><circle cx="42" cy="20" r="8.5" stroke-width="1"/><path d="m50 29 11 12-3 3-11-13"/></svg>';
+
+function sourceUrl(value) {
+  try {
+    const url = new URL(value);
+    if (['https:', 'http:'].includes(url.protocol) && !url.username && !url.password) return url;
+  } catch { /* Missing or unusable citation. */ }
+  return null;
+}
+
+function relatedArticles(home) {
+  const pages = new Map(), sources = new Map();
+  for (const [tag] of home.matchAll(/<a\b[^>]*data-action="(?:permanent_page_clicks|source_clicks)"[^>]*>/g)) {
+    const href = tag.match(/\bhref="([^"]+)"/)?.[1]?.replaceAll('&amp;', '&');
+    const id = tag.match(/\bdata-item-id="([^"]+)"/)?.[1];
+    if (!id || !href) continue;
+    if (href.startsWith(base + 'stories/')) pages.set(id, href);
+    if (tag.includes('data-action="source_clicks"')) sources.set(href, id);
+  }
+  return new Map([...sources].map(([url,id]) => [url,pages.get(id)]));
+}
+
+function attentionNote(item) {
+  const url = sourceUrl(item.url ?? item.source_url);
+  if (!url) return '';
+  const source = item.publisher_family?.replaceAll('-', ' ') || url.hostname;
+  const link = '<a href="' + esc(url.href) + '">' + esc(source) + '</a>';
+  const metrics = ['views','points','comments','likes','reposts'].filter(key =>
+    Number.isFinite(item.metrics?.[key]) && item.metrics[key] >= 0).slice(0, 2);
+  if (!metrics.length) return 'Coverage recorded from ' + link + '.';
+  const counts = metrics.map(key => item.metrics[key].toLocaleString('en-US') + ' ' + key).join(' and ');
+  const tracker = sourceUrl(item.measurement_source_url);
+  let provenance = 'Recorded';
+  if (/index/i.test(item.provenance)) provenance = 'Indexed estimate';
+  else if (/third.party|tracker/i.test(item.provenance)) provenance = 'Tracker estimate';
+  else if (/direct/i.test(item.provenance)) provenance = 'Direct observation';
+  if (tracker && tracker.href !== url.href) provenance = '<a href="' + esc(tracker.href) + '">' + provenance + '</a>';
+  return link + ' — ' + counts + ' (' + provenance + (item.source_metric_checked_at ? '' : ', measurement time unavailable') + ').';
+}
+
+function topicRow(topic, articles) {
+  const evidence = topic.evidence ?? [];
+  const attention = evidence.filter(e => /attention/i.test(e.role)).map(attentionNote).filter(Boolean);
+  const primary = evidence.find(e => /claim|original|primary/i.test(e.role) && sourceUrl(e.url ?? e.source_url));
+  const article = evidence.map(e => articles.get(e.url ?? e.source_url)).find(Boolean);
+  const why = attention.length ? attention.slice(0, 2).join(' ') : esc(topic.why_now || topic.summary);
+  const links = [];
+  if (primary) links.push('<a href="' + esc(sourceUrl(primary.url ?? primary.source_url).href) + '">Original source</a>');
+  if (article) links.push('<a href="' + esc(article) + '">Related brief article →</a>');
+  return '<li value="' + topic.rank + '"><h2>' + esc(topic.name) + '</h2><p>' + esc(topic.summary) +
+    '</p><p><strong>Why it made the list</strong> · ' + why + '</p><p class="trend-meta">Attention confidence · ' +
+    esc(topic.attention_confidence || topic.confidence || 'Unreported') + (links.length ? ' · ' + links.join(' · ') : '') + '</p></li>';
+}
+
+function beforeOnce(html, marker, addition) {
+  if (html.split(marker).length !== 2) throw Error('Missing or ambiguous reader anchor: ' + marker);
+  return html.replace(marker, () => addition + marker);
+}
+
+export function stageTrendingTopics(root, date, input) {
+  const report = input.report;
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || input.edition_date !== date || report?.target_edition_date !== date ||
+      !/^\d{4}-\d{2}-\d{2}$/.test(input.cycle_date) || report.report_date !== input.cycle_date ||
+      input.source_path !== 'signals/ai-topic-top10/' + input.cycle_date + '.json' || !/^[a-f0-9]{40}$/.test(input.source_commit))
+    throw Error('Daily trend report identity mismatch');
+  const topics = [...report.topics].sort((a,b) => a.rank - b.rank);
+  if (topics.length !== 10 || topics.some((t,i) => t.rank !== i+1 || !t.name || !t.summary))
+    throw Error('Expected ten distinct ranked topics with summaries');
+  const edition = 'briefs/' + date + '/', route = edition + 'trending-topics/';
+  const href = base + route, fullDate = longDate(date);
+  const read = file => fs.readFileSync(path.join(root,file),'utf8');
+  const home = read('index.html');
+  if (!home.includes('data-brief-date="' + date + '"')) throw Error('Front page is for a different edition');
+  const navbar = '<li><a href="' + href + '">Trending Topics</a></li>\n            ';
+  const navMarker = '<li><a href="' + base + 'sources/">Sources</a></li>';
+  const cssLink = '<link rel="stylesheet" href="' + base + sheet + '">\n';
+  const strip = '<section class="trend-strip" aria-labelledby="trend-strip-title">' + emblem +
+    '<div><p class="trend-kicker">Daily ranking</p><h2 id="trend-strip-title">' + title +
+    '</h2><p>What drew attention in AI? Explore ten topics from our daily scan and see the evidence behind each one.</p></div>' +
+    '<a class="trend-button" href="' + href + '">View all 10 topics →</a></section>\n';
+  const files = new Map();
+  for (const file of ['index.html','latest.html',edition + 'index.html']) {
+    const original = read(file);
+    if (!original.includes('Daily Generative AI Brief — ' + fullDate)) throw Error('Mismatched edition in ' + file);
+    if (original.includes(strip) && original.includes(navbar) && original.includes(cssLink)) {
+      files.set(file, original);
+      continue;
+    }
+    let html = beforeOnce(original, navMarker, navbar);
+    html = beforeOnce(html, '</head>', cssLink);
+    files.set(file, beforeOnce(html, '<section class="edition-overview"', strip));
+  }
+  // Sources links to the same edition as the current front page.
+  const sources = read('sources/index.html');
+  files.set('sources/index.html', sources.includes(navbar) ? sources : beforeOnce(sources, navMarker, navbar));
+  const header = home.replace(navbar, '').match(/<header\b[\s\S]*?<\/header>/)?.[0];
+  const footer = home.match(/<footer class="site-footer">[\s\S]*?<\/footer>/)?.[0];
+  if (!header || !footer) throw Error('Reader masthead or footer missing');
+  const styles = [...home.replace(cssLink, '').matchAll(/<link rel="stylesheet" href="[^"]+">/g)].map(m => m[0]).join('\n');
+  const scope = report.sample_scope ?? {};
+  const coverage = [['screened_source_items','source items screened'],['unique_videos','distinct videos'],['distinct_screened_channels','channels']]
+    .filter(([key]) => Number.isInteger(scope[key])).map(([key,label]) => scope[key] + ' ' + label);
+  const provisional = /partial|provisional/i.test(report.status + ' ' + report.ranking_status);
+  const articles = relatedArticles(home);
+  const record = 'https://github.com/gttome/Daily-AI-Brief-Compiler/blob/' + input.source_commit + '/' + input.source_path;
+  files.set(route + 'index.html', `<!doctype html>
+<html lang="en-US"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${title} · ${fullDate} | The Daily Generative AI Brief</title>
+<link rel="canonical" href="https://gttome.github.io${href}">
+${styles}
+${cssLink}</head><body><a id="skip-to-content" href="#content">Skip to the content.</a>
+${beforeOnce(header, navMarker, navbar.replace('<a ', '<a aria-current="page" '))}
+<main id="content" class="main-content trend-page"><p><a href="${base + edition}">← ${fullDate} brief</a></p>
+<p class="trend-kicker">Daily ranking · Research scan ${longDate(report.report_date)}</p><h1>${title}</h1>
+<p class="trend-status"><strong>${provisional ? 'Provisional ranking' : 'Research priority'}</strong> · The order shows where the editors looked first. Exact popularity across the web is unknown.</p>
+<div class="trend-intro"><h2>What this list tells you</h2><p>These topics drew attention across the sources we reviewed. The brief uses the list to guide its search, then independently chooses articles, videos and podcasts for their evidence and practical value. A topic can appear here even when the brief carries no story about it.</p>
+<h2>How topics make the list</h2><p>We group coverage of the same event, look for the original announcement, research or program, and check for independent signs of attention such as viewing or discussion. We prioritize timely, well-supported leads and label gaps in the evidence. A large view count alone does not decide the order.</p></div>
+<ol class="trend-list">${topics.map(t => topicRow(t, articles)).join('\n')}</ol>
+<h2>Coverage for this scan</h2><p>${coverage.length ? coverage.join(' · ') + '. ' : ''}<a href="${record}">Read the dated research record</a></p>
+${footer}</main></body></html>\n`);
+  files.set(sheet,fs.readFileSync(new URL('../site-content/trending-topics.css',import.meta.url),'utf8'));
+  const changed = [];
+  for (const [file,content] of files) {
+    const dest = path.join(root,file);
+    if (fs.existsSync(dest) && read(file) === content) continue;
+    fs.mkdirSync(path.dirname(dest),{recursive:true});
+    fs.writeFileSync(dest,content);
+    changed.push({route:file,current_sha256:stamp(content)});
+  }
+  return {schema_version:'daily-compiler-trending-topics-v1',result:'PASS',edition_date:date,files_changed:changed.length,changed};
+}
