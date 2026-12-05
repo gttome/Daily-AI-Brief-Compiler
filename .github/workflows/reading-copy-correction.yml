@@ -73,8 +73,11 @@ jobs:
               date="$(jq -er '.edition_date' "$REVISION_PATH")"
               edition_commit="$(jq -er '.edition_commit' "$REVISION_PATH")"
               git show "$edition_commit:shadow-runs/$date/editorial/trend-input.json" > build/trend-input.json
+              git show "$edition_commit:shadow-runs/$date/edition-bundle.json" > build/trend-edition.json
+              coverage_object="$edition_commit:shadow-runs/$date/editorial/trend-search-coverage.json"
+              if git cat-file -e "$coverage_object"; then git show "$coverage_object" > build/trend-coverage.json; fi
               cp -a history/site build/patched
-              node scripts/stage-trending-topics.mjs build/patched "$date" build/trend-input.json build/reading-copy-receipt.json
+              node scripts/stage-trending-topics.mjs build/patched "$date" build/trend-input.json build/reading-copy-receipt.json build/trend-edition.json build/trend-coverage.json
               ;;
             DUPLICATED_READING_SUPPORT_TEXT_ONLY)
               node scripts/correct-reading-duplication.mjs \
@@ -160,7 +163,7 @@ jobs:
             const ranking='briefs/'+date+'/trending-topics/index.html';
             const fronts=['index.html','latest.html','briefs/'+date+'/index.html'];
             const css='assets/css/trending-topics.css';
-            const expected=revision.scope==='metric_guide' ? [ranking] :
+            const expected=revision.scope==='brief_coverage' ? [ranking,css] : revision.scope==='metric_guide' ? [ranking] :
               revision.scope==='compact_strip' ? [...fronts,css] : [...fronts,'sources/index.html',ranking,css];
             if(r.files_changed!==expected.length||JSON.stringify(r.changed.map(f=>f.route))!==JSON.stringify(expected))
               throw Error('Unexpected trending topics publication routes');
