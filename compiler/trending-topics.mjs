@@ -33,15 +33,41 @@ function relatedArticles(home) {
   return new Map([...sources].map(([url,id]) => [url,pages.get(id)]));
 }
 
+// The same keys drive both the counts shown in a topic and their linked definitions.
+const metricDefinitions = {
+  views: 'Times the platform counted a video play or a post being seen. A YouTube video view and an X post view follow different counting rules. One person can account for multiple views.',
+  points: 'The score a community platform assigns to a submission. On Hacker News, points reflect voting on the story. The number of people who read it is unknown.',
+  comments: 'Comments recorded under the item, including replies when the platform includes them. One person can contribute several comments.',
+  likes: 'Likes recorded on that specific post or video when the count was captured.',
+  reposts: 'Times users reshared the original post through the platform’s repost feature.'
+};
+
+function metricGuide() {
+  const entries = Object.entries(metricDefinitions).map(([key, definition]) =>
+    '<dt id="metric-' + key + '"><strong>' + key[0].toUpperCase() + key.slice(1) +
+    '</strong></dt><dd>' + esc(definition) + '</dd>').join('\n');
+  return `<section aria-labelledby="metric-guide"><h2 id="metric-guide">How to read the metrics</h2>
+<p>Each count belongs to the specific post, video or discussion linked beside it. The figure available at review time can include activity from earlier days. We show up to two counts per cited attention source. An omitted figure may be unavailable or left out of this summary. A displayed zero means the source reported zero.</p>
+<dl>${entries}</dl>
+<h3>Where the numbers come from</h3>
+<p><strong>Direct observation</strong> means the researcher saw the count on the source platform. A <strong>tracker estimate</strong> comes from a third-party service. An <strong>indexed estimate</strong> comes from a previously captured listing. <strong>Recorded</strong> means the report includes a count without a more specific source label. When the measurement time is unavailable, the age of that count is unknown.</p>
+<h3>Rank and confidence</h3>
+<p><strong>Rank</strong> is the order in which the editors prioritized topics for research. Views, points and comments measure different things, so adding them would give a misleading total. <strong>Attention confidence</strong> expresses how strongly the available evidence supports the observation that a topic drew attention. Verifying the underlying claim is a separate editorial step.</p>
+<h3>What the coverage totals count</h3>
+<p><strong>Source items screened</strong> counts individual items the research team checked, including videos, documents and discussion threads. <strong>Distinct videos</strong> counts each video once. <strong>Channels</strong> counts the distinct channels behind those videos. A video can contribute to all three totals. Screening can mean checking its listing or metadata.</p>
+<p>Platform definitions · <a href="https://developers.google.com/youtube/data/reference/rest/v3/videos#statistics.viewCount">YouTube video statistics</a> · <a href="https://help.x.com/en/using-x/view-counts">X post views</a> · <a href="https://github.com/HackerNews/API#items">Hacker News story scores and comments</a></p>
+<a href="#topic-ranking">Back to the ten topics ↑</a></section>`;
+}
+
 function attentionNote(item) {
   const url = sourceUrl(item.url ?? item.source_url);
   if (!url) return '';
   const source = item.publisher_family?.replaceAll('-', ' ') || url.hostname;
   const link = '<a href="' + esc(url.href) + '">' + esc(source) + '</a>';
-  const metrics = ['views','points','comments','likes','reposts'].filter(key =>
+  const metrics = Object.keys(metricDefinitions).filter(key =>
     Number.isFinite(item.metrics?.[key]) && item.metrics[key] >= 0).slice(0, 2);
   if (!metrics.length) return 'Coverage recorded from ' + link + '.';
-  const counts = metrics.map(key => item.metrics[key].toLocaleString('en-US') + ' ' + key).join(' and ');
+  const counts = metrics.map(key => item.metrics[key].toLocaleString('en-US') + ' <a href="#metric-' + key + '">' + key + '</a>').join(' and ');
   const tracker = sourceUrl(item.measurement_source_url);
   let provenance = 'Recorded';
   if (/index/i.test(item.provenance)) provenance = 'Indexed estimate';
@@ -128,8 +154,10 @@ ${beforeOnce(header, navMarker, navbar.replace('<a ', '<a aria-current="page" ')
 <p class="trend-status"><strong>${provisional ? 'Provisional ranking' : 'Research priority'}</strong> · The order shows where the editors looked first. Exact popularity across the web is unknown.</p>
 <div class="trend-intro"><h2>What this list tells you</h2><p>These topics drew attention across the sources we reviewed. The brief uses the list to guide its search, then independently chooses articles, videos and podcasts for their evidence and practical value. A topic can appear here even when the brief carries no story about it.</p>
 <h2>How topics make the list</h2><p>We group coverage of the same event, look for the original announcement, research or program, and check for independent signs of attention such as viewing or discussion. We prioritize timely, well-supported leads and label gaps in the evidence. A large view count alone does not decide the order.</p></div>
-<ol class="trend-list">${topics.map(t => topicRow(t, articles)).join('\n')}</ol>
+<p><a href="#metric-guide">What do the views, points and other counts mean?</a></p>
+<ol class="trend-list" id="topic-ranking">${topics.map(t => topicRow(t, articles)).join('\n')}</ol>
 <h2>Coverage for this scan</h2><p>${coverage.length ? coverage.join(' · ') + '. ' : ''}<a href="${record}">Read the dated research record</a></p>
+${metricGuide()}
 ${footer}</main></body></html>\n`);
   files.set(sheet,fs.readFileSync(new URL('../site-content/trending-topics.css',import.meta.url),'utf8'));
   const changed = [];
