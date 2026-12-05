@@ -1,0 +1,1556 @@
+[
+  {
+    "schema_version": "external-image-firstpass-freeze-v1",
+    "edition_date": "2026-12-05",
+    "story_id": "dec05-t1-qwen-local",
+    "source_url": "https://huggingface.co/blog/qwen4",
+    "visual_thesis": "A repeating four-layer cross-section shows three memory updates and one selective lookback, with a separate embedding table beside the main weights.",
+    "mechanism_metaphor": "Three etched delta laminations feed one memory spine. A fourth perforated selection plate reaches back to two selected token blocks along thin traces. Beside the assembly a separate block of embedding weights is connected only by a typographic brace to the physical footprint. Distinguish retained weights from activated experts. No implied numeric scale.",
+    "story_anchors": [
+      "Three successive memory updates accumulate in compact state.",
+      "Three updates and one selective lookback form one repeating group."
+    ],
+    "required_labels": [
+      "Memory updates",
+      "Compact state",
+      "Sparse lookback",
+      "Separate embeddings"
+    ],
+    "source_claim_map": [
+      {
+        "id": "claim-one",
+        "proposition": "Three successive memory updates accumulate in compact state.",
+        "supporting_source_excerpt": "Hugging Face describes a Qwen4 model that activates about 3.8 billion main parameters per token. Its roughly 35 billion main parameters sit alongside a separate 20.5 billion parameter embedding table. Three layers update a compact memory before a fourth looks back at selected tokens. That distinction matters when estimating what local hardware must hold.",
+        "excerpt_context": "Compiler’s source-bound paraphrase.",
+        "source_url": "https://huggingface.co/blog/qwen4",
+        "evidence_kind": "primary_source_fact"
+      },
+      {
+        "id": "claim-two",
+        "proposition": "Three updates and one selective lookback form one repeating group.",
+        "supporting_source_excerpt": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+        "excerpt_context": "Publisher title; substantive support appears in the complete source linked here.",
+        "source_url": "https://huggingface.co/blog/qwen4",
+        "evidence_kind": "primary_source_fact"
+      }
+    ],
+    "allowed_causal_edges": [
+      {
+        "from": "Memory updates",
+        "to": "Compact state",
+        "support_claim_id": "claim-one",
+        "direction": "conditional",
+        "relation_supported_by_semantic_review": true
+      }
+    ],
+    "excluded_claims": [
+      "Applies to the described example",
+      "No unlisted explanatory text or decorative markings."
+    ],
+    "composition_signature": {
+      "grammar": "central-cutaway",
+      "metaphor": "Three etched delta laminations feed one memory spine. A fourth perforated selection plate reaches back to two selected token blocks along thin traces. Beside the assembly a separate block of embedding weights is connected only by a typographic brace to the physical footprint. Distinguish retained weights from activated experts. No implied numeric scale.",
+      "layout": "Three etched delta laminations feed one memory spine. A fourth perforated selection plate reaches back to two selected token blocks along thin traces. Beside the assembly a separate block of embedding weights is connected only by a typographic brace to the physical footprint. Distinguish retained weights from activated experts. No implied numeric scale.",
+      "palette": "ultramarine with amber",
+      "hierarchy": "A repeating four-layer cross-section shows three memory updates and one selective lookback, with a separate embedding table beside the main weights.",
+      "perspective": "three-quarter section",
+      "annotation": "leader-callouts"
+    },
+    "quality_review_plan": {
+      "explanatory_components": 12,
+      "major_regions": 4,
+      "dominant_internal_substages": 2,
+      "secondary_supported_links": 2
+    },
+    "editorial_semantic_review": {
+      "result": "PASS",
+      "method": "semantic_primary_source_review",
+      "reviewer": "December 5 image editor",
+      "source_url": "https://huggingface.co/blog/qwen4",
+      "labels_verified": true,
+      "causal_edges_verified": true,
+      "unsupported_claims_excluded": true,
+      "approved_before_generation": true
+    },
+    "pre_generation_checks": {
+      "safe_margin_px": 40,
+      "no_simulated_writing": true,
+      "no_false_success_symbols": true,
+      "no_decorative_scenery": true,
+      "source_caveat_detached": true,
+      "no_simulated_document_strokes": true,
+      "no_unsupported_chart_or_score_marks": true,
+      "no_avatars_shields_gears_control_knobs": true,
+      "no_unsupported_memory_or_permission_flow": true,
+      "no_pseudotext_decorative_microstrokes": true,
+      "mechanism_canvas_percent": 76,
+      "mobile_inline_390px_review_planned": true,
+      "native_export_legibility_plan": {
+        "canvas_width": 1200,
+        "canvas_height": 630,
+        "mobile_fullsize_review_planned": true,
+        "thumbnail_readability_check_planned": true
+      },
+      "label_layout": [
+        {
+          "label": "Memory updates",
+          "region_id": "origin",
+          "region": "Memory updates on its associated mechanism",
+          "minimum_font_px": 36,
+          "bounding_box_px": {
+            "x": 78,
+            "y": 90,
+            "width": 425,
+            "height": 48
+          }
+        },
+        {
+          "label": "Compact state",
+          "region_id": "transition",
+          "region": "Compact state on its associated mechanism",
+          "minimum_font_px": 36,
+          "bounding_box_px": {
+            "x": 425,
+            "y": 300,
+            "width": 425,
+            "height": 48
+          }
+        },
+        {
+          "label": "Sparse lookback",
+          "region_id": "facet",
+          "region": "Sparse lookback on its associated mechanism",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 720,
+            "y": 85,
+            "width": 415,
+            "height": 48
+          }
+        },
+        {
+          "label": "Separate embeddings",
+          "region_id": "detail",
+          "region": "Separate embeddings on its associated mechanism",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 738,
+            "y": 468,
+            "width": 397,
+            "height": 48
+          }
+        }
+      ],
+      "source_caveat": "Applies to the described example",
+      "thumbnail_priority_labels": [
+        "Memory updates",
+        "Compact state"
+      ],
+      "explanatory_substage_labels": [
+        "Memory updates",
+        "Compact state"
+      ],
+      "causal_state_checks": [
+        {
+          "condition": "Three successive memory updates accumulate in compact state.",
+          "allowed_path": "Memory updates to Compact state",
+          "blocked_path": "No link to unrelated objects or untested outcomes",
+          "support_claim_id": "claim-one"
+        }
+      ],
+      "connector_origin_reviews": [
+        {
+          "from": "Memory updates",
+          "to": "Compact state",
+          "support_claim_id": "claim-one",
+          "origin_region": "origin mechanism",
+          "target_region": "transition mechanism",
+          "disallowed_paths_visually_blocked": true
+        }
+      ],
+      "editorial_style_plan": {
+        "format_family": "central-cutaway",
+        "dominant_grammar": "central-cutaway",
+        "medium_treatment": "engraved-section",
+        "perspective": "three-quarter section",
+        "information_hierarchy": "Three etched delta laminations feed one memory spine. A fourth perforated selection plate reaches back to two selected token blocks along thin traces. Beside the assembly a separate block of embedding weights is connected only by a typographic brace to the physical footprint. Distinguish retained weights from activated experts. No implied numeric scale.",
+        "palette_family": "ultramarine with amber",
+        "subject_specific_visual_thesis": "A repeating four-layer cross-section shows three memory updates and one selective lookback, with a separate embedding table beside the main weights.",
+        "difference_from_earlier_story_images": "This story uses three-quarter section and Three etched delta laminations feed one memory spine. A fourth perforated selection plate reaches back to two selected token blocks along thin traces. Beside the assembly a separate block of embedding weights is connected only by a typographic brace to the physical footprint. Distinguish retained weights from activated experts. No implied numeric scale.",
+        "first_pass_risk_mitigation": "Keep all glyphs on clean white space and review actual object directions and spacing against the full source before accepting the final mobile rendering."
+      },
+      "structural_layout_plan": {
+        "layout_family": "central-cutaway",
+        "silhouette": ".../DDD/.S.",
+        "visual_treatment_family": "engraved-section",
+        "label_architecture": "leader-callouts"
+      },
+      "composition_geometry": {
+        "schema_version": "image-composition-geometry-v1",
+        "regions": [
+          {
+            "id": "origin",
+            "description": "Memory updates on its associated mechanism",
+            "bounding_box_px": {
+              "x": 68,
+              "y": 78,
+              "width": 443,
+              "height": 122
+            }
+          },
+          {
+            "id": "transition",
+            "description": "Compact state on its associated mechanism",
+            "bounding_box_px": {
+              "x": 415,
+              "y": 288,
+              "width": 443,
+              "height": 122
+            }
+          },
+          {
+            "id": "facet",
+            "description": "Sparse lookback on its associated mechanism",
+            "bounding_box_px": {
+              "x": 710,
+              "y": 73,
+              "width": 433,
+              "height": 122
+            }
+          },
+          {
+            "id": "detail",
+            "description": "Separate embeddings on its associated mechanism",
+            "bounding_box_px": {
+              "x": 728,
+              "y": 456,
+              "width": 415,
+              "height": 122
+            }
+          }
+        ],
+        "connector_anchors": [
+          {
+            "from": "Memory updates",
+            "to": "Compact state",
+            "support_claim_id": "claim-one",
+            "from_region_id": "origin",
+            "to_region_id": "transition",
+            "origin_px": {
+              "x": 143,
+              "y": 168
+            },
+            "target_px": {
+              "x": 495,
+              "y": 358
+            }
+          }
+        ],
+        "prompt_geometry_review": {
+          "result": "PASS",
+          "reviewer": "December 5 image editor",
+          "regions_match_composition": true,
+          "labels_match_regions": true,
+          "connectors_match_source": true,
+          "geometry_sha256": "5bdb79aeb04f83adaa9de20a2b9f639228db98f13b4e9352d51ea7e2c49a7ed3"
+        }
+      }
+    },
+    "native_generation_prompt": "Create one premium editorial illustration in wide landscape 1200x630 ratio. Brilliant pure white background, 7% white margins on all sides. Three etched delta laminations feed one memory spine. A fourth perforated selection plate reaches back to two selected token blocks along thin traces. Beside the assembly a separate block of embedding weights is connected only by a typographic brace to the physical footprint. Distinguish retained weights from activated experts. No implied numeric scale. Palette: ultramarine with amber. three-quarter section. Exact only lettering: Memory updates / Compact state / Sparse lookback / Separate embeddings. Use large clean dark lettering legible at 320px. No title, people, logos, panels, simulated writing or other text. The following normalized geometry guides the layout only; never draw the geometry instructions or the boxes.\n[FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"origin\",\"description\":\"Memory updates on its associated mechanism\",\"bounding_box_px\":{\"x\":68,\"y\":78,\"width\":443,\"height\":122}},{\"id\":\"transition\",\"description\":\"Compact state on its associated mechanism\",\"bounding_box_px\":{\"x\":415,\"y\":288,\"width\":443,\"height\":122}},{\"id\":\"facet\",\"description\":\"Sparse lookback on its associated mechanism\",\"bounding_box_px\":{\"x\":710,\"y\":73,\"width\":433,\"height\":122}},{\"id\":\"detail\",\"description\":\"Separate embeddings on its associated mechanism\",\"bounding_box_px\":{\"x\":728,\"y\":456,\"width\":415,\"height\":122}}],\"labels\":[{\"label\":\"Memory updates\",\"region_id\":\"origin\",\"region\":\"Memory updates on its associated mechanism\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":78,\"y\":90,\"width\":425,\"height\":48}},{\"label\":\"Compact state\",\"region_id\":\"transition\",\"region\":\"Compact state on its associated mechanism\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":425,\"y\":300,\"width\":425,\"height\":48}},{\"label\":\"Sparse lookback\",\"region_id\":\"facet\",\"region\":\"Sparse lookback on its associated mechanism\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":720,\"y\":85,\"width\":415,\"height\":48}},{\"label\":\"Separate embeddings\",\"region_id\":\"detail\",\"region\":\"Separate embeddings on its associated mechanism\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":738,\"y\":468,\"width\":397,\"height\":48}}],\"connector_anchors\":[{\"from\":\"Memory updates\",\"to\":\"Compact state\",\"support_claim_id\":\"claim-one\",\"from_region_id\":\"origin\",\"to_region_id\":\"transition\",\"origin_px\":{\"x\":143,\"y\":168},\"target_px\":{\"x\":495,\"y\":358}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
+  },
+  {
+    "schema_version": "external-image-firstpass-freeze-v1",
+    "edition_date": "2026-12-05",
+    "story_id": "dec05-t2-model-pacing",
+    "source_url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+    "visual_thesis": "Three nearly aligned loss markers branch into separate capability scores; a marked ceiling identifies the limitation of the aggregate benchmark.",
+    "mechanism_metaphor": "Scientific letterpress feature: three hairline loss traces nearly coincide on the left. Sweep a horizontal open comparison brace across the page to three large unboxed scores on the right. Align the three model version names exactly below their respective scores. Treat scores as a sequence of separate values, no measured axes or scale.",
+    "story_anchors": [
+      "A comparison at near-identical loss yields three different index scores.",
+      "The three published scores correspond in order to Sonnet 3.5, 3.6, and 3.7."
+    ],
+    "required_labels": [
+      "Similar training loss",
+      "Different index scores",
+      "130   133   140",
+      "Sonnet 3.5   3.6   3.7"
+    ],
+    "source_claim_map": [
+      {
+        "id": "claim-one",
+        "proposition": "A comparison at near-identical loss yields three different index scores.",
+        "supporting_source_excerpt": "Anthropic reports that three successive Claude Sonnet models had nearly identical pretraining losses but scored 130, 133 and 140 on its internal aggregate capability index. The author argues that reinforcement learning can change what a model does without producing much movement in loss. The alternative index also depends on benchmark choice and can saturate.",
+        "excerpt_context": "Compiler’s source-bound paraphrase.",
+        "source_url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+        "evidence_kind": "primary_source_fact"
+      },
+      {
+        "id": "claim-two",
+        "proposition": "The three published scores correspond in order to Sonnet 3.5, 3.6, and 3.7.",
+        "supporting_source_excerpt": "Measuring model capabilities for pacing the frontier",
+        "excerpt_context": "Publisher title; substantive support appears in the complete source linked here.",
+        "source_url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+        "evidence_kind": "primary_source_fact"
+      }
+    ],
+    "allowed_causal_edges": [
+      {
+        "from": "Similar training loss",
+        "to": "Different index scores",
+        "support_claim_id": "claim-one",
+        "direction": "conditional",
+        "relation_supported_by_semantic_review": true
+      }
+    ],
+    "excluded_claims": [
+      "Index depends on test selection",
+      "No unlisted explanatory text or decorative markings."
+    ],
+    "composition_signature": {
+      "grammar": "side-by-side",
+      "metaphor": "Scientific letterpress feature: three hairline loss traces nearly coincide on the left. Sweep a horizontal open comparison brace across the page to three large unboxed scores on the right. Align the three model version names exactly below their respective scores. Treat scores as a sequence of separate values, no measured axes or scale.",
+      "layout": "Scientific letterpress feature: three hairline loss traces nearly coincide on the left. Sweep a horizontal open comparison brace across the page to three large unboxed scores on the right. Align the three model version names exactly below their respective scores. Treat scores as a sequence of separate values, no measured axes or scale.",
+      "palette": "charcoal, vermilion and cobalt",
+      "hierarchy": "Three nearly aligned loss markers branch into separate capability scores; a marked ceiling identifies the limitation of the aggregate benchmark.",
+      "perspective": "front-facing letterpress",
+      "annotation": "typographic-hierarchy"
+    },
+    "quality_review_plan": {
+      "explanatory_components": 12,
+      "major_regions": 4,
+      "dominant_internal_substages": 2,
+      "secondary_supported_links": 2
+    },
+    "editorial_semantic_review": {
+      "result": "PASS",
+      "method": "semantic_primary_source_review",
+      "reviewer": "December 5 image editor",
+      "source_url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "labels_verified": true,
+      "causal_edges_verified": true,
+      "unsupported_claims_excluded": true,
+      "approved_before_generation": true
+    },
+    "pre_generation_checks": {
+      "safe_margin_px": 40,
+      "no_simulated_writing": true,
+      "no_false_success_symbols": true,
+      "no_decorative_scenery": true,
+      "source_caveat_detached": true,
+      "no_simulated_document_strokes": true,
+      "no_unsupported_chart_or_score_marks": true,
+      "no_avatars_shields_gears_control_knobs": true,
+      "no_unsupported_memory_or_permission_flow": true,
+      "no_pseudotext_decorative_microstrokes": true,
+      "mechanism_canvas_percent": 76,
+      "mobile_inline_390px_review_planned": true,
+      "native_export_legibility_plan": {
+        "canvas_width": 1200,
+        "canvas_height": 630,
+        "mobile_fullsize_review_planned": true,
+        "thumbnail_readability_check_planned": true
+      },
+      "label_layout": [
+        {
+          "label": "Similar training loss",
+          "region_id": "origin",
+          "region": "Similar training loss on its associated mechanism",
+          "minimum_font_px": 36,
+          "bounding_box_px": {
+            "x": 90,
+            "y": 90,
+            "width": 425,
+            "height": 48
+          }
+        },
+        {
+          "label": "Different index scores",
+          "region_id": "transition",
+          "region": "Different index scores on its associated mechanism",
+          "minimum_font_px": 36,
+          "bounding_box_px": {
+            "x": 675,
+            "y": 90,
+            "width": 425,
+            "height": 48
+          }
+        },
+        {
+          "label": "130   133   140",
+          "region_id": "facet",
+          "region": "130   133   140 on its associated mechanism",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 660,
+            "y": 270,
+            "width": 425,
+            "height": 48
+          }
+        },
+        {
+          "label": "Sonnet 3.5   3.6   3.7",
+          "region_id": "detail",
+          "region": "Sonnet 3.5   3.6   3.7 on its associated mechanism",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 645,
+            "y": 395,
+            "width": 425,
+            "height": 48
+          }
+        }
+      ],
+      "source_caveat": "Index depends on test selection",
+      "thumbnail_priority_labels": [
+        "Similar training loss",
+        "Different index scores"
+      ],
+      "explanatory_substage_labels": [
+        "Similar training loss",
+        "Different index scores"
+      ],
+      "causal_state_checks": [
+        {
+          "condition": "A comparison at near-identical loss yields three different index scores.",
+          "allowed_path": "Similar training loss to Different index scores",
+          "blocked_path": "No link to unrelated objects or untested outcomes",
+          "support_claim_id": "claim-one"
+        }
+      ],
+      "connector_origin_reviews": [
+        {
+          "from": "Similar training loss",
+          "to": "Different index scores",
+          "support_claim_id": "claim-one",
+          "origin_region": "origin mechanism",
+          "target_region": "transition mechanism",
+          "disallowed_paths_visually_blocked": true
+        }
+      ],
+      "editorial_style_plan": {
+        "format_family": "side-by-side",
+        "dominant_grammar": "side-by-side",
+        "medium_treatment": "editorial-type",
+        "perspective": "front-facing letterpress",
+        "information_hierarchy": "Scientific letterpress feature: three hairline loss traces nearly coincide on the left. Sweep a horizontal open comparison brace across the page to three large unboxed scores on the right. Align the three model version names exactly below their respective scores. Treat scores as a sequence of separate values, no measured axes or scale.",
+        "palette_family": "charcoal, vermilion and cobalt",
+        "subject_specific_visual_thesis": "Three nearly aligned loss markers branch into separate capability scores; a marked ceiling identifies the limitation of the aggregate benchmark.",
+        "difference_from_earlier_story_images": "This story uses front-facing letterpress and Scientific letterpress feature: three hairline loss traces nearly coincide on the left. Sweep a horizontal open comparison brace across the page to three large unboxed scores on the right. Align the three model version names exactly below their respective scores. Treat scores as a sequence of separate values, no measured axes or scale.",
+        "first_pass_risk_mitigation": "Keep all glyphs on clean white space and review actual object directions and spacing against the full source before accepting the final mobile rendering."
+      },
+      "structural_layout_plan": {
+        "layout_family": "side-by-side",
+        "silhouette": "S.D/SSD/..S",
+        "visual_treatment_family": "editorial-type",
+        "label_architecture": "typographic-hierarchy"
+      },
+      "composition_geometry": {
+        "schema_version": "image-composition-geometry-v1",
+        "regions": [
+          {
+            "id": "origin",
+            "description": "Similar training loss on its associated mechanism",
+            "bounding_box_px": {
+              "x": 80,
+              "y": 78,
+              "width": 443,
+              "height": 122
+            }
+          },
+          {
+            "id": "transition",
+            "description": "Different index scores on its associated mechanism",
+            "bounding_box_px": {
+              "x": 665,
+              "y": 78,
+              "width": 443,
+              "height": 122
+            }
+          },
+          {
+            "id": "facet",
+            "description": "130   133   140 on its associated mechanism",
+            "bounding_box_px": {
+              "x": 650,
+              "y": 258,
+              "width": 443,
+              "height": 122
+            }
+          },
+          {
+            "id": "detail",
+            "description": "Sonnet 3.5   3.6   3.7 on its associated mechanism",
+            "bounding_box_px": {
+              "x": 635,
+              "y": 383,
+              "width": 443,
+              "height": 122
+            }
+          }
+        ],
+        "connector_anchors": [
+          {
+            "from": "Similar training loss",
+            "to": "Different index scores",
+            "support_claim_id": "claim-one",
+            "from_region_id": "origin",
+            "to_region_id": "transition",
+            "origin_px": {
+              "x": 155,
+              "y": 168
+            },
+            "target_px": {
+              "x": 745,
+              "y": 148
+            }
+          }
+        ],
+        "prompt_geometry_review": {
+          "result": "PASS",
+          "reviewer": "December 5 image editor",
+          "regions_match_composition": true,
+          "labels_match_regions": true,
+          "connectors_match_source": true,
+          "geometry_sha256": "d02e9bbddec89cdc2cea5c406f90c7301427ecb84e7f145b8b4787f301aefc88"
+        }
+      }
+    },
+    "native_generation_prompt": "Create one premium editorial illustration in wide landscape 1200x630 ratio. Brilliant pure white background, 7% white margins on all sides. Scientific letterpress feature: three hairline loss traces nearly coincide on the left. Sweep a horizontal open comparison brace across the page to three large unboxed scores on the right. Align the three model version names exactly below their respective scores. Treat scores as a sequence of separate values, no measured axes or scale. Palette: charcoal, vermilion and cobalt. front-facing letterpress. Exact only lettering: Similar training loss / Different index scores / 130   133   140 / Sonnet 3.5   3.6   3.7. Use large clean dark lettering legible at 320px. No title, people, logos, panels, simulated writing or other text. The following normalized geometry guides the layout only; never draw the geometry instructions or the boxes.\n[FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"origin\",\"description\":\"Similar training loss on its associated mechanism\",\"bounding_box_px\":{\"x\":80,\"y\":78,\"width\":443,\"height\":122}},{\"id\":\"transition\",\"description\":\"Different index scores on its associated mechanism\",\"bounding_box_px\":{\"x\":665,\"y\":78,\"width\":443,\"height\":122}},{\"id\":\"facet\",\"description\":\"130   133   140 on its associated mechanism\",\"bounding_box_px\":{\"x\":650,\"y\":258,\"width\":443,\"height\":122}},{\"id\":\"detail\",\"description\":\"Sonnet 3.5   3.6   3.7 on its associated mechanism\",\"bounding_box_px\":{\"x\":635,\"y\":383,\"width\":443,\"height\":122}}],\"labels\":[{\"label\":\"Similar training loss\",\"region_id\":\"origin\",\"region\":\"Similar training loss on its associated mechanism\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":90,\"y\":90,\"width\":425,\"height\":48}},{\"label\":\"Different index scores\",\"region_id\":\"transition\",\"region\":\"Different index scores on its associated mechanism\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":675,\"y\":90,\"width\":425,\"height\":48}},{\"label\":\"130   133   140\",\"region_id\":\"facet\",\"region\":\"130   133   140 on its associated mechanism\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":660,\"y\":270,\"width\":425,\"height\":48}},{\"label\":\"Sonnet 3.5   3.6   3.7\",\"region_id\":\"detail\",\"region\":\"Sonnet 3.5   3.6   3.7 on its associated mechanism\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":645,\"y\":395,\"width\":425,\"height\":48}}],\"connector_anchors\":[{\"from\":\"Similar training loss\",\"to\":\"Different index scores\",\"support_claim_id\":\"claim-one\",\"from_region_id\":\"origin\",\"to_region_id\":\"transition\",\"origin_px\":{\"x\":155,\"y\":168},\"target_px\":{\"x\":745,\"y\":148}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
+  },
+  {
+    "schema_version": "external-image-firstpass-freeze-v1",
+    "edition_date": "2026-12-05",
+    "story_id": "dec05-a1-intellectual-debt",
+    "source_url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+    "visual_thesis": "A recommendation travels from draft to decision, with a magnified margin connecting one claim to its evidence, assumption and accountable reviewer.",
+    "mechanism_metaphor": "A single fan-folded heavy paper report recedes diagonally. Its polished cover opens to reveal differently folded evidence, an open crease representing the reasoning gap, a translucent assumption leaf, and a terminal fold on which the decision can be defended. Use folded geometry and paper-grain shadows and completely blank inner faces. This is the author’s conceptual argument.",
+    "story_anchors": [
+      "The author proposes checking reasoning and testing assumptions behind an assisted report.",
+      "The ability to defend a claim goes beyond its surface polish."
+    ],
+    "required_labels": [
+      "Polished report",
+      "Check the reasoning",
+      "Test assumptions",
+      "Defend the claim"
+    ],
+    "source_claim_map": [
+      {
+        "id": "claim-one",
+        "proposition": "The author proposes checking reasoning and testing assumptions behind an assisted report.",
+        "supporting_source_excerpt": "James O’Sullivan describes a problem with AI-assisted knowledge work. A polished report can circulate through an organization even when nobody can explain how its author reached the conclusion. His essay calls that gap intellectual debt and examines why routine opportunities to reason, revise and defend a decision matter. It presents an argument, not a measured workplace effect.",
+        "excerpt_context": "Compiler’s source-bound paraphrase.",
+        "source_url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+        "evidence_kind": "primary_source_fact"
+      },
+      {
+        "id": "claim-two",
+        "proposition": "The ability to defend a claim goes beyond its surface polish.",
+        "supporting_source_excerpt": "Intellectual Debt After Generative AI",
+        "excerpt_context": "Publisher title; substantive support appears in the complete source linked here.",
+        "source_url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+        "evidence_kind": "primary_source_fact"
+      }
+    ],
+    "allowed_causal_edges": [
+      {
+        "from": "Polished report",
+        "to": "Check the reasoning",
+        "support_claim_id": "claim-one",
+        "direction": "conditional",
+        "relation_supported_by_semantic_review": true
+      }
+    ],
+    "excluded_claims": [
+      "Essay argument",
+      "No unlisted explanatory text or decorative markings."
+    ],
+    "composition_signature": {
+      "grammar": "diagonal-depth",
+      "metaphor": "A single fan-folded heavy paper report recedes diagonally. Its polished cover opens to reveal differently folded evidence, an open crease representing the reasoning gap, a translucent assumption leaf, and a terminal fold on which the decision can be defended. Use folded geometry and paper-grain shadows and completely blank inner faces. This is the author’s conceptual argument.",
+      "layout": "A single fan-folded heavy paper report recedes diagonally. Its polished cover opens to reveal differently folded evidence, an open crease representing the reasoning gap, a translucent assumption leaf, and a terminal fold on which the decision can be defended. Use folded geometry and paper-grain shadows and completely blank inner faces. This is the author’s conceptual argument.",
+      "palette": "ochre, aubergine and deep navy",
+      "hierarchy": "A recommendation travels from draft to decision, with a magnified margin connecting one claim to its evidence, assumption and accountable reviewer.",
+      "perspective": "low oblique paper sculpture",
+      "annotation": "on-surface"
+    },
+    "quality_review_plan": {
+      "explanatory_components": 12,
+      "major_regions": 4,
+      "dominant_internal_substages": 2,
+      "secondary_supported_links": 2
+    },
+    "editorial_semantic_review": {
+      "result": "PASS",
+      "method": "semantic_primary_source_review",
+      "reviewer": "December 5 image editor",
+      "source_url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "labels_verified": true,
+      "causal_edges_verified": true,
+      "unsupported_claims_excluded": true,
+      "approved_before_generation": true
+    },
+    "pre_generation_checks": {
+      "safe_margin_px": 40,
+      "no_simulated_writing": true,
+      "no_false_success_symbols": true,
+      "no_decorative_scenery": true,
+      "source_caveat_detached": true,
+      "no_simulated_document_strokes": true,
+      "no_unsupported_chart_or_score_marks": true,
+      "no_avatars_shields_gears_control_knobs": true,
+      "no_unsupported_memory_or_permission_flow": true,
+      "no_pseudotext_decorative_microstrokes": true,
+      "mechanism_canvas_percent": 76,
+      "mobile_inline_390px_review_planned": true,
+      "native_export_legibility_plan": {
+        "canvas_width": 1200,
+        "canvas_height": 630,
+        "mobile_fullsize_review_planned": true,
+        "thumbnail_readability_check_planned": true
+      },
+      "label_layout": [
+        {
+          "label": "Polished report",
+          "region_id": "origin",
+          "region": "Polished report on its associated mechanism",
+          "minimum_font_px": 36,
+          "bounding_box_px": {
+            "x": 90,
+            "y": 80,
+            "width": 425,
+            "height": 48
+          }
+        },
+        {
+          "label": "Check the reasoning",
+          "region_id": "transition",
+          "region": "Check the reasoning on its associated mechanism",
+          "minimum_font_px": 36,
+          "bounding_box_px": {
+            "x": 365,
+            "y": 195,
+            "width": 425,
+            "height": 48
+          }
+        },
+        {
+          "label": "Test assumptions",
+          "region_id": "facet",
+          "region": "Test assumptions on its associated mechanism",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 570,
+            "y": 322,
+            "width": 425,
+            "height": 48
+          }
+        },
+        {
+          "label": "Defend the claim",
+          "region_id": "detail",
+          "region": "Defend the claim on its associated mechanism",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 724,
+            "y": 456,
+            "width": 411,
+            "height": 48
+          }
+        }
+      ],
+      "source_caveat": "Essay argument",
+      "thumbnail_priority_labels": [
+        "Polished report",
+        "Check the reasoning"
+      ],
+      "explanatory_substage_labels": [
+        "Polished report",
+        "Check the reasoning"
+      ],
+      "causal_state_checks": [
+        {
+          "condition": "The author proposes checking reasoning and testing assumptions behind an assisted report.",
+          "allowed_path": "Polished report to Check the reasoning",
+          "blocked_path": "No link to unrelated objects or untested outcomes",
+          "support_claim_id": "claim-one"
+        }
+      ],
+      "connector_origin_reviews": [
+        {
+          "from": "Polished report",
+          "to": "Check the reasoning",
+          "support_claim_id": "claim-one",
+          "origin_region": "origin mechanism",
+          "target_region": "transition mechanism",
+          "disallowed_paths_visually_blocked": true
+        }
+      ],
+      "editorial_style_plan": {
+        "format_family": "diagonal-depth",
+        "dominant_grammar": "diagonal-depth",
+        "medium_treatment": "relief-object",
+        "perspective": "low oblique paper sculpture",
+        "information_hierarchy": "A single fan-folded heavy paper report recedes diagonally. Its polished cover opens to reveal differently folded evidence, an open crease representing the reasoning gap, a translucent assumption leaf, and a terminal fold on which the decision can be defended. Use folded geometry and paper-grain shadows and completely blank inner faces. This is the author’s conceptual argument.",
+        "palette_family": "ochre, aubergine and deep navy",
+        "subject_specific_visual_thesis": "A recommendation travels from draft to decision, with a magnified margin connecting one claim to its evidence, assumption and accountable reviewer.",
+        "difference_from_earlier_story_images": "This story uses low oblique paper sculpture and A single fan-folded heavy paper report recedes diagonally. Its polished cover opens to reveal differently folded evidence, an open crease representing the reasoning gap, a translucent assumption leaf, and a terminal fold on which the decision can be defended. Use folded geometry and paper-grain shadows and completely blank inner faces. This is the author’s conceptual argument.",
+        "first_pass_risk_mitigation": "Keep all glyphs on clean white space and review actual object directions and spacing against the full source before accepting the final mobile rendering."
+      },
+      "structural_layout_plan": {
+        "layout_family": "diagonal-depth",
+        "silhouette": "D../.DD/..S",
+        "visual_treatment_family": "relief-object",
+        "label_architecture": "on-surface"
+      },
+      "composition_geometry": {
+        "schema_version": "image-composition-geometry-v1",
+        "regions": [
+          {
+            "id": "origin",
+            "description": "Polished report on its associated mechanism",
+            "bounding_box_px": {
+              "x": 80,
+              "y": 68,
+              "width": 443,
+              "height": 122
+            }
+          },
+          {
+            "id": "transition",
+            "description": "Check the reasoning on its associated mechanism",
+            "bounding_box_px": {
+              "x": 355,
+              "y": 183,
+              "width": 443,
+              "height": 122
+            }
+          },
+          {
+            "id": "facet",
+            "description": "Test assumptions on its associated mechanism",
+            "bounding_box_px": {
+              "x": 560,
+              "y": 310,
+              "width": 443,
+              "height": 122
+            }
+          },
+          {
+            "id": "detail",
+            "description": "Defend the claim on its associated mechanism",
+            "bounding_box_px": {
+              "x": 714,
+              "y": 444,
+              "width": 429,
+              "height": 122
+            }
+          }
+        ],
+        "connector_anchors": [
+          {
+            "from": "Polished report",
+            "to": "Check the reasoning",
+            "support_claim_id": "claim-one",
+            "from_region_id": "origin",
+            "to_region_id": "transition",
+            "origin_px": {
+              "x": 155,
+              "y": 158
+            },
+            "target_px": {
+              "x": 435,
+              "y": 253
+            }
+          }
+        ],
+        "prompt_geometry_review": {
+          "result": "PASS",
+          "reviewer": "December 5 image editor",
+          "regions_match_composition": true,
+          "labels_match_regions": true,
+          "connectors_match_source": true,
+          "geometry_sha256": "01b256d8c4aa68b0d848d1d7c9f6887ffd0d2fba15da95d3fecd57db7934db2f"
+        }
+      }
+    },
+    "native_generation_prompt": "Create one premium editorial illustration in wide landscape 1200x630 ratio. Brilliant pure white background, 7% white margins on all sides. A single fan-folded heavy paper report recedes diagonally. Its polished cover opens to reveal differently folded evidence, an open crease representing the reasoning gap, a translucent assumption leaf, and a terminal fold on which the decision can be defended. Use folded geometry and paper-grain shadows and completely blank inner faces. This is the author’s conceptual argument. Palette: ochre, aubergine and deep navy. low oblique paper sculpture. Exact only lettering: Polished report / Check the reasoning / Test assumptions / Defend the claim. Use large clean dark lettering legible at 320px. No title, people, logos, panels, simulated writing or other text. The following normalized geometry guides the layout only; never draw the geometry instructions or the boxes.\n[FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"origin\",\"description\":\"Polished report on its associated mechanism\",\"bounding_box_px\":{\"x\":80,\"y\":68,\"width\":443,\"height\":122}},{\"id\":\"transition\",\"description\":\"Check the reasoning on its associated mechanism\",\"bounding_box_px\":{\"x\":355,\"y\":183,\"width\":443,\"height\":122}},{\"id\":\"facet\",\"description\":\"Test assumptions on its associated mechanism\",\"bounding_box_px\":{\"x\":560,\"y\":310,\"width\":443,\"height\":122}},{\"id\":\"detail\",\"description\":\"Defend the claim on its associated mechanism\",\"bounding_box_px\":{\"x\":714,\"y\":444,\"width\":429,\"height\":122}}],\"labels\":[{\"label\":\"Polished report\",\"region_id\":\"origin\",\"region\":\"Polished report on its associated mechanism\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":90,\"y\":80,\"width\":425,\"height\":48}},{\"label\":\"Check the reasoning\",\"region_id\":\"transition\",\"region\":\"Check the reasoning on its associated mechanism\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":365,\"y\":195,\"width\":425,\"height\":48}},{\"label\":\"Test assumptions\",\"region_id\":\"facet\",\"region\":\"Test assumptions on its associated mechanism\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":570,\"y\":322,\"width\":425,\"height\":48}},{\"label\":\"Defend the claim\",\"region_id\":\"detail\",\"region\":\"Defend the claim on its associated mechanism\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":724,\"y\":456,\"width\":411,\"height\":48}}],\"connector_anchors\":[{\"from\":\"Polished report\",\"to\":\"Check the reasoning\",\"support_claim_id\":\"claim-one\",\"from_region_id\":\"origin\",\"to_region_id\":\"transition\",\"origin_px\":{\"x\":155,\"y\":158},\"target_px\":{\"x\":435,\"y\":253}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
+  },
+  {
+    "schema_version": "external-image-firstpass-freeze-v1",
+    "edition_date": "2026-12-05",
+    "story_id": "dec05-a2-project-coordinator",
+    "source_url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+    "visual_thesis": "One project brief opens into two working threads with a shared instruction sheet, a cloud memory connection and a distinct review point for each result.",
+    "mechanism_metaphor": "One large organic bifurcating ink path begins low on the left with a single launch request. A dark printed double line represents shared instructions continuing into both independent branches. End the upper bough at an open folded FAQ and the lower bough at one plain envelope. Short paired buds near the fork show the requests inheriting the same instructions. No figures, leaves for decoration, or pseudo text.",
+    "story_anchors": [
+      "A coordinator can split one project request across parallel threads.",
+      "The launch example delivers a support FAQ and announcement email in separate threads."
+    ],
+    "required_labels": [
+      "Coordinator",
+      "Parallel threads",
+      "Support FAQ",
+      "Announcement"
+    ],
+    "source_claim_map": [
+      {
+        "id": "claim-one",
+        "proposition": "A coordinator can split one project request across parallel threads.",
+        "supporting_source_excerpt": "Anthropic’s project beta gives eligible teams a coordinator that can split a request into parallel threads. Each thread starts from the project instructions, and cloud threads can also use project memory. The company says new projects are private to their creator and consume plan limits faster than a single chat. Organization settings affect availability.",
+        "excerpt_context": "Compiler’s source-bound paraphrase.",
+        "source_url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+        "evidence_kind": "primary_source_fact"
+      },
+      {
+        "id": "claim-two",
+        "proposition": "The launch example delivers a support FAQ and announcement email in separate threads.",
+        "supporting_source_excerpt": "Claude projects now in beta on Team and Enterprise plans",
+        "excerpt_context": "Publisher title; substantive support appears in the complete source linked here.",
+        "source_url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+        "evidence_kind": "primary_source_fact"
+      }
+    ],
+    "allowed_causal_edges": [
+      {
+        "from": "Coordinator",
+        "to": "Parallel threads",
+        "support_claim_id": "claim-one",
+        "direction": "conditional",
+        "relation_supported_by_semantic_review": true
+      }
+    ],
+    "excluded_claims": [
+      "Applies to the described example",
+      "No unlisted explanatory text or decorative markings."
+    ],
+    "composition_signature": {
+      "grammar": "branching-tree",
+      "metaphor": "One large organic bifurcating ink path begins low on the left with a single launch request. A dark printed double line represents shared instructions continuing into both independent branches. End the upper bough at an open folded FAQ and the lower bough at one plain envelope. Short paired buds near the fork show the requests inheriting the same instructions. No figures, leaves for decoration, or pseudo text.",
+      "layout": "One large organic bifurcating ink path begins low on the left with a single launch request. A dark printed double line represents shared instructions continuing into both independent branches. End the upper bough at an open folded FAQ and the lower bough at one plain envelope. Short paired buds near the fork show the requests inheriting the same instructions. No figures, leaves for decoration, or pseudo text.",
+      "palette": "deep green and copper",
+      "hierarchy": "One project brief opens into two working threads with a shared instruction sheet, a cloud memory connection and a distinct review point for each result.",
+      "perspective": "overhead branching ink study",
+      "annotation": "direct-type"
+    },
+    "quality_review_plan": {
+      "explanatory_components": 12,
+      "major_regions": 4,
+      "dominant_internal_substages": 2,
+      "secondary_supported_links": 2
+    },
+    "editorial_semantic_review": {
+      "result": "PASS",
+      "method": "semantic_primary_source_review",
+      "reviewer": "December 5 image editor",
+      "source_url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+      "labels_verified": true,
+      "causal_edges_verified": true,
+      "unsupported_claims_excluded": true,
+      "approved_before_generation": true
+    },
+    "pre_generation_checks": {
+      "safe_margin_px": 40,
+      "no_simulated_writing": true,
+      "no_false_success_symbols": true,
+      "no_decorative_scenery": true,
+      "source_caveat_detached": true,
+      "no_simulated_document_strokes": true,
+      "no_unsupported_chart_or_score_marks": true,
+      "no_avatars_shields_gears_control_knobs": true,
+      "no_unsupported_memory_or_permission_flow": true,
+      "no_pseudotext_decorative_microstrokes": true,
+      "mechanism_canvas_percent": 76,
+      "mobile_inline_390px_review_planned": true,
+      "native_export_legibility_plan": {
+        "canvas_width": 1200,
+        "canvas_height": 630,
+        "mobile_fullsize_review_planned": true,
+        "thumbnail_readability_check_planned": true
+      },
+      "label_layout": [
+        {
+          "label": "Coordinator",
+          "region_id": "origin",
+          "region": "Coordinator on its associated mechanism",
+          "minimum_font_px": 36,
+          "bounding_box_px": {
+            "x": 82,
+            "y": 320,
+            "width": 425,
+            "height": 48
+          }
+        },
+        {
+          "label": "Parallel threads",
+          "region_id": "transition",
+          "region": "Parallel threads on its associated mechanism",
+          "minimum_font_px": 36,
+          "bounding_box_px": {
+            "x": 385,
+            "y": 250,
+            "width": 425,
+            "height": 48
+          }
+        },
+        {
+          "label": "Support FAQ",
+          "region_id": "facet",
+          "region": "Support FAQ on its associated mechanism",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 751,
+            "y": 100,
+            "width": 384,
+            "height": 48
+          }
+        },
+        {
+          "label": "Announcement",
+          "region_id": "detail",
+          "region": "Announcement on its associated mechanism",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 738,
+            "y": 432,
+            "width": 397,
+            "height": 48
+          }
+        }
+      ],
+      "source_caveat": "Applies to the described example",
+      "thumbnail_priority_labels": [
+        "Coordinator",
+        "Parallel threads"
+      ],
+      "explanatory_substage_labels": [
+        "Coordinator",
+        "Parallel threads"
+      ],
+      "causal_state_checks": [
+        {
+          "condition": "A coordinator can split one project request across parallel threads.",
+          "allowed_path": "Coordinator to Parallel threads",
+          "blocked_path": "No link to unrelated objects or untested outcomes",
+          "support_claim_id": "claim-one"
+        }
+      ],
+      "connector_origin_reviews": [
+        {
+          "from": "Coordinator",
+          "to": "Parallel threads",
+          "support_claim_id": "claim-one",
+          "origin_region": "origin mechanism",
+          "target_region": "transition mechanism",
+          "disallowed_paths_visually_blocked": true
+        }
+      ],
+      "editorial_style_plan": {
+        "format_family": "branching-tree",
+        "dominant_grammar": "branching-tree",
+        "medium_treatment": "ink-map",
+        "perspective": "overhead branching ink study",
+        "information_hierarchy": "One large organic bifurcating ink path begins low on the left with a single launch request. A dark printed double line represents shared instructions continuing into both independent branches. End the upper bough at an open folded FAQ and the lower bough at one plain envelope. Short paired buds near the fork show the requests inheriting the same instructions. No figures, leaves for decoration, or pseudo text.",
+        "palette_family": "deep green and copper",
+        "subject_specific_visual_thesis": "One project brief opens into two working threads with a shared instruction sheet, a cloud memory connection and a distinct review point for each result.",
+        "difference_from_earlier_story_images": "This story uses overhead branching ink study and One large organic bifurcating ink path begins low on the left with a single launch request. A dark printed double line represents shared instructions continuing into both independent branches. End the upper bough at an open folded FAQ and the lower bough at one plain envelope. Short paired buds near the fork show the requests inheriting the same instructions. No figures, leaves for decoration, or pseudo text.",
+        "first_pass_risk_mitigation": "Keep all glyphs on clean white space and review actual object directions and spacing against the full source before accepting the final mobile rendering."
+      },
+      "structural_layout_plan": {
+        "layout_family": "branching-tree",
+        "silhouette": "..S/DD./..D",
+        "visual_treatment_family": "ink-map",
+        "label_architecture": "direct-type"
+      },
+      "composition_geometry": {
+        "schema_version": "image-composition-geometry-v1",
+        "regions": [
+          {
+            "id": "origin",
+            "description": "Coordinator on its associated mechanism",
+            "bounding_box_px": {
+              "x": 72,
+              "y": 308,
+              "width": 443,
+              "height": 122
+            }
+          },
+          {
+            "id": "transition",
+            "description": "Parallel threads on its associated mechanism",
+            "bounding_box_px": {
+              "x": 375,
+              "y": 238,
+              "width": 443,
+              "height": 122
+            }
+          },
+          {
+            "id": "facet",
+            "description": "Support FAQ on its associated mechanism",
+            "bounding_box_px": {
+              "x": 741,
+              "y": 88,
+              "width": 402,
+              "height": 122
+            }
+          },
+          {
+            "id": "detail",
+            "description": "Announcement on its associated mechanism",
+            "bounding_box_px": {
+              "x": 728,
+              "y": 420,
+              "width": 415,
+              "height": 122
+            }
+          }
+        ],
+        "connector_anchors": [
+          {
+            "from": "Coordinator",
+            "to": "Parallel threads",
+            "support_claim_id": "claim-one",
+            "from_region_id": "origin",
+            "to_region_id": "transition",
+            "origin_px": {
+              "x": 147,
+              "y": 398
+            },
+            "target_px": {
+              "x": 455,
+              "y": 308
+            }
+          }
+        ],
+        "prompt_geometry_review": {
+          "result": "PASS",
+          "reviewer": "December 5 image editor",
+          "regions_match_composition": true,
+          "labels_match_regions": true,
+          "connectors_match_source": true,
+          "geometry_sha256": "7e59b32637ade04ec9f85aff2311f675ead3872193f6fe6cbb6c14cbe5e51404"
+        }
+      }
+    },
+    "native_generation_prompt": "Create one premium editorial illustration in wide landscape 1200x630 ratio. Brilliant pure white background, 7% white margins on all sides. One large organic bifurcating ink path begins low on the left with a single launch request. A dark printed double line represents shared instructions continuing into both independent branches. End the upper bough at an open folded FAQ and the lower bough at one plain envelope. Short paired buds near the fork show the requests inheriting the same instructions. No figures, leaves for decoration, or pseudo text. Palette: deep green and copper. overhead branching ink study. Exact only lettering: Coordinator / Parallel threads / Support FAQ / Announcement. Use large clean dark lettering legible at 320px. No title, people, logos, panels, simulated writing or other text. The following normalized geometry guides the layout only; never draw the geometry instructions or the boxes.\n[FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"origin\",\"description\":\"Coordinator on its associated mechanism\",\"bounding_box_px\":{\"x\":72,\"y\":308,\"width\":443,\"height\":122}},{\"id\":\"transition\",\"description\":\"Parallel threads on its associated mechanism\",\"bounding_box_px\":{\"x\":375,\"y\":238,\"width\":443,\"height\":122}},{\"id\":\"facet\",\"description\":\"Support FAQ on its associated mechanism\",\"bounding_box_px\":{\"x\":741,\"y\":88,\"width\":402,\"height\":122}},{\"id\":\"detail\",\"description\":\"Announcement on its associated mechanism\",\"bounding_box_px\":{\"x\":728,\"y\":420,\"width\":415,\"height\":122}}],\"labels\":[{\"label\":\"Coordinator\",\"region_id\":\"origin\",\"region\":\"Coordinator on its associated mechanism\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":82,\"y\":320,\"width\":425,\"height\":48}},{\"label\":\"Parallel threads\",\"region_id\":\"transition\",\"region\":\"Parallel threads on its associated mechanism\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":385,\"y\":250,\"width\":425,\"height\":48}},{\"label\":\"Support FAQ\",\"region_id\":\"facet\",\"region\":\"Support FAQ on its associated mechanism\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":751,\"y\":100,\"width\":384,\"height\":48}},{\"label\":\"Announcement\",\"region_id\":\"detail\",\"region\":\"Announcement on its associated mechanism\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":738,\"y\":432,\"width\":397,\"height\":48}}],\"connector_anchors\":[{\"from\":\"Coordinator\",\"to\":\"Parallel threads\",\"support_claim_id\":\"claim-one\",\"from_region_id\":\"origin\",\"to_region_id\":\"transition\",\"origin_px\":{\"x\":147,\"y\":398},\"target_px\":{\"x\":455,\"y\":308}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
+  },
+  {
+    "schema_version": "external-image-firstpass-freeze-v1",
+    "edition_date": "2026-12-05",
+    "story_id": "dec05-e1-agent-identity",
+    "source_url": "https://aws.amazon.com/blogs/security/aws-iam-now-gives-each-ai-agent-and-workload-its-own-identity-preview/",
+    "visual_thesis": "Two named agents share one permission role while separate identity seals lead to distinguishable entries in an audit log.",
+    "mechanism_metaphor": "Use a security-print studio metaphor: the same broad role die is paired with two different plain geometric workload die cuts, incised triangle and split oval. Their impressions retain the same outline and distinct internal marks on the audit strip. One smaller verification die transfers to a short-lived credential slip at the upper right. Avoid official seals and heraldry. Use blank negative space and oversize clean type.",
+    "story_anchors": [
+      "The service checks workload facts before issuing short-lived credentials.",
+      "The audit record distinguishes individual workloads using the role."
+    ],
+    "required_labels": [
+      "Check workload",
+      "Issue credentials",
+      "Shared role",
+      "Distinct audit identities"
+    ],
+    "source_claim_map": [
+      {
+        "id": "claim-one",
+        "proposition": "The service checks workload facts before issuing short-lived credentials.",
+        "supporting_source_excerpt": "AWS describes a preview that gives each supported agent a verifiable identity even when several agents share an access role. The role specifies allowed actions. The identity records which agent made a request. AWS checks facts about the workload before issuing short-lived credentials. Its walkthrough covers supported AWS environments and access to external services.",
+        "excerpt_context": "Compiler’s source-bound paraphrase.",
+        "source_url": "https://aws.amazon.com/blogs/security/aws-iam-now-gives-each-ai-agent-and-workload-its-own-identity-preview/",
+        "evidence_kind": "primary_source_fact"
+      },
+      {
+        "id": "claim-two",
+        "proposition": "The audit record distinguishes individual workloads using the role.",
+        "supporting_source_excerpt": "AWS IAM now gives each AI agent and workload its own identity (preview)",
+        "excerpt_context": "Publisher title; substantive support appears in the complete source linked here.",
+        "source_url": "https://aws.amazon.com/blogs/security/aws-iam-now-gives-each-ai-agent-and-workload-its-own-identity-preview/",
+        "evidence_kind": "primary_source_fact"
+      }
+    ],
+    "allowed_causal_edges": [
+      {
+        "from": "Check workload",
+        "to": "Issue credentials",
+        "support_claim_id": "claim-one",
+        "direction": "conditional",
+        "relation_supported_by_semantic_review": true
+      }
+    ],
+    "excluded_claims": [
+      "Applies to the described example",
+      "No unlisted explanatory text or decorative markings."
+    ],
+    "composition_signature": {
+      "grammar": "continuous-scene",
+      "metaphor": "Use a security-print studio metaphor: the same broad role die is paired with two different plain geometric workload die cuts, incised triangle and split oval. Their impressions retain the same outline and distinct internal marks on the audit strip. One smaller verification die transfers to a short-lived credential slip at the upper right. Avoid official seals and heraldry. Use blank negative space and oversize clean type.",
+      "layout": "Use a security-print studio metaphor: the same broad role die is paired with two different plain geometric workload die cuts, incised triangle and split oval. Their impressions retain the same outline and distinct internal marks on the audit strip. One smaller verification die transfers to a short-lived credential slip at the upper right. Avoid official seals and heraldry. Use blank negative space and oversize clean type.",
+      "palette": "oxblood red and graphite",
+      "hierarchy": "Two named agents share one permission role while separate identity seals lead to distinguishable entries in an audit log.",
+      "perspective": "close-up impression from above",
+      "annotation": "leader-callouts"
+    },
+    "quality_review_plan": {
+      "explanatory_components": 12,
+      "major_regions": 4,
+      "dominant_internal_substages": 2,
+      "secondary_supported_links": 2
+    },
+    "editorial_semantic_review": {
+      "result": "PASS",
+      "method": "semantic_primary_source_review",
+      "reviewer": "December 5 image editor",
+      "source_url": "https://aws.amazon.com/blogs/security/aws-iam-now-gives-each-ai-agent-and-workload-its-own-identity-preview/",
+      "labels_verified": true,
+      "causal_edges_verified": true,
+      "unsupported_claims_excluded": true,
+      "approved_before_generation": true
+    },
+    "pre_generation_checks": {
+      "safe_margin_px": 40,
+      "no_simulated_writing": true,
+      "no_false_success_symbols": true,
+      "no_decorative_scenery": true,
+      "source_caveat_detached": true,
+      "no_simulated_document_strokes": true,
+      "no_unsupported_chart_or_score_marks": true,
+      "no_avatars_shields_gears_control_knobs": true,
+      "no_unsupported_memory_or_permission_flow": true,
+      "no_pseudotext_decorative_microstrokes": true,
+      "mechanism_canvas_percent": 76,
+      "mobile_inline_390px_review_planned": true,
+      "native_export_legibility_plan": {
+        "canvas_width": 1200,
+        "canvas_height": 630,
+        "mobile_fullsize_review_planned": true,
+        "thumbnail_readability_check_planned": true
+      },
+      "label_layout": [
+        {
+          "label": "Check workload",
+          "region_id": "origin",
+          "region": "Check workload on its associated mechanism",
+          "minimum_font_px": 36,
+          "bounding_box_px": {
+            "x": 75,
+            "y": 95,
+            "width": 425,
+            "height": 48
+          }
+        },
+        {
+          "label": "Issue credentials",
+          "region_id": "transition",
+          "region": "Issue credentials on its associated mechanism",
+          "minimum_font_px": 36,
+          "bounding_box_px": {
+            "x": 722,
+            "y": 95,
+            "width": 413,
+            "height": 48
+          }
+        },
+        {
+          "label": "Shared role",
+          "region_id": "facet",
+          "region": "Shared role on its associated mechanism",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 80,
+            "y": 430,
+            "width": 425,
+            "height": 48
+          }
+        },
+        {
+          "label": "Distinct audit identities",
+          "region_id": "detail",
+          "region": "Distinct audit identities on its associated mechanism",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 685,
+            "y": 445,
+            "width": 425,
+            "height": 48
+          }
+        }
+      ],
+      "source_caveat": "Applies to the described example",
+      "thumbnail_priority_labels": [
+        "Check workload",
+        "Issue credentials"
+      ],
+      "explanatory_substage_labels": [
+        "Check workload",
+        "Issue credentials"
+      ],
+      "causal_state_checks": [
+        {
+          "condition": "The service checks workload facts before issuing short-lived credentials.",
+          "allowed_path": "Check workload to Issue credentials",
+          "blocked_path": "No link to unrelated objects or untested outcomes",
+          "support_claim_id": "claim-one"
+        }
+      ],
+      "connector_origin_reviews": [
+        {
+          "from": "Check workload",
+          "to": "Issue credentials",
+          "support_claim_id": "claim-one",
+          "origin_region": "origin mechanism",
+          "target_region": "transition mechanism",
+          "disallowed_paths_visually_blocked": true
+        }
+      ],
+      "editorial_style_plan": {
+        "format_family": "continuous-scene",
+        "dominant_grammar": "continuous-scene",
+        "medium_treatment": "matte-print",
+        "perspective": "close-up impression from above",
+        "information_hierarchy": "Use a security-print studio metaphor: the same broad role die is paired with two different plain geometric workload die cuts, incised triangle and split oval. Their impressions retain the same outline and distinct internal marks on the audit strip. One smaller verification die transfers to a short-lived credential slip at the upper right. Avoid official seals and heraldry. Use blank negative space and oversize clean type.",
+        "palette_family": "oxblood red and graphite",
+        "subject_specific_visual_thesis": "Two named agents share one permission role while separate identity seals lead to distinguishable entries in an audit log.",
+        "difference_from_earlier_story_images": "This story uses close-up impression from above and Use a security-print studio metaphor: the same broad role die is paired with two different plain geometric workload die cuts, incised triangle and split oval. Their impressions retain the same outline and distinct internal marks on the audit strip. One smaller verification die transfers to a short-lived credential slip at the upper right. Avoid official seals and heraldry. Use blank negative space and oversize clean type.",
+        "first_pass_risk_mitigation": "Keep all glyphs on clean white space and review actual object directions and spacing against the full source before accepting the final mobile rendering."
+      },
+      "structural_layout_plan": {
+        "layout_family": "continuous-scene",
+        "silhouette": "S.S/DDD/SS.",
+        "visual_treatment_family": "matte-print",
+        "label_architecture": "leader-callouts"
+      },
+      "composition_geometry": {
+        "schema_version": "image-composition-geometry-v1",
+        "regions": [
+          {
+            "id": "origin",
+            "description": "Check workload on its associated mechanism",
+            "bounding_box_px": {
+              "x": 65,
+              "y": 83,
+              "width": 443,
+              "height": 122
+            }
+          },
+          {
+            "id": "transition",
+            "description": "Issue credentials on its associated mechanism",
+            "bounding_box_px": {
+              "x": 712,
+              "y": 83,
+              "width": 431,
+              "height": 122
+            }
+          },
+          {
+            "id": "facet",
+            "description": "Shared role on its associated mechanism",
+            "bounding_box_px": {
+              "x": 70,
+              "y": 418,
+              "width": 443,
+              "height": 122
+            }
+          },
+          {
+            "id": "detail",
+            "description": "Distinct audit identities on its associated mechanism",
+            "bounding_box_px": {
+              "x": 675,
+              "y": 433,
+              "width": 443,
+              "height": 122
+            }
+          }
+        ],
+        "connector_anchors": [
+          {
+            "from": "Check workload",
+            "to": "Issue credentials",
+            "support_claim_id": "claim-one",
+            "from_region_id": "origin",
+            "to_region_id": "transition",
+            "origin_px": {
+              "x": 140,
+              "y": 173
+            },
+            "target_px": {
+              "x": 792,
+              "y": 153
+            }
+          }
+        ],
+        "prompt_geometry_review": {
+          "result": "PASS",
+          "reviewer": "December 5 image editor",
+          "regions_match_composition": true,
+          "labels_match_regions": true,
+          "connectors_match_source": true,
+          "geometry_sha256": "8b1f542d3fc856bf18554c064d1526b02823f76e1be1f05dab33d5daf7d15b1d"
+        }
+      }
+    },
+    "native_generation_prompt": "Create one premium editorial illustration in wide landscape 1200x630 ratio. Brilliant pure white background, 7% white margins on all sides. Use a security-print studio metaphor: the same broad role die is paired with two different plain geometric workload die cuts, incised triangle and split oval. Their impressions retain the same outline and distinct internal marks on the audit strip. One smaller verification die transfers to a short-lived credential slip at the upper right. Avoid official seals and heraldry. Use blank negative space and oversize clean type. Palette: oxblood red and graphite. close-up impression from above. Exact only lettering: Check workload / Issue credentials / Shared role / Distinct audit identities. Use large clean dark lettering legible at 320px. No title, people, logos, panels, simulated writing or other text. The following normalized geometry guides the layout only; never draw the geometry instructions or the boxes.\n[FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"origin\",\"description\":\"Check workload on its associated mechanism\",\"bounding_box_px\":{\"x\":65,\"y\":83,\"width\":443,\"height\":122}},{\"id\":\"transition\",\"description\":\"Issue credentials on its associated mechanism\",\"bounding_box_px\":{\"x\":712,\"y\":83,\"width\":431,\"height\":122}},{\"id\":\"facet\",\"description\":\"Shared role on its associated mechanism\",\"bounding_box_px\":{\"x\":70,\"y\":418,\"width\":443,\"height\":122}},{\"id\":\"detail\",\"description\":\"Distinct audit identities on its associated mechanism\",\"bounding_box_px\":{\"x\":675,\"y\":433,\"width\":443,\"height\":122}}],\"labels\":[{\"label\":\"Check workload\",\"region_id\":\"origin\",\"region\":\"Check workload on its associated mechanism\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":75,\"y\":95,\"width\":425,\"height\":48}},{\"label\":\"Issue credentials\",\"region_id\":\"transition\",\"region\":\"Issue credentials on its associated mechanism\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":722,\"y\":95,\"width\":413,\"height\":48}},{\"label\":\"Shared role\",\"region_id\":\"facet\",\"region\":\"Shared role on its associated mechanism\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":80,\"y\":430,\"width\":425,\"height\":48}},{\"label\":\"Distinct audit identities\",\"region_id\":\"detail\",\"region\":\"Distinct audit identities on its associated mechanism\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":685,\"y\":445,\"width\":425,\"height\":48}}],\"connector_anchors\":[{\"from\":\"Check workload\",\"to\":\"Issue credentials\",\"support_claim_id\":\"claim-one\",\"from_region_id\":\"origin\",\"to_region_id\":\"transition\",\"origin_px\":{\"x\":140,\"y\":173},\"target_px\":{\"x\":792,\"y\":153}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
+  },
+  {
+    "schema_version": "external-image-firstpass-freeze-v1",
+    "edition_date": "2026-12-05",
+    "story_id": "dec05-e2-clock-skill",
+    "source_url": "https://www.antigravityskills.org/skill-advent/day-4",
+    "visual_thesis": "An enlarged quarter-past-seven clock contrasts a stationary hour hand with its correct quarter-step and connects the saved drawing to its angular tolerance check.",
+    "mechanism_metaphor": "One dominant faceless analog clock with exactly twelve silent index marks, precisely two hands, no seconds hand. Minute hand points horizontally right to 3 and hour hand points down and left exactly a quarter of the distance from 7 toward 8. Offset lens inset isolates the hour-hand angle and a narrow measured tolerance wedge. Use a single small baseline and a pair of angular boundaries; only exact allowed labels, no numerals on the clock dial.",
+    "story_anchors": [
+      "The checker measures each saved hand against its target angle.",
+      "At 7:15 the hour hand is between seven and eight."
+    ],
+    "required_labels": [
+      "Draw the clock",
+      "Measure each hand",
+      "7:15",
+      "3° tolerance"
+    ],
+    "source_claim_map": [
+      {
+        "id": "claim-one",
+        "proposition": "The checker measures each saved hand against its target angle.",
+        "supporting_source_excerpt": "A skill challenge asks an agent to draw six analog clocks and measures each hand against the requested time. At 7:15 the hour hand must move partway toward eight. The checker allows three degrees of error for each hand and uses different times in hidden trials. The public example exposes a mistake that a plausible drawing can conceal.",
+        "excerpt_context": "Compiler’s source-bound paraphrase.",
+        "source_url": "https://www.antigravityskills.org/skill-advent/day-4",
+        "evidence_kind": "primary_source_fact"
+      },
+      {
+        "id": "claim-two",
+        "proposition": "At 7:15 the hour hand is between seven and eight.",
+        "supporting_source_excerpt": "Six analog clocks, hands measured",
+        "excerpt_context": "Publisher title; substantive support appears in the complete source linked here.",
+        "source_url": "https://www.antigravityskills.org/skill-advent/day-4",
+        "evidence_kind": "primary_source_fact"
+      }
+    ],
+    "allowed_causal_edges": [
+      {
+        "from": "Draw the clock",
+        "to": "Measure each hand",
+        "support_claim_id": "claim-one",
+        "direction": "conditional",
+        "relation_supported_by_semantic_review": true
+      }
+    ],
+    "excluded_claims": [
+      "Applies to the described example",
+      "No unlisted explanatory text or decorative markings."
+    ],
+    "composition_signature": {
+      "grammar": "asymmetric-inset",
+      "metaphor": "One dominant faceless analog clock with exactly twelve silent index marks, precisely two hands, no seconds hand. Minute hand points horizontally right to 3 and hour hand points down and left exactly a quarter of the distance from 7 toward 8. Offset lens inset isolates the hour-hand angle and a narrow measured tolerance wedge. Use a single small baseline and a pair of angular boundaries; only exact allowed labels, no numerals on the clock dial.",
+      "layout": "One dominant faceless analog clock with exactly twelve silent index marks, precisely two hands, no seconds hand. Minute hand points horizontally right to 3 and hour hand points down and left exactly a quarter of the distance from 7 toward 8. Offset lens inset isolates the hour-hand angle and a narrow measured tolerance wedge. Use a single small baseline and a pair of angular boundaries; only exact allowed labels, no numerals on the clock dial.",
+      "palette": "Prussian blue and burnt orange",
+      "hierarchy": "An enlarged quarter-past-seven clock contrasts a stationary hour hand with its correct quarter-step and connects the saved drawing to its angular tolerance check.",
+      "perspective": "front elevation with precision inset",
+      "annotation": "typographic-hierarchy"
+    },
+    "quality_review_plan": {
+      "explanatory_components": 12,
+      "major_regions": 4,
+      "dominant_internal_substages": 2,
+      "secondary_supported_links": 2
+    },
+    "editorial_semantic_review": {
+      "result": "PASS",
+      "method": "semantic_primary_source_review",
+      "reviewer": "December 5 image editor",
+      "source_url": "https://www.antigravityskills.org/skill-advent/day-4",
+      "labels_verified": true,
+      "causal_edges_verified": true,
+      "unsupported_claims_excluded": true,
+      "approved_before_generation": true
+    },
+    "pre_generation_checks": {
+      "safe_margin_px": 40,
+      "no_simulated_writing": true,
+      "no_false_success_symbols": true,
+      "no_decorative_scenery": true,
+      "source_caveat_detached": true,
+      "no_simulated_document_strokes": true,
+      "no_unsupported_chart_or_score_marks": true,
+      "no_avatars_shields_gears_control_knobs": true,
+      "no_unsupported_memory_or_permission_flow": true,
+      "no_pseudotext_decorative_microstrokes": true,
+      "mechanism_canvas_percent": 76,
+      "mobile_inline_390px_review_planned": true,
+      "native_export_legibility_plan": {
+        "canvas_width": 1200,
+        "canvas_height": 630,
+        "mobile_fullsize_review_planned": true,
+        "thumbnail_readability_check_planned": true
+      },
+      "label_layout": [
+        {
+          "label": "Draw the clock",
+          "region_id": "origin",
+          "region": "Draw the clock on its associated mechanism",
+          "minimum_font_px": 36,
+          "bounding_box_px": {
+            "x": 85,
+            "y": 95,
+            "width": 425,
+            "height": 48
+          }
+        },
+        {
+          "label": "Measure each hand",
+          "region_id": "transition",
+          "region": "Measure each hand on its associated mechanism",
+          "minimum_font_px": 36,
+          "bounding_box_px": {
+            "x": 700,
+            "y": 110,
+            "width": 425,
+            "height": 48
+          }
+        },
+        {
+          "label": "7:15",
+          "region_id": "facet",
+          "region": "7:15 on its associated mechanism",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 150,
+            "y": 460,
+            "width": 425,
+            "height": 48
+          }
+        },
+        {
+          "label": "3° tolerance",
+          "region_id": "detail",
+          "region": "3° tolerance on its associated mechanism",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 725,
+            "y": 425,
+            "width": 410,
+            "height": 48
+          }
+        }
+      ],
+      "source_caveat": "Applies to the described example",
+      "thumbnail_priority_labels": [
+        "Draw the clock",
+        "Measure each hand"
+      ],
+      "explanatory_substage_labels": [
+        "Draw the clock",
+        "Measure each hand"
+      ],
+      "causal_state_checks": [
+        {
+          "condition": "The checker measures each saved hand against its target angle.",
+          "allowed_path": "Draw the clock to Measure each hand",
+          "blocked_path": "No link to unrelated objects or untested outcomes",
+          "support_claim_id": "claim-one"
+        }
+      ],
+      "connector_origin_reviews": [
+        {
+          "from": "Draw the clock",
+          "to": "Measure each hand",
+          "support_claim_id": "claim-one",
+          "origin_region": "origin mechanism",
+          "target_region": "transition mechanism",
+          "disallowed_paths_visually_blocked": true
+        }
+      ],
+      "editorial_style_plan": {
+        "format_family": "asymmetric-inset",
+        "dominant_grammar": "asymmetric-inset",
+        "medium_treatment": "line-diagram",
+        "perspective": "front elevation with precision inset",
+        "information_hierarchy": "One dominant faceless analog clock with exactly twelve silent index marks, precisely two hands, no seconds hand. Minute hand points horizontally right to 3 and hour hand points down and left exactly a quarter of the distance from 7 toward 8. Offset lens inset isolates the hour-hand angle and a narrow measured tolerance wedge. Use a single small baseline and a pair of angular boundaries; only exact allowed labels, no numerals on the clock dial.",
+        "palette_family": "Prussian blue and burnt orange",
+        "subject_specific_visual_thesis": "An enlarged quarter-past-seven clock contrasts a stationary hour hand with its correct quarter-step and connects the saved drawing to its angular tolerance check.",
+        "difference_from_earlier_story_images": "This story uses front elevation with precision inset and One dominant faceless analog clock with exactly twelve silent index marks, precisely two hands, no seconds hand. Minute hand points horizontally right to 3 and hour hand points down and left exactly a quarter of the distance from 7 toward 8. Offset lens inset isolates the hour-hand angle and a narrow measured tolerance wedge. Use a single small baseline and a pair of angular boundaries; only exact allowed labels, no numerals on the clock dial.",
+        "first_pass_risk_mitigation": "Keep all glyphs on clean white space and review actual object directions and spacing against the full source before accepting the final mobile rendering."
+      },
+      "structural_layout_plan": {
+        "layout_family": "asymmetric-inset",
+        "silhouette": "DD./DDS/..S",
+        "visual_treatment_family": "line-diagram",
+        "label_architecture": "typographic-hierarchy"
+      },
+      "composition_geometry": {
+        "schema_version": "image-composition-geometry-v1",
+        "regions": [
+          {
+            "id": "origin",
+            "description": "Draw the clock on its associated mechanism",
+            "bounding_box_px": {
+              "x": 75,
+              "y": 83,
+              "width": 443,
+              "height": 122
+            }
+          },
+          {
+            "id": "transition",
+            "description": "Measure each hand on its associated mechanism",
+            "bounding_box_px": {
+              "x": 690,
+              "y": 98,
+              "width": 443,
+              "height": 122
+            }
+          },
+          {
+            "id": "facet",
+            "description": "7:15 on its associated mechanism",
+            "bounding_box_px": {
+              "x": 140,
+              "y": 448,
+              "width": 443,
+              "height": 122
+            }
+          },
+          {
+            "id": "detail",
+            "description": "3° tolerance on its associated mechanism",
+            "bounding_box_px": {
+              "x": 715,
+              "y": 413,
+              "width": 428,
+              "height": 122
+            }
+          }
+        ],
+        "connector_anchors": [
+          {
+            "from": "Draw the clock",
+            "to": "Measure each hand",
+            "support_claim_id": "claim-one",
+            "from_region_id": "origin",
+            "to_region_id": "transition",
+            "origin_px": {
+              "x": 150,
+              "y": 173
+            },
+            "target_px": {
+              "x": 770,
+              "y": 168
+            }
+          }
+        ],
+        "prompt_geometry_review": {
+          "result": "PASS",
+          "reviewer": "December 5 image editor",
+          "regions_match_composition": true,
+          "labels_match_regions": true,
+          "connectors_match_source": true,
+          "geometry_sha256": "36616b6f38b8ba90681509e7eb9c3cfe298853f69ab20662f50d70a5bec0e4f7"
+        }
+      }
+    },
+    "native_generation_prompt": "Create one premium editorial illustration in wide landscape 1200x630 ratio. Brilliant pure white background, 7% white margins on all sides. One dominant faceless analog clock with exactly twelve silent index marks, precisely two hands, no seconds hand. Minute hand points horizontally right to 3 and hour hand points down and left exactly a quarter of the distance from 7 toward 8. Offset lens inset isolates the hour-hand angle and a narrow measured tolerance wedge. Use a single small baseline and a pair of angular boundaries; only exact allowed labels, no numerals on the clock dial. Palette: Prussian blue and burnt orange. front elevation with precision inset. Exact only lettering: Draw the clock / Measure each hand / 7:15 / 3° tolerance. Use large clean dark lettering legible at 320px. No title, people, logos, panels, simulated writing or other text. The following normalized geometry guides the layout only; never draw the geometry instructions or the boxes.\n[FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"origin\",\"description\":\"Draw the clock on its associated mechanism\",\"bounding_box_px\":{\"x\":75,\"y\":83,\"width\":443,\"height\":122}},{\"id\":\"transition\",\"description\":\"Measure each hand on its associated mechanism\",\"bounding_box_px\":{\"x\":690,\"y\":98,\"width\":443,\"height\":122}},{\"id\":\"facet\",\"description\":\"7:15 on its associated mechanism\",\"bounding_box_px\":{\"x\":140,\"y\":448,\"width\":443,\"height\":122}},{\"id\":\"detail\",\"description\":\"3° tolerance on its associated mechanism\",\"bounding_box_px\":{\"x\":715,\"y\":413,\"width\":428,\"height\":122}}],\"labels\":[{\"label\":\"Draw the clock\",\"region_id\":\"origin\",\"region\":\"Draw the clock on its associated mechanism\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":85,\"y\":95,\"width\":425,\"height\":48}},{\"label\":\"Measure each hand\",\"region_id\":\"transition\",\"region\":\"Measure each hand on its associated mechanism\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":700,\"y\":110,\"width\":425,\"height\":48}},{\"label\":\"7:15\",\"region_id\":\"facet\",\"region\":\"7:15 on its associated mechanism\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":150,\"y\":460,\"width\":425,\"height\":48}},{\"label\":\"3° tolerance\",\"region_id\":\"detail\",\"region\":\"3° tolerance on its associated mechanism\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":725,\"y\":425,\"width\":410,\"height\":48}}],\"connector_anchors\":[{\"from\":\"Draw the clock\",\"to\":\"Measure each hand\",\"support_claim_id\":\"claim-one\",\"from_region_id\":\"origin\",\"to_region_id\":\"transition\",\"origin_px\":{\"x\":150,\"y\":173},\"target_px\":{\"x\":770,\"y\":168}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
+  }
+]

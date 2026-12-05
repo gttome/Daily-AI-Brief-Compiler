@@ -1,0 +1,266 @@
+{
+  "schema_version": "external-image-firstpass-freeze-v1",
+  "edition_date": "2026-12-05",
+  "story_id": "dec05-t1-qwen-local",
+  "source_url": "https://huggingface.co/blog/qwen4",
+  "visual_thesis": "A repeating four-layer cross-section shows three memory updates and one selective lookback, with a separate embedding table beside the main weights.",
+  "mechanism_metaphor": "Three etched delta laminations feed one memory spine. A fourth perforated selection plate reaches back to two selected token blocks along thin traces. Beside the assembly a separate block of embedding weights is connected only by a typographic brace to the physical footprint. Distinguish retained weights from activated experts. No implied numeric scale.",
+  "story_anchors": [
+    "Three successive memory updates accumulate in compact state.",
+    "Three updates and one selective lookback form one repeating group."
+  ],
+  "required_labels": [
+    "Memory updates",
+    "Compact state",
+    "Sparse lookback",
+    "Separate embeddings"
+  ],
+  "source_claim_map": [
+    {
+      "id": "claim-one",
+      "proposition": "Three successive memory updates accumulate in compact state.",
+      "supporting_source_excerpt": "Hugging Face describes a Qwen4 model that activates about 3.8 billion main parameters per token. Its roughly 35 billion main parameters sit alongside a separate 20.5 billion parameter embedding table. Three layers update a compact memory before a fourth looks back at selected tokens. That distinction matters when estimating what local hardware must hold.",
+      "excerpt_context": "Compiler’s source-bound paraphrase.",
+      "source_url": "https://huggingface.co/blog/qwen4",
+      "evidence_kind": "primary_source_fact"
+    },
+    {
+      "id": "claim-two",
+      "proposition": "Three updates and one selective lookback form one repeating group.",
+      "supporting_source_excerpt": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "excerpt_context": "Publisher title; substantive support appears in the complete source linked here.",
+      "source_url": "https://huggingface.co/blog/qwen4",
+      "evidence_kind": "primary_source_fact"
+    }
+  ],
+  "allowed_causal_edges": [
+    {
+      "from": "Memory updates",
+      "to": "Compact state",
+      "support_claim_id": "claim-one",
+      "direction": "conditional",
+      "relation_supported_by_semantic_review": true
+    }
+  ],
+  "excluded_claims": [
+    "Applies to the described example",
+    "No unlisted explanatory text or decorative markings."
+  ],
+  "composition_signature": {
+    "grammar": "central-cutaway",
+    "metaphor": "Three etched delta laminations feed one memory spine. A fourth perforated selection plate reaches back to two selected token blocks along thin traces. Beside the assembly a separate block of embedding weights is connected only by a typographic brace to the physical footprint. Distinguish retained weights from activated experts. No implied numeric scale.",
+    "layout": "Three etched delta laminations feed one memory spine. A fourth perforated selection plate reaches back to two selected token blocks along thin traces. Beside the assembly a separate block of embedding weights is connected only by a typographic brace to the physical footprint. Distinguish retained weights from activated experts. No implied numeric scale.",
+    "palette": "ultramarine with amber",
+    "hierarchy": "A repeating four-layer cross-section shows three memory updates and one selective lookback, with a separate embedding table beside the main weights.",
+    "perspective": "three-quarter section",
+    "annotation": "leader-callouts"
+  },
+  "quality_review_plan": {
+    "explanatory_components": 12,
+    "major_regions": 4,
+    "dominant_internal_substages": 2,
+    "secondary_supported_links": 2
+  },
+  "editorial_semantic_review": {
+    "result": "PASS",
+    "method": "semantic_primary_source_review",
+    "reviewer": "December 5 image editor",
+    "source_url": "https://huggingface.co/blog/qwen4",
+    "labels_verified": true,
+    "causal_edges_verified": true,
+    "unsupported_claims_excluded": true,
+    "approved_before_generation": true
+  },
+  "pre_generation_checks": {
+    "safe_margin_px": 40,
+    "no_simulated_writing": true,
+    "no_false_success_symbols": true,
+    "no_decorative_scenery": true,
+    "source_caveat_detached": true,
+    "no_simulated_document_strokes": true,
+    "no_unsupported_chart_or_score_marks": true,
+    "no_avatars_shields_gears_control_knobs": true,
+    "no_unsupported_memory_or_permission_flow": true,
+    "no_pseudotext_decorative_microstrokes": true,
+    "mechanism_canvas_percent": 76,
+    "mobile_inline_390px_review_planned": true,
+    "native_export_legibility_plan": {
+      "canvas_width": 1200,
+      "canvas_height": 630,
+      "mobile_fullsize_review_planned": true,
+      "thumbnail_readability_check_planned": true
+    },
+    "label_layout": [
+      {
+        "label": "Memory updates",
+        "region_id": "origin",
+        "region": "Memory updates on its associated mechanism",
+        "minimum_font_px": 36,
+        "bounding_box_px": {
+          "x": 78,
+          "y": 90,
+          "width": 425,
+          "height": 48
+        }
+      },
+      {
+        "label": "Compact state",
+        "region_id": "transition",
+        "region": "Compact state on its associated mechanism",
+        "minimum_font_px": 36,
+        "bounding_box_px": {
+          "x": 425,
+          "y": 300,
+          "width": 425,
+          "height": 48
+        }
+      },
+      {
+        "label": "Sparse lookback",
+        "region_id": "facet",
+        "region": "Sparse lookback on its associated mechanism",
+        "minimum_font_px": 28,
+        "bounding_box_px": {
+          "x": 720,
+          "y": 85,
+          "width": 415,
+          "height": 48
+        }
+      },
+      {
+        "label": "Separate embeddings",
+        "region_id": "detail",
+        "region": "Separate embeddings on its associated mechanism",
+        "minimum_font_px": 28,
+        "bounding_box_px": {
+          "x": 738,
+          "y": 468,
+          "width": 397,
+          "height": 48
+        }
+      }
+    ],
+    "source_caveat": "Applies to the described example",
+    "thumbnail_priority_labels": [
+      "Memory updates",
+      "Compact state"
+    ],
+    "explanatory_substage_labels": [
+      "Memory updates",
+      "Compact state"
+    ],
+    "causal_state_checks": [
+      {
+        "condition": "Three successive memory updates accumulate in compact state.",
+        "allowed_path": "Memory updates to Compact state",
+        "blocked_path": "No link to unrelated objects or untested outcomes",
+        "support_claim_id": "claim-one"
+      }
+    ],
+    "connector_origin_reviews": [
+      {
+        "from": "Memory updates",
+        "to": "Compact state",
+        "support_claim_id": "claim-one",
+        "origin_region": "origin mechanism",
+        "target_region": "transition mechanism",
+        "disallowed_paths_visually_blocked": true
+      }
+    ],
+    "editorial_style_plan": {
+      "format_family": "central-cutaway",
+      "dominant_grammar": "central-cutaway",
+      "medium_treatment": "engraved-section",
+      "perspective": "three-quarter section",
+      "information_hierarchy": "Three etched delta laminations feed one memory spine. A fourth perforated selection plate reaches back to two selected token blocks along thin traces. Beside the assembly a separate block of embedding weights is connected only by a typographic brace to the physical footprint. Distinguish retained weights from activated experts. No implied numeric scale.",
+      "palette_family": "ultramarine with amber",
+      "subject_specific_visual_thesis": "A repeating four-layer cross-section shows three memory updates and one selective lookback, with a separate embedding table beside the main weights.",
+      "difference_from_earlier_story_images": "This story uses three-quarter section and Three etched delta laminations feed one memory spine. A fourth perforated selection plate reaches back to two selected token blocks along thin traces. Beside the assembly a separate block of embedding weights is connected only by a typographic brace to the physical footprint. Distinguish retained weights from activated experts. No implied numeric scale.",
+      "first_pass_risk_mitigation": "Keep all glyphs on clean white space and review actual object directions and spacing against the full source before accepting the final mobile rendering."
+    },
+    "structural_layout_plan": {
+      "layout_family": "central-cutaway",
+      "silhouette": ".../DDD/.S.",
+      "visual_treatment_family": "engraved-section",
+      "label_architecture": "leader-callouts"
+    },
+    "composition_geometry": {
+      "schema_version": "image-composition-geometry-v1",
+      "regions": [
+        {
+          "id": "origin",
+          "description": "Memory updates on its associated mechanism",
+          "bounding_box_px": {
+            "x": 68,
+            "y": 78,
+            "width": 443,
+            "height": 122
+          }
+        },
+        {
+          "id": "transition",
+          "description": "Compact state on its associated mechanism",
+          "bounding_box_px": {
+            "x": 415,
+            "y": 288,
+            "width": 443,
+            "height": 122
+          }
+        },
+        {
+          "id": "facet",
+          "description": "Sparse lookback on its associated mechanism",
+          "bounding_box_px": {
+            "x": 710,
+            "y": 73,
+            "width": 433,
+            "height": 122
+          }
+        },
+        {
+          "id": "detail",
+          "description": "Separate embeddings on its associated mechanism",
+          "bounding_box_px": {
+            "x": 728,
+            "y": 456,
+            "width": 415,
+            "height": 122
+          }
+        }
+      ],
+      "connector_anchors": [
+        {
+          "from": "Memory updates",
+          "to": "Compact state",
+          "support_claim_id": "claim-one",
+          "from_region_id": "origin",
+          "to_region_id": "transition",
+          "origin_px": {
+            "x": 143,
+            "y": 168
+          },
+          "target_px": {
+            "x": 495,
+            "y": 358
+          }
+        }
+      ],
+      "prompt_geometry_review": {
+        "result": "PASS",
+        "reviewer": "December 5 image editor",
+        "regions_match_composition": true,
+        "labels_match_regions": true,
+        "connectors_match_source": true,
+        "geometry_sha256": "5bdb79aeb04f83adaa9de20a2b9f639228db98f13b4e9352d51ea7e2c49a7ed3"
+      }
+    }
+  },
+  "native_generation_prompt": "Create one premium editorial illustration in wide landscape 1200x630 ratio. Brilliant pure white background, 7% white margins on all sides. Three etched delta laminations feed one memory spine. A fourth perforated selection plate reaches back to two selected token blocks along thin traces. Beside the assembly a separate block of embedding weights is connected only by a typographic brace to the physical footprint. Distinguish retained weights from activated experts. No implied numeric scale. Palette: ultramarine with amber. three-quarter section. Exact only lettering: Memory updates / Compact state / Sparse lookback / Separate embeddings. Use large clean dark lettering legible at 320px. No title, people, logos, panels, simulated writing or other text. The following normalized geometry guides the layout only; never draw the geometry instructions or the boxes.\n[FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"origin\",\"description\":\"Memory updates on its associated mechanism\",\"bounding_box_px\":{\"x\":68,\"y\":78,\"width\":443,\"height\":122}},{\"id\":\"transition\",\"description\":\"Compact state on its associated mechanism\",\"bounding_box_px\":{\"x\":415,\"y\":288,\"width\":443,\"height\":122}},{\"id\":\"facet\",\"description\":\"Sparse lookback on its associated mechanism\",\"bounding_box_px\":{\"x\":710,\"y\":73,\"width\":433,\"height\":122}},{\"id\":\"detail\",\"description\":\"Separate embeddings on its associated mechanism\",\"bounding_box_px\":{\"x\":728,\"y\":456,\"width\":415,\"height\":122}}],\"labels\":[{\"label\":\"Memory updates\",\"region_id\":\"origin\",\"region\":\"Memory updates on its associated mechanism\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":78,\"y\":90,\"width\":425,\"height\":48}},{\"label\":\"Compact state\",\"region_id\":\"transition\",\"region\":\"Compact state on its associated mechanism\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":425,\"y\":300,\"width\":425,\"height\":48}},{\"label\":\"Sparse lookback\",\"region_id\":\"facet\",\"region\":\"Sparse lookback on its associated mechanism\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":720,\"y\":85,\"width\":415,\"height\":48}},{\"label\":\"Separate embeddings\",\"region_id\":\"detail\",\"region\":\"Separate embeddings on its associated mechanism\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":738,\"y\":468,\"width\":397,\"height\":48}}],\"connector_anchors\":[{\"from\":\"Memory updates\",\"to\":\"Compact state\",\"support_claim_id\":\"claim-one\",\"from_region_id\":\"origin\",\"to_region_id\":\"transition\",\"origin_px\":{\"x\":143,\"y\":168},\"target_px\":{\"x\":495,\"y\":358}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]",
+  "actual_attempt": 1,
+  "actual_visible_labels": [
+    "Memory updates",
+    "Compact state",
+    "Sparse lookback",
+    "Separate embeddings"
+  ]
+}

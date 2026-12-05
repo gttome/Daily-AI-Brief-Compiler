@@ -1,0 +1,266 @@
+{
+  "schema_version": "external-image-firstpass-freeze-v1",
+  "edition_date": "2026-12-05",
+  "story_id": "dec05-e1-agent-identity",
+  "source_url": "https://aws.amazon.com/blogs/security/aws-iam-now-gives-each-ai-agent-and-workload-its-own-identity-preview/",
+  "visual_thesis": "Two named agents share one permission role while separate identity seals lead to distinguishable entries in an audit log.",
+  "mechanism_metaphor": "Use a security-print studio metaphor: the same broad role die is paired with two different plain geometric workload die cuts, incised triangle and split oval. Their impressions retain the same outline and distinct internal marks on the audit strip. One smaller verification die transfers to a short-lived credential slip at the upper right. Avoid official seals and heraldry. Use blank negative space and oversize clean type.",
+  "story_anchors": [
+    "The service checks workload facts before issuing short-lived credentials.",
+    "The audit record distinguishes individual workloads using the role."
+  ],
+  "required_labels": [
+    "Check workload",
+    "Issue credentials",
+    "Shared role",
+    "Distinct audit identities"
+  ],
+  "source_claim_map": [
+    {
+      "id": "claim-one",
+      "proposition": "The service checks workload facts before issuing short-lived credentials.",
+      "supporting_source_excerpt": "AWS describes a preview that gives each supported agent a verifiable identity even when several agents share an access role. The role specifies allowed actions. The identity records which agent made a request. AWS checks facts about the workload before issuing short-lived credentials. Its walkthrough covers supported AWS environments and access to external services.",
+      "excerpt_context": "Compiler’s source-bound paraphrase.",
+      "source_url": "https://aws.amazon.com/blogs/security/aws-iam-now-gives-each-ai-agent-and-workload-its-own-identity-preview/",
+      "evidence_kind": "primary_source_fact"
+    },
+    {
+      "id": "claim-two",
+      "proposition": "The audit record distinguishes individual workloads using the role.",
+      "supporting_source_excerpt": "AWS IAM now gives each AI agent and workload its own identity (preview)",
+      "excerpt_context": "Publisher title; substantive support appears in the complete source linked here.",
+      "source_url": "https://aws.amazon.com/blogs/security/aws-iam-now-gives-each-ai-agent-and-workload-its-own-identity-preview/",
+      "evidence_kind": "primary_source_fact"
+    }
+  ],
+  "allowed_causal_edges": [
+    {
+      "from": "Check workload",
+      "to": "Issue credentials",
+      "support_claim_id": "claim-one",
+      "direction": "conditional",
+      "relation_supported_by_semantic_review": true
+    }
+  ],
+  "excluded_claims": [
+    "Applies to the described example",
+    "No unlisted explanatory text or decorative markings."
+  ],
+  "composition_signature": {
+    "grammar": "continuous-scene",
+    "metaphor": "Use a security-print studio metaphor: the same broad role die is paired with two different plain geometric workload die cuts, incised triangle and split oval. Their impressions retain the same outline and distinct internal marks on the audit strip. One smaller verification die transfers to a short-lived credential slip at the upper right. Avoid official seals and heraldry. Use blank negative space and oversize clean type.",
+    "layout": "Use a security-print studio metaphor: the same broad role die is paired with two different plain geometric workload die cuts, incised triangle and split oval. Their impressions retain the same outline and distinct internal marks on the audit strip. One smaller verification die transfers to a short-lived credential slip at the upper right. Avoid official seals and heraldry. Use blank negative space and oversize clean type.",
+    "palette": "oxblood red and graphite",
+    "hierarchy": "Two named agents share one permission role while separate identity seals lead to distinguishable entries in an audit log.",
+    "perspective": "close-up impression from above",
+    "annotation": "leader-callouts"
+  },
+  "quality_review_plan": {
+    "explanatory_components": 12,
+    "major_regions": 4,
+    "dominant_internal_substages": 2,
+    "secondary_supported_links": 2
+  },
+  "editorial_semantic_review": {
+    "result": "PASS",
+    "method": "semantic_primary_source_review",
+    "reviewer": "December 5 image editor",
+    "source_url": "https://aws.amazon.com/blogs/security/aws-iam-now-gives-each-ai-agent-and-workload-its-own-identity-preview/",
+    "labels_verified": true,
+    "causal_edges_verified": true,
+    "unsupported_claims_excluded": true,
+    "approved_before_generation": true
+  },
+  "pre_generation_checks": {
+    "safe_margin_px": 40,
+    "no_simulated_writing": true,
+    "no_false_success_symbols": true,
+    "no_decorative_scenery": true,
+    "source_caveat_detached": true,
+    "no_simulated_document_strokes": true,
+    "no_unsupported_chart_or_score_marks": true,
+    "no_avatars_shields_gears_control_knobs": true,
+    "no_unsupported_memory_or_permission_flow": true,
+    "no_pseudotext_decorative_microstrokes": true,
+    "mechanism_canvas_percent": 76,
+    "mobile_inline_390px_review_planned": true,
+    "native_export_legibility_plan": {
+      "canvas_width": 1200,
+      "canvas_height": 630,
+      "mobile_fullsize_review_planned": true,
+      "thumbnail_readability_check_planned": true
+    },
+    "label_layout": [
+      {
+        "label": "Check workload",
+        "region_id": "origin",
+        "region": "Check workload on its associated mechanism",
+        "minimum_font_px": 36,
+        "bounding_box_px": {
+          "x": 75,
+          "y": 95,
+          "width": 425,
+          "height": 48
+        }
+      },
+      {
+        "label": "Issue credentials",
+        "region_id": "transition",
+        "region": "Issue credentials on its associated mechanism",
+        "minimum_font_px": 36,
+        "bounding_box_px": {
+          "x": 722,
+          "y": 95,
+          "width": 413,
+          "height": 48
+        }
+      },
+      {
+        "label": "Shared role",
+        "region_id": "facet",
+        "region": "Shared role on its associated mechanism",
+        "minimum_font_px": 28,
+        "bounding_box_px": {
+          "x": 80,
+          "y": 430,
+          "width": 425,
+          "height": 48
+        }
+      },
+      {
+        "label": "Distinct audit identities",
+        "region_id": "detail",
+        "region": "Distinct audit identities on its associated mechanism",
+        "minimum_font_px": 28,
+        "bounding_box_px": {
+          "x": 685,
+          "y": 445,
+          "width": 425,
+          "height": 48
+        }
+      }
+    ],
+    "source_caveat": "Applies to the described example",
+    "thumbnail_priority_labels": [
+      "Check workload",
+      "Issue credentials"
+    ],
+    "explanatory_substage_labels": [
+      "Check workload",
+      "Issue credentials"
+    ],
+    "causal_state_checks": [
+      {
+        "condition": "The service checks workload facts before issuing short-lived credentials.",
+        "allowed_path": "Check workload to Issue credentials",
+        "blocked_path": "No link to unrelated objects or untested outcomes",
+        "support_claim_id": "claim-one"
+      }
+    ],
+    "connector_origin_reviews": [
+      {
+        "from": "Check workload",
+        "to": "Issue credentials",
+        "support_claim_id": "claim-one",
+        "origin_region": "origin mechanism",
+        "target_region": "transition mechanism",
+        "disallowed_paths_visually_blocked": true
+      }
+    ],
+    "editorial_style_plan": {
+      "format_family": "continuous-scene",
+      "dominant_grammar": "continuous-scene",
+      "medium_treatment": "matte-print",
+      "perspective": "close-up impression from above",
+      "information_hierarchy": "Use a security-print studio metaphor: the same broad role die is paired with two different plain geometric workload die cuts, incised triangle and split oval. Their impressions retain the same outline and distinct internal marks on the audit strip. One smaller verification die transfers to a short-lived credential slip at the upper right. Avoid official seals and heraldry. Use blank negative space and oversize clean type.",
+      "palette_family": "oxblood red and graphite",
+      "subject_specific_visual_thesis": "Two named agents share one permission role while separate identity seals lead to distinguishable entries in an audit log.",
+      "difference_from_earlier_story_images": "This story uses close-up impression from above and Use a security-print studio metaphor: the same broad role die is paired with two different plain geometric workload die cuts, incised triangle and split oval. Their impressions retain the same outline and distinct internal marks on the audit strip. One smaller verification die transfers to a short-lived credential slip at the upper right. Avoid official seals and heraldry. Use blank negative space and oversize clean type.",
+      "first_pass_risk_mitigation": "Keep all glyphs on clean white space and review actual object directions and spacing against the full source before accepting the final mobile rendering."
+    },
+    "structural_layout_plan": {
+      "layout_family": "continuous-scene",
+      "silhouette": "S.S/DDD/SS.",
+      "visual_treatment_family": "matte-print",
+      "label_architecture": "leader-callouts"
+    },
+    "composition_geometry": {
+      "schema_version": "image-composition-geometry-v1",
+      "regions": [
+        {
+          "id": "origin",
+          "description": "Check workload on its associated mechanism",
+          "bounding_box_px": {
+            "x": 65,
+            "y": 83,
+            "width": 443,
+            "height": 122
+          }
+        },
+        {
+          "id": "transition",
+          "description": "Issue credentials on its associated mechanism",
+          "bounding_box_px": {
+            "x": 712,
+            "y": 83,
+            "width": 431,
+            "height": 122
+          }
+        },
+        {
+          "id": "facet",
+          "description": "Shared role on its associated mechanism",
+          "bounding_box_px": {
+            "x": 70,
+            "y": 418,
+            "width": 443,
+            "height": 122
+          }
+        },
+        {
+          "id": "detail",
+          "description": "Distinct audit identities on its associated mechanism",
+          "bounding_box_px": {
+            "x": 675,
+            "y": 433,
+            "width": 443,
+            "height": 122
+          }
+        }
+      ],
+      "connector_anchors": [
+        {
+          "from": "Check workload",
+          "to": "Issue credentials",
+          "support_claim_id": "claim-one",
+          "from_region_id": "origin",
+          "to_region_id": "transition",
+          "origin_px": {
+            "x": 140,
+            "y": 173
+          },
+          "target_px": {
+            "x": 792,
+            "y": 153
+          }
+        }
+      ],
+      "prompt_geometry_review": {
+        "result": "PASS",
+        "reviewer": "December 5 image editor",
+        "regions_match_composition": true,
+        "labels_match_regions": true,
+        "connectors_match_source": true,
+        "geometry_sha256": "8b1f542d3fc856bf18554c064d1526b02823f76e1be1f05dab33d5daf7d15b1d"
+      }
+    }
+  },
+  "native_generation_prompt": "Create one premium editorial illustration in wide landscape 1200x630 ratio. Brilliant pure white background, 7% white margins on all sides. Use a security-print studio metaphor: the same broad role die is paired with two different plain geometric workload die cuts, incised triangle and split oval. Their impressions retain the same outline and distinct internal marks on the audit strip. One smaller verification die transfers to a short-lived credential slip at the upper right. Avoid official seals and heraldry. Use blank negative space and oversize clean type. Palette: oxblood red and graphite. close-up impression from above. Exact only lettering: Check workload / Issue credentials / Shared role / Distinct audit identities. Use large clean dark lettering legible at 320px. No title, people, logos, panels, simulated writing or other text. The following normalized geometry guides the layout only; never draw the geometry instructions or the boxes.\n[FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"origin\",\"description\":\"Check workload on its associated mechanism\",\"bounding_box_px\":{\"x\":65,\"y\":83,\"width\":443,\"height\":122}},{\"id\":\"transition\",\"description\":\"Issue credentials on its associated mechanism\",\"bounding_box_px\":{\"x\":712,\"y\":83,\"width\":431,\"height\":122}},{\"id\":\"facet\",\"description\":\"Shared role on its associated mechanism\",\"bounding_box_px\":{\"x\":70,\"y\":418,\"width\":443,\"height\":122}},{\"id\":\"detail\",\"description\":\"Distinct audit identities on its associated mechanism\",\"bounding_box_px\":{\"x\":675,\"y\":433,\"width\":443,\"height\":122}}],\"labels\":[{\"label\":\"Check workload\",\"region_id\":\"origin\",\"region\":\"Check workload on its associated mechanism\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":75,\"y\":95,\"width\":425,\"height\":48}},{\"label\":\"Issue credentials\",\"region_id\":\"transition\",\"region\":\"Issue credentials on its associated mechanism\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":722,\"y\":95,\"width\":413,\"height\":48}},{\"label\":\"Shared role\",\"region_id\":\"facet\",\"region\":\"Shared role on its associated mechanism\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":80,\"y\":430,\"width\":425,\"height\":48}},{\"label\":\"Distinct audit identities\",\"region_id\":\"detail\",\"region\":\"Distinct audit identities on its associated mechanism\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":685,\"y\":445,\"width\":425,\"height\":48}}],\"connector_anchors\":[{\"from\":\"Check workload\",\"to\":\"Issue credentials\",\"support_claim_id\":\"claim-one\",\"from_region_id\":\"origin\",\"to_region_id\":\"transition\",\"origin_px\":{\"x\":140,\"y\":173},\"target_px\":{\"x\":792,\"y\":153}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]\nRevision: Instead of realistic metal stamps make a flat, hand-carved linocut in oxblood ink and graphite on white. No gradients or metal gloss. Draw the check-to-credential transition with an ink trace physically touching a workload impression and the credential imprint, well away from all letters. Retain both clearly different audit imprints.",
+  "actual_attempt": 2,
+  "actual_visible_labels": [
+    "Check workload",
+    "Issue credentials",
+    "Shared role",
+    "Distinct audit identities"
+  ]
+}
