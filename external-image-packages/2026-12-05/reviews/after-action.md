@@ -1,6 +1,6 @@
 # 2026-12-05 premium image after-action report
 
-**Status: SIX_STAGED_AWAITING_PROTECTED_RELEASE**. This is image-lane status, not unattended certification of the editorial producer.
+**Status: PUBLISHED_COMPLETE**. This is image-lane status, not unattended certification of the editorial producer.
 
 | Metric | Observed result |
 |---|---|
@@ -11,9 +11,9 @@
 | First accepted binary commit | 1e099babf95d288ddf2592be63a9f674c5a91e4e |
 | Executor observed run start | 2026-12-05T03:40:23.306Z (self-attested, not scheduler telemetry) |
 | First native generation clock | 2026-12-05T03:44:43.080461+00:00 (observed before tool call) |
-| Public release | PENDING_PROTECTED_RELEASE |
-| Public verified time | Not recorded |
-| Final saved-context review | SAVED_EXPORTS_PASS_LIVE_VIEWS_PENDING; 0 targets |
+| Public release | RELEASED_VERIFIED |
+| Public verified time | 2026-12-05T04:03:26.866966+00:00 |
+| Final saved-context review | PASS; 24 targets |
 | Weekly usage | UNKNOWN |
 
 ## First export and native effort
@@ -126,8 +126,14 @@ Job SHA-256: 481af0b4aec51f3321d77afa0da00e77de5870915d0a161481de902e135da8a1. O
 
 The actual generation start is 2026-12-05T03:44:43.080461+00:00; its provenance is executor_observed_before_first_native_call. No precise active native runtime is inferred.
 
-Visual review path: Not recorded. Real pixel inspection is required; neither workflow success nor screenshot counts imply visual PASS.
+Visual review path: external-image-packages/2026-12-05/reviews/live/semantic-pixel-review.json. Real pixel inspection is required; neither workflow success nor screenshot counts imply visual PASS.
 
 The owner authorized Work for December 5 only. Three images passed on the first native call. Four rejected candidates required corrections. All six final files were inspected at 1200 by 630 and 320 pixels wide.
+
+The single-edition Work exception was removed from the image task after its protected package merged.
+
+The Top 10 impact table records all ten topics and each selected story or media binding.
+
+For the next edition, check dark-fold label contrast early, use drawn impressions for identity graphics, and label intentional failures explicitly in angle-checking examples.
 
 Owner personal artwork acceptance is not inferred. Preserve all accepted PNG bytes, prior receipts and existing recurrence. Unknown usage never blocks publication.
