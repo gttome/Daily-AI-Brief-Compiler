@@ -674,9 +674,9 @@
       "quality_floor_unchanged": true
     },
     "image_review": {
-      "semantic_review_completed_at": null,
-      "review_record_commit_at": null,
-      "review_merge_at": null
+      "semantic_review_completed_at": "2026-12-05T04:03:26.866966+00:00",
+      "review_record_commit_at": "2026-12-05T04:03:48.000Z",
+      "review_merge_at": "2026-12-05T04:05:45.000Z"
     },
     "usage_percent": null,
     "usage_caveat": "No inferred usage or cost; use independently provided usage evidence only."
@@ -684,7 +684,7 @@
   "oct28_source_readiness": null,
   "cycle_date": "2026-12-04",
   "edition_date": "2026-12-05",
-  "result": "PARTIAL",
+  "result": "COMPLETE",
   "top10": {
     "schema_version": "daily-ai-topic-top10-aar-v1",
     "lane": "top10",
@@ -1028,7 +1028,7 @@
       "independence": "The joint corporate statement counts as one vendor family. Qwen’s two outside-channel observations are metadata coverage, not verified playback or independent benchmark replication.",
       "quality": "Attention, claim review, practical usefulness and promotion are separate. Complete author transcript is an early-review advantage, not an automatic popularity boost or selection approval."
     },
-    "source_commit": "b12a3e0650a19c42c7298f9d53ab3fbc626850bd",
+    "source_commit": "f714cab3ab54f718b990a70e171eb1e780ac52f9",
     "source_blob_sha": "41e154a7e1e7c712c97d66ce67187d3b63fb258b",
     "report_sha256": "19a00a4aed5a1144d686156f2543a748fd5536ea79a06353e359b8e1af0c51d3",
     "consumed_source_commit": "5c61d64151b47ec3a70471406f2f792c78df3ce8",
@@ -1341,7 +1341,7 @@
       },
       "previous_cycle": "2026-12-03",
       "previous_report_sha256": "a5c1d3e5e33831d2770bdaf8a0b2a58c10a68f4e2a9349a89b36e9d7caf973da",
-      "previous_aar_sha256": "829b58cf6e14247092e14d09d1236fe835a88aee11b0250dcf110166682a6138",
+      "previous_aar_sha256": "85b1ee2770afb6bec81986e3f7f2c8dd74e3b4c795263d833a064b2b69dd8782",
       "input_delta_from_previous": {
         "topic_count": 0,
         "validation_resource_count": null,
@@ -1601,10 +1601,13 @@
   "latest_publication_health": "READER_VERIFIED",
   "provenance_warnings": [],
   "image_aar_warning": null,
-  "worker_closeout_verified": false,
+  "worker_closeout_verified": true,
   "worker_checkpoint_consistency": {
-    "result": "MISMATCH",
-    "reason": "worker_not_closed_for_exact_job"
+    "result": "PASS",
+    "accepted_images": 6,
+    "actual_generations": 10,
+    "content_changed": false,
+    "first_party_scheduler_attested": false
   },
   "watchlist_title_collisions": 0,
   "postpublication_incidents_recorded": null,
@@ -1619,14 +1622,14 @@
   "postpublication_video_playback_status": "TWO_PUBLISHED_VIDEOS_PLAYBACK_PASS",
   "image_route_preflight_recorded": false,
   "ci_incomplete_staging_failures_audited": false,
-  "publication_and_visual_complete": false,
+  "publication_and_visual_complete": true,
   "compiler_verified": true,
   "images_released": true,
-  "visual_24_pass": false,
+  "visual_24_pass": true,
   "image_count": 6,
   "work_usage_percent": null,
   "work_usage_source": null,
-  "generation_start_observed_at": null,
+  "generation_start_observed_at": "2026-12-05T03:44:43.080Z",
   "scheduler_start_attested": false,
   "scientific_paper_coverage": {
     "status": "PRODUCER_REPORTED_BUNDLE_MATCH",
@@ -1662,7 +1665,7 @@
     },
     {
       "title": "Image review",
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-05/reviews/live/image-element24/semantic-reviews.json"
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-05/reviews/live/semantic-pixel-review.json"
     },
     {
       "title": "Original image AAR",
@@ -1682,11 +1685,11 @@
     },
     {
       "title": "Top 10 ranked topic report",
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/b12a3e0650a19c42c7298f9d53ab3fbc626850bd/signals/ai-topic-top10/2026-12-04.json"
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/f714cab3ab54f718b990a70e171eb1e780ac52f9/signals/ai-topic-top10/2026-12-04.json"
     },
     {
       "title": "Top 10 run after-action receipt",
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/b12a3e0650a19c42c7298f9d53ab3fbc626850bd/signals/ai-topic-top10/2026-12-04.aar.json"
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/f714cab3ab54f718b990a70e171eb1e780ac52f9/signals/ai-topic-top10/2026-12-04.aar.json"
     },
     {
       "title": "Compiler Top 10 input snapshot",
@@ -1899,153 +1902,153 @@
     "expected_targets": 24,
     "live_hashes_verified": 6,
     "unavailable_target_id_count": 0,
-    "pass_count": 0,
+    "pass_count": 24,
     "issue_count": 0,
-    "gap_count": 24,
+    "gap_count": 0,
     "targets": [
       {
         "target_id": "dec05-t1-qwen-local:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Stepped engraved laminations and a perforated upper plate surround a compact central stack. The desktop view shows the whole illustration within the story column.",
+        "capture_sha256": "21d4bba6bc44f67bb0a19a1ccef5706b8956c0b3d86d53355674e968120b210b"
       },
       {
         "target_id": "dec05-t1-qwen-local:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Stepped engraved laminations and a perforated upper plate surround a compact central stack. The mobile view preserves the labels within the narrow story column.",
+        "capture_sha256": "18715a45fc1853c8544f4efd4bf13486646c04782ce14fe29a276888f02e8ce7"
       },
       {
         "target_id": "dec05-t1-qwen-local:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Stepped engraved laminations and a perforated upper plate surround a compact central stack. The desktop view shows the whole illustration within the story column.",
+        "capture_sha256": "04275177a07135644bf174bf997d0f57c661e00f3db82a4cc5f5227b2800c106"
       },
       {
         "target_id": "dec05-t1-qwen-local:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Stepped engraved laminations and a perforated upper plate surround a compact central stack. The mobile view preserves the labels within the narrow story column.",
+        "capture_sha256": "06c4f7f7b8454963ee492aeb086b2413bc7b9159a7bd5c53d21e85af33b3a876"
       },
       {
         "target_id": "dec05-t2-model-pacing:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "A spare pair of headings places three traces opposite a line of three large score numerals. The desktop view shows the whole illustration within the story column.",
+        "capture_sha256": "b476ac48a63c99467d83b0dc03ccb23b0a75863ecf26272682085ce1fe993435"
       },
       {
         "target_id": "dec05-t2-model-pacing:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "A spare pair of headings places three traces opposite a line of three large score numerals. The mobile view preserves the labels within the narrow story column.",
+        "capture_sha256": "e483e73e1f604b8a14ad88a8760ce28b3720ba73eca8e1a26f5860107d90b120"
       },
       {
         "target_id": "dec05-t2-model-pacing:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "A spare pair of headings places three traces opposite a line of three large score numerals. The desktop view shows the whole illustration within the story column.",
+        "capture_sha256": "016b71ed2c39a64b8f448dc040fb7628b2da7918c30babe151ca8a4643faa18d"
       },
       {
         "target_id": "dec05-t2-model-pacing:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "A spare pair of headings places three traces opposite a line of three large score numerals. The mobile view preserves the labels within the narrow story column.",
+        "capture_sha256": "99932bbdb8c4ec949d4691e984ccf9c76f793d8cfa3c6917b15511a2e2cfa087"
       },
       {
         "target_id": "dec05-a1-intellectual-debt:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "An accordion fold descends diagonally and changes from yellow paper to navy at the closing fold. The desktop view shows the whole illustration within the story column.",
+        "capture_sha256": "edc9cf996518d8cdeffb8ee87ba87147ad1b3cfd3310c1fef115b11a3d0ebc23"
       },
       {
         "target_id": "dec05-a1-intellectual-debt:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "An accordion fold descends diagonally and changes from yellow paper to navy at the closing fold. The mobile view preserves the labels within the narrow story column.",
+        "capture_sha256": "0ac5e62b6454cf61f1277fa7f103d610aad1c68e1be80ad100f780c2ca56d523"
       },
       {
         "target_id": "dec05-a1-intellectual-debt:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "An accordion fold descends diagonally and changes from yellow paper to navy at the closing fold. The desktop view shows the whole illustration within the story column.",
+        "capture_sha256": "dbb24fbe0ec1379703770a846695d2537588e40ff9cfbd363f4ace4f15d7b3c1"
       },
       {
         "target_id": "dec05-a1-intellectual-debt:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "An accordion fold descends diagonally and changes from yellow paper to navy at the closing fold. The mobile view preserves the labels within the narrow story column.",
+        "capture_sha256": "ee017abed6b6828b0a453ddd72fb5ba560cd8c8801ab481364eb81c74ddcf322"
       },
       {
         "target_id": "dec05-a2-project-coordinator:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "A single stem forks into two large document objects at opposite right corners. The desktop view shows the whole illustration within the story column.",
+        "capture_sha256": "cee322f7fcf8a6094ed1fe03f3568d594d0334d13caa4df3027b694355082de7"
       },
       {
         "target_id": "dec05-a2-project-coordinator:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "A single stem forks into two large document objects at opposite right corners. The mobile view preserves the labels within the narrow story column.",
+        "capture_sha256": "96809e57864c8f85d66216653848d49c80e5f85591fc146a759bd42fdbf3adf7"
       },
       {
         "target_id": "dec05-a2-project-coordinator:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "A single stem forks into two large document objects at opposite right corners. The desktop view shows the whole illustration within the story column.",
+        "capture_sha256": "b6e5c7294e9dc468165d5618ec4945b94eb070b6b069bdd3beb27be8ec67bec7"
       },
       {
         "target_id": "dec05-a2-project-coordinator:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "A single stem forks into two large document objects at opposite right corners. The mobile view preserves the labels within the narrow story column.",
+        "capture_sha256": "f956f1ac951c0b06777ae2a4965503a50d789e2891188c656d3718aaf26798c0"
       },
       {
         "target_id": "dec05-e1-agent-identity:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "One red stamp supplies a repeated mark while two distinct shapes differentiate its impressions. The desktop view shows the whole illustration within the story column.",
+        "capture_sha256": "c7836e1eebc1a2dd854c25597e3d3c46868054618428d37cd30bea7bcfa340a7"
       },
       {
         "target_id": "dec05-e1-agent-identity:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "One red stamp supplies a repeated mark while two distinct shapes differentiate its impressions. The mobile view preserves the labels within the narrow story column.",
+        "capture_sha256": "b2e47cd8c320ae7e806f4184d4e122aac443329684d209e248b4400b7f08f55a"
       },
       {
         "target_id": "dec05-e1-agent-identity:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "One red stamp supplies a repeated mark while two distinct shapes differentiate its impressions. The desktop view shows the whole illustration within the story column.",
+        "capture_sha256": "f03373c1fbf54cb0d3254d6a0795875b160a9727e0541721ed8ee47d0aeab8eb"
       },
       {
         "target_id": "dec05-e1-agent-identity:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "One red stamp supplies a repeated mark while two distinct shapes differentiate its impressions. The mobile view preserves the labels within the narrow story column.",
+        "capture_sha256": "7a4642a044f63a9beb326f76ca0115f542599fe7a19b3259b0f9f4c0f9460829"
       },
       {
         "target_id": "dec05-e2-clock-skill:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "A dominant dial, magnified orange angle and failure label distinguish the submitted drawing from its target. The desktop view shows the whole illustration within the story column.",
+        "capture_sha256": "5ac2dd978b0b4271f25224ef89ae34aa2d6d19667c2ea065b7e06489993cd76a"
       },
       {
         "target_id": "dec05-e2-clock-skill:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "A dominant dial, magnified orange angle and failure label distinguish the submitted drawing from its target. The mobile view preserves the labels within the narrow story column.",
+        "capture_sha256": "dbe97794c9df733b46b3ce98962329107194a0c061aa7048500f86a78f794cc7"
       },
       {
         "target_id": "dec05-e2-clock-skill:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "A dominant dial, magnified orange angle and failure label distinguish the submitted drawing from its target. The desktop view shows the whole illustration within the story column.",
+        "capture_sha256": "695066b254f21009ee0206348eaa4843602893a6cbd2f8190a20bd505ef5de38"
       },
       {
         "target_id": "dec05-e2-clock-skill:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "A dominant dial, magnified orange angle and failure label distinguish the submitted drawing from its target. The mobile view preserves the labels within the narrow story column.",
+        "capture_sha256": "373f8e0a5a6684b37346b050ce4464def4df1d83f997b52f8ebd182155e44149"
       }
     ]
   },
@@ -2170,7 +2173,7 @@
   },
   "status_dimensions": {
     "publication": "VERIFIED",
-    "images": "INCOMPLETE",
+    "images": "RELEASED_AND_24_CONTEXTS_VERIFIED",
     "top10": "RECEIPTS_OBSERVED",
     "system": "PARTIAL",
     "autonomy": "FAIL_OWNER_RECOVERY",
@@ -3785,7 +3788,7 @@
       "mode": "DAILY_EVIDENCE_LED_TRIAGE",
       "next_cumulative_review": "2026-12-02",
       "cumulative_review_due_today": false,
-      "finding_count": 2,
+      "finding_count": 3,
       "open_production_blockers": 0,
       "findings": [
         {
@@ -3794,8 +3797,17 @@
           "owner": "Compiler / Recovery",
           "observation": "1 failed protected publication gates were recorded (1 unclassified causes).",
           "action": "Read original failed job logs, record real causes and move the relevant existing validation before the next readiness signal; do not replay the released edition.",
-          "timing": "CURRENT_CYCLE_IF_OWNED",
+          "timing": "NEXT_GENUINE_CYCLE",
           "kind": "RECURRENCE_PREVENTION"
+        },
+        {
+          "id": "PREMIUM_IMAGE_REWORK",
+          "priority": "P1",
+          "owner": "Images",
+          "observation": "4 rejected image candidates preceded the verified six-image release.",
+          "action": "Inspect saved rejection evidence and apply source-specific geometry, causal-arrow and label corrections before the next native generation.",
+          "timing": "NEXT_GENUINE_CYCLE",
+          "kind": "EFFICIENCY_LESSON"
         },
         {
           "id": "VIDEO_PUBLISHER_CONCENTRATION",
