@@ -1,24 +1,41 @@
 .trend-strip {
-  display: grid;
-  grid-template-columns: auto 1fr auto;
+  display: flex;
   align-items: center;
-  gap: 1.25rem;
-  margin: 1.5rem 0;
-  padding: 1.25rem;
-  border-inline-start: .35rem solid #075651;
-  background: #e0efeb;
-  color: #153630;
+  gap: .65rem;
+  margin: .75rem 0;
+  padding: .35rem .85rem;
+  border-inline-start: 3px solid #608b83;
+  background: #f0f5f2;
 }
-.trend-strip svg { width: 4rem; height: 4rem; color: #075651; }
-.trend-strip h2, .trend-strip p { margin: .2rem 0; color: inherit; }
-.trend-strip h2, .trend-list h2 { font-family: Georgia, serif; }
+.trend-strip svg { flex: none; width: 1.5rem; height: 1.5rem; color: #426e66; }
+.main-content .trend-strip .trend-ranking-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .35em;
+  min-height: 2.25rem;
+  color: #215750;
+  font: 600 1.05rem/1.3 Georgia, serif;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .18em;
+}
+.main-content .trend-strip .trend-ranking-link:hover { color: #103a35; text-decoration-thickness: 2px; }
+.main-content .trend-strip .trend-ranking-link:focus-visible { outline: 2px solid #215750; outline-offset: 3px; }
+.trend-caption { color: #475951; font: .83rem/1.4 system-ui, sans-serif; }
+@media (max-width: 44rem) {
+  .trend-strip {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 0 .55rem;
+    padding: .4rem .7rem;
+  }
+  .trend-strip svg { grid-row: span 2; }
+  .trend-caption { grid-column: 2; }
+  .main-content .trend-strip .trend-ranking-link { justify-self: start; min-height: 1.75rem; }
+}
+.trend-list h2 { font-family: Georgia, serif; }
 .trend-kicker { font: 700 .78rem/1.5 system-ui, sans-serif; letter-spacing: .09em; text-transform: uppercase; }
-.trend-strip .trend-button {
-  background: #075651; color: white; padding: .75rem 1rem; border-radius: .2rem;
-  font: 650 .95rem/1.4 system-ui, sans-serif; text-decoration: none;
-}
-.trend-button:hover { text-decoration: underline; }
-.trend-strip a:focus-visible, .trend-page a:focus-visible { outline: 3px solid #995000; outline-offset: 3px; }
+.trend-page a:focus-visible { outline: 3px solid #995000; outline-offset: 3px; }
 .trend-page { color: #21332f; overflow-wrap: anywhere; }
 .trend-page a { color: #075651; text-decoration: underline; }
 .trend-intro { border-block: 1px solid #b4c8c2; padding: .6rem 0; }
@@ -29,8 +46,3 @@
 .trend-list h2, .trend-list p { margin: .35rem 0; }
 .trend-list h2 { font-size: 1.45rem; }
 .trend-meta { font-size: .92rem; }
-@media (max-width: 48rem) {
-  .trend-strip { grid-template-columns: auto 1fr; gap: .6rem; }
-  .trend-strip svg { width: 2.6rem; height: 2.6rem; }
-  .trend-button { grid-column: 1 / -1; justify-self: start; }
-}

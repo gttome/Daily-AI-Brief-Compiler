@@ -87,21 +87,21 @@ export function stageTrendingTopics(root, date, input) {
   const navbar = '<li><a href="' + href + '">Trending Topics</a></li>\n            ';
   const navMarker = '<li><a href="' + base + 'sources/">Sources</a></li>';
   const cssLink = '<link rel="stylesheet" href="' + base + sheet + '">\n';
-  const strip = '<section class="trend-strip" aria-labelledby="trend-strip-title">' + emblem +
-    '<div><p class="trend-kicker">Daily ranking</p><h2 id="trend-strip-title">' + title +
-    '</h2><p>What drew attention in AI? Explore ten topics from our daily scan and see the evidence behind each one.</p></div>' +
-    '<a class="trend-button" href="' + href + '">View all 10 topics →</a></section>\n';
+  const strip = '<section class="trend-strip" aria-label="Daily topic ranking">' + emblem +
+    '<a class="trend-ranking-link" href="' + href + '">' + title + ' <span aria-hidden="true">→</span></a>' +
+    '<span class="trend-caption">Ranked by attention across sources.</span></section>\n';
   const files = new Map();
   for (const file of ['index.html','latest.html',edition + 'index.html']) {
     const original = read(file);
     if (!original.includes('Daily Generative AI Brief — ' + fullDate)) throw Error('Mismatched edition in ' + file);
-    if (original.includes(strip) && original.includes(navbar) && original.includes(cssLink)) {
-      files.set(file, original);
-      continue;
-    }
-    let html = beforeOnce(original, navMarker, navbar);
-    html = beforeOnce(html, '</head>', cssLink);
-    files.set(file, beforeOnce(html, '<section class="edition-overview"', strip));
+    let html = original.includes(navbar) ? original : beforeOnce(original, navMarker, navbar);
+    if (!html.includes(cssLink)) html = beforeOnce(html, '</head>', cssLink);
+    // Upgrade the existing edition strip in place when revising a published reader.
+    const existingStrip = /<section class="trend-strip"[^>]*>[\s\S]*?<\/section>\n?/g;
+    const matches = [...html.matchAll(existingStrip)];
+    if (matches.length > 1) throw Error('Multiple ranking strips in ' + file);
+    files.set(file, matches.length ? html.replace(existingStrip, () => strip)
+      : beforeOnce(html, '<section class="edition-overview"', strip));
   }
   // Sources links to the same edition as the current front page.
   const sources = read('sources/index.html');
