@@ -21,16 +21,56 @@ function sourceUrl(value) {
   return null;
 }
 
-function relatedArticles(home) {
+function editionCoverage(home, topics, input, bundle, coverage) {
+  const date = input.edition_date;
+  if (bundle.edition_date !== date) throw Error('Coverage bundle edition mismatch');
+  if (coverage && (coverage.edition_date !== date || coverage.cycle_date !== input.cycle_date ||
+      coverage.report_sha256 !== input.report_sha256 || coverage.source_commit !== input.source_commit))
+    throw Error('Coverage mappings are for a different research report');
+
   const pages = new Map(), sources = new Map();
   for (const [tag] of home.matchAll(/<a\b[^>]*data-action="(?:permanent_page_clicks|source_clicks)"[^>]*>/g)) {
     const href = tag.match(/\bhref="([^"]+)"/)?.[1]?.replaceAll('&amp;', '&');
     const id = tag.match(/\bdata-item-id="([^"]+)"/)?.[1];
     if (!id || !href) continue;
-    if (href.startsWith(base + 'stories/')) pages.set(id, href);
-    if (tag.includes('data-action="source_clicks"')) sources.set(href, id);
+    if (tag.includes('data-action="permanent_page_clicks"')) pages.set(id, href);
+    else sources.set(href, [...(sources.get(href) || []), id]);
   }
-  return new Map([...sources].map(([url,id]) => [url,pages.get(id)]));
+  const items = [];
+  for (const [format,section] of [['Article','stories'],['Video','videos'],['Podcast','podcasts']]) {
+    for (const item of bundle[section] || []) {
+      const source = item.source?.url ?? item.url;
+      const href = (sources.get(source) || []).map(id => pages.get(id))
+        .find(url => url?.startsWith(base + section + '/' + date + '/'));
+      if (href) items.push({format, source, href, title:item.headline || item.title, id:item.id || source});
+    }
+  }
+  const byTopic = new Map();
+  for (const topic of topics) {
+    const evidence = new Set((topic.evidence || []).filter(e => !/background/i.test(e.role))
+      .map(e => e.url ?? e.source_url));
+    const selected = (coverage?.selected_mappings || []).filter(m => m.topic_id === topic.topic_id);
+    const links = items.filter(item => evidence.has(item.source) || selected.some(m =>
+      m.url === item.source && m.format === item.format.toLowerCase() && m.item_id === item.id));
+    byTopic.set(topic.topic_id,links);
+  }
+  return byTopic;
+}
+
+function coverageLink(item) {
+  return '<span class="trend-format">' + esc(item.format) + '</span> <a href="' + esc(item.href) +
+    '">' + esc(item.title) + '</a>';
+}
+
+function coverageSummary(topics, byTopic, date) {
+  const covered = topics.filter(topic => byTopic.get(topic.topic_id).length);
+  const rows = covered.map(topic => '<li><div class="trend-crossref-topic"><span class="trend-rank">#' +
+    topic.rank + '</span> ' + esc(topic.name) + '</div>' +
+    byTopic.get(topic.topic_id).map(item => '<div class="trend-crossref-link">' + coverageLink(item) + '</div>').join('') + '</li>');
+  return '<section class="trend-crossref" aria-labelledby="brief-coverage"><p class="trend-kicker">' +
+    esc(longDate(date)) + ' edition</p><h2 id="brief-coverage">Also covered in the brief</h2><p>' +
+    covered.length + ' of ' + topics.length + ' ranked topics have a matching article, video or podcast in this edition.</p>' +
+    (rows.length ? '<ul>' + rows.join('') + '</ul>' : '') + '</section>';
 }
 
 // The same keys drive both the counts shown in a topic and their linked definitions.
@@ -77,18 +117,20 @@ function attentionNote(item) {
   return link + ' — ' + counts + ' (' + provenance + (item.source_metric_checked_at ? '' : ', measurement time unavailable') + ').';
 }
 
-function topicRow(topic, articles) {
+function topicRow(topic, matches) {
   const evidence = topic.evidence ?? [];
   const attention = evidence.filter(e => /attention/i.test(e.role)).map(attentionNote).filter(Boolean);
   const primary = evidence.find(e => /claim|original|primary/i.test(e.role) && sourceUrl(e.url ?? e.source_url));
-  const article = evidence.map(e => articles.get(e.url ?? e.source_url)).find(Boolean);
   const why = attention.length ? attention.slice(0, 2).join(' ') : esc(topic.why_now || topic.summary);
   const links = [];
   if (primary) links.push('<a href="' + esc(sourceUrl(primary.url ?? primary.source_url).href) + '">Original source</a>');
-  if (article) links.push('<a href="' + esc(article) + '">Related brief article →</a>');
+
   return '<li value="' + topic.rank + '"><h2>' + esc(topic.name) + '</h2><p>' + esc(topic.summary) +
     '</p><p><strong>Why it made the list</strong> · ' + why + '</p><p class="trend-meta">Attention confidence · ' +
-    esc(topic.attention_confidence || topic.confidence || 'Unreported') + (links.length ? ' · ' + links.join(' · ') : '') + '</p></li>';
+    esc(topic.attention_confidence || topic.confidence || 'Unreported') + (links.length ? ' · ' + links.join(' · ') : '') + '</p>' +
+    (matches.length ? '<div class="trend-row-coverage"><strong>Also in the brief</strong>' +
+      matches.map(item => '<div>' + coverageLink(item) + '</div>').join('') + '</div>' :
+      '<p class="trend-meta">No linked item in this brief.</p>') + '</li>';
 }
 
 function beforeOnce(html, marker, addition) {
@@ -96,7 +138,7 @@ function beforeOnce(html, marker, addition) {
   return html.replace(marker, () => addition + marker);
 }
 
-export function stageTrendingTopics(root, date, input) {
+export function stageTrendingTopics(root, date, input, bundle, coverage = null) {
   const report = input.report;
   if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || input.edition_date !== date || report?.target_edition_date !== date ||
       !/^\d{4}-\d{2}-\d{2}$/.test(input.cycle_date) || report.report_date !== input.cycle_date ||
@@ -137,10 +179,10 @@ export function stageTrendingTopics(root, date, input) {
   if (!header || !footer) throw Error('Reader masthead or footer missing');
   const styles = [...home.replace(cssLink, '').matchAll(/<link rel="stylesheet" href="[^"]+">/g)].map(m => m[0]).join('\n');
   const scope = report.sample_scope ?? {};
-  const coverage = [['screened_source_items','source items screened'],['unique_videos','distinct videos'],['distinct_screened_channels','channels']]
+  const coverageTotals = [['screened_source_items','source items screened'],['unique_videos','distinct videos'],['distinct_screened_channels','channels']]
     .filter(([key]) => Number.isInteger(scope[key])).map(([key,label]) => scope[key] + ' ' + label);
   const provisional = /partial|provisional/i.test(report.status + ' ' + report.ranking_status);
-  const articles = relatedArticles(home);
+  const byTopic = editionCoverage(home, topics, input, bundle, coverage);
   const record = 'https://github.com/gttome/Daily-AI-Brief-Compiler/blob/' + input.source_commit + '/' + input.source_path;
   files.set(route + 'index.html', `<!doctype html>
 <html lang="en-US"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -152,11 +194,12 @@ ${beforeOnce(header, navMarker, navbar.replace('<a ', '<a aria-current="page" ')
 <main id="content" class="main-content trend-page"><p><a href="${base + edition}">← ${fullDate} brief</a></p>
 <p class="trend-kicker">Daily ranking · Research scan ${longDate(report.report_date)}</p><h1>${title}</h1>
 <p class="trend-status"><strong>${provisional ? 'Provisional ranking' : 'Research priority'}</strong> · The order shows where the editors looked first. Exact popularity across the web is unknown.</p>
+${coverageSummary(topics, byTopic, date)}
 <div class="trend-intro"><h2>What this list tells you</h2><p>These topics drew attention across the sources we reviewed. The brief uses the list to guide its search, then independently chooses articles, videos and podcasts for their evidence and practical value. A topic can appear here even when the brief carries no story about it.</p>
 <h2>How topics make the list</h2><p>We group coverage of the same event, look for the original announcement, research or program, and check for independent signs of attention such as viewing or discussion. We prioritize timely, well-supported leads and label gaps in the evidence. A large view count alone does not decide the order.</p></div>
 <p><a href="#metric-guide">What do the views, points and other counts mean?</a></p>
-<ol class="trend-list" id="topic-ranking">${topics.map(t => topicRow(t, articles)).join('\n')}</ol>
-<h2>Coverage for this scan</h2><p>${coverage.length ? coverage.join(' · ') + '. ' : ''}<a href="${record}">Read the dated research record</a></p>
+<ol class="trend-list" id="topic-ranking">${topics.map(t => topicRow(t, byTopic.get(t.topic_id))).join('\n')}</ol>
+<h2>Coverage for this scan</h2><p>${coverageTotals.length ? coverageTotals.join(' · ') + '. ' : ''}<a href="${record}">Read the dated research record</a></p>
 ${metricGuide()}
 ${footer}</main></body></html>\n`);
   files.set(sheet,fs.readFileSync(new URL('../site-content/trending-topics.css',import.meta.url),'utf8'));

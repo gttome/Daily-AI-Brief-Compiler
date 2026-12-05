@@ -127,7 +127,8 @@ jobs:
           if [[ "$TARGET_DATE" < "2026-12-05" ]]; then exit 0; fi
           input="run/shadow-runs/$TARGET_DATE/editorial/trend-input.json"
           if [ -s "$input" ]; then
-            node scripts/stage-trending-topics.mjs build/current "$TARGET_DATE" "$input" build/trending-receipt.json
+            node scripts/stage-trending-topics.mjs build/current "$TARGET_DATE" "$input" build/trending-receipt.json \
+              "run/shadow-runs/$TARGET_DATE/edition-bundle.json" "run/shadow-runs/$TARGET_DATE/editorial/trend-search-coverage.json"
           else
             # Historical companion pages still need their stylesheet on editions without a report.
             cp site-content/trending-topics.css build/current/assets/css/trending-topics.css
