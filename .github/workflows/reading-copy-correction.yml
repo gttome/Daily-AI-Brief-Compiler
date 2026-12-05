@@ -337,10 +337,13 @@ jobs:
       - if: env.REVISION_KIND != 'BRIEF_BUILDER_HISTORY_PERSIST_ONLY'
         uses: actions/upload-pages-artifact@v3
         with:
+          name: reader-correction-${{ github.run_id }}-${{ github.run_attempt }}
           path: build/patched
       - id: deployment
         if: env.REVISION_KIND != 'BRIEF_BUILDER_HISTORY_PERSIST_ONLY'
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: reader-correction-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Verify every changed live route with bounded CDN-propagation retries
         env:
           SITE_URL: ${{ steps.deployment.outputs.page_url || 'https://gttome.github.io/Daily-AI-Brief-Compiler/' }}
