@@ -99,10 +99,10 @@ function metricGuide() {
 <a href="#topic-ranking">Back to the ten topics ↑</a></section>`;
 }
 
-function attentionNote(item) {
+function attentionNote(item, archive = false) {
   const url = sourceUrl(item.url ?? item.source_url);
   if (!url) return '';
-  const source = item.publisher_family?.replaceAll('-', ' ') || url.hostname;
+  const source = (archive && (item.channel || item.publisher)) || item.publisher_family?.replaceAll('-', ' ') || url.hostname;
   const link = '<a href="' + esc(url.href) + '">' + esc(source) + '</a>';
   const metrics = Object.keys(metricDefinitions).filter(key =>
     Number.isFinite(item.metrics?.[key]) && item.metrics[key] >= 0).slice(0, 2);
@@ -110,24 +110,49 @@ function attentionNote(item) {
   const counts = metrics.map(key => item.metrics[key].toLocaleString('en-US') + ' <a href="#metric-' + key + '">' + key + '</a>').join(' and ');
   const tracker = sourceUrl(item.measurement_source_url);
   let provenance = 'Recorded';
-  if (/index/i.test(item.provenance)) provenance = 'Indexed estimate';
+  if (archive && /original_platform|platform_page_as_exposed/i.test(item.provenance)) provenance = 'Recorded';
+  else if (/index/i.test(item.provenance)) provenance = 'Indexed estimate';
   else if (/third.party|tracker/i.test(item.provenance)) provenance = 'Tracker estimate';
   else if (/direct/i.test(item.provenance)) provenance = 'Direct observation';
   if (tracker && tracker.href !== url.href) provenance = '<a href="' + esc(tracker.href) + '">' + provenance + '</a>';
-  return link + ' — ' + counts + ' (' + provenance + (item.source_metric_checked_at ? '' : ', measurement time unavailable') + ').';
+  const scope = archive && item.scope === 'rolling topic cluster' ? ' across the tracked cluster' : '';
+  const precision = archive && /round|approx/i.test([item.precision, item.review_scope, item.observation?.precision].join(' '))
+    ? ', figures may be rounded' : '';
+  return link + ' — ' + counts + scope + ' (' + provenance + precision + (item.source_metric_checked_at ? '' : ', measurement time unavailable') + ').';
 }
 
-function topicRow(topic, matches) {
+// Older scans stored the observed count on the citation, in a quantity list, or in a separate snapshot.
+function archiveObservations(topic) {
+  const records = [...(topic.reported_metrics || []), ...topic.evidence].filter(e => e.role === 'attention');
+  const observations = new Map();
+  for (const item of records) {
+    const source = item.url || item.video_url || item.observation?.original_url || item.source_url;
+    if (!sourceUrl(source)) continue;
+    const values = Array.isArray(item.metrics)
+      ? Object.fromEntries(item.metrics.map(m => [m.quantity, m.value])) : item.metrics;
+    const metrics = Object.fromEntries(Object.keys(metricDefinitions).map(key =>
+      [key, values?.[key] ?? item.observation?.[key] ?? item[key]]));
+    const counted = Object.values(metrics).some(n => Number.isFinite(n) && n >= 0);
+    const record = {...item, url:source, metrics, measurement_source_url:item.measurement_source_url ||
+      item.measurement_source || (item.source_url !== source ? item.source_url : undefined)};
+    if (!observations.has(source) || (!observations.get(source).counted && counted))
+      observations.set(source, {record, counted});
+  }
+  return [...observations.values()].sort((a,b) => Number(b.counted) - Number(a.counted)).map(v => v.record);
+}
+
+function topicRow(topic, matches, archive) {
   const evidence = topic.evidence ?? [];
-  const attention = evidence.filter(e => /attention/i.test(e.role)).map(attentionNote).filter(Boolean);
+  const observations = archive ? archiveObservations(topic) : evidence.filter(e => /attention/i.test(e.role));
+  const attention = observations.map(item => attentionNote(item, archive)).filter(Boolean);
   const primary = evidence.find(e => /claim|original|primary/i.test(e.role) && sourceUrl(e.url ?? e.source_url));
-  const why = attention.length ? attention.slice(0, 2).join(' ') : esc(topic.why_now || topic.summary);
+  const why = archive ? [esc(topic.why_included || topic.why_now), ...attention.slice(0, 2)].join(' ') : attention.length ? attention.slice(0, 2).join(' ') : esc(topic.why_now || topic.summary);
   const links = [];
   if (primary) links.push('<a href="' + esc(sourceUrl(primary.url ?? primary.source_url).href) + '">Original source</a>');
 
   return '<li value="' + topic.rank + '"><h2>' + esc(topic.name) + '</h2><p>' + esc(topic.summary) +
     '</p><p><strong>Why it made the list</strong> · ' + why + '</p><p class="trend-meta">Attention confidence · ' +
-    esc(topic.attention_confidence || topic.confidence || 'Unreported') + (links.length ? ' · ' + links.join(' · ') : '') + '</p>' +
+    esc(topic.attention_confidence || (archive ? 'Unreported' : topic.confidence) || 'Unreported') + (links.length ? ' · ' + links.join(' · ') : '') + '</p>' +
     (matches.length ? '<div class="trend-row-coverage"><strong>Also in the brief</strong>' +
       matches.map(item => '<div>' + coverageLink(item) + '</div>').join('') + '</div>' :
       '<p class="trend-meta">No linked item in this brief.</p>') + '</li>';
@@ -138,7 +163,7 @@ function beforeOnce(html, marker, addition) {
   return html.replace(marker, () => addition + marker);
 }
 
-export function stageTrendingTopics(root, date, input, bundle, coverage = null, { late = false } = {}) {
+export function stageTrendingTopics(root, date, input, bundle, coverage = null, { late = false, archive = false, exactSourcesOnly = false } = {}) {
   const report = input.report;
   if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || input.edition_date !== date || report?.target_edition_date !== date ||
       !/^\d{4}-\d{2}-\d{2}$/.test(input.cycle_date) || report.report_date !== input.cycle_date ||
@@ -153,6 +178,7 @@ export function stageTrendingTopics(root, date, input, bundle, coverage = null, 
   const front = read('index.html');
   const current = front.includes('data-brief-date="' + date + '"');
   if (!current && !late) throw Error('Front page is for a different edition');
+  if (archive && current) throw Error('Archive release cannot change the current edition');
   const home = current ? front : read(edition + 'index.html');
   const navbar = '<li><a href="' + href + '">Trending Topics</a></li>\n            ';
   const navMarker = '<li><a href="' + base + 'sources/">Sources</a></li>';
@@ -197,12 +223,13 @@ ${cssLink}</head><body><a id="skip-to-content" href="#content">Skip to the conte
 ${beforeOnce(header, navMarker, navbar.replace('<a ', '<a aria-current="page" '))}
 <main id="content" class="main-content trend-page"><p><a href="${base + edition}">← ${fullDate} brief</a></p>
 <p class="trend-kicker">Daily ranking · Research scan ${longDate(report.report_date)}</p><h1>${title}</h1>
-<p class="trend-status"><strong>${provisional ? 'Provisional ranking' : 'Research priority'}</strong> · ${late ? 'This research ranking was added after the brief was selected.' : 'The order shows where the editors looked first.'} Exact popularity across the web is unknown.</p>
+<p class="trend-status"><strong>${archive && report.status === 'partial' ? 'Partial research coverage' : provisional ? 'Provisional ranking' : 'Research priority'}</strong> · ${archive ? 'This page preserves the order of the original scan. Topics in the same evidence band have no measured order within that band.' : late ? 'This research ranking was added after the brief was selected.' : 'The order shows where the editors looked first.'} Exact popularity across the web is unknown.</p>
 ${coverageSummary(topics, byTopic, date)}
+${archive ? '<p class="trend-meta">Coverage links identify matching items in the published edition. ' + (exactSourcesOnly ? 'The original selection log was unavailable for this date, so links require an exact source match.' : 'Each link is supported by a shared source or a recorded selection.') + '</p>' : ''}
 <div class="trend-intro"><h2>What this list tells you</h2><p>These topics drew attention across the sources we reviewed. The brief uses the list to guide its search, then independently chooses articles, videos and podcasts for their evidence and practical value. A topic can appear here even when the brief carries no story about it.</p>
 <h2>How topics make the list</h2><p>We group coverage of the same event, look for the original announcement, research or program, and check for independent signs of attention such as viewing or discussion. We prioritize timely, well-supported leads and label gaps in the evidence. A large view count alone does not decide the order.</p></div>
 <p><a href="#metric-guide">What do the views, points and other counts mean?</a></p>
-<ol class="trend-list" id="topic-ranking">${topics.map(t => topicRow(t, byTopic.get(t.topic_id))).join('\n')}</ol>
+<ol class="trend-list" id="topic-ranking">${topics.map(t => topicRow(t, byTopic.get(t.topic_id), archive)).join('\n')}</ol>
 <h2>Coverage for this scan</h2><p>${coverageTotals.length ? coverageTotals.join(' · ') + '. ' : ''}<a href="${record}">Read the dated research record</a></p>
 ${metricGuide()}
 ${footer}</main></body></html>\n`);
