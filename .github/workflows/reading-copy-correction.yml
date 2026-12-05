@@ -157,9 +157,11 @@ jobs:
           }else if(r.schema_version==='daily-compiler-trending-topics-v1'){
             const date=r.edition_date;
             const revision=JSON.parse(fs.readFileSync(process.env.REVISION_PATH,'utf8'));
-            const expected=['index.html','latest.html','briefs/'+date+'/index.html'];
-            if(revision.scope!=='compact_strip') expected.push('sources/index.html','briefs/'+date+'/trending-topics/index.html');
-            expected.push('assets/css/trending-topics.css');
+            const ranking='briefs/'+date+'/trending-topics/index.html';
+            const fronts=['index.html','latest.html','briefs/'+date+'/index.html'];
+            const css='assets/css/trending-topics.css';
+            const expected=revision.scope==='metric_guide' ? [ranking] :
+              revision.scope==='compact_strip' ? [...fronts,css] : [...fronts,'sources/index.html',ranking,css];
             if(r.files_changed!==expected.length||JSON.stringify(r.changed.map(f=>f.route))!==JSON.stringify(expected))
               throw Error('Unexpected trending topics publication routes');
           }else if(r.schema_version==='daily-compiler-generic-related-reader-correction-v1'){
