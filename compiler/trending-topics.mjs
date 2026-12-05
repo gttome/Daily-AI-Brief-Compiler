@@ -138,7 +138,7 @@ function beforeOnce(html, marker, addition) {
   return html.replace(marker, () => addition + marker);
 }
 
-export function stageTrendingTopics(root, date, input, bundle, coverage = null) {
+export function stageTrendingTopics(root, date, input, bundle, coverage = null, { late = false } = {}) {
   const report = input.report;
   if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || input.edition_date !== date || report?.target_edition_date !== date ||
       !/^\d{4}-\d{2}-\d{2}$/.test(input.cycle_date) || report.report_date !== input.cycle_date ||
@@ -150,8 +150,10 @@ export function stageTrendingTopics(root, date, input, bundle, coverage = null) 
   const edition = 'briefs/' + date + '/', route = edition + 'trending-topics/';
   const href = base + route, fullDate = longDate(date);
   const read = file => fs.readFileSync(path.join(root,file),'utf8');
-  const home = read('index.html');
-  if (!home.includes('data-brief-date="' + date + '"')) throw Error('Front page is for a different edition');
+  const front = read('index.html');
+  const current = front.includes('data-brief-date="' + date + '"');
+  if (!current && !late) throw Error('Front page is for a different edition');
+  const home = current ? front : read(edition + 'index.html');
   const navbar = '<li><a href="' + href + '">Trending Topics</a></li>\n            ';
   const navMarker = '<li><a href="' + base + 'sources/">Sources</a></li>';
   const cssLink = '<link rel="stylesheet" href="' + base + sheet + '">\n';
@@ -159,7 +161,7 @@ export function stageTrendingTopics(root, date, input, bundle, coverage = null) 
     '<a class="trend-ranking-link" href="' + href + '">' + title + ' <span aria-hidden="true">→</span></a>' +
     '<span class="trend-caption">Ranked by attention across sources.</span></section>\n';
   const files = new Map();
-  for (const file of ['index.html','latest.html',edition + 'index.html']) {
+  for (const file of [...(current ? ['index.html','latest.html'] : []),edition + 'index.html']) {
     const original = read(file);
     if (!original.includes('Daily Generative AI Brief — ' + fullDate)) throw Error('Mismatched edition in ' + file);
     let html = original.includes(navbar) ? original : beforeOnce(original, navMarker, navbar);
@@ -172,8 +174,10 @@ export function stageTrendingTopics(root, date, input, bundle, coverage = null) 
       : beforeOnce(html, '<section class="edition-overview"', strip));
   }
   // Sources links to the same edition as the current front page.
-  const sources = read('sources/index.html');
-  files.set('sources/index.html', sources.includes(navbar) ? sources : beforeOnce(sources, navMarker, navbar));
+  if (current) {
+    const sources = read('sources/index.html');
+    files.set('sources/index.html', sources.includes(navbar) ? sources : beforeOnce(sources, navMarker, navbar));
+  }
   const header = home.replace(navbar, '').match(/<header\b[\s\S]*?<\/header>/)?.[0];
   const footer = home.match(/<footer class="site-footer">[\s\S]*?<\/footer>/)?.[0];
   if (!header || !footer) throw Error('Reader masthead or footer missing');
@@ -193,7 +197,7 @@ ${cssLink}</head><body><a id="skip-to-content" href="#content">Skip to the conte
 ${beforeOnce(header, navMarker, navbar.replace('<a ', '<a aria-current="page" '))}
 <main id="content" class="main-content trend-page"><p><a href="${base + edition}">← ${fullDate} brief</a></p>
 <p class="trend-kicker">Daily ranking · Research scan ${longDate(report.report_date)}</p><h1>${title}</h1>
-<p class="trend-status"><strong>${provisional ? 'Provisional ranking' : 'Research priority'}</strong> · The order shows where the editors looked first. Exact popularity across the web is unknown.</p>
+<p class="trend-status"><strong>${provisional ? 'Provisional ranking' : 'Research priority'}</strong> · ${late ? 'This research ranking was added after the brief was selected.' : 'The order shows where the editors looked first.'} Exact popularity across the web is unknown.</p>
 ${coverageSummary(topics, byTopic, date)}
 <div class="trend-intro"><h2>What this list tells you</h2><p>These topics drew attention across the sources we reviewed. The brief uses the list to guide its search, then independently chooses articles, videos and podcasts for their evidence and practical value. A topic can appear here even when the brief carries no story about it.</p>
 <h2>How topics make the list</h2><p>We group coverage of the same event, look for the original announcement, research or program, and check for independent signs of attention such as viewing or discussion. We prioritize timely, well-supported leads and label gaps in the evidence. A large view count alone does not decide the order.</p></div>
