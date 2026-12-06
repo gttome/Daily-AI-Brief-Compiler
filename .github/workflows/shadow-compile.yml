@@ -121,7 +121,9 @@ jobs:
         uses: actions/jekyll-build-pages@v1
         with:
           source: ./build/reader-source
-          destination: ./build/current
+          destination: ./build/jekyll-output
+      - name: Copy rendered pages to a runner-owned directory
+        run: cp -R build/jekyll-output build/current
       - name: Add the dated research ranking to this edition
         run: |
           if [[ "$TARGET_DATE" < "2026-12-05" ]]; then exit 0; fi
