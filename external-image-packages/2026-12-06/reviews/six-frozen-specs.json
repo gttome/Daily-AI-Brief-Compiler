@@ -1,0 +1,1556 @@
+[
+  {
+    "schema_version": "external-image-firstpass-freeze-v1",
+    "edition_date": "2026-12-06",
+    "story_id": "dec06-t1-rollout-scheduling",
+    "source_url": "https://huggingface.co/blog/MiniMaxAI/forge-v2",
+    "visual_thesis": "A scheduling diagram shows a batch of finished runs beside one outstanding tool call, which continues on a smaller compute pool.",
+    "mechanism_metaphor": "A continuous switchyard formed by stacked strips of translucent paper. Three lanes of completed task tiles approach one broad parallel training bed, while a single orange unfinished call follows a diverging narrow line to a much smaller auxiliary compute bed. Cutaway geometry shows individual task layers. Keep the two distinct destinations obvious; all completed work stays together.",
+    "story_anchors": [
+      "An outstanding tool call can continue on a smaller compute pool.",
+      "Completed work can begin training as the straggler continues."
+    ],
+    "required_labels": [
+      "Unfinished call",
+      "Small compute pool",
+      "Completed runs",
+      "Training starts"
+    ],
+    "source_claim_map": [
+      {
+        "id": "claim-one",
+        "proposition": "An outstanding tool call can continue on a smaller compute pool.",
+        "supporting_source_excerpt": "MiniMax describes a scheduling problem in agent training. One slow tool call can hold up a batch of completed examples. Its Forge system estimates remaining tool time and output length from live sessions. A scheduler uses those estimates to move selected unfinished runs onto a smaller pool while other machines begin training.",
+        "excerpt_context": "Editorial paraphrase of the linked primary source and its implication for this illustration.",
+        "source_url": "https://huggingface.co/blog/MiniMaxAI/forge-v2",
+        "evidence_kind": "primary_source_fact"
+      },
+      {
+        "id": "claim-two",
+        "proposition": "Completed work can begin training as the straggler continues.",
+        "supporting_source_excerpt": "When profiling an agent training job, record time spent waiting for the last member of a group. Compare that delay with typical tool latency before buying more capacity. A faster average response can leave the bottleneck untouched.",
+        "excerpt_context": "Editorial paraphrase of the linked primary source and its implication for this illustration.",
+        "source_url": "https://huggingface.co/blog/MiniMaxAI/forge-v2",
+        "evidence_kind": "primary_source_fact"
+      }
+    ],
+    "allowed_causal_edges": [
+      {
+        "from": "Unfinished call",
+        "to": "Small compute pool",
+        "support_claim_id": "claim-one",
+        "direction": "conditional",
+        "relation_supported_by_semantic_review": true
+      }
+    ],
+    "excluded_claims": [
+      "No inferred performance, universal adoption or guaranteed outcome.",
+      "No additional typography or implied numeric measurements."
+    ],
+    "composition_signature": {
+      "grammar": "branching-tree",
+      "metaphor": "A continuous switchyard formed by stacked strips of translucent paper. Three lanes of completed task tiles approach one broad parallel training bed, while a single orange unfinished call follows a diverging narrow line to a much smaller auxiliary compute bed. Cutaway geometry shows individual task layers. Keep the two distinct destinations obvious; all completed work stays together.",
+      "layout": "A continuous switchyard formed by stacked strips of translucent paper. Three lanes of completed task tiles approach one broad parallel training bed, while a single orange unfinished call follows a diverging narrow line to a much smaller auxiliary compute bed. Cutaway geometry shows individual task layers. Keep the two distinct destinations obvious; all completed work stays together.",
+      "palette": "cobalt blue with persimmon",
+      "hierarchy": "A scheduling diagram shows a batch of finished runs beside one outstanding tool call, which continues on a smaller compute pool.",
+      "perspective": "axonometric overhead",
+      "annotation": "split-track legend"
+    },
+    "quality_review_plan": {
+      "explanatory_components": 12,
+      "major_regions": 4,
+      "dominant_internal_substages": 2,
+      "secondary_supported_links": 2
+    },
+    "editorial_semantic_review": {
+      "result": "PASS",
+      "method": "semantic_primary_source_review",
+      "reviewer": "December 6 image editor",
+      "source_url": "https://huggingface.co/blog/MiniMaxAI/forge-v2",
+      "labels_verified": true,
+      "causal_edges_verified": true,
+      "unsupported_claims_excluded": true,
+      "approved_before_generation": true
+    },
+    "pre_generation_checks": {
+      "safe_margin_px": 40,
+      "no_simulated_writing": true,
+      "no_false_success_symbols": true,
+      "no_decorative_scenery": true,
+      "source_caveat_detached": true,
+      "no_simulated_document_strokes": true,
+      "no_unsupported_chart_or_score_marks": true,
+      "no_avatars_shields_gears_control_knobs": true,
+      "no_unsupported_memory_or_permission_flow": true,
+      "no_pseudotext_decorative_microstrokes": true,
+      "mechanism_canvas_percent": 76,
+      "mobile_inline_390px_review_planned": true,
+      "native_export_legibility_plan": {
+        "canvas_width": 1200,
+        "canvas_height": 630,
+        "mobile_fullsize_review_planned": true,
+        "thumbnail_readability_check_planned": true
+      },
+      "label_layout": [
+        {
+          "label": "Unfinished call",
+          "region_id": "origin",
+          "region": "Unfinished call on the matching component",
+          "minimum_font_px": 36,
+          "bounding_box_px": {
+            "x": 78,
+            "y": 90,
+            "width": 425,
+            "height": 48
+          }
+        },
+        {
+          "label": "Small compute pool",
+          "region_id": "transition",
+          "region": "Small compute pool on the matching component",
+          "minimum_font_px": 36,
+          "bounding_box_px": {
+            "x": 425,
+            "y": 300,
+            "width": 425,
+            "height": 48
+          }
+        },
+        {
+          "label": "Completed runs",
+          "region_id": "facet",
+          "region": "Completed runs on the matching component",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 720,
+            "y": 85,
+            "width": 415,
+            "height": 48
+          }
+        },
+        {
+          "label": "Training starts",
+          "region_id": "detail",
+          "region": "Training starts on the matching component",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 738,
+            "y": 468,
+            "width": 397,
+            "height": 48
+          }
+        }
+      ],
+      "source_caveat": "Illustration of the reported example",
+      "thumbnail_priority_labels": [
+        "Unfinished call",
+        "Small compute pool"
+      ],
+      "explanatory_substage_labels": [
+        "Unfinished call",
+        "Small compute pool"
+      ],
+      "causal_state_checks": [
+        {
+          "condition": "An outstanding tool call can continue on a smaller compute pool.",
+          "allowed_path": "Unfinished call to Small compute pool",
+          "blocked_path": "Do not infer a causal path to unrelated components or guaranteed outcomes.",
+          "support_claim_id": "claim-one"
+        }
+      ],
+      "connector_origin_reviews": [
+        {
+          "from": "Unfinished call",
+          "to": "Small compute pool",
+          "support_claim_id": "claim-one",
+          "origin_region": "source object surface",
+          "target_region": "destination object surface",
+          "disallowed_paths_visually_blocked": true
+        }
+      ],
+      "editorial_style_plan": {
+        "format_family": "branching-tree",
+        "dominant_grammar": "branching-tree",
+        "medium_treatment": "industrial cut-paper blueprint",
+        "perspective": "axonometric overhead",
+        "information_hierarchy": "A continuous switchyard formed by stacked strips of translucent paper. Three lanes of completed task tiles approach one broad parallel training bed, while a single orange unfinished call follows a diverging narrow line to a much smaller auxiliary compute bed. Cutaway geometry shows individual task layers. Keep the two distinct destinations obvious; all completed work stays together.",
+        "palette_family": "cobalt blue with persimmon",
+        "subject_specific_visual_thesis": "A scheduling diagram shows a batch of finished runs beside one outstanding tool call, which continues on a smaller compute pool.",
+        "difference_from_earlier_story_images": "Use this article-specific arrangement and material in place of the preceding edition’s modular cutaways: A continuous switchyard formed by stacked strips of translucent paper. Three lanes of completed task tiles approach one broad parallel training bed, while a single orange unfinished call follows a diverging narrow line to a much smaller auxiliary compute bed. Cutaway geometry shows individual task layers. Keep the two distinct destinations obvious; all completed work stays together.",
+        "first_pass_risk_mitigation": "Give each label a clear paper surface. Keep all text at least 65 pixels in from the edges, keep leader lines separate from lettering, and avoid marks that could imply additional data."
+      },
+      "structural_layout_plan": {
+        "layout_family": "branching-tree",
+        "silhouette": ".../DDS/.SD",
+        "visual_treatment_family": "relief-object",
+        "label_architecture": "direct-type"
+      },
+      "composition_geometry": {
+        "schema_version": "image-composition-geometry-v1",
+        "regions": [
+          {
+            "id": "origin",
+            "description": "Unfinished call on the matching component",
+            "bounding_box_px": {
+              "x": 68,
+              "y": 78,
+              "width": 443,
+              "height": 122
+            }
+          },
+          {
+            "id": "transition",
+            "description": "Small compute pool on the matching component",
+            "bounding_box_px": {
+              "x": 415,
+              "y": 288,
+              "width": 443,
+              "height": 122
+            }
+          },
+          {
+            "id": "facet",
+            "description": "Completed runs on the matching component",
+            "bounding_box_px": {
+              "x": 710,
+              "y": 73,
+              "width": 433,
+              "height": 122
+            }
+          },
+          {
+            "id": "detail",
+            "description": "Training starts on the matching component",
+            "bounding_box_px": {
+              "x": 728,
+              "y": 456,
+              "width": 415,
+              "height": 122
+            }
+          }
+        ],
+        "connector_anchors": [
+          {
+            "from": "Unfinished call",
+            "to": "Small compute pool",
+            "support_claim_id": "claim-one",
+            "from_region_id": "origin",
+            "to_region_id": "transition",
+            "origin_px": {
+              "x": 143,
+              "y": 168
+            },
+            "target_px": {
+              "x": 495,
+              "y": 358
+            }
+          }
+        ],
+        "prompt_geometry_review": {
+          "result": "PASS",
+          "reviewer": "December 6 image editor",
+          "regions_match_composition": true,
+          "labels_match_regions": true,
+          "connectors_match_source": true,
+          "geometry_sha256": "2e18c47db0e9ab64ab0f39b6731b3c55429d10ed977b3aa0b13240ab9d169cb5"
+        }
+      }
+    },
+    "native_generation_prompt": "Create a premium factual editorial illustration for a published AI education brief, extra-wide landscape 1200:630. Pure white background, generous 8 percent white inset on all four edges, dark very legible large type. A continuous switchyard formed by stacked strips of translucent paper. Three lanes of completed task tiles approach one broad parallel training bed, while a single orange unfinished call follows a diverging narrow line to a much smaller auxiliary compute bed. Cutaway geometry shows individual task layers. Keep the two distinct destinations obvious; all completed work stays together. Style: industrial cut-paper blueprint, axonometric overhead, palette cobalt blue with persimmon. Show layered structure and at least twelve purposeful visual details. Integrate the components into one composition. No panel collage, no people, hands, faces, humanoids, logos, branding, faux text, captions beyond allowlist, interface chrome, decorative arrows, symbolic success marks or invented numbers. Render only these exact four labels, each once: Unfinished call, Small compute pool, Completed runs, Training starts. Keep labels and connector endpoints separate. No headlines outside the allowed phrases. All geometry metadata below is for placement only; never typeset metadata.\n[FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"origin\",\"description\":\"Unfinished call on the matching component\",\"bounding_box_px\":{\"x\":68,\"y\":78,\"width\":443,\"height\":122}},{\"id\":\"transition\",\"description\":\"Small compute pool on the matching component\",\"bounding_box_px\":{\"x\":415,\"y\":288,\"width\":443,\"height\":122}},{\"id\":\"facet\",\"description\":\"Completed runs on the matching component\",\"bounding_box_px\":{\"x\":710,\"y\":73,\"width\":433,\"height\":122}},{\"id\":\"detail\",\"description\":\"Training starts on the matching component\",\"bounding_box_px\":{\"x\":728,\"y\":456,\"width\":415,\"height\":122}}],\"labels\":[{\"label\":\"Unfinished call\",\"region_id\":\"origin\",\"region\":\"Unfinished call on the matching component\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":78,\"y\":90,\"width\":425,\"height\":48}},{\"label\":\"Small compute pool\",\"region_id\":\"transition\",\"region\":\"Small compute pool on the matching component\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":425,\"y\":300,\"width\":425,\"height\":48}},{\"label\":\"Completed runs\",\"region_id\":\"facet\",\"region\":\"Completed runs on the matching component\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":720,\"y\":85,\"width\":415,\"height\":48}},{\"label\":\"Training starts\",\"region_id\":\"detail\",\"region\":\"Training starts on the matching component\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":738,\"y\":468,\"width\":397,\"height\":48}}],\"connector_anchors\":[{\"from\":\"Unfinished call\",\"to\":\"Small compute pool\",\"support_claim_id\":\"claim-one\",\"from_region_id\":\"origin\",\"to_region_id\":\"transition\",\"origin_px\":{\"x\":143,\"y\":168},\"target_px\":{\"x\":495,\"y\":358}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
+  },
+  {
+    "schema_version": "external-image-firstpass-freeze-v1",
+    "edition_date": "2026-12-06",
+    "story_id": "dec06-t2-multiview-pointing",
+    "source_url": "https://allenai.org/blog/molmo3",
+    "visual_thesis": "Two views of a kettle connect one handle attachment point across viewpoints, with a separate outline and depth cue.",
+    "mechanism_metaphor": "An oversized engraved enamel kettle with an arched handle anchors the left two thirds. On its right, one smaller rotated drawing of exactly the same kettle and an enlarged inset of the handle fastener. Mark the exact same screw in both views with a single copper dot and a faint correspondence thread, surrounding it with distinct surface hatching. An outline around the kettle illustrates segmentation. Avoid detached arrows.",
+    "story_anchors": [
+      "The same object location can be marked across views.",
+      "The model can outline the object independently of marking a single point."
+    ],
+    "required_labels": [
+      "First view",
+      "Same feature",
+      "Second view",
+      "Object outline"
+    ],
+    "source_claim_map": [
+      {
+        "id": "claim-one",
+        "proposition": "The same object location can be marked across views.",
+        "supporting_source_excerpt": "Ai2’s Molmo 3 can point to an object across multiple views and outline its shape. The release includes model weights, training data and code. In the team’s experiments, replacing the dedicated pointing mechanism with coordinates generated as text reduced performance. The results give researchers a way to examine where an image description loses spatial information.",
+        "excerpt_context": "Editorial paraphrase of the linked primary source and its implication for this illustration.",
+        "source_url": "https://allenai.org/blog/molmo3",
+        "evidence_kind": "primary_source_fact"
+      },
+      {
+        "id": "claim-two",
+        "proposition": "The model can outline the object independently of marking a single point.",
+        "supporting_source_excerpt": "Photograph one object from two angles and ask a model to mark the same feature in both views. Save the marked images beside its verbal answer. A plausible description alone gives little evidence that the model located the feature.",
+        "excerpt_context": "Editorial paraphrase of the linked primary source and its implication for this illustration.",
+        "source_url": "https://allenai.org/blog/molmo3",
+        "evidence_kind": "primary_source_fact"
+      }
+    ],
+    "allowed_causal_edges": [
+      {
+        "from": "First view",
+        "to": "Same feature",
+        "support_claim_id": "claim-one",
+        "direction": "conditional",
+        "relation_supported_by_semantic_review": true
+      }
+    ],
+    "excluded_claims": [
+      "No inferred performance, universal adoption or guaranteed outcome.",
+      "No additional typography or implied numeric measurements."
+    ],
+    "composition_signature": {
+      "grammar": "asymmetric-inset",
+      "metaphor": "An oversized engraved enamel kettle with an arched handle anchors the left two thirds. On its right, one smaller rotated drawing of exactly the same kettle and an enlarged inset of the handle fastener. Mark the exact same screw in both views with a single copper dot and a faint correspondence thread, surrounding it with distinct surface hatching. An outline around the kettle illustrates segmentation. Avoid detached arrows.",
+      "layout": "An oversized engraved enamel kettle with an arched handle anchors the left two thirds. On its right, one smaller rotated drawing of exactly the same kettle and an enlarged inset of the handle fastener. Mark the exact same screw in both views with a single copper dot and a faint correspondence thread, surrounding it with distinct surface hatching. An outline around the kettle illustrates segmentation. Avoid detached arrows.",
+      "palette": "midnight ink with copper accents",
+      "hierarchy": "Two views of a kettle connect one handle attachment point across viewpoints, with a separate outline and depth cue.",
+      "perspective": "three-quarter perspective",
+      "annotation": "specimen annotations"
+    },
+    "quality_review_plan": {
+      "explanatory_components": 12,
+      "major_regions": 4,
+      "dominant_internal_substages": 2,
+      "secondary_supported_links": 2
+    },
+    "editorial_semantic_review": {
+      "result": "PASS",
+      "method": "semantic_primary_source_review",
+      "reviewer": "December 6 image editor",
+      "source_url": "https://allenai.org/blog/molmo3",
+      "labels_verified": true,
+      "causal_edges_verified": true,
+      "unsupported_claims_excluded": true,
+      "approved_before_generation": true
+    },
+    "pre_generation_checks": {
+      "safe_margin_px": 40,
+      "no_simulated_writing": true,
+      "no_false_success_symbols": true,
+      "no_decorative_scenery": true,
+      "source_caveat_detached": true,
+      "no_simulated_document_strokes": true,
+      "no_unsupported_chart_or_score_marks": true,
+      "no_avatars_shields_gears_control_knobs": true,
+      "no_unsupported_memory_or_permission_flow": true,
+      "no_pseudotext_decorative_microstrokes": true,
+      "mechanism_canvas_percent": 76,
+      "mobile_inline_390px_review_planned": true,
+      "native_export_legibility_plan": {
+        "canvas_width": 1200,
+        "canvas_height": 630,
+        "mobile_fullsize_review_planned": true,
+        "thumbnail_readability_check_planned": true
+      },
+      "label_layout": [
+        {
+          "label": "First view",
+          "region_id": "origin",
+          "region": "First view on the matching component",
+          "minimum_font_px": 36,
+          "bounding_box_px": {
+            "x": 90,
+            "y": 90,
+            "width": 425,
+            "height": 48
+          }
+        },
+        {
+          "label": "Same feature",
+          "region_id": "transition",
+          "region": "Same feature on the matching component",
+          "minimum_font_px": 36,
+          "bounding_box_px": {
+            "x": 675,
+            "y": 90,
+            "width": 425,
+            "height": 48
+          }
+        },
+        {
+          "label": "Second view",
+          "region_id": "facet",
+          "region": "Second view on the matching component",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 660,
+            "y": 270,
+            "width": 425,
+            "height": 48
+          }
+        },
+        {
+          "label": "Object outline",
+          "region_id": "detail",
+          "region": "Object outline on the matching component",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 645,
+            "y": 395,
+            "width": 425,
+            "height": 48
+          }
+        }
+      ],
+      "source_caveat": "Illustration of the reported example",
+      "thumbnail_priority_labels": [
+        "First view",
+        "Same feature"
+      ],
+      "explanatory_substage_labels": [
+        "First view",
+        "Same feature"
+      ],
+      "causal_state_checks": [
+        {
+          "condition": "The same object location can be marked across views.",
+          "allowed_path": "First view to Same feature",
+          "blocked_path": "Do not infer a causal path to unrelated components or guaranteed outcomes.",
+          "support_claim_id": "claim-one"
+        }
+      ],
+      "connector_origin_reviews": [
+        {
+          "from": "First view",
+          "to": "Same feature",
+          "support_claim_id": "claim-one",
+          "origin_region": "source object surface",
+          "target_region": "destination object surface",
+          "disallowed_paths_visually_blocked": true
+        }
+      ],
+      "editorial_style_plan": {
+        "format_family": "asymmetric-inset",
+        "dominant_grammar": "asymmetric-inset",
+        "medium_treatment": "natural-history technical engraving",
+        "perspective": "three-quarter perspective",
+        "information_hierarchy": "An oversized engraved enamel kettle with an arched handle anchors the left two thirds. On its right, one smaller rotated drawing of exactly the same kettle and an enlarged inset of the handle fastener. Mark the exact same screw in both views with a single copper dot and a faint correspondence thread, surrounding it with distinct surface hatching. An outline around the kettle illustrates segmentation. Avoid detached arrows.",
+        "palette_family": "midnight ink with copper accents",
+        "subject_specific_visual_thesis": "Two views of a kettle connect one handle attachment point across viewpoints, with a separate outline and depth cue.",
+        "difference_from_earlier_story_images": "Use this article-specific arrangement and material in place of the preceding edition’s modular cutaways: An oversized engraved enamel kettle with an arched handle anchors the left two thirds. On its right, one smaller rotated drawing of exactly the same kettle and an enlarged inset of the handle fastener. Mark the exact same screw in both views with a single copper dot and a faint correspondence thread, surrounding it with distinct surface hatching. An outline around the kettle illustrates segmentation. Avoid detached arrows.",
+        "first_pass_risk_mitigation": "Give each label a clear paper surface. Keep all text at least 65 pixels in from the edges, keep leader lines separate from lettering, and avoid marks that could imply additional data."
+      },
+      "structural_layout_plan": {
+        "layout_family": "asymmetric-inset",
+        "silhouette": "DD./DDS/..S",
+        "visual_treatment_family": "engraved-section",
+        "label_architecture": "leader-callouts"
+      },
+      "composition_geometry": {
+        "schema_version": "image-composition-geometry-v1",
+        "regions": [
+          {
+            "id": "origin",
+            "description": "First view on the matching component",
+            "bounding_box_px": {
+              "x": 80,
+              "y": 78,
+              "width": 443,
+              "height": 122
+            }
+          },
+          {
+            "id": "transition",
+            "description": "Same feature on the matching component",
+            "bounding_box_px": {
+              "x": 665,
+              "y": 78,
+              "width": 443,
+              "height": 122
+            }
+          },
+          {
+            "id": "facet",
+            "description": "Second view on the matching component",
+            "bounding_box_px": {
+              "x": 650,
+              "y": 258,
+              "width": 443,
+              "height": 122
+            }
+          },
+          {
+            "id": "detail",
+            "description": "Object outline on the matching component",
+            "bounding_box_px": {
+              "x": 635,
+              "y": 383,
+              "width": 443,
+              "height": 122
+            }
+          }
+        ],
+        "connector_anchors": [
+          {
+            "from": "First view",
+            "to": "Same feature",
+            "support_claim_id": "claim-one",
+            "from_region_id": "origin",
+            "to_region_id": "transition",
+            "origin_px": {
+              "x": 155,
+              "y": 168
+            },
+            "target_px": {
+              "x": 745,
+              "y": 148
+            }
+          }
+        ],
+        "prompt_geometry_review": {
+          "result": "PASS",
+          "reviewer": "December 6 image editor",
+          "regions_match_composition": true,
+          "labels_match_regions": true,
+          "connectors_match_source": true,
+          "geometry_sha256": "8605150927a590506e49f7826724f8f8d7a5cb4b4151a7f41caeda6e2ed2f177"
+        }
+      }
+    },
+    "native_generation_prompt": "Create a premium factual editorial illustration for a published AI education brief, extra-wide landscape 1200:630. Pure white background, generous 8 percent white inset on all four edges, dark very legible large type. An oversized engraved enamel kettle with an arched handle anchors the left two thirds. On its right, one smaller rotated drawing of exactly the same kettle and an enlarged inset of the handle fastener. Mark the exact same screw in both views with a single copper dot and a faint correspondence thread, surrounding it with distinct surface hatching. An outline around the kettle illustrates segmentation. Avoid detached arrows. Style: natural-history technical engraving, three-quarter perspective, palette midnight ink with copper accents. Show layered structure and at least twelve purposeful visual details. Integrate the components into one composition. No panel collage, no people, hands, faces, humanoids, logos, branding, faux text, captions beyond allowlist, interface chrome, decorative arrows, symbolic success marks or invented numbers. Render only these exact four labels, each once: First view, Same feature, Second view, Object outline. Keep labels and connector endpoints separate. No headlines outside the allowed phrases. All geometry metadata below is for placement only; never typeset metadata.\n[FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"origin\",\"description\":\"First view on the matching component\",\"bounding_box_px\":{\"x\":80,\"y\":78,\"width\":443,\"height\":122}},{\"id\":\"transition\",\"description\":\"Same feature on the matching component\",\"bounding_box_px\":{\"x\":665,\"y\":78,\"width\":443,\"height\":122}},{\"id\":\"facet\",\"description\":\"Second view on the matching component\",\"bounding_box_px\":{\"x\":650,\"y\":258,\"width\":443,\"height\":122}},{\"id\":\"detail\",\"description\":\"Object outline on the matching component\",\"bounding_box_px\":{\"x\":635,\"y\":383,\"width\":443,\"height\":122}}],\"labels\":[{\"label\":\"First view\",\"region_id\":\"origin\",\"region\":\"First view on the matching component\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":90,\"y\":90,\"width\":425,\"height\":48}},{\"label\":\"Same feature\",\"region_id\":\"transition\",\"region\":\"Same feature on the matching component\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":675,\"y\":90,\"width\":425,\"height\":48}},{\"label\":\"Second view\",\"region_id\":\"facet\",\"region\":\"Second view on the matching component\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":660,\"y\":270,\"width\":425,\"height\":48}},{\"label\":\"Object outline\",\"region_id\":\"detail\",\"region\":\"Object outline on the matching component\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":645,\"y\":395,\"width\":425,\"height\":48}}],\"connector_anchors\":[{\"from\":\"First view\",\"to\":\"Same feature\",\"support_claim_id\":\"claim-one\",\"from_region_id\":\"origin\",\"to_region_id\":\"transition\",\"origin_px\":{\"x\":155,\"y\":168},\"target_px\":{\"x\":745,\"y\":148}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
+  },
+  {
+    "schema_version": "external-image-firstpass-freeze-v1",
+    "edition_date": "2026-12-06",
+    "story_id": "dec06-a1-meeting-attribution",
+    "source_url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+    "visual_thesis": "Two overlapping speech tracks lead to a transcript in which the same action item changes owner depending on the speaker boundary.",
+    "mechanism_metaphor": "Two unmistakable ribbon-like audio waveforms occupy a wide band of white paper. A translucent overlap enlarges into a two-layer vellum cross-section. Below, two color-keyed transcript fragments use only uninterrupted broad geometric blocks, with the action-owner marker connected to its matching speaker ribbon. No names, sample sentences, letter shapes or invented scores.",
+    "story_anchors": [
+      "Transcription assigns words and speaker attribution associates them with voices.",
+      "Checking attribution matters when a meeting transcript assigns responsibility."
+    ],
+    "required_labels": [
+      "Spoken words",
+      "Speaker attribution",
+      "Overlapping voices",
+      "Action owner"
+    ],
+    "source_claim_map": [
+      {
+        "id": "claim-one",
+        "proposition": "Transcription assigns words and speaker attribution associates them with voices.",
+        "supporting_source_excerpt": "Microsoft’s new transcription model separates two problems that matter in meeting notes. It can use a supplied vocabulary for unfamiliar names and products, and it assigns words to speakers. Microsoft reports a relative reduction in speaker-attribution errors in its complex-meeting evaluation. Its benchmark gives teams a specific claim to test on their own recordings.",
+        "excerpt_context": "Editorial paraphrase of the linked primary source and its implication for this illustration.",
+        "source_url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+        "evidence_kind": "primary_source_fact"
+      },
+      {
+        "id": "claim-two",
+        "proposition": "Checking attribution matters when a meeting transcript assigns responsibility.",
+        "supporting_source_excerpt": "Choose a recording where two people speak close together. Ask a reviewer to mark who accepted each action item, then compare that record with the transcript. Score names and commitments separately so a spelling improvement cannot hide the wrong owner.",
+        "excerpt_context": "Editorial paraphrase of the linked primary source and its implication for this illustration.",
+        "source_url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+        "evidence_kind": "primary_source_fact"
+      }
+    ],
+    "allowed_causal_edges": [
+      {
+        "from": "Spoken words",
+        "to": "Speaker attribution",
+        "support_claim_id": "claim-one",
+        "direction": "conditional",
+        "relation_supported_by_semantic_review": true
+      }
+    ],
+    "excluded_claims": [
+      "No inferred performance, universal adoption or guaranteed outcome.",
+      "No additional typography or implied numeric measurements."
+    ],
+    "composition_signature": {
+      "grammar": "stacked-layers",
+      "metaphor": "Two unmistakable ribbon-like audio waveforms occupy a wide band of white paper. A translucent overlap enlarges into a two-layer vellum cross-section. Below, two color-keyed transcript fragments use only uninterrupted broad geometric blocks, with the action-owner marker connected to its matching speaker ribbon. No names, sample sentences, letter shapes or invented scores.",
+      "layout": "Two unmistakable ribbon-like audio waveforms occupy a wide band of white paper. A translucent overlap enlarges into a two-layer vellum cross-section. Below, two color-keyed transcript fragments use only uninterrupted broad geometric blocks, with the action-owner marker connected to its matching speaker ribbon. No names, sample sentences, letter shapes or invented scores.",
+      "palette": "deep violet with teal and ochre",
+      "hierarchy": "Two overlapping speech tracks lead to a transcript in which the same action item changes owner depending on the speaker boundary.",
+      "perspective": "flat orthographic",
+      "annotation": "margin captions"
+    },
+    "quality_review_plan": {
+      "explanatory_components": 12,
+      "major_regions": 4,
+      "dominant_internal_substages": 2,
+      "secondary_supported_links": 2
+    },
+    "editorial_semantic_review": {
+      "result": "PASS",
+      "method": "semantic_primary_source_review",
+      "reviewer": "December 6 image editor",
+      "source_url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "labels_verified": true,
+      "causal_edges_verified": true,
+      "unsupported_claims_excluded": true,
+      "approved_before_generation": true
+    },
+    "pre_generation_checks": {
+      "safe_margin_px": 40,
+      "no_simulated_writing": true,
+      "no_false_success_symbols": true,
+      "no_decorative_scenery": true,
+      "source_caveat_detached": true,
+      "no_simulated_document_strokes": true,
+      "no_unsupported_chart_or_score_marks": true,
+      "no_avatars_shields_gears_control_knobs": true,
+      "no_unsupported_memory_or_permission_flow": true,
+      "no_pseudotext_decorative_microstrokes": true,
+      "mechanism_canvas_percent": 76,
+      "mobile_inline_390px_review_planned": true,
+      "native_export_legibility_plan": {
+        "canvas_width": 1200,
+        "canvas_height": 630,
+        "mobile_fullsize_review_planned": true,
+        "thumbnail_readability_check_planned": true
+      },
+      "label_layout": [
+        {
+          "label": "Spoken words",
+          "region_id": "origin",
+          "region": "Spoken words on the matching component",
+          "minimum_font_px": 36,
+          "bounding_box_px": {
+            "x": 90,
+            "y": 80,
+            "width": 425,
+            "height": 48
+          }
+        },
+        {
+          "label": "Speaker attribution",
+          "region_id": "transition",
+          "region": "Speaker attribution on the matching component",
+          "minimum_font_px": 36,
+          "bounding_box_px": {
+            "x": 365,
+            "y": 195,
+            "width": 425,
+            "height": 48
+          }
+        },
+        {
+          "label": "Overlapping voices",
+          "region_id": "facet",
+          "region": "Overlapping voices on the matching component",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 570,
+            "y": 322,
+            "width": 425,
+            "height": 48
+          }
+        },
+        {
+          "label": "Action owner",
+          "region_id": "detail",
+          "region": "Action owner on the matching component",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 724,
+            "y": 456,
+            "width": 411,
+            "height": 48
+          }
+        }
+      ],
+      "source_caveat": "Illustration of the reported example",
+      "thumbnail_priority_labels": [
+        "Spoken words",
+        "Speaker attribution"
+      ],
+      "explanatory_substage_labels": [
+        "Spoken words",
+        "Speaker attribution"
+      ],
+      "causal_state_checks": [
+        {
+          "condition": "Transcription assigns words and speaker attribution associates them with voices.",
+          "allowed_path": "Spoken words to Speaker attribution",
+          "blocked_path": "Do not infer a causal path to unrelated components or guaranteed outcomes.",
+          "support_claim_id": "claim-one"
+        }
+      ],
+      "connector_origin_reviews": [
+        {
+          "from": "Spoken words",
+          "to": "Speaker attribution",
+          "support_claim_id": "claim-one",
+          "origin_region": "source object surface",
+          "target_region": "destination object surface",
+          "disallowed_paths_visually_blocked": true
+        }
+      ],
+      "editorial_style_plan": {
+        "format_family": "stacked-layers",
+        "dominant_grammar": "stacked-layers",
+        "medium_treatment": "screen-printed acoustic notation",
+        "perspective": "flat orthographic",
+        "information_hierarchy": "Two unmistakable ribbon-like audio waveforms occupy a wide band of white paper. A translucent overlap enlarges into a two-layer vellum cross-section. Below, two color-keyed transcript fragments use only uninterrupted broad geometric blocks, with the action-owner marker connected to its matching speaker ribbon. No names, sample sentences, letter shapes or invented scores.",
+        "palette_family": "deep violet with teal and ochre",
+        "subject_specific_visual_thesis": "Two overlapping speech tracks lead to a transcript in which the same action item changes owner depending on the speaker boundary.",
+        "difference_from_earlier_story_images": "Use this article-specific arrangement and material in place of the preceding edition’s modular cutaways: Two unmistakable ribbon-like audio waveforms occupy a wide band of white paper. A translucent overlap enlarges into a two-layer vellum cross-section. Below, two color-keyed transcript fragments use only uninterrupted broad geometric blocks, with the action-owner marker connected to its matching speaker ribbon. No names, sample sentences, letter shapes or invented scores.",
+        "first_pass_risk_mitigation": "Give each label a clear paper surface. Keep all text at least 65 pixels in from the edges, keep leader lines separate from lettering, and avoid marks that could imply additional data."
+      },
+      "structural_layout_plan": {
+        "layout_family": "horizontal-strip",
+        "silhouette": "D.D/DDD/.S.",
+        "visual_treatment_family": "line-diagram",
+        "label_architecture": "typographic-hierarchy"
+      },
+      "composition_geometry": {
+        "schema_version": "image-composition-geometry-v1",
+        "regions": [
+          {
+            "id": "origin",
+            "description": "Spoken words on the matching component",
+            "bounding_box_px": {
+              "x": 80,
+              "y": 68,
+              "width": 443,
+              "height": 122
+            }
+          },
+          {
+            "id": "transition",
+            "description": "Speaker attribution on the matching component",
+            "bounding_box_px": {
+              "x": 355,
+              "y": 183,
+              "width": 443,
+              "height": 122
+            }
+          },
+          {
+            "id": "facet",
+            "description": "Overlapping voices on the matching component",
+            "bounding_box_px": {
+              "x": 560,
+              "y": 310,
+              "width": 443,
+              "height": 122
+            }
+          },
+          {
+            "id": "detail",
+            "description": "Action owner on the matching component",
+            "bounding_box_px": {
+              "x": 714,
+              "y": 444,
+              "width": 429,
+              "height": 122
+            }
+          }
+        ],
+        "connector_anchors": [
+          {
+            "from": "Spoken words",
+            "to": "Speaker attribution",
+            "support_claim_id": "claim-one",
+            "from_region_id": "origin",
+            "to_region_id": "transition",
+            "origin_px": {
+              "x": 155,
+              "y": 158
+            },
+            "target_px": {
+              "x": 435,
+              "y": 253
+            }
+          }
+        ],
+        "prompt_geometry_review": {
+          "result": "PASS",
+          "reviewer": "December 6 image editor",
+          "regions_match_composition": true,
+          "labels_match_regions": true,
+          "connectors_match_source": true,
+          "geometry_sha256": "31ac409e4d242db16f00d3cd3e798aaafd9692215fcbbab9d635856edc8c190d"
+        }
+      }
+    },
+    "native_generation_prompt": "Create a premium factual editorial illustration for a published AI education brief, extra-wide landscape 1200:630. Pure white background, generous 8 percent white inset on all four edges, dark very legible large type. Two unmistakable ribbon-like audio waveforms occupy a wide band of white paper. A translucent overlap enlarges into a two-layer vellum cross-section. Below, two color-keyed transcript fragments use only uninterrupted broad geometric blocks, with the action-owner marker connected to its matching speaker ribbon. No names, sample sentences, letter shapes or invented scores. Style: screen-printed acoustic notation, flat orthographic, palette deep violet with teal and ochre. Show layered structure and at least twelve purposeful visual details. Integrate the components into one composition. No panel collage, no people, hands, faces, humanoids, logos, branding, faux text, captions beyond allowlist, interface chrome, decorative arrows, symbolic success marks or invented numbers. Render only these exact four labels, each once: Spoken words, Speaker attribution, Overlapping voices, Action owner. Keep labels and connector endpoints separate. No headlines outside the allowed phrases. All geometry metadata below is for placement only; never typeset metadata.\n[FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"origin\",\"description\":\"Spoken words on the matching component\",\"bounding_box_px\":{\"x\":80,\"y\":68,\"width\":443,\"height\":122}},{\"id\":\"transition\",\"description\":\"Speaker attribution on the matching component\",\"bounding_box_px\":{\"x\":355,\"y\":183,\"width\":443,\"height\":122}},{\"id\":\"facet\",\"description\":\"Overlapping voices on the matching component\",\"bounding_box_px\":{\"x\":560,\"y\":310,\"width\":443,\"height\":122}},{\"id\":\"detail\",\"description\":\"Action owner on the matching component\",\"bounding_box_px\":{\"x\":714,\"y\":444,\"width\":429,\"height\":122}}],\"labels\":[{\"label\":\"Spoken words\",\"region_id\":\"origin\",\"region\":\"Spoken words on the matching component\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":90,\"y\":80,\"width\":425,\"height\":48}},{\"label\":\"Speaker attribution\",\"region_id\":\"transition\",\"region\":\"Speaker attribution on the matching component\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":365,\"y\":195,\"width\":425,\"height\":48}},{\"label\":\"Overlapping voices\",\"region_id\":\"facet\",\"region\":\"Overlapping voices on the matching component\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":570,\"y\":322,\"width\":425,\"height\":48}},{\"label\":\"Action owner\",\"region_id\":\"detail\",\"region\":\"Action owner on the matching component\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":724,\"y\":456,\"width\":411,\"height\":48}}],\"connector_anchors\":[{\"from\":\"Spoken words\",\"to\":\"Speaker attribution\",\"support_claim_id\":\"claim-one\",\"from_region_id\":\"origin\",\"to_region_id\":\"transition\",\"origin_px\":{\"x\":155,\"y\":158},\"target_px\":{\"x\":435,\"y\":253}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
+  },
+  {
+    "schema_version": "external-image-firstpass-freeze-v1",
+    "edition_date": "2026-12-06",
+    "story_id": "dec06-a2-crypto-migration",
+    "source_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "visual_thesis": "A dated disclosure branches into the labs’ own migration milestones and a separate supplier timeline with an open date.",
+    "mechanism_metaphor": "A single folded circular planning sheet dominates the center, with a dense fan of unmarked calendar leaves for the two labs on one side and unmarked supplier date tabs on the other. An offset folded standards sheet sits outside the calendar fan. Use spare editorial type printed on the paper, with a restrained date-free calendar grid. No padlocks, key imagery, panic symbols, security ratings or numbers.",
+    "story_anchors": [
+      "The labs describe an accelerated internal migration timetable.",
+      "Their published schedule does not set other suppliers’ dates."
+    ],
+    "required_labels": [
+      "Joint disclosure",
+      "Lab migration",
+      "Public standards",
+      "Vendor dates vary"
+    ],
+    "source_claim_map": [
+      {
+        "id": "claim-one",
+        "proposition": "The labs describe an accelerated internal migration timetable.",
+        "supporting_source_excerpt": "Anthropic and OpenAI say their researchers independently found mathematical weaknesses while testing unreleased models. Their joint statement says the findings do not affect NIST’s post-quantum standards and pose no immediate threat to the public. Both labs say they have brought their own migration plans forward to the first half of 2027.",
+        "excerpt_context": "Editorial paraphrase of the linked primary source and its implication for this illustration.",
+        "source_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+        "evidence_kind": "primary_source_fact"
+      },
+      {
+        "id": "claim-two",
+        "proposition": "Their published schedule does not set other suppliers’ dates.",
+        "supporting_source_excerpt": "In a vendor review, ask which services have a migration owner, what milestone comes next, and when customers will receive an update. Distinguish the labs’ published timetable from commitments made by the suppliers your organization actually uses.",
+        "excerpt_context": "Editorial paraphrase of the linked primary source and its implication for this illustration.",
+        "source_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+        "evidence_kind": "primary_source_fact"
+      }
+    ],
+    "allowed_causal_edges": [
+      {
+        "from": "Joint disclosure",
+        "to": "Lab migration",
+        "support_claim_id": "claim-one",
+        "direction": "conditional",
+        "relation_supported_by_semantic_review": true
+      }
+    ],
+    "excluded_claims": [
+      "No inferred performance, universal adoption or guaranteed outcome.",
+      "No additional typography or implied numeric measurements."
+    ],
+    "composition_signature": {
+      "grammar": "radial-hub",
+      "metaphor": "A single folded circular planning sheet dominates the center, with a dense fan of unmarked calendar leaves for the two labs on one side and unmarked supplier date tabs on the other. An offset folded standards sheet sits outside the calendar fan. Use spare editorial type printed on the paper, with a restrained date-free calendar grid. No padlocks, key imagery, panic symbols, security ratings or numbers.",
+      "layout": "A single folded circular planning sheet dominates the center, with a dense fan of unmarked calendar leaves for the two labs on one side and unmarked supplier date tabs on the other. An offset folded standards sheet sits outside the calendar fan. Use spare editorial type printed on the paper, with a restrained date-free calendar grid. No padlocks, key imagery, panic symbols, security ratings or numbers.",
+      "palette": "oxblood red with navy and warm gray",
+      "hierarchy": "A dated disclosure branches into the labs’ own migration milestones and a separate supplier timeline with an open date.",
+      "perspective": "overhead desk view",
+      "annotation": "typographic hierarchy"
+    },
+    "quality_review_plan": {
+      "explanatory_components": 12,
+      "major_regions": 4,
+      "dominant_internal_substages": 2,
+      "secondary_supported_links": 2
+    },
+    "editorial_semantic_review": {
+      "result": "PASS",
+      "method": "semantic_primary_source_review",
+      "reviewer": "December 6 image editor",
+      "source_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "labels_verified": true,
+      "causal_edges_verified": true,
+      "unsupported_claims_excluded": true,
+      "approved_before_generation": true
+    },
+    "pre_generation_checks": {
+      "safe_margin_px": 40,
+      "no_simulated_writing": true,
+      "no_false_success_symbols": true,
+      "no_decorative_scenery": true,
+      "source_caveat_detached": true,
+      "no_simulated_document_strokes": true,
+      "no_unsupported_chart_or_score_marks": true,
+      "no_avatars_shields_gears_control_knobs": true,
+      "no_unsupported_memory_or_permission_flow": true,
+      "no_pseudotext_decorative_microstrokes": true,
+      "mechanism_canvas_percent": 76,
+      "mobile_inline_390px_review_planned": true,
+      "native_export_legibility_plan": {
+        "canvas_width": 1200,
+        "canvas_height": 630,
+        "mobile_fullsize_review_planned": true,
+        "thumbnail_readability_check_planned": true
+      },
+      "label_layout": [
+        {
+          "label": "Joint disclosure",
+          "region_id": "origin",
+          "region": "Joint disclosure on the matching component",
+          "minimum_font_px": 36,
+          "bounding_box_px": {
+            "x": 82,
+            "y": 320,
+            "width": 425,
+            "height": 48
+          }
+        },
+        {
+          "label": "Lab migration",
+          "region_id": "transition",
+          "region": "Lab migration on the matching component",
+          "minimum_font_px": 36,
+          "bounding_box_px": {
+            "x": 385,
+            "y": 250,
+            "width": 425,
+            "height": 48
+          }
+        },
+        {
+          "label": "Public standards",
+          "region_id": "facet",
+          "region": "Public standards on the matching component",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 751,
+            "y": 100,
+            "width": 384,
+            "height": 48
+          }
+        },
+        {
+          "label": "Vendor dates vary",
+          "region_id": "detail",
+          "region": "Vendor dates vary on the matching component",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 738,
+            "y": 432,
+            "width": 397,
+            "height": 48
+          }
+        }
+      ],
+      "source_caveat": "Illustration of the reported example",
+      "thumbnail_priority_labels": [
+        "Joint disclosure",
+        "Lab migration"
+      ],
+      "explanatory_substage_labels": [
+        "Joint disclosure",
+        "Lab migration"
+      ],
+      "causal_state_checks": [
+        {
+          "condition": "The labs describe an accelerated internal migration timetable.",
+          "allowed_path": "Joint disclosure to Lab migration",
+          "blocked_path": "Do not infer a causal path to unrelated components or guaranteed outcomes.",
+          "support_claim_id": "claim-one"
+        }
+      ],
+      "connector_origin_reviews": [
+        {
+          "from": "Joint disclosure",
+          "to": "Lab migration",
+          "support_claim_id": "claim-one",
+          "origin_region": "source object surface",
+          "target_region": "destination object surface",
+          "disallowed_paths_visually_blocked": true
+        }
+      ],
+      "editorial_style_plan": {
+        "format_family": "radial-hub",
+        "dominant_grammar": "radial-hub",
+        "medium_treatment": "letterpress editorial illustration",
+        "perspective": "overhead desk view",
+        "information_hierarchy": "A single folded circular planning sheet dominates the center, with a dense fan of unmarked calendar leaves for the two labs on one side and unmarked supplier date tabs on the other. An offset folded standards sheet sits outside the calendar fan. Use spare editorial type printed on the paper, with a restrained date-free calendar grid. No padlocks, key imagery, panic symbols, security ratings or numbers.",
+        "palette_family": "oxblood red with navy and warm gray",
+        "subject_specific_visual_thesis": "A dated disclosure branches into the labs’ own migration milestones and a separate supplier timeline with an open date.",
+        "difference_from_earlier_story_images": "Use this article-specific arrangement and material in place of the preceding edition’s modular cutaways: A single folded circular planning sheet dominates the center, with a dense fan of unmarked calendar leaves for the two labs on one side and unmarked supplier date tabs on the other. An offset folded standards sheet sits outside the calendar fan. Use spare editorial type printed on the paper, with a restrained date-free calendar grid. No padlocks, key imagery, panic symbols, security ratings or numbers.",
+        "first_pass_risk_mitigation": "Give each label a clear paper surface. Keep all text at least 65 pixels in from the edges, keep leader lines separate from lettering, and avoid marks that could imply additional data."
+      },
+      "structural_layout_plan": {
+        "layout_family": "radial-loop",
+        "silhouette": ".S./DDD/SD.",
+        "visual_treatment_family": "editorial-type",
+        "label_architecture": "on-surface"
+      },
+      "composition_geometry": {
+        "schema_version": "image-composition-geometry-v1",
+        "regions": [
+          {
+            "id": "origin",
+            "description": "Joint disclosure on the matching component",
+            "bounding_box_px": {
+              "x": 72,
+              "y": 308,
+              "width": 443,
+              "height": 122
+            }
+          },
+          {
+            "id": "transition",
+            "description": "Lab migration on the matching component",
+            "bounding_box_px": {
+              "x": 375,
+              "y": 238,
+              "width": 443,
+              "height": 122
+            }
+          },
+          {
+            "id": "facet",
+            "description": "Public standards on the matching component",
+            "bounding_box_px": {
+              "x": 741,
+              "y": 88,
+              "width": 402,
+              "height": 122
+            }
+          },
+          {
+            "id": "detail",
+            "description": "Vendor dates vary on the matching component",
+            "bounding_box_px": {
+              "x": 728,
+              "y": 420,
+              "width": 415,
+              "height": 122
+            }
+          }
+        ],
+        "connector_anchors": [
+          {
+            "from": "Joint disclosure",
+            "to": "Lab migration",
+            "support_claim_id": "claim-one",
+            "from_region_id": "origin",
+            "to_region_id": "transition",
+            "origin_px": {
+              "x": 147,
+              "y": 398
+            },
+            "target_px": {
+              "x": 455,
+              "y": 308
+            }
+          }
+        ],
+        "prompt_geometry_review": {
+          "result": "PASS",
+          "reviewer": "December 6 image editor",
+          "regions_match_composition": true,
+          "labels_match_regions": true,
+          "connectors_match_source": true,
+          "geometry_sha256": "fe97b4b131c1f5e9db13459174cc55650207ed3cb8ea91b9d839e146d899b490"
+        }
+      }
+    },
+    "native_generation_prompt": "Create a premium factual editorial illustration for a published AI education brief, extra-wide landscape 1200:630. Pure white background, generous 8 percent white inset on all four edges, dark very legible large type. A single folded circular planning sheet dominates the center, with a dense fan of unmarked calendar leaves for the two labs on one side and unmarked supplier date tabs on the other. An offset folded standards sheet sits outside the calendar fan. Use spare editorial type printed on the paper, with a restrained date-free calendar grid. No padlocks, key imagery, panic symbols, security ratings or numbers. Style: letterpress editorial illustration, overhead desk view, palette oxblood red with navy and warm gray. Show layered structure and at least twelve purposeful visual details. Integrate the components into one composition. No panel collage, no people, hands, faces, humanoids, logos, branding, faux text, captions beyond allowlist, interface chrome, decorative arrows, symbolic success marks or invented numbers. Render only these exact four labels, each once: Joint disclosure, Lab migration, Public standards, Vendor dates vary. Keep labels and connector endpoints separate. No headlines outside the allowed phrases. All geometry metadata below is for placement only; never typeset metadata.\n[FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"origin\",\"description\":\"Joint disclosure on the matching component\",\"bounding_box_px\":{\"x\":72,\"y\":308,\"width\":443,\"height\":122}},{\"id\":\"transition\",\"description\":\"Lab migration on the matching component\",\"bounding_box_px\":{\"x\":375,\"y\":238,\"width\":443,\"height\":122}},{\"id\":\"facet\",\"description\":\"Public standards on the matching component\",\"bounding_box_px\":{\"x\":741,\"y\":88,\"width\":402,\"height\":122}},{\"id\":\"detail\",\"description\":\"Vendor dates vary on the matching component\",\"bounding_box_px\":{\"x\":728,\"y\":420,\"width\":415,\"height\":122}}],\"labels\":[{\"label\":\"Joint disclosure\",\"region_id\":\"origin\",\"region\":\"Joint disclosure on the matching component\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":82,\"y\":320,\"width\":425,\"height\":48}},{\"label\":\"Lab migration\",\"region_id\":\"transition\",\"region\":\"Lab migration on the matching component\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":385,\"y\":250,\"width\":425,\"height\":48}},{\"label\":\"Public standards\",\"region_id\":\"facet\",\"region\":\"Public standards on the matching component\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":751,\"y\":100,\"width\":384,\"height\":48}},{\"label\":\"Vendor dates vary\",\"region_id\":\"detail\",\"region\":\"Vendor dates vary on the matching component\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":738,\"y\":432,\"width\":397,\"height\":48}}],\"connector_anchors\":[{\"from\":\"Joint disclosure\",\"to\":\"Lab migration\",\"support_claim_id\":\"claim-one\",\"from_region_id\":\"origin\",\"to_region_id\":\"transition\",\"origin_px\":{\"x\":147,\"y\":398},\"target_px\":{\"x\":455,\"y\":308}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
+  },
+  {
+    "schema_version": "external-image-firstpass-freeze-v1",
+    "edition_date": "2026-12-06",
+    "story_id": "dec06-e1-revise-one-scene",
+    "source_url": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
+    "visual_thesis": "A filmstrip with one scene replaced shows the approved neighboring scenes retained across the revision.",
+    "mechanism_metaphor": "One continuous wide strip of film arcs across the page. The strip shows the same stylized still life across frames, a geometric vase, folded paper and warm shadow. A single orange frame lifts out at a diagonal, revealing its updated replacement directly beneath. Flanking approved frames stay precisely registered to the original sprocket holes. One folded unmarked revision note rests beside that specific frame. No people, writing or counts inside frames.",
+    "story_anchors": [
+      "The design agent can apply the requested revision only to the relevant scene.",
+      "Approved assets remain part of the existing video project."
+    ],
+    "required_labels": [
+      "Revision note",
+      "One changed scene",
+      "Approved scenes",
+      "Same project"
+    ],
+    "source_claim_map": [
+      {
+        "id": "claim-one",
+        "proposition": "The design agent can apply the requested revision only to the relevant scene.",
+        "supporting_source_excerpt": "LangChain describes an internal design agent that could remake a video when someone asked for a small change. The team connected publication feedback to records of individual jobs. Revision requests became test cases for a change that kept the existing project, reused approved assets and edited the relevant scenes. The example comes from the company’s own workflow.",
+        "excerpt_context": "Editorial paraphrase of the linked primary source and its implication for this illustration.",
+        "source_url": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
+        "evidence_kind": "primary_source_fact"
+      },
+      {
+        "id": "claim-two",
+        "proposition": "Approved assets remain part of the existing video project.",
+        "supporting_source_excerpt": "Give your design assistant a short revision note and identify the scenes already approved. Compare the old and new versions side by side. Record any unintended changes alongside the requested edit before approving the new draft for publication.",
+        "excerpt_context": "Editorial paraphrase of the linked primary source and its implication for this illustration.",
+        "source_url": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
+        "evidence_kind": "primary_source_fact"
+      }
+    ],
+    "allowed_causal_edges": [
+      {
+        "from": "Revision note",
+        "to": "One changed scene",
+        "support_claim_id": "claim-one",
+        "direction": "conditional",
+        "relation_supported_by_semantic_review": true
+      }
+    ],
+    "excluded_claims": [
+      "No inferred performance, universal adoption or guaranteed outcome.",
+      "No additional typography or implied numeric measurements."
+    ],
+    "composition_signature": {
+      "grammar": "continuous-scene",
+      "metaphor": "One continuous wide strip of film arcs across the page. The strip shows the same stylized still life across frames, a geometric vase, folded paper and warm shadow. A single orange frame lifts out at a diagonal, revealing its updated replacement directly beneath. Flanking approved frames stay precisely registered to the original sprocket holes. One folded unmarked revision note rests beside that specific frame. No people, writing or counts inside frames.",
+      "layout": "One continuous wide strip of film arcs across the page. The strip shows the same stylized still life across frames, a geometric vase, folded paper and warm shadow. A single orange frame lifts out at a diagonal, revealing its updated replacement directly beneath. Flanking approved frames stay precisely registered to the original sprocket holes. One folded unmarked revision note rests beside that specific frame. No people, writing or counts inside frames.",
+      "palette": "turquoise with burnt orange",
+      "hierarchy": "A filmstrip with one scene replaced shows the approved neighboring scenes retained across the revision.",
+      "perspective": "slanted parallel projection",
+      "annotation": "direct type"
+    },
+    "quality_review_plan": {
+      "explanatory_components": 12,
+      "major_regions": 4,
+      "dominant_internal_substages": 2,
+      "secondary_supported_links": 2
+    },
+    "editorial_semantic_review": {
+      "result": "PASS",
+      "method": "semantic_primary_source_review",
+      "reviewer": "December 6 image editor",
+      "source_url": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
+      "labels_verified": true,
+      "causal_edges_verified": true,
+      "unsupported_claims_excluded": true,
+      "approved_before_generation": true
+    },
+    "pre_generation_checks": {
+      "safe_margin_px": 40,
+      "no_simulated_writing": true,
+      "no_false_success_symbols": true,
+      "no_decorative_scenery": true,
+      "source_caveat_detached": true,
+      "no_simulated_document_strokes": true,
+      "no_unsupported_chart_or_score_marks": true,
+      "no_avatars_shields_gears_control_knobs": true,
+      "no_unsupported_memory_or_permission_flow": true,
+      "no_pseudotext_decorative_microstrokes": true,
+      "mechanism_canvas_percent": 76,
+      "mobile_inline_390px_review_planned": true,
+      "native_export_legibility_plan": {
+        "canvas_width": 1200,
+        "canvas_height": 630,
+        "mobile_fullsize_review_planned": true,
+        "thumbnail_readability_check_planned": true
+      },
+      "label_layout": [
+        {
+          "label": "Revision note",
+          "region_id": "origin",
+          "region": "Revision note on the matching component",
+          "minimum_font_px": 36,
+          "bounding_box_px": {
+            "x": 75,
+            "y": 95,
+            "width": 425,
+            "height": 48
+          }
+        },
+        {
+          "label": "One changed scene",
+          "region_id": "transition",
+          "region": "One changed scene on the matching component",
+          "minimum_font_px": 36,
+          "bounding_box_px": {
+            "x": 722,
+            "y": 95,
+            "width": 413,
+            "height": 48
+          }
+        },
+        {
+          "label": "Approved scenes",
+          "region_id": "facet",
+          "region": "Approved scenes on the matching component",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 80,
+            "y": 430,
+            "width": 425,
+            "height": 48
+          }
+        },
+        {
+          "label": "Same project",
+          "region_id": "detail",
+          "region": "Same project on the matching component",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 685,
+            "y": 445,
+            "width": 425,
+            "height": 48
+          }
+        }
+      ],
+      "source_caveat": "Illustration of the reported example",
+      "thumbnail_priority_labels": [
+        "Revision note",
+        "One changed scene"
+      ],
+      "explanatory_substage_labels": [
+        "Revision note",
+        "One changed scene"
+      ],
+      "causal_state_checks": [
+        {
+          "condition": "The design agent can apply the requested revision only to the relevant scene.",
+          "allowed_path": "Revision note to One changed scene",
+          "blocked_path": "Do not infer a causal path to unrelated components or guaranteed outcomes.",
+          "support_claim_id": "claim-one"
+        }
+      ],
+      "connector_origin_reviews": [
+        {
+          "from": "Revision note",
+          "to": "One changed scene",
+          "support_claim_id": "claim-one",
+          "origin_region": "source object surface",
+          "target_region": "destination object surface",
+          "disallowed_paths_visually_blocked": true
+        }
+      ],
+      "editorial_style_plan": {
+        "format_family": "continuous-scene",
+        "dominant_grammar": "continuous-scene",
+        "medium_treatment": "cut-film collage",
+        "perspective": "slanted parallel projection",
+        "information_hierarchy": "One continuous wide strip of film arcs across the page. The strip shows the same stylized still life across frames, a geometric vase, folded paper and warm shadow. A single orange frame lifts out at a diagonal, revealing its updated replacement directly beneath. Flanking approved frames stay precisely registered to the original sprocket holes. One folded unmarked revision note rests beside that specific frame. No people, writing or counts inside frames.",
+        "palette_family": "turquoise with burnt orange",
+        "subject_specific_visual_thesis": "A filmstrip with one scene replaced shows the approved neighboring scenes retained across the revision.",
+        "difference_from_earlier_story_images": "Use this article-specific arrangement and material in place of the preceding edition’s modular cutaways: One continuous wide strip of film arcs across the page. The strip shows the same stylized still life across frames, a geometric vase, folded paper and warm shadow. A single orange frame lifts out at a diagonal, revealing its updated replacement directly beneath. Flanking approved frames stay precisely registered to the original sprocket holes. One folded unmarked revision note rests beside that specific frame. No people, writing or counts inside frames.",
+        "first_pass_risk_mitigation": "Give each label a clear paper surface. Keep all text at least 65 pixels in from the edges, keep leader lines separate from lettering, and avoid marks that could imply additional data."
+      },
+      "structural_layout_plan": {
+        "layout_family": "diagonal-depth",
+        "silhouette": "S.D/DDD/.S.",
+        "visual_treatment_family": "documentary-collage",
+        "label_architecture": "direct-type"
+      },
+      "composition_geometry": {
+        "schema_version": "image-composition-geometry-v1",
+        "regions": [
+          {
+            "id": "origin",
+            "description": "Revision note on the matching component",
+            "bounding_box_px": {
+              "x": 65,
+              "y": 83,
+              "width": 443,
+              "height": 122
+            }
+          },
+          {
+            "id": "transition",
+            "description": "One changed scene on the matching component",
+            "bounding_box_px": {
+              "x": 712,
+              "y": 83,
+              "width": 431,
+              "height": 122
+            }
+          },
+          {
+            "id": "facet",
+            "description": "Approved scenes on the matching component",
+            "bounding_box_px": {
+              "x": 70,
+              "y": 418,
+              "width": 443,
+              "height": 122
+            }
+          },
+          {
+            "id": "detail",
+            "description": "Same project on the matching component",
+            "bounding_box_px": {
+              "x": 675,
+              "y": 433,
+              "width": 443,
+              "height": 122
+            }
+          }
+        ],
+        "connector_anchors": [
+          {
+            "from": "Revision note",
+            "to": "One changed scene",
+            "support_claim_id": "claim-one",
+            "from_region_id": "origin",
+            "to_region_id": "transition",
+            "origin_px": {
+              "x": 140,
+              "y": 173
+            },
+            "target_px": {
+              "x": 792,
+              "y": 153
+            }
+          }
+        ],
+        "prompt_geometry_review": {
+          "result": "PASS",
+          "reviewer": "December 6 image editor",
+          "regions_match_composition": true,
+          "labels_match_regions": true,
+          "connectors_match_source": true,
+          "geometry_sha256": "b90104b4b2db52f4a51fa1fbab036789b1fba29c1a8d829030314806f6c89a69"
+        }
+      }
+    },
+    "native_generation_prompt": "Create a premium factual editorial illustration for a published AI education brief, extra-wide landscape 1200:630. Pure white background, generous 8 percent white inset on all four edges, dark very legible large type. One continuous wide strip of film arcs across the page. The strip shows the same stylized still life across frames, a geometric vase, folded paper and warm shadow. A single orange frame lifts out at a diagonal, revealing its updated replacement directly beneath. Flanking approved frames stay precisely registered to the original sprocket holes. One folded unmarked revision note rests beside that specific frame. No people, writing or counts inside frames. Style: cut-film collage, slanted parallel projection, palette turquoise with burnt orange. Show layered structure and at least twelve purposeful visual details. Integrate the components into one composition. No panel collage, no people, hands, faces, humanoids, logos, branding, faux text, captions beyond allowlist, interface chrome, decorative arrows, symbolic success marks or invented numbers. Render only these exact four labels, each once: Revision note, One changed scene, Approved scenes, Same project. Keep labels and connector endpoints separate. No headlines outside the allowed phrases. All geometry metadata below is for placement only; never typeset metadata.\n[FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"origin\",\"description\":\"Revision note on the matching component\",\"bounding_box_px\":{\"x\":65,\"y\":83,\"width\":443,\"height\":122}},{\"id\":\"transition\",\"description\":\"One changed scene on the matching component\",\"bounding_box_px\":{\"x\":712,\"y\":83,\"width\":431,\"height\":122}},{\"id\":\"facet\",\"description\":\"Approved scenes on the matching component\",\"bounding_box_px\":{\"x\":70,\"y\":418,\"width\":443,\"height\":122}},{\"id\":\"detail\",\"description\":\"Same project on the matching component\",\"bounding_box_px\":{\"x\":675,\"y\":433,\"width\":443,\"height\":122}}],\"labels\":[{\"label\":\"Revision note\",\"region_id\":\"origin\",\"region\":\"Revision note on the matching component\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":75,\"y\":95,\"width\":425,\"height\":48}},{\"label\":\"One changed scene\",\"region_id\":\"transition\",\"region\":\"One changed scene on the matching component\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":722,\"y\":95,\"width\":413,\"height\":48}},{\"label\":\"Approved scenes\",\"region_id\":\"facet\",\"region\":\"Approved scenes on the matching component\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":80,\"y\":430,\"width\":425,\"height\":48}},{\"label\":\"Same project\",\"region_id\":\"detail\",\"region\":\"Same project on the matching component\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":685,\"y\":445,\"width\":425,\"height\":48}}],\"connector_anchors\":[{\"from\":\"Revision note\",\"to\":\"One changed scene\",\"support_claim_id\":\"claim-one\",\"from_region_id\":\"origin\",\"to_region_id\":\"transition\",\"origin_px\":{\"x\":140,\"y\":173},\"target_px\":{\"x\":792,\"y\":153}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
+  },
+  {
+    "schema_version": "external-image-firstpass-freeze-v1",
+    "edition_date": "2026-12-06",
+    "story_id": "dec06-e2-shared-editing-skill",
+    "source_url": "https://blog.n8n.io/skills-over-mcp-support-in-n8n/",
+    "visual_thesis": "One editing rule branches to two clients, with matching examples before the rule changes and updated examples after reconnection.",
+    "mechanism_metaphor": "At top left a single master printing plate with a simple repeatable geometric motif. The same physical imprint appears on two differently colored sheets below it. A small removable insert changes the shared motif. A magnifying loupe over the aligned corners reveals whether both outputs contain the updated mark. Use real printing objects, spare bold labels and abundant white space. No fabricated text lines, bots or computer windows.",
+    "story_anchors": [
+      "A shared editing skill can reach compatible connected clients.",
+      "An editor can change the skill once and compare both clients on a common sample."
+    ],
+    "required_labels": [
+      "Shared editing rule",
+      "Two assistants",
+      "Rule update",
+      "Compare outputs"
+    ],
+    "source_claim_map": [
+      {
+        "id": "claim-one",
+        "proposition": "A shared editing skill can reach compatible connected clients.",
+        "supporting_source_excerpt": "n8n’s preview lets a team keep one editing skill in its Skills Hub and make it available to compatible assistants over an existing connection. The publisher demonstrates the setup with a rewriting skill. A client can find and load the instructions when the description matches, subject to the permissions of the person connecting.",
+        "excerpt_context": "Editorial paraphrase of the linked primary source and its implication for this illustration.",
+        "source_url": "https://blog.n8n.io/skills-over-mcp-support-in-n8n/",
+        "evidence_kind": "primary_source_fact"
+      },
+      {
+        "id": "claim-two",
+        "proposition": "An editor can change the skill once and compare both clients on a common sample.",
+        "supporting_source_excerpt": "Use a sample paragraph and an editing rule that is easy to spot. Run the same request in two supported clients, change the shared rule once, reconnect as needed, and compare both outputs. Keep the test in a practice workspace during the preview.",
+        "excerpt_context": "Editorial paraphrase of the linked primary source and its implication for this illustration.",
+        "source_url": "https://blog.n8n.io/skills-over-mcp-support-in-n8n/",
+        "evidence_kind": "primary_source_fact"
+      }
+    ],
+    "allowed_causal_edges": [
+      {
+        "from": "Shared editing rule",
+        "to": "Two assistants",
+        "support_claim_id": "claim-one",
+        "direction": "conditional",
+        "relation_supported_by_semantic_review": true
+      }
+    ],
+    "excluded_claims": [
+      "No inferred performance, universal adoption or guaranteed outcome.",
+      "No additional typography or implied numeric measurements."
+    ],
+    "composition_signature": {
+      "grammar": "paired-reflections",
+      "metaphor": "At top left a single master printing plate with a simple repeatable geometric motif. The same physical imprint appears on two differently colored sheets below it. A small removable insert changes the shared motif. A magnifying loupe over the aligned corners reveals whether both outputs contain the updated mark. Use real printing objects, spare bold labels and abundant white space. No fabricated text lines, bots or computer windows.",
+      "layout": "At top left a single master printing plate with a simple repeatable geometric motif. The same physical imprint appears on two differently colored sheets below it. A small removable insert changes the shared motif. A magnifying loupe over the aligned corners reveals whether both outputs contain the updated mark. Use real printing objects, spare bold labels and abundant white space. No fabricated text lines, bots or computer windows.",
+      "palette": "forest green with plum and gold",
+      "hierarchy": "One editing rule branches to two clients, with matching examples before the rule changes and updated examples after reconnection.",
+      "perspective": "front elevation",
+      "annotation": "paired captions"
+    },
+    "quality_review_plan": {
+      "explanatory_components": 12,
+      "major_regions": 4,
+      "dominant_internal_substages": 2,
+      "secondary_supported_links": 2
+    },
+    "editorial_semantic_review": {
+      "result": "PASS",
+      "method": "semantic_primary_source_review",
+      "reviewer": "December 6 image editor",
+      "source_url": "https://blog.n8n.io/skills-over-mcp-support-in-n8n/",
+      "labels_verified": true,
+      "causal_edges_verified": true,
+      "unsupported_claims_excluded": true,
+      "approved_before_generation": true
+    },
+    "pre_generation_checks": {
+      "safe_margin_px": 40,
+      "no_simulated_writing": true,
+      "no_false_success_symbols": true,
+      "no_decorative_scenery": true,
+      "source_caveat_detached": true,
+      "no_simulated_document_strokes": true,
+      "no_unsupported_chart_or_score_marks": true,
+      "no_avatars_shields_gears_control_knobs": true,
+      "no_unsupported_memory_or_permission_flow": true,
+      "no_pseudotext_decorative_microstrokes": true,
+      "mechanism_canvas_percent": 76,
+      "mobile_inline_390px_review_planned": true,
+      "native_export_legibility_plan": {
+        "canvas_width": 1200,
+        "canvas_height": 630,
+        "mobile_fullsize_review_planned": true,
+        "thumbnail_readability_check_planned": true
+      },
+      "label_layout": [
+        {
+          "label": "Shared editing rule",
+          "region_id": "origin",
+          "region": "Shared editing rule on the matching component",
+          "minimum_font_px": 36,
+          "bounding_box_px": {
+            "x": 85,
+            "y": 95,
+            "width": 425,
+            "height": 48
+          }
+        },
+        {
+          "label": "Two assistants",
+          "region_id": "transition",
+          "region": "Two assistants on the matching component",
+          "minimum_font_px": 36,
+          "bounding_box_px": {
+            "x": 700,
+            "y": 110,
+            "width": 425,
+            "height": 48
+          }
+        },
+        {
+          "label": "Rule update",
+          "region_id": "facet",
+          "region": "Rule update on the matching component",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 150,
+            "y": 460,
+            "width": 425,
+            "height": 48
+          }
+        },
+        {
+          "label": "Compare outputs",
+          "region_id": "detail",
+          "region": "Compare outputs on the matching component",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 725,
+            "y": 425,
+            "width": 410,
+            "height": 48
+          }
+        }
+      ],
+      "source_caveat": "Illustration of the reported example",
+      "thumbnail_priority_labels": [
+        "Shared editing rule",
+        "Two assistants"
+      ],
+      "explanatory_substage_labels": [
+        "Shared editing rule",
+        "Two assistants"
+      ],
+      "causal_state_checks": [
+        {
+          "condition": "A shared editing skill can reach compatible connected clients.",
+          "allowed_path": "Shared editing rule to Two assistants",
+          "blocked_path": "Do not infer a causal path to unrelated components or guaranteed outcomes.",
+          "support_claim_id": "claim-one"
+        }
+      ],
+      "connector_origin_reviews": [
+        {
+          "from": "Shared editing rule",
+          "to": "Two assistants",
+          "support_claim_id": "claim-one",
+          "origin_region": "source object surface",
+          "target_region": "destination object surface",
+          "disallowed_paths_visually_blocked": true
+        }
+      ],
+      "editorial_style_plan": {
+        "format_family": "paired-reflections",
+        "dominant_grammar": "paired-reflections",
+        "medium_treatment": "layered translucent lithograph",
+        "perspective": "front elevation",
+        "information_hierarchy": "At top left a single master printing plate with a simple repeatable geometric motif. The same physical imprint appears on two differently colored sheets below it. A small removable insert changes the shared motif. A magnifying loupe over the aligned corners reveals whether both outputs contain the updated mark. Use real printing objects, spare bold labels and abundant white space. No fabricated text lines, bots or computer windows.",
+        "palette_family": "forest green with plum and gold",
+        "subject_specific_visual_thesis": "One editing rule branches to two clients, with matching examples before the rule changes and updated examples after reconnection.",
+        "difference_from_earlier_story_images": "Use this article-specific arrangement and material in place of the preceding edition’s modular cutaways: At top left a single master printing plate with a simple repeatable geometric motif. The same physical imprint appears on two differently colored sheets below it. A small removable insert changes the shared motif. A magnifying loupe over the aligned corners reveals whether both outputs contain the updated mark. Use real printing objects, spare bold labels and abundant white space. No fabricated text lines, bots or computer windows.",
+        "first_pass_risk_mitigation": "Give each label a clear paper surface. Keep all text at least 65 pixels in from the edges, keep leader lines separate from lettering, and avoid marks that could imply additional data."
+      },
+      "structural_layout_plan": {
+        "layout_family": "vertical-stack",
+        "silhouette": ".D./DSD/.SS",
+        "visual_treatment_family": "matte-print",
+        "label_architecture": "on-surface"
+      },
+      "composition_geometry": {
+        "schema_version": "image-composition-geometry-v1",
+        "regions": [
+          {
+            "id": "origin",
+            "description": "Shared editing rule on the matching component",
+            "bounding_box_px": {
+              "x": 75,
+              "y": 83,
+              "width": 443,
+              "height": 122
+            }
+          },
+          {
+            "id": "transition",
+            "description": "Two assistants on the matching component",
+            "bounding_box_px": {
+              "x": 690,
+              "y": 98,
+              "width": 443,
+              "height": 122
+            }
+          },
+          {
+            "id": "facet",
+            "description": "Rule update on the matching component",
+            "bounding_box_px": {
+              "x": 140,
+              "y": 448,
+              "width": 443,
+              "height": 122
+            }
+          },
+          {
+            "id": "detail",
+            "description": "Compare outputs on the matching component",
+            "bounding_box_px": {
+              "x": 715,
+              "y": 413,
+              "width": 428,
+              "height": 122
+            }
+          }
+        ],
+        "connector_anchors": [
+          {
+            "from": "Shared editing rule",
+            "to": "Two assistants",
+            "support_claim_id": "claim-one",
+            "from_region_id": "origin",
+            "to_region_id": "transition",
+            "origin_px": {
+              "x": 150,
+              "y": 173
+            },
+            "target_px": {
+              "x": 770,
+              "y": 168
+            }
+          }
+        ],
+        "prompt_geometry_review": {
+          "result": "PASS",
+          "reviewer": "December 6 image editor",
+          "regions_match_composition": true,
+          "labels_match_regions": true,
+          "connectors_match_source": true,
+          "geometry_sha256": "14d18d7a0179d7b8763c5ddc2870f3850c270ed9b0b56da40386225aef4729ca"
+        }
+      }
+    },
+    "native_generation_prompt": "Create a premium factual editorial illustration for a published AI education brief, extra-wide landscape 1200:630. Pure white background, generous 8 percent white inset on all four edges, dark very legible large type. At top left a single master printing plate with a simple repeatable geometric motif. The same physical imprint appears on two differently colored sheets below it. A small removable insert changes the shared motif. A magnifying loupe over the aligned corners reveals whether both outputs contain the updated mark. Use real printing objects, spare bold labels and abundant white space. No fabricated text lines, bots or computer windows. Style: layered translucent lithograph, front elevation, palette forest green with plum and gold. Show layered structure and at least twelve purposeful visual details. Integrate the components into one composition. No panel collage, no people, hands, faces, humanoids, logos, branding, faux text, captions beyond allowlist, interface chrome, decorative arrows, symbolic success marks or invented numbers. Render only these exact four labels, each once: Shared editing rule, Two assistants, Rule update, Compare outputs. Keep labels and connector endpoints separate. No headlines outside the allowed phrases. All geometry metadata below is for placement only; never typeset metadata.\n[FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"origin\",\"description\":\"Shared editing rule on the matching component\",\"bounding_box_px\":{\"x\":75,\"y\":83,\"width\":443,\"height\":122}},{\"id\":\"transition\",\"description\":\"Two assistants on the matching component\",\"bounding_box_px\":{\"x\":690,\"y\":98,\"width\":443,\"height\":122}},{\"id\":\"facet\",\"description\":\"Rule update on the matching component\",\"bounding_box_px\":{\"x\":140,\"y\":448,\"width\":443,\"height\":122}},{\"id\":\"detail\",\"description\":\"Compare outputs on the matching component\",\"bounding_box_px\":{\"x\":715,\"y\":413,\"width\":428,\"height\":122}}],\"labels\":[{\"label\":\"Shared editing rule\",\"region_id\":\"origin\",\"region\":\"Shared editing rule on the matching component\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":85,\"y\":95,\"width\":425,\"height\":48}},{\"label\":\"Two assistants\",\"region_id\":\"transition\",\"region\":\"Two assistants on the matching component\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":700,\"y\":110,\"width\":425,\"height\":48}},{\"label\":\"Rule update\",\"region_id\":\"facet\",\"region\":\"Rule update on the matching component\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":150,\"y\":460,\"width\":425,\"height\":48}},{\"label\":\"Compare outputs\",\"region_id\":\"detail\",\"region\":\"Compare outputs on the matching component\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":725,\"y\":425,\"width\":410,\"height\":48}}],\"connector_anchors\":[{\"from\":\"Shared editing rule\",\"to\":\"Two assistants\",\"support_claim_id\":\"claim-one\",\"from_region_id\":\"origin\",\"to_region_id\":\"transition\",\"origin_px\":{\"x\":150,\"y\":173},\"target_px\":{\"x\":770,\"y\":168}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
+  }
+]
