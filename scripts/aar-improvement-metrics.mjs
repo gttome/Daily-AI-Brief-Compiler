@@ -158,6 +158,14 @@ export function collectObservations({combined,evidence={},registry={},evidenceHa
    ownerIncident.evidence_refs.every(https)?
    {status:'RECORDED',required:ownerIncident.owner_prompt_required,
      evidence_refs:ownerIncident.evidence_refs}: {status:'NOT_RECORDED',required:null};
+ // A positive dated producer declaration can corroborate a required owner start.
+ // A negative or absent declaration cannot certify unattended completion.
+ const receipt=bundle?.producer_receipt;
+ if(edition>='2026-12-06' && owner_prompt_evidence.status==='NOT_RECORDED' &&
+    receipt?.edition_date===edition && receipt.owner_intervention===true && text(receipt.authorization)){
+   Object.assign(owner_prompt_evidence,{status:'RECORDED',required:true,
+     evidence_refs:['https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/'+edition+'/shadow-runs/'+edition+'/edition-bundle.json']});
+ }
  const production_state={
   compiler:combined.compiler_verified===true?'VERIFIED':combined.latest_publication_health==='BLOCKED_PUBLICATION'?'BLOCKED':'NOT_VERIFIED',
   premium_images:combined.images_released===true&&combined.visual_24_pass===true?'RELEASE_AND_VISUAL_VERIFIED':
@@ -167,6 +175,21 @@ export function collectObservations({combined,evidence={},registry={},evidenceHa
  };
  const imageEditorial=edition>=IMAGE_EDITORIAL_FEEDBACK_EFFECTIVE?
   collectImageEditorialFeedback({edition,aar,manifest:scoped(evidence,'image-manifest',edition)}):null;
+ if(edition>='2026-12-06' && imageEditorial){
+   const manifest=scoped(evidence,'image-manifest',edition);
+   const locked=manifest?.images;
+   if(aar?.job_sha256 && aar.job_sha256===manifest?.job_sha256 &&
+      Array.isArray(locked)&&locked.length===6&&new Set(locked.map(i=>i.story_id)).size===6){
+     imageEditorial.saved_pixel_findings=locked.flatMap(i=>{
+       const r=i.visual_review;
+       if(!i.accepted_locked||!r||r.result!=='PASS'||r.edition_date!==edition||r.story_id!==i.story_id||
+          !/^[a-f0-9]{64}$/.test(i.sha256)||r.inspected_saved_png_sha256!==i.sha256||
+          !r.mobile_320_pixels_inspected||!r.fullsize_pixels_inspected||
+          !text(r.visible_detail_and_location)||!text(r.mobile_finding))return [];
+       return [{story_id:i.story_id,sha256:i.sha256,detail:r.visible_detail_and_location,mobile:r.mobile_finding}];
+     });
+   }
+ }
  if(imageEditorial?.status==='INVALID')invalid.push('image-editorial-quality-review');
  return {schema_version:OBSERVATION_SCHEMA,edition_date:edition,cycle_date:combined.cycle_date,evidence_hashes:evidenceHashes,production_state,
   registry_sha256:hash(JSON.stringify(registry)),source_set_sha256:sourceSet,eligible_resource_ids:[...knownIds],invalid_evidence:unique(invalid),
