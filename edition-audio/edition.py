@@ -19,7 +19,8 @@ def read_edition(page, date, source_file=None):
     plans = []
     supplement = json.loads(source_file.read_text()) if source_file and source_file.exists() else {}
     if supplement and supplement.get('edition_date') != date:
-        raise ValueError('source narration edition mismatch')
+        print('Ignoring source narration supplied for a different edition', flush=True)
+        supplement={}
     sources = supplement.get('articles', {})
     consumed = set()
     for number, link in enumerate(stories, 1):
@@ -53,16 +54,16 @@ def read_edition(page, date, source_file=None):
             entry['source'] = {'url': publisher}
             if story_id in sources:
                 source = sources[story_id]
-                if source['url'] != publisher or not source.get('permission','').strip():
-                    raise ValueError(f'unbound source narration for {story_id}')
-                passages = source['paragraphs']
-                if not isinstance(passages,list) or not passages or not all(isinstance(p,str) and p.strip() for p in passages):
-                    raise ValueError(f'empty source narration for {story_id}')
-                entry['source']['passages'] = passages
-                consumed.add(story_id)
+                passages = source.get('paragraphs') if isinstance(source,dict) else None
+                if (isinstance(passages,list) and passages and all(isinstance(p,str) and p.strip() for p in passages)
+                    and source.get('url')==publisher and isinstance(source.get('permission'),str) and source['permission'].strip()):
+                    entry['source']['passages'] = passages
+                    consumed.add(story_id)
         plans.append(entry)
-    if len(plans) != 10 or len({c['id'] for c in plans}) != len(plans) or consumed != set(sources):
+    if len(plans) != 10 or len({c['id'] for c in plans}) != len(plans):
         raise ValueError('edition overview or supplied source IDs are inconsistent')
+    for story_id in sorted(set(sources)-consumed):
+        print('Skipped unverified source audio for '+story_id, flush=True)
     expected_date = set(doc.xpath('//*[@data-feedback-brief-date]/@data-feedback-brief-date'))
     if expected_date != {date}:
         raise ValueError('edition feedback date mismatch')

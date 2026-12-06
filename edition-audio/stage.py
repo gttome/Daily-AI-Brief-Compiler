@@ -50,8 +50,12 @@ def runtime(staging, site, cache):
     shutil.copytree(HERE/'player',folder)
     def download(row):
         name,checksum=row
-        candidate=cache/name
-        checked_file(candidate, BOOT+name, checksum)
+        # Reuse verified bytes from earlier releases even when a UI change changes the runtime hash.
+        candidate=next((prior/name for prior in sorted((site/'reader-assets').glob('*'))
+                        if (prior/name).is_file() and digest(prior/name)==checksum), None)
+        if candidate is None:
+            candidate=cache/name
+            checked_file(candidate, BOOT+name, checksum)
         target=folder/name
         target.parent.mkdir(parents=True,exist_ok=True)
         shutil.copyfile(candidate,target)

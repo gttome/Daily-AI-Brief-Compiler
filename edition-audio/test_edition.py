@@ -33,8 +33,8 @@ class EditionTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as work:
             path=Path(work)/'sources.json'
             path.write_text(json.dumps({'edition_date':DATE,'articles':{'story-4':{'url':'https://other.example','permission':'Test','paragraphs':['Test.']}}}))
-            with self.assertRaises(ValueError):
-                read_edition(fixture(),DATE,path)
+            _,items=read_edition(fixture(),DATE,path)
+            self.assertEqual(items[0]['source'],{'url':'https://example.org/4'})
 
     def test_rejects_stale_day(self):
         with self.assertRaises(ValueError):

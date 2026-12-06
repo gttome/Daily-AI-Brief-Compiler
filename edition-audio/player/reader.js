@@ -141,6 +141,9 @@ async function localAnswers(generation){
 let lastVoiceCommand='';
 function acceptVoiceText(text){
  if(yielded)return false;
+ // A duration announcement contains numbers and time units. Accept complete transport commands
+ // during that announcement without interpreting its own speech as a follow-up answer.
+ if(promptSpeaking && !(timeReport && ['stop','resume','next','previous','repeat','page','article'].includes(ReaderCommands.parse(text)?.type)))return false;
  if(!audio.paused && state!=='ask'){
   const phrase=ReaderCommands.normalize(text);
   const sentences=($('lab-passage').textContent||'').split(/[.!?;]+/).map(ReaderCommands.normalize);
@@ -179,9 +182,9 @@ async function enableMic(){
       const badge=message.startsWith('No input')?'Waiting for microphone input':message||'Listening for commands';
       if($('voice-indicator').textContent!==badge)showMic(badge);
      },
-     listenHere:()=>!promptSpeaking && !(state==='ask' && !questionFinished),grammar:ReaderCommands.grammar(editions[version].chapters.map(c=>c.title)),
+     listenHere:()=>(!promptSpeaking || !!timeReport) && !(state==='ask' && !questionFinished),grammar:ReaderCommands.grammar(editions[version].chapters.map(c=>c.title)),
      onText:text=>{
-      if(!current()||promptSpeaking)return false;
+      if(!current())return false;
       const accepted=acceptVoiceText(text.replace(/\ba i\b/g,'ai'));
       if(accepted)$('heard-command').textContent='Heard “'+text+'”';
       return accepted;
@@ -231,7 +234,7 @@ async function enableMic(){
     showMic('Browser voice recognition');micStatus.textContent='Listening for commands. Say “Stop” to pause or “Continue” to resume.';prepareAnswer();};
    rec.onspeechstart=()=>{if(valid()&&!promptSpeaking)heardStart()};
    rec.onresult=e=>{
-    if(!valid()||promptSpeaking)return;
+    if(!valid())return;
     for(let i=e.resultIndex;i<e.results.length;i++){
      if(handled.has(i))continue;
      const text=e.results[i][0].transcript.trim();
