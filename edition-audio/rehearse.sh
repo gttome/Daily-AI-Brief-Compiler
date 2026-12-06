@@ -15,7 +15,7 @@ cd "$scratch"
 sources="run/shadow-runs/$TARGET_DATE/editorial"
 mkdir -p "$sources"
 cat > "$sources/reader-sources.json" <<'JSON'
-{"edition_date":"2026-12-06","articles":{"dab-story-compiler-2026-12-06-dec06-e1-revise-one-scene":{"url":"https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine","permission":"Original rehearsal recording, isolated test only","paragraphs":["This is an original test recording for the Brief reader.","The second passage tests spoken AI and AWS initialisms."]}}}
+{"edition_date":"2026-12-06","articles":{"dab-story-compiler-2026-12-06-dec06-e1-revise-one-scene":{"url":"https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine","permission":"Original rehearsal recording, isolated test only","paragraphs":["This is an original test recording for the Brief reader.","The second passage tests spoken AI and AWS initialisms.", "Pretraining teaches a model to predict patterns. Both parts of that word should be clear when you listen at normal speed.", "This last passage gives the listener room to jump forward fifteen seconds, jump back, and continue from a paused position."]}}}
 JSON
 bash edition-audio/build.sh
 receipt="build/shadow/briefs/$TARGET_DATE/audio/readiness.json"

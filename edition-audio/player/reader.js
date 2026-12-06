@@ -34,13 +34,14 @@ function receiveClaim(order){
  else if(order<claimOrder)return;
  if(order===claimOrder)return;
  claimed=false;yielded=true;
+ if(pendingSeek){pendingSeek.abort.abort();pendingSeek=null;}
  audio.pause();clearClock();clearFollowup();cancelTimeReport(false);clearMicAtEnd();
  countdownHeld=true;modalWasPlaying=false;
  status.textContent='Paused because another Listening Room tab started.';
 }
 if(ownershipChannel)ownershipChannel.onmessage=e=>receiveClaim(e.data);
 window.addEventListener('storage',e=>{if(e.key===ownerKey)receiveClaim(e.newValue)});
-function persist(){if(yielded||['idle','done','notice'].includes(state))return;try{localStorage.setItem(key,JSON.stringify({version,chapterId:editions[version].chapters[index].id,pos:audio.currentTime,mode:state,nextQuestion,rate:rate.value}))}catch{}}
+function persist(){if(yielded||['idle','done','notice'].includes(state))return;try{localStorage.setItem(key,JSON.stringify({version,chapterId:editions[version].chapters[index].id,pos:pendingSeek?.target??stoppedSourceTime??audio.currentTime,mode:state,nextQuestion,rate:rate.value}))}catch{}}
 const stamp=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0');
 function configure(){
  for(const select of versions)select.value=version;
@@ -52,6 +53,53 @@ let micRequest, activation, micGeneration=0, micReady=false, questionFinished=fa
 let localSession=null;
 let nativeVoice=null, micStream=null, voiceRunning=false, restartTimer, startGuard;
 let nextQuestion=false, stoppedSourceTime=null;
+let pendingSeek=null, localRecordingUrl=null;
+
+function discardSeek(){
+ if(pendingSeek)pendingSeek.abort.abort();
+ pendingSeek=null;
+ if(localRecordingUrl)URL.revokeObjectURL(localRecordingUrl);
+ localRecordingUrl=null;
+}
+function seekRecording(position,play){
+ const target=Math.min(position,Math.max(0,audio.duration-.1));
+ if(pendingSeek){pendingSeek.target=target;pendingSeek.play=play;return}
+ const ranges=audio.seekable;
+ if(!ranges || localRecordingUrl || Array.from({length:ranges.length},(_,i)=>i).some(i=>ranges.start(i)<=target && ranges.end(i)>=target)){
+  audio.currentTime=target;
+  if(play&&audio.paused)audio.play().catch(()=>{status.textContent='Select Continue to resume.'});
+  return;
+ }
+ // Some hosts stream the whole MP3 and advertise no seekable range. The same
+ // bytes in a local object URL support accurate seeking without server ranges.
+ const operation={id:serial,target,play,abort:new AbortController()};
+ pendingSeek=operation;
+ const source=audio.currentSrc || audio.src;
+ audio.pause();status.textContent='Preparing to jump to your place…';
+ fetch(source,{signal:operation.abort.signal}).then(async response=>{
+  if(!response.ok)throw Error('Audio download failed');
+  const blob=await response.blob();
+  if(operation!==pendingSeek||serial!==operation.id||yielded)return;
+  const originalError=audio.onerror;
+  localRecordingUrl=URL.createObjectURL(blob);
+  audio.onerror=()=>{
+   if(operation!==pendingSeek)return;
+   discardSeek();audio.onloadedmetadata=null;audio.onerror=originalError;audio.src=source;
+   status.textContent='The jump could not be completed. Select Continue to replay the recording.';
+  };
+  audio.onloadedmetadata=()=>{
+   if(operation!==pendingSeek||serial!==operation.id||yielded)return;
+   const resume=operation.play;audio.onerror=originalError;pendingSeek=null;stoppedSourceTime=null;audio.onloadedmetadata=null;
+   audio.currentTime=Math.min(operation.target,Math.max(0,audio.duration-.1));
+   audio.playbackRate=Number(rate.value);status.textContent='';persist();
+   if(resume)audio.play().catch(()=>{status.textContent='Select Continue to resume.'});
+  };
+  audio.src=localRecordingUrl;
+ }).catch(()=>{
+  if(operation!==pendingSeek)return;
+  pendingSeek=null;status.textContent='Could not load the recording for this jump. Select Continue or try the jump again.';
+ });
+}
 let clockTimer, deadline=0, speechGrace=0, countdownHeld=false;
 let followup=null, followTimer, promptSpeaking=false, promptGeneration=0, modalWasPlaying=false;
 const micStatus=$('mic-status'), retry=$('voice-retry'), clock=$('answer-clock');
@@ -115,6 +163,7 @@ function stopPrompt(){
 }
 function clearFollowup(){stopPrompt();followup=null;}
 function cleanup(){
+ discardSeek();
  cancelTimeReport(false);$('article-clock').hidden=true;$('hear-time').hidden=true;
  $('answer-no').hidden=false;nextQuestion=false;stoppedSourceTime=null;++serial;stopListening();clearClock();clearFollowup();countdownHeld=false;
  controller?.abort();controller=null;questionFinished=false;
@@ -277,7 +326,7 @@ async function go(i,play=true,pos=0,alreadyPlaying=false){
  document.querySelectorAll('.lab-story').forEach(b=>b.toggleAttribute('data-current',Number(b.dataset.labStart)===index));
  if(!alreadyPlaying)audio.src=editions[version].chapters[i].file;
  audio.playbackRate=Number(rate.value);
- audio.onloadedmetadata=()=>{if(serial===id&&pos>0)audio.currentTime=Math.min(pos,Math.max(0,audio.duration-.08))};
+ audio.onloadedmetadata=()=>{if(serial===id&&pos>0)seekRecording(pos,!audio.paused&&!countdownHeld)};
  audio.onended=()=>{if(id!==serial)return;if(sourceAt(i)?.file)ask();else advance()};
  audio.ontimeupdate=()=>{passage();if(state==='brief'&&!audio.ended)persist()};
  audio.onerror=()=>{if(id===serial)$('lab-note').textContent='The recording could not load. Check your connection and press Listen again.'};
@@ -317,7 +366,7 @@ async function sourceArticle(i,pos=0){
  document.querySelectorAll('.lab-story').forEach(b=>b.toggleAttribute('data-current',Number(b.dataset.labStart)===i));
  msg.textContent='Loading article narration…';
  audio.src=sourceAt(i).file;
- audio.onloadedmetadata=()=>{if(serial===id && pos>0)audio.currentTime=Math.min(pos,audio.duration)};audio.playbackRate=Number(rate.value);
+ audio.onloadedmetadata=()=>{if(serial===id && pos>0)seekRecording(pos,!audio.paused&&!countdownHeld)};audio.playbackRate=Number(rate.value);
  $('article-clock').hidden=false;$('hear-time').hidden=false;updateArticleClock();
  audio.onended=()=>{if(serial!==id||countdownHeld||yielded)return;if(i+1<editions[version].chapters.length)ask(true);else advance()};
  audio.onerror=()=>{if(serial===id){$('article-time').textContent='Article timing unavailable';$('hear-time').disabled=true;msg.textContent='The source recording could not load. Open the original article or continue the Brief.'}};
@@ -390,7 +439,7 @@ function showPlayer(){
  if(fromSetup)playToggle.focus({preventScroll:true});
 }
 function updatePlayButton(){
- const running=state!=='waiting' && (timeReport || (state==='ask' && questionFinished ? !countdownHeld : !audio.paused));
+ const running=state!=='waiting' && (pendingSeek ? pendingSeek.play : timeReport || (state==='ask' && questionFinished ? !countdownHeld : !audio.paused));
  playToggle.textContent=running?'Pause':'Continue';
 }
 playToggle.onclick=()=>{
@@ -500,12 +549,13 @@ function alignItem(i,id){
 function resumePlayback(){
  if(yielded)return;
  cancelTimeReport(false);
+ if(pendingSeek){pendingSeek.play=true;countdownHeld=false;return}
  if(state==='waiting'){advance();return}
  if(state==='idle'||state==='done'){rate.value='1';go(0);return}
  countdownHeld=false;
  if(state==='external'&&stoppedSourceTime!==null){
-  if(audio.currentTime!==stoppedSourceTime)audio.currentTime=stoppedSourceTime;
-  stoppedSourceTime=null;
+  const target=stoppedSourceTime;stoppedSourceTime=null;
+  if(audio.currentTime!==target){seekRecording(target,true);return}
  }
  if(state==='ask'&&questionFinished){prepareAnswer();return}
  if(audio.paused)audio.play().catch(()=>{status.textContent='Select Play to continue.'});
@@ -582,14 +632,17 @@ function execute(raw){
  switch(cmd.type){
   case 'stop':
    if(state==='idle'||state==='done')return false;
-   if(state==='external')stoppedSourceTime=audio.currentTime;
+   if(pendingSeek)pendingSeek.play=false;
+   if(state==='external')stoppedSourceTime=pendingSeek?.target??audio.currentTime;
    audio.pause();clearClock();stopListening();countdownHeld=true;persist();status.textContent='';updatePlayButton();break;
   case 'resume':status.textContent='';resumePlayback();updatePlayButton();break;
   case 'forward':case 'backward':{
    if(!['brief','external'].includes(state)||!Number.isFinite(audio.duration)||audio.duration<=0)return false;
    const limit=Math.max(0,audio.duration-.1);
-   audio.currentTime=Math.max(0,Math.min(limit,audio.currentTime+(cmd.type==='forward'?15:-15)));
-   stoppedSourceTime=null;persist();updateArticleClock();if(audio.paused)resumePlayback();break;
+   const from=pendingSeek?.target??audio.currentTime;
+   stoppedSourceTime=null;countdownHeld=false;
+   seekRecording(Math.max(0,Math.min(limit,from+(cmd.type==='forward'?15:-15))),true);
+   persist();updateArticleClock();break;
   }
   case 'next':advance();break;
   case 'previous':if(index>0)go(index-1);else status.textContent='First item.';break;

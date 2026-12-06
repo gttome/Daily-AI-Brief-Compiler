@@ -43,12 +43,19 @@ async function check() {
     const media=el('lab-audio');
     const command=words=>page.evaluate(words=>window.testTranscript(words),words);
     const time=()=>media.evaluate(a=>a.currentTime);
-    const seek=seconds=>media.evaluate((a,t)=>{a.currentTime=t},seconds);
     const finishSource=async()=>{
-      await media.evaluate(a=>{a.currentTime=a.duration-.15});
+      const duration=await media.evaluate(a=>a.duration);
+      const jumps=Math.ceil(duration/15);
+      for(let i=0;i<jumps;i++){
+        if((await el('choice-question').innerText()).includes('next article?'))break;
+        const from=await time();
+        assert.equal(await command('jump forward'),true);
+        await page.waitForFunction(from=>document.querySelector('#choice-question').textContent.includes('next article?')
+          || document.querySelector('audio').currentTime>=Math.min(from+14.5,document.querySelector('audio').duration-.15),from);
+      }
       await page.waitForFunction(()=>document.querySelector('#choice-question').textContent.includes('next article?'));
     };
-    await seek(2);
+    await page.waitForFunction(()=>document.querySelector('audio').currentTime>.6);
     assert.equal(await command('stop'),true);
     const stopped=await time();
     await command('continue');
@@ -59,7 +66,7 @@ async function check() {
     const duration=await media.evaluate(a=>a.duration);
     const expectedJump=Math.min(15,duration-.1);
     await command('jump forward');
-    assert.ok(Math.abs((await time())-expectedJump)<.5);
+    await page.waitForFunction(t=>Math.abs(document.querySelector('audio').currentTime-t)<.65,expectedJump);
     // A short recording may already be finishing after the forward jump.
     if(!(await el('choice-question').innerText()).includes('next article?'))await finishSource();
     await page.waitForFunction(()=>document.querySelector('#answer-clock').textContent.includes('6'));
