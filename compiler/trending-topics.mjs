@@ -1,3 +1,4 @@
+import {openReaderLinksSeparately} from './reader-links.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import {createHash} from 'node:crypto';
@@ -181,7 +182,15 @@ export function stageTrendingTopics(root, date, input, bundle, coverage = null, 
   if (archive && current) throw Error('Archive release cannot change the current edition');
   const home = current ? front : read(edition + 'index.html');
   const navbar = '<li><a href="' + href + '">Trending Topics</a></li>\n            ';
-  const navMarker = '<li><a href="' + base + 'sources/">Sources</a></li>';
+  // Previously published navigation can carry an older attribute set.
+  const sourceItem = /<li><a\b[^>]* href="\/Daily-AI-Brief-Compiler\/sources\/"[^>]*>Sources<\/a><\/li>/;
+  const rankItem = /<li><a\b[^>]* href="[^"]*\/trending-topics\/"[^>]*>Trending Topics<\/a><\/li>\s*/g;
+  const withRanking = (html, item) => {
+    const clean = html.replace(rankItem, '');
+    const marker = clean.match(sourceItem)?.[0];
+    if (!marker) throw Error('Missing reader Sources navigation');
+    return beforeOnce(clean, marker, item);
+  };
   const cssLink = '<link rel="stylesheet" href="' + base + sheet + '">\n';
   const strip = '<section class="trend-strip" aria-label="Daily topic ranking">' + emblem +
     '<a class="trend-ranking-link" href="' + href + '">' + title + ' <span aria-hidden="true">→</span></a>' +
@@ -190,7 +199,7 @@ export function stageTrendingTopics(root, date, input, bundle, coverage = null, 
   for (const file of [...(current ? ['index.html','latest.html'] : []),edition + 'index.html']) {
     const original = read(file);
     if (!original.includes('Daily Generative AI Brief — ' + fullDate)) throw Error('Mismatched edition in ' + file);
-    let html = original.includes(navbar) ? original : beforeOnce(original, navMarker, navbar);
+    let html = withRanking(original, navbar);
     if (!html.includes(cssLink)) html = beforeOnce(html, '</head>', cssLink);
     // Upgrade the existing edition strip in place when revising a published reader.
     const existingStrip = /<section class="trend-strip"[^>]*>[\s\S]*?<\/section>\n?/g;
@@ -202,9 +211,9 @@ export function stageTrendingTopics(root, date, input, bundle, coverage = null, 
   // Sources links to the same edition as the current front page.
   if (current) {
     const sources = read('sources/index.html');
-    files.set('sources/index.html', sources.includes(navbar) ? sources : beforeOnce(sources, navMarker, navbar));
+    files.set('sources/index.html', withRanking(sources, navbar));
   }
-  const header = home.replace(navbar, '').match(/<header\b[\s\S]*?<\/header>/)?.[0];
+  const header = home.match(/<header\b[\s\S]*?<\/header>/)?.[0];
   const footer = home.match(/<footer class="site-footer">[\s\S]*?<\/footer>/)?.[0];
   if (!header || !footer) throw Error('Reader masthead or footer missing');
   const styles = [...home.replace(cssLink, '').matchAll(/<link rel="stylesheet" href="[^"]+">/g)].map(m => m[0]).join('\n');
@@ -220,7 +229,7 @@ export function stageTrendingTopics(root, date, input, bundle, coverage = null, 
 <link rel="canonical" href="https://gttome.github.io${href}">
 ${styles}
 ${cssLink}</head><body><a id="skip-to-content" href="#content">Skip to the content.</a>
-${beforeOnce(header, navMarker, navbar.replace('<a ', '<a aria-current="page" '))}
+${withRanking(header, navbar.replace('<a ', '<a aria-current="page" '))}
 <main id="content" class="main-content trend-page"><p><a href="${base + edition}">← ${fullDate} brief</a></p>
 <p class="trend-kicker">Daily ranking · Research scan ${longDate(report.report_date)}</p><h1>${title}</h1>
 <p class="trend-status"><strong>${archive && report.status === 'partial' ? 'Partial research coverage' : provisional ? 'Provisional ranking' : 'Research priority'}</strong> · ${archive ? 'This page preserves the order of the original scan. Topics in the same evidence band have no measured order within that band.' : late ? 'This research ranking was added after the brief was selected.' : 'The order shows where the editors looked first.'} Exact popularity across the web is unknown.</p>
@@ -235,7 +244,8 @@ ${metricGuide()}
 ${footer}</main></body></html>\n`);
   files.set(sheet,fs.readFileSync(new URL('../site-content/trending-topics.css',import.meta.url),'utf8'));
   const changed = [];
-  for (const [file,content] of files) {
+  for (const [file,raw] of files) {
+    const content = date >= '2026-12-06' && file.endsWith('.html') ? openReaderLinksSeparately(raw,file) : raw;
     const dest = path.join(root,file);
     if (fs.existsSync(dest) && read(file) === content) continue;
     fs.mkdirSync(path.dirname(dest),{recursive:true});

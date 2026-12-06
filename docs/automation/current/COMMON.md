@@ -1,5 +1,8 @@
 # Current Daily Brief task contract
 
+Apply the [December 6 owner-approved AAR improvements](../DEC06_APPROVED_AAR.md) at the next eligible role checkpoint. The six December 6 finals are the image quality standard. Report the three-edition comparison before any separate decision about C.
+
+
 ## December 3 owner-approved AAR follow-through
 
 Read [DEC03_APPROVED_AAR_IMPLEMENTATION.md](../DEC03_APPROVED_AAR_IMPLEMENTATION.md) before each next genuine role stage. Apply all 22 relevant actions through existing owners and receipts, prioritizing the first five. Evaluate the 17 overdue register items from actual evidence; do not duplicate implemented controls or reopen released editions. PR #454 already corrected the receipt filename mismatch. Preserve all existing gates and distinguish implementation from observed effectiveness.

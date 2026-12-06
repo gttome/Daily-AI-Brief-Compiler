@@ -66,6 +66,10 @@ export function renderImageEditorialFeedback(review){
   '', '| Story | Useful internal detail | Text architecture | Closest earlier image | Recorded assessment |',
   '|---|---|---|---|---|',
   ...review.stories.map(r=>`| ${cell(r.story_id)} | ${cell(r.detail_observation)} | ${cell(r.text_architecture_observation)} | ${r.nearest_prior?cell(r.nearest_prior.edition_date+' / '+r.nearest_prior.story_id+': '+r.nearest_prior.observed_difference):'Not recorded'} | ${cell(r.assessment)} |`),
+  ...(review.saved_pixel_findings?.length?['','### December 6 benchmark and saved-pixel findings','',
+   'The owner selected the December 6 finals as the quality reference. Each row below comes from a locked PNG review, independently of the optional artistic comparison ledger.','',
+   '| Story | Visible detail and location | What remains legible at 320 px |','|---|---|---|',
+   ...review.saved_pixel_findings.map(r=>`| ${cell(r.story_id)} | ${cell(r.detail)} | ${cell(r.mobile)} |`)]:[]),
   '', ...(review.set_observation?[cell(review.set_observation),'']:[]),
   'These are source-bound reviewer observations, not computer-vision scores, an independent source audit or owner artwork approval. Missing evidence remains unknown. See the original image AAR for exact PNG hashes, source-claim references, mobile notes and prior-image links.',''].join('\n');
 }

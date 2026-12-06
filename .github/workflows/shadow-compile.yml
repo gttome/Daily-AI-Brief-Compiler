@@ -135,6 +135,11 @@ jobs:
             # Historical companion pages still need their stylesheet on editions without a report.
             cp site-content/trending-topics.css build/current/assets/css/trending-topics.css
           fi
+      - name: Apply off-page reader link standard with or without a ranking
+        shell: bash
+        run: |
+          if [[ "$TARGET_DATE" < "2026-12-06" ]]; then exit 0; fi
+          node scripts/correct-reader-link-targets.mjs build/current "$TARGET_DATE"
       - name: Verify built reader parity surfaces
         run: node scripts/verify-built-reader.mjs build/current build/reader-source build/built-verification.json
       - id: video_playback

@@ -48,3 +48,25 @@ for(const archived of [false,true]) test('late report on '+(archived?'archived':
   write(story,'<html>Article</html>');write(route,read(route).replace('id="metric-views"','id="missing"').replace('href="#metric-guide"','href="#metric-views"'));
   assert.throws(()=>linkReceipt(root,date),/Broken fragment/);
 });
+
+test('upgrades existing December 6 ranking entries once and preserves fragment controls',async t=>{
+  const {openReaderLinksSeparately}=await import('../compiler/reader-links.mjs');
+  const root=fs.mkdtempSync(path.join(os.tmpdir(),'dated-links-'));
+  t.after(()=>fs.rmSync(root,{recursive:true,force:true}));
+  const nav='<li><a href="'+base+route.replace('index.html','')+'">Trending Topics</a></li>';
+  const legacy=html.replace(sources,nav+sources).replace('</body>','<a href="#local">Jump</a></body>');
+  for(const file of ['index.html','latest.html','sources/index.html',dated]){
+    const dest=path.join(root,file);fs.mkdirSync(path.dirname(dest),{recursive:true});fs.writeFileSync(dest,legacy);
+  }
+  stageTrendingTopics(root,date,input,bundle);
+  for(const file of ['index.html','latest.html','sources/index.html',dated,route]){
+    const out=fs.readFileSync(path.join(root,file),'utf8');
+    assert.equal(out.match(/>Trending Topics<\/a>/g)?.length,1);
+    if(file!==route) assert.match(out,/<a[^>]*trending-topics\/"[^>]*target="_blank"[^>]*rel="noopener noreferrer"/);
+    assert.equal(openReaderLinksSeparately(out,file),out);
+    assert.doesNotMatch(out,/<a[^>]*href="#[^"]*"[^>]*target=/);
+  }
+  assert.equal(stageTrendingTopics(root,date,input,bundle).files_changed,0);
+  const controls='<script>let html=\'<a href="/x">\';</script><a href="/download" download>Download</a>';
+  assert.equal(openReaderLinksSeparately(controls,dated),controls);
+});

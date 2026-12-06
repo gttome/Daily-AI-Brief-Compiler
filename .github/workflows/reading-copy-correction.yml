@@ -69,6 +69,10 @@ jobs:
           mkdir -p build
           REVISION_KIND="$(node -e 'console.log(require("./"+process.env.REVISION_PATH).correction_type)')"
           case "$REVISION_KIND" in
+            DEC06_READER_LINK_TARGETS)
+              cp -a history/site build/patched
+              node scripts/correct-reader-link-targets.mjs build/patched 2026-12-06 build/reading-copy-receipt.json
+              ;;
             ARCHIVE_DATED_TOP10)
               cp -a history/site build/patched
               node scripts/archive-top10.mjs stage "$REVISION_PATH" build/patched build/reading-copy-receipt.json
@@ -161,6 +165,10 @@ jobs:
             if(r.files_changed!==13||r.repeated_blocks_removed!==34||
                 r.current_image_files_byte_preserved<1||r.canonical_summary_why_unchanged!==true)
               throw Error('October 14 text-only integrity invariants failed');
+          }else if(r.schema_version==='dec06-reader-links-v1'){
+            const wanted=[...(r.current?['index.html','latest.html','sources/index.html']:[]),'briefs/2026-12-06/index.html','briefs/2026-12-06/trending-topics/index.html'];
+            if(r.edition_date!=='2026-12-06'||r.files_changed!==wanted.length||JSON.stringify(r.changed.map(c=>c.route))!==JSON.stringify(wanted))
+              throw Error('Unexpected December 6 reader-link correction scope');
           }else if(r.schema_version==='archive-dated-top10-v1'){
             if(r.files_changed!==64 || r.changed.length!==64)throw Error('Incomplete archive correction');
           }else if(r.schema_version==='daily-compiler-trending-topics-v1'){
@@ -364,6 +372,11 @@ jobs:
       - name: Verify archive strips, ranking rows, fragments and linked coverage on the public site
         if: env.REVISION_KIND == 'ARCHIVE_DATED_TOP10'
         run: node scripts/archive-top10.mjs verify "$REVISION_PATH" build/patched
+      - name: Check December 6 reader links in desktop and mobile Chrome
+        if: env.REVISION_KIND == 'DEC06_READER_LINK_TARGETS'
+        run: |
+          npm install --no-save --no-audit --no-fund playwright-core@1.51.1
+          node scripts/verify-dec06-reader-tabs.mjs
       - name: Persist verified correction to cumulative reader history
         shell: bash
         run: |
