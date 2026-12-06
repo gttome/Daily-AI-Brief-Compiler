@@ -11,7 +11,8 @@
     "image-job.json": "6f4887217a8732c6c9f01f8a6008664aeb42c84c01df104d6a3721c363b42914",
     "image-manifest.json": "c11e019a5d3b2e1c22ba2aa7c2e057f27d68d7443ec50a9698dbf87ca78ef365",
     "image-recurring-assignment.json": "531a8492dc50907d8c309a3e185553a5472953fee943defddaa9d06b0813296c",
-    "image-timing.json": "3f206a5e7a9ee79baa3d7139f6b0a53b54240a0f505918f2be885e84c674b467",
+    "image-release.json": "379331eb20e616ceb7d278cab9b93ee8b846a169c4e2fa55089a290e2b184c75",
+    "image-timing.json": "14f0050a3a4e3d994f93033d01d6bb68c937151d1b4203a738af3a48eca3bc00",
     "image-worker-state.json": "aaffa17950ed3f41af6442805a62248ccaf93386b027e23544ef35f873df291f",
     "postpublish-integrity.json": "5b28dc010811a218cced489d3aba14551255cfdaccb51229236f5b0a6606048e",
     "postpublish-video-playback.json": "9c7d04061fa9cdc394c6a7018851629e605f9b2246105cec639d90f3e2fca60e",
@@ -23,12 +24,12 @@
     "top10-after-action.json": "6440173c62caf9bca52c982f229139d123219c6962586e366e2878a8ac034132",
     "top10-baseline.json": "bcb0e6514cc428837f729b3590505394e8051610aa9cf8eaa8cd9544bcba2a37",
     "top10-outcome-baseline.json": "c17bf2b7b954838b40b9a8ea71ac49ebd1c7a87a802ba5909c2d5ae4b2cdc4bc",
-    "top10-previous-aar.json": "c05057ced0d6968118e72d61facdb66caeee19b416d4b5113d044be912f14990",
+    "top10-previous-aar.json": "c602304dd544d71baf3319eaad5606bc8b3d6e2b54e39432d4cec060ad84fc30",
     "top10-previous-report.json": "19a00a4aed5a1144d686156f2543a748fd5536ea79a06353e359b8e1af0c51d3",
-    "top10-report-source.json": "57c8335bc2f86169b455a35a690e104509e99c51aff916284975801c30572898",
+    "top10-report-source.json": "042efd6f31a819f2b571b697891255c07fe97e59b86c53ffb19681a0d443f68d",
     "top10-report.json": "f6fb188038778c36bf5f1d2716375b63f91489053e9454d670592984c0f3aece",
     "trend-consumed-report.json": "f6fb188038778c36bf5f1d2716375b63f91489053e9454d670592984c0f3aece",
-    "trend-consumed-source.json": "53ab5c69b5ccb91f693ef30bea7876b14319bb4270e921b8b3c09111cc993166",
+    "trend-consumed-source.json": "c7bf50aaa9af19557d87254127501b2029bfee0f013ab45cb300245d21dd9eaf",
     "trend-consumed-verification.json": "03fb5e10400c3cead6a5fbea824dfa33d8c428dd067b3b707a5cc392b04e704d",
     "trend-input.json": "1db1c27227f64f9c9321d0217560a12392e29c7dcf5568e6b8f2cf5d381b41ba",
     "trend-search-coverage.json": "8087cefe394f26bdc8c351d1959ebbfa8bf4b3c584b1a6fe9cd1b4ebc3f4d35f",
@@ -36,7 +37,7 @@
   },
   "production_state": {
     "compiler": "VERIFIED",
-    "premium_images": "RELEASE_NOT_VERIFIED",
+    "premium_images": "NOT_RECORDED",
     "top10_search": "RECEIPTS_OBSERVED",
     "autonomy": "FAIL_OWNER_RECOVERY"
   },
@@ -231,8 +232,8 @@
     "coverage_percent": 22,
     "coverage_numerator": 40,
     "coverage_denominator": 182,
-    "first_pass_accepted": null,
-    "image_attempts": null,
+    "first_pass_accepted": 4,
+    "image_attempts": 8,
     "top10_linked_items": 3,
     "publication_failures": 1
   },
@@ -455,7 +456,11 @@
   ],
   "source_reviews": null,
   "source_review_missing_resource_ids": null,
-  "image_rejections": null,
+  "image_rejections": {
+    "total": 2,
+    "classified": [],
+    "unclassified": 2
+  },
   "resilience": {
     "status": "RECORDED",
     "reviewed_topics": 10,
