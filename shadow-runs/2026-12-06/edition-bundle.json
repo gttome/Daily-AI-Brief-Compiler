@@ -1,0 +1,2646 @@
+{
+  "schema_version": "daily-compiler-edition-bundle-v1",
+  "edition_date": "2026-12-06",
+  "status": "BUNDLE_READY",
+  "editorial_contract_version": "daily-compiler-editorial-contract-v1",
+  "stories": [
+    {
+      "id": "dec06-t1-rollout-scheduling",
+      "headline": "Predicting the last tool call can change when training starts",
+      "focus": "Technical AI Engineering",
+      "agent_skills": false,
+      "source": {
+        "title": "Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4",
+        "publisher": "MiniMax",
+        "url": "https://huggingface.co/blog/MiniMaxAI/forge-v2",
+        "published_at": "2026-12-04T00:00:00Z",
+        "publication_precision": "day",
+        "retrieved_at": "2026-12-06T02:24:08.155495+00:00",
+        "scope": "Publisher explanation of rollout forecasts, scheduling and semi-asynchronous handling of unfinished groups.",
+        "freshness_reason": "The implementation explains how predictions change resource assignment. The newer joint cryptography disclosure gives no comparable training-system measurements.",
+        "read_evidence": {
+          "status": "verified",
+          "full_source_read": true,
+          "method": "publisher_main_text",
+          "read_at": "2026-12-06T02:24:08.155495+00:00",
+          "scope": "Publisher explanation of rollout forecasts, scheduling and semi-asynchronous handling of unfinished groups."
+        }
+      },
+      "topics": [
+        "Rollout scheduling",
+        "Tool latency",
+        "Training throughput"
+      ],
+      "summary": "MiniMax describes a scheduling problem in agent training. One slow tool call can hold up a batch of completed examples. Its Forge system estimates remaining tool time and output length from live sessions. A scheduler uses those estimates to move selected unfinished runs onto a smaller pool while other machines begin training.",
+      "why_it_matters": "When profiling an agent training job, record time spent waiting for the last member of a group. Compare that delay with typical tool latency before buying more capacity. A faster average response can leave the bottleneck untouched.",
+      "image_alt_intent": "A scheduling diagram shows a batch of finished runs beside one outstanding tool call, which continues on a smaller compute pool.",
+      "related_coverage": "The implementation explains how predictions change resource assignment. The newer joint cryptography disclosure gives no comparable training-system measurements.",
+      "reading_time_minutes": 25,
+      "coverage_labels": [
+        "Technical AI Engineering",
+        "Rollout scheduling",
+        "Tool latency"
+      ],
+      "permanent_route": "/stories/2026-12-06/dec06-t1-rollout-scheduling/"
+    },
+    {
+      "id": "dec06-t2-multiview-pointing",
+      "headline": "Can a vision model find the same spot from another angle?",
+      "focus": "Technical AI Engineering",
+      "agent_skills": false,
+      "source": {
+        "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+        "publisher": "Ai2",
+        "url": "https://allenai.org/blog/molmo3",
+        "published_at": "2026-12-03T00:00:00Z",
+        "publication_precision": "day",
+        "retrieved_at": "2026-12-06T02:24:09.058269+00:00",
+        "scope": "Research release, localization and segmentation mechanisms, open artifacts, evaluation designs and reported limitations.",
+        "freshness_reason": "The paper-linked release provides a concrete multiview task and comparison unavailable in the more recent Forge engineering report.",
+        "read_evidence": {
+          "status": "verified",
+          "full_source_read": true,
+          "method": "publisher_main_text",
+          "read_at": "2026-12-06T02:24:09.058269+00:00",
+          "scope": "Research release, localization and segmentation mechanisms, open artifacts, evaluation designs and reported limitations."
+        }
+      },
+      "topics": [
+        "Spatial grounding",
+        "Multiview pointing",
+        "Depth estimates"
+      ],
+      "summary": "Ai2’s Molmo 3 can point to an object across multiple views and outline its shape. The release includes model weights, training data and code. In the team’s experiments, replacing the dedicated pointing mechanism with coordinates generated as text reduced performance. The results give researchers a way to examine where an image description loses spatial information.",
+      "why_it_matters": "Photograph one object from two angles and ask a model to mark the same feature in both views. Save the marked images beside its verbal answer. A plausible description alone gives little evidence that the model located the feature.",
+      "image_alt_intent": "Two views of a kettle connect one handle attachment point across viewpoints, with a separate outline and depth cue.",
+      "related_coverage": "The paper-linked release provides a concrete multiview task and comparison unavailable in the more recent Forge engineering report.",
+      "reading_time_minutes": 10,
+      "coverage_labels": [
+        "Technical AI Engineering",
+        "Spatial grounding",
+        "Multiview pointing"
+      ],
+      "permanent_route": "/stories/2026-12-06/dec06-t2-multiview-pointing/"
+    },
+    {
+      "id": "dec06-a1-meeting-attribution",
+      "headline": "A meeting transcript can get the words right and the speaker wrong",
+      "focus": "Applied Generative AI for Knowledge Workers",
+      "agent_skills": false,
+      "source": {
+        "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+        "publisher": "Microsoft AI",
+        "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+        "published_at": "2026-12-03T00:00:00Z",
+        "publication_precision": "day",
+        "retrieved_at": "2026-12-06T02:26:39.164904+00:00",
+        "scope": "Original release through availability and both benchmark footnotes, including keywords, speaker attribution and evaluation scope.",
+        "freshness_reason": "Newer releases concerned model training or cryptography. This publisher separately documents word recognition, attribution and timestamps on recorded conversations.",
+        "read_evidence": {
+          "status": "verified",
+          "full_source_read": true,
+          "method": "publisher_main_text",
+          "read_at": "2026-12-06T02:26:39.164904+00:00",
+          "scope": "Original release through availability and both benchmark footnotes, including keywords, speaker attribution and evaluation scope."
+        }
+      },
+      "topics": [
+        "Meeting transcripts",
+        "Speaker attribution",
+        "Keyword lists"
+      ],
+      "summary": "Microsoft’s new transcription model separates two problems that matter in meeting notes. It can use a supplied vocabulary for unfamiliar names and products, and it assigns words to speakers. Microsoft reports a relative reduction in speaker-attribution errors in its complex-meeting evaluation. Its benchmark gives teams a specific claim to test on their own recordings.",
+      "why_it_matters": "Choose a recording where two people speak close together. Ask a reviewer to mark who accepted each action item, then compare that record with the transcript. Score names and commitments separately so a spelling improvement cannot hide the wrong owner.",
+      "image_alt_intent": "Two overlapping speech tracks lead to a transcript in which the same action item changes owner depending on the speaker boundary.",
+      "related_coverage": "Newer releases concerned model training or cryptography. This publisher separately documents word recognition, attribution and timestamps on recorded conversations.",
+      "reading_time_minutes": 4,
+      "coverage_labels": [
+        "Applied Generative AI for Knowledge Workers",
+        "Meeting transcripts",
+        "Speaker attribution"
+      ],
+      "permanent_route": "/stories/2026-12-06/dec06-a1-meeting-attribution/"
+    },
+    {
+      "id": "dec06-a2-crypto-migration",
+      "headline": "What the joint cryptography disclosure changes for a project owner",
+      "focus": "Applied Generative AI for Knowledge Workers",
+      "agent_skills": false,
+      "source": {
+        "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+        "publisher": "Anthropic and OpenAI",
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+        "published_at": "2026-12-05T00:00:00Z",
+        "publication_precision": "day",
+        "retrieved_at": "2026-12-06T02:24:08.699014+00:00",
+        "scope": "Entire joint announcement, its stated scope, coordination with government and projected migration dates.",
+        "freshness_reason": "This December 5 original statement directly distinguishes the scope of the finding from the authors’ internal target dates.",
+        "read_evidence": {
+          "status": "verified",
+          "full_source_read": true,
+          "method": "publisher_main_text",
+          "read_at": "2026-12-06T02:24:08.699014+00:00",
+          "scope": "Entire joint announcement, its stated scope, coordination with government and projected migration dates."
+        }
+      },
+      "topics": [
+        "Risk communication",
+        "Vendor timelines",
+        "Migration planning"
+      ],
+      "summary": "Anthropic and OpenAI say their researchers independently found mathematical weaknesses while testing unreleased models. Their joint statement says the findings do not affect NIST’s post-quantum standards and pose no immediate threat to the public. Both labs say they have brought their own migration plans forward to the first half of 2027.",
+      "why_it_matters": "In a vendor review, ask which services have a migration owner, what milestone comes next, and when customers will receive an update. Distinguish the labs’ published timetable from commitments made by the suppliers your organization actually uses.",
+      "image_alt_intent": "A dated disclosure branches into the labs’ own migration milestones and a separate supplier timeline with an open date.",
+      "related_coverage": "This December 5 original statement directly distinguishes the scope of the finding from the authors’ internal target dates.",
+      "reading_time_minutes": 2,
+      "coverage_labels": [
+        "Applied Generative AI for Knowledge Workers",
+        "Risk communication",
+        "Vendor timelines"
+      ],
+      "permanent_route": "/stories/2026-12-06/dec06-a2-crypto-migration/"
+    },
+    {
+      "id": "dec06-e1-revise-one-scene",
+      "headline": "A request to revise one scene exposed a design agent’s costly habit",
+      "focus": "Agents for Everyone",
+      "agent_skills": false,
+      "source": {
+        "title": "Toward goal-oriented agent improvement with LangSmith Engine",
+        "publisher": "LangChain",
+        "url": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
+        "published_at": "2026-12-03T00:00:00Z",
+        "publication_precision": "day",
+        "retrieved_at": "2026-12-06T02:24:08.609142+00:00",
+        "scope": "Publisher case study on publication feedback, scene-level revision and the regression examples used before shipping.",
+        "freshness_reason": "The internal case documents an observable office workflow and its regression check, which the newer engineering release does not address.",
+        "read_evidence": {
+          "status": "verified",
+          "full_source_read": true,
+          "method": "publisher_main_text",
+          "read_at": "2026-12-06T02:24:08.609142+00:00",
+          "scope": "Publisher case study on publication feedback, scene-level revision and the regression examples used before shipping."
+        }
+      },
+      "topics": [
+        "Targeted revisions",
+        "Approved assets",
+        "Publication feedback"
+      ],
+      "summary": "LangChain describes an internal design agent that could remake a video when someone asked for a small change. The team connected publication feedback to records of individual jobs. Revision requests became test cases for a change that kept the existing project, reused approved assets and edited the relevant scenes. The example comes from the company’s own workflow.",
+      "why_it_matters": "Give your design assistant a short revision note and identify the scenes already approved. Compare the old and new versions side by side. Record any unintended changes alongside the requested edit before approving the new draft for publication.",
+      "image_alt_intent": "A filmstrip with one scene replaced shows the approved neighboring scenes retained across the revision.",
+      "related_coverage": "The internal case documents an observable office workflow and its regression check, which the newer engineering release does not address.",
+      "reading_time_minutes": 9,
+      "coverage_labels": [
+        "Agents for Everyone",
+        "Targeted revisions",
+        "Approved assets"
+      ],
+      "permanent_route": "/stories/2026-12-06/dec06-e1-revise-one-scene/",
+      "audience_fit": {
+        "requires_programming": false,
+        "prerequisite_level": "general_office_tools",
+        "intended_user": "Marketing teams reviewing a video revision.",
+        "practical_action": "Give your design assistant a short revision note and identify the scenes already approved. Compare the old and new versions side by side. Record any unintended changes alongside the requested edit before approving the new draft for publication.",
+        "review_action": "Compare the requested scene and each previously approved scene across both versions.",
+        "usable_outcome": "An approved revision with a record of unintended changes."
+      }
+    },
+    {
+      "id": "dec06-e2-shared-editing-skill",
+      "headline": "Test whether two assistants are reading the same editing instructions",
+      "focus": "Agents for Everyone",
+      "agent_skills": true,
+      "source": {
+        "title": "Skills over MCP support in n8n",
+        "publisher": "n8n",
+        "url": "https://blog.n8n.io/skills-over-mcp-support-in-n8n/",
+        "published_at": "2026-12-02T00:00:00Z",
+        "publication_precision": "day",
+        "retrieved_at": "2026-12-06T02:24:08.189925+00:00",
+        "scope": "Complete preview walkthrough including capability discovery, access scope, client reconnection and fallback behavior.",
+        "freshness_reason": "The n8n preview gives coworkers a repeatable two-client consistency test distinct from measuring numeric accuracy in a rendered clock.",
+        "read_evidence": {
+          "status": "verified",
+          "full_source_read": true,
+          "method": "publisher_main_text",
+          "read_at": "2026-12-06T02:24:08.189925+00:00",
+          "scope": "Complete preview walkthrough including capability discovery, access scope, client reconnection and fallback behavior."
+        }
+      },
+      "topics": [
+        "Agent Skills",
+        "Shared instructions",
+        "Client compatibility"
+      ],
+      "summary": "n8n’s preview lets a team keep one editing skill in its Skills Hub and make it available to compatible assistants over an existing connection. The publisher demonstrates the setup with a rewriting skill. A client can find and load the instructions when the description matches, subject to the permissions of the person connecting.",
+      "why_it_matters": "Use a sample paragraph and an editing rule that is easy to spot. Run the same request in two supported clients, change the shared rule once, reconnect as needed, and compare both outputs. Keep the test in a practice workspace during the preview.",
+      "image_alt_intent": "One editing rule branches to two clients, with matching examples before the rule changes and updated examples after reconnection.",
+      "related_coverage": "The n8n preview gives coworkers a repeatable two-client consistency test distinct from measuring numeric accuracy in a rendered clock.",
+      "reading_time_minutes": 4,
+      "coverage_labels": [
+        "Agents for Everyone",
+        "Agent Skills",
+        "Shared instructions"
+      ],
+      "permanent_route": "/stories/2026-12-06/dec06-e2-shared-editing-skill/",
+      "audience_fit": {
+        "requires_programming": false,
+        "prerequisite_level": "general_office_tools",
+        "intended_user": "Editors who use more than one writing assistant.",
+        "practical_action": "Use a sample paragraph and an editing rule that is easy to spot. Run the same request in two supported clients, change the shared rule once, reconnect as needed, and compare both outputs. Keep the test in a practice workspace during the preview.",
+        "review_action": "Compare both edited paragraphs against the same changed rule.",
+        "usable_outcome": "A two-client check for stale editing instructions."
+      },
+      "agent_skills_evidence": "Repeat the same sample-paragraph check after updating a shared editing skill and record which clients picked up the new instruction."
+    }
+  ],
+  "videos": [
+    {
+      "title": "Unsupervised Learning #6",
+      "source": "Crash Course Artificial Intelligence / PBS",
+      "url": "https://www.pbs.org/video/unsupervised-learning-6-ts3hqb/",
+      "original_date": "2019-09-20",
+      "duration_minutes": 11.683333333333334,
+      "focus": "Unsupervised Learning #6",
+      "summary": "Crash Course demonstrates how k-means divides unlabeled examples into groups by repeatedly updating their centers. A cluster can reveal a pattern, but someone still has to interpret what that group represents.",
+      "why_it_matters": "Sketch a handful of points and try two different numbers of clusters. Before assigning names to the groups, identify which differences in the original examples actually support those labels.",
+      "learning_objective": "Crash Course demonstrates how k-means divides unlabeled examples into groups by repeatedly updating their centers. A cluster can reveal a pattern, but someone still has to interpret what that group represents.",
+      "practical_action": "Sketch a handful of points and try two different numbers of clusters. Before assigning names to the groups, identify which differences in the original examples actually support those labels.",
+      "editorial_form": "research_presentation",
+      "content_retrieved_at": "2026-12-06T02:28:43.621022+00:00",
+      "verified_at": "2026-12-06T02:28:43.621022+00:00",
+      "verified": true,
+      "selected_over": "This recorded program cleared the full archive and protected playback. The Microsoft Support alternative exposed no advancing player, and the conference reserve ran over twenty minutes.",
+      "verification": {
+        "identity_verified": true,
+        "duration_verified": true,
+        "content_reviewed": true,
+        "playback_verified": true,
+        "checked_at": "2026-12-06T02:28:43.621022+00:00",
+        "runtime_source_url": "https://www.pbs.org/video/unsupervised-learning-6-ts3hqb/",
+        "content_review_basis": "The complete prior publisher lesson review, the current PBS program text and transcript, its corrected 11:41 runtime, and a successful protected player check for the same program.",
+        "playback_evidence": {
+          "method": "Protected signed-out player advancement and runtime comparison for this exact URL.",
+          "result": "SIGNED_OUT_FULL_EPISODE_PLAYBACK_PASS",
+          "checked_at": "2026-12-06T02:26:17.717Z",
+          "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/47598130184"
+        }
+      },
+      "quality_review": {
+        "reviewer": "December 6 editorial compiler",
+        "reviewed_at": "2026-12-06T02:28:43.621022+00:00",
+        "editorial_relevance": "Crash Course demonstrates how k-means divides unlabeled examples into groups by repeatedly updating their centers. A cluster can reveal a pattern, but someone still has to interpret what that group represents.",
+        "reader_value": "Sketch a handful of points and try two different numbers of clusters. Before assigning names to the groups, identify which differences in the original examples actually support those labels.",
+        "learning_objective": "Crash Course demonstrates how k-means divides unlabeled examples into groups by repeatedly updating their centers. A cluster can reveal a pattern, but someone still has to interpret what that group represents.",
+        "practical_action": "Sketch a handful of points and try two different numbers of clusters. Before assigning names to the groups, identify which differences in the original examples actually support those labels.",
+        "selected_over_alternatives": "This recorded program cleared the full archive and protected playback. The Microsoft Support alternative exposed no advancing player, and the conference reserve ran over twenty minutes.",
+        "content_evidence": {
+          "kind": "transcript",
+          "url": "https://www.pbs.org/video/unsupervised-learning-6-ts3hqb/",
+          "scope": "The complete prior publisher lesson review, the current PBS program text and transcript, its corrected 11:41 runtime, and a successful protected player check for the same program."
+        },
+        "is_advertisement": false,
+        "promotional_risk": "low",
+        "promotional_assessment": "An attributed educational or editorial program whose examples and claims can be examined without buying the featured tools.",
+        "editorial_value_basis": "Crash Course demonstrates how k-means divides unlabeled examples into groups by repeatedly updating their centers. A cluster can reveal a pattern, but someone still has to interpret what that group represents. Sketch a handful of points and try two different numbers of clusters. Before assigning names to the groups, identify which differences in the original examples actually support those labels.",
+        "editorial_form": "research_presentation",
+        "editorial_form_rationale": "The complete prior publisher lesson review, the current PBS program text and transcript, its corrected 11:41 runtime, and a successful protected player check for the same program.",
+        "independently_verified_sources": [],
+        "editorial_segments": []
+      },
+      "kind": "protected_signed_out_full_episode",
+      "evidence_kind": "protected_signed_out_full_episode",
+      "freshness_reason": "This recorded program cleared the full archive and protected playback. The Microsoft Support alternative exposed no advancing player, and the conference reserve ran over twenty minutes.",
+      "review_scope": "The complete prior publisher lesson review, the current PBS program text and transcript, its corrected 11:41 runtime, and a successful protected player check for the same program."
+    },
+    {
+      "title": "How AI unleashed (not replaced) my creativity",
+      "source": "TED / Kelly A. Boesch",
+      "url": "https://www.ted.com/talks/kelly_a_boesch_how_ai_unleashed_not_replaced_my_creativity",
+      "original_date": "2026-04-16",
+      "duration_minutes": 7.1,
+      "focus": "How AI unleashed (not replaced) my creativity",
+      "summary": "Artist Kelly Boesch walks through the choices behind an AI-assisted audiovisual piece, from references and image direction to lyrics and instrumentation. She uses her own work to explain where she retained creative control.",
+      "why_it_matters": "Choose a short segment and trace one artistic decision from the original idea to the finished piece. Keep the references and revisions alongside the output so a colleague can see the choices you made.",
+      "learning_objective": "Artist Kelly Boesch walks through the choices behind an AI-assisted audiovisual piece, from references and image direction to lyrics and instrumentation. She uses her own work to explain where she retained creative control.",
+      "practical_action": "Choose a short segment and trace one artistic decision from the original idea to the finished piece. Keep the references and revisions alongside the output so a colleague can see the choices you made.",
+      "editorial_form": "expert_analysis",
+      "content_retrieved_at": "2026-12-06T02:28:43.621022+00:00",
+      "verified_at": "2026-12-06T02:28:43.621022+00:00",
+      "verified": true,
+      "selected_over": "This recorded program cleared the full archive and protected playback. The Microsoft Support alternative exposed no advancing player, and the conference reserve ran over twenty minutes.",
+      "verification": {
+        "identity_verified": true,
+        "duration_verified": true,
+        "content_reviewed": true,
+        "playback_verified": true,
+        "checked_at": "2026-12-06T02:28:43.621022+00:00",
+        "runtime_source_url": "https://www.ted.com/talks/kelly_a_boesch_how_ai_unleashed_not_replaced_my_creativity",
+        "content_review_basis": "Original TED program, the existing complete English transcript review and the protected signed-out test of the dated request. This is one artist’s account of creative practice.",
+        "playback_evidence": {
+          "method": "Protected signed-out player advancement and runtime comparison for this exact URL.",
+          "result": "SIGNED_OUT_FULL_EPISODE_PLAYBACK_PASS",
+          "checked_at": "2026-12-06T02:26:13.567Z",
+          "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/47598130184"
+        }
+      },
+      "quality_review": {
+        "reviewer": "December 6 editorial compiler",
+        "reviewed_at": "2026-12-06T02:28:43.621022+00:00",
+        "editorial_relevance": "Artist Kelly Boesch walks through the choices behind an AI-assisted audiovisual piece, from references and image direction to lyrics and instrumentation. She uses her own work to explain where she retained creative control.",
+        "reader_value": "Choose a short segment and trace one artistic decision from the original idea to the finished piece. Keep the references and revisions alongside the output so a colleague can see the choices you made.",
+        "learning_objective": "Artist Kelly Boesch walks through the choices behind an AI-assisted audiovisual piece, from references and image direction to lyrics and instrumentation. She uses her own work to explain where she retained creative control.",
+        "practical_action": "Choose a short segment and trace one artistic decision from the original idea to the finished piece. Keep the references and revisions alongside the output so a colleague can see the choices you made.",
+        "selected_over_alternatives": "This recorded program cleared the full archive and protected playback. The Microsoft Support alternative exposed no advancing player, and the conference reserve ran over twenty minutes.",
+        "content_evidence": {
+          "kind": "transcript",
+          "url": "https://www.ted.com/talks/kelly_a_boesch_how_ai_unleashed_not_replaced_my_creativity",
+          "scope": "Original TED program, the existing complete English transcript review and the protected signed-out test of the dated request. This is one artist’s account of creative practice."
+        },
+        "is_advertisement": false,
+        "promotional_risk": "low",
+        "promotional_assessment": "An attributed educational or editorial program whose examples and claims can be examined without buying the featured tools.",
+        "editorial_value_basis": "Artist Kelly Boesch walks through the choices behind an AI-assisted audiovisual piece, from references and image direction to lyrics and instrumentation. She uses her own work to explain where she retained creative control. Choose a short segment and trace one artistic decision from the original idea to the finished piece. Keep the references and revisions alongside the output so a colleague can see the choices you made.",
+        "editorial_form": "expert_analysis",
+        "editorial_form_rationale": "Original TED program, the existing complete English transcript review and the protected signed-out test of the dated request. This is one artist’s account of creative practice.",
+        "independently_verified_sources": [],
+        "editorial_segments": []
+      },
+      "kind": "protected_signed_out_full_episode",
+      "evidence_kind": "protected_signed_out_full_episode",
+      "freshness_reason": "This recorded program cleared the full archive and protected playback. The Microsoft Support alternative exposed no advancing player, and the conference reserve ran over twenty minutes.",
+      "review_scope": "Original TED program, the existing complete English transcript review and the protected signed-out test of the dated request. This is one artist’s account of creative practice."
+    }
+  ],
+  "podcasts": [
+    {
+      "title": "Anthropic & OpenAI should release their secret internal models",
+      "source": "Dwarkesh Podcast",
+      "url": "https://podcasts.apple.com/us/podcast/anthropic-openai-should-release-their-secret-internal/id1516093381?i=1000805321829",
+      "original_date": "2026-12-02",
+      "duration_minutes": 24.683333333333334,
+      "focus": "Anthropic & OpenAI should release their secret internal models",
+      "summary": "Dwarkesh Patel argues that a growing gap between private laboratory systems and publicly available models concentrates economic power and makes outside scrutiny harder. This is a policy argument from the host, not independent evidence about the capabilities of any unreleased model.",
+      "why_it_matters": "Separate the claims that depend on unpublished capabilities from those that could be tested using access policies or documented model evaluations.",
+      "learning_objective": "Dwarkesh Patel argues that a growing gap between private laboratory systems and publicly available models concentrates economic power and makes outside scrutiny harder. This is a policy argument from the host, not independent evidence about the capabilities of any unreleased model.",
+      "practical_action": "Separate the claims that depend on unpublished capabilities from those that could be tested using access policies or documented model evaluations.",
+      "editorial_form": "expert_analysis",
+      "content_retrieved_at": "2026-12-06T02:28:43.621022+00:00",
+      "verified_at": "2026-12-06T02:28:43.621022+00:00",
+      "verified": true,
+      "selected_over": "The author makes a sustained original argument with explicit objections and proposals; the Senate news clip covered an already published issue.",
+      "verification": {
+        "identity_verified": true,
+        "duration_verified": true,
+        "content_reviewed": true,
+        "playback_verified": false,
+        "checked_at": "2026-12-06T02:28:43.621022+00:00",
+        "runtime_source_url": "https://podcasts.apple.com/us/podcast/anthropic-openai-should-release-their-secret-internal/id1516093381?i=1000805321829",
+        "content_review_basis": "Publisher’s original narrated essay, full written argument and chapter list checked against the episode-specific listing and its 24:41 publisher runtime.",
+        "episode_url": "https://podcasts.apple.com/us/podcast/anthropic-openai-should-release-their-secret-internal/id1516093381?i=1000805321829",
+        "episode_identifier": "1000805321829"
+      },
+      "quality_review": {
+        "reviewer": "December 6 editorial compiler",
+        "reviewed_at": "2026-12-06T02:28:43.621022+00:00",
+        "editorial_relevance": "Dwarkesh Patel argues that a growing gap between private laboratory systems and publicly available models concentrates economic power and makes outside scrutiny harder. This is a policy argument from the host, not independent evidence about the capabilities of any unreleased model.",
+        "reader_value": "Separate the claims that depend on unpublished capabilities from those that could be tested using access policies or documented model evaluations.",
+        "learning_objective": "Dwarkesh Patel argues that a growing gap between private laboratory systems and publicly available models concentrates economic power and makes outside scrutiny harder. This is a policy argument from the host, not independent evidence about the capabilities of any unreleased model.",
+        "practical_action": "Separate the claims that depend on unpublished capabilities from those that could be tested using access policies or documented model evaluations.",
+        "selected_over_alternatives": "The author makes a sustained original argument with explicit objections and proposals; the Senate news clip covered an already published issue.",
+        "content_evidence": {
+          "kind": "timecoded_agenda",
+          "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+          "scope": "Publisher’s original narrated essay, full written argument and chapter list checked against the episode-specific listing and its 24:41 publisher runtime."
+        },
+        "is_advertisement": false,
+        "promotional_risk": "low",
+        "promotional_assessment": "An attributed educational or editorial program whose examples and claims can be examined without buying the featured tools.",
+        "editorial_value_basis": "Dwarkesh Patel argues that a growing gap between private laboratory systems and publicly available models concentrates economic power and makes outside scrutiny harder. This is a policy argument from the host, not independent evidence about the capabilities of any unreleased model. Separate the claims that depend on unpublished capabilities from those that could be tested using access policies or documented model evaluations.",
+        "editorial_form": "expert_analysis",
+        "editorial_form_rationale": "Publisher’s original narrated essay, full written argument and chapter list checked against the episode-specific listing and its 24:41 publisher runtime.",
+        "independently_verified_sources": [],
+        "editorial_segments": [
+          {
+            "start_seconds": 0,
+            "end_seconds": 66,
+            "kind": "other",
+            "topic": "Opening of Patel’s narrated argument for public access"
+          },
+          {
+            "start_seconds": 66,
+            "end_seconds": 242,
+            "kind": "ai",
+            "topic": "Claims about AI safety during internal recursive improvement"
+          },
+          {
+            "start_seconds": 242,
+            "end_seconds": 415,
+            "kind": "ai",
+            "topic": "Why Patel expects internal and external model capabilities to diverge"
+          },
+          {
+            "start_seconds": 415,
+            "end_seconds": 688,
+            "kind": "ai",
+            "topic": "Testing alignment through public real-world experience"
+          },
+          {
+            "start_seconds": 688,
+            "end_seconds": 891,
+            "kind": "ai",
+            "topic": "How public exposure could affect perceptions of frontier capabilities"
+          },
+          {
+            "start_seconds": 891,
+            "end_seconds": 1247,
+            "kind": "ai",
+            "topic": "Whether model developers should function as utilities"
+          },
+          {
+            "start_seconds": 1247,
+            "end_seconds": 1347,
+            "kind": "ai",
+            "topic": "How guaranteed access might alter competitive incentives"
+          },
+          {
+            "start_seconds": 1347,
+            "end_seconds": 1425,
+            "kind": "ai",
+            "topic": "Unilateral changes labs could make to model availability"
+          },
+          {
+            "start_seconds": 1425,
+            "end_seconds": 1481,
+            "kind": "ai",
+            "topic": "The role of lawmakers in encouraging model deployment"
+          }
+        ]
+      },
+      "episode_identifier": "1000805321829",
+      "written_reading_time_minutes": 1,
+      "segments": [
+        {
+          "start_seconds": 0,
+          "end_seconds": 66,
+          "kind": "other",
+          "topic": "Opening of Patel’s narrated argument for public access"
+        },
+        {
+          "start_seconds": 66,
+          "end_seconds": 242,
+          "kind": "ai",
+          "topic": "Claims about AI safety during internal recursive improvement"
+        },
+        {
+          "start_seconds": 242,
+          "end_seconds": 415,
+          "kind": "ai",
+          "topic": "Why Patel expects internal and external model capabilities to diverge"
+        },
+        {
+          "start_seconds": 415,
+          "end_seconds": 688,
+          "kind": "ai",
+          "topic": "Testing alignment through public real-world experience"
+        },
+        {
+          "start_seconds": 688,
+          "end_seconds": 891,
+          "kind": "ai",
+          "topic": "How public exposure could affect perceptions of frontier capabilities"
+        },
+        {
+          "start_seconds": 891,
+          "end_seconds": 1247,
+          "kind": "ai",
+          "topic": "Whether model developers should function as utilities"
+        },
+        {
+          "start_seconds": 1247,
+          "end_seconds": 1347,
+          "kind": "ai",
+          "topic": "How guaranteed access might alter competitive incentives"
+        },
+        {
+          "start_seconds": 1347,
+          "end_seconds": 1425,
+          "kind": "ai",
+          "topic": "Unilateral changes labs could make to model availability"
+        },
+        {
+          "start_seconds": 1425,
+          "end_seconds": 1481,
+          "kind": "ai",
+          "topic": "The role of lawmakers in encouraging model deployment"
+        }
+      ],
+      "content_review_basis": "Publisher’s original narrated essay, full written argument and chapter list checked against the episode-specific listing and its 24:41 publisher runtime."
+    },
+    {
+      "title": "Reading between the data: AI & economic growth",
+      "source": "Google DeepMind: The Podcast",
+      "url": "https://podcasts.apple.com/us/podcast/reading-between-the-data-ai-economic-growth/id1476316441?i=1000805518683",
+      "original_date": "2026-12-03",
+      "duration_minutes": 50.86666666666667,
+      "focus": "Reading between the data: AI & economic growth",
+      "summary": "Hannah Fry asks economist Alex Imas how productivity gains in individual tasks might spread through an economy. They discuss how hiring data can be confounded, what different adoption scenarios imply for distribution, and where scarcity could persist.",
+      "why_it_matters": "For each workplace productivity claim, identify the unit measured and the changes required in adjacent teams before the benefit would appear in organization-wide results.",
+      "learning_objective": "Hannah Fry asks economist Alex Imas how productivity gains in individual tasks might spread through an economy. They discuss how hiring data can be confounded, what different adoption scenarios imply for distribution, and where scarcity could persist.",
+      "practical_action": "For each workplace productivity claim, identify the unit measured and the changes required in adjacent teams before the benefit would appear in organization-wide results.",
+      "editorial_form": "original_interview",
+      "content_retrieved_at": "2026-12-06T02:28:43.621022+00:00",
+      "verified_at": "2026-12-06T02:28:43.621022+00:00",
+      "verified": true,
+      "selected_over": "The interview focuses on measuring diffusion and employment rather than the distribution of access rights discussed in Patel’s essay.",
+      "verification": {
+        "identity_verified": true,
+        "duration_verified": true,
+        "content_reviewed": true,
+        "playback_verified": false,
+        "checked_at": "2026-12-06T02:28:43.621022+00:00",
+        "runtime_source_url": "https://podcasts.apple.com/us/podcast/reading-between-the-data-ai-economic-growth/id1476316441?i=1000805518683",
+        "content_review_basis": "Publisher’s episode-specific chapter list from the introduction through the scarcity discussion, original RSS runtime of 50:52, plus the public interview transcript.",
+        "episode_url": "https://podcasts.apple.com/us/podcast/reading-between-the-data-ai-economic-growth/id1476316441?i=1000805518683",
+        "episode_identifier": "795c8b41-e684-4243-8302-ead2c91d8041"
+      },
+      "quality_review": {
+        "reviewer": "December 6 editorial compiler",
+        "reviewed_at": "2026-12-06T02:28:43.621022+00:00",
+        "editorial_relevance": "Hannah Fry asks economist Alex Imas how productivity gains in individual tasks might spread through an economy. They discuss how hiring data can be confounded, what different adoption scenarios imply for distribution, and where scarcity could persist.",
+        "reader_value": "For each workplace productivity claim, identify the unit measured and the changes required in adjacent teams before the benefit would appear in organization-wide results.",
+        "learning_objective": "Hannah Fry asks economist Alex Imas how productivity gains in individual tasks might spread through an economy. They discuss how hiring data can be confounded, what different adoption scenarios imply for distribution, and where scarcity could persist.",
+        "practical_action": "For each workplace productivity claim, identify the unit measured and the changes required in adjacent teams before the benefit would appear in organization-wide results.",
+        "selected_over_alternatives": "The interview focuses on measuring diffusion and employment rather than the distribution of access rights discussed in Patel’s essay.",
+        "content_evidence": {
+          "kind": "timecoded_agenda",
+          "url": "https://podcasts.apple.com/us/podcast/reading-between-the-data-ai-economic-growth/id1476316441?i=1000805518683",
+          "scope": "Publisher’s episode-specific chapter list from the introduction through the scarcity discussion, original RSS runtime of 50:52, plus the public interview transcript."
+        },
+        "is_advertisement": false,
+        "promotional_risk": "low",
+        "promotional_assessment": "An attributed educational or editorial program whose examples and claims can be examined without buying the featured tools.",
+        "editorial_value_basis": "Hannah Fry asks economist Alex Imas how productivity gains in individual tasks might spread through an economy. They discuss how hiring data can be confounded, what different adoption scenarios imply for distribution, and where scarcity could persist. For each workplace productivity claim, identify the unit measured and the changes required in adjacent teams before the benefit would appear in organization-wide results.",
+        "editorial_form": "original_interview",
+        "editorial_form_rationale": "Publisher’s episode-specific chapter list from the introduction through the scarcity discussion, original RSS runtime of 50:52, plus the public interview transcript.",
+        "independently_verified_sources": [],
+        "editorial_segments": [
+          {
+            "start_seconds": 0,
+            "end_seconds": 35,
+            "kind": "other",
+            "topic": "Introduction of the host and economist Alex Imas"
+          },
+          {
+            "start_seconds": 35,
+            "end_seconds": 244,
+            "kind": "ai",
+            "topic": "How agentic AI spreads between firms and departments"
+          },
+          {
+            "start_seconds": 244,
+            "end_seconds": 352,
+            "kind": "ai",
+            "topic": "Solow’s paradox and measured productivity growth"
+          },
+          {
+            "start_seconds": 352,
+            "end_seconds": 663,
+            "kind": "ai",
+            "topic": "Evidence of changes in hiring for entry-level positions"
+          },
+          {
+            "start_seconds": 663,
+            "end_seconds": 1122,
+            "kind": "ai",
+            "topic": "Mild, medium and transformative scenarios for AI disruption"
+          },
+          {
+            "start_seconds": 1122,
+            "end_seconds": 2332,
+            "kind": "ai",
+            "topic": "Distribution, inequality and policy choices as AI adoption grows"
+          },
+          {
+            "start_seconds": 2332,
+            "end_seconds": 3052,
+            "kind": "ai",
+            "topic": "Abundance and economic goods that may remain scarce"
+          }
+        ]
+      },
+      "episode_identifier": "795c8b41-e684-4243-8302-ead2c91d8041",
+      "written_reading_time_minutes": 1,
+      "segments": [
+        {
+          "start_seconds": 0,
+          "end_seconds": 35,
+          "kind": "other",
+          "topic": "Introduction of the host and economist Alex Imas"
+        },
+        {
+          "start_seconds": 35,
+          "end_seconds": 244,
+          "kind": "ai",
+          "topic": "How agentic AI spreads between firms and departments"
+        },
+        {
+          "start_seconds": 244,
+          "end_seconds": 352,
+          "kind": "ai",
+          "topic": "Solow’s paradox and measured productivity growth"
+        },
+        {
+          "start_seconds": 352,
+          "end_seconds": 663,
+          "kind": "ai",
+          "topic": "Evidence of changes in hiring for entry-level positions"
+        },
+        {
+          "start_seconds": 663,
+          "end_seconds": 1122,
+          "kind": "ai",
+          "topic": "Mild, medium and transformative scenarios for AI disruption"
+        },
+        {
+          "start_seconds": 1122,
+          "end_seconds": 2332,
+          "kind": "ai",
+          "topic": "Distribution, inequality and policy choices as AI adoption grows"
+        },
+        {
+          "start_seconds": 2332,
+          "end_seconds": 3052,
+          "kind": "ai",
+          "topic": "Abundance and economic goods that may remain scarce"
+        }
+      ],
+      "content_review_basis": "Publisher’s episode-specific chapter list from the introduction through the scarcity discussion, original RSS runtime of 50:52, plus the public interview transcript."
+    }
+  ],
+  "video_prequalification": {
+    "schema_version": "daily-compiler-video-prequalification-v1",
+    "edition_date": "2026-12-06",
+    "reviewed_at": "2026-12-06T02:22:23.208834+00:00",
+    "candidates": [
+      {
+        "candidate_id": "VID02-CCC-SKILL-ATROPHY",
+        "title": "The human in the loop – AI induced skill atrophy",
+        "publisher": "Tage der Freiheit / media.ccc.de",
+        "url": "https://app.media.ccc.de/v/tdf5-147--the-human-in-the-loop-ai-induced-skill-atrophy",
+        "original_date": "2026-05-16",
+        "duration_minutes": 20,
+        "editorial_evidence": "Reviewed the complete independently published conference talk and program notes explaining how human-in-the-loop automation can erode practiced skill, why that undermines oversight, and what operators should preserve when introducing AI agents.",
+        "research_disposition": "Qualified non-news, non-promotional conference reserve from a third publisher family after NVIDIA's indexed 18:25 listing resolved to an ineligible 37:58 player in protected testing.",
+        "content_evidence_url": "https://app.media.ccc.de/v/tdf5-147--the-human-in-the-loop-ai-induced-skill-atrophy",
+        "content_reviewed": true,
+        "public_player_checked": true,
+        "checked_at": "2026-12-02T02:08:46Z",
+        "verification": {
+          "identity_verified": true,
+          "duration_verified": true,
+          "playback_verified": false,
+          "player_check_scope": "Exact media.ccc.de TDF5 conference program, May 16, 2026 event date, 20-minute runtime, CC BY license and full talk scope reviewed; protected signed-out advancement remains required."
+        },
+        "prior_review_source": "shadow/2026-12-02:shadow-runs/2026-12-02/editorial/preseal-video-request.json"
+      },
+      {
+        "candidate_id": "VID04-MICROSOFT-COLLABORATIVE-AGENTS",
+        "title": "Video: Use Agents in Microsoft 365 Copilot",
+        "publisher": "Microsoft Support",
+        "url": "https://support.microsoft.com/en-gb/office/video-use-agents-in-microsoft-365-copilot",
+        "original_date": "2026-09-26",
+        "duration_minutes": 9.533333333333333,
+        "editorial_evidence": "Reviewed the complete publisher timeline and 9:32 program covering SharePoint knowledge upkeep, page creation, Teams channel summaries, meeting facilitation, follow-ups and Viva Engage community support.",
+        "research_disposition": "Qualified as an archive-clear non-news, non-TED publisher-native reserve after the fresh YouTube programs failed protected playback; the page exposes its Sep. 26 update date and full timeline.",
+        "content_evidence_url": "https://support.microsoft.com/en-gb/office/video-use-agents-in-microsoft-365-copilot",
+        "content_reviewed": true,
+        "public_player_checked": true,
+        "checked_at": "2026-12-04T01:52:00Z",
+        "verification": {
+          "identity_verified": true,
+          "duration_verified": true,
+          "playback_verified": false,
+          "player_check_scope": "Exact Microsoft Support page, Sep. 26 updated_at evidence, 9:32 Azure-hosted player and complete publisher timeline reviewed; protected signed-out advancement remains required."
+        },
+        "prior_review_source": "shadow/2026-12-04:shadow-runs/2026-12-04/editorial/preseal-video-request.json"
+      },
+      {
+        "candidate_id": "VID04-TED-KELLY-CREATIVITY",
+        "title": "How AI unleashed (not replaced) my creativity",
+        "publisher": "TED / Kelly A. Boesch",
+        "url": "https://www.ted.com/talks/kelly_a_boesch_how_ai_unleashed_not_replaced_my_creativity",
+        "original_date": "2026-04-16",
+        "duration_minutes": 7.1,
+        "editorial_evidence": "Reviewed the complete English transcript and 7:06 program: Boesch demonstrates a human-directed workflow that combines style references, image generation, video, original lyrics and AI-assisted instrumentation, while addressing authenticity, training controversy and the role of human intention.",
+        "research_disposition": "Qualified as a protected non-news reserve only after fresh non-TED programs from Google DeepMind, OpenAI, AI Engineer and Microsoft failed playback; the preceding six published edition dates contain zero TED-family programs.",
+        "content_evidence_url": "https://www.ted.com/talks/kelly_a_boesch_how_ai_unleashed_not_replaced_my_creativity/transcript?language=en",
+        "content_reviewed": true,
+        "public_player_checked": true,
+        "checked_at": "2026-12-04T01:58:00Z",
+        "verification": {
+          "identity_verified": true,
+          "duration_verified": true,
+          "playback_verified": false,
+          "player_check_scope": "Exact TED program, Apr. 16 recording date, 7:06 runtime, native HLS identity and complete English transcript reviewed; protected signed-out advancement remains required."
+        },
+        "prior_review_source": "shadow/2026-12-04:shadow-runs/2026-12-04/editorial/preseal-video-request.json"
+      },
+      {
+        "candidate_id": "VID01-OPENAI-DOTS",
+        "title": "Meet Dots: Personal AI Assistants",
+        "publisher": "OpenAI Academy",
+        "url": "https://academy.openai.com/public/clubs/k-12-education-aacga/videos/meet-dots-personal-ai-assistants",
+        "original_date": "2026-11-04",
+        "duration_minutes": 3.25,
+        "editorial_evidence": "Reviewed the complete 3:15 Academy program introducing personal assistants for ongoing tasks, organization and responsible classroom use; claims are limited to the demonstrated product workflow.",
+        "research_disposition": "Rejected after protected run 46553725273 exposed no advancing duration-matched signed-out player; retained as exact failed evidence.",
+        "content_evidence_url": "https://academy.openai.com/public/clubs/k-12-education-aacga/videos/meet-dots-personal-ai-assistants",
+        "content_reviewed": true,
+        "public_player_checked": true,
+        "checked_at": "2026-12-01T01:38:00Z",
+        "verification": {
+          "identity_verified": true,
+          "duration_verified": true,
+          "playback_verified": false,
+          "player_check_scope": "Exact program identity, full substantive content evidence and runtime reviewed; protected signed-out advancement remains required."
+        },
+        "prior_review_source": "shadow/2026-12-01:shadow-runs/2026-12-01/editorial/preseal-video-request.json"
+      },
+      {
+        "candidate_id": "VID01-SAM-HARU",
+        "title": "HARU-4B - Live Voice AI You Can Run Locally",
+        "publisher": "Sam Witteveen",
+        "url": "https://www.youtube.com/watch?v=rOOG2O3GrpE",
+        "original_date": "2026-11-28",
+        "duration_minutes": 12.25,
+        "editorial_evidence": "Reviewed the complete 12:15 transcript, local demonstration, architecture, quantization and response-quality limits.",
+        "research_disposition": "Top 10 non-news walkthrough reviewed early; not requested because this runner’s recent YouTube signed-out path required login.",
+        "content_evidence_url": "https://www.youtube.com/watch?v=rOOG2O3GrpE",
+        "content_reviewed": true,
+        "public_player_checked": true,
+        "checked_at": "2026-12-01T01:38:00Z",
+        "verification": {
+          "identity_verified": true,
+          "duration_verified": true,
+          "playback_verified": false,
+          "player_check_scope": "Exact program identity, full substantive content evidence and runtime reviewed; protected signed-out advancement remains required.",
+          "publisher_channel_id": "UC55ODQSvARtgSyc8ThfiepQ",
+          "publisher_channel_url": "https://www.youtube.com/channel/UC55ODQSvARtgSyc8ThfiepQ",
+          "publisher_channel_verified": true
+        },
+        "prior_review_source": "shadow/2026-12-01:shadow-runs/2026-12-01/editorial/preseal-video-request.json"
+      },
+      {
+        "candidate_id": "VID01-YC-QM",
+        "title": "We Built An AI Coworker At YC That You Can Use For Free",
+        "publisher": "Y Combinator",
+        "url": "https://www.youtube.com/watch?v=2e0fJekCBxk",
+        "original_date": "2026-11-28",
+        "duration_minutes": 13.5,
+        "editorial_evidence": "Reviewed the complete 13:30 transcript on shared workspaces, scope isolation, triggers, policy modes, administration and deployment.",
+        "research_disposition": "Top 10 demonstration reviewed early; editorially qualified but not requested because of recent protected YouTube sign-in failure.",
+        "content_evidence_url": "https://www.youtube.com/watch?v=2e0fJekCBxk",
+        "content_reviewed": true,
+        "public_player_checked": true,
+        "checked_at": "2026-12-01T01:38:00Z",
+        "verification": {
+          "identity_verified": true,
+          "duration_verified": true,
+          "playback_verified": false,
+          "player_check_scope": "Exact program identity, full substantive content evidence and runtime reviewed; protected signed-out advancement remains required.",
+          "publisher_channel_id": "UCcefcZRL2oaA_uBNeo5UOWg",
+          "publisher_channel_url": "https://www.youtube.com/channel/UCcefcZRL2oaA_uBNeo5UOWg",
+          "publisher_channel_verified": true
+        },
+        "prior_review_source": "shadow/2026-12-01:shadow-runs/2026-12-01/editorial/preseal-video-request.json"
+      },
+      {
+        "candidate_id": "VID01-PBS-UNSUPERVISED",
+        "title": "Unsupervised Learning #6",
+        "publisher": "Crash Course Artificial Intelligence / PBS",
+        "url": "https://www.pbs.org/video/unsupervised-learning-6-ts3hqb/",
+        "original_date": "2019-09-20",
+        "duration_minutes": 11.683333333333334,
+        "editorial_evidence": "The PBS lesson uses k-means clustering to explain how data can form groups without a set of supplied training labels.",
+        "research_disposition": "Publisher lists September 20 and 11:41. This archived educational series is an alternate after Microsoft Support failed protected playback.",
+        "content_evidence_url": "https://www.pbs.org/video/unsupervised-learning-6-ts3hqb/",
+        "content_reviewed": true,
+        "public_player_checked": true,
+        "checked_at": "2026-12-06T02:25:12.348727+00:00",
+        "verification": {
+          "identity_verified": true,
+          "duration_verified": true,
+          "playback_verified": false,
+          "player_check_scope": "Original PBS dated program page, 11:41 advertised runtime and lesson subject reviewed; protected advancing player check pending."
+        },
+        "prior_review_source": "shadow/2026-12-01:shadow-runs/2026-12-01/editorial/preseal-video-request.json"
+      }
+    ]
+  },
+  "video_source_sweep": {
+    "schema_version": "daily-video-source-sweep-v1",
+    "edition_date": "2026-12-06",
+    "registry_roster_sha256": "170164e3470c53f5d48ca442b1f52b734f0b85e05cb0c8363a51eb30b76fd3df",
+    "registered_count": 37,
+    "enabled_count": 37,
+    "qualification_only_count": 0,
+    "registry_snapshot": [
+      {
+        "resource_id": "deep-20261026-v01-two-minute-papers",
+        "url": "https://www.youtube.com/channel/UCbfYPyITQ-7l4upoX8nvctg",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Two Minute Papers — AI Research Explainers"
+      },
+      {
+        "resource_id": "directory-1c6f5db2559c3c226a112873",
+        "url": "https://ai.engineer/",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "AI Engineer"
+      },
+      {
+        "resource_id": "directory-3834a0112c0e3a754320b557",
+        "url": "https://www.youtube.com/@MicrosoftDeveloper",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Microsoft Developer YouTube"
+      },
+      {
+        "resource_id": "directory-4852e367f74118ff2dc1eec9",
+        "url": "https://www.youtube.com/@googlecloudtech",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Google Cloud Tech YouTube"
+      },
+      {
+        "resource_id": "directory-48665d874f6008894d0d9385",
+        "url": "https://www.youtube.com/@HuggingFace",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Hugging Face YouTube"
+      },
+      {
+        "resource_id": "directory-4c16d138c4a736e78a68127e",
+        "url": "https://www.youtube.com/@github/videos",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "GitHub YouTube"
+      },
+      {
+        "resource_id": "directory-5c5d3d02a420135949164552",
+        "url": "https://www.coreweave.com/builder",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Weights & Biases / CoreWeave Videos"
+      },
+      {
+        "resource_id": "directory-79e16cd5beb5c662c4022a9f",
+        "url": "https://www.youtube.com/@msftmechanics/videos",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Microsoft Mechanics YouTube"
+      },
+      {
+        "resource_id": "directory-8263ca4c9f560c8d9c4df0de",
+        "url": "https://www.youtube.com/@Deeplearningai",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "DeepLearning.AI YouTube"
+      },
+      {
+        "resource_id": "directory-970506fbc577e6091a33c64d",
+        "url": "https://www.youtube.com/@stanfordhai",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Stanford HAI YouTube"
+      },
+      {
+        "resource_id": "directory-9f7087ce2c030a4b9da58499",
+        "url": "https://www.youtube.com/@NVIDIADeveloper",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "NVIDIA Developer YouTube"
+      },
+      {
+        "resource_id": "directory-b93e2368e85f0f95c066463e",
+        "url": "https://www.ibm.com/think/videos",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "IBM Think Videos"
+      },
+      {
+        "resource_id": "directory-d1527db7c06b4e83370b7546",
+        "url": "https://www.youtube.com/@CohereAI",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Cohere YouTube"
+      },
+      {
+        "resource_id": "directory-d5428d030dfff7d4639258e3",
+        "url": "https://www.youtube.com/@IBMTechnology/videos",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "IBM Technology YouTube"
+      },
+      {
+        "resource_id": "directory-db682c52794328eb69ebc377",
+        "url": "https://www.youtube.com/@LlamaIndex/videos",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "LlamaIndex YouTube"
+      },
+      {
+        "resource_id": "directory-e2f33b502b264e51983a338a",
+        "url": "https://www.youtube.com/@AWSDevelopers",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "AWS Developers YouTube"
+      },
+      {
+        "resource_id": "directory-e7b100b6b999ac748e052327",
+        "url": "https://www.youtube.com/@GoogleWorkspace/videos",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Google Workspace YouTube"
+      },
+      {
+        "resource_id": "directory-ecf69ec2f036e803388f40ca",
+        "url": "https://www.youtube.com/@LangChain/videos",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "LangChain YouTube"
+      },
+      {
+        "resource_id": "directory-f8085f0f6e72cfbdfde3a0f8",
+        "url": "https://www.youtube.com/@Databricks",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Databricks YouTube"
+      },
+      {
+        "resource_id": "research-20261026-v01",
+        "url": "https://www.youtube.com/@GoogleDevelopers/videos",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Google for Developers Video Channel"
+      },
+      {
+        "resource_id": "research-20261026-v02",
+        "url": "https://www.youtube.com/@n8n-io/videos",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "n8n Official Tutorial Channel"
+      },
+      {
+        "resource_id": "research-20261026-v03",
+        "url": "https://www.youtube.com/@Zapier/videos",
+        "enabled": true,
+        "search_mode": "page",
+        "name": "Zapier Official Tutorials"
+      },
+      {
+        "resource_id": "research-20261026-v04",
+        "url": "https://openai.com/academy/using-chatgpt/",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "OpenAI Academy On-Demand Workshops"
+      },
+      {
+        "resource_id": "research-20261026-v05",
+        "url": "https://aitinkerers.org/",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "AI Tinkerers Talk and Demo Library"
+      },
+      {
+        "resource_id": "research-20261026-v06",
+        "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/copilot-tutorial-meet-microsoft-365-copilot",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Microsoft Copilot Tutorial Videos"
+      },
+      {
+        "resource_id": "research-20261026-v07",
+        "url": "https://arize.com/resources/",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Arize Agent Evaluation Video Guides"
+      },
+      {
+        "resource_id": "video-20261120-3blue1brown",
+        "url": "https://www.3blue1brown.com/?topic=neural-networks",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "3Blue1Brown AI and neural network explanations"
+      },
+      {
+        "resource_id": "video-20261120-ai-coffee-break",
+        "url": "https://aicoffeebreak.com/",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "AI Coffee Break research explanations"
+      },
+      {
+        "resource_id": "video-20261120-computerphile",
+        "url": "https://www.youtube.com/@Computerphile/videos",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Computerphile AI explanations"
+      },
+      {
+        "resource_id": "video-20261120-full-stack-deep-learning",
+        "url": "https://fullstackdeeplearning.com/llm-bootcamp/",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Full Stack Deep Learning recorded LLM courses"
+      },
+      {
+        "resource_id": "video-20261120-mit-csail-video",
+        "url": "https://www.csail.mit.edu/csail-imagination-action",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "MIT CSAIL research video archive"
+      },
+      {
+        "resource_id": "video-20261120-mit-embodied-intelligence",
+        "url": "https://ei.csail.mit.edu/seminars.html",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "MIT Embodied Intelligence seminars"
+      },
+      {
+        "resource_id": "video-20261120-pytorch-foundation",
+        "url": "https://pytorch.org/webinars/",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "PyTorch Foundation technical talks and demonstrations"
+      },
+      {
+        "resource_id": "video-20261120-statquest",
+        "url": "https://statquest.org/video_index.html",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "StatQuest neural networks and AI"
+      },
+      {
+        "resource_id": "youtube-anthropic",
+        "url": "https://www.youtube.com/@anthropic-ai",
+        "enabled": true,
+        "search_mode": "page",
+        "name": "Anthropic on YouTube"
+      },
+      {
+        "resource_id": "youtube-google-deepmind",
+        "url": "https://www.youtube.com/@googledeepmind",
+        "enabled": true,
+        "search_mode": "page",
+        "name": "Google DeepMind on YouTube"
+      },
+      {
+        "resource_id": "youtube-openai",
+        "url": "https://www.youtube.com/@OpenAI",
+        "enabled": true,
+        "search_mode": "page",
+        "name": "OpenAI on YouTube"
+      }
+    ],
+    "observations": [
+      {
+        "resource_id": "deep-20261026-v01-two-minute-papers",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-06T02:24:13.366Z",
+        "method": "PUBLIC_SEARCH",
+        "checked_url": "https://www.google.com/search?q=Two%20Minute%20Papers%20%E2%80%94%20AI%20Research%20Explainers%20original%20AI%20video%20November%2030%20December%201%202%203%204%205%202026%20https%3A//www.youtube.com/channel/UCbfYPyITQ-7l4upoX8nvctg",
+        "candidate_urls": [],
+        "reason": "Search returned Two Minute Papers - YouTube. Source-specific discovery only; original authorship, freshness, and playback require independent review."
+      },
+      {
+        "resource_id": "directory-1c6f5db2559c3c226a112873",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-06T02:24:13.366Z",
+        "method": "PUBLIC_SEARCH",
+        "checked_url": "https://www.google.com/search?q=AI%20Engineer%20original%20AI%20video%20November%2030%20December%201%202%203%204%205%202026%20https%3A//ai.engineer/",
+        "candidate_urls": [],
+        "reason": "Search returned AI Engineer — NileCast. Source-specific discovery only; original authorship, freshness, and playback require independent review."
+      },
+      {
+        "resource_id": "directory-3834a0112c0e3a754320b557",
+        "outcome": "CANDIDATES_FOUND",
+        "attempted_at": "2026-12-06T02:24:13.366Z",
+        "method": "PUBLIC_SEARCH",
+        "checked_url": "https://www.google.com/search?q=Microsoft%20Developer%20YouTube%20original%20AI%20video%20November%2030%20December%201%202%203%204%205%202026%20https%3A//www.youtube.com/%40MicrosoftDeveloper",
+        "candidate_urls": [
+          "https://www.youtube.com/watch?v=lI1Oc-lFeCQ"
+        ],
+        "reason": "Search returned Microsoft Developer - YouTube. Source-specific discovery only; original authorship, freshness, and playback require independent review."
+      },
+      {
+        "resource_id": "directory-4852e367f74118ff2dc1eec9",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-06T02:24:13.366Z",
+        "method": "PUBLIC_SEARCH",
+        "checked_url": "https://www.google.com/search?q=Google%20Cloud%20Tech%20YouTube%20original%20AI%20video%20November%2030%20December%201%202%203%204%205%202026%20https%3A//www.youtube.com/%40googlecloudtech",
+        "candidate_urls": [],
+        "reason": "Search returned Google Cloud Tech - YouTube. Source-specific discovery only; original authorship, freshness, and playback require independent review."
+      },
+      {
+        "resource_id": "directory-48665d874f6008894d0d9385",
+        "outcome": "CANDIDATES_FOUND",
+        "attempted_at": "2026-12-06T02:24:13.366Z",
+        "method": "PUBLIC_SEARCH",
+        "checked_url": "https://www.google.com/search?q=Hugging%20Face%20YouTube%20original%20AI%20video%20November%2030%20December%201%202%203%204%205%202026%20https%3A//www.youtube.com/%40HuggingFace",
+        "candidate_urls": [
+          "https://www.youtube.com/watch?v=41YCqYYxq_Y"
+        ],
+        "reason": "Search returned Hugging Face - YouTube. Source-specific discovery only; original authorship, freshness, and playback require independent review."
+      },
+      {
+        "resource_id": "directory-4c16d138c4a736e78a68127e",
+        "outcome": "CANDIDATES_FOUND",
+        "attempted_at": "2026-12-06T02:24:13.682Z",
+        "method": "PUBLIC_SEARCH",
+        "checked_url": "https://www.google.com/search?q=GitHub%20YouTube%20original%20AI%20video%20November%2030%20December%201%202%203%204%205%202026%20https%3A//www.youtube.com/%40github/videos",
+        "candidate_urls": [
+          "https://www.youtube.com/watch?v=Ybo99Mo1GQk",
+          "https://www.youtube.com/watch?v=y0G9JhlpHrg"
+        ],
+        "reason": "Search returned GitHub YouTube: latest videos, cadence, free | Newsletters. Source-specific discovery only; original authorship, freshness, and playback require independent review."
+      },
+      {
+        "resource_id": "directory-5c5d3d02a420135949164552",
+        "outcome": "CANDIDATES_FOUND",
+        "attempted_at": "2026-12-06T02:24:13.682Z",
+        "method": "PUBLIC_SEARCH",
+        "checked_url": "https://www.google.com/search?q=Weights%20%26%20Biases%20/%20CoreWeave%20Videos%20original%20AI%20video%20November%2030%20December%201%202%203%204%205%202026%20https%3A//www.coreweave.com/builder",
+        "candidate_urls": [
+          "https://www.youtube.com/watch?v=AQXCG6v6D10"
+        ],
+        "reason": "Search returned Taking agents from demo to production: Product overview from Weights & Biases by CoreWeave - YouTube. Source-specific discovery only; original authorship, freshness, and playback require independent review."
+      },
+      {
+        "resource_id": "directory-79e16cd5beb5c662c4022a9f",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-06T02:24:13.682Z",
+        "method": "PUBLIC_SEARCH",
+        "checked_url": "https://www.google.com/search?q=Microsoft%20Mechanics%20YouTube%20original%20AI%20video%20November%2030%20December%201%202%203%204%205%202026%20https%3A//www.youtube.com/%40msftmechanics/videos",
+        "candidate_urls": [],
+        "reason": "Search returned Microsoft Mechanics - YouTube. Source-specific discovery only; original authorship, freshness, and playback require independent review."
+      },
+      {
+        "resource_id": "directory-8263ca4c9f560c8d9c4df0de",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-06T02:24:13.682Z",
+        "method": "PUBLIC_SEARCH",
+        "checked_url": "https://www.google.com/search?q=DeepLearning.AI%20YouTube%20original%20AI%20video%20November%2030%20December%201%202%203%204%205%202026%20https%3A//www.youtube.com/%40Deeplearningai",
+        "candidate_urls": [],
+        "reason": "Search returned DeepLearningAI - YouTube. Source-specific discovery only; original authorship, freshness, and playback require independent review."
+      },
+      {
+        "resource_id": "directory-970506fbc577e6091a33c64d",
+        "outcome": "CANDIDATES_FOUND",
+        "attempted_at": "2026-12-06T02:24:13.682Z",
+        "method": "PUBLIC_SEARCH",
+        "checked_url": "https://www.google.com/search?q=Stanford%20HAI%20YouTube%20original%20AI%20video%20November%2030%20December%201%202%203%204%205%202026%20https%3A//www.youtube.com/%40stanfordhai",
+        "candidate_urls": [
+          "https://www.youtube.com/watch?v=Ef6k1d2Uq4Q"
+        ],
+        "reason": "Search returned Stanford HAI - YouTube. Source-specific discovery only; original authorship, freshness, and playback require independent review."
+      },
+      {
+        "resource_id": "directory-9f7087ce2c030a4b9da58499",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-06T02:24:14.928Z",
+        "method": "PUBLIC_SEARCH",
+        "checked_url": "https://www.google.com/search?q=NVIDIA%20Developer%20YouTube%20original%20AI%20video%20November%2030%20December%201%202%203%204%205%202026%20https%3A//www.youtube.com/%40NVIDIADeveloper",
+        "candidate_urls": [],
+        "reason": "Search returned NVIDIA Developer - YouTube. Source-specific discovery only; original authorship, freshness, and playback require independent review."
+      },
+      {
+        "resource_id": "directory-b93e2368e85f0f95c066463e",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-06T02:24:14.928Z",
+        "method": "PUBLIC_SEARCH",
+        "checked_url": "https://www.google.com/search?q=IBM%20Think%20Videos%20original%20AI%20video%20November%2030%20December%201%202%203%204%205%202026%20https%3A//www.ibm.com/think/videos",
+        "candidate_urls": [],
+        "reason": "Search returned Videos | IBM. Source-specific discovery only; original authorship, freshness, and playback require independent review."
+      },
+      {
+        "resource_id": "directory-d1527db7c06b4e83370b7546",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-06T02:24:14.928Z",
+        "method": "PUBLIC_SEARCH",
+        "checked_url": "https://www.google.com/search?q=Cohere%20YouTube%20original%20AI%20video%20November%2030%20December%201%202%203%204%205%202026%20https%3A//www.youtube.com/%40CohereAI",
+        "candidate_urls": [],
+        "reason": "Search returned Cohere - YouTube. Source-specific discovery only; original authorship, freshness, and playback require independent review."
+      },
+      {
+        "resource_id": "directory-d5428d030dfff7d4639258e3",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-06T02:24:14.928Z",
+        "method": "PUBLIC_SEARCH",
+        "checked_url": "https://www.google.com/search?q=IBM%20Technology%20YouTube%20original%20AI%20video%20November%2030%20December%201%202%203%204%205%202026%20https%3A//www.youtube.com/%40IBMTechnology/videos",
+        "candidate_urls": [],
+        "reason": "Search returned IBM Technology - YouTube. Source-specific discovery only; original authorship, freshness, and playback require independent review."
+      },
+      {
+        "resource_id": "directory-db682c52794328eb69ebc377",
+        "outcome": "CANDIDATES_FOUND",
+        "attempted_at": "2026-12-06T02:24:14.928Z",
+        "method": "PUBLIC_SEARCH",
+        "checked_url": "https://www.google.com/search?q=LlamaIndex%20YouTube%20original%20AI%20video%20November%2030%20December%201%202%203%204%205%202026%20https%3A//www.youtube.com/%40LlamaIndex/videos",
+        "candidate_urls": [
+          "https://www.youtube.com/watch?v=RQi7x-navxU"
+        ],
+        "reason": "Search returned LlamaIndex - YouTube. Source-specific discovery only; original authorship, freshness, and playback require independent review."
+      },
+      {
+        "resource_id": "directory-e2f33b502b264e51983a338a",
+        "outcome": "CANDIDATES_FOUND",
+        "attempted_at": "2026-12-06T02:24:16.090Z",
+        "method": "PUBLIC_SEARCH",
+        "checked_url": "https://www.google.com/search?q=AWS%20Developers%20YouTube%20original%20AI%20video%20November%2030%20December%201%202%203%204%205%202026%20https%3A//www.youtube.com/%40AWSDevelopers",
+        "candidate_urls": [
+          "https://www.youtube.com/watch?v=4AiKCcx825g"
+        ],
+        "reason": "Search returned AWS re:Invent 2026 - Developer Keynote - YouTube. Source-specific discovery only; original authorship, freshness, and playback require independent review."
+      },
+      {
+        "resource_id": "directory-e7b100b6b999ac748e052327",
+        "outcome": "CANDIDATES_FOUND",
+        "attempted_at": "2026-12-06T02:24:16.090Z",
+        "method": "PUBLIC_SEARCH",
+        "checked_url": "https://www.google.com/search?q=Google%20Workspace%20YouTube%20original%20AI%20video%20November%2030%20December%201%202%203%204%205%202026%20https%3A//www.youtube.com/%40GoogleWorkspace/videos",
+        "candidate_urls": [
+          "https://www.youtube.com/watch?v=EAes9z_pGOA"
+        ],
+        "reason": "Search returned Google Workspace - YouTube. Source-specific discovery only; original authorship, freshness, and playback require independent review."
+      },
+      {
+        "resource_id": "directory-ecf69ec2f036e803388f40ca",
+        "outcome": "CANDIDATES_FOUND",
+        "attempted_at": "2026-12-06T02:24:16.090Z",
+        "method": "PUBLIC_SEARCH",
+        "checked_url": "https://www.google.com/search?q=LangChain%20YouTube%20original%20AI%20video%20November%2030%20December%201%202%203%204%205%202026%20https%3A//www.youtube.com/%40LangChain/videos",
+        "candidate_urls": [
+          "https://www.youtube.com/watch?v=rfhhhmajCKc"
+        ],
+        "reason": "Search returned What is LangChain? - YouTube. Source-specific discovery only; original authorship, freshness, and playback require independent review."
+      },
+      {
+        "resource_id": "directory-f8085f0f6e72cfbdfde3a0f8",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-06T02:24:16.090Z",
+        "method": "PUBLIC_SEARCH",
+        "checked_url": "https://www.google.com/search?q=Databricks%20YouTube%20original%20AI%20video%20November%2030%20December%201%202%203%204%205%202026%20https%3A//www.youtube.com/%40Databricks",
+        "candidate_urls": [],
+        "reason": "Search returned Databricks - YouTube. Source-specific discovery only; original authorship, freshness, and playback require independent review."
+      },
+      {
+        "resource_id": "research-20261026-v01",
+        "outcome": "CANDIDATES_FOUND",
+        "attempted_at": "2026-12-06T02:24:16.090Z",
+        "method": "PUBLIC_SEARCH",
+        "checked_url": "https://www.google.com/search?q=Google%20for%20Developers%20Video%20Channel%20original%20AI%20video%20November%2030%20December%201%202%203%204%205%202026%20https%3A//www.youtube.com/%40GoogleDevelopers/videos",
+        "candidate_urls": [
+          "https://www.youtube.com/watch?v=Y5zHHoLrvAE"
+        ],
+        "reason": "Search returned How do AI video generation models work? - YouTube. Source-specific discovery only; original authorship, freshness, and playback require independent review."
+      },
+      {
+        "resource_id": "research-20261026-v02",
+        "outcome": "CANDIDATES_FOUND",
+        "attempted_at": "2026-12-06T02:24:17.285Z",
+        "method": "PUBLIC_SEARCH",
+        "checked_url": "https://www.google.com/search?q=n8n%20Official%20Tutorial%20Channel%20original%20AI%20video%20November%2030%20December%201%202%203%204%205%202026%20https%3A//www.youtube.com/%40n8n-io/videos",
+        "candidate_urls": [
+          "https://www.youtube.com/watch?v=GuaKeDS6UKU"
+        ],
+        "reason": "Search returned n8n - YouTube. Source-specific discovery only; original authorship, freshness, and playback require independent review."
+      },
+      {
+        "resource_id": "research-20261026-v03",
+        "outcome": "CANDIDATES_FOUND",
+        "attempted_at": "2026-12-06T02:24:17.285Z",
+        "method": "PUBLIC_SEARCH",
+        "checked_url": "https://www.google.com/search?q=Zapier%20Official%20Tutorials%20original%20AI%20video%20November%2030%20December%201%202%203%204%205%202026%20https%3A//www.youtube.com/%40Zapier/videos",
+        "candidate_urls": [
+          "https://www.youtube.com/watch?v=3D_oZSUFhzI"
+        ],
+        "reason": "Search returned Zapier - YouTube. Source-specific discovery only; original authorship, freshness, and playback require independent review."
+      },
+      {
+        "resource_id": "research-20261026-v04",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-06T02:24:17.285Z",
+        "method": "PUBLIC_SEARCH",
+        "checked_url": "https://www.google.com/search?q=OpenAI%20Academy%20On-Demand%20Workshops%20original%20AI%20video%20November%2030%20December%201%202%203%204%205%202026%20https%3A//openai.com/academy/using-chatgpt/",
+        "candidate_urls": [],
+        "reason": "Search returned Using ChatGPT | OpenAI Academy | OpenAI. Source-specific discovery only; original authorship, freshness, and playback require independent review."
+      },
+      {
+        "resource_id": "research-20261026-v05",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-06T02:24:17.285Z",
+        "method": "PUBLIC_SEARCH",
+        "checked_url": "https://www.google.com/search?q=AI%20Tinkerers%20Talk%20and%20Demo%20Library%20original%20AI%20video%20November%2030%20December%201%202%203%204%205%202026%20https%3A//aitinkerers.org/",
+        "candidate_urls": [],
+        "reason": "Search returned AI Tinkerers: The Global Community for Hands-On AI Builders | AI Demos & Meetups. Source-specific discovery only; original authorship, freshness, and playback require independent review."
+      },
+      {
+        "resource_id": "research-20261026-v06",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-06T02:24:17.285Z",
+        "method": "PUBLIC_SEARCH",
+        "checked_url": "https://www.google.com/search?q=Microsoft%20Copilot%20Tutorial%20Videos%20original%20AI%20video%20November%2030%20December%201%202%203%204%205%202026%20https%3A//support.microsoft.com/en-us/microsoft-365-copilot/copilot-tutorial-meet-microsoft-365-copilot",
+        "candidate_urls": [],
+        "reason": "Search returned Copilot tutorial: Meet Microsoft Copilot | Microsoft Support. Source-specific discovery only; original authorship, freshness, and playback require independent review."
+      },
+      {
+        "resource_id": "research-20261026-v07",
+        "outcome": "CANDIDATES_FOUND",
+        "attempted_at": "2026-12-06T02:24:17.550Z",
+        "method": "PUBLIC_SEARCH",
+        "checked_url": "https://www.google.com/search?q=Arize%20Agent%20Evaluation%20Video%20Guides%20original%20AI%20video%20November%2030%20December%201%202%203%204%205%202026%20https%3A//arize.com/resources/",
+        "candidate_urls": [
+          "https://www.youtube.com/watch?v=iOGu7-HYm6s",
+          "https://www.youtube.com/watch?v=N8Smw22jjtE"
+        ],
+        "reason": "Search returned AI Engineering: Agent Evaluation, Observability & Guides | Arize. Source-specific discovery only; original authorship, freshness, and playback require independent review."
+      },
+      {
+        "resource_id": "video-20261120-3blue1brown",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-06T02:24:17.550Z",
+        "method": "PUBLIC_SEARCH",
+        "checked_url": "https://www.google.com/search?q=3Blue1Brown%20AI%20and%20neural%20network%20explanations%20original%20AI%20video%20November%2030%20December%201%202%203%204%205%202026%20https%3A//www.3blue1brown.com/%3Ftopic%3Dneural-networks",
+        "candidate_urls": [],
+        "reason": "Search returned 3Blue1Brown. Source-specific discovery only; original authorship, freshness, and playback require independent review."
+      },
+      {
+        "resource_id": "video-20261120-ai-coffee-break",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-06T02:24:17.550Z",
+        "method": "PUBLIC_SEARCH",
+        "checked_url": "https://www.google.com/search?q=AI%20Coffee%20Break%20research%20explanations%20original%20AI%20video%20November%2030%20December%201%202%203%204%205%202026%20https%3A//aicoffeebreak.com/",
+        "candidate_urls": [],
+        "reason": "Search returned AI Coffee Break. Source-specific discovery only; original authorship, freshness, and playback require independent review."
+      },
+      {
+        "resource_id": "video-20261120-computerphile",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-06T02:24:17.550Z",
+        "method": "PUBLIC_SEARCH",
+        "checked_url": "https://www.google.com/search?q=Computerphile%20AI%20explanations%20original%20AI%20video%20November%2030%20December%201%202%203%204%205%202026%20https%3A//www.youtube.com/%40Computerphile/videos",
+        "candidate_urls": [],
+        "reason": "Search returned Computerphile - YouTube. Source-specific discovery only; original authorship, freshness, and playback require independent review."
+      },
+      {
+        "resource_id": "video-20261120-full-stack-deep-learning",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-06T02:24:17.550Z",
+        "method": "PUBLIC_SEARCH",
+        "checked_url": "https://www.google.com/search?q=Full%20Stack%20Deep%20Learning%20recorded%20LLM%20courses%20original%20AI%20video%20November%2030%20December%201%202%203%204%205%202026%20https%3A//fullstackdeeplearning.com/llm-bootcamp/",
+        "candidate_urls": [],
+        "reason": "Search returned LLM Bootcamp - The Full Stack. Source-specific discovery only; original authorship, freshness, and playback require independent review."
+      },
+      {
+        "resource_id": "video-20261120-mit-csail-video",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-06T02:24:17.895Z",
+        "method": "PUBLIC_SEARCH",
+        "checked_url": "https://www.google.com/search?q=MIT%20CSAIL%20research%20video%20archive%20original%20AI%20video%20November%2030%20December%201%202%203%204%205%202026%20https%3A//www.csail.mit.edu/csail-imagination-action",
+        "candidate_urls": [],
+        "reason": "Search returned MIT CSAIL. Source-specific discovery only; original authorship, freshness, and playback require independent review."
+      },
+      {
+        "resource_id": "video-20261120-mit-embodied-intelligence",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-06T02:24:17.895Z",
+        "method": "PUBLIC_SEARCH",
+        "checked_url": "https://www.google.com/search?q=MIT%20Embodied%20Intelligence%20seminars%20original%20AI%20video%20November%2030%20December%201%202%203%204%205%202026%20https%3A//ei.csail.mit.edu/seminars.html",
+        "candidate_urls": [],
+        "reason": "Search returned Seminars - Embodied Intelligence. Source-specific discovery only; original authorship, freshness, and playback require independent review."
+      },
+      {
+        "resource_id": "video-20261120-pytorch-foundation",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-06T02:24:17.895Z",
+        "method": "PUBLIC_SEARCH",
+        "checked_url": "https://www.google.com/search?q=PyTorch%20Foundation%20technical%20talks%20and%20demonstrations%20original%20AI%20video%20November%2030%20December%201%202%203%204%205%202026%20https%3A//pytorch.org/webinars/",
+        "candidate_urls": [],
+        "reason": "Search returned Events for December 2026 – PyTorch. Source-specific discovery only; original authorship, freshness, and playback require independent review."
+      },
+      {
+        "resource_id": "video-20261120-statquest",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-06T02:24:17.895Z",
+        "method": "PUBLIC_SEARCH",
+        "checked_url": "https://www.google.com/search?q=StatQuest%20neural%20networks%20and%20AI%20original%20AI%20video%20November%2030%20December%201%202%203%204%205%202026%20https%3A//statquest.org/video_index.html",
+        "candidate_urls": [],
+        "reason": "Search returned Videos!!!. Source-specific discovery only; original authorship, freshness, and playback require independent review."
+      },
+      {
+        "resource_id": "youtube-anthropic",
+        "outcome": "CANDIDATES_FOUND",
+        "attempted_at": "2026-12-06T02:24:17.895Z",
+        "method": "PUBLIC_SEARCH",
+        "checked_url": "https://www.google.com/search?q=Anthropic%20on%20YouTube%20original%20AI%20video%20November%2030%20December%201%202%203%204%205%202026%20https%3A//www.youtube.com/%40anthropic-ai",
+        "candidate_urls": [
+          "https://www.youtube.com/watch?v=sof3vW4mHTs"
+        ],
+        "reason": "Search returned Anthropic - YouTube. Source-specific discovery only; original authorship, freshness, and playback require independent review."
+      },
+      {
+        "resource_id": "youtube-google-deepmind",
+        "outcome": "CANDIDATES_FOUND",
+        "attempted_at": "2026-12-06T02:24:18.277Z",
+        "method": "PUBLIC_SEARCH",
+        "checked_url": "https://www.google.com/search?q=Google%20DeepMind%20on%20YouTube%20original%20AI%20video%20November%2030%20December%201%202%203%204%205%202026%20https%3A//www.youtube.com/%40googledeepmind",
+        "candidate_urls": [
+          "https://www.youtube.com/watch?v=FORdPIWOH5k"
+        ],
+        "reason": "Search returned Google DeepMind - YouTube. Source-specific discovery only; original authorship, freshness, and playback require independent review."
+      },
+      {
+        "resource_id": "youtube-openai",
+        "outcome": "CANDIDATES_FOUND",
+        "attempted_at": "2026-12-06T02:24:18.277Z",
+        "method": "PUBLIC_SEARCH",
+        "checked_url": "https://www.google.com/search?q=OpenAI%20on%20YouTube%20original%20AI%20video%20November%2030%20December%201%202%203%204%205%202026%20https%3A//www.youtube.com/%40OpenAI",
+        "candidate_urls": [
+          "https://www.youtube.com/watch?v=45YGVZc8Rp4"
+        ],
+        "reason": "Search returned Ask, learn, try it yourself | OpenAI at AWS re:Invent - YouTube. Source-specific discovery only; original authorship, freshness, and playback require independent review."
+      }
+    ],
+    "rule": "Attempt discovery at every registered video source, including disabled qualification leads. Record actual source-specific results before selection lock. A plan is not evidence of an attempt; disabled leads remain unapproved for selection until independently qualified.",
+    "reviewed_at": "2026-12-06T02:28:43.621022+00:00"
+  },
+  "source_discovery_audit": {
+    "reviewed_at": "2026-12-06T02:28:43.621022+00:00",
+    "candidates": [
+      {
+        "source_id": "dec06-t1-rollout-scheduling",
+        "url": "https://huggingface.co/blog/MiniMaxAI/forge-v2",
+        "publisher": "MiniMax",
+        "original_date": "2026-12-04",
+        "checked_at": "2026-12-06T02:24:08.155495+00:00",
+        "disposition": "selected",
+        "disposition_reason": "The implementation explains how predictions change resource assignment. The newer joint cryptography disclosure gives no comparable training-system measurements."
+      },
+      {
+        "source_id": "dec06-t2-multiview-pointing",
+        "url": "https://allenai.org/blog/molmo3",
+        "publisher": "Ai2",
+        "original_date": "2026-12-03",
+        "checked_at": "2026-12-06T02:24:09.058269+00:00",
+        "disposition": "selected",
+        "disposition_reason": "The paper-linked release provides a concrete multiview task and comparison unavailable in the more recent Forge engineering report."
+      },
+      {
+        "source_id": "dec06-a1-meeting-attribution",
+        "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+        "publisher": "Microsoft AI",
+        "original_date": "2026-12-03",
+        "checked_at": "2026-12-06T02:26:39.164904+00:00",
+        "disposition": "selected",
+        "disposition_reason": "Newer releases concerned model training or cryptography. This publisher separately documents word recognition, attribution and timestamps on recorded conversations."
+      },
+      {
+        "source_id": "dec06-a2-crypto-migration",
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+        "publisher": "Anthropic and OpenAI",
+        "original_date": "2026-12-05",
+        "checked_at": "2026-12-06T02:24:08.699014+00:00",
+        "disposition": "selected",
+        "disposition_reason": "This December 5 original statement directly distinguishes the scope of the finding from the authors’ internal target dates."
+      },
+      {
+        "source_id": "dec06-e1-revise-one-scene",
+        "url": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
+        "publisher": "LangChain",
+        "original_date": "2026-12-03",
+        "checked_at": "2026-12-06T02:24:08.609142+00:00",
+        "disposition": "selected",
+        "disposition_reason": "The internal case documents an observable office workflow and its regression check, which the newer engineering release does not address."
+      },
+      {
+        "source_id": "dec06-e2-shared-editing-skill",
+        "url": "https://blog.n8n.io/skills-over-mcp-support-in-n8n/",
+        "publisher": "n8n",
+        "original_date": "2026-12-02",
+        "checked_at": "2026-12-06T02:24:08.189925+00:00",
+        "disposition": "selected",
+        "disposition_reason": "The n8n preview gives coworkers a repeatable two-client consistency test distinct from measuring numeric accuracy in a rendered clock."
+      },
+      {
+        "url": "https://lessig.substack.com/p/against-ai-shaming",
+        "publisher": "Lawrence Lessig",
+        "original_date": "2026-11-03",
+        "checked_at": "2026-12-06T02:28:43.621022+00:00",
+        "disposition": "rejected",
+        "disposition_reason": "A fresh quotation led to a November 3 original essay outside the seven-day fallback."
+      },
+      {
+        "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+        "publisher": "Dwarkesh Patel",
+        "original_date": "2026-12-02",
+        "checked_at": "2026-12-06T02:28:43.621022+00:00",
+        "disposition": "rejected",
+        "disposition_reason": "The author’s original narration is used as an episode; avoid duplicating the argument as a lead story."
+      }
+    ],
+    "fallback_decisions": [
+      {
+        "story_id": "dec06-t1-rollout-scheduling",
+        "why_selected_over_recent_options": "The implementation explains how predictions change resource assignment. The newer joint cryptography disclosure gives no comparable training-system measurements.",
+        "newer_sources_considered": [
+          "https://www.anthropic.com/news/joint-statement-cryptography"
+        ]
+      },
+      {
+        "story_id": "dec06-t2-multiview-pointing",
+        "why_selected_over_recent_options": "The paper-linked release provides a concrete multiview task and comparison unavailable in the more recent Forge engineering report.",
+        "newer_sources_considered": [
+          "https://huggingface.co/blog/MiniMaxAI/forge-v2",
+          "https://www.anthropic.com/news/joint-statement-cryptography"
+        ]
+      },
+      {
+        "story_id": "dec06-a1-meeting-attribution",
+        "why_selected_over_recent_options": "Newer releases concerned model training or cryptography. This publisher separately documents word recognition, attribution and timestamps on recorded conversations.",
+        "newer_sources_considered": [
+          "https://huggingface.co/blog/MiniMaxAI/forge-v2",
+          "https://www.anthropic.com/news/joint-statement-cryptography"
+        ]
+      },
+      {
+        "story_id": "dec06-a2-crypto-migration",
+        "why_selected_over_recent_options": "This December 5 original statement directly distinguishes the scope of the finding from the authors’ internal target dates.",
+        "newer_sources_considered": []
+      },
+      {
+        "story_id": "dec06-e1-revise-one-scene",
+        "why_selected_over_recent_options": "The internal case documents an observable office workflow and its regression check, which the newer engineering release does not address.",
+        "newer_sources_considered": [
+          "https://huggingface.co/blog/MiniMaxAI/forge-v2",
+          "https://www.anthropic.com/news/joint-statement-cryptography"
+        ]
+      },
+      {
+        "story_id": "dec06-e2-shared-editing-skill",
+        "why_selected_over_recent_options": "The n8n preview gives coworkers a repeatable two-client consistency test distinct from measuring numeric accuracy in a rendered clock.",
+        "newer_sources_considered": [
+          "https://huggingface.co/blog/MiniMaxAI/forge-v2",
+          "https://allenai.org/blog/molmo3",
+          "https://microsoft.ai/news/mai-transcribe-2-5/",
+          "https://www.anthropic.com/news/joint-statement-cryptography",
+          "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine"
+        ]
+      }
+    ],
+    "index_review": {
+      "eligible": 182,
+      "eligible_ids": [
+        "acl-anthology",
+        "anthropic",
+        "anthropic-news",
+        "article-databricks-ai-research",
+        "article-ibm-research-ai",
+        "article-nvidia-technical-ai",
+        "arxiv-cs-ai",
+        "arxiv-cs-cl",
+        "arxiv-cs-lg",
+        "berkeley-bair",
+        "deep-20261026-a01-google-research",
+        "deep-20261026-a02-microsoft-ai",
+        "deep-20261026-a03-nvidia-news",
+        "deep-20261026-p01-lex",
+        "deep-20261026-p02-data-skeptic",
+        "deep-20261026-v01-two-minute-papers",
+        "deepseek-news",
+        "directory-055badde01b32d19771532e7",
+        "directory-06aa5423549ae7ab03534d6d",
+        "directory-0be5c22bd2fbf2c24835cdf8",
+        "directory-0dffb60aadd4ba31b5c090dc",
+        "directory-1c6f5db2559c3c226a112873",
+        "directory-207b781e953be997d6f84c93",
+        "directory-22bfce3172fd5a67ebfcdde4",
+        "directory-242c2a2fc81a43d41f199129",
+        "directory-2f92b46f1e169255a4c25763",
+        "directory-30c771704ce20d310317aee8",
+        "directory-3834a0112c0e3a754320b557",
+        "directory-3c29ebc2d9cbcc9f11312e28",
+        "directory-3c8435418a50bbe5096c415b",
+        "directory-3ccc18a956cae0b1e24b5968",
+        "directory-3d9b47e80ca1f30e4b17fff2",
+        "directory-411bf5f837e28f35220736eb",
+        "directory-4852e367f74118ff2dc1eec9",
+        "directory-48665d874f6008894d0d9385",
+        "directory-4c16d138c4a736e78a68127e",
+        "directory-54d90ff964a74ff98851ae11",
+        "directory-581aeefb9198185f59bfc7df",
+        "directory-5c5d3d02a420135949164552",
+        "directory-5e90c3904ae9e6147f058897",
+        "directory-64b811560a52e317d4a76b1f",
+        "directory-64f0886a6793aa8858a4b62d",
+        "directory-6bb864602986d830dee61c52",
+        "directory-6e0e32e58ba2e488ad8c4c61",
+        "directory-6ea6e283349c7b62ac1ced9d",
+        "directory-6fc2c16051b6c5876b5c143e",
+        "directory-76ddf221aa9a485fd35e51d6",
+        "directory-79e16cd5beb5c662c4022a9f",
+        "directory-7f3807ea3e16f9a7ad5c1e52",
+        "directory-8263ca4c9f560c8d9c4df0de",
+        "directory-85ee8e554a07476bacde4af4",
+        "directory-86ca1c8904dd91903440c2a9",
+        "directory-88944f584a55367d3844df62",
+        "directory-89818f9d7e6b4cd85a2537d5",
+        "directory-8b0eaafedc559312fb655fc6",
+        "directory-8df3614a9972a25fc59475ed",
+        "directory-8ec4fd458a38bc0447f4cded",
+        "directory-8f73fa03dd8761b82ed67771",
+        "directory-8ff038a44faf8336fd28b74b",
+        "directory-935fbe5ba89ff5f91fc8c69b",
+        "directory-970506fbc577e6091a33c64d",
+        "directory-985e561bc559a1cd2b93119f",
+        "directory-9ad7c274f2d56274bcd5ddcc",
+        "directory-9c0885bdb370f69c9262b88c",
+        "directory-9d99ff8f4466a1f65bfc4917",
+        "directory-9daf9da90f479955fe3e7700",
+        "directory-9f7087ce2c030a4b9da58499",
+        "directory-a639b4426b7c8da8a060bd66",
+        "directory-a65ed82afa514bd8b255231d",
+        "directory-a74f303f4b0c39344c1314cf",
+        "directory-b51c54b09007109b0ed9dd27",
+        "directory-b73c74c7240ac52cda5485c4",
+        "directory-b93e2368e85f0f95c066463e",
+        "directory-bb4f514f62ba0e0a08d6af6b",
+        "directory-c15ce5b4a9c1e9e23b12e5c5",
+        "directory-c511698feee38a8793924c12",
+        "directory-c6b8a33e7fa162cc41136fa5",
+        "directory-c831ea242dd43dc46401a87a",
+        "directory-cc8c40e66ad241091baabb53",
+        "directory-d1527db7c06b4e83370b7546",
+        "directory-d2316acd033bdfbce6d25fa2",
+        "directory-d4bdf42a0b23db56b0e5a7b1",
+        "directory-d5428d030dfff7d4639258e3",
+        "directory-d6cf3f9fa167b8173a35228b",
+        "directory-d7d6951e0913cca8d43e64dc",
+        "directory-d8bbfa9efb621702f6eb9672",
+        "directory-db682c52794328eb69ebc377",
+        "directory-dbb55a0c7c63ce90174a69ac",
+        "directory-dbdbb37cd61bd05d3daa5975",
+        "directory-e09ae3dc4358cf271491a3ac",
+        "directory-e2f33b502b264e51983a338a",
+        "directory-e645db24d69ee7a0f21d8767",
+        "directory-e7b100b6b999ac748e052327",
+        "directory-ecf69ec2f036e803388f40ca",
+        "directory-f333686bf009f24fa95a8068",
+        "directory-f771d4f56ad4dbaab6f21e0e",
+        "directory-f8085f0f6e72cfbdfde3a0f8",
+        "directory-fd36049347d409f38c9f9a67",
+        "directory-ffef3b45859d4601fbc60c69",
+        "github-ai-agents",
+        "github-generative-ai",
+        "github-llm",
+        "github-trending",
+        "google-deepmind-blog",
+        "hacker-news-newest",
+        "hacker-news-show",
+        "hugging-face-daily-papers",
+        "hugging-face-datasets",
+        "hugging-face-models",
+        "hugging-face-spaces",
+        "iclr",
+        "icml",
+        "meta-ai-blog",
+        "mistral-news",
+        "mit-csail",
+        "neurips",
+        "openai-news",
+        "openreview",
+        "podcast-a16z-show",
+        "podcast-agora-briefing",
+        "podcast-ai-daily-brief",
+        "podcast-ai-for-humans",
+        "podcast-ai-future-work",
+        "podcast-ai-inside",
+        "podcast-artificial-intelligence-show",
+        "podcast-cognitive-revolution",
+        "podcast-data-exchange",
+        "podcast-everyday-ai",
+        "podcast-eye-on-ai",
+        "podcast-gradient-dissent",
+        "podcast-latent-space",
+        "podcast-no-priors",
+        "podcast-nvidia-ai",
+        "podcast-practical-ai",
+        "podcast-twiml",
+        "qwen-blog",
+        "reddit-localllama",
+        "reddit-machinelearning",
+        "research-20261026-a01",
+        "research-20261026-a03",
+        "research-20261026-a04",
+        "research-20261026-a05",
+        "research-20261026-a06",
+        "research-20261026-a07",
+        "research-20261026-a08",
+        "research-20261026-a09",
+        "research-20261026-a10",
+        "research-20261026-a11",
+        "research-20261026-a12",
+        "research-20261026-a13",
+        "research-20261026-a14",
+        "research-20261026-p01",
+        "research-20261026-p02",
+        "research-20261026-p03",
+        "research-20261026-p04",
+        "research-20261026-p05",
+        "research-20261026-p06",
+        "research-20261026-p07",
+        "research-20261026-v01",
+        "research-20261026-v02",
+        "research-20261026-v03",
+        "research-20261026-v04",
+        "research-20261026-v05",
+        "research-20261026-v06",
+        "research-20261026-v07",
+        "specialized-discords",
+        "stanford-hai",
+        "the-batch",
+        "universe-20261026-every-ai-editorial",
+        "video-20261120-3blue1brown",
+        "video-20261120-ai-coffee-break",
+        "video-20261120-computerphile",
+        "video-20261120-full-stack-deep-learning",
+        "video-20261120-mit-csail-video",
+        "video-20261120-mit-embodied-intelligence",
+        "video-20261120-pytorch-foundation",
+        "video-20261120-statquest",
+        "x-research-feeds",
+        "xai-news",
+        "youtube-anthropic",
+        "youtube-google-deepmind",
+        "youtube-openai"
+      ],
+      "inspected": 40,
+      "inspected_ids": [
+        "deep-20261026-a02-microsoft-ai",
+        "deep-20261026-v01-two-minute-papers",
+        "directory-1c6f5db2559c3c226a112873",
+        "directory-3834a0112c0e3a754320b557",
+        "directory-4852e367f74118ff2dc1eec9",
+        "directory-48665d874f6008894d0d9385",
+        "directory-4c16d138c4a736e78a68127e",
+        "directory-5c5d3d02a420135949164552",
+        "directory-79e16cd5beb5c662c4022a9f",
+        "directory-8263ca4c9f560c8d9c4df0de",
+        "directory-935fbe5ba89ff5f91fc8c69b",
+        "directory-970506fbc577e6091a33c64d",
+        "directory-9f7087ce2c030a4b9da58499",
+        "directory-b93e2368e85f0f95c066463e",
+        "directory-d1527db7c06b4e83370b7546",
+        "directory-d5428d030dfff7d4639258e3",
+        "directory-db682c52794328eb69ebc377",
+        "directory-e2f33b502b264e51983a338a",
+        "directory-e7b100b6b999ac748e052327",
+        "directory-ecf69ec2f036e803388f40ca",
+        "directory-f8085f0f6e72cfbdfde3a0f8",
+        "research-20261026-a12",
+        "research-20261026-v01",
+        "research-20261026-v02",
+        "research-20261026-v03",
+        "research-20261026-v04",
+        "research-20261026-v05",
+        "research-20261026-v06",
+        "research-20261026-v07",
+        "video-20261120-3blue1brown",
+        "video-20261120-ai-coffee-break",
+        "video-20261120-computerphile",
+        "video-20261120-full-stack-deep-learning",
+        "video-20261120-mit-csail-video",
+        "video-20261120-mit-embodied-intelligence",
+        "video-20261120-pytorch-foundation",
+        "video-20261120-statquest",
+        "youtube-anthropic",
+        "youtube-google-deepmind",
+        "youtube-openai"
+      ],
+      "inaccessible": 29,
+      "inaccessible_ids": [
+        "article-ibm-research-ai",
+        "deepseek-news",
+        "github-trending",
+        "google-deepmind-blog",
+        "hugging-face-daily-papers",
+        "meta-ai-blog",
+        "mistral-news",
+        "openreview",
+        "podcast-ai-daily-brief",
+        "podcast-ai-for-humans",
+        "podcast-latent-space",
+        "podcast-twiml",
+        "x-research-feeds",
+        "xai-news",
+        "research-20261026-a03",
+        "research-20261026-a04",
+        "directory-9ad7c274f2d56274bcd5ddcc",
+        "directory-581aeefb9198185f59bfc7df",
+        "directory-c511698feee38a8793924c12",
+        "directory-22bfce3172fd5a67ebfcdde4",
+        "directory-9daf9da90f479955fe3e7700",
+        "directory-c6b8a33e7fa162cc41136fa5",
+        "directory-c15ce5b4a9c1e9e23b12e5c5",
+        "directory-d7d6951e0913cca8d43e64dc",
+        "directory-86ca1c8904dd91903440c2a9",
+        "directory-b51c54b09007109b0ed9dd27",
+        "directory-0be5c22bd2fbf2c24835cdf8",
+        "directory-7f3807ea3e16f9a7ad5c1e52",
+        "directory-d2316acd033bdfbce6d25fa2"
+      ],
+      "unreviewed": 113,
+      "unreviewed_ids": [
+        "acl-anthology",
+        "anthropic",
+        "anthropic-news",
+        "article-databricks-ai-research",
+        "article-nvidia-technical-ai",
+        "arxiv-cs-ai",
+        "arxiv-cs-cl",
+        "arxiv-cs-lg",
+        "berkeley-bair",
+        "deep-20261026-a01-google-research",
+        "deep-20261026-a03-nvidia-news",
+        "deep-20261026-p01-lex",
+        "deep-20261026-p02-data-skeptic",
+        "directory-055badde01b32d19771532e7",
+        "directory-06aa5423549ae7ab03534d6d",
+        "directory-0dffb60aadd4ba31b5c090dc",
+        "directory-207b781e953be997d6f84c93",
+        "directory-242c2a2fc81a43d41f199129",
+        "directory-2f92b46f1e169255a4c25763",
+        "directory-30c771704ce20d310317aee8",
+        "directory-3c29ebc2d9cbcc9f11312e28",
+        "directory-3c8435418a50bbe5096c415b",
+        "directory-3ccc18a956cae0b1e24b5968",
+        "directory-3d9b47e80ca1f30e4b17fff2",
+        "directory-411bf5f837e28f35220736eb",
+        "directory-54d90ff964a74ff98851ae11",
+        "directory-5e90c3904ae9e6147f058897",
+        "directory-64b811560a52e317d4a76b1f",
+        "directory-64f0886a6793aa8858a4b62d",
+        "directory-6bb864602986d830dee61c52",
+        "directory-6e0e32e58ba2e488ad8c4c61",
+        "directory-6ea6e283349c7b62ac1ced9d",
+        "directory-6fc2c16051b6c5876b5c143e",
+        "directory-76ddf221aa9a485fd35e51d6",
+        "directory-85ee8e554a07476bacde4af4",
+        "directory-88944f584a55367d3844df62",
+        "directory-89818f9d7e6b4cd85a2537d5",
+        "directory-8b0eaafedc559312fb655fc6",
+        "directory-8df3614a9972a25fc59475ed",
+        "directory-8ec4fd458a38bc0447f4cded",
+        "directory-8f73fa03dd8761b82ed67771",
+        "directory-8ff038a44faf8336fd28b74b",
+        "directory-985e561bc559a1cd2b93119f",
+        "directory-9c0885bdb370f69c9262b88c",
+        "directory-9d99ff8f4466a1f65bfc4917",
+        "directory-a639b4426b7c8da8a060bd66",
+        "directory-a65ed82afa514bd8b255231d",
+        "directory-a74f303f4b0c39344c1314cf",
+        "directory-b73c74c7240ac52cda5485c4",
+        "directory-bb4f514f62ba0e0a08d6af6b",
+        "directory-c831ea242dd43dc46401a87a",
+        "directory-cc8c40e66ad241091baabb53",
+        "directory-d4bdf42a0b23db56b0e5a7b1",
+        "directory-d6cf3f9fa167b8173a35228b",
+        "directory-d8bbfa9efb621702f6eb9672",
+        "directory-dbb55a0c7c63ce90174a69ac",
+        "directory-dbdbb37cd61bd05d3daa5975",
+        "directory-e09ae3dc4358cf271491a3ac",
+        "directory-e645db24d69ee7a0f21d8767",
+        "directory-f333686bf009f24fa95a8068",
+        "directory-f771d4f56ad4dbaab6f21e0e",
+        "directory-fd36049347d409f38c9f9a67",
+        "directory-ffef3b45859d4601fbc60c69",
+        "github-ai-agents",
+        "github-generative-ai",
+        "github-llm",
+        "hacker-news-newest",
+        "hacker-news-show",
+        "hugging-face-datasets",
+        "hugging-face-models",
+        "hugging-face-spaces",
+        "iclr",
+        "icml",
+        "mit-csail",
+        "neurips",
+        "openai-news",
+        "podcast-a16z-show",
+        "podcast-agora-briefing",
+        "podcast-ai-future-work",
+        "podcast-ai-inside",
+        "podcast-artificial-intelligence-show",
+        "podcast-cognitive-revolution",
+        "podcast-data-exchange",
+        "podcast-everyday-ai",
+        "podcast-eye-on-ai",
+        "podcast-gradient-dissent",
+        "podcast-no-priors",
+        "podcast-nvidia-ai",
+        "podcast-practical-ai",
+        "qwen-blog",
+        "reddit-localllama",
+        "reddit-machinelearning",
+        "research-20261026-a01",
+        "research-20261026-a05",
+        "research-20261026-a06",
+        "research-20261026-a07",
+        "research-20261026-a08",
+        "research-20261026-a09",
+        "research-20261026-a10",
+        "research-20261026-a11",
+        "research-20261026-a13",
+        "research-20261026-a14",
+        "research-20261026-p01",
+        "research-20261026-p02",
+        "research-20261026-p03",
+        "research-20261026-p04",
+        "research-20261026-p05",
+        "research-20261026-p06",
+        "research-20261026-p07",
+        "specialized-discords",
+        "stanford-hai",
+        "the-batch",
+        "universe-20261026-every-ai-editorial"
+      ],
+      "reviewed_at": "2026-12-06T02:28:43.621022+00:00",
+      "inspection_rows": [
+        {
+          "resource_id": "deep-20261026-v01-two-minute-papers",
+          "index_url": "https://www.youtube.com/channel/UCbfYPyITQ-7l4upoX8nvctg",
+          "observed_at": "2026-12-06T02:24:13.366Z",
+          "outcome": "bounded_public_index_search",
+          "search_query": "Two Minute Papers — AI Research Explainers original AI video November 30 December 1 2 3 4 5 2026 https://www.youtube.com/channel/UCbfYPyITQ-7l4upoX8nvctg",
+          "observed_result": "Two Minute Papers - YouTube (https://www.youtube.com/channel/UCbfYPyITQ-7l4upoX8nvctg)\n【turn907705124youtube12】 [wordlim: 200] Crawled: 6 days ago; Source query: Two Minute Papers — AI Research Explainers original AI video November 30 December 1 2 3 4 5 2026 https://www.youtube.com/channel/UCbfYPyIT"
+        },
+        {
+          "resource_id": "directory-1c6f5db2559c3c226a112873",
+          "index_url": "https://ai.engineer/",
+          "observed_at": "2026-12-06T02:24:13.366Z",
+          "outcome": "bounded_public_index_search",
+          "search_query": "AI Engineer original AI video November 30 December 1 2 3 4 5 2026 https://ai.engineer/",
+          "observed_result": "AI Engineer — NileCast (https://nilecast.anlamani.com/podcasts/ai-engineer/)\n【turn121062563search0】 [wordlim: 200] Crawled: today; Source query: AI Engineer original AI video November 30 December 1 2 3 4 5 2026 https://ai.engineer/; ## AI Engineer — December 1, 2026 ... ## AI Engineer — November 30,"
+        },
+        {
+          "resource_id": "directory-3834a0112c0e3a754320b557",
+          "index_url": "https://www.youtube.com/@MicrosoftDeveloper",
+          "observed_at": "2026-12-06T02:24:13.366Z",
+          "outcome": "bounded_public_index_search",
+          "search_query": "Microsoft Developer YouTube original AI video November 30 December 1 2 3 4 5 2026 https://www.youtube.com/@MicrosoftDeveloper",
+          "observed_result": "Microsoft Developer - YouTube (https://www.youtube.com/channel/UCsMica-v34Irf9KVTh6xx-g)\n【turn362114910youtube12】 [wordlim: 200] Crawled: today; Source query: Microsoft Developer YouTube original AI video November 30 December 1 2 3 4 5 2026 https://www.youtube.com/@MicrosoftDeveloper; http://www.you"
+        },
+        {
+          "resource_id": "directory-4852e367f74118ff2dc1eec9",
+          "index_url": "https://www.youtube.com/@googlecloudtech",
+          "observed_at": "2026-12-06T02:24:13.366Z",
+          "outcome": "bounded_public_index_search",
+          "search_query": "Google Cloud Tech YouTube original AI video November 30 December 1 2 3 4 5 2026 https://www.youtube.com/@googlecloudtech",
+          "observed_result": "Google Cloud Tech - YouTube (https://www.youtube.com/channel/UCJS9pqu9BzkAMNTmzNMNhvg)\n【turn386525241youtube12】 [wordlim: 200] Crawled: yesterday; Source query: Google Cloud Tech YouTube original AI video November 30 December 1 2 3 4 5 2026 https://www.youtube.com/@googlecloudtech; http://www.youtub"
+        },
+        {
+          "resource_id": "directory-48665d874f6008894d0d9385",
+          "index_url": "https://www.youtube.com/@HuggingFace",
+          "observed_at": "2026-12-06T02:24:13.366Z",
+          "outcome": "bounded_public_index_search",
+          "search_query": "Hugging Face YouTube original AI video November 30 December 1 2 3 4 5 2026 https://www.youtube.com/@HuggingFace",
+          "observed_result": "Hugging Face - YouTube (https://www.youtube.com/channel/UCHlNU7kIZhRgSbhHvFoy72w)\n【turn897875006youtube12】 [wordlim: 200] Crawled: today; Source query: Hugging Face YouTube original AI video November 30 December 1 2 3 4 5 2026 https://www.youtube.com/@HuggingFace; http://www.youtube.com/@HuggingFace"
+        },
+        {
+          "resource_id": "directory-4c16d138c4a736e78a68127e",
+          "index_url": "https://www.youtube.com/@github/videos",
+          "observed_at": "2026-12-06T02:24:13.682Z",
+          "outcome": "bounded_public_index_search",
+          "search_query": "GitHub YouTube original AI video November 30 December 1 2 3 4 5 2026 https://www.youtube.com/@github/videos",
+          "observed_result": "GitHub YouTube: latest videos, cadence, free | Newsletters (https://newsletters.fru.dev/newsletters/github)\n【turn452394546search0】 [wordlim: 200] Crawled: 2 days ago; Source query: GitHub YouTube original AI video November 30 December 1 2 3 4 5 2026 https://www.youtube.com/@github/videos; by GitHub "
+        },
+        {
+          "resource_id": "directory-5c5d3d02a420135949164552",
+          "index_url": "https://www.coreweave.com/builder",
+          "observed_at": "2026-12-06T02:24:13.682Z",
+          "outcome": "bounded_public_index_search",
+          "search_query": "Weights & Biases / CoreWeave Videos original AI video November 30 December 1 2 3 4 5 2026 https://www.coreweave.com/builder",
+          "observed_result": "Taking agents from demo to production: Product overview from Weights & Biases by CoreWeave - YouTube (https://www.youtube.com/watch?v=AQXCG6v6D10)\n【turn162408136youtube12】 [wordlim: 200] Published: last year; Crawled: last month; Source query: Weights & Biases / CoreWeave Videos original AI video No"
+        },
+        {
+          "resource_id": "directory-79e16cd5beb5c662c4022a9f",
+          "index_url": "https://www.youtube.com/@msftmechanics/videos",
+          "observed_at": "2026-12-06T02:24:13.682Z",
+          "outcome": "bounded_public_index_search",
+          "search_query": "Microsoft Mechanics YouTube original AI video November 30 December 1 2 3 4 5 2026 https://www.youtube.com/@msftmechanics/videos",
+          "observed_result": "Microsoft Mechanics - YouTube (https://www.youtube.com/channel/UCJ9905MRHxwLZ2jeNQGIWxA)\n【turn125595550youtube12】 [wordlim: 200] Crawled: 5 days ago; Source query: Microsoft Mechanics YouTube original AI video November 30 December 1 2 3 4 5 2026 https://www.youtube.com/@msftmechanics/videos; http://"
+        },
+        {
+          "resource_id": "directory-8263ca4c9f560c8d9c4df0de",
+          "index_url": "https://www.youtube.com/@Deeplearningai",
+          "observed_at": "2026-12-06T02:24:13.682Z",
+          "outcome": "bounded_public_index_search",
+          "search_query": "DeepLearning.AI YouTube original AI video November 30 December 1 2 3 4 5 2026 https://www.youtube.com/@Deeplearningai",
+          "observed_result": "DeepLearningAI - YouTube (https://www.youtube.com/channel/UCcIXc5mJsHVYTZR1maL5l9w)\n【turn165308449youtube12】 [wordlim: 200] Crawled: today; Source query: DeepLearning.AI YouTube original AI video November 30 December 1 2 3 4 5 2026 https://www.youtube.com/@Deeplearningai; http://www.youtube.com/@Dee"
+        },
+        {
+          "resource_id": "directory-970506fbc577e6091a33c64d",
+          "index_url": "https://www.youtube.com/@stanfordhai",
+          "observed_at": "2026-12-06T02:24:13.682Z",
+          "outcome": "bounded_public_index_search",
+          "search_query": "Stanford HAI YouTube original AI video November 30 December 1 2 3 4 5 2026 https://www.youtube.com/@stanfordhai",
+          "observed_result": "Stanford HAI - YouTube (https://www.youtube.com/channel/UChugFTK0KyrES9terTid8vA)\n【turn517383499youtube12】 [wordlim: 200] Crawled: 2 weeks ago; Source query: Stanford HAI YouTube original AI video November 30 December 1 2 3 4 5 2026 https://www.youtube.com/@stanfordhai; http://www.youtube.com/@stanf"
+        },
+        {
+          "resource_id": "directory-9f7087ce2c030a4b9da58499",
+          "index_url": "https://www.youtube.com/@NVIDIADeveloper",
+          "observed_at": "2026-12-06T02:24:14.928Z",
+          "outcome": "bounded_public_index_search",
+          "search_query": "NVIDIA Developer YouTube original AI video November 30 December 1 2 3 4 5 2026 https://www.youtube.com/@NVIDIADeveloper",
+          "observed_result": "NVIDIA Developer - YouTube (https://www.youtube.com/channel/UCBHcMCGaiJhv-ESTcWGJPcw)\n【turn581603020youtube12】 [wordlim: 200] Crawled: 2 weeks ago; Source query: NVIDIA Developer YouTube original AI video November 30 December 1 2 3 4 5 2026 https://www.youtube.com/@NVIDIADeveloper; http://www.youtub"
+        },
+        {
+          "resource_id": "directory-b93e2368e85f0f95c066463e",
+          "index_url": "https://www.ibm.com/think/videos",
+          "observed_at": "2026-12-06T02:24:14.928Z",
+          "outcome": "bounded_public_index_search",
+          "search_query": "IBM Think Videos original AI video November 30 December 1 2 3 4 5 2026 https://www.ibm.com/think/videos",
+          "observed_result": "Videos | IBM (https://www.ibm.com/think/videos)\n【turn218345963search0】 [wordlim: 200] Published: 2.5 years ago; Crawled: today; Source query: IBM Think Videos original AI video November 30 December 1 2 3 4 5 2026 https://www.ibm.com/think/videos; Subscribe to the IBM Technology YouTube channel ... A"
+        },
+        {
+          "resource_id": "directory-d1527db7c06b4e83370b7546",
+          "index_url": "https://www.youtube.com/@CohereAI",
+          "observed_at": "2026-12-06T02:24:14.928Z",
+          "outcome": "bounded_public_index_search",
+          "search_query": "Cohere YouTube original AI video November 30 December 1 2 3 4 5 2026 https://www.youtube.com/@CohereAI",
+          "observed_result": "Cohere - YouTube (https://www.youtube.com/channel/UCAKTUy0tz47ZY02DFpxMqoQ)\n【turn674763591youtube12】 [wordlim: 200] Crawled: last month; Source query: Cohere YouTube original AI video November 30 December 1 2 3 4 5 2026 https://www.youtube.com/@CohereAI; http://www.youtube.com/@CohereAI ... - The st"
+        },
+        {
+          "resource_id": "directory-d5428d030dfff7d4639258e3",
+          "index_url": "https://www.youtube.com/@IBMTechnology/videos",
+          "observed_at": "2026-12-06T02:24:14.928Z",
+          "outcome": "bounded_public_index_search",
+          "search_query": "IBM Technology YouTube original AI video November 30 December 1 2 3 4 5 2026 https://www.youtube.com/@IBMTechnology/videos",
+          "observed_result": "IBM Technology - YouTube (https://www.youtube.com/channel/UCKWaEZ-_VweaEx1j62do_vQ)\n【turn445244375youtube12】 [wordlim: 200] Crawled: today; Source query: IBM Technology YouTube original AI video November 30 December 1 2 3 4 5 2026 https://www.youtube.com/@IBMTechnology/videos; http://www.youtube.com"
+        },
+        {
+          "resource_id": "directory-db682c52794328eb69ebc377",
+          "index_url": "https://www.youtube.com/@LlamaIndex/videos",
+          "observed_at": "2026-12-06T02:24:14.928Z",
+          "outcome": "bounded_public_index_search",
+          "search_query": "LlamaIndex YouTube original AI video November 30 December 1 2 3 4 5 2026 https://www.youtube.com/@LlamaIndex/videos",
+          "observed_result": "LlamaIndex - YouTube (https://www.youtube.com/channel/UCeRjipR4_SsCddq9VZ2AeKg)\n【turn965586628youtube12】 [wordlim: 200] Crawled: 2 weeks ago; Source query: LlamaIndex YouTube original AI video November 30 December 1 2 3 4 5 2026 https://www.youtube.com/@LlamaIndex/videos; http://www.youtube.com/@Lla"
+        },
+        {
+          "resource_id": "directory-e2f33b502b264e51983a338a",
+          "index_url": "https://www.youtube.com/@AWSDevelopers",
+          "observed_at": "2026-12-06T02:24:16.090Z",
+          "outcome": "bounded_public_index_search",
+          "search_query": "AWS Developers YouTube original AI video November 30 December 1 2 3 4 5 2026 https://www.youtube.com/@AWSDevelopers",
+          "observed_result": "AWS re:Invent 2026 - Developer Keynote - YouTube (https://www.youtube.com/watch?v=4AiKCcx825g)\n【turn238399463youtube12】 [wordlim: 200] Published: 6 days ago; Crawled: 4 days ago; Source query: AWS Developers YouTube original AI video November 30 December 1 2 3 4 5 2026 https://www.youtube.com/@AWSDe"
+        },
+        {
+          "resource_id": "directory-e7b100b6b999ac748e052327",
+          "index_url": "https://www.youtube.com/@GoogleWorkspace/videos",
+          "observed_at": "2026-12-06T02:24:16.090Z",
+          "outcome": "bounded_public_index_search",
+          "search_query": "Google Workspace YouTube original AI video November 30 December 1 2 3 4 5 2026 https://www.youtube.com/@GoogleWorkspace/videos",
+          "observed_result": "Google Workspace - YouTube (https://www.youtube.com/channel/UCBmwzQnSoj9b6HzNmFrg_yw)\n【turn984953130youtube12】 [wordlim: 200] Crawled: 2 weeks ago; Source query: Google Workspace YouTube original AI video November 30 December 1 2 3 4 5 2026 https://www.youtube.com/@GoogleWorkspace/videos; http://www"
+        },
+        {
+          "resource_id": "directory-ecf69ec2f036e803388f40ca",
+          "index_url": "https://www.youtube.com/@LangChain/videos",
+          "observed_at": "2026-12-06T02:24:16.090Z",
+          "outcome": "bounded_public_index_search",
+          "search_query": "LangChain YouTube original AI video November 30 December 1 2 3 4 5 2026 https://www.youtube.com/@LangChain/videos",
+          "observed_result": "What is LangChain? - YouTube (https://www.youtube.com/watch?v=rfhhhmajCKc)\n【turn398141506youtube12】 [wordlim: 200] Published: last month; Crawled: last month; Source query: LangChain YouTube original AI video November 30 December 1 2 3 4 5 2026 https://www.youtube.com/@LangChain/videos; Published: 2"
+        },
+        {
+          "resource_id": "directory-f8085f0f6e72cfbdfde3a0f8",
+          "index_url": "https://www.youtube.com/@Databricks",
+          "observed_at": "2026-12-06T02:24:16.090Z",
+          "outcome": "bounded_public_index_search",
+          "search_query": "Databricks YouTube original AI video November 30 December 1 2 3 4 5 2026 https://www.youtube.com/@Databricks",
+          "observed_result": "Databricks - YouTube (https://www.youtube.com/channel/UC3q8O3Bh2Le8Rj1-Q-_UUbA)\n【turn164504704youtube12】 [wordlim: 200] Crawled: today; Source query: Databricks YouTube original AI video November 30 December 1 2 3 4 5 2026 https://www.youtube.com/@Databricks; http://www.youtube.com/@Databricks ... #"
+        },
+        {
+          "resource_id": "research-20261026-v01",
+          "index_url": "https://www.youtube.com/@GoogleDevelopers/videos",
+          "observed_at": "2026-12-06T02:24:16.090Z",
+          "outcome": "bounded_public_index_search",
+          "search_query": "Google for Developers Video Channel original AI video November 30 December 1 2 3 4 5 2026 https://www.youtube.com/@GoogleDevelopers/videos",
+          "observed_result": "How do AI video generation models work? - YouTube (https://www.youtube.com/watch?v=Y5zHHoLrvAE)\n【turn195894772youtube12】 [wordlim: 200] Published: 8 months ago; Crawled: last month; Source query: Google for Developers Video Channel original AI video November 30 December 1 2 3 4 5 2026 https://www.yo"
+        },
+        {
+          "resource_id": "research-20261026-v02",
+          "index_url": "https://www.youtube.com/@n8n-io/videos",
+          "observed_at": "2026-12-06T02:24:17.285Z",
+          "outcome": "bounded_public_index_search",
+          "search_query": "n8n Official Tutorial Channel original AI video November 30 December 1 2 3 4 5 2026 https://www.youtube.com/@n8n-io/videos",
+          "observed_result": "n8n - YouTube (https://www.youtube.com/channel/UCiHVTkJtWSdc9N3h0nUGWLg)\n【turn709600884youtube12】 [wordlim: 200] Crawled: today; Source query: n8n Official Tutorial Channel original AI video November 30 December 1 2 3 4 5 2026 https://www.youtube.com/@n8n-io/videos; http://www.youtube.com/@n8n-io .."
+        },
+        {
+          "resource_id": "research-20261026-v03",
+          "index_url": "https://www.youtube.com/@Zapier/videos",
+          "observed_at": "2026-12-06T02:24:17.285Z",
+          "outcome": "bounded_public_index_search",
+          "search_query": "Zapier Official Tutorials original AI video November 30 December 1 2 3 4 5 2026 https://www.youtube.com/@Zapier/videos",
+          "observed_result": "Zapier - YouTube (https://www.youtube.com/channel/UCEvsxF4Z12vwpwDUaU02yiA)\n【turn879348490youtube12】 [wordlim: 200] Crawled: 2 days ago; Source query: Zapier Official Tutorials original AI video November 30 December 1 2 3 4 5 2026 https://www.youtube.com/@Zapier/videos; http://www.youtube.com/@Zapie"
+        },
+        {
+          "resource_id": "research-20261026-v04",
+          "index_url": "https://openai.com/academy/using-chatgpt/",
+          "observed_at": "2026-12-06T02:24:17.285Z",
+          "outcome": "bounded_public_index_search",
+          "search_query": "OpenAI Academy On-Demand Workshops original AI video November 30 December 1 2 3 4 5 2026 https://openai.com/academy/using-chatgpt/",
+          "observed_result": "Using ChatGPT | OpenAI Academy | OpenAI (https://openai.com/academy/using-chatgpt/)\n【turn640155144search0】 [wordlim: 200] Crawled: today; Source query: OpenAI Academy On-Demand Workshops original AI video November 30 December 1 2 3 4 5 2026 https://openai.com/academy/using-chatgpt/; Join live and on"
+        },
+        {
+          "resource_id": "research-20261026-v05",
+          "index_url": "https://aitinkerers.org/",
+          "observed_at": "2026-12-06T02:24:17.285Z",
+          "outcome": "bounded_public_index_search",
+          "search_query": "AI Tinkerers Talk and Demo Library original AI video November 30 December 1 2 3 4 5 2026 https://aitinkerers.org/",
+          "observed_result": "AI Tinkerers: The Global Community for Hands-On AI Builders | AI Demos & Meetups (https://aitinkerers.org/)\n【turn569405329search0】 [wordlim: 200] Crawled: 2 days ago; Source query: AI Tinkerers Talk and Demo Library original AI video November 30 December 1 2 3 4 5 2026 https://aitinkerers.org/; Meet"
+        },
+        {
+          "resource_id": "research-20261026-v06",
+          "index_url": "https://support.microsoft.com/en-us/microsoft-365-copilot/copilot-tutorial-meet-microsoft-365-copilot",
+          "observed_at": "2026-12-06T02:24:17.285Z",
+          "outcome": "bounded_public_index_search",
+          "search_query": "Microsoft Copilot Tutorial Videos original AI video November 30 December 1 2 3 4 5 2026 https://support.microsoft.com/en-us/microsoft-365-copilot/copilot-tutorial-meet-microsoft-365-copilot",
+          "observed_result": "Copilot tutorial: Meet Microsoft Copilot | Microsoft Support (https://support.microsoft.com/en-us/microsoft-365-copilot/copilot-tutorial-meet-microsoft-365-copilot)\n【turn715543156search0】 [wordlim: 200] Crawled: yesterday; Source query: Microsoft Copilot Tutorial Videos original AI video November 30"
+        },
+        {
+          "resource_id": "research-20261026-v07",
+          "index_url": "https://arize.com/resources/",
+          "observed_at": "2026-12-06T02:24:17.550Z",
+          "outcome": "bounded_public_index_search",
+          "search_query": "Arize Agent Evaluation Video Guides original AI video November 30 December 1 2 3 4 5 2026 https://arize.com/resources/",
+          "observed_result": "AI Engineering: Agent Evaluation, Observability & Guides | Arize (https://arize.com/resources/)\n【turn555582661search0】 [wordlim: 200] Crawled: today; Source query: Arize Agent Evaluation Video Guides original AI video November 30 December 1 2 3 4 5 2026 https://arize.com/resources/; Sara Verdi 11 mi"
+        },
+        {
+          "resource_id": "video-20261120-3blue1brown",
+          "index_url": "https://www.3blue1brown.com/?topic=neural-networks",
+          "observed_at": "2026-12-06T02:24:17.550Z",
+          "outcome": "bounded_public_index_search",
+          "search_query": "3Blue1Brown AI and neural network explanations original AI video November 30 December 1 2 3 4 5 2026 https://www.3blue1brown.com/?topic=neural-networks",
+          "observed_result": "3Blue1Brown (https://www.3blue1brown.com/?topic=neural-networks)\n【turn641161043search0】 [wordlim: 200] Crawled: today; Source query: 3Blue1Brown AI and neural network explanations original AI video November 30 December 1 2 3 4 5 2026 https://www.3blue1brown.com/?topic=neural-networks; 3 B l u e 1 B "
+        },
+        {
+          "resource_id": "video-20261120-ai-coffee-break",
+          "index_url": "https://aicoffeebreak.com/",
+          "observed_at": "2026-12-06T02:24:17.550Z",
+          "outcome": "bounded_public_index_search",
+          "search_query": "AI Coffee Break research explanations original AI video November 30 December 1 2 3 4 5 2026 https://aicoffeebreak.com/",
+          "observed_result": "AI Coffee Break (https://aicoffeebreak.com/)\n【turn164542139search0】 [wordlim: 200] Crawled: yesterday; Source query: AI Coffee Break research explanations original AI video November 30 December 1 2 3 4 5 2026 https://aicoffeebreak.com/; Now AI Coffee Break is also on Substack: https://aicoffeebreakw"
+        },
+        {
+          "resource_id": "video-20261120-computerphile",
+          "index_url": "https://www.youtube.com/@Computerphile/videos",
+          "observed_at": "2026-12-06T02:24:17.550Z",
+          "outcome": "bounded_public_index_search",
+          "search_query": "Computerphile AI explanations original AI video November 30 December 1 2 3 4 5 2026 https://www.youtube.com/@Computerphile/videos",
+          "observed_result": "Computerphile - YouTube (https://www.youtube.com/channel/UC9-y-6csu5WGm29I7JiwpnA)\n【turn318230820youtube12】 [wordlim: 200] Crawled: today; Source query: Computerphile AI explanations original AI video November 30 December 1 2 3 4 5 2026 https://www.youtube.com/@Computerphile/videos; http://www.youtu"
+        },
+        {
+          "resource_id": "video-20261120-full-stack-deep-learning",
+          "index_url": "https://fullstackdeeplearning.com/llm-bootcamp/",
+          "observed_at": "2026-12-06T02:24:17.550Z",
+          "outcome": "bounded_public_index_search",
+          "search_query": "Full Stack Deep Learning recorded LLM courses original AI video November 30 December 1 2 3 4 5 2026 https://fullstackdeeplearning.com/llm-bootcamp/",
+          "observed_result": "LLM Bootcamp - The Full Stack (https://fullstackdeeplearning.com/llm-bootcamp/)\n【turn970489771search0】 [wordlim: 200] Crawled: today; Source query: Full Stack Deep Learning recorded LLM courses original AI video November 30 December 1 2 3 4 5 2026 https://fullstackdeeplearning.com/llm-bootcamp/;   *"
+        },
+        {
+          "resource_id": "video-20261120-mit-csail-video",
+          "index_url": "https://www.csail.mit.edu/csail-imagination-action",
+          "observed_at": "2026-12-06T02:24:17.895Z",
+          "outcome": "bounded_public_index_search",
+          "search_query": "MIT CSAIL research video archive original AI video November 30 December 1 2 3 4 5 2026 https://www.csail.mit.edu/csail-imagination-action",
+          "observed_result": "MIT CSAIL (https://www.csail.mit.edu/csail_videoarchive)\n【turn493157683search0】 [wordlim: 200] Crawled: 3 weeks ago; Source query: MIT CSAIL research video archive original AI video November 30 December 1 2 3 4 5 2026 https://www.csail.mit.edu/csail-imagination-action; # CSAIL Videoarchive ...   * T"
+        },
+        {
+          "resource_id": "video-20261120-mit-embodied-intelligence",
+          "index_url": "https://ei.csail.mit.edu/seminars.html",
+          "observed_at": "2026-12-06T02:24:17.895Z",
+          "outcome": "bounded_public_index_search",
+          "search_query": "MIT Embodied Intelligence seminars original AI video November 30 December 1 2 3 4 5 2026 https://ei.csail.mit.edu/seminars.html",
+          "observed_result": "Seminars - Embodied Intelligence (https://ei.csail.mit.edu/seminars.html)\n【turn674931623search0】 [wordlim: 200] Crawled: today; Source query: MIT Embodied Intelligence seminars original AI video November 30 December 1 2 3 4 5 2026 https://ei.csail.mit.edu/seminars.html; Within EI, we currently have "
+        },
+        {
+          "resource_id": "video-20261120-pytorch-foundation",
+          "index_url": "https://pytorch.org/webinars/",
+          "observed_at": "2026-12-06T02:24:17.895Z",
+          "outcome": "bounded_public_index_search",
+          "search_query": "PyTorch Foundation technical talks and demonstrations original AI video November 30 December 1 2 3 4 5 2026 https://pytorch.org/webinars/",
+          "observed_result": "Events for December 2026 – PyTorch (https://pytorch.org/event-calendar/month/2026-12/)\n【turn968077836search0】 [wordlim: 200] Crawled: today; Source query: PyTorch Foundation technical talks and demonstrations original AI video November 30 December 1 2 3 4 5 2026 https://pytorch.org/webinars/; Al Con"
+        },
+        {
+          "resource_id": "video-20261120-statquest",
+          "index_url": "https://statquest.org/video_index.html",
+          "observed_at": "2026-12-06T02:24:17.895Z",
+          "outcome": "bounded_public_index_search",
+          "search_query": "StatQuest neural networks and AI original AI video November 30 December 1 2 3 4 5 2026 https://statquest.org/video_index.html",
+          "observed_result": "Videos!!! (https://statquest.org/video_index)\n【turn307858374search0】 [wordlim: 200] Crawled: today; Source query: StatQuest neural networks and AI original AI video November 30 December 1 2 3 4 5 2026 https://statquest.org/video_index.html; NOTE: All of the neural network videos and more are covered"
+        },
+        {
+          "resource_id": "youtube-anthropic",
+          "index_url": "https://www.youtube.com/@anthropic-ai",
+          "observed_at": "2026-12-06T02:24:17.895Z",
+          "outcome": "bounded_public_index_search",
+          "search_query": "Anthropic on YouTube original AI video November 30 December 1 2 3 4 5 2026 https://www.youtube.com/@anthropic-ai",
+          "observed_result": "Anthropic - YouTube (https://www.youtube.com/channel/UCrDwWp7EBBv4NwvScIpBDOA)\n【turn326830599youtube12】 [wordlim: 200] Crawled: today; Source query: Anthropic on YouTube original AI video November 30 December 1 2 3 4 5 2026 https://www.youtube.com/@anthropic-ai; http://www.youtube.com/@anthropic-ai "
+        },
+        {
+          "resource_id": "youtube-google-deepmind",
+          "index_url": "https://www.youtube.com/@googledeepmind",
+          "observed_at": "2026-12-06T02:24:18.277Z",
+          "outcome": "bounded_public_index_search",
+          "search_query": "Google DeepMind on YouTube original AI video November 30 December 1 2 3 4 5 2026 https://www.youtube.com/@googledeepmind",
+          "observed_result": "Google DeepMind - YouTube (https://www.youtube.com/channel/UCP7jMXSY2xbc3KCAE0MHQ-A)\n【turn382952349youtube12】 [wordlim: 200] Crawled: today; Source query: Google DeepMind on YouTube original AI video November 30 December 1 2 3 4 5 2026 https://www.youtube.com/@googledeepmind; http://www.youtube.com/"
+        },
+        {
+          "resource_id": "youtube-openai",
+          "index_url": "https://www.youtube.com/@OpenAI",
+          "observed_at": "2026-12-06T02:24:18.277Z",
+          "outcome": "bounded_public_index_search",
+          "search_query": "OpenAI on YouTube original AI video November 30 December 1 2 3 4 5 2026 https://www.youtube.com/@OpenAI",
+          "observed_result": "Ask, learn, try it yourself | OpenAI at AWS re:Invent - YouTube (https://www.youtube.com/watch?v=45YGVZc8Rp4)\n【turn276768793youtube12】 [wordlim: 200] Published: 5 days ago; Crawled: 3 days ago; Source query: OpenAI on YouTube original AI video November 30 December 1 2 3 4 5 2026 https://www.youtube."
+        },
+        {
+          "resource_id": "directory-935fbe5ba89ff5f91fc8c69b",
+          "index_url": "https://huggingface.co/blog",
+          "observed_at": "2026-12-06T02:24:08.155495+00:00",
+          "outcome": "full_dated_item_read",
+          "original_item_url": "https://huggingface.co/blog/MiniMaxAI/forge-v2",
+          "original_date": "2026-12-04",
+          "observed_result": "Publisher explanation of rollout forecasts, scheduling and semi-asynchronous handling of unfinished groups."
+        },
+        {
+          "resource_id": "deep-20261026-a02-microsoft-ai",
+          "index_url": "https://microsoft.ai/blog/",
+          "observed_at": "2026-12-06T02:26:39.164904+00:00",
+          "outcome": "full_dated_item_read",
+          "original_item_url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+          "original_date": "2026-12-03",
+          "observed_result": "Original release through availability and both benchmark footnotes, including keywords, speaker attribution and evaluation scope."
+        },
+        {
+          "resource_id": "research-20261026-a12",
+          "index_url": "https://blog.n8n.io/",
+          "observed_at": "2026-12-06T02:24:08.189925+00:00",
+          "outcome": "full_dated_item_read",
+          "original_item_url": "https://blog.n8n.io/skills-over-mcp-support-in-n8n/",
+          "original_date": "2026-12-02",
+          "observed_result": "Complete preview walkthrough including capability discovery, access scope, client reconnection and fallback behavior."
+        }
+      ],
+      "qualification_only_ids": [],
+      "source": "GENUINE_PRESELECTION_INDEX_REVIEW"
+    }
+  },
+  "images": [
+    {
+      "story_id": "dec06-t1-rollout-scheduling",
+      "status": "pending",
+      "accepted": false,
+      "placeholder_id": "illustration-pending-1200x630-v1",
+      "alt": "A scheduling diagram shows a batch of finished runs beside one outstanding tool call, which continues on a smaller compute pool."
+    },
+    {
+      "story_id": "dec06-t2-multiview-pointing",
+      "status": "pending",
+      "accepted": false,
+      "placeholder_id": "illustration-pending-1200x630-v1",
+      "alt": "Two views of a kettle connect one handle attachment point across viewpoints, with a separate outline and depth cue."
+    },
+    {
+      "story_id": "dec06-a1-meeting-attribution",
+      "status": "pending",
+      "accepted": false,
+      "placeholder_id": "illustration-pending-1200x630-v1",
+      "alt": "Two overlapping speech tracks lead to a transcript in which the same action item changes owner depending on the speaker boundary."
+    },
+    {
+      "story_id": "dec06-a2-crypto-migration",
+      "status": "pending",
+      "accepted": false,
+      "placeholder_id": "illustration-pending-1200x630-v1",
+      "alt": "A dated disclosure branches into the labs’ own migration milestones and a separate supplier timeline with an open date."
+    },
+    {
+      "story_id": "dec06-e1-revise-one-scene",
+      "status": "pending",
+      "accepted": false,
+      "placeholder_id": "illustration-pending-1200x630-v1",
+      "alt": "A filmstrip with one scene replaced shows the approved neighboring scenes retained across the revision."
+    },
+    {
+      "story_id": "dec06-e2-shared-editing-skill",
+      "status": "pending",
+      "accepted": false,
+      "placeholder_id": "illustration-pending-1200x630-v1",
+      "alt": "One editing rule branches to two clients, with matching examples before the rule changes and updated examples after reconnection."
+    }
+  ],
+  "image_representation": {
+    "status": "images_pending",
+    "placeholder_id": "illustration-pending-1200x630-v1",
+    "width": 1200,
+    "height": 630
+  },
+  "book_mappings": [
+    {
+      "story_id": "dec06-t1-rollout-scheduling",
+      "headline": "Predicting the last tool call can change when training starts",
+      "book": "Reliable Generative AI",
+      "concept_or_chapter": "Rollout scheduling",
+      "connection": "When profiling an agent training job, record time spent waiting for the last member of a group. Compare that delay with typical tool latency before buying more capacity. A faster average response can leave the bottleneck untouched.",
+      "what_to_study_next": "Tool latency"
+    },
+    {
+      "story_id": "dec06-t2-multiview-pointing",
+      "headline": "Can a vision model find the same spot from another angle?",
+      "book": "Reliable Generative AI Context Engineering",
+      "concept_or_chapter": "Spatial grounding",
+      "connection": "Photograph one object from two angles and ask a model to mark the same feature in both views. Save the marked images beside its verbal answer. A plausible description alone gives little evidence that the model located the feature.",
+      "what_to_study_next": "Multiview pointing"
+    },
+    {
+      "story_id": "dec06-a1-meeting-attribution",
+      "headline": "A meeting transcript can get the words right and the speaker wrong",
+      "book": "Generative AI Professional Prompt Engineering Guide",
+      "concept_or_chapter": "Meeting transcripts",
+      "connection": "Choose a recording where two people speak close together. Ask a reviewer to mark who accepted each action item, then compare that record with the transcript. Score names and commitments separately so a spelling improvement cannot hide the wrong owner.",
+      "what_to_study_next": "Speaker attribution"
+    },
+    {
+      "story_id": "dec06-e2-shared-editing-skill",
+      "headline": "Test whether two assistants are reading the same editing instructions",
+      "book": "Generative AI Prompt Engineering Learning Ecosystem",
+      "concept_or_chapter": "Agent Skills",
+      "connection": "Use a sample paragraph and an editing rule that is easy to spot. Run the same request in two supported clients, change the shared rule once, reconnect as needed, and compare both outputs. Keep the test in a practice workspace during the preview.",
+      "what_to_study_next": "Shared instructions"
+    }
+  ],
+  "media_topic_review": {
+    "schema_version": "daily-brief-media-topic-review-v1",
+    "reviewer": "December 6 editorial compiler",
+    "reviewed_at": "2026-12-06T02:28:43.621022+00:00",
+    "programs": [
+      {
+        "program_url": "https://www.pbs.org/video/unsupervised-learning-6-ts3hqb/",
+        "format": "video",
+        "event_id": "2026-12-06-crash-course-unsupervised",
+        "source_evidence_url": "https://www.pbs.org/video/unsupervised-learning-6-ts3hqb/",
+        "source_scope": "The complete prior publisher lesson review, the current PBS program text and transcript, its corrected 11:41 runtime, and a successful protected player check for the same program.",
+        "reader_question": "Sketch a handful of points and try two different numbers of clusters. Before assigning names to the groups, identify which differences in the original examples actually support those labels.",
+        "distinct_contribution": "Crash Course demonstrates how k-means divides unlabeled examples into groups by repeatedly updating their centers. A cluster can reveal a pattern, but someone still has to interpret what that group represents.",
+        "reviewed_at": "2026-12-06T02:28:43.621022+00:00"
+      },
+      {
+        "program_url": "https://www.ted.com/talks/kelly_a_boesch_how_ai_unleashed_not_replaced_my_creativity",
+        "format": "video",
+        "event_id": "2026-12-06-boesch-creative-work",
+        "source_evidence_url": "https://www.ted.com/talks/kelly_a_boesch_how_ai_unleashed_not_replaced_my_creativity",
+        "source_scope": "Original TED program, the existing complete English transcript review and the protected signed-out test of the dated request. This is one artist’s account of creative practice.",
+        "reader_question": "Choose a short segment and trace one artistic decision from the original idea to the finished piece. Keep the references and revisions alongside the output so a colleague can see the choices you made.",
+        "distinct_contribution": "Artist Kelly Boesch walks through the choices behind an AI-assisted audiovisual piece, from references and image direction to lyrics and instrumentation. She uses her own work to explain where she retained creative control.",
+        "reviewed_at": "2026-12-06T02:28:43.621022+00:00"
+      },
+      {
+        "program_url": "https://podcasts.apple.com/us/podcast/anthropic-openai-should-release-their-secret-internal/id1516093381?i=1000805321829",
+        "format": "podcast",
+        "event_id": "2026-12-06-patel-model-access",
+        "source_evidence_url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+        "source_scope": "Publisher’s original narrated essay, full written argument and chapter list checked against the episode-specific listing and its 24:41 publisher runtime.",
+        "reader_question": "Separate the claims that depend on unpublished capabilities from those that could be tested using access policies or documented model evaluations.",
+        "distinct_contribution": "Dwarkesh Patel argues that a growing gap between private laboratory systems and publicly available models concentrates economic power and makes outside scrutiny harder. This is a policy argument from the host, not independent evidence about the capabilities of any unreleased model.",
+        "reviewed_at": "2026-12-06T02:28:43.621022+00:00"
+      },
+      {
+        "program_url": "https://podcasts.apple.com/us/podcast/reading-between-the-data-ai-economic-growth/id1476316441?i=1000805518683",
+        "format": "podcast",
+        "event_id": "2026-12-06-imas-economy",
+        "source_evidence_url": "https://podcasts.apple.com/us/podcast/reading-between-the-data-ai-economic-growth/id1476316441?i=1000805518683",
+        "source_scope": "Publisher’s episode-specific chapter list from the introduction through the scarcity discussion, original RSS runtime of 50:52, plus the public interview transcript.",
+        "reader_question": "For each workplace productivity claim, identify the unit measured and the changes required in adjacent teams before the benefit would appear in organization-wide results.",
+        "distinct_contribution": "Hannah Fry asks economist Alex Imas how productivity gains in individual tasks might spread through an economy. They discuss how hiring data can be confounded, what different adoption scenarios imply for distribution, and where scarcity could persist.",
+        "reviewed_at": "2026-12-06T02:28:43.621022+00:00"
+      }
+    ],
+    "comparisons": [
+      {
+        "left_url": "https://www.pbs.org/video/unsupervised-learning-6-ts3hqb/",
+        "right_url": "https://www.ted.com/talks/kelly_a_boesch_how_ai_unleashed_not_replaced_my_creativity",
+        "same_event": false,
+        "distinct_event_evidence": "Crash Course demonstrates how k-means divides unlabeled examples into groups by repeatedly updating their centers. A cluster can reveal a pattern, but someone still has to interpret what that group represents. By comparison, Artist Kelly Boesch walks through the choices behind an AI-assisted audiovisual piece, from references and image direction to lyrics and instrumentation. She uses her own work to explain where she retained creative control."
+      },
+      {
+        "left_url": "https://www.pbs.org/video/unsupervised-learning-6-ts3hqb/",
+        "right_url": "https://podcasts.apple.com/us/podcast/anthropic-openai-should-release-their-secret-internal/id1516093381?i=1000805321829",
+        "same_event": false,
+        "distinct_event_evidence": "Crash Course demonstrates how k-means divides unlabeled examples into groups by repeatedly updating their centers. A cluster can reveal a pattern, but someone still has to interpret what that group represents. By comparison, Dwarkesh Patel argues that a growing gap between private laboratory systems and publicly available models concentrates economic power and makes outside scrutiny harder. This is a policy argument from the host, not independent evidence about the capabilities of any unreleased model."
+      },
+      {
+        "left_url": "https://www.pbs.org/video/unsupervised-learning-6-ts3hqb/",
+        "right_url": "https://podcasts.apple.com/us/podcast/reading-between-the-data-ai-economic-growth/id1476316441?i=1000805518683",
+        "same_event": false,
+        "distinct_event_evidence": "Crash Course demonstrates how k-means divides unlabeled examples into groups by repeatedly updating their centers. A cluster can reveal a pattern, but someone still has to interpret what that group represents. By comparison, Hannah Fry asks economist Alex Imas how productivity gains in individual tasks might spread through an economy. They discuss how hiring data can be confounded, what different adoption scenarios imply for distribution, and where scarcity could persist."
+      },
+      {
+        "left_url": "https://www.ted.com/talks/kelly_a_boesch_how_ai_unleashed_not_replaced_my_creativity",
+        "right_url": "https://podcasts.apple.com/us/podcast/anthropic-openai-should-release-their-secret-internal/id1516093381?i=1000805321829",
+        "same_event": false,
+        "distinct_event_evidence": "Artist Kelly Boesch walks through the choices behind an AI-assisted audiovisual piece, from references and image direction to lyrics and instrumentation. She uses her own work to explain where she retained creative control. By comparison, Dwarkesh Patel argues that a growing gap between private laboratory systems and publicly available models concentrates economic power and makes outside scrutiny harder. This is a policy argument from the host, not independent evidence about the capabilities of any unreleased model."
+      },
+      {
+        "left_url": "https://www.ted.com/talks/kelly_a_boesch_how_ai_unleashed_not_replaced_my_creativity",
+        "right_url": "https://podcasts.apple.com/us/podcast/reading-between-the-data-ai-economic-growth/id1476316441?i=1000805518683",
+        "same_event": false,
+        "distinct_event_evidence": "Artist Kelly Boesch walks through the choices behind an AI-assisted audiovisual piece, from references and image direction to lyrics and instrumentation. She uses her own work to explain where she retained creative control. By comparison, Hannah Fry asks economist Alex Imas how productivity gains in individual tasks might spread through an economy. They discuss how hiring data can be confounded, what different adoption scenarios imply for distribution, and where scarcity could persist."
+      },
+      {
+        "left_url": "https://podcasts.apple.com/us/podcast/anthropic-openai-should-release-their-secret-internal/id1516093381?i=1000805321829",
+        "right_url": "https://podcasts.apple.com/us/podcast/reading-between-the-data-ai-economic-growth/id1476316441?i=1000805518683",
+        "same_event": false,
+        "distinct_event_evidence": "Dwarkesh Patel argues that a growing gap between private laboratory systems and publicly available models concentrates economic power and makes outside scrutiny harder. This is a policy argument from the host, not independent evidence about the capabilities of any unreleased model. By comparison, Hannah Fry asks economist Alex Imas how productivity gains in individual tasks might spread through an economy. They discuss how hiring data can be confounded, what different adoption scenarios imply for distribution, and where scarcity could persist."
+      }
+    ]
+  },
+  "watchlist": {
+    "refreshed_at": "2026-12-06T02:28:43.621022+00:00",
+    "new": [],
+    "updated": [
+      {
+        "topic_id": "dab-topic-reusable-workspace-skills",
+        "name": "Reusable Workspace skills",
+        "summary": "n8n’s preview distributes one shared skill to compatible clients and applies the connecting user’s permissions.",
+        "why_now": "A December 2 implementation gives teams a way to check whether two assistants retrieve the same managed instructions.",
+        "practical_value": "A shared editing procedure can be tested for consistency without manually copying the skill folder into each assistant.",
+        "first_detected": "2026-11-11",
+        "updated_at": "2026-12-06T02:28:43.621022+00:00",
+        "status": "gaining_evidence",
+        "confidence": "moderate",
+        "audience": "Professionals using generative AI",
+        "evidence": {
+          "url": "https://blog.n8n.io/skills-over-mcp-support-in-n8n/",
+          "date": "2026-12-02"
+        },
+        "limitations": "The protocol extension is in beta. The vendor documents its own implementation and no independently measured adoption series was verified.",
+        "rubric": {
+          "novelty": {
+            "score": 4,
+            "reason": "A shared hub now serves skills directly over an already connected protocol."
+          },
+          "evidence": {
+            "score": 4,
+            "reason": "The publisher gives exact client setup and compatibility checks and names the preview limitations."
+          },
+          "independence": {
+            "score": 2,
+            "reason": "The implementation and walkthrough come from the same product team."
+          },
+          "momentum": {
+            "score": null,
+            "reason": "No comparable deployment or client uptake series was established in this review."
+          },
+          "relevance": {
+            "score": 4,
+            "reason": "Editors can test instruction drift across two connected clients on a single task."
+          },
+          "durability": {
+            "score": 3,
+            "reason": "A shared source can reduce copying, but the beta extension and client support may change."
+          }
+        },
+        "momentum": {
+          "classification": "baseline",
+          "score": null,
+          "reason": "No comparable deployment or client uptake series was established in this review.",
+          "metric": null,
+          "observations": []
+        },
+        "next_action": "Test one harmless editing rule in two supported clients and record differences after changing the central instructions.",
+        "topic": "Reusable Workspace skills",
+        "what_changed": "n8n now exposes approved Skills Hub entries through its MCP server in preview.",
+        "supporting_evidence": [
+          {
+            "kind": "primary",
+            "title": "Skills over MCP support in n8n",
+            "url": "https://blog.n8n.io/skills-over-mcp-support-in-n8n/",
+            "publisher": "n8n",
+            "date": "2026-12-02",
+            "checked_at": "2026-12-06T02:28:43.621022+00:00",
+            "review_scope": "Complete preview walkthrough including capability discovery, access scope, client reconnection and fallback behavior.",
+            "development_id": "dec06-e2-shared-editing-skill"
+          }
+        ]
+      }
+    ],
+    "carried_forward": [],
+    "dropped": []
+  },
+  "editorial_provenance": {
+    "selection_locked_at": "2026-12-06T02:28:43.621022+00:00",
+    "research_started_at": "2026-12-06T02:19:53.236Z",
+    "research_completed_at": "2026-12-06T02:28:43.621022+00:00",
+    "compiler": "December 6 one-edition owner-authorized Work execution",
+    "edition_date": "2026-12-06",
+    "reviewed_at": "2026-12-06T02:28:43.621022+00:00",
+    "source_snapshot": {
+      "protected_main_commit": "8f18c9969abe63067d5cd9ed6b0873836e2b6c20",
+      "trend_source_commit": "d672b9d79888137aadec041ce7f16f850ac19b21",
+      "trend_blob": "672acf426c7a4e261bbd566e81c4dbf6d6230a34",
+      "trend_raw_sha256": "f6fb188038778c36bf5f1d2716375b63f91489053e9454d670592984c0f3aece"
+    },
+    "source_metadata": [
+      {
+        "story_id": "dec06-t1-rollout-scheduling",
+        "source_url": "https://huggingface.co/blog/MiniMaxAI/forge-v2",
+        "evidence_url": "https://huggingface.co/blog/MiniMaxAI/forge-v2",
+        "original_title": "Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4",
+        "original_date": "2026-12-04",
+        "date_precision": "day",
+        "observed_at": "2026-12-06T02:24:08.155495+00:00"
+      },
+      {
+        "story_id": "dec06-t2-multiview-pointing",
+        "source_url": "https://allenai.org/blog/molmo3",
+        "evidence_url": "https://allenai.org/blog/molmo3",
+        "original_title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+        "original_date": "2026-12-03",
+        "date_precision": "day",
+        "observed_at": "2026-12-06T02:24:09.058269+00:00"
+      },
+      {
+        "story_id": "dec06-a1-meeting-attribution",
+        "source_url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+        "evidence_url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+        "original_title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+        "original_date": "2026-12-03",
+        "date_precision": "day",
+        "observed_at": "2026-12-06T02:26:39.164904+00:00"
+      },
+      {
+        "story_id": "dec06-a2-crypto-migration",
+        "source_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+        "evidence_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+        "original_title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+        "original_date": "2026-12-05",
+        "date_precision": "day",
+        "observed_at": "2026-12-06T02:24:08.699014+00:00"
+      },
+      {
+        "story_id": "dec06-e1-revise-one-scene",
+        "source_url": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
+        "evidence_url": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
+        "original_title": "Toward goal-oriented agent improvement with LangSmith Engine",
+        "original_date": "2026-12-03",
+        "date_precision": "day",
+        "observed_at": "2026-12-06T02:24:08.609142+00:00"
+      },
+      {
+        "story_id": "dec06-e2-shared-editing-skill",
+        "source_url": "https://blog.n8n.io/skills-over-mcp-support-in-n8n/",
+        "evidence_url": "https://blog.n8n.io/skills-over-mcp-support-in-n8n/",
+        "original_title": "Skills over MCP support in n8n",
+        "original_date": "2026-12-02",
+        "date_precision": "day",
+        "observed_at": "2026-12-06T02:24:08.189925+00:00"
+      }
+    ],
+    "sealed_at": "2026-12-06T02:30:12.641895+00:00"
+  },
+  "producer_receipt": {
+    "owner_intervention": true,
+    "work_used": true,
+    "codex_used": true,
+    "paid_model_api_used": false,
+    "scheduler_origin": null,
+    "usage_metrics": null,
+    "authorization": "Use Work for the Dec 6 brief only. Start now.",
+    "edition_date": "2026-12-06",
+    "reviewed_at": "2026-12-06T02:28:43.621022+00:00",
+    "semantic_stages_complete": [
+      "EDITORIAL",
+      "CONTENT",
+      "BUNDLE"
+    ],
+    "note": "One edition Work exception. Scheduler origin and billing unknown.",
+    "local_computer_used": false,
+    "result": "PASS"
+  },
+  "sealed_at": "2026-12-06T02:30:12.641895+00:00"
+}
