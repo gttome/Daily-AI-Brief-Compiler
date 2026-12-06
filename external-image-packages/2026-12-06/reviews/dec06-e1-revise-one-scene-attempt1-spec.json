@@ -1,0 +1,266 @@
+{
+  "schema_version": "external-image-firstpass-freeze-v1",
+  "edition_date": "2026-12-06",
+  "story_id": "dec06-e1-revise-one-scene",
+  "source_url": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
+  "visual_thesis": "A filmstrip with one scene replaced shows the approved neighboring scenes retained across the revision.",
+  "mechanism_metaphor": "One continuous wide strip of film arcs across the page. The strip shows the same stylized still life across frames, a geometric vase, folded paper and warm shadow. A single orange frame lifts out at a diagonal, revealing its updated replacement directly beneath. Flanking approved frames stay precisely registered to the original sprocket holes. One folded unmarked revision note rests beside that specific frame. No people, writing or counts inside frames.",
+  "story_anchors": [
+    "The design agent can apply the requested revision only to the relevant scene.",
+    "Approved assets remain part of the existing video project."
+  ],
+  "required_labels": [
+    "Revision note",
+    "One changed scene",
+    "Approved scenes",
+    "Same project"
+  ],
+  "source_claim_map": [
+    {
+      "id": "claim-one",
+      "proposition": "The design agent can apply the requested revision only to the relevant scene.",
+      "supporting_source_excerpt": "LangChain describes an internal design agent that could remake a video when someone asked for a small change. The team connected publication feedback to records of individual jobs. Revision requests became test cases for a change that kept the existing project, reused approved assets and edited the relevant scenes. The example comes from the company’s own workflow.",
+      "excerpt_context": "Editorial paraphrase of the linked primary source and its implication for this illustration.",
+      "source_url": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
+      "evidence_kind": "primary_source_fact"
+    },
+    {
+      "id": "claim-two",
+      "proposition": "Approved assets remain part of the existing video project.",
+      "supporting_source_excerpt": "Give your design assistant a short revision note and identify the scenes already approved. Compare the old and new versions side by side. Record any unintended changes alongside the requested edit before approving the new draft for publication.",
+      "excerpt_context": "Editorial paraphrase of the linked primary source and its implication for this illustration.",
+      "source_url": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
+      "evidence_kind": "primary_source_fact"
+    }
+  ],
+  "allowed_causal_edges": [
+    {
+      "from": "Revision note",
+      "to": "One changed scene",
+      "support_claim_id": "claim-one",
+      "direction": "conditional",
+      "relation_supported_by_semantic_review": true
+    }
+  ],
+  "excluded_claims": [
+    "No inferred performance, universal adoption or guaranteed outcome.",
+    "No additional typography or implied numeric measurements."
+  ],
+  "composition_signature": {
+    "grammar": "continuous-scene",
+    "metaphor": "One continuous wide strip of film arcs across the page. The strip shows the same stylized still life across frames, a geometric vase, folded paper and warm shadow. A single orange frame lifts out at a diagonal, revealing its updated replacement directly beneath. Flanking approved frames stay precisely registered to the original sprocket holes. One folded unmarked revision note rests beside that specific frame. No people, writing or counts inside frames.",
+    "layout": "One continuous wide strip of film arcs across the page. The strip shows the same stylized still life across frames, a geometric vase, folded paper and warm shadow. A single orange frame lifts out at a diagonal, revealing its updated replacement directly beneath. Flanking approved frames stay precisely registered to the original sprocket holes. One folded unmarked revision note rests beside that specific frame. No people, writing or counts inside frames.",
+    "palette": "turquoise with burnt orange",
+    "hierarchy": "A filmstrip with one scene replaced shows the approved neighboring scenes retained across the revision.",
+    "perspective": "slanted parallel projection",
+    "annotation": "direct type"
+  },
+  "quality_review_plan": {
+    "explanatory_components": 12,
+    "major_regions": 4,
+    "dominant_internal_substages": 2,
+    "secondary_supported_links": 2
+  },
+  "editorial_semantic_review": {
+    "result": "PASS",
+    "method": "semantic_primary_source_review",
+    "reviewer": "December 6 image editor",
+    "source_url": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
+    "labels_verified": true,
+    "causal_edges_verified": true,
+    "unsupported_claims_excluded": true,
+    "approved_before_generation": true
+  },
+  "pre_generation_checks": {
+    "safe_margin_px": 40,
+    "no_simulated_writing": true,
+    "no_false_success_symbols": true,
+    "no_decorative_scenery": true,
+    "source_caveat_detached": true,
+    "no_simulated_document_strokes": true,
+    "no_unsupported_chart_or_score_marks": true,
+    "no_avatars_shields_gears_control_knobs": true,
+    "no_unsupported_memory_or_permission_flow": true,
+    "no_pseudotext_decorative_microstrokes": true,
+    "mechanism_canvas_percent": 76,
+    "mobile_inline_390px_review_planned": true,
+    "native_export_legibility_plan": {
+      "canvas_width": 1200,
+      "canvas_height": 630,
+      "mobile_fullsize_review_planned": true,
+      "thumbnail_readability_check_planned": true
+    },
+    "label_layout": [
+      {
+        "label": "Revision note",
+        "region_id": "origin",
+        "region": "Revision note on the matching component",
+        "minimum_font_px": 36,
+        "bounding_box_px": {
+          "x": 75,
+          "y": 95,
+          "width": 425,
+          "height": 48
+        }
+      },
+      {
+        "label": "One changed scene",
+        "region_id": "transition",
+        "region": "One changed scene on the matching component",
+        "minimum_font_px": 36,
+        "bounding_box_px": {
+          "x": 722,
+          "y": 95,
+          "width": 413,
+          "height": 48
+        }
+      },
+      {
+        "label": "Approved scenes",
+        "region_id": "facet",
+        "region": "Approved scenes on the matching component",
+        "minimum_font_px": 28,
+        "bounding_box_px": {
+          "x": 80,
+          "y": 430,
+          "width": 425,
+          "height": 48
+        }
+      },
+      {
+        "label": "Same project",
+        "region_id": "detail",
+        "region": "Same project on the matching component",
+        "minimum_font_px": 28,
+        "bounding_box_px": {
+          "x": 685,
+          "y": 445,
+          "width": 425,
+          "height": 48
+        }
+      }
+    ],
+    "source_caveat": "Illustration of the reported example",
+    "thumbnail_priority_labels": [
+      "Revision note",
+      "One changed scene"
+    ],
+    "explanatory_substage_labels": [
+      "Revision note",
+      "One changed scene"
+    ],
+    "causal_state_checks": [
+      {
+        "condition": "The design agent can apply the requested revision only to the relevant scene.",
+        "allowed_path": "Revision note to One changed scene",
+        "blocked_path": "Do not infer a causal path to unrelated components or guaranteed outcomes.",
+        "support_claim_id": "claim-one"
+      }
+    ],
+    "connector_origin_reviews": [
+      {
+        "from": "Revision note",
+        "to": "One changed scene",
+        "support_claim_id": "claim-one",
+        "origin_region": "source object surface",
+        "target_region": "destination object surface",
+        "disallowed_paths_visually_blocked": true
+      }
+    ],
+    "editorial_style_plan": {
+      "format_family": "continuous-scene",
+      "dominant_grammar": "continuous-scene",
+      "medium_treatment": "cut-film collage",
+      "perspective": "slanted parallel projection",
+      "information_hierarchy": "One continuous wide strip of film arcs across the page. The strip shows the same stylized still life across frames, a geometric vase, folded paper and warm shadow. A single orange frame lifts out at a diagonal, revealing its updated replacement directly beneath. Flanking approved frames stay precisely registered to the original sprocket holes. One folded unmarked revision note rests beside that specific frame. No people, writing or counts inside frames.",
+      "palette_family": "turquoise with burnt orange",
+      "subject_specific_visual_thesis": "A filmstrip with one scene replaced shows the approved neighboring scenes retained across the revision.",
+      "difference_from_earlier_story_images": "Use this article-specific arrangement and material in place of the preceding edition’s modular cutaways: One continuous wide strip of film arcs across the page. The strip shows the same stylized still life across frames, a geometric vase, folded paper and warm shadow. A single orange frame lifts out at a diagonal, revealing its updated replacement directly beneath. Flanking approved frames stay precisely registered to the original sprocket holes. One folded unmarked revision note rests beside that specific frame. No people, writing or counts inside frames.",
+      "first_pass_risk_mitigation": "Give each label a clear paper surface. Keep all text at least 65 pixels in from the edges, keep leader lines separate from lettering, and avoid marks that could imply additional data."
+    },
+    "structural_layout_plan": {
+      "layout_family": "diagonal-depth",
+      "silhouette": "S.D/DDD/.S.",
+      "visual_treatment_family": "documentary-collage",
+      "label_architecture": "direct-type"
+    },
+    "composition_geometry": {
+      "schema_version": "image-composition-geometry-v1",
+      "regions": [
+        {
+          "id": "origin",
+          "description": "Revision note on the matching component",
+          "bounding_box_px": {
+            "x": 65,
+            "y": 83,
+            "width": 443,
+            "height": 122
+          }
+        },
+        {
+          "id": "transition",
+          "description": "One changed scene on the matching component",
+          "bounding_box_px": {
+            "x": 712,
+            "y": 83,
+            "width": 431,
+            "height": 122
+          }
+        },
+        {
+          "id": "facet",
+          "description": "Approved scenes on the matching component",
+          "bounding_box_px": {
+            "x": 70,
+            "y": 418,
+            "width": 443,
+            "height": 122
+          }
+        },
+        {
+          "id": "detail",
+          "description": "Same project on the matching component",
+          "bounding_box_px": {
+            "x": 675,
+            "y": 433,
+            "width": 443,
+            "height": 122
+          }
+        }
+      ],
+      "connector_anchors": [
+        {
+          "from": "Revision note",
+          "to": "One changed scene",
+          "support_claim_id": "claim-one",
+          "from_region_id": "origin",
+          "to_region_id": "transition",
+          "origin_px": {
+            "x": 140,
+            "y": 173
+          },
+          "target_px": {
+            "x": 792,
+            "y": 153
+          }
+        }
+      ],
+      "prompt_geometry_review": {
+        "result": "PASS",
+        "reviewer": "December 6 image editor",
+        "regions_match_composition": true,
+        "labels_match_regions": true,
+        "connectors_match_source": true,
+        "geometry_sha256": "b90104b4b2db52f4a51fa1fbab036789b1fba29c1a8d829030314806f6c89a69"
+      }
+    }
+  },
+  "native_generation_prompt": "Create a premium factual editorial illustration for a published AI education brief, extra-wide landscape 1200:630. Pure white background, generous 8 percent white inset on all four edges, dark very legible large type. One continuous wide strip of film arcs across the page. The strip shows the same stylized still life across frames, a geometric vase, folded paper and warm shadow. A single orange frame lifts out at a diagonal, revealing its updated replacement directly beneath. Flanking approved frames stay precisely registered to the original sprocket holes. One folded unmarked revision note rests beside that specific frame. No people, writing or counts inside frames. Style: cut-film collage, slanted parallel projection, palette turquoise with burnt orange. Show layered structure and at least twelve purposeful visual details. Integrate the components into one composition. No panel collage, no people, hands, faces, humanoids, logos, branding, faux text, captions beyond allowlist, interface chrome, decorative arrows, symbolic success marks or invented numbers. Render only these exact four labels, each once: Revision note, One changed scene, Approved scenes, Same project. Keep labels and connector endpoints separate. No headlines outside the allowed phrases. All geometry metadata below is for placement only; never typeset metadata.\n[FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"origin\",\"description\":\"Revision note on the matching component\",\"bounding_box_px\":{\"x\":65,\"y\":83,\"width\":443,\"height\":122}},{\"id\":\"transition\",\"description\":\"One changed scene on the matching component\",\"bounding_box_px\":{\"x\":712,\"y\":83,\"width\":431,\"height\":122}},{\"id\":\"facet\",\"description\":\"Approved scenes on the matching component\",\"bounding_box_px\":{\"x\":70,\"y\":418,\"width\":443,\"height\":122}},{\"id\":\"detail\",\"description\":\"Same project on the matching component\",\"bounding_box_px\":{\"x\":675,\"y\":433,\"width\":443,\"height\":122}}],\"labels\":[{\"label\":\"Revision note\",\"region_id\":\"origin\",\"region\":\"Revision note on the matching component\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":75,\"y\":95,\"width\":425,\"height\":48}},{\"label\":\"One changed scene\",\"region_id\":\"transition\",\"region\":\"One changed scene on the matching component\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":722,\"y\":95,\"width\":413,\"height\":48}},{\"label\":\"Approved scenes\",\"region_id\":\"facet\",\"region\":\"Approved scenes on the matching component\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":80,\"y\":430,\"width\":425,\"height\":48}},{\"label\":\"Same project\",\"region_id\":\"detail\",\"region\":\"Same project on the matching component\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":685,\"y\":445,\"width\":425,\"height\":48}}],\"connector_anchors\":[{\"from\":\"Revision note\",\"to\":\"One changed scene\",\"support_claim_id\":\"claim-one\",\"from_region_id\":\"origin\",\"to_region_id\":\"transition\",\"origin_px\":{\"x\":140,\"y\":173},\"target_px\":{\"x\":792,\"y\":153}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]",
+  "actual_attempt": 1,
+  "actual_visible_labels": [
+    "Revision note",
+    "One changed scene",
+    "Approved scenes",
+    "Same project"
+  ]
+}

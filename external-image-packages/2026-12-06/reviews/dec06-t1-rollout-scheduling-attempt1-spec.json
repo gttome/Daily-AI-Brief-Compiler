@@ -1,0 +1,266 @@
+{
+  "schema_version": "external-image-firstpass-freeze-v1",
+  "edition_date": "2026-12-06",
+  "story_id": "dec06-t1-rollout-scheduling",
+  "source_url": "https://huggingface.co/blog/MiniMaxAI/forge-v2",
+  "visual_thesis": "A scheduling diagram shows a batch of finished runs beside one outstanding tool call, which continues on a smaller compute pool.",
+  "mechanism_metaphor": "A continuous switchyard formed by stacked strips of translucent paper. Three lanes of completed task tiles approach one broad parallel training bed, while a single orange unfinished call follows a diverging narrow line to a much smaller auxiliary compute bed. Cutaway geometry shows individual task layers. Keep the two distinct destinations obvious; all completed work stays together.",
+  "story_anchors": [
+    "An outstanding tool call can continue on a smaller compute pool.",
+    "Completed work can begin training as the straggler continues."
+  ],
+  "required_labels": [
+    "Unfinished call",
+    "Small compute pool",
+    "Completed runs",
+    "Training starts"
+  ],
+  "source_claim_map": [
+    {
+      "id": "claim-one",
+      "proposition": "An outstanding tool call can continue on a smaller compute pool.",
+      "supporting_source_excerpt": "MiniMax describes a scheduling problem in agent training. One slow tool call can hold up a batch of completed examples. Its Forge system estimates remaining tool time and output length from live sessions. A scheduler uses those estimates to move selected unfinished runs onto a smaller pool while other machines begin training.",
+      "excerpt_context": "Editorial paraphrase of the linked primary source and its implication for this illustration.",
+      "source_url": "https://huggingface.co/blog/MiniMaxAI/forge-v2",
+      "evidence_kind": "primary_source_fact"
+    },
+    {
+      "id": "claim-two",
+      "proposition": "Completed work can begin training as the straggler continues.",
+      "supporting_source_excerpt": "When profiling an agent training job, record time spent waiting for the last member of a group. Compare that delay with typical tool latency before buying more capacity. A faster average response can leave the bottleneck untouched.",
+      "excerpt_context": "Editorial paraphrase of the linked primary source and its implication for this illustration.",
+      "source_url": "https://huggingface.co/blog/MiniMaxAI/forge-v2",
+      "evidence_kind": "primary_source_fact"
+    }
+  ],
+  "allowed_causal_edges": [
+    {
+      "from": "Unfinished call",
+      "to": "Small compute pool",
+      "support_claim_id": "claim-one",
+      "direction": "conditional",
+      "relation_supported_by_semantic_review": true
+    }
+  ],
+  "excluded_claims": [
+    "No inferred performance, universal adoption or guaranteed outcome.",
+    "No additional typography or implied numeric measurements."
+  ],
+  "composition_signature": {
+    "grammar": "branching-tree",
+    "metaphor": "A continuous switchyard formed by stacked strips of translucent paper. Three lanes of completed task tiles approach one broad parallel training bed, while a single orange unfinished call follows a diverging narrow line to a much smaller auxiliary compute bed. Cutaway geometry shows individual task layers. Keep the two distinct destinations obvious; all completed work stays together.",
+    "layout": "A continuous switchyard formed by stacked strips of translucent paper. Three lanes of completed task tiles approach one broad parallel training bed, while a single orange unfinished call follows a diverging narrow line to a much smaller auxiliary compute bed. Cutaway geometry shows individual task layers. Keep the two distinct destinations obvious; all completed work stays together.",
+    "palette": "cobalt blue with persimmon",
+    "hierarchy": "A scheduling diagram shows a batch of finished runs beside one outstanding tool call, which continues on a smaller compute pool.",
+    "perspective": "axonometric overhead",
+    "annotation": "split-track legend"
+  },
+  "quality_review_plan": {
+    "explanatory_components": 12,
+    "major_regions": 4,
+    "dominant_internal_substages": 2,
+    "secondary_supported_links": 2
+  },
+  "editorial_semantic_review": {
+    "result": "PASS",
+    "method": "semantic_primary_source_review",
+    "reviewer": "December 6 image editor",
+    "source_url": "https://huggingface.co/blog/MiniMaxAI/forge-v2",
+    "labels_verified": true,
+    "causal_edges_verified": true,
+    "unsupported_claims_excluded": true,
+    "approved_before_generation": true
+  },
+  "pre_generation_checks": {
+    "safe_margin_px": 40,
+    "no_simulated_writing": true,
+    "no_false_success_symbols": true,
+    "no_decorative_scenery": true,
+    "source_caveat_detached": true,
+    "no_simulated_document_strokes": true,
+    "no_unsupported_chart_or_score_marks": true,
+    "no_avatars_shields_gears_control_knobs": true,
+    "no_unsupported_memory_or_permission_flow": true,
+    "no_pseudotext_decorative_microstrokes": true,
+    "mechanism_canvas_percent": 76,
+    "mobile_inline_390px_review_planned": true,
+    "native_export_legibility_plan": {
+      "canvas_width": 1200,
+      "canvas_height": 630,
+      "mobile_fullsize_review_planned": true,
+      "thumbnail_readability_check_planned": true
+    },
+    "label_layout": [
+      {
+        "label": "Unfinished call",
+        "region_id": "origin",
+        "region": "Unfinished call on the matching component",
+        "minimum_font_px": 36,
+        "bounding_box_px": {
+          "x": 78,
+          "y": 90,
+          "width": 425,
+          "height": 48
+        }
+      },
+      {
+        "label": "Small compute pool",
+        "region_id": "transition",
+        "region": "Small compute pool on the matching component",
+        "minimum_font_px": 36,
+        "bounding_box_px": {
+          "x": 425,
+          "y": 300,
+          "width": 425,
+          "height": 48
+        }
+      },
+      {
+        "label": "Completed runs",
+        "region_id": "facet",
+        "region": "Completed runs on the matching component",
+        "minimum_font_px": 28,
+        "bounding_box_px": {
+          "x": 720,
+          "y": 85,
+          "width": 415,
+          "height": 48
+        }
+      },
+      {
+        "label": "Training starts",
+        "region_id": "detail",
+        "region": "Training starts on the matching component",
+        "minimum_font_px": 28,
+        "bounding_box_px": {
+          "x": 738,
+          "y": 468,
+          "width": 397,
+          "height": 48
+        }
+      }
+    ],
+    "source_caveat": "Illustration of the reported example",
+    "thumbnail_priority_labels": [
+      "Unfinished call",
+      "Small compute pool"
+    ],
+    "explanatory_substage_labels": [
+      "Unfinished call",
+      "Small compute pool"
+    ],
+    "causal_state_checks": [
+      {
+        "condition": "An outstanding tool call can continue on a smaller compute pool.",
+        "allowed_path": "Unfinished call to Small compute pool",
+        "blocked_path": "Do not infer a causal path to unrelated components or guaranteed outcomes.",
+        "support_claim_id": "claim-one"
+      }
+    ],
+    "connector_origin_reviews": [
+      {
+        "from": "Unfinished call",
+        "to": "Small compute pool",
+        "support_claim_id": "claim-one",
+        "origin_region": "source object surface",
+        "target_region": "destination object surface",
+        "disallowed_paths_visually_blocked": true
+      }
+    ],
+    "editorial_style_plan": {
+      "format_family": "branching-tree",
+      "dominant_grammar": "branching-tree",
+      "medium_treatment": "industrial cut-paper blueprint",
+      "perspective": "axonometric overhead",
+      "information_hierarchy": "A continuous switchyard formed by stacked strips of translucent paper. Three lanes of completed task tiles approach one broad parallel training bed, while a single orange unfinished call follows a diverging narrow line to a much smaller auxiliary compute bed. Cutaway geometry shows individual task layers. Keep the two distinct destinations obvious; all completed work stays together.",
+      "palette_family": "cobalt blue with persimmon",
+      "subject_specific_visual_thesis": "A scheduling diagram shows a batch of finished runs beside one outstanding tool call, which continues on a smaller compute pool.",
+      "difference_from_earlier_story_images": "Use this article-specific arrangement and material in place of the preceding edition’s modular cutaways: A continuous switchyard formed by stacked strips of translucent paper. Three lanes of completed task tiles approach one broad parallel training bed, while a single orange unfinished call follows a diverging narrow line to a much smaller auxiliary compute bed. Cutaway geometry shows individual task layers. Keep the two distinct destinations obvious; all completed work stays together.",
+      "first_pass_risk_mitigation": "Give each label a clear paper surface. Keep all text at least 65 pixels in from the edges, keep leader lines separate from lettering, and avoid marks that could imply additional data."
+    },
+    "structural_layout_plan": {
+      "layout_family": "branching-tree",
+      "silhouette": ".../DDS/.SD",
+      "visual_treatment_family": "relief-object",
+      "label_architecture": "direct-type"
+    },
+    "composition_geometry": {
+      "schema_version": "image-composition-geometry-v1",
+      "regions": [
+        {
+          "id": "origin",
+          "description": "Unfinished call on the matching component",
+          "bounding_box_px": {
+            "x": 68,
+            "y": 78,
+            "width": 443,
+            "height": 122
+          }
+        },
+        {
+          "id": "transition",
+          "description": "Small compute pool on the matching component",
+          "bounding_box_px": {
+            "x": 415,
+            "y": 288,
+            "width": 443,
+            "height": 122
+          }
+        },
+        {
+          "id": "facet",
+          "description": "Completed runs on the matching component",
+          "bounding_box_px": {
+            "x": 710,
+            "y": 73,
+            "width": 433,
+            "height": 122
+          }
+        },
+        {
+          "id": "detail",
+          "description": "Training starts on the matching component",
+          "bounding_box_px": {
+            "x": 728,
+            "y": 456,
+            "width": 415,
+            "height": 122
+          }
+        }
+      ],
+      "connector_anchors": [
+        {
+          "from": "Unfinished call",
+          "to": "Small compute pool",
+          "support_claim_id": "claim-one",
+          "from_region_id": "origin",
+          "to_region_id": "transition",
+          "origin_px": {
+            "x": 143,
+            "y": 168
+          },
+          "target_px": {
+            "x": 495,
+            "y": 358
+          }
+        }
+      ],
+      "prompt_geometry_review": {
+        "result": "PASS",
+        "reviewer": "December 6 image editor",
+        "regions_match_composition": true,
+        "labels_match_regions": true,
+        "connectors_match_source": true,
+        "geometry_sha256": "2e18c47db0e9ab64ab0f39b6731b3c55429d10ed977b3aa0b13240ab9d169cb5"
+      }
+    }
+  },
+  "native_generation_prompt": "Create a premium factual editorial illustration for a published AI education brief, extra-wide landscape 1200:630. Pure white background, generous 8 percent white inset on all four edges, dark very legible large type. A continuous switchyard formed by stacked strips of translucent paper. Three lanes of completed task tiles approach one broad parallel training bed, while a single orange unfinished call follows a diverging narrow line to a much smaller auxiliary compute bed. Cutaway geometry shows individual task layers. Keep the two distinct destinations obvious; all completed work stays together. Style: industrial cut-paper blueprint, axonometric overhead, palette cobalt blue with persimmon. Show layered structure and at least twelve purposeful visual details. Integrate the components into one composition. No panel collage, no people, hands, faces, humanoids, logos, branding, faux text, captions beyond allowlist, interface chrome, decorative arrows, symbolic success marks or invented numbers. Render only these exact four labels, each once: Unfinished call, Small compute pool, Completed runs, Training starts. Keep labels and connector endpoints separate. No headlines outside the allowed phrases. All geometry metadata below is for placement only; never typeset metadata.\n[FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"origin\",\"description\":\"Unfinished call on the matching component\",\"bounding_box_px\":{\"x\":68,\"y\":78,\"width\":443,\"height\":122}},{\"id\":\"transition\",\"description\":\"Small compute pool on the matching component\",\"bounding_box_px\":{\"x\":415,\"y\":288,\"width\":443,\"height\":122}},{\"id\":\"facet\",\"description\":\"Completed runs on the matching component\",\"bounding_box_px\":{\"x\":710,\"y\":73,\"width\":433,\"height\":122}},{\"id\":\"detail\",\"description\":\"Training starts on the matching component\",\"bounding_box_px\":{\"x\":728,\"y\":456,\"width\":415,\"height\":122}}],\"labels\":[{\"label\":\"Unfinished call\",\"region_id\":\"origin\",\"region\":\"Unfinished call on the matching component\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":78,\"y\":90,\"width\":425,\"height\":48}},{\"label\":\"Small compute pool\",\"region_id\":\"transition\",\"region\":\"Small compute pool on the matching component\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":425,\"y\":300,\"width\":425,\"height\":48}},{\"label\":\"Completed runs\",\"region_id\":\"facet\",\"region\":\"Completed runs on the matching component\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":720,\"y\":85,\"width\":415,\"height\":48}},{\"label\":\"Training starts\",\"region_id\":\"detail\",\"region\":\"Training starts on the matching component\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":738,\"y\":468,\"width\":397,\"height\":48}}],\"connector_anchors\":[{\"from\":\"Unfinished call\",\"to\":\"Small compute pool\",\"support_claim_id\":\"claim-one\",\"from_region_id\":\"origin\",\"to_region_id\":\"transition\",\"origin_px\":{\"x\":143,\"y\":168},\"target_px\":{\"x\":495,\"y\":358}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]",
+  "actual_attempt": 1,
+  "actual_visible_labels": [
+    "Unfinished call",
+    "Small compute pool",
+    "Completed runs",
+    "Training starts"
+  ]
+}
