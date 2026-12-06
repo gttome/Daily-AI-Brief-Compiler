@@ -2,6 +2,16 @@
 
 The Daily Compiler uses one semantic producer for EDITORIAL, CONTENT and the semantic image specifications needed by IMAGES. D1 delegates visual generation/acceptance to a fresh cloud Image Studio and exact-byte repository transport to a narrow Work Cloud Porter. GitHub owns deterministic integrity validation and compilation. The producer operates only in `gttome/Daily-AI-Brief-Compiler`.
 
+## Edition narration from December 7, 2026
+
+The existing publisher generates Short and Full recordings of the Brief from the final edition. During normal source review, check that each article URL opens the selected item. For each source whose full text may be recorded and distributed, include the approved text and permission evidence in `shadow-runs/YYYY-MM-DD/editorial/reader-sources.json` on the same run branch before signaling the sealed edition. Use the final permanent feedback story ID (for example, `dab-story-compiler-YYYY-MM-DD-<story slug>`) and the exact publisher URL. Only include complete, verified article passages. The Compiler can narrate its own summaries for every story regardless of full-source availability.
+
+```json
+{"edition_date":"YYYY-MM-DD","articles":{"<feedback story ID>":{"url":"https://publisher.example/article","permission":"License or permission reference for narration and distribution","paragraphs":["First full passage.","Next full passage."]}}}
+```
+
+Record the reader result and source count from `briefs/YYYY-MM-DD/audio/readiness.json` in the edition AAR. An absent receipt means audio was unavailable. To withdraw the player for one edition, add its ISO date to the repository Actions variable `DISABLED_AUDIO_DATES` and use the ordinary reader rebuild for that edition. The written Brief remains available.
+
 ## November 21 source qualification — first genuine November 22 intake
 
 For editions dated November 22 onward, read `docs/source-expansion/NOV21_ALL_216_QUALIFICATION.md` alongside the current registry before EDITORIAL; consult the dated receipt `config/source-qualification/2026-11-21-all-216.json` for relevant per-source evidence rather than loading the whole development audit again. The source-only review preserves 216 records and admits 77 previously disabled sources (128 → 205 enabled); eleven reviewed exclusions remain disabled. Recalculate current totals rather than pinning future runs to these numbers. Follow exact publisher-owned feed and migrated-route evidence, keep date-only/month-only precision honest, and count corporate aliases as one original publisher family. Qualification is discovery eligibility, not fresh-item selection, substantive whole-item reading, actual playback, podcast AI share/cooldown or proof of better future outcomes. The development observations must not be copied into a later edition as that edition’s searches or preselection evidence. All existing production safeguards and the sole existing scheduled producer remain in force.

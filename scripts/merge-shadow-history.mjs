@@ -27,6 +27,8 @@ copyDir(currentDir,outDir);
 
 const preserved=new Set();
 if(historyDir&&historyDir!=='-'&&fs.existsSync(historyDir)){
+  // Archived editions keep the exact voice engine and controls they shipped with.
+  copyDir(path.join(historyDir,'reader-assets'),path.join(outDir,'reader-assets'));
   for(const category of ['briefs','stories','videos','podcasts']){
     for(const date of dateDirs(historyDir,category)){
       if(date>=currentDate)continue;
