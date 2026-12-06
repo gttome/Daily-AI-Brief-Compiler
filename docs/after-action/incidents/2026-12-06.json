@@ -1,0 +1,19 @@
+{
+  "schema_version": "daily-compiler-postpublication-incidents-v1",
+  "edition_date": "2026-12-06",
+  "incidents": [
+    {
+      "incident_id": "dec06-top10-reader-link-targets",
+      "stage": "PUBLISHED_READER",
+      "impact": "Seven ranking links on four reader surfaces replaced the active Brief tab.",
+      "detected_by": "owner",
+      "issue": "The generator emitted navigation and strip anchors without a new-tab target.",
+      "status": "READER_LINKS_LIVE_VERIFIED",
+      "corrective_pr": 471,
+      "corrective_commit": "82058f4fdbb7d6c1de2de103c614b8faf2c08462",
+      "verification_run": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/47605659101",
+      "history_commit": "08bff9fb45ef5384c1876cf79c77c69d95dc60e7",
+      "resolution": "All seven entrances passed desktop keyboard and mobile touch activation, preserving the origin URL and scroll position. The ranking source-link check passed in both profiles. Exact public HTML readback passed; five HTML files changed. All image assets and the sealed bundle were preserved."
+    }
+  ]
+}
