@@ -4,11 +4,11 @@ const LocalCommands = (() => {
   if(!modelPromise){
    modelPromise=(async()=>{
     if(!window.Vosk)await new Promise((resolve,reject)=>{
-     const script=document.createElement('script');script.dataset.voiceEngine='';script.src=readerRuntime+readerRuntime+'commands/speech/vosk.js';
+     const script=document.createElement('script');script.dataset.voiceEngine='';script.src=readerRuntime+'commands/speech/vosk.js';
      script.onload=resolve;script.onerror=()=>{script.remove();reject(Error('Could not load the voice engine.'))};
      document.head.append(script);
     });
-    const model=new Vosk.Model(new URL(readerRuntime+readerRuntime+'commands/speech/en-015/model.json',location.href).href,-1);
+    const model=new Vosk.Model(new URL(readerRuntime+'commands/speech/en-015/model.json',location.href).href,-1);
     return new Promise((resolve,reject)=>{
      let complete=false;
      const finish=(ok,reason)=>{
@@ -43,7 +43,7 @@ const LocalCommands = (() => {
    });
    await Promise.all([resumed,permission]);
    if(signal.aborted)return;
-   const [model]=await Promise.all([loadModel(),context.audioWorklet.addModule(readerRuntime+readerRuntime+'commands/speech/capture.js?v=7')]);
+   const [model]=await Promise.all([loadModel(),context.audioWorklet.addModule(readerRuntime+'commands/speech/capture.js?v=7')]);
    if(signal.aborted)return;
    recognizer=new model.KaldiRecognizer(context.sampleRate,JSON.stringify(grammar));
    recognizer.setWords(true);
