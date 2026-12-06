@@ -1,0 +1,266 @@
+{
+  "schema_version": "external-image-firstpass-freeze-v1",
+  "edition_date": "2026-12-06",
+  "story_id": "dec06-t2-multiview-pointing",
+  "source_url": "https://allenai.org/blog/molmo3",
+  "visual_thesis": "Two views of a kettle connect one handle attachment point across viewpoints, with a separate outline and depth cue.",
+  "mechanism_metaphor": "An oversized engraved enamel kettle with an arched handle anchors the left two thirds. On its right, one smaller rotated drawing of exactly the same kettle and an enlarged inset of the handle fastener. Mark the exact same screw in both views with a single copper dot and a faint correspondence thread, surrounding it with distinct surface hatching. An outline around the kettle illustrates segmentation. Avoid detached arrows.",
+  "story_anchors": [
+    "The same object location can be marked across views.",
+    "The model can outline the object independently of marking a single point."
+  ],
+  "required_labels": [
+    "First view",
+    "Same feature",
+    "Second view",
+    "Object outline"
+  ],
+  "source_claim_map": [
+    {
+      "id": "claim-one",
+      "proposition": "The same object location can be marked across views.",
+      "supporting_source_excerpt": "Ai2’s Molmo 3 can point to an object across multiple views and outline its shape. The release includes model weights, training data and code. In the team’s experiments, replacing the dedicated pointing mechanism with coordinates generated as text reduced performance. The results give researchers a way to examine where an image description loses spatial information.",
+      "excerpt_context": "Editorial paraphrase of the linked primary source and its implication for this illustration.",
+      "source_url": "https://allenai.org/blog/molmo3",
+      "evidence_kind": "primary_source_fact"
+    },
+    {
+      "id": "claim-two",
+      "proposition": "The model can outline the object independently of marking a single point.",
+      "supporting_source_excerpt": "Photograph one object from two angles and ask a model to mark the same feature in both views. Save the marked images beside its verbal answer. A plausible description alone gives little evidence that the model located the feature.",
+      "excerpt_context": "Editorial paraphrase of the linked primary source and its implication for this illustration.",
+      "source_url": "https://allenai.org/blog/molmo3",
+      "evidence_kind": "primary_source_fact"
+    }
+  ],
+  "allowed_causal_edges": [
+    {
+      "from": "First view",
+      "to": "Same feature",
+      "support_claim_id": "claim-one",
+      "direction": "conditional",
+      "relation_supported_by_semantic_review": true
+    }
+  ],
+  "excluded_claims": [
+    "No inferred performance, universal adoption or guaranteed outcome.",
+    "No additional typography or implied numeric measurements."
+  ],
+  "composition_signature": {
+    "grammar": "asymmetric-inset",
+    "metaphor": "An oversized engraved enamel kettle with an arched handle anchors the left two thirds. On its right, one smaller rotated drawing of exactly the same kettle and an enlarged inset of the handle fastener. Mark the exact same screw in both views with a single copper dot and a faint correspondence thread, surrounding it with distinct surface hatching. An outline around the kettle illustrates segmentation. Avoid detached arrows.",
+    "layout": "An oversized engraved enamel kettle with an arched handle anchors the left two thirds. On its right, one smaller rotated drawing of exactly the same kettle and an enlarged inset of the handle fastener. Mark the exact same screw in both views with a single copper dot and a faint correspondence thread, surrounding it with distinct surface hatching. An outline around the kettle illustrates segmentation. Avoid detached arrows.",
+    "palette": "midnight ink with copper accents",
+    "hierarchy": "Two views of a kettle connect one handle attachment point across viewpoints, with a separate outline and depth cue.",
+    "perspective": "three-quarter perspective",
+    "annotation": "specimen annotations"
+  },
+  "quality_review_plan": {
+    "explanatory_components": 12,
+    "major_regions": 4,
+    "dominant_internal_substages": 2,
+    "secondary_supported_links": 2
+  },
+  "editorial_semantic_review": {
+    "result": "PASS",
+    "method": "semantic_primary_source_review",
+    "reviewer": "December 6 image editor",
+    "source_url": "https://allenai.org/blog/molmo3",
+    "labels_verified": true,
+    "causal_edges_verified": true,
+    "unsupported_claims_excluded": true,
+    "approved_before_generation": true
+  },
+  "pre_generation_checks": {
+    "safe_margin_px": 40,
+    "no_simulated_writing": true,
+    "no_false_success_symbols": true,
+    "no_decorative_scenery": true,
+    "source_caveat_detached": true,
+    "no_simulated_document_strokes": true,
+    "no_unsupported_chart_or_score_marks": true,
+    "no_avatars_shields_gears_control_knobs": true,
+    "no_unsupported_memory_or_permission_flow": true,
+    "no_pseudotext_decorative_microstrokes": true,
+    "mechanism_canvas_percent": 76,
+    "mobile_inline_390px_review_planned": true,
+    "native_export_legibility_plan": {
+      "canvas_width": 1200,
+      "canvas_height": 630,
+      "mobile_fullsize_review_planned": true,
+      "thumbnail_readability_check_planned": true
+    },
+    "label_layout": [
+      {
+        "label": "First view",
+        "region_id": "origin",
+        "region": "First view on the matching component",
+        "minimum_font_px": 36,
+        "bounding_box_px": {
+          "x": 90,
+          "y": 90,
+          "width": 425,
+          "height": 48
+        }
+      },
+      {
+        "label": "Same feature",
+        "region_id": "transition",
+        "region": "Same feature on the matching component",
+        "minimum_font_px": 36,
+        "bounding_box_px": {
+          "x": 675,
+          "y": 90,
+          "width": 425,
+          "height": 48
+        }
+      },
+      {
+        "label": "Second view",
+        "region_id": "facet",
+        "region": "Second view on the matching component",
+        "minimum_font_px": 28,
+        "bounding_box_px": {
+          "x": 660,
+          "y": 270,
+          "width": 425,
+          "height": 48
+        }
+      },
+      {
+        "label": "Object outline",
+        "region_id": "detail",
+        "region": "Object outline on the matching component",
+        "minimum_font_px": 28,
+        "bounding_box_px": {
+          "x": 645,
+          "y": 395,
+          "width": 425,
+          "height": 48
+        }
+      }
+    ],
+    "source_caveat": "Illustration of the reported example",
+    "thumbnail_priority_labels": [
+      "First view",
+      "Same feature"
+    ],
+    "explanatory_substage_labels": [
+      "First view",
+      "Same feature"
+    ],
+    "causal_state_checks": [
+      {
+        "condition": "The same object location can be marked across views.",
+        "allowed_path": "First view to Same feature",
+        "blocked_path": "Do not infer a causal path to unrelated components or guaranteed outcomes.",
+        "support_claim_id": "claim-one"
+      }
+    ],
+    "connector_origin_reviews": [
+      {
+        "from": "First view",
+        "to": "Same feature",
+        "support_claim_id": "claim-one",
+        "origin_region": "source object surface",
+        "target_region": "destination object surface",
+        "disallowed_paths_visually_blocked": true
+      }
+    ],
+    "editorial_style_plan": {
+      "format_family": "asymmetric-inset",
+      "dominant_grammar": "asymmetric-inset",
+      "medium_treatment": "natural-history technical engraving",
+      "perspective": "three-quarter perspective",
+      "information_hierarchy": "An oversized engraved enamel kettle with an arched handle anchors the left two thirds. On its right, one smaller rotated drawing of exactly the same kettle and an enlarged inset of the handle fastener. Mark the exact same screw in both views with a single copper dot and a faint correspondence thread, surrounding it with distinct surface hatching. An outline around the kettle illustrates segmentation. Avoid detached arrows.",
+      "palette_family": "midnight ink with copper accents",
+      "subject_specific_visual_thesis": "Two views of a kettle connect one handle attachment point across viewpoints, with a separate outline and depth cue.",
+      "difference_from_earlier_story_images": "Use this article-specific arrangement and material in place of the preceding edition’s modular cutaways: An oversized engraved enamel kettle with an arched handle anchors the left two thirds. On its right, one smaller rotated drawing of exactly the same kettle and an enlarged inset of the handle fastener. Mark the exact same screw in both views with a single copper dot and a faint correspondence thread, surrounding it with distinct surface hatching. An outline around the kettle illustrates segmentation. Avoid detached arrows.",
+      "first_pass_risk_mitigation": "Give each label a clear paper surface. Keep all text at least 65 pixels in from the edges, keep leader lines separate from lettering, and avoid marks that could imply additional data."
+    },
+    "structural_layout_plan": {
+      "layout_family": "asymmetric-inset",
+      "silhouette": "DD./DDS/..S",
+      "visual_treatment_family": "engraved-section",
+      "label_architecture": "leader-callouts"
+    },
+    "composition_geometry": {
+      "schema_version": "image-composition-geometry-v1",
+      "regions": [
+        {
+          "id": "origin",
+          "description": "First view on the matching component",
+          "bounding_box_px": {
+            "x": 80,
+            "y": 78,
+            "width": 443,
+            "height": 122
+          }
+        },
+        {
+          "id": "transition",
+          "description": "Same feature on the matching component",
+          "bounding_box_px": {
+            "x": 665,
+            "y": 78,
+            "width": 443,
+            "height": 122
+          }
+        },
+        {
+          "id": "facet",
+          "description": "Second view on the matching component",
+          "bounding_box_px": {
+            "x": 650,
+            "y": 258,
+            "width": 443,
+            "height": 122
+          }
+        },
+        {
+          "id": "detail",
+          "description": "Object outline on the matching component",
+          "bounding_box_px": {
+            "x": 635,
+            "y": 383,
+            "width": 443,
+            "height": 122
+          }
+        }
+      ],
+      "connector_anchors": [
+        {
+          "from": "First view",
+          "to": "Same feature",
+          "support_claim_id": "claim-one",
+          "from_region_id": "origin",
+          "to_region_id": "transition",
+          "origin_px": {
+            "x": 155,
+            "y": 168
+          },
+          "target_px": {
+            "x": 745,
+            "y": 148
+          }
+        }
+      ],
+      "prompt_geometry_review": {
+        "result": "PASS",
+        "reviewer": "December 6 image editor",
+        "regions_match_composition": true,
+        "labels_match_regions": true,
+        "connectors_match_source": true,
+        "geometry_sha256": "8605150927a590506e49f7826724f8f8d7a5cb4b4151a7f41caeda6e2ed2f177"
+      }
+    }
+  },
+  "native_generation_prompt": "Create a premium factual editorial illustration for a published AI education brief, extra-wide landscape 1200:630. Pure white background, generous 8 percent white inset on all four edges, dark very legible large type. An oversized engraved enamel kettle with an arched handle anchors the left two thirds. On its right, one smaller rotated drawing of exactly the same kettle and an enlarged inset of the handle fastener. Mark the exact same screw in both views with a single copper dot and a faint correspondence thread, surrounding it with distinct surface hatching. An outline around the kettle illustrates segmentation. Avoid detached arrows. Style: natural-history technical engraving, three-quarter perspective, palette midnight ink with copper accents. Show layered structure and at least twelve purposeful visual details. Integrate the components into one composition. No panel collage, no people, hands, faces, humanoids, logos, branding, faux text, captions beyond allowlist, interface chrome, decorative arrows, symbolic success marks or invented numbers. Render only these exact four labels, each once: First view, Same feature, Second view, Object outline. Keep labels and connector endpoints separate. No headlines outside the allowed phrases. All geometry metadata below is for placement only; never typeset metadata.\n[FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"origin\",\"description\":\"First view on the matching component\",\"bounding_box_px\":{\"x\":80,\"y\":78,\"width\":443,\"height\":122}},{\"id\":\"transition\",\"description\":\"Same feature on the matching component\",\"bounding_box_px\":{\"x\":665,\"y\":78,\"width\":443,\"height\":122}},{\"id\":\"facet\",\"description\":\"Second view on the matching component\",\"bounding_box_px\":{\"x\":650,\"y\":258,\"width\":443,\"height\":122}},{\"id\":\"detail\",\"description\":\"Object outline on the matching component\",\"bounding_box_px\":{\"x\":635,\"y\":383,\"width\":443,\"height\":122}}],\"labels\":[{\"label\":\"First view\",\"region_id\":\"origin\",\"region\":\"First view on the matching component\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":90,\"y\":90,\"width\":425,\"height\":48}},{\"label\":\"Same feature\",\"region_id\":\"transition\",\"region\":\"Same feature on the matching component\",\"minimum_font_px\":36,\"bounding_box_px\":{\"x\":675,\"y\":90,\"width\":425,\"height\":48}},{\"label\":\"Second view\",\"region_id\":\"facet\",\"region\":\"Second view on the matching component\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":660,\"y\":270,\"width\":425,\"height\":48}},{\"label\":\"Object outline\",\"region_id\":\"detail\",\"region\":\"Object outline on the matching component\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":645,\"y\":395,\"width\":425,\"height\":48}}],\"connector_anchors\":[{\"from\":\"First view\",\"to\":\"Same feature\",\"support_claim_id\":\"claim-one\",\"from_region_id\":\"origin\",\"to_region_id\":\"transition\",\"origin_px\":{\"x\":155,\"y\":168},\"target_px\":{\"x\":745,\"y\":148}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]",
+  "actual_attempt": 1,
+  "actual_visible_labels": [
+    "First view",
+    "Same feature",
+    "Second view",
+    "Object outline"
+  ]
+}
