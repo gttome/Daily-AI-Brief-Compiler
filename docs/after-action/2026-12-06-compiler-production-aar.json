@@ -1,0 +1,41 @@
+{
+  "schema_version": "daily-compiler-owner-triggered-incident-aar-v1",
+  "incident_id": "dec06-owner-start-and-jekyll-output",
+  "edition_date": "2026-12-06",
+  "cycle_date": "2026-12-05",
+  "timezone": "America/Chicago",
+  "owner_intervention": {
+    "required_in_observed_sequence": true,
+    "observed_sequence": "The scheduled trigger was missed while paused. The owner authorized a Work recovery for this edition only."
+  },
+  "unattended_autonomy_result": "FAIL_OWNER_TRIGGER_REQUIRED",
+  "owner_prompt_required": true,
+  "evidence_refs": [
+    "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-06/shadow-runs/2026-12-06/compiler-state.json",
+    "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-06/shadow-runs/2026-12-06/execution-milestones.json"
+  ],
+  "cause_reviews": [
+    {
+      "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/47598696251",
+      "stage": "PUBLICATION_PIPELINE",
+      "root_cause_code": "JEKYLL_OUTPUT_OWNERSHIP",
+      "reason": "The protected ranking insertion failed with EACCES while opening build/current/index.html after Jekyll rendering. The runner-owned copy allowed the same sealed stories to publish.",
+      "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/47598696251/job/145921670788",
+      "documented_delay_seconds": 477
+    }
+  ],
+  "recovery": {
+    "correcting_pr": 468,
+    "original_failure_run": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/47598696251",
+    "rerun_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/47599199384",
+    "detected_at": "2026-12-06T02:32:43.735Z",
+    "reader_verified_at": "2026-12-06T02:40:40.159Z",
+    "work_usage_percent": null
+  },
+  "image_quality_reference": {
+    "scope": "six December 6 final illustrations",
+    "basis": "Owner explicitly selected the published December 6 set as the permanent quality reference.",
+    "reference_pr": 471,
+    "extra_work_experiment": "HOLD_PENDING_THREE_EDITION_REVIEW_AND_OWNER_APPROVAL"
+  }
+}

@@ -1,3 +1,4 @@
+import {execFileSync} from 'node:child_process';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -69,4 +70,23 @@ test('upgrades existing December 6 ranking entries once and preserves fragment c
   assert.equal(stageTrendingTopics(root,date,input,bundle).files_changed,0);
   const controls='<script>let html=\'<a href="/x">\';</script><a href="/download" download>Download</a>';
   assert.equal(openReaderLinksSeparately(controls,dated),controls);
+});
+
+test('reader staging copies the rendered output before the ranking step and handles absent advisory input',t=>{
+  const workflow=fs.readFileSync(new URL('../.github/workflows/shadow-compile.yml',import.meta.url),'utf8');
+  const copy=workflow.match(/destination: \.\/build\/jekyll-output\n\s*- name: Copy rendered pages to a runner-owned directory\n\s*run: ([^\n]+)/);
+  const optional=workflow.match(/- name: Add the dated research ranking to this edition\n\s*run: \|\n([\s\S]*?)(?=\n      - )/);
+  assert.ok(copy&&optional&&copy.index<optional.index);
+  const root=fs.mkdtempSync(path.join(os.tmpdir(),'jekyll-handoff-'));
+  t.after(()=>fs.rmSync(root,{recursive:true,force:true}));
+  fs.mkdirSync(path.join(root,'build/jekyll-output/assets/css'),{recursive:true});
+  fs.mkdirSync(path.join(root,'site-content'));
+  fs.writeFileSync(path.join(root,'build/jekyll-output/index.html'),html);
+  fs.copyFileSync(new URL('../site-content/trending-topics.css',import.meta.url),path.join(root,'site-content/trending-topics.css'));
+  execFileSync('bash',['-eu','-c',copy[1]+'\n'+optional[1]],{cwd:root,env:{...process.env,TARGET_DATE:date}});
+  const staged=path.join(root,'build/current/index.html');
+  fs.appendFileSync(staged,'<!-- writer check -->');
+  assert.equal(fs.readFileSync(path.join(root,'build/jekyll-output/index.html'),'utf8'),html);
+  assert.ok(fs.existsSync(path.join(root,'build/current/assets/css/trending-topics.css')));
+  assert.equal(fs.existsSync(path.join(root,'build/current',route)),false);
 });
