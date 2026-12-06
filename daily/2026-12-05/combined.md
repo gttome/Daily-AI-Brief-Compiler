@@ -145,8 +145,8 @@ One edition at a time. Missing evidence is not zero. Trend claims require compar
 | Video discovery source attempts | **37 / 37** | Attempt evidence across enabled and qualification-only leads; REPORTED_ALL_ATTEMPTED. Not a claim of full content review or player verification | 
 | Duplicate active Watchlist display titles | **0** | Published canonical Watchlist only; historical evidence retained |
 | Original-release video playback (historical) | **TWO_PUBLISHED_VIDEOS_PLAYBACK_PASS** | Later reader corrections may replace these originally verified videos; see incident register | 
-| Postpublication reader incidents | **NOT_RECORDED** | Edition-specific owner reports and corrective PRs, not inferred absence | 
-| Verified postpublication video corrections | **NOT_RECORDED** | Incident register tracks correction PR, actual playback evidence and reader preservation |
+| Postpublication reader incidents | **1** | Edition-specific owner reports and corrective PRs, not inferred absence | 
+| Verified postpublication video corrections | **0** | Incident register tracks correction PR, actual playback evidence and reader preservation |
 | Editorial index second-pass attempts | **16** | Bounded public GET retries only; never proof of original article reading |
 | Editorial index reads recovered | **12** | Successful page fetch can still yield zero eligible dated items |
 | Recorded scheduler capability route | **UNPROVEN** | Same-invocation route receipt only; GitHub is not scheduler authentication |
@@ -469,11 +469,14 @@ Live image hashes verified: 6 / 6. Contexts: 24 passed, 0 issue(s), 0 gap(s) out
 
 ### Postpublication reader incidents (updated when new evidence is merged)
 
-No current-edition postpublication incident register was available; this is **NOT_RECORDED**, not a certification of zero incidents.
+| Incident | Impact | Disposition | Verified correction |
+|---|---|---|---|
+| dec06-top10-reader-link-targets | Seven ranking links on four reader surfaces replaced the active Brief tab. | READER_LINKS_LIVE_VERIFIED | [PR #471](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/471) |
 
 
 **Editor recovery classification:** FAIL_OWNER_RECOVERY. **Owner intervention:** Documented and required. **Protected same-edition failures recorded:** 1. 
 **Latest failed protected stage:** PUBLICATION_PIPELINE; [Action evidence](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/47598696251). Exact stage durations are available only where real source timestamps exist.
+**Owner-initiated recovery record:** [dec06-owner-start-and-jekyll-output](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/docs/after-action/2026-12-06-compiler-production-aar.json). Corrected in [PR #468](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/468). Owner-message timing and independent scheduler identity remain unproven.
 
 | Stage | Verified issue | Corrective action |
 |---|---|---|
@@ -524,9 +527,10 @@ No current-edition postpublication incident register was available; this is **NO
 | Image review | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-06/reviews/live/semantic-pixel-review.json) |
 | Original image AAR | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-06/reviews/after-action.md) |
 | Observed editorial index retries | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-06/shadow-runs/2026-12-06/editorial/source-item-retries.json) |
+| Postpublication incident register | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/docs/after-action/incidents/2026-12-06.json) |
 | Published player playback receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-06/shadow-runs/2026-12-06/compiler/postpublish-video-playback.json) |
-| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/054ddd139c86a2f508bc7d11fe8d7df98e09ce1e/signals/ai-topic-top10/2026-12-05.json) |
-| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/054ddd139c86a2f508bc7d11fe8d7df98e09ce1e/signals/ai-topic-top10/2026-12-05.aar.json) |
+| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/f128c49b586541d6fa3ab3bf3df087c6c5abeb4b/signals/ai-topic-top10/2026-12-05.json) |
+| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/f128c49b586541d6fa3ab3bf3df087c6c5abeb4b/signals/ai-topic-top10/2026-12-05.aar.json) |
 | Compiler Top 10 input snapshot | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-06/shadow-runs/2026-12-06/editorial/trend-input.json) |
 | Top 10 article/video/podcast search coverage | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-06/shadow-runs/2026-12-06/editorial/trend-search-coverage.json) |
 
@@ -547,7 +551,7 @@ Edition **2026-12-06**. Measurements use 7/7 recorded editions in this window. M
 
 | Priority | Observed issue | Existing owner / next correction | When |
 |---|---|---|---|
-| P1 | 1 failed protected publication gates were recorded (1 unclassified causes). | Compiler / Recovery: Read original failed job logs, record real causes and move the relevant existing validation before the next readiness signal; do not replay the released edition. | Next genuine run |
+| P1 | 1 failed protected publication gates were recorded (0 unclassified causes). | Compiler / Recovery: Read original failed job logs, record real causes and move the relevant existing validation before the next readiness signal; do not replay the released edition. | Next genuine run |
 | P1 | 2 rejected image candidates preceded the verified six-image release. | Images: Inspect saved rejection evidence and apply source-specific geometry, causal-arrow and label corrections before the next native generation. | Next genuine run |
 
 Findings are observational and do not claim a repair was executed by the reporter.
@@ -664,7 +668,7 @@ Recorded source-set identities are comparable in this window.
 | Stage | Recorded cause | Failures | Editions | Recurred | Delay median (seconds; documented samples only) |
 |---|---|---:|---|---|---:|
 | READER_COMPATIBILITY | UNCLASSIFIED | 4 | 2026-12-01, 2026-12-02, 2026-12-05 | Yes | Not recorded (0 samples) |
-| PUBLICATION_PIPELINE | UNCLASSIFIED | 1 | 2026-12-06 | No within observed window | Not recorded (0 samples) |
+| PUBLICATION_PIPELINE | JEKYLL_OUTPUT_OWNERSHIP | 1 | 2026-12-06 | No within observed window | 477 (1 samples) |
 
 Unclassified means the original gate is known but no structured cause review is recorded. Stage names do not establish root causes. No rows establish no failures only when the recorded receipt explicitly has none.
 

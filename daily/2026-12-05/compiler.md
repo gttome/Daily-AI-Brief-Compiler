@@ -21,9 +21,9 @@
 | Same-invocation route preflight | NOT_RECORDED |
 | Local capability preflight (separate from origin) | NOT OBSERVED |
 | Timing basis | Final sealed-state window; not total execution runtime unless initial start is separately evidenced. |
-| Postpublication incidents | NOT_RECORDED |
-| Owner-detected editorial defects | NOT_RECORDED |
-| Verified postpublication corrections | NOT_RECORDED |
+| Postpublication incidents | 1 |
+| Owner-detected editorial defects | 1 |
+| Verified postpublication corrections | 0 |
 | Editorial index retries | 16 |
 | Routes attempted | NOT_RECORDED |
 | Source indexes with candidates | 10 |
@@ -35,7 +35,7 @@
 
 ## Evidence and limitations
 
-- No defect recorded in available edition-scoped evidence; this does not establish zero defects
+- Postpublication incident dec06-top10-reader-link-targets: READER_LINKS_LIVE_VERIFIED (PR #471); original publication defect remains reported after correction
 
 ## Operational result
 

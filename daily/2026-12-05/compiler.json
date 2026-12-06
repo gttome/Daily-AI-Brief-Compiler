@@ -648,10 +648,18 @@
   "owner_intervention_required": true,
   "publication_health_status": "READER_VERIFIED",
   "prior_failed_protected_gate_count": 1,
-  "postpublication_incidents_recorded": null,
-  "owner_detected_postpublication_defects": 0,
+  "postpublication_incidents_recorded": 1,
+  "owner_detected_postpublication_defects": 1,
   "corrected_postpublication_defects": 0,
-  "postpublication_incident_evidence": [],
+  "postpublication_incident_evidence": [
+    {
+      "incident_id": "dec06-top10-reader-link-targets",
+      "status": "READER_LINKS_LIVE_VERIFIED",
+      "detected_by": "owner",
+      "corrective_pr": 471,
+      "playback_evidence_limit": null
+    }
+  ],
   "original_postpublish_video_playback": "TWO_PUBLISHED_VIDEOS_PLAYBACK_PASS",
   "editorial_index_retry_counts": {
     "attempted": 16,
@@ -708,14 +716,16 @@
   "claims_not_promoted": [
     "Host scheduler identity not independently attested in GitHub; no effect on verified public publication"
   ],
-  "defects": [],
+  "defects": [
+    "Postpublication incident dec06-top10-reader-link-targets: READER_LINKS_LIVE_VERIFIED (PR #471); original publication defect remains reported after correction"
+  ],
   "next_run": "UNKNOWN",
   "next_run_reason": "The reporter cannot authenticate the next ordinary scheduled host or GitHub connector; previous-cycle failure does not block next date by itself",
   "top10_discovery": {
     "report_status": "partial",
     "handoff_status": "RECEIVED_SNAPSHOT_BOUND",
     "search_status": "RECEIPTS_OBSERVED",
-    "source_commit": "054ddd139c86a2f508bc7d11fe8d7df98e09ce1e",
+    "source_commit": "f128c49b586541d6fa3ab3bf3df087c6c5abeb4b",
     "report_sha256": "f6fb188038778c36bf5f1d2716375b63f91489053e9454d670592984c0f3aece"
   }
 }

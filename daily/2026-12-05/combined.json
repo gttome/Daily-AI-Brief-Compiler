@@ -1029,7 +1029,7 @@
       "momentum": "No matched format/source/time series established. Prior/current rounded counts may differ but are not called velocity or growth.",
       "claims": "Claim sources, commentary, marketing and audience attention are separate. No scientific replication, full playback or scheduler autonomy inferred."
     },
-    "source_commit": "054ddd139c86a2f508bc7d11fe8d7df98e09ce1e",
+    "source_commit": "f128c49b586541d6fa3ab3bf3df087c6c5abeb4b",
     "source_blob_sha": "672acf426c7a4e261bbd566e81c4dbf6d6230a34",
     "report_sha256": "f6fb188038778c36bf5f1d2716375b63f91489053e9454d670592984c0f3aece",
     "consumed_source_commit": "d672b9d79888137aadec041ce7f16f850ac19b21",
@@ -1315,7 +1315,7 @@
       },
       "previous_cycle": "2026-12-04",
       "previous_report_sha256": "19a00a4aed5a1144d686156f2543a748fd5536ea79a06353e359b8e1af0c51d3",
-      "previous_aar_sha256": "2e5f3e7f977764ec98f704f67bdd0a8ace6f7af2fe57564ce6c41f3bffc2c844",
+      "previous_aar_sha256": "3ba432fe816380b046fb1b9a0e7647893d673d290a322d5793a8e6bc72d697d4",
       "input_delta_from_previous": {
         "topic_count": 0,
         "validation_resource_count": null,
@@ -1671,8 +1671,8 @@
   "end_to_end_system_status": "PARTIAL",
   "autonomy_status": "FAIL_OWNER_RECOVERY",
   "confirmed_owner_intervention": true,
-  "owner_intervention_incident_id": null,
-  "owner_assisted_correction_pr": null,
+  "owner_intervention_incident_id": "dec06-owner-start-and-jekyll-output",
+  "owner_assisted_correction_pr": 468,
   "protected_publication_failure_count": 1,
   "latest_publication_health": "READER_VERIFIED",
   "provenance_warnings": [],
@@ -1686,8 +1686,8 @@
     "first_party_scheduler_attested": false
   },
   "watchlist_title_collisions": 0,
-  "postpublication_incidents_recorded": null,
-  "postpublication_video_corrections_verified": null,
+  "postpublication_incidents_recorded": 1,
+  "postpublication_video_corrections_verified": 0,
   "editorial_index_retry_counts": {
     "attempted": 16,
     "recovered_to_candidate": 0,
@@ -1752,16 +1752,20 @@
       "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-06/shadow-runs/2026-12-06/editorial/source-item-retries.json"
     },
     {
+      "title": "Postpublication incident register",
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/docs/after-action/incidents/2026-12-06.json"
+    },
+    {
       "title": "Published player playback receipt",
       "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-06/shadow-runs/2026-12-06/compiler/postpublish-video-playback.json"
     },
     {
       "title": "Top 10 ranked topic report",
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/054ddd139c86a2f508bc7d11fe8d7df98e09ce1e/signals/ai-topic-top10/2026-12-05.json"
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/f128c49b586541d6fa3ab3bf3df087c6c5abeb4b/signals/ai-topic-top10/2026-12-05.json"
     },
     {
       "title": "Top 10 run after-action receipt",
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/054ddd139c86a2f508bc7d11fe8d7df98e09ce1e/signals/ai-topic-top10/2026-12-05.aar.json"
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/f128c49b586541d6fa3ab3bf3df087c6c5abeb4b/signals/ai-topic-top10/2026-12-05.aar.json"
     },
     {
       "title": "Compiler Top 10 input snapshot",
@@ -3863,7 +3867,7 @@
           "id": "PROTECTED_GATE_FAILURES",
           "priority": "P1",
           "owner": "Compiler / Recovery",
-          "observation": "1 failed protected publication gates were recorded (1 unclassified causes).",
+          "observation": "1 failed protected publication gates were recorded (0 unclassified causes).",
           "action": "Read original failed job logs, record real causes and move the relevant existing validation before the next readiness signal; do not replay the released edition.",
           "timing": "NEXT_GENUINE_CYCLE",
           "kind": "RECURRENCE_PREVENTION"
@@ -3903,17 +3907,19 @@
         },
         {
           "stage": "PUBLICATION_PIPELINE",
-          "cause": "UNCLASSIFIED",
+          "cause": "JEKYLL_OUTPUT_OWNERSHIP",
           "count": 1,
           "editions": [
             "2026-12-06"
           ],
-          "delay_samples": [],
+          "delay_samples": [
+            477
+          ],
           "recurring": false,
-          "median_documented_delay_seconds": null
+          "median_documented_delay_seconds": 477
         }
       ],
-      "classified": 0
+      "classified": 1
     },
     "recovery": {
       "rows": [],

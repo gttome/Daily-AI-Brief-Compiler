@@ -1609,7 +1609,7 @@
         "id": "PROTECTED_GATE_FAILURES",
         "priority": "P1",
         "owner": "Compiler / Recovery",
-        "observation": "1 failed protected publication gates were recorded (1 unclassified causes).",
+        "observation": "1 failed protected publication gates were recorded (0 unclassified causes).",
         "action": "Read original failed job logs, record real causes and move the relevant existing validation before the next readiness signal; do not replay the released edition.",
         "timing": "NEXT_GENUINE_CYCLE",
         "kind": "RECURRENCE_PREVENTION"
@@ -1649,17 +1649,19 @@
       },
       {
         "stage": "PUBLICATION_PIPELINE",
-        "cause": "UNCLASSIFIED",
+        "cause": "JEKYLL_OUTPUT_OWNERSHIP",
         "count": 1,
         "editions": [
           "2026-12-06"
         ],
-        "delay_samples": [],
+        "delay_samples": [
+          477
+        ],
         "recurring": false,
-        "median_documented_delay_seconds": null
+        "median_documented_delay_seconds": 477
       }
     ],
-    "classified": 0
+    "classified": 1
   },
   "recovery": {
     "rows": [],
