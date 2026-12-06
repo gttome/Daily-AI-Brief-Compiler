@@ -173,6 +173,11 @@ jobs:
             "$HISTORY_DIR" build/media-freshness-receipt.json
       - name: Preserve missing prior permanent pages without rewriting canonical reader
         run: node scripts/merge-shadow-history.mjs "$HISTORY_DIR" build/current build/shadow "$TARGET_DATE" build/history-merge-receipt.json
+      - name: Select the narration Python runtime
+        uses: actions/setup-python@v5
+        continue-on-error: true
+        with:
+          python-version: '3.12'
       - name: Build and verify optional edition narration
         shell: bash
         env:

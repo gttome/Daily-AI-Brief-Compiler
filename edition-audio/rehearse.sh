@@ -11,7 +11,12 @@ for page in index.html latest.html "briefs/$TARGET_DATE/index.html"; do
 done
 cp -R edition-audio "$scratch/"
 cd "$scratch"
+sources="run/shadow-runs/$TARGET_DATE/editorial"
+mkdir -p "$sources"
+cat > "$sources/reader-sources.json" <<'JSON'
+{"edition_date":"2026-12-06","articles":{"dab-story-compiler-2026-12-06-dec06-e1-revise-one-scene":{"url":"https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine","permission":"Original rehearsal recording, isolated test only","paragraphs":["This is an original test recording for the Brief reader.","The second passage tests spoken AI and AWS initialisms."]}}}
+JSON
 bash edition-audio/build.sh
 receipt="build/shadow/briefs/$TARGET_DATE/audio/readiness.json"
-node -e 'const r=require("./"+process.argv[1]);if(r.chapters<10||r.versions.length!==2)process.exit(1)' "$receipt"
+node -e 'const r=require("./"+process.argv[1]);if(r.chapters<10||r.versions.length!==2||r.source_recordings!==1)process.exit(1)' "$receipt"
 "$RUNNER_TEMP/edition-narration/env/bin/python" edition-audio/test_edition.py
