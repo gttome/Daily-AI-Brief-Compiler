@@ -525,8 +525,8 @@ No current-edition postpublication incident register was available; this is **NO
 | Original image AAR | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-06/reviews/after-action.md) |
 | Observed editorial index retries | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-06/shadow-runs/2026-12-06/editorial/source-item-retries.json) |
 | Published player playback receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-06/shadow-runs/2026-12-06/compiler/postpublish-video-playback.json) |
-| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/99daec20f99b1b84ca5ec0825857eb39f07334e8/signals/ai-topic-top10/2026-12-05.json) |
-| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/99daec20f99b1b84ca5ec0825857eb39f07334e8/signals/ai-topic-top10/2026-12-05.aar.json) |
+| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/054ddd139c86a2f508bc7d11fe8d7df98e09ce1e/signals/ai-topic-top10/2026-12-05.json) |
+| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/054ddd139c86a2f508bc7d11fe8d7df98e09ce1e/signals/ai-topic-top10/2026-12-05.aar.json) |
 | Compiler Top 10 input snapshot | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-06/shadow-runs/2026-12-06/editorial/trend-input.json) |
 | Top 10 article/video/podcast search coverage | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-06/shadow-runs/2026-12-06/editorial/trend-search-coverage.json) |
 
@@ -894,6 +894,19 @@ Review evidence: **NOT_RECORDED**. Stories reviewed: Not recorded; exact earlier
 | Story | Useful internal detail | Text architecture | Closest earlier image | Recorded assessment |
 |---|---|---|---|---|
 
+### December 6 benchmark and saved-pixel findings
+
+The owner selected the December 6 finals as the quality reference. Each row below comes from a locked PNG review, independently of the optional artistic comparison ledger.
+
+| Story | Visible detail and location | What remains legible at 320 px |
+|---|---|---|
+| dec06-t1-rollout-scheduling | An axonometric fork has most of its visual weight at upper right and one small orange destination below. | The orange route and all four labels stay distinct on the 320-pixel preview. |
+| dec06-t2-multiview-pointing | One dominant engraved kettle fills the left side, opposite a round fastener enlargement and a smaller second view. | Both kettle views and the magnified screw remain distinguishable, with four legible captions at 320 pixels. |
+| dec06-a1-meeting-attribution | Two continuous audio traces run across the top. A violet enlargement leads down to two bars with one marked owner. | The marker touches only the amber bar and the label beside it is clear at 320 pixels. |
+| dec06-a2-crypto-migration | A circular calendar wheel holds the center. A booklet and a long vendor ribbon extend into the open right side. | The large central label, booklet cover and separate vendor ribbon remain legible on the mobile preview. |
+| dec06-e1-revise-one-scene | A continuous horizontal filmstrip curves over the white ground with one angled frame rising out of its center. | The one raised frame remains distinct from the strip and the four labels can be read at mobile scale. |
+| dec06-e2-shared-editing-skill | A patterned brass plate and two ink rollers sit above two impressions, with a removable insert below left and a loupe at lower right. | At 320 pixels the two inks remain readily distinguishable and the magnifying glass shows two matching diamonds. |
+
 These are source-bound reviewer observations, not computer-vision scores, an independent source audit or owner artwork approval. Missing evidence remains unknown. See the original image AAR for exact PNG hashes, source-claim references, mobile notes and prior-image links.
 
 
@@ -944,7 +957,7 @@ A discovered URL is not a fully reviewed, correctly dated and signed-out playabl
 | 2026-12-03 | Not recorded | NOT_RECORDED |
 | 2026-12-04 | Not recorded | NOT_RECORDED |
 | 2026-12-05 | Not recorded | NOT_RECORDED |
-| 2026-12-06 | Not recorded | NOT_RECORDED |
+| 2026-12-06 | Yes | RECORDED |
 
 A pre-release AAR marking intervention false does not prove nobody later prompted a recovery. Missing incident evidence remains unknown.
 
