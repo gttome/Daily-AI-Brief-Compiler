@@ -5,7 +5,7 @@
   "original_bundle_sha256": "05ac480b7adb93fa5dfb832cac96a674789835c0233b364cff074f9a7f7ab766",
   "original_source_commit_sha": "e0b297ff7744acb79042af953e6f00c3cbae9e9f",
   "human_readable_path": "external-image-packages/2026-12-06/reviews/after-action.md",
-  "status": "PRE_RELEASE",
+  "status": "PUBLISHED_COMPLETE",
   "production": {
     "actual_generation_count": 8,
     "rejected_count": 2,
@@ -148,11 +148,19 @@
     }
   ],
   "publication": {
-    "status": "PENDING_PROTECTED_MERGE"
+    "result": "RELEASED_VERIFIED",
+    "live_hashes_verified": 6,
+    "verified_at": "2026-12-06T02:56:37.957+00:00",
+    "workflow_run_id": 47600450318,
+    "protected_pr": 469
   },
   "visual_review": {
-    "status": "SAVED_PIXELS_REVIEWED",
-    "review_path": "external-image-packages/2026-12-06/reviews/six-up-contact-sheet.png"
+    "result": "PASS",
+    "reviewed_targets": 24,
+    "review_path": "external-image-packages/2026-12-06/reviews/live/semantic-pixel-review.json",
+    "completed_at": "2026-12-06T02:56:37.957+00:00",
+    "workflow_run_id": 47600450318,
+    "artifact_id": 15967311257
   },
   "usage": {
     "work_usage_percent": null,
@@ -160,6 +168,51 @@
     "source": "UNKNOWN"
   },
   "notes": [
-    "Per-story mobile and full-size review is recorded in each acceptance receipt. The protected release will verify each public PNG."
+    "The December 6 edition used the one-edition Work authorization. The prior compiler schedule had paused after its Dec 4 routing failure.",
+    "The first December 6 reader build stopped at Top 10 integration after Jekyll created root-owned output. PR 468 corrected ownership at the handoff, and protected run 47599199384 published the same sealed stories.",
+    "All final foreground insets meet the 40-pixel floor. Four images used their first native design, two required another native design, and all six used a re-export for spacing. Cost and quota telemetry are unavailable.",
+    "Independent public downloads matched all six committed hashes and the dated and permanent pages had the correct twelve story-image pairings."
+  ],
+  "change_evaluations": [
+    {
+      "change_id": "NOV25-P0-01",
+      "reviewed_edition": "2026-12-06",
+      "decision": "keep",
+      "result": "met",
+      "reason": "Six distinct observed composition families appeared in the six saved thumbnails.",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-06/manifest.json"
+      ]
+    },
+    {
+      "change_id": "NOV28-IMG-02",
+      "reviewed_edition": "2026-12-06",
+      "decision": "keep",
+      "result": "met",
+      "reason": "First exports failed the 40-pixel inset on all six stories. The six spacing-only re-exports produced final margins of at least 58 pixels.",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-06/reviews/after-action.json"
+      ]
+    },
+    {
+      "change_id": "NOV28-IMG-04",
+      "reviewed_edition": "2026-12-06",
+      "decision": "keep",
+      "result": "met",
+      "reason": "Compared fifteen thumbnail pairs in color and grayscale and three earlier sets. No final pair shared its dominant template.",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-06/manifest.json"
+      ]
+    },
+    {
+      "change_id": "NOV28-IMG-05",
+      "reviewed_edition": "2026-12-06",
+      "decision": "keep",
+      "result": "met",
+      "reason": "Each of the 24 reader contexts was inspected and six independently downloaded PNGs matched the accepted hashes.",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-06/reviews/live/semantic-pixel-review.json"
+      ]
+    }
   ]
 }
