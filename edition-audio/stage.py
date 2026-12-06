@@ -103,7 +103,7 @@ def stage(site,date,cache,sources):
         name='edition-'+hashlib.sha256(catalog.encode()).hexdigest()[:16]+'.js'
         (dest/name).write_text(catalog)
         source_count=sum(bool(c.get('source',{}).get('file')) for c in versions['short']['chapters'])
-        receipt=dict(date=date,chapters=len(items),source_recordings=source_count,versions=['short','full'],manifest=name)
+        receipt=dict(date=date,chapters=len(items),source_recordings=source_count,requested_source_recordings=sum(bool(c.get('source',{}).get('passages')) for c in items),versions=['short','full'],manifest=name)
         # The published GitHub Pages site has a 1 GB limit. Preserve capacity for today's images.
         existing=sum(p.stat().st_size for p in site.rglob('*') if p.is_file())
         additional=sum(p.stat().st_size for p in work.rglob('*') if p.is_file() and not (site/p.relative_to(work)).exists())
