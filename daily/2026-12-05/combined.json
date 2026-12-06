@@ -716,9 +716,9 @@
       "quality_floor_unchanged": true
     },
     "image_review": {
-      "semantic_review_completed_at": null,
-      "review_record_commit_at": null,
-      "review_merge_at": null
+      "semantic_review_completed_at": "2026-12-06T02:56:37.957+00:00",
+      "review_record_commit_at": "2026-12-06T02:58:21.000Z",
+      "review_merge_at": "2026-12-06T02:58:21.000Z"
     },
     "usage_percent": null,
     "usage_caveat": "No inferred usage or cost; use independently provided usage evidence only."
@@ -726,7 +726,7 @@
   "oct28_source_readiness": null,
   "cycle_date": "2026-12-05",
   "edition_date": "2026-12-06",
-  "result": "PARTIAL",
+  "result": "COMPLETE",
   "top10": {
     "schema_version": "daily-ai-topic-top10-aar-v1",
     "lane": "top10",
@@ -1029,7 +1029,7 @@
       "momentum": "No matched format/source/time series established. Prior/current rounded counts may differ but are not called velocity or growth.",
       "claims": "Claim sources, commentary, marketing and audience attention are separate. No scientific replication, full playback or scheduler autonomy inferred."
     },
-    "source_commit": "719664382b616a635f7f14683ead25dab6d6b721",
+    "source_commit": "99daec20f99b1b84ca5ec0825857eb39f07334e8",
     "source_blob_sha": "672acf426c7a4e261bbd566e81c4dbf6d6230a34",
     "report_sha256": "f6fb188038778c36bf5f1d2716375b63f91489053e9454d670592984c0f3aece",
     "consumed_source_commit": "d672b9d79888137aadec041ce7f16f850ac19b21",
@@ -1315,7 +1315,7 @@
       },
       "previous_cycle": "2026-12-04",
       "previous_report_sha256": "19a00a4aed5a1144d686156f2543a748fd5536ea79a06353e359b8e1af0c51d3",
-      "previous_aar_sha256": "c602304dd544d71baf3319eaad5606bc8b3d6e2b54e39432d4cec060ad84fc30",
+      "previous_aar_sha256": "4e79f3181e87a98f35044e54fd847331ded40ecd4be84777c74e4ab07427832d",
       "input_delta_from_previous": {
         "topic_count": 0,
         "validation_resource_count": null,
@@ -1677,10 +1677,13 @@
   "latest_publication_health": "READER_VERIFIED",
   "provenance_warnings": [],
   "image_aar_warning": null,
-  "worker_closeout_verified": false,
+  "worker_closeout_verified": true,
   "worker_checkpoint_consistency": {
-    "result": "MISMATCH",
-    "reason": "worker_not_closed_for_exact_job"
+    "result": "PASS",
+    "accepted_images": 6,
+    "actual_generations": 8,
+    "content_changed": false,
+    "first_party_scheduler_attested": false
   },
   "watchlist_title_collisions": 0,
   "postpublication_incidents_recorded": null,
@@ -1695,14 +1698,14 @@
   "postpublication_video_playback_status": "TWO_PUBLISHED_VIDEOS_PLAYBACK_PASS",
   "image_route_preflight_recorded": false,
   "ci_incomplete_staging_failures_audited": false,
-  "publication_and_visual_complete": false,
+  "publication_and_visual_complete": true,
   "compiler_verified": true,
   "images_released": true,
-  "visual_24_pass": false,
+  "visual_24_pass": true,
   "image_count": 6,
   "work_usage_percent": null,
   "work_usage_source": null,
-  "generation_start_observed_at": null,
+  "generation_start_observed_at": "2026-12-06T02:42:04.910Z",
   "scheduler_start_attested": false,
   "scientific_paper_coverage": {
     "status": "NOT_RECORDED",
@@ -1738,7 +1741,7 @@
     },
     {
       "title": "Image review",
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-06/reviews/live/image-element24/semantic-reviews.json"
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-06/reviews/live/semantic-pixel-review.json"
     },
     {
       "title": "Original image AAR",
@@ -1754,11 +1757,11 @@
     },
     {
       "title": "Top 10 ranked topic report",
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/719664382b616a635f7f14683ead25dab6d6b721/signals/ai-topic-top10/2026-12-05.json"
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/99daec20f99b1b84ca5ec0825857eb39f07334e8/signals/ai-topic-top10/2026-12-05.json"
     },
     {
       "title": "Top 10 run after-action receipt",
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/719664382b616a635f7f14683ead25dab6d6b721/signals/ai-topic-top10/2026-12-05.aar.json"
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/99daec20f99b1b84ca5ec0825857eb39f07334e8/signals/ai-topic-top10/2026-12-05.aar.json"
     },
     {
       "title": "Compiler Top 10 input snapshot",
@@ -1971,153 +1974,153 @@
     "expected_targets": 24,
     "live_hashes_verified": 6,
     "unavailable_target_id_count": 0,
-    "pass_count": 0,
+    "pass_count": 24,
     "issue_count": 0,
-    "gap_count": 24,
+    "gap_count": 0,
     "targets": [
       {
         "target_id": "dec06-t1-rollout-scheduling:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "An axonometric fork has most of its visual weight at upper right and one small orange destination below. Reviewed in the dated brief image region.",
+        "capture_sha256": "148fa3730bd4be335ef7c74412371a62f72067640250f840f96d80226c8938da"
       },
       {
         "target_id": "dec06-t1-rollout-scheduling:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The orange route and all four labels stay distinct on the 320-pixel preview. Reviewed in the dated brief image region.",
+        "capture_sha256": "d2681babd64e33b1d56e20e5724e0fd0cf09d33a0f9bd307d2652532e233284f"
       },
       {
         "target_id": "dec06-t1-rollout-scheduling:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "An axonometric fork has most of its visual weight at upper right and one small orange destination below. Reviewed in the permanent story image region.",
+        "capture_sha256": "4db3c93c3584258ac0ed1318a41b6ace5568f61c6a1b549912f63aa415aa8b55"
       },
       {
         "target_id": "dec06-t1-rollout-scheduling:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The orange route and all four labels stay distinct on the 320-pixel preview. Reviewed in the permanent story image region.",
+        "capture_sha256": "fe9153e348343c2860d3768278bee6dceaff8a048e3d41ca997f182862d2891f"
       },
       {
         "target_id": "dec06-t2-multiview-pointing:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "One dominant engraved kettle fills the left side, opposite a round fastener enlargement and a smaller second view. Reviewed in the dated brief image region.",
+        "capture_sha256": "95d4641f5ec5851b713469c163a828560f3ff3f85f9db64bc7f546ce2df3c540"
       },
       {
         "target_id": "dec06-t2-multiview-pointing:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Both kettle views and the magnified screw remain distinguishable, with four legible captions at 320 pixels. Reviewed in the dated brief image region.",
+        "capture_sha256": "beb70df46f2538acbf00946f11a5b77548b033f0014d24dbcb5693466272ffda"
       },
       {
         "target_id": "dec06-t2-multiview-pointing:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "One dominant engraved kettle fills the left side, opposite a round fastener enlargement and a smaller second view. Reviewed in the permanent story image region.",
+        "capture_sha256": "1bed14ee84651b1e982ece2e4f30f8dc1acf2d0b69d7ac8b7adef44d512dfced"
       },
       {
         "target_id": "dec06-t2-multiview-pointing:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Both kettle views and the magnified screw remain distinguishable, with four legible captions at 320 pixels. Reviewed in the permanent story image region.",
+        "capture_sha256": "59b96cda8a527ee20587860a104d84936d262a5b8a89fb9977d5f3c6e4442718"
       },
       {
         "target_id": "dec06-a1-meeting-attribution:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Two continuous audio traces run across the top. A violet enlargement leads down to two bars with one marked owner. Reviewed in the dated brief image region.",
+        "capture_sha256": "dbe0df1a86fefd9fe37b49d105159c5445054ceb145f08aba0378e153c671fce"
       },
       {
         "target_id": "dec06-a1-meeting-attribution:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The marker touches only the amber bar and the label beside it is clear at 320 pixels. Reviewed in the dated brief image region.",
+        "capture_sha256": "a357f0501e5128a67ccccead6962365f75bdc93c94fed59063d408b77cf1d8f0"
       },
       {
         "target_id": "dec06-a1-meeting-attribution:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Two continuous audio traces run across the top. A violet enlargement leads down to two bars with one marked owner. Reviewed in the permanent story image region.",
+        "capture_sha256": "3b1f8b3eb4a305a3f3bc888a48de1031ea9226c1f7e4f5536b1bff555cfde72f"
       },
       {
         "target_id": "dec06-a1-meeting-attribution:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The marker touches only the amber bar and the label beside it is clear at 320 pixels. Reviewed in the permanent story image region.",
+        "capture_sha256": "d69922590b4860df1846a07071cdb3c64dd3bb0c3f74389f5b62c23aa9e21111"
       },
       {
         "target_id": "dec06-a2-crypto-migration:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "A circular calendar wheel holds the center. A booklet and a long vendor ribbon extend into the open right side. Reviewed in the dated brief image region.",
+        "capture_sha256": "24973a13b291a48e870a6768f04f53e37178dde21c6fbc3971d7b4573cb68330"
       },
       {
         "target_id": "dec06-a2-crypto-migration:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The large central label, booklet cover and separate vendor ribbon remain legible on the mobile preview. Reviewed in the dated brief image region.",
+        "capture_sha256": "535feebc7f3d19c087ededaa221742393ccb7771ea5f5ee771d28164d6a21139"
       },
       {
         "target_id": "dec06-a2-crypto-migration:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "A circular calendar wheel holds the center. A booklet and a long vendor ribbon extend into the open right side. Reviewed in the permanent story image region.",
+        "capture_sha256": "c5f2ba19fc758f8c31389466dd9bff4c7682438183a410e6b68f7e63869abf77"
       },
       {
         "target_id": "dec06-a2-crypto-migration:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The large central label, booklet cover and separate vendor ribbon remain legible on the mobile preview. Reviewed in the permanent story image region.",
+        "capture_sha256": "1f16e2ed4c965d5f7c504b9f0d93c7f951329d3621bd1bdaa21dc30b18ff7480"
       },
       {
         "target_id": "dec06-e1-revise-one-scene:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "A continuous horizontal filmstrip curves over the white ground with one angled frame rising out of its center. Reviewed in the dated brief image region.",
+        "capture_sha256": "cfec32888c6d62d1ea5185aa27759e9f28b755630ce8ad4d7285a42335b85128"
       },
       {
         "target_id": "dec06-e1-revise-one-scene:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The one raised frame remains distinct from the strip and the four labels can be read at mobile scale. Reviewed in the dated brief image region.",
+        "capture_sha256": "c141a9d387c618c3ef1bdca266fb8901d4ceba02172b307ebb1fba0707ab598e"
       },
       {
         "target_id": "dec06-e1-revise-one-scene:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "A continuous horizontal filmstrip curves over the white ground with one angled frame rising out of its center. Reviewed in the permanent story image region.",
+        "capture_sha256": "ffb3f20158ba92d518529980160129df8b836fc9416cb26e2534291687af5183"
       },
       {
         "target_id": "dec06-e1-revise-one-scene:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The one raised frame remains distinct from the strip and the four labels can be read at mobile scale. Reviewed in the permanent story image region.",
+        "capture_sha256": "c477650d8172b8362b914fd6a05fe6d0a9ab802c21bb6e427ad501fe150cda60"
       },
       {
         "target_id": "dec06-e2-shared-editing-skill:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "A patterned brass plate and two ink rollers sit above two impressions, with a removable insert below left and a loupe at lower right. Reviewed in the dated brief image region.",
+        "capture_sha256": "24a7352f1ed3b039cb53b70be3c32e765ba1f960874e8b2a5918208c0f7690ff"
       },
       {
         "target_id": "dec06-e2-shared-editing-skill:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "At 320 pixels the two inks remain readily distinguishable and the magnifying glass shows two matching diamonds. Reviewed in the dated brief image region.",
+        "capture_sha256": "705af1a88f8c24891b7b79ac16a76d47a6626ca8e824aae8bc2807fe58ccf35b"
       },
       {
         "target_id": "dec06-e2-shared-editing-skill:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "A patterned brass plate and two ink rollers sit above two impressions, with a removable insert below left and a loupe at lower right. Reviewed in the permanent story image region.",
+        "capture_sha256": "72ffab2c07fa46a31ddf5aee81a30c9f7d6c816be0a0486afb4492ea681b3637"
       },
       {
         "target_id": "dec06-e2-shared-editing-skill:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "At 320 pixels the two inks remain readily distinguishable and the magnifying glass shows two matching diamonds. Reviewed in the permanent story image region.",
+        "capture_sha256": "99fc7bcec9369f1a1002b7f7672a080b3b5906256576d33ca8c64ab4839736dd"
       }
     ]
   },
@@ -2242,7 +2245,7 @@
   },
   "status_dimensions": {
     "publication": "VERIFIED",
-    "images": "INCOMPLETE",
+    "images": "RELEASED_AND_24_CONTEXTS_VERIFIED",
     "top10": "RECEIPTS_OBSERVED",
     "system": "PARTIAL",
     "autonomy": "FAIL_OWNER_RECOVERY",
@@ -3582,13 +3585,12 @@
         "outcome_status": "REVIEWED",
         "latest_review": {
           "change_id": "NOV25-P0-01",
-          "reviewed_edition": "2026-12-04",
+          "reviewed_edition": "2026-12-06",
           "decision": "keep",
           "result": "met",
-          "reason": "This genuine current set has six observed layouts, maximum one per family, six treatment families, all15 pixel comparisons and three conservative changed composition/treatment combinations versus December3. This is one internal-review observation, not owner acceptance or sustained seven-edition efficacy.",
+          "reason": "Six distinct observed composition families appeared in the six saved thumbnails.",
           "evidence_refs": [
-            "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/image-package/2026-12-04-native-primary/external-image-packages/2026-12-04/reviews/six-up-contact-sheet.png",
-            "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/9002b39ea2dfc94b3e832db1ad3ec9802a6fc1b5/external-image-packages/2026-12-03/reviews/after-action.json"
+            "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-06/manifest.json"
           ]
         }
       },
@@ -3743,13 +3745,12 @@
         "outcome_status": "REVIEWED",
         "latest_review": {
           "change_id": "NOV28-IMG-02",
-          "reviewed_edition": "2026-12-04",
-          "decision": "revise",
-          "result": "not_met",
-          "reason": "Actual first-native accepts1/6 and13 calls miss advisory4/6 and8 goals. All six first exports failed the foreground floor despite planned insets. Five same-original re-exports repaired final edges; connector and missing-detail corrections still consumed native calls. Keep quality gates and revise prevention.",
+          "reviewed_edition": "2026-12-06",
+          "decision": "keep",
+          "result": "met",
+          "reason": "First exports failed the 40-pixel inset on all six stories. The six spacing-only re-exports produced final margins of at least 58 pixels.",
           "evidence_refs": [
-            "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/image-package/2026-12-04-native-primary/external-image-packages/2026-12-04/reviews/six-up-contact-sheet.png",
-            "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/9002b39ea2dfc94b3e832db1ad3ec9802a6fc1b5/external-image-packages/2026-12-03/reviews/after-action.json"
+            "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-06/reviews/after-action.json"
           ]
         }
       },
@@ -3789,13 +3790,12 @@
         "outcome_status": "REVIEWED",
         "latest_review": {
           "change_id": "NOV28-IMG-04",
-          "reviewed_edition": "2026-12-04",
+          "reviewed_edition": "2026-12-06",
           "decision": "keep",
           "result": "met",
-          "reason": "This genuine current set has six observed layouts, maximum one per family, six treatment families, all15 pixel comparisons and three conservative changed composition/treatment combinations versus December3. This is one internal-review observation, not owner acceptance or sustained seven-edition efficacy.",
+          "reason": "Compared fifteen thumbnail pairs in color and grayscale and three earlier sets. No final pair shared its dominant template.",
           "evidence_refs": [
-            "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/image-package/2026-12-04-native-primary/external-image-packages/2026-12-04/reviews/six-up-contact-sheet.png",
-            "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/9002b39ea2dfc94b3e832db1ad3ec9802a6fc1b5/external-image-packages/2026-12-03/reviews/after-action.json"
+            "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-06/manifest.json"
           ]
         }
       },
@@ -3812,13 +3812,12 @@
         "outcome_status": "REVIEWED",
         "latest_review": {
           "change_id": "NOV28-IMG-05",
-          "reviewed_edition": "2026-12-04",
+          "reviewed_edition": "2026-12-06",
           "decision": "keep",
-          "result": "inconclusive",
-          "reason": "Current six accepted source-bound PNGs and15 color/grayscale comparisons are recorded. Release and24 live-context review passed; owner reception, usage and scheduler origin are unknown. Preserve original experiment windows and do not infer sustained effectiveness.",
+          "result": "met",
+          "reason": "Each of the 24 reader contexts was inspected and six independently downloaded PNGs matched the accepted hashes.",
           "evidence_refs": [
-            "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/image-package/2026-12-04-native-primary/external-image-packages/2026-12-04/reviews/six-up-contact-sheet.png",
-            "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/9002b39ea2dfc94b3e832db1ad3ec9802a6fc1b5/external-image-packages/2026-12-03/reviews/after-action.json"
+            "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-06/reviews/live/semantic-pixel-review.json"
           ]
         }
       },
@@ -3857,7 +3856,7 @@
       "mode": "DAILY_EVIDENCE_LED_TRIAGE",
       "next_cumulative_review": "2026-12-02",
       "cumulative_review_due_today": false,
-      "finding_count": 1,
+      "finding_count": 2,
       "open_production_blockers": 0,
       "findings": [
         {
@@ -3866,8 +3865,17 @@
           "owner": "Compiler / Recovery",
           "observation": "1 failed protected publication gates were recorded (1 unclassified causes).",
           "action": "Read original failed job logs, record real causes and move the relevant existing validation before the next readiness signal; do not replay the released edition.",
-          "timing": "CURRENT_CYCLE_IF_OWNED",
+          "timing": "NEXT_GENUINE_CYCLE",
           "kind": "RECURRENCE_PREVENTION"
+        },
+        {
+          "id": "PREMIUM_IMAGE_REWORK",
+          "priority": "P1",
+          "owner": "Images",
+          "observation": "2 rejected image candidates preceded the verified six-image release.",
+          "action": "Inspect saved rejection evidence and apply source-specific geometry, causal-arrow and label corrections before the next native generation.",
+          "timing": "NEXT_GENUINE_CYCLE",
+          "kind": "EFFICIENCY_LESSON"
         }
       ],
       "limitations": [
