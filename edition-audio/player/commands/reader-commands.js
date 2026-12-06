@@ -6,6 +6,7 @@ const ReaderCommands = (() => {
   remaining:['how much time is left','how much time do i have left','how much longer','how much time is remaining','time remaining','time left','how much of the article is left','how much time is left in this article','how long is left','how much time is left in the article','how much time do i have left in this article','how long until the end'],
   timing:['time check','article progress'],
   stop:['stop','pause','stop reading'], resume:['continue','resume','keep reading'],
+  forward:['jump forward','forward fifteen seconds'], backward:['jump back','jump backward','back fifteen seconds'],
   next:['next','next item'], previous:['previous','previous item','back one item'],
   repeat:['repeat','repeat this item','restart this item'], help:['help','what can i say'],
   close:['close help'], cancel:['cancel'], yes:['yes','read it'], no:['no','skip it'],

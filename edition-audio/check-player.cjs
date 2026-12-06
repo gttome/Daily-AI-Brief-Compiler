@@ -40,7 +40,37 @@ async function check() {
     assert.equal(await page.evaluate(()=>window.testTranscript('continue')),true);
     await page.waitForFunction(()=>!document.querySelector('audio').paused);
     assert.equal(await page.locator('audio').count(),1);
-    assert.equal(await page.evaluate(()=>window.testTranscript('next')),true);
+    const media=el('lab-audio');
+    const command=words=>page.evaluate(words=>window.testTranscript(words),words);
+    const time=()=>media.evaluate(a=>a.currentTime);
+    const seek=seconds=>media.evaluate((a,t)=>{a.currentTime=t},seconds);
+    const finishSource=async()=>{
+      await media.evaluate(a=>{a.currentTime=a.duration-.15});
+      await page.waitForFunction(()=>document.querySelector('#choice-question').textContent.includes('next article?'));
+    };
+    await seek(2);
+    assert.equal(await command('stop'),true);
+    const stopped=await time();
+    await command('continue');
+    const resumed=await time();
+    assert.ok(resumed>=stopped && resumed<stopped+.5);
+    await command('jump back');
+    assert.ok((await time())<.5);
+    const duration=await media.evaluate(a=>a.duration);
+    const expectedJump=Math.min(15,duration-.1);
+    await command('jump forward');
+    assert.ok(Math.abs((await time())-expectedJump)<.5);
+    // A short recording may already be finishing after the forward jump.
+    if(!(await el('choice-question').innerText()).includes('next article?'))await finishSource();
+    await page.waitForFunction(()=>document.querySelector('#answer-clock').textContent.includes('6'));
+    await el('answer-yes').click();
+    assert.equal(await el('lab-chapters').inputValue(),'1');
+    await page.locator('[data-direct-source="0"]').click();
+    await page.waitForFunction(()=>document.querySelector('audio').currentTime>0);
+    await finishSource();
+    await page.waitForFunction(()=>document.querySelector('#choice-question').textContent==='Reading paused.',{},{timeout:15000});
+    assert.equal(await el('lab-chapters').inputValue(),'0');
+    await command('continue');
     assert.equal(await el('lab-chapters').inputValue(),'1');
     assert.deepEqual(errors,[]);
     console.log('Production-path Chrome rehearsal passed, including interruption during the spoken time report.');
