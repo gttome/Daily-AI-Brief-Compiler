@@ -1,6 +1,6 @@
 # 2026-12-06 premium image after-action report
 
-**Status: PRE_RELEASE**. This is image-lane status, not unattended certification of the editorial producer.
+**Status: PUBLISHED_COMPLETE**. This is image-lane status, not unattended certification of the editorial producer.
 
 | Metric | Observed result |
 |---|---|
@@ -11,9 +11,9 @@
 | First accepted binary commit | 5fcc1312b498a60b794a4e249f7ac547cb4132ac |
 | Executor observed run start | 2026-12-06T02:41:14.204Z (self-attested, not scheduler telemetry) |
 | First native generation clock | 2026-12-06T02:42:04.910Z (observed before tool call) |
-| Public release | Not recorded |
-| Public verified time | Not recorded |
-| Final saved-context review | Not recorded; Not recorded targets |
+| Public release | RELEASED_VERIFIED |
+| Public verified time | 2026-12-06T02:56:37.957+00:00 |
+| Final saved-context review | PASS; 24 targets |
 | Weekly usage | UNKNOWN |
 
 ## First export and native effort
@@ -126,8 +126,14 @@ Job SHA-256: 6f4887217a8732c6c9f01f8a6008664aeb42c84c01df104d6a3721c363b42914. O
 
 The actual generation start is 2026-12-06T02:42:04.910Z; its provenance is executor_observed_before_first_native_call. No precise active native runtime is inferred.
 
-Visual review path: external-image-packages/2026-12-06/reviews/six-up-contact-sheet.png. Real pixel inspection is required; neither workflow success nor screenshot counts imply visual PASS.
+Visual review path: external-image-packages/2026-12-06/reviews/live/semantic-pixel-review.json. Real pixel inspection is required; neither workflow success nor screenshot counts imply visual PASS.
 
-Per-story mobile and full-size review is recorded in each acceptance receipt. The protected release will verify each public PNG.
+The December 6 edition used the one-edition Work authorization. The prior compiler schedule had paused after its Dec 4 routing failure.
+
+The first December 6 reader build stopped at Top 10 integration after Jekyll created root-owned output. PR 468 corrected ownership at the handoff, and protected run 47599199384 published the same sealed stories.
+
+All final foreground insets meet the 40-pixel floor. Four images used their first native design, two required another native design, and all six used a re-export for spacing. Cost and quota telemetry are unavailable.
+
+Independent public downloads matched all six committed hashes and the dated and permanent pages had the correct twelve story-image pairings.
 
 Owner personal artwork acceptance is not inferred. Preserve all accepted PNG bytes, prior receipts and existing recurrence. Unknown usage never blocks publication.
