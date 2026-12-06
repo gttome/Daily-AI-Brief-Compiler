@@ -14,7 +14,7 @@ permissions:
 jobs:
   validate:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: ${{ startsWith(github.head_ref, 'feature/dec07-edition-audio') && 25 || 10 }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -356,6 +356,14 @@ jobs:
           node scripts/verify-selected-video-playback.cjs \
             config/media-revisions/2026-10-29-playback-candidates.json \
             build/oct29-pbs-ted-playback-evidence.json
+      - name: Select the production narration Python runtime
+        if: github.event_name == 'pull_request' && startsWith(github.head_ref, 'feature/dec07-edition-audio')
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Rehearse production narration on preserved edition HTML
+        if: github.event_name == 'pull_request' && startsWith(github.head_ref, 'feature/dec07-edition-audio')
+        run: bash edition-audio/rehearse.sh
       - run: npm test
       - name: Rehearse public-video playback logic in an isolated real browser
         shell: bash
