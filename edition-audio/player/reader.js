@@ -402,7 +402,7 @@ function ask(next=false){
 function showArticleText(text,deepDive=false){
   articleInput?.remove();
   const details=document.createElement('details'),label=document.createElement('summary'),field=document.createElement('textarea');
-  label.textContent=deepDive?'Read the deep-dive transcript':'View article text';field.setAttribute('aria-label',deepDive?'Deep-dive transcript':'Full article text');
+  label.textContent=deepDive?'Read the In Practice transcript':'View article text';field.setAttribute('aria-label',deepDive?'In Practice transcript':'Full article text');
   field.readOnly=true;field.rows=4;field.style.width='100%';field.value=text;
   details.append(label,field);stage.append(details);articleInput=details;
 }
@@ -413,7 +413,7 @@ async function sourceArticle(i,pos=0,part=0){
  if(!recording.file)return readOnDemand(i,pos,part);
  cleanup();const id=serial;state='external';$('source-tools').append(stage);stage.querySelector('.choice-actions').append($('open-publisher'));index=i;configure();showPlayer();
  controller=new AbortController();audio.hidden=false;stage.hidden=false;$('lab-resume').hidden=true;
- $('choice-question').textContent=deepDive?'Daily AI Brief deep dive':'Full source article';$('choice-subtitle').textContent=deepDive?deepDive.title:editions[version].chapters[i].title;
+ $('choice-question').textContent=deepDive?'In Practice':'Full source article';$('choice-subtitle').textContent=deepDive?deepDive.title:editions[version].chapters[i].title;
  $('lab-now').textContent=editions[version].chapters[i].title;$('lab-note').textContent='';
  $('lab-passage').textContent='';$('answer-yes').hidden=true;$('voice-retry').hidden=true;
  $('answer-no').textContent='Return to the Brief';setSourceLink(i);
@@ -426,7 +426,7 @@ async function sourceArticle(i,pos=0,part=0){
  audio.onerror=()=>{if(serial===id)showUnavailable(i,'The audio file for this article could not be played. You can read the original at the publisher.');};
  const play=audio.play();
  play.then(()=>{if(serial===id)msg.textContent=deepDive?'Playing the Brief’s original analysis in Kokoro Heart.':'Reading the source article in Kokoro Heart.'})
-     .catch(()=>{if(serial===id && !audio.error)msg.textContent=deepDive?'Select Continue to hear the deep dive.':'Select Continue to hear the source article.'});
+     .catch(()=>{if(serial===id && !audio.error)msg.textContent=deepDive?'Select Continue to hear In Practice.':'Select Continue to hear the source article.'});
  {
   const captions=recording.captions;
   $('question-slot').after($('source-tools'));showArticleText(captions.map(cue=>cue.text).join('\n'),!!deepDive);
@@ -599,7 +599,7 @@ for(const [i,c] of editions[version].chapters.entries()){
   const source=document.createElement('button');
   source.type='button';source.className='lab-btn';source.dataset.directSource=String(i);
   const access=accessFor(c.source);
-  source.textContent=c.source.deepDive?'Listen to the Brief’s deep dive':access.readAtPublisher?'Hear article availability':'Listen to full article';source.onclick=()=>{claimPlayback();sourceArticle(i)};
+  source.textContent=c.source.deepDive?'Listen to In Practice':access.readAtPublisher?'Hear article availability':'Listen to full article';source.onclick=()=>{claimPlayback();sourceArticle(i)};
   button.after(source);
   if(access.reason){
    const info=document.createElement('p'),link=document.createElement('a');
