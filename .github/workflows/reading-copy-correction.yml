@@ -69,6 +69,12 @@ jobs:
           mkdir -p build
           REVISION_KIND="$(node -e 'console.log(require("./"+process.env.REVISION_PATH).correction_type)')"
           case "$REVISION_KIND" in
+            DEC07_ON_DEMAND)
+              cp -a history/site build/patched
+              test ! -e build/patched/reader-assets/heart-v1
+              python3 edition-audio/stage_heart.py build/patched "$RUNNER_TEMP/heart-assets"
+              node scripts/correct-dec07-on-demand.mjs build/patched build/reading-copy-receipt.json
+              ;;
             DEC07_VOICE_STARTUP)
               cp -a history/site build/patched
               node scripts/correct-dec07-voice-startup.mjs build/patched build/reading-copy-receipt.json
@@ -169,6 +175,13 @@ jobs:
             if(r.files_changed!==13||r.repeated_blocks_removed!==34||
                 r.current_image_files_byte_preserved<1||r.canonical_summary_why_unchanged!==true)
               throw Error('October 14 text-only integrity invariants failed');
+          }else if(r.schema_version==='dec07-on-demand-v1'){
+            const routes=r.changed.map(x=>x.route);
+            if(!routes.includes('briefs/2026-12-07/index.html')||!routes.includes('reader-assets/heart-v1/model.onnx')||
+              !routes.every(p=>p.startsWith('reader-assets/heart-v1/')||p.startsWith('reader-assets/on-demand/')||
+                ['index.html','latest.html','briefs/2026-12-07/index.html'].includes(p))||
+              routes.some(p=>p.endsWith('.mp3')||p.endsWith('.wav')))
+              throw Error('Unexpected on-demand reader release scope');
           }else if(r.schema_version==='dec07-voice-startup-v1'){
             const routes=r.changed.map(x=>x.route);
             if(!/^reader-assets\/voice-startup\/[0-9a-f]{16}-listener[.]js$/.test(routes[0])||
@@ -411,3 +424,8 @@ jobs:
         run: |
           npm install --no-save --no-audit --no-fund playwright-core@1.51.1
           node scripts/verify-dec07-voice-startup.mjs
+      - name: Test all December 7 offers and on-device Heart playback on the public reader
+        if: env.REVISION_KIND == 'DEC07_ON_DEMAND'
+        run: |
+          npm install --no-save --no-audit --no-fund playwright-core@1.51.1
+          node scripts/verify-dec07-on-demand.mjs

@@ -35,13 +35,13 @@ function receiveClaim(order){
  if(order===claimOrder)return;
  claimed=false;yielded=true;
  if(pendingSeek){pendingSeek.abort.abort();pendingSeek=null;}
- audio.pause();clearClock();clearFollowup();cancelTimeReport(false);clearMicAtEnd();
+ articleRun?.pause();audio.pause();clearClock();clearFollowup();cancelTimeReport(false);clearMicAtEnd();
  countdownHeld=true;modalWasPlaying=false;
  status.textContent='Paused because another Listening Room tab started.';
 }
 if(ownershipChannel)ownershipChannel.onmessage=e=>receiveClaim(e.data);
 window.addEventListener('storage',e=>{if(e.key===ownerKey)receiveClaim(e.newValue)});
-function persist(){if(yielded||['idle','done','notice'].includes(state))return;try{localStorage.setItem(key,JSON.stringify({version,chapterId:editions[version].chapters[index].id,pos:pendingSeek?.target??stoppedSourceTime??audio.currentTime,mode:state,nextQuestion,rate:rate.value}))}catch{}}
+function persist(){if(yielded||['idle','done','notice'].includes(state))return;try{localStorage.setItem(key,JSON.stringify({version,chapterId:editions[version].chapters[index].id,pos:articleRun?(articleRun.active===articleRun.index?audio.currentTime:articleRun.offset):(pendingSeek?.target??stoppedSourceTime??audio.currentTime),mode:state,articlePart:articleRun?.index,nextQuestion,rate:rate.value}))}catch{}}
 const stamp=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0');
 function configure(){
  for(const select of versions)select.value=version;
@@ -52,6 +52,7 @@ function configure(){
 let micRequest, activation, micGeneration=0, micReady=false, questionFinished=false;
 let localSession=null;
 let nativeVoice=null, micStream=null, voiceRunning=false, restartTimer, startGuard;
+let articleRun=null, articleInput=null;
 let nextQuestion=false, stoppedSourceTime=null;
 let pendingSeek=null, localRecordingUrl=null;
 
@@ -163,6 +164,7 @@ function stopPrompt(){
 }
 function clearFollowup(){stopPrompt();followup=null;}
 function cleanup(){
+ articleRun?.pause();articleRun=null;articleInput?.remove();articleInput=null;
  discardSeek();
  cancelTimeReport(false);$('article-clock').hidden=true;$('hear-time').hidden=true;
  $('answer-no').hidden=false;nextQuestion=false;stoppedSourceTime=null;++serial;stopListening();clearClock();clearFollowup();countdownHeld=false;
@@ -342,7 +344,7 @@ async function go(i,play=true,pos=0,alreadyPlaying=false){
  if(!alreadyPlaying)audio.src=editions[version].chapters[i].file;
  audio.playbackRate=Number(rate.value);
  audio.onloadedmetadata=()=>{if(serial===id&&pos>0)seekRecording(pos,!audio.paused&&!countdownHeld)};
- audio.onended=()=>{if(id!==serial)return;if(sourceAt(i)?.file)ask();else advance()};
+ audio.onended=()=>{if(id!==serial)return;if(sourceAt(i)?.url)ask();else advance()};
  audio.ontimeupdate=()=>{passage();if(state==='brief'&&!audio.ended)persist()};
  audio.onerror=()=>{if(id===serial)$('lab-note').textContent='The recording could not load. Check your connection and press Listen again.'};
  passage();if(align)alignItem(i,id);if(play&&!alreadyPlaying)try{await audio.play()}catch{if(id===serial)$('lab-note').textContent='Select Continue to resume.'}
@@ -355,7 +357,7 @@ function advance(){
 }
 function ask(next=false){
  if(yielded)return;
- if(!sourceAt(index)?.file){advance();return}
+ if(!sourceAt(index)?.url){advance();return}
  cleanup();const id=serial;state='ask';nextQuestion=next;showPlayer();stage.hidden=false;audio.hidden=true;
  $('question-slot').append(stage);$('prompt-tools').append(retry,$('open-publisher'));$('prompt-tools').hidden=false;
  const nextIsArticle=!!editions[version].chapters[index+1]?.article;
@@ -370,8 +372,9 @@ function ask(next=false){
  audio.onended=afterQuestion;audio.onerror=afterQuestion;
  audio.src=readerRuntime+(next?(nextIsArticle?'media/ask-next.mp3':'media/ask-section.mp3'):'media/ask.mp3');audio.playbackRate=Number(rate.value);audio.play().catch(afterQuestion);
 }
-async function sourceArticle(i,pos=0){
- if(!sourceAt(i)?.file)return;
+async function sourceArticle(i,pos=0,part=0){
+ if(!sourceAt(i)?.url)return;
+ if(!sourceAt(i).file)return readOnDemand(i,pos,part);
  cleanup();const id=serial;state='external';$('source-tools').append(stage);stage.querySelector('.choice-actions').append($('open-publisher'));index=i;configure();showPlayer();
  controller=new AbortController();audio.hidden=false;stage.hidden=false;$('lab-resume').hidden=true;
  $('choice-question').textContent='Full source article';$('choice-subtitle').textContent=editions[version].chapters[i].title;
@@ -394,6 +397,42 @@ async function sourceArticle(i,pos=0){
    $('lab-passage').textContent=captions[j].text};
   audio.ontimeupdate=()=>{show();persist()};show();alignItem(i,id);
  }
+}
+async function readOnDemand(i,position,part){
+ cleanup();index=i;state='on-demand';const id=serial;controller=new AbortController();
+ const signal=controller.signal;configure();showPlayer();stage.hidden=false;audio.hidden=true;
+ $('source-tools').append(stage);stage.querySelector('.choice-actions').append($('open-publisher'));
+ setSourceLink(i);$('choice-question').textContent='Full article · Kokoro Heart';
+ $('choice-subtitle').textContent=editions[version].chapters[i].title;
+ $('lab-now').textContent=editions[version].chapters[i].title;$('lab-passage').textContent='';
+ $('answer-yes').hidden=true;retry.hidden=true;$('answer-no').textContent='Return to the Brief';
+ msg.textContent='Opening the publisher’s article…';
+ const current=()=>id===serial&&!signal.aborted;
+ articleRun=new OnDemandArticle.Reading(audio,signal,{
+  rate:()=>Number(rate.value),
+  wait:()=>{msg.textContent='Preparing the next passage on this device…'},
+  part:(line,n,total)=>{msg.textContent='Kokoro Heart · passage '+n+' of '+total;$('lab-passage').textContent=line;updatePlayButton();persist()},
+  error:message=>{msg.textContent=message;updatePlayButton()},
+  end:()=>{if(current())ask(true)}
+ });
+ audio.ontimeupdate=()=>{if(current())persist()};
+ const begin=text=>{
+  if(!current())return;
+  articleInput?.remove();articleInput=null;
+  msg.textContent='Preparing Kokoro Heart on this device. First use downloads the voice model.';
+  try{articleRun.start(text,part,position)}catch{msg.textContent='Could not start Heart. Select the article to try again.'}
+ };
+ try{const text=await OnDemandArticle.read(sourceAt(i).url,signal);begin(text)}
+ catch{
+  if(!current())return;
+  msg.textContent='Open the publisher’s page and copy the article text. Paste it here to hear Kokoro Heart. The text stays on this device.';
+  const box=document.createElement('div'),field=document.createElement('textarea'),button=document.createElement('button');
+  field.setAttribute('aria-label','Article text to read on this device');field.rows=4;field.spellcheck=false;
+  field.style.width='100%';field.maxLength=500000;button.type='button';button.className='lab-btn';button.textContent='Read in Kokoro Heart';
+  button.onclick=()=>{if(field.value.trim()){begin(field.value.trim())}else field.focus()};
+  box.append(field,button);stage.append(box);articleInput=box;
+ }
+ updatePlayButton();
 }
 function yes(){
  if(state==='waiting'||(state==='ask'&&nextQuestion))return advance();
@@ -429,7 +468,7 @@ mic.onchange=()=>{
 };
 window.addEventListener('keydown',e=>{
  if(modalOpen()||followup)return;
- if((state!=='ask' && state!=='brief') || !sourceAt(index)?.file || e.ctrlKey || e.altKey || e.metaKey || e.repeat || e.isComposing)return;
+ if((state!=='ask' && state!=='brief') || !sourceAt(index)?.url || e.ctrlKey || e.altKey || e.metaKey || e.repeat || e.isComposing)return;
  const el=e.target;
  if(el instanceof Element && (el.isContentEditable || el.matches('textarea,input:not([type=checkbox]):not([type=button])')))return;
  const k=(e.key||'').toLowerCase();
@@ -454,7 +493,7 @@ function showPlayer(){
  if(fromSetup)playToggle.focus({preventScroll:true});
 }
 function updatePlayButton(){
- const running=state!=='waiting' && (pendingSeek ? pendingSeek.play : timeReport || (state==='ask' && questionFinished ? !countdownHeld : !audio.paused));
+ const running=articleRun ? articleRun.playing : state!=='waiting' && (pendingSeek ? pendingSeek.play : timeReport || (state==='ask' && questionFinished ? !countdownHeld : !audio.paused));
  playToggle.textContent=running?'Pause':'Continue';
 }
 playToggle.onclick=()=>{
@@ -496,7 +535,7 @@ for(const [i,c] of editions[version].chapters.entries()){
  button.type='button';button.className='lab-btn lab-story';button.dataset.labStart=String(i);
  button.textContent='Listen from here';button.setAttribute('aria-label','Listen from '+c.title);
  heading.after(button);
- if(c.source?.file){
+ if(c.source?.url){
   const source=document.createElement('button');
   source.type='button';source.className='lab-btn';source.dataset.directSource=String(i);
   source.textContent='Listen to full article';source.onclick=()=>{claimPlayback();sourceArticle(i)};
@@ -537,7 +576,8 @@ if(savedIndex>=0){
   claimPlayback();
   if(saved.mode==='external' && sourceAt(savedIndex)?.file)sourceArticle(savedIndex,Number(saved.pos)||0);
   else if(saved.mode==='waiting'&&savedIndex+1<editions[version].chapters.length)go(savedIndex+1);
-  else if(saved.mode==='ask' && sourceAt(savedIndex)?.file){index=savedIndex;ask(!!saved.nextQuestion)}
+  else if(saved.mode==='on-demand' && sourceAt(savedIndex)?.url)sourceArticle(savedIndex,Number(saved.pos)||0,Number(saved.articlePart)||0);
+  else if(saved.mode==='ask' && sourceAt(savedIndex)?.url){index=savedIndex;ask(!!saved.nextQuestion)}
   else go(savedIndex,true,Number(saved.pos)||0);
  };
 }
@@ -565,6 +605,7 @@ function resumePlayback(){
  if(yielded)return;
  cancelTimeReport(false);
  if(pendingSeek){pendingSeek.play=true;countdownHeld=false;return}
+ if(articleRun){countdownHeld=false;articleRun.resume();return}
  if(state==='waiting'){advance();return}
  if(state==='idle'||state==='done'){rate.value='1';go(0);return}
  countdownHeld=false;
@@ -584,7 +625,8 @@ function cancelFollowup(){
  const playing=followup.playing;clearFollowup();status.textContent='';restore(playing);
 }
 function promptFor(type,text,retry=false){
- const playing=followup?followup.playing:!audio.paused;
+ const playing=followup?followup.playing:(articleRun?articleRun.playing:!audio.paused);
+ articleRun?.pause();
  stopPrompt();clearClock();stopListening();audio.pause();followup={type,playing,retry};
  status.textContent=text;
  const token=promptGeneration;
@@ -610,7 +652,7 @@ function openModal(dialog,opener){
  if(dialog.open)return;
  if(timeReport)cancelTimeReport(true);
  if(followup)cancelFollowup();
- modalWasPlaying=!audio.paused;audio.pause();clearClock();stopListening();
+ modalWasPlaying=articleRun?articleRun.playing:!audio.paused;articleRun?.pause();audio.pause();clearClock();stopListening();
  dialog._opener=opener||document.activeElement;dialog.showModal();
 }
 function closeModal(dialog,restoreAudio=true){
@@ -648,11 +690,12 @@ function execute(raw){
   case 'stop':
    if(state==='idle'||state==='done')return false;
    if(pendingSeek)pendingSeek.play=false;
-   audio.pause();
+   articleRun?.pause();audio.pause();
    if(state==='external')stoppedSourceTime=pendingSeek?.target??audio.currentTime;
    clearClock();stopListening();countdownHeld=true;persist();status.textContent='';updatePlayButton();break;
   case 'resume':status.textContent='';resumePlayback();updatePlayButton();break;
   case 'forward':case 'backward':{
+   if(articleRun){countdownHeld=false;return articleRun.jump(cmd.type==='forward'?15:-15)}
    if(!['brief','external'].includes(state)||!Number.isFinite(audio.duration)||audio.duration<=0)return false;
    const limit=Math.max(0,audio.duration-.1);
    const from=pendingSeek?.target??audio.currentTime;
@@ -662,7 +705,7 @@ function execute(raw){
   }
   case 'next':advance();break;
   case 'previous':if(index>0)go(index-1);else status.textContent='First item.';break;
-  case 'repeat':if(state==='external')sourceArticle(index);else go(index);break;
+  case 'repeat':if(articleRun||state==='external')sourceArticle(index);else go(index);break;
   case 'faster':case 'slower':case 'normal':case 'speed':setPace(cmd);break;
   case 'yes':case 'no':
    if(state!=='ask'||!questionFinished)return false;
@@ -707,6 +750,7 @@ function cancelTimeReport(resume){
  if(resume && active.playing && state==='external' && active.id===serial && audio.paused)resumePlayback();
 }
 function reportArticleTime(kind){
+ if(articleRun){status.textContent='On-demand narration · passage '+(articleRun.index+1)+' of '+articleRun.text.length+'.';return true}
  if(state!=='external'){status.textContent='Article timing is available while reading a full source article.';return false}
  const t=articleTiming();if(!t){updateArticleClock();return false}
  const playing=timeReport?timeReport.playing:(followup?followup.playing:!audio.paused);
