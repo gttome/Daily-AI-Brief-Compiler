@@ -69,6 +69,10 @@ jobs:
           mkdir -p build
           REVISION_KIND="$(node -e 'console.log(require("./"+process.env.REVISION_PATH).correction_type)')"
           case "$REVISION_KIND" in
+            DEC07_VOICE_STARTUP)
+              cp -a history/site build/patched
+              node scripts/correct-dec07-voice-startup.mjs build/patched build/reading-copy-receipt.json
+              ;;
             DEC06_READER_LINK_TARGETS)
               cp -a history/site build/patched
               node scripts/correct-reader-link-targets.mjs build/patched 2026-12-06 build/reading-copy-receipt.json
@@ -165,6 +169,13 @@ jobs:
             if(r.files_changed!==13||r.repeated_blocks_removed!==34||
                 r.current_image_files_byte_preserved<1||r.canonical_summary_why_unchanged!==true)
               throw Error('October 14 text-only integrity invariants failed');
+          }else if(r.schema_version==='dec07-voice-startup-v1'){
+            const routes=r.changed.map(x=>x.route);
+            if(!/^reader-assets\/voice-startup\/[0-9a-f]{16}-listener[.]js$/.test(routes[0])||
+               !/^reader-assets\/voice-startup\/[0-9a-f]{16}-reader[.]js$/.test(routes[1])||
+               !routes.includes('briefs/2026-12-07/index.html')||r.edition_date!=='2026-12-07'||
+               !routes.slice(2).every(p=>['index.html','latest.html','briefs/2026-12-07/index.html'].includes(p)))
+              throw Error('Unexpected December 7 voice startup correction scope');
           }else if(r.schema_version==='dec06-reader-links-v1'){
             const wanted=[...(r.current?['index.html','latest.html','sources/index.html']:[]),'briefs/2026-12-06/index.html','briefs/2026-12-06/trending-topics/index.html'];
             if(r.edition_date!=='2026-12-06'||r.files_changed!==wanted.length||JSON.stringify(r.changed.map(c=>c.route))!==JSON.stringify(wanted))
@@ -395,3 +406,8 @@ jobs:
           git -C history commit -m 'Publish verified reader-only copy correction'
           git -C history push origin HEAD:shadow-pages-history
           echo 'READING_COPY_CORRECTION_LIVE_VERIFIED_AND_PERSISTED'
+      - name: Verify December 7 voice startup on the public reader with a virtual microphone
+        if: env.REVISION_KIND == 'DEC07_VOICE_STARTUP'
+        run: |
+          npm install --no-save --no-audit --no-fund playwright-core@1.51.1
+          node scripts/verify-dec07-voice-startup.mjs
