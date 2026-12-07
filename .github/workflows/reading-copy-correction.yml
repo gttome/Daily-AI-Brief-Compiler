@@ -69,6 +69,10 @@ jobs:
           mkdir -p build
           REVISION_KIND="$(node -e 'console.log(require("./"+process.env.REVISION_PATH).correction_type)')"
           case "$REVISION_KIND" in
+            DEC07_SIX_IN_PRACTICE)
+              cp -a history/site build/patched
+              node scripts/publish-dec07-practice.mjs build/patched build/reading-copy-receipt.json
+              ;;
             DEC07_FIRST_DEEP_DIVE)
               cp -a history/site build/patched
               node scripts/correct-dec07-first-deep-dive.mjs build/patched build/reading-copy-receipt.json
@@ -191,6 +195,13 @@ jobs:
             if(r.files_changed!==13||r.repeated_blocks_removed!==34||
                 r.current_image_files_byte_preserved<1||r.canonical_summary_why_unchanged!==true)
               throw Error('October 14 text-only integrity invariants failed');
+          }else if(r.schema_version==='dec07-six-in-practice-v1'){
+            const paths=r.changed.map(x=>x.route),dir='briefs/2026-12-07/audio/';
+            if(paths.slice(0,10).some(x=>!/^briefs\/2026-12-07\/audio\/in-practice\/[a-f0-9]{24}\.mp3$/.test(x))||
+               !/^briefs\/2026-12-07\/audio\/edition-[a-f0-9]{16}\.js$/.test(paths[10])||
+               paths[11]!==dir+'in-practice/reader.js'||paths[12]!==dir+'readiness.json'||
+               !paths.includes('briefs/2026-12-07/index.html')||
+               !paths.slice(13).every(x=>['index.html','latest.html','briefs/2026-12-07/index.html'].includes(x)))throw Error('Unexpected six-story release scope');
           }else if(r.schema_version==='dec07-first-in-practice-v1'){
             const routes=r.changed.map(x=>x.route);
             const files=['in-practice.mp3','invitation.mp3','edition.js','reader.js'];
@@ -488,3 +499,8 @@ jobs:
         run: |
           npm install --no-save --no-audit --no-fund playwright-core@1.51.1
           node scripts/verify-dec07-first-deep-dive.cjs
+      - name: Exercise all twelve public In Practice listening paths
+        if: env.REVISION_KIND == 'DEC07_SIX_IN_PRACTICE'
+        run: |
+          npm install --no-save --no-audit --no-fund playwright-core@1.51.1
+          node edition-audio/check-practice.cjs https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/2026-12-07/ build/in-practice-playback.json

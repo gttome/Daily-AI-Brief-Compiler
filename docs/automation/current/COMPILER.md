@@ -1,5 +1,9 @@
 # Current Compiler contract
 
+## Six original In Practice recordings, effective December 8
+
+During ordinary Chat editorial production write six source-specific original analyses under the In Practice section of `docs/SEMANTIC-PRODUCER-CONTRACT.md`. Commit the dated `editorial/in-practice.json` on the existing shadow branch with the six final selections before BUNDLE_READY. Follow the December 7 examples. Use the existing publisher for offline Kokoro Heart rendering, verify six distinct recordings and the twelve Short/Full listener paths, and put measured durations and actual results in the AAR. Resume an existing edition through the existing recovery guard. No paid narration service or additional scheduled job is needed.
+
 ## Full-article recordings before publication
 
 At source selection, aim for six originals that the Brief can narrate and distribute in Kokoro Heart. Check each candidate’s article-specific reuse basis while reading it. When an otherwise qualified candidate lacks a usable grant, search for an equally substantive candidate with suitable terms before selection lock. Preserve the freshness, novelty, source quality and 2/2/2 allocation rules. Keep published selections intact.

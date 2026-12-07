@@ -8,6 +8,7 @@ on:
       - 'shadow-runs/**/compiler-state.json'
       - 'shadow-runs/**/edition-bundle.json'
       - 'shadow-runs/**/editorial/preseal-video-request.json'
+      - 'shadow-runs/**/editorial/in-practice.json'
   workflow_dispatch:
 
 permissions:
@@ -85,6 +86,14 @@ jobs:
           node scripts/validate-semantic-bundle.mjs \
             "shadow-runs/$TARGET_DATE/compiler-state.json" \
             "shadow-runs/$TARGET_DATE/edition-bundle.json" 2>&1 | tee "$RUNNER_TEMP/semantic-preflight.log"
+      - name: Bind In Practice scripts to all six approved articles
+        if: steps.ready.outputs.ready == 'true'
+        env:
+          TARGET_DATE: ${{ steps.ready.outputs.date }}
+        run: |
+          if [[ "$TARGET_DATE" < "2026-12-08" ]]; then exit 0; fi
+          dir="shadow-runs/$TARGET_DATE"
+          node scripts/check-practice-handoff.mjs "$dir/edition-bundle.json" "$dir/editorial/in-practice.json"
       - id: media_history
         name: Reject previously published media using full history for Oct26+
         if: steps.ready.outputs.ready == 'true'

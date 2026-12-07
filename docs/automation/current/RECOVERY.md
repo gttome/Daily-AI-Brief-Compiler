@@ -1,5 +1,10 @@
 # Current Recovery Guard contract
 
+## In Practice follow-through from December 8
+
+At the existing checkpoints reconcile the six selected source IDs and URLs with the dated editorial script handoff, audio readiness, the current run’s `compiler/in-practice-status.json` and the public browser receipt `compiler/in-practice-playback.json`. If the handoff or encoding is incomplete, recover the missing source-bound analysis or track through the authorized ordinary Chat producer and existing protected reader rebuild on the same branch. Retain completed editorial work, accepted images and the last verified site. Check active ownership before retrying. If only the verification failed, test the existing public tracks first. Report actual track durations and the observed Short/Full playback count separately from full-source recordings. An explicitly disabled reader stays disabled.
+
+
 ## December 1 owner-approved AAR actions
 
 Read [DEC01_APPROVED_AAR_IMPLEMENTATION.md](../DEC01_APPROVED_AAR_IMPLEMENTATION.md) before the next eligible role stage and apply all relevant actions from its complete sixteen-action list. Use existing canonical receipts and validators; preserve accepted artwork, original history, ownership and protected gates. Record implementation separately from actual production outcomes.
