@@ -10,6 +10,7 @@ import tempfile
 from pathlib import Path
 from edition import HERE, read_edition
 from stage_heart import stage_engine
+from private_audio import render_private_audio
 from model_assets import MODEL, MODELS, checked_file, digest
 
 BASE='/Daily-AI-Brief-Compiler/'
@@ -119,16 +120,24 @@ def stage(site,date,cache,sources):
                                          file=c['source']['deepDive']['file'],duration=c['source']['deepDive']['duration'])
                                     for c in versions['short']['chapters'] if c.get('article')]
         # The published GitHub Pages site has a 1 GB limit. Preserve capacity for today's images.
+        urls=[item['source']['url'] for item in items if item.get('article')]
+        for r in routes:
+            target=work/'html'/r
+            target.parent.mkdir(parents=True,exist_ok=True)
+            page=decorate(originals[r].decode(),r==routes[0],prefix,BASE+str(dated_audio)+'/'+name)
+            page,private_assets=render_private_audio(page,date,site,urls)
+            for route,content in private_assets.items():
+                file=work/route
+                if not file.exists():
+                    file.parent.mkdir(parents=True,exist_ok=True)
+                    file.write_bytes(content)
+            target.write_text(page)
         existing=sum(p.stat().st_size for p in site.rglob('*') if p.is_file())
         additional=sum(p.stat().st_size for p in work.rglob('*') if p.is_file() and not (site/p.relative_to(work)).exists())
         if existing+additional > 970_000_000:
             raise ValueError('reader would exceed the Pages publication budget')
         receipt['projected_site_bytes']=existing+additional
         (dest/'readiness.json').write_text(json.dumps(receipt,indent=2)+'\n')
-        for r in routes:
-            target=work/'html'/r
-            target.parent.mkdir(parents=True,exist_ok=True)
-            target.write_text(decorate(originals[r].decode(),r==routes[0],prefix,BASE+str(dated_audio)+'/'+name))
         # Assets and validated catalog are in place before any link to them becomes visible.
         for folder in (heart,asset,dated_audio):
             if (work/folder).exists():

@@ -69,6 +69,11 @@ jobs:
           mkdir -p build
           REVISION_KIND="$(node -e 'console.log(require("./"+process.env.REVISION_PATH).correction_type)')"
           case "$REVISION_KIND" in
+            PRIVATE_ARTICLE_AUDIO)
+              date="$(jq -er '.edition_date' "$REVISION_PATH")"
+              cp -a history/site build/patched
+              python3 edition-audio/private_audio.py build/patched "$date" build/reading-copy-receipt.json
+              ;;
             DEC07_SIX_IN_PRACTICE)
               cp -a history/site build/patched
               node scripts/publish-dec07-practice.mjs build/patched build/reading-copy-receipt.json
@@ -195,6 +200,14 @@ jobs:
             if(r.files_changed!==13||r.repeated_blocks_removed!==34||
                 r.current_image_files_byte_preserved<1||r.canonical_summary_why_unchanged!==true)
               throw Error('October 14 text-only integrity invariants failed');
+          }else if(r.schema_version==='private-article-audio-v1'){
+            const date=JSON.parse(fs.readFileSync(process.env.REVISION_PATH)).edition_date;
+            const dated='briefs/'+date+'/index.html',prefix='briefs/'+date+'/audio/private/';
+            if(!/^\d{4}-\d{2}-\d{2}$/.test(date)||r.edition_date!==date||!r.changed.some(f=>f.route===dated)||
+               r.changed.length!==r.files_changed||r.changed.some(({route})=>
+                 ![dated,'index.html','latest.html'].includes(route)&&!(route.startsWith(prefix)&&
+                 /^[a-f0-9]{16}\/(?:[1-6]\.bin|manifest\.json|player-[a-f0-9]{16}\.js)$/.test(route.slice(prefix.length)))))
+              throw Error('Invalid private audio correction scope');
           }else if(r.schema_version==='dec07-six-in-practice-v1'){
             const paths=r.changed.map(x=>x.route),dir='briefs/2026-12-07/audio/';
             if(paths.slice(0,10).some(x=>!/^briefs\/2026-12-07\/audio\/in-practice\/[a-f0-9]{24}\.mp3$/.test(x))||
