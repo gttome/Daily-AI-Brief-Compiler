@@ -1,0 +1,133 @@
+{
+  "edition_date": "2026-12-07",
+  "dated_url": "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/2026-12-07/",
+  "checked_at": "2026-12-07T03:20:17+00:00",
+  "public_routes": 3,
+  "reader_assets_checked": 42,
+  "short_chapters": 19,
+  "full_chapters": 19,
+  "distinct_chapter_mp3s": 38,
+  "authorized_full_external_recordings": 0,
+  "observed_public_edge_playback_seconds": [
+    10.643674,
+    11.151908
+  ],
+  "observed_pause": true,
+  "human_listening": false,
+  "physical_microphone_speaker_or_headset_test": false,
+  "scope": "Public browser transport observed directly in Edge. Automated recorded commands used the public edition, scripts, model and audio fetched through a TLS-validated local relay. Controlled external-source tests assigned an edition recording to an isolated test catalog.",
+  "requested_changes": [
+    {
+      "change": "Natural-end next-article question",
+      "evidence": "Controlled source playback reached its natural end and played ask-next.mp3. Acoustic decoding identified the next-article question.",
+      "on_live_external_article": "UNTESTED"
+    },
+    {
+      "change": "External Stop and Continue",
+      "evidence": "Recorded microphone commands in the controlled source player retained position.",
+      "observed_events": [
+        {
+          "cmd": "stop",
+          "t": 5.807512,
+          "after": 7.018552,
+          "events": [
+            [
+              7.018552,
+              true
+            ]
+          ],
+          "paused": true,
+          "status": "Listening for commands. Say “Stop” to pause or “Continue” to resume."
+        },
+        {
+          "cmd": "continue",
+          "t": 7.018552,
+          "after": 7.717436,
+          "events": [
+            [
+              7.099637,
+              false
+            ]
+          ],
+          "paused": false,
+          "status": "Listening for commands. Say “Stop” to pause or “Continue” to resume."
+        }
+      ],
+      "on_live_external_article": "UNTESTED"
+    },
+    {
+      "change": "Jump forward and jump back",
+      "evidence": "Recorded commands through the released speech recognizer via relay.",
+      "public_asset_playback": [
+        {
+          "cmd": "jump-forward",
+          "t": 0.494408,
+          "after": 17.982938,
+          "events": [
+            [
+              2.490491,
+              true
+            ],
+            [
+              17.490313,
+              false
+            ],
+            [
+              17.490313,
+              false
+            ]
+          ],
+          "paused": false,
+          "status": "Listening for commands. Say “Stop” to pause or “Continue” to resume."
+        },
+        {
+          "cmd": "jump-back",
+          "t": 17.982938,
+          "after": 5.287648,
+          "events": [
+            [
+              4.825293,
+              false
+            ],
+            [
+              4.825293,
+              false
+            ]
+          ],
+          "paused": false,
+          "status": "Listening for commands. Say “Stop” to pause or “Continue” to resume."
+        }
+      ],
+      "code_inspection": "The production handlers seek 15 seconds in either direction."
+    },
+    {
+      "change": "Pre-training pronunciation",
+      "evidence": "Unconstrained speech decoding identified pre and training with about 0.11 seconds between them.",
+      "audio_file": "74e2591389453f08eccbc21b.mp3",
+      "audio_sha256": "d14da5b2026ad5bfe6abd1a328779060b87969281c1d31a5ac98fde6914da3a2",
+      "human_listening": "UNTESTED"
+    },
+    {
+      "change": "Six-second question window",
+      "evidence": [
+        {
+          "audio": "ask-next.mp3",
+          "lateYesStartMs": 5312.10000000149,
+          "advanced": true
+        },
+        {
+          "elapsedAfterQuestionEndedMs": 6026.10000000149,
+          "paused": true
+        }
+      ],
+      "on_live_external_article": "UNTESTED"
+    }
+  ],
+  "totals": {
+    "requested_changes": 5,
+    "automated_evidence_using_released_edition_or_audio": 2,
+    "remaining_supported_in_controlled_source_playback": 3,
+    "demonstrated_behavior_failures": 0
+  },
+  "setup_limit": "Direct public-origin automated voice setup did not become ready within the test timeout. Direct Edge playback and verified public-asset relay results are recorded separately."
+}
