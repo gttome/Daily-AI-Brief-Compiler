@@ -69,6 +69,10 @@ jobs:
           mkdir -p build
           REVISION_KIND="$(node -e 'console.log(require("./"+process.env.REVISION_PATH).correction_type)')"
           case "$REVISION_KIND" in
+            DEC07_PUBLISHER_SOURCE)
+              cp -a history/site build/patched
+              node scripts/correct-dec07-publisher-source.mjs build/patched build/reading-copy-receipt.json
+              ;;
             DEC07_ARTICLE_NOTICE)
               cp -a history/site build/patched
               node scripts/correct-dec07-article-notice.mjs build/patched build/reading-copy-receipt.json
@@ -183,6 +187,12 @@ jobs:
             if(r.files_changed!==13||r.repeated_blocks_removed!==34||
                 r.current_image_files_byte_preserved<1||r.canonical_summary_why_unchanged!==true)
               throw Error('October 14 text-only integrity invariants failed');
+          }else if(r.schema_version==='dec07-publisher-source-v1'){
+            const routes=r.changed.map(x=>x.route),dir=routes[0].split('/').slice(0,-1).join('/')+'/';
+            if(!/^reader-assets\/publisher-source\/[a-f0-9]{16}\/$/.test(dir)||
+               !['on-demand.js','vendor/marked.mjs','vendor/marked-LICENSE.md'].every((file,i)=>routes[i]===dir+file)||
+               !routes.includes('briefs/2026-12-07/index.html')||
+               !routes.slice(3).every(p=>['index.html','latest.html','briefs/2026-12-07/index.html'].includes(p)))throw Error('Unexpected publisher source scope');
           }else if(r.schema_version==='dec07-article-notice-v1'){
             const routes=r.changed.map(item=>item.route);
             const folder=routes[0].replace(/reader\.js$/,'');
@@ -458,7 +468,7 @@ jobs:
           node scripts/verify-dec07-reader-prefill.mjs
 
       - name: Verify the December 7 spoken notice and publisher links
-        if: env.REVISION_KIND == 'DEC07_ARTICLE_NOTICE'
+        if: env.REVISION_KIND == 'DEC07_ARTICLE_NOTICE' || env.REVISION_KIND == 'DEC07_PUBLISHER_SOURCE'
         run: |
           npm install --no-save --no-audit --no-fund playwright-core@1.51.1
           node scripts/verify-dec07-article-notice.mjs
