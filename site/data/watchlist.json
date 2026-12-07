@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "edition_date": "2026-12-06",
-  "updated_at": "2026-12-06T02:28:43.621022+00:00",
+  "edition_date": "2026-12-07",
+  "updated_at": "2026-12-07T02:24:43.799Z",
   "baseline_note": "Current evidence references are preserved from this edition.",
   "topics": [
     {
@@ -2823,23 +2823,23 @@
     {
       "topic_id": "dab-topic-consumer-agent-task-permissions",
       "name": "Consumer agent task permissions",
-      "summary": "Walmart’s invitation-only Agent Gateway beta lets shoppers give Meta’s Muse a separate profile, set a spending limit, choose which purchases need approval, and review what the agent bought.",
-      "why_now": "On November 23, Walmart confirmed that shopping with Muse was rolling out that day. Its October announcement had described the controls as forthcoming.",
-      "practical_value": "Before authorizing a shopping agent, check which orders it can place on its own and where you can review purchases made under its profile.",
+      "summary": "OpenAI expanded consumer access to a proactive assistant that can request approval before a transaction.",
+      "why_now": "The December expansion adds a general-purpose assistant to a Watchlist previously tracking a retailer’s invitation-only controls.",
+      "practical_value": "A user can start with monitoring and check that the assistant waits for approval before taking a consequential action.",
       "first_detected": "2026-10-15",
-      "updated_at": "2026-10-21T12:00:00Z",
+      "updated_at": "2026-12-07T12:00:00Z",
       "status": "under_research",
       "confidence": "moderate",
       "audience": "Professionals using generative AI",
       "evidence": [
         {
           "kind": "primary",
-          "url": "https://claude.com/resources/articles/claude-duet",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
           "title": "Consumer agent task permissions",
-          "publisher": "claude.com",
-          "publication_date": "2026-10-21",
+          "publisher": "openai.com",
+          "publication_date": "2026-12-02",
           "review_depth": "Preserved edition evidence reference.",
-          "checked_at": "2026-10-22",
+          "checked_at": "2026-12-07",
           "development_id": "compiler-updated-2"
         },
         {
@@ -3031,40 +3031,50 @@
           "review_depth": "Preserved edition evidence reference.",
           "checked_at": "2026-11-27",
           "development_id": "compiler-carried_forward-25"
+        },
+        {
+          "kind": "primary",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+          "title": "Bringing dots to more people in ChatGPT",
+          "publisher": "OpenAI",
+          "publication_date": "2026-12-02",
+          "review_depth": "Original announcement including rollout scope, worked examples, the difference between noticing and acting, approvals, and limitations of access.",
+          "checked_at": "2026-12-07T02:24:43.799Z",
+          "development_id": "dec07-e1-dot-draft-not-send"
         }
       ],
       "limitations": "The published controls describe a limited beta. The available sources give no comparable figures for usage, unauthorized orders, or how often the controls prevent a mistake.",
-      "research_score": 60,
+      "research_score": 63,
       "rubric": {
         "novelty": {
           "score": 4,
-          "reason": "A retailer now documents a separate shopper-controlled agent profile used in a limited shopping rollout."
+          "reason": "The update broadens the previously monitored approvals from one retail beta to a general assistant."
         },
         "evidence": {
-          "score": 3,
-          "reason": "Walmart describes the available controls and confirmed the rollout date, while measured outcomes and failure rates remain unavailable."
+          "score": 4,
+          "reason": "The original launch announcement names availability, approval examples and separate limits for wallet access."
         },
         "independence": {
-          "score": 2,
-          "reason": "The Verge provides original reporting, but its account of launch timing and controls draws on Walmart as the source."
+          "score": 3,
+          "reason": "The OpenAI rollout is separate from the previously documented Walmart and Meta consumer implementations."
         },
         "momentum": {
           "score": null,
-          "reason": "The reviewed sources provide no comparable adoption or approval measurements at two distinct times."
+          "reason": "Publisher availability statements do not provide comparable active user counts or approval error observations over time."
         },
         "relevance": {
-          "score": 5,
-          "reason": "A shopper can set a spending limit and decide which purchases need review before giving the agent authority."
+          "score": 4,
+          "reason": "Users deciding whether to delegate a recurring task can test the distinction between alerts and approvals."
         },
         "durability": {
-          "score": 4,
-          "reason": "Separating a person’s purchases from delegated purchases provides an enduring basis for approvals and accountability."
+          "score": 3,
+          "reason": "Permission boundaries are likely to remain important even if individual integrations or product entitlements change."
         }
       },
       "momentum": {
         "classification": "baseline",
         "score": null,
-        "reason": "The implementations use different measures and provide no comparable numerical permission observations at two valid times.",
+        "reason": "Publisher availability statements do not provide comparable active user counts or approval error observations over time.",
         "metric": null,
         "observations": []
       },
@@ -8798,11 +8808,11 @@
     {
       "topic_id": "dab-topic-evidence-linked-agent-memory",
       "name": "Evidence-linked agent memory",
-      "summary": "Evidence-linked agent memory preserves insights together with supporting rationale, source evidence and prior task trajectories.",
-      "why_now": "The November 23 identity review found no material evidence change, so the prior assessment and bounded practical use remain current.",
-      "practical_value": "Agent teams can test whether linked evidence improves retrieval quality while logging harmful memory-induced decisions.",
+      "summary": "Hatchery tested querying original agent logs as a comparison to storing extracted memories.",
+      "why_now": "The December report adds multiple benchmark comparisons for retrieving raw evidence instead of summarizing everything in advance.",
+      "practical_value": "Teams can test whether an answer improves when their agent can retrieve the source behind an earlier decision.",
       "first_detected": "2026-11-16",
-      "updated_at": "2026-11-10T12:00:00Z",
+      "updated_at": "2026-12-07T12:00:00Z",
       "status": "early_signal",
       "confidence": "moderate",
       "audience": "Professionals using generative AI",
@@ -8866,40 +8876,60 @@
           "review_depth": "Preserved edition evidence reference.",
           "checked_at": "2026-12-01",
           "development_id": "compiler-carried_forward-55"
+        },
+        {
+          "kind": "primary",
+          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+          "title": "Evidence-linked agent memory",
+          "publisher": "hatchery.build",
+          "publication_date": "2026-12-02",
+          "review_depth": "Preserved edition evidence reference.",
+          "checked_at": "2026-12-07",
+          "development_id": "compiler-updated-1"
+        },
+        {
+          "kind": "primary",
+          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+          "title": "The bitter lesson for agent memory",
+          "publisher": "Hatchery",
+          "publication_date": "2026-12-02",
+          "review_depth": "Complete first-party report, including a survey of memory systems, experimental controls, individual benchmarks, result tables, alternatives and discussion of deferring compression.",
+          "checked_at": "2026-12-07T02:24:43.799Z",
+          "development_id": "dec07-t2-search-raw-agent-logs"
         }
       ],
       "limitations": "The preserved evidence supports monitoring, not a claim of broad adoption or independent validation.",
-      "research_score": 65,
+      "research_score": 66,
       "rubric": {
         "novelty": {
           "score": 4,
-          "reason": "Linking retrieved insights to rationale, evidence and trajectories extends ordinary episodic agent memory."
+          "reason": "The report compares preserving original observations with specialist stores rather than just adding a larger context window."
         },
         "evidence": {
           "score": 4,
-          "reason": "The paper reports five benchmark evaluations and a same-insights comparison with documented degradation cases."
+          "reason": "The original report provides named benchmarks, model-specific comparisons and several counterexamples to a simple winner."
         },
         "independence": {
-          "score": 2,
-          "reason": "Multiple authors and benchmarks are present, but independent replication of WikiTrace remains unavailable."
+          "score": 3,
+          "reason": "An independent team adds evidence relative to the prior research study, but its own comparison is not a replication."
         },
         "momentum": {
           "score": null,
-          "reason": "No comparable memory measure has two dated numeric observations, so momentum remains unknown."
+          "reason": "The benchmark runs are cross-sectional and there is no comparable longitudinal deployment or accuracy series."
         },
         "relevance": {
           "score": 5,
-          "reason": "Long-running agent teams can directly test evidence-linked retrieval against simpler memory baselines."
+          "reason": "Teams building memory can directly compare task-level retrieval accuracy and cost using the published experimental approach."
         },
         "durability": {
-          "score": 4,
-          "reason": "Preserving evidence and reasoning links remains useful as models, benchmarks and storage systems change."
+          "score": 3,
+          "reason": "Preserving evidence should remain useful, but the balance between speed and accuracy depends on the model and workload."
         }
       },
       "momentum": {
         "classification": "baseline",
         "score": null,
-        "reason": "No comparable memory measure has two dated numeric observations, so momentum remains unknown.",
+        "reason": "The benchmark runs are cross-sectional and there is no comparable longitudinal deployment or accuracy series.",
         "metric": null,
         "observations": []
       },
