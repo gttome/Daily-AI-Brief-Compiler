@@ -28,7 +28,7 @@ const publisher='https://openai.com/index/bringing-dots-to-more-people-in-chatgp
    assert((await page.locator('#choice textarea').inputValue()).includes('workshop'));
    const track=await audio.evaluate(a=>({seconds:a.duration,src:a.currentSrc}));
    assert(track.seconds>90 && track.seconds<240);
-   await audio.evaluate(a=>{a.currentTime=a.duration-0.5});
+   await audio.evaluate(a=>{a.playbackRate=16});
    await playing('ask-next.mp3');
    await page.locator('#answer-yes').click();
    await page.waitForFunction(()=>document.querySelector('#lab-chapters').value==='1');
