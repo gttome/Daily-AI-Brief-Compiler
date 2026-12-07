@@ -555,7 +555,7 @@ function resumePlayback(){
  countdownHeld=false;
  if(state==='external'&&stoppedSourceTime!==null){
   const target=stoppedSourceTime;stoppedSourceTime=null;
-  if(audio.currentTime!==target){seekRecording(target,true);return}
+  if(Math.abs(audio.currentTime-target)>.02){seekRecording(target,true);return}
  }
  if(state==='ask'&&questionFinished){prepareAnswer();return}
  if(audio.paused)audio.play().catch(()=>{status.textContent='Select Play to continue.'});
@@ -633,8 +633,9 @@ function execute(raw){
   case 'stop':
    if(state==='idle'||state==='done')return false;
    if(pendingSeek)pendingSeek.play=false;
+   audio.pause();
    if(state==='external')stoppedSourceTime=pendingSeek?.target??audio.currentTime;
-   audio.pause();clearClock();stopListening();countdownHeld=true;persist();status.textContent='';updatePlayButton();break;
+   clearClock();stopListening();countdownHeld=true;persist();status.textContent='';updatePlayButton();break;
   case 'resume':status.textContent='';resumePlayback();updatePlayButton();break;
   case 'forward':case 'backward':{
    if(!['brief','external'].includes(state)||!Number.isFinite(audio.duration)||audio.duration<=0)return false;
