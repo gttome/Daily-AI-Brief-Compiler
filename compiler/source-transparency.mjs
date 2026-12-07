@@ -43,7 +43,9 @@ function featured(registry){
     ['directory-8ec4fd458a38bc0447f4cded','Applied evaluation source'],
     ['directory-6ea6e283349c7b62ac1ced9d','Agent-observability engineering'],
     ['directory-d6cf3f9fa167b8173a35228b','Evaluation engineering source'],
-    ['universe-20261026-every-ai-editorial','Applied AI practitioner source']
+    ['universe-20261026-every-ai-editorial','Applied AI practitioner source'],
+    ['our-world-in-data-ai','Data journalism on AI'],
+    ['jmir-ai','Peer-reviewed research on AI in health care']
   ];
   return pick.map(([id,note])=>{
     const row=registry.resources.find(r=>r.resource_id===id&&r.enabled);
