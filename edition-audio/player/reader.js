@@ -4,10 +4,31 @@ const $ = id => document.getElementById(id);
 const audio=$('lab-audio'),panel=$('lab-panel'),versions=[...document.querySelectorAll('[data-version-picker]')],chapter=$('lab-chapters'),rate=$('lab-speed'),stage=$('choice'),msg=$('choice-msg');
 const editions=readerEdition.versions;
 function sourceAt(i){return editions[version].chapters[i]?.source}
+const playerAssets=new URL('media/',document.currentScript.src);
+const unavailableAudio=new URL('article-unavailable.mp3',playerAssets).href;
+const decemberSources=new Map([
+ ['https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/',['OpenAI',false]],
+ ['https://www.stepsecurity.io/blog/trojanpony-fake-ai-agent-skill-forks-analysis',['StepSecurity',false]],
+ ['https://arxiv.org/html/2612.05930v1',['arXiv',true]],
+ ['https://cursor.com/changelog/multiplayer-slack',['Cursor',true]],
+ ['https://bair.berkeley.edu/blog/2026/12/02/fcs2/',['Berkeley AI Research',true]],
+ ['https://hatchery.build/blog/the-bitter-lesson-for-agent-memory',['Hatchery',false]]
+]);
+function accessFor(source){
+ const verified=readerEdition.date==='2026-12-07' && decemberSources.get(source.url);
+ const name=verified?verified[0]:new URL(source.url).hostname.replace(/^www\./,'');
+ const readAtPublisher=!!verified&&!verified[1]&&!source.file&&!source.passages?.length;
+ let reason;
+ if(source.file)reason='The Brief has a full recording from '+name+'.';
+ else if(source.passages?.length)reason='The Brief includes the full article text. Kokoro Heart reads it on this device.';
+ else if(readAtPublisher)reason='The Brief has no full recording, and the reader could not load the article text directly from '+name+'.';
+ else if(verified)reason=name==='Berkeley AI Research'?'The reader can load the reviewed article from Berkeley AI Research’s archive. Kokoro Heart reads it on this device.':'The reader can load the full text from '+name+'. Kokoro Heart reads it on this device.';
+ return {name,readAtPublisher,reason};
+}
 function setSourceLink(i){
  const target=$('open-publisher');
  target.href=sourceAt(i).url;
- target.textContent='Open publisher’s page';
+ target.textContent='Read at '+accessFor(sourceAt(i)).name;
 }
 const editionName = document.querySelector('main h1').textContent.trim();
 const key = 'brief-reader:' + readerEdition.date;
@@ -358,19 +379,24 @@ function advance(){
 function ask(next=false){
  if(yielded)return;
  if(!sourceAt(index)?.url){advance();return}
+ if(!next&&accessFor(sourceAt(index)).readAtPublisher){showUnavailable(index);return}
  cleanup();const id=serial;state='ask';nextQuestion=next;showPlayer();stage.hidden=false;audio.hidden=true;
  $('question-slot').append(stage);$('prompt-tools').append(retry,$('open-publisher'));$('prompt-tools').hidden=false;
  const nextIsArticle=!!editions[version].chapters[index+1]?.article;
  const question=next?(nextIsArticle?'Would you like me to read the next article?':'You have finished the articles. Would you like to continue to the next section?'):'Read the full article?';
  $('choice-question').textContent=question;$('lab-passage').textContent=$('choice-question').textContent;
- $('choice-subtitle').textContent='';
+ $('choice-subtitle').textContent=next?'':accessFor(sourceAt(index)).reason||'';
  $('answer-yes').hidden=false;$('answer-yes').textContent='Yes';$('answer-no').textContent=next?'No':'Skip';
  retry.hidden=mic.checked;retry.textContent=mic.checked?'Listen for my answer':'Answer by voice';
  setSourceLink(index);msg.textContent='';
  $('answer-yes').focus({preventScroll:true});persist();
  const afterQuestion=()=>{if(id!==serial||questionFinished)return;questionFinished=true;updatePlayButton();prepareAnswer()};
  audio.onended=afterQuestion;audio.onerror=afterQuestion;
- audio.src=readerRuntime+(next?(nextIsArticle?'media/ask-next.mp3':'media/ask-section.mp3'):'media/ask.mp3');audio.playbackRate=Number(rate.value);audio.play().catch(afterQuestion);
+ const source=sourceAt(index);
+ const publisherPrompt=!next&&!source.file&&!source.passages?.length&&decemberSources.get(source.url)?.[1]&&readerEdition.date==='2026-12-07';
+ audio.src=publisherPrompt?new URL('ask-publisher-text.mp3',playerAssets).href:
+   readerRuntime+(next?(nextIsArticle?'media/ask-next.mp3':'media/ask-section.mp3'):'media/ask.mp3');
+ audio.playbackRate=Number(rate.value);audio.play().catch(afterQuestion);
 }
 function showArticleText(text){
   articleInput?.remove();
@@ -381,6 +407,7 @@ function showArticleText(text){
 }
 async function sourceArticle(i,pos=0,part=0){
  if(!sourceAt(i)?.url)return;
+ if(accessFor(sourceAt(i)).readAtPublisher)return showUnavailable(i);
  if(!sourceAt(i).file)return readOnDemand(i,pos,part);
  cleanup();const id=serial;state='external';$('source-tools').append(stage);stage.querySelector('.choice-actions').append($('open-publisher'));index=i;configure();showPlayer();
  controller=new AbortController();audio.hidden=false;stage.hidden=false;$('lab-resume').hidden=true;
@@ -394,7 +421,7 @@ async function sourceArticle(i,pos=0,part=0){
  audio.onloadedmetadata=()=>{if(serial===id && pos>0)seekRecording(pos,!audio.paused&&!countdownHeld)};audio.playbackRate=Number(rate.value);
  $('article-clock').hidden=false;$('hear-time').hidden=false;updateArticleClock();
  audio.onended=()=>{if(serial!==id||countdownHeld||yielded)return;if(i+1<editions[version].chapters.length)ask(true);else advance()};
- audio.onerror=()=>{if(serial===id){$('article-time').textContent='Article timing unavailable';$('hear-time').disabled=true;msg.textContent='The source recording could not load. Open the original article or continue the Brief.'}};
+ audio.onerror=()=>{if(serial===id)showUnavailable(i,'The audio file for this article could not be played. You can read the original at the publisher.');};
  const play=audio.play();
  play.then(()=>{if(serial===id)msg.textContent='Reading the source article in Kokoro Heart.'})
      .catch(()=>{if(serial===id && !audio.error)msg.textContent='Select Continue to hear the source article.'});
@@ -406,7 +433,28 @@ async function sourceArticle(i,pos=0,part=0){
   audio.ontimeupdate=()=>{show();persist()};show();alignItem(i,id);
  }
 }
-async function readOnDemand(i,position,part){
+function showUnavailable(i,reason){
+ cleanup();index=i;state='notice';const id=serial,source=sourceAt(i),access=accessFor(source);
+ configure();showPlayer();$('question-slot').after($('source-tools'));$('source-tools').append(stage);
+ stage.querySelector('.choice-actions').append($('open-publisher'));stage.hidden=false;audio.hidden=true;
+ setSourceLink(i);$('lab-now').textContent=editions[version].chapters[i].title;$('lab-note').textContent='';
+ $('choice-question').textContent='Read the original at '+access.name;
+ $('choice-subtitle').textContent=editions[version].chapters[i].title;
+ msg.textContent=reason||access.reason;
+ $('lab-passage').textContent=msg.textContent;
+ $('answer-yes').hidden=true;retry.hidden=true;$('answer-no').textContent='Continue the Brief';
+ const box=document.createElement('details'),label=document.createElement('summary');
+ label.textContent='Read text I provide';const field=document.createElement('textarea'),button=document.createElement('button');
+ field.setAttribute('aria-label','Article text to read on this device');field.rows=4;field.maxLength=500000;
+ field.spellcheck=false;field.style.width='100%';button.type='button';button.className='lab-btn';button.textContent='Read in Kokoro Heart';
+ button.onclick=()=>{const text=field.value.trim();if(text)readOnDemand(i,0,0,text);else field.focus()};
+ box.append(label,field,button);stage.append(box);articleInput=box;
+ audio.onended=()=>{if(serial===id)updatePlayButton()};
+ audio.onerror=()=>{if(serial===id)$('lab-note').textContent='The spoken notice could not load. Use the publisher link or continue the Brief.'};
+ audio.src=unavailableAudio;audio.playbackRate=Number(rate.value);
+ audio.play().catch(()=>{if(serial===id&&!audio.error)$('lab-note').textContent='Select Continue to hear the notice.'});
+}
+async function readOnDemand(i,position,part,suppliedText){
  cleanup();index=i;state='on-demand';const id=serial;controller=new AbortController();
  const signal=controller.signal;configure();showPlayer();stage.hidden=false;audio.hidden=true;
  $('question-slot').after($('source-tools'));
@@ -421,7 +469,9 @@ async function readOnDemand(i,position,part){
   rate:()=>Number(rate.value),
   wait:()=>{msg.textContent='Preparing the next passage on this device…'},
   part:(line,n,total)=>{msg.textContent='Kokoro Heart · passage '+n+' of '+total;$('lab-passage').textContent=line;updatePlayButton();persist()},
-  error:message=>{msg.textContent=message;updatePlayButton()},
+  error:message=>{if(!current())return;
+   if(message.startsWith('Heart could not generate')){showUnavailable(i,'The text from '+accessFor(sourceAt(i)).name+' loaded, but this device could not generate its narration.');return}
+   msg.textContent=message;updatePlayButton()},
   end:()=>{if(current())ask(true)}
  });
  audio.ontimeupdate=()=>{if(current())persist()};
@@ -429,21 +479,16 @@ async function readOnDemand(i,position,part){
   if(!current())return;
   showArticleText(text);
   msg.textContent='Preparing Kokoro Heart on this device. First use downloads the voice model.';
-  try{articleRun.start(text,part,position)}catch{msg.textContent='Could not start Heart. Select the article to try again.'}
+  try{articleRun.start(text,part,position)}catch{showUnavailable(i,'The full text loaded, but this device could not start Kokoro Heart.')}
  };
  try{
   const source=sourceAt(i);
-  const text=source.passages?.length?source.passages.join('\n'):await OnDemandArticle.read(source.url,signal);
+  const text=suppliedText||(source.passages?.length?source.passages.join('\n'):await OnDemandArticle.read(source.url,signal));
   begin(text);
  }
  catch{
   if(!current())return;
-  msg.textContent='Open the publisher’s page and copy the article text. Paste it here to hear Kokoro Heart. The text stays on this device.';
-  const box=document.createElement('div'),field=document.createElement('textarea'),button=document.createElement('button');
-  field.setAttribute('aria-label','Article text to read on this device');field.rows=4;field.spellcheck=false;
-  field.style.width='100%';field.maxLength=500000;button.type='button';button.className='lab-btn';button.textContent='Read in Kokoro Heart';
-  button.onclick=()=>{if(field.value.trim()){begin(field.value.trim())}else field.focus()};
-  box.append(field,button);stage.append(box);articleInput=box;
+  showUnavailable(i,'The Brief has no full recording, and the reader could not load this article from '+accessFor(sourceAt(i)).name+'.');
  }
  updatePlayButton();
 }
@@ -551,8 +596,15 @@ for(const [i,c] of editions[version].chapters.entries()){
  if(c.source?.url){
   const source=document.createElement('button');
   source.type='button';source.className='lab-btn';source.dataset.directSource=String(i);
-  source.textContent='Listen to full article';source.onclick=()=>{claimPlayback();sourceArticle(i)};
+  const access=accessFor(c.source);
+  source.textContent=access.readAtPublisher?'Hear article availability':'Listen to full article';source.onclick=()=>{claimPlayback();sourceArticle(i)};
   button.after(source);
+  if(access.reason){
+   const info=document.createElement('p'),link=document.createElement('a');
+   info.dataset.articleAccess=String(i);link.textContent='Read at '+access.name;
+   link.href=c.source.url;link.target='_blank';link.rel='noopener noreferrer';
+   info.append(access.reason+' ',link);source.after(info);
+  }
  }
 }
 let pendingChapter = null;
@@ -619,7 +671,7 @@ function resumePlayback(){
  cancelTimeReport(false);
  if(pendingSeek){pendingSeek.play=true;countdownHeld=false;return}
  if(articleRun){countdownHeld=false;articleRun.resume();return}
- if(state==='waiting'){advance();return}
+ if(state==='waiting'||(state==='notice'&&(audio.ended||audio.error))){advance();return}
  if(state==='idle'||state==='done'){rate.value='1';go(0);return}
  countdownHeld=false;
  if(state==='external'&&stoppedSourceTime!==null){
@@ -718,7 +770,7 @@ function execute(raw){
   }
   case 'next':advance();break;
   case 'previous':if(index>0)go(index-1);else status.textContent='First item.';break;
-  case 'repeat':if(articleRun||state==='external')sourceArticle(index);else go(index);break;
+  case 'repeat':if(state==='notice')showUnavailable(index,msg.textContent);else if(articleRun||state==='external')sourceArticle(index);else go(index);break;
   case 'faster':case 'slower':case 'normal':case 'speed':setPace(cmd);break;
   case 'yes':case 'no':
    if(state!=='ask'||!questionFinished)return false;
