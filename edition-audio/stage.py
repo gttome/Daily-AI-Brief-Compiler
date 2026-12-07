@@ -6,36 +6,16 @@ import json
 import os
 import re
 import shutil
-import subprocess
 import tempfile
 from pathlib import Path
 from edition import HERE, read_edition
+from stage_heart import stage_engine
+from model_assets import MODEL, MODELS, checked_file, digest
 
 BASE='/Daily-AI-Brief-Compiler/'
 BOOT='https://dec5-brief-listening-room.gtome.chatgpt.site/'
-MODEL='https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/'
-MODELS={
-    'model.onnx':('kokoro-v1.0.int8.onnx','6e742170d309016e5891a994e1ce1559c702a2ccd0075e67ef7157974f6406cb'),
-    'voices.bin':('voices-v1.0.bin','bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d'),
-}
 SCRIPTS=['commands/reader-commands.js','commands/speech/echo.js','commands/speech/listener.js',
-         'commands/answers.js','commands/time-voice.js','reader.js']
-
-
-def digest(path):
-    with path.open('rb') as f:
-        return hashlib.file_digest(f,'sha256').hexdigest()
-
-
-def checked_file(path, url, expected):
-    if path.exists() and digest(path)==expected:
-        return
-    path.parent.mkdir(parents=True,exist_ok=True)
-    partial=path.with_suffix(path.suffix+'.partial')
-    subprocess.run(['curl','--fail','--silent','--show-error','--location','--retry','2','--max-time','150',url,'-o',str(partial)],check=True)
-    if digest(partial)!=expected:
-        raise ValueError('wrong bytes from '+url)
-    partial.replace(path)
+         'commands/answers.js','commands/time-voice.js','on-demand.js','reader.js']
 
 
 def runtime(staging, site, cache):
@@ -93,6 +73,9 @@ def stage(site,date,cache,sources):
         checked_file(cache/name,MODEL+remote,checksum)
     with tempfile.TemporaryDirectory(dir=site.parent) as tmp:
         work=Path(tmp)
+        heart=Path('reader-assets/heart-v1')
+        if not (site/heart/'worker.mjs').is_file():
+            stage_engine(work,cache)
         asset=runtime(work,site,cache/'static')
         dest=work/dated_audio
         dest.mkdir(parents=True)
@@ -116,7 +99,7 @@ def stage(site,date,cache,sources):
             target.parent.mkdir(parents=True,exist_ok=True)
             target.write_text(decorate(originals[r].decode(),r==routes[0],prefix,BASE+str(dated_audio)+'/'+name))
         # Assets and validated catalog are in place before any link to them becomes visible.
-        for folder in (asset,dated_audio):
+        for folder in (heart,asset,dated_audio):
             if (work/folder).exists():
                 shutil.copytree(work/folder,site/folder,dirs_exist_ok=True)
         installed=[]
