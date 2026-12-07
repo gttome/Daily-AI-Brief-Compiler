@@ -60,7 +60,7 @@ def decorate(page,home,asset,manifest):
     return page.replace('</head>','\n'.join(includes)+'\n</head>')
 
 
-def source_recording_results(items,versions):
+def source_recording_results(items,versions,private_files=None):
     rows=[]
     for item,short,full in zip(items,versions['short']['chapters'],versions['full']['chapters'],strict=True):
         if not item.get('article'):
@@ -69,7 +69,9 @@ def source_recording_results(items,versions):
             raise ValueError('Short and Full have inconsistent source recordings')
         source=short['source']
         row={'story_id':item['id'],'publisher_url':item['source']['url']}
-        if source.get('file'):
+        if private_files and item['id'] in private_files:
+            row['state']='private_recorded'
+        elif source.get('file'):
             row.update(state='recorded',file=source['file'])
         elif item['source'].get('passages'):
             row['state']='recording_incomplete'
@@ -105,16 +107,29 @@ def stage(site,date,cache,sources):
         asset=runtime(work,site,cache/'static')
         dest=work/dated_audio
         dest.mkdir(parents=True)
-        versions=build_audio(title,items,dest,BASE+str(dated_audio)+'/',cache,cache/'pcm',practice)
+        args=(title,items,dest,BASE+str(dated_audio)+'/',cache,cache/'pcm',practice)
+        private_files={}
+        package=None
+        if date >= '2026-12-08':
+            from private_edition import encrypt_edition
+            with tempfile.TemporaryDirectory() as private_dir:
+                versions,private_files=build_audio(*args,private_dir=Path(private_dir))
+                package=work/'sealed'
+                recipient=json.loads((HERE/'private/recipient.json').read_text())
+                encrypt_edition(package,date,items,private_files,recipient)
+        else:
+            versions=build_audio(*args)
         prefix=BASE+str(asset)+'/'
         data={'date':date,'versions':versions}
         catalog='const readerRuntime='+json.dumps(prefix)+';\nconst readerEdition='+json.dumps(data,ensure_ascii=True,separators=(',',':'))+';\n'
         name='edition-'+hashlib.sha256(catalog.encode()).hexdigest()[:16]+'.js'
         (dest/name).write_text(catalog)
-        recordings=source_recording_results(items,versions)
+        recordings=source_recording_results(items,versions,private_files)
         receipt=dict(date=date,chapters=len(items),source_recordings=sum(r['state']=='recorded' for r in recordings),
                      requested_source_recordings=sum(r['state']!='no_approved_text' for r in recordings),
                      article_recordings=recordings,versions=['short','full'],manifest=name)
+        if package is not None:
+            receipt['private_source_recordings']=len(private_files)
         if practice:
             receipt['in_practice']=[dict(story_id=c['id'],publisher_url=c['source']['url'],
                                          file=c['source']['deepDive']['file'],duration=c['source']['deepDive']['duration'])
@@ -125,7 +140,9 @@ def stage(site,date,cache,sources):
             target=work/'html'/r
             target.parent.mkdir(parents=True,exist_ok=True)
             page=decorate(originals[r].decode(),r==routes[0],prefix,BASE+str(dated_audio)+'/'+name)
-            page,private_assets=render_private_audio(page,date,site,urls)
+            page,private_assets=render_private_audio(page,date,site,urls,package)
+            if private_files:
+                receipt['private_audio_assets']=sorted(private_assets)
             for route,content in private_assets.items():
                 file=work/route
                 if not file.exists():
@@ -133,7 +150,7 @@ def stage(site,date,cache,sources):
                     file.write_bytes(content)
             target.write_text(page)
         existing=sum(p.stat().st_size for p in site.rglob('*') if p.is_file())
-        additional=sum(p.stat().st_size for p in work.rglob('*') if p.is_file() and not (site/p.relative_to(work)).exists())
+        additional=sum(p.stat().st_size for p in work.rglob('*') if p.is_file() and package not in p.parents and not (site/p.relative_to(work)).exists())
         if existing+additional > 970_000_000:
             raise ValueError('reader would exceed the Pages publication budget')
         receipt['projected_site_bytes']=existing+additional

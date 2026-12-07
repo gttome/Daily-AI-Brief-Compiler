@@ -83,10 +83,10 @@ def render_sources(request,job):
             print(f'Source recording skipped for {key}: {error}',flush=True)
 
 
-def add_sources(items,versions,dest,prefix,models,cache,temp):
+def add_sources(items,versions,dest,prefix,models,cache,temp,private_dir=None):
     sources={c['id']:c['source'] for c in items if c.get('source',{}).get('passages')}
     if not sources:
-        return
+        return {}
     job=temp/'sources'
     job.mkdir()
     request=temp/'request.json'
@@ -98,18 +98,25 @@ def add_sources(items,versions,dest,prefix,models,cache,temp):
     except (subprocess.TimeoutExpired,subprocess.CalledProcessError):
         print('Source worker stopped. Keeping complete recordings and both Brief editions.',flush=True)
     verified={}
+    private_files={}
     for receipt in job.glob('*.json'):
         key,entry=json.loads(receipt.read_text())
         name=entry['file'].rsplit('/',1)[-1]
+        if private_dir is not None:
+            target=private_dir/name
+            shutil.copyfile(job/name,target)
+            private_files[key]=target
+            continue
         shutil.copyfile(job/name,dest/name)
         verified[key]=entry
     for edition in versions.values():
         for chapter in edition['chapters']:
             if chapter['id'] in verified:
                 chapter['source']=verified[chapter['id']]
+    return private_files
 
 
-def build_audio(title,items,dest,prefix,model_dir,cache,practice=None):
+def build_audio(title,items,dest,prefix,model_dir,cache,practice=None,private_dir=None):
     recording=Narrator(model_dir,cache)
     versions={}
     with tempfile.TemporaryDirectory() as work:
@@ -129,7 +136,7 @@ def build_audio(title,items,dest,prefix,model_dir,cache,practice=None):
                         c['start']+=start
                     chapter={k:item[k] for k in ('id','anchor','title','article') if k in item}
                     if item.get('source'):
-                        chapter['source']=dict(item['source'])
+                        chapter['source']=dict(item['source']) if private_dir is None else {'url':item['source']['url']}
                     chapters.append(dict(chapter,start=start,paragraphs=captions,file=encode(raw,dest,prefix)))
                     with raw.open('rb') as track:
                         shutil.copyfileobj(track,download)
@@ -138,10 +145,10 @@ def build_audio(title,items,dest,prefix,model_dir,cache,practice=None):
             from practice import record_practice, attach_practice
             companions={key:record_practice(recording,entry,raw,dest,prefix) for key,entry in practice.items()}
         del recording
-        add_sources(items,versions,dest,prefix,model_dir,cache,temp)
+        private_files=add_sources(items,versions,dest,prefix,model_dir,cache,temp,private_dir)
         if practice:
             attach_practice(versions,companions)
-    return versions
+    return (versions,private_files) if private_dir is not None else versions
 
 
 if __name__=='__main__':
