@@ -172,6 +172,7 @@ function cleanup(){
 }
 function micError(e){
  if(['NotAllowedError','not-allowed','service-not-allowed'].includes(e?.name))return 'Microphone permission was denied. Allow access to try again, or use Commands.';
+ if(e?.name==='TimeoutError')return 'Voice setup timed out. Check microphone access, then enable voice commands again or use Commands.';
  if(e?.name==='NotFoundError')return 'No microphone was found. Connect one or use Commands.';
  return 'Hands-free input is unavailable. Use Commands, or choose Yes or No on screen.';
 }
@@ -182,9 +183,17 @@ function disconnectVoice(){
  micStream?.getTracks().forEach(track=>track.stop());micStream=null;
  stopListening();micReady=false;
 }
+async function boundedVoiceSetup(start){
+ const deadline=AbortSignal.timeout(30000);
+ return new Promise((resolve,reject)=>{
+  const expired=()=>reject(deadline.reason);
+  deadline.addEventListener('abort',expired,{once:true});
+  start(deadline).then(resolve,reject).finally(()=>deadline.removeEventListener('abort',expired));
+ });
+}
 async function localAnswers(generation){
  try{
-  await VoiceAnswers.enable();if(generation!==micGeneration)return;
+  await boundedVoiceSetup(()=>VoiceAnswers.enable());if(generation!==micGeneration)return;
   micReady=true;showMic('Voice answers at prompts');micStatus.textContent='Yes and No are available at source prompts. Use Commands for other actions.';
  }catch(e){if(generation!==micGeneration)return;mic.checked=false;showMic();micStatus.textContent=micError(e);if(!panel.hidden)showMic(micStatus.textContent);}
 }
@@ -219,10 +228,11 @@ async function enableMic(){
   if(typeof LocalCommands!=='undefined'){
    const session=new AbortController();localSession=session;
    const current=()=>generation===micGeneration && localSession===session && !session.signal.aborted;
-   showMic('Loading voice commands…');micStatus.textContent='Preparing voice commands…';
+
    try{
     await LocalCommands.start({
      signal:session.signal,deviceId:chosenDevice,player:audio,
+     onStatus:message=>{if(current()){showMic(message);micStatus.textContent=message}},
      onDevice:track=>{if(current())showInput(track,current)},
      onLevel:rms=>{if(current())$('input-level').value=Math.min(100,Math.max(0,(20*Math.log10(Math.max(rms,1e-6))+85)*1.3));},
      onHealth:message=>{
@@ -250,16 +260,21 @@ async function enableMic(){
     if(!current())return;
     console.warn('On-device voice input:',e.name,e.message);
     session.abort();localSession=null;
+    if(e.name==='MicrophoneTimeout'){mic.checked=false;showMic(e.message);micStatus.textContent=e.message;return}
     if(e.name==='OverconstrainedError'){chosenDevice='';mic.checked=false;showMic('Selected microphone disconnected. Enable voice to use the default.');micStatus.textContent=$('voice-indicator').textContent;return}
     if(e.name==='NotAllowedError'||e.name==='NotFoundError'){
      mic.checked=false;showMic();micStatus.textContent=micError(e);if(!panel.hidden)showMic(micStatus.textContent);return;
     }
-    micStatus.textContent='Trying browser voice recognition…';
+    showMic('Trying browser voice recognition…');micStatus.textContent='Trying browser voice recognition…';
    }
   }
   if(!Recognition){await localAnswers(generation);return;}
   try{
-   const stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true},video:false});
+   const stream=await boundedVoiceSetup(async deadline=>{
+    const input=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true},video:false});
+    if(deadline.aborted)input.getTracks().forEach(track=>track.stop());
+    return input;
+   });
    if(generation!==micGeneration){stream.getTracks().forEach(t=>t.stop());return}
    micStream=stream;
    const rec=new Recognition();nativeVoice=rec;

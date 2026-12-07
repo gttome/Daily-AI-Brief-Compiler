@@ -1,33 +1,85 @@
 const LocalCommands = (() => {
- let modelPromise;
- function loadModel(){
-  if(!modelPromise){
-   modelPromise=(async()=>{
-    if(!window.Vosk)await new Promise((resolve,reject)=>{
-     const script=document.createElement('script');script.dataset.voiceEngine='';script.src=readerRuntime+'commands/speech/vosk.js';
-     script.onload=resolve;script.onerror=()=>{script.remove();reject(Error('Could not load the voice engine.'))};
-     document.head.append(script);
-    });
-    const model=new Vosk.Model(new URL(readerRuntime+'commands/speech/en-015/model.json',location.href).href,-1);
-    return new Promise((resolve,reject)=>{
-     let complete=false;
-     const finish=(ok,reason)=>{
-      if(complete)return;complete=true;clearTimeout(timer);
-      if(ok)resolve(model);else{model.terminate();reject(Error(reason||'English voice commands could not load.'))}
-     };
-     const timer=setTimeout(()=>finish(false),85000);
-     model.on('load',message=>finish(message.result));model.on('error',message=>finish(false,message.error));
-    });
-   })().catch(error=>{modelPromise=null;throw error});
-  }
-  return modelPromise;
+ let readyModel;
+ function until(promise,deadline){
+  return new Promise((resolve,reject)=>{
+   deadline.throwIfAborted();
+   const ended=()=>reject(deadline.reason);
+   deadline.addEventListener('abort',ended,{once:true});
+   promise.then(resolve,reject).finally(()=>deadline.removeEventListener('abort',ended));
+  });
  }
- async function start({signal,grammar,onText,onSpeech,onFailure,listenHere,deviceId,onDevice,onLevel,onHealth,player}){
+ async function loadModel(signal, status){
+  if(readyModel)return readyModel;
+  // Fetch a few files at a time. Temporary blob URLs let the existing recognizer
+  // unpack the verified distribution without downloading each file a second time.
+  const transfer=new AbortController();
+  const bound=AbortSignal.any([signal,transfer.signal,AbortSignal.timeout(180000)]);
+  const blobs=[];
+  function keep(blob){const url=URL.createObjectURL(blob);blobs.push(url);return url}
+  async function get(url){
+   const response=await fetch(url,{signal:bound});
+   if(!response.ok)throw Error('Could not download the English voice model.');
+   return response;
+  }
+  let model;
+  try{
+   if(!window.Vosk)await new Promise((resolve,reject)=>{
+    const script=document.createElement('script');
+    script.src=readerRuntime+'commands/speech/vosk.js';
+    const finish=error=>{
+     bound.removeEventListener('abort',aborted);script.onload=null;script.onerror=null;
+     if(error){script.remove();reject(error)}else resolve();
+    };
+    const aborted=()=>finish(bound.reason);
+    bound.throwIfAborted();bound.addEventListener('abort',aborted,{once:true});
+    script.onload=()=>finish();script.onerror=()=>finish(Error('Could not load the voice engine.'));
+    document.head.append(script);
+   });
+   const inventory=new URL(readerRuntime+'commands/speech/en-015/model.json',location.href);
+   const files=await (await get(inventory)).json();
+   let next=0,done=0;
+   function progress(){status('Loading English voice files ('+done+' of '+files.length+')…')}
+   progress();
+   async function download(){
+    while(next<files.length){
+     const row=files[next++];
+     const response=await get(new URL(row[1],inventory));
+     const bytes=await response.blob();
+     bound.throwIfAborted();
+     row[1]=keep(bytes);done++;progress();
+    }
+   }
+   await Promise.all(Array.from({length:Math.min(3,files.length)},download));
+   status('Starting on-device voice recognition…');
+   const manifest=keep(new Blob([JSON.stringify(files)],{type:'application/json'}));
+   model=new Vosk.Model(manifest,-1);
+   await new Promise((resolve,reject)=>{
+    function finish(error){
+     bound.removeEventListener('abort',aborted);model.worker.removeEventListener('error',failed);
+     if(error)reject(error);else resolve();
+    }
+    const failed=()=>finish(Error('The English voice engine could not start.'));
+    const aborted=()=>finish(bound.reason);
+    bound.throwIfAborted();bound.addEventListener('abort',aborted,{once:true});
+    model.worker.addEventListener('error',failed,{once:true});
+    model.on('load',message=>message.result?finish():failed());model.on('error',failed);
+   });
+   bound.throwIfAborted();readyModel=model;
+   return model;
+  }finally{
+   transfer.abort();
+   if(model && model!==readyModel)model.worker.terminate();
+   blobs.forEach(url=>URL.revokeObjectURL(url));
+  }
+ }
+ async function start({signal,grammar,onText,onSpeech,onFailure,listenHere,deviceId,onDevice,onLevel,onHealth,onStatus=()=>{},player}){
   const Context=window.AudioContext||window.webkitAudioContext;
   if(!Context||!navigator.mediaDevices?.getUserMedia)throw Error('Microphone input is unavailable.');
   const context=new Context();
+  let disposed=false;
   let stream,source,capture,recognizer,watchdog,playbackStream,playbackNode,playbackTrack;
   function dispose(){
+   if(disposed)return;disposed=true;
    clearInterval(watchdog);playbackNode?.disconnect();playbackStream?.getTracks().forEach(t=>t.stop());capture?.disconnect();source?.disconnect();
    if(capture)capture.port.onmessage=null;
    recognizer?.remove();recognizer=null;
@@ -39,11 +91,21 @@ const LocalCommands = (() => {
    // Resume in the opt-in click, before awaiting permission or any model assets.
    const resumed=context.resume();
    const permission=navigator.mediaDevices.getUserMedia({audio:{...(deviceId?{deviceId:{exact:deviceId}}:{}),channelCount:1,echoCancellation:true,noiseSuppression:true,autoGainControl:true},video:false}).then(value=>{
-    stream=value;if(signal.aborted||context.state==='closed')stream.getTracks().forEach(t=>t.stop());
+    stream=value;if(disposed||signal.aborted||context.state==='closed')stream.getTracks().forEach(t=>t.stop());
    });
-   await Promise.all([resumed,permission]);
+   onStatus('Waiting for microphone access. Choose Allow in your browser’s microphone prompt.');
+   const deadline=AbortSignal.any([signal,AbortSignal.timeout(30000)]);
+   try{await until(Promise.all([resumed,permission]),deadline)}
+   catch(error){
+    if(!signal.aborted && error.name==='TimeoutError')throw new DOMException('Microphone setup timed out. Check the site’s microphone permission, then enable voice commands again.','MicrophoneTimeout');
+    throw error;
+   }
    if(signal.aborted)return;
-   const [model]=await Promise.all([loadModel(),context.audioWorklet.addModule(readerRuntime+'commands/speech/capture.js?v=7')]);
+   onStatus('Loading the English voice engine…');
+   const captureScript=context.audioWorklet.addModule(readerRuntime+'commands/speech/capture.js?v=7');
+   const workletDeadline=AbortSignal.any([signal,AbortSignal.timeout(30000)]);
+   const worklet=until(captureScript,workletDeadline);
+   const [model]=await Promise.all([loadModel(signal,onStatus),worklet]);
    if(signal.aborted)return;
    recognizer=new model.KaldiRecognizer(context.sampleRate,JSON.stringify(grammar));
    recognizer.setWords(true);
