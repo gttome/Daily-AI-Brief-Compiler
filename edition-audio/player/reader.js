@@ -372,6 +372,13 @@ function ask(next=false){
  audio.onended=afterQuestion;audio.onerror=afterQuestion;
  audio.src=readerRuntime+(next?(nextIsArticle?'media/ask-next.mp3':'media/ask-section.mp3'):'media/ask.mp3');audio.playbackRate=Number(rate.value);audio.play().catch(afterQuestion);
 }
+function showArticleText(text){
+  articleInput?.remove();
+  const details=document.createElement('details'),label=document.createElement('summary'),field=document.createElement('textarea');
+  label.textContent='View article text';field.setAttribute('aria-label','Full article text');
+  field.readOnly=true;field.rows=4;field.style.width='100%';field.value=text;
+  details.append(label,field);stage.append(details);articleInput=details;
+}
 async function sourceArticle(i,pos=0,part=0){
  if(!sourceAt(i)?.url)return;
  if(!sourceAt(i).file)return readOnDemand(i,pos,part);
@@ -393,6 +400,7 @@ async function sourceArticle(i,pos=0,part=0){
      .catch(()=>{if(serial===id && !audio.error)msg.textContent='Select Continue to hear the source article.'});
  {
   const captions=sourceAt(i).captions;
+  $('question-slot').after($('source-tools'));showArticleText(captions.map(cue=>cue.text).join('\n'));
   const show=()=>{if(id!==serial)return;let j=captions.length-1;while(j>0&&captions[j].start>audio.currentTime)j--;
    $('lab-passage').textContent=captions[j].text};
   audio.ontimeupdate=()=>{show();persist()};show();alignItem(i,id);
@@ -419,11 +427,15 @@ async function readOnDemand(i,position,part){
  audio.ontimeupdate=()=>{if(current())persist()};
  const begin=text=>{
   if(!current())return;
-  articleInput?.remove();articleInput=null;
+  showArticleText(text);
   msg.textContent='Preparing Kokoro Heart on this device. First use downloads the voice model.';
   try{articleRun.start(text,part,position)}catch{msg.textContent='Could not start Heart. Select the article to try again.'}
  };
- try{const text=await OnDemandArticle.read(sourceAt(i).url,signal);begin(text)}
+ try{
+  const source=sourceAt(i);
+  const text=source.passages?.length?source.passages.join('\n'):await OnDemandArticle.read(source.url,signal);
+  begin(text);
+ }
  catch{
   if(!current())return;
   msg.textContent='Open the publisher’s page and copy the article text. Paste it here to hear Kokoro Heart. The text stays on this device.';

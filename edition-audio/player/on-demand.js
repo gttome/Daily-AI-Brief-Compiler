@@ -1,6 +1,31 @@
 const OnDemandArticle=(()=>{
  const root=new URL('../heart-v1/',new URL(readerRuntime,location.href));
+ // Publisher-maintained revision matching the December 2 page used by the compiler.
+ const berkeleySource='https://bair.berkeley.edu/blog/2026/12/02/fcs2/';
+ async function reviewedBerkeleyText(signal){
+  const url='https://api.github.com/repos/bairblog/bairblog.github.io/contents/_posts/2026-12-02-fcs2.md?ref=5e17d7422af78c84fcbab4b8c3980a98c2f9f976';
+  const response=await fetch(url,{headers:{Accept:'application/vnd.github.html+json'},credentials:'omit',
+   referrerPolicy:'no-referrer',signal:AbortSignal.any([signal,AbortSignal.timeout(12000)])});
+  if(!response.ok)throw Error('Publisher revision unavailable.');
+  const template=document.createElement('template');
+  template.innerHTML=await response.text();
+  const article=template.content.querySelector('article.markdown-body');
+  if(!article)throw Error('Publisher revision is missing the article.');
+  article.querySelector(':scope > markdown-accessiblity-table:first-child')?.remove();
+  const lines=[...article.querySelectorAll('h2,h3,p,li,figcaption,pre,th,td')].map(node=>node.textContent.trim());
+  const normalized=lines.map(line=>(line.normalize('NFKC').toLowerCase().match(/[\p{L}\p{N}]+|_/gu)||[]).join(' ')).join('\n');
+  const digest=new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(normalized)));
+  if(Array.from(digest,b=>b.toString(16).padStart(2,'0')).join('')!=='70bc46fe452d6edbc560ed22074885205adeac89e96b93204210b267f9b59ea4')
+   throw Error('Publisher revision differs from the editorial copy.');
+  return lines.join('\n');
+ }
  async function read(url,signal){
+  if(url===berkeleySource){
+   try{return await reviewedBerkeleyText(signal)}catch(error){if(signal.aborted)throw error}
+  }
+  return readPublisher(url,signal);
+ }
+ async function readPublisher(url,signal){
   const target=new URL(url);
   if(target.protocol!=='https:')throw Error('HTTPS source required.');
   const response=await fetch(target,{credentials:'omit',referrerPolicy:'no-referrer',

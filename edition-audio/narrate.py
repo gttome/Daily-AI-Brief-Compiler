@@ -129,7 +129,7 @@ def build_audio(title,items,dest,prefix,model_dir,cache):
                         c['start']+=start
                     chapter={k:item[k] for k in ('id','anchor','title','article') if k in item}
                     if item.get('source'):
-                        chapter['source']={'url':item['source']['url']}
+                        chapter['source']=dict(item['source'])
                     chapters.append(dict(chapter,start=start,paragraphs=captions,file=encode(raw,dest,prefix)))
                     with raw.open('rb') as track:
                         shutil.copyfileobj(track,download)
