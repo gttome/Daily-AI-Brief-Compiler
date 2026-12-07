@@ -647,10 +647,18 @@
   "owner_intervention_required": true,
   "publication_health_status": "READER_VERIFIED",
   "prior_failed_protected_gate_count": 0,
-  "postpublication_incidents_recorded": null,
-  "owner_detected_postpublication_defects": 0,
+  "postpublication_incidents_recorded": 1,
+  "owner_detected_postpublication_defects": 1,
   "corrected_postpublication_defects": 0,
-  "postpublication_incident_evidence": [],
+  "postpublication_incident_evidence": [
+    {
+      "incident_id": "dec07-full-external-article-audio-missing",
+      "status": "OPEN",
+      "detected_by": "owner",
+      "corrective_pr": null,
+      "playback_evidence_limit": null
+    }
+  ],
   "original_postpublish_video_playback": "TWO_PUBLISHED_VIDEOS_PLAYBACK_PASS",
   "editorial_index_retry_counts": {
     "attempted": 16,
@@ -707,14 +715,16 @@
   "claims_not_promoted": [
     "Host scheduler identity not independently attested in GitHub; no effect on verified public publication"
   ],
-  "defects": [],
+  "defects": [
+    "Postpublication incident dec07-full-external-article-audio-missing: OPEN; original publication defect remains reported after correction"
+  ],
   "next_run": "UNKNOWN",
   "next_run_reason": "The reporter cannot authenticate the next ordinary scheduled host or GitHub connector; previous-cycle failure does not block next date by itself",
   "top10_discovery": {
     "report_status": "partial",
     "handoff_status": "RECEIVED_SNAPSHOT_BOUND",
     "search_status": "RECEIPTS_OBSERVED",
-    "source_commit": "2a52b099825a665cfec701eb2e9ef04a780b3a8b",
+    "source_commit": "c09e321793d54bbd8eeabfa14f8fed25662e06c2",
     "report_sha256": "7c76a6f611a3efafa74d061ce6243b0c9884a588036f5064415a24a7084bfef7"
   }
 }

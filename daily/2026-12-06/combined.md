@@ -122,8 +122,8 @@ One edition at a time. Missing evidence is not zero. Trend claims require compar
 | Video discovery source attempts | **37 / 37** | Attempt evidence across enabled and qualification-only leads; REPORTED_ALL_ATTEMPTED. Not a claim of full content review or player verification | 
 | Duplicate active Watchlist display titles | **0** | Published canonical Watchlist only; historical evidence retained |
 | Original-release video playback (historical) | **TWO_PUBLISHED_VIDEOS_PLAYBACK_PASS** | Later reader corrections may replace these originally verified videos; see incident register | 
-| Postpublication reader incidents | **NOT_RECORDED** | Edition-specific owner reports and corrective PRs, not inferred absence | 
-| Verified postpublication video corrections | **NOT_RECORDED** | Incident register tracks correction PR, actual playback evidence and reader preservation |
+| Postpublication reader incidents | **1** | Edition-specific owner reports and corrective PRs, not inferred absence | 
+| Verified postpublication video corrections | **0** | Incident register tracks correction PR, actual playback evidence and reader preservation |
 | Editorial index second-pass attempts | **16** | Bounded public GET retries only; never proof of original article reading |
 | Editorial index reads recovered | **12** | Successful page fetch can still yield zero eligible dated items |
 | Recorded scheduler capability route | **UNPROVEN** | Same-invocation route receipt only; GitHub is not scheduler authentication |
@@ -449,7 +449,9 @@ Live image hashes verified: 6 / 6. Contexts: 24 passed, 0 issue(s), 0 gap(s) out
 
 ### Postpublication reader incidents (updated when new evidence is merged)
 
-No current-edition postpublication incident register was available; this is **NOT_RECORDED**, not a certification of zero incidents.
+| Incident | Impact | Disposition | Verified correction |
+|---|---|---|---|
+| dec07-full-external-article-audio-missing | Listeners could hear the Brief but could not choose any of its six full external articles. All six summary endings in Short and all six in Full advanced without the spoken offer. | OPEN | Not recorded |
 
 
 **Editor recovery classification:** FAIL_OWNER_RECOVERY. **Owner intervention:** Documented and required. **Protected same-edition failures recorded:** 0. 
@@ -503,9 +505,10 @@ No current-edition postpublication incident register was available; this is **NO
 | Original image AAR | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-07/reviews/after-action.md) |
 | Observed editorial index retries | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-07/shadow-runs/2026-12-07/editorial/source-item-retries.json) |
 | Scientific paper selection review | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-07/shadow-runs/2026-12-07/editorial/scientific-paper-coverage.json) |
+| Postpublication incident register | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/docs/after-action/incidents/2026-12-07.json) |
 | Published player playback receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-07/shadow-runs/2026-12-07/compiler/postpublish-video-playback.json) |
-| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/2a52b099825a665cfec701eb2e9ef04a780b3a8b/signals/ai-topic-top10/2026-12-06.json) |
-| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/2a52b099825a665cfec701eb2e9ef04a780b3a8b/signals/ai-topic-top10/2026-12-06.aar.json) |
+| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c09e321793d54bbd8eeabfa14f8fed25662e06c2/signals/ai-topic-top10/2026-12-06.json) |
+| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c09e321793d54bbd8eeabfa14f8fed25662e06c2/signals/ai-topic-top10/2026-12-06.aar.json) |
 | Compiler Top 10 input snapshot | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-07/shadow-runs/2026-12-07/editorial/trend-input.json) |
 | Top 10 article/video/podcast search coverage | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-07/shadow-runs/2026-12-07/editorial/trend-search-coverage.json) |
 
