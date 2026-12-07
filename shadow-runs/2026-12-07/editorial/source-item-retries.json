@@ -1,0 +1,392 @@
+{
+  "schema_version": "daily-compiler-editorial-index-retries-v1",
+  "edition_date": "2026-12-07",
+  "execution_id": "compiler-2026-12-07",
+  "created_at": "2026-12-07T02:15:43.283Z",
+  "policy": {
+    "effective_from": "2026-10-30",
+    "max_second_attempts": 16,
+    "second_attempt_timeout_ms": 8000,
+    "second_attempt_concurrency": 3
+  },
+  "first_pass_attempted": 182,
+  "selection": "ROTATING_BOUNDED_TRANSIENT_ONLY",
+  "retries": [
+    {
+      "resource_id": "video-20261120-pytorch-foundation",
+      "first_attempt": {
+        "resource_id": "video-20261120-pytorch-foundation",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-07T02:15:14.964Z",
+        "source_index_url": "https://pytorch.org/webinars/",
+        "evidence_method": "video_channel",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "video-20261120-pytorch-foundation",
+        "outcome": "NO_ELIGIBLE_ITEMS",
+        "checked_at": "2026-12-07T02:15:19.967Z",
+        "source_index_url": "https://pytorch.org/webinars/",
+        "evidence_method": "video_channel",
+        "items": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment.",
+        "failure_kind": null
+      }
+    },
+    {
+      "resource_id": "video-20261120-mit-embodied-intelligence",
+      "first_attempt": {
+        "resource_id": "video-20261120-mit-embodied-intelligence",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-07T02:15:13.265Z",
+        "source_index_url": "https://ei.csail.mit.edu/seminars.html",
+        "evidence_method": "video_channel",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "video-20261120-mit-embodied-intelligence",
+        "outcome": "NO_ELIGIBLE_ITEMS",
+        "checked_at": "2026-12-07T02:15:19.967Z",
+        "source_index_url": "https://ei.csail.mit.edu/seminars.html",
+        "evidence_method": "video_channel",
+        "items": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment.",
+        "failure_kind": null
+      }
+    },
+    {
+      "resource_id": "the-batch",
+      "first_attempt": {
+        "resource_id": "the-batch",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-07T02:13:56.895Z",
+        "source_index_url": "https://www.deeplearning.ai/the-batch/",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "the-batch",
+        "outcome": "NO_ELIGIBLE_ITEMS",
+        "checked_at": "2026-12-07T02:15:19.966Z",
+        "source_index_url": "https://www.deeplearning.ai/the-batch/",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment.",
+        "failure_kind": null
+      }
+    },
+    {
+      "resource_id": "xai-news",
+      "first_attempt": {
+        "resource_id": "xai-news",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-07T02:13:57.705Z",
+        "source_index_url": "https://x.ai/news",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "xai-news",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-07T02:15:22.810Z",
+        "source_index_url": "https://x.ai/news",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Could not inspect original publisher index: cross publisher redirect not independently verified; no items qualified.",
+        "failure_kind": "PARSER_OR_OTHER"
+      }
+    },
+    {
+      "resource_id": "article-nvidia-technical-ai",
+      "first_attempt": {
+        "resource_id": "article-nvidia-technical-ai",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-07T02:13:24.201Z",
+        "source_index_url": "https://developer.nvidia.com/blog/tag/machine-learning-and-artificial-intelligence/",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "article-nvidia-technical-ai",
+        "outcome": "NO_ELIGIBLE_ITEMS",
+        "checked_at": "2026-12-07T02:15:26.199Z",
+        "source_index_url": "https://developer.nvidia.com/blog/tag/machine-learning-and-artificial-intelligence/",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment.",
+        "failure_kind": null
+      }
+    },
+    {
+      "resource_id": "article-databricks-ai-research",
+      "first_attempt": {
+        "resource_id": "article-databricks-ai-research",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-07T02:13:24.200Z",
+        "source_index_url": "https://www.databricks.com/blog/category/research/ai-research",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "article-databricks-ai-research",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-07T02:15:23.856Z",
+        "source_index_url": "https://www.databricks.com/blog/category/research/ai-research",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      }
+    },
+    {
+      "resource_id": "arxiv-cs-ai",
+      "first_attempt": {
+        "resource_id": "arxiv-cs-ai",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-07T02:13:27.794Z",
+        "source_index_url": "https://arxiv.org/list/cs.AI/recent",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "arxiv-cs-ai",
+        "outcome": "NO_ELIGIBLE_ITEMS",
+        "checked_at": "2026-12-07T02:15:29.668Z",
+        "source_index_url": "https://arxiv.org/list/cs.AI/recent",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment.",
+        "failure_kind": null
+      }
+    },
+    {
+      "resource_id": "arxiv-cs-cl",
+      "first_attempt": {
+        "resource_id": "arxiv-cs-cl",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-07T02:13:28.206Z",
+        "source_index_url": "https://arxiv.org/list/cs.CL/recent",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "arxiv-cs-cl",
+        "outcome": "NO_ELIGIBLE_ITEMS",
+        "checked_at": "2026-12-07T02:15:31.158Z",
+        "source_index_url": "https://arxiv.org/list/cs.CL/recent",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment.",
+        "failure_kind": null
+      }
+    },
+    {
+      "resource_id": "arxiv-cs-lg",
+      "first_attempt": {
+        "resource_id": "arxiv-cs-lg",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-07T02:13:28.471Z",
+        "source_index_url": "https://arxiv.org/list/cs.LG/recent",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "arxiv-cs-lg",
+        "outcome": "NO_ELIGIBLE_ITEMS",
+        "checked_at": "2026-12-07T02:15:31.857Z",
+        "source_index_url": "https://arxiv.org/list/cs.LG/recent",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment.",
+        "failure_kind": null
+      }
+    },
+    {
+      "resource_id": "berkeley-bair",
+      "first_attempt": {
+        "resource_id": "berkeley-bair",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-07T02:13:28.861Z",
+        "source_index_url": "https://bair.berkeley.edu/blog/",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "berkeley-bair",
+        "outcome": "NO_ELIGIBLE_ITEMS",
+        "checked_at": "2026-12-07T02:15:32.756Z",
+        "source_index_url": "https://bair.berkeley.edu/blog/",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment.",
+        "failure_kind": null
+      }
+    },
+    {
+      "resource_id": "deepseek-news",
+      "first_attempt": {
+        "resource_id": "deepseek-news",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-07T02:13:29.202Z",
+        "source_index_url": "https://api-docs.deepseek.com/news",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "deepseek-news",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-07T02:15:32.991Z",
+        "source_index_url": "https://api-docs.deepseek.com/news",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Original publisher index returned HTTP 404; no editorial claim is made.",
+        "failure_kind": "PARSER_OR_OTHER"
+      }
+    },
+    {
+      "resource_id": "directory-0be5c22bd2fbf2c24835cdf8",
+      "first_attempt": {
+        "resource_id": "directory-0be5c22bd2fbf2c24835cdf8",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-07T02:14:53.542Z",
+        "source_index_url": "https://modal.com/blog",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "directory-0be5c22bd2fbf2c24835cdf8",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-07T02:15:33.031Z",
+        "source_index_url": "https://modal.com/blog",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Could not inspect original publisher index: source index exceeds 1 MiB; no items qualified.",
+        "failure_kind": "RESPONSE_SIZE_LIMIT"
+      }
+    },
+    {
+      "resource_id": "directory-1c6f5db2559c3c226a112873",
+      "first_attempt": {
+        "resource_id": "directory-1c6f5db2559c3c226a112873",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-07T02:14:54.303Z",
+        "source_index_url": "https://ai.engineer/",
+        "evidence_method": "video_channel",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "directory-1c6f5db2559c3c226a112873",
+        "outcome": "NO_ELIGIBLE_ITEMS",
+        "checked_at": "2026-12-07T02:15:36.132Z",
+        "source_index_url": "https://ai.engineer/",
+        "evidence_method": "video_channel",
+        "items": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment.",
+        "failure_kind": null
+      }
+    },
+    {
+      "resource_id": "directory-2f92b46f1e169255a4c25763",
+      "first_attempt": {
+        "resource_id": "directory-2f92b46f1e169255a4c25763",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-07T02:14:53.808Z",
+        "source_index_url": "https://www.aisi.gov.uk/research",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "directory-2f92b46f1e169255a4c25763",
+        "outcome": "NO_ELIGIBLE_ITEMS",
+        "checked_at": "2026-12-07T02:15:36.503Z",
+        "source_index_url": "https://www.aisi.gov.uk/research",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment.",
+        "failure_kind": null
+      }
+    },
+    {
+      "resource_id": "directory-5c5d3d02a420135949164552",
+      "first_attempt": {
+        "resource_id": "directory-5c5d3d02a420135949164552",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-07T02:15:02.305Z",
+        "source_index_url": "https://www.coreweave.com/builder",
+        "evidence_method": "video_channel",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "directory-5c5d3d02a420135949164552",
+        "outcome": "NO_ELIGIBLE_ITEMS",
+        "checked_at": "2026-12-07T02:15:39.245Z",
+        "source_index_url": "https://www.coreweave.com/builder",
+        "evidence_method": "video_channel",
+        "items": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment.",
+        "failure_kind": null
+      }
+    },
+    {
+      "resource_id": "directory-3d9b47e80ca1f30e4b17fff2",
+      "first_attempt": {
+        "resource_id": "directory-3d9b47e80ca1f30e4b17fff2",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-07T02:15:08.264Z",
+        "source_index_url": "https://www.reidhoffman.org/podcasts",
+        "evidence_method": "podcast_show",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "directory-3d9b47e80ca1f30e4b17fff2",
+        "outcome": "NO_ELIGIBLE_ITEMS",
+        "checked_at": "2026-12-07T02:15:36.635Z",
+        "source_index_url": "https://www.reidhoffman.org/podcasts",
+        "evidence_method": "podcast_show",
+        "items": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment.",
+        "failure_kind": null
+      }
+    }
+  ],
+  "counts": {
+    "attempted": 16,
+    "recovered_to_candidate": 0,
+    "recovered_to_index_read": 12,
+    "still_unavailable": 4,
+    "editorial_content_admission": "NOT_PROVEN_FROM_INDEX_RETRIES"
+  },
+  "qualification_caveat": "INDEX_FETCH_ONLY_NOT_FULL_ARTICLE_READING_OR_MEDIA_PLAYBACK"
+}
