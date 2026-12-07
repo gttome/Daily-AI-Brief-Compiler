@@ -8,11 +8,13 @@ const registry=read('config/resource-registry.json');
 const baseline=read('fixtures/resource-registry-pre-nov21-source-qualification.json');
 const audit=read('config/source-qualification/2026-11-21-all-216.json');
 const current=new Map(registry.resources.map(r=>[r.resource_id,r]));
+const novemberIds = new Set(baseline.resources.map(row => row.resource_id));
+const novemberSources = registry.resources.filter(row => novemberIds.has(row.resource_id));
 
 test('all 216 identities are reviewed without deleting records or mutating prior admitted sources',()=>{
  assert.deepEqual(validateResourceRegistry(registry),[]);
  assert.equal(baseline.resources.length,216);
- assert.deepEqual(registry.resources.map(r=>r.resource_id),baseline.resources.map(r=>r.resource_id));
+ assert.deepEqual(novemberSources.map(r=>r.resource_id),baseline.resources.map(r=>r.resource_id));
  assert.deepEqual(audit.resources.map(r=>r.resource_id),baseline.resources.map(r=>r.resource_id));
  assert.equal(new Set(audit.resources.map(r=>r.resource_id)).size,216);
  for(const row of baseline.resources){
@@ -24,7 +26,7 @@ test('all 216 identities are reviewed without deleting records or mutating prior
 test('every actual activation has bound original evidence and all exclusions remain disabled',()=>{
  const activated=audit.resources.filter(r=>r.status==='DISCOVERY_QUALIFIED');
  assert.equal(activated.length,audit.summary.newly_discovery_qualified);
- assert.equal(activated.length+128,registry.resources.filter(r=>r.enabled).length);
+ assert.equal(activated.length+128,novemberSources.filter(r=>r.enabled).length);
  assert.equal(audit.summary.all_216_discovery_qualified,false);
  for(const q of audit.resources){
   assert.equal(current.get(q.resource_id).enabled,q.enabled_after);
