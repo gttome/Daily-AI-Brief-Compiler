@@ -401,6 +401,7 @@ async function sourceArticle(i,pos=0,part=0){
 async function readOnDemand(i,position,part){
  cleanup();index=i;state='on-demand';const id=serial;controller=new AbortController();
  const signal=controller.signal;configure();showPlayer();stage.hidden=false;audio.hidden=true;
+ $('question-slot').after($('source-tools'));
  $('source-tools').append(stage);stage.querySelector('.choice-actions').append($('open-publisher'));
  setSourceLink(i);$('choice-question').textContent='Full article · Kokoro Heart';
  $('choice-subtitle').textContent=editions[version].chapters[i].title;

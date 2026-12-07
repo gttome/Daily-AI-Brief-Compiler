@@ -1,10 +1,9 @@
 const OnDemandArticle=(()=>{
- const preview=new Map([['https://bair.berkeley.edu/blog/2026/12/02/fcs2/','https://bairblog.github.io/2026/12/03/fcs2/']]);
  const root=new URL('../heart-v1/',new URL(readerRuntime,location.href));
  async function read(url,signal){
   const target=new URL(url);
   if(target.protocol!=='https:')throw Error('HTTPS source required.');
-  const response=await fetch(preview.get(url)||url,{credentials:'omit',referrerPolicy:'no-referrer',
+  const response=await fetch(target,{credentials:'omit',referrerPolicy:'no-referrer',
    signal:AbortSignal.any([signal,AbortSignal.timeout(12000)])});
   if(!response.ok||!response.headers.get('content-type')?.includes('text/html'))throw Error('Publisher page unavailable.');
   const template=document.createElement('template');
@@ -66,7 +65,9 @@ const OnDemandArticle=(()=>{
   }
   activate(){
    if(this.signal.aborted)return;
-   const i=this.index;this.active=i;this.audio.src=this.clips.get(i);
+   const i=this.index;
+   if(this.offset>=this.lengths[i] && i+1<this.text.length){this.select(i+1,this.offset-this.lengths[i]);return}
+   this.active=i;this.audio.src=this.clips.get(i);
    this.audio.playbackRate=this.hooks.rate();this.hooks.part(this.text[i],i+1,this.text.length);
    this.audio.onloadedmetadata=()=>{
     if(this.active!==i||this.signal.aborted)return;
