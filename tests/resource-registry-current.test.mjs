@@ -2,8 +2,18 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {validateResourceRegistry} from '../operations/resources.mjs';
+import {buildEditorialResearchPlan} from '../operations/editorial-research-plan.mjs';
 
 const registry=JSON.parse(fs.readFileSync('config/resource-registry.json','utf8'));
+
+test('the December 8 article plan includes Our World in Data and JMIR AI', () => {
+  const plan = buildEditorialResearchPlan({editionDate: '2026-12-08', registry});
+  for (const id of ['our-world-in-data-ai', 'jmir-ai']) {
+    const matches = plan.resources.filter(row => row.resource_id === id);
+    assert.equal(matches.length, 1, id);
+    assert.deepEqual(matches[0].roles, ['article'], id);
+  }
+});
 
 test('Compiler resource registry is seeded, extensible, and valid',()=>{
   assert.deepEqual(validateResourceRegistry(registry),[]);
