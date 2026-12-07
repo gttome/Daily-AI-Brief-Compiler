@@ -10,6 +10,8 @@ The existing publisher generates Short and Full recordings of the Brief from the
 {"edition_date":"YYYY-MM-DD","articles":{"<feedback story ID>":{"url":"https://publisher.example/article","permission":"License or permission reference for narration and distribution","paragraphs":["First full passage.","Next full passage."]}}}
 ```
 
+The existing publication build encodes cleared full articles in Kokoro Heart before activating the reader. Short and Full share the same source MP3. Review all six outcomes in the readiness receipt. Investigate any cleared input reported as `recording_incomplete`. The same-run `compiler/verified-article-audio.json` receipt records the successful live byte check.
+
 Record the reader result and source count from `briefs/YYYY-MM-DD/audio/readiness.json` in the edition AAR. An absent receipt means audio was unavailable. To withdraw the player for one edition, add its ISO date to the repository Actions variable `DISABLED_AUDIO_DATES` and use the ordinary reader rebuild for that edition. The written Brief remains available.
 
 ## November 21 source qualification — first genuine November 22 intake

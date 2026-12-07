@@ -245,6 +245,8 @@ jobs:
           if [ ! -f "build/shadow/briefs/$TARGET_DATE/audio/readiness.json" ]; then exit 0; fi
           for attempt in 1 2 3; do
             if node edition-audio/verify-live.mjs build/shadow "$PUBLIC_BASE" "$TARGET_DATE" > build/audio-live.json; then
+              mkdir -p "run/shadow-runs/$TARGET_DATE/compiler"
+              cp build/audio-live.json "run/shadow-runs/$TARGET_DATE/compiler/verified-article-audio.json"
               cat build/audio-live.json >> "$GITHUB_STEP_SUMMARY"
               exit 0
             fi

@@ -59,6 +59,27 @@ def decorate(page,home,asset,manifest):
     return page.replace('</head>','\n'.join(includes)+'\n</head>')
 
 
+def source_recording_results(items,versions):
+    rows=[]
+    for item,short,full in zip(items,versions['short']['chapters'],versions['full']['chapters'],strict=True):
+        if not item.get('article'):
+            continue
+        if short['id']!=item['id'] or full['id']!=item['id'] or short['source']!=full['source']:
+            raise ValueError('Short and Full have inconsistent source recordings')
+        source=short['source']
+        row={'story_id':item['id'],'publisher_url':item['source']['url']}
+        if source.get('file'):
+            row.update(state='recorded',file=source['file'])
+        elif item['source'].get('passages'):
+            row['state']='recording_incomplete'
+        else:
+            row['state']='no_approved_text'
+        rows.append(row)
+    if len(rows)!=6:
+        raise ValueError('Expected six source recording results')
+    return rows
+
+
 def stage(site,date,cache,sources):
     from narrate import build_audio
     routes=[Path('index.html'),Path('latest.html'),Path('briefs')/date/'index.html']
@@ -85,8 +106,10 @@ def stage(site,date,cache,sources):
         catalog='const readerRuntime='+json.dumps(prefix)+';\nconst readerEdition='+json.dumps(data,ensure_ascii=True,separators=(',',':'))+';\n'
         name='edition-'+hashlib.sha256(catalog.encode()).hexdigest()[:16]+'.js'
         (dest/name).write_text(catalog)
-        source_count=sum(bool(c.get('source',{}).get('file')) for c in versions['short']['chapters'])
-        receipt=dict(date=date,chapters=len(items),source_recordings=source_count,requested_source_recordings=sum(bool(c.get('source',{}).get('passages')) for c in items),versions=['short','full'],manifest=name)
+        recordings=source_recording_results(items,versions)
+        receipt=dict(date=date,chapters=len(items),source_recordings=sum(r['state']=='recorded' for r in recordings),
+                     requested_source_recordings=sum(r['state']!='no_approved_text' for r in recordings),
+                     article_recordings=recordings,versions=['short','full'],manifest=name)
         # The published GitHub Pages site has a 1 GB limit. Preserve capacity for today's images.
         existing=sum(p.stat().st_size for p in site.rglob('*') if p.is_file())
         additional=sum(p.stat().st_size for p in work.rglob('*') if p.is_file() and not (site/p.relative_to(work)).exists())
