@@ -406,3 +406,8 @@ jobs:
           git -C history commit -m 'Publish verified reader-only copy correction'
           git -C history push origin HEAD:shadow-pages-history
           echo 'READING_COPY_CORRECTION_LIVE_VERIFIED_AND_PERSISTED'
+      - name: Verify December 7 voice startup on the public reader with a virtual microphone
+        if: env.REVISION_KIND == 'DEC07_VOICE_STARTUP'
+        run: |
+          npm install --no-save --no-audit --no-fund playwright-core@1.51.1
+          node scripts/verify-dec07-voice-startup.mjs
