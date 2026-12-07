@@ -27,6 +27,9 @@ def spell_initialisms(text):
         return ((match["prefix"] or "") + " " + names + ("s" if match["plural"] else "")).strip()
     return TERMS.sub(expand, text)
 
+def pronunciation_terms(text):
+    return re.sub(r"\bpre[- ]?training\b", "pree, training", spell_initialisms(text), flags=re.I)
+
 def spoken(text):
     ordinals = ('first second third fourth fifth sixth seventh eighth ninth tenth eleventh twelfth thirteenth fourteenth fifteenth sixteenth seventeenth eighteenth nineteenth twentieth twenty-first twenty-second twenty-third twenty-fourth twenty-fifth twenty-sixth twenty-seventh twenty-eighth twenty-ninth thirtieth thirty-first').split()
     def date_words(match):
@@ -36,17 +39,17 @@ def spoken(text):
     text = re.sub(r'\b\d{1,3}(?:,\d{3})+\b', lambda m:m[0].replace(',',''), text)
     for old, new in [('TWIML','Twimble'), ('Qwen4','Kwen four'), ('7:15','seven fifteen')]:
         text = text.replace(old,new)
-    return spell_initialisms(text)
+    return pronunciation_terms(text)
 
 def cue_key(text):
     # Preserve compatible cached cues. Affected cues are keyed by their spoken form.
-    corrected = spell_initialisms(text)
+    corrected = pronunciation_terms(text)
     key = text if corrected == text else text + '\0' + corrected
     return hashlib.sha256(key.encode()).hexdigest()
 
 def shared_signature(definition):
     key = json.dumps(definition,ensure_ascii=False)
-    corrected = spell_initialisms(key)
+    corrected = pronunciation_terms(key)
     if corrected != key:
         key += '\0' + corrected
     return hashlib.sha256(key.encode()).hexdigest()[:12]
