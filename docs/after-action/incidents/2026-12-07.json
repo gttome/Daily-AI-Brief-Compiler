@@ -1,0 +1,28 @@
+{
+  "schema_version": "daily-compiler-postpublication-incidents-v1",
+  "edition_date": "2026-12-07",
+  "incidents": [
+    {
+      "incident_id": "dec07-full-external-article-audio-missing",
+      "stage": "PUBLISHED_READER",
+      "detected_by": "owner",
+      "status": "OPEN",
+      "impact": "Listeners could hear the Brief but could not choose any of its six full external articles. All six summary endings in Short and all six in Full advanced without the spoken offer.",
+      "issue": "The sealed source narration input contained zero article texts. The audio builder published zero full-article tracks. The player offers a full reading only for chapters with a source audio file. Verification tested the offer with a stand-in recording and omitted the six-story production acceptance check.",
+      "evidence": {
+        "expected_full_articles": 6,
+        "distinct_publisher_links": 6,
+        "full_article_recordings": 0,
+        "short_summary_endings_tested": 6,
+        "full_summary_endings_tested": 6,
+        "offers_observed": 0,
+        "summary_endings_that_advanced": 12,
+        "availability_method": "Read the public edition catalog referenced by homepage, latest and dated routes.",
+        "behavior_method": "Played the released player and recordings in isolated Chromium and observed each summary ending in both versions.",
+        "sealed_source_record": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/b8bb9f34ba9b980f76d34bfe0266296df12d56c2/shadow-runs/2026-12-07/editorial/reader-sources.json",
+        "public_readiness": "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/2026-12-07/audio/readiness.json"
+      },
+      "close_when": "All six original articles have playable source audio. In Short and Full, each summary must ask the listener and Yes must start the correct external article on the public player. Preserve Skip and return-to-Brief behavior."
+    }
+  ]
+}
