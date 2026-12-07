@@ -21,9 +21,9 @@
 | Same-invocation route preflight | NOT_RECORDED |
 | Local capability preflight (separate from origin) | NOT OBSERVED |
 | Timing basis | Final sealed-state window; not total execution runtime unless initial start is separately evidenced. |
-| Postpublication incidents | 1 |
-| Owner-detected editorial defects | 1 |
-| Verified postpublication corrections | 0 |
+| Postpublication incidents | 2 |
+| Owner-detected editorial defects | 2 |
+| Verified postpublication corrections | 1 |
 | Editorial index retries | 16 |
 | Routes attempted | NOT_RECORDED |
 | Source indexes with candidates | 11 |
@@ -35,7 +35,8 @@
 
 ## Evidence and limitations
 
-- Postpublication incident dec07-full-external-article-audio-missing: OPEN; original publication defect remains reported after correction
+- Postpublication incident dec07-full-external-article-audio-missing: PARTIALLY_RESOLVED_PUBLISHER_ACCESS (PR #479); original publication defect remains reported after correction
+- Postpublication incident dec07-voice-command-preparation: CORRECTED_LIVE_VERIFIED (PR #477); original publication defect remains reported after correction
 
 ## Operational result
 
