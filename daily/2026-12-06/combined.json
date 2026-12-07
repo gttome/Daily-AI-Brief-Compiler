@@ -673,9 +673,9 @@
       "quality_floor_unchanged": true
     },
     "image_review": {
-      "semantic_review_completed_at": null,
-      "review_record_commit_at": null,
-      "review_merge_at": null
+      "semantic_review_completed_at": "2026-12-07T03:20:17+00:00",
+      "review_record_commit_at": "2026-12-07T03:20:28.000Z",
+      "review_merge_at": "2026-12-07T03:24:29.000Z"
     },
     "usage_percent": null,
     "usage_caveat": "No inferred usage or cost; use independently provided usage evidence only."
@@ -683,7 +683,7 @@
   "oct28_source_readiness": null,
   "cycle_date": "2026-12-06",
   "edition_date": "2026-12-07",
-  "result": "PARTIAL",
+  "result": "COMPLETE",
   "top10": {
     "schema_version": "daily-ai-topic-top10-aar-v1",
     "lane": "top10",
@@ -998,7 +998,7 @@
       ],
       "growth_basis": "Unknown: prior exact report consulted, but video formats not confirmed and indexed clocks unknown. No source-mismatched or stale-baseline growth."
     },
-    "source_commit": "75fed5915bfe683790c74878e3c9925ddc2cc662",
+    "source_commit": "2a52b099825a665cfec701eb2e9ef04a780b3a8b",
     "source_blob_sha": "4a8965777aa7ced0d0de0e3656f014b5a0a0ab09",
     "report_sha256": "7c76a6f611a3efafa74d061ce6243b0c9884a588036f5064415a24a7084bfef7",
     "consumed_source_commit": "7d9e245bd72f725840b76ecd03a3dc355f17c7e8",
@@ -1293,7 +1293,7 @@
       },
       "previous_cycle": "2026-12-05",
       "previous_report_sha256": "f6fb188038778c36bf5f1d2716375b63f91489053e9454d670592984c0f3aece",
-      "previous_aar_sha256": "f3b30d2f520cd5cc62c8a485620c53fa1c56a8f29f02aff5c9db6ef75bee9b9a",
+      "previous_aar_sha256": "30db3df371c2d957d2bca2cb036379ba0603db880799b3a77dd6cf9287e64baf",
       "input_delta_from_previous": {
         "topic_count": 0,
         "validation_resource_count": null,
@@ -1808,10 +1808,13 @@
   "latest_publication_health": "READER_VERIFIED",
   "provenance_warnings": [],
   "image_aar_warning": null,
-  "worker_closeout_verified": false,
+  "worker_closeout_verified": true,
   "worker_checkpoint_consistency": {
-    "result": "MISMATCH",
-    "reason": "worker_not_closed_for_exact_job"
+    "result": "PASS",
+    "accepted_images": 6,
+    "actual_generations": 9,
+    "content_changed": false,
+    "first_party_scheduler_attested": false
   },
   "watchlist_title_collisions": 0,
   "postpublication_incidents_recorded": null,
@@ -1826,14 +1829,14 @@
   "postpublication_video_playback_status": "TWO_PUBLISHED_VIDEOS_PLAYBACK_PASS",
   "image_route_preflight_recorded": false,
   "ci_incomplete_staging_failures_audited": false,
-  "publication_and_visual_complete": false,
+  "publication_and_visual_complete": true,
   "compiler_verified": true,
   "images_released": true,
-  "visual_24_pass": false,
+  "visual_24_pass": true,
   "image_count": 6,
   "work_usage_percent": null,
   "work_usage_source": null,
-  "generation_start_observed_at": null,
+  "generation_start_observed_at": "2026-12-07T02:59:10.000Z",
   "scheduler_start_attested": false,
   "scientific_paper_coverage": {
     "status": "PRODUCER_REPORTED_BUNDLE_MATCH",
@@ -1871,7 +1874,7 @@
     },
     {
       "title": "Image review",
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-07/reviews/live/image-element24/semantic-reviews.json"
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-07/reviews/live/semantic-pixel-review.json"
     },
     {
       "title": "Original image AAR",
@@ -1891,11 +1894,11 @@
     },
     {
       "title": "Top 10 ranked topic report",
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/75fed5915bfe683790c74878e3c9925ddc2cc662/signals/ai-topic-top10/2026-12-06.json"
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/2a52b099825a665cfec701eb2e9ef04a780b3a8b/signals/ai-topic-top10/2026-12-06.json"
     },
     {
       "title": "Top 10 run after-action receipt",
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/75fed5915bfe683790c74878e3c9925ddc2cc662/signals/ai-topic-top10/2026-12-06.aar.json"
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/2a52b099825a665cfec701eb2e9ef04a780b3a8b/signals/ai-topic-top10/2026-12-06.aar.json"
     },
     {
       "title": "Compiler Top 10 input snapshot",
@@ -2078,153 +2081,153 @@
     "expected_targets": 24,
     "live_hashes_verified": 6,
     "unavailable_target_id_count": 0,
-    "pass_count": 0,
+    "pass_count": 24,
     "issue_count": 0,
-    "gap_count": 24,
+    "gap_count": 0,
     "targets": [
       {
         "target_id": "dec07-t1-held-out-patches:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The rising dial and red cutoff appear together in the final-patch test.",
+        "capture_sha256": "c874df4957e413e597fd18887e203472a2bb53e6d380099841b7e5a42b2b5fcb"
       },
       {
         "target_id": "dec07-t1-held-out-patches:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The rising dial and red cutoff appear together in the final-patch test.",
+        "capture_sha256": "14c46b36e6cf5d28fe6dc510bb5ac5dd7e69191a8511f85be13cde64fef24e24"
       },
       {
         "target_id": "dec07-t1-held-out-patches:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The rising dial and red cutoff appear together in the final-patch test.",
+        "capture_sha256": "63dd693a4589b42d126ac3cb30fc26a96479e70f0da331d7feb358609111ecfb"
       },
       {
         "target_id": "dec07-t1-held-out-patches:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The rising dial and red cutoff appear together in the final-patch test.",
+        "capture_sha256": "de9159b015de9583bc71230d528993f01e0294ae2c54995c85cd8cdff710fdc8"
       },
       {
         "target_id": "dec07-t2-search-raw-agent-logs:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The magnifier shows the original ledger, with the summary below.",
+        "capture_sha256": "3ffc1baebbf91628c8079985a5c2940f5b99f553c83bf58d552325e9b41750e9"
       },
       {
         "target_id": "dec07-t2-search-raw-agent-logs:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The magnifier shows the original ledger, with the summary below.",
+        "capture_sha256": "9c9d1c3eb12aff8e0578f4acaaf54e29418793125d7ff981fff66f3d2787a11e"
       },
       {
         "target_id": "dec07-t2-search-raw-agent-logs:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The magnifier shows the original ledger, with the summary below.",
+        "capture_sha256": "7ad04553fa0e1ec586e2ddb68eab5f9fb78948279f8aee04dc84a632a28ff19f"
       },
       {
         "target_id": "dec07-t2-search-raw-agent-logs:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The magnifier shows the original ledger, with the summary below.",
+        "capture_sha256": "0e15108088f6eed300271718b181a5d25ebeeafaffcab5e27b87a7e1e1d9e0ab"
       },
       {
         "target_id": "dec07-a1-rankings-versus-rewrites:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Four labeled stages trace colored strands through ranking changes.",
+        "capture_sha256": "39e9e2f2f3c955345642a998eb9da3be25c21cc491f2551358d401c08750df7b"
       },
       {
         "target_id": "dec07-a1-rankings-versus-rewrites:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Four labeled stages trace colored strands through ranking changes.",
+        "capture_sha256": "d2279b3f056a7878c627a4634792fe1a80eb18703c4a45eddb400093628fcc08"
       },
       {
         "target_id": "dec07-a1-rankings-versus-rewrites:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Four labeled stages trace colored strands through ranking changes.",
+        "capture_sha256": "23f0f23831670bed5c9f3256c6d27ff66fa48f3e5e25f57679b45a75b580c100"
       },
       {
         "target_id": "dec07-a1-rankings-versus-rewrites:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Four labeled stages trace colored strands through ranking changes.",
+        "capture_sha256": "d6d66e8218da25b3c10aa733606a6656df7a18164ed2293821a9524b15c09ca9"
       },
       {
         "target_id": "dec07-a2-shared-agent-accountability:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Approval and billing paths join the upper-right team account.",
+        "capture_sha256": "951742b20de7aba8520b696a7aae2d90dd225da0171ff185036b99bbbcb96cd3"
       },
       {
         "target_id": "dec07-a2-shared-agent-accountability:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Approval and billing paths join the upper-right team account.",
+        "capture_sha256": "c9868689dbe966fde820ee3e375cc2a24f153dcc860f70bd9dac0e4401a4b2e7"
       },
       {
         "target_id": "dec07-a2-shared-agent-accountability:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Approval and billing paths join the upper-right team account.",
+        "capture_sha256": "0794aa6f433861fd8c8f0190aeef380dfa9b83e5bc5a92c682cc3ddc5e32cfe0"
       },
       {
         "target_id": "dec07-a2-shared-agent-accountability:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Approval and billing paths join the upper-right team account.",
+        "capture_sha256": "22dc777b2e28ef2c50366726946bc5f11574729b94f4889f734fa1e5af0137af"
       },
       {
         "target_id": "dec07-e1-dot-draft-not-send:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The review gate and held envelope appear below the unsent draft.",
+        "capture_sha256": "98106b55eac62102636946d5138bf8640b127cf57c4b57f359ce1cd9bf1281f7"
       },
       {
         "target_id": "dec07-e1-dot-draft-not-send:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The review gate and held envelope appear below the unsent draft.",
+        "capture_sha256": "0f8f6a4275e7c0d2669b242d5072e78040938f38501d81b74fc010eb09438514"
       },
       {
         "target_id": "dec07-e1-dot-draft-not-send:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The review gate and held envelope appear below the unsent draft.",
+        "capture_sha256": "d54a69ca96c5c104eebf8600c765e691ce782561d1597c162b3a515bfa0da893"
       },
       {
         "target_id": "dec07-e1-dot-draft-not-send:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The review gate and held envelope appear below the unsent draft.",
+        "capture_sha256": "3acf5bc35e0b069f268d97f7215e7099c9e5983bfc10a2af427d9129100e23f1"
       },
       {
         "target_id": "dec07-e2-provenance-check-skill:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The provenance path compares versions, checks access and holds a mismatch.",
+        "capture_sha256": "6c8a6bbd3769f2b148919c10349d710569f2d32e43e5541bb10fe8c092a13b5d"
       },
       {
         "target_id": "dec07-e2-provenance-check-skill:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The provenance path compares versions, checks access and holds a mismatch.",
+        "capture_sha256": "f2a176b7faffe5ec5a439899afa10728b8fd9414da7399fafc3a945bb3b79dc0"
       },
       {
         "target_id": "dec07-e2-provenance-check-skill:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The provenance path compares versions, checks access and holds a mismatch.",
+        "capture_sha256": "5ca86acdfa28442c61cb3f1d3f88e3105c95795b82a561135e572a04ae863d7c"
       },
       {
         "target_id": "dec07-e2-provenance-check-skill:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The provenance path compares versions, checks access and holds a mismatch.",
+        "capture_sha256": "2a29cccab87f61ea4df9718ad6ad94f945fbc13d5002e4d87b2710825e69d4a2"
       }
     ]
   },
@@ -2350,7 +2353,7 @@
   },
   "status_dimensions": {
     "publication": "VERIFIED",
-    "images": "INCOMPLETE",
+    "images": "RELEASED_AND_24_CONTEXTS_VERIFIED",
     "top10": "RECEIPTS_OBSERVED",
     "system": "PARTIAL",
     "autonomy": "FAIL_OWNER_RECOVERY",
@@ -3692,12 +3695,12 @@
         "outcome_status": "REVIEWED",
         "latest_review": {
           "change_id": "NOV25-P0-01",
-          "reviewed_edition": "2026-12-06",
+          "reviewed_edition": "2026-12-07",
           "decision": "keep",
           "result": "met",
-          "reason": "Six distinct observed composition families appeared in the six saved thumbnails.",
+          "reason": "Five observed layout families and six treatment families were recorded.",
           "evidence_refs": [
-            "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-06/manifest.json"
+            "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-07/manifest.json"
           ]
         }
       },
@@ -3897,12 +3900,12 @@
         "outcome_status": "REVIEWED",
         "latest_review": {
           "change_id": "NOV28-IMG-04",
-          "reviewed_edition": "2026-12-06",
+          "reviewed_edition": "2026-12-07",
           "decision": "keep",
           "result": "met",
-          "reason": "Compared fifteen thumbnail pairs in color and grayscale and three earlier sets. No final pair shared its dominant template.",
+          "reason": "All fifteen within-set pairs and three preceding editions were compared.",
           "evidence_refs": [
-            "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-06/manifest.json"
+            "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-07/manifest.json"
           ]
         }
       },
@@ -3919,12 +3922,12 @@
         "outcome_status": "REVIEWED",
         "latest_review": {
           "change_id": "NOV28-IMG-05",
-          "reviewed_edition": "2026-12-06",
+          "reviewed_edition": "2026-12-07",
           "decision": "keep",
           "result": "met",
-          "reason": "Each of the 24 reader contexts was inspected and six independently downloaded PNGs matched the accepted hashes.",
+          "reason": "Verified six public hashes and inspected the twenty-four desktop and mobile screenshot regions.",
           "evidence_refs": [
-            "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-06/reviews/live/semantic-pixel-review.json"
+            "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-07/reviews/live/semantic-pixel-review.json"
           ]
         }
       },
@@ -3963,9 +3966,18 @@
       "mode": "DAILY_EVIDENCE_LED_TRIAGE",
       "next_cumulative_review": "2026-12-02",
       "cumulative_review_due_today": false,
-      "finding_count": 1,
+      "finding_count": 2,
       "open_production_blockers": 0,
       "findings": [
+        {
+          "id": "PREMIUM_IMAGE_REWORK",
+          "priority": "P1",
+          "owner": "Images",
+          "observation": "3 rejected image candidates preceded the verified six-image release.",
+          "action": "Inspect saved rejection evidence and apply source-specific geometry, causal-arrow and label corrections before the next native generation.",
+          "timing": "NEXT_GENUINE_CYCLE",
+          "kind": "EFFICIENCY_LESSON"
+        },
         {
           "id": "VIDEO_PUBLISHER_CONCENTRATION",
           "priority": "P0",
