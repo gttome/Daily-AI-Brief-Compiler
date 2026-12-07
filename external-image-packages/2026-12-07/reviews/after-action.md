@@ -1,6 +1,6 @@
 # 2026-12-07 premium image after-action report
 
-**Status: READY_FOR_PROTECTED_PR**. This is image-lane status, not unattended certification of the editorial producer.
+**Status: PUBLISHED_COMPLETE**. This is image-lane status, not unattended certification of the editorial producer.
 
 | Metric | Observed result |
 |---|---|
@@ -11,9 +11,9 @@
 | First accepted binary commit | aba1a6378be18aa2c205358e809fd8dc4d05120a |
 | Executor observed run start | 2026-12-07T02:54:51Z (self-attested, not scheduler telemetry) |
 | First native generation clock | 2026-12-07T02:59:10Z (observed before tool call) |
-| Public release | PENDING_RELEASE |
-| Public verified time | Not recorded |
-| Final saved-context review | PENDING_LIVE; 0 targets |
+| Public release | RELEASED_VERIFIED |
+| Public verified time | 2026-12-07T03:14:50.984Z |
+| Final saved-context review | PASS; 24 targets |
 | Weekly usage | UNKNOWN |
 
 ## First export and native effort
@@ -124,8 +124,12 @@ Job SHA-256: 397c8eeb445999569a0f6327d00f3025d1f76a0d8735b5f8763c6eb35ee01eab. O
 
 The actual generation start is 2026-12-07T02:59:10Z; its provenance is executor_observed_before_first_native_call. No precise active native runtime is inferred.
 
-Visual review path: Not recorded. Real pixel inspection is required; neither workflow success nor screenshot counts imply visual PASS.
+Visual review path: external-image-packages/2026-12-07/reviews/live/semantic-pixel-review.json. Real pixel inspection is required; neither workflow success nor screenshot counts imply visual PASS.
 
 Three first-native accepts and nine calls. Six hash-matched exports verified. The smallest foreground inset was 66 pixels. Fifteen within-set pairs and the preceding three sets were compared.
+
+All six 1200 × 630 public PNGs matched their accepted hashes. Twelve dated and permanent placements showed the correct image and alt text. The 24 desktop and mobile captures showed complete illustrations without overlap.
+
+The existing Fresh Work process handled the idle job under the December 7 authorization. All six accepted files were preserved. No paid model API was used.
 
 Owner personal artwork acceptance is not inferred. Preserve all accepted PNG bytes, prior receipts and existing recurrence. Unknown usage never blocks publication.
