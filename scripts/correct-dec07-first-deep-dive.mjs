@@ -6,16 +6,16 @@ import {createHash} from 'node:crypto';
 
 const [site,receipt]=process.argv.slice(2);
 const base='/Daily-AI-Brief-Compiler/',date='2026-12-07';
-const audio='briefs/'+date+'/audio/',folder=audio+'dots-deep-dive/';
+const audio='briefs/'+date+'/audio/',previous=audio+'dots-deep-dive/',folder=audio+'dots-in-practice/';
 const assets='edition-audio/deep-dives/'+date+'/dots/';
 const oldCatalog=audio+'edition-73ada79166cb767f.js';
-const oldPlayer='reader-assets/article-access/4944c97156fe5d9f/';
 const original=fs.readFileSync(path.join(site,oldCatalog),'utf8');
 const script=JSON.parse(fs.readFileSync(assets+'script.json'));
 const timing=JSON.parse(fs.readFileSync(assets+'timing.json'));
 assert.equal(timing.starts.length,script.paragraphs.length);
+assert(timing.duration>=120 && timing.duration<=180);
 const deepDive={title:script.title,description:script.description,question:script.question,
- file:base+folder+'deep-dive.mp3',prompt:base+folder+'invitation.mp3',duration:timing.duration,
+ file:base+folder+'in-practice.mp3',prompt:base+folder+'invitation.mp3',duration:timing.duration,
  captions:script.paragraphs.map((text,i)=>({start:timing.starts[i],text}))};
 const edition=vm.runInNewContext(original+'\nreaderEdition');
 for(const version of Object.values(edition.versions)){
@@ -31,15 +31,20 @@ function write(route,bytes){
  fs.mkdirSync(path.dirname(target),{recursive:true});fs.writeFileSync(target,bytes);
  changed.push({route,current_sha256:createHash('sha256').update(bytes).digest('hex')});
 }
-for(const file of ['deep-dive.mp3','invitation.mp3'])write(folder+file,fs.readFileSync(assets+file));
+const recording=fs.readFileSync(assets+'deep-dive.mp3');
+write(folder+'in-practice.mp3',recording);
+write(folder+'invitation.mp3',fs.readFileSync(assets+'invitation.mp3'));
 write(folder+'edition.js',original+append);
 write(folder+'reader.js',fs.readFileSync('edition-audio/player/reader.js'));
+// Keep the previously shared direct MP3 link current.
+write(previous+'deep-dive.mp3',recording);
 for(const route of ['index.html','latest.html','briefs/'+date+'/index.html']){
  const html=fs.readFileSync(path.join(site,route),'utf8');
- if(!html.includes(base+oldCatalog)){assert(!route.startsWith('briefs/'));continue}
- const player='<script defer src="'+base+oldPlayer+'reader.js"';
- assert.equal(html.split(player).length,2);
- write(route,html.replace(base+oldCatalog,base+folder+'edition.js')
-  .replace(player,'<script defer data-media="'+base+oldPlayer+'media/" src="'+base+folder+'reader.js"'));
+ const catalogTag=base+previous+'edition.js';
+ const readerTag=base+previous+'reader.js';
+ if(!html.includes(catalogTag)){assert(!route.startsWith('briefs/'));continue}
+ assert.equal(html.split(catalogTag).length,2);
+ assert.equal(html.split(readerTag).length,2);
+ write(route,html.replace(catalogTag,base+folder+'edition.js').replace(readerTag,base+folder+'reader.js'));
 }
-fs.writeFileSync(receipt,JSON.stringify({schema_version:'dec07-first-deep-dive-v1',edition_date:date,result:'PASS',files_changed:changed.length,changed},null,2));
+fs.writeFileSync(receipt,JSON.stringify({schema_version:'dec07-first-in-practice-v1',edition_date:date,result:'PASS',files_changed:changed.length,changed},null,2));
