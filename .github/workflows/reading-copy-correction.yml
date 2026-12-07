@@ -69,6 +69,10 @@ jobs:
           mkdir -p build
           REVISION_KIND="$(node -e 'console.log(require("./"+process.env.REVISION_PATH).correction_type)')"
           case "$REVISION_KIND" in
+            DEC07_ARTICLE_NOTICE)
+              cp -a history/site build/patched
+              node scripts/correct-dec07-article-notice.mjs build/patched build/reading-copy-receipt.json
+              ;;
             DEC07_READER_PREFILL)
               cp -a history/site build/patched
               node scripts/correct-dec07-reader-prefill.mjs build/patched build/reading-copy-receipt.json
@@ -179,6 +183,12 @@ jobs:
             if(r.files_changed!==13||r.repeated_blocks_removed!==34||
                 r.current_image_files_byte_preserved<1||r.canonical_summary_why_unchanged!==true)
               throw Error('October 14 text-only integrity invariants failed');
+          }else if(r.schema_version==='dec07-article-notice-v1'){
+            const routes=r.changed.map(item=>item.route);
+            const folder=routes[0].replace(/reader\.js$/,'');
+            if(!/^reader-assets\/article-access\/[0-9a-f]{16}\/reader\.js$/.test(routes[0])||
+               routes[1]!==folder+'media/article-unavailable.mp3'||routes[2]!==folder+'media/ask-publisher-text.mp3'||!routes.includes('briefs/2026-12-07/index.html')||
+               !routes.slice(3).every(p=>['index.html','latest.html','briefs/2026-12-07/index.html'].includes(p)))throw Error('Unexpected notice release scope');
           }else if(r.schema_version==='dec07-reader-prefill-v1'){
             const paths=r.changed.map(item=>item.route);
             if(!/^reader-assets\/editorial-prefill\/[a-f0-9]{16}-on-demand\.js$/.test(paths[0])||
@@ -446,3 +456,9 @@ jobs:
         run: |
           npm install --no-save --no-audit --no-fund playwright-core@1.51.1
           node scripts/verify-dec07-reader-prefill.mjs
+
+      - name: Verify the December 7 spoken notice and publisher links
+        if: env.REVISION_KIND == 'DEC07_ARTICLE_NOTICE'
+        run: |
+          npm install --no-save --no-audit --no-fund playwright-core@1.51.1
+          node scripts/verify-dec07-article-notice.mjs
