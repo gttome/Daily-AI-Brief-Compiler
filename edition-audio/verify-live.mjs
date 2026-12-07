@@ -16,6 +16,7 @@ export async function verifyAudio(site, base, date) {
   const urls = ['index.html','latest.html',dir+'../index.html',catalog,dir+'readiness.json'];
   const root = new URL(base);
   const files = new Set();
+  const recordings = new Set();
   const relative = file => {
     const u = new URL(file,root);
     if (u.origin !== root.origin || !u.pathname.startsWith(root.pathname)) throw new Error('Unexpected audio asset URL');
@@ -25,7 +26,24 @@ export async function verifyAudio(site, base, date) {
     files.add(relative(edition.download));
     for (const chapter of edition.chapters) {
       files.add(relative(chapter.file));
-      if (chapter.source?.file) files.add(relative(chapter.source.file));
+      if (chapter.source?.file) {
+        const file=relative(chapter.source.file);
+        files.add(file);
+        recordings.add(file);
+      }
+    }
+  }
+  if (receipt.article_recordings) {
+    const expected=receipt.article_recordings.filter(row=>row.state==='recorded');
+    if (expected.length!==receipt.source_recordings) throw new Error('Incorrect recorded article count');
+    for (const edition of Object.values(data.versions)) {
+      const articles=edition.chapters.filter(ch=>ch.article);
+      if (articles.length!==6 || receipt.article_recordings.length!==6) throw new Error('Missing article results');
+      for (const [i,ch] of articles.entries()) {
+        const row=receipt.article_recordings[i];
+        if (row.story_id!==ch.id || row.publisher_url!==ch.source.url || row.file!==ch.source.file ||
+            (row.state==='recorded')!==Boolean(ch.source.file)) throw new Error('Incorrect recording for '+ch.id);
+      }
     }
   }
   for (const file of ['reader.js','commands/speech/listener.js','media/ask.mp3','media/time-voice.mp3']) files.add(relative(runtime+file));
@@ -41,6 +59,13 @@ export async function verifyAudio(site, base, date) {
   async function checkFiles() {
     while(queue.length) {
       const file=queue.pop();
+      if (recordings.has(file)) {
+        const res=await fetch(new URL(file,root),{signal:AbortSignal.timeout(90000)});
+        if (res.status!==200) throw new Error('Could not read whole recording '+file);
+        const live=Buffer.from(await res.arrayBuffer());
+        if (!live.length || hash(live)!==hash(await fs.readFile(path.join(site,file)))) throw new Error('Incomplete source MP3 '+file);
+        continue;
+      }
       const res=await fetch(new URL(file,root),{headers:{Range:'bytes=0-511'},signal:AbortSignal.timeout(20000)});
       if (!res.ok) throw new Error(file+' HTTP '+res.status);
       const live=Buffer.from(await res.arrayBuffer()).subarray(0,512);
@@ -53,6 +78,6 @@ export async function verifyAudio(site, base, date) {
     }
   }
   await Promise.all(Array.from({length:4},checkFiles));
-  return {date,pages:3,assets:files.size,source_recordings:receipt.source_recordings};
+  return {date,pages:3,assets:files.size,source_recordings:receipt.source_recordings,article_recordings:receipt.article_recordings};
 }
 if (import.meta.url===pathToFileURL(process.argv[1]).href) console.log(JSON.stringify(await verifyAudio(...process.argv.slice(2))));

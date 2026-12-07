@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 from edition import read_edition
-from stage import decorate
+from stage import decorate, source_recording_results
 
 DATE='2026-12-07'
 ORDER=[4, 1, 8, 2, 5, 7, 3, 6, 9, 10]
@@ -35,6 +35,20 @@ class EditionTests(unittest.TestCase):
             path.write_text(json.dumps({'edition_date':DATE,'articles':{'story-4':{'url':'https://other.example','permission':'Test','paragraphs':['Test.']}}}))
             _,items=read_edition(fixture(),DATE,path)
             self.assertEqual(items[0]['source'],{'url':'https://example.org/4'})
+
+    def test_source_results_distinguish_missing_inputs_and_recordings(self):
+        _, items=read_edition(fixture(),DATE)
+        items[0]['source']['passages']=['An approved passage.']
+        items[1]['source']['passages']=['Another approved passage.']
+        versions={}
+        for name in ['short','full']:
+            versions[name]={'chapters':[dict(item,source=dict(item.get('source',{}))) for item in items]}
+            versions[name]['chapters'][0]['source']['file']='first.mp3'
+        results=source_recording_results(items,versions)
+        self.assertEqual([r['state'] for r in results],['recorded','recording_incomplete']+['no_approved_text']*4)
+        versions['full']['chapters'][0]['source']['file']='incorrect.mp3'
+        with self.assertRaises(ValueError):
+            source_recording_results(items,versions)
 
     def test_rejects_stale_day(self):
         with self.assertRaises(ValueError):

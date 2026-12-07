@@ -1,5 +1,11 @@
 # Current Compiler contract
 
+## Full-article recordings before publication
+
+At source selection, aim for six originals that the Brief can narrate and distribute in Kokoro Heart. Check each candidate’s article-specific reuse basis while reading it. When an otherwise qualified candidate lacks a usable grant, search for an equally substantive candidate with suitable terms before selection lock. Preserve the freshness, novelty, source quality and 2/2/2 allocation rules. Keep published selections intact.
+
+For each cleared selection, send the complete reviewed passages, exact publisher URL and permission reference to the existing edition narration build as described in the semantic producer contract. Carry any required credit or license notice with the passages. The publisher should generate one MP3 per full article for both listening lengths. Record the six individual outcomes and the count of public MP3s in the AAR. A browser-generated reading and a Brief summary are separate from this count. If a recording is missing, record the specific handoff or rendering gap and keep the written edition on schedule.
+
 ## December 1 owner-approved AAR actions
 
 Read [DEC01_APPROVED_AAR_IMPLEMENTATION.md](../DEC01_APPROVED_AAR_IMPLEMENTATION.md) before the next eligible role stage and apply all relevant actions from its complete sixteen-action list. Use existing canonical receipts and validators; preserve accepted artwork, original history, ownership and protected gates. Record implementation separately from actual production outcomes.
