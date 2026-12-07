@@ -4,7 +4,7 @@ const $ = id => document.getElementById(id);
 const audio=$('lab-audio'),panel=$('lab-panel'),versions=[...document.querySelectorAll('[data-version-picker]')],chapter=$('lab-chapters'),rate=$('lab-speed'),stage=$('choice'),msg=$('choice-msg');
 const editions=readerEdition.versions;
 function sourceAt(i){return editions[version].chapters[i]?.source}
-const playerAssets=new URL('media/',document.currentScript.src);
+const playerAssets=new URL(document.currentScript.dataset.media||'media/',document.currentScript.src);
 const unavailableAudio=new URL('article-unavailable.mp3',playerAssets).href;
 const decemberSources=new Map([
  ['https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/',['OpenAI',false]],
@@ -17,9 +17,10 @@ const decemberSources=new Map([
 function accessFor(source){
  const verified=readerEdition.date==='2026-12-07' && decemberSources.get(source.url);
  const name=verified?verified[0]:new URL(source.url).hostname.replace(/^www\./,'');
- const readAtPublisher=!!verified&&!verified[1]&&!source.file&&!source.passages?.length;
+ const readAtPublisher=!!verified&&!verified[1]&&!source.deepDive&&!source.file&&!source.passages?.length;
  let reason;
- if(source.file)reason='The Brief has a full recording from '+name+'.';
+ if(source.deepDive)reason=source.deepDive.description;
+ else if(source.file)reason='The Brief has a full recording from '+name+'.';
  else if(source.passages?.length)reason='The Brief includes the full article text. Kokoro Heart reads it on this device.';
  else if(readAtPublisher)reason='The Brief has no full recording, and the reader could not load the article text directly from '+name+'.';
  else if(verified)reason=name==='Berkeley AI Research'?'The reader can load the reviewed article from Berkeley AI Research’s archive. Kokoro Heart reads it on this device.':'The reader can load the full text from '+name+'. Kokoro Heart reads it on this device.';
@@ -28,7 +29,7 @@ function accessFor(source){
 function setSourceLink(i){
  const target=$('open-publisher');
  target.href=sourceAt(i).url;
- target.textContent='Read at '+accessFor(sourceAt(i)).name;
+ target.textContent=(sourceAt(i).deepDive?'Read original at ':'Read at ')+accessFor(sourceAt(i)).name;
 }
 const editionName = document.querySelector('main h1').textContent.trim();
 const key = 'brief-reader:' + readerEdition.date;
@@ -383,7 +384,7 @@ function ask(next=false){
  cleanup();const id=serial;state='ask';nextQuestion=next;showPlayer();stage.hidden=false;audio.hidden=true;
  $('question-slot').append(stage);$('prompt-tools').append(retry,$('open-publisher'));$('prompt-tools').hidden=false;
  const nextIsArticle=!!editions[version].chapters[index+1]?.article;
- const question=next?(nextIsArticle?'Would you like me to read the next article?':'You have finished the articles. Would you like to continue to the next section?'):'Read the full article?';
+ const question=next?(nextIsArticle?'Would you like me to read the next article?':'You have finished the articles. Would you like to continue to the next section?'):(sourceAt(index).deepDive?.question||'Read the full article?');
  $('choice-question').textContent=question;$('lab-passage').textContent=$('choice-question').textContent;
  $('choice-subtitle').textContent=next?'':accessFor(sourceAt(index)).reason||'';
  $('answer-yes').hidden=false;$('answer-yes').textContent='Yes';$('answer-no').textContent=next?'No':'Skip';
@@ -394,40 +395,41 @@ function ask(next=false){
  audio.onended=afterQuestion;audio.onerror=afterQuestion;
  const source=sourceAt(index);
  const publisherPrompt=!next&&!source.file&&!source.passages?.length&&decemberSources.get(source.url)?.[1]&&readerEdition.date==='2026-12-07';
- audio.src=publisherPrompt?new URL('ask-publisher-text.mp3',playerAssets).href:
+ audio.src=!next&&source.deepDive?source.deepDive.prompt:publisherPrompt?new URL('ask-publisher-text.mp3',playerAssets).href:
    readerRuntime+(next?(nextIsArticle?'media/ask-next.mp3':'media/ask-section.mp3'):'media/ask.mp3');
  audio.playbackRate=Number(rate.value);audio.play().catch(afterQuestion);
 }
-function showArticleText(text){
+function showArticleText(text,deepDive=false){
   articleInput?.remove();
   const details=document.createElement('details'),label=document.createElement('summary'),field=document.createElement('textarea');
-  label.textContent='View article text';field.setAttribute('aria-label','Full article text');
+  label.textContent=deepDive?'Read the deep-dive transcript':'View article text';field.setAttribute('aria-label',deepDive?'Deep-dive transcript':'Full article text');
   field.readOnly=true;field.rows=4;field.style.width='100%';field.value=text;
   details.append(label,field);stage.append(details);articleInput=details;
 }
 async function sourceArticle(i,pos=0,part=0){
  if(!sourceAt(i)?.url)return;
  if(accessFor(sourceAt(i)).readAtPublisher)return showUnavailable(i);
- if(!sourceAt(i).file)return readOnDemand(i,pos,part);
+ const deepDive=sourceAt(i).deepDive,recording=deepDive||sourceAt(i);
+ if(!recording.file)return readOnDemand(i,pos,part);
  cleanup();const id=serial;state='external';$('source-tools').append(stage);stage.querySelector('.choice-actions').append($('open-publisher'));index=i;configure();showPlayer();
  controller=new AbortController();audio.hidden=false;stage.hidden=false;$('lab-resume').hidden=true;
- $('choice-question').textContent='Full source article';$('choice-subtitle').textContent=editions[version].chapters[i].title;
+ $('choice-question').textContent=deepDive?'Daily AI Brief deep dive':'Full source article';$('choice-subtitle').textContent=deepDive?deepDive.title:editions[version].chapters[i].title;
  $('lab-now').textContent=editions[version].chapters[i].title;$('lab-note').textContent='';
  $('lab-passage').textContent='';$('answer-yes').hidden=true;$('voice-retry').hidden=true;
  $('answer-no').textContent='Return to the Brief';setSourceLink(i);
  document.querySelectorAll('.lab-story').forEach(b=>b.toggleAttribute('data-current',Number(b.dataset.labStart)===i));
- msg.textContent='Loading article narration…';
- audio.src=sourceAt(i).file;
+ msg.textContent=deepDive?'Loading the Brief’s recorded analysis…':'Loading article narration…';
+ audio.src=recording.file;
  audio.onloadedmetadata=()=>{if(serial===id && pos>0)seekRecording(pos,!audio.paused&&!countdownHeld)};audio.playbackRate=Number(rate.value);
  $('article-clock').hidden=false;$('hear-time').hidden=false;updateArticleClock();
  audio.onended=()=>{if(serial!==id||countdownHeld||yielded)return;if(i+1<editions[version].chapters.length)ask(true);else advance()};
  audio.onerror=()=>{if(serial===id)showUnavailable(i,'The audio file for this article could not be played. You can read the original at the publisher.');};
  const play=audio.play();
- play.then(()=>{if(serial===id)msg.textContent='Reading the source article in Kokoro Heart.'})
-     .catch(()=>{if(serial===id && !audio.error)msg.textContent='Select Continue to hear the source article.'});
+ play.then(()=>{if(serial===id)msg.textContent=deepDive?'Playing the Brief’s original analysis in Kokoro Heart.':'Reading the source article in Kokoro Heart.'})
+     .catch(()=>{if(serial===id && !audio.error)msg.textContent=deepDive?'Select Continue to hear the deep dive.':'Select Continue to hear the source article.'});
  {
-  const captions=sourceAt(i).captions;
-  $('question-slot').after($('source-tools'));showArticleText(captions.map(cue=>cue.text).join('\n'));
+  const captions=recording.captions;
+  $('question-slot').after($('source-tools'));showArticleText(captions.map(cue=>cue.text).join('\n'),!!deepDive);
   const show=()=>{if(id!==serial)return;let j=captions.length-1;while(j>0&&captions[j].start>audio.currentTime)j--;
    $('lab-passage').textContent=captions[j].text};
   audio.ontimeupdate=()=>{show();persist()};show();alignItem(i,id);
@@ -597,11 +599,11 @@ for(const [i,c] of editions[version].chapters.entries()){
   const source=document.createElement('button');
   source.type='button';source.className='lab-btn';source.dataset.directSource=String(i);
   const access=accessFor(c.source);
-  source.textContent=access.readAtPublisher?'Hear article availability':'Listen to full article';source.onclick=()=>{claimPlayback();sourceArticle(i)};
+  source.textContent=c.source.deepDive?'Listen to the Brief’s deep dive':access.readAtPublisher?'Hear article availability':'Listen to full article';source.onclick=()=>{claimPlayback();sourceArticle(i)};
   button.after(source);
   if(access.reason){
    const info=document.createElement('p'),link=document.createElement('a');
-   info.dataset.articleAccess=String(i);link.textContent='Read at '+access.name;
+   info.dataset.articleAccess=String(i);link.textContent=(c.source.deepDive?'Read original at ':'Read at ')+access.name;
    link.href=c.source.url;link.target='_blank';link.rel='noopener noreferrer';
    info.append(access.reason+' ',link);source.after(info);
   }
@@ -639,7 +641,7 @@ if(savedIndex>=0){
  $('lab-resume').hidden=false;$('lab-resume').textContent='Resume';
  $('lab-resume').onclick=()=>{
   claimPlayback();
-  if(saved.mode==='external' && sourceAt(savedIndex)?.file)sourceArticle(savedIndex,Number(saved.pos)||0);
+  if(saved.mode==='external' && (sourceAt(savedIndex)?.deepDive||sourceAt(savedIndex)?.file))sourceArticle(savedIndex,Number(saved.pos)||0);
   else if(saved.mode==='waiting'&&savedIndex+1<editions[version].chapters.length)go(savedIndex+1);
   else if(saved.mode==='on-demand' && sourceAt(savedIndex)?.url)sourceArticle(savedIndex,Number(saved.pos)||0,Number(saved.articlePart)||0);
   else if(saved.mode==='ask' && sourceAt(savedIndex)?.url){index=savedIndex;ask(!!saved.nextQuestion)}

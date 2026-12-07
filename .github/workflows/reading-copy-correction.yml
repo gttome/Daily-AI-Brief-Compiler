@@ -69,6 +69,10 @@ jobs:
           mkdir -p build
           REVISION_KIND="$(node -e 'console.log(require("./"+process.env.REVISION_PATH).correction_type)')"
           case "$REVISION_KIND" in
+            DEC07_FIRST_DEEP_DIVE)
+              cp -a history/site build/patched
+              node scripts/correct-dec07-first-deep-dive.mjs build/patched build/reading-copy-receipt.json
+              ;;
             DEC07_PUBLISHER_SOURCE)
               cp -a history/site build/patched
               node scripts/correct-dec07-publisher-source.mjs build/patched build/reading-copy-receipt.json
@@ -187,6 +191,12 @@ jobs:
             if(r.files_changed!==13||r.repeated_blocks_removed!==34||
                 r.current_image_files_byte_preserved<1||r.canonical_summary_why_unchanged!==true)
               throw Error('October 14 text-only integrity invariants failed');
+          }else if(r.schema_version==='dec07-first-deep-dive-v1'){
+            const routes=r.changed.map(x=>x.route);
+            const files=['deep-dive.mp3','invitation.mp3','edition.js','reader.js'];
+            if(!routes.includes('briefs/2026-12-07/index.html')||
+               !files.every((name,i)=>routes[i]==='briefs/2026-12-07/audio/dots-deep-dive/'+name)||
+               !routes.slice(4).every(p=>['index.html','latest.html','briefs/2026-12-07/index.html'].includes(p)))throw Error('Unexpected deep-dive release scope');
           }else if(r.schema_version==='dec07-publisher-source-v1'){
             const routes=r.changed.map(x=>x.route),dir=routes[0].split('/').slice(0,-1).join('/')+'/';
             if(!/^reader-assets\/publisher-source\/[a-f0-9]{16}\/$/.test(dir)||
@@ -472,3 +482,8 @@ jobs:
         run: |
           npm install --no-save --no-audit --no-fund playwright-core@1.51.1
           node scripts/verify-dec07-article-notice.mjs
+      - name: Check the first deep dive in both lengths on the public Brief
+        if: env.REVISION_KIND == 'DEC07_FIRST_DEEP_DIVE'
+        run: |
+          npm install --no-save --no-audit --no-fund playwright-core@1.51.1
+          node scripts/verify-dec07-first-deep-dive.cjs
