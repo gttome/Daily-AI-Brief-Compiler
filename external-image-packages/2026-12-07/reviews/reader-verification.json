@@ -138,5 +138,88 @@
     "failed": 12,
     "incident_id": "dec07-full-external-article-audio-missing",
     "incident_register": "docs/after-action/incidents/2026-12-07.json"
+  },
+  "on_demand_release": {
+    "release": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/47747866438",
+    "public_edition": "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/2026-12-07/",
+    "public_chrome_test": {
+      "offers": 12,
+      "paths": [
+        {
+          "article": 1,
+          "mode": "manual sample",
+          "rate": 24000,
+          "duration": 15.995,
+          "rms": 2247,
+          "publisher": "OpenAI"
+        },
+        {
+          "article": 2,
+          "mode": "manual sample",
+          "rate": 24000,
+          "duration": 2.17,
+          "rms": 1800,
+          "publisher": "StepSecurity"
+        },
+        {
+          "article": 3,
+          "mode": "direct publisher",
+          "rate": 24000,
+          "duration": 6.82,
+          "rms": 2161,
+          "publisher": "arXiv"
+        },
+        {
+          "article": 4,
+          "mode": "direct publisher",
+          "rate": 24000,
+          "duration": 3.745,
+          "rms": 1997,
+          "publisher": "Cursor"
+        },
+        {
+          "article": 5,
+          "mode": "manual sample",
+          "rate": 24000,
+          "duration": 2.17,
+          "rms": 1800,
+          "publisher": "Berkeley AI Research"
+        },
+        {
+          "article": 6,
+          "mode": "manual sample",
+          "rate": 24000,
+          "duration": 2.17,
+          "rms": 1800,
+          "publisher": "Hatchery"
+        }
+      ],
+      "controls": {
+        "sampleArticle": 1,
+        "stopped": 0.095159,
+        "resumed": 0.203474,
+        "before": 0.243553,
+        "forward": 15.26778,
+        "back": 0.294985,
+        "nextQuestion": true,
+        "silenceMs": 6000
+      }
+    },
+    "direct_publishers": [
+      "arXiv",
+      "Cursor"
+    ],
+    "paste_required_in_test": [
+      "OpenAI",
+      "StepSecurity",
+      "Berkeley AI Research",
+      "Hatchery"
+    ],
+    "method": "Chrome observed natural summary endings in Short and Full. Each of the six article buttons was opened in the released player. When the publisher permitted a direct read, Chrome played the first generated passage from that page. For the paste path it played neutral test text. Audio measurements are from the media element and the generated PCM.",
+    "voice_setup": "The earlier voice-startup deployment tested the public recognizer with a virtual microphone. A separate controlled Chromium test used recorded Yes, Stop and Continue with the new on-demand player and observed a non-silent audio stream. It also observed the next-section question at the natural end of a pasted sample.",
+    "voice": "Development Kokoro v1.0 INT8 model, af_heart weights, 0.99 synthesis speed and 24 kHz mono output. The release validates the model and voice SHA-256 digests. Gain is 0.93 and the pause at passage boundaries is 0.32 seconds.",
+    "pronunciation": "Unconstrained speech decoding of the previously released Brief recording identified pre and training with approximately 0.11 seconds between them. The on-demand phonemizer applies the shared pronunciation instruction. The public control sample included pre-training. No acoustic decoding of that sample was performed.",
+    "limitations": "No end-to-end human listening comparison, physical microphone, speaker or headset test for this change. A rendered passage and a recorded command do not establish subjective voice quality or full-article completion. Direct publisher access depends on current publisher and browser behavior.",
+    "images": "All six accepted 1200 by 630 public images matched SHA-256 in a separate readback. No image job was started for the reader correction."
   }
 }

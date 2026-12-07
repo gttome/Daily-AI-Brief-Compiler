@@ -6,7 +6,7 @@
       "incident_id": "dec07-full-external-article-audio-missing",
       "stage": "PUBLISHED_READER",
       "detected_by": "owner",
-      "status": "OPEN",
+      "status": "PARTIALLY_RESOLVED_PUBLISHER_ACCESS",
       "impact": "Listeners could hear the Brief but could not choose any of its six full external articles. All six summary endings in Short and all six in Full advanced without the spoken offer.",
       "issue": "The sealed source narration input contained zero article texts. The audio builder published zero full-article tracks. The player offers a full reading only for chapters with a source audio file. Verification tested the offer with a stand-in recording and omitted the six-story production acceptance check.",
       "evidence": {
@@ -22,7 +22,40 @@
         "sealed_source_record": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/b8bb9f34ba9b980f76d34bfe0266296df12d56c2/shadow-runs/2026-12-07/editorial/reader-sources.json",
         "public_readiness": "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/2026-12-07/audio/readiness.json"
       },
-      "close_when": "All six original articles have playable source audio. In Short and Full, each summary must ask the listener and Yes must start the correct external article on the public player. Preserve Skip and return-to-Brief behavior."
+      "close_when": "All six original articles have playable source audio. In Short and Full, each summary must ask the listener and Yes must start the correct external article on the public player. Preserve Skip and return-to-Brief behavior.",
+      "corrective_pr": 479,
+      "playback_evidence_limit": "No end-to-end human listening comparison, physical microphone, speaker or headset test for this change. A rendered passage and a recorded command do not establish subjective voice quality or full-article completion. Direct publisher access depends on current publisher and browser behavior.",
+      "recovery": {
+        "release": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/47747866438",
+        "observed_offers_of_12": 12,
+        "direct_originals_started": [
+          "arXiv",
+          "Cursor"
+        ],
+        "requires_listener_to_supply_text": [
+          "OpenAI",
+          "StepSecurity",
+          "Berkeley AI Research",
+          "Hatchery"
+        ],
+        "paths_with_observed_non_silent_audio": 6,
+        "public_full_article_mp3s": 0,
+        "residual": "Automatic hands-free access remains open for publishers that disallow direct reading. The listener can paste text obtained from the publisher and hear it locally in the development voice.",
+        "evidence_file": "external-image-packages/2026-12-07/reviews/reader-verification.json"
+      }
+    },
+    {
+      "incident_id": "dec07-voice-command-preparation",
+      "stage": "PUBLISHED_READER",
+      "detected_by": "owner",
+      "corrective_pr": 477,
+      "playback_evidence_limit": "Public Chrome used a virtual microphone. Physical audio hardware was untested.",
+      "status": "CORRECTED_LIVE_VERIFIED",
+      "impact": "The listener saw Preparing voice commands without a clear indication that input was ready or had failed.",
+      "correction": "Added setup progress, a bounded permission wait, and actionable permission or setup failure messages.",
+      "verification": "The public startup test observed readiness and audio advancing with a virtual microphone. Local tests covered denied and unanswered permission, cancellation, retry, and recorded Stop and Continue.",
+      "release": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/47743424702",
+      "physical_microphone_test": "untested"
     }
   ]
 }
