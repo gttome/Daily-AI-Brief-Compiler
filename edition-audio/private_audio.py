@@ -10,22 +10,25 @@ BASE = '/Daily-AI-Brief-Compiler/'
 START = '<!-- private-article-audio:start -->'
 END = '<!-- private-article-audio:end -->'
 
-def render_private_audio(page, date, site, article_urls):
+def render_private_audio(page, date, site, article_urls, package=None):
     if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', date):
         raise ValueError('Invalid edition date')
-    package = PRIVATE/'packages'/date
+    package = package if package is not None else PRIVATE/'packages'/date
     assets = {}
     attrs = ''
     controls = '<p>Full-article recordings are not available for this edition yet.</p>'
     if package.is_dir():
         manifest = json.loads((package/'manifest.json').read_text())
         rows = manifest['tracks']
-        names = {'manifest.json', *(f'{i}.bin' for i in range(1, 7))}
-        if {p.name for p in package.iterdir()} != names or len(rows) != 6 or manifest['edition'] != date or manifest['version'] != 1:
+        version = manifest['version']
+        names = {'manifest.json', *(f'{i}.bin' for i,row in enumerate(rows,1) if version==1 or row['size'])}
+        if {p.name for p in package.iterdir()} != names or len(rows) != 6 or manifest['edition'] != date or version not in (1, 2):
             raise ValueError('Incomplete private audio package')
         if [row['url'] for row in rows] != article_urls:
             raise ValueError('Private audio publisher bindings do not match the edition')
         for i, row in enumerate(rows, 1):
+            if version == 2 and row['size'] == 0:
+                continue
             file = package/f'{i}.bin'
             if file.stat().st_size != row['size'] or row['size'] <= 28:
                 raise ValueError('Incomplete encrypted track')

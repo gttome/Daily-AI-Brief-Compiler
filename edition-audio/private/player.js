@@ -35,11 +35,18 @@
     status.textContent = 'Unlocking…';
     try {
       if (!/^[A-Za-z0-9_-]{43}$/.test(code)) throw Error('Invalid key');
-      const secret = await crypto.subtle.importKey('raw', decode(code), 'HKDF', false, ['deriveKey']);
-      code = '';
       const catalog = await (await fetchFile(url)).json();
       const date = panel.dataset.edition;
-      if (catalog.version !== 1 || catalog.edition !== date || catalog.tracks.length !== 6) throw Error('Incorrect edition');
+      if (![1,2].includes(catalog.version) || catalog.edition !== date || catalog.tracks.length !== 6) throw Error('Incorrect edition');
+      let material = decode(code);
+      if (catalog.version === 2) {
+        const curve = {name:'ECDH',namedCurve:'P-256'};
+        const owner = await crypto.subtle.importKey('jwk',{...catalog.recipient,d:code},curve,false,['deriveBits']);
+        const sender = await crypto.subtle.importKey('raw',decode(catalog.sender),curve,false,[]);
+        material = await crypto.subtle.deriveBits({name:'ECDH',public:sender},owner,256);
+      }
+      code = '';
+      const secret = await crypto.subtle.importKey('raw',material,'HKDF',false,['deriveKey']);
       const key = await crypto.subtle.deriveKey({name:'HKDF',hash:'SHA-256',salt:decode(catalog.salt),
         info:bytes('brief-audio-v1/' + date)}, secret, {name:'AES-GCM',length:256}, false, ['decrypt']);
       const decrypt = (data, label) => crypto.subtle.decrypt({name:'AES-GCM',iv:data.slice(0,12),
@@ -48,9 +55,15 @@
       if (attempt !== epoch) return;
       form.hidden = true;
       lock.hidden = false;
-      status.textContent = 'Six articles unlocked.';
+      const available = catalog.tracks.filter(track => track.size > 0).length;
+      status.textContent = available === 6 ? 'Six articles unlocked.' : available + ' of 6 articles available.';
       catalog.tracks.forEach((track,i) => {
         const row = document.createElement('li');
+        if (!track.size) {
+          row.textContent = track.title + ' — recording unavailable';
+          list.append(row);
+          return;
+        }
         const button = document.createElement('button');
         button.type = 'button';
         button.textContent = 'Load ' + track.title;

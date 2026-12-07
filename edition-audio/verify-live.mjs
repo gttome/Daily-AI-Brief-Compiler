@@ -46,6 +46,27 @@ export async function verifyAudio(site, base, date) {
       }
     }
   }
+  let privateManifest;
+  if (receipt.private_source_recordings !== undefined) {
+    const rows=receipt.article_recordings;
+    const count=rows.filter(row=>row.state==='private_recorded').length;
+    const assets=receipt.private_audio_assets||[];
+    if(count!==receipt.private_source_recordings || assets.length!==(count ? count+2 : 0)) throw Error('Private track count mismatch');
+    if(count){
+      privateManifest=assets.find(file=>file.endsWith('/manifest.json'));
+      if(!privateManifest?.startsWith(dir+'private/') ||
+         !/^[a-f0-9]{16}\/manifest\.json$/.test(privateManifest.slice((dir+'private/').length))) throw Error('Wrong private catalog');
+      const folder=path.posix.dirname(privateManifest)+'/';
+      const catalog=JSON.parse(await fs.readFile(path.join(site,privateManifest),'utf8'));
+      if(catalog.version!==2 || catalog.edition!==date || catalog.tracks.length!==6 ||
+         !assets.some(file=>file.startsWith(folder)&&/^player-[a-f0-9]{16}\.js$/.test(file.slice(folder.length)))) throw Error('Invalid private edition');
+      for(const [i,track] of catalog.tracks.entries()){
+        if(track.url!==rows[i].publisher_url || (track.size>0)!==(rows[i].state==='private_recorded')) throw Error('Wrong private source binding');
+        if(track.size>0 && !assets.includes(folder+(i+1)+'.bin')) throw Error('Missing encrypted track');
+      }
+      for(const file of assets){files.add(file);recordings.add(file)}
+    }
+  }
   if (date >= '2026-12-08' || receipt.in_practice) {
     const rows=receipt.in_practice;
     if (!Array.isArray(rows)||rows.length!==6||new Set(rows.map(r=>r.file)).size!==6) throw Error('Expected six distinct In Practice MP3s');
@@ -66,6 +87,7 @@ export async function verifyAudio(site, base, date) {
     if (!res.ok) throw new Error(file+' HTTP '+res.status);
     const bytes = Buffer.from(await res.arrayBuffer());
     if (file.endsWith('.html')) {
+      if(privateManifest&&!bytes.toString().includes('/'+privateManifest+'"')) throw Error('Missing private player on '+file);
       if (!bytes.toString().includes('/'+catalog+'"')) throw new Error('Missing edition player at '+file);
     } else if (hash(bytes)!==hash(await fs.readFile(path.join(site,file)))) throw new Error('Invalid '+file);
   }
@@ -92,6 +114,6 @@ export async function verifyAudio(site, base, date) {
     }
   }
   await Promise.all(Array.from({length:4},checkFiles));
-  return {date,pages:3,assets:files.size,in_practice:receipt.in_practice?.length||0,source_recordings:receipt.source_recordings,article_recordings:receipt.article_recordings};
+  return {date,pages:3,assets:files.size,in_practice:receipt.in_practice?.length||0,source_recordings:receipt.source_recordings,private_source_recordings:receipt.private_source_recordings,article_recordings:receipt.article_recordings};
 }
 if (import.meta.url===pathToFileURL(process.argv[1]).href) console.log(JSON.stringify(await verifyAudio(...process.argv.slice(2))));
