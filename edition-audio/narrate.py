@@ -134,7 +134,7 @@ def build_audio(title,items,dest,prefix,model_dir,cache,practice=None,private_di
                     start=download.tell()/(2*RATE)
                     for c in captions:
                         c['start']+=start
-                    chapter={k:item[k] for k in ('id','anchor','title','article') if k in item}
+                    chapter={k:item[k] for k in ('id','anchor','title','article','page') if k in item}
                     if item.get('source'):
                         chapter['source']=dict(item['source']) if private_dir is None else {'url':item['source']['url']}
                     chapters.append(dict(chapter,start=start,paragraphs=captions,file=encode(raw,dest,prefix)))

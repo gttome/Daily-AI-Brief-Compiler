@@ -81,4 +81,6 @@ def read_edition(page, date, source_file=None):
         plans.append(dict(id='takeaway',anchor='editorial-takeaway',title='Editorial takeaway',short=[text(takeaway[0])],full=[text(takeaway[0])]))
     for key, item in extras.items():
         plans.append(dict(id=key,anchor='audio-'+key,title=item['title'],short=item['paragraphs'][:1],full=item['paragraphs']))
+    for section in plans[len(stories):]:
+        section['page'] = True
     return title, plans

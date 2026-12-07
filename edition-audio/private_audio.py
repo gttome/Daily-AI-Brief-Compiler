@@ -1,4 +1,5 @@
 """Install only encrypted, edition-bound tracks in the existing Pages release."""
+from html import escape
 import hashlib
 import json
 import re
@@ -15,6 +16,9 @@ def render_private_audio(page, date, site, article_urls, package=None):
         raise ValueError('Invalid edition date')
     package = package if package is not None else PRIVATE/'packages'/date
     assets = {}
+    recipient = (PRIVATE/'recipient.json').read_bytes()
+    digest = hashlib.sha256(recipient).hexdigest()[:16]
+    folder = f'briefs/{date}/audio/private/{digest}/'
     attrs = ''
     controls = '<p>Full-article recordings are not available for this edition yet.</p>'
     if package.is_dir():
@@ -34,16 +38,22 @@ def render_private_audio(page, date, site, article_urls, package=None):
                 raise ValueError('Incomplete encrypted track')
         digest = hashlib.sha256((package/'manifest.json').read_bytes()).hexdigest()[:16]
         folder = 'briefs/' + date + '/audio/private/' + digest + '/'
-        player = (PRIVATE/'player.js').read_bytes()
-        js = folder + 'player-' + hashlib.sha256(player).hexdigest()[:16] + '.js'
-        assets[js] = player
         for name in sorted(names):
             assets[folder + name] = (package/name).read_bytes()
         attrs = f' data-manifest="{BASE}{folder}manifest.json"'
-        controls = (f'<form><label>Private audio code <input type="password" autocomplete="off" required></label> '
-                    '<button type="submit">Unlock articles</button></form>'
-                    '<button type="button" data-lock hidden>Lock audio</button><p role="status"></p><ol></ol>'
-                    f'<script defer src="{BASE}{js}"></script>')
+        controls = ''
+    player = (PRIVATE/'player.js').read_bytes()
+    js = folder + 'player-' + hashlib.sha256(player).hexdigest()[:16] + '.js'
+    assets[js] = player
+    attrs += f' data-recipient="{escape(recipient.decode().strip(), quote=True)}"'
+    label = 'Unlock articles' if package.is_dir() else 'Save code on this device'
+    remember = ('<label><input type="checkbox" data-remember checked> Remember on this device</label> '
+                if package.is_dir() else '')
+    controls += ('<form><label>Private audio code <input type="password" autocomplete="off" required></label> '
+                 + remember + f'<button type="submit">{label}</button></form>'
+                 '<button type="button" data-lock hidden>Lock audio</button> '
+                 '<button type="button" data-forget hidden>Forget this device</button>'
+                 f'<p role="status"></p><ol></ol><script defer src="{BASE}{js}"></script>')
     panel = (START + f'<details data-private-article-audio data-edition="{date}"{attrs}>'
              '<summary>Private article MP3s</summary>' + controls + '</details>' + END)
     if START in page:
