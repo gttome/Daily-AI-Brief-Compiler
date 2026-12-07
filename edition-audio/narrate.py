@@ -109,7 +109,7 @@ def add_sources(items,versions,dest,prefix,models,cache,temp):
                 chapter['source']=verified[chapter['id']]
 
 
-def build_audio(title,items,dest,prefix,model_dir,cache):
+def build_audio(title,items,dest,prefix,model_dir,cache,practice=None):
     recording=Narrator(model_dir,cache)
     versions={}
     with tempfile.TemporaryDirectory() as work:
@@ -134,8 +134,13 @@ def build_audio(title,items,dest,prefix,model_dir,cache):
                     with raw.open('rb') as track:
                         shutil.copyfileobj(track,download)
             versions[version]=dict(chapters=chapters,duration=full.stat().st_size/(2*RATE),download=encode(full,dest,prefix))
+        if practice:
+            from practice import record_practice, attach_practice
+            companions={key:record_practice(recording,entry,raw,dest,prefix) for key,entry in practice.items()}
         del recording
         add_sources(items,versions,dest,prefix,model_dir,cache,temp)
+        if practice:
+            attach_practice(versions,companions)
     return versions
 
 

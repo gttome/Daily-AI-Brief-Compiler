@@ -90,6 +90,10 @@ def stage(site,date,cache,sources):
         other_title,other_items=read_edition(originals[r],date,sources)
         if title!=other_title or other_items!=items:
             raise ValueError('homepage, latest and dated editions do not match')
+    practice=None
+    if date >= '2026-12-08':
+        from practice import load_practice
+        practice=load_practice(sources.with_name('in-practice.json'),date,[c for c in items if c.get('article')])
     for name,(remote,checksum) in MODELS.items():
         checked_file(cache/name,MODEL+remote,checksum)
     with tempfile.TemporaryDirectory(dir=site.parent) as tmp:
@@ -100,7 +104,7 @@ def stage(site,date,cache,sources):
         asset=runtime(work,site,cache/'static')
         dest=work/dated_audio
         dest.mkdir(parents=True)
-        versions=build_audio(title,items,dest,BASE+str(dated_audio)+'/',cache,cache/'pcm')
+        versions=build_audio(title,items,dest,BASE+str(dated_audio)+'/',cache,cache/'pcm',practice)
         prefix=BASE+str(asset)+'/'
         data={'date':date,'versions':versions}
         catalog='const readerRuntime='+json.dumps(prefix)+';\nconst readerEdition='+json.dumps(data,ensure_ascii=True,separators=(',',':'))+';\n'
@@ -110,6 +114,10 @@ def stage(site,date,cache,sources):
         receipt=dict(date=date,chapters=len(items),source_recordings=sum(r['state']=='recorded' for r in recordings),
                      requested_source_recordings=sum(r['state']!='no_approved_text' for r in recordings),
                      article_recordings=recordings,versions=['short','full'],manifest=name)
+        if practice:
+            receipt['in_practice']=[dict(story_id=c['id'],publisher_url=c['source']['url'],
+                                         file=c['source']['deepDive']['file'],duration=c['source']['deepDive']['duration'])
+                                    for c in versions['short']['chapters'] if c.get('article')]
         # The published GitHub Pages site has a 1 GB limit. Preserve capacity for today's images.
         existing=sum(p.stat().st_size for p in site.rglob('*') if p.is_file())
         additional=sum(p.stat().st_size for p in work.rglob('*') if p.is_file() and not (site/p.relative_to(work)).exists())

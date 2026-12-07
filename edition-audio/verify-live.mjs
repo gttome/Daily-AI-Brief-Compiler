@@ -46,6 +46,20 @@ export async function verifyAudio(site, base, date) {
       }
     }
   }
+  if (date >= '2026-12-08' || receipt.in_practice) {
+    const rows=receipt.in_practice;
+    if (!Array.isArray(rows)||rows.length!==6||new Set(rows.map(r=>r.file)).size!==6) throw Error('Expected six distinct In Practice MP3s');
+    for (const edition of Object.values(data.versions)) {
+      const chapters=edition.chapters.filter(c=>c.article);
+      if(chapters.length!==rows.length) throw Error('Wrong companion count');
+      for(const [i,ch] of chapters.entries()){
+        const t=ch.source?.deepDive,r=rows[i];
+        if(!t||r.story_id!==ch.id||r.publisher_url!==ch.source.url||r.file!==t.file||r.duration!==t.duration||
+           !(t.duration>=120&&t.duration<=180)||!t.captions?.length||!t.prompt)throw Error('Wrong companion for '+ch.id);
+        for(const asset of [t.file,t.prompt]){const file=relative(asset);files.add(file);recordings.add(file)}
+      }
+    }
+  }
   for (const file of ['reader.js','commands/speech/listener.js','media/ask.mp3','media/time-voice.mp3']) files.add(relative(runtime+file));
   for (const file of urls) {
     const res = await fetch(new URL(file,root),{signal:AbortSignal.timeout(20000)});
@@ -78,6 +92,6 @@ export async function verifyAudio(site, base, date) {
     }
   }
   await Promise.all(Array.from({length:4},checkFiles));
-  return {date,pages:3,assets:files.size,source_recordings:receipt.source_recordings,article_recordings:receipt.article_recordings};
+  return {date,pages:3,assets:files.size,in_practice:receipt.in_practice?.length||0,source_recordings:receipt.source_recordings,article_recordings:receipt.article_recordings};
 }
 if (import.meta.url===pathToFileURL(process.argv[1]).href) console.log(JSON.stringify(await verifyAudio(...process.argv.slice(2))));

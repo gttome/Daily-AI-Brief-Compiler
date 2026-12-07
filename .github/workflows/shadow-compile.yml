@@ -242,16 +242,35 @@ jobs:
         env:
           PUBLIC_BASE: ${{ steps.deployment.outputs.page_url }}
         run: |
-          if [ ! -f "build/shadow/briefs/$TARGET_DATE/audio/readiness.json" ]; then exit 0; fi
+          set -euo pipefail
+          dest="run/shadow-runs/$TARGET_DATE/compiler"
+          mkdir -p "$dest"
+          status() {
+            if [[ "$TARGET_DATE" > "2026-12-07" ]]; then
+              jq -n --arg state "$1" --arg date "$TARGET_DATE" --arg run "$GITHUB_RUN_ID" --arg attempt "$GITHUB_RUN_ATTEMPT" '{edition_date:$date,state:$state,run_id:$run,attempt:$attempt}' > "$dest/in-practice-status.json"
+            fi
+          }
+          if [ ! -f "build/shadow/briefs/$TARGET_DATE/audio/readiness.json" ]; then
+            status NO_DATED_AUDIO
+            exit 0
+          fi
           for attempt in 1 2 3; do
             if node edition-audio/verify-live.mjs build/shadow "$PUBLIC_BASE" "$TARGET_DATE" > build/audio-live.json; then
-              mkdir -p "run/shadow-runs/$TARGET_DATE/compiler"
-              cp build/audio-live.json "run/shadow-runs/$TARGET_DATE/compiler/verified-article-audio.json"
+              cp build/audio-live.json "$dest/verified-article-audio.json"
               cat build/audio-live.json >> "$GITHUB_STEP_SUMMARY"
+              if [[ "$TARGET_DATE" > "2026-12-07" ]]; then
+                if NODE_PATH=/tmp/browser/node_modules node edition-audio/check-practice.cjs "${PUBLIC_BASE%/}/briefs/$TARGET_DATE/" "$dest/in-practice-playback.json"; then
+                  status SIX_TRACKS_TWELVE_PLAYBACK_PATHS_VERIFIED
+                else
+                  status PLAYBACK_CHECK_INCOMPLETE
+                  echo "::warning::In Practice playback incomplete; verify the existing recordings at the recovery checkpoint."
+                fi
+              fi
               exit 0
             fi
             sleep 5
           done
+          status PUBLIC_AUDIO_BYTES_UNVERIFIED
           echo "::warning::Audio public verification incomplete; see the failed asset above."
           echo "Audio public verification incomplete for $TARGET_DATE" >> "$GITHUB_STEP_SUMMARY"
       - name: Verify the dated Top 10 entry points and linked brief items
