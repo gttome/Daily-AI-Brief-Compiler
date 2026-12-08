@@ -1,0 +1,262 @@
+{
+  "schema_version": "external-image-firstpass-freeze-v1",
+  "edition_date": "2026-12-08",
+  "story_id": "dec08-t1-transcript-clock",
+  "source_url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+  "visual_thesis": "A waveform splits into a clean transcript and a word-timing ruler, exposing a timestamp that misses the reference mark.",
+  "mechanism_metaphor": "An acoustic waveform carries five actual timing ticks and splits into two physical paths. One path stacks clean and verbatim transcript ribbons next to size-distinct model modules. The other magnifies a one-word timing marker against a fixed calibration point. A green text outcome and amber timing miss are independently visible. Restrained cobalt and ochre on white. A continuous sound wave moves from a physical input into two visually separated output paths. Key comparison is the independent transcript and time check, not a model accuracy chart.",
+  "story_anchors": [
+    "A speech recognition release returns both text and optional word timestamps.",
+    "The transcript mode is a separate choice from word timing accuracy."
+  ],
+  "required_labels": [
+    "Speech Sample",
+    "Clean Text",
+    "Word Timing",
+    "Check Separately"
+  ],
+  "source_claim_map": [
+    {
+      "id": "claim-one",
+      "proposition": "A speech recognition release returns both text and optional word timestamps.",
+      "supporting_source_excerpt": "Cohere Labs released two speech recognition models that return text and optional timestamps for individual words. They offer verbatim and cleaned outputs across fourteen trained languages. The publisher reports benchmark gains, but a readable transcript, correct word timing, and accuracy on your microphones and accents are separate results to verify.",
+      "excerpt_context": "Sealed editorial paraphrase or explicitly labeled practical application.",
+      "source_url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+      "evidence_kind": "primary_source_fact"
+    },
+    {
+      "id": "claim-two",
+      "proposition": "The transcript mode is a separate choice from word timing accuracy.",
+      "supporting_source_excerpt": "Mark up a few short recordings with names, numbers, overlapping speakers, and known edit points. Compare both models and both output modes. Score missed words and timing errors separately so a tidy transcript cannot hide a bad cut.",
+      "excerpt_context": "Sealed editorial paraphrase or explicitly labeled practical application.",
+      "source_url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+      "evidence_kind": "primary_source_fact"
+    }
+  ],
+  "allowed_causal_edges": [
+    {
+      "from": "Speech Sample",
+      "to": "Clean Text",
+      "support_claim_id": "claim-one",
+      "direction": "conditional",
+      "relation_supported_by_semantic_review": true
+    }
+  ],
+  "excluded_claims": [
+    "No unsupported numerical comparisons, guaranteed outcomes or printed technical metrics.",
+    "Do not add labels, interface controls, logos or words to papers or screens."
+  ],
+  "composition_signature": {
+    "grammar": "horizontal-strip",
+    "metaphor": "Engraved acoustic cross-section",
+    "layout": "A continuous sound wave moves from a physical input into two visually separated output paths. Key comparison is the independent transcript and time check, not a model accuracy chart.",
+    "palette": "ink navy and muted apricot",
+    "hierarchy": "A waveform splits into a clean transcript and a word-timing ruler, exposing a timestamp that misses the reference mark.",
+    "perspective": "front elevation with section lines",
+    "annotation": "direct-type"
+  },
+  "quality_review_plan": {
+    "explanatory_components": 12,
+    "major_regions": 4,
+    "dominant_internal_substages": 2,
+    "secondary_supported_links": 2
+  },
+  "editorial_semantic_review": {
+    "result": "PASS",
+    "method": "semantic_primary_source_review",
+    "reviewer": "December 8 source-bound illustration review",
+    "source_url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+    "labels_verified": true,
+    "causal_edges_verified": true,
+    "unsupported_claims_excluded": true,
+    "approved_before_generation": true
+  },
+  "pre_generation_checks": {
+    "safe_margin_px": 40,
+    "no_simulated_writing": true,
+    "no_false_success_symbols": true,
+    "no_decorative_scenery": true,
+    "source_caveat_detached": true,
+    "no_simulated_document_strokes": true,
+    "no_unsupported_chart_or_score_marks": true,
+    "no_avatars_shields_gears_control_knobs": true,
+    "no_unsupported_memory_or_permission_flow": true,
+    "no_pseudotext_decorative_microstrokes": true,
+    "mechanism_canvas_percent": 76,
+    "mobile_inline_390px_review_planned": true,
+    "native_export_legibility_plan": {
+      "canvas_width": 1200,
+      "canvas_height": 630,
+      "mobile_fullsize_review_planned": true,
+      "thumbnail_readability_check_planned": true
+    },
+    "label_layout": [
+      {
+        "label": "Speech Sample",
+        "region_id": "origin",
+        "region": "Speech Sample positioned beside its physical object",
+        "minimum_font_px": 42,
+        "bounding_box_px": {
+          "x": 76,
+          "y": 231,
+          "width": 300,
+          "height": 58
+        }
+      },
+      {
+        "label": "Clean Text",
+        "region_id": "transition",
+        "region": "Clean Text positioned beside its physical object",
+        "minimum_font_px": 42,
+        "bounding_box_px": {
+          "x": 416,
+          "y": 104,
+          "width": 300,
+          "height": 58
+        }
+      },
+      {
+        "label": "Word Timing",
+        "region_id": "facet",
+        "region": "Word Timing positioned beside its physical object",
+        "minimum_font_px": 34,
+        "bounding_box_px": {
+          "x": 784,
+          "y": 146,
+          "width": 300,
+          "height": 58
+        }
+      },
+      {
+        "label": "Check Separately",
+        "region_id": "detail",
+        "region": "Check Separately positioned beside its physical object",
+        "minimum_font_px": 34,
+        "bounding_box_px": {
+          "x": 784,
+          "y": 408,
+          "width": 300,
+          "height": 58
+        }
+      }
+    ],
+    "source_caveat": "A conceptual illustration of the reported mechanism. Caveat is recorded here, not extra printed text.",
+    "thumbnail_priority_labels": [
+      "Speech Sample",
+      "Clean Text"
+    ],
+    "explanatory_substage_labels": [
+      "Speech Sample",
+      "Clean Text"
+    ],
+    "causal_state_checks": [
+      {
+        "condition": "A speech recognition release returns both text and optional word timestamps.",
+        "allowed_path": "Speech Sample toward Clean Text through the pictured connection",
+        "blocked_path": "No implied guarantee or path to unrelated objects.",
+        "support_claim_id": "claim-one"
+      }
+    ],
+    "connector_origin_reviews": [
+      {
+        "from": "Speech Sample",
+        "to": "Clean Text",
+        "support_claim_id": "claim-one",
+        "origin_region": "Surface port below first label on the physical source",
+        "target_region": "Surface port below the second label on the destination",
+        "disallowed_paths_visually_blocked": true
+      }
+    ],
+    "editorial_style_plan": {
+      "format_family": "Engraved acoustic cross-section",
+      "dominant_grammar": "horizontal-strip",
+      "medium_treatment": "engraved acoustic ink",
+      "perspective": "front elevation with section lines",
+      "information_hierarchy": "A waveform splits into a clean transcript and a word-timing ruler, exposing a timestamp that misses the reference mark.",
+      "palette_family": "ink navy and muted apricot",
+      "subject_specific_visual_thesis": "A waveform splits into a clean transcript and a word-timing ruler, exposing a timestamp that misses the reference mark.",
+      "difference_from_earlier_story_images": "This reserved horizontal-strip structure uses engraved acoustic ink to show an entirely different mechanism. A continuous sound wave moves from a physical input into two visually separated output paths. Key comparison is the independent transcript and time check, not a model accuracy chart.",
+      "first_pass_risk_mitigation": "Place all elements 72 pixels in from the edges, keep arrows away from text, attach endpoints to concrete objects and use the four exact strings only. A continuous sound wave moves from a physical input into two visually separated output paths. Key comparison is the independent transcript and time check, not a model accuracy chart."
+    },
+    "structural_layout_plan": {
+      "layout_family": "horizontal-strip",
+      "silhouette": ".S./DDD/.S.",
+      "visual_treatment_family": "engraved-section",
+      "label_architecture": "direct-type"
+    },
+    "composition_geometry": {
+      "schema_version": "image-composition-geometry-v1",
+      "regions": [
+        {
+          "id": "origin",
+          "description": "Speech Sample positioned beside its physical object",
+          "bounding_box_px": {
+            "x": 68,
+            "y": 223,
+            "width": 316,
+            "height": 106
+          }
+        },
+        {
+          "id": "transition",
+          "description": "Clean Text positioned beside its physical object",
+          "bounding_box_px": {
+            "x": 408,
+            "y": 96,
+            "width": 316,
+            "height": 106
+          }
+        },
+        {
+          "id": "facet",
+          "description": "Word Timing positioned beside its physical object",
+          "bounding_box_px": {
+            "x": 776,
+            "y": 138,
+            "width": 316,
+            "height": 106
+          }
+        },
+        {
+          "id": "detail",
+          "description": "Check Separately positioned beside its physical object",
+          "bounding_box_px": {
+            "x": 776,
+            "y": 400,
+            "width": 316,
+            "height": 106
+          }
+        }
+      ],
+      "connector_anchors": [
+        {
+          "from": "Speech Sample",
+          "to": "Clean Text",
+          "support_claim_id": "claim-one",
+          "from_region_id": "origin",
+          "to_region_id": "transition",
+          "origin_px": {
+            "x": 108,
+            "y": 298
+          },
+          "target_px": {
+            "x": 448,
+            "y": 171
+          }
+        }
+      ],
+      "prompt_geometry_review": {
+        "result": "PASS",
+        "reviewer": "December 8 editorial illustration planning review",
+        "regions_match_composition": true,
+        "labels_match_regions": true,
+        "connectors_match_source": true,
+        "geometry_sha256": "c89d01fb6dfabf7023b2da23b49f556e666b898346951a5bcefe24c7e1b609ab"
+      }
+    }
+  },
+  "native_generation_prompt": "One cohesive high-end editorial textbook mechanism for a 1200 by 630 landscape website image. Draw on PURE WHITE, all meaningful pixels 72px inside all four final edges, without giant empty territories. A continuous sound wave moves from a physical input into two visually separated output paths. Key comparison is the independent transcript and time check, not a model accuracy chart. An acoustic waveform carries five actual timing ticks and splits into two physical paths. One path stacks clean and verbatim transcript ribbons next to size-distinct model modules. The other magnifies a one-word timing marker against a fixed calibration point. A green text outcome and amber timing miss are independently visible. Restrained cobalt and ochre on white. Style: engraved acoustic ink; view front elevation with section lines; palette ink navy and muted apricot. Visually show twelve meaningful physical components including subcomponents, four spatial regions in one continuous composition, two clearly readable stages and a contrasting outcome. Print exactly these four labels once in legible bold sans serif: \"Speech Sample\", \"Clean Text\", \"Word Timing\", \"Check Separately\". Make them at least 42px with no overlap; keep leaders away from glyphs. No extra letters, pseudo writing, numbers, panels, badges implying success, people, body parts, humanoids, faces, robots, logos, brands, photorealism, arbitrary slider controls or decorations. Draw the main causal path from the actual object below label one to the actual object below label two. The following geometry is nonprinting guidance.\n[FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"origin\",\"description\":\"Speech Sample positioned beside its physical object\",\"bounding_box_px\":{\"x\":68,\"y\":223,\"width\":316,\"height\":106}},{\"id\":\"transition\",\"description\":\"Clean Text positioned beside its physical object\",\"bounding_box_px\":{\"x\":408,\"y\":96,\"width\":316,\"height\":106}},{\"id\":\"facet\",\"description\":\"Word Timing positioned beside its physical object\",\"bounding_box_px\":{\"x\":776,\"y\":138,\"width\":316,\"height\":106}},{\"id\":\"detail\",\"description\":\"Check Separately positioned beside its physical object\",\"bounding_box_px\":{\"x\":776,\"y\":400,\"width\":316,\"height\":106}}],\"labels\":[{\"label\":\"Speech Sample\",\"region_id\":\"origin\",\"region\":\"Speech Sample positioned beside its physical object\",\"minimum_font_px\":42,\"bounding_box_px\":{\"x\":76,\"y\":231,\"width\":300,\"height\":58}},{\"label\":\"Clean Text\",\"region_id\":\"transition\",\"region\":\"Clean Text positioned beside its physical object\",\"minimum_font_px\":42,\"bounding_box_px\":{\"x\":416,\"y\":104,\"width\":300,\"height\":58}},{\"label\":\"Word Timing\",\"region_id\":\"facet\",\"region\":\"Word Timing positioned beside its physical object\",\"minimum_font_px\":34,\"bounding_box_px\":{\"x\":784,\"y\":146,\"width\":300,\"height\":58}},{\"label\":\"Check Separately\",\"region_id\":\"detail\",\"region\":\"Check Separately positioned beside its physical object\",\"minimum_font_px\":34,\"bounding_box_px\":{\"x\":784,\"y\":408,\"width\":300,\"height\":58}}],\"connector_anchors\":[{\"from\":\"Speech Sample\",\"to\":\"Clean Text\",\"support_claim_id\":\"claim-one\",\"from_region_id\":\"origin\",\"to_region_id\":\"transition\",\"origin_px\":{\"x\":108,\"y\":298},\"target_px\":{\"x\":448,\"y\":171}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]",
+  "attempt_number": 2,
+  "rejection_repair": "Localized correction of the attached first attempt only. Replace the exposed cogwheels in the bottom-center box with two solid flat rectangular test bars on a blank background. Remove the simulated transcript strokes and all placeholder writing from both scroll sets. A scroll can have only one large empty inset rectangle and no line marks at all. Remove parallel writing-like vents around both model modules, use plain blue rectangular modules. Preserve all four exact labels, layout, timing markers and margins. Keep diagram paths connected to actual ports with no extra arrowheads or effects.",
+  "actual_prompt": "One cohesive high-end editorial textbook mechanism for a 1200 by 630 landscape website image. Draw on PURE WHITE, all meaningful pixels 72px inside all four final edges, without giant empty territories. A continuous sound wave moves from a physical input into two visually separated output paths. Key comparison is the independent transcript and time check, not a model accuracy chart. An acoustic waveform carries five actual timing ticks and splits into two physical paths. One path stacks clean and verbatim transcript ribbons next to size-distinct model modules. The other magnifies a one-word timing marker against a fixed calibration point. A green text outcome and amber timing miss are independently visible. Restrained cobalt and ochre on white. Style: engraved acoustic ink; view front elevation with section lines; palette ink navy and muted apricot. Visually show twelve meaningful physical components including subcomponents, four spatial regions in one continuous composition, two clearly readable stages and a contrasting outcome. Print exactly these four labels once in legible bold sans serif: \"Speech Sample\", \"Clean Text\", \"Word Timing\", \"Check Separately\". Make them at least 42px with no overlap; keep leaders away from glyphs. No extra letters, pseudo writing, numbers, panels, badges implying success, people, body parts, humanoids, faces, robots, logos, brands, photorealism, arbitrary slider controls or decorations. Draw the main causal path from the actual object below label one to the actual object below label two. The following geometry is nonprinting guidance.\n[FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"origin\",\"description\":\"Speech Sample positioned beside its physical object\",\"bounding_box_px\":{\"x\":68,\"y\":223,\"width\":316,\"height\":106}},{\"id\":\"transition\",\"description\":\"Clean Text positioned beside its physical object\",\"bounding_box_px\":{\"x\":408,\"y\":96,\"width\":316,\"height\":106}},{\"id\":\"facet\",\"description\":\"Word Timing positioned beside its physical object\",\"bounding_box_px\":{\"x\":776,\"y\":138,\"width\":316,\"height\":106}},{\"id\":\"detail\",\"description\":\"Check Separately positioned beside its physical object\",\"bounding_box_px\":{\"x\":776,\"y\":400,\"width\":316,\"height\":106}}],\"labels\":[{\"label\":\"Speech Sample\",\"region_id\":\"origin\",\"region\":\"Speech Sample positioned beside its physical object\",\"minimum_font_px\":42,\"bounding_box_px\":{\"x\":76,\"y\":231,\"width\":300,\"height\":58}},{\"label\":\"Clean Text\",\"region_id\":\"transition\",\"region\":\"Clean Text positioned beside its physical object\",\"minimum_font_px\":42,\"bounding_box_px\":{\"x\":416,\"y\":104,\"width\":300,\"height\":58}},{\"label\":\"Word Timing\",\"region_id\":\"facet\",\"region\":\"Word Timing positioned beside its physical object\",\"minimum_font_px\":34,\"bounding_box_px\":{\"x\":784,\"y\":146,\"width\":300,\"height\":58}},{\"label\":\"Check Separately\",\"region_id\":\"detail\",\"region\":\"Check Separately positioned beside its physical object\",\"minimum_font_px\":34,\"bounding_box_px\":{\"x\":784,\"y\":408,\"width\":300,\"height\":58}}],\"connector_anchors\":[{\"from\":\"Speech Sample\",\"to\":\"Clean Text\",\"support_claim_id\":\"claim-one\",\"from_region_id\":\"origin\",\"to_region_id\":\"transition\",\"origin_px\":{\"x\":108,\"y\":298},\"target_px\":{\"x\":448,\"y\":171}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]\nLocalized correction of the attached first attempt only. Replace the exposed cogwheels in the bottom-center box with two solid flat rectangular test bars on a blank background. Remove the simulated transcript strokes and all placeholder writing from both scroll sets. A scroll can have only one large empty inset rectangle and no line marks at all. Remove parallel writing-like vents around both model modules, use plain blue rectangular modules. Preserve all four exact labels, layout, timing markers and margins. Keep diagram paths connected to actual ports with no extra arrowheads or effects."
+}
