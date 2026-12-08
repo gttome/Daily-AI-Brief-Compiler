@@ -766,9 +766,9 @@
       "quality_floor_unchanged": true
     },
     "image_review": {
-      "semantic_review_completed_at": null,
-      "review_record_commit_at": null,
-      "review_merge_at": null
+      "semantic_review_completed_at": "2026-12-08T02:28:02.021Z",
+      "review_record_commit_at": "2026-12-08T02:28:21.000Z",
+      "review_merge_at": "2026-12-08T02:39:23.000Z"
     },
     "usage_percent": null,
     "usage_caveat": "No inferred usage or cost; use independently provided usage evidence only."
@@ -1063,7 +1063,7 @@
       "measurement_clock": "WITL video last check Dec7 06:57ET /05:57Chicago. Retrieval is not measurement time.",
       "growth": "Unknown; original formats not verified. Indexed HF/IBM YouTube counters have unknown clocks and differ from tracker; not live verification."
     },
-    "source_commit": "e4836659dea4b9e23ee1f8ea66dc142a2ca7c726",
+    "source_commit": "b3251235a62bc57e5e2db2f69b8e7383459b1cc9",
     "source_blob_sha": "aa7454d42fd52fb56404cba3afd1a111fc5940e1",
     "report_sha256": "d1a3eccaad94a46d7fd5d57c1353d66d5245c05546f8d56f04204fd235fa40c2",
     "consumed_source_commit": "a701130b5630e80c8f7cdcd17f0d3dc58b6b1cfc",
@@ -1330,7 +1330,7 @@
       },
       "previous_cycle": "2026-12-06",
       "previous_report_sha256": "7c76a6f611a3efafa74d061ce6243b0c9884a588036f5064415a24a7084bfef7",
-      "previous_aar_sha256": "5f363389e7c4bbc221af9d5d8e3ef7dcc0821aa5446a44dbe9b5943cdf6d9c31",
+      "previous_aar_sha256": "dc884145b466dbeded027406f3bcc43c5f0c611f78d3187e1b692d25f900d4a3",
       "input_delta_from_previous": {
         "topic_count": 0,
         "validation_resource_count": null,
@@ -1723,7 +1723,7 @@
   "worker_closeout_verified": false,
   "worker_checkpoint_consistency": {
     "result": "MISMATCH",
-    "reason": "worker_not_closed_for_exact_job"
+    "reason": "generation_count_or_rejected_count_disagrees_with_aar"
   },
   "watchlist_title_collisions": 0,
   "postpublication_incidents_recorded": null,
@@ -1732,14 +1732,14 @@
   "postpublication_video_playback_status": "TWO_PUBLISHED_VIDEOS_PLAYBACK_PASS",
   "image_route_preflight_recorded": false,
   "ci_incomplete_staging_failures_audited": false,
-  "publication_and_visual_complete": false,
+  "publication_and_visual_complete": true,
   "compiler_verified": true,
   "images_released": true,
-  "visual_24_pass": false,
+  "visual_24_pass": true,
   "image_count": 6,
   "work_usage_percent": null,
   "work_usage_source": null,
-  "generation_start_observed_at": null,
+  "generation_start_observed_at": "2026-12-08T02:03:18.000Z",
   "scheduler_start_attested": false,
   "scientific_paper_coverage": {
     "status": "PRODUCER_REPORTED_BUNDLE_MATCH",
@@ -1777,7 +1777,7 @@
     },
     {
       "title": "Image review",
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-08/reviews/live/image-element24/semantic-reviews.json"
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-08/reviews/live/semantic-pixel-review.json"
     },
     {
       "title": "Original image AAR",
@@ -1793,11 +1793,11 @@
     },
     {
       "title": "Top 10 ranked topic report",
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/e4836659dea4b9e23ee1f8ea66dc142a2ca7c726/signals/ai-topic-top10/2026-12-07.json"
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/b3251235a62bc57e5e2db2f69b8e7383459b1cc9/signals/ai-topic-top10/2026-12-07.json"
     },
     {
       "title": "Top 10 run after-action receipt",
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/e4836659dea4b9e23ee1f8ea66dc142a2ca7c726/signals/ai-topic-top10/2026-12-07.aar.json"
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/b3251235a62bc57e5e2db2f69b8e7383459b1cc9/signals/ai-topic-top10/2026-12-07.aar.json"
     },
     {
       "title": "Compiler Top 10 input snapshot",
@@ -1917,9 +1917,9 @@
     "first_native_accepts": 2,
     "native_calls": 10,
     "rejected_native_candidates": 4,
-    "first_export_margins_measured": 0,
-    "first_export_margin_failures": null,
-    "export_only_reexports": null,
+    "first_export_margins_measured": 6,
+    "first_export_margin_failures": 0,
+    "export_only_reexports": 0,
     "advisory_targets": {
       "first_native_accepts_minimum": 4,
       "native_calls_maximum": 8
@@ -1928,51 +1928,81 @@
     "rows": [
       {
         "story_id": "dec08-t1-transcript-clock",
-        "first_export_sha256": null,
-        "insets_px": null,
-        "mobile_320": "UNKNOWN",
-        "export_only_reexports": null,
-        "evidence_path": null
+        "first_export_sha256": "58a05295990c23add0ebb0e6eeb20b5ae2bf79c82014496b01dca8b909cbbaca",
+        "insets_px": {
+          "left": 77,
+          "top": 72,
+          "right": 77,
+          "bottom": 72
+        },
+        "mobile_320": "ISSUE",
+        "export_only_reexports": 0,
+        "evidence_path": "external-image-packages/2026-12-08/reviews/dec08-t1-transcript-clock-attempt1-rejection.json"
       },
       {
         "story_id": "dec08-t2-harness-budget-test",
-        "first_export_sha256": null,
-        "insets_px": null,
-        "mobile_320": "UNKNOWN",
-        "export_only_reexports": null,
-        "evidence_path": null
+        "first_export_sha256": "215edcd824b3ddc8779596a55b440d6376df8f29404ffa11d3e8f4f3247e7a1e",
+        "insets_px": {
+          "left": 130,
+          "top": 72,
+          "right": 131,
+          "bottom": 73
+        },
+        "mobile_320": "PASS",
+        "export_only_reexports": 0,
+        "evidence_path": "external-image-packages/2026-12-08/reviews/dec08-t2-harness-budget-test-attempt1-spec.json"
       },
       {
         "story_id": "dec08-a1-prototype-scope",
-        "first_export_sha256": null,
-        "insets_px": null,
-        "mobile_320": "UNKNOWN",
-        "export_only_reexports": null,
-        "evidence_path": null
+        "first_export_sha256": "61b92f4a52d7f20b715853963031b3a636f48d3ed5aef808668c5db213900fdd",
+        "insets_px": {
+          "left": 131,
+          "top": 72,
+          "right": 127,
+          "bottom": 75
+        },
+        "mobile_320": "PASS",
+        "export_only_reexports": 0,
+        "evidence_path": "external-image-packages/2026-12-08/reviews/dec08-a1-prototype-scope-attempt1-spec.json"
       },
       {
         "story_id": "dec08-a2-team-owned-tests",
-        "first_export_sha256": null,
-        "insets_px": null,
-        "mobile_320": "UNKNOWN",
-        "export_only_reexports": null,
-        "evidence_path": null
+        "first_export_sha256": "3f90eeb3d6ee896fc58ce0ccf50dda47f13229c49174880ae5e16d4de83bddc0",
+        "insets_px": {
+          "left": 138,
+          "top": 72,
+          "right": 137,
+          "bottom": 74
+        },
+        "mobile_320": "ISSUE",
+        "export_only_reexports": 0,
+        "evidence_path": "external-image-packages/2026-12-08/reviews/dec08-a2-team-owned-tests-attempt1-rejection.json"
       },
       {
         "story_id": "dec08-e1-change-approval",
-        "first_export_sha256": null,
-        "insets_px": null,
-        "mobile_320": "UNKNOWN",
-        "export_only_reexports": null,
-        "evidence_path": null
+        "first_export_sha256": "0a809cc1bd256caafb7101ebe96e085262892bf32249a1d07d6b4eed5073be6c",
+        "insets_px": {
+          "left": 142,
+          "top": 72,
+          "right": 142,
+          "bottom": 75
+        },
+        "mobile_320": "ISSUE",
+        "export_only_reexports": 0,
+        "evidence_path": "external-image-packages/2026-12-08/reviews/dec08-e1-change-approval-attempt1-rejection.json"
       },
       {
         "story_id": "dec08-e2-skill-trigger-test",
-        "first_export_sha256": null,
-        "insets_px": null,
-        "mobile_320": "UNKNOWN",
-        "export_only_reexports": null,
-        "evidence_path": null
+        "first_export_sha256": "cd4663ff549de6e99d346c033f389bffd5dc4dbe8f411d00d1d3e7473efcdde1",
+        "insets_px": {
+          "left": 103,
+          "top": 72,
+          "right": 104,
+          "bottom": 72
+        },
+        "mobile_320": "ISSUE",
+        "export_only_reexports": 0,
+        "evidence_path": "external-image-packages/2026-12-08/reviews/dec08-e2-skill-trigger-test-attempt1-rejection.json"
       }
     ]
   },
@@ -1980,153 +2010,153 @@
     "expected_targets": 24,
     "live_hashes_verified": 6,
     "unavailable_target_id_count": 0,
-    "pass_count": 0,
+    "pass_count": 24,
     "issue_count": 0,
-    "gap_count": 24,
+    "gap_count": 0,
     "targets": [
       {
         "target_id": "dec08-t1-transcript-clock:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The horizontal rig fits fully in the dated desktop image, including the source waveform and the gold timing offset.",
+        "capture_sha256": "f7b93c4b51fe69f17b6e6f9ed9f1eda0167eabd568dd840443fae26b801a737d"
       },
       {
         "target_id": "dec08-t1-transcript-clock:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "At 320 pixels, Clean Text, Word Timing and the independent Check Separately path can be distinguished from the speech sample.",
+        "capture_sha256": "ca048ca32df0e7a56c00afaae053d8b1e76f3771ca182673acdbfa6e1da9252a"
       },
       {
         "target_id": "dec08-t1-transcript-clock:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The permanent desktop page keeps the two output routes in sight, including the comparison marks in the lower-right tray.",
+        "capture_sha256": "5e1787294ffa73bcb2ba10e267e4728571d2c6d8da15e9cada1a913abde8a11a"
       },
       {
         "target_id": "dec08-t1-transcript-clock:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The complete timing lens and both tests remain visible beside the four recognizable labels on the permanent mobile story.",
+        "capture_sha256": "4cc54c4f6450d0af2b0c62447c8073d40afdab82b048a752f6e49437fc813f04"
       },
       {
         "target_id": "dec08-t2-harness-budget-test:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The entire enameled case is shown, with same-input blocks and the fixed budget across the upper trays.",
+        "capture_sha256": "19a8647618d1f3284fb159b97e34bbf18f76502b293266a4bbc0e510fe0d73ca"
       },
       {
         "target_id": "dec08-t2-harness-budget-test:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The four labels and contrasting test runners remain discernible in the dated mobile image; the right output reaches the case edge without clipping.",
+        "capture_sha256": "ce02a038540b6011839a808769440f8d0a2981456447e40e6b6df0978008fc4a"
       },
       {
         "target_id": "dec08-t2-harness-budget-test:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The permanent desktop rendering keeps both rails, central hinge, and the Same Tasks and Fixed Budget labels visually separate.",
+        "capture_sha256": "2ac994115e5c55124449f940d259a22dab85fa882ab597f7ca9d55967cbd7767"
       },
       {
         "target_id": "dec08-t2-harness-budget-test:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Lighter Harness and Smaller Model are smaller than the two headings but readable in the complete case on mobile.",
+        "capture_sha256": "6de424db6b1b3486db82c18138cae46dbe95cac3626791f080e9ea43959ef7e9"
       },
       {
         "target_id": "dec08-a1-prototype-scope:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The dated desktop image fully shows the drafted mockup, raised question, and yellow branches into the two paper destinations.",
+        "capture_sha256": "60dd1d55c3982ac456ef564fe27ce58698f4ac5389554907968cbf8a961e5f00"
       },
       {
         "target_id": "dec08-a1-prototype-scope:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Agreed Scope and Parked Ideas stay readable as distinct upper and lower bays on the dated mobile view.",
+        "capture_sha256": "a1ede2a6de062b92f9d0a213f204889660ba301bf26ce32ff33c8f25ca56bfb1"
       },
       {
         "target_id": "dec08-a1-prototype-scope:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The permanent desktop route keeps the upright mockup, the question and the two branching arrows clear of the paper folds.",
+        "capture_sha256": "67c413c47166ebad7db93cd1004f6d03f5131b74f1a3915ce9b71efea9e35886"
       },
       {
         "target_id": "dec08-a1-prototype-scope:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "On the permanent mobile page both destination trays, the mockup and the Review Question label are recognizable without clipping.",
+        "capture_sha256": "f5b523c47be99d9c19f62b2c27a1ff11fe010e32e4447bf485d79f397fa022ec"
       },
       {
         "target_id": "dec08-a2-team-owned-tests:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The rising desktop scene shows the test-case intake, blank edit sheet and split between owner and escalation paths.",
+        "capture_sha256": "c27a6fc3181089da564c36be3688e690221d809e20d7eb87de079dc7202b0443"
       },
       {
         "target_id": "dec08-a2-team-owned-tests:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Routine Edit and Escalate are recognizable in the dated mobile image, and the pale rail and colored routes remain traceable.",
+        "capture_sha256": "fac9f29d07ad044f1f983e7b9d0c1aa7d973fda1eecf87734117b445b69c4d3e"
       },
       {
         "target_id": "dec08-a2-team-owned-tests:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "On the permanent desktop story the whole gate, turnaround wall and raised blue escalation lever are in frame.",
+        "capture_sha256": "3a4475f7105b4c6fb6c61632fa4fe155f04f92f78b8a331629b725958405531d"
       },
       {
         "target_id": "dec08-a2-team-owned-tests:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The blank edit surface and final two distinct routes are visible in the permanent mobile image without label collisions.",
+        "capture_sha256": "c51a0c8be968b910193536827c67be7e83a0a839ce7f03bf669dbbd9f0847d66"
       },
       {
         "target_id": "dec08-e1-change-approval:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The shared token fans into the full row of dependent shapes while the red blocked route and locked gate remain separate.",
+        "capture_sha256": "9a8cf2dafa90817f36da429d96d698eefd526d6d7096537ec9059dd3b9123e33"
       },
       {
         "target_id": "dec08-e1-change-approval:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "On dated mobile the left link, top hub, red gate, and lower teal decision-record loop remain distinguishable.",
+        "capture_sha256": "61112189dade1c8f9be9e77970c8df6436bfb38735e2ec0ba7d0e134251cb06d"
       },
       {
         "target_id": "dec08-e1-change-approval:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The permanent desktop view shows the decision-record diamond, lower return loop and blocked red change in the same complete image.",
+        "capture_sha256": "489ce60c26a61a7b95dd8fef3650eb41e0ebcc904eba0d754ac4a4109042145a"
       },
       {
         "target_id": "dec08-e1-change-approval:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "On permanent mobile all four headings are recognizable and the gate, lock, link and record tag do not overlap.",
+        "capture_sha256": "c82d7ea91fbc40be5b15eb3912f7b031d40d4c8f193bd8bb48027d0492ee686d"
       },
       {
         "target_id": "dec08-e2-skill-trigger-test:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The dated desktop pays out three clear routes from the selector, with distinct folder, bypass and question checkpoints.",
+        "capture_sha256": "c3fd092b58e1ba353291d766a17bce6881ff98d48a4fdeb0f9e979aea816fb1f"
       },
       {
         "target_id": "dec08-e2-skill-trigger-test:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Load Skill, Skip Skill and Ask First remain separate and readable with the three uncut output symbols in the dated mobile image.",
+        "capture_sha256": "0d48d479dbbfad6ea6f39098e8fd1f0d3c823d2e90ac2a0ec90e47ad36084364"
       },
       {
         "target_id": "dec08-e2-skill-trigger-test:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The permanent desktop page shows the geometric request stamps and the full three-way mechanism without extra writing.",
+        "capture_sha256": "ee9e7a994528d61c09c585781b61e367c07d36382df27f15ba2ecf4cc71a877c"
       },
       {
         "target_id": "dec08-e2-skill-trigger-test:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The middle bypass and the lower question pouch remain separately traceable on the permanent mobile rendering.",
+        "capture_sha256": "3cf6d3f778d5eea36480681a6293e97d5e18408f8ebaa59e9a251fb2c5523a53"
       }
     ]
   },
@@ -2252,7 +2282,7 @@
   },
   "status_dimensions": {
     "publication": "VERIFIED",
-    "images": "INCOMPLETE",
+    "images": "RELEASED_AND_24_CONTEXTS_VERIFIED",
     "top10": "RECEIPTS_OBSERVED",
     "system": "PARTIAL",
     "autonomy": "FAIL_OWNER_RECOVERY",
@@ -3589,12 +3619,12 @@
         "outcome_status": "REVIEWED",
         "latest_review": {
           "change_id": "NOV25-P0-01",
-          "reviewed_edition": "2026-12-07",
+          "reviewed_edition": "2026-12-08",
           "decision": "keep",
           "result": "met",
-          "reason": "Five observed layout families and six treatment families were recorded.",
+          "reason": "Six visibly different layout families and five observed treatment families were recorded.",
           "evidence_refs": [
-            "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-07/manifest.json"
+            "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-08/manifest.json"
           ]
         }
       },
@@ -3794,12 +3824,12 @@
         "outcome_status": "REVIEWED",
         "latest_review": {
           "change_id": "NOV28-IMG-04",
-          "reviewed_edition": "2026-12-07",
+          "reviewed_edition": "2026-12-08",
           "decision": "keep",
           "result": "met",
-          "reason": "All fifteen within-set pairs and three preceding editions were compared.",
+          "reason": "Compared all fifteen within-set pairs and the three preceding verified editions.",
           "evidence_refs": [
-            "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-07/manifest.json"
+            "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-08/manifest.json"
           ]
         }
       },
@@ -3816,12 +3846,12 @@
         "outcome_status": "REVIEWED",
         "latest_review": {
           "change_id": "NOV28-IMG-05",
-          "reviewed_edition": "2026-12-07",
+          "reviewed_edition": "2026-12-08",
           "decision": "keep",
           "result": "met",
-          "reason": "Verified six public hashes and inspected the twenty-four desktop and mobile screenshot regions.",
+          "reason": "Verified all six public PNG hashes and visually inspected all twenty-four actual desktop/mobile image regions.",
           "evidence_refs": [
-            "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-07/reviews/live/semantic-pixel-review.json"
+            "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-08/reviews/live/semantic-pixel-review.json"
           ]
         }
       },
@@ -3860,7 +3890,7 @@
       "mode": "DAILY_EVIDENCE_LED_TRIAGE",
       "next_cumulative_review": "2026-12-02",
       "cumulative_review_due_today": false,
-      "finding_count": 2,
+      "finding_count": 3,
       "open_production_blockers": 0,
       "findings": [
         {
@@ -3869,8 +3899,17 @@
           "owner": "Compiler / Recovery",
           "observation": "1 failed protected publication gates were recorded (1 unclassified causes).",
           "action": "Read original failed job logs, record real causes and move the relevant existing validation before the next readiness signal; do not replay the released edition.",
-          "timing": "CURRENT_CYCLE_IF_OWNED",
+          "timing": "NEXT_GENUINE_CYCLE",
           "kind": "RECURRENCE_PREVENTION"
+        },
+        {
+          "id": "PREMIUM_IMAGE_REWORK",
+          "priority": "P1",
+          "owner": "Images",
+          "observation": "4 rejected image candidates preceded the verified six-image release.",
+          "action": "Inspect saved rejection evidence and apply source-specific geometry, causal-arrow and label corrections before the next native generation.",
+          "timing": "NEXT_GENUINE_CYCLE",
+          "kind": "EFFICIENCY_LESSON"
         },
         {
           "id": "VIDEO_PUBLISHER_CONCENTRATION",

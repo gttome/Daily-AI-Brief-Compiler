@@ -1328,12 +1328,12 @@
       "outcome_status": "REVIEWED",
       "latest_review": {
         "change_id": "NOV25-P0-01",
-        "reviewed_edition": "2026-12-07",
+        "reviewed_edition": "2026-12-08",
         "decision": "keep",
         "result": "met",
-        "reason": "Five observed layout families and six treatment families were recorded.",
+        "reason": "Six visibly different layout families and five observed treatment families were recorded.",
         "evidence_refs": [
-          "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-07/manifest.json"
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-08/manifest.json"
         ]
       }
     },
@@ -1533,12 +1533,12 @@
       "outcome_status": "REVIEWED",
       "latest_review": {
         "change_id": "NOV28-IMG-04",
-        "reviewed_edition": "2026-12-07",
+        "reviewed_edition": "2026-12-08",
         "decision": "keep",
         "result": "met",
-        "reason": "All fifteen within-set pairs and three preceding editions were compared.",
+        "reason": "Compared all fifteen within-set pairs and the three preceding verified editions.",
         "evidence_refs": [
-          "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-07/manifest.json"
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-08/manifest.json"
         ]
       }
     },
@@ -1555,12 +1555,12 @@
       "outcome_status": "REVIEWED",
       "latest_review": {
         "change_id": "NOV28-IMG-05",
-        "reviewed_edition": "2026-12-07",
+        "reviewed_edition": "2026-12-08",
         "decision": "keep",
         "result": "met",
-        "reason": "Verified six public hashes and inspected the twenty-four desktop and mobile screenshot regions.",
+        "reason": "Verified all six public PNG hashes and visually inspected all twenty-four actual desktop/mobile image regions.",
         "evidence_refs": [
-          "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-07/reviews/live/semantic-pixel-review.json"
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-08/reviews/live/semantic-pixel-review.json"
         ]
       }
     },
@@ -1599,7 +1599,7 @@
     "mode": "DAILY_EVIDENCE_LED_TRIAGE",
     "next_cumulative_review": "2026-12-02",
     "cumulative_review_due_today": false,
-    "finding_count": 2,
+    "finding_count": 3,
     "open_production_blockers": 0,
     "findings": [
       {
@@ -1608,8 +1608,17 @@
         "owner": "Compiler / Recovery",
         "observation": "1 failed protected publication gates were recorded (1 unclassified causes).",
         "action": "Read original failed job logs, record real causes and move the relevant existing validation before the next readiness signal; do not replay the released edition.",
-        "timing": "CURRENT_CYCLE_IF_OWNED",
+        "timing": "NEXT_GENUINE_CYCLE",
         "kind": "RECURRENCE_PREVENTION"
+      },
+      {
+        "id": "PREMIUM_IMAGE_REWORK",
+        "priority": "P1",
+        "owner": "Images",
+        "observation": "4 rejected image candidates preceded the verified six-image release.",
+        "action": "Inspect saved rejection evidence and apply source-specific geometry, causal-arrow and label corrections before the next native generation.",
+        "timing": "NEXT_GENUINE_CYCLE",
+        "kind": "EFFICIENCY_LESSON"
       },
       {
         "id": "VIDEO_PUBLISHER_CONCENTRATION",
