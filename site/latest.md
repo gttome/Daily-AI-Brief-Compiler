@@ -1,242 +1,242 @@
-# Daily Generative AI Brief — December 7, 2026
+# Daily Generative AI Brief — December 8, 2026
 
-**Published:** December 7, 2026  
-**Coverage period:** December 2–7, 2026
+**Published:** December 8, 2026  
+**Coverage period:** December 1–7, 2026
 
 <!-- reader-release:start -->
-<section class="edition-overview" id="edition-overview"><p class="book-kicker">IN THIS EDITION · 6 ARTICLES / 2 VIDEOS / 2 PODCASTS</p><h2>Choose what matters to your work</h2><ol><li><a href="#reading-dab-story-2026-12-07-m12">Give a proactive assistant one job it can’t send</a><span>Article · about 10 min source read</span></li><li><a href="#reading-dab-story-2026-12-07-m14">A reusable check before you install an agent skill</a><span>Article · about 15 min source read</span></li><li><a href="#reading-dab-story-2026-12-07-m10">A truthful résumé rewrite can still change the shortlist</a><span>Article · about 18 min source read</span></li><li><a href="#reading-dab-story-2026-12-07-m11">When a teammate steers the agent, whose approval counts?</a><span>Article · about 3 min source read</span></li><li><a href="#reading-dab-story-2026-12-07-m01">When a better average still fails the benchmark</a><span>Article · about 8 min source read</span></li><li><a href="#reading-dab-story-2026-12-07-m02">Test raw logs before buying an agent memory layer</a><span>Article · about 18 min source read</span></li><li><a href="#general">Build AI-powered scripts with the fm CLI and Python SDK</a><span>Video · 16:36</span></li><li><a href="#agents-for-non-technical-people">The human in the loop – AI induced skill atrophy</a><span>Video · 20:00</span></li><li><a href="#podcast-dab-podcast-2026-12-07-1">Liquid AI vs Jev: When Decision Models Can See and Hear</a><span>Podcast · 13:12</span></li><li><a href="#podcast-dab-podcast-2026-12-07-2">Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt</a><span>Podcast · 2:04:00</span></li></ol></section>
+<section class="edition-overview" id="edition-overview"><p class="book-kicker">IN THIS EDITION · 6 ARTICLES / 2 VIDEOS / 2 PODCASTS</p><h2>Choose what matters to your work</h2><ol><li><a href="#reading-dab-story-2026-12-08-m12">Make important changes impossible without approval</a><span>Article · about 10 min source read</span></li><li><a href="#reading-dab-story-2026-12-08-m14">Test when a skill should stay silent</a><span>Article · about 8 min source read</span></li><li><a href="#reading-dab-story-2026-12-08-m10">Put a scope boundary on the prototype</a><span>Article · about 4 min source read</span></li><li><a href="#reading-dab-story-2026-12-08-m11">Give the team an acceptance test before the handoff</a><span>Article · about 10 min source read</span></li><li><a href="#reading-dab-story-2026-12-08-m01">Test the transcript and its clock separately</a><span>Article · about 16 min source read</span></li><li><a href="#reading-dab-story-2026-12-08-m02">Test a thinner agent harness under the same limits</a><span>Article · about 28 min source read</span></li><li><a href="#general">Meet agentic coding in Xcode</a><span>Video · 4:23</span></li><li><a href="#agents-for-non-technical-people">Training Neural Networks #4</a><span>Video · 12:08</span></li><li><a href="#podcast-dab-podcast-2026-12-08-1">OpenAI’s four-dimensional maths claim, and AI that sees in 3D</a><span>Podcast · 17:38</span></li><li><a href="#podcast-dab-podcast-2026-12-08-2">Inside Ode with Anthropic’s $1.5B AI Services Bet | Eddie Siegel &amp; Hugh Wimberly</a><span>Podcast · 1:15:00</span></li></ol></section>
 <!-- reader-release:end -->
 
-<span id="reading-dab-story-2026-12-07-m12"></span>
+<span id="reading-dab-story-2026-12-08-m12"></span>
 
-## 1. Give a proactive assistant one job it can’t send
-
-<!-- reader-release:start -->
-<aside class="reading-context" aria-label="Reading context"><div class="reading-meta"><span class="coverage-label">Extended recency fallback</span><span title="Reading time uses verified publisher metadata when available; otherwise it is estimated from the linked source’s main text at 200 words per minute. Navigation and unrelated promotional material are excluded. Unavailable means a reliable reading-time estimate has not been verified.">Source article · about 10 min read</span></div><p class="recency-disclosure"><strong>Originally published:</strong> 02 Dec 2026</p></aside>
-<!-- reader-release:end -->
-
-**Focus: Agents for Everyone**
-
-**Date:** December 2, 2026
-
-**Topics:** Proactive assistants, Draft-only tasks, Approval boundaries
-
-<span class="story-data" data-story-id="dab-story-2026-12-07-m12" data-story-url="/stories/2026-12-07/dec07-e1-dot-draft-not-send/" hidden></span>
-
-<a href="{{ '/stories/2026-12-07/dec07-e1-dot-draft-not-send/' | relative_url }}" data-item-id="dab-story-2026-12-07-m12" data-edition-date="2026-12-07" data-action="permanent_page_clicks">Open the permanent story page</a>
-
-**Evidence:** Publisher Authored  
-**Availability:** Available
-
-![Illustration pending for Give a proactive assistant one job it can’t send. Planned illustration: A schedule watch detects a moved entry and produces a draft beside a closed approval gate that blocks delivery.](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-07/illustration-pending.svg?v=fe54b845623b)
-
-**Summary:** OpenAI announced wider availability for dots, personal assistants that can monitor for changes and make suggestions without waiting for a new prompt. One example checks recent purchases for price drops and asks before starting a refund request. The practical distinction is between asking the assistant to notice something and letting it act on what it finds.
-
-**Why it matters:** Pick one repeating check, such as spotting changes to a volunteer schedule. Name the source it may read, have it draft an update without sending, and review what it flagged. Keep anything that changes the schedule under your control.
-
-
-
-**Source:** <a href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/" data-item-id="dab-story-2026-12-07-m12" data-edition-date="2026-12-07" data-action="source_clicks">Bringing dots to more people in ChatGPT</a>
-
-<div class="story-feedback story-feedback-compact star-feedback" data-feedback-scale="stars" data-feedback-brief-date="2026-12-07" data-feedback-story-id="dab-story-compiler-2026-12-07-dec07-e1-dot-draft-not-send">
-  <span class="feedback-prompt">How useful was this?</span>
-  <div class="feedback-buttons" role="group" aria-label="Rate usefulness from 1 to 5 stars"><button type="button" data-feedback-rating="1" title="1 — Not useful" aria-label="1 star: Not useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="2" title="2 — Slightly useful" aria-label="2 stars: Slightly useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="3" title="3 — Useful" aria-label="3 stars: Useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="4" title="4 — Very useful" aria-label="4 stars: Very useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="5" title="5 — Extremely useful" aria-label="5 stars: Extremely useful" aria-pressed="false">☆</button></div>
-  <span class="feedback-privacy">Anonymous feedback. No name or email collected.</span>
-  <span class="feedback-status" aria-live="polite"></span>
-</div>
-
-<span id="reading-dab-story-2026-12-07-m14"></span>
-
-## 2. A reusable check before you install an agent skill
+## 1. Make important changes impossible without approval
 
 <!-- reader-release:start -->
-<aside class="reading-context" aria-label="Reading context"><div class="reading-meta"><span class="coverage-label">Extended recency fallback</span><span title="Reading time uses verified publisher metadata when available; otherwise it is estimated from the linked source’s main text at 200 words per minute. Navigation and unrelated promotional material are excluded. Unavailable means a reliable reading-time estimate has not been verified.">Source article · about 15 min read</span></div><p class="recency-disclosure"><strong>Originally published:</strong> 02 Dec 2026</p></aside>
+<aside class="reading-context" aria-label="Reading context"><div class="reading-meta"><span class="coverage-label">Extended recency fallback</span><span title="Reading time uses verified publisher metadata when available; otherwise it is estimated from the linked source’s main text at 200 words per minute. Navigation and unrelated promotional material are excluded. Unavailable means a reliable reading-time estimate has not been verified.">Source article · about 10 min read</span></div><p class="recency-disclosure"><strong>Originally published:</strong> 04 Dec 2026</p></aside>
 <!-- reader-release:end -->
 
 **Focus: Agents for Everyone**
 
-**Date:** December 2, 2026
+**Date:** December 4, 2026
 
-**Topics:** Agent Skills, Publisher provenance, Installation approvals
+**Topics:** Approval gates, Shared resources, Decision records
 
-<span class="story-data" data-story-id="dab-story-2026-12-07-m14" data-story-url="/stories/2026-12-07/dec07-e2-provenance-check-skill/" hidden></span>
+<span class="story-data" data-story-id="dab-story-2026-12-08-m12" data-story-url="/stories/2026-12-08/dec08-e1-change-approval/" hidden></span>
 
-<a href="{{ '/stories/2026-12-07/dec07-e2-provenance-check-skill/' | relative_url }}" data-item-id="dab-story-2026-12-07-m14" data-edition-date="2026-12-07" data-action="permanent_page_clicks">Open the permanent story page</a>
+<a href="{{ '/stories/2026-12-08/dec08-e1-change-approval/' | relative_url }}" data-item-id="dab-story-2026-12-08-m12" data-edition-date="2026-12-08" data-action="permanent_page_clicks">Open the permanent story page</a>
 
 **Evidence:** Publisher Authored  
 **Availability:** Available
 
-![Illustration pending for A reusable check before you install an agent skill. Planned illustration: Two similar-looking packages enter a provenance check, and only the one with a matching publisher, version and access record crosses the approval gate.](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-07/illustration-pending.svg?v=fe54b845623b)
+![Illustration pending for Make important changes impossible without approval. Planned illustration: A small shared design token is connected to many downstream references, and a proposal ticket stops at a locked change gate.](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-08/illustration-pending.svg?v=fe54b845623b)
 
-**Summary:** StepSecurity found that 500 known copies linked to a fake agent-skill campaign were still on GitHub six days after disclosure. Some copies could look trustworthy in a marketplace. The finding shows why a familiar name or a passing badge cannot establish that a download came from the original maintainer or matches the approved version.
+**Summary:** Romina Kavcic describes removing apparently unused design variables and breaking connections the agent could not see. She recommends making destructive and structural changes impossible without human approval, then keeping records of what changed and why. A low-risk edit can move quickly without granting the same authority to an irreversible one.
 
-**Why it matters:** Keep a reusable intake form with three fields: the maintainer’s official link, the exact version, and the access it needs. Compare those with an independently trusted source. If one cannot be confirmed, record a hold and ask the team owner to review.
+**Why it matters:** Pick one shared asset your group depends on. Let the agent propose changes, but put deletion or changes to shared rules behind approval. Ask for a short dependency list and a rollback step before anyone accepts a consequential edit.
 
-<!-- reader-release:start -->
-<aside class="book-bridge"><p class="book-kicker">READ DEEPER · GENERATIVE AI PROFESSIONAL SERIES</p><h3>Generative AI Prompt Engineering Learning Ecosystem</h3><p class="chapter">Reusable skills and acceptance criteria — Test the same form on one confirmed source and one look-alike listing.</p><p>The approval form makes publisher and version verification part of a repeatable practice before installing a shared skill.</p><p><a class="book-cta" href="https://leanpub.com/GenAILearn" target="_blank" rel="noopener noreferrer">Get the book and explore contents ↗</a></p><p class="small-note">The link opens the Leanpub.com book webpage; chapter access requires the book.</p></aside>
-<!-- reader-release:end -->
 
-**Source:** <a href="https://www.stepsecurity.io/blog/trojanpony-fake-ai-agent-skill-forks-analysis" data-item-id="dab-story-2026-12-07-m14" data-edition-date="2026-12-07" data-action="source_clicks">TrojanPony: What 500 Surviving Fake Skill Forks Show</a>
 
-<div class="story-feedback story-feedback-compact star-feedback" data-feedback-scale="stars" data-feedback-brief-date="2026-12-07" data-feedback-story-id="dab-story-compiler-2026-12-07-dec07-e2-provenance-check-skill">
+**Source:** <a href="https://learn.thedesignsystem.guide/p/most-common-questions-about-agentic" data-item-id="dab-story-2026-12-08-m12" data-edition-date="2026-12-08" data-action="source_clicks">Most common questions about agentic design systems</a>
+
+<div class="story-feedback story-feedback-compact star-feedback" data-feedback-scale="stars" data-feedback-brief-date="2026-12-08" data-feedback-story-id="dab-story-compiler-2026-12-08-dec08-e1-change-approval">
   <span class="feedback-prompt">How useful was this?</span>
   <div class="feedback-buttons" role="group" aria-label="Rate usefulness from 1 to 5 stars"><button type="button" data-feedback-rating="1" title="1 — Not useful" aria-label="1 star: Not useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="2" title="2 — Slightly useful" aria-label="2 stars: Slightly useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="3" title="3 — Useful" aria-label="3 stars: Useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="4" title="4 — Very useful" aria-label="4 stars: Very useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="5" title="5 — Extremely useful" aria-label="5 stars: Extremely useful" aria-pressed="false">☆</button></div>
   <span class="feedback-privacy">Anonymous feedback. No name or email collected.</span>
   <span class="feedback-status" aria-live="polite"></span>
 </div>
 
-<span id="reading-dab-story-2026-12-07-m10"></span>
+<span id="reading-dab-story-2026-12-08-m14"></span>
 
-## 3. A truthful résumé rewrite can still change the shortlist
+## 2. Test when a skill should stay silent
 
 <!-- reader-release:start -->
-<aside class="reading-context" aria-label="Reading context"><div class="reading-meta"><span class="coverage-label">Extended recency fallback</span><span title="Reading time uses verified publisher metadata when available; otherwise it is estimated from the linked source’s main text at 200 words per minute. Navigation and unrelated promotional material are excluded. Unavailable means a reliable reading-time estimate has not been verified.">Source article · about 18 min read</span></div><p class="recency-disclosure"><strong>Originally published:</strong> 03 Dec 2026</p></aside>
+<aside class="reading-context" aria-label="Reading context"><div class="reading-meta"><span class="coverage-label">Recency fallback</span><span title="Reading time uses verified publisher metadata when available; otherwise it is estimated from the linked source’s main text at 200 words per minute. Navigation and unrelated promotional material are excluded. Unavailable means a reliable reading-time estimate has not been verified.">Source article · about 8 min read</span></div><p class="recency-disclosure"><strong>Originally published:</strong> 06 Dec 2026</p></aside>
 <!-- reader-release:end -->
 
-**Focus: Applied Generative AI for Knowledge Workers**
+**Focus: Agents for Everyone**
 
-**Date:** December 3, 2026
+**Date:** December 6, 2026
 
-**Topics:** Résumé rewriting, Shortlist stability, Hiring evidence
+**Topics:** Agent Skills, Trigger descriptions, Negative tests
 
-<span class="story-data" data-story-id="dab-story-2026-12-07-m10" data-story-url="/stories/2026-12-07/dec07-a1-rankings-versus-rewrites/" hidden></span>
+<span class="story-data" data-story-id="dab-story-2026-12-08-m14" data-story-url="/stories/2026-12-08/dec08-e2-skill-trigger-test/" hidden></span>
 
-<a href="{{ '/stories/2026-12-07/dec07-a1-rankings-versus-rewrites/' | relative_url }}" data-item-id="dab-story-2026-12-07-m10" data-edition-date="2026-12-07" data-action="permanent_page_clicks">Open the permanent story page</a>
+<a href="{{ '/stories/2026-12-08/dec08-e2-skill-trigger-test/' | relative_url }}" data-item-id="dab-story-2026-12-08-m14" data-edition-date="2026-12-08" data-action="permanent_page_clicks">Open the permanent story page</a>
 
 **Evidence:** Publisher Authored  
 **Availability:** Available
 
-![Illustration pending for A truthful résumé rewrite can still change the shortlist. Planned illustration: Five ranked résumé markers shift after wording changes, then partly return when unsupported phrases are removed, with the same job requirements throughout.](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-07/illustration-pending.svg?v=fe54b845623b)
+![Illustration pending for Test when a skill should stay silent. Planned illustration: Three request slips meet a clearly labeled trigger gate, sending one to the skill, one past it and one to clarification.](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-08/illustration-pending.svg?v=fe54b845623b)
 
-**Summary:** A preprint tested how AI résumé rewrites changed rankings based on similarity to job descriptions. One round displaced 55% to 71% of the original top-five candidates, depending on the model. Removing unsupported changes reduced the disruption without eliminating it. The experiment used a proxy for screening scores, not decisions from a live hiring process.
+**Summary:** Jonathan Ben Haim explains how an agent sees a skill’s description before loading the detailed instructions. That makes the description part of the skill’s behavior. It can help the agent recognize a suitable request or make it reach for instructions when the user wanted something simpler, even if the instructions themselves are sound.
 
-**Why it matters:** Use synthetic or approved examples to test whether plain wording changes reorder your shortlist. Compare the results with a consistent requirement-by-requirement review, and inspect borderline candidates before using a similarity score to decide who moves forward.
+**Why it matters:** Take one recurring task and write a skill description in the words colleagues use. Test one clear request, one close request that should not qualify, and one ambiguous request. Save the activation and output for each before sharing the skill.
 
 <!-- reader-release:start -->
-<aside class="book-bridge"><p class="book-kicker">READ DEEPER · GENERATIVE AI PROFESSIONAL SERIES</p><h3>Reliable Generative AI</h3><p class="chapter">Use AI outputs as supporting evidence — Compare the model’s shortlist with a criterion-by-criterion human review.</p><p>The résumé study shows that surface wording can change an AI-generated ranking without changing the underlying job requirements.</p><p><a class="book-cta" href="https://leanpub.com/reliablegenerativeai" target="_blank" rel="noopener noreferrer">Get the book and explore contents ↗</a></p><p class="small-note">The link opens the Leanpub.com book webpage; chapter access requires the book.</p></aside>
+<aside class="book-bridge"><p class="book-kicker">READ DEEPER · GENERATIVE AI PROFESSIONAL SERIES</p><h3>Generative AI Prompt Engineering Learning Ecosystem</h3><p class="chapter">Reusable test cases for a workflow — Keep a positive, near-miss and ambiguous test with the reusable skill.</p><p>Trigger behavior improves when the skill description is tested against real work language.</p><p><a class="book-cta" href="https://leanpub.com/GenAILearn" target="_blank" rel="noopener noreferrer">Get the book and explore contents ↗</a></p><p class="small-note">The link opens the Leanpub.com book webpage; chapter access requires the book.</p></aside>
 <!-- reader-release:end -->
 
-**Source:** <a href="https://arxiv.org/html/2612.05930v1" data-item-id="dab-story-2026-12-07-m10" data-edition-date="2026-12-07" data-action="source_clicks">Resume optimization with large language models disrupts candidate rankings in recruitment</a>
+**Source:** <a href="https://jonathanai.io/blog/agent-skills" data-item-id="dab-story-2026-12-08-m14" data-edition-date="2026-12-08" data-action="source_clicks">Agent Skills: What They Are and How to Build One</a>
 
-<div class="story-feedback story-feedback-compact star-feedback" data-feedback-scale="stars" data-feedback-brief-date="2026-12-07" data-feedback-story-id="dab-story-compiler-2026-12-07-dec07-a1-rankings-versus-rewrites">
+<div class="story-feedback story-feedback-compact star-feedback" data-feedback-scale="stars" data-feedback-brief-date="2026-12-08" data-feedback-story-id="dab-story-compiler-2026-12-08-dec08-e2-skill-trigger-test">
   <span class="feedback-prompt">How useful was this?</span>
   <div class="feedback-buttons" role="group" aria-label="Rate usefulness from 1 to 5 stars"><button type="button" data-feedback-rating="1" title="1 — Not useful" aria-label="1 star: Not useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="2" title="2 — Slightly useful" aria-label="2 stars: Slightly useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="3" title="3 — Useful" aria-label="3 stars: Useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="4" title="4 — Very useful" aria-label="4 stars: Very useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="5" title="5 — Extremely useful" aria-label="5 stars: Extremely useful" aria-pressed="false">☆</button></div>
   <span class="feedback-privacy">Anonymous feedback. No name or email collected.</span>
   <span class="feedback-status" aria-live="polite"></span>
 </div>
 
-<span id="reading-dab-story-2026-12-07-m11"></span>
+<span id="reading-dab-story-2026-12-08-m10"></span>
 
-## 4. When a teammate steers the agent, whose approval counts?
+## 3. Put a scope boundary on the prototype
 
 <!-- reader-release:start -->
-<aside class="reading-context" aria-label="Reading context"><div class="reading-meta"><span class="coverage-label">New development</span><span title="Reading time uses verified publisher metadata when available; otherwise it is estimated from the linked source’s main text at 200 words per minute. Navigation and unrelated promotional material are excluded. Unavailable means a reliable reading-time estimate has not been verified.">Source article · about 3 min read</span></div><p class="recency-disclosure"><strong>Originally published:</strong> 07 Dec 2026</p></aside>
+<aside class="reading-context" aria-label="Reading context"><div class="reading-meta"><span class="coverage-label">Recency fallback</span><span title="Reading time uses verified publisher metadata when available; otherwise it is estimated from the linked source’s main text at 200 words per minute. Navigation and unrelated promotional material are excluded. Unavailable means a reliable reading-time estimate has not been verified.">Source article · about 4 min read</span></div><p class="recency-disclosure"><strong>Originally published:</strong> 06 Dec 2026</p></aside>
 <!-- reader-release:end -->
 
 **Focus: Applied Generative AI for Knowledge Workers**
+
+**Date:** December 6, 2026
+
+**Topics:** Rapid prototypes, Scope decisions, Feedback triage
+
+<span class="story-data" data-story-id="dab-story-2026-12-08-m10" data-story-url="/stories/2026-12-08/dec08-a1-prototype-scope/" hidden></span>
+
+<a href="{{ '/stories/2026-12-08/dec08-a1-prototype-scope/' | relative_url }}" data-item-id="dab-story-2026-12-08-m10" data-edition-date="2026-12-08" data-action="permanent_page_clicks">Open the permanent story page</a>
+
+**Evidence:** Publisher Authored  
+**Availability:** Available
+
+![Illustration pending for Put a scope boundary on the prototype. Planned illustration: A realistic mockup moves through a scope boundary into an approved decision lane while several new ideas collect on a separate review rail.](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-08/illustration-pending.svg?v=fe54b845623b)
+
+**Summary:** A Mavericks engineer used AI to produce realistic mockups quickly and shared them inside the team. The screens made it easier to imagine new features, including ideas the team had already put outside the project. The experience shows that an excellent prototype can accelerate a scope discussion as easily as a design review.
+
+**Why it matters:** Write one decision you need from the review and two things the mockup does not promise. Invite comments on the decision first. Collect other suggestions in a separate list, then assign an owner and review date before treating any suggestion as work.
+
+<!-- reader-release:start -->
+<aside class="book-bridge"><p class="book-kicker">READ DEEPER · GENERATIVE AI PROFESSIONAL SERIES</p><h3>Generative AI Professional Prompt Engineering Guide</h3><p class="chapter">State the task and explicitly limit scope — Ask reviewers to answer one question before offering unrelated feature requests.</p><p>An explicit review question can keep a polished mockup from becoming a delivery promise.</p><p><a class="book-cta" href="https://leanpub.com/genaipromptingguide" target="_blank" rel="noopener noreferrer">Get the book and explore contents ↗</a></p><p class="small-note">The link opens the Leanpub.com book webpage; chapter access requires the book.</p></aside>
+<!-- reader-release:end -->
+
+**Source:** <a href="https://zenn.dev/mavericks/articles/ai-mockup-scope-creep" data-item-id="dab-story-2026-12-08-m10" data-edition-date="2026-12-08" data-action="source_clicks">AIで画面を爆速で作ったら関係者の想像力も爆発した話</a>
+
+<div class="story-feedback story-feedback-compact star-feedback" data-feedback-scale="stars" data-feedback-brief-date="2026-12-08" data-feedback-story-id="dab-story-compiler-2026-12-08-dec08-a1-prototype-scope">
+  <span class="feedback-prompt">How useful was this?</span>
+  <div class="feedback-buttons" role="group" aria-label="Rate usefulness from 1 to 5 stars"><button type="button" data-feedback-rating="1" title="1 — Not useful" aria-label="1 star: Not useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="2" title="2 — Slightly useful" aria-label="2 stars: Slightly useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="3" title="3 — Useful" aria-label="3 stars: Useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="4" title="4 — Very useful" aria-label="4 stars: Very useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="5" title="5 — Extremely useful" aria-label="5 stars: Extremely useful" aria-pressed="false">☆</button></div>
+  <span class="feedback-privacy">Anonymous feedback. No name or email collected.</span>
+  <span class="feedback-status" aria-live="polite"></span>
+</div>
+
+<span id="reading-dab-story-2026-12-08-m11"></span>
+
+## 4. Give the team an acceptance test before the handoff
+
+<!-- reader-release:start -->
+<aside class="reading-context" aria-label="Reading context"><div class="reading-meta"><span class="coverage-label">Extended recency fallback</span><span title="Reading time uses verified publisher metadata when available; otherwise it is estimated from the linked source’s main text at 200 words per minute. Navigation and unrelated promotional material are excluded. Unavailable means a reliable reading-time estimate has not been verified.">Source article · about 10 min read</span></div><p class="recency-disclosure"><strong>Originally published:</strong> 04 Dec 2026</p></aside>
+<!-- reader-release:end -->
+
+**Focus: Applied Generative AI for Knowledge Workers**
+
+**Date:** December 4, 2026
+
+**Topics:** Workflow ownership, Acceptance criteria, Business handoffs
+
+<span class="story-data" data-story-id="dab-story-2026-12-08-m11" data-story-url="/stories/2026-12-08/dec08-a2-team-owned-tests/" hidden></span>
+
+<a href="{{ '/stories/2026-12-08/dec08-a2-team-owned-tests/' | relative_url }}" data-item-id="dab-story-2026-12-08-m11" data-edition-date="2026-12-08" data-action="permanent_page_clicks">Open the permanent story page</a>
+
+**Evidence:** Publisher Authored  
+**Availability:** Available
+
+![Illustration pending for Give the team an acceptance test before the handoff. Planned illustration: Accepted and escalated test folders separate at a boundary between a business-owned workflow and protected engineering changes.](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-08/illustration-pending.svg?v=fe54b845623b)
+
+**Summary:** Hacobu describes transferring some development of an internal AI system to the business teams that use it. The account separates the ability to make a change from the responsibility to decide whether it works. Giving teams control is more useful when they can state the expected behavior and know when to escalate.
+
+**Why it matters:** Before moving a workflow to a business owner, collect three examples they can judge, including one the tool must reject or escalate. Record who can edit routine instructions and who signs off when a change affects data access or decisions.
+
+
+
+**Source:** <a href="https://zenn.dev/hacobu/articles/fee60ff26b86d1" data-item-id="dab-story-2026-12-08-m11" data-edition-date="2026-12-08" data-action="source_clicks">AI と進める、社内システムの開発をビジネス部門へ移管する取り組み</a>
+
+<div class="story-feedback story-feedback-compact star-feedback" data-feedback-scale="stars" data-feedback-brief-date="2026-12-08" data-feedback-story-id="dab-story-compiler-2026-12-08-dec08-a2-team-owned-tests">
+  <span class="feedback-prompt">How useful was this?</span>
+  <div class="feedback-buttons" role="group" aria-label="Rate usefulness from 1 to 5 stars"><button type="button" data-feedback-rating="1" title="1 — Not useful" aria-label="1 star: Not useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="2" title="2 — Slightly useful" aria-label="2 stars: Slightly useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="3" title="3 — Useful" aria-label="3 stars: Useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="4" title="4 — Very useful" aria-label="4 stars: Very useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="5" title="5 — Extremely useful" aria-label="5 stars: Extremely useful" aria-pressed="false">☆</button></div>
+  <span class="feedback-privacy">Anonymous feedback. No name or email collected.</span>
+  <span class="feedback-status" aria-live="polite"></span>
+</div>
+
+<span id="reading-dab-story-2026-12-08-m01"></span>
+
+## 5. Test the transcript and its clock separately
+
+<!-- reader-release:start -->
+<aside class="reading-context" aria-label="Reading context"><div class="reading-meta"><span class="coverage-label">New development</span><span title="Reading time uses verified publisher metadata when available; otherwise it is estimated from the linked source’s main text at 200 words per minute. Navigation and unrelated promotional material are excluded. Unavailable means a reliable reading-time estimate has not been verified.">Source article · about 16 min read</span></div><p class="recency-disclosure"><strong>Originally published:</strong> 07 Dec 2026</p></aside>
+<!-- reader-release:end -->
+
+**Focus: Technical AI Engineering**
 
 **Date:** December 7, 2026
 
-**Topics:** Team-owned agents, Approval routing, Activity attribution
+**Topics:** Speech recognition, Word timestamps, Local evaluation
 
-<span class="story-data" data-story-id="dab-story-2026-12-07-m11" data-story-url="/stories/2026-12-07/dec07-a2-shared-agent-accountability/" hidden></span>
+<span class="story-data" data-story-id="dab-story-2026-12-08-m01" data-story-url="/stories/2026-12-08/dec08-t1-transcript-clock/" hidden></span>
 
-<a href="{{ '/stories/2026-12-07/dec07-a2-shared-agent-accountability/' | relative_url }}" data-item-id="dab-story-2026-12-07-m11" data-edition-date="2026-12-07" data-action="permanent_page_clicks">Open the permanent story page</a>
+<a href="{{ '/stories/2026-12-08/dec08-t1-transcript-clock/' | relative_url }}" data-item-id="dab-story-2026-12-08-m01" data-edition-date="2026-12-08" data-action="permanent_page_clicks">Open the permanent story page</a>
 
 **Evidence:** Publisher Authored  
 **Availability:** Available
 
-![Illustration pending for When a teammate steers the agent, whose approval counts?. Planned illustration: A shared thread passes steering between two distinct approval lanes while a team-owned account remains underneath and accountability tags move with the steering user.](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-07/illustration-pending.svg?v=fe54b845623b)
+![Illustration pending for Test the transcript and its clock separately. Planned illustration: A waveform splits into a clean transcript and a word-timing ruler, exposing a timestamp that misses the reference mark.](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-08/illustration-pending.svg?v=fe54b845623b)
 
-**Summary:** Cursor says its cloud agents now run under team-owned service accounts in shared surfaces such as Slack and Teams. When a teammate steers the agent, the product applies that person’s access, attribution and billing. The release also describes exceptions for personal environments. It reports what the product does, not whether the changes reduce mistakes.
+**Summary:** Cohere Labs released two speech recognition models that return text and optional timestamps for individual words. They offer verbatim and cleaned outputs across fourteen trained languages. The publisher reports benchmark gains, but a readable transcript, correct word timing, and accuracy on your microphones and accents are separate results to verify.
 
-**Why it matters:** Before letting a shared agent act, ask two colleagues to steer a harmless trial in turn. Check who receives the approval request, whose name appears on the output, and where charges go. Write those expectations into the team’s pilot.
+**Why it matters:** Mark up a few short recordings with names, numbers, overlapping speakers, and known edit points. Compare both models and both output modes. Score missed words and timing errors separately so a tidy transcript cannot hide a bad cut.
 
+<!-- reader-release:start -->
+<aside class="book-bridge"><p class="book-kicker">READ DEEPER · GENERATIVE AI PROFESSIONAL SERIES</p><h3>Reliable Generative AI</h3><p class="chapter">Separate process evidence from polished output — Score word accuracy, timestamps and output usability independently.</p><p>A clean-looking transcript can hide timing errors.</p><p><a class="book-cta" href="https://leanpub.com/reliablegenerativeai" target="_blank" rel="noopener noreferrer">Get the book and explore contents ↗</a></p><p class="small-note">The link opens the Leanpub.com book webpage; chapter access requires the book.</p></aside>
+<!-- reader-release:end -->
 
+**Source:** <a href="https://huggingface.co/CohereLabs/cohere-transcribe-2.0" data-item-id="dab-story-2026-12-08-m01" data-edition-date="2026-12-08" data-action="source_clicks">Cohere Transcribe 2</a>
 
-**Source:** <a href="https://cursor.com/changelog/multiplayer-slack" data-item-id="dab-story-2026-12-07-m11" data-edition-date="2026-12-07" data-action="source_clicks">Multiplayer Agents Everywhere you Work</a>
-
-<div class="story-feedback story-feedback-compact star-feedback" data-feedback-scale="stars" data-feedback-brief-date="2026-12-07" data-feedback-story-id="dab-story-compiler-2026-12-07-dec07-a2-shared-agent-accountability">
+<div class="story-feedback story-feedback-compact star-feedback" data-feedback-scale="stars" data-feedback-brief-date="2026-12-08" data-feedback-story-id="dab-story-compiler-2026-12-08-dec08-t1-transcript-clock">
   <span class="feedback-prompt">How useful was this?</span>
   <div class="feedback-buttons" role="group" aria-label="Rate usefulness from 1 to 5 stars"><button type="button" data-feedback-rating="1" title="1 — Not useful" aria-label="1 star: Not useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="2" title="2 — Slightly useful" aria-label="2 stars: Slightly useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="3" title="3 — Useful" aria-label="3 stars: Useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="4" title="4 — Very useful" aria-label="4 stars: Very useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="5" title="5 — Extremely useful" aria-label="5 stars: Extremely useful" aria-pressed="false">☆</button></div>
   <span class="feedback-privacy">Anonymous feedback. No name or email collected.</span>
   <span class="feedback-status" aria-live="polite"></span>
 </div>
 
-<span id="reading-dab-story-2026-12-07-m01"></span>
+<span id="reading-dab-story-2026-12-08-m02"></span>
 
-## 5. When a better average still fails the benchmark
+## 6. Test a thinner agent harness under the same limits
 
 <!-- reader-release:start -->
-<aside class="reading-context" aria-label="Reading context"><div class="reading-meta"><span class="coverage-label">Extended recency fallback</span><span title="Reading time uses verified publisher metadata when available; otherwise it is estimated from the linked source’s main text at 200 words per minute. Navigation and unrelated promotional material are excluded. Unavailable means a reliable reading-time estimate has not been verified.">Source article · about 8 min read</span></div><p class="recency-disclosure"><strong>Originally published:</strong> 02 Dec 2026</p></aside>
+<aside class="reading-context" aria-label="Reading context"><div class="reading-meta"><span class="coverage-label">Extended recency fallback</span><span title="Reading time uses verified publisher metadata when available; otherwise it is estimated from the linked source’s main text at 200 words per minute. Navigation and unrelated promotional material are excluded. Unavailable means a reliable reading-time estimate has not been verified.">Source article · about 28 min read</span></div><p class="recency-disclosure"><strong>Originally published:</strong> 01 Dec 2026</p></aside>
 <!-- reader-release:end -->
 
 **Focus: Technical AI Engineering**
 
-**Date:** December 2, 2026
+**Date:** December 1, 2026
 
-**Topics:** Research benchmarks, Held-out workloads, Pass thresholds
+**Topics:** Agent harnesses, Test controls, Resource budgets
 
-<span class="story-data" data-story-id="dab-story-2026-12-07-m01" data-story-url="/stories/2026-12-07/dec07-t1-held-out-patches/" hidden></span>
+<span class="story-data" data-story-id="dab-story-2026-12-08-m02" data-story-url="/stories/2026-12-08/dec08-t2-harness-budget-test/" hidden></span>
 
-<a href="{{ '/stories/2026-12-07/dec07-t1-held-out-patches/' | relative_url }}" data-item-id="dab-story-2026-12-07-m01" data-edition-date="2026-12-07" data-action="permanent_page_clicks">Open the permanent story page</a>
-
-**Evidence:** Publisher Authored  
-**Availability:** Available
-
-![Illustration pending for When a better average still fails the benchmark. Planned illustration: A patch passes each visible threshold before a hidden holdout check exposes one accuracy miss under a better overall score.](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-07/illustration-pending.svg?v=fe54b845623b)
-
-**Summary:** FrontierCS 2 removes the contribution from published research code and asks a coding agent to replace it. Only the final patch faces the held-out workloads. A better average does not count as a pass if any required metric misses the paper’s baseline. This evaluates finished models, not their pretraining.
-
-**Why it matters:** Give your next agent evaluation one constraint that an average can hide, such as accuracy on the hardest inputs. Hold those inputs back until the final run, and report both the aggregate score and which individual requirements passed.
-
-<!-- reader-release:start -->
-<aside class="book-bridge"><p class="book-kicker">READ DEEPER · GENERATIVE AI PROFESSIONAL SERIES</p><h3>Generative AI Professional Prompt Engineering Guide</h3><p class="chapter">Evaluation metrics and held-out tasks — Write one grading constraint that must be met on every held-out case.</p><p>FrontierCS 2 demonstrates how a broad evaluation score can hide a failure of an individual requirement.</p><p><a class="book-cta" href="https://leanpub.com/genaipromptingguide" target="_blank" rel="noopener noreferrer">Get the book and explore contents ↗</a></p><p class="small-note">The link opens the Leanpub.com book webpage; chapter access requires the book.</p></aside>
-<!-- reader-release:end -->
-
-**Source:** <a href="https://bair.berkeley.edu/blog/2026/12/02/fcs2/" data-item-id="dab-story-2026-12-07-m01" data-edition-date="2026-12-07" data-action="source_clicks">Delete the Paper, Beat the Authors: Introducing FrontierCS 2</a>
-
-<div class="story-feedback story-feedback-compact star-feedback" data-feedback-scale="stars" data-feedback-brief-date="2026-12-07" data-feedback-story-id="dab-story-compiler-2026-12-07-dec07-t1-held-out-patches">
-  <span class="feedback-prompt">How useful was this?</span>
-  <div class="feedback-buttons" role="group" aria-label="Rate usefulness from 1 to 5 stars"><button type="button" data-feedback-rating="1" title="1 — Not useful" aria-label="1 star: Not useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="2" title="2 — Slightly useful" aria-label="2 stars: Slightly useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="3" title="3 — Useful" aria-label="3 stars: Useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="4" title="4 — Very useful" aria-label="4 stars: Very useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="5" title="5 — Extremely useful" aria-label="5 stars: Extremely useful" aria-pressed="false">☆</button></div>
-  <span class="feedback-privacy">Anonymous feedback. No name or email collected.</span>
-  <span class="feedback-status" aria-live="polite"></span>
-</div>
-
-<span id="reading-dab-story-2026-12-07-m02"></span>
-
-## 6. Test raw logs before buying an agent memory layer
-
-<!-- reader-release:start -->
-<aside class="reading-context" aria-label="Reading context"><div class="reading-meta"><span class="coverage-label">Extended recency fallback</span><span title="Reading time uses verified publisher metadata when available; otherwise it is estimated from the linked source’s main text at 200 words per minute. Navigation and unrelated promotional material are excluded. Unavailable means a reliable reading-time estimate has not been verified.">Source article · about 18 min read</span></div><p class="recency-disclosure"><strong>Originally published:</strong> 02 Dec 2026</p></aside>
-<!-- reader-release:end -->
-
-**Focus: Technical AI Engineering**
-
-**Date:** December 2, 2026
-
-**Topics:** Agent memory, Raw event logs, Retrieval costs
-
-<span class="story-data" data-story-id="dab-story-2026-12-07-m02" data-story-url="/stories/2026-12-07/dec07-t2-search-raw-agent-logs/" hidden></span>
-
-<a href="{{ '/stories/2026-12-07/dec07-t2-search-raw-agent-logs/' | relative_url }}" data-item-id="dab-story-2026-12-07-m02" data-edition-date="2026-12-07" data-action="permanent_page_clicks">Open the permanent story page</a>
+<a href="{{ '/stories/2026-12-08/dec08-t2-harness-budget-test/' | relative_url }}" data-item-id="dab-story-2026-12-08-m02" data-edition-date="2026-12-08" data-action="permanent_page_clicks">Open the permanent story page</a>
 
 **Evidence:** Publisher Authored  
 **Availability:** Available
 
-![Illustration pending for Test raw logs before buying an agent memory layer. Planned illustration: An event ledger with intact passages feeds targeted queries beside a compressed notebook with a missing detail, with accuracy and cost evaluated separately.](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-07/illustration-pending.svg?v=fe54b845623b)
+![Illustration pending for Test a thinner agent harness under the same limits. Planned illustration: Two harness paths run the same test fixtures under equal resource limits, then show a result that reverses with a smaller model.](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-08/illustration-pending.svg?v=fe54b845623b)
 
-**Summary:** Hatchery compared searching an agent’s original event logs with systems that extract and store memories in advance. Querying the logs matched or beat several alternatives on the benchmarks the team reports, but it did not lead every comparison. The vendor study also found that stronger models made better use of the same underlying record.
+**Summary:** The Freehand preprint compares a minimal agent harness with more prescribed ones across several benchmarks. The authors report better scores and lower costs for frontier models in their tested settings, with a reversal for weaker models. That contrast is the useful result. It makes model strength part of the harness decision.
 
-**Why it matters:** Run the same set of recall questions against raw logs and your current memory layer. Track answer accuracy, token cost and retrieval time separately. Keep an example where each approach fails so you can see what the comparison misses.
+**Why it matters:** Compare a constrained and a lighter harness with the same model, task set, permissions, and budget first. Keep failed tasks in the report. Then rerun the comparison with a smaller model before you infer that simpler scaffolding helps broadly.
 
 <!-- reader-release:start -->
-<aside class="book-bridge"><p class="book-kicker">READ DEEPER · GENERATIVE AI PROFESSIONAL SERIES</p><h3>Reliable Generative AI Context Engineering</h3><p class="chapter">Retrieval, provenance and context budgets — Build a small recall comparison using the same questions across two retrieval methods.</p><p>Keeping raw evidence available makes it possible to inspect what a model recalled and compare retrieval tradeoffs.</p><p><a class="book-cta" href="https://leanpub.com/reliable-context-engineering" target="_blank" rel="noopener noreferrer">Get the book and explore contents ↗</a></p><p class="small-note">The link opens the Leanpub.com book webpage; chapter access requires the book.</p></aside>
+<aside class="book-bridge"><p class="book-kicker">READ DEEPER · GENERATIVE AI PROFESSIONAL SERIES</p><h3>Reliable Generative AI Context Engineering</h3><p class="chapter">Bounded context and measured decisions — Keep inputs and budget fixed while changing one context or workflow decision.</p><p>The same task may work differently under a lighter harness and a smaller model.</p><p><a class="book-cta" href="https://leanpub.com/reliable-context-engineering" target="_blank" rel="noopener noreferrer">Get the book and explore contents ↗</a></p><p class="small-note">The link opens the Leanpub.com book webpage; chapter access requires the book.</p></aside>
 <!-- reader-release:end -->
 
-**Source:** <a href="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory" data-item-id="dab-story-2026-12-07-m02" data-edition-date="2026-12-07" data-action="source_clicks">The bitter lesson for agent memory</a>
+**Source:** <a href="https://arxiv.org/html/2612.02442v1" data-item-id="dab-story-2026-12-08-m02" data-edition-date="2026-12-08" data-action="source_clicks">Freehand: The Bitter Lesson Comes to Agent Harnesses</a>
 
-<div class="story-feedback story-feedback-compact star-feedback" data-feedback-scale="stars" data-feedback-brief-date="2026-12-07" data-feedback-story-id="dab-story-compiler-2026-12-07-dec07-t2-search-raw-agent-logs">
+<div class="story-feedback story-feedback-compact star-feedback" data-feedback-scale="stars" data-feedback-brief-date="2026-12-08" data-feedback-story-id="dab-story-compiler-2026-12-08-dec08-t2-harness-budget-test">
   <span class="feedback-prompt">How useful was this?</span>
   <div class="feedback-buttons" role="group" aria-label="Rate usefulness from 1 to 5 stars"><button type="button" data-feedback-rating="1" title="1 — Not useful" aria-label="1 star: Not useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="2" title="2 — Slightly useful" aria-label="2 stars: Slightly useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="3" title="3 — Useful" aria-label="3 stars: Useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="4" title="4 — Very useful" aria-label="4 stars: Very useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="5" title="5 — Extremely useful" aria-label="5 stars: Extremely useful" aria-pressed="false">☆</button></div>
   <span class="feedback-privacy">Anonymous feedback. No name or email collected.</span>
@@ -249,27 +249,27 @@
 
 ## 7. General
 
-### Build AI-powered scripts with the fm CLI and Python SDK
+### Meet agentic coding in Xcode
 
 <!-- reader-release:start -->
 <aside class="reading-context" aria-label="Reading context"><div class="reading-meta"><span class="coverage-label">Evergreen AI video</span></div></aside>
 <!-- reader-release:end -->
 
-<a href="{{ '/videos/2026-12-07/general/' | relative_url }}" data-item-id="dab-video-2026-12-07-general" data-edition-date="2026-12-07" data-action="permanent_page_clicks">Open the permanent video page</a>  
+<a href="{{ '/videos/2026-12-08/general/' | relative_url }}" data-item-id="dab-video-2026-12-08-general" data-edition-date="2026-12-08" data-action="permanent_page_clicks">Open the permanent video page</a>  
 **Channel:** Apple Developer  
-**Date:** June 8, 2026  
-**Duration:** 16:36 · Longer selection today: no suitable video of 10 minutes or less was found.  
+**Date:** February 3, 2026  
+**Duration:** 4:23  
 **Format:** Video
 
-**Summary:** Apple demonstrates structured model output in a file-organization example and shows how to compare generated answers with an evaluation set in Python. The tools are specific to Apple platforms, but the separation between turning a prompt into a script and establishing that the script works applies elsewhere.
+**Summary:** Apple follows a coding agent from a request through a proposed plan, a preview and an inspection of the resulting changes. The Xcode interface is specific to Apple. The transferable lesson is to make the intermediate checks visible before accepting the result.
 
-**Why it matters:** Pick a small set of sample inputs and expected outputs before automating them. Grade the responses as a set and keep the failures visible alongside any successful demonstration.
+**Why it matters:** Keep one checkpoint before any edit and another before accepting the result. Inspect the planned scope, then verify one visible behavior and one test rather than relying on a passing build.
 
 
 
-**Source:** <a href="https://developer.apple.com/videos/play/wwdc2026/334/" data-item-id="dab-video-2026-12-07-general" data-edition-date="2026-12-07" data-action="source_clicks" target="_blank" rel="noopener noreferrer">Watch on Apple Developer</a>
+**Source:** <a href="https://developer.apple.com/videos/play/tech-talks/111428/" data-item-id="dab-video-2026-12-08-general" data-edition-date="2026-12-08" data-action="source_clicks" target="_blank" rel="noopener noreferrer">Watch on Apple Developer</a>
 
-<div class="story-feedback story-feedback-compact star-feedback" data-feedback-scale="stars" data-feedback-brief-date="2026-12-07" data-feedback-story-id="dab-video-compiler-2026-12-07-general">
+<div class="story-feedback story-feedback-compact star-feedback" data-feedback-scale="stars" data-feedback-brief-date="2026-12-08" data-feedback-story-id="dab-video-compiler-2026-12-08-general">
   <span class="feedback-prompt">How useful was this?</span>
   <div class="feedback-buttons" role="group" aria-label="Rate usefulness from 1 to 5 stars"><button type="button" data-feedback-rating="1" title="1 — Not useful" aria-label="1 star: Not useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="2" title="2 — Slightly useful" aria-label="2 stars: Slightly useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="3" title="3 — Useful" aria-label="3 stars: Useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="4" title="4 — Very useful" aria-label="4 stars: Very useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="5" title="5 — Extremely useful" aria-label="5 stars: Extremely useful" aria-pressed="false">☆</button></div>
   <span class="feedback-privacy">Anonymous feedback. No name or email collected.</span>
@@ -280,27 +280,27 @@
 
 ## 8. Agents for Everyone
 
-### The human in the loop – AI induced skill atrophy
+### Training Neural Networks #4
 
 <!-- reader-release:start -->
 <aside class="reading-context" aria-label="Reading context"><div class="reading-meta"><span class="coverage-label">Evergreen AI video</span></div></aside>
 <!-- reader-release:end -->
 
-<a href="{{ '/videos/2026-12-07/agent-skills/' | relative_url }}" data-item-id="dab-video-2026-12-07-agent-skills" data-edition-date="2026-12-07" data-action="permanent_page_clicks">Open the permanent video page</a>  
-**Channel:** Tage der Freiheit / media.ccc.de  
-**Date:** May 16, 2026  
-**Duration:** 20:00 · Longer selection today: no suitable video of 10 minutes or less was found.  
+<a href="{{ '/videos/2026-12-08/agent-skills/' | relative_url }}" data-item-id="dab-video-2026-12-08-agent-skills" data-edition-date="2026-12-08" data-action="permanent_page_clicks">Open the permanent video page</a>  
+**Channel:** Crash Course Artificial Intelligence / PBS  
+**Date:** August 30, 2019  
+**Duration:** 12:08 · Longer selection today: no suitable video of 10 minutes or less was found.  
 **Format:** Video
 
-**Summary:** The talk examines what happens when a nominal human reviewer rarely practices the work being automated. It argues that the safety value of oversight can diminish as the reviewer loses the skill needed to catch errors. This is a conference argument, not a measured loss rate for every deployment.
+**Summary:** Crash Course follows a neural network from an incorrect guess to an error signal and then to an update in connection weights. It uses a deliberately small example. The explanation makes the difference between running a model and changing a model through training concrete.
 
-**Why it matters:** Choose one decision your team uses AI to support. Ask a reviewer to do it without the assistant periodically, then compare what they catch with the problems found during ordinary AI-assisted review.
+**Why it matters:** Trace one error backwards on paper. Mark which values belong to the input, which are weights, and which change only during training. Carry those distinctions into discussions about prompts and retraining.
 
 
 
-**Source:** <a href="https://app.media.ccc.de/v/tdf5-147--the-human-in-the-loop-ai-induced-skill-atrophy" data-item-id="dab-video-2026-12-07-agent-skills" data-edition-date="2026-12-07" data-action="source_clicks" target="_blank" rel="noopener noreferrer">Watch on Tage der Freiheit / media.ccc.de</a>
+**Source:** <a href="https://www.pbs.org/video/training-neural-networks-4-mq025r/" data-item-id="dab-video-2026-12-08-agent-skills" data-edition-date="2026-12-08" data-action="source_clicks" target="_blank" rel="noopener noreferrer">Watch on Crash Course Artificial Intelligence / PBS</a>
 
-<div class="story-feedback story-feedback-compact star-feedback" data-feedback-scale="stars" data-feedback-brief-date="2026-12-07" data-feedback-story-id="dab-video-compiler-2026-12-07-agent-skills">
+<div class="story-feedback story-feedback-compact star-feedback" data-feedback-scale="stars" data-feedback-brief-date="2026-12-08" data-feedback-story-id="dab-video-compiler-2026-12-08-agent-skills">
   <span class="feedback-prompt">How useful was this?</span>
   <div class="feedback-buttons" role="group" aria-label="Rate usefulness from 1 to 5 stars"><button type="button" data-feedback-rating="1" title="1 — Not useful" aria-label="1 star: Not useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="2" title="2 — Slightly useful" aria-label="2 stars: Slightly useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="3" title="3 — Useful" aria-label="3 stars: Useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="4" title="4 — Very useful" aria-label="4 stars: Very useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="5" title="5 — Extremely useful" aria-label="5 stars: Extremely useful" aria-pressed="false">☆</button></div>
   <span class="feedback-privacy">Anonymous feedback. No name or email collected.</span>
@@ -309,70 +309,70 @@
 
 ## Worth Listening — Podcasts
 
-<span id="podcast-dab-podcast-2026-12-07-1"></span>
+<span id="podcast-dab-podcast-2026-12-08-1"></span>
 
-### 9. Liquid AI vs Jev: When Decision Models Can See and Hear
+### 9. OpenAI’s four-dimensional maths claim, and AI that sees in 3D
 
 <!-- reader-release:start -->
-<aside class="reading-context" aria-label="Reading context"><div class="reading-meta"><span class="coverage-label">Recent AI podcast episode fallback</span></div></aside>
+<aside class="reading-context" aria-label="Reading context"><div class="reading-meta"><span class="coverage-label">New AI podcast episode</span></div></aside>
 <!-- reader-release:end -->
 
-<span class="podcast-data" data-podcast-id="dab-podcast-2026-12-07-1" data-podcast-title="Liquid AI vs Jev: When Decision Models Can See and Hear" data-podcast-url="/podcasts/2026-12-07/liquid-ai-vs-jev-when-decision-models-can-see-and-hear/" hidden></span>
+<span class="podcast-data" data-podcast-id="dab-podcast-2026-12-08-1" data-podcast-title="OpenAI’s four-dimensional maths claim, and AI that sees in 3D" data-podcast-url="/podcasts/2026-12-08/openai-s-four-dimensional-maths-claim-and-ai-that-sees-in-3d/" hidden></span>
 
-<a href="{{ '/podcasts/2026-12-07/liquid-ai-vs-jev-when-decision-models-can-see-and-hear/' | relative_url }}" data-item-id="dab-podcast-2026-12-07-1" data-edition-date="2026-12-07" data-action="permanent_page_clicks">Open the permanent podcast page</a>
+<a href="{{ '/podcasts/2026-12-08/openai-s-four-dimensional-maths-claim-and-ai-that-sees-in-3d/' | relative_url }}" data-item-id="dab-podcast-2026-12-08-1" data-edition-date="2026-12-08" data-action="permanent_page_clicks">Open the permanent podcast page</a>
 
-**Show:** Turing Post: Attention Span  
+**Show:** AI & Tech Daily with Jesse Owen  
 **Focus:** Agents for Everyone  
-**Date:** December 5, 2026  
-**Duration:** 13:12  
+**Date:** December 7, 2026  
+**Duration:** 17:38  
 
-**Summary:** Ksenia Se compares models that classify what they see or hear with models that generate a response. A hand-controlled game demonstrates how a model’s judgment can be separated from the software that acts on it. The examples also make clear why device speed depends on more than parameter count.
+**Summary:** Jesse Owen separates a proposed mathematical result from the smaller set of claims that have begun to receive outside scrutiny. The same episode contrasts reported robot perception latency with end-to-end deployment, illustrating why the scope of a technical metric matters as much as the headline.
 
-**Why it matters:** For a device-based AI task, define the observation the model should return and the rule that decides what to do next. Measure the complete path on your actual hardware instead of relying on a benchmark alone.
+**Why it matters:** For a technical result that matters to your team, identify which artifact was checked, who checked it, and what still needs independent evidence. Do not treat validation of a component as validation of the full system.
 
 
 
 **Coverage:** Selected for this edition.
 
 
-**Listen / watch:** <a href="https://www.turingpost.com/podcast/s/turing_post/liquid_ai_vs_jev_when_decision_models_can_see_and_hear" data-item-id="dab-podcast-2026-12-07-1" data-edition-date="2026-12-07" data-action="source_clicks" target="_blank" rel="noopener noreferrer">Turing Post: Attention Span</a>
+**Listen / watch:** <a href="https://www.owenonthenet.com/podcast/2026-12-07/" data-item-id="dab-podcast-2026-12-08-1" data-edition-date="2026-12-08" data-action="source_clicks" target="_blank" rel="noopener noreferrer">AI &amp; Tech Daily with Jesse Owen</a>
 
-<div class="story-feedback story-feedback-compact star-feedback" data-feedback-scale="stars" data-feedback-brief-date="2026-12-07" data-feedback-story-id="dab-podcast-compiler-2026-12-07-1">
+<div class="story-feedback story-feedback-compact star-feedback" data-feedback-scale="stars" data-feedback-brief-date="2026-12-08" data-feedback-story-id="dab-podcast-compiler-2026-12-08-1">
   <span class="feedback-prompt">How useful was this?</span>
   <div class="feedback-buttons" role="group" aria-label="Rate usefulness from 1 to 5 stars"><button type="button" data-feedback-rating="1" title="1 — Not useful" aria-label="1 star: Not useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="2" title="2 — Slightly useful" aria-label="2 stars: Slightly useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="3" title="3 — Useful" aria-label="3 stars: Useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="4" title="4 — Very useful" aria-label="4 stars: Very useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="5" title="5 — Extremely useful" aria-label="5 stars: Extremely useful" aria-pressed="false">☆</button></div>
   <span class="feedback-privacy">Anonymous feedback. No name or email collected.</span>
   <span class="feedback-status" aria-live="polite"></span>
 </div>
 
-<span id="podcast-dab-podcast-2026-12-07-2"></span>
+<span id="podcast-dab-podcast-2026-12-08-2"></span>
 
-### 10. Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt
+### 10. Inside Ode with Anthropic’s $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly
 
 <!-- reader-release:start -->
 <aside class="reading-context" aria-label="Reading context"><div class="reading-meta"><span class="coverage-label">Recent AI podcast episode fallback</span></div></aside>
 <!-- reader-release:end -->
 
-<span class="podcast-data" data-podcast-id="dab-podcast-2026-12-07-2" data-podcast-title="Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt" data-podcast-url="/podcasts/2026-12-07/inside-artificial-analysis-v5-how-the-ai-leaderboard-got-rebuilt/" hidden></span>
+<span class="podcast-data" data-podcast-id="dab-podcast-2026-12-08-2" data-podcast-title="Inside Ode with Anthropic’s $1.5B AI Services Bet | Eddie Siegel &amp; Hugh Wimberly" data-podcast-url="/podcasts/2026-12-08/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/" hidden></span>
 
-<a href="{{ '/podcasts/2026-12-07/inside-artificial-analysis-v5-how-the-ai-leaderboard-got-rebuilt/' | relative_url }}" data-item-id="dab-podcast-2026-12-07-2" data-edition-date="2026-12-07" data-action="permanent_page_clicks">Open the permanent podcast page</a>
+<a href="{{ '/podcasts/2026-12-08/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/' | relative_url }}" data-item-id="dab-podcast-2026-12-08-2" data-edition-date="2026-12-08" data-action="permanent_page_clicks">Open the permanent podcast page</a>
 
-**Show:** Latent Space: The AI Engineer Podcast  
+**Show:** Latent Space  
 **Focus:** Agents for Everyone  
 **Date:** December 4, 2026  
-**Duration:** 2:04:00  
+**Duration:** 1:15:00  
 
-**Summary:** Artificial Analysis cofounders explain why their redesigned index gives substantial weight to private tests and held-out answers. They also describe how a lower price per token can still lead to a more expensive agent run. The episode features the index’s creators, so treat its assessment of the index as a first-party explanation.
+**Summary:** Ode’s CTO and an engineer discuss how a small team defines acceptance, tests different approaches and prices work when building AI for a client. Their examples distinguish cheap model calls from successful delivery. The examples are from the participants themselves, so they are useful as operating hypotheses, not independent outcome estimates.
 
-**Why it matters:** Compare two models on the same representative task. Track elapsed time and total run cost alongside the quality of the final result, and keep at least one grading example separate from the examples used to set up the test.
+**Why it matters:** Before adopting a cost-saving claim, agree on the desired output and a minimum quality threshold. Compare total cost per accepted result, including human review and rework, rather than transferring a case-study price to your workflow.
 
 
 
 **Coverage:** Selected for this edition.
 
 
-**Listen / watch:** <a href="https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/" data-item-id="dab-podcast-2026-12-07-2" data-edition-date="2026-12-07" data-action="source_clicks" target="_blank" rel="noopener noreferrer">Latent Space: The AI Engineer Podcast</a>
+**Listen / watch:** <a href="https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/" data-item-id="dab-podcast-2026-12-08-2" data-edition-date="2026-12-08" data-action="source_clicks" target="_blank" rel="noopener noreferrer">Latent Space</a>
 
-<div class="story-feedback story-feedback-compact star-feedback" data-feedback-scale="stars" data-feedback-brief-date="2026-12-07" data-feedback-story-id="dab-podcast-compiler-2026-12-07-2">
+<div class="story-feedback story-feedback-compact star-feedback" data-feedback-scale="stars" data-feedback-brief-date="2026-12-08" data-feedback-story-id="dab-podcast-compiler-2026-12-08-2">
   <span class="feedback-prompt">How useful was this?</span>
   <div class="feedback-buttons" role="group" aria-label="Rate usefulness from 1 to 5 stars"><button type="button" data-feedback-rating="1" title="1 — Not useful" aria-label="1 star: Not useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="2" title="2 — Slightly useful" aria-label="2 stars: Slightly useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="3" title="3 — Useful" aria-label="3 stars: Useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="4" title="4 — Very useful" aria-label="4 stars: Very useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="5" title="5 — Extremely useful" aria-label="5 stars: Extremely useful" aria-pressed="false">☆</button></div>
   <span class="feedback-privacy">Anonymous feedback. No name or email collected.</span>
@@ -382,14 +382,14 @@
 <!-- reader-release:start -->
 
 
-<section class="watchlist-preview" aria-labelledby="watchlist-preview-heading"><h2 id="watchlist-preview-heading">Emerging AI Watchlist</h2><div class="watchlist-daily-summary" aria-label="Changed today:"><p class="watchlist-daily-counts" aria-label="0 New today · 2 Updated today · 62 Carried forward · 0 Archived / dropped recently"><strong>0 new today · 2 updated · 62 carried forward.</strong></p><p><strong>New today:</strong> None</p><p><strong>Updated today:</strong> </p><ul class="watchlist-daily-items"><li>Consumer agent task permissions</li><li>Evidence-linked agent memory</li></ul><p><strong>Carried forward:</strong> 62</p><p><strong>Archived / dropped recently:</strong> None</p></div><p>Help choose what we investigate next. Explore emerging ideas and tell us which interest you.</p><div data-watchlist-preview></div><p><a href="{{ '/watchlist/' | relative_url }}">Explore the watchlist and vote →</a></p></section>
+<section class="watchlist-preview" aria-labelledby="watchlist-preview-heading"><h2 id="watchlist-preview-heading">Emerging AI Watchlist</h2><div class="watchlist-daily-summary" aria-label="Changed today:"><p class="watchlist-daily-counts" aria-label="0 New today · 0 Updated today · 64 Carried forward · 0 Archived / dropped recently"><strong>0 new today · 0 updated · 64 carried forward.</strong></p><p><strong>New today:</strong> None</p><p><strong>Updated today:</strong> None</p><p><strong>Carried forward:</strong> 64</p><p><strong>Archived / dropped recently:</strong> None</p></div><p>Help choose what we investigate next. Explore emerging ideas and tell us which interest you.</p><div data-watchlist-preview></div><p><a href="{{ '/watchlist/' | relative_url }}">Explore the watchlist and vote →</a></p></section>
 
 
 <!-- reader-release:end -->
 
 ## Editorial takeaway
 
-Give your next agent evaluation one constraint that an average can hide, such as accuracy on the hardest inputs. Hold those inputs back until the final run, and report both the aggregate score and which individual requirements passed.
+Mark up a few short recordings with names, numbers, overlapping speakers, and known edit points. Compare both models and both output modes. Score missed words and timing errors separately so a tidy transcript cannot hide a bad cut.
 
 <!-- reader-release:start -->
 <aside class="series-invitation" id="explore-series"><p class="book-kicker">CONTINUE LEARNING</p><h2>Explore the Generative AI Professional Series</h2><p>Take the next step from today’s developments to deeper professional learning with books on prompting, context, and reliable AI.</p><p><a class="book-cta" href="https://leanpub.com/u/george-tome" target="_blank" rel="noopener noreferrer">Explore the books ↗</a></p><p class="small-note">Purchasing a book supports continued development of the series and the Daily Generative AI Brief.</p></aside>
