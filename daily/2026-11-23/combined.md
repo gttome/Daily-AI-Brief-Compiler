@@ -465,8 +465,8 @@ No current-edition postpublication incident register was available; this is **NO
 | Observed editorial index retries | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-11-24/shadow-runs/2026-11-24/editorial/source-item-retries.json) |
 | Scientific paper selection review | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-11-24/shadow-runs/2026-11-24/editorial/scientific-paper-coverage.json) |
 | Published player playback receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-11-24/shadow-runs/2026-11-24/compiler/postpublish-video-playback.json) |
-| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/9120a25dbd911d3ef1fc1c14bbe4da87b113b18f/signals/ai-topic-top10/2026-11-23.json) |
-| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/9120a25dbd911d3ef1fc1c14bbe4da87b113b18f/signals/ai-topic-top10/2026-11-23.aar.json) |
+| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/dac1485744e478704516e30bafe39571064942bc/signals/ai-topic-top10/2026-11-23.json) |
+| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/dac1485744e478704516e30bafe39571064942bc/signals/ai-topic-top10/2026-11-23.aar.json) |
 | Compiler Top 10 input snapshot | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-11-24/shadow-runs/2026-11-24/editorial/trend-input.json) |
 | Top 10 article/video/podcast search coverage | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-11-24/shadow-runs/2026-11-24/editorial/trend-search-coverage.json) |
 
@@ -738,12 +738,14 @@ Unclassified means the original gate is known but no structured cause review is 
 | hugging-face-spaces | Not recorded | Not recorded |
 | iclr | 2026-11-19 | 5 |
 | icml | 2026-11-19 | 5 |
+| jmir-ai | Not recorded | Not recorded |
 | meta-ai-blog | 2026-11-23 | 1 |
 | mistral-news | 2026-11-17 | 7 |
 | mit-csail | Not recorded | Not recorded |
 | neurips | 2026-11-19 | 5 |
 | openai-news | 2026-11-24 | 0 |
 | openreview | 2026-11-19 | 5 |
+| our-world-in-data-ai | Not recorded | Not recorded |
 | podcast-a16z-show | 2026-11-10 | 14 |
 | podcast-agora-briefing | Not recorded | Not recorded |
 | podcast-ai-daily-brief | 2026-11-06 | 18 |

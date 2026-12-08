@@ -120,7 +120,7 @@ One edition at a time. Missing evidence is not zero. Trend claims require compar
 | Distinct selected video publishers | **2** | One channel is one publisher even across multiple videos |
 | Cross-media topic diversity | **FOUR_DISTINCT_EVENTS_REVIEW_RECORDED** | Four video/podcast events and six pairwise original-source comparisons; editorial claims remain producer-attested |
 | Video discovery source attempts | **37 / 37** | Attempt evidence across enabled and qualification-only leads; REPORTED_ALL_ATTEMPTED. Not a claim of full content review or player verification | 
-| Duplicate active Watchlist display titles | **0** | Published canonical Watchlist only; historical evidence retained |
+| Duplicate active Watchlist display titles | **Not recorded** | Published canonical Watchlist only; historical evidence retained |
 | Original-release video playback (historical) | **TWO_PUBLISHED_VIDEOS_PLAYBACK_PASS** | Later reader corrections may replace these originally verified videos; see incident register | 
 | Postpublication reader incidents | **2** | Edition-specific owner reports and corrective PRs, not inferred absence | 
 | Verified postpublication video corrections | **1** | Incident register tracks correction PR, actual playback evidence and reader preservation |
@@ -508,8 +508,8 @@ Live image hashes verified: 6 / 6. Contexts: 24 passed, 0 issue(s), 0 gap(s) out
 | Scientific paper selection review | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-07/shadow-runs/2026-12-07/editorial/scientific-paper-coverage.json) |
 | Postpublication incident register | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/docs/after-action/incidents/2026-12-07.json) |
 | Published player playback receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-07/shadow-runs/2026-12-07/compiler/postpublish-video-playback.json) |
-| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/9120a25dbd911d3ef1fc1c14bbe4da87b113b18f/signals/ai-topic-top10/2026-12-06.json) |
-| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/9120a25dbd911d3ef1fc1c14bbe4da87b113b18f/signals/ai-topic-top10/2026-12-06.aar.json) |
+| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/dac1485744e478704516e30bafe39571064942bc/signals/ai-topic-top10/2026-12-06.json) |
+| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/dac1485744e478704516e30bafe39571064942bc/signals/ai-topic-top10/2026-12-06.aar.json) |
 | Compiler Top 10 input snapshot | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-07/shadow-runs/2026-12-07/editorial/trend-input.json) |
 | Top 10 article/video/podcast search coverage | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-07/shadow-runs/2026-12-07/editorial/trend-search-coverage.json) |
 
@@ -774,12 +774,14 @@ Unclassified means the original gate is known but no structured cause review is 
 | hugging-face-spaces | 2026-12-05 | 2 |
 | iclr | 2026-12-05 | 2 |
 | icml | 2026-12-05 | 2 |
+| jmir-ai | Not recorded | Not recorded |
 | meta-ai-blog | 2026-11-23 | 14 |
 | mistral-news | 2026-12-03 | 4 |
 | mit-csail | 2026-12-02 | 5 |
 | neurips | 2026-11-19 | 18 |
 | openai-news | 2026-12-07 | 0 |
 | openreview | 2026-11-19 | 18 |
+| our-world-in-data-ai | Not recorded | Not recorded |
 | podcast-a16z-show | 2026-12-05 | 2 |
 | podcast-agora-briefing | 2026-12-05 | 2 |
 | podcast-ai-daily-brief | 2026-12-05 | 2 |
