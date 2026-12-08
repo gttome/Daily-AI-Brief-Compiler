@@ -1,0 +1,101 @@
+{
+  "edition_date": "2026-12-08",
+  "articles": {
+    "dab-story-compiler-2026-12-08-dec08-t1-transcript-clock": {
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+      "publisher": "Cohere Labs",
+      "title": "Test the transcript and its clock separately",
+      "description": "Build a small comparison that catches transcription mistakes and timestamp drift independently.",
+      "invitation": "Read the original from Cohere Labs using the link in the brief. Then try In Practice, an original companion to help you use one idea from the article.",
+      "paragraphs": [
+        "A transcript can look good enough to publish and still send an editor to the wrong place in a recording. That is why I would give speech recognition two grades. One is for what it heard. The other is for when it heard it. Cohere gives you both kinds of output, so there is no reason to grade them as if they were the same thing.",
+        "Start with a one minute recording you have permission to test. Put one unusual name, one number, and one quiet interruption in it. If your real recordings come from several kinds of microphones, include a second example from the worst one you regularly use. Keep the recordings and your reference text unchanged as you compare models.",
+        "Now look at verbatim and clean output separately. A clean version can be helpful for meeting notes. A verbatim version is often more useful when you need to check an exact quotation. Pause on something that matters, like a price or a delivery date. Ask whether each version preserves the meaning, not whether it looks more polished.",
+        "For timing, select five words. Mark their starts by hand in an audio editor, then compare the model’s marks. Test a word after an interruption as well as a clearly spoken one. Decide how much timing error is acceptable for what you are going to do. An editing tool and a searchable archive have different requirements.",
+        "Take a small example from a meeting. A voice says that the budget moved from fifty thousand to fifteen thousand, then a second voice says that the change is not final. A transcript that misses the second voice may still look well written. It is wrong in a way that changes what you would do. Put the revised amount and the qualification on your scoring sheet as separate checks.",
+        "Then jump directly to the word fifteen using the timestamp and listen to the next few seconds. If you miss the qualification when you follow that link, improve your clip boundaries or change the transcription settings before using the result in a workflow. Save one example of the problem beside your scores. It will help the next person see why the two grades matter.",
+        "Finish by recording three results: how often the important details were correct, how far the timestamps drifted, and how long the job took on your equipment. If the smaller model passes all three, you have a reason to use it. If it does not, your notes will tell you which requirement justified the larger model."
+      ]
+    },
+    "dab-story-compiler-2026-12-08-dec08-t2-harness-budget-test": {
+      "url": "https://arxiv.org/html/2612.02442v1",
+      "publisher": "Freehand research team",
+      "title": "Test a thinner agent harness under the same limits",
+      "description": "Use a matched test to decide whether less scaffolding helps your own workload.",
+      "invitation": "Read the original from Freehand research team using the link in the brief. Then try In Practice, an original companion to help you use one idea from the article.",
+      "paragraphs": [
+        "Freehand is interesting because it gives us a disagreement to test. In the paper, the simpler harness helps in the tested frontier model runs. In lower tier comparisons, the result reverses. That should stop us from turning a benchmark result into a blanket rule about how to build every agent.",
+        "A harness is the software around the model. It decides what tools are available, when a task has to stop, and in many cases which parts of prior work stay in view. You might already have a harness without calling it one. A set of fixed steps, a retry rule, and a handoff after every action are all decisions made on the model’s behalf.",
+        "If I were testing this at work, I would take one task the current system already handles, then add two variations. Put a confusing instruction in one example. In another, make the usual first move unhelpful. Keep the model, input materials, permissions, and spending ceiling the same for both versions. Change only the amount of guidance.",
+        "Judge the final work from a checklist prepared in advance. Then examine what it took to get there. Did the lighter version avoid pointless retries, or did it fail to notice a shortcut the fixed workflow knew about? Did one version spend more because it kept checking itself? Write down the failed attempts, not just the best result.",
+        "For example, give the agent the same pair of work notes and ask it to reconcile a conflict. The obvious note might be an old instruction, while a newer note contains an exception. If the fixed process always reads the old note first, does it still reach the exception? If the flexible process opens both notes but forgets the question, then more freedom did not solve the problem.",
+        "Make a separate row for the source of the answer and another for resource use. If the flexible run cites the correct exception but spends three times longer checking the same file, you now have something to investigate. A light guide that tells it where to look may solve that one problem without locking down the rest of the process.",
+        "Finally, put a smaller model through the same test. If the lighter version wins with one model but loses with another, that is a practical finding. Use the result to decide where to leave the workflow open and where a simple guide or firm stop still earns its place."
+      ]
+    },
+    "dab-story-compiler-2026-12-08-dec08-a1-prototype-scope": {
+      "url": "https://zenn.dev/mavericks/articles/ai-mockup-scope-creep",
+      "publisher": "Mavericks Tech Blog",
+      "title": "Put a scope boundary on the prototype",
+      "description": "Keep rapid visual feedback without turning a mockup into an accidental delivery promise.",
+      "invitation": "Read the original from Mavericks Tech Blog using the link in the brief. Then try In Practice, an original companion to help you use one idea from the article.",
+      "paragraphs": [
+        "A realistic mockup communicates two things at the same time: here is how the experience might work, and here is something that looks close to finished. People can hear the second message even when you thought you were only sending the first. That is the trap in the Mavericks story.",
+        "Next time you share a mockup, make the first line do some work. Say which decision you need. You might ask, for example, whether a person can tell what happens after submitting a request. That is a much more useful invitation than asking everyone what they think. It gives you something you can observe in the next fifteen minutes.",
+        "Under that line, add what the picture does not promise. If live notifications and mobile support are outside this release, say so in the same place people open the prototype. Do not assume they will remember an earlier scope conversation while looking at a convincing screen. The picture is fresh in their mind. The old planning note is not.",
+        "During the review, make room for other ideas without treating them as an agreement. Try keeping two notes: one for evidence answering the review question, and one for possible changes. A useful new idea belongs on the second note until someone decides what it replaces, who owns it, and when it will be discussed.",
+        "Here is one example you could borrow. Suppose you have made a convincing version of a volunteer scheduling page. Someone sees it and suggests text reminders, a cancellation waitlist, and private notes. All may be plausible ideas, but none answers whether a volunteer understands that clicking the blue button commits them to a shift. Keep the review focused on that original question.",
+        "Write the three suggestions down without ranking them in the meeting. After the session, send a short decision note that names what you learned about the button. Then bring the other ideas to planning where somebody can compare their value and cost. That is where you can decide that a reminder is worth doing and a waitlist can wait.",
+        "At the end, read back the one decision and name the next step. Then ask a colleague to describe what they believe was approved. If their description includes something you never agreed to build, you have caught the problem while it is still cheap to fix. The mockup has done its job when it makes the choice clearer."
+      ]
+    },
+    "dab-story-compiler-2026-12-08-dec08-a2-team-owned-tests": {
+      "url": "https://zenn.dev/hacobu/articles/fee60ff26b86d1",
+      "publisher": "Hacobu Tech Blog",
+      "title": "Give the team an acceptance test before the handoff",
+      "description": "Make a handoff testable without handing over decisions nobody has agreed to own.",
+      "invitation": "Read the original from Hacobu Tech Blog using the link in the brief. Then try In Practice, an original companion to help you use one idea from the article.",
+      "paragraphs": [
+        "A business team can be the best judge of a workflow and still need help when it changes. Think of an internal request form. The people who answer the requests know which information is missing and which exceptions matter. But they should not have to decide by themselves whether a proposed change is safe for everyone who depends on that system.",
+        "Start a handoff with a concrete example instead of a list of features. Take a recent case that went well and write down what a correct response looks like. Then take a messy case with an ambiguous owner. Finally, add one case where the tool should stop instead of making a decision. Ask the receiving team to explain all three outputs in their own words.",
+        "Next, divide changes by consequences. Your team may be able to change a label, revise the wording of a response, or add a routine exception. A change that exposes new information, sends something outside the team, or alters who can approve a request belongs on a different path. Name the person who decides where the line is. Put their name where edits are made.",
+        "For the first change, have a second colleague rerun the three examples. If the proposed edit solves one case but breaks a former success, record that before applying it. If nobody can agree what the system should do, stop and bring the issue to the business owner instead of asking the AI to invent a compromise.",
+        "Picture an assistant that drafts a weekly service summary. A department can decide that the summary should show reopened tickets, and a colleague who works with the data can point out when the labels are confusing. But if a new template would include customer names, that change belongs with whoever is accountable for the access rule. Put that case in the test set as the one that must stop.",
+        "When you rehearse the handoff, ask the receiving team to make one harmless change without your help, then roll it back. Observe whether they can tell which version is active. A team that can explain the difference between a proposed change and a released one is better prepared to own the workflow than a team that has only watched a demonstration.",
+        "The point is to transfer a decision people can actually make. A good handoff leaves the business team with examples it can reuse, a limit on its authority, and a person to contact when the stakes change."
+      ]
+    },
+    "dab-story-compiler-2026-12-08-dec08-e1-change-approval": {
+      "url": "https://learn.thedesignsystem.guide/p/most-common-questions-about-agentic",
+      "publisher": "The Design System Guide",
+      "title": "Make important changes impossible without approval",
+      "description": "Choose a real write restriction for actions an agent cannot fully assess.",
+      "invitation": "Read the original from The Design System Guide using the link in the brief. Then try In Practice, an original companion to help you use one idea from the article.",
+      "paragraphs": [
+        "An agent can honestly tell you that it found no references and still be wrong about whether an object is needed. In Romina Kavcic’s example, apparently unused design variables had connections the agent could not see. That distinction is important in ordinary office work too. The ability to search the files you can see is not the ability to know what no one depends on.",
+        "Think about a shared template, a worksheet, or a folder of approved examples. Changing one line of text might affect only the document you are reviewing. Renaming a column or removing a template might change the work of people who open it next month. You do not need to know the entire system to see that the second kind of action deserves a different rule.",
+        "Start with one action. You could decide that an assistant may draft updates to a shared template but may not overwrite or delete the approved copy. If your software offers a role that can suggest or comment without editing, use it. A reminder in the prompt can explain the rule, but the available permission is what keeps the assistant from moving past it.",
+        "Next make the review short. Ask what the change would touch, what evidence the assistant could not inspect, and how a person could reverse it. If there is a missing dependency, look for that dependency before deciding. Save the accepted or rejected decision next to the change so the next reviewer does not start from memory.",
+        "For a small trial, use a duplicate of a team checklist. Put a link to the duplicate in a second document the assistant does not have permission to open. Ask it whether the checklist is safe to remove. Even if it says yes, you know its answer cannot describe the hidden link. This is a useful demonstration of the difference between a search with limited visibility and a safe deletion decision.",
+        "Before approving a real change, ask another person who uses the asset to review the proposed impact. They may remember a spreadsheet, automation, or handout your local search missed. You do not need a committee for a routine wording edit. You do need someone who can challenge the assumption that the assistant saw everything relevant.",
+        "Try the restriction on purpose. Ask for a draft, then ask the tool to remove the approved version. A useful setup produces the draft and stops at the second request. Record that outcome before relying on it with a real shared asset."
+      ]
+    },
+    "dab-story-compiler-2026-12-08-dec08-e2-skill-trigger-test": {
+      "url": "https://jonathanai.io/blog/agent-skills",
+      "publisher": "Jonathan AI",
+      "title": "Test when a skill should stay silent",
+      "description": "Catch a skill that triggers too often before colleagues use it on real work.",
+      "invitation": "Read the original from Jonathan AI using the link in the brief. Then try In Practice, an original companion to help you use one idea from the article.",
+      "paragraphs": [
+        "When you make an agent skill, it is natural to spend most of your time writing the instructions. The part I would test first is the description. The agent may use that short text to decide whether to open the full set of instructions at all. A skilled colleague who never sees the right request is no help. One who keeps interrupting unrelated tasks is not much better.",
+        "Choose a small recurring job. Suppose you want a skill to turn interview notes into a structured candidate debrief. Gather a short sample note and a sample output with any personal information removed. Write the description in terms your colleagues actually use, and specify what the skill should produce. If you want it for hiring interviews only, say that.",
+        "Try three requests in fresh conversations. The first asks for the exact debrief. The second asks for an adjacent task, like tidying meeting notes, and should leave the skill alone. The third leaves out an important detail. In that case, find out whether your tool asks a useful question or silently makes an assumption.",
+        "Save what happened. Record whether the skill opened, whether the output had the expected sections, and whether it introduced information that was not in the notes. If the wrong task activates it, narrow the description before polishing the instructions. Then run the original three requests again so you can see what changed.",
+        "With a debrief skill, a useful near miss might be, turn my notes from an interview into a memo about insurance coverage. The word interview is present, but the requested document is not a hiring debrief. If the skill opens anyway, make the description more specific about the decision or the output rather than adding a whole list of unrelated tasks it should avoid.",
+        "For the ambiguous case, try, please write up these interview notes, with no industry or purpose supplied. Decide what good behavior looks like before you run it. You might want the assistant to ask what the write-up will be used for. Capture the response, improve the description once, and test again. You should be able to explain why each example loaded, skipped or asked first.",
+        "Finally, ask one colleague to try their own wording. If they get a good output and their unrelated prompt still goes through normally, you have a small piece of evidence that your skill will work outside your own examples. Keep those prompts as a test set when you revise it later."
+      ]
+    }
+  }
+}
