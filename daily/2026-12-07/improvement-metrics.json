@@ -73,8 +73,8 @@
       "coverage_percent": 2,
       "coverage_numerator": 3,
       "coverage_denominator": 184,
-      "first_pass_accepted": null,
-      "image_attempts": null,
+      "first_pass_accepted": 2,
+      "image_attempts": 10,
       "top10_linked_items": 1,
       "publication_failures": 1
     }
@@ -85,12 +85,12 @@
       "median": 6
     },
     "first_pass_accepted": {
-      "recorded_editions": 6,
+      "recorded_editions": 7,
       "median": 2
     },
     "image_attempts": {
-      "recorded_editions": 6,
-      "median": 11
+      "recorded_editions": 7,
+      "median": 10
     },
     "top10_linked_items": {
       "recorded_editions": 7,
@@ -1599,18 +1599,9 @@
     "mode": "DAILY_EVIDENCE_LED_TRIAGE",
     "next_cumulative_review": "2026-12-02",
     "cumulative_review_due_today": false,
-    "finding_count": 3,
-    "open_production_blockers": 1,
+    "finding_count": 2,
+    "open_production_blockers": 0,
     "findings": [
-      {
-        "id": "IMAGE_RELEASE_NOT_VERIFIED",
-        "priority": "P0",
-        "owner": "Images",
-        "observation": "Editorial publication is verified but the image release is not verified.",
-        "action": "Use the existing canonical image owner and protected release; do not regenerate accepted assets or create a competing worker.",
-        "timing": "CURRENT_CYCLE_IF_OWNED",
-        "kind": "OPEN_PRODUCTION_BLOCKER"
-      },
       {
         "id": "PROTECTED_GATE_FAILURES",
         "priority": "P1",
@@ -4448,9 +4439,9 @@
     }
   ],
   "image_defects": {
-    "recorded_editions": 6,
-    "total_rejected": 30,
-    "unclassified": 15,
+    "recorded_editions": 7,
+    "total_rejected": 34,
+    "unclassified": 19,
     "rows": [
       {
         "cause": "CAUSAL_CONNECTOR",
