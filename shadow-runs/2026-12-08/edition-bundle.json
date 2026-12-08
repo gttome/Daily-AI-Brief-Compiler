@@ -1,0 +1,2429 @@
+{
+  "schema_version": "daily-compiler-edition-bundle-v1",
+  "edition_date": "2026-12-08",
+  "status": "BUNDLE_READY",
+  "editorial_contract_version": "daily-compiler-editorial-contract-v1",
+  "stories": [
+    {
+      "id": "dec08-t1-transcript-clock",
+      "headline": "Test the transcript and its clock separately",
+      "focus": "Technical AI Engineering",
+      "agent_skills": false,
+      "summary": "Cohere Labs released two speech recognition models that return text and optional timestamps for individual words. They offer verbatim and cleaned outputs across fourteen trained languages. The publisher reports benchmark gains, but a readable transcript, correct word timing, and accuracy on your microphones and accents are separate results to verify.",
+      "why_it_matters": "Mark up a few short recordings with names, numbers, overlapping speakers, and known edit points. Compare both models and both output modes. Score missed words and timing errors separately so a tidy transcript cannot hide a bad cut.",
+      "image_alt_intent": "A waveform splits into a clean transcript and a word-timing ruler, exposing a timestamp that misses the reference mark.",
+      "related_coverage": "Same-day original model card with direct evaluation and limitations, rather than a summary of the release.",
+      "topics": [
+        "Speech recognition",
+        "Word timestamps",
+        "Local evaluation"
+      ],
+      "reading_time_minutes": 16,
+      "coverage_labels": [
+        "Technical AI Engineering",
+        "Word timestamps"
+      ],
+      "permanent_route": "/stories/2026-12-08/dec08-t1-transcript-clock/",
+      "source": {
+        "title": "Cohere Transcribe 2",
+        "publisher": "Cohere Labs",
+        "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+        "published_at": "2026-12-07",
+        "publication_precision": "day",
+        "retrieved_at": "2026-12-08T01:51:08.013Z",
+        "scope": "Original model card: model sizes, usage and transcript modes, word timing, benchmarking and detailed limitations.",
+        "freshness_reason": "Same-day original model card with direct evaluation and limitations, rather than a summary of the release.",
+        "read_evidence": {
+          "status": "verified",
+          "full_source_read": true,
+          "method": "publisher_main_text",
+          "read_at": "2026-12-08T01:51:08.013Z",
+          "scope": "Original model card: model sizes, usage and transcript modes, word timing, benchmarking and detailed limitations."
+        }
+      }
+    },
+    {
+      "id": "dec08-t2-harness-budget-test",
+      "headline": "Test a thinner agent harness under the same limits",
+      "focus": "Technical AI Engineering",
+      "agent_skills": false,
+      "summary": "The Freehand preprint compares a minimal agent harness with more prescribed ones across several benchmarks. The authors report better scores and lower costs for frontier models in their tested settings, with a reversal for weaker models. That contrast is the useful result. It makes model strength part of the harness decision.",
+      "why_it_matters": "Compare a constrained and a lighter harness with the same model, task set, permissions, and budget first. Keep failed tasks in the report. Then rerun the comparison with a smaller model before you infer that simpler scaffolding helps broadly.",
+      "image_alt_intent": "Two harness paths run the same test fixtures under equal resource limits, then show a result that reverses with a smaller model.",
+      "related_coverage": "The newer related commentary interprets the work, but the preprint gives the actual paired comparisons and the important model-tier reversal.",
+      "topics": [
+        "Agent harnesses",
+        "Test controls",
+        "Resource budgets"
+      ],
+      "reading_time_minutes": 28,
+      "coverage_labels": [
+        "Technical AI Engineering",
+        "Test controls"
+      ],
+      "permanent_route": "/stories/2026-12-08/dec08-t2-harness-budget-test/",
+      "source": {
+        "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+        "publisher": "Freehand research team",
+        "url": "https://arxiv.org/html/2612.02442v1",
+        "published_at": "2026-12-01T18:59:11Z",
+        "publication_precision": "timestamp",
+        "retrieved_at": "2026-12-08T01:51:08.013Z",
+        "scope": "Original preprint, including experimental comparisons, lower-tier reversal, memory behavior, configuration and limitations. Original date from arXiv submission metadata.",
+        "freshness_reason": "The newer related commentary interprets the work, but the preprint gives the actual paired comparisons and the important model-tier reversal.",
+        "read_evidence": {
+          "status": "verified",
+          "full_source_read": true,
+          "method": "publisher_main_text",
+          "read_at": "2026-12-08T01:51:08.013Z",
+          "scope": "Original preprint, including experimental comparisons, lower-tier reversal, memory behavior, configuration and limitations. Original date from arXiv submission metadata."
+        }
+      }
+    },
+    {
+      "id": "dec08-a1-prototype-scope",
+      "headline": "Put a scope boundary on the prototype",
+      "focus": "Applied Generative AI for Knowledge Workers",
+      "agent_skills": false,
+      "summary": "A Mavericks engineer used AI to produce realistic mockups quickly and shared them inside the team. The screens made it easier to imagine new features, including ideas the team had already put outside the project. The experience shows that an excellent prototype can accelerate a scope discussion as easily as a design review.",
+      "why_it_matters": "Write one decision you need from the review and two things the mockup does not promise. Invite comments on the decision first. Collect other suggestions in a separate list, then assign an owner and review date before treating any suggestion as work.",
+      "image_alt_intent": "A realistic mockup moves through a scope boundary into an approved decision lane while several new ideas collect on a separate review rail.",
+      "related_coverage": "A recent original team report documents a concrete consequence of sharing a polished prototype before reiterating scope.",
+      "topics": [
+        "Rapid prototypes",
+        "Scope decisions",
+        "Feedback triage"
+      ],
+      "reading_time_minutes": 4,
+      "coverage_labels": [
+        "Applied Generative AI for Knowledge Workers",
+        "Scope decisions"
+      ],
+      "permanent_route": "/stories/2026-12-08/dec08-a1-prototype-scope/",
+      "source": {
+        "title": "AIで画面を爆速で作ったら関係者の想像力も爆発した話",
+        "publisher": "Mavericks Tech Blog",
+        "url": "https://zenn.dev/mavericks/articles/ai-mockup-scope-creep",
+        "published_at": "2026-12-06",
+        "publication_precision": "day",
+        "retrieved_at": "2026-12-08T01:51:08.013Z",
+        "scope": "Complete original Japanese first-person post, including the prior agreement about exclusions, the rapid mockup, added requests and lessons from the project.",
+        "freshness_reason": "A recent original team report documents a concrete consequence of sharing a polished prototype before reiterating scope.",
+        "read_evidence": {
+          "status": "verified",
+          "full_source_read": true,
+          "method": "publisher_main_text",
+          "read_at": "2026-12-08T01:51:08.013Z",
+          "scope": "Complete original Japanese first-person post, including the prior agreement about exclusions, the rapid mockup, added requests and lessons from the project."
+        }
+      }
+    },
+    {
+      "id": "dec08-a2-team-owned-tests",
+      "headline": "Give the team an acceptance test before the handoff",
+      "focus": "Applied Generative AI for Knowledge Workers",
+      "agent_skills": false,
+      "summary": "Hacobu describes transferring some development of an internal AI system to the business teams that use it. The account separates the ability to make a change from the responsibility to decide whether it works. Giving teams control is more useful when they can state the expected behavior and know when to escalate.",
+      "why_it_matters": "Before moving a workflow to a business owner, collect three examples they can judge, including one the tool must reject or escalate. Record who can edit routine instructions and who signs off when a change affects data access or decisions.",
+      "image_alt_intent": "Accepted and escalated test folders separate at a boundary between a business-owned workflow and protected engineering changes.",
+      "related_coverage": "A recent first-party internal handoff supplies a different outcome from prototype feedback: responsibility for deciding whether a workflow change is acceptable.",
+      "topics": [
+        "Workflow ownership",
+        "Acceptance criteria",
+        "Business handoffs"
+      ],
+      "reading_time_minutes": 10,
+      "coverage_labels": [
+        "Applied Generative AI for Knowledge Workers",
+        "Acceptance criteria"
+      ],
+      "permanent_route": "/stories/2026-12-08/dec08-a2-team-owned-tests/",
+      "source": {
+        "title": "AI と進める、社内システムの開発をビジネス部門へ移管する取り組み",
+        "publisher": "Hacobu Tech Blog",
+        "url": "https://zenn.dev/hacobu/articles/fee60ff26b86d1",
+        "published_at": "2026-12-04",
+        "publication_precision": "day",
+        "retrieved_at": "2026-12-08T01:51:08.013Z",
+        "scope": "Original Japanese account of the business-team handoff, including its scope, implementation and limits of taking over changes.",
+        "freshness_reason": "A recent first-party internal handoff supplies a different outcome from prototype feedback: responsibility for deciding whether a workflow change is acceptable.",
+        "read_evidence": {
+          "status": "verified",
+          "full_source_read": true,
+          "method": "publisher_main_text",
+          "read_at": "2026-12-08T01:51:08.013Z",
+          "scope": "Original Japanese account of the business-team handoff, including its scope, implementation and limits of taking over changes."
+        }
+      }
+    },
+    {
+      "id": "dec08-e1-change-approval",
+      "headline": "Make important changes impossible without approval",
+      "focus": "Agents for Everyone",
+      "agent_skills": false,
+      "summary": "Romina Kavcic describes removing apparently unused design variables and breaking connections the agent could not see. She recommends making destructive and structural changes impossible without human approval, then keeping records of what changed and why. A low-risk edit can move quickly without granting the same authority to an irreversible one.",
+      "why_it_matters": "Pick one shared asset your group depends on. Let the agent propose changes, but put deletion or changes to shared rules behind approval. Ask for a short dependency list and a rollback step before anyone accepts a consequential edit.",
+      "image_alt_intent": "A small shared design token is connected to many downstream references, and a proposal ticket stops at a locked change gate.",
+      "related_coverage": "Original practitioner account gives a specific hidden-dependency failure, unlike generic automation guardrail announcements.",
+      "topics": [
+        "Approval gates",
+        "Shared resources",
+        "Decision records"
+      ],
+      "reading_time_minutes": 10,
+      "coverage_labels": [
+        "Agents for Everyone",
+        "Shared resources"
+      ],
+      "permanent_route": "/stories/2026-12-08/dec08-e1-change-approval/",
+      "source": {
+        "title": "Most common questions about agentic design systems",
+        "publisher": "The Design System Guide",
+        "url": "https://learn.thedesignsystem.guide/p/most-common-questions-about-agentic",
+        "published_at": "2026-12-04",
+        "publication_precision": "day",
+        "retrieved_at": "2026-12-08T01:51:08.013Z",
+        "scope": "Original public Q&A including review loop, permissions, Figma variables, and guidance for migration and decision records.",
+        "freshness_reason": "Original practitioner account gives a specific hidden-dependency failure, unlike generic automation guardrail announcements.",
+        "read_evidence": {
+          "status": "verified",
+          "full_source_read": true,
+          "method": "publisher_main_text",
+          "read_at": "2026-12-08T01:51:08.013Z",
+          "scope": "Original public Q&A including review loop, permissions, Figma variables, and guidance for migration and decision records."
+        }
+      },
+      "audience_fit": {
+        "requires_programming": false,
+        "prerequisite_level": "general_office_tools",
+        "intended_user": "A colleague who owns a shared template, worksheet or standard office resource.",
+        "practical_action": "Give an assistant draft or suggestion rights and keep deletion of the approved copy behind a permission gate.",
+        "review_action": "Ask the asset owner to check dependencies, identify information the agent cannot see, and confirm a way back.",
+        "usable_outcome": "A saved proposal and decision record, with the published copy unchanged until approved."
+      }
+    },
+    {
+      "id": "dec08-e2-skill-trigger-test",
+      "headline": "Test when a skill should stay silent",
+      "focus": "Agents for Everyone",
+      "agent_skills": true,
+      "summary": "Jonathan Ben Haim explains how an agent sees a skill’s description before loading the detailed instructions. That makes the description part of the skill’s behavior. It can help the agent recognize a suitable request or make it reach for instructions when the user wanted something simpler, even if the instructions themselves are sound.",
+      "why_it_matters": "Take one recurring task and write a skill description in the words colleagues use. Test one clear request, one close request that should not qualify, and one ambiguous request. Save the activation and output for each before sharing the skill.",
+      "image_alt_intent": "Three request slips meet a clearly labeled trigger gate, sending one to the skill, one past it and one to clarification.",
+      "related_coverage": "Dated tutorial gives a concrete description-writing method and an observable activation behavior that can be tested with office examples.",
+      "topics": [
+        "Agent Skills",
+        "Trigger descriptions",
+        "Negative tests"
+      ],
+      "reading_time_minutes": 8,
+      "coverage_labels": [
+        "Agents for Everyone",
+        "Agent Skills",
+        "Trigger descriptions"
+      ],
+      "permanent_route": "/stories/2026-12-08/dec08-e2-skill-trigger-test/",
+      "source": {
+        "title": "Agent Skills: What They Are and How to Build One",
+        "publisher": "Jonathan AI",
+        "url": "https://jonathanai.io/blog/agent-skills",
+        "published_at": "2026-12-06",
+        "publication_precision": "day",
+        "retrieved_at": "2026-12-08T01:51:08.013Z",
+        "scope": "Original public tutorial with the skill template, triggering advice, practical examples and limitations across tools.",
+        "freshness_reason": "Dated tutorial gives a concrete description-writing method and an observable activation behavior that can be tested with office examples.",
+        "read_evidence": {
+          "status": "verified",
+          "full_source_read": true,
+          "method": "publisher_main_text",
+          "read_at": "2026-12-08T01:51:08.013Z",
+          "scope": "Original public tutorial with the skill template, triggering advice, practical examples and limitations across tools."
+        }
+      },
+      "audience_fit": {
+        "requires_programming": false,
+        "prerequisite_level": "general_office_tools",
+        "intended_user": "A colleague documenting a repeated office task for an agent to recognize.",
+        "practical_action": "Write one short skill description around a recurring office task and test three requests with different levels of fit.",
+        "review_action": "Compare what activated and what came back with a small expected-result sheet before letting another colleague try.",
+        "usable_outcome": "A reusable three-request regression set showing when to load, skip or clarify the skill."
+      },
+      "agent_skills_evidence": "Input one task example, a draft description, and one near miss. Run a clear request, an adjacent request and a request with a missing fact in fresh chats. Save expected vs observed activation and the deliverable. Confirm the near miss stayed outside and have a colleague repeat it before sharing the skill."
+    }
+  ],
+  "videos": [
+    {
+      "title": "Meet agentic coding in Xcode",
+      "source": "Apple Developer",
+      "url": "https://developer.apple.com/videos/play/tech-talks/111428/",
+      "original_date": "2026-02-03",
+      "duration_minutes": 4.383333333333334,
+      "focus": "Technical AI Engineering",
+      "summary": "Apple follows a coding agent from a request through a proposed plan, a preview and an inspection of the resulting changes. The Xcode interface is specific to Apple. The transferable lesson is to make the intermediate checks visible before accepting the result.",
+      "why_it_matters": "Keep one checkpoint before any edit and another before accepting the result. Inspect the planned scope, then verify one visible behavior and one test rather than relying on a passing build.",
+      "learning_objective": "Apple follows a coding agent from a request through a proposed plan, a preview and an inspection of the resulting changes. The Xcode interface is specific to Apple. The transferable lesson is to make the intermediate checks visible before accepting the result.",
+      "practical_action": "Keep one checkpoint before any edit and another before accepting the result. Inspect the planned scope, then verify one visible behavior and one test rather than relying on a passing build.",
+      "editorial_form": "demonstration",
+      "content_retrieved_at": "2026-12-08T01:39:32Z",
+      "verified_at": "2026-12-08T01:50:43.702Z",
+      "verified": true,
+      "selected_over": "A short example of inspecting a plan and independently checking a result, retained over longer first-party demonstrations.",
+      "verification": {
+        "identity_verified": true,
+        "duration_verified": true,
+        "content_reviewed": true,
+        "playback_verified": true,
+        "checked_at": "2026-12-08T01:50:43.702Z",
+        "runtime_source_url": "https://developer.apple.com/videos/play/tech-talks/111428/",
+        "content_review_basis": "Original publisher and catalog or timeline checked. Today's protected advancing playback and exact duration match remain pending. Apple's short original demonstration shows a task-specific prompt, review of the agent's plan, contextual retrieval of documentation and inspection of previews, generated code and tests. Its transferable lesson is that a build result is only one checkpoint.",
+        "playback_evidence": {
+          "method": "Protected signed-out exact program playback and matching duration.",
+          "result": "SIGNED_OUT_FULL_EPISODE_PLAYBACK_PASS",
+          "checked_at": "2026-12-08T01:50:43.702Z",
+          "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/47965770884"
+        }
+      },
+      "quality_review": {
+        "reviewer": "December 8 editorial recovery",
+        "reviewed_at": "2026-12-08T01:51:08.013Z",
+        "editorial_relevance": "Apple follows a coding agent from a request through a proposed plan, a preview and an inspection of the resulting changes. The Xcode interface is specific to Apple. The transferable lesson is to make the intermediate checks visible before accepting the result.",
+        "reader_value": "Keep one checkpoint before any edit and another before accepting the result. Inspect the planned scope, then verify one visible behavior and one test rather than relying on a passing build.",
+        "learning_objective": "Apple follows a coding agent from a request through a proposed plan, a preview and an inspection of the resulting changes. The Xcode interface is specific to Apple. The transferable lesson is to make the intermediate checks visible before accepting the result.",
+        "practical_action": "Keep one checkpoint before any edit and another before accepting the result. Inspect the planned scope, then verify one visible behavior and one test rather than relying on a passing build.",
+        "selected_over_alternatives": "A short example of inspecting a plan and independently checking a result, retained over longer first-party demonstrations.",
+        "content_evidence": {
+          "kind": "transcript",
+          "url": "https://developer.apple.com/videos/play/tech-talks/111428/",
+          "scope": "Original publisher and catalog or timeline checked. Today's protected advancing playback and exact duration match remain pending. Apple's short original demonstration shows a task-specific prompt, review of the agent's plan, contextual retrieval of documentation and inspection of previews, generated code and tests. Its transferable lesson is that a build result is only one checkpoint."
+        },
+        "is_advertisement": false,
+        "promotional_risk": "medium",
+        "promotional_assessment": "Publisher-hosted instructional program. Its practical check can be run independently of the product shown.",
+        "editorial_value_basis": "Apple follows a coding agent from a request through a proposed plan, a preview and an inspection of the resulting changes. The Xcode interface is specific to Apple. The transferable lesson is to make the intermediate checks visible before accepting the result. Keep one checkpoint before any edit and another before accepting the result. Inspect the planned scope, then verify one visible behavior and one test rather than relying on a passing build."
+      },
+      "kind": "protected_signed_out_full_episode",
+      "evidence_kind": "transcript",
+      "freshness_reason": "Archive-clear original publisher recording with a distinct transferable lesson after recent program and playback checks.",
+      "review_scope": "Original publisher and catalog or timeline checked. Today's protected advancing playback and exact duration match remain pending. Apple's short original demonstration shows a task-specific prompt, review of the agent's plan, contextual retrieval of documentation and inspection of previews, generated code and tests. Its transferable lesson is that a build result is only one checkpoint."
+    },
+    {
+      "title": "Training Neural Networks #4",
+      "source": "Crash Course Artificial Intelligence / PBS",
+      "url": "https://www.pbs.org/video/training-neural-networks-4-mq025r/",
+      "original_date": "2019-08-30",
+      "duration_minutes": 12.133333333333333,
+      "focus": "Agents for Everyone",
+      "summary": "Crash Course follows a neural network from an incorrect guess to an error signal and then to an update in connection weights. It uses a deliberately small example. The explanation makes the difference between running a model and changing a model through training concrete.",
+      "why_it_matters": "Trace one error backwards on paper. Mark which values belong to the input, which are weights, and which change only during training. Carry those distinctions into discussions about prompts and retraining.",
+      "learning_objective": "Crash Course follows a neural network from an incorrect guess to an error signal and then to an update in connection weights. It uses a deliberately small example. The explanation makes the difference between running a model and changing a model through training concrete.",
+      "practical_action": "Trace one error backwards on paper. Mark which values belong to the input, which are weights, and which change only during training. Carry those distinctions into discussions about prompts and retraining.",
+      "editorial_form": "expert_analysis",
+      "content_retrieved_at": "2026-12-08T01:39:32Z",
+      "verified_at": "2026-12-08T01:50:43.702Z",
+      "verified": true,
+      "selected_over": "The original episode provides a coherent transferable explanation when newer items lack a similarly focused verified player.",
+      "verification": {
+        "identity_verified": true,
+        "duration_verified": true,
+        "content_reviewed": true,
+        "playback_verified": true,
+        "checked_at": "2026-12-08T01:50:43.702Z",
+        "runtime_source_url": "https://www.pbs.org/video/training-neural-networks-4-mq025r/",
+        "content_review_basis": "Original publisher and catalog or timeline checked. Today's protected advancing playback and exact duration match remain pending. The full publisher transcript walks through a model's incorrect food guess, measures the error, then shows gradient descent and backpropagation adjusting weighted connections. The accessible toy model gives a concrete distinction between running a network and changing it through training.",
+        "playback_evidence": {
+          "method": "Protected signed-out exact program playback and matching duration.",
+          "result": "SIGNED_OUT_FULL_EPISODE_PLAYBACK_PASS",
+          "checked_at": "2026-12-08T01:50:43.702Z",
+          "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/47965770884"
+        }
+      },
+      "quality_review": {
+        "reviewer": "December 8 editorial recovery",
+        "reviewed_at": "2026-12-08T01:51:08.013Z",
+        "editorial_relevance": "Crash Course follows a neural network from an incorrect guess to an error signal and then to an update in connection weights. It uses a deliberately small example. The explanation makes the difference between running a model and changing a model through training concrete.",
+        "reader_value": "Trace one error backwards on paper. Mark which values belong to the input, which are weights, and which change only during training. Carry those distinctions into discussions about prompts and retraining.",
+        "learning_objective": "Crash Course follows a neural network from an incorrect guess to an error signal and then to an update in connection weights. It uses a deliberately small example. The explanation makes the difference between running a model and changing a model through training concrete.",
+        "practical_action": "Trace one error backwards on paper. Mark which values belong to the input, which are weights, and which change only during training. Carry those distinctions into discussions about prompts and retraining.",
+        "selected_over_alternatives": "The original episode provides a coherent transferable explanation when newer items lack a similarly focused verified player.",
+        "content_evidence": {
+          "kind": "transcript",
+          "url": "https://www.pbs.org/video/training-neural-networks-4-mq025r/",
+          "scope": "Original publisher and catalog or timeline checked. Today's protected advancing playback and exact duration match remain pending. The full publisher transcript walks through a model's incorrect food guess, measures the error, then shows gradient descent and backpropagation adjusting weighted connections. The accessible toy model gives a concrete distinction between running a network and changing it through training."
+        },
+        "is_advertisement": false,
+        "promotional_risk": "low",
+        "promotional_assessment": "Publisher-hosted instructional program. Its practical check can be run independently of the product shown.",
+        "editorial_value_basis": "Crash Course follows a neural network from an incorrect guess to an error signal and then to an update in connection weights. It uses a deliberately small example. The explanation makes the difference between running a model and changing a model through training concrete. Trace one error backwards on paper. Mark which values belong to the input, which are weights, and which change only during training. Carry those distinctions into discussions about prompts and retraining."
+      },
+      "kind": "protected_signed_out_full_episode",
+      "evidence_kind": "transcript",
+      "freshness_reason": "Archive-clear original publisher recording with a distinct transferable lesson after recent program and playback checks.",
+      "review_scope": "Original publisher and catalog or timeline checked. Today's protected advancing playback and exact duration match remain pending. The full publisher transcript walks through a model's incorrect food guess, measures the error, then shows gradient descent and backpropagation adjusting weighted connections. The accessible toy model gives a concrete distinction between running a network and changing it through training."
+    }
+  ],
+  "podcasts": [
+    {
+      "title": "OpenAI’s four-dimensional maths claim, and AI that sees in 3D",
+      "source": "AI & Tech Daily with Jesse Owen",
+      "url": "https://www.owenonthenet.com/podcast/2026-12-07/",
+      "original_date": "2026-12-07",
+      "duration_minutes": 17.633333333333333,
+      "focus": "Technical AI Engineering",
+      "summary": "Jesse Owen separates a proposed mathematical result from the smaller set of claims that have begun to receive outside scrutiny. The same episode contrasts reported robot perception latency with end-to-end deployment, illustrating why the scope of a technical metric matters as much as the headline.",
+      "why_it_matters": "For a technical result that matters to your team, identify which artifact was checked, who checked it, and what still needs independent evidence. Do not treat validation of a component as validation of the full system.",
+      "learning_objective": "Jesse Owen separates a proposed mathematical result from the smaller set of claims that have begun to receive outside scrutiny. The same episode contrasts reported robot perception latency with end-to-end deployment, illustrating why the scope of a technical metric matters as much as the headline.",
+      "practical_action": "For a technical result that matters to your team, identify which artifact was checked, who checked it, and what still needs independent evidence. Do not treat validation of a component as validation of the full system.",
+      "editorial_form": "expert_analysis",
+      "content_retrieved_at": "2026-12-08T01:51:08.013Z",
+      "verified_at": "2026-12-08T01:51:08.013Z",
+      "verified": true,
+      "selected_over": "The original dated transcript contains identifiable sources and explains validation scope. A recap without the original links would not let readers inspect that distinction.",
+      "verification": {
+        "identity_verified": true,
+        "duration_verified": true,
+        "content_reviewed": true,
+        "playback_verified": false,
+        "checked_at": "2026-12-08T01:51:08.013Z",
+        "runtime_source_url": "https://www.owenonthenet.com/podcast/2026-12-07/",
+        "content_review_basis": "Original publisher episode and complete written transcript, 17:38 audio, source list and verification caveats checked. Segment boundaries are estimates from the order and length of the publisher transcript, not audio playback observations.",
+        "episode_url": "https://www.owenonthenet.com/podcast/2026-12-07/",
+        "episode_identifier": "jesse-owen-ai-tech-daily-2026-12-07"
+      },
+      "quality_review": {
+        "reviewer": "December 8 editorial recovery",
+        "reviewed_at": "2026-12-08T01:51:08.013Z",
+        "editorial_relevance": "Jesse Owen separates a proposed mathematical result from the smaller set of claims that have begun to receive outside scrutiny. The same episode contrasts reported robot perception latency with end-to-end deployment, illustrating why the scope of a technical metric matters as much as the headline.",
+        "reader_value": "For a technical result that matters to your team, identify which artifact was checked, who checked it, and what still needs independent evidence. Do not treat validation of a component as validation of the full system.",
+        "learning_objective": "Jesse Owen separates a proposed mathematical result from the smaller set of claims that have begun to receive outside scrutiny. The same episode contrasts reported robot perception latency with end-to-end deployment, illustrating why the scope of a technical metric matters as much as the headline.",
+        "practical_action": "For a technical result that matters to your team, identify which artifact was checked, who checked it, and what still needs independent evidence. Do not treat validation of a component as validation of the full system.",
+        "selected_over_alternatives": "The original dated transcript contains identifiable sources and explains validation scope. A recap without the original links would not let readers inspect that distinction.",
+        "content_evidence": {
+          "kind": "whole_episode_transcript",
+          "url": "https://www.owenonthenet.com/podcast/2026-12-07/",
+          "scope": "Original publisher episode and complete written transcript, 17:38 audio, source list and verification caveats checked. Segment boundaries are estimates from the order and length of the publisher transcript, not audio playback observations."
+        },
+        "is_advertisement": false,
+        "promotional_risk": "low",
+        "promotional_assessment": "Original editorial program with substantial analysis. Commercial viewpoints are attributed rather than treated as independent evidence.",
+        "editorial_value_basis": "Jesse Owen separates a proposed mathematical result from the smaller set of claims that have begun to receive outside scrutiny. The same episode contrasts reported robot perception latency with end-to-end deployment, illustrating why the scope of a technical metric matters as much as the headline. For a technical result that matters to your team, identify which artifact was checked, who checked it, and what still needs independent evidence. Do not treat validation of a component as validation of the full system.",
+        "editorial_form": "expert_analysis",
+        "editorial_form_rationale": "Original publisher episode and complete written transcript, 17:38 audio, source list and verification caveats checked. Segment boundaries are estimates from the order and length of the publisher transcript, not audio playback observations.",
+        "editorial_segments": [
+          {
+            "start_seconds": 0,
+            "end_seconds": 278,
+            "topic": "Mathematical proof claims and independent scrutiny",
+            "kind": "ai"
+          },
+          {
+            "start_seconds": 278,
+            "end_seconds": 640,
+            "topic": "Robotic and spatial perception and hosted inference",
+            "kind": "ai"
+          },
+          {
+            "start_seconds": 640,
+            "end_seconds": 797,
+            "topic": "AI deployment oversight and independent audits",
+            "kind": "ai"
+          },
+          {
+            "start_seconds": 797,
+            "end_seconds": 886,
+            "topic": "Other technology and infrastructure item",
+            "kind": "other"
+          },
+          {
+            "start_seconds": 886,
+            "end_seconds": 1058,
+            "topic": "Coding-agent harness and automated decision disclosure",
+            "kind": "ai"
+          }
+        ],
+        "independently_verified_sources": []
+      },
+      "episode_identifier": "jesse-owen-ai-tech-daily-2026-12-07",
+      "written_reading_time_minutes": 5,
+      "segments": [
+        {
+          "start_seconds": 0,
+          "end_seconds": 278,
+          "topic": "Mathematical proof claims and independent scrutiny",
+          "kind": "ai"
+        },
+        {
+          "start_seconds": 278,
+          "end_seconds": 640,
+          "topic": "Robotic and spatial perception and hosted inference",
+          "kind": "ai"
+        },
+        {
+          "start_seconds": 640,
+          "end_seconds": 797,
+          "topic": "AI deployment oversight and independent audits",
+          "kind": "ai"
+        },
+        {
+          "start_seconds": 797,
+          "end_seconds": 886,
+          "topic": "Other technology and infrastructure item",
+          "kind": "other"
+        },
+        {
+          "start_seconds": 886,
+          "end_seconds": 1058,
+          "topic": "Coding-agent harness and automated decision disclosure",
+          "kind": "ai"
+        }
+      ],
+      "content_review_basis": "Original publisher episode and complete written transcript, 17:38 audio, source list and verification caveats checked. Segment boundaries are estimates from the order and length of the publisher transcript, not audio playback observations."
+    },
+    {
+      "title": "Inside Ode with Anthropic’s $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+      "source": "Latent Space",
+      "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+      "original_date": "2026-12-04",
+      "duration_minutes": 75,
+      "focus": "Applied Generative AI for Knowledge Workers",
+      "summary": "Ode’s CTO and an engineer discuss how a small team defines acceptance, tests different approaches and prices work when building AI for a client. Their examples distinguish cheap model calls from successful delivery. The examples are from the participants themselves, so they are useful as operating hypotheses, not independent outcome estimates.",
+      "why_it_matters": "Before adopting a cost-saving claim, agree on the desired output and a minimum quality threshold. Compare total cost per accepted result, including human review and rework, rather than transferring a case-study price to your workflow.",
+      "learning_objective": "Ode’s CTO and an engineer discuss how a small team defines acceptance, tests different approaches and prices work when building AI for a client. Their examples distinguish cheap model calls from successful delivery. The examples are from the participants themselves, so they are useful as operating hypotheses, not independent outcome estimates.",
+      "practical_action": "Before adopting a cost-saving claim, agree on the desired output and a minimum quality threshold. Compare total cost per accepted result, including human review and rework, rather than transferring a case-study price to your workflow.",
+      "editorial_form": "original_interview",
+      "content_retrieved_at": "2026-12-08T01:51:08.013Z",
+      "verified_at": "2026-12-08T01:51:08.013Z",
+      "verified": true,
+      "selected_over": "An original in-depth interview describes an actual design comparison and includes cautions about failed modernization attempts. It adds more than a release announcement.",
+      "verification": {
+        "identity_verified": true,
+        "duration_verified": true,
+        "content_reviewed": true,
+        "playback_verified": false,
+        "checked_at": "2026-12-08T01:51:08.013Z",
+        "runtime_source_url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+        "content_review_basis": "Original publisher interview, 75-minute displayed duration, transcript and timestamped chapters, including implementation choices, evaluation, costs and qualifications from the interviewees.",
+        "episode_url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+        "episode_identifier": "latent-space-ode-evaluation-2026-12-04"
+      },
+      "quality_review": {
+        "reviewer": "December 8 editorial recovery",
+        "reviewed_at": "2026-12-08T01:51:08.013Z",
+        "editorial_relevance": "Ode’s CTO and an engineer discuss how a small team defines acceptance, tests different approaches and prices work when building AI for a client. Their examples distinguish cheap model calls from successful delivery. The examples are from the participants themselves, so they are useful as operating hypotheses, not independent outcome estimates.",
+        "reader_value": "Before adopting a cost-saving claim, agree on the desired output and a minimum quality threshold. Compare total cost per accepted result, including human review and rework, rather than transferring a case-study price to your workflow.",
+        "learning_objective": "Ode’s CTO and an engineer discuss how a small team defines acceptance, tests different approaches and prices work when building AI for a client. Their examples distinguish cheap model calls from successful delivery. The examples are from the participants themselves, so they are useful as operating hypotheses, not independent outcome estimates.",
+        "practical_action": "Before adopting a cost-saving claim, agree on the desired output and a minimum quality threshold. Compare total cost per accepted result, including human review and rework, rather than transferring a case-study price to your workflow.",
+        "selected_over_alternatives": "An original in-depth interview describes an actual design comparison and includes cautions about failed modernization attempts. It adds more than a release announcement.",
+        "content_evidence": {
+          "kind": "whole_episode_transcript",
+          "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+          "scope": "Original publisher interview, 75-minute displayed duration, transcript and timestamped chapters, including implementation choices, evaluation, costs and qualifications from the interviewees."
+        },
+        "is_advertisement": false,
+        "promotional_risk": "low",
+        "promotional_assessment": "Original editorial program with substantial analysis. Commercial viewpoints are attributed rather than treated as independent evidence.",
+        "editorial_value_basis": "Ode’s CTO and an engineer discuss how a small team defines acceptance, tests different approaches and prices work when building AI for a client. Their examples distinguish cheap model calls from successful delivery. The examples are from the participants themselves, so they are useful as operating hypotheses, not independent outcome estimates. Before adopting a cost-saving claim, agree on the desired output and a minimum quality threshold. Compare total cost per accepted result, including human review and rework, rather than transferring a case-study price to your workflow.",
+        "editorial_form": "original_interview",
+        "editorial_form_rationale": "Original publisher interview, 75-minute displayed duration, transcript and timestamped chapters, including implementation choices, evaluation, costs and qualifications from the interviewees.",
+        "editorial_segments": [
+          {
+            "start_seconds": 0,
+            "end_seconds": 587,
+            "topic": "Customer context and how an applied AI services team formed",
+            "kind": "ai"
+          },
+          {
+            "start_seconds": 587,
+            "end_seconds": 1450,
+            "topic": "Implementation, medical coding example and model deployment economics",
+            "kind": "ai"
+          },
+          {
+            "start_seconds": 1450,
+            "end_seconds": 1992,
+            "topic": "Project takeover and professional-services pricing",
+            "kind": "ai"
+          },
+          {
+            "start_seconds": 1992,
+            "end_seconds": 2693,
+            "topic": "AI services venture and developer role",
+            "kind": "ai"
+          },
+          {
+            "start_seconds": 2693,
+            "end_seconds": 3031,
+            "topic": "Acceptance criteria and small implementation teams",
+            "kind": "ai"
+          },
+          {
+            "start_seconds": 3031,
+            "end_seconds": 3749,
+            "topic": "Document pricing, evaluation and scaling",
+            "kind": "ai"
+          },
+          {
+            "start_seconds": 3749,
+            "end_seconds": 4248,
+            "topic": "Model platform and modernization constraints",
+            "kind": "ai"
+          },
+          {
+            "start_seconds": 4248,
+            "end_seconds": 4500,
+            "topic": "Acquisitions, recruitment and closing",
+            "kind": "other"
+          }
+        ],
+        "independently_verified_sources": []
+      },
+      "episode_identifier": "latent-space-ode-evaluation-2026-12-04",
+      "written_reading_time_minutes": 18,
+      "segments": [
+        {
+          "start_seconds": 0,
+          "end_seconds": 587,
+          "topic": "Customer context and how an applied AI services team formed",
+          "kind": "ai"
+        },
+        {
+          "start_seconds": 587,
+          "end_seconds": 1450,
+          "topic": "Implementation, medical coding example and model deployment economics",
+          "kind": "ai"
+        },
+        {
+          "start_seconds": 1450,
+          "end_seconds": 1992,
+          "topic": "Project takeover and professional-services pricing",
+          "kind": "ai"
+        },
+        {
+          "start_seconds": 1992,
+          "end_seconds": 2693,
+          "topic": "AI services venture and developer role",
+          "kind": "ai"
+        },
+        {
+          "start_seconds": 2693,
+          "end_seconds": 3031,
+          "topic": "Acceptance criteria and small implementation teams",
+          "kind": "ai"
+        },
+        {
+          "start_seconds": 3031,
+          "end_seconds": 3749,
+          "topic": "Document pricing, evaluation and scaling",
+          "kind": "ai"
+        },
+        {
+          "start_seconds": 3749,
+          "end_seconds": 4248,
+          "topic": "Model platform and modernization constraints",
+          "kind": "ai"
+        },
+        {
+          "start_seconds": 4248,
+          "end_seconds": 4500,
+          "topic": "Acquisitions, recruitment and closing",
+          "kind": "other"
+        }
+      ],
+      "content_review_basis": "Original publisher interview, 75-minute displayed duration, transcript and timestamped chapters, including implementation choices, evaluation, costs and qualifications from the interviewees."
+    }
+  ],
+  "video_prequalification": {
+    "schema_version": "daily-compiler-video-prequalification-v1",
+    "edition_date": "2026-12-08",
+    "reviewed_at": "2026-12-08T01:49:19Z",
+    "candidates": [
+      {
+        "candidate_id": "VID01-APPLE-XCODE-AGENCY",
+        "title": "Meet agentic coding in Xcode",
+        "publisher": "Apple Developer",
+        "url": "https://developer.apple.com/videos/play/tech-talks/111428/",
+        "original_date": "2026-02-03",
+        "duration_minutes": 4.383333333333334,
+        "editorial_evidence": "Apple's short original demonstration shows a task-specific prompt, review of the agent's plan, contextual retrieval of documentation and inspection of previews, generated code and tests. Its transferable lesson is that a build result is only one checkpoint.",
+        "research_disposition": "Advance to protected signed-out verification after exact program history and source identity check. Evergreen teaching alternative after inspecting December originals.",
+        "content_evidence_url": "https://developer.apple.com/videos/play/tech-talks/111428/",
+        "content_reviewed": true,
+        "public_player_checked": true,
+        "checked_at": "2026-12-08T01:39:32Z",
+        "verification": {
+          "identity_verified": true,
+          "duration_verified": true,
+          "playback_verified": false,
+          "player_check_scope": "Original publisher and catalog or timeline checked. Today's protected advancing playback and exact duration match remain pending."
+        }
+      },
+      {
+        "candidate_id": "VID02-MICROSOFT-COLLABORATION",
+        "title": "Video: Use Agents in Microsoft 365 Copilot",
+        "publisher": "Microsoft Support",
+        "url": "https://support.microsoft.com/en-gb/office/video-use-agents-in-microsoft-365-copilot",
+        "original_date": "2026-09-26",
+        "duration_minutes": 9.533333333333333,
+        "editorial_evidence": "Microsoft's publisher timeline covers reviewing gaps and inactive SharePoint pages, generating a page, summarizing a Teams channel, tracking meeting follow-ups and helping a community find existing answers. Its transferable lesson is to separate the system's proposed recap from the team's agreed record.",
+        "research_disposition": "Advance to protected signed-out verification after exact program history and source identity check. Evergreen teaching alternative after inspecting December originals.",
+        "content_evidence_url": "https://support.microsoft.com/en-gb/office/video-use-agents-in-microsoft-365-copilot",
+        "content_reviewed": true,
+        "public_player_checked": true,
+        "checked_at": "2026-12-08T01:39:32Z",
+        "verification": {
+          "identity_verified": true,
+          "duration_verified": true,
+          "playback_verified": false,
+          "player_check_scope": "Original publisher and catalog or timeline checked. Today's protected advancing playback and exact duration match remain pending."
+        }
+      },
+      {
+        "candidate_id": "VID03-PBS-BACKPROP",
+        "title": "Training Neural Networks #4",
+        "publisher": "Crash Course Artificial Intelligence / PBS",
+        "url": "https://www.pbs.org/video/training-neural-networks-4-mq025r/",
+        "original_date": "2019-08-30",
+        "duration_minutes": 12.133333333333333,
+        "editorial_evidence": "The full publisher transcript walks through a model's incorrect food guess, measures the error, then shows gradient descent and backpropagation adjusting weighted connections. The accessible toy model gives a concrete distinction between running a network and changing it through training.",
+        "research_disposition": "Advance to protected signed-out verification after exact program history and source identity check. Evergreen teaching alternative after inspecting December originals.",
+        "content_evidence_url": "https://www.pbs.org/video/training-neural-networks-4-mq025r/",
+        "content_reviewed": true,
+        "public_player_checked": true,
+        "checked_at": "2026-12-08T01:39:32Z",
+        "verification": {
+          "identity_verified": true,
+          "duration_verified": true,
+          "playback_verified": false,
+          "player_check_scope": "Original publisher and catalog or timeline checked. Today's protected advancing playback and exact duration match remain pending."
+        }
+      },
+      {
+        "candidate_id": "VID04-APPLE-LOCALIZATION",
+        "title": "Translate your app using agents in Xcode",
+        "publisher": "Apple Developer",
+        "url": "https://developer.apple.com/videos/play/wwdc2026/213/",
+        "original_date": "2026-06-08",
+        "duration_minutes": 14.866666666666667,
+        "editorial_evidence": "The complete publisher transcript demonstrates app strings that need context, reviewing translations in Xcode, adding style guidance and a translation-specific glossary, and collecting native-speaker feedback.",
+        "research_disposition": "Archive and protected current playback still required before selection. The demonstration offers a distinct localization lesson but was not requested in the three-program protected pass.",
+        "content_evidence_url": "https://developer.apple.com/videos/play/wwdc2026/213/",
+        "content_reviewed": true,
+        "public_player_checked": true,
+        "checked_at": "2026-12-08T01:42:55Z",
+        "verification": {
+          "identity_verified": true,
+          "duration_verified": true,
+          "playback_verified": false,
+          "player_check_scope": "Apple WWDC26 14:52 catalog entry, direct original video and complete transcript."
+        }
+      },
+      {
+        "candidate_id": "VID01-SAM-HARU",
+        "title": "HARU-4B - Live Voice AI You Can Run Locally",
+        "publisher": "Sam Witteveen",
+        "url": "https://www.youtube.com/watch?v=rOOG2O3GrpE",
+        "original_date": "2026-11-28",
+        "duration_minutes": 12.25,
+        "editorial_evidence": "Reviewed the complete 12:15 transcript, local demonstration, architecture, quantization and response-quality limits.",
+        "research_disposition": "Preserved prior complete program and exact identity review as a researched outside-publisher reserve. Not eligible for selection without archive recheck and a fresh signed-out pass.",
+        "content_evidence_url": "https://www.youtube.com/watch?v=rOOG2O3GrpE",
+        "content_reviewed": true,
+        "public_player_checked": true,
+        "checked_at": "2026-12-01T01:38:00Z",
+        "verification": {
+          "identity_verified": true,
+          "duration_verified": true,
+          "playback_verified": false,
+          "player_check_scope": "Exact program identity, full substantive content evidence and runtime reviewed; protected signed-out advancement remains required.",
+          "publisher_channel_id": "UC55ODQSvARtgSyc8ThfiepQ",
+          "publisher_channel_url": "https://www.youtube.com/channel/UC55ODQSvARtgSyc8ThfiepQ",
+          "publisher_channel_verified": true
+        },
+        "prior_review_source": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/01a72015e9fdffa3ddb90d9b3426dfa724990152/shadow-runs/2026-12-07/editorial/preseal-video-request.json"
+      },
+      {
+        "candidate_id": "VID01-YC-QM",
+        "title": "We Built An AI Coworker At YC That You Can Use For Free",
+        "publisher": "Y Combinator",
+        "url": "https://www.youtube.com/watch?v=2e0fJekCBxk",
+        "original_date": "2026-11-28",
+        "duration_minutes": 13.5,
+        "editorial_evidence": "Reviewed the complete 13:30 transcript on shared workspaces, scope isolation, triggers, policy modes, administration and deployment.",
+        "research_disposition": "Preserved prior complete program and exact identity review as a researched outside-publisher reserve. Not eligible for selection without archive recheck and a fresh signed-out pass.",
+        "content_evidence_url": "https://www.youtube.com/watch?v=2e0fJekCBxk",
+        "content_reviewed": true,
+        "public_player_checked": true,
+        "checked_at": "2026-12-01T01:38:00Z",
+        "verification": {
+          "identity_verified": true,
+          "duration_verified": true,
+          "playback_verified": false,
+          "player_check_scope": "Exact program identity, full substantive content evidence and runtime reviewed; protected signed-out advancement remains required.",
+          "publisher_channel_id": "UCcefcZRL2oaA_uBNeo5UOWg",
+          "publisher_channel_url": "https://www.youtube.com/channel/UCcefcZRL2oaA_uBNeo5UOWg",
+          "publisher_channel_verified": true
+        },
+        "prior_review_source": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/01a72015e9fdffa3ddb90d9b3426dfa724990152/shadow-runs/2026-12-07/editorial/preseal-video-request.json"
+      },
+      {
+        "candidate_id": "VID07-CCC-CIVIC-AUDIT",
+        "title": "Resisting Surveillance AI: Causing Chaos via Community Engagement",
+        "publisher": "Chaos Computer Club / Pranav A",
+        "url": "https://media.ccc.de/v/kik-v01-23-resisting-surveillance-ai-causing-chaos-via-community-engagement",
+        "original_date": "2026-11-29",
+        "duration_minutes": 15,
+        "editorial_evidence": "The publisher's complete program abstract and paper references cover independent surveillance efficacy evaluation, consent in data collection, and how a community can ask for evidence of outcomes rather than relying on marketing or procurement claims.",
+        "research_disposition": "Replace the Microsoft Support player that did not advance in protected run 47964884345. The conference's own page offers an original 15-minute player and public video renditions distinct from Apple and PBS.",
+        "content_evidence_url": "https://media.ccc.de/v/kik-v01-23-resisting-surveillance-ai-causing-chaos-via-community-engagement",
+        "content_reviewed": true,
+        "public_player_checked": true,
+        "checked_at": "2026-12-08T01:47:19Z",
+        "verification": {
+          "identity_verified": true,
+          "duration_verified": true,
+          "playback_verified": false,
+          "player_check_scope": "Original program abstract and cited study topics, organizer date and exact recording page showing 15-minute rounded duration and multiple full publisher recordings. Protected runtime and advancement are pending."
+        }
+      },
+      {
+        "candidate_id": "VID08-TED-SATELLITE-RESERVE",
+        "title": "How satellites and AI can protect the planet",
+        "publisher": "TED / Robbie Schingler",
+        "url": "https://www.ted.com/talks/robbie_schingler_how_satellites_and_ai_can_protect_the_planet",
+        "original_date": "2026-08-11",
+        "duration_minutes": 12.083333333333334,
+        "editorial_evidence": "The original TED program and indexed transcript trace the gap between Earth observation, interpreting patterns, and choosing interventions. The speaker distinguishes accumulating imagery from using it to understand a real-world system and names examples involving soil, insurance risk, and stewardship.",
+        "research_disposition": "Protected test reserve only, not intended for the two published slots. The Microsoft reserve failed advancing playback and the CCC reserve was a confirmed archive repeat. This exact TED URL did not appear in the saved archive search; the protected archive and player gate remains authoritative.",
+        "content_evidence_url": "https://www.ted.com/talks/robbie_schingler_how_satellites_and_ai_can_protect_the_planet?view=transcript",
+        "content_reviewed": true,
+        "public_player_checked": true,
+        "checked_at": "2026-12-08T01:49:19Z",
+        "verification": {
+          "identity_verified": true,
+          "duration_verified": true,
+          "playback_verified": false,
+          "player_check_scope": "Original TED page and structured upload metadata identify the specific August 11 published program and 12:05 duration. Transcript and description together describe examples and limits. No playback claim yet."
+        }
+      }
+    ]
+  },
+  "source_discovery_audit": {
+    "reviewed_at": "2026-12-08T01:51:08.013Z",
+    "candidates": [
+      {
+        "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+        "publisher": "Cohere Labs",
+        "original_date": "2026-12-07",
+        "title": "Cohere Transcribe 2",
+        "disposition": "selected",
+        "checked_at": "2026-12-08T01:51:08.013Z",
+        "disposition_reason": "Same-day original model card with direct evaluation and limitations, rather than a summary of the release."
+      },
+      {
+        "url": "https://arxiv.org/html/2612.02442v1",
+        "publisher": "Freehand research team",
+        "original_date": "2026-12-01",
+        "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+        "disposition": "selected",
+        "checked_at": "2026-12-08T01:51:08.013Z",
+        "disposition_reason": "The newer related commentary interprets the work, but the preprint gives the actual paired comparisons and the important model-tier reversal."
+      },
+      {
+        "url": "https://zenn.dev/mavericks/articles/ai-mockup-scope-creep",
+        "publisher": "Mavericks Tech Blog",
+        "original_date": "2026-12-06",
+        "title": "AIで画面を爆速で作ったら関係者の想像力も爆発した話",
+        "disposition": "selected",
+        "checked_at": "2026-12-08T01:51:08.013Z",
+        "disposition_reason": "A recent original team report documents a concrete consequence of sharing a polished prototype before reiterating scope."
+      },
+      {
+        "url": "https://zenn.dev/hacobu/articles/fee60ff26b86d1",
+        "publisher": "Hacobu Tech Blog",
+        "original_date": "2026-12-04",
+        "title": "AI と進める、社内システムの開発をビジネス部門へ移管する取り組み",
+        "disposition": "selected",
+        "checked_at": "2026-12-08T01:51:08.013Z",
+        "disposition_reason": "A recent first-party internal handoff supplies a different outcome from prototype feedback: responsibility for deciding whether a workflow change is acceptable."
+      },
+      {
+        "url": "https://learn.thedesignsystem.guide/p/most-common-questions-about-agentic",
+        "publisher": "The Design System Guide",
+        "original_date": "2026-12-04",
+        "title": "Most common questions about agentic design systems",
+        "disposition": "selected",
+        "checked_at": "2026-12-08T01:51:08.013Z",
+        "disposition_reason": "Original practitioner account gives a specific hidden-dependency failure, unlike generic automation guardrail announcements."
+      },
+      {
+        "url": "https://jonathanai.io/blog/agent-skills",
+        "publisher": "Jonathan AI",
+        "original_date": "2026-12-06",
+        "title": "Agent Skills: What They Are and How to Build One",
+        "disposition": "selected",
+        "checked_at": "2026-12-08T01:51:08.013Z",
+        "disposition_reason": "Dated tutorial gives a concrete description-writing method and an observable activation behavior that can be tested with office examples."
+      },
+      {
+        "url": "https://zenn.dev/safie_inc/articles/fccefe7e51187a",
+        "publisher": "Safie Tech Blog",
+        "original_date": "2026-12-07",
+        "title": "What to write and not write in AI onboarding documents",
+        "disposition": "rejected",
+        "checked_at": "2026-12-08T01:51:08.013Z",
+        "disposition_reason": "The report finds and corrects stale instructions, but does not show who should own a business acceptance decision or how to split a prototype review."
+      },
+      {
+        "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+        "publisher": "OpenAI",
+        "original_date": "2026-12-02",
+        "title": "Bringing dots to more people in ChatGPT",
+        "disposition": "rejected",
+        "checked_at": "2026-12-08T01:51:08.013Z",
+        "disposition_reason": "Existing archive already covered proactive assistant approval; do not repeat the same original event."
+      },
+      {
+        "url": "https://www.owenonthenet.com/podcast/2026-12-07/",
+        "publisher": "Jesse Owen",
+        "original_date": "2026-12-07",
+        "title": "OpenAI’s four-dimensional maths claim, and AI that sees in 3D",
+        "disposition": "rejected",
+        "checked_at": "2026-12-08T01:51:08.013Z",
+        "disposition_reason": "Newer audio transcript briefly mentions Freehand but does not report its different harness outcomes for smaller and frontier models."
+      },
+      {
+        "url": "https://docs.cohere.com/changelog/transcribe-2",
+        "publisher": "Cohere",
+        "original_date": "2026-12-07",
+        "title": "Announcing Cohere Transcribe 2 and Transcribe 2 Nano",
+        "disposition": "rejected",
+        "checked_at": "2026-12-08T01:51:08.013Z",
+        "disposition_reason": "Original release note is useful for launch date and feature confirmation, but the deeper card reports runtime settings, data and limitations."
+      },
+      {
+        "url": "https://arxiv.org/abs/2612.07885",
+        "publisher": "arXiv research authors",
+        "original_date": "2026-12-07",
+        "title": "ARC Prize entrant technical report",
+        "disposition": "rejected",
+        "checked_at": "2026-12-08T01:51:08.013Z",
+        "disposition_reason": "Benchmark lead addresses model and scaffolding for ARC tasks, not cross-tier reversal under simple and prescribed harnesses."
+      }
+    ],
+    "fallback_decisions": [
+      {
+        "story_id": "dec08-t1-transcript-clock",
+        "newer_sources_considered": [
+          "https://docs.cohere.com/changelog/transcribe-2"
+        ],
+        "why_selected_over_recent_options": "The Cohere release note is dated on publication day but the model card offers the practical two-test comparison and independently separable outcomes.",
+        "comparisons": [],
+        "search_gap": {
+          "query": "Compare same-day original model card with the original model publisher release notes",
+          "checked_urls": [
+            "https://docs.cohere.com/changelog/transcribe-2"
+          ],
+          "reason": "The Cohere release note is dated on publication day but the model card offers the practical two-test comparison and independently separable outcomes.",
+          "attempted_at": "2026-12-08T01:51:08.013Z"
+        }
+      },
+      {
+        "story_id": "dec08-t2-harness-budget-test",
+        "newer_sources_considered": [
+          "https://www.owenonthenet.com/podcast/2026-12-07/"
+        ],
+        "why_selected_over_recent_options": "The December 7 Jesse Owen transcript summarizes the harness. The original preprint shows the cross-tier result and enough design detail to choose actual test controls.",
+        "comparisons": [
+          {
+            "url": "https://www.owenonthenet.com/podcast/2026-12-07/",
+            "focus": "Technical AI Engineering",
+            "original_date": "2026-12-07",
+            "substantive_rejection_reason": "The December 7 Jesse Owen transcript summarizes the harness. The original preprint shows the cross-tier result and enough design detail to choose actual test controls.",
+            "reviewed_at": "2026-12-08T01:51:08.013Z"
+          }
+        ]
+      },
+      {
+        "story_id": "dec08-a1-prototype-scope",
+        "newer_sources_considered": [
+          "https://zenn.dev/safie_inc/articles/fccefe7e51187a"
+        ],
+        "why_selected_over_recent_options": "Safie’s December 7 onboarding account tracks instruction failures. The Mavericks firsthand prototype leaves specific evidence about unsolicited requests entering a review.",
+        "comparisons": [
+          {
+            "url": "https://zenn.dev/safie_inc/articles/fccefe7e51187a",
+            "focus": "Applied Generative AI for Knowledge Workers",
+            "original_date": "2026-12-07",
+            "substantive_rejection_reason": "Safie’s December 7 onboarding account tracks instruction failures. The Mavericks firsthand prototype leaves specific evidence about unsolicited requests entering a review.",
+            "reviewed_at": "2026-12-08T01:51:08.013Z"
+          }
+        ]
+      },
+      {
+        "story_id": "dec08-a2-team-owned-tests",
+        "newer_sources_considered": [
+          "https://zenn.dev/safie_inc/articles/fccefe7e51187a"
+        ],
+        "why_selected_over_recent_options": "The newer Safie account fixes an instruction problem. Hacobu identifies distinct business and engineering authorities and the precise cases that need separate approval.",
+        "comparisons": [
+          {
+            "url": "https://zenn.dev/safie_inc/articles/fccefe7e51187a",
+            "focus": "Applied Generative AI for Knowledge Workers",
+            "original_date": "2026-12-07",
+            "substantive_rejection_reason": "The newer Safie account fixes an instruction problem. Hacobu identifies distinct business and engineering authorities and the precise cases that need separate approval.",
+            "reviewed_at": "2026-12-08T01:51:08.013Z"
+          }
+        ]
+      },
+      {
+        "story_id": "dec08-e1-change-approval",
+        "newer_sources_considered": [
+          "https://zenn.dev/safie_inc/articles/fccefe7e51187a"
+        ],
+        "why_selected_over_recent_options": "The recent Safie account documents missing context but not the hidden consequences of deleting a shared resource. Kavcic gives a concrete failure and an approval boundary.",
+        "comparisons": [
+          {
+            "url": "https://zenn.dev/safie_inc/articles/fccefe7e51187a",
+            "focus": "Agents for Everyone",
+            "original_date": "2026-12-07",
+            "substantive_rejection_reason": "The recent Safie account documents missing context but not the hidden consequences of deleting a shared resource. Kavcic gives a concrete failure and an approval boundary.",
+            "reviewed_at": "2026-12-08T01:51:08.013Z"
+          }
+        ]
+      },
+      {
+        "story_id": "dec08-e2-skill-trigger-test",
+        "newer_sources_considered": [
+          "https://zenn.dev/safie_inc/articles/fccefe7e51187a"
+        ],
+        "why_selected_over_recent_options": "A December 7 AI onboarding article explains missing or stale documents. Jonathan AI supplies an actual skill activation contract that readers can test with positive and near-miss requests.",
+        "comparisons": [
+          {
+            "url": "https://zenn.dev/safie_inc/articles/fccefe7e51187a",
+            "focus": "Agents for Everyone",
+            "original_date": "2026-12-07",
+            "substantive_rejection_reason": "A December 7 AI onboarding article explains missing or stale documents. Jonathan AI supplies an actual skill activation contract that readers can test with positive and near-miss requests.",
+            "reviewed_at": "2026-12-08T01:51:08.013Z"
+          }
+        ]
+      }
+    ],
+    "index_review": {
+      "source": "GENUINE_PRESELECTION_INDEX_REVIEW",
+      "reviewed_at": "2026-12-08T01:51:08.013Z",
+      "eligible_ids": [
+        "acl-anthology",
+        "anthropic",
+        "anthropic-news",
+        "article-databricks-ai-research",
+        "article-ibm-research-ai",
+        "article-nvidia-technical-ai",
+        "arxiv-cs-ai",
+        "arxiv-cs-cl",
+        "arxiv-cs-lg",
+        "berkeley-bair",
+        "deep-20261026-a01-google-research",
+        "deep-20261026-a02-microsoft-ai",
+        "deep-20261026-a03-nvidia-news",
+        "deep-20261026-p01-lex",
+        "deep-20261026-p02-data-skeptic",
+        "deep-20261026-v01-two-minute-papers",
+        "deepseek-news",
+        "directory-055badde01b32d19771532e7",
+        "directory-06aa5423549ae7ab03534d6d",
+        "directory-0be5c22bd2fbf2c24835cdf8",
+        "directory-0dffb60aadd4ba31b5c090dc",
+        "directory-1c6f5db2559c3c226a112873",
+        "directory-207b781e953be997d6f84c93",
+        "directory-22bfce3172fd5a67ebfcdde4",
+        "directory-242c2a2fc81a43d41f199129",
+        "directory-2f92b46f1e169255a4c25763",
+        "directory-30c771704ce20d310317aee8",
+        "directory-3834a0112c0e3a754320b557",
+        "directory-3c29ebc2d9cbcc9f11312e28",
+        "directory-3c8435418a50bbe5096c415b",
+        "directory-3ccc18a956cae0b1e24b5968",
+        "directory-3d9b47e80ca1f30e4b17fff2",
+        "directory-411bf5f837e28f35220736eb",
+        "directory-4852e367f74118ff2dc1eec9",
+        "directory-48665d874f6008894d0d9385",
+        "directory-4c16d138c4a736e78a68127e",
+        "directory-54d90ff964a74ff98851ae11",
+        "directory-581aeefb9198185f59bfc7df",
+        "directory-5c5d3d02a420135949164552",
+        "directory-5e90c3904ae9e6147f058897",
+        "directory-64b811560a52e317d4a76b1f",
+        "directory-64f0886a6793aa8858a4b62d",
+        "directory-6bb864602986d830dee61c52",
+        "directory-6e0e32e58ba2e488ad8c4c61",
+        "directory-6ea6e283349c7b62ac1ced9d",
+        "directory-6fc2c16051b6c5876b5c143e",
+        "directory-76ddf221aa9a485fd35e51d6",
+        "directory-79e16cd5beb5c662c4022a9f",
+        "directory-7f3807ea3e16f9a7ad5c1e52",
+        "directory-8263ca4c9f560c8d9c4df0de",
+        "directory-85ee8e554a07476bacde4af4",
+        "directory-86ca1c8904dd91903440c2a9",
+        "directory-88944f584a55367d3844df62",
+        "directory-89818f9d7e6b4cd85a2537d5",
+        "directory-8b0eaafedc559312fb655fc6",
+        "directory-8df3614a9972a25fc59475ed",
+        "directory-8ec4fd458a38bc0447f4cded",
+        "directory-8f73fa03dd8761b82ed67771",
+        "directory-8ff038a44faf8336fd28b74b",
+        "directory-935fbe5ba89ff5f91fc8c69b",
+        "directory-970506fbc577e6091a33c64d",
+        "directory-985e561bc559a1cd2b93119f",
+        "directory-9ad7c274f2d56274bcd5ddcc",
+        "directory-9c0885bdb370f69c9262b88c",
+        "directory-9d99ff8f4466a1f65bfc4917",
+        "directory-9daf9da90f479955fe3e7700",
+        "directory-9f7087ce2c030a4b9da58499",
+        "directory-a639b4426b7c8da8a060bd66",
+        "directory-a65ed82afa514bd8b255231d",
+        "directory-a74f303f4b0c39344c1314cf",
+        "directory-b51c54b09007109b0ed9dd27",
+        "directory-b73c74c7240ac52cda5485c4",
+        "directory-b93e2368e85f0f95c066463e",
+        "directory-bb4f514f62ba0e0a08d6af6b",
+        "directory-c15ce5b4a9c1e9e23b12e5c5",
+        "directory-c511698feee38a8793924c12",
+        "directory-c6b8a33e7fa162cc41136fa5",
+        "directory-c831ea242dd43dc46401a87a",
+        "directory-cc8c40e66ad241091baabb53",
+        "directory-d1527db7c06b4e83370b7546",
+        "directory-d2316acd033bdfbce6d25fa2",
+        "directory-d4bdf42a0b23db56b0e5a7b1",
+        "directory-d5428d030dfff7d4639258e3",
+        "directory-d6cf3f9fa167b8173a35228b",
+        "directory-d7d6951e0913cca8d43e64dc",
+        "directory-d8bbfa9efb621702f6eb9672",
+        "directory-db682c52794328eb69ebc377",
+        "directory-dbb55a0c7c63ce90174a69ac",
+        "directory-dbdbb37cd61bd05d3daa5975",
+        "directory-e09ae3dc4358cf271491a3ac",
+        "directory-e2f33b502b264e51983a338a",
+        "directory-e645db24d69ee7a0f21d8767",
+        "directory-e7b100b6b999ac748e052327",
+        "directory-ecf69ec2f036e803388f40ca",
+        "directory-f333686bf009f24fa95a8068",
+        "directory-f771d4f56ad4dbaab6f21e0e",
+        "directory-f8085f0f6e72cfbdfde3a0f8",
+        "directory-fd36049347d409f38c9f9a67",
+        "directory-ffef3b45859d4601fbc60c69",
+        "github-ai-agents",
+        "github-generative-ai",
+        "github-llm",
+        "github-trending",
+        "google-deepmind-blog",
+        "hacker-news-newest",
+        "hacker-news-show",
+        "hugging-face-daily-papers",
+        "hugging-face-datasets",
+        "hugging-face-models",
+        "hugging-face-spaces",
+        "iclr",
+        "icml",
+        "jmir-ai",
+        "meta-ai-blog",
+        "mistral-news",
+        "mit-csail",
+        "neurips",
+        "openai-news",
+        "openreview",
+        "our-world-in-data-ai",
+        "podcast-a16z-show",
+        "podcast-agora-briefing",
+        "podcast-ai-daily-brief",
+        "podcast-ai-for-humans",
+        "podcast-ai-future-work",
+        "podcast-ai-inside",
+        "podcast-artificial-intelligence-show",
+        "podcast-cognitive-revolution",
+        "podcast-data-exchange",
+        "podcast-everyday-ai",
+        "podcast-eye-on-ai",
+        "podcast-gradient-dissent",
+        "podcast-latent-space",
+        "podcast-no-priors",
+        "podcast-nvidia-ai",
+        "podcast-practical-ai",
+        "podcast-twiml",
+        "qwen-blog",
+        "reddit-localllama",
+        "reddit-machinelearning",
+        "research-20261026-a01",
+        "research-20261026-a03",
+        "research-20261026-a04",
+        "research-20261026-a05",
+        "research-20261026-a06",
+        "research-20261026-a07",
+        "research-20261026-a08",
+        "research-20261026-a09",
+        "research-20261026-a10",
+        "research-20261026-a11",
+        "research-20261026-a12",
+        "research-20261026-a13",
+        "research-20261026-a14",
+        "research-20261026-p01",
+        "research-20261026-p02",
+        "research-20261026-p03",
+        "research-20261026-p04",
+        "research-20261026-p05",
+        "research-20261026-p06",
+        "research-20261026-p07",
+        "research-20261026-v01",
+        "research-20261026-v02",
+        "research-20261026-v03",
+        "research-20261026-v04",
+        "research-20261026-v05",
+        "research-20261026-v06",
+        "research-20261026-v07",
+        "specialized-discords",
+        "stanford-hai",
+        "the-batch",
+        "universe-20261026-every-ai-editorial",
+        "video-20261120-3blue1brown",
+        "video-20261120-ai-coffee-break",
+        "video-20261120-computerphile",
+        "video-20261120-full-stack-deep-learning",
+        "video-20261120-mit-csail-video",
+        "video-20261120-mit-embodied-intelligence",
+        "video-20261120-pytorch-foundation",
+        "video-20261120-statquest",
+        "x-research-feeds",
+        "xai-news",
+        "youtube-anthropic",
+        "youtube-google-deepmind",
+        "youtube-openai"
+      ],
+      "eligible": 184,
+      "inspected_ids": [
+        "arxiv-cs-ai",
+        "directory-c6b8a33e7fa162cc41136fa5",
+        "podcast-latent-space"
+      ],
+      "inspected": 3,
+      "inaccessible_ids": [
+        "article-ibm-research-ai",
+        "deepseek-news",
+        "directory-0be5c22bd2fbf2c24835cdf8",
+        "directory-22bfce3172fd5a67ebfcdde4",
+        "directory-581aeefb9198185f59bfc7df",
+        "directory-7f3807ea3e16f9a7ad5c1e52",
+        "directory-86ca1c8904dd91903440c2a9",
+        "directory-9ad7c274f2d56274bcd5ddcc",
+        "directory-9daf9da90f479955fe3e7700",
+        "directory-b51c54b09007109b0ed9dd27",
+        "directory-b93e2368e85f0f95c066463e",
+        "directory-d2316acd033bdfbce6d25fa2",
+        "directory-d7d6951e0913cca8d43e64dc",
+        "google-deepmind-blog",
+        "jmir-ai",
+        "mistral-news",
+        "podcast-everyday-ai",
+        "podcast-nvidia-ai",
+        "podcast-twiml",
+        "research-20261026-a03",
+        "x-research-feeds",
+        "xai-news"
+      ],
+      "inaccessible": 22,
+      "unreviewed_ids": [
+        "acl-anthology",
+        "anthropic",
+        "anthropic-news",
+        "article-databricks-ai-research",
+        "article-nvidia-technical-ai",
+        "arxiv-cs-cl",
+        "arxiv-cs-lg",
+        "berkeley-bair",
+        "deep-20261026-a01-google-research",
+        "deep-20261026-a02-microsoft-ai",
+        "deep-20261026-a03-nvidia-news",
+        "deep-20261026-p01-lex",
+        "deep-20261026-p02-data-skeptic",
+        "deep-20261026-v01-two-minute-papers",
+        "directory-055badde01b32d19771532e7",
+        "directory-06aa5423549ae7ab03534d6d",
+        "directory-0dffb60aadd4ba31b5c090dc",
+        "directory-1c6f5db2559c3c226a112873",
+        "directory-207b781e953be997d6f84c93",
+        "directory-242c2a2fc81a43d41f199129",
+        "directory-2f92b46f1e169255a4c25763",
+        "directory-30c771704ce20d310317aee8",
+        "directory-3834a0112c0e3a754320b557",
+        "directory-3c29ebc2d9cbcc9f11312e28",
+        "directory-3c8435418a50bbe5096c415b",
+        "directory-3ccc18a956cae0b1e24b5968",
+        "directory-3d9b47e80ca1f30e4b17fff2",
+        "directory-411bf5f837e28f35220736eb",
+        "directory-4852e367f74118ff2dc1eec9",
+        "directory-48665d874f6008894d0d9385",
+        "directory-4c16d138c4a736e78a68127e",
+        "directory-54d90ff964a74ff98851ae11",
+        "directory-5c5d3d02a420135949164552",
+        "directory-5e90c3904ae9e6147f058897",
+        "directory-64b811560a52e317d4a76b1f",
+        "directory-64f0886a6793aa8858a4b62d",
+        "directory-6bb864602986d830dee61c52",
+        "directory-6e0e32e58ba2e488ad8c4c61",
+        "directory-6ea6e283349c7b62ac1ced9d",
+        "directory-6fc2c16051b6c5876b5c143e",
+        "directory-76ddf221aa9a485fd35e51d6",
+        "directory-79e16cd5beb5c662c4022a9f",
+        "directory-8263ca4c9f560c8d9c4df0de",
+        "directory-85ee8e554a07476bacde4af4",
+        "directory-88944f584a55367d3844df62",
+        "directory-89818f9d7e6b4cd85a2537d5",
+        "directory-8b0eaafedc559312fb655fc6",
+        "directory-8df3614a9972a25fc59475ed",
+        "directory-8ec4fd458a38bc0447f4cded",
+        "directory-8f73fa03dd8761b82ed67771",
+        "directory-8ff038a44faf8336fd28b74b",
+        "directory-935fbe5ba89ff5f91fc8c69b",
+        "directory-970506fbc577e6091a33c64d",
+        "directory-985e561bc559a1cd2b93119f",
+        "directory-9c0885bdb370f69c9262b88c",
+        "directory-9d99ff8f4466a1f65bfc4917",
+        "directory-9f7087ce2c030a4b9da58499",
+        "directory-a639b4426b7c8da8a060bd66",
+        "directory-a65ed82afa514bd8b255231d",
+        "directory-a74f303f4b0c39344c1314cf",
+        "directory-b73c74c7240ac52cda5485c4",
+        "directory-bb4f514f62ba0e0a08d6af6b",
+        "directory-c15ce5b4a9c1e9e23b12e5c5",
+        "directory-c511698feee38a8793924c12",
+        "directory-c831ea242dd43dc46401a87a",
+        "directory-cc8c40e66ad241091baabb53",
+        "directory-d1527db7c06b4e83370b7546",
+        "directory-d4bdf42a0b23db56b0e5a7b1",
+        "directory-d5428d030dfff7d4639258e3",
+        "directory-d6cf3f9fa167b8173a35228b",
+        "directory-d8bbfa9efb621702f6eb9672",
+        "directory-db682c52794328eb69ebc377",
+        "directory-dbb55a0c7c63ce90174a69ac",
+        "directory-dbdbb37cd61bd05d3daa5975",
+        "directory-e09ae3dc4358cf271491a3ac",
+        "directory-e2f33b502b264e51983a338a",
+        "directory-e645db24d69ee7a0f21d8767",
+        "directory-e7b100b6b999ac748e052327",
+        "directory-ecf69ec2f036e803388f40ca",
+        "directory-f333686bf009f24fa95a8068",
+        "directory-f771d4f56ad4dbaab6f21e0e",
+        "directory-f8085f0f6e72cfbdfde3a0f8",
+        "directory-fd36049347d409f38c9f9a67",
+        "directory-ffef3b45859d4601fbc60c69",
+        "github-ai-agents",
+        "github-generative-ai",
+        "github-llm",
+        "github-trending",
+        "hacker-news-newest",
+        "hacker-news-show",
+        "hugging-face-daily-papers",
+        "hugging-face-datasets",
+        "hugging-face-models",
+        "hugging-face-spaces",
+        "iclr",
+        "icml",
+        "meta-ai-blog",
+        "mit-csail",
+        "neurips",
+        "openai-news",
+        "openreview",
+        "our-world-in-data-ai",
+        "podcast-a16z-show",
+        "podcast-agora-briefing",
+        "podcast-ai-daily-brief",
+        "podcast-ai-for-humans",
+        "podcast-ai-future-work",
+        "podcast-ai-inside",
+        "podcast-artificial-intelligence-show",
+        "podcast-cognitive-revolution",
+        "podcast-data-exchange",
+        "podcast-eye-on-ai",
+        "podcast-gradient-dissent",
+        "podcast-no-priors",
+        "podcast-practical-ai",
+        "qwen-blog",
+        "reddit-localllama",
+        "reddit-machinelearning",
+        "research-20261026-a01",
+        "research-20261026-a04",
+        "research-20261026-a05",
+        "research-20261026-a06",
+        "research-20261026-a07",
+        "research-20261026-a08",
+        "research-20261026-a09",
+        "research-20261026-a10",
+        "research-20261026-a11",
+        "research-20261026-a12",
+        "research-20261026-a13",
+        "research-20261026-a14",
+        "research-20261026-p01",
+        "research-20261026-p02",
+        "research-20261026-p03",
+        "research-20261026-p04",
+        "research-20261026-p05",
+        "research-20261026-p06",
+        "research-20261026-p07",
+        "research-20261026-v01",
+        "research-20261026-v02",
+        "research-20261026-v03",
+        "research-20261026-v04",
+        "research-20261026-v05",
+        "research-20261026-v06",
+        "research-20261026-v07",
+        "specialized-discords",
+        "stanford-hai",
+        "the-batch",
+        "universe-20261026-every-ai-editorial",
+        "video-20261120-3blue1brown",
+        "video-20261120-ai-coffee-break",
+        "video-20261120-computerphile",
+        "video-20261120-full-stack-deep-learning",
+        "video-20261120-mit-csail-video",
+        "video-20261120-mit-embodied-intelligence",
+        "video-20261120-pytorch-foundation",
+        "video-20261120-statquest",
+        "youtube-anthropic",
+        "youtube-google-deepmind",
+        "youtube-openai"
+      ],
+      "unreviewed": 159,
+      "inspection_rows": [
+        {
+          "resource_id": "directory-c6b8a33e7fa162cc41136fa5",
+          "index_url": "https://docs.cohere.com/changelog",
+          "original_item_url": "https://docs.cohere.com/changelog/transcribe-2",
+          "scope": "Original dated Cohere release note, new features and allocation to the more detailed original model card.",
+          "observed_at": "2026-12-08T01:51:08.013Z",
+          "outcome": "full_dated_item_read"
+        },
+        {
+          "resource_id": "arxiv-cs-ai",
+          "index_url": "https://arxiv.org/list/cs.AI/recent",
+          "original_item_url": "https://arxiv.org/html/2612.02442v1",
+          "scope": "Original dated preprint with matched comparisons, negative result on lower-tier models and controlled cost analysis.",
+          "observed_at": "2026-12-08T01:51:08.013Z",
+          "outcome": "full_dated_item_read"
+        },
+        {
+          "resource_id": "podcast-latent-space",
+          "index_url": "https://latent.space/podcasts/",
+          "original_item_url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+          "scope": "Original episode and publisher transcript, with dated competing episodes and chapter boundaries.",
+          "observed_at": "2026-12-08T01:51:08.013Z",
+          "outcome": "full_dated_item_read"
+        }
+      ],
+      "qualification_only_ids": [],
+      "limitation": "Only source IDs with attributable substantive original reads are counted. Separate automated routing and dated-index parses do not count as full editorial reads."
+    }
+  },
+  "images": [
+    {
+      "story_id": "dec08-t1-transcript-clock",
+      "status": "pending",
+      "accepted": false,
+      "placeholder_id": "illustration-pending-1200x630-v1",
+      "alt": "A waveform splits into a clean transcript and a word-timing ruler, exposing a timestamp that misses the reference mark."
+    },
+    {
+      "story_id": "dec08-t2-harness-budget-test",
+      "status": "pending",
+      "accepted": false,
+      "placeholder_id": "illustration-pending-1200x630-v1",
+      "alt": "Two harness paths run the same test fixtures under equal resource limits, then show a result that reverses with a smaller model."
+    },
+    {
+      "story_id": "dec08-a1-prototype-scope",
+      "status": "pending",
+      "accepted": false,
+      "placeholder_id": "illustration-pending-1200x630-v1",
+      "alt": "A realistic mockup moves through a scope boundary into an approved decision lane while several new ideas collect on a separate review rail."
+    },
+    {
+      "story_id": "dec08-a2-team-owned-tests",
+      "status": "pending",
+      "accepted": false,
+      "placeholder_id": "illustration-pending-1200x630-v1",
+      "alt": "Accepted and escalated test folders separate at a boundary between a business-owned workflow and protected engineering changes."
+    },
+    {
+      "story_id": "dec08-e1-change-approval",
+      "status": "pending",
+      "accepted": false,
+      "placeholder_id": "illustration-pending-1200x630-v1",
+      "alt": "A small shared design token is connected to many downstream references, and a proposal ticket stops at a locked change gate."
+    },
+    {
+      "story_id": "dec08-e2-skill-trigger-test",
+      "status": "pending",
+      "accepted": false,
+      "placeholder_id": "illustration-pending-1200x630-v1",
+      "alt": "Three request slips meet a clearly labeled trigger gate, sending one to the skill, one past it and one to clarification."
+    }
+  ],
+  "image_representation": {
+    "status": "images_pending",
+    "placeholder_id": "illustration-pending-1200x630-v1",
+    "width": 1200,
+    "height": 630
+  },
+  "book_mappings": [
+    {
+      "story_id": "dec08-t1-transcript-clock",
+      "headline": "Test the transcript and its clock separately",
+      "book": "Reliable Generative AI",
+      "concept_or_chapter": "Separate process evidence from polished output",
+      "connection": "A clean-looking transcript can hide timing errors.",
+      "what_to_study_next": "Score word accuracy, timestamps and output usability independently."
+    },
+    {
+      "story_id": "dec08-t2-harness-budget-test",
+      "headline": "Test a thinner agent harness under the same limits",
+      "book": "Reliable Generative AI Context Engineering",
+      "concept_or_chapter": "Bounded context and measured decisions",
+      "connection": "The same task may work differently under a lighter harness and a smaller model.",
+      "what_to_study_next": "Keep inputs and budget fixed while changing one context or workflow decision."
+    },
+    {
+      "story_id": "dec08-a1-prototype-scope",
+      "headline": "Put a scope boundary on the prototype",
+      "book": "Generative AI Professional Prompt Engineering Guide",
+      "concept_or_chapter": "State the task and explicitly limit scope",
+      "connection": "An explicit review question can keep a polished mockup from becoming a delivery promise.",
+      "what_to_study_next": "Ask reviewers to answer one question before offering unrelated feature requests."
+    },
+    {
+      "story_id": "dec08-e2-skill-trigger-test",
+      "headline": "Test when a skill should stay silent",
+      "book": "Generative AI Prompt Engineering Learning Ecosystem",
+      "concept_or_chapter": "Reusable test cases for a workflow",
+      "connection": "Trigger behavior improves when the skill description is tested against real work language.",
+      "what_to_study_next": "Keep a positive, near-miss and ambiguous test with the reusable skill."
+    }
+  ],
+  "media_topic_review": {
+    "schema_version": "daily-brief-media-topic-review-v1",
+    "reviewer": "December 8 editorial recovery",
+    "reviewed_at": "2026-12-08T01:51:08.013Z",
+    "programs": [
+      {
+        "program_url": "https://developer.apple.com/videos/play/tech-talks/111428/",
+        "format": "video",
+        "event_id": "2026-12-08-agent-workflow-demo",
+        "source_evidence_url": "https://developer.apple.com/videos/play/tech-talks/111428/",
+        "source_scope": "Original publisher and catalog or timeline checked. Today's protected advancing playback and exact duration match remain pending. Apple's short original demonstration shows a task-specific prompt, review of the agent's plan, contextual retrieval of documentation and inspection of previews, generated code and tests. Its transferable lesson is that a build result is only one checkpoint.",
+        "reader_question": "Keep one checkpoint before any edit and another before accepting the result. Inspect the planned scope, then verify one visible behavior and one test rather than relying on a passing build.",
+        "distinct_contribution": "Apple follows a coding agent from a request through a proposed plan, a preview and an inspection of the resulting changes. The Xcode interface is specific to Apple. The transferable lesson is to make the intermediate checks visible before accepting the result.",
+        "reviewed_at": "2026-12-08T01:51:08.013Z"
+      },
+      {
+        "program_url": "https://www.pbs.org/video/training-neural-networks-4-mq025r/",
+        "format": "video",
+        "event_id": "2026-12-08-role-specific-teaching",
+        "source_evidence_url": "https://www.pbs.org/video/training-neural-networks-4-mq025r/",
+        "source_scope": "Original publisher and catalog or timeline checked. Today's protected advancing playback and exact duration match remain pending. The full publisher transcript walks through a model's incorrect food guess, measures the error, then shows gradient descent and backpropagation adjusting weighted connections. The accessible toy model gives a concrete distinction between running a network and changing it through training.",
+        "reader_question": "Trace one error backwards on paper. Mark which values belong to the input, which are weights, and which change only during training. Carry those distinctions into discussions about prompts and retraining.",
+        "distinct_contribution": "Crash Course follows a neural network from an incorrect guess to an error signal and then to an update in connection weights. It uses a deliberately small example. The explanation makes the difference between running a model and changing a model through training concrete.",
+        "reviewed_at": "2026-12-08T01:51:08.013Z"
+      },
+      {
+        "program_url": "https://www.owenonthenet.com/podcast/2026-12-07/",
+        "format": "podcast",
+        "event_id": "2026-12-08-research-evidence-roundup",
+        "source_evidence_url": "https://www.owenonthenet.com/podcast/2026-12-07/",
+        "source_scope": "Original publisher episode and complete written transcript, 17:38 audio, source list and verification caveats checked. Segment boundaries are estimates from the order and length of the publisher transcript, not audio playback observations.",
+        "reader_question": "For a technical result that matters to your team, identify which artifact was checked, who checked it, and what still needs independent evidence. Do not treat validation of a component as validation of the full system.",
+        "distinct_contribution": "Jesse Owen separates a proposed mathematical result from the smaller set of claims that have begun to receive outside scrutiny. The same episode contrasts reported robot perception latency with end-to-end deployment, illustrating why the scope of a technical metric matters as much as the headline.",
+        "reviewed_at": "2026-12-08T01:51:08.013Z"
+      },
+      {
+        "program_url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+        "format": "podcast",
+        "event_id": "2026-12-08-ode-services-interview",
+        "source_evidence_url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+        "source_scope": "Original publisher interview, 75-minute displayed duration, transcript and timestamped chapters, including implementation choices, evaluation, costs and qualifications from the interviewees.",
+        "reader_question": "Before adopting a cost-saving claim, agree on the desired output and a minimum quality threshold. Compare total cost per accepted result, including human review and rework, rather than transferring a case-study price to your workflow.",
+        "distinct_contribution": "Ode’s CTO and an engineer discuss how a small team defines acceptance, tests different approaches and prices work when building AI for a client. Their examples distinguish cheap model calls from successful delivery. The examples are from the participants themselves, so they are useful as operating hypotheses, not independent outcome estimates.",
+        "reviewed_at": "2026-12-08T01:51:08.013Z"
+      }
+    ],
+    "comparisons": [
+      {
+        "left_url": "https://developer.apple.com/videos/play/tech-talks/111428/",
+        "right_url": "https://www.pbs.org/video/training-neural-networks-4-mq025r/",
+        "same_event": false,
+        "distinct_event_evidence": "Apple follows a coding agent from a request through a proposed plan, a preview and an inspection of the resulting changes. The Xcode interface is specific to Apple. The transferable lesson is to make the intermediate checks visible before accepting the result. In contrast, Crash Course follows a neural network from an incorrect guess to an error signal and then to an update in connection weights. It uses a deliberately small example. The explanation makes the difference between running a model and changing a model through training concrete."
+      },
+      {
+        "left_url": "https://developer.apple.com/videos/play/tech-talks/111428/",
+        "right_url": "https://www.owenonthenet.com/podcast/2026-12-07/",
+        "same_event": false,
+        "distinct_event_evidence": "Apple follows a coding agent from a request through a proposed plan, a preview and an inspection of the resulting changes. The Xcode interface is specific to Apple. The transferable lesson is to make the intermediate checks visible before accepting the result. In contrast, Jesse Owen separates a proposed mathematical result from the smaller set of claims that have begun to receive outside scrutiny. The same episode contrasts reported robot perception latency with end-to-end deployment, illustrating why the scope of a technical metric matters as much as the headline."
+      },
+      {
+        "left_url": "https://developer.apple.com/videos/play/tech-talks/111428/",
+        "right_url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+        "same_event": false,
+        "distinct_event_evidence": "Apple follows a coding agent from a request through a proposed plan, a preview and an inspection of the resulting changes. The Xcode interface is specific to Apple. The transferable lesson is to make the intermediate checks visible before accepting the result. In contrast, Ode’s CTO and an engineer discuss how a small team defines acceptance, tests different approaches and prices work when building AI for a client. Their examples distinguish cheap model calls from successful delivery. The examples are from the participants themselves, so they are useful as operating hypotheses, not independent outcome estimates."
+      },
+      {
+        "left_url": "https://www.pbs.org/video/training-neural-networks-4-mq025r/",
+        "right_url": "https://www.owenonthenet.com/podcast/2026-12-07/",
+        "same_event": false,
+        "distinct_event_evidence": "Crash Course follows a neural network from an incorrect guess to an error signal and then to an update in connection weights. It uses a deliberately small example. The explanation makes the difference between running a model and changing a model through training concrete. In contrast, Jesse Owen separates a proposed mathematical result from the smaller set of claims that have begun to receive outside scrutiny. The same episode contrasts reported robot perception latency with end-to-end deployment, illustrating why the scope of a technical metric matters as much as the headline."
+      },
+      {
+        "left_url": "https://www.pbs.org/video/training-neural-networks-4-mq025r/",
+        "right_url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+        "same_event": false,
+        "distinct_event_evidence": "Crash Course follows a neural network from an incorrect guess to an error signal and then to an update in connection weights. It uses a deliberately small example. The explanation makes the difference between running a model and changing a model through training concrete. In contrast, Ode’s CTO and an engineer discuss how a small team defines acceptance, tests different approaches and prices work when building AI for a client. Their examples distinguish cheap model calls from successful delivery. The examples are from the participants themselves, so they are useful as operating hypotheses, not independent outcome estimates."
+      },
+      {
+        "left_url": "https://www.owenonthenet.com/podcast/2026-12-07/",
+        "right_url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+        "same_event": false,
+        "distinct_event_evidence": "Jesse Owen separates a proposed mathematical result from the smaller set of claims that have begun to receive outside scrutiny. The same episode contrasts reported robot perception latency with end-to-end deployment, illustrating why the scope of a technical metric matters as much as the headline. In contrast, Ode’s CTO and an engineer discuss how a small team defines acceptance, tests different approaches and prices work when building AI for a client. Their examples distinguish cheap model calls from successful delivery. The examples are from the participants themselves, so they are useful as operating hypotheses, not independent outcome estimates."
+      }
+    ]
+  },
+  "watchlist": {
+    "refreshed_at": "2026-12-08T01:51:08.013Z",
+    "new": [],
+    "updated": [],
+    "carried_forward": [
+      {
+        "topic_id": "dab-topic-evidence-linked-agent-memory",
+        "name": "Evidence-linked agent memory",
+        "topic": "Evidence-linked agent memory",
+        "first_detected": "2026-11-16",
+        "status": "gaining_evidence",
+        "confidence": "moderate",
+        "audience": "Professionals using generative AI",
+        "updated_at": "2026-12-07T02:24:43.799Z",
+        "summary": "Hatchery tested querying original agent logs as a comparison to storing extracted memories.",
+        "why_now": "The December report adds multiple benchmark comparisons for retrieving raw evidence instead of summarizing everything in advance.",
+        "practical_value": "Teams can test whether an answer improves when their agent can retrieve the source behind an earlier decision.",
+        "next_action": "Compare the same historical questions across direct event logs and an extracted memory store, then inspect the supporting events.",
+        "limitations": "This is the developer's study, using defined benchmark tasks and selected models. It does not prove that raw retrieval is always cheaper or better in production.",
+        "rubric": {
+          "novelty": {
+            "score": 4,
+            "reason": "The report compares preserving original observations with specialist stores rather than just adding a larger context window."
+          },
+          "evidence": {
+            "score": 4,
+            "reason": "The original report provides named benchmarks, model-specific comparisons and several counterexamples to a simple winner."
+          },
+          "independence": {
+            "score": 3,
+            "reason": "An independent team adds evidence relative to the prior research study, but its own comparison is not a replication."
+          },
+          "momentum": {
+            "score": null,
+            "reason": "The benchmark runs are cross-sectional and there is no comparable longitudinal deployment or accuracy series."
+          },
+          "relevance": {
+            "score": 5,
+            "reason": "Teams building memory can directly compare task-level retrieval accuracy and cost using the published experimental approach."
+          },
+          "durability": {
+            "score": 3,
+            "reason": "Preserving evidence should remain useful, but the balance between speed and accuracy depends on the model and workload."
+          }
+        },
+        "momentum": {
+          "classification": "baseline",
+          "score": null,
+          "reason": "The benchmark runs are cross-sectional and there is no comparable longitudinal deployment or accuracy series.",
+          "metric": null,
+          "observations": []
+        },
+        "evidence": {
+          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+          "date": "2026-12-02"
+        },
+        "supporting_evidence": [
+          {
+            "kind": "primary",
+            "title": "The bitter lesson for agent memory",
+            "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+            "publisher": "Hatchery",
+            "date": "2026-12-02",
+            "checked_at": "2026-12-07T02:24:43.799Z",
+            "review_scope": "Complete first-party report, including a survey of memory systems, experimental controls, individual benchmarks, result tables, alternatives and discussion of deferring compression.",
+            "development_id": "dec07-t2-search-raw-agent-logs"
+          }
+        ],
+        "why": "Teams can test whether an answer improves when their agent can retrieve the source behind an earlier decision.",
+        "carry_reason": "The previous original observation still applies. No independent comparable new measurement met the update threshold in this edition."
+      },
+      {
+        "topic_id": "dab-topic-consumer-agent-task-permissions",
+        "name": "Consumer agent task permissions",
+        "topic": "Consumer agent task permissions",
+        "first_detected": "2026-10-15",
+        "status": "gaining_evidence",
+        "confidence": "moderate",
+        "audience": "Professionals using generative AI",
+        "updated_at": "2026-12-07T02:24:43.799Z",
+        "summary": "OpenAI expanded consumer access to a proactive assistant that can request approval before a transaction.",
+        "why_now": "The December expansion adds a general-purpose assistant to a Watchlist previously tracking a retailer’s invitation-only controls.",
+        "practical_value": "A user can start with monitoring and check that the assistant waits for approval before taking a consequential action.",
+        "next_action": "Compare activity logs from low-risk monitoring with instances where the assistant requests confirmation before acting.",
+        "limitations": "The publisher describes its own product and important approvals. No independent rates for mistaken actions or bypassed approvals were verified.",
+        "rubric": {
+          "novelty": {
+            "score": 4,
+            "reason": "The update broadens the previously monitored approvals from one retail beta to a general assistant."
+          },
+          "evidence": {
+            "score": 4,
+            "reason": "The original launch announcement names availability, approval examples and separate limits for wallet access."
+          },
+          "independence": {
+            "score": 3,
+            "reason": "The OpenAI rollout is separate from the previously documented Walmart and Meta consumer implementations."
+          },
+          "momentum": {
+            "score": null,
+            "reason": "Publisher availability statements do not provide comparable active user counts or approval error observations over time."
+          },
+          "relevance": {
+            "score": 4,
+            "reason": "Users deciding whether to delegate a recurring task can test the distinction between alerts and approvals."
+          },
+          "durability": {
+            "score": 3,
+            "reason": "Permission boundaries are likely to remain important even if individual integrations or product entitlements change."
+          }
+        },
+        "momentum": {
+          "classification": "baseline",
+          "score": null,
+          "reason": "Publisher availability statements do not provide comparable active user counts or approval error observations over time.",
+          "metric": null,
+          "observations": []
+        },
+        "evidence": {
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+          "date": "2026-12-02"
+        },
+        "supporting_evidence": [
+          {
+            "kind": "primary",
+            "title": "Bringing dots to more people in ChatGPT",
+            "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+            "publisher": "OpenAI",
+            "date": "2026-12-02",
+            "checked_at": "2026-12-07T02:24:43.799Z",
+            "review_scope": "Original announcement including rollout scope, worked examples, the difference between noticing and acting, approvals, and limitations of access.",
+            "development_id": "dec07-e1-dot-draft-not-send"
+          }
+        ],
+        "why": "A user can start with monitoring and check that the assistant waits for approval before taking a consequential action.",
+        "carry_reason": "The previous original observation still applies. No independent comparable new measurement met the update threshold in this edition."
+      }
+    ],
+    "dropped": []
+  },
+  "editorial_provenance": {
+    "selection_locked_at": "2026-12-08T01:51:08.013Z",
+    "research_started_at": "2026-12-08T01:35:53Z",
+    "research_completed_at": "2026-12-08T01:51:08.013Z",
+    "compiler": "December 8 editorial recovery",
+    "edition_date": "2026-12-08",
+    "reviewed_at": "2026-12-08T01:51:08.013Z",
+    "source_snapshot": "Pinned protected main, dated original articles, same-cycle provisional Top 10 and exact protected preseal request.",
+    "source_metadata": [
+      {
+        "story_id": "dec08-t1-transcript-clock",
+        "source_url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+        "evidence_url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+        "original_title": "Cohere Transcribe 2",
+        "original_date": "2026-12-07",
+        "date_precision": "day",
+        "observed_at": "2026-12-08T01:51:08.013Z"
+      },
+      {
+        "story_id": "dec08-t2-harness-budget-test",
+        "source_url": "https://arxiv.org/html/2612.02442v1",
+        "evidence_url": "https://arxiv.org/html/2612.02442v1",
+        "original_title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+        "original_date": "2026-12-01",
+        "date_precision": "timestamp",
+        "observed_at": "2026-12-08T01:51:08.013Z",
+        "original_timestamp": "2026-12-01T18:59:11Z"
+      },
+      {
+        "story_id": "dec08-a1-prototype-scope",
+        "source_url": "https://zenn.dev/mavericks/articles/ai-mockup-scope-creep",
+        "evidence_url": "https://zenn.dev/mavericks/articles/ai-mockup-scope-creep",
+        "original_title": "AIで画面を爆速で作ったら関係者の想像力も爆発した話",
+        "original_date": "2026-12-06",
+        "date_precision": "day",
+        "observed_at": "2026-12-08T01:51:08.013Z"
+      },
+      {
+        "story_id": "dec08-a2-team-owned-tests",
+        "source_url": "https://zenn.dev/hacobu/articles/fee60ff26b86d1",
+        "evidence_url": "https://zenn.dev/hacobu/articles/fee60ff26b86d1",
+        "original_title": "AI と進める、社内システムの開発をビジネス部門へ移管する取り組み",
+        "original_date": "2026-12-04",
+        "date_precision": "day",
+        "observed_at": "2026-12-08T01:51:08.013Z"
+      },
+      {
+        "story_id": "dec08-e1-change-approval",
+        "source_url": "https://learn.thedesignsystem.guide/p/most-common-questions-about-agentic",
+        "evidence_url": "https://learn.thedesignsystem.guide/p/most-common-questions-about-agentic",
+        "original_title": "Most common questions about agentic design systems",
+        "original_date": "2026-12-04",
+        "date_precision": "day",
+        "observed_at": "2026-12-08T01:51:08.013Z"
+      },
+      {
+        "story_id": "dec08-e2-skill-trigger-test",
+        "source_url": "https://jonathanai.io/blog/agent-skills",
+        "evidence_url": "https://jonathanai.io/blog/agent-skills",
+        "original_title": "Agent Skills: What They Are and How to Build One",
+        "original_date": "2026-12-06",
+        "date_precision": "day",
+        "observed_at": "2026-12-08T01:51:08.013Z"
+      }
+    ],
+    "sealed_at": "2026-12-08T01:51:08.013Z"
+  },
+  "producer_receipt": {
+    "owner_intervention": true,
+    "work_used": true,
+    "codex_used": true,
+    "paid_model_api_used": false,
+    "scheduler_origin": null,
+    "usage_metrics": null,
+    "authorization": "User authorized Work Mode for December 8 only. No change to future editions, the recurring compiler schedule, or protected releases.",
+    "mode_observed": "ChatGPT Work Mode",
+    "manual_start": true,
+    "prior_failed_scheduled_run_id": "94f1f67a-940c-8321-9ba4-4cea824eeebd",
+    "verified_start_checkpoint": "62b283dd7552203cda5f38a80854c2ab59f462bd",
+    "edition_date": "2026-12-08",
+    "reviewed_at": "2026-12-08T01:51:08.013Z",
+    "semantic_stages_complete": [
+      "EDITORIAL",
+      "CONTENT",
+      "IMAGE_SPECIFICATIONS"
+    ],
+    "note": "Manual Work exception for December 8 only. Additional protected release actions are observed separately. No paid model API or owner computer used.",
+    "local_computer_used": false,
+    "result": "PASS"
+  },
+  "sealed_at": "2026-12-08T01:51:08.013Z",
+  "video_source_sweep": {
+    "schema_version": "daily-video-source-sweep-v1",
+    "edition_date": "2026-12-08",
+    "registry_roster_sha256": "170164e3470c53f5d48ca442b1f52b734f0b85e05cb0c8363a51eb30b76fd3df",
+    "registered_count": 37,
+    "enabled_count": 37,
+    "qualification_only_count": 0,
+    "registry_snapshot": [
+      {
+        "resource_id": "deep-20261026-v01-two-minute-papers",
+        "url": "https://www.youtube.com/channel/UCbfYPyITQ-7l4upoX8nvctg",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Two Minute Papers — AI Research Explainers"
+      },
+      {
+        "resource_id": "directory-1c6f5db2559c3c226a112873",
+        "url": "https://ai.engineer/",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "AI Engineer"
+      },
+      {
+        "resource_id": "directory-3834a0112c0e3a754320b557",
+        "url": "https://www.youtube.com/@MicrosoftDeveloper",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Microsoft Developer YouTube"
+      },
+      {
+        "resource_id": "directory-4852e367f74118ff2dc1eec9",
+        "url": "https://www.youtube.com/@googlecloudtech",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Google Cloud Tech YouTube"
+      },
+      {
+        "resource_id": "directory-48665d874f6008894d0d9385",
+        "url": "https://www.youtube.com/@HuggingFace",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Hugging Face YouTube"
+      },
+      {
+        "resource_id": "directory-4c16d138c4a736e78a68127e",
+        "url": "https://www.youtube.com/@github/videos",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "GitHub YouTube"
+      },
+      {
+        "resource_id": "directory-5c5d3d02a420135949164552",
+        "url": "https://www.coreweave.com/builder",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Weights & Biases / CoreWeave Videos"
+      },
+      {
+        "resource_id": "directory-79e16cd5beb5c662c4022a9f",
+        "url": "https://www.youtube.com/@msftmechanics/videos",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Microsoft Mechanics YouTube"
+      },
+      {
+        "resource_id": "directory-8263ca4c9f560c8d9c4df0de",
+        "url": "https://www.youtube.com/@Deeplearningai",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "DeepLearning.AI YouTube"
+      },
+      {
+        "resource_id": "directory-970506fbc577e6091a33c64d",
+        "url": "https://www.youtube.com/@stanfordhai",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Stanford HAI YouTube"
+      },
+      {
+        "resource_id": "directory-9f7087ce2c030a4b9da58499",
+        "url": "https://www.youtube.com/@NVIDIADeveloper",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "NVIDIA Developer YouTube"
+      },
+      {
+        "resource_id": "directory-b93e2368e85f0f95c066463e",
+        "url": "https://www.ibm.com/think/videos",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "IBM Think Videos"
+      },
+      {
+        "resource_id": "directory-d1527db7c06b4e83370b7546",
+        "url": "https://www.youtube.com/@CohereAI",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Cohere YouTube"
+      },
+      {
+        "resource_id": "directory-d5428d030dfff7d4639258e3",
+        "url": "https://www.youtube.com/@IBMTechnology/videos",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "IBM Technology YouTube"
+      },
+      {
+        "resource_id": "directory-db682c52794328eb69ebc377",
+        "url": "https://www.youtube.com/@LlamaIndex/videos",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "LlamaIndex YouTube"
+      },
+      {
+        "resource_id": "directory-e2f33b502b264e51983a338a",
+        "url": "https://www.youtube.com/@AWSDevelopers",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "AWS Developers YouTube"
+      },
+      {
+        "resource_id": "directory-e7b100b6b999ac748e052327",
+        "url": "https://www.youtube.com/@GoogleWorkspace/videos",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Google Workspace YouTube"
+      },
+      {
+        "resource_id": "directory-ecf69ec2f036e803388f40ca",
+        "url": "https://www.youtube.com/@LangChain/videos",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "LangChain YouTube"
+      },
+      {
+        "resource_id": "directory-f8085f0f6e72cfbdfde3a0f8",
+        "url": "https://www.youtube.com/@Databricks",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Databricks YouTube"
+      },
+      {
+        "resource_id": "research-20261026-v01",
+        "url": "https://www.youtube.com/@GoogleDevelopers/videos",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Google for Developers Video Channel"
+      },
+      {
+        "resource_id": "research-20261026-v02",
+        "url": "https://www.youtube.com/@n8n-io/videos",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "n8n Official Tutorial Channel"
+      },
+      {
+        "resource_id": "research-20261026-v03",
+        "url": "https://www.youtube.com/@Zapier/videos",
+        "enabled": true,
+        "search_mode": "page",
+        "name": "Zapier Official Tutorials"
+      },
+      {
+        "resource_id": "research-20261026-v04",
+        "url": "https://openai.com/academy/using-chatgpt/",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "OpenAI Academy On-Demand Workshops"
+      },
+      {
+        "resource_id": "research-20261026-v05",
+        "url": "https://aitinkerers.org/",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "AI Tinkerers Talk and Demo Library"
+      },
+      {
+        "resource_id": "research-20261026-v06",
+        "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/copilot-tutorial-meet-microsoft-365-copilot",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Microsoft Copilot Tutorial Videos"
+      },
+      {
+        "resource_id": "research-20261026-v07",
+        "url": "https://arize.com/resources/",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Arize Agent Evaluation Video Guides"
+      },
+      {
+        "resource_id": "video-20261120-3blue1brown",
+        "url": "https://www.3blue1brown.com/?topic=neural-networks",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "3Blue1Brown AI and neural network explanations"
+      },
+      {
+        "resource_id": "video-20261120-ai-coffee-break",
+        "url": "https://aicoffeebreak.com/",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "AI Coffee Break research explanations"
+      },
+      {
+        "resource_id": "video-20261120-computerphile",
+        "url": "https://www.youtube.com/@Computerphile/videos",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Computerphile AI explanations"
+      },
+      {
+        "resource_id": "video-20261120-full-stack-deep-learning",
+        "url": "https://fullstackdeeplearning.com/llm-bootcamp/",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Full Stack Deep Learning recorded LLM courses"
+      },
+      {
+        "resource_id": "video-20261120-mit-csail-video",
+        "url": "https://www.csail.mit.edu/csail-imagination-action",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "MIT CSAIL research video archive"
+      },
+      {
+        "resource_id": "video-20261120-mit-embodied-intelligence",
+        "url": "https://ei.csail.mit.edu/seminars.html",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "MIT Embodied Intelligence seminars"
+      },
+      {
+        "resource_id": "video-20261120-pytorch-foundation",
+        "url": "https://pytorch.org/webinars/",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "PyTorch Foundation technical talks and demonstrations"
+      },
+      {
+        "resource_id": "video-20261120-statquest",
+        "url": "https://statquest.org/video_index.html",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "StatQuest neural networks and AI"
+      },
+      {
+        "resource_id": "youtube-anthropic",
+        "url": "https://www.youtube.com/@anthropic-ai",
+        "enabled": true,
+        "search_mode": "page",
+        "name": "Anthropic on YouTube"
+      },
+      {
+        "resource_id": "youtube-google-deepmind",
+        "url": "https://www.youtube.com/@googledeepmind",
+        "enabled": true,
+        "search_mode": "page",
+        "name": "Google DeepMind on YouTube"
+      },
+      {
+        "resource_id": "youtube-openai",
+        "url": "https://www.youtube.com/@OpenAI",
+        "enabled": true,
+        "search_mode": "page",
+        "name": "OpenAI on YouTube"
+      }
+    ],
+    "observations": [
+      {
+        "resource_id": "deep-20261026-v01-two-minute-papers",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-08T01:43:54.901381Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/channel/UCbfYPyITQ-7l4upoX8nvctg",
+        "candidate_urls": [],
+        "reason": "Two Minute Papers — AI Research Explainers: public GET HTTP 200, 524288 characters from Two Minute Papers — AI Research Explainers; no dated full-program identity and playback established in this bounded route review."
+      },
+      {
+        "resource_id": "directory-1c6f5db2559c3c226a112873",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-08T01:43:54.902664Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://ai.engineer/",
+        "candidate_urls": [],
+        "reason": "AI Engineer: public GET HTTP 200, 153886 characters from AI Engineer: AI Conferences for Engineers in San Francisco and London; no dated full-program identity and playback established in this bounded route review."
+      },
+      {
+        "resource_id": "directory-3834a0112c0e3a754320b557",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-08T01:44:00.639722Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@MicrosoftDeveloper",
+        "candidate_urls": [],
+        "reason": "Microsoft Developer YouTube: public GET HTTP 200, 524288 characters from Microsoft Developer YouTube; no dated full-program identity and playback established in this bounded route review."
+      },
+      {
+        "resource_id": "directory-4852e367f74118ff2dc1eec9",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-08T01:44:00.638161Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@googlecloudtech",
+        "candidate_urls": [],
+        "reason": "Google Cloud Tech YouTube: public GET HTTP 200, 524288 characters from Google Cloud Tech YouTube; no dated full-program identity and playback established in this bounded route review."
+      },
+      {
+        "resource_id": "directory-48665d874f6008894d0d9385",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-08T01:44:04.380781Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@HuggingFace",
+        "candidate_urls": [],
+        "reason": "Hugging Face YouTube: public GET HTTP 200, 524288 characters from Hugging Face YouTube; no dated full-program identity and playback established in this bounded route review."
+      },
+      {
+        "resource_id": "directory-4c16d138c4a736e78a68127e",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-08T01:44:00.610533Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@github/videos",
+        "candidate_urls": [],
+        "reason": "GitHub YouTube: public GET HTTP 200, 524288 characters from GitHub YouTube; no dated full-program identity and playback established in this bounded route review."
+      },
+      {
+        "resource_id": "directory-5c5d3d02a420135949164552",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-08T01:44:04.272085Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.coreweave.com/builder",
+        "candidate_urls": [],
+        "reason": "Weights & Biases / CoreWeave Videos: public GET HTTP 200, 481569 characters from CoreWeave Builder Resource Center | Demos, docs, and code; no dated full-program identity and playback established in this bounded route review."
+      },
+      {
+        "resource_id": "directory-79e16cd5beb5c662c4022a9f",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-08T01:44:00.138676Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@msftmechanics/videos",
+        "candidate_urls": [],
+        "reason": "Microsoft Mechanics YouTube: public GET HTTP 200, 524288 characters from Microsoft Mechanics YouTube; no dated full-program identity and playback established in this bounded route review."
+      },
+      {
+        "resource_id": "directory-8263ca4c9f560c8d9c4df0de",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-08T01:44:00.627734Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@Deeplearningai",
+        "candidate_urls": [],
+        "reason": "DeepLearning.AI YouTube: public GET HTTP 200, 524288 characters from DeepLearning.AI YouTube; no dated full-program identity and playback established in this bounded route review."
+      },
+      {
+        "resource_id": "directory-970506fbc577e6091a33c64d",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-08T01:44:00.634551Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@stanfordhai",
+        "candidate_urls": [],
+        "reason": "Stanford HAI YouTube: public GET HTTP 200, 524288 characters from Stanford HAI YouTube; no dated full-program identity and playback established in this bounded route review."
+      },
+      {
+        "resource_id": "directory-9f7087ce2c030a4b9da58499",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-08T01:44:03.629913Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@NVIDIADeveloper",
+        "candidate_urls": [],
+        "reason": "NVIDIA Developer YouTube: public GET HTTP 200, 524288 characters from NVIDIA Developer YouTube; no dated full-program identity and playback established in this bounded route review."
+      },
+      {
+        "resource_id": "directory-b93e2368e85f0f95c066463e",
+        "outcome": "INACCESSIBLE",
+        "attempted_at": "2026-12-08T01:43:59.656451Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.ibm.com/think/videos",
+        "candidate_urls": [],
+        "reason": "IBM Think Videos: the bounded public GET did not produce an inspectable index (HTTPError: HTTP Error 403: Forbidden). No publication or playback claim."
+      },
+      {
+        "resource_id": "directory-d1527db7c06b4e83370b7546",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-08T01:44:04.448421Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@CohereAI",
+        "candidate_urls": [],
+        "reason": "Cohere YouTube: public GET HTTP 200, 524288 characters from Cohere YouTube; no dated full-program identity and playback established in this bounded route review."
+      },
+      {
+        "resource_id": "directory-d5428d030dfff7d4639258e3",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-08T01:44:00.026733Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@IBMTechnology/videos",
+        "candidate_urls": [],
+        "reason": "IBM Technology YouTube: public GET HTTP 200, 524288 characters from IBM Technology YouTube; no dated full-program identity and playback established in this bounded route review."
+      },
+      {
+        "resource_id": "directory-db682c52794328eb69ebc377",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-08T01:44:00.623833Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@LlamaIndex/videos",
+        "candidate_urls": [],
+        "reason": "LlamaIndex YouTube: public GET HTTP 200, 524288 characters from LlamaIndex YouTube; no dated full-program identity and playback established in this bounded route review."
+      },
+      {
+        "resource_id": "directory-e2f33b502b264e51983a338a",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-08T01:44:01.089801Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@AWSDevelopers",
+        "candidate_urls": [],
+        "reason": "AWS Developers YouTube: public GET HTTP 200, 524288 characters from AWS Developers YouTube; no dated full-program identity and playback established in this bounded route review."
+      },
+      {
+        "resource_id": "directory-e7b100b6b999ac748e052327",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-08T01:44:00.314698Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@GoogleWorkspace/videos",
+        "candidate_urls": [],
+        "reason": "Google Workspace YouTube: public GET HTTP 200, 524288 characters from Google Workspace YouTube; no dated full-program identity and playback established in this bounded route review."
+      },
+      {
+        "resource_id": "directory-ecf69ec2f036e803388f40ca",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-08T01:44:00.620265Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@LangChain/videos",
+        "candidate_urls": [],
+        "reason": "LangChain YouTube: public GET HTTP 200, 524288 characters from LangChain YouTube; no dated full-program identity and playback established in this bounded route review."
+      },
+      {
+        "resource_id": "directory-f8085f0f6e72cfbdfde3a0f8",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-08T01:44:04.438091Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@Databricks",
+        "candidate_urls": [],
+        "reason": "Databricks YouTube: public GET HTTP 200, 524288 characters from Databricks YouTube; no dated full-program identity and playback established in this bounded route review."
+      },
+      {
+        "resource_id": "research-20261026-v01",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-08T01:43:54.889020Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@GoogleDevelopers/videos",
+        "candidate_urls": [],
+        "reason": "Google for Developers Video Channel: public GET HTTP 200, 524288 characters from Google for Developers Video Channel; no dated full-program identity and playback established in this bounded route review."
+      },
+      {
+        "resource_id": "research-20261026-v02",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-08T01:43:54.890100Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@n8n-io/videos",
+        "candidate_urls": [],
+        "reason": "n8n Official Tutorial Channel: public GET HTTP 200, 524288 characters from n8n Official Tutorial Channel; no dated full-program identity and playback established in this bounded route review."
+      },
+      {
+        "resource_id": "research-20261026-v03",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-08T01:43:54.891242Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@Zapier/videos",
+        "candidate_urls": [],
+        "reason": "Zapier Official Tutorials: public GET HTTP 200, 524288 characters from Zapier Official Tutorials; no dated full-program identity and playback established in this bounded route review."
+      },
+      {
+        "resource_id": "research-20261026-v04",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-08T01:43:54.893834Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://openai.com/academy/using-chatgpt/",
+        "candidate_urls": [],
+        "reason": "OpenAI Academy On-Demand Workshops: public GET HTTP 200, 422554 characters from Using ChatGPT | OpenAI Academy | OpenAI; no dated full-program identity and playback established in this bounded route review."
+      },
+      {
+        "resource_id": "research-20261026-v05",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-08T01:43:54.897293Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://aitinkerers.org/",
+        "candidate_urls": [],
+        "reason": "AI Tinkerers Talk and Demo Library: public GET HTTP 200, 378433 characters from AI Tinkerers: The Global Community for Hands-On AI Builders | AI Demos &amp; Meetups; no dated full-program identity and playback established in this bounded route review."
+      },
+      {
+        "resource_id": "research-20261026-v06",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-08T01:43:54.898931Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://support.microsoft.com/en-us/microsoft-365-copilot/copilot-tutorial-meet-microsoft-365-copilot",
+        "candidate_urls": [],
+        "reason": "Microsoft Copilot Tutorial Videos: public GET HTTP 200, 109685 characters from Copilot tutorial: Meet Microsoft Copilot | Microsoft Support; no dated full-program identity and playback established in this bounded route review."
+      },
+      {
+        "resource_id": "research-20261026-v07",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-08T01:43:54.900376Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://arize.com/resources/",
+        "candidate_urls": [],
+        "reason": "Arize Agent Evaluation Video Guides: public GET HTTP 200, 262721 characters from AI Engineering: Agent Evaluation, Observability &amp; Guides | Arize; no dated full-program identity and playback established in this bounded route review."
+      },
+      {
+        "resource_id": "video-20261120-3blue1brown",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-08T01:44:04.475507Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.3blue1brown.com/?topic=neural-networks",
+        "candidate_urls": [],
+        "reason": "3Blue1Brown AI and neural network explanations: public GET HTTP 200, 108954 characters from 3Blue1Brown; no dated full-program identity and playback established in this bounded route review."
+      },
+      {
+        "resource_id": "video-20261120-ai-coffee-break",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-08T01:44:04.490862Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://aicoffeebreak.com/",
+        "candidate_urls": [],
+        "reason": "AI Coffee Break research explanations: public GET HTTP 200, 10096 characters from AI Coffee Break; no dated full-program identity and playback established in this bounded route review."
+      },
+      {
+        "resource_id": "video-20261120-computerphile",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-08T01:44:04.471477Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@Computerphile/videos",
+        "candidate_urls": [],
+        "reason": "Computerphile AI explanations: public GET HTTP 200, 524288 characters from Computerphile AI explanations; no dated full-program identity and playback established in this bounded route review."
+      },
+      {
+        "resource_id": "video-20261120-full-stack-deep-learning",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-08T01:44:07.470450Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://fullstackdeeplearning.com/llm-bootcamp/",
+        "candidate_urls": [],
+        "reason": "Full Stack Deep Learning recorded LLM courses: public GET HTTP 200, 56332 characters from LLM Bootcamp - The Full Stack; no dated full-program identity and playback established in this bounded route review."
+      },
+      {
+        "resource_id": "video-20261120-mit-csail-video",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-08T01:44:04.496050Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.csail.mit.edu/csail-imagination-action",
+        "candidate_urls": [],
+        "reason": "MIT CSAIL research video archive: public GET HTTP 200, 34881 characters from CSAIL + Imagination in Action | MIT CSAIL; no dated full-program identity and playback established in this bounded route review."
+      },
+      {
+        "resource_id": "video-20261120-mit-embodied-intelligence",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-08T01:44:04.512778Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://ei.csail.mit.edu/seminars.html",
+        "candidate_urls": [],
+        "reason": "MIT Embodied Intelligence seminars: public GET HTTP 200, 3779 characters from Seminars - Embodied Intelligence; no dated full-program identity and playback established in this bounded route review."
+      },
+      {
+        "resource_id": "video-20261120-pytorch-foundation",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-08T01:44:04.518755Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://pytorch.org/webinars/",
+        "candidate_urls": [],
+        "reason": "PyTorch Foundation technical talks and demonstrations: public GET HTTP 200, 222634 characters from Videos - PyTorch; no dated full-program identity and playback established in this bounded route review."
+      },
+      {
+        "resource_id": "video-20261120-statquest",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-08T01:44:04.482684Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://statquest.org/video_index.html",
+        "candidate_urls": [],
+        "reason": "StatQuest neural networks and AI: public GET HTTP 200, 39891 characters from Videos!!!; no dated full-program identity and playback established in this bounded route review."
+      },
+      {
+        "resource_id": "youtube-anthropic",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-08T01:43:54.886148Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@anthropic-ai",
+        "candidate_urls": [],
+        "reason": "Anthropic on YouTube: public GET HTTP 200, 524288 characters from Anthropic on YouTube; no dated full-program identity and playback established in this bounded route review."
+      },
+      {
+        "resource_id": "youtube-google-deepmind",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-08T01:43:54.887449Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@googledeepmind",
+        "candidate_urls": [],
+        "reason": "Google DeepMind on YouTube: public GET HTTP 200, 524288 characters from Google DeepMind on YouTube; no dated full-program identity and playback established in this bounded route review."
+      },
+      {
+        "resource_id": "youtube-openai",
+        "outcome": "REVIEWED_UNQUALIFIED",
+        "attempted_at": "2026-12-08T01:43:54.888153Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@OpenAI",
+        "candidate_urls": [],
+        "reason": "OpenAI on YouTube: public GET HTTP 200, 524288 characters from OpenAI on YouTube; no dated full-program identity and playback established in this bounded route review."
+      }
+    ],
+    "rule": "Attempt discovery at every registered video source, including disabled qualification leads. Record actual source-specific results before selection lock. A plan is not evidence of an attempt; disabled leads remain unapproved for selection until independently qualified.",
+    "reviewed_at": "2026-12-08T01:51:08.013Z"
+  }
+}
