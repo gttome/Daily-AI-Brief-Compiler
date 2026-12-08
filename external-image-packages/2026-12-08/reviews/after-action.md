@@ -1,6 +1,6 @@
 # 2026-12-08 premium image after-action report
 
-**Status: PACKAGE_READY**. This is image-lane status, not unattended certification of the editorial producer.
+**Status: PUBLISHED_COMPLETE**. This is image-lane status, not unattended certification of the editorial producer.
 
 | Metric | Observed result |
 |---|---|
@@ -11,24 +11,24 @@
 | First accepted binary commit | 90488c9047fb4120e2a0c539c59e517d06eac00a |
 | Executor observed run start | 2026-12-08T02:02:25Z (self-attested, not scheduler telemetry) |
 | First native generation clock | 2026-12-08T02:03:18Z (observed before tool call) |
-| Public release | PENDING_PROTECTED_RELEASE |
-| Public verified time | Not recorded |
-| Final saved-context review | PENDING_LIVE_PIXEL_REVIEW; 0 targets |
+| Public release | RELEASED_VERIFIED |
+| Public verified time | 2026-12-08T02:24:13.082Z |
+| Final saved-context review | PASS; 24 targets |
 | Weekly usage | UNKNOWN |
 
 ## First export and native effort
 
-First-native accepts: 2/6 (target ≥4). Native calls: 10 (target ≤8). Rejections: 4. Export-only re-exports: Unknown. Work usage: Unknown.
-First-export margins measured: 0/6. Margin failures: Unknown.
+First-native accepts: 2/6 (target ≥4). Native calls: 10 (target ≤8). Rejections: 4. Export-only re-exports: 0. Work usage: Unknown.
+First-export margins measured: 6/6. Margin failures: 0.
 
 | Story | First-export inset L/T/R/B px | 320 px check | Export-only re-exports | Evidence |
 |---|---|---|---:|---|
-| dec08-t1-transcript-clock | Unknown | UNKNOWN | Unknown | Unknown |
-| dec08-t2-harness-budget-test | Unknown | UNKNOWN | Unknown | Unknown |
-| dec08-a1-prototype-scope | Unknown | UNKNOWN | Unknown | Unknown |
-| dec08-a2-team-owned-tests | Unknown | UNKNOWN | Unknown | Unknown |
-| dec08-e1-change-approval | Unknown | UNKNOWN | Unknown | Unknown |
-| dec08-e2-skill-trigger-test | Unknown | UNKNOWN | Unknown | Unknown |
+| dec08-t1-transcript-clock | 77/72/77/72 | ISSUE | 0 | 58a05295990c · external-image-packages/2026-12-08/reviews/dec08-t1-transcript-clock-attempt1-rejection.json |
+| dec08-t2-harness-budget-test | 130/72/131/73 | PASS | 0 | 215edcd824b3 · external-image-packages/2026-12-08/reviews/dec08-t2-harness-budget-test-attempt1-spec.json |
+| dec08-a1-prototype-scope | 131/72/127/75 | PASS | 0 | 61b92f4a52d7 · external-image-packages/2026-12-08/reviews/dec08-a1-prototype-scope-attempt1-spec.json |
+| dec08-a2-team-owned-tests | 138/72/137/74 | ISSUE | 0 | 3f90eeb3d6ee · external-image-packages/2026-12-08/reviews/dec08-a2-team-owned-tests-attempt1-rejection.json |
+| dec08-e1-change-approval | 142/72/142/75 | ISSUE | 0 | 0a809cc1bd25 · external-image-packages/2026-12-08/reviews/dec08-e1-change-approval-attempt1-rejection.json |
+| dec08-e2-skill-trigger-test | 103/72/104/72 | ISSUE | 0 | cd4663ff549d · external-image-packages/2026-12-08/reviews/dec08-e2-skill-trigger-test-attempt1-rejection.json |
 
 ## Per-story effort
 
@@ -127,10 +127,12 @@ Job SHA-256: 8e912178ef178b9dffa05c4bc8f22af32d510e0e921ad423541658bbd7401572. O
 
 The actual generation start is 2026-12-08T02:03:18Z; its provenance is executor_observed_before_first_native_call. No precise active native runtime is inferred.
 
-Visual review path: Not recorded. Real pixel inspection is required; neither workflow success nor screenshot counts imply visual PASS.
+Visual review path: external-image-packages/2026-12-08/reviews/live/semantic-pixel-review.json. Real pixel inspection is required; neither workflow success nor screenshot counts imply visual PASS.
 
-Manual December 8 recovery observed; scheduler origin and account usage remain unknown.
+Manual December 8 recovery observed. Schedule origin and Work usage were not independently measured.
 
-The six committed originals have passed candidate pixel review. No live pixel PASS is claimed before deployment.
+Ten native calls yielded six accepted originals. The four targeted corrections removed prohibited marks or decoration. No accepted bytes were regenerated.
+
+The protected six-image release preserved accepted images and prior editions. Reader restoration is checked separately.
 
 Owner personal artwork acceptance is not inferred. Preserve all accepted PNG bytes, prior receipts and existing recurrence. Unknown usage never blocks publication.
