@@ -1,23 +1,21 @@
-**🟨 RELEASE PARTIAL**
-**TOP 10 PARTIAL** · **🟩 COMPILER VERIFIED** · **🟦 IMAGES 6/6 RELEASED** · **🟨 VISUAL QA NOT YET VERIFIED**
+**🟩 RELEASE COMPLETE**
+**TOP 10 PARTIAL** · **🟩 COMPILER VERIFIED** · **🟦 IMAGES 6/6 RELEASED** · **🟪 VISUAL QA 24/24 PASS**
 
 # Daily AI Brief — Unified Production After-Action Report
 **Edition:** December 9, 2026 · **Production evening:** 2026-12-08 · **Timezone:** America/Chicago
 **Primary public reader:** [Open 2026-12-09 Brief](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/2026-12-09/) · **Repository:** [Daily-AI-Brief-Compiler](https://github.com/gttome/Daily-AI-Brief-Compiler)
 
 > **IMPORTANT — VERIFIED PRODUCTION RESULT**
-> **Executive release result: PARTIAL.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **RECEIPTS_OBSERVED**. Compiler public status: **VERIFIED**. Image release: **RELEASED_VERIFIED**. Direct 24-context visual quality: **not yet evidenced**. Autonomous completion: **FAIL_OWNER_RECOVERY**. Missing evidence must not be promoted to a success claim.
+> **Executive release result: COMPLETE.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **RECEIPTS_OBSERVED**. Compiler public status: **VERIFIED**. Image release: **RELEASED_VERIFIED**. Direct 24-context visual quality: **24/24 PASS**. Autonomous completion: **FAIL_OWNER_RECOVERY**. Missing evidence must not be promoted to a success claim.
 
-**🕒 Production stage durations:** **Top 10 15m 10s** · **Compiler final seal window 13m 09s** · **Premium Images Not independently recorded** (evidence-bounded elapsed times; the start/end events differ).
-
-> **CLOSEOUT WARNING:** The exact image worker has not released its lease and recorded PUBLISHED_COMPLETE with the six accepted hashes.
+**🕒 Production stage durations:** **Top 10 15m 10s** · **Compiler final seal window 13m 09s** · **Premium Images 26m 05s** (evidence-bounded elapsed times; the start/end events differ).
 
 ## Evidence reconciliation
 
 Compiler final seal window: 13m 09s. Compiler state start to public verification: 42m 18s. Observed execution and final seal windows are distinct.
 Image capability route preflight: NOT OBSERVED; scheduler origin remains UNPROVEN.
 Image efficiency: 5/6 first-pass accepts; 7 total attempts. Approved prospective efficiency target: at least 4/6 first-pass and no more than 8 total attempts, strictly advisory, with unchanged quality floor.
-Image review completed: Not recorded; review-record commit: Not recorded; protected review merge: Not recorded.
+Image review completed: 2026-12-09T02:48:15Z; review-record commit: 2026-12-09T02:51:21.000Z; protected review merge: 2026-12-09T02:54:26.000Z.
 Eligible source indexes: 184; editorial inspections reported: 4 (2.2%); inaccessible in editorial audit: 0; explicitly unreviewed IDs: 180; unclassified editorial IDs: 0. Automated index parsing is separate from editorial inspection and cannot substantiate exhaustive freshness claims.
 
 Registered video sources: 37; attempted this edition: 37; unattempted: 0; enabled: 37; qualification-only: 0; sources yielding candidate URLs: 0. Status: REPORTED_ALL_ATTEMPTED. Attempt evidence is not automatic proof of source-content review or playback.
@@ -134,14 +132,14 @@ One edition at a time. Missing evidence is not zero. Trend claims require compar
 | Avoidable incomplete-staging CI failures | **Not independently audited** | Existing image-package push CI is disabled; exact-head protected PR CI remains required. A failure count requires actual workflow evidence |
 | Media | **2 videos + 2 podcasts** | Sealed bundle |
 | **Compiler final seal window** | **13m 09s (13.1 min)** | Final sealed-state timestamp → verified public reader; initial execution is separate |
-| **Image processing stage duration** | **Not independently recorded** | First accepted PNG Git checkpoint → final 24/24 review; auditable stage elapsed time |
+| **Image processing stage duration** | **26m 05s** | First accepted PNG Git checkpoint → final 24/24 review; auditable stage elapsed time |
 | Image scheduled-to-final-review window | **Not independently recorded** | Only with a saved one-cycle schedule anchor; does not attest exact generation start |
-| Executor-observed generation-to-final-review | **Not independently recorded** | Only if the worker recorded a same-execution clock before its first native call; not independently verified provider runtime |
+| Executor-observed generation-to-final-review | **30m 17s** | Only if the worker recorded a same-execution clock before its first native call; not independently verified provider runtime |
 | Accepted premium PNGs | **6 / 6** | Exact package and public release hashes |
 | Native image generation attempts | **7** | Image worker AAR; no estimation |
 | Rejected candidates | **1** | Image worker AAR |
-| Final worker checkpoint reconciliation | **MISMATCH** | Oct25+ verifies exact generation count, per-story attempts, six accepted story/image/hash bindings and final release |
-| Saved visual contexts | **Unverified** | Dated/permanent desktop/mobile review |
+| Final worker checkpoint reconciliation | **PASS** | Oct25+ verifies exact generation count, per-story attempts, six accepted story/image/hash bindings and final release |
+| Saved visual contexts | **24 / 24 PASS** | Dated/permanent desktop/mobile review |
 | Public SHA-256 checks | **44** | Image release receipt |
 | October 8 immutable history | **17 / 17** | Independent content-preservation checks |
 | **Owner-reported weekly Work usage for this run** | **Not reported** | No per-cycle usage supplied |
@@ -163,7 +161,7 @@ flowchart TD
   classDef done fill:#dff6eb,color:#165c39,stroke:#168052,stroke-width:2px
   classDef uncertain fill:#fef3c7,color:#804c14,stroke:#d99412,stroke-width:2px
   class A,B,C,D done
-  class E,F,G uncertain
+  class E,F,G done
   class T uncertain
 ```
 
@@ -338,34 +336,34 @@ First-export margins measured: 6/6. Margin failures: 4.
 
 ## Per-context live image findings
 
-Live image hashes verified: 6 / 6. Contexts: 0 passed, 0 issue(s), 24 gap(s) out of 24. Capture is not semantic inspection.
+Live image hashes verified: 6 / 6. Contexts: 24 passed, 0 issue(s), 0 gap(s) out of 24. Capture is not semantic inspection.
 
 | Exact target | Result | Finding or gap |
 |---|---|---|
-| dec09-t1-search-labels:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec09-t1-search-labels:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec09-t1-search-labels:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec09-t1-search-labels:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec09-t2-workload-identity:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec09-t2-workload-identity:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec09-t2-workload-identity:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec09-t2-workload-identity:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec09-a1-editable-image:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec09-a1-editable-image:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec09-a1-editable-image:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec09-a1-editable-image:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec09-a2-project-completions:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec09-a2-project-completions:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec09-a2-project-completions:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec09-a2-project-completions:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec09-e1-portable-context:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec09-e1-portable-context:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec09-e1-portable-context:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec09-e1-portable-context:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec09-e2-skill-update:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec09-e2-skill-update:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec09-e2-skill-update:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec09-e2-skill-update:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec09-t1-search-labels:dated_brief:desktop | PASS | In the 1440px dated brief capture, the amber evidence block is visible on the original paper, enlarged under the lens and present on the outside paper identified as Not a Negative; the leader reaches that evidence sheet. The full diagram, labels and nearby article context are visible without overlap. |
+| dec09-t1-search-labels:dated_brief:mobile | PASS | At 320px on the dated brief, the amber evidence block is visible on the original paper, enlarged under the lens and present on the outside paper identified as Not a Negative; the leader reaches that evidence sheet. The complete image fits the narrow column with no clipping; enlargement remains available for fine engraving and texture. |
+| dec09-t1-search-labels:permanent_story:desktop | PASS | In the 1440px permanent story capture, the amber evidence block is visible on the original paper, enlarged under the lens and present on the outside paper identified as Not a Negative; the leader reaches that evidence sheet. The full diagram, labels and nearby article context are visible without overlap. |
+| dec09-t1-search-labels:permanent_story:mobile | PASS | At 320px on the permanent story, the amber evidence block is visible on the original paper, enlarged under the lens and present on the outside paper identified as Not a Negative; the leader reaches that evidence sheet. The complete image fits the narrow column with no clipping; enlargement remains available for fine engraving and texture. |
+| dec09-t2-workload-identity:dated_brief:desktop | PASS | In the 1440px dated brief capture, the blue round credential stays connected below Scoped Access while the red triangular credential is visibly detached beside its stopped line. The full diagram, labels and nearby article context are visible without overlap. |
+| dec09-t2-workload-identity:dated_brief:mobile | PASS | At 320px on the dated brief, the blue round credential stays connected below Scoped Access while the red triangular credential is visibly detached beside its stopped line. The complete image fits the narrow column with no clipping; enlargement remains available for fine engraving and texture. |
+| dec09-t2-workload-identity:permanent_story:desktop | PASS | In the 1440px permanent story capture, the blue round credential stays connected below Scoped Access while the red triangular credential is visibly detached beside its stopped line. The full diagram, labels and nearby article context are visible without overlap. |
+| dec09-t2-workload-identity:permanent_story:mobile | PASS | At 320px on the permanent story, the blue round credential stays connected below Scoped Access while the red triangular credential is visibly detached beside its stopped line. The complete image fits the narrow column with no clipping; enlargement remains available for fine engraving and texture. |
+| dec09-a1-editable-image:dated_brief:desktop | PASS | In the 1440px dated brief capture, the same orange cup appears in the original and lifted layer; the newly filled ochre footprint and magnified seam remain distinct below it. The full diagram, labels and nearby article context are visible without overlap. |
+| dec09-a1-editable-image:dated_brief:mobile | PASS | At 320px on the dated brief, the same orange cup appears in the original and lifted layer; the newly filled ochre footprint and magnified seam remain distinct below it. The complete image fits the narrow column with no clipping; enlargement remains available for fine engraving and texture. |
+| dec09-a1-editable-image:permanent_story:desktop | PASS | In the 1440px permanent story capture, the same orange cup appears in the original and lifted layer; the newly filled ochre footprint and magnified seam remain distinct below it. The full diagram, labels and nearby article context are visible without overlap. |
+| dec09-a1-editable-image:permanent_story:mobile | PASS | At 320px on the permanent story, the same orange cup appears in the original and lifted layer; the newly filled ochre footprint and magnified seam remain distinct below it. The complete image fits the narrow column with no clipping; enlargement remains available for fine engraving and texture. |
+| dec09-a2-project-completions:dated_brief:desktop | PASS | In the 1440px dated brief capture, the rose More Project Starts folder is separate from the indigo No Paper Gain Detected tray; Six-Month Trial and Later Effects Open remain recognizable. The full diagram, labels and nearby article context are visible without overlap. |
+| dec09-a2-project-completions:dated_brief:mobile | PASS | At 320px on the dated brief, the rose More Project Starts folder is separate from the indigo No Paper Gain Detected tray; Six-Month Trial and Later Effects Open remain recognizable. The complete image fits the narrow column with no clipping; enlargement remains available for fine engraving and texture. |
+| dec09-a2-project-completions:permanent_story:desktop | PASS | In the 1440px permanent story capture, the rose More Project Starts folder is separate from the indigo No Paper Gain Detected tray; Six-Month Trial and Later Effects Open remain recognizable. The full diagram, labels and nearby article context are visible without overlap. |
+| dec09-a2-project-completions:permanent_story:mobile | PASS | At 320px on the permanent story, the rose More Project Starts folder is separate from the indigo No Paper Gain Detected tray; Six-Month Trial and Later Effects Open remain recognizable. The complete image fits the narrow column with no clipping; enlargement remains available for fine engraving and texture. |
+| dec09-e1-portable-context:dated_brief:desktop | PASS | In the 1440px dated brief capture, the central reference folio feeds two unlike tool receptacles. Their hatched private bases stay outside the shared line and the green standards arc is visibly open. The full diagram, labels and nearby article context are visible without overlap. |
+| dec09-e1-portable-context:dated_brief:mobile | PASS | At 320px on the dated brief, the central reference folio feeds two unlike tool receptacles. Their hatched private bases stay outside the shared line and the green standards arc is visibly open. The complete image fits the narrow column with no clipping; enlargement remains available for fine engraving and texture. |
+| dec09-e1-portable-context:permanent_story:desktop | PASS | In the 1440px permanent story capture, the central reference folio feeds two unlike tool receptacles. Their hatched private bases stay outside the shared line and the green standards arc is visibly open. The full diagram, labels and nearby article context are visible without overlap. |
+| dec09-e1-portable-context:permanent_story:mobile | PASS | At 320px on the permanent story, the central reference folio feeds two unlike tool receptacles. Their hatched private bases stay outside the shared line and the green standards arc is visibly open. The complete image fits the narrow column with no clipping; enlargement remains available for fine engraving and texture. |
+| dec09-e2-skill-update:dated_brief:desktop | PASS | In the 1440px dated brief capture, the circle-marked current cartridge remains connected while the triangle successor floats above the republish socket; the review arrow ends at its actual inlet. The full diagram, labels and nearby article context are visible without overlap. |
+| dec09-e2-skill-update:dated_brief:mobile | PASS | At 320px on the dated brief, the circle-marked current cartridge remains connected while the triangle successor floats above the republish socket; the review arrow ends at its actual inlet. The complete image fits the narrow column with no clipping; enlargement remains available for fine engraving and texture. |
+| dec09-e2-skill-update:permanent_story:desktop | PASS | In the 1440px permanent story capture, the circle-marked current cartridge remains connected while the triangle successor floats above the republish socket; the review arrow ends at its actual inlet. The full diagram, labels and nearby article context are visible without overlap. |
+| dec09-e2-skill-update:permanent_story:mobile | PASS | At 320px on the permanent story, the circle-marked current cartridge remains connected while the triangle successor floats above the republish socket; the review arrow ends at its actual inlet. The complete image fits the narrow column with no clipping; enlargement remains available for fine engraving and texture. |
 
 
 ## Track 1 — Compiler
@@ -402,19 +400,19 @@ Live image hashes verified: 6 / 6. Contexts: 0 passed, 0 issue(s), 24 gap(s) out
 
 ### Image production duration — Git-verified milestones
 
-**Auditable image stage duration:** **Not independently recorded** (first accepted binary saved in Git → first persisted 24-context quality-review record). **First asset to public image release:** **Not independently recorded**.
+**Auditable image stage duration:** **26m 05s** (first accepted binary saved in Git → first persisted 24-context quality-review record). **First asset to public image release:** **18m 49s**.
 **Scheduled-to-final-review window:** **Not independently recorded**. This is a scheduled-clock comparison only when a separately recorded exact-date schedule exists; it is **not** measured native image-generation runtime.
 
 | Production milestone | Chicago local time | Evidence |
 |---|---|---|
 | Scheduled image start (if exact-date record exists) | Not independently recorded | Time planned, not actual execution start |
-| First executor-observed start | Not independently recorded | Worker self-attestation, not a first-party scheduler event |
-| First native generation observation | Not independently recorded | Worker clock recorded immediately before first native call, not model-provider telemetry |
-| First accepted PNG bytes saved to Git | Not independently recorded | Immutable binary-stage commit |
-| Six-image package / reviews committed | Not independently recorded | Exact-head PR source commit |
-| Protected package merged | Not independently recorded | Merge SHA and required CI |
-| Public images verified | Not independently recorded | Image-release receipt |
-| 24/24 review record committed | Not independently recorded | Immutable first review-approval commit |
+| First executor-observed start | 8:14:17 PM | Worker self-attestation, not a first-party scheduler event |
+| First native generation observation | 8:21:04 PM | Worker clock recorded immediately before first native call, not model-provider telemetry |
+| First accepted PNG bytes saved to Git | 8:25:16 PM | Immutable binary-stage commit |
+| Six-image package / reviews committed | 8:38:34 PM | Exact-head PR source commit |
+| Protected package merged | 8:42:11 PM | Merge SHA and required CI |
+| Public images verified | 8:44:04 PM | Image-release receipt |
+| 24/24 review record committed | 8:51:21 PM | Immutable first review-approval commit |
 
 > **Duration interpretation:** The audited stage excludes unobservable pre-checkpoint creative work. The scheduled-start window includes it but must not be interpreted as precise active processing time. Missing timestamps appear as **Not independently recorded**, never an estimate.
 
@@ -436,7 +434,7 @@ Live image hashes verified: 6 / 6. Contexts: 0 passed, 0 issue(s), 24 gap(s) out
 | Accepted-image Git hash bindings | ✅ |
 | Six live PNGs | 6/6 |
 | Dated/permanent story placements | 12/12 recorded in release evidence |
-| Desktop/mobile visual inspection | Not verified |
+| Desktop/mobile visual inspection | 24/24 PASS |
 | Historical Oct 8 integrity | 17/17 |
 
 ### Published premium illustrations
@@ -503,13 +501,13 @@ No current-edition postpublication incident register was available; this is **NO
 | Compiler compile receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-09/shadow-runs/2026-12-09/compiler/compile-receipt.json) |
 | Compiler public integrity | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-09/shadow-runs/2026-12-09/compiler/postpublish-integrity.json) |
 | Image release receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow-pages-history/site/image-jobs/2026-12-09/release.json) |
-| Image review | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/reviews/live/image-element24/semantic-reviews.json) |
+| Image review | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/reviews/live/semantic-pixel-review.json) |
 | Original image AAR | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/reviews/after-action.md) |
 | Observed editorial index retries | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-09/shadow-runs/2026-12-09/editorial/source-item-retries.json) |
 | Scientific paper selection review | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-09/shadow-runs/2026-12-09/editorial/scientific-paper-coverage.json) |
 | Published player playback receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-09/shadow-runs/2026-12-09/compiler/postpublish-video-playback.json) |
-| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/d74acd912cabb065e3626bb89f9508150c387096/signals/ai-topic-top10/2026-12-08.json) |
-| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/d74acd912cabb065e3626bb89f9508150c387096/signals/ai-topic-top10/2026-12-08.aar.json) |
+| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/d3f3be9c47a86562b39d7ffe547ff663a980d10d/signals/ai-topic-top10/2026-12-08.json) |
+| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/d3f3be9c47a86562b39d7ffe547ff663a980d10d/signals/ai-topic-top10/2026-12-08.aar.json) |
 | Compiler Top 10 input snapshot | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-09/shadow-runs/2026-12-09/editorial/trend-input.json) |
 | Top 10 article/video/podcast search coverage | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-09/shadow-runs/2026-12-09/editorial/trend-search-coverage.json) |
 
@@ -526,10 +524,11 @@ Edition **2026-12-09**. Measurements use 7/7 recorded editions in this window. M
 
 ### Daily corrective-action review
 
-**1 evidence-based findings**; open production blockers: 0. Cumulative evaluation checkpoint: **2026-12-02**. The daily review never waits for that date to act on a safe live problem.
+**2 evidence-based findings**; open production blockers: 0. Cumulative evaluation checkpoint: **2026-12-02**. The daily review never waits for that date to act on a safe live problem.
 
 | Priority | Observed issue | Existing owner / next correction | When |
 |---|---|---|---|
+| P1 | 1 rejected image candidates preceded the verified six-image release. | Images: Inspect saved rejection evidence and apply source-specific geometry, causal-arrow and label corrections before the next native generation. | Next genuine run |
 | P0 | 7 original video publisher families filled 14 slots; largest family used 5 times in the completed seven-edition window. | Compiler: Before the next seal, review underexposed original publishers and exact playable alternatives. Keep all media-quality and signed-out playback checks. | Next genuine run |
 
 Findings are observational and do not claim a repair was executed by the reporter.
@@ -555,7 +554,7 @@ Findings are observational and do not claim a repair was executed by the reporte
 | NOV15-01 — Six premium images must not share an editorial template | 2026-11-17 | REVIEWED | keep |
 | NOV15-02 — Exact Top 10 handoff and three-format search use | 2026-11-17 | REVIEWED | keep |
 | NOV15-03 — Original failed protected gate causes and early prevention | 2026-11-17 | REVIEWED | keep |
-| NOV15-04 — Improve image first-pass acceptance without weakening quality | 2026-11-17 | REVIEWED | revise |
+| NOV15-04 — Improve image first-pass acceptance without weakening quality | 2026-11-17 | REVIEWED | keep |
 | NOV15-05 — Independently attest unattended scheduler-to-release autonomy | 2026-11-17 | REVIEWED | keep |
 | NOV16-P0-01 — Exact Top 10 event-format search receipts | 2026-11-18 | REVIEWED | keep |
 | NOV16-P0-02 — Substantive source inspections before selection lock | 2026-11-19 | REVIEWED | revise |
@@ -572,8 +571,8 @@ Findings are observational and do not claim a repair was executed by the reporte
 | IMG19-01 — Useful internal detail | 2026-11-22 | REVIEWED | keep |
 | IMG19-02 — Distinct visual identity | 2026-11-22 | REVIEWED | keep |
 | IMG19-03 — Novelty across days | 2026-11-22 | REVIEWED | keep |
-| IMG19-04 — Better first-attempt yield | 2026-11-22 | REVIEWED | revise |
-| IMG19-05 — Margins and legibility | 2026-11-22 | REVIEWED | revise |
+| IMG19-04 — Better first-attempt yield | 2026-11-22 | REVIEWED | keep |
+| IMG19-05 — Margins and legibility | 2026-11-22 | REVIEWED | keep |
 | IMG19-06 — Reliable reporting | 2026-11-22 | REVIEWED | keep |
 | IMG19-07 — Evidence of artistic improvement | 2026-11-22 | REVIEWED | keep |
 | IMG19-08 — Reusable learning without repeated shells | 2026-11-22 | REVIEWED | keep |

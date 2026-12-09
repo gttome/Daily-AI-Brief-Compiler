@@ -8,13 +8,14 @@
     "edition-bundle.json": "61c1719b4029831e3f9e89e9e7464ec12810fbcf376e9be5fb6cbd7d75b4e5f8",
     "execution-milestones.json": "8bdf8ff52bbb0b8e69576353dcf7be6c071459ad460989367a08a95d93515f45",
     "fallback-search-evidence.json": "25c4d72c1de73950dfbe277285229caac46de08a0b8bc286a4cdeaf677217a64",
-    "image-after-action.json": "cfac4c44dd488acdccf8ad7b1fb6604dbf2221a9fd4614b92db5479a6c2703e0",
+    "image-after-action.json": "a07256ce47e157dfd386a79e5cc936a939a13cd1829cc4b4920da46a142f48e9",
+    "image-context-reviews.json": "1fcef652f64f5094176811a358abdb43c7dd64a2ee764a350f4fe0ff555a80fb",
     "image-job.json": "b772f1d53e6d4d2c9643308053eb62fc8ca09474f4cdc42cb72acee433f394fd",
     "image-manifest.json": "c664a4cb495abef37e74b7a3c8dae7e30cd66224ea1fef8f922da126029bb234",
     "image-recurring-assignment.json": "6fd561c9537defa7e7908c9bcd3decda10786e7086e7027ec205f896da945550",
     "image-release.json": "fccd02cd4fea81ee40dfc787abebef70f517b40c3caaf0722551dad107793803",
-    "image-timing.json": "12d983282f1ccf326bbe71f6c83fece714dfee58d8a2e2338bdde37a38f2988e",
-    "image-worker-state.json": "ccb8ad2dd806f7660a1bbebb78b6c95f9e58e6d93727a458ed3f2a47e476f102",
+    "image-timing.json": "29215f7896c14396e7268439edbbd31693a44de5127746a97512023701ceda25",
+    "image-worker-state.json": "85fcce5b74078b6e8f10742ac2b12c090c708ce3c0892c9ed0f912d7271181cf",
     "postpublish-integrity.json": "f68f68b13fa170bffbf593ab4d1eed21e06124b47f788d32158aca6f3797061f",
     "postpublish-video-playback.json": "85d1cc280672a4cf4eae62b493b1404cdbe1e7415969c9ecc769962bcb2ddec0",
     "preseal-video-attempts.json": "4f1a4ce2fd62eadefcf90424b1966c612aa1e60b312a37d1872974de542e1162",
@@ -26,12 +27,12 @@
     "top10-after-action.json": "271ddcef260fd38e5e240933c6e2e8139c2005c523fba3be21c39a4e19345bfd",
     "top10-baseline.json": "bcb0e6514cc428837f729b3590505394e8051610aa9cf8eaa8cd9544bcba2a37",
     "top10-outcome-baseline.json": "c17bf2b7b954838b40b9a8ea71ac49ebd1c7a87a802ba5909c2d5ae4b2cdc4bc",
-    "top10-previous-aar.json": "ddd3a14948f35b66fdc67eb00e486fdb28b42e3074f8561510f884a5055fd460",
+    "top10-previous-aar.json": "aaa04e82b65f388d759289829c99e80ceb5a540a634780759337164c676be02e",
     "top10-previous-report.json": "d1a3eccaad94a46d7fd5d57c1353d66d5245c05546f8d56f04204fd235fa40c2",
-    "top10-report-source.json": "43fe92eda14af594c0e0f584ace784c60b4fe5dfb0a286c792b0f04874f6da0f",
+    "top10-report-source.json": "7ee880646b99b942e0239932c97ad712fe9cf493c3ef3da571a30eef1763e88a",
     "top10-report.json": "0747f98d5291e24884796a8e8b0dc4a379a3157ce675f756d152f34209ef398f",
     "trend-consumed-report.json": "0747f98d5291e24884796a8e8b0dc4a379a3157ce675f756d152f34209ef398f",
-    "trend-consumed-source.json": "da46b95b86febfcb4aa3bc84463ed1cb532236e4c97fb36c41d0858052798363",
+    "trend-consumed-source.json": "5ca58960acf2544ec03142b3d85724b2edd6acab2ec8bc8c3beaed7ca6e573d4",
     "trend-consumed-verification.json": "7d8a67fc0aabd2925315c9545ca9fd88ecf8c29e3b7d7cfa4df0cb6c1adb4922",
     "trend-input.json": "30cfda593e1d4a7d7c3d2ff5189fb1cc3c4c441140eb0ef3e1a9f4631c9f1084",
     "trend-search-coverage.json": "243b3a4a04b916b7a3f87f72342cc35706e8ba9c07cb1f106d09ee77004ce625",
@@ -39,7 +40,7 @@
   },
   "production_state": {
     "compiler": "VERIFIED",
-    "premium_images": "NOT_RECORDED",
+    "premium_images": "RELEASE_AND_VISUAL_VERIFIED",
     "top10_search": "RECEIPTS_OBSERVED",
     "autonomy": "FAIL_OWNER_RECOVERY"
   },
@@ -515,13 +516,229 @@
       ]
     },
     {
+      "change_id": "NOV03-03",
+      "reviewed_edition": "2026-12-09",
+      "decision": "keep",
+      "result": "inconclusive",
+      "reason": "Current edition used seven calls with five first-native accepts, compared with nine/three and ten/two for the prior two editions. This demonstrates a current improvement, not sustained efficacy.",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/reviews/after-action.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/manifest.json"
+      ]
+    },
+    {
+      "change_id": "AAR-02",
+      "reviewed_edition": "2026-12-09",
+      "decision": "keep",
+      "result": "inconclusive",
+      "reason": "Read COMMON and IMAGES at the same protected commit. The owner explicitly superseded older Chat-only text; no new mode admission gate was imposed. Full prompt-count audit was not performed.",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/reviews/after-action.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/manifest.json"
+      ]
+    },
+    {
+      "change_id": "AAR-03",
+      "reviewed_edition": "2026-12-09",
+      "decision": "keep",
+      "result": "inconclusive",
+      "reason": "All image/all-role register items are reviewed in this dated receipt. Other roles own their source, media and scheduler evidence; this image run cannot certify that every cross-role overdue item is resolved.",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/reviews/after-action.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/manifest.json"
+      ]
+    },
+    {
+      "change_id": "AAR-09",
+      "reviewed_edition": "2026-12-09",
+      "decision": "keep",
+      "result": "met",
+      "reason": "One rejected relevance candidate has actual saved pixels, defect codes and a targeted native correction. Four first-export margin failures are recorded separately from native rejection count.",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/reviews/after-action.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/manifest.json"
+      ]
+    },
+    {
+      "change_id": "NOV15-01",
+      "reviewed_edition": "2026-12-09",
+      "decision": "keep",
+      "result": "inconclusive",
+      "reason": "Actual six-up and fifteen color/grayscale comparisons show six distinct layouts and five observed treatment families. Owner artistic reception of this new set is still unknown.",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/reviews/after-action.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/manifest.json"
+      ]
+    },
+    {
+      "change_id": "NOV15-04",
+      "reviewed_edition": "2026-12-09",
+      "decision": "keep",
+      "result": "met",
+      "reason": "Five of six images passed from their first native attempt; seven total native calls and no story above two calls. Four spacing-only exports repaired margins without changing accepted art.",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/reviews/after-action.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/manifest.json"
+      ]
+    },
+    {
+      "change_id": "NOV15-05",
+      "reviewed_edition": "2026-12-09",
+      "decision": "keep",
+      "result": "inconclusive",
+      "reason": "Owner-authorized early work, Work/Codex runtime and observed clocks are recorded. First-party scheduler-to-release autonomy and authoritative usage remain unproven.",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/reviews/after-action.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/manifest.json"
+      ]
+    },
+    {
+      "change_id": "NOV16-P1-07",
+      "reviewed_edition": "2026-12-09",
+      "decision": "keep",
+      "result": "not_met",
+      "reason": "December 7–9 had first-native yields three, two and five, with nine, ten and seven calls. Only the last edition met both advisory efficiency goals; quality checks were retained.",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/reviews/after-action.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/manifest.json"
+      ]
+    },
+    {
+      "change_id": "IMG19-01",
+      "reviewed_edition": "2026-12-09",
+      "decision": "keep",
+      "result": "inconclusive",
+      "reason": "Current saved pixels show query/evidence filtering, credential revocation, hidden-pixel fill, starts/completions separation, private-state separation and explicit republish gaps. The original November 20–22 artistic cohort was not re-inspected here.",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/reviews/after-action.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/manifest.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-11-20/reviews/after-action.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-11-21/reviews/after-action.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-11-22/reviews/after-action.json"
+      ]
+    },
+    {
+      "change_id": "IMG19-02",
+      "reviewed_edition": "2026-12-09",
+      "decision": "keep",
+      "result": "inconclusive",
+      "reason": "Current set visibly differs in engraving, matte ink, gouache, watercolor and relief; two relief works have vertical versus continuous-shelf silhouettes. Historical original-cohort artistic acceptance remains unknown.",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/reviews/after-action.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/manifest.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-11-20/reviews/after-action.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-11-21/reviews/after-action.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-11-22/reviews/after-action.json"
+      ]
+    },
+    {
+      "change_id": "IMG19-03",
+      "reviewed_edition": "2026-12-09",
+      "decision": "keep",
+      "result": "met",
+      "reason": "All six current images have exact nearest matches against three verified recent sets, with eighteen observed structural/treatment comparisons. Five combinations changed versus the preceding edition.",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/reviews/after-action.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/manifest.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-11-20/reviews/after-action.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-11-21/reviews/after-action.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-11-22/reviews/after-action.json"
+      ]
+    },
+    {
+      "change_id": "IMG19-04",
+      "reviewed_edition": "2026-12-09",
+      "decision": "keep",
+      "result": "not_met",
+      "reason": "Original November 20–22 receipts record fourteen, fourteen and sixteen native calls with one, one and zero first-native accepts. The experiment missed advisory efficiency goals; December 9 alone improved to seven calls and five accepts.",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/reviews/after-action.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/manifest.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-11-20/reviews/after-action.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-11-21/reviews/after-action.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-11-22/reviews/after-action.json"
+      ]
+    },
+    {
+      "change_id": "IMG19-05",
+      "reviewed_edition": "2026-12-09",
+      "decision": "keep",
+      "result": "not_met",
+      "reason": "Four current first exports failed the 40px foreground floor despite preferred planning insets. Same-source spacing exports repaired every failure and actual fullsize/320px finals were re-inspected.",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/reviews/after-action.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/manifest.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-11-20/reviews/after-action.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-11-21/reviews/after-action.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-11-22/reviews/after-action.json"
+      ]
+    },
+    {
+      "change_id": "IMG19-06",
+      "reviewed_edition": "2026-12-09",
+      "decision": "keep",
+      "result": "met",
+      "reason": "All twenty-four exact dated/permanent desktop/mobile captures were individually inspected, with concrete per-context findings, screenshot hashes and complete receipt bytes. Six public hashes, twelve required pairings and six homepage pairings matched; reporter convergence is checked separately.",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/reviews/after-action.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/manifest.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-11-20/reviews/after-action.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-11-21/reviews/after-action.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-11-22/reviews/after-action.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/reviews/live/semantic-pixel-review.json"
+      ]
+    },
+    {
+      "change_id": "IMG19-07",
+      "reviewed_edition": "2026-12-09",
+      "decision": "keep",
+      "result": "inconclusive",
+      "reason": "No new owner aesthetic acceptance or measured usage is available. Original November 20–22 effort receipts show missed efficiency targets; current set review cannot establish the old cohort’s artistic efficacy.",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/reviews/after-action.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/manifest.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-11-20/reviews/after-action.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-11-21/reviews/after-action.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-11-22/reviews/after-action.json"
+      ]
+    },
+    {
+      "change_id": "IMG19-08",
+      "reviewed_edition": "2026-12-09",
+      "decision": "keep",
+      "result": "met",
+      "reason": "Borrowed the reference benchmark’s concrete source distinctions and dimensional hierarchy while changing each story mechanism. A seven-edition reference index is retained; the three latest sets were viewed before calls and four additional sets at set review.",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/reviews/after-action.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/manifest.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-11-20/reviews/after-action.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-11-21/reviews/after-action.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-11-22/reviews/after-action.json"
+      ]
+    },
+    {
       "change_id": "NOV20-06",
       "reviewed_edition": "2026-12-09",
       "decision": "keep",
       "result": "not_met",
-      "reason": "Seven calls and five first-native accepts meet advisory effort goals, but four first exports still failed the margin floor; export-only repairs succeeded. Planning alone did not prevent those failures.",
+      "reason": "Seven calls and five first-native accepts meet advisory effort goals, but four first exports still failed margins. Planned inset compliance is not saved-pixel compliance; export repairs remain necessary.",
       "evidence_refs": [
-        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/reviews/after-action.json"
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/reviews/after-action.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/manifest.json"
+      ]
+    },
+    {
+      "change_id": "NOV20-12",
+      "reviewed_edition": "2026-12-09",
+      "decision": "keep",
+      "result": "not_met",
+      "reason": "The unchanged November 20–22 cohort totals forty-four calls and two first-native accepts out of eighteen. Its original receipts report twenty-four views per edition; no experiment restart or accepted-image regeneration occurred.",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/reviews/after-action.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/manifest.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-11-20/reviews/after-action.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-11-21/reviews/after-action.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-11-22/reviews/after-action.json"
       ]
     },
     {
@@ -529,8 +746,132 @@
       "reviewed_edition": "2026-12-09",
       "decision": "keep",
       "result": "met",
-      "reason": "Actual color and grayscale six-up review distinguishes six layout families with a largest repeated count of one and four treatment families minimum.",
+      "reason": "Six observed layout families with largest repeated layout one. The actual trial render is relief rather than the planned editorial-type style; classification follows pixels, not plan names.",
       "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/reviews/after-action.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/manifest.json"
+      ]
+    },
+    {
+      "change_id": "NOV25-P0-02",
+      "reviewed_edition": "2026-12-09",
+      "decision": "keep",
+      "result": "met",
+      "reason": "Actual saved color/grayscale review compares December 8, 7 and 6. Eighteen nearest-match observations and five changed layout/treatment combinations versus December 8 are bound to accepted hashes.",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/reviews/after-action.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/manifest.json"
+      ]
+    },
+    {
+      "change_id": "NOV25-P0-03",
+      "reviewed_edition": "2026-12-09",
+      "decision": "keep",
+      "result": "met",
+      "reason": "All twenty-four exact dated/permanent desktop/mobile captures were individually inspected, with concrete per-context findings, screenshot hashes and complete receipt bytes. Six public hashes, twelve required pairings and six homepage pairings matched; reporter convergence is checked separately.",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/reviews/after-action.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/manifest.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/reviews/live/semantic-pixel-review.json"
+      ]
+    },
+    {
+      "change_id": "NOV25-P1-01",
+      "reviewed_edition": "2026-12-09",
+      "decision": "keep",
+      "result": "met",
+      "reason": "Six observed silhouettes, eye paths, grouping notes, exact PNG hashes and the color/grayscale contact-sheet identity are persisted with fifteen specific pair judgments.",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/reviews/after-action.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/manifest.json"
+      ]
+    },
+    {
+      "change_id": "NOV25-P1-02",
+      "reviewed_edition": "2026-12-09",
+      "decision": "keep",
+      "result": "met",
+      "reason": "Actual initial and final metadata artifact visibility receipts each record eight stable polls, nineteen seconds wait and zero missing/API-error polls. Both deployments succeeded without rerunning the healthy release.",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/reviews/after-action.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/manifest.json"
+      ]
+    },
+    {
+      "change_id": "NOV25-P2-01",
+      "reviewed_edition": "2026-12-09",
+      "decision": "keep",
+      "result": "inconclusive",
+      "reason": "Original November 26–December 2 AARs report seven completed 24-view reviews but native calls fifteen, fifteen, twelve, sixteen, twelve, thirteen and twelve. Owner negative feedback for the original November 27 set and its later verified revision remain separate; usage and several first-export fields are unknown.",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/reviews/after-action.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/manifest.json"
+      ]
+    },
+    {
+      "change_id": "NOV28-IMG-01",
+      "reviewed_edition": "2026-12-09",
+      "decision": "keep",
+      "result": "not_met",
+      "reason": "Six source-bound plans and original geometry validations preceded generation, but actual first render still left one evidence sheet featureless. One targeted correction fixed it; planning alone did not prevent the defect.",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/reviews/after-action.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/manifest.json"
+      ]
+    },
+    {
+      "change_id": "NOV28-IMG-02",
+      "reviewed_edition": "2026-12-09",
+      "decision": "keep",
+      "result": "not_met",
+      "reason": "All six first exports were inspected at full size and 320px. Four margin failures required export-only repairs; this is faithful detection/repair but does not establish prevention success.",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/reviews/after-action.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/manifest.json"
+      ]
+    },
+    {
+      "change_id": "NOV28-IMG-03",
+      "reviewed_edition": "2026-12-09",
+      "decision": "keep",
+      "result": "met",
+      "reason": "The trial image separates the six-month observation from started projects, completed papers and an open later-effects caveat. No numerical ratio or guaranteed future productivity is drawn.",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/reviews/after-action.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/manifest.json"
+      ]
+    },
+    {
+      "change_id": "NOV28-IMG-04",
+      "reviewed_edition": "2026-12-09",
+      "decision": "keep",
+      "result": "met",
+      "reason": "All fifteen actual color/grayscale pair comparisons and three prior sets are bound to exact hashes. Six layouts and five observed treatment families satisfy the current visible-set requirements.",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/reviews/after-action.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/manifest.json"
+      ]
+    },
+    {
+      "change_id": "NOV28-IMG-05",
+      "reviewed_edition": "2026-12-09",
+      "decision": "keep",
+      "result": "met",
+      "reason": "All twenty-four exact dated/permanent desktop/mobile captures were individually inspected, with concrete per-context findings, screenshot hashes and complete receipt bytes. Six public hashes, twelve required pairings and six homepage pairings matched; reporter convergence is checked separately.",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/reviews/after-action.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/manifest.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/reviews/live/semantic-pixel-review.json"
+      ]
+    },
+    {
+      "change_id": "NOV28-IMG-06",
+      "reviewed_edition": "2026-12-09",
+      "decision": "keep",
+      "result": "inconclusive",
+      "reason": "Native effort, rejections and spacing repairs are measured. Only dec09-a1-editable-image has a verified selected Top 10 mapping in the bound Compiler receipt; actual Work usage remains unknown.",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/reviews/after-action.json",
         "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/manifest.json"
       ]
     }
