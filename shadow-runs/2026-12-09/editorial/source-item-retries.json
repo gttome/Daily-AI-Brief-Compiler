@@ -1,0 +1,405 @@
+{
+  "schema_version": "daily-compiler-editorial-index-retries-v1",
+  "edition_date": "2026-12-09",
+  "execution_id": "compiler-2026-12-09",
+  "created_at": "2026-12-09T01:31:15.982Z",
+  "policy": {
+    "effective_from": "2026-10-30",
+    "max_second_attempts": 16,
+    "second_attempt_timeout_ms": 8000,
+    "second_attempt_concurrency": 3
+  },
+  "first_pass_attempted": 184,
+  "selection": "ROTATING_BOUNDED_TRANSIENT_ONLY",
+  "retries": [
+    {
+      "resource_id": "the-batch",
+      "first_attempt": {
+        "resource_id": "the-batch",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-09T01:29:28.279Z",
+        "source_index_url": "https://www.deeplearning.ai/the-batch/",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "the-batch",
+        "outcome": "NO_ELIGIBLE_ITEMS",
+        "checked_at": "2026-12-09T01:30:46.928Z",
+        "source_index_url": "https://www.deeplearning.ai/the-batch/",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment.",
+        "failure_kind": null
+      }
+    },
+    {
+      "resource_id": "google-deepmind-blog",
+      "first_attempt": {
+        "resource_id": "google-deepmind-blog",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-09T01:29:09.737Z",
+        "source_index_url": "https://deepmind.google/discover/blog/",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "google-deepmind-blog",
+        "outcome": "NO_ELIGIBLE_ITEMS",
+        "checked_at": "2026-12-09T01:30:46.927Z",
+        "source_index_url": "https://deepmind.google/discover/blog/",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment.",
+        "failure_kind": null
+      }
+    },
+    {
+      "resource_id": "podcast-latent-space",
+      "first_attempt": {
+        "resource_id": "podcast-latent-space",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-09T01:29:22.645Z",
+        "source_index_url": "https://www.latent.space/podcast",
+        "evidence_method": "podcast_show",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "podcast-latent-space",
+        "outcome": "CANDIDATES_FOUND",
+        "checked_at": "2026-12-09T01:30:46.928Z",
+        "source_index_url": "https://www.latent.space/podcast",
+        "evidence_method": "podcast_show",
+        "items": [
+          {
+            "url": "https://www.latent.space/p/apify/",
+            "title": "The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+            "original_date": "2026-12-08T16:00:00.000Z"
+          },
+          {
+            "url": "https://www.latent.space/p/multiply/",
+            "title": "Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
+            "original_date": "2026-12-07T22:44:03.000Z"
+          },
+          {
+            "url": "https://www.latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+            "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+            "original_date": "2026-12-06T05:37:01.000Z"
+          },
+          {
+            "url": "https://www.latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+            "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+            "original_date": "2026-12-04T19:48:56.000Z"
+          },
+          {
+            "url": "https://www.latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+            "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+            "original_date": "2026-12-04T18:24:42.000Z"
+          },
+          {
+            "url": "https://www.latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
+            "title": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
+            "original_date": "2026-12-04T04:16:07.000Z"
+          },
+          {
+            "url": "https://www.latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/",
+            "title": "Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
+            "original_date": "2026-12-03T02:15:24.000Z"
+          }
+        ],
+        "reason": "Visited first-party index; found 7 linked items with explicit original dates within 168 hours; content and media are not verified.",
+        "failure_kind": null
+      }
+    },
+    {
+      "resource_id": "video-20261120-computerphile",
+      "first_attempt": {
+        "resource_id": "video-20261120-computerphile",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-09T01:30:36.534Z",
+        "source_index_url": "https://www.youtube.com/@Computerphile/videos",
+        "evidence_method": "video_channel",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "video-20261120-computerphile",
+        "outcome": "NO_ELIGIBLE_ITEMS",
+        "checked_at": "2026-12-09T01:30:53.485Z",
+        "source_index_url": "https://www.youtube.com/@Computerphile/videos",
+        "evidence_method": "video_channel",
+        "items": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment.",
+        "failure_kind": null
+      }
+    },
+    {
+      "resource_id": "xai-news",
+      "first_attempt": {
+        "resource_id": "xai-news",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-09T01:29:29.463Z",
+        "source_index_url": "https://x.ai/news",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "xai-news",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-09T01:30:54.539Z",
+        "source_index_url": "https://x.ai/news",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Could not inspect original publisher index: cross publisher redirect not independently verified; no items qualified.",
+        "failure_kind": "PARSER_OR_OTHER"
+      }
+    },
+    {
+      "resource_id": "article-databricks-ai-research",
+      "first_attempt": {
+        "resource_id": "article-databricks-ai-research",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-09T01:29:00.948Z",
+        "source_index_url": "https://www.databricks.com/blog/category/research/ai-research",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "article-databricks-ai-research",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-09T01:30:54.638Z",
+        "source_index_url": "https://www.databricks.com/blog/category/research/ai-research",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      }
+    },
+    {
+      "resource_id": "article-nvidia-technical-ai",
+      "first_attempt": {
+        "resource_id": "article-nvidia-technical-ai",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-09T01:29:00.950Z",
+        "source_index_url": "https://developer.nvidia.com/blog/tag/machine-learning-and-artificial-intelligence/",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "article-nvidia-technical-ai",
+        "outcome": "NO_ELIGIBLE_ITEMS",
+        "checked_at": "2026-12-09T01:30:57.665Z",
+        "source_index_url": "https://developer.nvidia.com/blog/tag/machine-learning-and-artificial-intelligence/",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment.",
+        "failure_kind": null
+      }
+    },
+    {
+      "resource_id": "deep-20261026-p02-data-skeptic",
+      "first_attempt": {
+        "resource_id": "deep-20261026-p02-data-skeptic",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-09T01:29:52.387Z",
+        "source_index_url": "https://dataskeptic.com/podcast",
+        "evidence_method": "podcast_show",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "deep-20261026-p02-data-skeptic",
+        "outcome": "NO_ELIGIBLE_ITEMS",
+        "checked_at": "2026-12-09T01:31:01.530Z",
+        "source_index_url": "https://dataskeptic.com/podcast",
+        "evidence_method": "podcast_show",
+        "items": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment.",
+        "failure_kind": null
+      }
+    },
+    {
+      "resource_id": "deepseek-news",
+      "first_attempt": {
+        "resource_id": "deepseek-news",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-09T01:29:05.950Z",
+        "source_index_url": "https://api-docs.deepseek.com/news",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "deepseek-news",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-09T01:31:02.639Z",
+        "source_index_url": "https://api-docs.deepseek.com/news",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Original publisher index returned HTTP 404; no editorial claim is made.",
+        "failure_kind": "PARSER_OR_OTHER"
+      }
+    },
+    {
+      "resource_id": "directory-3d9b47e80ca1f30e4b17fff2",
+      "first_attempt": {
+        "resource_id": "directory-3d9b47e80ca1f30e4b17fff2",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-09T01:30:34.811Z",
+        "source_index_url": "https://www.reidhoffman.org/podcasts",
+        "evidence_method": "podcast_show",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "directory-3d9b47e80ca1f30e4b17fff2",
+        "outcome": "NO_ELIGIBLE_ITEMS",
+        "checked_at": "2026-12-09T01:31:03.013Z",
+        "source_index_url": "https://www.reidhoffman.org/podcasts",
+        "evidence_method": "podcast_show",
+        "items": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment.",
+        "failure_kind": null
+      }
+    },
+    {
+      "resource_id": "directory-7f3807ea3e16f9a7ad5c1e52",
+      "first_attempt": {
+        "resource_id": "directory-7f3807ea3e16f9a7ad5c1e52",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-09T01:30:30.966Z",
+        "source_index_url": "https://wandb.ai/gradient-dissent",
+        "evidence_method": "podcast_show",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "directory-7f3807ea3e16f9a7ad5c1e52",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-09T01:31:04.719Z",
+        "source_index_url": "https://wandb.ai/gradient-dissent",
+        "evidence_method": "podcast_show",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      }
+    },
+    {
+      "resource_id": "directory-9ad7c274f2d56274bcd5ddcc",
+      "first_attempt": {
+        "resource_id": "directory-9ad7c274f2d56274bcd5ddcc",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-09T01:29:57.054Z",
+        "source_index_url": "https://github.blog/changelog/",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "directory-9ad7c274f2d56274bcd5ddcc",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-09T01:31:06.683Z",
+        "source_index_url": "https://github.blog/changelog/",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Could not inspect original publisher index: cross publisher redirect not independently verified; no items qualified.",
+        "failure_kind": "PARSER_OR_OTHER"
+      }
+    },
+    {
+      "resource_id": "directory-c15ce5b4a9c1e9e23b12e5c5",
+      "first_attempt": {
+        "resource_id": "directory-c15ce5b4a9c1e9e23b12e5c5",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-09T01:30:07.991Z",
+        "source_index_url": "https://www.snowflake.com/en/blog/ai-ml/",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "directory-c15ce5b4a9c1e9e23b12e5c5",
+        "outcome": "NO_ELIGIBLE_ITEMS",
+        "checked_at": "2026-12-09T01:31:10.424Z",
+        "source_index_url": "https://www.snowflake.com/en/blog/ai-ml/",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment.",
+        "failure_kind": null
+      }
+    },
+    {
+      "resource_id": "directory-c831ea242dd43dc46401a87a",
+      "first_attempt": {
+        "resource_id": "directory-c831ea242dd43dc46401a87a",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-09T01:30:34.008Z",
+        "source_index_url": "https://lastweekin.ai/s/podcast",
+        "evidence_method": "podcast_show",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "directory-c831ea242dd43dc46401a87a",
+        "outcome": "NO_ELIGIBLE_ITEMS",
+        "checked_at": "2026-12-09T01:31:12.720Z",
+        "source_index_url": "https://lastweekin.ai/s/podcast",
+        "evidence_method": "podcast_show",
+        "items": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment.",
+        "failure_kind": null
+      }
+    },
+    {
+      "resource_id": "directory-d2316acd033bdfbce6d25fa2",
+      "first_attempt": {
+        "resource_id": "directory-d2316acd033bdfbce6d25fa2",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-09T01:30:34.635Z",
+        "source_index_url": "https://www.nytimes.com/column/hard-fork",
+        "evidence_method": "podcast_show",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "directory-d2316acd033bdfbce6d25fa2",
+        "outcome": "ACCESS_BLOCKED",
+        "checked_at": "2026-12-09T01:31:12.933Z",
+        "source_index_url": "https://www.nytimes.com/column/hard-fork",
+        "evidence_method": "podcast_show",
+        "items": [],
+        "reason": "Original publisher index refused a public reading with HTTP 403; no item is qualified.",
+        "failure_kind": "ACCESS_BLOCKED"
+      }
+    }
+  ],
+  "counts": {
+    "attempted": 15,
+    "recovered_to_candidate": 1,
+    "recovered_to_index_read": 9,
+    "still_unavailable": 6,
+    "editorial_content_admission": "NOT_PROVEN_FROM_INDEX_RETRIES"
+  },
+  "qualification_caveat": "INDEX_FETCH_ONLY_NOT_FULL_ARTICLE_READING_OR_MEDIA_PLAYBACK"
+}

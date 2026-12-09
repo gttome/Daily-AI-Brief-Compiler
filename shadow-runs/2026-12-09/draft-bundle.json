@@ -1,0 +1,168 @@
+{
+  "edition_date": "2026-12-09",
+  "status": "RESEARCH",
+  "stories": [
+    {
+      "id": "dec09-t1-search-labels",
+      "headline": "When a search benchmark marks a useful paper wrong",
+      "topics": [
+        "Scientific search",
+        "Retrieval benchmarks",
+        "Relevance labels"
+      ],
+      "summary": "A paper can answer a question even if nobody clicked or cited it. Ai2’s SPECTER3 release tackles that gap in scientific and patent search. Its team filtered apparently irrelevant examples before training and evaluating its models. The accompanying benchmark lets researchers compare how well systems find whole papers and specific passages.",
+      "why_it_matters": "Take a handful of results your search tool marked wrong and ask a reviewer to inspect the underlying passages. A relevant result with a missing label calls for a benchmark correction. An irrelevant result calls for a retrieval change.",
+      "image_alt_intent": "A query locates an uncited paper, then a passage-level check corrects its relevance label.",
+      "focus": "Technical AI Engineering",
+      "agent_skills": false,
+      "source": {
+        "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+        "url": "https://huggingface.co/blog/allenai/specter3",
+        "publisher": "Ai2",
+        "published_at": "2026-12-08",
+        "retrieved_at": "2026-12-09T01:33:10.969173+00:00",
+        "scope": "Original release, data-label construction, hard-negative filtering and released benchmark."
+      },
+      "permanent_route": "/stories/2026-12-09/dec09-t1-search-labels/",
+      "coverage_labels": [
+        "Technical AI Engineering",
+        "Scientific search"
+      ]
+    },
+    {
+      "id": "dec09-t2-workload-identity",
+      "headline": "Give each agent a credential you can revoke separately",
+      "topics": [
+        "Workload identity",
+        "Scoped access",
+        "Agent operations"
+      ],
+      "summary": "Anthropic introduced beta support for an OAuth proposal that gives an agent its own short-lived credential. A service checks which platform issued it before granting access within defined permissions. This lets an administrator trace a request to an individual agent and withdraw that agent’s access without rotating a key shared across deployments.",
+      "why_it_matters": "Ask the administrator of a shared workflow to trace one action and revoke access for only the agent that performed it. The exercise reveals which systems recognize the agent and which still see only a shared account.",
+      "image_alt_intent": "Two agent credentials enter a verifier and only the revoked credential loses access to its assigned service.",
+      "focus": "Technical AI Engineering",
+      "agent_skills": false,
+      "source": {
+        "title": "Workload Authorization Grant: an open standard for secure agent access | Claude by Anthropic",
+        "url": "https://claude.com/resources/articles/workload-authorization-grant",
+        "publisher": "Anthropic",
+        "published_at": "2026-12-08",
+        "retrieved_at": "2026-12-09T01:32:05.135999+00:00",
+        "scope": "Original announcement, credential exchange, trust boundaries, provider availability and beta limitations."
+      },
+      "permanent_route": "/stories/2026-12-09/dec09-t2-workload-identity/",
+      "coverage_labels": [
+        "Technical AI Engineering",
+        "Workload identity"
+      ]
+    },
+    {
+      "id": "dec09-a1-editable-image",
+      "headline": "Check what a one-object image edit changed around it",
+      "topics": [
+        "Image editing",
+        "Editable layers",
+        "Design review"
+      ],
+      "summary": "Google’s Nano Banana 3 can separate a flat image into editable layers and fill in the space behind an object. That gives a designer more control over a revision, but it also introduces pixels an original photograph never showed. Google says the available editing and export controls vary across products.",
+      "why_it_matters": "For a product sheet, keep the original next to the revision. Check the requested change, then inspect the newly exposed area, lettering and shadow. This gives the reviewer a specific basis for accepting the image or requesting another edit.",
+      "image_alt_intent": "Moving one object exposes a newly synthesized patch beneath it for comparison with the original layout.",
+      "focus": "Applied Generative AI for Knowledge Workers",
+      "agent_skills": false,
+      "source": {
+        "title": "Introducing Nano Banana 3",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+        "publisher": "Google",
+        "published_at": "2026-12-08",
+        "retrieved_at": "2026-12-09T01:32:04.996514+00:00",
+        "scope": "Original product release, editable layers, hidden-background filling and product-specific availability."
+      },
+      "permanent_route": "/stories/2026-12-09/dec09-a1-editable-image/",
+      "coverage_labels": [
+        "Applied Generative AI for Knowledge Workers",
+        "Image editing"
+      ]
+    },
+    {
+      "id": "dec09-a2-project-completions",
+      "headline": "More research projects started. Did more papers finish?",
+      "topics": [
+        "Research productivity",
+        "Field experiment",
+        "Completed work"
+      ],
+      "summary": "Researchers randomly offered Claude Code accounts to 400 social scientists. Six months later, those offered access reported starting more empirical projects. The researchers detected no increase in papers submitted or posted, and an automated grader found no difference in quality. Observational comparisons with enthusiastic early adopters had suggested larger benefits.",
+      "why_it_matters": "When a team pilots an assistant, count both projects started and deliverables accepted. Record how long work normally takes to finish. Six months can reveal a change in starts while leaving the eventual effect on publication open.",
+      "image_alt_intent": "Two comparable cohorts pass through separate counters for project starts and completed papers after six months.",
+      "focus": "Applied Generative AI for Knowledge Workers",
+      "agent_skills": false,
+      "source": {
+        "title": "Coding agents in the social sciences",
+        "url": "https://www.anthropic.com/research/working-papers/2026-03/coding-agents-in-the-social-sciences.pdf",
+        "publisher": "University of Kentucky, Anthropic and MIT Sloan",
+        "published_at": "2026-12",
+        "retrieved_at": "2026-12-09T01:32:05.951800+00:00",
+        "scope": "Working paper abstract, randomized account assignment, limitations and six-month outcomes. Exact publication date requires day-level confirmation."
+      },
+      "permanent_route": "/stories/2026-12-09/dec09-a2-project-completions/",
+      "coverage_labels": [
+        "Applied Generative AI for Knowledge Workers",
+        "Research productivity"
+      ]
+    },
+    {
+      "id": "dec09-e1-steering-owner",
+      "headline": "Who approves the next step when a teammate takes over an agent?",
+      "topics": [
+        "Shared agents",
+        "Team permissions",
+        "Action ownership"
+      ],
+      "summary": "Cursor’s cloud agents can accept steering from teammates in a shared conversation. In supported team environments the agent runs under a team account, while authorization, attribution and billing follow the person steering the work. Personal resources stay separate. Personal machines and certain team configurations follow a different account model.",
+      "why_it_matters": "Before handing a running task to a colleague, check who can see the repository, who will receive the next approval prompt and whose budget pays for the work. Those answers can change even when the conversation stays in the same channel.",
+      "image_alt_intent": "A shared task stays in one thread while its approval request and usage attribution move to the teammate now steering.",
+      "focus": "Agents for Everyone",
+      "agent_skills": false,
+      "source": {
+        "title": "Multiplayer Agents Everywhere you Work · Cursor",
+        "url": "https://cursor.com/changelog/multiplayer-slack",
+        "publisher": "Cursor",
+        "published_at": "2026-12-07",
+        "retrieved_at": "2026-12-09T01:32:08.166277+00:00",
+        "scope": "Original changelog, personal and team credentials, repository access and private approvals."
+      },
+      "permanent_route": "/stories/2026-12-09/dec09-e1-steering-owner/",
+      "coverage_labels": [
+        "Agents for Everyone",
+        "Shared agents"
+      ]
+    },
+    {
+      "id": "dec09-e2-skill-update",
+      "headline": "Agent Skill: reconcile the approved version with the one agents use",
+      "topics": [
+        "Agent Skills",
+        "Version drift",
+        "Release review"
+      ],
+      "summary": "A merged edit to a team’s skill can leave agents using the previous instructions. In n8n’s Skill Sync preview, a repository change appears as a pending update. A reviewer can inspect the change, accept it and compare versions. The active copy keeps its existing behavior until someone approves the update.",
+      "why_it_matters": "Give the reviewer the approved repository revision, the active skill version and one expected output. Compare the instructions, review the pending change, then rerun the example. Record the accepted version so the next reviewer can reproduce the decision.",
+      "image_alt_intent": "A repository change waits for review while agents use the prior version; a checked example links the accepted version to its output.",
+      "focus": "Agents for Everyone",
+      "agent_skills": true,
+      "source": {
+        "title": "Skill Sync in n8n – n8n Blog",
+        "url": "https://blog.n8n.io/skill-sync-in-n8n/",
+        "publisher": "n8n",
+        "published_at": "2026-12-07",
+        "retrieved_at": "2026-12-09T01:32:08.294212+00:00",
+        "scope": "Original preview, update interval, version history, activation and limitations."
+      },
+      "permanent_route": "/stories/2026-12-09/dec09-e2-skill-update/",
+      "coverage_labels": [
+        "Agents for Everyone",
+        "Agent Skills"
+      ]
+    }
+  ]
+}
