@@ -1,6 +1,6 @@
 # 2026-12-09 premium image after-action report
 
-**Status: PACKAGE_READY_LIVE_VERIFICATION_PENDING**. This is image-lane status, not unattended certification of the editorial producer.
+**Status: PUBLISHED_COMPLETE**. This is image-lane status, not unattended certification of the editorial producer.
 
 | Metric | Observed result |
 |---|---|
@@ -11,9 +11,9 @@
 | First accepted binary commit | 820ffde35c42ce1b6ee13530756a37239bc601f8 |
 | Executor observed run start | 2026-12-09T02:14:17Z (self-attested, not scheduler telemetry) |
 | First native generation clock | 2026-12-09T02:21:04Z (observed before tool call) |
-| Public release | PENDING_PROTECTED_RELEASE |
-| Public verified time | Not recorded |
-| Final saved-context review | PENDING; 0 targets |
+| Public release | RELEASED_VERIFIED |
+| Public verified time | 2026-12-09T02:44:04.907Z |
+| Final saved-context review | PASS; 24 targets |
 | Weekly usage | UNKNOWN |
 
 ## First export and native effort
@@ -138,6 +138,10 @@ The three latest reference sets were inspected before generation. Four additiona
 
 Top 10 bound Compiler receipt maps nano-banana3-dec08 to dec09-a1-editable-image; no other image attribution is claimed. Final impact table remains in the edition Top 10/Compiler evidence.
 
-Protected publication and 24 live contexts are still pending. No owner artistic acceptance or measured usage is inferred.
+Protected package PR 497 merged after exact-head validate success. Image release 48215196881 succeeded, six live hashes, twelve dated/permanent pairings, six homepage pairings and all twenty-four actual screenshot views passed. The protected release independently checked all seventeen October 8 objects.
+
+The three-edition December 6 benchmark comparison has eighteen hash-bound image findings. December 7/8/9 first-native yields were 3/6, 2/6 and 5/6; calls were 9, 10 and 7. One better edition does not establish sustained artistry, autonomy or usage savings. Optional test C stays on hold.
+
+During early candidate progress serialization, the worker clock fields were briefly omitted from a progress copy and immediately restored from the genuine original pre-first-call receipt at bf4d35b695b03078bb38e9afb2943f541fac9cbb before the next native call. The original observed times are retained, not reconstructed.
 
 Owner personal artwork acceptance is not inferred. Preserve all accepted PNG bytes, prior receipts and existing recurrence. Unknown usage never blocks publication.
