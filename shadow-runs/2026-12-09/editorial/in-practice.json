@@ -1,0 +1,88 @@
+{
+  "edition_date": "2026-12-09",
+  "articles": {
+    "dab-story-compiler-2026-12-09-dec09-t1-search-labels": {
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "publisher": "Ai2",
+      "title": "When a search benchmark marks a useful paper wrong",
+      "description": "Take a handful of results your search tool marked wrong and ask a reviewer to inspect the underlying passages.",
+      "invitation": "Read the original from Ai2 using the link in the brief. Look for retrieval benchmarks. Would you like to hear In Practice?",
+      "paragraphs": [
+        "Suppose an engineer asks a research assistant to find a paper that measured battery performance in cold weather. The search returns a paper the test designer never put on the answer sheet. The engineer opens it and finds precisely the experiment she needs, halfway through the methods section. Should she give the search system a failing grade? Her decision matters because the next team may use that grade to replace a perfectly good search method.",
+        "Before looking at ranks, write down what counts as evidence for the question. Is a paper about batteries enough? Does it need a measured result at a named temperature? Would a review article qualify, or only an original experiment? Ask two people to apply the rule to a short passage. If they disagree, refine the rule before changing a model. A set of answers cannot settle a question its authors never defined.",
+        "Next, take a mixture of high and low ranked results. Hide the rank and the name of the system. Have each reviewer point to the passage that supports a decision. Keep three possible outcomes on the sheet. The passage meets the rule. It falls outside the rule. Or the team needs more evidence. That third choice stops a reviewer from turning uncertainty into a confident negative.",
+        "The SPECTER3 team describes a related problem. Citations, clicks and quotations reveal some useful connections, but a missing connection does not make a document irrelevant. The team used additional models to filter doubtful negative examples. Those models also exercise judgement, so a filtered benchmark still deserves a human spot check.",
+        "Finally, separate changes to the answer sheet from changes to the search program. Rerun the old and new versions against the same corrected labels. Your decision record should say which questions improved, what the reviewers saw, and whether the apparent gain survived the correction. Now a colleague can tell whether the search got better or the ruler changed."
+      ]
+    },
+    "dab-story-compiler-2026-12-09-dec09-t2-workload-identity": {
+      "url": "https://claude.com/resources/articles/workload-authorization-grant",
+      "publisher": "Anthropic",
+      "title": "Give each agent a credential you can revoke separately",
+      "description": "Ask the administrator of a shared workflow to trace one action and revoke access for only the agent that performed it.",
+      "invitation": "Read the original from Anthropic using the link in the brief. Look for scoped access. Would you like to hear In Practice?",
+      "paragraphs": [
+        "A service owner has two agents reading the same reporting system. One prepares a weekly summary. The other checks whether invoices have the information a reviewer needs. On Friday the owner wants to suspend the invoice agent. What would happen to the weekly summary if both agents had been given the same shared credential? That is a useful question to ask before either workload becomes part of a critical process.",
+        "Draw the path for one harmless request. Name the agent, the system that issued its credential, the service that checked it, and the narrow action that service allowed. Leave a blank wherever nobody on the team can supply the answer. An entry saying that the request came from the automation account does not tell the operator which of the two agents initiated it.",
+        "Anthropic describes beta support for a proposed authorization grant. The agent presents a short-lived credential. An authorization server checks who issued it and can issue access within an allowed scope. For an operator, the important question is whether the service on the other end actually recognizes that identity and enforces that scope. A diagram of the design alone cannot answer that question.",
+        "Try a controlled exercise using a test record. Have the summary agent read the record. Check the audit entry. Then have an administrator remove only the invoice agent's access, and check both agents again. Record what happened immediately and what happened after already issued credentials expired. Ask the administrator how a night-shift colleague would tell that the change had finished.",
+        "Keep the audit example, the time of the change, and the expected outcome together. If another workload stopped, trace where the two paths shared an identity. If both behaved as expected, you have a repeatable way to demonstrate selective revocation to the person responsible for the service."
+      ]
+    },
+    "dab-story-compiler-2026-12-09-dec09-a1-editable-image": {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "publisher": "Google",
+      "title": "Check what a one-object image edit changed around it",
+      "description": "For a product sheet, keep the original next to the revision.",
+      "invitation": "Read the original from Google using the link in the brief. Look for editable layers. Would you like to hear In Practice?",
+      "paragraphs": [
+        "Imagine a designer moving a bottle three inches to the left in a product photograph. The bottle looks crisp and the new label is legible. But moving it uncovers part of the shelf that was hidden in the original. Nobody photographed that patch. The image editor still has to put something there. That little patch deserves a different kind of review from the label you explicitly asked to change.",
+        "Make a copy of the original before editing. Mark three regions on a reference copy. The first contains the object you want to move. The second contains the area it will uncover. The third contains something that should stay fixed, such as the edge of a printed sign. These marks give a second reviewer a way to inspect the result without guessing what the designer intended.",
+        "Google describes separating a flat picture into layers and filling the space behind the separated objects. For an illustrative poster, a plausible reconstructed shelf might be perfectly appropriate. For a catalog page showing an exact product configuration, a plausible switch or connector behind the bottle could be a factual error. The same visual result calls for different decisions depending on what the picture promises its audience.",
+        "After the edit, view both versions at the size readers will actually see. Compare the fixed sign, the product label, and the edge where the shadow meets the shelf. Then magnify the newly visible patch and ask whether anyone has an independent reference showing what belongs there. If the answer is no, the reviewer can request a different crop or a fresh photograph.",
+        "Save the original and the approved version with one sentence about what was reconstructed. A colleague making the next revision can then distinguish a detail inherited from the photograph from one the editor supplied. That distinction is easy to lose after three otherwise successful rounds of changes."
+      ]
+    },
+    "dab-story-compiler-2026-12-09-dec09-a2-project-completions": {
+      "url": "https://www.anthropic.com/research/working-papers/2026-03/coding-agents-in-the-social-sciences.pdf",
+      "publisher": "Anthropic Institute",
+      "title": "More research projects started. Did more papers finish?",
+      "description": "When a team pilots an assistant, count both projects started and deliverables accepted.",
+      "invitation": "Read the original from Anthropic Institute using the link in the brief. Look for field experiment. Would you like to hear In Practice?",
+      "paragraphs": [
+        "A manager has funding for a six-month pilot and wants to know whether an assistant helps her analysts finish more work. An analyst shows her a dashboard with twenty new projects. It looks encouraging. Then the manager asks how many reports a client accepted, and discovers that nobody has a comparable number from before the pilot. There is still time to choose a better set of measures.",
+        "Start with a small cohort of work that enters the queue during the same week. Record when each project starts, what counts as completion, and who accepts the output. If a project changes scope, keep that fact beside its original entry. A fast draft, a completed internal review and a signed decision are three different events. A pilot can move one of those events without moving the others.",
+        "The working paper on social scientists gives a reason to keep those counts separate. Researchers offered coding-agent access started more empirical projects. At the six-month follow-up, the study detected no increase in papers submitted or posted. That finding applies to the people, tasks and observation window the authors studied. A team whose work finishes in a fortnight faces a different measurement problem from a lab whose papers often take a year.",
+        "Ask participants where projects waited. Did they spend time finding usable data, negotiating access, writing, or getting a decision? If a tool accelerates analysis but most projects wait for data access, a larger pile of unfinished analysis proposals may be a predictable result. Interviewing the people responsible for the next step can explain a count without changing it.",
+        "At the end of the pilot, report starts, completions, and the number still open, with the same definition for both groups. Set a later date for another look at the open projects. That preserves a promising early result and gives the team a fair way to test what it eventually delivered."
+      ]
+    },
+    "dab-story-compiler-2026-12-09-dec09-e1-portable-context": {
+      "url": "https://interoperable-context.org/letter",
+      "publisher": "Interoperable Context working group",
+      "title": "What should travel with you when you switch AI agents?",
+      "description": "Try one approved support policy in two tools.",
+      "invitation": "Read the original from Interoperable Context working group using the link in the brief. Look for shared documents. Would you like to hear In Practice?",
+      "paragraphs": [
+        "Suppose your team is trying a second writing assistant. In the old one, a colleague can type “reply to the customer” and get something close to a usable email. In the new one, that same request produces a friendly answer that promises a refund you cannot issue. Before deciding which tool writes better, ask what each one actually knew about the job.",
+        "Start with one ordinary support question. A customer bought a product as a gift and wants to exchange it after the usual deadline. On a shared drive, put the current return policy and a short example of the tone your team uses. Add a sentence identifying the exception that requires a supervisor. Give the same two files and the same question to each assistant. Leave customer names, account numbers and private conversations out of the exercise.",
+        "Read both replies beside the policy. Underline the sentence that answers the deadline question. Circle any promise that depends on a supervisor. If the second assistant misses an exception, look for the source of the difference. Did the file open? Was the exception buried in an image it could not read? Did your first assistant know the exception only because someone corrected it in an earlier conversation? Those are three different problems with three different fixes.",
+        "Write one short handoff note for the next colleague. List the portable files, their versions, the question you tested and the decision that still belongs to a person. Keep the example small enough that a colleague can rerun it after the next policy change. The open letter describes an industry goal. This exercise gives you a concrete result for the two products, file types and settings your team uses today."
+      ]
+    },
+    "dab-story-compiler-2026-12-09-dec09-e2-skill-update": {
+      "url": "https://blog.n8n.io/skill-sync-in-n8n/",
+      "publisher": "n8n",
+      "title": "Agent Skill: reconcile the approved version with the one agents use",
+      "description": "Give the reviewer the approved repository revision, the active skill version and one expected output.",
+      "invitation": "Read the original from n8n using the link in the brief. Look for version drift. Would you like to hear In Practice?",
+      "paragraphs": [
+        "A colleague fixes a mistake in the team's reusable instructions. The change is reviewed and merged on Monday. On Tuesday, someone runs the agent and sees the old mistake again. Before rewriting the instructions a second time, ask which version the running agent actually used. An approved source change and an accepted update in the tool that distributes the skill can be two separate events.",
+        "The n8n preview gives a concrete example. A connected source can be checked for changes, and an available update waits for review. The existing version remains in use until someone accepts the change. This lets a team inspect an update before it reaches users, but it also creates an interval when the source and the active version are intentionally different.",
+        "Build a small review sheet with the approved change, the active version, and one example that distinguishes them. Suppose the skill prepares a weekly report. Previously it silently omitted items without an owner. The revised instruction places those items in a short section asking for a decision. Supply a sample containing exactly one ownerless item. A good-looking report on a sample where every item has an owner proves nothing about this particular correction.",
+        "Have the reviewer inspect the pending change, identify any unrelated edits, and decide whether to accept it. After acceptance, rerun the same example from the place where colleagues actually use the skill. Then look for the section asking for a decision. Record the accepted version and what appeared. If the result still differs, check which skill the client is attached to before editing the repository again.",
+        "Keep that example with the review record. The next person can repeat it after another change or when a second client starts using the skill. A short check of the delivered behavior is more informative than a screenshot showing only that the repository update succeeded."
+      ]
+    }
+  }
+}
