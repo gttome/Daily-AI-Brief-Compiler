@@ -1,5 +1,7 @@
 # Current Daily Brief task contract
 
+Apply the [ten December 9 owner-approved improvements](../DEC09_APPROVED_AAR.md) from the next unlocked edition. Ordinary Chat and Work including Codex are authorized for every Brief role until revoked. Resume from the current checkpoint if the legacy mode check stops an invocation. Give underrepresented video publishers first consideration, including when Apple Developer or PBS supplies a candidate.
+
 Apply the [December 6 owner-approved AAR improvements](../DEC06_APPROVED_AAR.md) at the next eligible role checkpoint. The six December 6 finals are the image quality standard. Report the three-edition comparison before any separate decision about C.
 
 

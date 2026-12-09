@@ -184,6 +184,20 @@ function generateUnified(cycle,e,hashes={}) {
   const imageReleaseDuration=seconds(timeEvidence?.durations_seconds?.first_accepted_binary_to_public_release);
   const observedGenerationDuration=seconds(timeEvidence?.durations_seconds?.executor_observed_generation_to_final_review);
   const timingEvents=timeEvidence?.events??{};
+  const reviewElapsed = seconds((Date.parse(reconciled.image_review.semantic_review_completed_at) -
+    Date.parse(timingEvents.first_accepted_binary_commit)) / 1000);
+  const readiness = e['reader-readiness'];
+  const tracks = readiness?.date === edition && Array.isArray(readiness.in_practice) ? readiness.in_practice : [];
+  const audioAvailable = tracks.length === 6 && new Set(tracks.map(t=>t.story_id)).size === 6 &&
+    tracks.every(t=>typeof t.story_id === 'string' && t.story_id && t.file && t.duration >= 120 && t.duration <= 180);
+  const playback = e['in-practice-playback'];
+  const rows = Array.isArray(playback?.rows) ? playback.rows : [];
+  const playbackVerified = audioAvailable && playback?.url === pub+'briefs/'+edition+'/' &&
+    playback.recordings === 6 && playback.completed === 12 && rows.length === 12 &&
+    tracks.every(t=>['short','full'].every(version=>rows.some(r=>r.version === version &&
+      r.story === t.story_id && r.seconds >= 120 && r.seconds <= 180 && Math.abs(r.seconds-t.duration) < 0.3)));
+  const audioStatus = obj('in-practice-status');
+  const audioRunLink = /^\d+$/.test(audioStatus?.run_id ?? '') ? gh+'/actions/runs/'+audioStatus.run_id : null;
   const attempts=imageAar?.production?.actual_generation_count;
   const rejected=imageAar?.production?.rejected_count;
   const accepted=imageAar?.production?.accepted_count;
@@ -268,7 +282,12 @@ renderAarChartsMarkdown(charts),
 `| Avoidable incomplete-staging CI failures | **Not independently audited** | Existing image-package push CI is disabled; exact-head protected PR CI remains required. A failure count requires actual workflow evidence |`,
 `| Media | **${durations}** | Sealed bundle |`,
 `| **Compiler final seal window** | **${compilerStageDuration} (${elapsed})** | Final sealed-state timestamp → verified public reader; initial execution is separate |`,
-`| **Image processing stage duration** | **${imageStageDuration}** | First accepted PNG Git checkpoint → final 24/24 review; auditable stage elapsed time |`,
+`| **Image processing stage duration** | **${imageStageDuration}** | First accepted PNG Git checkpoint to committed review record |`,
+`| First accepted PNG to visual review completion | **${reviewElapsed}** | Uses the pixel review completion timestamp |`,
+...(edition >= '2026-12-09' ? [
+ `| In Practice companion recordings | **${audioAvailable?'6/6 within 120–180 seconds':'Unverified'}** | [Dated reader manifest](${pub}briefs/${edition}/audio/readiness.json) |`,
+ `| Public Short and Full listening paths | **${playbackVerified?'12/12 verified':'Unverified'}** | ${audioRunLink?'[Compiler audio check]('+audioRunLink+')':'Dated playback receipt unavailable'} |`
+] : []),
 `| Image scheduled-to-final-review window | **${imageScheduleWindow}** | Only with a saved one-cycle schedule anchor; does not attest exact generation start |`,
 `| Executor-observed generation-to-final-review | **${observedGenerationDuration}** | Only if the worker recorded a same-execution clock before its first native call; not independently verified provider runtime |`,
 `| Accepted premium PNGs | **${imagesOk?6:"Not complete"} / 6** | Exact package and public release hashes |`,
@@ -438,6 +457,10 @@ imgCols,
 ].join("\n");
   const json={schema_version:"daily-compiler-unified-aar-v1",evidence_reconciliation:reconciled,oct28_source_readiness:sourceReadiness,cycle_date:cycle,edition_date:edition,result:badge,top10,end_to_end_system_status:systemStatus,autonomy_status:autonomy,confirmed_owner_intervention:confirmedOwnerRecovery,owner_intervention_incident_id:ownerIncidentId,owner_assisted_correction_pr:recoveryPr,protected_publication_failure_count:protectionEvents.length,latest_publication_health:publicationHealth?.status??null,provenance_warnings:[...new Set(provenanceWarnings)],image_aar_warning:aarWarning,worker_closeout_verified:workerClosed,worker_checkpoint_consistency:checkpoint,watchlist_title_collisions:watch?watchCollisions.length:null,postpublication_incidents_recorded:incidentLedger?readerIncidents.length:null,postpublication_video_corrections_verified:incidentLedger?readerIncidents.filter(i=>i.status==="CORRECTED_LIVE_VERIFIED").length:null,editorial_index_retry_counts:indexRetry?.counts??null,postpublication_video_playback_status:publishedVideoCheck?.result??null,image_route_preflight_recorded:reconciled.image_capability_preflight_recorded||originImages?.capability_preflight?.result==='CAPABILITY_ROUTE_PROVEN',ci_incomplete_staging_failures_audited:false,publication_and_visual_complete:!!(compilerOk&&imagesOk&&visualOk),compiler_verified:!!compilerOk,images_released:!!imagesOk,visual_24_pass:!!visualOk,image_count:imgb.length,work_usage_percent:amount,work_usage_source:amount===null?null:"owner_reported",generation_start_observed_at:timingEvents.native_generation_first_observed_at??null,scheduler_start_attested:false,scientific_paper_coverage:paperCoverage,media_topic_diversity:{status:mediaEventStatus,documented_events:eventIds.length===4?new Set(eventIds).size:null,pairwise_reviews:Array.isArray(eventReview?.comparisons)?eventReview.comparisons.length:null,original_source_truth_independently_verified:false},source_urls:sourceInfo.map(([title,url])=>({title,url}))};
   if(charts)json.charts=charts;
+  if (edition >= '2026-12-09') json.reader_commentary = {
+    tracks_in_range: audioAvailable ? 6 : null, verified_listening_paths: playbackVerified ? 12 : null,
+    compiler_audio_state: audioStatus?.state ?? null, compiler_run: audioRunLink
+  };
   if(firstExports)json.image_first_exports=firstExports;
   if(imageFindings)json.image_live_context_findings=imageFindings;
   json.approved_nov20_improvements=nov20;
@@ -451,7 +474,7 @@ imgCols,
 const [cycle,inputDir,outDir] = process.argv.slice(2);
 if(!cycle||!inputDir||!outDir)throw Error("usage: node scripts/render-unified-production-aar.mjs YYYY-MM-DD evidence_dir output_dir");
 const keys=["top10-baseline","top10-outcome-baseline","top10-previous-report","top10-previous-aar","top10-improvement","execution-milestones","fallback-search-evidence","trend-consumed-source","trend-consumed-report","image-route-preflight","compiler-state","compile-receipt","postpublish-integrity","edition-bundle","image-job","image-release","image-manifest","image-after-action","image-context-reviews","image-timing","image-worker-state","owner-usage","image-task-origin","published-watchlist","publication-health","owner-intervention-incident","source-route-coverage","source-item-census","source-qualification","source-item-retries","postpublication-incidents","postpublish-video-playback","top10-report","top10-after-action","top10-report-source","trend-input","trend-search-coverage","scientific-paper-coverage"];
-keys.push('preseal-video-attempts');
+keys.push('preseal-video-attempts','reader-readiness','in-practice-playback','in-practice-status');
 keys.push('postpublication-source-metadata');
 const ev={},hashes={};for(const k of keys){const p=path.join(inputDir,k+".json");if(!fs.existsSync(p))continue;const bytes=fs.readFileSync(p);hashes[k]=crypto.createHash("sha256").update(bytes).digest("hex");try{ev[k]=JSON.parse(bytes.toString("utf8"));}catch{ev[k]={parse_error:true}}}
 const {markdown,json,charts}=generateUnified(cycle,ev,hashes);
@@ -460,5 +483,3 @@ writeAarCharts(charts,outDir);
 fs.writeFileSync(path.join(outDir,"combined.md"),markdown);
 fs.writeFileSync(path.join(outDir,"combined.json"),JSON.stringify(json,null,2)+"\n");
 console.log(JSON.stringify({result:"UNIFIED_AAR_WRITTEN_NO_PUBLICATION",cycle_date:cycle,edition_date:json.edition_date,status:json.result,work_usage_percent:json.work_usage_percent}));
-
-

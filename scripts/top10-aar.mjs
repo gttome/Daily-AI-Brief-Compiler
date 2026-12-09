@@ -113,6 +113,16 @@ export function summarizeTop10(cycle,edition,evidence={},hashes={}){
   if(!noAttempt)attemptedPairs.add(key);
  }
  const mappings=Array.isArray(coverage?.selected_mappings)?coverage.selected_mappings:[];
+ // Editorial review may identify the same event after independent discovery.
+ // Keep these observations out of the search-attribution numerator.
+ const overlaps = Array.isArray(coverage?.same_event_observations) ? coverage.same_event_observations : [];
+ const sameEventObservations = handoff === 'RECEIVED_SNAPSHOT_BOUND' && coverage?.edition_date === edition &&
+   coverage?.source_commit === input?.source_commit && coverage?.report_sha256 === input?.report_sha256 ? overlaps.filter(row =>
+     ids.has(row?.topic_id) && ['independent_discovery','discovery_unknown'].includes(row.relationship) &&
+     text(row.reason) && https(row.url) &&
+     bundle?.stories?.some(story => story.id === row.item_id && story.source?.url === row.url) &&
+     !mappings.some(m => m.topic_id === row.topic_id && m.item_id === row.item_id)
+   ) : [];
  const mappingValid=mappings.every(m=>clean(m)&&ids.has(m.topic_id)&&FORMATS.includes(m.format)&&
   text(m.item_id)&&https(m.url)&&text(m.reason)&&attemptedPairs.has(m.topic_id+':'+m.format));
  const selectedMatch=m=>{
@@ -187,6 +197,7 @@ export function summarizeTop10(cycle,edition,evidence={},hashes={}){
   handoff_status:handoff,search_status:searchStatus,search_counts:searchCounts,receipt_diagnostics:receiptDiagnostics,
   search_identity_policy:strictSearchIdentity?'EXACT_CONSUMED_TOPIC_AND_FORMAT_QUERY':'HISTORICAL_COMPATIBILITY',
   selection_mapping_status:mappingStatus,selection_mappings_reported:mappings.length,
+  same_event_observations:sameEventObservations,
   selected_mappings:coverageValid&&mappingStatus==='MATCHES_EDITION_BUNDLE'?mappings:[],end_to_end_ready:endToEnd,
   started_at:aar?timestamp(aar.started_at):null,finished_at:aar?timestamp(aar.finished_at):null,elapsed_minutes:elapsed,
   usage_percent:aar?observedNumber(aar.usage_percent):null,cost_usd:aar?observedNumber(aar.cost_usd):null,
@@ -378,6 +389,9 @@ export function renderTop10Section(s){
  if(s.selected_mappings.length)lines.push('| Topic | Format | Selected item | Reason |','|---|---|---|---|',
   ...s.selected_mappings.map(m=>`| ${cell(m.topic_id)} | ${cell(m.format)} | ${cell(m.item_id)} · ${link(m.url)} | ${cell(m.reason)} |`),'');
  else lines.push('No validated selection-to-topic mapping was recorded.','');
+ if(s.same_event_observations?.length) lines.push('**Same-event coverage outside direct search attribution**', '',
+  '| Topic | Published story | Discovery | Evidence |','|---|---|---|---|',
+  ...s.same_event_observations.map(row=>`| ${cell(row.topic_id)} | ${cell(row.item_id)} · ${link(row.url)} | ${cell(row.relationship)} | ${cell(row.reason)} |`),'');
  if(s.search_status==='INVALID'&&s.receipt_diagnostics){
   const d=s.receipt_diagnostics;
   lines.push('**Raw, unverified Top 10 receipt observations:** '+d.raw_search_rows+
@@ -413,4 +427,3 @@ export function renderTop10Section(s){
  }
  lines.push(s.note,'');return lines.join('\n');
 }
-
