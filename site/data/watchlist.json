@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "edition_date": "2026-12-08",
-  "updated_at": "2026-12-08T01:51:08.013Z",
+  "edition_date": "2026-12-09",
+  "updated_at": "2026-12-09T01:58:48.423Z",
   "baseline_note": "Current evidence references are preserved from this edition.",
   "topics": [
     {
@@ -2849,7 +2849,7 @@
           "publisher": "openai.com",
           "publication_date": "2026-12-02",
           "review_depth": "Preserved edition evidence reference.",
-          "checked_at": "2026-12-08",
+          "checked_at": "2026-12-09",
           "development_id": "compiler-carried_forward-2"
         },
         {
@@ -3574,23 +3574,23 @@
     {
       "topic_id": "dab-topic-reusable-agent-skills-become-observable",
       "name": "Governed agent skills require ownership and review cycles",
-      "summary": "Reusable Agent Skills now have controlled uptake evidence separating package availability, discovery, instruction reading, resource use and verifier-accepted conversion.",
-      "why_now": "A December 1 preprint adds 87 tasks, four model families, 2,088 primary runs and 1,044 diagnostics across the skill-use path.",
-      "practical_value": "Teams can audit whether an agent found, read and converted one skill into an accepted artifact while comparing cost and regressions with a no-skill baseline.",
+      "summary": "A team maintaining reusable agent instructions can now separate repository approval from the decision to distribute a version to its users.",
+      "why_now": "A reviewed repository change can now enter a pending queue in the n8n preview while the previously accepted version continues serving users.",
+      "practical_value": "Compare one pending revision with the currently active skill and run a distinguishing example after accepting it.",
       "first_detected": "2026-10-12",
-      "updated_at": "2026-12-04T12:00:00Z",
+      "updated_at": "2026-12-09T12:00:00Z",
       "status": "under_research",
       "confidence": "moderate",
       "audience": "Professionals using generative AI",
       "evidence": [
         {
           "kind": "primary",
-          "url": "https://support.plaud.ai/hc/en-us/articles/63429926356761-Skills-save-your-workflows-for-reuse-for-v4-0-x-or-later",
-          "title": "Reusable agent skills",
-          "publisher": "support.plaud.ai",
-          "publication_date": "2026-10-20",
+          "url": "https://blog.n8n.io/skill-sync-in-n8n/",
+          "title": "Governed agent skills require ownership and review cycles",
+          "publisher": "blog.n8n.io",
+          "publication_date": "2026-12-07",
           "review_depth": "Preserved edition evidence reference.",
-          "checked_at": "2026-10-21",
+          "checked_at": "2026-12-09",
           "development_id": "compiler-updated-1"
         },
         {
@@ -3802,40 +3802,50 @@
           "review_depth": "Original preprint read, including 87 tasks, four model families, 2,088 primary runs, 1,044 diagnostics, uptake stages, regressions, costs and limitations.",
           "checked_at": "2026-12-04T02:05:40Z",
           "development_id": "dec04-skill-uptake"
+        },
+        {
+          "kind": "primary",
+          "url": "https://arxiv.org/abs/2612.01715",
+          "title": "From Availability to Utility: Auditing Skill Uptake and Conversion in LLM Agents",
+          "publisher": "arxiv.org",
+          "publication_date": "2026-12-01",
+          "review_depth": "Prior published Watchlist evidence on observed skill uptake. It supplies historical context and does not independently verify the n8n preview.",
+          "checked_at": "2026-12-09",
+          "development_id": "compiler-updated-1-support-1"
         }
       ],
       "limitations": "The preserved evidence supports monitoring, not a claim of broad adoption or independent validation.",
-      "research_score": 85,
+      "research_score": 63,
       "rubric": {
         "novelty": {
-          "score": 5,
-          "reason": "The study separates skill availability, discovery, reading, execution and verifier-accepted conversion instead of treating installation as use."
+          "score": 4,
+          "reason": "The preview adds an explicit distribution approval after the previously documented instruction review process."
         },
         "evidence": {
-          "score": 5,
-          "reason": "The original method reports 87 tasks, four model families, 2,088 primary runs, 1,044 diagnostics and regressions."
+          "score": 4,
+          "reason": "The publisher documents supported versions, the update interval and the point where a reviewer accepts a change."
         },
         "independence": {
-          "score": 5,
-          "reason": "Academic authors provide evidence independent of skill marketplaces, agent vendors and the prior AWS deployment report."
+          "score": 2,
+          "reason": "The previous research examines skill use, while the concrete synchronization behavior is reported by one vendor."
         },
         "momentum": {
           "score": null,
-          "reason": "No repeated comparable audit uses the same tasks, model versions, harnesses, skill packages and verifier contracts."
+          "reason": "There are no two comparable dated measurements of how often teams approve or miss updates."
         },
         "relevance": {
           "score": 5,
-          "reason": "Skill owners can measure each uptake stage, accepted output, regression and execution cost before wider deployment."
+          "reason": "A reviewer can directly compare the version that was approved with the version colleagues actually run."
         },
         "durability": {
-          "score": 5,
-          "reason": "Discovery, instruction reading, artifact validation and cost remain useful controls across tools and model generations."
+          "score": 3,
+          "reason": "A version boundary will remain useful even if this specific preview changes before general availability."
         }
       },
       "momentum": {
         "classification": "baseline",
         "score": null,
-        "reason": "No repeated comparable audit uses the same tasks, models, harnesses, packages and verifiers.",
+        "reason": "There are no two comparable dated measurements of how often teams approve or miss updates.",
         "metric": null,
         "observations": []
       },
@@ -8834,7 +8844,7 @@
           "publisher": "hatchery.build",
           "publication_date": "2026-12-02",
           "review_depth": "Preserved edition evidence reference.",
-          "checked_at": "2026-12-08",
+          "checked_at": "2026-12-09",
           "development_id": "compiler-carried_forward-1"
         },
         {
