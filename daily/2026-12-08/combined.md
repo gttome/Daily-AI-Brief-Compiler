@@ -124,15 +124,18 @@ One edition at a time. Missing evidence is not zero. Trend claims require compar
 | Video discovery source attempts | **37 / 37** | Attempt evidence across enabled and qualification-only leads; REPORTED_ALL_ATTEMPTED. Not a claim of full content review or player verification | 
 | Duplicate active Watchlist display titles | **0** | Published canonical Watchlist only; historical evidence retained |
 | Original-release video playback (historical) | **TWO_PUBLISHED_VIDEOS_PLAYBACK_PASS** | Later reader corrections may replace these originally verified videos; see incident register | 
-| Postpublication reader incidents | **NOT_RECORDED** | Edition-specific owner reports and corrective PRs, not inferred absence | 
-| Verified postpublication video corrections | **NOT_RECORDED** | Incident register tracks correction PR, actual playback evidence and reader preservation |
+| Postpublication reader incidents | **1** | Edition-specific owner reports and corrective PRs, not inferred absence | 
+| Verified postpublication video corrections | **0** | Incident register tracks correction PR, actual playback evidence and reader preservation |
 | Editorial index second-pass attempts | **15** | Bounded public GET retries only; never proof of original article reading |
 | Editorial index reads recovered | **9** | Successful page fetch can still yield zero eligible dated items |
 | Recorded scheduler capability route | **UNPROVEN** | Same-invocation route receipt only; GitHub is not scheduler authentication |
 | Avoidable incomplete-staging CI failures | **Not independently audited** | Existing image-package push CI is disabled; exact-head protected PR CI remains required. A failure count requires actual workflow evidence |
 | Media | **2 videos + 2 podcasts** | Sealed bundle |
 | **Compiler final seal window** | **13m 09s (13.1 min)** | Final sealed-state timestamp → verified public reader; initial execution is separate |
-| **Image processing stage duration** | **26m 05s** | First accepted PNG Git checkpoint → final 24/24 review; auditable stage elapsed time |
+| **Image processing stage duration** | **26m 05s** | First accepted PNG Git checkpoint to committed review record |
+| First accepted PNG to visual review completion | **22m 59s** | Uses the pixel review completion timestamp |
+| In Practice companion recordings | **6/6 within 120–180 seconds** | [Dated reader manifest](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/2026-12-09/audio/readiness.json) |
+| Public Short and Full listening paths | **Unverified** | [Compiler audio check](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/48209609500) |
 | Image scheduled-to-final-review window | **Not independently recorded** | Only with a saved one-cycle schedule anchor; does not attest exact generation start |
 | Executor-observed generation-to-final-review | **30m 17s** | Only if the worker recorded a same-execution clock before its first native call; not independently verified provider runtime |
 | Accepted premium PNGs | **6 / 6** | Exact package and public release hashes |
@@ -449,7 +452,9 @@ Live image hashes verified: 6 / 6. Contexts: 24 passed, 0 issue(s), 0 gap(s) out
 
 ### Postpublication reader incidents (updated when new evidence is merged)
 
-No current-edition postpublication incident register was available; this is **NOT_RECORDED**, not a certification of zero incidents.
+| Incident | Impact | Disposition | Verified correction |
+|---|---|---|---|
+| dec09-in-practice-duration | The first rendered companion ran 117.9 seconds and required an audio-only correction before all six companion tracks were available. | SIX_CORRECTED_TRACKS_IN_PUBLISHED_MANIFEST | [PR #496](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/496) |
 
 
 **Editor recovery classification:** FAIL_OWNER_RECOVERY. **Owner intervention:** Documented and required. **Protected same-edition failures recorded:** 0. 
@@ -505,9 +510,10 @@ No current-edition postpublication incident register was available; this is **NO
 | Original image AAR | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-09/reviews/after-action.md) |
 | Observed editorial index retries | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-09/shadow-runs/2026-12-09/editorial/source-item-retries.json) |
 | Scientific paper selection review | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-09/shadow-runs/2026-12-09/editorial/scientific-paper-coverage.json) |
+| Postpublication incident register | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/docs/after-action/incidents/2026-12-09.json) |
 | Published player playback receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-09/shadow-runs/2026-12-09/compiler/postpublish-video-playback.json) |
-| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/b0a6f88487fa2d2b9f66702fa454f6b537f0e49c/signals/ai-topic-top10/2026-12-08.json) |
-| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/b0a6f88487fa2d2b9f66702fa454f6b537f0e49c/signals/ai-topic-top10/2026-12-08.aar.json) |
+| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/96a5cf6a122b9ffed615ba58a18ae995a7b1fa80/signals/ai-topic-top10/2026-12-08.json) |
+| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/96a5cf6a122b9ffed615ba58a18ae995a7b1fa80/signals/ai-topic-top10/2026-12-08.aar.json) |
 | Compiler Top 10 input snapshot | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-09/shadow-runs/2026-12-09/editorial/trend-input.json) |
 | Top 10 article/video/podcast search coverage | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-09/shadow-runs/2026-12-09/editorial/trend-search-coverage.json) |
 
@@ -909,6 +915,8 @@ Compare the next three genuinely eligible editions; these observations do not es
 ### Video publisher diversity and candidate qualification
 
 Seven-edition measurement: **COMPLETE**. Publisher families: **7**; largest family's slots: **5**; HHI: **0.2143**; prospective variety target: **NOT_MET**.
+
+Apple Developer filled 5 slots and PBS filled 3. Together they filled 8/14 (57.1%).
 
 | Verified family | Actual selections in window |
 |---|---:|
