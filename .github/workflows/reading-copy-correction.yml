@@ -96,6 +96,7 @@ jobs:
               node scripts/check-practice-handoff.mjs build/dated-sealed-bundle.json "run/shadow-runs/$date/editorial/in-practice.json"
               test ! -e "history/site/briefs/$date/audio/readiness.json"
               cp -a history/site build/shadow
+              if [[ "$date" == 2026-12-09 ]]; then export READER_OFFLINE_RENDER=1; fi
               TARGET_DATE="$date" timeout 20m bash edition-audio/build.sh
               mv build/shadow build/patched
               node scripts/stage-dec08-reader-audio.mjs history/site build/patched build/reading-copy-receipt.json "$date"
