@@ -1,0 +1,261 @@
+{
+  "schema_version": "external-image-firstpass-freeze-v1",
+  "edition_date": "2026-12-09",
+  "story_id": "dec09-t2-workload-identity",
+  "source_url": "https://claude.com/resources/articles/workload-authorization-grant",
+  "visual_thesis": "Individually issued short-lived agent credentials allow scoped access and revocation without disturbing another deployment.",
+  "mechanism_metaphor": "A single integrated authorization boundary print. Two narrow credential ribbons are side by side in the left half, one dark blue with circular physical punched hole and one burgundy with triangular punched hole. Their matching identity shapes remain visible through two channels of a common trusted-issuer verification block at top center. A separate rightward scoped-access rail has matching round and triangular sockets. Only the burgundy credential is visibly lifted out of its socket and its line ends at a solid red stop; the blue ribbon remains connected through its round socket to a service drawer. Distinct token seals, issuer impression, two channel apertures, two permission-shaped socket boundaries, two service drawers, one withdrawn token, one stop and one uninterrupted blue link make the mechanism concrete, not a numeric chart. Exactly one causal arrow from verifier output port below Trusted Issuer to scoped rail inlet below Scoped Access. All other routes are solid lines without arrowheads. No shields, keys, person icons or lock badges. These are conceptual identity shapes, not actual token syntax. Keep the individual ribbons visually distinct.",
+  "story_anchors": [
+    "Each agent obtains its own short-lived platform-issued credential and exchanges it with a trusting authorization server for scoped access.",
+    "Access can be revoked for one agent without affecting other deployments."
+  ],
+  "required_labels": [
+    "Individual Credentials",
+    "Trusted Issuer",
+    "Scoped Access",
+    "Revoke Separately"
+  ],
+  "source_claim_map": [
+    {
+      "id": "claim-1",
+      "proposition": "Each agent obtains its own short-lived platform-issued credential and exchanges it with a trusting authorization server for scoped access.",
+      "supporting_source_excerpt": "Anthropic introduced beta support for an OAuth proposal that gives an agent its own short-lived credential. A service checks which platform issued it before granting access within defined permissions. This lets an administrator trace a request to an individual agent and withdraw that agent\u2019s access without rotating a key shared across deployments.",
+      "excerpt_context": "Source-reviewed paraphrase; visual analogy is editorial and not a product screenshot.",
+      "source_url": "https://claude.com/resources/articles/workload-authorization-grant",
+      "evidence_kind": "primary_source_fact"
+    },
+    {
+      "id": "claim-2",
+      "proposition": "Access can be revoked for one agent without affecting other deployments.",
+      "supporting_source_excerpt": "Ask the administrator of a shared workflow to trace one action and revoke access for only the agent that performed it. The exercise reveals which systems recognize the agent and which still see only a shared account.",
+      "excerpt_context": "Source-reviewed paraphrase; visual analogy is editorial and not a product screenshot.",
+      "source_url": "https://claude.com/resources/articles/workload-authorization-grant",
+      "evidence_kind": "primary_source_fact"
+    }
+  ],
+  "allowed_causal_edges": [
+    {
+      "from": "Trusted Issuer",
+      "to": "Scoped Access",
+      "support_claim_id": "claim-1",
+      "direction": "conditional",
+      "relation_supported_by_semantic_review": true
+    }
+  ],
+  "excluded_claims": [
+    "No invented numeric measurements, guaranteed outcomes, people, logos or simulated writing.",
+    "Do not infer universal product availability, exact equality or automatic deployment from this illustration."
+  ],
+  "composition_signature": {
+    "grammar": "side-by-side",
+    "metaphor": "Credential boundary print",
+    "layout": "A single integrated authorization boundary print. Two narrow credential ribbons are side by side in the left half, one dark blue with circular physical punched hole and one burgundy with triangular punched hole. Their matching identity shapes remain visible through two channels of a common trusted-issuer verification block at top center. A separate rightward scoped-access rail has matching round and triangular sockets. Only the burgundy credential is visibly lifted out of its socket and its line ends at a solid red stop; the blue ribbon remains connected through its round socket to a service drawer. Distinct token seals, issuer impression, two channel apertures, two permission-shaped socket boundaries, two service drawers, one withdrawn token, one stop and one uninterrupted blue link make the mechanism concrete, not a numeric chart. Exactly one causal arrow from verifier output port below Trusted Issuer to scoped rail inlet below Scoped Access. All other routes are solid lines without arrowheads. No shields, keys, person icons or lock badges. These are conceptual identity shapes, not actual token syntax. Keep the individual ribbons visually distinct.",
+    "palette": "oxblood and midnight blue",
+    "hierarchy": "Individually issued short-lived agent credentials allow scoped access and revocation without disturbing another deployment.",
+    "perspective": "straight-on matched credential comparison",
+    "annotation": "direct-type"
+  },
+  "quality_review_plan": {
+    "explanatory_components": 12,
+    "major_regions": 4,
+    "dominant_internal_substages": 2,
+    "secondary_supported_links": 2
+  },
+  "editorial_semantic_review": {
+    "result": "PASS",
+    "method": "semantic_primary_source_review",
+    "reviewer": "December 9 source-bound illustration review",
+    "source_url": "https://claude.com/resources/articles/workload-authorization-grant",
+    "labels_verified": true,
+    "causal_edges_verified": true,
+    "unsupported_claims_excluded": true,
+    "approved_before_generation": true
+  },
+  "pre_generation_checks": {
+    "safe_margin_px": 40,
+    "no_simulated_writing": true,
+    "no_false_success_symbols": true,
+    "no_decorative_scenery": true,
+    "source_caveat_detached": true,
+    "no_simulated_document_strokes": true,
+    "no_unsupported_chart_or_score_marks": true,
+    "no_avatars_shields_gears_control_knobs": true,
+    "no_unsupported_memory_or_permission_flow": true,
+    "no_pseudotext_decorative_microstrokes": true,
+    "mechanism_canvas_percent": 76,
+    "mobile_inline_390px_review_planned": true,
+    "native_export_legibility_plan": {
+      "canvas_width": 1200,
+      "canvas_height": 630,
+      "mobile_fullsize_review_planned": true,
+      "thumbnail_readability_check_planned": true
+    },
+    "label_layout": [
+      {
+        "label": "Individual Credentials",
+        "region_id": "origin",
+        "region": "Label Individual Credentials beside the matching physical object described in the mechanism; no causal endpoint touches its glyphs.",
+        "minimum_font_px": 40,
+        "bounding_box_px": {
+          "x": 80,
+          "y": 90,
+          "width": 470,
+          "height": 58
+        }
+      },
+      {
+        "label": "Trusted Issuer",
+        "region_id": "transition",
+        "region": "Label Trusted Issuer beside the matching physical object described in the mechanism; no causal endpoint touches its glyphs.",
+        "minimum_font_px": 40,
+        "bounding_box_px": {
+          "x": 620,
+          "y": 90,
+          "width": 470,
+          "height": 58
+        }
+      },
+      {
+        "label": "Scoped Access",
+        "region_id": "facet",
+        "region": "Label Scoped Access beside the matching physical object described in the mechanism; no causal endpoint touches its glyphs.",
+        "minimum_font_px": 40,
+        "bounding_box_px": {
+          "x": 620,
+          "y": 410,
+          "width": 470,
+          "height": 58
+        }
+      },
+      {
+        "label": "Revoke Separately",
+        "region_id": "detail",
+        "region": "Label Revoke Separately beside the matching physical object described in the mechanism; no causal endpoint touches its glyphs.",
+        "minimum_font_px": 40,
+        "bounding_box_px": {
+          "x": 80,
+          "y": 480,
+          "width": 470,
+          "height": 58
+        }
+      }
+    ],
+    "source_caveat": "Access can be revoked for one agent without affecting other deployments.",
+    "thumbnail_priority_labels": [
+      "Individual Credentials",
+      "Trusted Issuer"
+    ],
+    "explanatory_substage_labels": [
+      "Individual Credentials",
+      "Trusted Issuer"
+    ],
+    "causal_state_checks": [
+      {
+        "condition": "Each agent obtains its own short-lived platform-issued credential and exchanges it with a trusting authorization server for scoped access.",
+        "allowed_path": "Only the single described object-to-object arrow; all other connections are nondirectional.",
+        "blocked_path": "No extra causal arrows or paths crossing labels; respect the source-specific exclusion.",
+        "support_claim_id": "claim-1"
+      }
+    ],
+    "connector_origin_reviews": [
+      {
+        "from": "Trusted Issuer",
+        "to": "Scoped Access",
+        "support_claim_id": "claim-1",
+        "origin_region": "Actual source object port directly below its label, outside all glyphs.",
+        "target_region": "Actual receiving object inlet directly below its label, outside all glyphs.",
+        "disallowed_paths_visually_blocked": true
+      }
+    ],
+    "editorial_style_plan": {
+      "format_family": "Credential boundary print",
+      "dominant_grammar": "side-by-side",
+      "medium_treatment": "layered rubber-block print with sharp flat ink edges and no plaque borders",
+      "perspective": "straight-on matched credential comparison",
+      "information_hierarchy": "Individually issued short-lived agent credentials allow scoped access and revocation without disturbing another deployment.",
+      "palette_family": "oxblood and midnight blue",
+      "subject_specific_visual_thesis": "Individually issued short-lived agent credentials allow scoped access and revocation without disturbing another deployment. A single integrated authorization boundary print. Two narrow credential ribbons are side by side in the left half, one dark blue with circular physical punched hole and one burgundy with triangular punched hole. Their matching identity shapes remain visible through two channels of a common trusted-issuer verification block at top center. A separate rightward scoped-access rail has matching round and triangular sockets. Only the burgundy credential is visibly lifted out of its socket and its line ends at a solid red stop; the blue ribbon remains connected through its round socket to a service drawer. Distinct token seals, issuer impression, two channel apertures, two permission-shaped socket boundaries, two service drawers, one withdrawn token, one stop and one uninterrupted blue link make the mechanism concrete, not a numeric chart. Exactly one causal arrow from verifier output port below Trusted Issuer to scoped rail inlet below Scoped Access. All other routes are solid lines without arrowheads. No shields, keys, person icons or lock badges. These are conceptual identity shapes, not actual token syntax. Keep the individual ribbons visually distinct.",
+      "difference_from_earlier_story_images": "dec08-e1-change-approval: The prior shared-token fan has many dependents around a gate; this is a matched two-credential comparison printed in two strong inks, with one disconnected path and one intact path.",
+      "first_pass_risk_mitigation": "Inspect prior December 4 arrow collisions and edge failure; December 6 false joint attribution and writing strokes. Plan 72px inset, exact four labels, one arrow with real ports. A single integrated authorization boundary print. Two narrow credential ribbons are side by side in the left half, one dark blue with circular physical punched hole and one burgundy with triangular punched hole. Their matching identity shapes remain visible through two channels of a common trusted-issuer verification block at top center. A separate rightward scoped-access rail has matching round and triangular sockets. Only the burgundy credential is visibly lifted out of its socket and its line ends at a solid red stop; the blue ribbon remains connected through its round socket to a service drawer. Distinct token seals, issuer impression, two channel apertures, two permission-shaped socket boundaries, two service drawers, one withdrawn token, one stop and one uninterrupted blue link make the mechanism concrete, not a numeric chart. Exactly one causal arrow from verifier output port below Trusted Issuer to scoped rail inlet below Scoped Access. All other routes are solid lines without arrowheads. No shields, keys, person icons or lock badges. These are conceptual identity shapes, not actual token syntax. Keep the individual ribbons visually distinct."
+    },
+    "structural_layout_plan": {
+      "layout_family": "side-by-side",
+      "silhouette": "SSD/SSD/.S.",
+      "visual_treatment_family": "matte-print",
+      "label_architecture": "direct-type"
+    },
+    "composition_geometry": {
+      "schema_version": "image-composition-geometry-v1",
+      "regions": [
+        {
+          "id": "origin",
+          "description": "Label Individual Credentials beside the matching physical object described in the mechanism; no causal endpoint touches its glyphs.",
+          "bounding_box_px": {
+            "x": 72,
+            "y": 82,
+            "width": 486,
+            "height": 96
+          }
+        },
+        {
+          "id": "transition",
+          "description": "Label Trusted Issuer beside the matching physical object described in the mechanism; no causal endpoint touches its glyphs.",
+          "bounding_box_px": {
+            "x": 612,
+            "y": 82,
+            "width": 486,
+            "height": 96
+          }
+        },
+        {
+          "id": "facet",
+          "description": "Label Scoped Access beside the matching physical object described in the mechanism; no causal endpoint touches its glyphs.",
+          "bounding_box_px": {
+            "x": 612,
+            "y": 402,
+            "width": 486,
+            "height": 96
+          }
+        },
+        {
+          "id": "detail",
+          "description": "Label Revoke Separately beside the matching physical object described in the mechanism; no causal endpoint touches its glyphs.",
+          "bounding_box_px": {
+            "x": 72,
+            "y": 472,
+            "width": 486,
+            "height": 96
+          }
+        }
+      ],
+      "connector_anchors": [
+        {
+          "from": "Trusted Issuer",
+          "to": "Scoped Access",
+          "support_claim_id": "claim-1",
+          "direction": "conditional",
+          "relation_supported_by_semantic_review": true,
+          "from_region_id": "transition",
+          "to_region_id": "facet",
+          "origin_px": {
+            "x": 650,
+            "y": 158
+          },
+          "target_px": {
+            "x": 650,
+            "y": 478
+          }
+        }
+      ],
+      "prompt_geometry_review": {
+        "result": "PASS",
+        "reviewer": "December 9 source/geometry review",
+        "regions_match_composition": true,
+        "labels_match_regions": true,
+        "connectors_match_source": true,
+        "geometry_sha256": "606409edacc7e8d98abb861304112ba07fbba5f86a4835e98248a703c71e8eeb"
+      }
+    }
+  },
+  "native_generation_prompt": "Create ONE finished premium factual editorial illustration for a 1200 by 630 landscape image. PURE WHITE background. All meaningful foreground including shadows and text must stay 72 px inside the final edges. A single integrated authorization boundary print. Two narrow credential ribbons are side by side in the left half, one dark blue with circular physical punched hole and one burgundy with triangular punched hole. Their matching identity shapes remain visible through two channels of a common trusted-issuer verification block at top center. A separate rightward scoped-access rail has matching round and triangular sockets. Only the burgundy credential is visibly lifted out of its socket and its line ends at a solid red stop; the blue ribbon remains connected through its round socket to a service drawer. Distinct token seals, issuer impression, two channel apertures, two permission-shaped socket boundaries, two service drawers, one withdrawn token, one stop and one uninterrupted blue link make the mechanism concrete, not a numeric chart. Exactly one causal arrow from verifier output port below Trusted Issuer to scoped rail inlet below Scoped Access. All other routes are solid lines without arrowheads. No shields, keys, person icons or lock badges. These are conceptual identity shapes, not actual token syntax. Keep the individual ribbons visually distinct. Style: layered rubber-block print with sharp flat ink edges and no plaque borders. View: straight-on matched credential comparison. Palette: oxblood and midnight blue. Source-supported thesis: Individually issued short-lived agent credentials allow scoped access and revocation without disturbing another deployment. Source caveat: Access can be revoked for one agent without affecting other deployments. Treat the physical objects as a conceptual visual analogy, not product UI. Four meaningful regions are integrated into ONE illustration, never panel collages. Print ONLY these exact four labels once each, dark bold type at least 40px at final size: \"Individual Credentials\", \"Trusted Issuer\", \"Scoped Access\", \"Revoke Separately\". Keep every other surface without text or writing-like strokes. Do not print geometry metadata. No people, hands, humanoids, avatars, logos, brands, photography, dashboards, extra arrowheads, fake metrics, pseudo-writing, decorative gears, knobs, shields, badges or scene props. There is exactly one causal arrow: Trusted Issuer object port to Scoped Access object inlet. Never land an arrow in a label. Preserve open breathing space and legibility at 320px. Nonprinting composition guidance follows.\n[FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"origin\",\"description\":\"Label Individual Credentials beside the matching physical object described in the mechanism; no causal endpoint touches its glyphs.\",\"bounding_box_px\":{\"x\":72,\"y\":82,\"width\":486,\"height\":96}},{\"id\":\"transition\",\"description\":\"Label Trusted Issuer beside the matching physical object described in the mechanism; no causal endpoint touches its glyphs.\",\"bounding_box_px\":{\"x\":612,\"y\":82,\"width\":486,\"height\":96}},{\"id\":\"facet\",\"description\":\"Label Scoped Access beside the matching physical object described in the mechanism; no causal endpoint touches its glyphs.\",\"bounding_box_px\":{\"x\":612,\"y\":402,\"width\":486,\"height\":96}},{\"id\":\"detail\",\"description\":\"Label Revoke Separately beside the matching physical object described in the mechanism; no causal endpoint touches its glyphs.\",\"bounding_box_px\":{\"x\":72,\"y\":472,\"width\":486,\"height\":96}}],\"labels\":[{\"label\":\"Individual Credentials\",\"region_id\":\"origin\",\"region\":\"Label Individual Credentials beside the matching physical object described in the mechanism; no causal endpoint touches its glyphs.\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":80,\"y\":90,\"width\":470,\"height\":58}},{\"label\":\"Trusted Issuer\",\"region_id\":\"transition\",\"region\":\"Label Trusted Issuer beside the matching physical object described in the mechanism; no causal endpoint touches its glyphs.\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":620,\"y\":90,\"width\":470,\"height\":58}},{\"label\":\"Scoped Access\",\"region_id\":\"facet\",\"region\":\"Label Scoped Access beside the matching physical object described in the mechanism; no causal endpoint touches its glyphs.\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":620,\"y\":410,\"width\":470,\"height\":58}},{\"label\":\"Revoke Separately\",\"region_id\":\"detail\",\"region\":\"Label Revoke Separately beside the matching physical object described in the mechanism; no causal endpoint touches its glyphs.\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":80,\"y\":480,\"width\":470,\"height\":58}}],\"connector_anchors\":[{\"from\":\"Trusted Issuer\",\"to\":\"Scoped Access\",\"support_claim_id\":\"claim-1\",\"direction\":\"conditional\",\"relation_supported_by_semantic_review\":true,\"from_region_id\":\"transition\",\"to_region_id\":\"facet\",\"origin_px\":{\"x\":650,\"y\":158},\"target_px\":{\"x\":650,\"y\":478}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
+}

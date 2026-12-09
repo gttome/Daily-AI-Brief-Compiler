@@ -1,0 +1,261 @@
+{
+  "schema_version": "external-image-firstpass-freeze-v1",
+  "edition_date": "2026-12-09",
+  "story_id": "dec09-t1-search-labels",
+  "source_url": "https://huggingface.co/blog/allenai/specter3",
+  "visual_thesis": "A missing click or citation does not prove a paper irrelevant; inspect the evidence before treating it as a negative.",
+  "mechanism_metaphor": "One continuous asymmetrical engraved paper assembly: large uncited paper at left with a single amber passage block, a tilted query stencil above it, and one large magnifying lens to the right enlarging that SAME amber passage shape. A fine etched link joins paper passage to lens without arrowhead. Beneath the lens, a negative-example receptacle has a visible open exclusion slot; the useful paper is drawn outside that slot. Use physical paper folds, passage inset, query aperture, lens rim, lens handle, enlarged matching passage, relevance comparator, excluded negative slot, comparison edge, retained evidence tab, and paper-depth contour as twelve meaningful parts. No repeated empty paper stacks. Print no faux lines on documents. The single causal arrow points from actual unlabeled-paper lower corner into the actual relevance lens entry port. Other leaders have no arrowheads. The lower Useful Evidence and Not a Negative labels identify the evidence and excluded negative slot separately.",
+  "story_anchors": [
+    "Uncited, unclicked or unquoted papers can still contain useful evidence.",
+    "Filtering potential false negatives improves training and evaluation labels."
+  ],
+  "required_labels": [
+    "Unlabeled Result",
+    "Inspect Relevance",
+    "Useful Evidence",
+    "Not a Negative"
+  ],
+  "source_claim_map": [
+    {
+      "id": "claim-1",
+      "proposition": "Uncited, unclicked or unquoted papers can still contain useful evidence.",
+      "supporting_source_excerpt": "A paper can answer a question even if nobody clicked or cited it. Ai2\u2019s SPECTER3 release tackles that gap in scientific and patent search. Its team filtered apparently irrelevant examples before training and evaluating its models. The accompanying benchmark lets researchers compare how well systems find whole papers and specific passages.",
+      "excerpt_context": "Source-reviewed paraphrase; visual analogy is editorial and not a product screenshot.",
+      "source_url": "https://huggingface.co/blog/allenai/specter3",
+      "evidence_kind": "primary_source_fact"
+    },
+    {
+      "id": "claim-2",
+      "proposition": "Filtering potential false negatives improves training and evaluation labels.",
+      "supporting_source_excerpt": "Take a handful of results your search tool marked wrong and ask a reviewer to inspect the underlying passages. A relevant result with a missing label calls for a benchmark correction. An irrelevant result calls for a retrieval change.",
+      "excerpt_context": "Source-reviewed paraphrase; visual analogy is editorial and not a product screenshot.",
+      "source_url": "https://huggingface.co/blog/allenai/specter3",
+      "evidence_kind": "primary_source_fact"
+    }
+  ],
+  "allowed_causal_edges": [
+    {
+      "from": "Unlabeled Result",
+      "to": "Inspect Relevance",
+      "support_claim_id": "claim-1",
+      "direction": "conditional",
+      "relation_supported_by_semantic_review": true
+    }
+  ],
+  "excluded_claims": [
+    "No invented numeric measurements, guaranteed outcomes, people, logos or simulated writing.",
+    "Do not infer universal product availability, exact equality or automatic deployment from this illustration."
+  ],
+  "composition_signature": {
+    "grammar": "asymmetric-inset",
+    "metaphor": "Scientific relevance inspection",
+    "layout": "One continuous asymmetrical engraved paper assembly: large uncited paper at left with a single amber passage block, a tilted query stencil above it, and one large magnifying lens to the right enlarging that SAME amber passage shape. A fine etched link joins paper passage to lens without arrowhead. Beneath the lens, a negative-example receptacle has a visible open exclusion slot; the useful paper is drawn outside that slot. Use physical paper folds, passage inset, query aperture, lens rim, lens handle, enlarged matching passage, relevance comparator, excluded negative slot, comparison edge, retained evidence tab, and paper-depth contour as twelve meaningful parts. No repeated empty paper stacks. Print no faux lines on documents. The single causal arrow points from actual unlabeled-paper lower corner into the actual relevance lens entry port. Other leaders have no arrowheads. The lower Useful Evidence and Not a Negative labels identify the evidence and excluded negative slot separately.",
+    "palette": "charcoal and muted amber",
+    "hierarchy": "A missing click or citation does not prove a paper irrelevant; inspect the evidence before treating it as a negative.",
+    "perspective": "close frontal scientific plate",
+    "annotation": "leader-callouts"
+  },
+  "quality_review_plan": {
+    "explanatory_components": 12,
+    "major_regions": 4,
+    "dominant_internal_substages": 2,
+    "secondary_supported_links": 2
+  },
+  "editorial_semantic_review": {
+    "result": "PASS",
+    "method": "semantic_primary_source_review",
+    "reviewer": "December 9 source-bound illustration review",
+    "source_url": "https://huggingface.co/blog/allenai/specter3",
+    "labels_verified": true,
+    "causal_edges_verified": true,
+    "unsupported_claims_excluded": true,
+    "approved_before_generation": true
+  },
+  "pre_generation_checks": {
+    "safe_margin_px": 40,
+    "no_simulated_writing": true,
+    "no_false_success_symbols": true,
+    "no_decorative_scenery": true,
+    "source_caveat_detached": true,
+    "no_simulated_document_strokes": true,
+    "no_unsupported_chart_or_score_marks": true,
+    "no_avatars_shields_gears_control_knobs": true,
+    "no_unsupported_memory_or_permission_flow": true,
+    "no_pseudotext_decorative_microstrokes": true,
+    "mechanism_canvas_percent": 76,
+    "mobile_inline_390px_review_planned": true,
+    "native_export_legibility_plan": {
+      "canvas_width": 1200,
+      "canvas_height": 630,
+      "mobile_fullsize_review_planned": true,
+      "thumbnail_readability_check_planned": true
+    },
+    "label_layout": [
+      {
+        "label": "Unlabeled Result",
+        "region_id": "origin",
+        "region": "Label Unlabeled Result beside the matching physical object described in the mechanism; no causal endpoint touches its glyphs.",
+        "minimum_font_px": 40,
+        "bounding_box_px": {
+          "x": 80,
+          "y": 100,
+          "width": 360,
+          "height": 58
+        }
+      },
+      {
+        "label": "Inspect Relevance",
+        "region_id": "transition",
+        "region": "Label Inspect Relevance beside the matching physical object described in the mechanism; no causal endpoint touches its glyphs.",
+        "minimum_font_px": 40,
+        "bounding_box_px": {
+          "x": 700,
+          "y": 120,
+          "width": 390,
+          "height": 58
+        }
+      },
+      {
+        "label": "Useful Evidence",
+        "region_id": "facet",
+        "region": "Label Useful Evidence beside the matching physical object described in the mechanism; no causal endpoint touches its glyphs.",
+        "minimum_font_px": 40,
+        "bounding_box_px": {
+          "x": 80,
+          "y": 480,
+          "width": 370,
+          "height": 58
+        }
+      },
+      {
+        "label": "Not a Negative",
+        "region_id": "detail",
+        "region": "Label Not a Negative beside the matching physical object described in the mechanism; no causal endpoint touches its glyphs.",
+        "minimum_font_px": 40,
+        "bounding_box_px": {
+          "x": 700,
+          "y": 470,
+          "width": 390,
+          "height": 58
+        }
+      }
+    ],
+    "source_caveat": "Filtering potential false negatives improves training and evaluation labels.",
+    "thumbnail_priority_labels": [
+      "Unlabeled Result",
+      "Inspect Relevance"
+    ],
+    "explanatory_substage_labels": [
+      "Unlabeled Result",
+      "Inspect Relevance"
+    ],
+    "causal_state_checks": [
+      {
+        "condition": "Uncited, unclicked or unquoted papers can still contain useful evidence.",
+        "allowed_path": "Only the single described object-to-object arrow; all other connections are nondirectional.",
+        "blocked_path": "No extra causal arrows or paths crossing labels; respect the source-specific exclusion.",
+        "support_claim_id": "claim-1"
+      }
+    ],
+    "connector_origin_reviews": [
+      {
+        "from": "Unlabeled Result",
+        "to": "Inspect Relevance",
+        "support_claim_id": "claim-1",
+        "origin_region": "Actual source object port directly below its label, outside all glyphs.",
+        "target_region": "Actual receiving object inlet directly below its label, outside all glyphs.",
+        "disallowed_paths_visually_blocked": true
+      }
+    ],
+    "editorial_style_plan": {
+      "format_family": "Scientific relevance inspection",
+      "dominant_grammar": "asymmetric-inset",
+      "medium_treatment": "copperplate scientific engraving with restrained amber crosshatching",
+      "perspective": "close frontal scientific plate",
+      "information_hierarchy": "A missing click or citation does not prove a paper irrelevant; inspect the evidence before treating it as a negative.",
+      "palette_family": "charcoal and muted amber",
+      "subject_specific_visual_thesis": "A missing click or citation does not prove a paper irrelevant; inspect the evidence before treating it as a negative. One continuous asymmetrical engraved paper assembly: large uncited paper at left with a single amber passage block, a tilted query stencil above it, and one large magnifying lens to the right enlarging that SAME amber passage shape. A fine etched link joins paper passage to lens without arrowhead. Beneath the lens, a negative-example receptacle has a visible open exclusion slot; the useful paper is drawn outside that slot. Use physical paper folds, passage inset, query aperture, lens rim, lens handle, enlarged matching passage, relevance comparator, excluded negative slot, comparison edge, retained evidence tab, and paper-depth contour as twelve meaningful parts. No repeated empty paper stacks. Print no faux lines on documents. The single causal arrow points from actual unlabeled-paper lower corner into the actual relevance lens entry port. Other leaders have no arrowheads. The lower Useful Evidence and Not a Negative labels identify the evidence and excluded negative slot separately.",
+      "difference_from_earlier_story_images": "dec08-t1-transcript-clock: The preceding acoustic rig is a long horizontal assembly; this image concentrates one paper and an off-center giant lens, using fine copperplate hatching instead of acoustic hardware.",
+      "first_pass_risk_mitigation": "Inspect prior December 4 arrow collisions and edge failure; December 6 false joint attribution and writing strokes. Plan 72px inset, exact four labels, one arrow with real ports. One continuous asymmetrical engraved paper assembly: large uncited paper at left with a single amber passage block, a tilted query stencil above it, and one large magnifying lens to the right enlarging that SAME amber passage shape. A fine etched link joins paper passage to lens without arrowhead. Beneath the lens, a negative-example receptacle has a visible open exclusion slot; the useful paper is drawn outside that slot. Use physical paper folds, passage inset, query aperture, lens rim, lens handle, enlarged matching passage, relevance comparator, excluded negative slot, comparison edge, retained evidence tab, and paper-depth contour as twelve meaningful parts. No repeated empty paper stacks. Print no faux lines on documents. The single causal arrow points from actual unlabeled-paper lower corner into the actual relevance lens entry port. Other leaders have no arrowheads. The lower Useful Evidence and Not a Negative labels identify the evidence and excluded negative slot separately."
+    },
+    "structural_layout_plan": {
+      "layout_family": "asymmetric-inset",
+      "silhouette": "DD./DDS/..S",
+      "visual_treatment_family": "engraved-section",
+      "label_architecture": "leader-callouts"
+    },
+    "composition_geometry": {
+      "schema_version": "image-composition-geometry-v1",
+      "regions": [
+        {
+          "id": "origin",
+          "description": "Label Unlabeled Result beside the matching physical object described in the mechanism; no causal endpoint touches its glyphs.",
+          "bounding_box_px": {
+            "x": 72,
+            "y": 92,
+            "width": 376,
+            "height": 96
+          }
+        },
+        {
+          "id": "transition",
+          "description": "Label Inspect Relevance beside the matching physical object described in the mechanism; no causal endpoint touches its glyphs.",
+          "bounding_box_px": {
+            "x": 692,
+            "y": 112,
+            "width": 406,
+            "height": 96
+          }
+        },
+        {
+          "id": "facet",
+          "description": "Label Useful Evidence beside the matching physical object described in the mechanism; no causal endpoint touches its glyphs.",
+          "bounding_box_px": {
+            "x": 72,
+            "y": 472,
+            "width": 386,
+            "height": 96
+          }
+        },
+        {
+          "id": "detail",
+          "description": "Label Not a Negative beside the matching physical object described in the mechanism; no causal endpoint touches its glyphs.",
+          "bounding_box_px": {
+            "x": 692,
+            "y": 462,
+            "width": 406,
+            "height": 96
+          }
+        }
+      ],
+      "connector_anchors": [
+        {
+          "from": "Unlabeled Result",
+          "to": "Inspect Relevance",
+          "support_claim_id": "claim-1",
+          "direction": "conditional",
+          "relation_supported_by_semantic_review": true,
+          "from_region_id": "origin",
+          "to_region_id": "transition",
+          "origin_px": {
+            "x": 110,
+            "y": 168
+          },
+          "target_px": {
+            "x": 730,
+            "y": 188
+          }
+        }
+      ],
+      "prompt_geometry_review": {
+        "result": "PASS",
+        "reviewer": "December 9 source/geometry review",
+        "regions_match_composition": true,
+        "labels_match_regions": true,
+        "connectors_match_source": true,
+        "geometry_sha256": "8891b305f6d8ddcaa9910168485b79db4b068a99d17f9f074505cf4c4e992069"
+      }
+    }
+  },
+  "native_generation_prompt": "Create ONE finished premium factual editorial illustration for a 1200 by 630 landscape image. PURE WHITE background. All meaningful foreground including shadows and text must stay 72 px inside the final edges. One continuous asymmetrical engraved paper assembly: large uncited paper at left with a single amber passage block, a tilted query stencil above it, and one large magnifying lens to the right enlarging that SAME amber passage shape. A fine etched link joins paper passage to lens without arrowhead. Beneath the lens, a negative-example receptacle has a visible open exclusion slot; the useful paper is drawn outside that slot. Use physical paper folds, passage inset, query aperture, lens rim, lens handle, enlarged matching passage, relevance comparator, excluded negative slot, comparison edge, retained evidence tab, and paper-depth contour as twelve meaningful parts. No repeated empty paper stacks. Print no faux lines on documents. The single causal arrow points from actual unlabeled-paper lower corner into the actual relevance lens entry port. Other leaders have no arrowheads. The lower Useful Evidence and Not a Negative labels identify the evidence and excluded negative slot separately. Style: copperplate scientific engraving with restrained amber crosshatching. View: close frontal scientific plate. Palette: charcoal and muted amber. Source-supported thesis: A missing click or citation does not prove a paper irrelevant; inspect the evidence before treating it as a negative. Source caveat: Filtering potential false negatives improves training and evaluation labels. Treat the physical objects as a conceptual visual analogy, not product UI. Four meaningful regions are integrated into ONE illustration, never panel collages. Print ONLY these exact four labels once each, dark bold type at least 40px at final size: \"Unlabeled Result\", \"Inspect Relevance\", \"Useful Evidence\", \"Not a Negative\". Keep every other surface without text or writing-like strokes. Do not print geometry metadata. No people, hands, humanoids, avatars, logos, brands, photography, dashboards, extra arrowheads, fake metrics, pseudo-writing, decorative gears, knobs, shields, badges or scene props. There is exactly one causal arrow: Unlabeled Result object port to Inspect Relevance object inlet. Never land an arrow in a label. Preserve open breathing space and legibility at 320px. Nonprinting composition guidance follows.\n[FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"origin\",\"description\":\"Label Unlabeled Result beside the matching physical object described in the mechanism; no causal endpoint touches its glyphs.\",\"bounding_box_px\":{\"x\":72,\"y\":92,\"width\":376,\"height\":96}},{\"id\":\"transition\",\"description\":\"Label Inspect Relevance beside the matching physical object described in the mechanism; no causal endpoint touches its glyphs.\",\"bounding_box_px\":{\"x\":692,\"y\":112,\"width\":406,\"height\":96}},{\"id\":\"facet\",\"description\":\"Label Useful Evidence beside the matching physical object described in the mechanism; no causal endpoint touches its glyphs.\",\"bounding_box_px\":{\"x\":72,\"y\":472,\"width\":386,\"height\":96}},{\"id\":\"detail\",\"description\":\"Label Not a Negative beside the matching physical object described in the mechanism; no causal endpoint touches its glyphs.\",\"bounding_box_px\":{\"x\":692,\"y\":462,\"width\":406,\"height\":96}}],\"labels\":[{\"label\":\"Unlabeled Result\",\"region_id\":\"origin\",\"region\":\"Label Unlabeled Result beside the matching physical object described in the mechanism; no causal endpoint touches its glyphs.\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":80,\"y\":100,\"width\":360,\"height\":58}},{\"label\":\"Inspect Relevance\",\"region_id\":\"transition\",\"region\":\"Label Inspect Relevance beside the matching physical object described in the mechanism; no causal endpoint touches its glyphs.\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":700,\"y\":120,\"width\":390,\"height\":58}},{\"label\":\"Useful Evidence\",\"region_id\":\"facet\",\"region\":\"Label Useful Evidence beside the matching physical object described in the mechanism; no causal endpoint touches its glyphs.\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":80,\"y\":480,\"width\":370,\"height\":58}},{\"label\":\"Not a Negative\",\"region_id\":\"detail\",\"region\":\"Label Not a Negative beside the matching physical object described in the mechanism; no causal endpoint touches its glyphs.\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":700,\"y\":470,\"width\":390,\"height\":58}}],\"connector_anchors\":[{\"from\":\"Unlabeled Result\",\"to\":\"Inspect Relevance\",\"support_claim_id\":\"claim-1\",\"direction\":\"conditional\",\"relation_supported_by_semantic_review\":true,\"from_region_id\":\"origin\",\"to_region_id\":\"transition\",\"origin_px\":{\"x\":110,\"y\":168},\"target_px\":{\"x\":730,\"y\":188}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]\\nTARGETED CORRECTION TO PROVIDED EXISTING CANDIDATE: Preserve all artwork, exact four labels, engraved treatment and single arrow. On the separate outside sheet immediately above Not a Negative, add the SAME solid amber rectangular passage as in the original paper/lens; it must visibly be useful evidence, not a featureless blank. Reroute ONLY the unheaded Useful Evidence leader so it ends on that outside sheet's amber passage, clear of other labels and objects. Keep the Not a Negative unheaded leader on this same outside sheet. The current amber tray below the lens may stay. Widen the white perimeter so all foreground is 72px inset. Do not add any characters, pseudo-lines or arrows."
+}
