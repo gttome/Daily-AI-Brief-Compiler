@@ -410,6 +410,14 @@ export function renderCauseSvg(title,rows,valueKey,known,footnote){
  return frame(title,y+20,body);
 }
 
+function publisherRepeatSummary(diversity) {
+ if (diversity?.status !== 'COMPLETE' || diversity.selected_slots !== 14 || !diversity.selected_family_counts)
+  return 'Apple Developer and PBS share: unreported until all seven editions have verified publisher identities.';
+ const counts = diversity.selected_family_counts;
+ const apple = counts['publisher-host:developer.apple.com'] ?? 0;
+ const pbs = counts.pbs ?? 0;
+ return `Apple Developer filled ${apple} slots and PBS filled ${pbs}. Together they filled ${apple + pbs}/14 (${(100 * (apple + pbs) / 14).toFixed(1)}%).`;
+}
 export function renderMetricsMarkdown(m){
  const actions=m.daily_action_review??{findings:[],finding_count:0,next_cumulative_review:null,open_production_blockers:0};
  const supplementalReviews = m.change_register.filter(r => r.latest_review?.available_from_edition);
@@ -451,6 +459,7 @@ export function renderMetricsMarkdown(m){
    '', 'Compare the next three genuinely eligible editions; these observations do not establish a causal improvement or create a publication gate.']:[]),
   '', '### Video publisher diversity and candidate qualification',
   '', `Seven-edition measurement: **${m.video_publisher_diversity?.status??'NOT_RECORDED'}**. Publisher families: **${tableCell(m.video_publisher_diversity?.distinct_families)}**; largest family's slots: **${tableCell(m.video_publisher_diversity?.largest_family_selections)}**; HHI: **${tableCell(m.video_publisher_diversity?.concentration_hhi)}**; prospective variety target: **${m.video_publisher_diversity?.variety_target_status??'NOT_EVALUABLE'}**.`,
+  ...(m.edition_date >= '2026-12-09' ? ['', publisherRepeatSummary(m.video_publisher_diversity)] : []),
   '', '| Verified family | Actual selections in window |','|---|---:|',
   ...Object.entries(m.video_publisher_diversity?.selected_family_counts??{}).map(([family,n])=>`| ${family} | ${n} |`),
   '', '| Edition | Sources attempted | Candidate-bearing routes | Qualified/played from routes |','|---|---:|---:|---|',

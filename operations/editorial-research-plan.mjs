@@ -36,7 +36,7 @@ export function buildEditorialResearchPlan({editionDate,registry,previousAar=nul
   eligible_count:eligible.length,previously_unreviewed_prioritized:first.length,prior_inaccessible_retry_prioritized:retry.length,
   ...(trendInput && {trend_search_coverage:initializeTrendSearchCoverage(editionDate,trendInput)}),
   video_source_sweep:buildVideoSourceSweepPlan({editionDate,registry}),
-  video_candidate_worklist:buildVideoDiscoveryWorklist({editionDate,registry}),
+  video_candidate_worklist:buildVideoDiscoveryWorklist({editionDate,registry, previousDiversity:previous?.continuous_improvement?.video_publisher_diversity}),
   scientific_papers,
   prelock_research_targets:{
     genuine_source_index_reviews:15,

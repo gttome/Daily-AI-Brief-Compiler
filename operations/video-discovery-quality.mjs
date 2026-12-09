@@ -10,7 +10,7 @@ const stamp=s=>typeof s==='string'&&/T/.test(s)&&Number.isFinite(Date.parse(s));
 const text=(s,n=30)=>typeof s==='string'&&s.trim().length>=n;
 const day=s=>/^20\d\d-\d\d-\d\d$/.test(s||'')&&Number.isFinite(Date.parse(s+'T00:00:00Z'))&&new Date(s+'T00:00:00Z').toISOString().slice(0,10)===s;
 const fail=s=>{throw Error('video_candidate_discovery:'+s);};
-export function buildVideoDiscoveryWorklist({editionDate,registry}){
+export function buildVideoDiscoveryWorklist({editionDate,registry,previousDiversity}){
  const routes=registry.resources.filter(r=>r.content_types?.includes('video'));
  const priority=r=>r.video_discovery_class==='independent_explainer'?0:
   r.video_discovery_class==='research_talk'?1:r.video_discovery_class?2:3;
@@ -24,8 +24,19 @@ export function buildVideoDiscoveryWorklist({editionDate,registry}){
    original_publisher_family:last,discovery_class:r.video_discovery_class||'review_item_before_classification',
    enabled:r.enabled,inspection_status:'NOT_ATTEMPTED'});
  }
+ const priorDay = day(editionDate) ? new Date(Date.parse(editionDate+'T00:00:00Z')-86400000).toISOString().slice(0,10) : null;
+ const history = previousDiversity?.status === 'COMPLETE' && previousDiversity.window_last === priorDay
+   && previousDiversity.selected_slots === 14 ? previousDiversity.selected_family_counts : null;
+ const publisherReview = {
+   window_end: history ? priorDay : null,
+   apple_developer_slots: history ? history['publisher-host:developer.apple.com'] ?? 0 : null,
+   pbs_slots: history ? history.pbs ?? 0 : null,
+   selected_slots: history ? 14 : null,
+   selection_instruction: 'Search underrepresented original publishers and their direct program pages first. Prefer an equally qualified alternative to Apple Developer or PBS. For a repeat, identify the alternatives actually checked and the reason for selection in the candidate ledger.'
+ };
  return {schema_version:'daily-video-discovery-worklist-v1',edition_date:editionDate,
   targets:{...VIDEO_DISCOVERY_TARGETS},registered_routes:routes.length,routes:out,
+  ...(editionDate >= '2026-12-10' && {publisher_review:publisherReview}),
   rule:'Review the non-news roster first, then broaden exact program discovery. Aim for twelve substantive candidates across six publisher families, eight non-news. Prefer two qualified non-news selections. A genuine unavailable or inadequate pool requires exact evidence, not invented candidates or weaker playback. Every registered route still receives its own attempt.'};
 }
 export function recordVideoCandidate(ledger,bundle,observation,{now=new Date().toISOString()}={}){
