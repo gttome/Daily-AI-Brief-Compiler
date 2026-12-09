@@ -144,4 +144,20 @@ The three-edition December 6 benchmark comparison has eighteen hash-bound image 
 
 During early candidate progress serialization, the worker clock fields were briefly omitted from a progress copy and immediately restored from the genuine original pre-first-call receipt at bf4d35b695b03078bb38e9afb2943f541fac9cbb before the next native call. The original observed times are retained, not reconstructed.
 
+Canonical route-preflight.json is an exact byte copy of the existing capability-route-preflight.json. Its unchanged parsed result and edition binding were committed before native calls in f6a58bd67a7ea01d4bc65a467e77839254eefa6c; JSON whitespace was reformatted at package staging. The reporter previously searched only route-preflight.json or image-app-route-preflight.json. This filename alignment does not create new capability evidence, backdate a check, change artwork or attest scheduler origin.
+
+Final Top 10 impact and selection table: [combined daily AAR](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/daily/2026-12-08/combined.md). The exact image mapping is nano-banana3-dec08 to dec09-a1-editable-image, corroborated by [the bound Compiler receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-09/shadow-runs/2026-12-09/editorial/trend-search-coverage.json). No other image-topic selection influence is claimed.
+
+[Article: dec09-t1-search-labels](https://gttome.github.io/Daily-AI-Brief-Compiler/stories/2026-12-09/dec09-t1-search-labels/) · [accepted live PNG](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-09/dab-edition-2026-12-09-m01.png?v=5a910a27a648) · SHA-256 5a910a27a648280aad408030d6516982bfa4556e2192b5058cb016c521603f6d.
+
+[Article: dec09-t2-workload-identity](https://gttome.github.io/Daily-AI-Brief-Compiler/stories/2026-12-09/dec09-t2-workload-identity/) · [accepted live PNG](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-09/dab-edition-2026-12-09-m02.png?v=1c6516bce2c8) · SHA-256 1c6516bce2c853c015f48aae067bd9eb59ea7dc308a9865099a856b36c55cf45.
+
+[Article: dec09-a1-editable-image](https://gttome.github.io/Daily-AI-Brief-Compiler/stories/2026-12-09/dec09-a1-editable-image/) · [accepted live PNG](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-09/dab-edition-2026-12-09-m10.png?v=7bf8850f9ac3) · SHA-256 7bf8850f9ac3b07efc875cb76c95cd3acf08146653a438638bd77eff4623dabb.
+
+[Article: dec09-a2-project-completions](https://gttome.github.io/Daily-AI-Brief-Compiler/stories/2026-12-09/dec09-a2-project-completions/) · [accepted live PNG](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-09/dab-edition-2026-12-09-m11.png?v=0e69121ba56c) · SHA-256 0e69121ba56c9acfcb648b6298f77b927f2da5d365689e218ce5537c5e05e46e.
+
+[Article: dec09-e1-portable-context](https://gttome.github.io/Daily-AI-Brief-Compiler/stories/2026-12-09/dec09-e1-portable-context/) · [accepted live PNG](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-09/dab-edition-2026-12-09-m12.png?v=0cf087aae882) · SHA-256 0cf087aae882a0d480a2532e02d1cf1dba5068b0ef2dcd0a5b1d45c7bd7fa037.
+
+[Article: dec09-e2-skill-update](https://gttome.github.io/Daily-AI-Brief-Compiler/stories/2026-12-09/dec09-e2-skill-update/) · [accepted live PNG](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-09/dab-edition-2026-12-09-m14.png?v=1747c5c18788) · SHA-256 1747c5c187887a28b762ab24a8738b797161ae1fa3c6bfc413b04a1d3ee57d0c.
+
 Owner personal artwork acceptance is not inferred. Preserve all accepted PNG bytes, prior receipts and existing recurrence. Unknown usage never blocks publication.
