@@ -2,8 +2,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 
-const [previous, staged, out] = process.argv.slice(2);
-const date='2026-12-08';
+const [previous, staged, out, date='2026-12-08'] = process.argv.slice(2);
+if(!['2026-12-08','2026-12-09'].includes(date))throw Error('Unexpected audio recovery edition');
 const dated='briefs/'+date;
 const dir=dated+'/audio/';
 const pages=['index.html','latest.html',dated+'/index.html'];
@@ -39,4 +39,4 @@ for(const route of after){
  changed.push({route,current_sha256:hash(current)});
 }
 assert(changed.length<=150&&pages.every(p=>changed.some(x=>x.route===p)),'Three edition player surfaces must be activated and route count bounded');
-fs.writeFileSync(out,JSON.stringify({schema_version:'dec08-reader-audio-recovery-v1',edition_date:date,result:'PASS',files_changed:changed.length,changed,in_practice:receipt.in_practice},null,2)+'\n');
+fs.writeFileSync(out,JSON.stringify({schema_version:date==='2026-12-08'?'dec08-reader-audio-recovery-v1':'dec09-reader-audio-recovery-v1',edition_date:date,result:'PASS',files_changed:changed.length,changed,in_practice:receipt.in_practice},null,2)+'\n');

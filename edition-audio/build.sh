@@ -9,5 +9,18 @@ if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null; then
   sudo apt-get update -qq
   sudo apt-get install -y -qq ffmpeg
 fi
-"$work/env/bin/python" edition-audio/stage.py build/shadow "$TARGET_DATE" "$work/cache" \
+renderer=("$work/env/bin/python")
+if [[ "${READER_OFFLINE_RENDER:-0}" == 1 ]]; then
+  # Download and hash-check only the public model files before exposing any edition text.
+  PYTHONPATH=edition-audio "$work/env/bin/python" - "$work/cache" <<'PYMODEL'
+import sys
+from pathlib import Path
+from model_assets import MODEL, MODELS, checked_file
+for name, (remote, digest) in MODELS.items():
+    checked_file(Path(sys.argv[1]) / name, MODEL + remote, digest)
+PYMODEL
+  # This invocation shares files with the runner but has no external network interfaces.
+  renderer=(sudo unshare --net -- sudo -u "$(id -un)" env "READER_SOURCE_DEADLINE=$READER_SOURCE_DEADLINE" "$work/env/bin/python")
+fi
+"${renderer[@]}" edition-audio/stage.py build/shadow "$TARGET_DATE" "$work/cache" \
   "run/shadow-runs/$TARGET_DATE/editorial/reader-sources.json"
