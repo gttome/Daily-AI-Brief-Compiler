@@ -13,7 +13,7 @@
 ## Evidence reconciliation
 
 Compiler final seal window: 13m 09s. Compiler state start to public verification: 42m 18s. Observed execution and final seal windows are distinct.
-Image capability route preflight: NOT OBSERVED; scheduler origin remains UNPROVEN.
+Image capability route preflight: RECORDED; scheduler origin remains UNPROVEN.
 Image efficiency: 5/6 first-pass accepts; 7 total attempts. Approved prospective efficiency target: at least 4/6 first-pass and no more than 8 total attempts, strictly advisory, with unchanged quality floor.
 Image review completed: 2026-12-09T02:48:15Z; review-record commit: 2026-12-09T02:51:21.000Z; protected review merge: 2026-12-09T02:54:26.000Z.
 Eligible source indexes: 184; editorial inspections reported: 4 (2.2%); inaccessible in editorial audit: 0; explicitly unreviewed IDs: 180; unclassified editorial IDs: 0. Automated index parsing is separate from editorial inspection and cannot substantiate exhaustive freshness claims.
@@ -506,8 +506,8 @@ No current-edition postpublication incident register was available; this is **NO
 | Observed editorial index retries | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-09/shadow-runs/2026-12-09/editorial/source-item-retries.json) |
 | Scientific paper selection review | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-09/shadow-runs/2026-12-09/editorial/scientific-paper-coverage.json) |
 | Published player playback receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-09/shadow-runs/2026-12-09/compiler/postpublish-video-playback.json) |
-| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/d3f3be9c47a86562b39d7ffe547ff663a980d10d/signals/ai-topic-top10/2026-12-08.json) |
-| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/d3f3be9c47a86562b39d7ffe547ff663a980d10d/signals/ai-topic-top10/2026-12-08.aar.json) |
+| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/b0a6f88487fa2d2b9f66702fa454f6b537f0e49c/signals/ai-topic-top10/2026-12-08.json) |
+| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/b0a6f88487fa2d2b9f66702fa454f6b537f0e49c/signals/ai-topic-top10/2026-12-08.aar.json) |
 | Compiler Top 10 input snapshot | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-09/shadow-runs/2026-12-09/editorial/trend-input.json) |
 | Top 10 article/video/podcast search coverage | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-09/shadow-runs/2026-12-09/editorial/trend-search-coverage.json) |
 
