@@ -62,8 +62,8 @@ jobs:
           source: ./build/brief-builder-source
           destination: ./build/brief-builder-built
 
-      - name: Select the existing reader's Python runtime for December 8 recovery
-        if: env.REVISION_KIND == 'DEC08_READER_AUDIO_RECOVERY'
+      - name: Select the existing reader's Python runtime for the dated audio recovery
+        if: (env.REVISION_KIND == 'DEC08_READER_AUDIO_RECOVERY' || env.REVISION_KIND == 'DEC09_READER_AUDIO_RECOVERY')
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -75,23 +75,30 @@ jobs:
           mkdir -p build
           REVISION_KIND="$(node -e 'console.log(require("./"+process.env.REVISION_PATH).correction_type)')"
           case "$REVISION_KIND" in
-            DEC08_READER_AUDIO_RECOVERY)
-              date=2026-12-08
-              commit=ba3e20d74155c4e781d67bfce19555ca6972858a
+            DEC08_READER_AUDIO_RECOVERY|DEC09_READER_AUDIO_RECOVERY)
+              if [[ "$REVISION_KIND" == DEC09_READER_AUDIO_RECOVERY ]]; then
+                date=2026-12-09
+                commit=8ac889d8058684118f4eda5dabb58feb3ba7a33d
+                digest=61c1719b4029831e3f9e89e9e7464ec12810fbcf376e9be5fb6cbd7d75b4e5f8
+              else
+                date=2026-12-08
+                commit=ba3e20d74155c4e781d67bfce19555ca6972858a
+                digest=f9d1503ba88bc1630bb55d3ba56eaae3fe8d73831e9a0180849eccea9a7bcc6c
+              fi
               test "$(jq -r .edition_date "$REVISION_PATH")" = "$date"
-              git fetch origin refs/heads/shadow/2026-12-08
+              git fetch origin "refs/heads/shadow/$date"
               git merge-base --is-ancestor "$commit" FETCH_HEAD
               mkdir -p "run/shadow-runs/$date/editorial"
-              git show "$commit:shadow-runs/$date/edition-bundle.json" > build/dec08-sealed-bundle.json
-              test "$(sha256sum build/dec08-sealed-bundle.json | cut -d ' ' -f1)" = f9d1503ba88bc1630bb55d3ba56eaae3fe8d73831e9a0180849eccea9a7bcc6c
+              git show "$commit:shadow-runs/$date/edition-bundle.json" > build/dated-sealed-bundle.json
+              test "$(sha256sum build/dated-sealed-bundle.json | cut -d ' ' -f1)" = "$digest"
               git show "$commit:shadow-runs/$date/editorial/reader-sources.json" > "run/shadow-runs/$date/editorial/reader-sources.json"
               cp "edition-audio/deep-dives/$date/in-practice.json" "run/shadow-runs/$date/editorial/in-practice.json"
-              node scripts/check-practice-handoff.mjs build/dec08-sealed-bundle.json "run/shadow-runs/$date/editorial/in-practice.json"
+              node scripts/check-practice-handoff.mjs build/dated-sealed-bundle.json "run/shadow-runs/$date/editorial/in-practice.json"
               test ! -e "history/site/briefs/$date/audio/readiness.json"
               cp -a history/site build/shadow
               TARGET_DATE="$date" timeout 20m bash edition-audio/build.sh
               mv build/shadow build/patched
-              node scripts/stage-dec08-reader-audio.mjs history/site build/patched build/reading-copy-receipt.json
+              node scripts/stage-dec08-reader-audio.mjs history/site build/patched build/reading-copy-receipt.json "$date"
               ;;
             DEC07_PAGE_CHOICES)
               cp -a history/site build/patched
@@ -246,10 +253,11 @@ jobs:
                  ![dated,'index.html','latest.html'].includes(route)&&!(route.startsWith(prefix)&&
                  /^[a-f0-9]{16}\/(?:[1-6]\.bin|manifest\.json|player-[a-f0-9]{16}\.js)$/.test(route.slice(prefix.length)))))
               throw Error('Invalid private audio correction scope');
-          }else if(r.schema_version==='dec08-reader-audio-recovery-v1'){
-            if(r.edition_date!=='2026-12-08'||r.in_practice?.length!==6||r.changed.length!==r.files_changed||
-               !r.changed.some(x=>x.route==='briefs/2026-12-08/audio/readiness.json'))
-              throw Error('Unexpected December 8 audio-only release scope');
+          }else if(['dec08-reader-audio-recovery-v1','dec09-reader-audio-recovery-v1'].includes(r.schema_version)){
+            const expected=r.schema_version==='dec08-reader-audio-recovery-v1'?'2026-12-08':'2026-12-09';
+            if(r.edition_date!==expected||r.in_practice?.length!==6||r.changed.length!==r.files_changed||
+               !r.changed.some(x=>x.route==='briefs/'+expected+'/audio/readiness.json'))
+              throw Error('Unexpected dated audio-only release scope');
           }else if(r.schema_version==='dec07-six-in-practice-v1'){
             const paths=r.changed.map(x=>x.route),dir='briefs/2026-12-07/audio/';
             if(paths.slice(0,10).some(x=>!/^briefs\/2026-12-07\/audio\/in-practice\/[a-f0-9]{24}\.mp3$/.test(x))||
@@ -557,7 +565,7 @@ jobs:
           npm install --no-save --no-audit --no-fund playwright-core@1.51.1
           node scripts/verify-dec07-first-deep-dive.cjs
       - name: Exercise all twelve public In Practice listening paths
-        if: env.REVISION_KIND == 'DEC07_SIX_IN_PRACTICE' || env.REVISION_KIND == 'DEC08_READER_AUDIO_RECOVERY'
+        if: env.REVISION_KIND == 'DEC07_SIX_IN_PRACTICE' || (env.REVISION_KIND == 'DEC08_READER_AUDIO_RECOVERY' || env.REVISION_KIND == 'DEC09_READER_AUDIO_RECOVERY')
         run: |
           npm install --no-save --no-audit --no-fund playwright-core@1.51.1
           date=$(jq -er '.edition_date' "$REVISION_PATH")
