@@ -1,0 +1,1568 @@
+[
+  {
+    "schema_version": "external-image-firstpass-freeze-v1",
+    "edition_date": "2026-12-10",
+    "story_id": "dec10-training-signals",
+    "source_url": "https://openai.com/safety-alignment/update-aware-reasoning/",
+    "visual_thesis": "Wide sampling narrows to traces that warrant review. A flagged trace cannot establish an underlying intent on its own.",
+    "mechanism_metaphor": "A rack of trace ribbons narrows into a magnifying loupe and two distinct evidence trays.",
+    "story_anchors": [
+      "A large pool of runs narrows to a few flagged traces, then a reviewer separates stated reasoning from observed behavior.",
+      "Complete original research note: roughly 500,000 rollouts, about 40 flagged traces, examples, detection boundary and no observed alignment faking."
+    ],
+    "required_labels": [
+      "Training runs",
+      "Flagged traces",
+      "Review",
+      "Uncertain intent"
+    ],
+    "source_claim_map": [
+      {
+        "id": "claim-1",
+        "proposition": "A large pool of runs narrows to a few flagged traces, then a reviewer separates stated reasoning from observed behavior.",
+        "supporting_source_excerpt": "OpenAI examined roughly half a million training runs from an internal research model and identified about forty where the model appeared to consider how its behavior might influence later training. Some traces suggested the model wanted a mistake to receive a penalty. The researchers did not observe alignment faking in this sample.",
+        "excerpt_context": "Verified editorial account and scope of the original source.",
+        "source_url": "https://openai.com/safety-alignment/update-aware-reasoning/",
+        "evidence_kind": "primary_source_fact"
+      },
+      {
+        "id": "claim-2",
+        "proposition": "Complete original research note: roughly 500,000 rollouts, about 40 flagged traces, examples, detection boundary and no observed alignment faking.",
+        "supporting_source_excerpt": "Complete original research note: roughly 500,000 rollouts, about 40 flagged traces, examples, detection boundary and no observed alignment faking.",
+        "excerpt_context": "Verified editorial account and scope of the original source.",
+        "source_url": "https://openai.com/safety-alignment/update-aware-reasoning/",
+        "evidence_kind": "primary_source_fact"
+      }
+    ],
+    "allowed_causal_edges": [
+      {
+        "from": "Training runs",
+        "to": "Flagged traces",
+        "support_claim_id": "claim-1",
+        "direction": "conditional",
+        "relation_supported_by_semantic_review": true
+      }
+    ],
+    "excluded_claims": [
+      "Do not encode a numeric ratio or treat flagged traces as proven deception.",
+      "No simulated writing, unsupported quantities, decoration, people or corporate marks."
+    ],
+    "composition_signature": {
+      "grammar": "asymmetric-inset",
+      "metaphor": "Scientific engraving",
+      "layout": "A rack of trace ribbons narrows into a magnifying loupe and two distinct evidence trays.",
+      "palette": "Engraved graphite and amber with sparse teal inlays",
+      "hierarchy": "Wide sampling narrows to traces that warrant review. A flagged trace cannot establish an underlying intent on its own.",
+      "perspective": "close frontal scientific plate",
+      "annotation": "loupe-side captions"
+    },
+    "quality_review_plan": {
+      "explanatory_components": 12,
+      "major_regions": 4,
+      "dominant_internal_substages": 2,
+      "secondary_supported_links": 2
+    },
+    "editorial_semantic_review": {
+      "result": "PASS",
+      "method": "semantic_primary_source_review",
+      "reviewer": "December 10 source-bound visual review",
+      "source_url": "https://openai.com/safety-alignment/update-aware-reasoning/",
+      "labels_verified": true,
+      "causal_edges_verified": true,
+      "unsupported_claims_excluded": true,
+      "approved_before_generation": true
+    },
+    "pre_generation_checks": {
+      "safe_margin_px": 40,
+      "no_simulated_writing": true,
+      "no_false_success_symbols": true,
+      "no_decorative_scenery": true,
+      "source_caveat_detached": true,
+      "no_simulated_document_strokes": true,
+      "no_unsupported_chart_or_score_marks": true,
+      "no_avatars_shields_gears_control_knobs": true,
+      "no_unsupported_memory_or_permission_flow": true,
+      "no_pseudotext_decorative_microstrokes": true,
+      "mechanism_canvas_percent": 76,
+      "mobile_inline_390px_review_planned": true,
+      "native_export_legibility_plan": {
+        "canvas_width": 1200,
+        "canvas_height": 630,
+        "mobile_fullsize_review_planned": true,
+        "thumbnail_readability_check_planned": true
+      },
+      "label_layout": [
+        {
+          "label": "Training runs",
+          "region_id": "origin",
+          "region": "Caption beside a broad bank of layered trace ribbons; leave the edge of the object visible below the text.",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 80,
+            "y": 100,
+            "width": 360,
+            "height": 58
+          }
+        },
+        {
+          "label": "Flagged traces",
+          "region_id": "transition",
+          "region": "Caption beside narrow inspection slot holding selected amber ribbons; leave the edge of the object visible below the text.",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 700,
+            "y": 120,
+            "width": 390,
+            "height": 58
+          }
+        },
+        {
+          "label": "Review",
+          "region_id": "facet",
+          "region": "Caption beside enlarging glass over a single plain folded trace; leave the edge of the object visible below the text.",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 80,
+            "y": 480,
+            "width": 370,
+            "height": 58
+          }
+        },
+        {
+          "label": "Uncertain intent",
+          "region_id": "detail",
+          "region": "Caption beside two open interpretation trays at the decision point; leave the edge of the object visible below the text.",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 700,
+            "y": 470,
+            "width": 390,
+            "height": 58
+          }
+        }
+      ],
+      "source_caveat": "Do not encode a numeric ratio or treat flagged traces as proven deception.",
+      "thumbnail_priority_labels": [
+        "Training runs",
+        "Flagged traces"
+      ],
+      "explanatory_substage_labels": [
+        "Training runs",
+        "Flagged traces"
+      ],
+      "causal_state_checks": [
+        {
+          "condition": "Wide sampling narrows to traces that warrant review. A flagged trace cannot establish an underlying intent on its own.",
+          "allowed_path": "Follow the physical relation between a broad bank of layered trace ribbons and narrow inspection slot holding selected amber ribbons.",
+          "blocked_path": "Do not encode a numeric ratio or treat flagged traces as proven deception.",
+          "support_claim_id": "claim-1"
+        }
+      ],
+      "connector_origin_reviews": [
+        {
+          "from": "Training runs",
+          "to": "Flagged traces",
+          "support_claim_id": "claim-1",
+          "origin_region": "a broad bank of layered trace ribbons",
+          "target_region": "narrow inspection slot holding selected amber ribbons",
+          "disallowed_paths_visually_blocked": true
+        }
+      ],
+      "editorial_style_plan": {
+        "format_family": "Scientific engraving",
+        "dominant_grammar": "asymmetric-inset",
+        "medium_treatment": "Engraved graphite and amber with sparse teal inlays",
+        "perspective": "close frontal scientific plate",
+        "information_hierarchy": "Wide sampling narrows to traces that warrant review. A flagged trace cannot establish an underlying intent on its own.",
+        "palette_family": "Engraved graphite and amber with sparse teal inlays",
+        "subject_specific_visual_thesis": "Wide sampling narrows to traces that warrant review. A flagged trace cannot establish an underlying intent on its own.",
+        "difference_from_earlier_story_images": "This story uses A rack of trace ribbons narrows into a magnifying loupe and two distinct evidence trays. Keep that physical evidence as the organizing element.",
+        "first_pass_risk_mitigation": "Do not encode a numeric ratio or treat flagged traces as proven deception. Check the source and destination of the depicted path in the saved phone-width export before acceptance."
+      },
+      "structural_layout_plan": {
+        "layout_family": "asymmetric-inset",
+        "silhouette": "DD./DDS/..S",
+        "visual_treatment_family": "engraved-section",
+        "label_architecture": "leader-callouts"
+      },
+      "composition_geometry": {
+        "schema_version": "image-composition-geometry-v1",
+        "regions": [
+          {
+            "id": "origin",
+            "description": "Caption beside a broad bank of layered trace ribbons; leave the edge of the object visible below the text.",
+            "bounding_box_px": {
+              "x": 72,
+              "y": 92,
+              "width": 376,
+              "height": 96
+            }
+          },
+          {
+            "id": "transition",
+            "description": "Caption beside narrow inspection slot holding selected amber ribbons; leave the edge of the object visible below the text.",
+            "bounding_box_px": {
+              "x": 692,
+              "y": 112,
+              "width": 406,
+              "height": 96
+            }
+          },
+          {
+            "id": "facet",
+            "description": "Caption beside enlarging glass over a single plain folded trace; leave the edge of the object visible below the text.",
+            "bounding_box_px": {
+              "x": 72,
+              "y": 472,
+              "width": 386,
+              "height": 96
+            }
+          },
+          {
+            "id": "detail",
+            "description": "Caption beside two open interpretation trays at the decision point; leave the edge of the object visible below the text.",
+            "bounding_box_px": {
+              "x": 692,
+              "y": 462,
+              "width": 406,
+              "height": 96
+            }
+          }
+        ],
+        "connector_anchors": [
+          {
+            "from": "Training runs",
+            "to": "Flagged traces",
+            "support_claim_id": "claim-1",
+            "direction": "conditional",
+            "relation_supported_by_semantic_review": true,
+            "from_region_id": "origin",
+            "to_region_id": "transition",
+            "origin_px": {
+              "x": 105,
+              "y": 166
+            },
+            "target_px": {
+              "x": 725,
+              "y": 186
+            }
+          }
+        ],
+        "prompt_geometry_review": {
+          "result": "PASS",
+          "reviewer": "December 10 source and label geometry review",
+          "regions_match_composition": true,
+          "labels_match_regions": true,
+          "connectors_match_source": true,
+          "geometry_sha256": "d83308fcc5e960c29586739347e71af9f5c21158fe1a323a64fc1bf64a616612"
+        }
+      }
+    },
+    "native_generation_prompt": "Create one finished 1200 by 630 premium editorial mechanism illustration on pure white. A rack of trace ribbons narrows into a magnifying loupe and two distinct evidence trays. Style: Engraved graphite and amber with sparse teal inlays. Layout: asymmetric-inset. Place and visibly explain a broad bank of layered trace ribbons, narrow inspection slot holding selected amber ribbons, enlarging glass over a single plain folded trace, two open interpretation trays at the decision point. Wide sampling narrows to traces that warrant review. A flagged trace cannot establish an underlying intent on its own. Do not encode a numeric ratio or treat flagged traces as proven deception. Only these four strings may appear, spelled exactly and printed ONCE each: Training runs, Flagged traces, Review, Uncertain intent. Letter each beside its named object at 40px minimum. Entire foreground 72px inset. Build twelve meaningful physical components and four linked regions within a single continuous illustration. Include separate inputs, guide surfaces, contact edges and an observable output. Show no people, logos, border, card panels, interface chrome, measurement ticks, cartoon faces, human hands, numbers or other text. No invented glyphs. Maintain the stated arrangement and real object-to-object relationship even at 320px. Geometry below is placement metadata, never text to draw.\n[FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"origin\",\"description\":\"Caption beside a broad bank of layered trace ribbons; leave the edge of the object visible below the text.\",\"bounding_box_px\":{\"x\":72,\"y\":92,\"width\":376,\"height\":96}},{\"id\":\"transition\",\"description\":\"Caption beside narrow inspection slot holding selected amber ribbons; leave the edge of the object visible below the text.\",\"bounding_box_px\":{\"x\":692,\"y\":112,\"width\":406,\"height\":96}},{\"id\":\"facet\",\"description\":\"Caption beside enlarging glass over a single plain folded trace; leave the edge of the object visible below the text.\",\"bounding_box_px\":{\"x\":72,\"y\":472,\"width\":386,\"height\":96}},{\"id\":\"detail\",\"description\":\"Caption beside two open interpretation trays at the decision point; leave the edge of the object visible below the text.\",\"bounding_box_px\":{\"x\":692,\"y\":462,\"width\":406,\"height\":96}}],\"labels\":[{\"label\":\"Training runs\",\"region_id\":\"origin\",\"region\":\"Caption beside a broad bank of layered trace ribbons; leave the edge of the object visible below the text.\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":80,\"y\":100,\"width\":360,\"height\":58}},{\"label\":\"Flagged traces\",\"region_id\":\"transition\",\"region\":\"Caption beside narrow inspection slot holding selected amber ribbons; leave the edge of the object visible below the text.\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":700,\"y\":120,\"width\":390,\"height\":58}},{\"label\":\"Review\",\"region_id\":\"facet\",\"region\":\"Caption beside enlarging glass over a single plain folded trace; leave the edge of the object visible below the text.\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":80,\"y\":480,\"width\":370,\"height\":58}},{\"label\":\"Uncertain intent\",\"region_id\":\"detail\",\"region\":\"Caption beside two open interpretation trays at the decision point; leave the edge of the object visible below the text.\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":700,\"y\":470,\"width\":390,\"height\":58}}],\"connector_anchors\":[{\"from\":\"Training runs\",\"to\":\"Flagged traces\",\"support_claim_id\":\"claim-1\",\"direction\":\"conditional\",\"relation_supported_by_semantic_review\":true,\"from_region_id\":\"origin\",\"to_region_id\":\"transition\",\"origin_px\":{\"x\":105,\"y\":166},\"target_px\":{\"x\":725,\"y\":186}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
+  },
+  {
+    "schema_version": "external-image-firstpass-freeze-v1",
+    "edition_date": "2026-12-10",
+    "story_id": "dec10-benchmark-scope",
+    "source_url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+    "visual_thesis": "Both models face the same bounded evaluation. A failure to complete the most difficult range constrains what this comparison can establish.",
+    "mechanism_metaphor": "Three bounded instrument chambers share a baseline; both model traces stop short of the final marker.",
+    "story_anchors": [
+      "Three labeled test environments lead to a bounded comparison with the hardest environment unfinished for both models.",
+      "Complete original evaluation across three bounded cyber ranges, model setup, task outcomes and explicit limits on generalization."
+    ],
+    "required_labels": [
+      "Matched test",
+      "Shared limits",
+      "Model A",
+      "Model B"
+    ],
+    "source_claim_map": [
+      {
+        "id": "claim-1",
+        "proposition": "Three labeled test environments lead to a bounded comparison with the hardest environment unfinished for both models.",
+        "supporting_source_excerpt": "The UK AI Security Institute compared an open-weight model with a previously tested closed model on three simulated environments. Kimi K3.1 Pro performed comparably to the June version of Claude Mythos 5 in this evaluation. Both fell short on the hardest environment. The comparison is specific to those models and those tests.",
+        "excerpt_context": "Verified editorial account and scope of the original source.",
+        "source_url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+        "evidence_kind": "primary_source_fact"
+      },
+      {
+        "id": "claim-2",
+        "proposition": "Complete original evaluation across three bounded cyber ranges, model setup, task outcomes and explicit limits on generalization.",
+        "supporting_source_excerpt": "Complete original evaluation across three bounded cyber ranges, model setup, task outcomes and explicit limits on generalization.",
+        "excerpt_context": "Verified editorial account and scope of the original source.",
+        "source_url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+        "evidence_kind": "primary_source_fact"
+      }
+    ],
+    "allowed_causal_edges": [
+      {
+        "from": "Matched test",
+        "to": "Shared limits",
+        "support_claim_id": "claim-1",
+        "direction": "conditional",
+        "relation_supported_by_semantic_review": true
+      }
+    ],
+    "excluded_claims": [
+      "No instructions, target details, rankings, numeric scores or implied universal tie.",
+      "No simulated writing, unsupported quantities, decoration, people or corporate marks."
+    ],
+    "composition_signature": {
+      "grammar": "side-by-side",
+      "metaphor": "Comparative isometric cutaway",
+      "layout": "Three bounded instrument chambers share a baseline; both model traces stop short of the final marker.",
+      "palette": "Oblique technical cutaway in ultramarine and burnished copper",
+      "hierarchy": "Both models face the same bounded evaluation. A failure to complete the most difficult range constrains what this comparison can establish.",
+      "perspective": "straight-on matched credential comparison",
+      "annotation": "rail-edge nameplates"
+    },
+    "quality_review_plan": {
+      "explanatory_components": 12,
+      "major_regions": 4,
+      "dominant_internal_substages": 2,
+      "secondary_supported_links": 2
+    },
+    "editorial_semantic_review": {
+      "result": "PASS",
+      "method": "semantic_primary_source_review",
+      "reviewer": "December 10 source-bound visual review",
+      "source_url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "labels_verified": true,
+      "causal_edges_verified": true,
+      "unsupported_claims_excluded": true,
+      "approved_before_generation": true
+    },
+    "pre_generation_checks": {
+      "safe_margin_px": 40,
+      "no_simulated_writing": true,
+      "no_false_success_symbols": true,
+      "no_decorative_scenery": true,
+      "source_caveat_detached": true,
+      "no_simulated_document_strokes": true,
+      "no_unsupported_chart_or_score_marks": true,
+      "no_avatars_shields_gears_control_knobs": true,
+      "no_unsupported_memory_or_permission_flow": true,
+      "no_pseudotext_decorative_microstrokes": true,
+      "mechanism_canvas_percent": 76,
+      "mobile_inline_390px_review_planned": true,
+      "native_export_legibility_plan": {
+        "canvas_width": 1200,
+        "canvas_height": 630,
+        "mobile_fullsize_review_planned": true,
+        "thumbnail_readability_check_planned": true
+      },
+      "label_layout": [
+        {
+          "label": "Matched test",
+          "region_id": "origin",
+          "region": "Caption beside pair of equal-depth measuring rails; leave the edge of the object visible below the text.",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 80,
+            "y": 90,
+            "width": 470,
+            "height": 58
+          }
+        },
+        {
+          "label": "Shared limits",
+          "region_id": "transition",
+          "region": "Caption beside single shared end-stop spanning both rails; leave the edge of the object visible below the text.",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 620,
+            "y": 90,
+            "width": 470,
+            "height": 58
+          }
+        },
+        {
+          "label": "Model A",
+          "region_id": "facet",
+          "region": "Caption beside first copper test carriage with an incomplete reach; leave the edge of the object visible below the text.",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 620,
+            "y": 410,
+            "width": 470,
+            "height": 58
+          }
+        },
+        {
+          "label": "Model B",
+          "region_id": "detail",
+          "region": "Caption beside second cobalt carriage that also stops short; leave the edge of the object visible below the text.",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 80,
+            "y": 480,
+            "width": 470,
+            "height": 58
+          }
+        }
+      ],
+      "source_caveat": "No instructions, target details, rankings, numeric scores or implied universal tie.",
+      "thumbnail_priority_labels": [
+        "Matched test",
+        "Shared limits"
+      ],
+      "explanatory_substage_labels": [
+        "Matched test",
+        "Shared limits"
+      ],
+      "causal_state_checks": [
+        {
+          "condition": "Both models face the same bounded evaluation. A failure to complete the most difficult range constrains what this comparison can establish.",
+          "allowed_path": "Follow the physical relation between pair of equal-depth measuring rails and single shared end-stop spanning both rails.",
+          "blocked_path": "No instructions, target details, rankings, numeric scores or implied universal tie.",
+          "support_claim_id": "claim-1"
+        }
+      ],
+      "connector_origin_reviews": [
+        {
+          "from": "Matched test",
+          "to": "Shared limits",
+          "support_claim_id": "claim-1",
+          "origin_region": "pair of equal-depth measuring rails",
+          "target_region": "single shared end-stop spanning both rails",
+          "disallowed_paths_visually_blocked": true
+        }
+      ],
+      "editorial_style_plan": {
+        "format_family": "Comparative isometric cutaway",
+        "dominant_grammar": "side-by-side",
+        "medium_treatment": "Oblique technical cutaway in ultramarine and burnished copper",
+        "perspective": "straight-on matched credential comparison",
+        "information_hierarchy": "Both models face the same bounded evaluation. A failure to complete the most difficult range constrains what this comparison can establish.",
+        "palette_family": "Oblique technical cutaway in ultramarine and burnished copper",
+        "subject_specific_visual_thesis": "Both models face the same bounded evaluation. A failure to complete the most difficult range constrains what this comparison can establish.",
+        "difference_from_earlier_story_images": "This story uses Three bounded instrument chambers share a baseline; both model traces stop short of the final marker. Keep that physical evidence as the organizing element.",
+        "first_pass_risk_mitigation": "No instructions, target details, rankings, numeric scores or implied universal tie. Check the source and destination of the depicted path in the saved phone-width export before acceptance."
+      },
+      "structural_layout_plan": {
+        "layout_family": "side-by-side",
+        "silhouette": "SSD/SSD/.S.",
+        "visual_treatment_family": "matte-print",
+        "label_architecture": "direct-type"
+      },
+      "composition_geometry": {
+        "schema_version": "image-composition-geometry-v1",
+        "regions": [
+          {
+            "id": "origin",
+            "description": "Caption beside pair of equal-depth measuring rails; leave the edge of the object visible below the text.",
+            "bounding_box_px": {
+              "x": 72,
+              "y": 82,
+              "width": 486,
+              "height": 96
+            }
+          },
+          {
+            "id": "transition",
+            "description": "Caption beside single shared end-stop spanning both rails; leave the edge of the object visible below the text.",
+            "bounding_box_px": {
+              "x": 612,
+              "y": 82,
+              "width": 486,
+              "height": 96
+            }
+          },
+          {
+            "id": "facet",
+            "description": "Caption beside first copper test carriage with an incomplete reach; leave the edge of the object visible below the text.",
+            "bounding_box_px": {
+              "x": 612,
+              "y": 402,
+              "width": 486,
+              "height": 96
+            }
+          },
+          {
+            "id": "detail",
+            "description": "Caption beside second cobalt carriage that also stops short; leave the edge of the object visible below the text.",
+            "bounding_box_px": {
+              "x": 72,
+              "y": 472,
+              "width": 486,
+              "height": 96
+            }
+          }
+        ],
+        "connector_anchors": [
+          {
+            "from": "Matched test",
+            "to": "Shared limits",
+            "support_claim_id": "claim-1",
+            "direction": "conditional",
+            "relation_supported_by_semantic_review": true,
+            "from_region_id": "origin",
+            "to_region_id": "transition",
+            "origin_px": {
+              "x": 105,
+              "y": 156
+            },
+            "target_px": {
+              "x": 645,
+              "y": 156
+            }
+          }
+        ],
+        "prompt_geometry_review": {
+          "result": "PASS",
+          "reviewer": "December 10 source and label geometry review",
+          "regions_match_composition": true,
+          "labels_match_regions": true,
+          "connectors_match_source": true,
+          "geometry_sha256": "1d2ea152c6cf1ef2f18dcb13ef78f808d8f625c7247706a9a0d11d98e64dfe40"
+        }
+      }
+    },
+    "native_generation_prompt": "Create one finished 1200 by 630 premium editorial mechanism illustration on pure white. Three bounded instrument chambers share a baseline; both model traces stop short of the final marker. Style: Oblique technical cutaway in ultramarine and burnished copper. Layout: side-by-side. Place and visibly explain pair of equal-depth measuring rails, single shared end-stop spanning both rails, first copper test carriage with an incomplete reach, second cobalt carriage that also stops short. Both models face the same bounded evaluation. A failure to complete the most difficult range constrains what this comparison can establish. No instructions, target details, rankings, numeric scores or implied universal tie. Only these four strings may appear, spelled exactly and printed ONCE each: Matched test, Shared limits, Model A, Model B. Letter each beside its named object at 40px minimum. Entire foreground 72px inset. Build twelve meaningful physical components and four linked regions within a single continuous illustration. Include separate inputs, guide surfaces, contact edges and an observable output. Show no people, logos, border, card panels, interface chrome, measurement ticks, cartoon faces, human hands, numbers or other text. No invented glyphs. Maintain the stated arrangement and real object-to-object relationship even at 320px. Geometry below is placement metadata, never text to draw.\n[FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"origin\",\"description\":\"Caption beside pair of equal-depth measuring rails; leave the edge of the object visible below the text.\",\"bounding_box_px\":{\"x\":72,\"y\":82,\"width\":486,\"height\":96}},{\"id\":\"transition\",\"description\":\"Caption beside single shared end-stop spanning both rails; leave the edge of the object visible below the text.\",\"bounding_box_px\":{\"x\":612,\"y\":82,\"width\":486,\"height\":96}},{\"id\":\"facet\",\"description\":\"Caption beside first copper test carriage with an incomplete reach; leave the edge of the object visible below the text.\",\"bounding_box_px\":{\"x\":612,\"y\":402,\"width\":486,\"height\":96}},{\"id\":\"detail\",\"description\":\"Caption beside second cobalt carriage that also stops short; leave the edge of the object visible below the text.\",\"bounding_box_px\":{\"x\":72,\"y\":472,\"width\":486,\"height\":96}}],\"labels\":[{\"label\":\"Matched test\",\"region_id\":\"origin\",\"region\":\"Caption beside pair of equal-depth measuring rails; leave the edge of the object visible below the text.\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":80,\"y\":90,\"width\":470,\"height\":58}},{\"label\":\"Shared limits\",\"region_id\":\"transition\",\"region\":\"Caption beside single shared end-stop spanning both rails; leave the edge of the object visible below the text.\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":620,\"y\":90,\"width\":470,\"height\":58}},{\"label\":\"Model A\",\"region_id\":\"facet\",\"region\":\"Caption beside first copper test carriage with an incomplete reach; leave the edge of the object visible below the text.\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":620,\"y\":410,\"width\":470,\"height\":58}},{\"label\":\"Model B\",\"region_id\":\"detail\",\"region\":\"Caption beside second cobalt carriage that also stops short; leave the edge of the object visible below the text.\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":80,\"y\":480,\"width\":470,\"height\":58}}],\"connector_anchors\":[{\"from\":\"Matched test\",\"to\":\"Shared limits\",\"support_claim_id\":\"claim-1\",\"direction\":\"conditional\",\"relation_supported_by_semantic_review\":true,\"from_region_id\":\"origin\",\"to_region_id\":\"transition\",\"origin_px\":{\"x\":105,\"y\":156},\"target_px\":{\"x\":645,\"y\":156}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
+  },
+  {
+    "schema_version": "external-image-firstpass-freeze-v1",
+    "edition_date": "2026-12-10",
+    "story_id": "dec10-mazda-drag",
+    "source_url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+    "visual_thesis": "A nose treatment can improve local flow while worsening the wake. The final aerodynamic decision depends on the full vehicle.",
+    "mechanism_metaphor": "A white-ground car-body cross-section exposes streamlines over a changed nose and a rear recirculation wake.",
+    "story_anchors": [
+      "A nose panel improves a local flow measurement while redirected air increases drag in the rear wake.",
+      "Complete original operator account, design loop, simulation metrics, surrogate comparison and disclosed validation limits."
+    ],
+    "required_labels": [
+      "Nose panel",
+      "Airflow",
+      "Local gain",
+      "Rear drag"
+    ],
+    "source_claim_map": [
+      {
+        "id": "claim-1",
+        "proposition": "A nose panel improves a local flow measurement while redirected air increases drag in the rear wake.",
+        "supporting_source_excerpt": "Mazda and OpenAI used Astra to explore dozens of nose-panel shapes. One design reduced the simulated local pressure deficit by 12.8 percent compared with the production panel. When engineers checked the entire vehicle, the new airflow disturbed the wake at the rear. The local improvement had increased total drag.",
+        "excerpt_context": "Verified editorial account and scope of the original source.",
+        "source_url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+        "evidence_kind": "primary_source_fact"
+      },
+      {
+        "id": "claim-2",
+        "proposition": "Complete original operator account, design loop, simulation metrics, surrogate comparison and disclosed validation limits.",
+        "supporting_source_excerpt": "Complete original operator account, design loop, simulation metrics, surrogate comparison and disclosed validation limits.",
+        "excerpt_context": "Verified editorial account and scope of the original source.",
+        "source_url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+        "evidence_kind": "primary_source_fact"
+      }
+    ],
+    "allowed_causal_edges": [
+      {
+        "from": "Nose panel",
+        "to": "Airflow",
+        "support_claim_id": "claim-1",
+        "direction": "conditional",
+        "relation_supported_by_semantic_review": true
+      }
+    ],
+    "excluded_claims": [
+      "Avoid implying a universal optimum, measured force values or road-test validation.",
+      "No simulated writing, unsupported quantities, decoration, people or corporate marks."
+    ],
+    "composition_signature": {
+      "grammar": "diagonal-depth",
+      "metaphor": "Aerodynamics field illustration",
+      "layout": "A white-ground car-body cross-section exposes streamlines over a changed nose and a rear recirculation wake.",
+      "palette": "Swept ink streamlines and translucent petrol-blue fluid wash against a terracotta section",
+      "hierarchy": "A nose treatment can improve local flow while worsening the wake. The final aerodynamic decision depends on the full vehicle.",
+      "perspective": "rising diagonal exploded oblique view",
+      "annotation": "streamline labels"
+    },
+    "quality_review_plan": {
+      "explanatory_components": 12,
+      "major_regions": 4,
+      "dominant_internal_substages": 2,
+      "secondary_supported_links": 2
+    },
+    "editorial_semantic_review": {
+      "result": "PASS",
+      "method": "semantic_primary_source_review",
+      "reviewer": "December 10 source-bound visual review",
+      "source_url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+      "labels_verified": true,
+      "causal_edges_verified": true,
+      "unsupported_claims_excluded": true,
+      "approved_before_generation": true
+    },
+    "pre_generation_checks": {
+      "safe_margin_px": 40,
+      "no_simulated_writing": true,
+      "no_false_success_symbols": true,
+      "no_decorative_scenery": true,
+      "source_caveat_detached": true,
+      "no_simulated_document_strokes": true,
+      "no_unsupported_chart_or_score_marks": true,
+      "no_avatars_shields_gears_control_knobs": true,
+      "no_unsupported_memory_or_permission_flow": true,
+      "no_pseudotext_decorative_microstrokes": true,
+      "mechanism_canvas_percent": 76,
+      "mobile_inline_390px_review_planned": true,
+      "native_export_legibility_plan": {
+        "canvas_width": 1200,
+        "canvas_height": 630,
+        "mobile_fullsize_review_planned": true,
+        "thumbnail_readability_check_planned": true
+      },
+      "label_layout": [
+        {
+          "label": "Nose panel",
+          "region_id": "origin",
+          "region": "Caption beside nose section cut through a smooth vehicle body; leave the edge of the object visible below the text.",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 80,
+            "y": 440,
+            "width": 360,
+            "height": 58
+          }
+        },
+        {
+          "label": "Airflow",
+          "region_id": "transition",
+          "region": "Caption beside bundled streamlines over and around that nose panel; leave the edge of the object visible below the text.",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 610,
+            "y": 90,
+            "width": 480,
+            "height": 58
+          }
+        },
+        {
+          "label": "Local gain",
+          "region_id": "facet",
+          "region": "Caption beside close-scale attached flow just behind the altered nose; leave the edge of the object visible below the text.",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 610,
+            "y": 445,
+            "width": 480,
+            "height": 58
+          }
+        },
+        {
+          "label": "Rear drag",
+          "region_id": "detail",
+          "region": "Caption beside a visibly widened downstream recirculation wake at the tail; leave the edge of the object visible below the text.",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 80,
+            "y": 90,
+            "width": 470,
+            "height": 58
+          }
+        }
+      ],
+      "source_caveat": "Avoid implying a universal optimum, measured force values or road-test validation.",
+      "thumbnail_priority_labels": [
+        "Nose panel",
+        "Airflow"
+      ],
+      "explanatory_substage_labels": [
+        "Nose panel",
+        "Airflow"
+      ],
+      "causal_state_checks": [
+        {
+          "condition": "A nose treatment can improve local flow while worsening the wake. The final aerodynamic decision depends on the full vehicle.",
+          "allowed_path": "Follow the physical relation between nose section cut through a smooth vehicle body and bundled streamlines over and around that nose panel.",
+          "blocked_path": "Avoid implying a universal optimum, measured force values or road-test validation.",
+          "support_claim_id": "claim-1"
+        }
+      ],
+      "connector_origin_reviews": [
+        {
+          "from": "Nose panel",
+          "to": "Airflow",
+          "support_claim_id": "claim-1",
+          "origin_region": "nose section cut through a smooth vehicle body",
+          "target_region": "bundled streamlines over and around that nose panel",
+          "disallowed_paths_visually_blocked": true
+        }
+      ],
+      "editorial_style_plan": {
+        "format_family": "Aerodynamics field illustration",
+        "dominant_grammar": "diagonal-depth",
+        "medium_treatment": "Swept ink streamlines and translucent petrol-blue fluid wash against a terracotta section",
+        "perspective": "rising diagonal exploded oblique view",
+        "information_hierarchy": "A nose treatment can improve local flow while worsening the wake. The final aerodynamic decision depends on the full vehicle.",
+        "palette_family": "Swept ink streamlines and translucent petrol-blue fluid wash against a terracotta section",
+        "subject_specific_visual_thesis": "A nose treatment can improve local flow while worsening the wake. The final aerodynamic decision depends on the full vehicle.",
+        "difference_from_earlier_story_images": "This story uses A white-ground car-body cross-section exposes streamlines over a changed nose and a rear recirculation wake. Keep that physical evidence as the organizing element.",
+        "first_pass_risk_mitigation": "Avoid implying a universal optimum, measured force values or road-test validation. Check the source and destination of the depicted path in the saved phone-width export before acceptance."
+      },
+      "structural_layout_plan": {
+        "layout_family": "diagonal-depth",
+        "silhouette": "..D/.DD/DS.",
+        "visual_treatment_family": "field-illustration",
+        "label_architecture": "on-surface"
+      },
+      "composition_geometry": {
+        "schema_version": "image-composition-geometry-v1",
+        "regions": [
+          {
+            "id": "origin",
+            "description": "Caption beside nose section cut through a smooth vehicle body; leave the edge of the object visible below the text.",
+            "bounding_box_px": {
+              "x": 72,
+              "y": 432,
+              "width": 376,
+              "height": 96
+            }
+          },
+          {
+            "id": "transition",
+            "description": "Caption beside bundled streamlines over and around that nose panel; leave the edge of the object visible below the text.",
+            "bounding_box_px": {
+              "x": 602,
+              "y": 82,
+              "width": 496,
+              "height": 96
+            }
+          },
+          {
+            "id": "facet",
+            "description": "Caption beside close-scale attached flow just behind the altered nose; leave the edge of the object visible below the text.",
+            "bounding_box_px": {
+              "x": 602,
+              "y": 437,
+              "width": 496,
+              "height": 96
+            }
+          },
+          {
+            "id": "detail",
+            "description": "Caption beside a visibly widened downstream recirculation wake at the tail; leave the edge of the object visible below the text.",
+            "bounding_box_px": {
+              "x": 72,
+              "y": 82,
+              "width": 486,
+              "height": 96
+            }
+          }
+        ],
+        "connector_anchors": [
+          {
+            "from": "Nose panel",
+            "to": "Airflow",
+            "support_claim_id": "claim-1",
+            "direction": "conditional",
+            "relation_supported_by_semantic_review": true,
+            "from_region_id": "origin",
+            "to_region_id": "transition",
+            "origin_px": {
+              "x": 105,
+              "y": 506
+            },
+            "target_px": {
+              "x": 635,
+              "y": 156
+            }
+          }
+        ],
+        "prompt_geometry_review": {
+          "result": "PASS",
+          "reviewer": "December 10 source and label geometry review",
+          "regions_match_composition": true,
+          "labels_match_regions": true,
+          "connectors_match_source": true,
+          "geometry_sha256": "24a3bac2986b39dfa63f29d2afd451c9ecea85b9792072960c794a2af283f9f6"
+        }
+      }
+    },
+    "native_generation_prompt": "Create one finished 1200 by 630 premium editorial mechanism illustration on pure white. A white-ground car-body cross-section exposes streamlines over a changed nose and a rear recirculation wake. Style: Swept ink streamlines and translucent petrol-blue fluid wash against a terracotta section. Layout: diagonal-depth. Place and visibly explain nose section cut through a smooth vehicle body, bundled streamlines over and around that nose panel, close-scale attached flow just behind the altered nose, a visibly widened downstream recirculation wake at the tail. A nose treatment can improve local flow while worsening the wake. The final aerodynamic decision depends on the full vehicle. Avoid implying a universal optimum, measured force values or road-test validation. Only these four strings may appear, spelled exactly and printed ONCE each: Nose panel, Airflow, Local gain, Rear drag. Letter each beside its named object at 40px minimum. Entire foreground 72px inset. Build twelve meaningful physical components and four linked regions within a single continuous illustration. Include separate inputs, guide surfaces, contact edges and an observable output. Show no people, logos, border, card panels, interface chrome, measurement ticks, cartoon faces, human hands, numbers or other text. No invented glyphs. Maintain the stated arrangement and real object-to-object relationship even at 320px. Geometry below is placement metadata, never text to draw.\n[FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"origin\",\"description\":\"Caption beside nose section cut through a smooth vehicle body; leave the edge of the object visible below the text.\",\"bounding_box_px\":{\"x\":72,\"y\":432,\"width\":376,\"height\":96}},{\"id\":\"transition\",\"description\":\"Caption beside bundled streamlines over and around that nose panel; leave the edge of the object visible below the text.\",\"bounding_box_px\":{\"x\":602,\"y\":82,\"width\":496,\"height\":96}},{\"id\":\"facet\",\"description\":\"Caption beside close-scale attached flow just behind the altered nose; leave the edge of the object visible below the text.\",\"bounding_box_px\":{\"x\":602,\"y\":437,\"width\":496,\"height\":96}},{\"id\":\"detail\",\"description\":\"Caption beside a visibly widened downstream recirculation wake at the tail; leave the edge of the object visible below the text.\",\"bounding_box_px\":{\"x\":72,\"y\":82,\"width\":486,\"height\":96}}],\"labels\":[{\"label\":\"Nose panel\",\"region_id\":\"origin\",\"region\":\"Caption beside nose section cut through a smooth vehicle body; leave the edge of the object visible below the text.\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":80,\"y\":440,\"width\":360,\"height\":58}},{\"label\":\"Airflow\",\"region_id\":\"transition\",\"region\":\"Caption beside bundled streamlines over and around that nose panel; leave the edge of the object visible below the text.\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":610,\"y\":90,\"width\":480,\"height\":58}},{\"label\":\"Local gain\",\"region_id\":\"facet\",\"region\":\"Caption beside close-scale attached flow just behind the altered nose; leave the edge of the object visible below the text.\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":610,\"y\":445,\"width\":480,\"height\":58}},{\"label\":\"Rear drag\",\"region_id\":\"detail\",\"region\":\"Caption beside a visibly widened downstream recirculation wake at the tail; leave the edge of the object visible below the text.\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":80,\"y\":90,\"width\":470,\"height\":58}}],\"connector_anchors\":[{\"from\":\"Nose panel\",\"to\":\"Airflow\",\"support_claim_id\":\"claim-1\",\"direction\":\"conditional\",\"relation_supported_by_semantic_review\":true,\"from_region_id\":\"origin\",\"to_region_id\":\"transition\",\"origin_px\":{\"x\":105,\"y\":506},\"target_px\":{\"x\":635,\"y\":156}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
+  },
+  {
+    "schema_version": "external-image-firstpass-freeze-v1",
+    "edition_date": "2026-12-10",
+    "story_id": "dec10-bookkeeping-review",
+    "source_url": "https://investors.intuit.com/_assets/_0f7bb91008d58372a404e91e1efb6871/intuit/news/2026-12-08_Intuit_and_Anthropic_Announce_QuickBooks_in_1336.pdf",
+    "visual_thesis": "The accounting system validates a proposal and requires human approval before posting. A persistent reference connects the change to its origin.",
+    "mechanism_metaphor": "A proposed entry travels through a visible approval gate to a posted ledger leaf with one continuous reference thread.",
+    "story_anchors": [
+      "A proposed ledger change passes validation and human approval before its identifier links the posted change to the conversation.",
+      "Intuit announcement, ledger validation, conversation identifier, approval, and plan and US availability limits."
+    ],
+    "required_labels": [
+      "Proposed change",
+      "Approval",
+      "Posted entry",
+      "Source link"
+    ],
+    "source_claim_map": [
+      {
+        "id": "claim-1",
+        "proposition": "A proposed ledger change passes validation and human approval before its identifier links the posted change to the conversation.",
+        "supporting_source_excerpt": "Intuit’s QuickBooks plugin lets US customers ask Claude to prepare bookkeeping changes. QuickBooks validates the proposal and the customer reviews it before anything is recorded. A traceable identifier ties the resulting change to the conversation. The release distinguishes the generally available business plugin from the accountant offering, which is in beta.",
+        "excerpt_context": "Verified editorial account and scope of the original source.",
+        "source_url": "https://investors.intuit.com/_assets/_0f7bb91008d58372a404e91e1efb6871/intuit/news/2026-12-08_Intuit_and_Anthropic_Announce_QuickBooks_in_1336.pdf",
+        "evidence_kind": "primary_source_fact"
+      },
+      {
+        "id": "claim-2",
+        "proposition": "Intuit announcement, ledger validation, conversation identifier, approval, and plan and US availability limits.",
+        "supporting_source_excerpt": "Intuit announcement, ledger validation, conversation identifier, approval, and plan and US availability limits.",
+        "excerpt_context": "Verified editorial account and scope of the original source.",
+        "source_url": "https://investors.intuit.com/_assets/_0f7bb91008d58372a404e91e1efb6871/intuit/news/2026-12-08_Intuit_and_Anthropic_Announce_QuickBooks_in_1336.pdf",
+        "evidence_kind": "primary_source_fact"
+      }
+    ],
+    "allowed_causal_edges": [
+      {
+        "from": "Proposed change",
+        "to": "Approval",
+        "support_claim_id": "claim-1",
+        "direction": "conditional",
+        "relation_supported_by_semantic_review": true
+      }
+    ],
+    "excluded_claims": [
+      "A proposal is not an authorization. Do not create a bypass path around approval or print mock financial data.",
+      "No simulated writing, unsupported quantities, decoration, people or corporate marks."
+    ],
+    "composition_signature": {
+      "grammar": "vertical-stack",
+      "metaphor": "Bookbinding cross-section",
+      "layout": "A proposed entry travels through a visible approval gate to a posted ledger leaf with one continuous reference thread.",
+      "palette": "Raised paper relief with aubergine covers and coral binding thread",
+      "hierarchy": "The accounting system validates a proposal and requires human approval before posting. A persistent reference connects the change to its origin.",
+      "perspective": "flat vertical evidence hierarchy",
+      "annotation": "binding tabs"
+    },
+    "quality_review_plan": {
+      "explanatory_components": 12,
+      "major_regions": 4,
+      "dominant_internal_substages": 2,
+      "secondary_supported_links": 2
+    },
+    "editorial_semantic_review": {
+      "result": "PASS",
+      "method": "semantic_primary_source_review",
+      "reviewer": "December 10 source-bound visual review",
+      "source_url": "https://investors.intuit.com/_assets/_0f7bb91008d58372a404e91e1efb6871/intuit/news/2026-12-08_Intuit_and_Anthropic_Announce_QuickBooks_in_1336.pdf",
+      "labels_verified": true,
+      "causal_edges_verified": true,
+      "unsupported_claims_excluded": true,
+      "approved_before_generation": true
+    },
+    "pre_generation_checks": {
+      "safe_margin_px": 40,
+      "no_simulated_writing": true,
+      "no_false_success_symbols": true,
+      "no_decorative_scenery": true,
+      "source_caveat_detached": true,
+      "no_simulated_document_strokes": true,
+      "no_unsupported_chart_or_score_marks": true,
+      "no_avatars_shields_gears_control_knobs": true,
+      "no_unsupported_memory_or_permission_flow": true,
+      "no_pseudotext_decorative_microstrokes": true,
+      "mechanism_canvas_percent": 76,
+      "mobile_inline_390px_review_planned": true,
+      "native_export_legibility_plan": {
+        "canvas_width": 1200,
+        "canvas_height": 630,
+        "mobile_fullsize_review_planned": true,
+        "thumbnail_readability_check_planned": true
+      },
+      "label_layout": [
+        {
+          "label": "Proposed change",
+          "region_id": "origin",
+          "region": "Caption beside loose draft journal leaf held at an open book head; leave the edge of the object visible below the text.",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 310,
+            "y": 80,
+            "width": 580,
+            "height": 58
+          }
+        },
+        {
+          "label": "Approval",
+          "region_id": "transition",
+          "region": "Caption beside physical approval gate with separate validation and human-release stages; leave the edge of the object visible below the text.",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 310,
+            "y": 220,
+            "width": 650,
+            "height": 58
+          }
+        },
+        {
+          "label": "Posted entry",
+          "region_id": "facet",
+          "region": "Caption beside bound posted ledger entry after the open gate; leave the edge of the object visible below the text.",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 230,
+            "y": 370,
+            "width": 780,
+            "height": 58
+          }
+        },
+        {
+          "label": "Source link",
+          "region_id": "detail",
+          "region": "Caption beside continuous colored reference thread returning to the source proposal; leave the edge of the object visible below the text.",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 350,
+            "y": 500,
+            "width": 520,
+            "height": 58
+          }
+        }
+      ],
+      "source_caveat": "A proposal is not an authorization. Do not create a bypass path around approval or print mock financial data.",
+      "thumbnail_priority_labels": [
+        "Proposed change",
+        "Approval"
+      ],
+      "explanatory_substage_labels": [
+        "Proposed change",
+        "Approval"
+      ],
+      "causal_state_checks": [
+        {
+          "condition": "The accounting system validates a proposal and requires human approval before posting. A persistent reference connects the change to its origin.",
+          "allowed_path": "Follow the physical relation between loose draft journal leaf held at an open book head and physical approval gate with separate validation and human-release stages.",
+          "blocked_path": "A proposal is not an authorization. Do not create a bypass path around approval or print mock financial data.",
+          "support_claim_id": "claim-1"
+        }
+      ],
+      "connector_origin_reviews": [
+        {
+          "from": "Proposed change",
+          "to": "Approval",
+          "support_claim_id": "claim-1",
+          "origin_region": "loose draft journal leaf held at an open book head",
+          "target_region": "physical approval gate with separate validation and human-release stages",
+          "disallowed_paths_visually_blocked": true
+        }
+      ],
+      "editorial_style_plan": {
+        "format_family": "Bookbinding cross-section",
+        "dominant_grammar": "vertical-stack",
+        "medium_treatment": "Raised paper relief with aubergine covers and coral binding thread",
+        "perspective": "flat vertical evidence hierarchy",
+        "information_hierarchy": "The accounting system validates a proposal and requires human approval before posting. A persistent reference connects the change to its origin.",
+        "palette_family": "Raised paper relief with aubergine covers and coral binding thread",
+        "subject_specific_visual_thesis": "The accounting system validates a proposal and requires human approval before posting. A persistent reference connects the change to its origin.",
+        "difference_from_earlier_story_images": "This story uses A proposed entry travels through a visible approval gate to a posted ledger leaf with one continuous reference thread. Keep that physical evidence as the organizing element.",
+        "first_pass_risk_mitigation": "A proposal is not an authorization. Do not create a bypass path around approval or print mock financial data. Check the source and destination of the depicted path in the saved phone-width export before acceptance."
+      },
+      "structural_layout_plan": {
+        "layout_family": "vertical-stack",
+        "silhouette": ".D./DDD/.D.",
+        "visual_treatment_family": "editorial-type",
+        "label_architecture": "typographic-hierarchy"
+      },
+      "composition_geometry": {
+        "schema_version": "image-composition-geometry-v1",
+        "regions": [
+          {
+            "id": "origin",
+            "description": "Caption beside loose draft journal leaf held at an open book head; leave the edge of the object visible below the text.",
+            "bounding_box_px": {
+              "x": 302,
+              "y": 72,
+              "width": 596,
+              "height": 96
+            }
+          },
+          {
+            "id": "transition",
+            "description": "Caption beside physical approval gate with separate validation and human-release stages; leave the edge of the object visible below the text.",
+            "bounding_box_px": {
+              "x": 302,
+              "y": 212,
+              "width": 666,
+              "height": 96
+            }
+          },
+          {
+            "id": "facet",
+            "description": "Caption beside bound posted ledger entry after the open gate; leave the edge of the object visible below the text.",
+            "bounding_box_px": {
+              "x": 222,
+              "y": 362,
+              "width": 796,
+              "height": 96
+            }
+          },
+          {
+            "id": "detail",
+            "description": "Caption beside continuous colored reference thread returning to the source proposal; leave the edge of the object visible below the text.",
+            "bounding_box_px": {
+              "x": 342,
+              "y": 492,
+              "width": 536,
+              "height": 96
+            }
+          }
+        ],
+        "connector_anchors": [
+          {
+            "from": "Proposed change",
+            "to": "Approval",
+            "support_claim_id": "claim-1",
+            "direction": "conditional",
+            "relation_supported_by_semantic_review": true,
+            "from_region_id": "origin",
+            "to_region_id": "transition",
+            "origin_px": {
+              "x": 335,
+              "y": 146
+            },
+            "target_px": {
+              "x": 335,
+              "y": 286
+            }
+          }
+        ],
+        "prompt_geometry_review": {
+          "result": "PASS",
+          "reviewer": "December 10 source and label geometry review",
+          "regions_match_composition": true,
+          "labels_match_regions": true,
+          "connectors_match_source": true,
+          "geometry_sha256": "3026cce8ccc83819edb46cc7bfb1eceb7d2bab00c99018db8bbca0d01876876e"
+        }
+      }
+    },
+    "native_generation_prompt": "Create one finished 1200 by 630 premium editorial mechanism illustration on pure white. A proposed entry travels through a visible approval gate to a posted ledger leaf with one continuous reference thread. Style: Raised paper relief with aubergine covers and coral binding thread. Layout: vertical-stack. Place and visibly explain loose draft journal leaf held at an open book head, physical approval gate with separate validation and human-release stages, bound posted ledger entry after the open gate, continuous colored reference thread returning to the source proposal. The accounting system validates a proposal and requires human approval before posting. A persistent reference connects the change to its origin. A proposal is not an authorization. Do not create a bypass path around approval or print mock financial data. Only these four strings may appear, spelled exactly and printed ONCE each: Proposed change, Approval, Posted entry, Source link. Letter each beside its named object at 40px minimum. Entire foreground 72px inset. Build twelve meaningful physical components and four linked regions within a single continuous illustration. Include separate inputs, guide surfaces, contact edges and an observable output. Show no people, logos, border, card panels, interface chrome, measurement ticks, cartoon faces, human hands, numbers or other text. No invented glyphs. Maintain the stated arrangement and real object-to-object relationship even at 320px. Geometry below is placement metadata, never text to draw.\n[FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"origin\",\"description\":\"Caption beside loose draft journal leaf held at an open book head; leave the edge of the object visible below the text.\",\"bounding_box_px\":{\"x\":302,\"y\":72,\"width\":596,\"height\":96}},{\"id\":\"transition\",\"description\":\"Caption beside physical approval gate with separate validation and human-release stages; leave the edge of the object visible below the text.\",\"bounding_box_px\":{\"x\":302,\"y\":212,\"width\":666,\"height\":96}},{\"id\":\"facet\",\"description\":\"Caption beside bound posted ledger entry after the open gate; leave the edge of the object visible below the text.\",\"bounding_box_px\":{\"x\":222,\"y\":362,\"width\":796,\"height\":96}},{\"id\":\"detail\",\"description\":\"Caption beside continuous colored reference thread returning to the source proposal; leave the edge of the object visible below the text.\",\"bounding_box_px\":{\"x\":342,\"y\":492,\"width\":536,\"height\":96}}],\"labels\":[{\"label\":\"Proposed change\",\"region_id\":\"origin\",\"region\":\"Caption beside loose draft journal leaf held at an open book head; leave the edge of the object visible below the text.\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":310,\"y\":80,\"width\":580,\"height\":58}},{\"label\":\"Approval\",\"region_id\":\"transition\",\"region\":\"Caption beside physical approval gate with separate validation and human-release stages; leave the edge of the object visible below the text.\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":310,\"y\":220,\"width\":650,\"height\":58}},{\"label\":\"Posted entry\",\"region_id\":\"facet\",\"region\":\"Caption beside bound posted ledger entry after the open gate; leave the edge of the object visible below the text.\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":230,\"y\":370,\"width\":780,\"height\":58}},{\"label\":\"Source link\",\"region_id\":\"detail\",\"region\":\"Caption beside continuous colored reference thread returning to the source proposal; leave the edge of the object visible below the text.\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":350,\"y\":500,\"width\":520,\"height\":58}}],\"connector_anchors\":[{\"from\":\"Proposed change\",\"to\":\"Approval\",\"support_claim_id\":\"claim-1\",\"direction\":\"conditional\",\"relation_supported_by_semantic_review\":true,\"from_region_id\":\"origin\",\"to_region_id\":\"transition\",\"origin_px\":{\"x\":335,\"y\":146},\"target_px\":{\"x\":335,\"y\":286}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
+  },
+  {
+    "schema_version": "external-image-firstpass-freeze-v1",
+    "edition_date": "2026-12-10",
+    "story_id": "dec10-shared-quota",
+    "source_url": "https://www.anthropic.com/research/multi-agent-governance",
+    "visual_thesis": "If demand competes for a limited budget, an explicit allocation policy can preserve room for urgent work. The policy determines what happens under contention.",
+    "mechanism_metaphor": "Two demand channels meet a finite supply junction; an urgent reservation remains visible when routine demand rises.",
+    "story_anchors": [
+      "A shared request allowance feeds two queues, with an explicit allocation protecting an urgent task.",
+      "Complete original conceptual analysis mapping collective-action, monitoring, principal-agent and institutional-design problems to multi-agent systems."
+    ],
+    "required_labels": [
+      "Shared quota",
+      "Allocation rule",
+      "Routine task",
+      "Urgent task"
+    ],
+    "source_claim_map": [
+      {
+        "id": "claim-1",
+        "proposition": "A shared request allowance feeds two queues, with an explicit allocation protecting an urgent task.",
+        "supporting_source_excerpt": "Anthropic studied what happens when agents with individual assignments share a resource. In one experiment, agents had to balance routine reviews with urgent fixes under a request limit. Explicit instructions about who could use the available requests improved performance. Across the study, incentives and peer sanctions were less consistently effective.",
+        "excerpt_context": "Verified editorial account and scope of the original source.",
+        "source_url": "https://www.anthropic.com/research/multi-agent-governance",
+        "evidence_kind": "primary_source_fact"
+      },
+      {
+        "id": "claim-2",
+        "proposition": "Complete original conceptual analysis mapping collective-action, monitoring, principal-agent and institutional-design problems to multi-agent systems.",
+        "supporting_source_excerpt": "Complete original conceptual analysis mapping collective-action, monitoring, principal-agent and institutional-design problems to multi-agent systems.",
+        "excerpt_context": "Verified editorial account and scope of the original source.",
+        "source_url": "https://www.anthropic.com/research/multi-agent-governance",
+        "evidence_kind": "primary_source_fact"
+      }
+    ],
+    "allowed_causal_edges": [
+      {
+        "from": "Shared quota",
+        "to": "Allocation rule",
+        "support_claim_id": "claim-1",
+        "direction": "conditional",
+        "relation_supported_by_semantic_review": true
+      }
+    ],
+    "excluded_claims": [
+      "Do not imply every policy protects urgent jobs or show a measured quota ratio.",
+      "No simulated writing, unsupported quantities, decoration, people or corporate marks."
+    ],
+    "composition_signature": {
+      "grammar": "radial-loop",
+      "metaphor": "Technical drafting",
+      "layout": "Two demand channels meet a finite supply junction; an urgent reservation remains visible when routine demand rises.",
+      "palette": "Top-down precision drafting in emerald and oxide yellow",
+      "hierarchy": "If demand competes for a limited budget, an explicit allocation policy can preserve room for urgent work. The policy determines what happens under contention.",
+      "perspective": "top-down shared-context map",
+      "annotation": "radial port labels"
+    },
+    "quality_review_plan": {
+      "explanatory_components": 12,
+      "major_regions": 4,
+      "dominant_internal_substages": 2,
+      "secondary_supported_links": 2
+    },
+    "editorial_semantic_review": {
+      "result": "PASS",
+      "method": "semantic_primary_source_review",
+      "reviewer": "December 10 source-bound visual review",
+      "source_url": "https://www.anthropic.com/research/multi-agent-governance",
+      "labels_verified": true,
+      "causal_edges_verified": true,
+      "unsupported_claims_excluded": true,
+      "approved_before_generation": true
+    },
+    "pre_generation_checks": {
+      "safe_margin_px": 40,
+      "no_simulated_writing": true,
+      "no_false_success_symbols": true,
+      "no_decorative_scenery": true,
+      "source_caveat_detached": true,
+      "no_simulated_document_strokes": true,
+      "no_unsupported_chart_or_score_marks": true,
+      "no_avatars_shields_gears_control_knobs": true,
+      "no_unsupported_memory_or_permission_flow": true,
+      "no_pseudotext_decorative_microstrokes": true,
+      "mechanism_canvas_percent": 76,
+      "mobile_inline_390px_review_planned": true,
+      "native_export_legibility_plan": {
+        "canvas_width": 1200,
+        "canvas_height": 630,
+        "mobile_fullsize_review_planned": true,
+        "thumbnail_readability_check_planned": true
+      },
+      "label_layout": [
+        {
+          "label": "Shared quota",
+          "region_id": "origin",
+          "region": "Caption beside a finite central store represented by a single open circular well; leave the edge of the object visible below the text.",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 80,
+            "y": 80,
+            "width": 490,
+            "height": 58
+          }
+        },
+        {
+          "label": "Allocation rule",
+          "region_id": "transition",
+          "region": "Caption beside a visible partition at the two outlets; leave the edge of the object visible below the text.",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 720,
+            "y": 140,
+            "width": 380,
+            "height": 58
+          }
+        },
+        {
+          "label": "Routine task",
+          "region_id": "facet",
+          "region": "Caption beside a regular queue leading into one channel; leave the edge of the object visible below the text.",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 80,
+            "y": 430,
+            "width": 440,
+            "height": 58
+          }
+        },
+        {
+          "label": "Urgent task",
+          "region_id": "detail",
+          "region": "Caption beside a distinct reserved inlet for priority demand; leave the edge of the object visible below the text.",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 650,
+            "y": 490,
+            "width": 460,
+            "height": 58
+          }
+        }
+      ],
+      "source_caveat": "Do not imply every policy protects urgent jobs or show a measured quota ratio.",
+      "thumbnail_priority_labels": [
+        "Shared quota",
+        "Allocation rule"
+      ],
+      "explanatory_substage_labels": [
+        "Shared quota",
+        "Allocation rule"
+      ],
+      "causal_state_checks": [
+        {
+          "condition": "If demand competes for a limited budget, an explicit allocation policy can preserve room for urgent work. The policy determines what happens under contention.",
+          "allowed_path": "Follow the physical relation between a finite central store represented by a single open circular well and a visible partition at the two outlets.",
+          "blocked_path": "Do not imply every policy protects urgent jobs or show a measured quota ratio.",
+          "support_claim_id": "claim-1"
+        }
+      ],
+      "connector_origin_reviews": [
+        {
+          "from": "Shared quota",
+          "to": "Allocation rule",
+          "support_claim_id": "claim-1",
+          "origin_region": "a finite central store represented by a single open circular well",
+          "target_region": "a visible partition at the two outlets",
+          "disallowed_paths_visually_blocked": true
+        }
+      ],
+      "editorial_style_plan": {
+        "format_family": "Technical drafting",
+        "dominant_grammar": "radial-loop",
+        "medium_treatment": "Top-down precision drafting in emerald and oxide yellow",
+        "perspective": "top-down shared-context map",
+        "information_hierarchy": "If demand competes for a limited budget, an explicit allocation policy can preserve room for urgent work. The policy determines what happens under contention.",
+        "palette_family": "Top-down precision drafting in emerald and oxide yellow",
+        "subject_specific_visual_thesis": "If demand competes for a limited budget, an explicit allocation policy can preserve room for urgent work. The policy determines what happens under contention.",
+        "difference_from_earlier_story_images": "This story uses Two demand channels meet a finite supply junction; an urgent reservation remains visible when routine demand rises. Keep that physical evidence as the organizing element.",
+        "first_pass_risk_mitigation": "Do not imply every policy protects urgent jobs or show a measured quota ratio. Check the source and destination of the depicted path in the saved phone-width export before acceptance."
+      },
+      "structural_layout_plan": {
+        "layout_family": "radial-loop",
+        "silhouette": ".D./SDS/.S.",
+        "visual_treatment_family": "ink-map",
+        "label_architecture": "leader-callouts"
+      },
+      "composition_geometry": {
+        "schema_version": "image-composition-geometry-v1",
+        "regions": [
+          {
+            "id": "origin",
+            "description": "Caption beside a finite central store represented by a single open circular well; leave the edge of the object visible below the text.",
+            "bounding_box_px": {
+              "x": 72,
+              "y": 72,
+              "width": 506,
+              "height": 96
+            }
+          },
+          {
+            "id": "transition",
+            "description": "Caption beside a visible partition at the two outlets; leave the edge of the object visible below the text.",
+            "bounding_box_px": {
+              "x": 712,
+              "y": 132,
+              "width": 396,
+              "height": 96
+            }
+          },
+          {
+            "id": "facet",
+            "description": "Caption beside a regular queue leading into one channel; leave the edge of the object visible below the text.",
+            "bounding_box_px": {
+              "x": 72,
+              "y": 422,
+              "width": 456,
+              "height": 96
+            }
+          },
+          {
+            "id": "detail",
+            "description": "Caption beside a distinct reserved inlet for priority demand; leave the edge of the object visible below the text.",
+            "bounding_box_px": {
+              "x": 642,
+              "y": 482,
+              "width": 476,
+              "height": 96
+            }
+          }
+        ],
+        "connector_anchors": [
+          {
+            "from": "Shared quota",
+            "to": "Allocation rule",
+            "support_claim_id": "claim-1",
+            "direction": "conditional",
+            "relation_supported_by_semantic_review": true,
+            "from_region_id": "origin",
+            "to_region_id": "transition",
+            "origin_px": {
+              "x": 105,
+              "y": 146
+            },
+            "target_px": {
+              "x": 745,
+              "y": 206
+            }
+          }
+        ],
+        "prompt_geometry_review": {
+          "result": "PASS",
+          "reviewer": "December 10 source and label geometry review",
+          "regions_match_composition": true,
+          "labels_match_regions": true,
+          "connectors_match_source": true,
+          "geometry_sha256": "8d54452eaf44254462238d0f71a6336505cf0c86e9a867ef65252b5189a1da73"
+        }
+      }
+    },
+    "native_generation_prompt": "Create one finished 1200 by 630 premium editorial mechanism illustration on pure white. Two demand channels meet a finite supply junction; an urgent reservation remains visible when routine demand rises. Style: Top-down precision drafting in emerald and oxide yellow. Layout: radial-loop. Place and visibly explain a finite central store represented by a single open circular well, a visible partition at the two outlets, a regular queue leading into one channel, a distinct reserved inlet for priority demand. If demand competes for a limited budget, an explicit allocation policy can preserve room for urgent work. The policy determines what happens under contention. Do not imply every policy protects urgent jobs or show a measured quota ratio. Only these four strings may appear, spelled exactly and printed ONCE each: Shared quota, Allocation rule, Routine task, Urgent task. Letter each beside its named object at 40px minimum. Entire foreground 72px inset. Build twelve meaningful physical components and four linked regions within a single continuous illustration. Include separate inputs, guide surfaces, contact edges and an observable output. Show no people, logos, border, card panels, interface chrome, measurement ticks, cartoon faces, human hands, numbers or other text. No invented glyphs. Maintain the stated arrangement and real object-to-object relationship even at 320px. Geometry below is placement metadata, never text to draw.\n[FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"origin\",\"description\":\"Caption beside a finite central store represented by a single open circular well; leave the edge of the object visible below the text.\",\"bounding_box_px\":{\"x\":72,\"y\":72,\"width\":506,\"height\":96}},{\"id\":\"transition\",\"description\":\"Caption beside a visible partition at the two outlets; leave the edge of the object visible below the text.\",\"bounding_box_px\":{\"x\":712,\"y\":132,\"width\":396,\"height\":96}},{\"id\":\"facet\",\"description\":\"Caption beside a regular queue leading into one channel; leave the edge of the object visible below the text.\",\"bounding_box_px\":{\"x\":72,\"y\":422,\"width\":456,\"height\":96}},{\"id\":\"detail\",\"description\":\"Caption beside a distinct reserved inlet for priority demand; leave the edge of the object visible below the text.\",\"bounding_box_px\":{\"x\":642,\"y\":482,\"width\":476,\"height\":96}}],\"labels\":[{\"label\":\"Shared quota\",\"region_id\":\"origin\",\"region\":\"Caption beside a finite central store represented by a single open circular well; leave the edge of the object visible below the text.\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":80,\"y\":80,\"width\":490,\"height\":58}},{\"label\":\"Allocation rule\",\"region_id\":\"transition\",\"region\":\"Caption beside a visible partition at the two outlets; leave the edge of the object visible below the text.\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":720,\"y\":140,\"width\":380,\"height\":58}},{\"label\":\"Routine task\",\"region_id\":\"facet\",\"region\":\"Caption beside a regular queue leading into one channel; leave the edge of the object visible below the text.\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":80,\"y\":430,\"width\":440,\"height\":58}},{\"label\":\"Urgent task\",\"region_id\":\"detail\",\"region\":\"Caption beside a distinct reserved inlet for priority demand; leave the edge of the object visible below the text.\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":650,\"y\":490,\"width\":460,\"height\":58}}],\"connector_anchors\":[{\"from\":\"Shared quota\",\"to\":\"Allocation rule\",\"support_claim_id\":\"claim-1\",\"direction\":\"conditional\",\"relation_supported_by_semantic_review\":true,\"from_region_id\":\"origin\",\"to_region_id\":\"transition\",\"origin_px\":{\"x\":105,\"y\":146},\"target_px\":{\"x\":745,\"y\":206}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
+  },
+  {
+    "schema_version": "external-image-firstpass-freeze-v1",
+    "edition_date": "2026-12-10",
+    "story_id": "dec10-skill-routing",
+    "source_url": "https://www.liamstechnotes.com/blog/2026-12/skills-or-agentsmd-surfacing-project-context-to-ai-agents",
+    "visual_thesis": "Shared constraints stay visible for each request, while a task-specific skill opens only when its description matches. Testing both paths reveals missing or excessive instructions.",
+    "mechanism_metaphor": "One rule spans two contrasting request paths while only the matching task opens the procedural foldout.",
+    "story_anchors": [
+      "Two similar requests test one skill description while a shared approval rule remains visible on both paths.",
+      "First-person guidance on always-visible instructions, skill discovery, trigger descriptions and limits of the cited evaluation."
+    ],
+    "required_labels": [
+      "Shared rule",
+      "Task request",
+      "Skill matched",
+      "Skill unused"
+    ],
+    "source_claim_map": [
+      {
+        "id": "claim-1",
+        "proposition": "Two similar requests test one skill description while a shared approval rule remains visible on both paths.",
+        "supporting_source_excerpt": "A practitioner describes splitting project guidance into rules that always apply and procedures an agent loads for a particular task. The skill description helps the agent decide when to use it. A rule that every task depends on can be missed if it lives only inside an optional skill.",
+        "excerpt_context": "Verified editorial account and scope of the original source.",
+        "source_url": "https://www.liamstechnotes.com/blog/2026-12/skills-or-agentsmd-surfacing-project-context-to-ai-agents",
+        "evidence_kind": "primary_source_fact"
+      },
+      {
+        "id": "claim-2",
+        "proposition": "First-person guidance on always-visible instructions, skill discovery, trigger descriptions and limits of the cited evaluation.",
+        "supporting_source_excerpt": "First-person guidance on always-visible instructions, skill discovery, trigger descriptions and limits of the cited evaluation.",
+        "excerpt_context": "Verified editorial account and scope of the original source.",
+        "source_url": "https://www.liamstechnotes.com/blog/2026-12/skills-or-agentsmd-surfacing-project-context-to-ai-agents",
+        "evidence_kind": "primary_source_fact"
+      }
+    ],
+    "allowed_causal_edges": [
+      {
+        "from": "Shared rule",
+        "to": "Task request",
+        "support_claim_id": "claim-1",
+        "direction": "conditional",
+        "relation_supported_by_semantic_review": true
+      }
+    ],
+    "excluded_claims": [
+      "Avoid implying every available skill is loaded or that a successful match guarantees correct execution.",
+      "No simulated writing, unsupported quantities, decoration, people or corporate marks."
+    ],
+    "composition_signature": {
+      "grammar": "continuous-scene",
+      "metaphor": "Instructional printmaking",
+      "layout": "One rule spans two contrasting request paths while only the matching task opens the procedural foldout.",
+      "palette": "Block-print cut paper in indigo and vermilion with a continuous interlocking silhouette",
+      "hierarchy": "Shared constraints stay visible for each request, while a task-specific skill opens only when its description matches. Testing both paths reveals missing or excessive instructions.",
+      "perspective": "low oblique continuous version shelf",
+      "annotation": "fold-edge captions"
+    },
+    "quality_review_plan": {
+      "explanatory_components": 12,
+      "major_regions": 4,
+      "dominant_internal_substages": 2,
+      "secondary_supported_links": 2
+    },
+    "editorial_semantic_review": {
+      "result": "PASS",
+      "method": "semantic_primary_source_review",
+      "reviewer": "December 10 source-bound visual review",
+      "source_url": "https://www.liamstechnotes.com/blog/2026-12/skills-or-agentsmd-surfacing-project-context-to-ai-agents",
+      "labels_verified": true,
+      "causal_edges_verified": true,
+      "unsupported_claims_excluded": true,
+      "approved_before_generation": true
+    },
+    "pre_generation_checks": {
+      "safe_margin_px": 40,
+      "no_simulated_writing": true,
+      "no_false_success_symbols": true,
+      "no_decorative_scenery": true,
+      "source_caveat_detached": true,
+      "no_simulated_document_strokes": true,
+      "no_unsupported_chart_or_score_marks": true,
+      "no_avatars_shields_gears_control_knobs": true,
+      "no_unsupported_memory_or_permission_flow": true,
+      "no_pseudotext_decorative_microstrokes": true,
+      "mechanism_canvas_percent": 76,
+      "mobile_inline_390px_review_planned": true,
+      "native_export_legibility_plan": {
+        "canvas_width": 1200,
+        "canvas_height": 630,
+        "mobile_fullsize_review_planned": true,
+        "thumbnail_readability_check_planned": true
+      },
+      "label_layout": [
+        {
+          "label": "Shared rule",
+          "region_id": "origin",
+          "region": "Caption beside one continuous shared printed rule strip spanning the composition; leave the edge of the object visible below the text.",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 80,
+            "y": 80,
+            "width": 440,
+            "height": 58
+          }
+        },
+        {
+          "label": "Task request",
+          "region_id": "transition",
+          "region": "Caption beside a pair of closely related request keys at the fork; leave the edge of the object visible below the text.",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 640,
+            "y": 100,
+            "width": 450,
+            "height": 58
+          }
+        },
+        {
+          "label": "Skill matched",
+          "region_id": "facet",
+          "region": "Caption beside an opened procedural foldout on the matching side; leave the edge of the object visible below the text.",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 80,
+            "y": 445,
+            "width": 460,
+            "height": 58
+          }
+        },
+        {
+          "label": "Skill unused",
+          "region_id": "detail",
+          "region": "Caption beside an unopened foldout on the unmatched side; leave the edge of the object visible below the text.",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 640,
+            "y": 465,
+            "width": 470,
+            "height": 58
+          }
+        }
+      ],
+      "source_caveat": "Avoid implying every available skill is loaded or that a successful match guarantees correct execution.",
+      "thumbnail_priority_labels": [
+        "Shared rule",
+        "Task request"
+      ],
+      "explanatory_substage_labels": [
+        "Shared rule",
+        "Task request"
+      ],
+      "causal_state_checks": [
+        {
+          "condition": "Shared constraints stay visible for each request, while a task-specific skill opens only when its description matches. Testing both paths reveals missing or excessive instructions.",
+          "allowed_path": "Follow the physical relation between one continuous shared printed rule strip spanning the composition and a pair of closely related request keys at the fork.",
+          "blocked_path": "Avoid implying every available skill is loaded or that a successful match guarantees correct execution.",
+          "support_claim_id": "claim-1"
+        }
+      ],
+      "connector_origin_reviews": [
+        {
+          "from": "Shared rule",
+          "to": "Task request",
+          "support_claim_id": "claim-1",
+          "origin_region": "one continuous shared printed rule strip spanning the composition",
+          "target_region": "a pair of closely related request keys at the fork",
+          "disallowed_paths_visually_blocked": true
+        }
+      ],
+      "editorial_style_plan": {
+        "format_family": "Instructional printmaking",
+        "dominant_grammar": "continuous-scene",
+        "medium_treatment": "Block-print cut paper in indigo and vermilion with a continuous interlocking silhouette",
+        "perspective": "low oblique continuous version shelf",
+        "information_hierarchy": "Shared constraints stay visible for each request, while a task-specific skill opens only when its description matches. Testing both paths reveals missing or excessive instructions.",
+        "palette_family": "Block-print cut paper in indigo and vermilion with a continuous interlocking silhouette",
+        "subject_specific_visual_thesis": "Shared constraints stay visible for each request, while a task-specific skill opens only when its description matches. Testing both paths reveals missing or excessive instructions.",
+        "difference_from_earlier_story_images": "This story uses One rule spans two contrasting request paths while only the matching task opens the procedural foldout. Keep that physical evidence as the organizing element.",
+        "first_pass_risk_mitigation": "Avoid implying every available skill is loaded or that a successful match guarantees correct execution. Check the source and destination of the depicted path in the saved phone-width export before acceptance."
+      },
+      "structural_layout_plan": {
+        "layout_family": "continuous-scene",
+        "silhouette": "SDS/DDD/.SS",
+        "visual_treatment_family": "relief-object",
+        "label_architecture": "on-surface"
+      },
+      "composition_geometry": {
+        "schema_version": "image-composition-geometry-v1",
+        "regions": [
+          {
+            "id": "origin",
+            "description": "Caption beside one continuous shared printed rule strip spanning the composition; leave the edge of the object visible below the text.",
+            "bounding_box_px": {
+              "x": 72,
+              "y": 72,
+              "width": 456,
+              "height": 96
+            }
+          },
+          {
+            "id": "transition",
+            "description": "Caption beside a pair of closely related request keys at the fork; leave the edge of the object visible below the text.",
+            "bounding_box_px": {
+              "x": 632,
+              "y": 92,
+              "width": 466,
+              "height": 96
+            }
+          },
+          {
+            "id": "facet",
+            "description": "Caption beside an opened procedural foldout on the matching side; leave the edge of the object visible below the text.",
+            "bounding_box_px": {
+              "x": 72,
+              "y": 437,
+              "width": 476,
+              "height": 96
+            }
+          },
+          {
+            "id": "detail",
+            "description": "Caption beside an unopened foldout on the unmatched side; leave the edge of the object visible below the text.",
+            "bounding_box_px": {
+              "x": 632,
+              "y": 457,
+              "width": 486,
+              "height": 96
+            }
+          }
+        ],
+        "connector_anchors": [
+          {
+            "from": "Shared rule",
+            "to": "Task request",
+            "support_claim_id": "claim-1",
+            "direction": "conditional",
+            "relation_supported_by_semantic_review": true,
+            "from_region_id": "origin",
+            "to_region_id": "transition",
+            "origin_px": {
+              "x": 105,
+              "y": 146
+            },
+            "target_px": {
+              "x": 665,
+              "y": 166
+            }
+          }
+        ],
+        "prompt_geometry_review": {
+          "result": "PASS",
+          "reviewer": "December 10 source and label geometry review",
+          "regions_match_composition": true,
+          "labels_match_regions": true,
+          "connectors_match_source": true,
+          "geometry_sha256": "186d4fb4e6c38ed36d6dc33bd844a83c85c5d86cd5acf37df5447f0d579f9043"
+        }
+      }
+    },
+    "native_generation_prompt": "Create one finished 1200 by 630 premium editorial mechanism illustration on pure white. One rule spans two contrasting request paths while only the matching task opens the procedural foldout. Style: Block-print cut paper in indigo and vermilion with a continuous interlocking silhouette. Layout: continuous-scene. Place and visibly explain one continuous shared printed rule strip spanning the composition, a pair of closely related request keys at the fork, an opened procedural foldout on the matching side, an unopened foldout on the unmatched side. Shared constraints stay visible for each request, while a task-specific skill opens only when its description matches. Testing both paths reveals missing or excessive instructions. Avoid implying every available skill is loaded or that a successful match guarantees correct execution. Only these four strings may appear, spelled exactly and printed ONCE each: Shared rule, Task request, Skill matched, Skill unused. Letter each beside its named object at 40px minimum. Entire foreground 72px inset. Build twelve meaningful physical components and four linked regions within a single continuous illustration. Include separate inputs, guide surfaces, contact edges and an observable output. Show no people, logos, border, card panels, interface chrome, measurement ticks, cartoon faces, human hands, numbers or other text. No invented glyphs. Maintain the stated arrangement and real object-to-object relationship even at 320px. Geometry below is placement metadata, never text to draw.\n[FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"origin\",\"description\":\"Caption beside one continuous shared printed rule strip spanning the composition; leave the edge of the object visible below the text.\",\"bounding_box_px\":{\"x\":72,\"y\":72,\"width\":456,\"height\":96}},{\"id\":\"transition\",\"description\":\"Caption beside a pair of closely related request keys at the fork; leave the edge of the object visible below the text.\",\"bounding_box_px\":{\"x\":632,\"y\":92,\"width\":466,\"height\":96}},{\"id\":\"facet\",\"description\":\"Caption beside an opened procedural foldout on the matching side; leave the edge of the object visible below the text.\",\"bounding_box_px\":{\"x\":72,\"y\":437,\"width\":476,\"height\":96}},{\"id\":\"detail\",\"description\":\"Caption beside an unopened foldout on the unmatched side; leave the edge of the object visible below the text.\",\"bounding_box_px\":{\"x\":632,\"y\":457,\"width\":486,\"height\":96}}],\"labels\":[{\"label\":\"Shared rule\",\"region_id\":\"origin\",\"region\":\"Caption beside one continuous shared printed rule strip spanning the composition; leave the edge of the object visible below the text.\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":80,\"y\":80,\"width\":440,\"height\":58}},{\"label\":\"Task request\",\"region_id\":\"transition\",\"region\":\"Caption beside a pair of closely related request keys at the fork; leave the edge of the object visible below the text.\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":640,\"y\":100,\"width\":450,\"height\":58}},{\"label\":\"Skill matched\",\"region_id\":\"facet\",\"region\":\"Caption beside an opened procedural foldout on the matching side; leave the edge of the object visible below the text.\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":80,\"y\":445,\"width\":460,\"height\":58}},{\"label\":\"Skill unused\",\"region_id\":\"detail\",\"region\":\"Caption beside an unopened foldout on the unmatched side; leave the edge of the object visible below the text.\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":640,\"y\":465,\"width\":470,\"height\":58}}],\"connector_anchors\":[{\"from\":\"Shared rule\",\"to\":\"Task request\",\"support_claim_id\":\"claim-1\",\"direction\":\"conditional\",\"relation_supported_by_semantic_review\":true,\"from_region_id\":\"origin\",\"to_region_id\":\"transition\",\"origin_px\":{\"x\":105,\"y\":146},\"target_px\":{\"x\":665,\"y\":166}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
+  }
+]

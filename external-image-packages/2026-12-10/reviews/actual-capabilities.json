@@ -1,0 +1,57 @@
+{
+  "native_image_generation": {
+    "available": true,
+    "authorized": true,
+    "evidence_ref": "Built-in native image generation available in this Work invocation",
+    "method": "Native Image Creation tool"
+  },
+  "saved_pixel_inspection": {
+    "available": true,
+    "authorized": true,
+    "evidence_ref": "Saved image view and PNG decoder available in this workspace",
+    "method": "view_image/Pillow exact export"
+  },
+  "exact_1200x630_png_export": {
+    "available": true,
+    "authorized": true,
+    "evidence_ref": "Pillow RGB exporter and repository foreground-inset inspection available",
+    "method": "view_image/Pillow exact export"
+  },
+  "github_authenticated_binary_upload": {
+    "available": true,
+    "authorized": true,
+    "evidence_ref": "Authenticated connected GitHub create-blob / compare-and-update verified on the edition branch",
+    "method": "GitHub connector create_blob and exact-commit fetch_file base64"
+  },
+  "exact_commit_binary_readback": {
+    "available": true,
+    "authorized": true,
+    "evidence_ref": "GitHub immutable commit bytes readable via git show and Git object hash",
+    "method": "GitHub connector create_blob and exact-commit fetch_file base64"
+  },
+  "protected_pr_merge_and_ci": {
+    "available": true,
+    "authorized": true,
+    "evidence_ref": "Connected GitHub pull request and merge operations with existing validation gate",
+    "method": "protected existing PR/CI/merge and capture-image-element24.mjs"
+  },
+  "desktop_image_region_capture": {
+    "available": true,
+    "authorized": true,
+    "evidence_ref": "Local Chromium and Playwright have already exercised this dated reader",
+    "method": "protected existing PR/CI/merge and capture-image-element24.mjs"
+  },
+  "mobile_image_region_capture": {
+    "available": true,
+    "authorized": true,
+    "evidence_ref": "Chromium supports phone viewport and apparatus for saved RGB image inspection",
+    "method": "protected existing PR/CI/merge and capture-image-element24.mjs"
+  },
+  "protected_main_package_merge_auto_release": {
+    "available": true,
+    "authorized": true,
+    "evidence_ref": "Protected main package manifest merge triggers .github/workflows/external-image-only-replacement.yml",
+    "method": "protected_merged_package_manifest",
+    "workflow_path": ".github/workflows/external-image-only-replacement.yml"
+  }
+}
