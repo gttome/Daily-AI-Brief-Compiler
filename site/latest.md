@@ -4,7 +4,7 @@
 **Coverage period:** December 7–9, 2026
 
 <!-- reader-release:start -->
-<section class="edition-overview" id="edition-overview"><p class="book-kicker">IN THIS EDITION · 6 ARTICLES / 2 VIDEOS / 2 PODCASTS</p><h2>Choose what matters to your work</h2><ol><li><a href="#reading-dab-story-2026-12-10-m12">Give agent teams a rule for sharing a scarce resource</a><span>Article · about 5 min source read</span></li><li><a href="#reading-dab-story-2026-12-10-m14">Agent Skill: test which instructions a task actually loads</a><span>Article · about 5 min source read</span></li><li><a href="#reading-dab-story-2026-12-10-m10">Mazda improved airflow at the nose and found more drag at the rear</a><span>Article · about 5 min source read</span></li><li><a href="#reading-dab-story-2026-12-10-m11">Follow a proposed bookkeeping change from conversation to ledger</a><span>Article · about 5 min source read</span></li><li><a href="#reading-dab-story-2026-12-10-m01">When a model reasons about its next training update</a><span>Article · about 5 min source read</span></li><li><a href="#reading-dab-story-2026-12-10-m02">What a three-range model comparison can tell an evaluator</a><span>Article · about 5 min source read</span></li><li><a href="#general">The Hidden Cost of Intelligence: The Energy Footprint of AI from Code to GPU Kernels</a><span>Video · 7:01</span></li><li><a href="#agents-for-non-technical-people">What if we could just ask AI to be less biased?</a><span>Video · 19:49</span></li><li><a href="#podcast-dab-podcast-2026-12-10-1">Interview #113 Babak Hodjat, Chief AI Officer, Cognizant</a><span>Podcast · 37:05</span></li><li><a href="#podcast-dab-podcast-2026-12-10-2">Episode 256: NSA Warns AI Could Break Encryption, Jensen Huang Grilled by Congress, When AI Compresses Work &amp; Anthropic Targets SaaS</a><span>Podcast · 1:35:23</span></li></ol></section>
+<section class="edition-overview" id="edition-overview"><p class="book-kicker">IN THIS EDITION · 6 ARTICLES / 2 VIDEOS / 2 PODCASTS</p><h2>Choose what matters to your work</h2><ol><li><a href="#reading-dab-story-2026-12-10-m12">Give agent teams a rule for sharing a scarce resource</a><span>Article · about 5 min source read</span></li><li><a href="#reading-dab-story-2026-12-10-m14">Agent Skill: test which instructions a task actually loads</a><span>Article · about 5 min source read</span></li><li><a href="#reading-dab-story-2026-12-10-m10">Mazda improved airflow at the nose and found more drag at the rear</a><span>Article · about 5 min source read</span></li><li><a href="#reading-dab-story-2026-12-10-m11">Follow a proposed bookkeeping change from conversation to ledger</a><span>Article · about 5 min source read</span></li><li><a href="#reading-dab-story-2026-12-10-m01">When a model reasons about its next training update</a><span>Article · about 5 min source read</span></li><li><a href="#reading-dab-story-2026-12-10-m02">What a three-range model comparison can tell an evaluator</a><span>Article · about 5 min source read</span></li><li><a href="#general">How AI Is Unlocking Science’s Biggest Mysteries</a><span>Video · 18:04</span></li><li><a href="#agents-for-non-technical-people">10 Time-Saving Examples Of Using Siri AI In macOS Golden Gate</a><span>Video · 11:58</span></li><li><a href="#podcast-dab-podcast-2026-12-10-1">Interview #113 Babak Hodjat, Chief AI Officer, Cognizant</a><span>Podcast · 37:05</span></li><li><a href="#podcast-dab-podcast-2026-12-10-2">Episode 256: NSA Warns AI Could Break Encryption, Jensen Huang Grilled by Congress, When AI Compresses Work &amp; Anthropic Targets SaaS</a><span>Podcast · 1:35:23</span></li></ol></section>
 <!-- reader-release:end -->
 
 <span id="reading-dab-story-2026-12-10-m12"></span>
@@ -253,25 +253,25 @@
 
 ## 7. General
 
-### The Hidden Cost of Intelligence: The Energy Footprint of AI from Code to GPU Kernels
+### How AI Is Unlocking Science’s Biggest Mysteries
 
 <!-- reader-release:start -->
-<aside class="reading-context" aria-label="Reading context"><div class="reading-meta"><span class="coverage-label">Evergreen AI video</span></div></aside>
+<aside class="reading-context" aria-label="Reading context"><div class="reading-meta"><span class="coverage-label">Published this week</span></div></aside>
 <!-- reader-release:end -->
 
 <a href="{{ '/videos/2026-12-10/general/' | relative_url }}" data-item-id="dab-video-2026-12-10-general" data-edition-date="2026-12-10" data-action="permanent_page_clicks">Open the permanent video page</a>  
-**Channel:** FOSDEM  
-**Date:** January 31, 2026  
-**Duration:** 7:01  
+**Channel:** Amanpour and Company (PBS)  
+**Date:** December 8, 2026  
+**Duration:** 18:04  
 **Format:** Video
 
-**Summary:** Tushar Sharma examines how to attribute the energy used by AI applications. A meter can measure the whole system, yet a developer may need to know the share attributable to one request or kernel. The presentation explains why those questions require different measurements.
+**Summary:** Walter Isaacson asks physicist Brian Greene what happens when AI can produce a mathematical proof. Greene distinguishes checking each step from understanding why the result matters and choosing which question to ask next.
 
-**Why it matters:** Write down the measurement boundary before comparing two implementations. A lower reading for one operation is meaningful only if both runs cover the same work and hardware.
+**Why it matters:** A proof checker gives a researcher a precise test. When evaluating an AI result in your own work, identify which parts have an independent check and which still depend on expert judgment.
 
 
 
-**Source:** <a href="https://video.fosdem.org/2026/ud2120/SPJDGF-energy-footprint-ai.av1.webm" data-item-id="dab-video-2026-12-10-general" data-edition-date="2026-12-10" data-action="source_clicks" target="_blank" rel="noopener noreferrer">Watch on FOSDEM</a>
+**Source:** <a href="https://urs.pbs.org/redirect/384d89cc17d64f39959fc4d73b95351f/p/pbs-cs/" data-item-id="dab-video-2026-12-10-general" data-edition-date="2026-12-10" data-action="source_clicks" target="_blank" rel="noopener noreferrer">Watch on Amanpour and Company (PBS)</a>
 
 <div class="story-feedback story-feedback-compact star-feedback" data-feedback-scale="stars" data-feedback-brief-date="2026-12-10" data-feedback-story-id="dab-video-compiler-2026-12-10-general">
   <span class="feedback-prompt">How useful was this?</span>
@@ -284,25 +284,25 @@
 
 ## 8. Agents for Everyone
 
-### What if we could just ask AI to be less biased?
+### 10 Time-Saving Examples Of Using Siri AI In macOS Golden Gate
 
 <!-- reader-release:start -->
-<aside class="reading-context" aria-label="Reading context"><div class="reading-meta"><span class="coverage-label">Evergreen AI video</span></div></aside>
+<aside class="reading-context" aria-label="Reading context"><div class="reading-meta"><span class="coverage-label">Published this week</span></div></aside>
 <!-- reader-release:end -->
 
 <a href="{{ '/videos/2026-12-10/agent-skills/' | relative_url }}" data-item-id="dab-video-2026-12-10-agent-skills" data-edition-date="2026-12-10" data-action="permanent_page_clicks">Open the permanent video page</a>  
-**Channel:** MRMCD  
-**Date:** September 2, 2023  
-**Duration:** 19:49 · Longer selection today: no suitable video of 10 minutes or less was found.  
+**Channel:** MacMost  
+**Date:** December 8, 2026  
+**Duration:** 11:58  
 **Format:** Video
 
-**Summary:** Patrick Schramowski examines bias in text-to-image generation and the possibility of steering an existing model after deployment. His 2023 conference presentation frames the choice of which behavior to encourage as a decision that depends on context.
+**Summary:** Gary Rosenzweig demonstrates everyday requests for Siri on the Mac, including finding photos and working with calendar information. He shows where phrasing changes the result and where the assistant still struggles.
 
-**Why it matters:** When evaluating an image tool, write down what should change and what should stay consistent. Inspect multiple outputs before deciding whether the intervention achieved the intended result.
+**Why it matters:** Try one request whose answer you already know. Check the person, date and result before relying on a similar request to retrieve information or act on your behalf.
 
 
 
-**Source:** <a href="https://cdn.media.ccc.de/events/mrmcd/mrmcd23/h264-sd/mrmcd23-285-eng-What_if_we_could_just_ask_AI_to_be_less_biased_sd.mp4" data-item-id="dab-video-2026-12-10-agent-skills" data-edition-date="2026-12-10" data-action="source_clicks" target="_blank" rel="noopener noreferrer">Watch on MRMCD</a>
+**Source:** <a href="https://macmost.com/10-time-saving-examples-of-using-siri-ai-in-macos-golden-gate.html" data-item-id="dab-video-2026-12-10-agent-skills" data-edition-date="2026-12-10" data-action="source_clicks" target="_blank" rel="noopener noreferrer">Watch on MacMost</a>
 
 <div class="story-feedback story-feedback-compact star-feedback" data-feedback-scale="stars" data-feedback-brief-date="2026-12-10" data-feedback-story-id="dab-video-compiler-2026-12-10-agent-skills">
   <span class="feedback-prompt">How useful was this?</span>
