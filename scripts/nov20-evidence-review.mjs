@@ -6,12 +6,16 @@ const weights={novelty:20,evidence:25,independence:15,momentum:15,relevance:15,d
 export function summarizeNov20Evidence(edition,e={}){
  const b=e['edition-bundle']?.edition_date===edition?e['edition-bundle']:null;
  const p=b?.producer_receipt;
- const prohibited=p?['work_used','codex_used'].filter(k=>p[k]===true):[];
- const runtime={status:!p?'NOT_RECORDED':p.paid_model_api_used===true?'DECLARED_PAID_MODEL_API_USAGE':prohibited.length?'DECLARED_RESTRICTED_EDITORIAL_RUNTIME':
+ const workRuntime=p?['work_used','codex_used'].filter(k=>p[k]===true):[];
+ const standingWorkAuthorization=edition>='2026-12-09';
+ const runtime={status:!p?'NOT_RECORDED':p.paid_model_api_used===true?'DECLARED_PAID_MODEL_API_USAGE':
+  workRuntime.length&&standingWorkAuthorization?'DECLARED_AUTHORIZED_EDITORIAL_RUNTIME':
+  workRuntime.length?'DECLARED_RESTRICTED_EDITORIAL_RUNTIME':
   ['work_used','codex_used','paid_model_api_used'].every(k=>p[k]===false)?'DECLARED_CONFORMING_NOT_INDEPENDENTLY_ATTESTED':'UNKNOWN',
   declared_flags:p?{work_used:p.work_used,codex_used:p.codex_used,paid_model_api_used:p.paid_model_api_used}:null,
-  requires_reconciliation:prohibited,actual_billing:null,scheduler_origin:'UNPROVEN',
-  caveat:'Producer declarations do not establish actual execution or charges; preserve conflicting historical evidence. Image-lane authorization is separate.'};
+  requires_reconciliation:standingWorkAuthorization?[]:workRuntime,actual_billing:null,scheduler_origin:'UNPROVEN',
+  caveat:standingWorkAuthorization?'Ordinary Chat and Work including Codex are authorized from the December 9 edition. Producer declarations do not establish actual execution, scheduler origin or charges.':
+   'Producer declarations do not establish actual execution or charges; preserve conflicting historical evidence. Image-lane authorization is separate.'};
  const topics=e['published-watchlist']?.edition_date===edition?e['published-watchlist'].topics:[];
  const watch=(topics||[]).filter(t=>t.first_detected===edition).map(t=>{
   const valid=Object.keys(weights).every(k=>t.rubric?.[k]&&

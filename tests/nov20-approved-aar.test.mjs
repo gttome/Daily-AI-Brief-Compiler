@@ -72,6 +72,14 @@ test('report preserves contradictory declarations, actual rubric totals and unkn
  assert.equal(r.video_candidate_discovery.substantive_candidates,null);assert.equal(r.paper_window_editions,3);
  assert.equal(r.image_efficiency_target.attempt_limit,null);assert.equal(r.image_three_edition_evaluation.owner_artwork_acceptance,'UNKNOWN');
 });
+test('standing December 9 authorization accepts Work and Codex while retaining unknown billing and scheduler origin',()=>{
+ const e={'edition-bundle':{edition_date:'2026-12-10',producer_receipt:{work_used:true,codex_used:true,paid_model_api_used:false}}};
+ const r=summarizeNov20Evidence('2026-12-10',e);
+ assert.equal(r.runtime_policy.status,'DECLARED_AUTHORIZED_EDITORIAL_RUNTIME');
+ assert.deepEqual(r.runtime_policy.requires_reconciliation,[]);
+ assert.equal(r.runtime_policy.actual_billing,null);
+ assert.equal(r.runtime_policy.scheduler_origin,'UNPROVEN');
+});
 test('extra label planning buffer is advisory and cannot cap attempts or certify pixels',()=>{
  const r=assessFirstPassPlanningRisks({edition_date:edition,pre_generation_checks:{label_layout:[{label:'Detached caveat',bounding_box_px:{x:45,y:540,width:300,height:40}}]}});
  assert.equal(r.risks.length,1);assert.equal(r.mandatory_floor_px,40);assert.equal(r.new_publication_gate,false);assert.equal(r.attempt_limit,null);
