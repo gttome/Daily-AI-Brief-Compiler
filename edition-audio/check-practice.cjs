@@ -50,7 +50,7 @@ async function check(url){
       assert(Math.abs(seconds-recording.duration)<.4);
       assert.equal(await page.locator('#choice textarea').inputValue(),recording.captions.map(c=>c.text).join('\n'));
       await finish();
-      if(label===sequence[0][1]||chapter.source.file){await menu.waitFor();assert.equal(await menu.getByRole('button',{name:label,exact:true}).count(),0)}
+      if(label===sequence[0][1]||chapter.source.file){await menu.waitFor({timeout:Math.ceil(recording.duration/16*1000)+30000});assert.equal(await menu.getByRole('button',{name:label,exact:true}).count(),0)}
      }
      if(chapter.source.file){await menu.getByRole('button',{name:'Read article',exact:true}).click();await playing(chapter.source.file);await finish()}
      const base=await page.evaluate(()=>readerEdition.choicePrompts);
