@@ -4,6 +4,7 @@ const ReaderCommands = (() => {
  const groups = {
   length:['how long is this article','how long is the article','what is the article length','article length','total time','how long is the recording','how long is it','what is the total time'],
   remaining:['how much time is left','how much time do i have left','how much longer','how much time is remaining','time remaining','time left','how much of the article is left','how much time is left in this article','how long is left','how much time is left in the article','how much time do i have left in this article','how long until the end'],
+  end:['end edition','end brief'],
   timing:['time check','article progress'],
   stop:['stop','pause','stop reading'], resume:['continue','resume','keep reading'],
   forward:['jump forward','forward fifteen seconds'], backward:['jump back','jump backward','back fifteen seconds'],

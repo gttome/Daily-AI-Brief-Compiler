@@ -128,6 +128,8 @@ def stage(site,date,cache,sources):
             handoff=sources.with_name('podcasts.json')
             if date=='2026-12-10' and not handoff.exists():
                 handoff=HERE/'podcasts'/date/'podcasts.json'
+            from transitions import render_transitions
+            render_transitions(versions['short']['chapters'],dest/'podcasts/transitions',cache)
             data['choicePrompts'],podcasts=render_podcasts(handoff,date,versions,dest,BASE+str(dated_audio)+'/',cache)
         catalog='const readerRuntime='+json.dumps(prefix)+';\nconst readerEdition='+json.dumps(data,ensure_ascii=True,separators=(',',':'))+';\n'
         name='edition-'+hashlib.sha256(catalog.encode()).hexdigest()[:16]+'.js'
