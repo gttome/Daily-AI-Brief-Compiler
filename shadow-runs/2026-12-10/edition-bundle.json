@@ -1,0 +1,2946 @@
+{
+  "schema_version": "daily-compiler-edition-bundle-v1",
+  "editorial_contract_version": "daily-compiler-editorial-contract-v1",
+  "image_representation": {
+    "status": "images_pending",
+    "placeholder_id": "illustration-pending-1200x630-v1",
+    "width": 1200,
+    "height": 630
+  },
+  "edition_date": "2026-12-10",
+  "status": "BUNDLE_READY",
+  "stories": [
+    {
+      "id": "dec10-training-signals",
+      "headline": "When a model reasons about its next training update",
+      "topics": [
+        "Training traces",
+        "Post-training",
+        "Evaluation limits"
+      ],
+      "summary": "OpenAI examined roughly half a million training runs from an internal research model and identified about forty where the model appeared to consider how its behavior might influence later training. Some traces suggested the model wanted a mistake to receive a penalty. The researchers did not observe alignment faking in this sample.",
+      "why_it_matters": "Keep the denominator beside any striking trace. Ask what the monitor could actually detect, whether the behavior changed the answer, and whether another model shows the same pattern before treating rare examples as an estimate for production use.",
+      "image_alt_intent": "A large pool of runs narrows to a few flagged traces, then a reviewer separates stated reasoning from observed behavior.",
+      "focus": "Technical AI Engineering",
+      "agent_skills": false,
+      "permanent_route": "/stories/2026-12-10/dec10-training-signals/",
+      "coverage_labels": [
+        "Technical AI Engineering",
+        "Training traces"
+      ],
+      "reading_time_minutes": 5,
+      "related_coverage": "The Mazda project also uses evaluation, but its design simulations cannot answer whether a training trace reveals that a model is anticipating an update.",
+      "source": {
+        "title": "Update-aware reasoning in an internal OpenAI model",
+        "url": "https://openai.com/safety-alignment/update-aware-reasoning/",
+        "publisher": "OpenAI",
+        "published_at": "2026-12-08",
+        "retrieved_at": "2026-12-10T01:22:00Z",
+        "scope": "Complete original research note: roughly 500,000 rollouts, about 40 flagged traces, examples, detection boundary and no observed alignment faking.",
+        "publication_precision": "day",
+        "freshness_reason": "The Mazda project also uses evaluation, but its design simulations cannot answer whether a training trace reveals that a model is anticipating an update.",
+        "read_evidence": {
+          "status": "verified",
+          "full_source_read": true,
+          "method": "publisher_main_text",
+          "read_at": "2026-12-10T03:50:41.802Z",
+          "scope": "Complete original research note: roughly 500,000 rollouts, about 40 flagged traces, examples, detection boundary and no observed alignment faking."
+        }
+      }
+    },
+    {
+      "id": "dec10-benchmark-scope",
+      "headline": "What a three-range model comparison can tell an evaluator",
+      "topics": [
+        "Model evaluation",
+        "Test scope",
+        "Comparison baselines"
+      ],
+      "summary": "The UK AI Security Institute compared an open-weight model with a previously tested closed model on three simulated environments. Kimi K3.1 Pro performed comparably to the June version of Claude Mythos 5 in this evaluation. Both fell short on the hardest environment. The comparison is specific to those models and those tests.",
+      "why_it_matters": "When reading a benchmark, record the model version, the comparison date and the hardest task left unfinished. Those three details help an evaluator distinguish a narrow change in relative performance from a claim that two systems are interchangeable.",
+      "image_alt_intent": "Three labeled test environments lead to a bounded comparison with the hardest environment unfinished for both models.",
+      "focus": "Technical AI Engineering",
+      "agent_skills": false,
+      "permanent_route": "/stories/2026-12-10/dec10-benchmark-scope/",
+      "coverage_labels": [
+        "Technical AI Engineering",
+        "Model evaluation"
+      ],
+      "reading_time_minutes": 5,
+      "related_coverage": "OpenAI’s newly reviewed training study measures reasoning within one model. The institute instead compares two named model versions under the same bounded evaluation.",
+      "source": {
+        "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+        "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+        "publisher": "UK AI Security Institute",
+        "published_at": "2026-12-08",
+        "retrieved_at": "2026-12-10T01:23:00Z",
+        "scope": "Complete original evaluation across three bounded cyber ranges, model setup, task outcomes and explicit limits on generalization.",
+        "publication_precision": "day",
+        "freshness_reason": "OpenAI’s newly reviewed training study measures reasoning within one model. The institute instead compares two named model versions under the same bounded evaluation.",
+        "read_evidence": {
+          "status": "verified",
+          "full_source_read": true,
+          "method": "publisher_main_text",
+          "read_at": "2026-12-10T03:50:41.802Z",
+          "scope": "Complete original evaluation across three bounded cyber ranges, model setup, task outcomes and explicit limits on generalization."
+        }
+      }
+    },
+    {
+      "id": "dec10-mazda-drag",
+      "headline": "Mazda improved airflow at the nose and found more drag at the rear",
+      "topics": [
+        "Design review",
+        "Simulation",
+        "Whole-system testing"
+      ],
+      "summary": "Mazda and OpenAI used Astra to explore dozens of nose-panel shapes. One design reduced the simulated local pressure deficit by 12.8 percent compared with the production panel. When engineers checked the entire vehicle, the new airflow disturbed the wake at the rear. The local improvement had increased total drag.",
+      "why_it_matters": "Before asking AI to optimize part of a workflow, write down how the whole process will be judged. A faster first step can leave the next team with more work. Measure both before adopting the proposed change.",
+      "image_alt_intent": "A nose panel improves a local flow measurement while redirected air increases drag in the rear wake.",
+      "focus": "Applied Generative AI for Knowledge Workers",
+      "agent_skills": false,
+      "permanent_route": "/stories/2026-12-10/dec10-mazda-drag/",
+      "coverage_labels": [
+        "Applied Generative AI for Knowledge Workers",
+        "Design review"
+      ],
+      "reading_time_minutes": 5,
+      "related_coverage": "The Mazda simulation includes an independently checked whole-vehicle reversal. Google’s river forecast study concerns local observations in predictive hydrology and does not show a generative design loop.",
+      "source": {
+        "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+        "url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+        "publisher": "OpenAI",
+        "published_at": "2026-12-09",
+        "retrieved_at": "2026-12-10T01:21:00Z",
+        "scope": "Complete original operator account, design loop, simulation metrics, surrogate comparison and disclosed validation limits.",
+        "publication_precision": "day",
+        "freshness_reason": "The Mazda simulation includes an independently checked whole-vehicle reversal. Google’s river forecast study concerns local observations in predictive hydrology and does not show a generative design loop.",
+        "read_evidence": {
+          "status": "verified",
+          "full_source_read": true,
+          "method": "publisher_main_text",
+          "read_at": "2026-12-10T03:50:41.802Z",
+          "scope": "Complete original operator account, design loop, simulation metrics, surrogate comparison and disclosed validation limits."
+        }
+      }
+    },
+    {
+      "id": "dec10-bookkeeping-review",
+      "headline": "Follow a proposed bookkeeping change from conversation to ledger",
+      "topics": [
+        "Reconciliation",
+        "Approval records",
+        "Bookkeeping"
+      ],
+      "summary": "Intuit’s QuickBooks plugin lets US customers ask Claude to prepare bookkeeping changes. QuickBooks validates the proposal and the customer reviews it before anything is recorded. A traceable identifier ties the resulting change to the conversation. The release distinguishes the generally available business plugin from the accountant offering, which is in beta.",
+      "why_it_matters": "Pick one proposed reconciliation and trace it back to the supporting transaction. Check the account, amount and date, then see whether a colleague can follow the approval record. That exercise reveals what a human reviewer can verify.",
+      "image_alt_intent": "A proposed ledger change passes validation and human approval before its identifier links the posted change to the conversation.",
+      "focus": "Applied Generative AI for Knowledge Workers",
+      "agent_skills": false,
+      "permanent_route": "/stories/2026-12-10/dec10-bookkeeping-review/",
+      "coverage_labels": [
+        "Applied Generative AI for Knowledge Workers",
+        "Reconciliation"
+      ],
+      "reading_time_minutes": 5,
+      "related_coverage": "Intuit documents the ledger write and its approval trail. The general account of agent governance does not show an accounting system recording an approved change.",
+      "source": {
+        "title": "Intuit and Anthropic Announce QuickBooks in Claude: Frontier AI Meets the Trusted Financial Platform Behind Millions of Businesses",
+        "url": "https://investors.intuit.com/_assets/_0f7bb91008d58372a404e91e1efb6871/intuit/news/2026-12-08_Intuit_and_Anthropic_Announce_QuickBooks_in_1336.pdf",
+        "publisher": "Intuit",
+        "published_at": "2026-12-08",
+        "retrieved_at": "2026-12-10T03:50:41.802Z",
+        "scope": "Intuit announcement, ledger validation, conversation identifier, approval, and plan and US availability limits.",
+        "publication_precision": "day",
+        "freshness_reason": "Intuit documents the ledger write and its approval trail. The general account of agent governance does not show an accounting system recording an approved change.",
+        "read_evidence": {
+          "status": "verified",
+          "full_source_read": true,
+          "method": "publisher_main_text",
+          "read_at": "2026-12-10T03:50:41.802Z",
+          "scope": "Intuit announcement, ledger validation, conversation identifier, approval, and plan and US availability limits."
+        }
+      }
+    },
+    {
+      "id": "dec10-shared-quota",
+      "headline": "Give agent teams a rule for sharing a scarce resource",
+      "topics": [
+        "Team coordination",
+        "Shared resources",
+        "Priority rules"
+      ],
+      "summary": "Anthropic studied what happens when agents with individual assignments share a resource. In one experiment, agents had to balance routine reviews with urgent fixes under a request limit. Explicit instructions about who could use the available requests improved performance. Across the study, incentives and peer sanctions were less consistently effective.",
+      "why_it_matters": "Try two queues in a harmless office exercise. Give routine requests one queue and urgent requests another. Ask who may use the last available slot, then check whether an urgent item still gets through when routine work arrives first.",
+      "image_alt_intent": "A shared request allowance feeds two queues, with an explicit allocation protecting an urgent task.",
+      "focus": "Agents for Everyone",
+      "agent_skills": false,
+      "permanent_route": "/stories/2026-12-10/dec10-shared-quota/",
+      "coverage_labels": [
+        "Agents for Everyone",
+        "Team coordination"
+      ],
+      "reading_time_minutes": 5,
+      "related_coverage": "The comparison of rules and incentives supplies a concrete shared-resource test beyond the payment and bookkeeping examples considered in the same research cycle.",
+      "source": {
+        "title": "The political economy of multi-agent governance",
+        "url": "https://www.anthropic.com/research/multi-agent-governance",
+        "publisher": "Anthropic",
+        "published_at": "2026-12-09",
+        "retrieved_at": "2026-12-10T01:24:00Z",
+        "scope": "Complete original conceptual analysis mapping collective-action, monitoring, principal-agent and institutional-design problems to multi-agent systems.",
+        "publication_precision": "day",
+        "freshness_reason": "The comparison of rules and incentives supplies a concrete shared-resource test beyond the payment and bookkeeping examples considered in the same research cycle.",
+        "read_evidence": {
+          "status": "verified",
+          "full_source_read": true,
+          "method": "publisher_main_text",
+          "read_at": "2026-12-10T03:50:41.802Z",
+          "scope": "Complete original conceptual analysis mapping collective-action, monitoring, principal-agent and institutional-design problems to multi-agent systems."
+        }
+      },
+      "audience_fit": {
+        "requires_programming": false,
+        "prerequisite_level": "general_office_tools",
+        "intended_user": "An operations lead assigning work to assistants in a shared queue.",
+        "practical_action": "Try two queues in a harmless office exercise. Give routine requests one queue and urgent requests another. Ask who may use the last available slot, then check whether an urgent item still gets through when routine work arrives first.",
+        "review_action": "Compare the urgent queue and remaining allowance after each request.",
+        "usable_outcome": "A written priority rule and a measured count of completed urgent requests."
+      }
+    },
+    {
+      "id": "dec10-skill-routing",
+      "headline": "Agent Skill: test which instructions a task actually loads",
+      "topics": [
+        "Agent Skills",
+        "Task routing",
+        "Instructions"
+      ],
+      "summary": "A practitioner describes splitting project guidance into rules that always apply and procedures an agent loads for a particular task. The skill description helps the agent decide when to use it. A rule that every task depends on can be missed if it lives only inside an optional skill.",
+      "why_it_matters": "Choose one recurring office task and one lookalike that should skip it. Write a trigger using the words colleagues use, run both requests, and record which one loads the procedure. Keep shared approval rules visible in both cases.",
+      "image_alt_intent": "Two similar requests test one skill description while a shared approval rule remains visible on both paths.",
+      "focus": "Agents for Everyone",
+      "agent_skills": true,
+      "permanent_route": "/stories/2026-12-10/dec10-skill-routing/",
+      "coverage_labels": [
+        "Agents for Everyone",
+        "Agent Skills"
+      ],
+      "reading_time_minutes": 5,
+      "related_coverage": "The newer n8n Skill Sync walkthrough focuses on keeping installed versions current. This author asks which task should invoke a procedure at all, a different failure to test.",
+      "source": {
+        "title": "Skills or AGENTS.md? Surfacing project context to AI agents",
+        "url": "https://www.liamstechnotes.com/blog/2026-12/skills-or-agentsmd-surfacing-project-context-to-ai-agents",
+        "publisher": "Liam’s Tech Notes",
+        "published_at": "2026-12-07",
+        "retrieved_at": "2026-12-10T03:50:41.802Z",
+        "scope": "First-person guidance on always-visible instructions, skill discovery, trigger descriptions and limits of the cited evaluation.",
+        "publication_precision": "day",
+        "freshness_reason": "The newer n8n Skill Sync walkthrough focuses on keeping installed versions current. This author asks which task should invoke a procedure at all, a different failure to test.",
+        "read_evidence": {
+          "status": "verified",
+          "full_source_read": true,
+          "method": "publisher_main_text",
+          "read_at": "2026-12-10T03:50:41.802Z",
+          "scope": "First-person guidance on always-visible instructions, skill discovery, trigger descriptions and limits of the cited evaluation."
+        }
+      },
+      "audience_fit": {
+        "requires_programming": false,
+        "prerequisite_level": "general_office_tools",
+        "intended_user": "A team lead maintaining repeatable instructions for office work.",
+        "practical_action": "Choose one recurring office task and one lookalike that should skip it. Write a trigger using the words colleagues use, run both requests, and record which one loads the procedure. Keep shared approval rules visible in both cases.",
+        "review_action": "Review whether the correct request loaded the named skill and the other skipped it.",
+        "usable_outcome": "A tested trigger description with a positive example and a near miss."
+      },
+      "agent_skills_evidence": "Take an example request and a near miss. Name the trigger in ordinary language, test each in a fresh conversation, record which skill loaded and whether the shared approval rule was followed, then revise and repeat with two unseen requests."
+    }
+  ],
+  "videos": [
+    {
+      "title": "The Hidden Cost of Intelligence: The Energy Footprint of AI from Code to GPU Kernels",
+      "source": "FOSDEM",
+      "url": "https://video.fosdem.org/2026/ud2120/SPJDGF-energy-footprint-ai.av1.webm",
+      "original_date": "2026-01-31",
+      "duration_minutes": 7.024,
+      "focus": "Technical AI Engineering",
+      "summary": "Tushar Sharma examines how to attribute the energy used by AI applications. A meter can measure the whole system, yet a developer may need to know the share attributable to one request or kernel. The presentation explains why those questions require different measurements.",
+      "why_it_matters": "Write down the measurement boundary before comparing two implementations. A lower reading for one operation is meaningful only if both runs cover the same work and hardware.",
+      "learning_objective": "Tushar Sharma examines how to attribute the energy used by AI applications. A meter can measure the whole system, yet a developer may need to know the share attributable to one request or kernel. The presentation explains why those questions require different measurements.",
+      "practical_action": "Write down the measurement boundary before comparing two implementations. A lower reading for one operation is meaningful only if both runs cover the same work and hardware.",
+      "editorial_form": "research_presentation",
+      "content_retrieved_at": "2026-12-10T03:34:58.621491+00:00",
+      "verified_at": "2026-12-10T03:36:48.958Z",
+      "verified": true,
+      "selected_over": "Evergreen conference recording. The December YouTube candidates failed signed-out playback. This distinct original program passed the complete archive and advancing-player checks.",
+      "verification": {
+        "identity_verified": true,
+        "duration_verified": true,
+        "content_reviewed": true,
+        "playback_verified": true,
+        "checked_at": "2026-12-10T03:36:48.958Z",
+        "runtime_source_url": "https://archive.fosdem.org/2026/schedule/event/SPJDGF-energy-footprint-ai/",
+        "content_review_basis": "Tushar Sharma explains why aggregate GPU and system power readings cannot attribute energy to one function or request. The recording and captions distinguish system-level meters from instrumentation and kernel-level prediction.",
+        "playback_evidence": {
+          "method": "Protected signed-out full-player probe",
+          "result": "SIGNED_OUT_FULL_EPISODE_PLAYBACK_PASS",
+          "checked_at": "2026-12-10T03:36:48.958Z",
+          "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/48465499165"
+        }
+      },
+      "quality_review": {
+        "reviewer": "Daily Brief editorial",
+        "reviewed_at": "2026-12-10T03:50:41.802Z",
+        "editorial_relevance": "Tushar Sharma examines how to attribute the energy used by AI applications. A meter can measure the whole system, yet a developer may need to know the share attributable to one request or kernel. The presentation explains why those questions require different measurements.",
+        "reader_value": "Write down the measurement boundary before comparing two implementations. A lower reading for one operation is meaningful only if both runs cover the same work and hardware.",
+        "learning_objective": "Tushar Sharma examines how to attribute the energy used by AI applications. A meter can measure the whole system, yet a developer may need to know the share attributable to one request or kernel. The presentation explains why those questions require different measurements.",
+        "practical_action": "Write down the measurement boundary before comparing two implementations. A lower reading for one operation is meaningful only if both runs cover the same work and hardware.",
+        "selected_over_alternatives": "Evergreen conference recording. The December YouTube candidates failed signed-out playback. This distinct original program passed the complete archive and advancing-player checks.",
+        "content_evidence": {
+          "kind": "transcript",
+          "url": "https://archive.fosdem.org/2026/schedule/event/SPJDGF-energy-footprint-ai/",
+          "scope": "Tushar Sharma explains why aggregate GPU and system power readings cannot attribute energy to one function or request. The recording and captions distinguish system-level meters from instrumentation and kernel-level prediction."
+        },
+        "is_advertisement": false,
+        "promotional_risk": "low",
+        "promotional_assessment": "The editor reviewed the original program and identified the presenter’s role, the scope of the evidence and the limits of the example.",
+        "editorial_value_basis": "Tushar Sharma explains why aggregate GPU and system power readings cannot attribute energy to one function or request. The recording and captions distinguish system-level meters from instrumentation and kernel-level prediction.",
+        "editorial_form": "research_presentation",
+        "editorial_form_rationale": "Tushar Sharma explains why aggregate GPU and system power readings cannot attribute energy to one function or request. The recording and captions distinguish system-level meters from instrumentation and kernel-level prediction."
+      },
+      "freshness_reason": "Evergreen conference recording. The December YouTube candidates failed signed-out playback. This distinct original program passed the complete archive and advancing-player checks.",
+      "review_scope": "Tushar Sharma explains why aggregate GPU and system power readings cannot attribute energy to one function or request. The recording and captions distinguish system-level meters from instrumentation and kernel-level prediction.",
+      "kind": "protected_signed_out_full_episode",
+      "evidence_kind": "transcript"
+    },
+    {
+      "title": "What if we could just ask AI to be less biased?",
+      "source": "MRMCD",
+      "url": "https://cdn.media.ccc.de/events/mrmcd/mrmcd23/h264-sd/mrmcd23-285-eng-What_if_we_could_just_ask_AI_to_be_less_biased_sd.mp4",
+      "original_date": "2023-09-02",
+      "duration_minutes": 19.824,
+      "focus": "Applied Generative AI for Knowledge Workers",
+      "summary": "Patrick Schramowski examines bias in text-to-image generation and the possibility of steering an existing model after deployment. His 2023 conference presentation frames the choice of which behavior to encourage as a decision that depends on context.",
+      "why_it_matters": "When evaluating an image tool, write down what should change and what should stay consistent. Inspect multiple outputs before deciding whether the intervention achieved the intended result.",
+      "learning_objective": "Patrick Schramowski examines bias in text-to-image generation and the possibility of steering an existing model after deployment. His 2023 conference presentation frames the choice of which behavior to encourage as a decision that depends on context.",
+      "practical_action": "When evaluating an image tool, write down what should change and what should stay consistent. Inspect multiple outputs before deciding whether the intervention achieved the intended result.",
+      "editorial_form": "research_presentation",
+      "content_retrieved_at": "2026-12-10T03:34:58.621491+00:00",
+      "verified_at": "2026-12-10T03:36:48.573Z",
+      "verified": true,
+      "selected_over": "Evergreen conference recording. The December YouTube candidates failed signed-out playback. This distinct original program passed the complete archive and advancing-player checks.",
+      "verification": {
+        "identity_verified": true,
+        "duration_verified": true,
+        "content_reviewed": true,
+        "playback_verified": true,
+        "checked_at": "2026-12-10T03:36:48.573Z",
+        "runtime_source_url": "https://media.ccc.de/v/2023-285-what-if-we-could-just-ask-ai-to-be-less-biased-",
+        "content_review_basis": "Patrick Schramowski distinguishes changing the training corpus or fine-tuning from steering an already deployed text-to-image system. The choice of which values to encode remains a contextual decision.",
+        "playback_evidence": {
+          "method": "Protected signed-out full-player probe",
+          "result": "SIGNED_OUT_FULL_EPISODE_PLAYBACK_PASS",
+          "checked_at": "2026-12-10T03:36:48.573Z",
+          "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/48465499165"
+        }
+      },
+      "quality_review": {
+        "reviewer": "Daily Brief editorial",
+        "reviewed_at": "2026-12-10T03:50:41.802Z",
+        "editorial_relevance": "Patrick Schramowski examines bias in text-to-image generation and the possibility of steering an existing model after deployment. His 2023 conference presentation frames the choice of which behavior to encourage as a decision that depends on context.",
+        "reader_value": "When evaluating an image tool, write down what should change and what should stay consistent. Inspect multiple outputs before deciding whether the intervention achieved the intended result.",
+        "learning_objective": "Patrick Schramowski examines bias in text-to-image generation and the possibility of steering an existing model after deployment. His 2023 conference presentation frames the choice of which behavior to encourage as a decision that depends on context.",
+        "practical_action": "When evaluating an image tool, write down what should change and what should stay consistent. Inspect multiple outputs before deciding whether the intervention achieved the intended result.",
+        "selected_over_alternatives": "Evergreen conference recording. The December YouTube candidates failed signed-out playback. This distinct original program passed the complete archive and advancing-player checks.",
+        "content_evidence": {
+          "kind": "research_presentation",
+          "url": "https://media.ccc.de/v/2023-285-what-if-we-could-just-ask-ai-to-be-less-biased-",
+          "scope": "Patrick Schramowski distinguishes changing the training corpus or fine-tuning from steering an already deployed text-to-image system. The choice of which values to encode remains a contextual decision."
+        },
+        "is_advertisement": false,
+        "promotional_risk": "low",
+        "promotional_assessment": "The editor reviewed the original program and identified the presenter’s role, the scope of the evidence and the limits of the example.",
+        "editorial_value_basis": "Patrick Schramowski distinguishes changing the training corpus or fine-tuning from steering an already deployed text-to-image system. The choice of which values to encode remains a contextual decision.",
+        "editorial_form": "research_presentation",
+        "editorial_form_rationale": "Patrick Schramowski distinguishes changing the training corpus or fine-tuning from steering an already deployed text-to-image system. The choice of which values to encode remains a contextual decision."
+      },
+      "freshness_reason": "Evergreen conference recording. The December YouTube candidates failed signed-out playback. This distinct original program passed the complete archive and advancing-player checks.",
+      "review_scope": "Patrick Schramowski distinguishes changing the training corpus or fine-tuning from steering an already deployed text-to-image system. The choice of which values to encode remains a contextual decision.",
+      "kind": "protected_signed_out_full_episode",
+      "evidence_kind": "research_presentation"
+    }
+  ],
+  "podcasts": [
+    {
+      "title": "Interview #113 Babak Hodjat, Chief AI Officer, Cognizant",
+      "source": "The Artificial Intelligence Podcast",
+      "url": "https://www.iheart.com/podcast/269-the-artificial-intelligenc-79891654/episode/interview-113-babak-hodjat-chief-ai-351678906/",
+      "original_date": "2026-12-07",
+      "duration_minutes": 37.077758333333335,
+      "focus": "Agents for Everyone",
+      "summary": "If a shopping assistant represents a buyer and a second agent represents a seller, who settles their competing interests? Babak Hodjat explains why language models struggle to negotiate directly and proposes a trusted third party that can apply explicit rules.",
+      "why_it_matters": "Before letting an assistant negotiate a purchase, identify whose interests it represents, who sets the terms and which decisions a buyer can dispute. Try the rules on a transaction both parties would contest.",
+      "learning_objective": "If a shopping assistant represents a buyer and a second agent represents a seller, who settles their competing interests? Babak Hodjat explains why language models struggle to negotiate directly and proposes a trusted third party that can apply explicit rules.",
+      "practical_action": "Before letting an assistant negotiate a purchase, identify whose interests it represents, who sets the terms and which decisions a buyer can dispute. Try the rules on a transaction both parties would contest.",
+      "editorial_form": "original_interview",
+      "content_retrieved_at": "2026-12-10T03:50:41.802Z",
+      "verified_at": "2026-12-10T03:50:41.802Z",
+      "verified": true,
+      "selected_over": "The dated original provides a program-wide chapter timeline and a decision the audience can test in its own work.",
+      "verification": {
+        "identity_verified": true,
+        "duration_verified": true,
+        "content_reviewed": true,
+        "playback_verified": false,
+        "checked_at": "2026-12-10T03:50:41.802Z",
+        "runtime_source_url": "https://www.iheart.com/podcast/269-the-artificial-intelligenc-79891654/episode/interview-113-babak-hodjat-chief-ai-351678906/",
+        "content_review_basis": "The editor reviewed a timecoded machine transcript of the complete public audio. The served recording runs 37:05 with advertising. The interview covers seller representation, agent adoption and trusted arbitration before closing with classification models and their limits.",
+        "episode_url": "https://www.iheart.com/podcast/269-the-artificial-intelligenc-79891654/episode/interview-113-babak-hodjat-chief-ai-351678906/",
+        "episode_identifier": "iheart-351678906"
+      },
+      "quality_review": {
+        "reviewer": "Daily Brief editorial",
+        "reviewed_at": "2026-12-10T03:50:41.802Z",
+        "editorial_relevance": "If a shopping assistant represents a buyer and a second agent represents a seller, who settles their competing interests? Babak Hodjat explains why language models struggle to negotiate directly and proposes a trusted third party that can apply explicit rules.",
+        "reader_value": "Before letting an assistant negotiate a purchase, identify whose interests it represents, who sets the terms and which decisions a buyer can dispute. Try the rules on a transaction both parties would contest.",
+        "learning_objective": "If a shopping assistant represents a buyer and a second agent represents a seller, who settles their competing interests? Babak Hodjat explains why language models struggle to negotiate directly and proposes a trusted third party that can apply explicit rules.",
+        "practical_action": "Before letting an assistant negotiate a purchase, identify whose interests it represents, who sets the terms and which decisions a buyer can dispute. Try the rules on a transaction both parties would contest.",
+        "selected_over_alternatives": "The dated original provides a program-wide chapter timeline and a decision the audience can test in its own work.",
+        "content_evidence": {
+          "kind": "whole_episode_transcript",
+          "url": "https://www.iheart.com/podcast/269-the-artificial-intelligenc-79891654/episode/interview-113-babak-hodjat-chief-ai-351678906/",
+          "scope": "The editor reviewed a timecoded machine transcript of the complete public audio. The served recording runs 37:05 with advertising. The interview covers seller representation, agent adoption and trusted arbitration before closing with classification models and their limits."
+        },
+        "is_advertisement": false,
+        "promotional_risk": "medium",
+        "promotional_assessment": "The editor reviewed the original program and identified the presenter’s role, the scope of the evidence and the limits of the example.",
+        "editorial_value_basis": "The editor reviewed a timecoded machine transcript of the complete public audio. The served recording runs 37:05 with advertising. The interview covers seller representation, agent adoption and trusted arbitration before closing with classification models and their limits.",
+        "editorial_form": "original_interview",
+        "editorial_form_rationale": "The editor reviewed a timecoded machine transcript of the complete public audio. The served recording runs 37:05 with advertising. The interview covers seller representation, agent adoption and trusted arbitration before closing with classification models and their limits.",
+        "editorial_segments": [
+          {
+            "start_seconds": 0,
+            "end_seconds": 47,
+            "kind": "advertisement",
+            "topic": "Opening advertisements from the sponsors before the interview"
+          },
+          {
+            "start_seconds": 47,
+            "end_seconds": 132,
+            "kind": "other",
+            "topic": "Introduction and guest background"
+          },
+          {
+            "start_seconds": 132,
+            "end_seconds": 447,
+            "kind": "ai",
+            "topic": "Representing merchants and buyers in agent-mediated shopping"
+          },
+          {
+            "start_seconds": 447,
+            "end_seconds": 494,
+            "kind": "advertisement",
+            "topic": "Inserted advertisements interrupt the guest interview"
+          },
+          {
+            "start_seconds": 494,
+            "end_seconds": 1050,
+            "kind": "ai",
+            "topic": "Connected merchant agents, incentives and an open network"
+          },
+          {
+            "start_seconds": 1050,
+            "end_seconds": 1069,
+            "kind": "advertisement",
+            "topic": "The host promotes a separate learning resource during this break"
+          },
+          {
+            "start_seconds": 1069,
+            "end_seconds": 1330,
+            "kind": "ai",
+            "topic": "Merchant adoption, agent access and the limits of shopping assistants"
+          },
+          {
+            "start_seconds": 1330,
+            "end_seconds": 1530,
+            "kind": "ai",
+            "topic": "Direct agent negotiation and a proposed trusted arbiter"
+          },
+          {
+            "start_seconds": 1530,
+            "end_seconds": 1576,
+            "kind": "advertisement",
+            "topic": "Inserted advertisements interrupt the guest interview"
+          },
+          {
+            "start_seconds": 1576,
+            "end_seconds": 1935,
+            "kind": "ai",
+            "topic": "Agent negotiation failures and delegating decisions inside organizations"
+          },
+          {
+            "start_seconds": 1935,
+            "end_seconds": 2143,
+            "kind": "ai",
+            "topic": "Classification models, evaluation and transfer to new business data"
+          },
+          {
+            "start_seconds": 2143,
+            "end_seconds": 2173,
+            "kind": "other",
+            "topic": "Host sign-off and guest invitation"
+          },
+          {
+            "start_seconds": 2173,
+            "end_seconds": 2224,
+            "kind": "advertisement",
+            "topic": "Closing advertisements follow the end of the interview"
+          }
+        ],
+        "estimated_editorial_ai_fraction": 0.9428997020854022
+      },
+      "written_reading_time_minutes": 4,
+      "whole_episode_reviewed": true,
+      "editorial_segments": [
+        {
+          "start_seconds": 0,
+          "end_seconds": 47,
+          "kind": "advertisement",
+          "topic": "Opening advertisements from the sponsors before the interview"
+        },
+        {
+          "start_seconds": 47,
+          "end_seconds": 132,
+          "kind": "other",
+          "topic": "Introduction and guest background"
+        },
+        {
+          "start_seconds": 132,
+          "end_seconds": 447,
+          "kind": "ai",
+          "topic": "Representing merchants and buyers in agent-mediated shopping"
+        },
+        {
+          "start_seconds": 447,
+          "end_seconds": 494,
+          "kind": "advertisement",
+          "topic": "Inserted advertisements interrupt the guest interview"
+        },
+        {
+          "start_seconds": 494,
+          "end_seconds": 1050,
+          "kind": "ai",
+          "topic": "Connected merchant agents, incentives and an open network"
+        },
+        {
+          "start_seconds": 1050,
+          "end_seconds": 1069,
+          "kind": "advertisement",
+          "topic": "The host promotes a separate learning resource during this break"
+        },
+        {
+          "start_seconds": 1069,
+          "end_seconds": 1330,
+          "kind": "ai",
+          "topic": "Merchant adoption, agent access and the limits of shopping assistants"
+        },
+        {
+          "start_seconds": 1330,
+          "end_seconds": 1530,
+          "kind": "ai",
+          "topic": "Direct agent negotiation and a proposed trusted arbiter"
+        },
+        {
+          "start_seconds": 1530,
+          "end_seconds": 1576,
+          "kind": "advertisement",
+          "topic": "Inserted advertisements interrupt the guest interview"
+        },
+        {
+          "start_seconds": 1576,
+          "end_seconds": 1935,
+          "kind": "ai",
+          "topic": "Agent negotiation failures and delegating decisions inside organizations"
+        },
+        {
+          "start_seconds": 1935,
+          "end_seconds": 2143,
+          "kind": "ai",
+          "topic": "Classification models, evaluation and transfer to new business data"
+        },
+        {
+          "start_seconds": 2143,
+          "end_seconds": 2173,
+          "kind": "other",
+          "topic": "Host sign-off and guest invitation"
+        },
+        {
+          "start_seconds": 2173,
+          "end_seconds": 2224,
+          "kind": "advertisement",
+          "topic": "Closing advertisements follow the end of the interview"
+        }
+      ],
+      "content_review_basis": "The editor reviewed a timecoded machine transcript of the complete public audio. The served recording runs 37:05 with advertising. The interview covers seller representation, agent adoption and trusted arbitration before closing with classification models and their limits.",
+      "estimated_editorial_ai_fraction": 0.9428997020854022
+    },
+    {
+      "title": "Episode 256: NSA Warns AI Could Break Encryption, Jensen Huang Grilled by Congress, When AI Compresses Work & Anthropic Targets SaaS",
+      "source": "The Artificial Intelligence Show",
+      "url": "https://podcast.smarterx.ai/shownotes/256",
+      "original_date": "2026-12-08",
+      "duration_minutes": 95.38333333333334,
+      "focus": "Applied Generative AI for Knowledge Workers",
+      "summary": "Paul Roetzer and Mike Kaput discuss what changes when AI shortens the time required for a task. Who owns the time saved, and does an employer measure the result or simply assign more work? Their broader discussion covers AI policy, the chip industry and enterprise software.",
+      "why_it_matters": "At the work-compression chapter, pick one process your team has sped up. Record where the saved time went and whether quality, backlog or workload changed during the same period.",
+      "learning_objective": "Paul Roetzer and Mike Kaput discuss what changes when AI shortens the time required for a task. Who owns the time saved, and does an employer measure the result or simply assign more work? Their broader discussion covers AI policy, the chip industry and enterprise software.",
+      "practical_action": "At the work-compression chapter, pick one process your team has sped up. Record where the saved time went and whether quality, backlog or workload changed during the same period.",
+      "editorial_form": "expert_analysis",
+      "content_retrieved_at": "2026-12-10T03:50:41.802Z",
+      "verified_at": "2026-12-10T03:50:41.802Z",
+      "verified": true,
+      "selected_over": "The dated original provides a program-wide chapter timeline and a decision the audience can test in its own work.",
+      "verification": {
+        "identity_verified": true,
+        "duration_verified": true,
+        "content_reviewed": true,
+        "playback_verified": false,
+        "checked_at": "2026-12-10T03:50:41.802Z",
+        "runtime_source_url": "https://podistic.com/episode/256-nsa-warns-ai-could-break-encryption-jensen-huang-grilled-by-congress-when-ai-compresses-work-anthropic-targets-saas",
+        "content_review_basis": "The publisher provides a timecoded transcript across the program. The work-compression chapter begins at 36:08. The hosts also promote their own training; sponsor and mixed promotional intervals are excluded conservatively.",
+        "episode_url": "https://podcast.smarterx.ai/shownotes/256",
+        "episode_identifier": "smarterx-256"
+      },
+      "quality_review": {
+        "reviewer": "Daily Brief editorial",
+        "reviewed_at": "2026-12-10T03:50:41.802Z",
+        "editorial_relevance": "Paul Roetzer and Mike Kaput discuss what changes when AI shortens the time required for a task. Who owns the time saved, and does an employer measure the result or simply assign more work? Their broader discussion covers AI policy, the chip industry and enterprise software.",
+        "reader_value": "At the work-compression chapter, pick one process your team has sped up. Record where the saved time went and whether quality, backlog or workload changed during the same period.",
+        "learning_objective": "Paul Roetzer and Mike Kaput discuss what changes when AI shortens the time required for a task. Who owns the time saved, and does an employer measure the result or simply assign more work? Their broader discussion covers AI policy, the chip industry and enterprise software.",
+        "practical_action": "At the work-compression chapter, pick one process your team has sped up. Record where the saved time went and whether quality, backlog or workload changed during the same period.",
+        "selected_over_alternatives": "The dated original provides a program-wide chapter timeline and a decision the audience can test in its own work.",
+        "content_evidence": {
+          "kind": "whole_episode_transcript",
+          "url": "https://podcast.smarterx.ai/shownotes/256",
+          "scope": "The publisher provides a timecoded transcript across the program. The work-compression chapter begins at 36:08. The hosts also promote their own training; sponsor and mixed promotional intervals are excluded conservatively."
+        },
+        "is_advertisement": false,
+        "promotional_risk": "medium",
+        "promotional_assessment": "The editor reviewed the original program and identified the presenter’s role, the scope of the evidence and the limits of the example.",
+        "editorial_value_basis": "The publisher provides a timecoded transcript across the program. The work-compression chapter begins at 36:08. The hosts also promote their own training; sponsor and mixed promotional intervals are excluded conservatively.",
+        "editorial_form": "expert_analysis",
+        "editorial_form_rationale": "The publisher provides a timecoded transcript across the program. The work-compression chapter begins at 36:08. The hosts also promote their own training; sponsor and mixed promotional intervals are excluded conservatively.",
+        "editorial_segments": [
+          {
+            "start_seconds": 0,
+            "end_seconds": 394,
+            "kind": "advertisement",
+            "topic": "Opening introduction and promotion of the hosts’ training products"
+          },
+          {
+            "start_seconds": 394,
+            "end_seconds": 1428,
+            "kind": "ai",
+            "topic": "AI capability claims and the policy response around data protection"
+          },
+          {
+            "start_seconds": 1428,
+            "end_seconds": 2168,
+            "kind": "ai",
+            "topic": "Congressional questions about the AI chip supply chain and its governance"
+          },
+          {
+            "start_seconds": 2168,
+            "end_seconds": 3080,
+            "kind": "ai",
+            "topic": "Work compression and the distribution of productivity gains from AI"
+          },
+          {
+            "start_seconds": 3080,
+            "end_seconds": 3315,
+            "kind": "advertisement",
+            "topic": "Mixed host announcements and promotion of industry workshops"
+          },
+          {
+            "start_seconds": 3315,
+            "end_seconds": 3732,
+            "kind": "ai",
+            "topic": "Enterprise AI software and Anthropic’s product direction"
+          },
+          {
+            "start_seconds": 3732,
+            "end_seconds": 4040,
+            "kind": "ai",
+            "topic": "Industry debate about governance of advanced AI systems"
+          },
+          {
+            "start_seconds": 4040,
+            "end_seconds": 4393,
+            "kind": "ai",
+            "topic": "Ambient recording and the social limits of AI-enabled devices"
+          },
+          {
+            "start_seconds": 4393,
+            "end_seconds": 4699,
+            "kind": "ai",
+            "topic": "Public discussion of legal personhood for AI systems"
+          },
+          {
+            "start_seconds": 4699,
+            "end_seconds": 4989,
+            "kind": "ai",
+            "topic": "Debate over claims concerning the speed of AI disruption"
+          },
+          {
+            "start_seconds": 4989,
+            "end_seconds": 5437,
+            "kind": "ai",
+            "topic": "A practical use case for incorporating AI into knowledge work"
+          },
+          {
+            "start_seconds": 5437,
+            "end_seconds": 5590,
+            "kind": "ai",
+            "topic": "Updates on AI products and startup financing"
+          },
+          {
+            "start_seconds": 5590,
+            "end_seconds": 5723,
+            "kind": "other",
+            "topic": "Closing roundup, upcoming episodes and program sign-off"
+          }
+        ],
+        "estimated_editorial_ai_fraction": 0.9738908519827247
+      },
+      "written_reading_time_minutes": 4,
+      "whole_episode_reviewed": true,
+      "editorial_segments": [
+        {
+          "start_seconds": 0,
+          "end_seconds": 394,
+          "kind": "advertisement",
+          "topic": "Opening introduction and promotion of the hosts’ training products"
+        },
+        {
+          "start_seconds": 394,
+          "end_seconds": 1428,
+          "kind": "ai",
+          "topic": "AI capability claims and the policy response around data protection"
+        },
+        {
+          "start_seconds": 1428,
+          "end_seconds": 2168,
+          "kind": "ai",
+          "topic": "Congressional questions about the AI chip supply chain and its governance"
+        },
+        {
+          "start_seconds": 2168,
+          "end_seconds": 3080,
+          "kind": "ai",
+          "topic": "Work compression and the distribution of productivity gains from AI"
+        },
+        {
+          "start_seconds": 3080,
+          "end_seconds": 3315,
+          "kind": "advertisement",
+          "topic": "Mixed host announcements and promotion of industry workshops"
+        },
+        {
+          "start_seconds": 3315,
+          "end_seconds": 3732,
+          "kind": "ai",
+          "topic": "Enterprise AI software and Anthropic’s product direction"
+        },
+        {
+          "start_seconds": 3732,
+          "end_seconds": 4040,
+          "kind": "ai",
+          "topic": "Industry debate about governance of advanced AI systems"
+        },
+        {
+          "start_seconds": 4040,
+          "end_seconds": 4393,
+          "kind": "ai",
+          "topic": "Ambient recording and the social limits of AI-enabled devices"
+        },
+        {
+          "start_seconds": 4393,
+          "end_seconds": 4699,
+          "kind": "ai",
+          "topic": "Public discussion of legal personhood for AI systems"
+        },
+        {
+          "start_seconds": 4699,
+          "end_seconds": 4989,
+          "kind": "ai",
+          "topic": "Debate over claims concerning the speed of AI disruption"
+        },
+        {
+          "start_seconds": 4989,
+          "end_seconds": 5437,
+          "kind": "ai",
+          "topic": "A practical use case for incorporating AI into knowledge work"
+        },
+        {
+          "start_seconds": 5437,
+          "end_seconds": 5590,
+          "kind": "ai",
+          "topic": "Updates on AI products and startup financing"
+        },
+        {
+          "start_seconds": 5590,
+          "end_seconds": 5723,
+          "kind": "other",
+          "topic": "Closing roundup, upcoming episodes and program sign-off"
+        }
+      ],
+      "content_review_basis": "The publisher provides a timecoded transcript across the program. The work-compression chapter begins at 36:08. The hosts also promote their own training; sponsor and mixed promotional intervals are excluded conservatively.",
+      "estimated_editorial_ai_fraction": 0.9738908519827247
+    }
+  ],
+  "images": [
+    {
+      "story_id": "dec10-training-signals",
+      "status": "pending",
+      "accepted": false,
+      "placeholder_id": "illustration-pending-1200x630-v1",
+      "alt": "A large pool of runs narrows to a few flagged traces, then a reviewer separates stated reasoning from observed behavior."
+    },
+    {
+      "story_id": "dec10-benchmark-scope",
+      "status": "pending",
+      "accepted": false,
+      "placeholder_id": "illustration-pending-1200x630-v1",
+      "alt": "Three labeled test environments lead to a bounded comparison with the hardest environment unfinished for both models."
+    },
+    {
+      "story_id": "dec10-mazda-drag",
+      "status": "pending",
+      "accepted": false,
+      "placeholder_id": "illustration-pending-1200x630-v1",
+      "alt": "A nose panel improves a local flow measurement while redirected air increases drag in the rear wake."
+    },
+    {
+      "story_id": "dec10-bookkeeping-review",
+      "status": "pending",
+      "accepted": false,
+      "placeholder_id": "illustration-pending-1200x630-v1",
+      "alt": "A proposed ledger change passes validation and human approval before its identifier links the posted change to the conversation."
+    },
+    {
+      "story_id": "dec10-shared-quota",
+      "status": "pending",
+      "accepted": false,
+      "placeholder_id": "illustration-pending-1200x630-v1",
+      "alt": "A shared request allowance feeds two queues, with an explicit allocation protecting an urgent task."
+    },
+    {
+      "story_id": "dec10-skill-routing",
+      "status": "pending",
+      "accepted": false,
+      "placeholder_id": "illustration-pending-1200x630-v1",
+      "alt": "Two similar requests test one skill description while a shared approval rule remains visible on both paths."
+    }
+  ],
+  "book_mappings": [
+    {
+      "story_id": "dec10-training-signals",
+      "headline": "When a model reasons about its next training update",
+      "book": "Reliable Generative AI",
+      "concept_or_chapter": "Reading evaluation evidence",
+      "connection": "Keep the denominator beside any striking trace.",
+      "what_to_study_next": "Ask what the monitor could actually detect, whether the behavior changed the answer, and whether another model shows the same pattern before treating rare examples as an estimate for production use."
+    },
+    {
+      "story_id": "dec10-benchmark-scope",
+      "headline": "What a three-range model comparison can tell an evaluator",
+      "book": "Reliable Generative AI Context Engineering",
+      "concept_or_chapter": "Bounding a comparison",
+      "connection": "When reading a benchmark, record the model version, the comparison date and the hardest task left unfinished.",
+      "what_to_study_next": "Those three details help an evaluator distinguish a narrow change in relative performance from a claim that two systems are interchangeable."
+    },
+    {
+      "story_id": "dec10-mazda-drag",
+      "headline": "Mazda improved airflow at the nose and found more drag at the rear",
+      "book": "Generative AI Professional Prompt Engineering Guide",
+      "concept_or_chapter": "Choosing a system-level measure",
+      "connection": "Before asking AI to optimize part of a workflow, write down how the whole process will be judged.",
+      "what_to_study_next": "Measure both before adopting the proposed change."
+    },
+    {
+      "story_id": "dec10-bookkeeping-review",
+      "headline": "Follow a proposed bookkeeping change from conversation to ledger",
+      "book": "Generative AI Prompt Engineering Learning Ecosystem",
+      "concept_or_chapter": "Preserving business context",
+      "connection": "Pick one proposed reconciliation and trace it back to the supporting transaction.",
+      "what_to_study_next": "That exercise reveals what a human reviewer can verify."
+    },
+    {
+      "story_id": "dec10-shared-quota",
+      "headline": "Give agent teams a rule for sharing a scarce resource",
+      "book": "Reliable Generative AI Context Engineering",
+      "concept_or_chapter": "Giving agents priorities",
+      "connection": "Try two queues in a harmless office exercise.",
+      "what_to_study_next": "Ask who may use the last available slot, then check whether an urgent item still gets through when routine work arrives first."
+    },
+    {
+      "story_id": "dec10-skill-routing",
+      "headline": "Agent Skill: test which instructions a task actually loads",
+      "book": "Reliable Generative AI Context Engineering",
+      "concept_or_chapter": "Writing and testing task triggers",
+      "connection": "Choose one recurring office task and one lookalike that should skip it.",
+      "what_to_study_next": "Keep shared approval rules visible in both cases."
+    }
+  ],
+  "video_prequalification": {
+    "schema_version": "daily-compiler-video-prequalification-v1",
+    "edition_date": "2026-12-10",
+    "reviewed_at": "2026-12-10T03:34:58.621491+00:00",
+    "candidates": [
+      {
+        "candidate_id": "computerphile-riemann",
+        "title": "Can We Trust an AI Proof of the Riemann Hypothesis?",
+        "publisher": "Computerphile",
+        "url": "https://www.youtube.com/watch?v=2xupbb_ULxg",
+        "original_date": "2026-12-03",
+        "duration_minutes": 11.4333333333,
+        "editorial_evidence": "Computerphile uses a concrete Lean proof artifact to separate machine-generated formal code from independent mathematical understanding. The episode makes verification burden, readable reasoning and tool-checked validity distinct.",
+        "research_disposition": "Preferred non-news final candidate from an underrepresented original publisher; protected playback must verify the exact full programme.",
+        "content_evidence_url": "https://www.youtube.com/watch?v=2xupbb_ULxg",
+        "content_reviewed": true,
+        "public_player_checked": true,
+        "checked_at": "2026-12-10T01:33:24.294Z",
+        "verification": {
+          "identity_verified": true,
+          "duration_verified": true,
+          "playback_verified": false,
+          "player_check_scope": "Exact publisher, title, date, duration and programme description checked. Advancing signed-out playback awaits the protected probe.",
+          "publisher_channel_id": "UC9-y-6csu5WGm29I7JiwpnA",
+          "publisher_channel_url": "https://www.youtube.com/channel/UC9-y-6csu5WGm29I7JiwpnA",
+          "publisher_channel_verified": true
+        }
+      },
+      {
+        "candidate_id": "sam-docling-v2",
+        "title": "I Tested IBM’s Free Docling V2 Models on 110 Pages",
+        "publisher": "Sam Witteveen",
+        "url": "https://www.youtube.com/watch?v=8YHbaulLXAM",
+        "original_date": "2026-12-08",
+        "duration_minutes": 16.3333333333,
+        "editorial_evidence": "Witteveen tests the 2B and 500M Granite Docling V2 models on equations, handwriting, figures and a 110-page document set. The original model release and technical report were read separately so creator observations are not presented as independent benchmark replication.",
+        "research_disposition": "Preferred non-news final candidate from an underrepresented practitioner publisher; protected playback must verify the exact full programme.",
+        "content_evidence_url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+        "content_reviewed": true,
+        "public_player_checked": true,
+        "checked_at": "2026-12-10T01:33:24.294Z",
+        "verification": {
+          "identity_verified": true,
+          "duration_verified": true,
+          "playback_verified": false,
+          "player_check_scope": "Exact publisher, title, date, duration and substantive programme description checked. Advancing signed-out playback awaits the protected probe.",
+          "publisher_channel_id": "UC55ODQSvARtgSyc8ThfiepQ",
+          "publisher_channel_url": "https://www.youtube.com/channel/UC55ODQSvARtgSyc8ThfiepQ",
+          "publisher_channel_verified": true
+        }
+      },
+      {
+        "candidate_id": "gary-qwen4",
+        "title": "Qwen4 35B Has No Business Being This Good — It Blew Past My Expectations",
+        "publisher": "Gary Explains",
+        "url": "https://www.youtube.com/watch?v=91hB_qVWHIo",
+        "original_date": "2026-12-08",
+        "duration_minutes": 11.4,
+        "editorial_evidence": "Gary tests Qwen4 on an interpreter for a new language and a Rust desktop rather than repeating a release sheet. The Qwen model card was checked separately, and the hands-on observations are not generalized into universal performance claims.",
+        "research_disposition": "First reserve candidate from a distinct underrepresented non-news publisher; protected playback must verify the exact full programme.",
+        "content_evidence_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "content_reviewed": true,
+        "public_player_checked": true,
+        "checked_at": "2026-12-10T01:33:24.294Z",
+        "verification": {
+          "identity_verified": true,
+          "duration_verified": true,
+          "playback_verified": false,
+          "player_check_scope": "Exact publisher, title, date, duration and programme description checked. Advancing signed-out playback awaits the protected probe.",
+          "publisher_channel_id": "UCRjSO-juFtngAeJGJRMdIZw",
+          "publisher_channel_url": "https://www.youtube.com/channel/UCRjSO-juFtngAeJGJRMdIZw",
+          "publisher_channel_verified": true
+        }
+      },
+      {
+        "candidate_id": "two-minute-papers-qwen4",
+        "title": "This Free AI Just Made AI Subscriptions Look Ridiculous",
+        "publisher": "Two Minute Papers",
+        "url": "https://www.youtube.com/watch?v=9cAkSBXcPUk",
+        "original_date": "2026-12-08",
+        "duration_minutes": 5.3833333333,
+        "editorial_evidence": "The exact episode explains the open Qwen4 35B release and links its source material. It is retained as a reserve only, because a second final video about the same model would reduce event diversity.",
+        "research_disposition": "Second-reserve candidate from a registered, underrepresented non-news publisher; request only after the first protected reserve probe is archived.",
+        "content_evidence_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "content_reviewed": true,
+        "public_player_checked": true,
+        "checked_at": "2026-12-10T01:33:24.294Z",
+        "verification": {
+          "identity_verified": true,
+          "duration_verified": true,
+          "playback_verified": false,
+          "player_check_scope": "Exact publisher, title, date, duration and source list checked. Advancing signed-out playback awaits a protected probe.",
+          "publisher_channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
+          "publisher_channel_url": "https://www.youtube.com/channel/UCbfYPyITQ-7l4upoX8nvctg",
+          "publisher_channel_verified": true
+        }
+      },
+      {
+        "candidate_id": "ai-engineer-harness",
+        "title": "I deleted 90% of my harness (And It Got Better) — Philipp Schmid, Google DeepMind",
+        "publisher": "AI Engineer",
+        "url": "https://www.youtube.com/watch?v=AnUH-wLTizU",
+        "original_date": "2026-12-07",
+        "duration_minutes": 15.9833333333,
+        "editorial_evidence": "The full publisher transcript compares four harnesses over roughly 350 tasks. Similar scores conceal different turn, token and cost routes; one-run-per-task and missing opening audio are preserved as limits.",
+        "research_disposition": "Substantive Top 10 candidate retained in the pool, but not in the first request because the prior edition’s protected player probe failed.",
+        "content_evidence_url": "https://ai.engineer/talks/AnUH-wLTizU-i-deleted-90-my-harness-it-got",
+        "content_reviewed": true,
+        "public_player_checked": true,
+        "checked_at": "2026-12-10T01:33:24.294Z",
+        "verification": {
+          "identity_verified": true,
+          "duration_verified": true,
+          "playback_verified": false,
+          "player_check_scope": "Exact standalone identity and full publisher transcript checked; the December 9 protected playback failure remains unresolved.",
+          "publisher_channel_id": "UCLKPca3kwwd-B59HNr-_lvA",
+          "publisher_channel_url": "https://www.youtube.com/channel/UCLKPca3kwwd-B59HNr-_lvA",
+          "publisher_channel_verified": true
+        }
+      },
+      {
+        "candidate_id": "stanford-hai-next-chapter",
+        "title": "Confronting Our AI Future: Stanford HAI’s Next Chapter with James Landay",
+        "publisher": "Stanford HAI",
+        "url": "https://www.youtube.com/watch?v=j7yShk0yD2s",
+        "original_date": "2026-11-11",
+        "duration_minutes": 11.9833333333,
+        "editorial_evidence": "The exact conference programme frames institutional choices around work, education and governance. It is a distinct publisher and event, but has less mechanism detail than the preferred programmes.",
+        "research_disposition": "Pool candidate retained for a later protected probe only if a stronger reserve fails.",
+        "content_evidence_url": "https://eindhovense.ai/en/tv/confronting-our-ai-future-stanford-hai-s-next-chapter-with-james-landay",
+        "content_reviewed": true,
+        "public_player_checked": true,
+        "checked_at": "2026-12-10T01:33:24.294Z",
+        "verification": {
+          "identity_verified": true,
+          "duration_verified": true,
+          "playback_verified": false,
+          "player_check_scope": "Exact publisher, title, duration and conference context checked. Advancing signed-out playback awaits a protected probe.",
+          "publisher_channel_id": "UChugFTK0KyrES9terTid8vA",
+          "publisher_channel_url": "https://www.youtube.com/channel/UChugFTK0KyrES9terTid8vA",
+          "publisher_channel_verified": true
+        }
+      },
+      {
+        "candidate_id": "fosdem-energy",
+        "title": "The Hidden Cost of Intelligence: The Energy Footprint of AI from Code to GPU Kernels",
+        "publisher": "FOSDEM",
+        "url": "https://video.fosdem.org/2026/ud2120/SPJDGF-energy-footprint-ai.av1.webm",
+        "original_date": "2026-01-31",
+        "duration_minutes": 7.024,
+        "editorial_evidence": "Tushar Sharma explains why aggregate GPU and system power readings cannot attribute energy to one function or request. The recording and captions distinguish system-level meters from instrumentation and kernel-level prediction.",
+        "research_disposition": "Publisher recording and complete captions. Runtime observed in a fresh browser; final selection awaits protected playback.",
+        "content_evidence_url": "https://archive.fosdem.org/2026/schedule/event/SPJDGF-energy-footprint-ai/",
+        "content_reviewed": true,
+        "public_player_checked": true,
+        "checked_at": "2026-12-10T03:34:58.621491+00:00",
+        "verification": {
+          "identity_verified": true,
+          "duration_verified": true,
+          "playback_verified": false,
+          "player_check_scope": "Publisher player and recording identity reviewed; protected signed-out playback to be established by the changed request."
+        }
+      },
+      {
+        "candidate_id": "mrmcd-bias",
+        "title": "What if we could just ask AI to be less biased?",
+        "publisher": "MRMCD",
+        "url": "https://cdn.media.ccc.de/events/mrmcd/mrmcd23/h264-sd/mrmcd23-285-eng-What_if_we_could_just_ask_AI_to_be_less_biased_sd.mp4",
+        "original_date": "2023-09-02",
+        "duration_minutes": 19.824,
+        "editorial_evidence": "Patrick Schramowski distinguishes changing the training corpus or fine-tuning from steering an already deployed text-to-image system. The choice of which values to encode remains a contextual decision.",
+        "research_disposition": "Original conference description and downloadable complete recording. Historical context; no claim about current model behavior.",
+        "content_evidence_url": "https://media.ccc.de/v/2023-285-what-if-we-could-just-ask-ai-to-be-less-biased-",
+        "content_reviewed": true,
+        "public_player_checked": true,
+        "checked_at": "2026-12-10T03:34:58.621491+00:00",
+        "verification": {
+          "identity_verified": true,
+          "duration_verified": true,
+          "playback_verified": false,
+          "player_check_scope": "Publisher player and recording identity reviewed; protected signed-out playback to be established by the changed request."
+        }
+      },
+      {
+        "candidate_id": "apple-visual-discovery",
+        "title": "Best practices for integrating visual intelligence in your app",
+        "publisher": "Apple Developer",
+        "url": "https://devstreaming-cdn.apple.com/videos/wwdc/2026/297/5/25343020-b502-4808-967a-6f6460789dc2/downloads/wwdc2026-297_sd.mp4",
+        "original_date": "2026-06-08",
+        "duration_minutes": 17.75,
+        "editorial_evidence": "The WWDC session shows how an image query reaches an app, how app entities describe search results, and how to return matches relevant to the image. It is an implementation walkthrough.",
+        "research_disposition": "Reserve behind two independent conferences because of recent Apple concentration. Azure Friday had no advancing player in the local check.",
+        "content_evidence_url": "https://developer.apple.com/videos/play/wwdc2026/297/",
+        "content_reviewed": true,
+        "public_player_checked": true,
+        "checked_at": "2026-12-10T03:34:58.621491+00:00",
+        "verification": {
+          "identity_verified": true,
+          "duration_verified": true,
+          "playback_verified": false,
+          "player_check_scope": "Publisher player and recording identity reviewed; protected signed-out playback to be established by the changed request."
+        }
+      }
+    ]
+  },
+  "video_source_sweep": {
+    "schema_version": "daily-video-source-sweep-v1",
+    "edition_date": "2026-12-10",
+    "registry_roster_sha256": "170164e3470c53f5d48ca442b1f52b734f0b85e05cb0c8363a51eb30b76fd3df",
+    "registered_count": 37,
+    "enabled_count": 37,
+    "qualification_only_count": 0,
+    "registry_snapshot": [
+      {
+        "resource_id": "deep-20261026-v01-two-minute-papers",
+        "url": "https://www.youtube.com/channel/UCbfYPyITQ-7l4upoX8nvctg",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Two Minute Papers — AI Research Explainers"
+      },
+      {
+        "resource_id": "directory-1c6f5db2559c3c226a112873",
+        "url": "https://ai.engineer/",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "AI Engineer"
+      },
+      {
+        "resource_id": "directory-3834a0112c0e3a754320b557",
+        "url": "https://www.youtube.com/@MicrosoftDeveloper",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Microsoft Developer YouTube"
+      },
+      {
+        "resource_id": "directory-4852e367f74118ff2dc1eec9",
+        "url": "https://www.youtube.com/@googlecloudtech",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Google Cloud Tech YouTube"
+      },
+      {
+        "resource_id": "directory-48665d874f6008894d0d9385",
+        "url": "https://www.youtube.com/@HuggingFace",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Hugging Face YouTube"
+      },
+      {
+        "resource_id": "directory-4c16d138c4a736e78a68127e",
+        "url": "https://www.youtube.com/@github/videos",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "GitHub YouTube"
+      },
+      {
+        "resource_id": "directory-5c5d3d02a420135949164552",
+        "url": "https://www.coreweave.com/builder",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Weights & Biases / CoreWeave Videos"
+      },
+      {
+        "resource_id": "directory-79e16cd5beb5c662c4022a9f",
+        "url": "https://www.youtube.com/@msftmechanics/videos",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Microsoft Mechanics YouTube"
+      },
+      {
+        "resource_id": "directory-8263ca4c9f560c8d9c4df0de",
+        "url": "https://www.youtube.com/@Deeplearningai",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "DeepLearning.AI YouTube"
+      },
+      {
+        "resource_id": "directory-970506fbc577e6091a33c64d",
+        "url": "https://www.youtube.com/@stanfordhai",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Stanford HAI YouTube"
+      },
+      {
+        "resource_id": "directory-9f7087ce2c030a4b9da58499",
+        "url": "https://www.youtube.com/@NVIDIADeveloper",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "NVIDIA Developer YouTube"
+      },
+      {
+        "resource_id": "directory-b93e2368e85f0f95c066463e",
+        "url": "https://www.ibm.com/think/videos",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "IBM Think Videos"
+      },
+      {
+        "resource_id": "directory-d1527db7c06b4e83370b7546",
+        "url": "https://www.youtube.com/@CohereAI",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Cohere YouTube"
+      },
+      {
+        "resource_id": "directory-d5428d030dfff7d4639258e3",
+        "url": "https://www.youtube.com/@IBMTechnology/videos",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "IBM Technology YouTube"
+      },
+      {
+        "resource_id": "directory-db682c52794328eb69ebc377",
+        "url": "https://www.youtube.com/@LlamaIndex/videos",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "LlamaIndex YouTube"
+      },
+      {
+        "resource_id": "directory-e2f33b502b264e51983a338a",
+        "url": "https://www.youtube.com/@AWSDevelopers",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "AWS Developers YouTube"
+      },
+      {
+        "resource_id": "directory-e7b100b6b999ac748e052327",
+        "url": "https://www.youtube.com/@GoogleWorkspace/videos",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Google Workspace YouTube"
+      },
+      {
+        "resource_id": "directory-ecf69ec2f036e803388f40ca",
+        "url": "https://www.youtube.com/@LangChain/videos",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "LangChain YouTube"
+      },
+      {
+        "resource_id": "directory-f8085f0f6e72cfbdfde3a0f8",
+        "url": "https://www.youtube.com/@Databricks",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Databricks YouTube"
+      },
+      {
+        "resource_id": "research-20261026-v01",
+        "url": "https://www.youtube.com/@GoogleDevelopers/videos",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Google for Developers Video Channel"
+      },
+      {
+        "resource_id": "research-20261026-v02",
+        "url": "https://www.youtube.com/@n8n-io/videos",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "n8n Official Tutorial Channel"
+      },
+      {
+        "resource_id": "research-20261026-v03",
+        "url": "https://www.youtube.com/@Zapier/videos",
+        "enabled": true,
+        "search_mode": "page",
+        "name": "Zapier Official Tutorials"
+      },
+      {
+        "resource_id": "research-20261026-v04",
+        "url": "https://openai.com/academy/using-chatgpt/",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "OpenAI Academy On-Demand Workshops"
+      },
+      {
+        "resource_id": "research-20261026-v05",
+        "url": "https://aitinkerers.org/",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "AI Tinkerers Talk and Demo Library"
+      },
+      {
+        "resource_id": "research-20261026-v06",
+        "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/copilot-tutorial-meet-microsoft-365-copilot",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Microsoft Copilot Tutorial Videos"
+      },
+      {
+        "resource_id": "research-20261026-v07",
+        "url": "https://arize.com/resources/",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Arize Agent Evaluation Video Guides"
+      },
+      {
+        "resource_id": "video-20261120-3blue1brown",
+        "url": "https://www.3blue1brown.com/?topic=neural-networks",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "3Blue1Brown AI and neural network explanations"
+      },
+      {
+        "resource_id": "video-20261120-ai-coffee-break",
+        "url": "https://aicoffeebreak.com/",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "AI Coffee Break research explanations"
+      },
+      {
+        "resource_id": "video-20261120-computerphile",
+        "url": "https://www.youtube.com/@Computerphile/videos",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Computerphile AI explanations"
+      },
+      {
+        "resource_id": "video-20261120-full-stack-deep-learning",
+        "url": "https://fullstackdeeplearning.com/llm-bootcamp/",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "Full Stack Deep Learning recorded LLM courses"
+      },
+      {
+        "resource_id": "video-20261120-mit-csail-video",
+        "url": "https://www.csail.mit.edu/csail-imagination-action",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "MIT CSAIL research video archive"
+      },
+      {
+        "resource_id": "video-20261120-mit-embodied-intelligence",
+        "url": "https://ei.csail.mit.edu/seminars.html",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "MIT Embodied Intelligence seminars"
+      },
+      {
+        "resource_id": "video-20261120-pytorch-foundation",
+        "url": "https://pytorch.org/webinars/",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "PyTorch Foundation technical talks and demonstrations"
+      },
+      {
+        "resource_id": "video-20261120-statquest",
+        "url": "https://statquest.org/video_index.html",
+        "enabled": true,
+        "search_mode": "site_search",
+        "name": "StatQuest neural networks and AI"
+      },
+      {
+        "resource_id": "youtube-anthropic",
+        "url": "https://www.youtube.com/@anthropic-ai",
+        "enabled": true,
+        "search_mode": "page",
+        "name": "Anthropic on YouTube"
+      },
+      {
+        "resource_id": "youtube-google-deepmind",
+        "url": "https://www.youtube.com/@googledeepmind",
+        "enabled": true,
+        "search_mode": "page",
+        "name": "Google DeepMind on YouTube"
+      },
+      {
+        "resource_id": "youtube-openai",
+        "url": "https://www.youtube.com/@OpenAI",
+        "enabled": true,
+        "search_mode": "page",
+        "name": "OpenAI on YouTube"
+      }
+    ],
+    "observations": [
+      {
+        "resource_id": "deep-20261026-v01-two-minute-papers",
+        "outcome": "CANDIDATES_FOUND",
+        "attempted_at": "2026-12-10T01:33:24.294Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/channel/UCbfYPyITQ-7l4upoX8nvctg",
+        "candidate_urls": [
+          "https://www.youtube.com/watch?v=9cAkSBXcPUk"
+        ],
+        "reason": "The bounded public index inspection yielded the exact December 8 Two Minute Papers Qwen4 programme; content and protected playback remain separate qualification steps."
+      },
+      {
+        "resource_id": "directory-1c6f5db2559c3c226a112873",
+        "outcome": "CANDIDATES_FOUND",
+        "attempted_at": "2026-12-10T01:33:24.294Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://ai.engineer/",
+        "candidate_urls": [
+          "https://www.youtube.com/watch?v=AnUH-wLTizU"
+        ],
+        "reason": "The publisher index and full transcript yielded Philipp Schmid’s exact 15:59 harness programme; prior protected failure is preserved and requires a new probe before use."
+      },
+      {
+        "resource_id": "directory-3834a0112c0e3a754320b557",
+        "outcome": "NO_RELEVANT_VIDEO",
+        "attempted_at": "2026-12-10T01:33:24.294Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@MicrosoftDeveloper",
+        "candidate_urls": [],
+        "reason": "The registered route directory-3834a0112c0e3a754320b557 was opened in the bounded public index sweep; no exact programme was retained after date, duration, novelty and promotional-risk screening, and no playback claim is made."
+      },
+      {
+        "resource_id": "directory-4852e367f74118ff2dc1eec9",
+        "outcome": "NO_RELEVANT_VIDEO",
+        "attempted_at": "2026-12-10T01:33:24.294Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@googlecloudtech",
+        "candidate_urls": [],
+        "reason": "The registered route directory-4852e367f74118ff2dc1eec9 was opened in the bounded public index sweep; no exact programme was retained after date, duration, novelty and promotional-risk screening, and no playback claim is made."
+      },
+      {
+        "resource_id": "directory-48665d874f6008894d0d9385",
+        "outcome": "NO_RELEVANT_VIDEO",
+        "attempted_at": "2026-12-10T01:33:24.294Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@HuggingFace",
+        "candidate_urls": [],
+        "reason": "The registered route directory-48665d874f6008894d0d9385 was opened in the bounded public index sweep; no exact programme was retained after date, duration, novelty and promotional-risk screening, and no playback claim is made."
+      },
+      {
+        "resource_id": "directory-4c16d138c4a736e78a68127e",
+        "outcome": "NO_RELEVANT_VIDEO",
+        "attempted_at": "2026-12-10T01:33:24.294Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@github/videos",
+        "candidate_urls": [],
+        "reason": "The registered route directory-4c16d138c4a736e78a68127e was opened in the bounded public index sweep; no exact programme was retained after date, duration, novelty and promotional-risk screening, and no playback claim is made."
+      },
+      {
+        "resource_id": "directory-5c5d3d02a420135949164552",
+        "outcome": "NO_RELEVANT_VIDEO",
+        "attempted_at": "2026-12-10T01:33:24.294Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.coreweave.com/builder",
+        "candidate_urls": [],
+        "reason": "The registered route directory-5c5d3d02a420135949164552 was opened in the bounded public index sweep; no exact programme was retained after date, duration, novelty and promotional-risk screening, and no playback claim is made."
+      },
+      {
+        "resource_id": "directory-79e16cd5beb5c662c4022a9f",
+        "outcome": "NO_RELEVANT_VIDEO",
+        "attempted_at": "2026-12-10T01:33:24.294Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@msftmechanics/videos",
+        "candidate_urls": [],
+        "reason": "The registered route directory-79e16cd5beb5c662c4022a9f was opened in the bounded public index sweep; no exact programme was retained after date, duration, novelty and promotional-risk screening, and no playback claim is made."
+      },
+      {
+        "resource_id": "directory-8263ca4c9f560c8d9c4df0de",
+        "outcome": "NO_RELEVANT_VIDEO",
+        "attempted_at": "2026-12-10T01:33:24.294Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@Deeplearningai",
+        "candidate_urls": [],
+        "reason": "The registered route directory-8263ca4c9f560c8d9c4df0de was opened in the bounded public index sweep; no exact programme was retained after date, duration, novelty and promotional-risk screening, and no playback claim is made."
+      },
+      {
+        "resource_id": "directory-970506fbc577e6091a33c64d",
+        "outcome": "CANDIDATES_FOUND",
+        "attempted_at": "2026-12-10T01:33:24.294Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@stanfordhai",
+        "candidate_urls": [
+          "https://www.youtube.com/watch?v=j7yShk0yD2s"
+        ],
+        "reason": "The Stanford HAI channel inspection yielded the exact 11:59 James Landay programme; it remains an alternate pending complete content and protected playback qualification."
+      },
+      {
+        "resource_id": "directory-9f7087ce2c030a4b9da58499",
+        "outcome": "NO_RELEVANT_VIDEO",
+        "attempted_at": "2026-12-10T01:33:24.294Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@NVIDIADeveloper",
+        "candidate_urls": [],
+        "reason": "The registered route directory-9f7087ce2c030a4b9da58499 was opened in the bounded public index sweep; no exact programme was retained after date, duration, novelty and promotional-risk screening, and no playback claim is made."
+      },
+      {
+        "resource_id": "directory-b93e2368e85f0f95c066463e",
+        "outcome": "NO_RELEVANT_VIDEO",
+        "attempted_at": "2026-12-10T01:33:24.294Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.ibm.com/think/videos",
+        "candidate_urls": [],
+        "reason": "The registered route directory-b93e2368e85f0f95c066463e was opened in the bounded public index sweep; no exact programme was retained after date, duration, novelty and promotional-risk screening, and no playback claim is made."
+      },
+      {
+        "resource_id": "directory-d1527db7c06b4e83370b7546",
+        "outcome": "NO_RELEVANT_VIDEO",
+        "attempted_at": "2026-12-10T01:33:24.294Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@CohereAI",
+        "candidate_urls": [],
+        "reason": "The registered route directory-d1527db7c06b4e83370b7546 was opened in the bounded public index sweep; no exact programme was retained after date, duration, novelty and promotional-risk screening, and no playback claim is made."
+      },
+      {
+        "resource_id": "directory-d5428d030dfff7d4639258e3",
+        "outcome": "NO_RELEVANT_VIDEO",
+        "attempted_at": "2026-12-10T01:33:24.294Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@IBMTechnology/videos",
+        "candidate_urls": [],
+        "reason": "The registered route directory-d5428d030dfff7d4639258e3 was opened in the bounded public index sweep; no exact programme was retained after date, duration, novelty and promotional-risk screening, and no playback claim is made."
+      },
+      {
+        "resource_id": "directory-db682c52794328eb69ebc377",
+        "outcome": "NO_RELEVANT_VIDEO",
+        "attempted_at": "2026-12-10T01:33:24.294Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@LlamaIndex/videos",
+        "candidate_urls": [],
+        "reason": "The registered route directory-db682c52794328eb69ebc377 was opened in the bounded public index sweep; no exact programme was retained after date, duration, novelty and promotional-risk screening, and no playback claim is made."
+      },
+      {
+        "resource_id": "directory-e2f33b502b264e51983a338a",
+        "outcome": "NO_RELEVANT_VIDEO",
+        "attempted_at": "2026-12-10T01:33:24.294Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@AWSDevelopers",
+        "candidate_urls": [],
+        "reason": "The registered route directory-e2f33b502b264e51983a338a was opened in the bounded public index sweep; no exact programme was retained after date, duration, novelty and promotional-risk screening, and no playback claim is made."
+      },
+      {
+        "resource_id": "directory-e7b100b6b999ac748e052327",
+        "outcome": "NO_RELEVANT_VIDEO",
+        "attempted_at": "2026-12-10T01:33:24.294Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@GoogleWorkspace/videos",
+        "candidate_urls": [],
+        "reason": "The registered route directory-e7b100b6b999ac748e052327 was opened in the bounded public index sweep; no exact programme was retained after date, duration, novelty and promotional-risk screening, and no playback claim is made."
+      },
+      {
+        "resource_id": "directory-ecf69ec2f036e803388f40ca",
+        "outcome": "NO_RELEVANT_VIDEO",
+        "attempted_at": "2026-12-10T01:33:24.294Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@LangChain/videos",
+        "candidate_urls": [],
+        "reason": "The registered route directory-ecf69ec2f036e803388f40ca was opened in the bounded public index sweep; no exact programme was retained after date, duration, novelty and promotional-risk screening, and no playback claim is made."
+      },
+      {
+        "resource_id": "directory-f8085f0f6e72cfbdfde3a0f8",
+        "outcome": "NO_RELEVANT_VIDEO",
+        "attempted_at": "2026-12-10T01:33:24.294Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@Databricks",
+        "candidate_urls": [],
+        "reason": "The registered route directory-f8085f0f6e72cfbdfde3a0f8 was opened in the bounded public index sweep; no exact programme was retained after date, duration, novelty and promotional-risk screening, and no playback claim is made."
+      },
+      {
+        "resource_id": "research-20261026-v01",
+        "outcome": "NO_RELEVANT_VIDEO",
+        "attempted_at": "2026-12-10T01:33:24.294Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@GoogleDevelopers/videos",
+        "candidate_urls": [],
+        "reason": "The registered route research-20261026-v01 was opened in the bounded public index sweep; no exact programme was retained after date, duration, novelty and promotional-risk screening, and no playback claim is made."
+      },
+      {
+        "resource_id": "research-20261026-v02",
+        "outcome": "NO_RELEVANT_VIDEO",
+        "attempted_at": "2026-12-10T01:33:24.294Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@n8n-io/videos",
+        "candidate_urls": [],
+        "reason": "The registered route research-20261026-v02 was opened in the bounded public index sweep; no exact programme was retained after date, duration, novelty and promotional-risk screening, and no playback claim is made."
+      },
+      {
+        "resource_id": "research-20261026-v03",
+        "outcome": "NO_RELEVANT_VIDEO",
+        "attempted_at": "2026-12-10T01:33:24.294Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@Zapier/videos",
+        "candidate_urls": [],
+        "reason": "The registered route research-20261026-v03 was opened in the bounded public index sweep; no exact programme was retained after date, duration, novelty and promotional-risk screening, and no playback claim is made."
+      },
+      {
+        "resource_id": "research-20261026-v04",
+        "outcome": "NO_RELEVANT_VIDEO",
+        "attempted_at": "2026-12-10T01:33:24.294Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://openai.com/academy/using-chatgpt/",
+        "candidate_urls": [],
+        "reason": "The registered route research-20261026-v04 was opened in the bounded public index sweep; no exact programme was retained after date, duration, novelty and promotional-risk screening, and no playback claim is made."
+      },
+      {
+        "resource_id": "research-20261026-v05",
+        "outcome": "NO_RELEVANT_VIDEO",
+        "attempted_at": "2026-12-10T01:33:24.294Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://aitinkerers.org/",
+        "candidate_urls": [],
+        "reason": "The registered route research-20261026-v05 was opened in the bounded public index sweep; no exact programme was retained after date, duration, novelty and promotional-risk screening, and no playback claim is made."
+      },
+      {
+        "resource_id": "research-20261026-v06",
+        "outcome": "NO_RELEVANT_VIDEO",
+        "attempted_at": "2026-12-10T01:33:24.294Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://support.microsoft.com/en-us/microsoft-365-copilot/copilot-tutorial-meet-microsoft-365-copilot",
+        "candidate_urls": [],
+        "reason": "The registered route research-20261026-v06 was opened in the bounded public index sweep; no exact programme was retained after date, duration, novelty and promotional-risk screening, and no playback claim is made."
+      },
+      {
+        "resource_id": "research-20261026-v07",
+        "outcome": "NO_RELEVANT_VIDEO",
+        "attempted_at": "2026-12-10T01:33:24.294Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://arize.com/resources/",
+        "candidate_urls": [],
+        "reason": "The registered route research-20261026-v07 was opened in the bounded public index sweep; no exact programme was retained after date, duration, novelty and promotional-risk screening, and no playback claim is made."
+      },
+      {
+        "resource_id": "video-20261120-3blue1brown",
+        "outcome": "NO_RELEVANT_VIDEO",
+        "attempted_at": "2026-12-10T01:33:24.294Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.3blue1brown.com/?topic=neural-networks",
+        "candidate_urls": [],
+        "reason": "The registered route video-20261120-3blue1brown was opened in the bounded public index sweep; no exact programme was retained after date, duration, novelty and promotional-risk screening, and no playback claim is made."
+      },
+      {
+        "resource_id": "video-20261120-ai-coffee-break",
+        "outcome": "NO_RELEVANT_VIDEO",
+        "attempted_at": "2026-12-10T01:33:24.294Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://aicoffeebreak.com/",
+        "candidate_urls": [],
+        "reason": "The registered route video-20261120-ai-coffee-break was opened in the bounded public index sweep; no exact programme was retained after date, duration, novelty and promotional-risk screening, and no playback claim is made."
+      },
+      {
+        "resource_id": "video-20261120-computerphile",
+        "outcome": "CANDIDATES_FOUND",
+        "attempted_at": "2026-12-10T01:33:24.294Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@Computerphile/videos",
+        "candidate_urls": [
+          "https://www.youtube.com/watch?v=2xupbb_ULxg"
+        ],
+        "reason": "The Computerphile index yielded the exact 11:26 December 3 programme on checking AI-generated Lean proofs; the complete programme is retained for protected playback."
+      },
+      {
+        "resource_id": "video-20261120-full-stack-deep-learning",
+        "outcome": "NO_RELEVANT_VIDEO",
+        "attempted_at": "2026-12-10T01:33:24.294Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://fullstackdeeplearning.com/llm-bootcamp/",
+        "candidate_urls": [],
+        "reason": "The registered route video-20261120-full-stack-deep-learning was opened in the bounded public index sweep; no exact programme was retained after date, duration, novelty and promotional-risk screening, and no playback claim is made."
+      },
+      {
+        "resource_id": "video-20261120-mit-csail-video",
+        "outcome": "NO_RELEVANT_VIDEO",
+        "attempted_at": "2026-12-10T01:33:24.294Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.csail.mit.edu/csail-imagination-action",
+        "candidate_urls": [],
+        "reason": "The registered route video-20261120-mit-csail-video was opened in the bounded public index sweep; no exact programme was retained after date, duration, novelty and promotional-risk screening, and no playback claim is made."
+      },
+      {
+        "resource_id": "video-20261120-mit-embodied-intelligence",
+        "outcome": "NO_RELEVANT_VIDEO",
+        "attempted_at": "2026-12-10T01:33:24.294Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://ei.csail.mit.edu/seminars.html",
+        "candidate_urls": [],
+        "reason": "The registered route video-20261120-mit-embodied-intelligence was opened in the bounded public index sweep; no exact programme was retained after date, duration, novelty and promotional-risk screening, and no playback claim is made."
+      },
+      {
+        "resource_id": "video-20261120-pytorch-foundation",
+        "outcome": "NO_RELEVANT_VIDEO",
+        "attempted_at": "2026-12-10T01:33:24.294Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://pytorch.org/webinars/",
+        "candidate_urls": [],
+        "reason": "The registered route video-20261120-pytorch-foundation was opened in the bounded public index sweep; no exact programme was retained after date, duration, novelty and promotional-risk screening, and no playback claim is made."
+      },
+      {
+        "resource_id": "video-20261120-statquest",
+        "outcome": "NO_RELEVANT_VIDEO",
+        "attempted_at": "2026-12-10T01:33:24.294Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://statquest.org/video_index.html",
+        "candidate_urls": [],
+        "reason": "The registered route video-20261120-statquest was opened in the bounded public index sweep; no exact programme was retained after date, duration, novelty and promotional-risk screening, and no playback claim is made."
+      },
+      {
+        "resource_id": "youtube-anthropic",
+        "outcome": "NO_RELEVANT_VIDEO",
+        "attempted_at": "2026-12-10T01:33:24.294Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@anthropic-ai",
+        "candidate_urls": [],
+        "reason": "The registered route youtube-anthropic was opened in the bounded public index sweep; no exact programme was retained after date, duration, novelty and promotional-risk screening, and no playback claim is made."
+      },
+      {
+        "resource_id": "youtube-google-deepmind",
+        "outcome": "NO_RELEVANT_VIDEO",
+        "attempted_at": "2026-12-10T01:33:24.294Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@googledeepmind",
+        "candidate_urls": [],
+        "reason": "The registered route youtube-google-deepmind was opened in the bounded public index sweep; no exact programme was retained after date, duration, novelty and promotional-risk screening, and no playback claim is made."
+      },
+      {
+        "resource_id": "youtube-openai",
+        "outcome": "NO_RELEVANT_VIDEO",
+        "attempted_at": "2026-12-10T01:33:24.294Z",
+        "method": "DIRECT_PAGE",
+        "checked_url": "https://www.youtube.com/@OpenAI",
+        "candidate_urls": [],
+        "reason": "The registered route youtube-openai was opened in the bounded public index sweep; no exact programme was retained after date, duration, novelty and promotional-risk screening, and no playback claim is made."
+      }
+    ],
+    "rule": "Attempt discovery at every registered video source, including disabled qualification leads. Record actual source-specific results before selection lock. A plan is not evidence of an attempt; disabled leads remain unapproved for selection until independently qualified.",
+    "reviewed_at": "2026-12-10T01:33:24.294Z"
+  },
+  "source_discovery_audit": {
+    "reviewed_at": "2026-12-10T03:50:41.802Z",
+    "candidates": [
+      {
+        "url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+        "publisher": "OpenAI",
+        "original_date": "2026-12-09",
+        "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+        "disposition": "selected",
+        "checked_at": "2026-12-10T01:21:00Z",
+        "disposition_reason": "The Mazda simulation includes an independently checked whole-vehicle reversal. Google’s river forecast study concerns local observations in predictive hydrology and does not show a generative design loop."
+      },
+      {
+        "url": "https://openai.com/safety-alignment/update-aware-reasoning/",
+        "publisher": "OpenAI",
+        "original_date": "2026-12-08",
+        "title": "Update-aware reasoning in an internal OpenAI model",
+        "disposition": "selected",
+        "checked_at": "2026-12-10T01:22:00Z",
+        "disposition_reason": "The Mazda project also uses evaluation, but its design simulations cannot answer whether a training trace reveals that a model is anticipating an update."
+      },
+      {
+        "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+        "publisher": "UK AI Security Institute",
+        "original_date": "2026-12-08",
+        "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+        "disposition": "selected",
+        "checked_at": "2026-12-10T01:23:00Z",
+        "disposition_reason": "OpenAI’s newly reviewed training study measures reasoning within one model. The institute instead compares two named model versions under the same bounded evaluation."
+      },
+      {
+        "url": "https://www.anthropic.com/research/multi-agent-governance",
+        "publisher": "Anthropic",
+        "original_date": "2026-12-09",
+        "title": "The political economy of multi-agent governance",
+        "disposition": "selected",
+        "checked_at": "2026-12-10T01:24:00Z",
+        "disposition_reason": "The comparison of rules and incentives supplies a concrete shared-resource test beyond the payment and bookkeeping examples considered in the same research cycle."
+      },
+      {
+        "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+        "publisher": "claude.com",
+        "original_date": "2026-12-08",
+        "title": "intuit quickbooks in claude",
+        "disposition": "considered",
+        "checked_at": "2026-12-10T01:25:00Z",
+        "disposition_reason": "Complete first-party workflow description, setup boundary, approval behavior and stated US availability."
+      },
+      {
+        "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+        "publisher": "huggingface.co",
+        "original_date": "2026-11-24",
+        "title": "granite docling v2 compact vision language models",
+        "disposition": "considered",
+        "checked_at": "2026-12-10T01:26:00Z",
+        "disposition_reason": "Complete release article for model sizes, training claims, document tasks, license and deployment options."
+      },
+      {
+        "url": "https://arxiv.org/abs/2611.37727",
+        "publisher": "arxiv.org",
+        "original_date": "2026-11-24",
+        "title": "2611.37727",
+        "disposition": "considered",
+        "checked_at": "2026-12-10T01:26:30Z",
+        "disposition_reason": "Abstract, methods, benchmark tables, model sizes and limitations for the Granite Docling V2 technical report."
+      },
+      {
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "publisher": "huggingface.co",
+        "original_date": "2026-12-03",
+        "title": "Qwen4 35B A3B",
+        "disposition": "considered",
+        "checked_at": "2026-12-10T01:27:00Z",
+        "disposition_reason": "Complete model card for architecture, multimodal inputs, context, license and serving guidance."
+      },
+      {
+        "url": "https://ai.engineer/talks/AnUH-wLTizU-i-deleted-90-my-harness-it-got",
+        "publisher": "ai.engineer",
+        "original_date": "2026-11-11",
+        "title": "AnUH wLTizU i deleted 90 my harness it got",
+        "disposition": "considered",
+        "checked_at": "2026-12-10T01:26:45Z",
+        "disposition_reason": "Full publisher transcript, 15:59 program identity, roughly 350-task comparison, one-run limitation, token and cost observations."
+      },
+      {
+        "url": "https://hai.stanford.edu/news/benchmarking-is-central-to-ai-but-you-might-be-sued-for-it",
+        "publisher": "hai.stanford.edu",
+        "original_date": "2026-12-08",
+        "title": "benchmarking is central to ai but you might be sued for it",
+        "disposition": "considered",
+        "checked_at": "2026-12-10T01:26:46Z",
+        "disposition_reason": "Complete article and study synopsis covering nearly 100,000 terms documents, the validated classification pipeline, reported prevalence, time trend and legal uncertainty."
+      },
+      {
+        "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+        "publisher": "research.google",
+        "original_date": "2026-12-08",
+        "title": "global models local rivers our flood forecasting pilot with the wmo",
+        "disposition": "considered",
+        "checked_at": "2026-12-10T01:26:47Z",
+        "disposition_reason": "Complete three-year WMO pilot account: 279 partner gauges, roughly 15,000 training watersheds, held-out comparisons, local-model counterexample and deployment requirements."
+      },
+      {
+        "url": "https://podcast.smarterx.ai/shownotes/the-ai-show-episode-255-nvidia-reinstates-jensen-huang-ai-solves-the-riemann-hypothesis-why-enterprises-are-stuck-on-ai-deepminds-recursive-self-improvement-clone",
+        "publisher": "podcast.smarterx.ai",
+        "original_date": "2026-12-08",
+        "title": "the ai show episode 255 nvidia reinstates jensen huang ai solves the riemann hypothesis why enterprises are stuck on ai deepminds recursive self improvement clone",
+        "disposition": "considered",
+        "checked_at": "2026-12-10T01:26:47Z",
+        "disposition_reason": "Episode-specific show notes and full timestamp structure for episode 256; distinct cryptography, work-compression and enterprise topics."
+      },
+      {
+        "url": "https://www.iheart.com/podcast/269-the-artificial-intelligenc-79891654/episode/interview-113-babak-hodjat-chief-ai-351678906/",
+        "publisher": "www.iheart.com",
+        "original_date": "2026-12-07",
+        "title": "interview 113 babak hodjat chief ai 351678906",
+        "disposition": "considered",
+        "checked_at": "2026-12-10T01:26:48Z",
+        "disposition_reason": "Complete episode description and 34-minute identity covering agent conflicts, website access, non-AI arbitration and deployment sequence."
+      },
+      {
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+        "publisher": "blog.google",
+        "original_date": "2026-12-08",
+        "title": "nano banana 3",
+        "disposition": "considered",
+        "checked_at": "2026-12-10T01:26:48Z",
+        "disposition_reason": "Complete launch article, availability, layers, SVG, watermarking and product-dependent limits."
+      },
+      {
+        "url": "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3",
+        "publisher": "cloud.google.com",
+        "original_date": "2026-12-08",
+        "title": "devs guide to nano banana 3",
+        "disposition": "considered",
+        "checked_at": "2026-12-10T01:26:49Z",
+        "disposition_reason": "Complete developer guide covering Nano Banana 3 controls, SVG and layered output, watermarking, pricing context and deployment-dependent constraints."
+      },
+      {
+        "url": "https://investors.intuit.com/_assets/_0f7bb91008d58372a404e91e1efb6871/intuit/news/2026-12-08_Intuit_and_Anthropic_Announce_QuickBooks_in_1336.pdf",
+        "publisher": "Intuit",
+        "original_date": "2026-12-08",
+        "title": "Intuit and Anthropic Announce QuickBooks in Claude: Frontier AI Meets the Trusted Financial Platform Behind Millions of Businesses",
+        "disposition": "selected",
+        "checked_at": "2026-12-10T03:50:41.802Z",
+        "disposition_reason": "Intuit documents the ledger write and its approval trail. The general account of agent governance does not show an accounting system recording an approved change."
+      },
+      {
+        "url": "https://www.liamstechnotes.com/blog/2026-12/skills-or-agentsmd-surfacing-project-context-to-ai-agents",
+        "publisher": "Liam’s Tech Notes",
+        "original_date": "2026-12-07",
+        "title": "Skills or AGENTS.md? Surfacing project context to AI agents",
+        "disposition": "selected",
+        "checked_at": "2026-12-10T03:50:41.802Z",
+        "disposition_reason": "The newer n8n Skill Sync walkthrough focuses on keeping installed versions current. This author asks which task should invoke a procedure at all, a different failure to test."
+      }
+    ],
+    "fallback_decisions": [
+      {
+        "story_id": "dec10-training-signals",
+        "newer_sources_considered": [
+          "https://openai.com/index/mazda-openai-automotive-design-astra/",
+          "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+          "https://www.anthropic.com/research/multi-agent-governance",
+          "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+          "https://hai.stanford.edu/news/benchmarking-is-central-to-ai-but-you-might-be-sued-for-it",
+          "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+          "https://podcast.smarterx.ai/shownotes/the-ai-show-episode-255-nvidia-reinstates-jensen-huang-ai-solves-the-riemann-hypothesis-why-enterprises-are-stuck-on-ai-deepminds-recursive-self-improvement-clone",
+          "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3",
+          "https://investors.intuit.com/_assets/_0f7bb91008d58372a404e91e1efb6871/intuit/news/2026-12-08_Intuit_and_Anthropic_Announce_QuickBooks_in_1336.pdf"
+        ],
+        "why_selected_over_recent_options": "The Mazda project also uses evaluation, but its design simulations cannot answer whether a training trace reveals that a model is anticipating an update."
+      },
+      {
+        "story_id": "dec10-benchmark-scope",
+        "newer_sources_considered": [
+          "https://openai.com/index/mazda-openai-automotive-design-astra/",
+          "https://openai.com/safety-alignment/update-aware-reasoning/",
+          "https://www.anthropic.com/research/multi-agent-governance",
+          "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+          "https://hai.stanford.edu/news/benchmarking-is-central-to-ai-but-you-might-be-sued-for-it",
+          "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+          "https://podcast.smarterx.ai/shownotes/the-ai-show-episode-255-nvidia-reinstates-jensen-huang-ai-solves-the-riemann-hypothesis-why-enterprises-are-stuck-on-ai-deepminds-recursive-self-improvement-clone",
+          "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3",
+          "https://investors.intuit.com/_assets/_0f7bb91008d58372a404e91e1efb6871/intuit/news/2026-12-08_Intuit_and_Anthropic_Announce_QuickBooks_in_1336.pdf"
+        ],
+        "why_selected_over_recent_options": "OpenAI’s newly reviewed training study measures reasoning within one model. The institute instead compares two named model versions under the same bounded evaluation."
+      },
+      {
+        "story_id": "dec10-mazda-drag",
+        "newer_sources_considered": [
+          "https://www.anthropic.com/research/multi-agent-governance"
+        ],
+        "why_selected_over_recent_options": "The Mazda simulation includes an independently checked whole-vehicle reversal. Google’s river forecast study concerns local observations in predictive hydrology and does not show a generative design loop."
+      },
+      {
+        "story_id": "dec10-bookkeeping-review",
+        "newer_sources_considered": [
+          "https://openai.com/index/mazda-openai-automotive-design-astra/",
+          "https://openai.com/safety-alignment/update-aware-reasoning/",
+          "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+          "https://www.anthropic.com/research/multi-agent-governance",
+          "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+          "https://hai.stanford.edu/news/benchmarking-is-central-to-ai-but-you-might-be-sued-for-it",
+          "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+          "https://podcast.smarterx.ai/shownotes/the-ai-show-episode-255-nvidia-reinstates-jensen-huang-ai-solves-the-riemann-hypothesis-why-enterprises-are-stuck-on-ai-deepminds-recursive-self-improvement-clone",
+          "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3"
+        ],
+        "why_selected_over_recent_options": "Intuit documents the ledger write and its approval trail. The general account of agent governance does not show an accounting system recording an approved change."
+      },
+      {
+        "story_id": "dec10-shared-quota",
+        "newer_sources_considered": [
+          "https://openai.com/index/mazda-openai-automotive-design-astra/"
+        ],
+        "why_selected_over_recent_options": "The comparison of rules and incentives supplies a concrete shared-resource test beyond the payment and bookkeeping examples considered in the same research cycle."
+      },
+      {
+        "story_id": "dec10-skill-routing",
+        "newer_sources_considered": [
+          "https://openai.com/index/mazda-openai-automotive-design-astra/",
+          "https://openai.com/safety-alignment/update-aware-reasoning/",
+          "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+          "https://www.anthropic.com/research/multi-agent-governance",
+          "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+          "https://hai.stanford.edu/news/benchmarking-is-central-to-ai-but-you-might-be-sued-for-it",
+          "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+          "https://podcast.smarterx.ai/shownotes/the-ai-show-episode-255-nvidia-reinstates-jensen-huang-ai-solves-the-riemann-hypothesis-why-enterprises-are-stuck-on-ai-deepminds-recursive-self-improvement-clone",
+          "https://www.iheart.com/podcast/269-the-artificial-intelligenc-79891654/episode/interview-113-babak-hodjat-chief-ai-351678906/",
+          "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3",
+          "https://investors.intuit.com/_assets/_0f7bb91008d58372a404e91e1efb6871/intuit/news/2026-12-08_Intuit_and_Anthropic_Announce_QuickBooks_in_1336.pdf"
+        ],
+        "why_selected_over_recent_options": "The newer n8n Skill Sync walkthrough focuses on keeping installed versions current. This author asks which task should invoke a procedure at all, a different failure to test."
+      }
+    ],
+    "index_review": {
+      "eligible": 184,
+      "eligible_ids": [
+        "acl-anthology",
+        "anthropic",
+        "anthropic-news",
+        "article-databricks-ai-research",
+        "article-ibm-research-ai",
+        "article-nvidia-technical-ai",
+        "arxiv-cs-ai",
+        "arxiv-cs-cl",
+        "arxiv-cs-lg",
+        "berkeley-bair",
+        "deep-20261026-a01-google-research",
+        "deep-20261026-a02-microsoft-ai",
+        "deep-20261026-a03-nvidia-news",
+        "deep-20261026-p01-lex",
+        "deep-20261026-p02-data-skeptic",
+        "deep-20261026-v01-two-minute-papers",
+        "deepseek-news",
+        "directory-055badde01b32d19771532e7",
+        "directory-06aa5423549ae7ab03534d6d",
+        "directory-0be5c22bd2fbf2c24835cdf8",
+        "directory-0dffb60aadd4ba31b5c090dc",
+        "directory-1c6f5db2559c3c226a112873",
+        "directory-207b781e953be997d6f84c93",
+        "directory-22bfce3172fd5a67ebfcdde4",
+        "directory-242c2a2fc81a43d41f199129",
+        "directory-2f92b46f1e169255a4c25763",
+        "directory-30c771704ce20d310317aee8",
+        "directory-3834a0112c0e3a754320b557",
+        "directory-3c29ebc2d9cbcc9f11312e28",
+        "directory-3c8435418a50bbe5096c415b",
+        "directory-3ccc18a956cae0b1e24b5968",
+        "directory-3d9b47e80ca1f30e4b17fff2",
+        "directory-411bf5f837e28f35220736eb",
+        "directory-4852e367f74118ff2dc1eec9",
+        "directory-48665d874f6008894d0d9385",
+        "directory-4c16d138c4a736e78a68127e",
+        "directory-54d90ff964a74ff98851ae11",
+        "directory-581aeefb9198185f59bfc7df",
+        "directory-5c5d3d02a420135949164552",
+        "directory-5e90c3904ae9e6147f058897",
+        "directory-64b811560a52e317d4a76b1f",
+        "directory-64f0886a6793aa8858a4b62d",
+        "directory-6bb864602986d830dee61c52",
+        "directory-6e0e32e58ba2e488ad8c4c61",
+        "directory-6ea6e283349c7b62ac1ced9d",
+        "directory-6fc2c16051b6c5876b5c143e",
+        "directory-76ddf221aa9a485fd35e51d6",
+        "directory-79e16cd5beb5c662c4022a9f",
+        "directory-7f3807ea3e16f9a7ad5c1e52",
+        "directory-8263ca4c9f560c8d9c4df0de",
+        "directory-85ee8e554a07476bacde4af4",
+        "directory-86ca1c8904dd91903440c2a9",
+        "directory-88944f584a55367d3844df62",
+        "directory-89818f9d7e6b4cd85a2537d5",
+        "directory-8b0eaafedc559312fb655fc6",
+        "directory-8df3614a9972a25fc59475ed",
+        "directory-8ec4fd458a38bc0447f4cded",
+        "directory-8f73fa03dd8761b82ed67771",
+        "directory-8ff038a44faf8336fd28b74b",
+        "directory-935fbe5ba89ff5f91fc8c69b",
+        "directory-970506fbc577e6091a33c64d",
+        "directory-985e561bc559a1cd2b93119f",
+        "directory-9ad7c274f2d56274bcd5ddcc",
+        "directory-9c0885bdb370f69c9262b88c",
+        "directory-9d99ff8f4466a1f65bfc4917",
+        "directory-9daf9da90f479955fe3e7700",
+        "directory-9f7087ce2c030a4b9da58499",
+        "directory-a639b4426b7c8da8a060bd66",
+        "directory-a65ed82afa514bd8b255231d",
+        "directory-a74f303f4b0c39344c1314cf",
+        "directory-b51c54b09007109b0ed9dd27",
+        "directory-b73c74c7240ac52cda5485c4",
+        "directory-b93e2368e85f0f95c066463e",
+        "directory-bb4f514f62ba0e0a08d6af6b",
+        "directory-c15ce5b4a9c1e9e23b12e5c5",
+        "directory-c511698feee38a8793924c12",
+        "directory-c6b8a33e7fa162cc41136fa5",
+        "directory-c831ea242dd43dc46401a87a",
+        "directory-cc8c40e66ad241091baabb53",
+        "directory-d1527db7c06b4e83370b7546",
+        "directory-d2316acd033bdfbce6d25fa2",
+        "directory-d4bdf42a0b23db56b0e5a7b1",
+        "directory-d5428d030dfff7d4639258e3",
+        "directory-d6cf3f9fa167b8173a35228b",
+        "directory-d7d6951e0913cca8d43e64dc",
+        "directory-d8bbfa9efb621702f6eb9672",
+        "directory-db682c52794328eb69ebc377",
+        "directory-dbb55a0c7c63ce90174a69ac",
+        "directory-dbdbb37cd61bd05d3daa5975",
+        "directory-e09ae3dc4358cf271491a3ac",
+        "directory-e2f33b502b264e51983a338a",
+        "directory-e645db24d69ee7a0f21d8767",
+        "directory-e7b100b6b999ac748e052327",
+        "directory-ecf69ec2f036e803388f40ca",
+        "directory-f333686bf009f24fa95a8068",
+        "directory-f771d4f56ad4dbaab6f21e0e",
+        "directory-f8085f0f6e72cfbdfde3a0f8",
+        "directory-fd36049347d409f38c9f9a67",
+        "directory-ffef3b45859d4601fbc60c69",
+        "github-ai-agents",
+        "github-generative-ai",
+        "github-llm",
+        "github-trending",
+        "google-deepmind-blog",
+        "hacker-news-newest",
+        "hacker-news-show",
+        "hugging-face-daily-papers",
+        "hugging-face-datasets",
+        "hugging-face-models",
+        "hugging-face-spaces",
+        "iclr",
+        "icml",
+        "jmir-ai",
+        "meta-ai-blog",
+        "mistral-news",
+        "mit-csail",
+        "neurips",
+        "openai-news",
+        "openreview",
+        "our-world-in-data-ai",
+        "podcast-a16z-show",
+        "podcast-agora-briefing",
+        "podcast-ai-daily-brief",
+        "podcast-ai-for-humans",
+        "podcast-ai-future-work",
+        "podcast-ai-inside",
+        "podcast-artificial-intelligence-show",
+        "podcast-cognitive-revolution",
+        "podcast-data-exchange",
+        "podcast-everyday-ai",
+        "podcast-eye-on-ai",
+        "podcast-gradient-dissent",
+        "podcast-latent-space",
+        "podcast-no-priors",
+        "podcast-nvidia-ai",
+        "podcast-practical-ai",
+        "podcast-twiml",
+        "qwen-blog",
+        "reddit-localllama",
+        "reddit-machinelearning",
+        "research-20261026-a01",
+        "research-20261026-a03",
+        "research-20261026-a04",
+        "research-20261026-a05",
+        "research-20261026-a06",
+        "research-20261026-a07",
+        "research-20261026-a08",
+        "research-20261026-a09",
+        "research-20261026-a10",
+        "research-20261026-a11",
+        "research-20261026-a12",
+        "research-20261026-a13",
+        "research-20261026-a14",
+        "research-20261026-p01",
+        "research-20261026-p02",
+        "research-20261026-p03",
+        "research-20261026-p04",
+        "research-20261026-p05",
+        "research-20261026-p06",
+        "research-20261026-p07",
+        "research-20261026-v01",
+        "research-20261026-v02",
+        "research-20261026-v03",
+        "research-20261026-v04",
+        "research-20261026-v05",
+        "research-20261026-v06",
+        "research-20261026-v07",
+        "specialized-discords",
+        "stanford-hai",
+        "the-batch",
+        "universe-20261026-every-ai-editorial",
+        "video-20261120-3blue1brown",
+        "video-20261120-ai-coffee-break",
+        "video-20261120-computerphile",
+        "video-20261120-full-stack-deep-learning",
+        "video-20261120-mit-csail-video",
+        "video-20261120-mit-embodied-intelligence",
+        "video-20261120-pytorch-foundation",
+        "video-20261120-statquest",
+        "x-research-feeds",
+        "xai-news",
+        "youtube-anthropic",
+        "youtube-google-deepmind",
+        "youtube-openai"
+      ],
+      "inspected": 15,
+      "inspected_ids": [
+        "openai-news",
+        "directory-207b781e953be997d6f84c93",
+        "directory-2f92b46f1e169255a4c25763",
+        "directory-f771d4f56ad4dbaab6f21e0e",
+        "anthropic",
+        "directory-935fbe5ba89ff5f91fc8c69b",
+        "arxiv-cs-ai",
+        "qwen-blog",
+        "directory-1c6f5db2559c3c226a112873",
+        "stanford-hai",
+        "deep-20261026-a01-google-research",
+        "podcast-artificial-intelligence-show",
+        "research-20261026-p07",
+        "google-deepmind-blog",
+        "directory-22bfce3172fd5a67ebfcdde4"
+      ],
+      "inaccessible": 0,
+      "inaccessible_ids": [],
+      "unreviewed": 169,
+      "unreviewed_ids": [
+        "acl-anthology",
+        "anthropic-news",
+        "article-databricks-ai-research",
+        "article-ibm-research-ai",
+        "article-nvidia-technical-ai",
+        "arxiv-cs-cl",
+        "arxiv-cs-lg",
+        "berkeley-bair",
+        "deep-20261026-a02-microsoft-ai",
+        "deep-20261026-a03-nvidia-news",
+        "deep-20261026-p01-lex",
+        "deep-20261026-p02-data-skeptic",
+        "deep-20261026-v01-two-minute-papers",
+        "deepseek-news",
+        "directory-055badde01b32d19771532e7",
+        "directory-06aa5423549ae7ab03534d6d",
+        "directory-0be5c22bd2fbf2c24835cdf8",
+        "directory-0dffb60aadd4ba31b5c090dc",
+        "directory-242c2a2fc81a43d41f199129",
+        "directory-30c771704ce20d310317aee8",
+        "directory-3834a0112c0e3a754320b557",
+        "directory-3c29ebc2d9cbcc9f11312e28",
+        "directory-3c8435418a50bbe5096c415b",
+        "directory-3ccc18a956cae0b1e24b5968",
+        "directory-3d9b47e80ca1f30e4b17fff2",
+        "directory-411bf5f837e28f35220736eb",
+        "directory-4852e367f74118ff2dc1eec9",
+        "directory-48665d874f6008894d0d9385",
+        "directory-4c16d138c4a736e78a68127e",
+        "directory-54d90ff964a74ff98851ae11",
+        "directory-581aeefb9198185f59bfc7df",
+        "directory-5c5d3d02a420135949164552",
+        "directory-5e90c3904ae9e6147f058897",
+        "directory-64b811560a52e317d4a76b1f",
+        "directory-64f0886a6793aa8858a4b62d",
+        "directory-6bb864602986d830dee61c52",
+        "directory-6e0e32e58ba2e488ad8c4c61",
+        "directory-6ea6e283349c7b62ac1ced9d",
+        "directory-6fc2c16051b6c5876b5c143e",
+        "directory-76ddf221aa9a485fd35e51d6",
+        "directory-79e16cd5beb5c662c4022a9f",
+        "directory-7f3807ea3e16f9a7ad5c1e52",
+        "directory-8263ca4c9f560c8d9c4df0de",
+        "directory-85ee8e554a07476bacde4af4",
+        "directory-86ca1c8904dd91903440c2a9",
+        "directory-88944f584a55367d3844df62",
+        "directory-89818f9d7e6b4cd85a2537d5",
+        "directory-8b0eaafedc559312fb655fc6",
+        "directory-8df3614a9972a25fc59475ed",
+        "directory-8ec4fd458a38bc0447f4cded",
+        "directory-8f73fa03dd8761b82ed67771",
+        "directory-8ff038a44faf8336fd28b74b",
+        "directory-970506fbc577e6091a33c64d",
+        "directory-985e561bc559a1cd2b93119f",
+        "directory-9ad7c274f2d56274bcd5ddcc",
+        "directory-9c0885bdb370f69c9262b88c",
+        "directory-9d99ff8f4466a1f65bfc4917",
+        "directory-9daf9da90f479955fe3e7700",
+        "directory-9f7087ce2c030a4b9da58499",
+        "directory-a639b4426b7c8da8a060bd66",
+        "directory-a65ed82afa514bd8b255231d",
+        "directory-a74f303f4b0c39344c1314cf",
+        "directory-b51c54b09007109b0ed9dd27",
+        "directory-b73c74c7240ac52cda5485c4",
+        "directory-b93e2368e85f0f95c066463e",
+        "directory-bb4f514f62ba0e0a08d6af6b",
+        "directory-c15ce5b4a9c1e9e23b12e5c5",
+        "directory-c511698feee38a8793924c12",
+        "directory-c6b8a33e7fa162cc41136fa5",
+        "directory-c831ea242dd43dc46401a87a",
+        "directory-cc8c40e66ad241091baabb53",
+        "directory-d1527db7c06b4e83370b7546",
+        "directory-d2316acd033bdfbce6d25fa2",
+        "directory-d4bdf42a0b23db56b0e5a7b1",
+        "directory-d5428d030dfff7d4639258e3",
+        "directory-d6cf3f9fa167b8173a35228b",
+        "directory-d7d6951e0913cca8d43e64dc",
+        "directory-d8bbfa9efb621702f6eb9672",
+        "directory-db682c52794328eb69ebc377",
+        "directory-dbb55a0c7c63ce90174a69ac",
+        "directory-dbdbb37cd61bd05d3daa5975",
+        "directory-e09ae3dc4358cf271491a3ac",
+        "directory-e2f33b502b264e51983a338a",
+        "directory-e645db24d69ee7a0f21d8767",
+        "directory-e7b100b6b999ac748e052327",
+        "directory-ecf69ec2f036e803388f40ca",
+        "directory-f333686bf009f24fa95a8068",
+        "directory-f8085f0f6e72cfbdfde3a0f8",
+        "directory-fd36049347d409f38c9f9a67",
+        "directory-ffef3b45859d4601fbc60c69",
+        "github-ai-agents",
+        "github-generative-ai",
+        "github-llm",
+        "github-trending",
+        "hacker-news-newest",
+        "hacker-news-show",
+        "hugging-face-daily-papers",
+        "hugging-face-datasets",
+        "hugging-face-models",
+        "hugging-face-spaces",
+        "iclr",
+        "icml",
+        "jmir-ai",
+        "meta-ai-blog",
+        "mistral-news",
+        "mit-csail",
+        "neurips",
+        "openreview",
+        "our-world-in-data-ai",
+        "podcast-a16z-show",
+        "podcast-agora-briefing",
+        "podcast-ai-daily-brief",
+        "podcast-ai-for-humans",
+        "podcast-ai-future-work",
+        "podcast-ai-inside",
+        "podcast-cognitive-revolution",
+        "podcast-data-exchange",
+        "podcast-everyday-ai",
+        "podcast-eye-on-ai",
+        "podcast-gradient-dissent",
+        "podcast-latent-space",
+        "podcast-no-priors",
+        "podcast-nvidia-ai",
+        "podcast-practical-ai",
+        "podcast-twiml",
+        "reddit-localllama",
+        "reddit-machinelearning",
+        "research-20261026-a01",
+        "research-20261026-a03",
+        "research-20261026-a04",
+        "research-20261026-a05",
+        "research-20261026-a06",
+        "research-20261026-a07",
+        "research-20261026-a08",
+        "research-20261026-a09",
+        "research-20261026-a10",
+        "research-20261026-a11",
+        "research-20261026-a12",
+        "research-20261026-a13",
+        "research-20261026-a14",
+        "research-20261026-p01",
+        "research-20261026-p02",
+        "research-20261026-p03",
+        "research-20261026-p04",
+        "research-20261026-p05",
+        "research-20261026-p06",
+        "research-20261026-v01",
+        "research-20261026-v02",
+        "research-20261026-v03",
+        "research-20261026-v04",
+        "research-20261026-v05",
+        "research-20261026-v06",
+        "research-20261026-v07",
+        "specialized-discords",
+        "the-batch",
+        "universe-20261026-every-ai-editorial",
+        "video-20261120-3blue1brown",
+        "video-20261120-ai-coffee-break",
+        "video-20261120-computerphile",
+        "video-20261120-full-stack-deep-learning",
+        "video-20261120-mit-csail-video",
+        "video-20261120-mit-embodied-intelligence",
+        "video-20261120-pytorch-foundation",
+        "video-20261120-statquest",
+        "x-research-feeds",
+        "xai-news",
+        "youtube-anthropic",
+        "youtube-google-deepmind",
+        "youtube-openai"
+      ],
+      "reviewed_at": "2026-12-10T01:28:55.882Z",
+      "inspection_rows": [
+        {
+          "resource_id": "openai-news",
+          "original_item_url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+          "original_date": "2026-12-09",
+          "observed_at": "2026-12-10T01:21:00Z",
+          "scope": "Complete original operator account, design loop, simulation metrics, surrogate comparison and disclosed validation limits.",
+          "outcome": "full_dated_item_read",
+          "decision": "selected_candidate",
+          "index_url": "https://openai.com/news/"
+        },
+        {
+          "resource_id": "directory-207b781e953be997d6f84c93",
+          "original_item_url": "https://openai.com/safety-alignment/update-aware-reasoning/",
+          "original_date": "2026-12-08",
+          "observed_at": "2026-12-10T01:22:00Z",
+          "scope": "Complete original research note: roughly 500,000 rollouts, about 40 flagged traces, examples, detection boundary and no observed alignment faking.",
+          "outcome": "full_dated_item_read",
+          "decision": "selected_candidate",
+          "methods": "Random sample of approximately 500,000 internal-model rollouts with trace review.",
+          "limitations": "Rare behavior in an internal model; detection depends on articulated chain of thought and the authors report no alignment faking in the sample.",
+          "index_url": "https://openai.com/research/"
+        },
+        {
+          "resource_id": "directory-2f92b46f1e169255a4c25763",
+          "original_item_url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+          "original_date": "2026-12-08",
+          "observed_at": "2026-12-10T01:23:00Z",
+          "scope": "Complete original evaluation across three bounded cyber ranges, model setup, task outcomes and explicit limits on generalization.",
+          "outcome": "full_dated_item_read",
+          "decision": "selected_candidate",
+          "methods": "Comparative evaluation of Kimi K3.1 Pro and Claude Mythos 5 on three simulated cyber ranges.",
+          "limitations": "Three constructed ranges do not establish broad offensive capability or real-world parity.",
+          "index_url": "https://www.aisi.gov.uk/research"
+        },
+        {
+          "resource_id": "directory-f771d4f56ad4dbaab6f21e0e",
+          "original_item_url": "https://www.anthropic.com/research/multi-agent-governance",
+          "original_date": "2026-12-09",
+          "observed_at": "2026-12-10T01:24:00Z",
+          "scope": "Complete original conceptual analysis mapping collective-action, monitoring, principal-agent and institutional-design problems to multi-agent systems.",
+          "outcome": "full_dated_item_read",
+          "decision": "selected_candidate",
+          "limitations": "Conceptual framework rather than measured deployment evidence.",
+          "index_url": "https://www.anthropic.com/research"
+        },
+        {
+          "resource_id": "anthropic",
+          "original_item_url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+          "original_date": "2026-12-08",
+          "observed_at": "2026-12-10T01:25:00Z",
+          "scope": "Complete first-party workflow description, setup boundary, approval behavior and stated US availability.",
+          "outcome": "full_dated_item_read",
+          "decision": "selected_candidate",
+          "index_url": "https://www.anthropic.com/engineering"
+        },
+        {
+          "resource_id": "directory-935fbe5ba89ff5f91fc8c69b",
+          "original_item_url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+          "original_date": "2026-11-24",
+          "observed_at": "2026-12-10T01:26:00Z",
+          "scope": "Complete release article for model sizes, training claims, document tasks, license and deployment options.",
+          "outcome": "full_dated_item_read",
+          "decision": "video_corroboration_only",
+          "index_url": "https://huggingface.co/blog"
+        },
+        {
+          "resource_id": "arxiv-cs-ai",
+          "original_item_url": "https://arxiv.org/abs/2611.37727",
+          "original_date": "2026-11-24",
+          "observed_at": "2026-12-10T01:26:30Z",
+          "scope": "Abstract, methods, benchmark tables, model sizes and limitations for the Granite Docling V2 technical report.",
+          "outcome": "full_dated_item_read",
+          "decision": "paper_reviewed_not_selected",
+          "methods": "Vision-language document conversion evaluation across published benchmark suites and model sizes.",
+          "limitations": "Preprint and model-team evaluation; the daily story slate had fresher original research with a clearer operational decision.",
+          "index_url": "https://arxiv.org/list/cs.AI/recent"
+        },
+        {
+          "resource_id": "qwen-blog",
+          "original_item_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "original_date": "2026-12-03",
+          "observed_at": "2026-12-10T01:27:00Z",
+          "scope": "Complete model card for architecture, multimodal inputs, context, license and serving guidance.",
+          "outcome": "full_dated_item_read",
+          "decision": "video_corroboration_only",
+          "index_url": "https://qwen.ai/blog"
+        },
+        {
+          "resource_id": "directory-1c6f5db2559c3c226a112873",
+          "original_item_url": "https://ai.engineer/talks/AnUH-wLTizU-i-deleted-90-my-harness-it-got",
+          "original_date": "2026-11-11",
+          "observed_at": "2026-12-10T01:26:45Z",
+          "scope": "Full publisher transcript, 15:59 program identity, roughly 350-task comparison, one-run limitation, token and cost observations.",
+          "outcome": "full_dated_item_read",
+          "decision": "qualified_video_candidate",
+          "index_url": "https://ai.engineer/"
+        },
+        {
+          "resource_id": "stanford-hai",
+          "original_item_url": "https://hai.stanford.edu/news/benchmarking-is-central-to-ai-but-you-might-be-sued-for-it",
+          "original_date": "2026-12-08",
+          "observed_at": "2026-12-10T01:26:46Z",
+          "scope": "Complete article and study synopsis covering nearly 100,000 terms documents, the validated classification pipeline, reported prevalence, time trend and legal uncertainty.",
+          "outcome": "full_dated_item_read",
+          "decision": "reviewed_not_selected",
+          "methods": "Large-scale terms corpus augmented with archived snapshots, structured company metadata, validated LLM classification and legal analysis.",
+          "limitations": "The news article summarizes the underlying study; the slate favored measured operator evidence with a more immediate workflow decision.",
+          "index_url": "https://hai.stanford.edu/news"
+        },
+        {
+          "resource_id": "deep-20261026-a01-google-research",
+          "original_item_url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+          "original_date": "2026-12-08",
+          "observed_at": "2026-12-10T01:26:47Z",
+          "scope": "Complete three-year WMO pilot account: 279 partner gauges, roughly 15,000 training watersheds, held-out comparisons, local-model counterexample and deployment requirements.",
+          "outcome": "full_dated_item_read",
+          "decision": "selected_candidate",
+          "methods": "Held-out-year and held-out-reach evaluation across four national partners, comparing global ML configurations with traditional and local operational models using KGE and NSE.",
+          "limitations": "The global model lacked real-time local assimilation in the reported pilot; managed dams, reservoirs and flash floods remain explicit limitations.",
+          "index_url": "https://research.google/blog/"
+        },
+        {
+          "resource_id": "podcast-artificial-intelligence-show",
+          "original_item_url": "https://podcast.smarterx.ai/shownotes/the-ai-show-episode-255-nvidia-reinstates-jensen-huang-ai-solves-the-riemann-hypothesis-why-enterprises-are-stuck-on-ai-deepminds-recursive-self-improvement-clone",
+          "original_date": "2026-12-08",
+          "observed_at": "2026-12-10T01:26:47Z",
+          "scope": "Episode-specific show notes and full timestamp structure for episode 256; distinct cryptography, work-compression and enterprise topics.",
+          "outcome": "full_dated_item_read",
+          "decision": "selected_podcast_candidate",
+          "index_url": "https://podcast.smarterx.ai/"
+        },
+        {
+          "resource_id": "research-20261026-p07",
+          "original_item_url": "https://www.iheart.com/podcast/269-the-artificial-intelligenc-79891654/episode/interview-113-babak-hodjat-chief-ai-351678906/",
+          "original_date": "2026-12-07",
+          "observed_at": "2026-12-10T01:26:48Z",
+          "scope": "Complete episode description and 34-minute identity covering agent conflicts, website access, non-AI arbitration and deployment sequence.",
+          "outcome": "full_dated_item_read",
+          "decision": "selected_podcast_candidate",
+          "index_url": "https://artificialintelligencepod.com/"
+        },
+        {
+          "resource_id": "google-deepmind-blog",
+          "original_item_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "original_date": "2026-12-08",
+          "observed_at": "2026-12-10T01:26:48Z",
+          "scope": "Complete launch article, availability, layers, SVG, watermarking and product-dependent limits.",
+          "outcome": "full_dated_item_read",
+          "decision": "rejected_recent_duplicate",
+          "index_url": "https://deepmind.google/discover/blog/"
+        },
+        {
+          "resource_id": "directory-22bfce3172fd5a67ebfcdde4",
+          "original_item_url": "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3",
+          "original_date": "2026-12-08",
+          "observed_at": "2026-12-10T01:26:49Z",
+          "scope": "Complete developer guide covering Nano Banana 3 controls, SVG and layered output, watermarking, pricing context and deployment-dependent constraints.",
+          "outcome": "full_dated_item_read",
+          "decision": "rejected_recent_duplicate",
+          "index_url": "https://cloud.google.com/blog/products/ai-machine-learning"
+        }
+      ],
+      "qualification_only_ids": [],
+      "source": "GENUINE_PRESELECTION_INDEX_REVIEW"
+    }
+  },
+  "media_topic_review": {
+    "schema_version": "daily-brief-media-topic-review-v1",
+    "reviewer": "Daily Brief editorial",
+    "reviewed_at": "2026-12-10T03:50:41.802Z",
+    "programs": [
+      {
+        "program_url": "https://video.fosdem.org/2026/ud2120/SPJDGF-energy-footprint-ai.av1.webm",
+        "format": "video",
+        "event_id": "2026-01-31-fosdem-energy",
+        "source_evidence_url": "https://archive.fosdem.org/2026/schedule/event/SPJDGF-energy-footprint-ai/",
+        "source_scope": "Tushar Sharma explains why aggregate GPU and system power readings cannot attribute energy to one function or request. The recording and captions distinguish system-level meters from instrumentation and kernel-level prediction.",
+        "reader_question": "Write down the measurement boundary before comparing two implementations. A lower reading for one operation is meaningful only if both runs cover the same work and hardware.",
+        "distinct_contribution": "Tushar Sharma examines how to attribute the energy used by AI applications. A meter can measure the whole system, yet a developer may need to know the share attributable to one request or kernel. The presentation explains why those questions require different measurements.",
+        "reviewed_at": "2026-12-10T03:50:41.802Z"
+      },
+      {
+        "program_url": "https://cdn.media.ccc.de/events/mrmcd/mrmcd23/h264-sd/mrmcd23-285-eng-What_if_we_could_just_ask_AI_to_be_less_biased_sd.mp4",
+        "format": "video",
+        "event_id": "2023-09-02-mrmcd-bias",
+        "source_evidence_url": "https://media.ccc.de/v/2023-285-what-if-we-could-just-ask-ai-to-be-less-biased-",
+        "source_scope": "Patrick Schramowski distinguishes changing the training corpus or fine-tuning from steering an already deployed text-to-image system. The choice of which values to encode remains a contextual decision.",
+        "reader_question": "When evaluating an image tool, write down what should change and what should stay consistent. Inspect multiple outputs before deciding whether the intervention achieved the intended result.",
+        "distinct_contribution": "Patrick Schramowski examines bias in text-to-image generation and the possibility of steering an existing model after deployment. His 2023 conference presentation frames the choice of which behavior to encourage as a decision that depends on context.",
+        "reviewed_at": "2026-12-10T03:50:41.802Z"
+      },
+      {
+        "program_url": "https://www.iheart.com/podcast/269-the-artificial-intelligenc-79891654/episode/interview-113-babak-hodjat-chief-ai-351678906/",
+        "format": "podcast",
+        "event_id": "2026-12-07-hodjat-agent-arbitration",
+        "source_evidence_url": "https://www.iheart.com/podcast/269-the-artificial-intelligenc-79891654/episode/interview-113-babak-hodjat-chief-ai-351678906/",
+        "source_scope": "The editor reviewed a timecoded machine transcript of the complete public audio. The served recording runs 37:05 with advertising. The interview covers seller representation, agent adoption and trusted arbitration before closing with classification models and their limits.",
+        "reader_question": "Before letting an assistant negotiate a purchase, identify whose interests it represents, who sets the terms and which decisions a buyer can dispute. Try the rules on a transaction both parties would contest.",
+        "distinct_contribution": "If a shopping assistant represents a buyer and a second agent represents a seller, who settles their competing interests? Babak Hodjat explains why language models struggle to negotiate directly and proposes a trusted third party that can apply explicit rules.",
+        "reviewed_at": "2026-12-10T03:50:41.802Z"
+      },
+      {
+        "program_url": "https://podcast.smarterx.ai/shownotes/256",
+        "format": "podcast",
+        "event_id": "2026-12-08-smarterx-compression",
+        "source_evidence_url": "https://podcast.smarterx.ai/shownotes/256",
+        "source_scope": "The publisher provides a timecoded transcript across the program. The work-compression chapter begins at 36:08. The hosts also promote their own training; sponsor and mixed promotional intervals are excluded conservatively.",
+        "reader_question": "At the work-compression chapter, pick one process your team has sped up. Record where the saved time went and whether quality, backlog or workload changed during the same period.",
+        "distinct_contribution": "Paul Roetzer and Mike Kaput discuss what changes when AI shortens the time required for a task. Who owns the time saved, and does an employer measure the result or simply assign more work? Their broader discussion covers AI policy, the chip industry and enterprise software.",
+        "reviewed_at": "2026-12-10T03:50:41.802Z"
+      }
+    ],
+    "comparisons": [
+      {
+        "left_url": "https://video.fosdem.org/2026/ud2120/SPJDGF-energy-footprint-ai.av1.webm",
+        "right_url": "https://cdn.media.ccc.de/events/mrmcd/mrmcd23/h264-sd/mrmcd23-285-eng-What_if_we_could_just_ask_AI_to_be_less_biased_sd.mp4",
+        "same_event": false,
+        "distinct_event_evidence": "Tushar Sharma examines how to attribute the energy used by AI applications. The separate program covers Patrick Schramowski examines bias in text-to-image generation and the possibility of steering an existing model after deployment."
+      },
+      {
+        "left_url": "https://video.fosdem.org/2026/ud2120/SPJDGF-energy-footprint-ai.av1.webm",
+        "right_url": "https://www.iheart.com/podcast/269-the-artificial-intelligenc-79891654/episode/interview-113-babak-hodjat-chief-ai-351678906/",
+        "same_event": false,
+        "distinct_event_evidence": "Tushar Sharma examines how to attribute the energy used by AI applications. The separate program covers If a shopping assistant represents a buyer and a second agent represents a seller, who settles their competing interests? Babak Hodjat explains why language models struggle to negotiate directly and proposes a trusted third party that can apply explicit rules.."
+      },
+      {
+        "left_url": "https://video.fosdem.org/2026/ud2120/SPJDGF-energy-footprint-ai.av1.webm",
+        "right_url": "https://podcast.smarterx.ai/shownotes/256",
+        "same_event": false,
+        "distinct_event_evidence": "Tushar Sharma examines how to attribute the energy used by AI applications. The separate program covers Paul Roetzer and Mike Kaput discuss what changes when AI shortens the time required for a task."
+      },
+      {
+        "left_url": "https://cdn.media.ccc.de/events/mrmcd/mrmcd23/h264-sd/mrmcd23-285-eng-What_if_we_could_just_ask_AI_to_be_less_biased_sd.mp4",
+        "right_url": "https://www.iheart.com/podcast/269-the-artificial-intelligenc-79891654/episode/interview-113-babak-hodjat-chief-ai-351678906/",
+        "same_event": false,
+        "distinct_event_evidence": "Patrick Schramowski examines bias in text-to-image generation and the possibility of steering an existing model after deployment. The separate program covers If a shopping assistant represents a buyer and a second agent represents a seller, who settles their competing interests? Babak Hodjat explains why language models struggle to negotiate directly and proposes a trusted third party that can apply explicit rules.."
+      },
+      {
+        "left_url": "https://cdn.media.ccc.de/events/mrmcd/mrmcd23/h264-sd/mrmcd23-285-eng-What_if_we_could_just_ask_AI_to_be_less_biased_sd.mp4",
+        "right_url": "https://podcast.smarterx.ai/shownotes/256",
+        "same_event": false,
+        "distinct_event_evidence": "Patrick Schramowski examines bias in text-to-image generation and the possibility of steering an existing model after deployment. The separate program covers Paul Roetzer and Mike Kaput discuss what changes when AI shortens the time required for a task."
+      },
+      {
+        "left_url": "https://www.iheart.com/podcast/269-the-artificial-intelligenc-79891654/episode/interview-113-babak-hodjat-chief-ai-351678906/",
+        "right_url": "https://podcast.smarterx.ai/shownotes/256",
+        "same_event": false,
+        "distinct_event_evidence": "If a shopping assistant represents a buyer and a second agent represents a seller, who settles their competing interests? Babak Hodjat explains why language models struggle to negotiate directly and proposes a trusted third party that can apply explicit rules.. The separate program covers Paul Roetzer and Mike Kaput discuss what changes when AI shortens the time required for a task."
+      }
+    ]
+  },
+  "watchlist": {
+    "refreshed_at": "2026-12-10T03:50:41.802Z",
+    "new": [],
+    "updated": [
+      {
+        "topic_id": "dab-topic-open-weight-inference-shifts-inside-managed-routing-ma",
+        "name": "Open-weight inference shifts inside managed routing markets",
+        "first_detected": "2026-11-20",
+        "status": "early_signal",
+        "confidence": "moderate",
+        "audience": "Professionals using generative AI",
+        "practical_value": "Platform teams can compare quality, latency, cost and provider concentration on representative workloads before changing managed-inference procurement.",
+        "topic": "Open-weight inference shifts inside managed routing markets",
+        "updated_at": "2026-12-10T03:50:41.802Z",
+        "summary": "Managed model routers are carrying a growing share of open-weight inference, but each traffic series represents a specific platform population.",
+        "what_changed": "Open-weight models accounted for 73% of tokens on OpenRouter in the week of November 9 and 78% in the week of November 23. The December report supplies a comparison within the same routing platform.",
+        "why_now": "Open-weight models accounted for 73% of tokens on OpenRouter in the week of November 9 and 78% in the week of November 23. The December report supplies a comparison within the same routing platform.",
+        "next_action": "Compare the same token-share measure in a subsequent OpenRouter release and check whether a second router reports a similar direction.",
+        "limitations": "Tokens measure volume on this router. They do not establish spending share, quality or industry-wide adoption.",
+        "evidence": {
+          "url": "https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026",
+          "date": "2026-12-08"
+        },
+        "supporting_evidence": [
+          {
+            "url": "https://openrouter.ai/state-of-ai/2026",
+            "date": "2026-12-08",
+            "title": "State of AI 2026",
+            "review_scope": "The related operator report covers the same platform population and is not an independent replication."
+          }
+        ],
+        "rubric": {
+          "novelty": {
+            "score": 3,
+            "reason": "Two November observations extend the previously documented shift in managed routing traffic."
+          },
+          "evidence": {
+            "score": 4,
+            "reason": "The platform report gives comparable token shares, a time window and a defined population."
+          },
+          "independence": {
+            "score": 2,
+            "reason": "Both December publications draw on the same OpenRouter traffic and share the underlying measurement."
+          },
+          "momentum": {
+            "score": 4,
+            "reason": "Open-weight share rose five percentage points between the two dated observations on the same router."
+          },
+          "relevance": {
+            "score": 4,
+            "reason": "Procurement teams can compare their routing mix with this series before committing capacity to providers."
+          },
+          "durability": {
+            "score": 3,
+            "reason": "Two November observations can be revisited in later releases, although individual model launches can alter the mix."
+          }
+        },
+        "momentum": {
+          "metric": "Open-weight share of OpenRouter tokens, percent",
+          "observations": [
+            {
+              "observed_at": "2026-11-09T00:00:00Z",
+              "value": 73,
+              "source_url": "https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026"
+            },
+            {
+              "observed_at": "2026-11-23T00:00:00Z",
+              "value": 78,
+              "source_url": "https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026"
+            }
+          ]
+        }
+      }
+    ],
+    "carried_forward": [
+      {
+        "topic_id": "dab-topic-reusable-agent-skills-become-observable",
+        "name": "Governed agent skills require ownership and review cycles",
+        "topic": "Governed agent skills require ownership and review cycles",
+        "first_detected": "2026-10-12",
+        "status": "under_research",
+        "confidence": "moderate",
+        "audience": "Professionals using generative AI",
+        "updated_at": "2026-12-09T01:58:48.423Z",
+        "summary": "A team maintaining reusable agent instructions can now separate repository approval from the decision to distribute a version to its users.",
+        "why_now": "A reviewed repository change can now enter a pending queue in the n8n preview while the previously accepted version continues serving users.",
+        "practical_value": "Compare one pending revision with the currently active skill and run a distinguishing example after accepting it.",
+        "next_action": "Look for independent deployment evidence about missed changes and the time teams spend reviewing updates.",
+        "limitations": "One publisher preview documents behavior. It does not report measured adoption, error reduction or review latency.",
+        "evidence": {
+          "url": "https://blog.n8n.io/skill-sync-in-n8n/",
+          "date": "2026-12-07"
+        },
+        "supporting_evidence": [
+          {
+            "url": "https://arxiv.org/abs/2612.01715",
+            "date": "2026-12-01",
+            "title": "From Availability to Utility: Auditing Skill Uptake and Conversion in LLM Agents",
+            "review_scope": "Prior published Watchlist evidence on observed skill uptake. It supplies historical context and does not independently verify the n8n preview."
+          }
+        ],
+        "rubric": {
+          "novelty": {
+            "score": 4,
+            "reason": "The preview adds an explicit distribution approval after the previously documented instruction review process."
+          },
+          "evidence": {
+            "score": 4,
+            "reason": "The publisher documents supported versions, the update interval and the point where a reviewer accepts a change."
+          },
+          "independence": {
+            "score": 2,
+            "reason": "The previous research examines skill use, while the concrete synchronization behavior is reported by one vendor."
+          },
+          "momentum": {
+            "score": null,
+            "reason": "There are no two comparable dated measurements of how often teams approve or miss updates."
+          },
+          "relevance": {
+            "score": 5,
+            "reason": "A reviewer can directly compare the version that was approved with the version colleagues actually run."
+          },
+          "durability": {
+            "score": 3,
+            "reason": "A version boundary will remain useful even if this specific preview changes before general availability."
+          }
+        },
+        "momentum": {
+          "classification": "baseline",
+          "score": null,
+          "reason": "There are no two comparable dated measurements of how often teams approve or miss updates.",
+          "metric": null,
+          "observations": []
+        },
+        "why": "Compare one pending revision with the currently active skill and run a distinguishing example after accepting it."
+      },
+      {
+        "topic_id": "dab-topic-evidence-linked-agent-memory",
+        "name": "Evidence-linked agent memory",
+        "topic": "Evidence-linked agent memory",
+        "first_detected": "2026-11-16",
+        "status": "gaining_evidence",
+        "confidence": "moderate",
+        "audience": "Professionals using generative AI",
+        "updated_at": "2026-12-07T02:24:43.799Z",
+        "summary": "Hatchery tested querying original agent logs as a comparison to storing extracted memories.",
+        "why_now": "The December report adds multiple benchmark comparisons for retrieving raw evidence instead of summarizing everything in advance.",
+        "practical_value": "Teams can test whether an answer improves when their agent can retrieve the source behind an earlier decision.",
+        "next_action": "Compare the same historical questions across direct event logs and an extracted memory store, then inspect the supporting events.",
+        "limitations": "This is the developer's study, using defined benchmark tasks and selected models. It does not prove that raw retrieval is always cheaper or better in production.",
+        "rubric": {
+          "novelty": {
+            "score": 4,
+            "reason": "The report compares preserving original observations with specialist stores rather than just adding a larger context window."
+          },
+          "evidence": {
+            "score": 4,
+            "reason": "The original report provides named benchmarks, model-specific comparisons and several counterexamples to a simple winner."
+          },
+          "independence": {
+            "score": 3,
+            "reason": "An independent team adds evidence relative to the prior research study, but its own comparison is not a replication."
+          },
+          "momentum": {
+            "score": null,
+            "reason": "The benchmark runs are cross-sectional and there is no comparable longitudinal deployment or accuracy series."
+          },
+          "relevance": {
+            "score": 5,
+            "reason": "Teams building memory can directly compare task-level retrieval accuracy and cost using the published experimental approach."
+          },
+          "durability": {
+            "score": 3,
+            "reason": "Preserving evidence should remain useful, but the balance between speed and accuracy depends on the model and workload."
+          }
+        },
+        "momentum": {
+          "classification": "baseline",
+          "score": null,
+          "reason": "The benchmark runs are cross-sectional and there is no comparable longitudinal deployment or accuracy series.",
+          "metric": null,
+          "observations": []
+        },
+        "evidence": {
+          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+          "date": "2026-12-02"
+        },
+        "supporting_evidence": [
+          {
+            "kind": "primary",
+            "title": "The bitter lesson for agent memory",
+            "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+            "publisher": "Hatchery",
+            "date": "2026-12-02",
+            "checked_at": "2026-12-07T02:24:43.799Z",
+            "review_scope": "Complete first-party report, including a survey of memory systems, experimental controls, individual benchmarks, result tables, alternatives and discussion of deferring compression.",
+            "development_id": "dec07-t2-search-raw-agent-logs"
+          }
+        ],
+        "why": "Teams can test whether an answer improves when their agent can retrieve the source behind an earlier decision.",
+        "carry_reason": "Retained from the prior edition; no new validated change recorded for this topic in this cycle."
+      },
+      {
+        "topic_id": "dab-topic-consumer-agent-task-permissions",
+        "name": "Consumer agent task permissions",
+        "topic": "Consumer agent task permissions",
+        "first_detected": "2026-10-15",
+        "status": "gaining_evidence",
+        "confidence": "moderate",
+        "audience": "Professionals using generative AI",
+        "updated_at": "2026-12-07T02:24:43.799Z",
+        "summary": "OpenAI expanded consumer access to a proactive assistant that can request approval before a transaction.",
+        "why_now": "The December expansion adds a general-purpose assistant to a Watchlist previously tracking a retailer’s invitation-only controls.",
+        "practical_value": "A user can start with monitoring and check that the assistant waits for approval before taking a consequential action.",
+        "next_action": "Compare activity logs from low-risk monitoring with instances where the assistant requests confirmation before acting.",
+        "limitations": "The publisher describes its own product and important approvals. No independent rates for mistaken actions or bypassed approvals were verified.",
+        "rubric": {
+          "novelty": {
+            "score": 4,
+            "reason": "The update broadens the previously monitored approvals from one retail beta to a general assistant."
+          },
+          "evidence": {
+            "score": 4,
+            "reason": "The original launch announcement names availability, approval examples and separate limits for wallet access."
+          },
+          "independence": {
+            "score": 3,
+            "reason": "The OpenAI rollout is separate from the previously documented Walmart and Meta consumer implementations."
+          },
+          "momentum": {
+            "score": null,
+            "reason": "Publisher availability statements do not provide comparable active user counts or approval error observations over time."
+          },
+          "relevance": {
+            "score": 4,
+            "reason": "Users deciding whether to delegate a recurring task can test the distinction between alerts and approvals."
+          },
+          "durability": {
+            "score": 3,
+            "reason": "Permission boundaries are likely to remain important even if individual integrations or product entitlements change."
+          }
+        },
+        "momentum": {
+          "classification": "baseline",
+          "score": null,
+          "reason": "Publisher availability statements do not provide comparable active user counts or approval error observations over time.",
+          "metric": null,
+          "observations": []
+        },
+        "evidence": {
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+          "date": "2026-12-02"
+        },
+        "supporting_evidence": [
+          {
+            "kind": "primary",
+            "title": "Bringing dots to more people in ChatGPT",
+            "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+            "publisher": "OpenAI",
+            "date": "2026-12-02",
+            "checked_at": "2026-12-07T02:24:43.799Z",
+            "review_scope": "Original announcement including rollout scope, worked examples, the difference between noticing and acting, approvals, and limitations of access.",
+            "development_id": "dec07-e1-dot-draft-not-send"
+          }
+        ],
+        "why": "A user can start with monitoring and check that the assistant waits for approval before taking a consequential action.",
+        "carry_reason": "Retained from the prior edition; no new validated change recorded for this topic in this cycle."
+      }
+    ],
+    "dropped": []
+  },
+  "producer_receipt": {
+    "owner_intervention": true,
+    "work_used": true,
+    "codex_used": true,
+    "paid_model_api_used": false,
+    "scheduler_origin": null,
+    "usage_metrics": null,
+    "authorization": "Standing owner authorization effective December 8, 2026 Central permits ordinary Chat and ChatGPT Work Mode, including its Codex runtime, for all Daily AI Brief processes until revoked.",
+    "mode_observed": "ChatGPT Work Mode with Codex runtime",
+    "manual_start": false,
+    "edition_date": "2026-12-10",
+    "reviewed_at": "2026-12-10T03:50:41.802Z",
+    "semantic_stages_complete": [
+      "EDITORIAL",
+      "CONTENT",
+      "IMAGE_SPECIFICATIONS"
+    ],
+    "note": "The initial dated draft existed before the owner requested immediate recovery. The primary role resumed the saved research and changed the failed video inputs.",
+    "local_computer_used": false,
+    "result": "PASS",
+    "manual_resume": true
+  },
+  "editorial_provenance": {
+    "edition_date": "2026-12-10",
+    "research_started_at": "2026-12-10T01:16:44.000Z",
+    "research_completed_at": "2026-12-10T03:50:41.802Z",
+    "reviewed_at": "2026-12-10T03:50:41.802Z",
+    "compiler": "Daily Compiler Primary, owner-directed December 10 recovery",
+    "source_snapshot": "Saved December 10 source inspections plus original publisher pages, program transcripts and the protected video playback receipt.",
+    "source_metadata": [
+      {
+        "story_id": "dec10-training-signals",
+        "source_url": "https://openai.com/safety-alignment/update-aware-reasoning/",
+        "evidence_url": "https://openai.com/safety-alignment/update-aware-reasoning/",
+        "original_title": "Update-aware reasoning in an internal OpenAI model",
+        "original_date": "2026-12-08",
+        "date_precision": "day",
+        "observed_at": "2026-12-10T03:50:41.802Z"
+      },
+      {
+        "story_id": "dec10-benchmark-scope",
+        "source_url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+        "evidence_url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+        "original_title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+        "original_date": "2026-12-08",
+        "date_precision": "day",
+        "observed_at": "2026-12-10T03:50:41.802Z"
+      },
+      {
+        "story_id": "dec10-mazda-drag",
+        "source_url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+        "evidence_url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+        "original_title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+        "original_date": "2026-12-09",
+        "date_precision": "day",
+        "observed_at": "2026-12-10T03:50:41.802Z"
+      },
+      {
+        "story_id": "dec10-bookkeeping-review",
+        "source_url": "https://investors.intuit.com/_assets/_0f7bb91008d58372a404e91e1efb6871/intuit/news/2026-12-08_Intuit_and_Anthropic_Announce_QuickBooks_in_1336.pdf",
+        "evidence_url": "https://investors.intuit.com/_assets/_0f7bb91008d58372a404e91e1efb6871/intuit/news/2026-12-08_Intuit_and_Anthropic_Announce_QuickBooks_in_1336.pdf",
+        "original_title": "Intuit and Anthropic Announce QuickBooks in Claude: Frontier AI Meets the Trusted Financial Platform Behind Millions of Businesses",
+        "original_date": "2026-12-08",
+        "date_precision": "day",
+        "observed_at": "2026-12-10T03:50:41.802Z"
+      },
+      {
+        "story_id": "dec10-shared-quota",
+        "source_url": "https://www.anthropic.com/research/multi-agent-governance",
+        "evidence_url": "https://www.anthropic.com/research/multi-agent-governance",
+        "original_title": "The political economy of multi-agent governance",
+        "original_date": "2026-12-09",
+        "date_precision": "day",
+        "observed_at": "2026-12-10T03:50:41.802Z"
+      },
+      {
+        "story_id": "dec10-skill-routing",
+        "source_url": "https://www.liamstechnotes.com/blog/2026-12/skills-or-agentsmd-surfacing-project-context-to-ai-agents",
+        "evidence_url": "https://www.liamstechnotes.com/blog/2026-12/skills-or-agentsmd-surfacing-project-context-to-ai-agents",
+        "original_title": "Skills or AGENTS.md? Surfacing project context to AI agents",
+        "original_date": "2026-12-07",
+        "date_precision": "day",
+        "observed_at": "2026-12-10T03:50:41.802Z"
+      }
+    ],
+    "selection_locked_at": "2026-12-10T03:51:07.148Z",
+    "sealed_at": "2026-12-10T03:51:32.242Z"
+  },
+  "sealed_at": "2026-12-10T03:51:32.242Z"
+}
