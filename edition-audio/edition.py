@@ -12,7 +12,7 @@ def text(node):
     return ' '.join(node.text_content().split())
 
 
-def read_edition(page, date, source_file=None):
+def read_edition(page, date, source_file=None, trend_page=None):
     doc = html.fromstring(page)
     title = text(doc.xpath('//main/h1')[0])
     stories = doc.xpath('//section[contains(@class,"edition-overview")]//a[starts-with(@href,"#")]')
@@ -77,12 +77,16 @@ def read_edition(page, date, source_file=None):
             plans.append(dict(id='watchlist',anchor='watchlist-preview-heading',title='Emerging AI Watchlist',short=cues[:1],full=cues))
     trend = doc.xpath('//*[contains(concat(" ",normalize-space(@class)," ")," trend-strip ")]')
     if trend:
-        plans.append(dict(id='trending',anchor='audio-trending',title='Top 10 Trending AI Topics',short=[text(trend[0])],full=[text(trend[0])]))
+        from trend_narration import trend_chapters
+        if trend_page is None:
+            raise ValueError('Dated ranking page required for complete narration')
+        plans.extend(trend_chapters(trend_page,date))
     takeaway = doc.xpath('//*[@id="editorial-takeaway"]/following-sibling::p[1]')
     if takeaway:
         plans.append(dict(id='takeaway',anchor='editorial-takeaway',title='Editorial takeaway',short=[text(takeaway[0])],full=[text(takeaway[0])]))
     for key, item in extras.items():
         plans.append(dict(id=key,anchor='audio-'+key,title=item['title'],short=item['paragraphs'][:1],full=item['paragraphs']))
     for section in plans[len(stories):]:
-        section['page'] = True
+        if not section.get('trend'):
+            section['page'] = True
     return title, plans
