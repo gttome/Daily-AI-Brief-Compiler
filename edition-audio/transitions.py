@@ -12,7 +12,7 @@ def render_transitions(chapters, folder, models):
     for i, chapter in enumerate(chapters):
         kind = ('trending topic' if chapter.get('trend') else 'article' if chapter.get('article') else 'video' if '-video-' in chapter['id']
                 else 'podcast' if '-podcast-' in chapter['id'] else 'page')
-        prompts['move-'+kind] = 'Moving to the next '+kind+'.'
+        prompts['move-'+kind.replace(' ', '-')] = 'Moving to the next '+kind+'.'
         if i:
             prompts['offer-'+str(i)] = (
                 f"Up next, {kind}. {chapter['title']}. "

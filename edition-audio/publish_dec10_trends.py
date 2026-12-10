@@ -94,4 +94,5 @@ with tempfile.TemporaryDirectory() as tmp:
     write(readyfile,json.dumps(ready,indent=2)+'\n')
     assert sum(p.stat().st_size for p in site.rglob('*') if p.is_file())<970000000
     rows=[dict(route=p.relative_to(site).as_posix(),current_sha256=sha(p)) for p in sorted(changed)]
+    assert all(re.fullmatch(r'[a-zA-Z0-9._/-]+',r['route']) and '..' not in r['route'] for r in rows), 'Unsafe correction route'
     receipt.write_text(json.dumps(dict(schema_version='dec10-trending-narration-v1',result='PASS',files_changed=len(rows),changed=rows,short_topics=10,full_topics=10)))

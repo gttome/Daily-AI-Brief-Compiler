@@ -33,4 +33,4 @@ Select **Listen to this edition** and enable voice commands for hands-free contr
 
 During narration, say **Article three** or **Page Watchlist** to jump directly. Say **Choose an article** or **Choose a page** to open a spoken chooser. The short commands **Article** and **Page** open choosers after you pause.
 
-The Top 10 reader uses the complete dated ranking page: ten ordered topic chapters in Short and Full. Full adds the ranking evidence, confidence and linked Brief coverage. The reader waits between topics; select a chapter or use Next, Previous, Repeat or End brief. The rank is research priority, not measured global popularity.
+The Top 10 reader uses the complete dated ranking page: ten ordered topic chapters in Short and Full. Full adds the ranking evidence, confidence and linked Brief coverage. All ten topics play continuously, without intermediate choices; the reader waits after topic ten before leaving the section. Select a chapter or use Stop, Continue, Next, Previous, Repeat or End brief. Spoken text is available only through Read along. The rank is research priority, not measured global popularity.
