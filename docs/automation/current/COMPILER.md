@@ -244,3 +244,5 @@ For Top 10, independently collect the exact original same-cycle report bytes/com
 ### Reader transitions and completion
 
 Offer each remaining article option after playback. Keep Read article disabled when public narration is unavailable and retain the original publisher link. Before crossing into another item, identify the destination and wait for a choice. Explicit navigation authorizes the selected move. Announce the destination type for articles, videos, podcasts and pages. Silence holds the choice indefinitely. Both End edition and End brief must finish the session during playback, prompts, menus and pauses. Keep Reader help, on-screen controls, voice grammar and recorded instructions in sync. Verify both reading lengths on the public edition.
+
+During active narration, require an explicit chooser request or a valid named destination for voice navigation. Verify that words such as “article” and “page” heard within narration leave playback uninterrupted. At article listening menus preserve the offered Read article choice.
