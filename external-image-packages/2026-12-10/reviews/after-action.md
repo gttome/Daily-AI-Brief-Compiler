@@ -1,6 +1,6 @@
 # 2026-12-10 premium image after-action report
 
-**Status: PACKAGE_READY**. This is image-lane status, not unattended certification of the editorial producer.
+**Status: PUBLISHED_COMPLETE**. This is image-lane status, not unattended certification of the editorial producer.
 
 | Metric | Observed result |
 |---|---|
@@ -11,9 +11,9 @@
 | First accepted binary commit | cf2ae18392b07bc905873ba5b8b7766a16d1f8d1 |
 | Executor observed run start | 2026-12-10T04:09:46.226Z (self-attested, not scheduler telemetry) |
 | First native generation clock | 2026-12-10T04:11:24.809Z (observed before tool call) |
-| Public release | PENDING |
-| Public verified time | Not recorded |
-| Final saved-context review | PENDING; 0 targets |
+| Public release | RELEASED_VERIFIED |
+| Public verified time | 2026-12-10T04:34:15.211Z |
+| Final saved-context review | PASS; 24 targets |
 | Weekly usage | UNKNOWN |
 
 ## First export and native effort
@@ -126,8 +126,10 @@ Job SHA-256: 3e5bff1bd22bd1bd1b8d2a7f955553bcda73f5560e7e3eea349b97a6e311ea73. O
 
 The actual generation start is 2026-12-10T04:11:24.809Z; its provenance is executor_observed_before_first_native_call. No precise active native runtime is inferred.
 
-Visual review path: Not recorded. Real pixel inspection is required; neither workflow success nor screenshot counts imply visual PASS.
+Visual review path: external-image-packages/2026-12-10/reviews/live/semantic-pixel-review.json. Real pixel inspection is required; neither workflow success nor screenshot counts imply visual PASS.
 
 Six original illustrations; three source or style corrections and no accepted artwork regenerated.
+
+All twelve dated/permanent pairings and 24 desktop/mobile views verified. The protected release retained all seventeen October 8 controls. The six story companions passed twelve public reader endings.
 
 Owner personal artwork acceptance is not inferred. Preserve all accepted PNG bytes, prior receipts and existing recurrence. Unknown usage never blocks publication.
