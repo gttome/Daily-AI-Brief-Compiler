@@ -501,7 +501,7 @@ async function go(i,play=true,pos=0,alreadyPlaying=false,pageAccepted=false){
  if(!alreadyPlaying)audio.src=editions[version].chapters[i].file;
  audio.playbackRate=Number(rate.value);
  audio.onloadedmetadata=()=>{if(serial===id&&pos>0)seekRecording(pos,!audio.paused&&!countdownHeld)};
- audio.onended=()=>{if(id!==serial)return;if(sourceAt(i)?.url)ask();else boundary(i)};
+ audio.onended=()=>{if(id!==serial||yielded||countdownHeld)return;const current=editions[version].chapters[i],next=editions[version].chapters[i+1];if(current.trend && next?.trend===current.trend+1){go(i+1,true,0,false,true);return}if(sourceAt(i)?.url)ask();else boundary(i)};
  audio.ontimeupdate=()=>{passage();if(state==='brief'&&!audio.ended)persist()};
  audio.onerror=()=>{if(id===serial)$('lab-note').textContent='The recording could not load. Check your connection and press Listen again.'};
  passage();if(align)alignItem(i,id);if(play&&!alreadyPlaying)try{await audio.play()}catch{if(id===serial)$('lab-note').textContent='Select Continue to resume.'}
@@ -512,6 +512,7 @@ function advance(){
  finishEdition();
 }
 function finishEdition(){
+ detail.hidden=true;
  const announce=mic.checked;closeModal(help,false);closeModal(commandMenu,false);cleanup();state='done';$('edition-end').textContent='End of the edition.';$('voice-hint').parentElement?.append(micStatus);setupCard.hidden=false;panel.hidden=true;index=0;configure();prepareIdleAudio();clearMicAtEnd();$('lab-resume').hidden=true;pendingChapter=null;$('listen-setup-title').focus({preventScroll:true});$('lab-note').textContent='End of '+editionName+'.';
  if(announce && window.speechSynthesis && window.SpeechSynthesisUtterance)window.speechSynthesis.speak(new window.SpeechSynthesisUtterance('End of the edition.'));try{localStorage.removeItem(key)}catch{}
 }
@@ -832,12 +833,13 @@ window.addEventListener('pagehide',()=>{if(state!=='done')persist();clearMicAtEn
 
 function alignItem(i,id){
  const item=editions[version].chapters[i];
+ detail.hidden=true;
  if(!item.trend && !document.querySelector('[data-reader-home]'))return;
  if(item.trend){
-  detail.hidden=false;
-  detail.firstElementChild.textContent=item.title;
-  detail.lastElementChild.textContent=item.paragraphs.slice(1).map(p=>p.text).join(' ');
-  if(readDetails.open && serial===id)detail.scrollIntoView({block:'center'});
+  // The existing Read along disclosure owns the transcript. Never duplicate it in the page.
+  detail.hidden=true;
+  detail.firstElementChild.textContent='';
+  detail.lastElementChild.textContent='';
   return;
  }
  let target=document.getElementById(item.anchor);
