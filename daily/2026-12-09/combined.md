@@ -1,23 +1,21 @@
-**🟨 RELEASE PARTIAL**
-**TOP 10 PARTIAL** · **🟩 COMPILER VERIFIED** · **🟦 IMAGES 6/6 RELEASED** · **🟨 VISUAL QA NOT YET VERIFIED**
+**🟩 RELEASE COMPLETE**
+**TOP 10 PARTIAL** · **🟩 COMPILER VERIFIED** · **🟦 IMAGES 6/6 RELEASED** · **🟪 VISUAL QA 24/24 PASS**
 
 # Daily AI Brief — Unified Production After-Action Report
 **Edition:** December 10, 2026 · **Production evening:** 2026-12-09 · **Timezone:** America/Chicago
 **Primary public reader:** [Open 2026-12-10 Brief](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/2026-12-10/) · **Repository:** [Daily-AI-Brief-Compiler](https://github.com/gttome/Daily-AI-Brief-Compiler)
 
 > **IMPORTANT — VERIFIED PRODUCTION RESULT**
-> **Executive release result: PARTIAL.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **RECEIPTS_OBSERVED**. Compiler public status: **VERIFIED**. Image release: **RELEASED_VERIFIED**. Direct 24-context visual quality: **not yet evidenced**. Autonomous completion: **FAIL_OWNER_RECOVERY**. Missing evidence must not be promoted to a success claim.
+> **Executive release result: COMPLETE.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **RECEIPTS_OBSERVED**. Compiler public status: **VERIFIED**. Image release: **RELEASED_VERIFIED**. Direct 24-context visual quality: **24/24 PASS**. Autonomous completion: **FAIL_OWNER_RECOVERY**. Missing evidence must not be promoted to a success claim.
 
-**🕒 Production stage durations:** **Top 10 7m 35s** · **Compiler final seal window 17m 13s** · **Premium Images Not independently recorded** (evidence-bounded elapsed times; the start/end events differ).
-
-> **CLOSEOUT WARNING:** The exact image worker has not released its lease and recorded PUBLISHED_COMPLETE with the six accepted hashes.
+**🕒 Production stage durations:** **Top 10 7m 35s** · **Compiler final seal window 17m 13s** · **Premium Images 25m 21s** (evidence-bounded elapsed times; the start/end events differ).
 
 ## Evidence reconciliation
 
 Compiler final seal window: 17m 13s. Compiler state start to public verification: 172m 02s. Initial execution start not established; final seal window is not total runtime.
 Image capability route preflight: RECORDED; scheduler origin remains UNPROVEN.
 Image efficiency: 3/6 first-pass accepts; 9 total attempts. Approved prospective efficiency target: at least 4/6 first-pass and no more than 8 total attempts, strictly advisory, with unchanged quality floor.
-Image review completed: Not recorded; review-record commit: Not recorded; protected review merge: Not recorded.
+Image review completed: 2026-12-10T04:38:25Z; review-record commit: 2026-12-10T04:38:56.000Z; protected review merge: 2026-12-10T04:41:30.000Z.
 Eligible source indexes: 184; editorial inspections reported: 15 (8.2%); inaccessible in editorial audit: 0; explicitly unreviewed IDs: 169; unclassified editorial IDs: 0. Automated index parsing is separate from editorial inspection and cannot substantiate exhaustive freshness claims.
 
 Registered video sources: 37; attempted this edition: 37; unattempted: 0; enabled: 37; qualification-only: 0; sources yielding candidate URLs: 4. Status: REPORTED_ALL_ATTEMPTED. Attempt evidence is not automatic proof of source-content review or playback.
@@ -147,17 +145,17 @@ One edition at a time. Missing evidence is not zero. Trend claims require compar
 | Avoidable incomplete-staging CI failures | **Not independently audited** | Existing image-package push CI is disabled; exact-head protected PR CI remains required. A failure count requires actual workflow evidence |
 | Media | **2 videos + 2 podcasts** | Sealed bundle |
 | **Compiler final seal window** | **17m 13s (17.2 min)** | Final sealed-state timestamp → verified public reader; initial execution is separate |
-| **Image processing stage duration** | **Not independently recorded** | First accepted PNG Git checkpoint to committed review record |
-| First accepted PNG to visual review completion | **Not independently recorded** | Uses the pixel review completion timestamp |
+| **Image processing stage duration** | **25m 21s** | First accepted PNG Git checkpoint to committed review record |
+| First accepted PNG to visual review completion | **24m 50s** | Uses the pixel review completion timestamp |
 | In Practice companion recordings | **6/6 within 120–180 seconds** | [Dated reader manifest](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/2026-12-10/audio/readiness.json) |
 | Public Short and Full listening paths | **12/12 verified** | [Compiler audio check](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/48467878166) |
 | Image scheduled-to-final-review window | **Not independently recorded** | Only with a saved one-cycle schedule anchor; does not attest exact generation start |
-| Executor-observed generation-to-final-review | **Not independently recorded** | Only if the worker recorded a same-execution clock before its first native call; not independently verified provider runtime |
+| Executor-observed generation-to-final-review | **27m 31s** | Only if the worker recorded a same-execution clock before its first native call; not independently verified provider runtime |
 | Accepted premium PNGs | **6 / 6** | Exact package and public release hashes |
 | Native image generation attempts | **9** | Image worker AAR; no estimation |
 | Rejected candidates | **3** | Image worker AAR |
-| Final worker checkpoint reconciliation | **MISMATCH** | Oct25+ verifies exact generation count, per-story attempts, six accepted story/image/hash bindings and final release |
-| Saved visual contexts | **Unverified** | Dated/permanent desktop/mobile review |
+| Final worker checkpoint reconciliation | **PASS** | Oct25+ verifies exact generation count, per-story attempts, six accepted story/image/hash bindings and final release |
+| Saved visual contexts | **24 / 24 PASS** | Dated/permanent desktop/mobile review |
 | Public SHA-256 checks | **44** | Image release receipt |
 | October 8 immutable history | **17 / 17** | Independent content-preservation checks |
 | **Owner-reported weekly Work usage for this run** | **Not reported** | No per-cycle usage supplied |
@@ -179,7 +177,7 @@ flowchart TD
   classDef done fill:#dff6eb,color:#165c39,stroke:#168052,stroke-width:2px
   classDef uncertain fill:#fef3c7,color:#804c14,stroke:#d99412,stroke-width:2px
   class A,B,C,D done
-  class E,F,G uncertain
+  class E,F,G done
   class T uncertain
 ```
 
@@ -351,34 +349,34 @@ First-export margins measured: 3/6. Margin failures: Unknown.
 
 ## Per-context live image findings
 
-Live image hashes verified: 6 / 6. Contexts: 0 passed, 0 issue(s), 24 gap(s) out of 24. Capture is not semantic inspection.
+Live image hashes verified: 6 / 6. Contexts: 24 passed, 0 issue(s), 0 gap(s) out of 24. Capture is not semantic inspection.
 
 | Exact target | Result | Finding or gap |
 |---|---|---|
-| dec10-training-signals:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec10-training-signals:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec10-training-signals:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec10-training-signals:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec10-benchmark-scope:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec10-benchmark-scope:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec10-benchmark-scope:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec10-benchmark-scope:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec10-mazda-drag:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec10-mazda-drag:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec10-mazda-drag:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec10-mazda-drag:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec10-bookkeeping-review:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec10-bookkeeping-review:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec10-bookkeeping-review:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec10-bookkeeping-review:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec10-shared-quota:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec10-shared-quota:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec10-shared-quota:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec10-shared-quota:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec10-skill-routing:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec10-skill-routing:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec10-skill-routing:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec10-skill-routing:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec10-training-signals:dated_brief:desktop | PASS | On the 1440 px dated brief view, The left ribbon bank narrows into an amber inspection slot. The loupe and two open trays preserve the uncertainty of intent. All four labels and the physical junction are distinguishable at 320 pixels. The complete foreground fits above the enlarge control. |
+| dec10-training-signals:dated_brief:mobile | PASS | On the 320 px dated brief view, The left ribbon bank narrows into an amber inspection slot. The loupe and two open trays preserve the uncertainty of intent. All four labels and the physical junction are distinguishable at 320 pixels. The complete foreground fits above the enlarge control. |
+| dec10-training-signals:permanent_story:desktop | PASS | On the 1440 px permanent story view, The left ribbon bank narrows into an amber inspection slot. The loupe and two open trays preserve the uncertainty of intent. All four labels and the physical junction are distinguishable at 320 pixels. The complete foreground fits above the enlarge control. |
+| dec10-training-signals:permanent_story:mobile | PASS | On the 320 px permanent story view, The left ribbon bank narrows into an amber inspection slot. The loupe and two open trays preserve the uncertainty of intent. All four labels and the physical junction are distinguishable at 320 pixels. The complete foreground fits above the enlarge control. |
+| dec10-benchmark-scope:dated_brief:desktop | PASS | On the 1440 px dated brief view, The paper cutaway shows two open lanes leading to the same right-hand wall. Both tokens stop short The complete foreground fits above the enlarge control. |
+| dec10-benchmark-scope:dated_brief:mobile | PASS | On the 320 px dated brief view, The paper cutaway shows two open lanes leading to the same right-hand wall. Both tokens stop short The complete foreground fits above the enlarge control. |
+| dec10-benchmark-scope:permanent_story:desktop | PASS | On the 1440 px permanent story view, The paper cutaway shows two open lanes leading to the same right-hand wall. Both tokens stop short The complete foreground fits above the enlarge control. |
+| dec10-benchmark-scope:permanent_story:mobile | PASS | On the 320 px permanent story view, The paper cutaway shows two open lanes leading to the same right-hand wall. Both tokens stop short The complete foreground fits above the enlarge control. |
+| dec10-mazda-drag:dated_brief:desktop | PASS | On the 1440 px dated brief view, The matte cross-section presents a left nose panel, attached streamlines, and a broad swirling wake behind the squared right edge. The long leader reaches the wake and the short leader reaches the nose The complete foreground fits above the enlarge control. |
+| dec10-mazda-drag:dated_brief:mobile | PASS | On the 320 px dated brief view, The matte cross-section presents a left nose panel, attached streamlines, and a broad swirling wake behind the squared right edge. The long leader reaches the wake and the short leader reaches the nose The complete foreground fits above the enlarge control. |
+| dec10-mazda-drag:permanent_story:desktop | PASS | On the 1440 px permanent story view, The matte cross-section presents a left nose panel, attached streamlines, and a broad swirling wake behind the squared right edge. The long leader reaches the wake and the short leader reaches the nose The complete foreground fits above the enlarge control. |
+| dec10-mazda-drag:permanent_story:mobile | PASS | On the 320 px permanent story view, The matte cross-section presents a left nose panel, attached streamlines, and a broad swirling wake behind the squared right edge. The long leader reaches the wake and the short leader reaches the nose The complete foreground fits above the enlarge control. |
+| dec10-bookkeeping-review:dated_brief:desktop | PASS | On the 1440 px dated brief view, The blank proposal slip and bound entry sit on opposite sides of a two-flap approval gate. The red reference thread passes through both holes. The thread and gate remain distinct at phone size, with all labels readable. The complete foreground fits above the enlarge control. |
+| dec10-bookkeeping-review:dated_brief:mobile | PASS | On the 320 px dated brief view, The blank proposal slip and bound entry sit on opposite sides of a two-flap approval gate. The red reference thread passes through both holes. The thread and gate remain distinct at phone size, with all labels readable. The complete foreground fits above the enlarge control. |
+| dec10-bookkeeping-review:permanent_story:desktop | PASS | On the 1440 px permanent story view, The blank proposal slip and bound entry sit on opposite sides of a two-flap approval gate. The red reference thread passes through both holes. The thread and gate remain distinct at phone size, with all labels readable. The complete foreground fits above the enlarge control. |
+| dec10-bookkeeping-review:permanent_story:mobile | PASS | On the 320 px permanent story view, The blank proposal slip and bound entry sit on opposite sides of a two-flap approval gate. The red reference thread passes through both holes. The thread and gate remain distinct at phone size, with all labels readable. The complete foreground fits above the enlarge control. |
+| dec10-shared-quota:dated_brief:desktop | PASS | On the 1440 px dated brief view, The green routine queue and yellow urgent inlet meet the central well. A labeled yellow divider reserves a separate path under contention. The shared store, divider, two distinct channels and four labels remain visible at 320 pixels. The complete foreground fits above the enlarge control. |
+| dec10-shared-quota:dated_brief:mobile | PASS | On the 320 px dated brief view, The green routine queue and yellow urgent inlet meet the central well. A labeled yellow divider reserves a separate path under contention. The shared store, divider, two distinct channels and four labels remain visible at 320 pixels. The complete foreground fits above the enlarge control. |
+| dec10-shared-quota:permanent_story:desktop | PASS | On the 1440 px permanent story view, The green routine queue and yellow urgent inlet meet the central well. A labeled yellow divider reserves a separate path under contention. The shared store, divider, two distinct channels and four labels remain visible at 320 pixels. The complete foreground fits above the enlarge control. |
+| dec10-shared-quota:permanent_story:mobile | PASS | On the 320 px permanent story view, The green routine queue and yellow urgent inlet meet the central well. A labeled yellow divider reserves a separate path under contention. The shared store, divider, two distinct channels and four labels remain visible at 320 pixels. The complete foreground fits above the enlarge control. |
+| dec10-skill-routing:dated_brief:desktop | PASS | On the 1440 px dated brief view, The indigo and vermilion request motifs meet a shared rule strip. The matched route unfolds the illustrated procedure, while the other booklet remains fastened. The open and closed shapes and their labels remain distinct in the phone preview. The complete foreground fits above the enlarge control. |
+| dec10-skill-routing:dated_brief:mobile | PASS | On the 320 px dated brief view, The indigo and vermilion request motifs meet a shared rule strip. The matched route unfolds the illustrated procedure, while the other booklet remains fastened. The open and closed shapes and their labels remain distinct in the phone preview. The complete foreground fits above the enlarge control. |
+| dec10-skill-routing:permanent_story:desktop | PASS | On the 1440 px permanent story view, The indigo and vermilion request motifs meet a shared rule strip. The matched route unfolds the illustrated procedure, while the other booklet remains fastened. The open and closed shapes and their labels remain distinct in the phone preview. The complete foreground fits above the enlarge control. |
+| dec10-skill-routing:permanent_story:mobile | PASS | On the 320 px permanent story view, The indigo and vermilion request motifs meet a shared rule strip. The matched route unfolds the illustrated procedure, while the other booklet remains fastened. The open and closed shapes and their labels remain distinct in the phone preview. The complete foreground fits above the enlarge control. |
 
 
 ## Track 1 — Compiler
@@ -415,19 +413,19 @@ Live image hashes verified: 6 / 6. Contexts: 0 passed, 0 issue(s), 24 gap(s) out
 
 ### Image production duration — Git-verified milestones
 
-**Auditable image stage duration:** **Not independently recorded** (first accepted binary saved in Git → first persisted 24-context quality-review record). **First asset to public image release:** **Not independently recorded**.
+**Auditable image stage duration:** **25m 21s** (first accepted binary saved in Git → first persisted 24-context quality-review record). **First asset to public image release:** **20m 40s**.
 **Scheduled-to-final-review window:** **Not independently recorded**. This is a scheduled-clock comparison only when a separately recorded exact-date schedule exists; it is **not** measured native image-generation runtime.
 
 | Production milestone | Chicago local time | Evidence |
 |---|---|---|
 | Scheduled image start (if exact-date record exists) | Not independently recorded | Time planned, not actual execution start |
-| First executor-observed start | Not independently recorded | Worker self-attestation, not a first-party scheduler event |
-| First native generation observation | Not independently recorded | Worker clock recorded immediately before first native call, not model-provider telemetry |
-| First accepted PNG bytes saved to Git | Not independently recorded | Immutable binary-stage commit |
-| Six-image package / reviews committed | Not independently recorded | Exact-head PR source commit |
-| Protected package merged | Not independently recorded | Merge SHA and required CI |
-| Public images verified | Not independently recorded | Image-release receipt |
-| 24/24 review record committed | Not independently recorded | Immutable first review-approval commit |
+| First executor-observed start | 10:09:46 PM | Worker self-attestation, not a first-party scheduler event |
+| First native generation observation | 10:11:24 PM | Worker clock recorded immediately before first native call, not model-provider telemetry |
+| First accepted PNG bytes saved to Git | 10:13:35 PM | Immutable binary-stage commit |
+| Six-image package / reviews committed | 10:28:24 PM | Exact-head PR source commit |
+| Protected package merged | 10:31:56 PM | Merge SHA and required CI |
+| Public images verified | 10:34:15 PM | Image-release receipt |
+| 24/24 review record committed | 10:38:56 PM | Immutable first review-approval commit |
 
 > **Duration interpretation:** The audited stage excludes unobservable pre-checkpoint creative work. The scheduled-start window includes it but must not be interpreted as precise active processing time. Missing timestamps appear as **Not independently recorded**, never an estimate.
 
@@ -449,7 +447,7 @@ Live image hashes verified: 6 / 6. Contexts: 0 passed, 0 issue(s), 24 gap(s) out
 | Accepted-image Git hash bindings | ✅ |
 | Six live PNGs | 6/6 |
 | Dated/permanent story placements | 12/12 recorded in release evidence |
-| Desktop/mobile visual inspection | Not verified |
+| Desktop/mobile visual inspection | 24/24 PASS |
 | Historical Oct 8 integrity | 17/17 |
 
 ### Published premium illustrations
@@ -516,12 +514,12 @@ No current-edition postpublication incident register was available; this is **NO
 | Compiler compile receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-10/shadow-runs/2026-12-10/compiler/compile-receipt.json) |
 | Compiler public integrity | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-10/shadow-runs/2026-12-10/compiler/postpublish-integrity.json) |
 | Image release receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow-pages-history/site/image-jobs/2026-12-10/release.json) |
-| Image review | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-10/reviews/live/image-element24/semantic-reviews.json) |
+| Image review | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-10/reviews/live/semantic-pixel-review.json) |
 | Original image AAR | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-10/reviews/after-action.md) |
 | Observed editorial index retries | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-10/shadow-runs/2026-12-10/editorial/source-item-retries.json) |
 | Published player playback receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-10/shadow-runs/2026-12-10/compiler/postpublish-video-playback.json) |
-| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/1334bdb65990c5f30380e8d741f7baa617a0f118/signals/ai-topic-top10/2026-12-09.json) |
-| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/1334bdb65990c5f30380e8d741f7baa617a0f118/signals/ai-topic-top10/2026-12-09.aar.json) |
+| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/96138f7789d95c4917c0f29ec371f944f39bcb46/signals/ai-topic-top10/2026-12-09.json) |
+| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/96138f7789d95c4917c0f29ec371f944f39bcb46/signals/ai-topic-top10/2026-12-09.aar.json) |
 | Compiler Top 10 input snapshot | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-10/shadow-runs/2026-12-10/editorial/trend-input.json) |
 | Top 10 article/video/podcast search coverage | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-10/shadow-runs/2026-12-10/editorial/trend-search-coverage.json) |
 
@@ -538,12 +536,13 @@ Edition **2026-12-10**. Measurements use 7/7 recorded editions in this window. M
 
 ### Daily corrective-action review
 
-**0 evidence-based findings**; open production blockers: 0. Cumulative evaluation checkpoint: **2026-12-02**. The daily review never waits for that date to act on a safe live problem.
+**1 evidence-based findings**; open production blockers: 0. Cumulative evaluation checkpoint: **2026-12-02**. The daily review never waits for that date to act on a safe live problem.
 
 | Priority | Observed issue | Existing owner / next correction | When |
 |---|---|---|---|
+| P1 | 3 rejected image candidates preceded the verified six-image release. | Images: Inspect saved rejection evidence and apply source-specific geometry, causal-arrow and label corrections before the next native generation. | Next genuine run |
 
-No action meeting these evidence rules was recorded; this is not proof that all processes are defect-free.
+Findings are observational and do not claim a repair was executed by the reporter.
 
 ### Approved change evaluations
 
