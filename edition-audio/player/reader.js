@@ -98,6 +98,10 @@ const editionName = document.querySelector('main h1').textContent.trim();
 const key = 'brief-reader:' + readerEdition.date;
 const mic = $('voice-answer');
 let saved={};try{saved=JSON.parse(localStorage.getItem(key))||{}}catch{}
+// Migrate a listener's place from the original Mazda pilot.
+if(saved.mode==='pilot-menu')saved.mode='listening-menu';
+saved.heardChoices??=saved.pilotHeard;
+saved.choiceTrack??=saved.pilotTrack;
 let version=saved.version==='full'?'full':'short', index=0, state='idle', serial=0,controller;
 // A paused reader retains control so only that reader can hear "Continue".
 const ownerKey='brief-reader:playback-owner';
