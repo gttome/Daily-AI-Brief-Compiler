@@ -349,6 +349,28 @@ function acceptVoiceText(text){
   const tail=spoken.slice(lastVoiceCommand.length+1);
   if(ReaderCommands.parse(tail))spoken=tail;
  }
+ // Only an intentional navigation request may interrupt a reading. Recognizers
+ // can return a single word from the speakers, even with echo cancellation.
+ const navigation=ReaderCommands.parse(spoken);
+ if(navigation && ['article','page'].includes(navigation.type) && !followup){
+  const articleOption=state==='listening-menu' && questionFinished &&
+   ['read article','read the article','article'].includes(spoken);
+  const explicitChooser=spoken==='choose an article'||spoken==='choose a page';
+  if(!articleOption && !explicitChooser){
+   if(!navigation.value){
+    if(!countdownHeld || spoken!==navigation.type)return false;
+   }else if(navigation.type==='article'){
+    const number=ReaderCommands.articleNumber(navigation.value);
+    if(!editions[version].chapters.some(c=>c.article===number && number>0))return false;
+   }else if(ReaderCommands.pages(navigation.value,editions[version].chapters.map(c=>c.title),true).length!==1){
+    return false;
+   }
+   if(!countdownHeld && !audio.paused){
+    const passage=' '+ReaderCommands.normalize($('lab-passage').textContent)+' ';
+    if(passage.includes(' '+spoken+' '))return false;
+   }
+  }
+ }
  const accepted=execute(spoken);
  if(accepted)lastVoiceCommand=spoken;
  return accepted;

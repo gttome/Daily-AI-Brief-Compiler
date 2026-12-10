@@ -75,6 +75,10 @@ jobs:
           mkdir -p build
           REVISION_KIND="$(node -e 'console.log(require("./"+process.env.REVISION_PATH).correction_type)')"
           case "$REVISION_KIND" in
+            DEC10_VOICE_NAVIGATION)
+              cp -a history/site build/patched
+              python3 edition-audio/publish_dec10_navigation.py build/patched build/reading-copy-receipt.json
+              ;;
             DEC10_READER_TRANSITIONS)
               cp -a history/site build/patched
               bash edition-audio/mazda-pilot/build.sh transitions
@@ -486,6 +490,8 @@ jobs:
                r.image_generation_count!==0||r.new_paid_apis!==0||r.new_schedules!==0)
               throw Error('Oct29 owner-requested two independent video media-only correction violated preservation contract');
 
+          }else if(r.schema_version==='dec10-voice-navigation-v1'){
+            if(r.changed.filter(f=>f.route.endsWith('.js')).length!==2||!r.changed.some(f=>f.route==='briefs/2026-12-10/index.html'))throw Error('Incomplete navigation release');
           }else if(r.schema_version==='dec10-reader-transitions-v1'){
             if(r.changed.filter(f=>f.route.endsWith('.mp3')).length!==23||!r.changed.some(f=>f.route==='briefs/2026-12-10/index.html'))throw Error('Incomplete reader transition release');
           }else if(r.schema_version==='dec10-fresh-videos-v1'){

@@ -24,6 +24,8 @@ const ReaderCommands = (() => {
  function parse(raw){
   const words=normalize(raw);
   for(const [type,aliases] of Object.entries(groups))if(aliases.includes(words))return {type};
+  if(words==='choose an article')return {type:'article',value:''};
+  if(words==='choose a page')return {type:'page',value:''};
   let match=words.match(/^(?:go to |read )?(?:the )?article(?: (?:number )?(.+))?$/) || words.match(/^(?:read |go to )?(?:the )?(.+) article$/);
   if(match)return {type:'article',value:match[1]||''};
   match=words.match(/^(?:go to |read |open )?(?:the )?page(?: (.+))?$/) || words.match(/^(?:go to |read |open )?(?:the )?(.+) page$/);
@@ -33,15 +35,15 @@ const ReaderCommands = (() => {
   return null;
  }
  const aliases = {'emerging ai watchlist':['watchlist','watch list','emerging watchlist'],'continue learning':['learning'],'top 10 trending ai topics':['top ten','top 10','trending','trending topics'],'subscribe':['subscription'],'generative ai professional series':['professional series','book series'],'sources':['source list'],'build your own brief':['build your own','build'],'about this brief':['about']};
- function pages(input,titles){
+ function pages(input,titles,exactOnly=false){
   const wanted=normalize(input).replace(/\bten\b/g,'10');
   if(!wanted)return [];
   const entries=titles.map((t,i)=>[normalize(t),...(aliases[normalize(t)]||[]).map(normalize)]);
   const hits=exact=>entries.flatMap((entry,i)=>entry.some(value=>exact?value===wanted:(' '+value+' ').includes(' '+wanted+' '))?[i]:[]);
-  const exact=hits(true);return exact.length?exact:hits(false);
+  const exact=hits(true);return exactOnly||exact.length?exact:hits(false);
  }
  function grammar(titles){
-  const phrases=new Set(['[unk]',...Object.values(groups).flat(),'page','article']);
+  const phrases=new Set(['[unk]',...Object.values(groups).flat(),'page','article','choose an article','choose a page']);
   for(const [i,pair] of numbers.entries()){
    const [cardinal,ordinal]=pair.split(' ');
    for(const phrase of [cardinal,ordinal,'article '+cardinal,'article number '+cardinal,'read the '+ordinal+' article'])phrases.add(phrase);

@@ -30,3 +30,5 @@ This interface change does not alter schedules, reopen terminal runs, rewrite ed
 ### Listening to an edition
 
 Select **Listen to this edition** and enable voice commands for hands-free control. After an article summary, choose its full two-host **Podcast**, **In Practice**, or **Read article** when narration is available. The publisher link opens the original. The reader offers the remaining choices, announces upcoming videos, podcasts and pages, and waits for your answer. Say **Next** to continue, **Repeat** to replay, or **End edition** or **End brief** to finish immediately. The player also has an **End edition** button. Open **Reader help** for microphone setup, read-along, speed, seeking, and chapter navigation. Downloaded edition MP3s play continuously in your audio app.
+
+During narration, say **Article three** or **Page Watchlist** to jump directly. Say **Choose an article** or **Choose a page** to open a spoken chooser. The short commands **Article** and **Page** open choosers after you pause.
