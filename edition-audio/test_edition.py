@@ -16,6 +16,17 @@ def fixture():
 
 
 class EditionTests(unittest.TestCase):
+    def test_ranked_topics(self):
+        from trend_narration import trend_chapters
+        ranking='<link rel="canonical" href="https://example.org/briefs/'+DATE+'/trending-topics/"><ol id="topic-ranking">'+''.join(f'<li value="{i}"><h2>Topic {i}</h2><p>Summary {i}.</p><p>Why it made the list: 10 views.</p><p>Attention confidence: low.</p><p>No linked item.</p></li>' for i in range(1,11))+'</ol>'
+        rows=trend_chapters(ranking,DATE)
+        self.assertEqual([r['trend'] for r in rows],list(range(1,11)))
+        self.assertTrue(all(r['short'] and len(r['full'])>len(r['short']) for r in rows))
+        with self.assertRaises(ValueError):
+            trend_chapters(ranking.replace('value="10"','value="9"'),DATE)
+        with self.assertRaises(ValueError):
+            trend_chapters(ranking,'2026-12-08')
+
     def test_order_follows_edition(self):
         _, items=read_edition(fixture(),DATE)
         self.assertEqual([x['id'] for x in items[:10]],[f'story-{i}' for i in ORDER])

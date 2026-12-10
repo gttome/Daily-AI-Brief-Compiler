@@ -89,9 +89,11 @@ def stage(site,date,cache,sources):
     routes=[Path('index.html'),Path('latest.html'),Path('briefs')/date/'index.html']
     dated_audio=routes[-1].parent/'audio'
     originals={r:(site/r).read_bytes() for r in routes}
-    title,items=read_edition(originals[routes[-1]],date,sources)
+    ranking=site/routes[-1].parent/'trending-topics/index.html'
+    trend_page=ranking.read_bytes() if ranking.is_file() else None
+    title,items=read_edition(originals[routes[-1]],date,sources,trend_page)
     for r in routes[:2]:
-        other_title,other_items=read_edition(originals[r],date,sources)
+        other_title,other_items=read_edition(originals[r],date,sources,trend_page)
         if title!=other_title or other_items!=items:
             raise ValueError('homepage, latest and dated editions do not match')
     practice=None

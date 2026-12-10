@@ -10,7 +10,7 @@ def render_transitions(chapters, folder, models):
     voice = Narrator(models, models/'pcm')
     prompts = {'welcome': 'The reader will wait for your choice between items. With voice commands enabled, you can finish at any time by saying end edition or end brief. You can also use the End edition button.'}
     for i, chapter in enumerate(chapters):
-        kind = ('article' if chapter.get('article') else 'video' if '-video-' in chapter['id']
+        kind = ('trending topic' if chapter.get('trend') else 'article' if chapter.get('article') else 'video' if '-video-' in chapter['id']
                 else 'podcast' if '-podcast-' in chapter['id'] else 'page')
         prompts['move-'+kind] = 'Moving to the next '+kind+'.'
         if i:
