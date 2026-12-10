@@ -70,7 +70,7 @@ function announceNext(i){
  const id=serial,kind=nextKind(target);
  $('lab-now').textContent='Moving to the next '+kind+' · '+target.title;
  $('lab-passage').textContent=$('lab-now').textContent;
- audio.src=promptBase+'transitions/move-'+kind+'.mp3';audio.playbackRate=Number(rate.value);
+ audio.src=promptBase+'transitions/move-'+kind.replace(/ /g,'-')+'.mp3';audio.playbackRate=Number(rate.value);
  const next=()=>{if(id===serial&&!yielded&&!countdownHeld)go(i+1,true,0,false,true)};
  audio.onended=next;audio.onerror=next;audio.play().catch(()=>{if(id===serial)status.textContent='Select Continue to move on.'});
 }
