@@ -58,6 +58,8 @@ def read_edition(page, date, source_file=None):
                 if (isinstance(passages,list) and passages and all(isinstance(p,str) and p.strip() for p in passages)
                     and source.get('url')==publisher and isinstance(source.get('permission'),str) and source['permission'].strip()):
                     entry['source']['passages'] = passages
+                    if source.get('public_narration') is True:
+                        entry['source']['public_credit']=source['permission']
                     consumed.add(story_id)
         plans.append(entry)
     if len(plans) != 10 or len({c['id'] for c in plans}) != len(plans):

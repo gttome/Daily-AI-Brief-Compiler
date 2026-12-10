@@ -1,5 +1,11 @@
 # Current Compiler contract
 
+## Full article podcasts from December 10, 2026
+
+Before BUNDLE_READY, read each of the six selected sources and commit `editorial/podcasts.json` beside the existing In Practice handoff on the same dated shadow branch. Follow the exact schema in `edition-audio/podcasts/2026-12-10/podcasts.json`. Each entry binds a story ID and exact publisher URL to a title and an original full-length H/M dialogue. Match the approved Mazda conversation: two compatible hosts, listener questions, source-specific findings and limitations, a worked example suited to the article's audience, and a useful conclusion. Aim for about 6–9 minutes. Retain In Practice as a separate short application. Avoid reading the publisher's prose. Check names and initialisms before release.
+
+Keep the publisher link visible. Set `public_narration: true` on a reviewed reader-sources entry only when its documented permission covers public audio distribution. Include required attribution in the permission field. Private-only permission stays private. The existing publisher synthesizes Heart and Michael offline. Before closeout verify all six public episodes, both reader modes, remaining choices, and the final transition to videos. Report durations and gaps in the AAR.
+
 ## Six original In Practice recordings, effective December 8
 
 During ordinary Chat editorial production write six source-specific original analyses under the In Practice section of `docs/SEMANTIC-PRODUCER-CONTRACT.md`. Commit the dated `editorial/in-practice.json` on the existing shadow branch with the six final selections before BUNDLE_READY. Follow the December 7 examples. Use the existing publisher for offline Kokoro Heart rendering, verify six distinct recordings and the twelve Short/Full listener paths, and put measured durations and actual results in the AAR. Resume an existing edition through the existing recovery guard. No paid narration service or additional scheduled job is needed.

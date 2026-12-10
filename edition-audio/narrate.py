@@ -106,7 +106,9 @@ def add_sources(items,versions,dest,prefix,models,cache,temp,private_dir=None):
             target=private_dir/name
             shutil.copyfile(job/name,target)
             private_files[key]=target
-            continue
+            if not sources[key].get('public_credit'):
+                continue
+            entry['credit']=sources[key]['public_credit']
         shutil.copyfile(job/name,dest/name)
         verified[key]=entry
     for edition in versions.values():

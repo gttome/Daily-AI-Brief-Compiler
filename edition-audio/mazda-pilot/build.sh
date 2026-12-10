@@ -11,5 +11,9 @@ from model_assets import MODEL, MODELS, checked_file
 for name,(remote,digest) in MODELS.items():
     checked_file(Path(sys.argv[1])/name, MODEL+remote, digest)
 PY
+if [[ "${1:-}" == all ]]; then
+  sudo unshare --net -- sudo -u "$(id -un)" "$work/env/bin/python" edition-audio/publish_dec10_podcasts.py build/patched "$work/models" build/reading-copy-receipt.json
+  exit 0
+fi
 sudo unshare --net -- sudo -u "$(id -un)" "$work/env/bin/python" edition-audio/mazda-pilot/render.py "$work/models" "$work/recordings"
 python3 edition-audio/mazda-pilot/stage.py build/patched "$work/recordings" build/reading-copy-receipt.json

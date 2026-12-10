@@ -28,7 +28,7 @@ concurrency:
 jobs:
   compile-deploy:
     runs-on: ubuntu-latest
-    timeout-minutes: 55
+    timeout-minutes: 95
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -188,7 +188,10 @@ jobs:
             echo "Reader disabled for $TARGET_DATE" >> "$GITHUB_STEP_SUMMARY"
             exit 0
           fi
-          if timeout 30m bash edition-audio/build.sh; then
+          if [[ "$TARGET_DATE" > "2026-12-09" ]]; then
+            timeout 65m bash edition-audio/build.sh
+            jq -e '.podcasts | length == 6' "build/shadow/briefs/$TARGET_DATE/audio/readiness.json"
+          elif timeout 30m bash edition-audio/build.sh; then
             cat "build/shadow/briefs/$TARGET_DATE/audio/readiness.json" >> "$GITHUB_STEP_SUMMARY"
           else
             echo "::warning::Edition narration could not be staged; publishing the verified written Brief."

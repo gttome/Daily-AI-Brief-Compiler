@@ -18,7 +18,7 @@ concurrency:
 jobs:
   correct:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 55
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -63,7 +63,7 @@ jobs:
           destination: ./build/brief-builder-built
 
       - name: Select the existing reader's Python runtime for the dated audio recovery
-        if: (env.REVISION_KIND == 'DEC10_MAZDA_PODCAST' || env.REVISION_KIND == 'DEC08_READER_AUDIO_RECOVERY' || env.REVISION_KIND == 'DEC09_READER_AUDIO_RECOVERY')
+        if: (env.REVISION_KIND == 'DEC10_SIX_PODCASTS' || env.REVISION_KIND == 'DEC10_MAZDA_PODCAST' || env.REVISION_KIND == 'DEC08_READER_AUDIO_RECOVERY' || env.REVISION_KIND == 'DEC09_READER_AUDIO_RECOVERY')
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -75,6 +75,10 @@ jobs:
           mkdir -p build
           REVISION_KIND="$(node -e 'console.log(require("./"+process.env.REVISION_PATH).correction_type)')"
           case "$REVISION_KIND" in
+            DEC10_SIX_PODCASTS)
+              cp -a history/site build/patched
+              bash edition-audio/mazda-pilot/build.sh all
+              ;;
             DEC10_MAZDA_PODCAST)
               cp -a history/site build/patched
               bash edition-audio/mazda-pilot/build.sh
@@ -474,6 +478,8 @@ jobs:
                r.image_generation_count!==0||r.new_paid_apis!==0||r.new_schedules!==0)
               throw Error('Oct29 owner-requested two independent video media-only correction violated preservation contract');
 
+          }else if(r.schema_version==='dec10-six-podcasts-v1'){
+            if(r.podcasts.length!==6||new Set(r.podcasts.map(p=>p.file)).size!==6||r.podcasts.some(p=>p.duration<180))throw Error('Incomplete podcast edition');
           }else if(r.schema_version==='dec10-mazda-podcast-pilot-v1'){
             if(r.files_changed<10||r.files_changed>12||!r.changed.some(x=>x.route==='briefs/2026-12-10/audio/mazda-podcast/podcast.mp3'))throw Error('Missing Mazda pilot routes');
           }else throw Error('Unexpected correction receipt version');
