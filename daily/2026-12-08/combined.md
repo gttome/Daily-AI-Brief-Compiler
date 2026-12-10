@@ -37,7 +37,7 @@ Outcomes count observed checks across all saved requests. Programs can be submit
 
 ## Approved November 20 improvement evidence
 
-Editorial runtime declarations: **DECLARED_RESTRICTED_EDITORIAL_RUNTIME**. Actual billing and scheduled origin remain unknown.
+Editorial runtime declarations: **DECLARED_AUTHORIZED_EDITORIAL_RUNTIME**. Actual billing and scheduled origin remain unknown.
 
 Video candidate evidence: **NOT_RECORDED**; substantive candidates Not recorded, non-news Not recorded, original publisher families Not recorded, selected non-news Not recorded. Targets 12 / 8 / 6 / 2 are advisory; unchanged duration, promotion, novelty and full-program playback checks still apply.
 
@@ -512,8 +512,8 @@ Live image hashes verified: 6 / 6. Contexts: 24 passed, 0 issue(s), 0 gap(s) out
 | Scientific paper selection review | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-09/shadow-runs/2026-12-09/editorial/scientific-paper-coverage.json) |
 | Postpublication incident register | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/docs/after-action/incidents/2026-12-09.json) |
 | Published player playback receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-09/shadow-runs/2026-12-09/compiler/postpublish-video-playback.json) |
-| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/96138f7789d95c4917c0f29ec371f944f39bcb46/signals/ai-topic-top10/2026-12-08.json) |
-| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/96138f7789d95c4917c0f29ec371f944f39bcb46/signals/ai-topic-top10/2026-12-08.aar.json) |
+| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/282d5ac497ec695dfa3f82c2fe3e8a473f22f642/signals/ai-topic-top10/2026-12-08.json) |
+| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/282d5ac497ec695dfa3f82c2fe3e8a473f22f642/signals/ai-topic-top10/2026-12-08.aar.json) |
 | Compiler Top 10 input snapshot | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-09/shadow-runs/2026-12-09/editorial/trend-input.json) |
 | Top 10 article/video/podcast search coverage | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-09/shadow-runs/2026-12-09/editorial/trend-search-coverage.json) |
 
