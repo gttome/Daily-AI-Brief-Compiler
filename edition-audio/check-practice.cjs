@@ -54,7 +54,17 @@ async function check(url){
      }
      if(chapter.source.file){await menu.getByRole('button',{name:'Read article',exact:true}).click();await playing(chapter.source.file);await finish()}
      const base=await page.evaluate(()=>readerEdition.choicePrompts);
-     await playing(base+(i===5?'videos':'next')+'.mp3');await finish();
+     if(await page.locator('#finish-edition').count()){
+      await playing(base+'transitions/offer-'+(i+1)+'.mp3');
+      await finish();
+      await page.waitForFunction(()=>document.getElementById('lab-audio').ended);
+      assert.equal(await page.locator('#lab-chapters').inputValue(),String(i));
+      await page.locator('#answer-yes').click();
+      await playing(base+'transitions/move-'+(i===5?'video':'article')+'.mp3');
+     }else{
+      await playing(base+(i===5?'videos':'next')+'.mp3');
+     }
+     await finish();
      await page.waitForFunction(j=>document.getElementById('lab-chapters').value===String(j),i+1);
      rows.push({version,story:chapter.id,seconds:track.duration,podcast_seconds:episode.duration});files.add(track.file);
      console.log('ARTICLE_CHOICES_PASS',version,chapter.id);continue;
