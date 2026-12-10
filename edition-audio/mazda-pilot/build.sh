@@ -11,6 +11,10 @@ from model_assets import MODEL, MODELS, checked_file
 for name,(remote,digest) in MODELS.items():
     checked_file(Path(sys.argv[1])/name, MODEL+remote, digest)
 PY
+if [[ "${1:-}" == videos ]]; then
+  sudo unshare --net -- sudo -u "$(id -un)" "$work/env/bin/python" edition-audio/correct_dec10_videos.py build/patched "$work/models" build/reading-copy-receipt.json
+  exit 0
+fi
 if [[ "${1:-}" == all ]]; then
   sudo unshare --net -- sudo -u "$(id -un)" "$work/env/bin/python" edition-audio/publish_dec10_podcasts.py build/patched "$work/models" build/reading-copy-receipt.json
   exit 0

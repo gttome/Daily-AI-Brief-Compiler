@@ -1,3 +1,4 @@
+import {requireCurrentVideos} from '../compiler/video-publication-window.mjs';
 import fs from 'node:fs';
 import crypto from 'node:crypto';
 import {createRequire} from 'node:module';
@@ -25,6 +26,7 @@ export function presealCandidates(request,edition){
  const pool=new Map(request.video_prequalification.candidates.map(c=>[c.url,c]));
  const chosen=request.urls.map(url=>pool.get(url));
  if(chosen.some(v=>!v)||new Set(chosen.map(videoPublisherKey)).size!==3)fail('THREE_DISTINCT_PUBLISHERS_REQUIRED');
+ requireCurrentVideos(edition,chosen);
  return chosen;
 }
 

@@ -1,5 +1,9 @@
 # Current Compiler contract
 
+## Video age from December 10, 2026
+
+Prioritize original videos published within 24 hours, then search the 72-hour and seven-day fallback windows. Record why each fallback was used. Seven days is the maximum. Original publication controls, including for publisher-hosted copies. A reupload, later retrieval, topic match or playback shortfall cannot reset the date. If two eligible selections and the preseal backup cannot play signed out, continue discovery and retain the checkpoint. Do not publish older evergreen videos. This supersedes historical evergreen exceptions below.
+
 ## Full article podcasts from December 10, 2026
 
 Before BUNDLE_READY, read each of the six selected sources and commit `editorial/podcasts.json` beside the existing In Practice handoff on the same dated shadow branch. Follow the exact schema in `edition-audio/podcasts/2026-12-10/podcasts.json`. Each entry binds a story ID and exact publisher URL to a title and an original full-length H/M dialogue. Match the approved Mazda conversation: two compatible hosts, listener questions, source-specific findings and limitations, a worked example suited to the article's audience, and a useful conclusion. Aim for about 6–9 minutes. Retain In Practice as a separate short application. Avoid reading the publisher's prose. Check names and initialisms before release.
@@ -164,7 +168,7 @@ For candidate_reviews.records use only the existing validated schema: review_met
 
 Preselect articles, videos and podcast episodes against the full existing archive before selection lock and again against final bytes before dispatch. Reuse current full-history media-freshness and editorial-novelty checks; no new publication gate. Check canonical source URLs, stable show/episode IDs, channel identity, original publication dates and audience/program diversity. Replace only genuine duplicates before the media pool is finalized; never call a different program from one publisher an identical repeat.
 
-On original publication dates available only to the day, preserve the day as source truth and record the 72/168-hour fallback explicitly, not an invented time-precise 24-hour pass. Label videos older than seven days evergreen, with specific ongoing editorial value and fresher original alternatives reviewed. Video value can be reporting, interviews, analysis, research or demonstrations; instructional format is not required.
+On original publication dates available only to the day, preserve the day as source truth and record the 72/168-hour fallback explicitly, not an invented time-precise 24-hour pass. Exclude videos older than seven days. Video value can be reporting, interviews, analysis, research or demonstrations; instructional format is not required.
 
 Before the first bundle-ready signal, run the existing local semantic, media-history and reader-compatibility checks when available and repair their exact reported errors. A failure is not an excuse to weaken gates. For each genuine failed GitHub run, inspect its original job/log, then append optional cause_reviews with exact run_url, failing stage, source-grounded uppercase root_cause_code, reason and evidence_ref in the existing Compiler receipt. Record the cause of repeated identical failures rather than emitting another unchanged readiness signal. The separate Recovery Guard retains ownership, one-action and idempotence restrictions.
 
@@ -219,7 +223,7 @@ Use `daily-compiler-index-review-v1` in `editorial/index-review.json`. Use the e
 
 Run this check before selection, then bind the ledger with the existing attach command once the actual selection lock is known. Correct genuine partition errors using the pinned registry and observed IDs. If evidence is incomplete, report the unresolved inspection scope. The index audit remains optional reporting evidence.
 
-Before locking the four media choices, compare each program's substantive coverage with the other media and the six articles. When a topic repeats, use the candidate review reason to record the distinct method, audience or practical value. If the contribution duplicates another item, prefer an equally qualified alternative. For videos older than seven days, verify the evergreen label on the dated Brief and permanent pages. Preserve publisher rotation, the rolling paper aim, the original six-story allocation and all existing admission checks.
+Before locking the four media choices, compare each program's substantive coverage with the other media and the six articles. When a topic repeats, use the candidate review reason to record the distinct method, audience or practical value. If the contribution duplicates another item, prefer an equally qualified alternative. Verify both selected original publication dates before locking. Preserve publisher rotation, the rolling paper aim, the original six-story allocation and all existing admission checks.
 
 ## November 14 approved event-level media and source inspection controls — future unlocked edition
 

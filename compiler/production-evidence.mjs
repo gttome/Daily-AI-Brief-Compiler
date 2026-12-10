@@ -1,3 +1,4 @@
+import {requireCurrentVideos} from './video-publication-window.mjs';
 // Forward-only October 21 hardening. Immutable older bundles remain replayable.
 import {articlePublisherKey} from './source-diversity.mjs';
 import {validateMediaEducationalValue,MEDIA_QUALITY_EFFECTIVE} from './media-quality.mjs';
@@ -110,6 +111,7 @@ export function validateVideoPrequalification(bundle){
 export function validateMediaPrecision(bundle){
  if(!active(bundle))return {result:'SKIPPED_HISTORICAL'};
  if(bundle.videos?.length!==2||bundle.podcasts?.length!==2)fail('two_videos_two_podcasts_required');
+ requireCurrentVideos(bundle.edition_date,bundle.videos);
  const publisherKeys=bundle.videos.map(videoPublisherKey);
  const publishers=new Set(publisherKeys);
  validateVideoEditorialBalance({edition_date:bundle.edition_date,videos:bundle.videos,publishers:publisherKeys});
