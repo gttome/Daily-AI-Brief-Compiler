@@ -69,10 +69,11 @@ def source_recording_results(items,versions,private_files=None):
             raise ValueError('Short and Full have inconsistent source recordings')
         source=short['source']
         row={'story_id':item['id'],'publisher_url':item['source']['url']}
-        if private_files and item['id'] in private_files:
-            row['state']='private_recorded'
-        elif source.get('file'):
+        if source.get('file'):
             row.update(state='recorded',file=source['file'])
+            if private_files and item['id'] in private_files:row['private_recorded']=True
+        elif private_files and item['id'] in private_files:
+            row['state']='private_recorded'
         elif item['source'].get('passages'):
             row['state']='recording_incomplete'
         else:
@@ -121,6 +122,13 @@ def stage(site,date,cache,sources):
             versions=build_audio(*args)
         prefix=BASE+str(asset)+'/'
         data={'date':date,'versions':versions}
+        podcasts={}
+        if date >= '2026-12-10':
+            from podcasts import render_podcasts
+            handoff=sources.with_name('podcasts.json')
+            if date=='2026-12-10' and not handoff.exists():
+                handoff=HERE/'podcasts'/date/'podcasts.json'
+            data['choicePrompts'],podcasts=render_podcasts(handoff,date,versions,dest,BASE+str(dated_audio)+'/',cache)
         catalog='const readerRuntime='+json.dumps(prefix)+';\nconst readerEdition='+json.dumps(data,ensure_ascii=True,separators=(',',':'))+';\n'
         name='edition-'+hashlib.sha256(catalog.encode()).hexdigest()[:16]+'.js'
         (dest/name).write_text(catalog)
@@ -128,6 +136,8 @@ def stage(site,date,cache,sources):
         receipt=dict(date=date,chapters=len(items),source_recordings=sum(r['state']=='recorded' for r in recordings),
                      requested_source_recordings=sum(r['state']!='no_approved_text' for r in recordings),
                      article_recordings=recordings,versions=['short','full'],manifest=name)
+        if podcasts:
+            receipt['podcasts']=[dict(story_id=k,file=v['file'],duration=v['duration']) for k,v in podcasts.items()]
         if package is not None:
             receipt['private_source_recordings']=len(private_files)
         if practice:

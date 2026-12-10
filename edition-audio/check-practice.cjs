@@ -6,7 +6,14 @@ async function check(url){
  const rows=[],files=new Set();
  try{
   for(const version of ['short','full']){
-   const page=await browser.newPage();
+   const context=await browser.newContext({serviceWorkers:'block'});
+   const origin=new URL(url);
+   await context.route('**/*',route=>{
+    const req=route.request(),u=new URL(req.url());
+    return ['GET','HEAD'].includes(req.method())&&u.origin===origin.origin&&u.pathname.startsWith('/Daily-AI-Brief-Compiler/')?route.continue():route.abort();
+   });
+   await context.routeWebSocket('**/*',ws=>ws.close());
+   const page=await context.newPage();
    await page.goto(url,{waitUntil:'domcontentloaded'});
    const chapters=await page.evaluate(v=>readerEdition.versions[v].chapters.filter(c=>c.article),version);
    assert.equal(chapters.length,6);
@@ -17,6 +24,10 @@ async function check(url){
     const a=document.getElementById('lab-audio');
     return a.currentSrc===new URL(href,location.href).href&&!a.paused&&a.currentTime>.04;
    },file,{timeout:50000});
+   const finish=()=>audio.evaluate(a=>{
+    if(a.seekable.length&&a.seekable.end(a.seekable.length-1)>=a.duration-.3)a.currentTime=a.duration-.15;
+    else a.playbackRate=16;
+   });
    for(const [i,chapter] of chapters.entries()){
     const track=chapter.source.deepDive;
     assert(track,'Missing companion for '+chapter.id);
@@ -26,6 +37,28 @@ async function check(url){
     assert.equal(await link.getAttribute('target'),'_blank');
     await page.locator('#lab-chapters').selectOption(String(i));
     await playing(chapter.file);
+    if(chapter.source.podcast){
+     const episode=chapter.source.podcast;
+     const menu=page.locator('#choice .article-listen');
+     const panel=page.locator('.article-listen').filter({has:page.locator('[data-lab-start="'+i+'"]')});
+     assert.equal(await panel.getByRole('button',{name:'Read article',exact:true}).isDisabled(),!chapter.source.file);
+     await finish();await menu.waitFor();
+     const sequence=version==='short'?[[episode,'Podcast'],[track,'In Practice']]:[[track,'In Practice'],[episode,'Podcast']];
+     for(const [recording,label] of sequence){
+      await menu.getByRole('button',{name:label,exact:true}).click();await playing(recording.file);
+      const seconds=await audio.evaluate(a=>a.duration);
+      assert(Math.abs(seconds-recording.duration)<.4);
+      assert.equal(await page.locator('#choice textarea').inputValue(),recording.captions.map(c=>c.text).join('\n'));
+      await finish();
+      if(label===sequence[0][1]||chapter.source.file){await menu.waitFor();assert.equal(await menu.getByRole('button',{name:label,exact:true}).count(),0)}
+     }
+     if(chapter.source.file){await menu.getByRole('button',{name:'Read article',exact:true}).click();await playing(chapter.source.file);await finish()}
+     const base=await page.evaluate(()=>readerEdition.choicePrompts);
+     await playing(base+(i===5?'videos':'next')+'.mp3');await finish();
+     await page.waitForFunction(j=>document.getElementById('lab-chapters').value===String(j),i+1);
+     rows.push({version,story:chapter.id,seconds:track.duration,podcast_seconds:episode.duration});files.add(track.file);
+     console.log('ARTICLE_CHOICES_PASS',version,chapter.id);continue;
+    }
     await audio.evaluate(el=>el.playbackRate=16);
     await playing(track.prompt);
     assert.equal(await page.locator('#choice-question').innerText(),'Would you like to hear In Practice?');
@@ -43,7 +76,7 @@ async function check(url){
     rows.push({version,story:chapter.id,seconds});files.add(track.file);
     console.log('IN_PRACTICE_PLAYBACK',JSON.stringify(rows.at(-1)));
    }
-   await page.close();
+   await context.close();
   }
   assert.equal(files.size,6);
   return {url,recordings:files.size,completed:rows.length,rows};

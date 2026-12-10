@@ -49,7 +49,7 @@ export async function verifyAudio(site, base, date) {
   let privateManifest;
   if (receipt.private_source_recordings !== undefined) {
     const rows=receipt.article_recordings;
-    const count=rows.filter(row=>row.state==='private_recorded').length;
+    const count=rows.filter(row=>row.state==='private_recorded'||row.private_recorded).length;
     const assets=receipt.private_audio_assets||[];
     if(count!==receipt.private_source_recordings || assets.length!==(count ? count+2 : 0)) throw Error('Private track count mismatch');
     if(count){
@@ -61,7 +61,7 @@ export async function verifyAudio(site, base, date) {
       if(catalog.version!==2 || catalog.edition!==date || catalog.tracks.length!==6 ||
          !assets.some(file=>file.startsWith(folder)&&/^player-[a-f0-9]{16}\.js$/.test(file.slice(folder.length)))) throw Error('Invalid private edition');
       for(const [i,track] of catalog.tracks.entries()){
-        if(track.url!==rows[i].publisher_url || (track.size>0)!==(rows[i].state==='private_recorded')) throw Error('Wrong private source binding');
+        if(track.url!==rows[i].publisher_url || (track.size>0)!==(rows[i].state==='private_recorded'||!!rows[i].private_recorded)) throw Error('Wrong private source binding');
         if(track.size>0 && !assets.includes(folder+(i+1)+'.bin')) throw Error('Missing encrypted track');
       }
       for(const file of assets){files.add(file);recordings.add(file)}
@@ -79,6 +79,20 @@ export async function verifyAudio(site, base, date) {
            !(t.duration>=120&&t.duration<=180)||!t.captions?.length||!t.prompt)throw Error('Wrong companion for '+ch.id);
         for(const asset of [t.file,t.prompt]){const file=relative(asset);files.add(file);recordings.add(file)}
       }
+    }
+  }
+  if(data.choicePrompts||receipt.podcasts){
+    const rows=receipt.podcasts;
+    if(rows?.length!==6||new Set(rows.map(r=>r.file)).size!==6)throw Error('Expected six distinct podcasts');
+    for(const edition of Object.values(data.versions)){
+      for(const [i,c] of edition.chapters.filter(c=>c.article).entries()){
+        const t=c.source.podcast,r=rows[i];
+        if(!t||r.story_id!==c.id||t.file!==r.file||t.duration!==r.duration||!t.captions?.length)throw Error('Incorrect podcast for '+c.id);
+        files.add(relative(t.file));recordings.add(relative(t.file));
+      }
+    }
+    for(const key of ['intro','next','videos','unavailable','article','podcast','practice','article-podcast','article-practice','podcast-practice','article-podcast-practice']){
+      files.add(relative(data.choicePrompts+key+'.mp3'));
     }
   }
   for (const file of ['reader.js','commands/speech/listener.js','media/ask.mp3','media/time-voice.mp3']) files.add(relative(runtime+file));
