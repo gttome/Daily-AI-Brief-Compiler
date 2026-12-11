@@ -75,6 +75,10 @@ jobs:
           mkdir -p build
           REVISION_KIND="$(node -e 'console.log(require("./"+process.env.REVISION_PATH).correction_type)')"
           case "$REVISION_KIND" in
+            READER_MEDIA_SOURCE_LINKS)
+              cp -a history/site build/patched
+              python3 edition-audio/publish_media_source_links.py build/patched build/reading-copy-receipt.json
+              ;;
             DEC10_TREND_NARRATION)
               cp -a history/site build/patched
               bash edition-audio/mazda-pilot/build.sh trends
@@ -494,6 +498,11 @@ jobs:
                r.image_generation_count!==0||r.new_paid_apis!==0||r.new_schedules!==0)
               throw Error('Oct29 owner-requested two independent video media-only correction violated preservation contract');
 
+          }else if(r.schema_version==='reader-media-source-links-v1'){
+            const dates=['2026-12-10','2026-12-11'];
+            if(Object.keys(r.programs).length!==2||!dates.every(d=>Object.keys(r.programs[d]||{}).length===4&&r.changed.some(f=>f.route==='briefs/'+d+'/index.html'))||
+              r.changed.some(f=>!(/^(?:briefs\/2026-12-1[01]\/index\.html|index\.html|latest\.html|reader-assets\/[a-f0-9]+\/media-source-[a-f0-9]+\.js)$/.test(f.route))))
+              throw Error('Unexpected media-link correction scope');
           }else if(r.schema_version==='dec10-trending-narration-v1'){
             if(r.short_topics!==10||r.full_topics!==10||!r.changed.some(f=>f.route==='briefs/2026-12-10/index.html'))throw Error('Incomplete trending narration');
           }else if(r.schema_version==='dec10-voice-navigation-v1'){
@@ -556,6 +565,11 @@ jobs:
         run: |
           npm install --no-save --no-audit --no-fund playwright-core@1.51.1
           node scripts/verify-dec06-reader-tabs.mjs
+      - name: Verify original media links in both dated readers at desktop and mobile widths
+        if: env.REVISION_KIND == 'READER_MEDIA_SOURCE_LINKS'
+        run: |
+          npm install --no-save --no-audit --no-fund playwright-core@1.51.1
+          node scripts/verify-reader-media-sources.mjs
       - name: Persist verified correction to cumulative reader history
         shell: bash
         run: |
