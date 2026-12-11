@@ -10,6 +10,32 @@ const heardChoices = new Set();
 let choiceTrack = '', choiceControls;
 function hasChoices(i){return !!sourceAt(i)?.podcast}
 function sourceAt(i){return editions[version].chapters[i]?.source}
+// Resolve the currently published program, not a stale audio-manifest URL.
+// Editorial corrections can change a media source while preserving narration.
+function syncMediaSource(){
+ const link=$('lab-media-source');
+ if(!link)return;
+ link.hidden=true;link.removeAttribute('href');link.removeAttribute('aria-label');
+ const item=editions[version].chapters[index];
+ if(!item)return;
+ // The Brief's own article podcast has no external episode; link to its original article.
+ if(state==='external'&&choiceTrack==='podcast'&&item.article&&/^https?:\/\//i.test(item.source?.url||'')){
+  link.href=item.source.url;link.textContent='Read original article';
+  link.setAttribute('aria-label','Read original article — '+item.title+' (opens in a new tab)');link.hidden=false;
+  return;
+ }
+ if(!['brief','boundary'].includes(state))return;
+ const kind=nextKind(item);
+ if(kind!=='video'&&kind!=='podcast')return;
+ const ids=new Set([item.id,item.id.replace('-compiler-','-')]);
+ const candidates=[...document.querySelectorAll('a[data-action="source_clicks"][data-item-id]')]
+  .filter(a=>ids.has(a.dataset.itemId)&&['Source:','Listen / watch:'].includes(a.closest('p')?.querySelector('strong')?.textContent.trim()));
+ const urls=[...new Set(candidates.map(a=>a.href).filter(url=>/^https?:\/\//i.test(url)))];
+ if(urls.length!==1)return;
+ const label=kind==='video'?'Watch original video':'Listen to original podcast';
+ link.href=urls[0];link.textContent=label;link.setAttribute('aria-label',label+' — '+item.title+' (opens in a new tab)');
+ link.hidden=false;
+}
 const playerAssets=new URL(document.currentScript.dataset.media||'media/',document.currentScript.src);
 const pagePrompts=new URL('page-prompts/',document.currentScript.src);
 const namedPages=new Set(['watchlist','trending','takeaway','continue-learning','subscribe','professional-series','sources','build-your-own','about']);
@@ -169,7 +195,7 @@ const stamp=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0');
 function configure(){
  for(const select of versions)select.value=version;
  const ed=editions[version];chapter.replaceChildren(...ed.chapters.map((c,i)=>new Option(c.title,i)));
- chapter.value=String(index);$('lab-download').href=ed.download;$('lab-download').download=editionName.replace(/[^a-zA-Z0-9]+/g,'_')+'_'+version+'.mp3';
+ chapter.value=String(index);syncMediaSource();$('lab-download').href=ed.download;$('lab-download').download=editionName.replace(/[^a-zA-Z0-9]+/g,'_')+'_'+version+'.mp3';
 
 }
 let micRequest, activation, micGeneration=0, micReady=false, questionFinished=false;
@@ -708,7 +734,7 @@ const playToggle=$('play-toggle'), moreToggle=$('more-toggle'), moreTools=$('mor
 function showPlayer(){
  const fromSetup=setupCard.contains?.(document.activeElement);
  $('edition-end').textContent='';
- setupCard.hidden=true;panel.hidden=false;
+ setupCard.hidden=true;panel.hidden=false;syncMediaSource();
  $('more-tools').append(micStatus);
  if(fromSetup)playToggle.focus({preventScroll:true});
 }
