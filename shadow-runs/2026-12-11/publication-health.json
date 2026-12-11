@@ -2,7 +2,7 @@
   "schema_version": "daily-compiler-publication-health-v1",
   "edition_date": "2026-12-11",
   "status": "BLOCKED_PUBLICATION",
-  "observed_at": "2026-12-11T03:58:02.189Z",
+  "observed_at": "2026-12-11T04:16:53.180Z",
   "events": [
     {
       "status": "BLOCKED_PUBLICATION",
@@ -61,27 +61,25 @@
         "error": "editorial_index_certification:eligible_ids_do_not_match_current_registry",
         "source_head": "c6fb1431eedf346da97f7ccecfff111fe82756ad"
       }
+    },
+    {
+      "status": "BLOCKED_PUBLICATION",
+      "stage": "PUBLICATION_PIPELINE",
+      "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/48710327293",
+      "observed_at": "2026-12-11T04:16:53.180Z"
     }
   ],
   "outstanding_blocker": {
-    "stage": "SEMANTIC_PREFLIGHT",
-    "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/48709622960",
-    "validator_failure": {
-      "error": "editorial_index_certification:eligible_ids_do_not_match_current_registry",
-      "source_head": "c6fb1431eedf346da97f7ccecfff111fe82756ad"
-    },
-    "first_observed_at": "2026-12-11T03:58:02.189Z",
-    "next_action": "Read the complete semantic validator error; repair only the same-edition cause and rerun unchanged validation before protected dispatch."
+    "stage": "PUBLICATION_PIPELINE",
+    "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/48710327293",
+    "first_observed_at": "2026-12-11T04:16:53.180Z",
+    "next_action": "Inspect first failed protected stage and retry only safe idempotent operations."
   },
   "last_recorded_blocker": {
     "status": "BLOCKED_PUBLICATION",
-    "stage": "SEMANTIC_PREFLIGHT",
-    "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/48709622960",
-    "observed_at": "2026-12-11T03:58:02.189Z",
-    "validator_failure": {
-      "error": "editorial_index_certification:eligible_ids_do_not_match_current_registry",
-      "source_head": "c6fb1431eedf346da97f7ccecfff111fe82756ad"
-    }
+    "stage": "PUBLICATION_PIPELINE",
+    "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/48710327293",
+    "observed_at": "2026-12-11T04:16:53.180Z"
   },
   "public_reader_verified": false,
   "unattended_recovery_proven": false,
