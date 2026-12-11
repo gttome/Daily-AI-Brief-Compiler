@@ -1,6 +1,6 @@
 # 2026-12-11 premium image after-action report
 
-**Status: READY_FOR_PROTECTED_PR**. This is image-lane status, not unattended certification of the editorial producer.
+**Status: PUBLISHED_COMPLETE**. This is image-lane status, not unattended certification of the editorial producer.
 
 | Metric | Observed result |
 |---|---|
@@ -8,12 +8,12 @@
 | Accepted images | 6 |
 | Rejected candidates | 6 |
 | Accepted-image regeneration | 0 |
-| First accepted binary commit | b4ad27d7d96ddb2e0106233695f6cd17f309abba |
+| First accepted binary commit | 7825cd51aa71ffe1ff0cc7b018c6729e6f48fb5a |
 | Executor observed run start | 2026-12-11T05:53:47Z (self-attested, not scheduler telemetry) |
 | First native generation clock | 2026-12-11T06:03:03Z (observed before tool call) |
-| Public release | NOT_YET_RELEASED |
-| Public verified time | Not recorded |
-| Final saved-context review | NOT_YET_INSPECTED; 0 targets |
+| Public release | RELEASED_VERIFIED |
+| Public verified time | 2026-12-11T06:45:21.088Z |
+| Final saved-context review | PASS; 24 targets |
 | Weekly usage | UNKNOWN |
 
 ## First export and native effort
@@ -129,7 +129,7 @@ Job SHA-256: d89d22a27c138aa23640240b80d53ee0270c058e4bf054bbbfccf68d91b74e20. O
 
 The actual generation start is 2026-12-11T06:03:03Z; its provenance is executor_observed_before_first_native_call. No precise active native runtime is inferred.
 
-Visual review path: Not recorded. Real pixel inspection is required; neither workflow success nor screenshot counts imply visual PASS.
+Visual review path: external-image-packages/2026-12-11/reviews/live/semantic-pixel-review.json. Real pixel inspection is required; neither workflow success nor screenshot counts imply visual PASS.
 
 All six first exports were measured and inspected at320px; all six failed the40px floor. Six semantic corrections required native redraws, and six final spacing-only exports reused the corrected native sources. Zero accepted-image regeneration.
 
@@ -141,4 +141,21 @@ December6 reference standard and two rejected pixels inspected; experimentC stay
 
 The sealed Explore source citation returns404. The actual publisher article at https://claude.com/resources/articles/explore-artifacts was read in full and corroborates copied/private artifact and data-boundary mechanism. Preserve sealed job and route citation metadata through existing reader correction.
 
+24 actual saved viewport inspections passed at closeout; six accepted SHA256s and twelve live story/image pairings match. Owner artistic acceptance, measured Work usage, billing and scheduler origin remain unknown.
+
+Final Top10 impact table: https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/daily/2026-12-10/combined.md#daily-ai-topic-top-10-and-compiler-handoff . Exact illustrated mapping: alphafold-kinome-dec10 -> dec11-kinome-ranking. Other five illustrations have no recorded exact selected mapping; thematic overlap is not selection evidence.
+
 Owner personal artwork acceptance is not inferred. Preserve all accepted PNG bytes, prior receipts and existing recurrence. Unknown usage never blocks publication.
+
+## December 6 benchmark: locked source-specific findings
+
+The optional artistic-comparison ledger above is absent. These separately recorded source-specific saved-pixel findings are complete; owner artistic approval remains unknown.
+
+| Story | Visible detail and location | 320 px finding | Final L/T/R/B px |
+|---|---|---|---|
+| dec11-kinome-ranking | Central orange protein site, green docking candidate and lower-right tube/well. | At 320 px I can point to the orange site inside the blue fold and the green candidate beside it, which shows a predicted molecular fit; the separate tube and well show that a laboratory test still follows. | 117 / 66 / 123 / 62 |
+| dec11-inference-footprint | Central compute section, violet top electricity feed and two physically separate lower water channels. | At 320 px I can point to the separate turquoise and blue channels, which show direct cooling water and grid-generation water are different measurement boundaries. The violet electricity link visibly joins the generation source to inference. | 109 / 106 / 97 / 60 |
+| dec11-local-transcription | Left enclosed utterance and upper/lower output strips under one large right-hand lens. | At 320 px I can point to the coral token in Verbatim and its empty position in Clean mode, which shows editing changes the record; the lens shows a separate review step. | 110 / 98 / 102 / 72 |
+| dec11-remix-provenance | Long plum accordion across the upper half with copied coral stage and a lower-right packet of shared files. | At 320 px I can point to the same three task shapes in the original and copied fold, plus the added coral stage, which shows reuse with a changed workflow. The exposed cream file packet shows what must be checked before sharing. | 92 / 82 / 97 / 74 |
+| dec11-eval-run-card | Four vertically exploded evidence layers with paired version keys and a middle red filter boundary. | At 320 px I can point to the red boundary where the lower trace stops while the upper trace continues, which shows why blocked and answered cases need separate interpretation. Circle and square keys stay matched through setup, traces and comparison. | 184 / 63 / 246 / 58 |
+| dec11-harness-skill | Continuous green paired harness with rust attached/removed loops, common ticket rack and separate right-hand Quality/Cost tabs. | At 320 px I can point to the attached rust loop above and the detached matching loop beside the lower rerun path, which shows one optional rule changed while the same ticket set and both evaluation outcomes stay visible. | 96 / 119 / 101 / 85 |
