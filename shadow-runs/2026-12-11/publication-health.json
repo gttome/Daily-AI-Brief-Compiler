@@ -2,7 +2,7 @@
   "schema_version": "daily-compiler-publication-health-v1",
   "edition_date": "2026-12-11",
   "status": "BLOCKED_PUBLICATION",
-  "observed_at": "2026-12-11T03:53:16.260Z",
+  "observed_at": "2026-12-11T03:58:02.189Z",
   "events": [
     {
       "status": "BLOCKED_PUBLICATION",
@@ -51,19 +51,37 @@
       "stage": "READER_COMPATIBILITY",
       "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/48707853140",
       "observed_at": "2026-12-11T03:53:16.260Z"
+    },
+    {
+      "status": "BLOCKED_PUBLICATION",
+      "stage": "SEMANTIC_PREFLIGHT",
+      "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/48709622960",
+      "observed_at": "2026-12-11T03:58:02.189Z",
+      "validator_failure": {
+        "error": "editorial_index_certification:eligible_ids_do_not_match_current_registry",
+        "source_head": "c6fb1431eedf346da97f7ccecfff111fe82756ad"
+      }
     }
   ],
   "outstanding_blocker": {
-    "stage": "READER_COMPATIBILITY",
-    "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/48707853140",
-    "first_observed_at": "2026-12-11T03:53:16.260Z",
-    "next_action": "Read the exact failed job; check original source dates, fallback comparisons, reader and Watchlist schema. Correct only the observed cause and rerun the existing gate."
+    "stage": "SEMANTIC_PREFLIGHT",
+    "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/48709622960",
+    "validator_failure": {
+      "error": "editorial_index_certification:eligible_ids_do_not_match_current_registry",
+      "source_head": "c6fb1431eedf346da97f7ccecfff111fe82756ad"
+    },
+    "first_observed_at": "2026-12-11T03:58:02.189Z",
+    "next_action": "Read the complete semantic validator error; repair only the same-edition cause and rerun unchanged validation before protected dispatch."
   },
   "last_recorded_blocker": {
     "status": "BLOCKED_PUBLICATION",
-    "stage": "READER_COMPATIBILITY",
-    "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/48707853140",
-    "observed_at": "2026-12-11T03:53:16.260Z"
+    "stage": "SEMANTIC_PREFLIGHT",
+    "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/48709622960",
+    "observed_at": "2026-12-11T03:58:02.189Z",
+    "validator_failure": {
+      "error": "editorial_index_certification:eligible_ids_do_not_match_current_registry",
+      "source_head": "c6fb1431eedf346da97f7ccecfff111fe82756ad"
+    }
   },
   "public_reader_verified": false,
   "unattended_recovery_proven": false,
