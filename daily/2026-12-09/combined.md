@@ -135,7 +135,7 @@ One edition at a time. Missing evidence is not zero. Trend claims require compar
 | Distinct selected video publishers | **2** | One channel is one publisher even across multiple videos |
 | Cross-media topic diversity | **FOUR_DISTINCT_EVENTS_REVIEW_RECORDED** | Four video/podcast events and six pairwise original-source comparisons; editorial claims remain producer-attested |
 | Video discovery source attempts | **37 / 37** | Attempt evidence across enabled and qualification-only leads; REPORTED_ALL_ATTEMPTED. Not a claim of full content review or player verification | 
-| Duplicate active Watchlist display titles | **0** | Published canonical Watchlist only; historical evidence retained |
+| Duplicate active Watchlist display titles | **Not recorded** | Published canonical Watchlist only; historical evidence retained |
 | Original-release video playback (historical) | **TWO_PUBLISHED_VIDEOS_PLAYBACK_PASS** | Later reader corrections may replace these originally verified videos; see incident register | 
 | Postpublication reader incidents | **NOT_RECORDED** | Edition-specific owner reports and corrective PRs, not inferred absence | 
 | Verified postpublication video corrections | **NOT_RECORDED** | Incident register tracks correction PR, actual playback evidence and reader preservation |
@@ -518,8 +518,8 @@ No current-edition postpublication incident register was available; this is **NO
 | Original image AAR | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-10/reviews/after-action.md) |
 | Observed editorial index retries | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-10/shadow-runs/2026-12-10/editorial/source-item-retries.json) |
 | Published player playback receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-10/shadow-runs/2026-12-10/compiler/postpublish-video-playback.json) |
-| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/282d5ac497ec695dfa3f82c2fe3e8a473f22f642/signals/ai-topic-top10/2026-12-09.json) |
-| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/282d5ac497ec695dfa3f82c2fe3e8a473f22f642/signals/ai-topic-top10/2026-12-09.aar.json) |
+| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/67e225b492030acbc16854d779a4ad7116f83b7b/signals/ai-topic-top10/2026-12-09.json) |
+| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/67e225b492030acbc16854d779a4ad7116f83b7b/signals/ai-topic-top10/2026-12-09.aar.json) |
 | Compiler Top 10 input snapshot | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-10/shadow-runs/2026-12-10/editorial/trend-input.json) |
 | Top 10 article/video/podcast search coverage | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-10/shadow-runs/2026-12-10/editorial/trend-search-coverage.json) |
 
@@ -675,9 +675,152 @@ Unclassified means the original gate is known but no structured cause review is 
 | acl-anthology | 2026-11-20 | 20 |
 | anthropic | 2026-12-10 | 0 |
 | anthropic-news | 2026-12-07 | 3 |
+| article-accenture-technology-vision-high-tech-edition | Not recorded | Not recorded |
+| article-ada-lovelace-institute-research | Not recorded | Not recorded |
+| article-adobe-research-news | Not recorded | Not recorded |
+| article-aei-technology-policy-artificial-intelligence | Not recorded | Not recorded |
+| article-agco-newsroom-precision-agriculture | Not recorded | Not recorded |
+| article-agfundernews-agtech-artificial-intelligence | Not recorded | Not recorded |
+| article-ai-incident-database-incident-reports | Not recorded | Not recorded |
+| article-ai-now-institute-publications | Not recorded | Not recorded |
+| article-airbnb-tech-blog-artificial-intelligence | Not recorded | Not recorded |
+| article-airbus-newsroom-artificial-intelligence | Not recorded | Not recorded |
+| article-algorithmwatch-stories | Not recorded | Not recorded |
+| article-amazon-operations-robotics-news | Not recorded | Not recorded |
+| article-amazon-science-research-blog | Not recorded | Not recorded |
+| article-anthropic-financial-services-plugins-repository | Not recorded | Not recorded |
+| article-anthropic-skills-public-example-skills | Not recorded | Not recorded |
+| article-argonne-artificial-intelligence-news | Not recorded | Not recorded |
+| article-asana-ai-studio-workflows | Not recorded | Not recorded |
+| article-associated-press-ai-in-journalism | Not recorded | Not recorded |
+| article-bain-insights | Not recorded | Not recorded |
+| article-berkeley-center-for-long-term-cybersecurity-research | Not recorded | Not recorded |
+| article-bmw-group-production-newsroom | Not recorded | Not recorded |
+| article-bosch-research-artificial-intelligence | Not recorded | Not recorded |
+| article-brookings-artificial-intelligence-and-emerging-technology-initiative | Not recorded | Not recorded |
+| article-cambridge-artificial-intelligence-research-news | Not recorded | Not recorded |
+| article-camunda-process-orchestration-blog | Not recorded | Not recorded |
+| article-carbon-brief-artificial-intelligence-energy | Not recorded | Not recorded |
+| article-carnegie-endowment-technology-and-international-affairs | Not recorded | Not recorded |
+| article-carnegie-mellon-computer-science-department-news | Not recorded | Not recorded |
+| article-caterpillar-technology-newsroom | Not recorded | Not recorded |
+| article-cato-artificial-intelligence-policy | Not recorded | Not recorded |
+| article-cgiar-digital-innovation-news | Not recorded | Not recorded |
+| article-cgspace-agricultural-research-repository-artificial-intelligence | Not recorded | Not recorded |
+| article-chatham-house-artificial-intelligence | Not recorded | Not recorded |
+| article-chicago-booth-review-artificial-intelligence | Not recorded | Not recorded |
+| article-cloudinary-engineering-blog-generative-ai | Not recorded | Not recorded |
+| article-coda-ai-templates-gallery | Not recorded | Not recorded |
+| article-columbia-business-school-ai-insights | Not recorded | Not recorded |
+| article-council-on-foreign-relations-ai-coverage | Not recorded | Not recorded |
+| article-csiro-artificial-intelligence-news | Not recorded | Not recorded |
+| article-csis-wadhwani-ai-center | Not recorded | Not recorded |
+| article-data-society-research | Not recorded | Not recorded |
 | article-databricks-ai-research | 2026-11-21 | 19 |
+| article-deloitte-insights-artificial-intelligence | Not recorded | Not recorded |
+| article-dfki-news-artificial-intelligence | Not recorded | Not recorded |
+| article-dify-releases | Not recorded | Not recorded |
+| article-digital-green-farmerchat-agricultural-ai | Not recorded | Not recorded |
+| article-dlr-artificial-intelligence-research-news | Not recorded | Not recorded |
+| article-dust-blog-ai-agents | Not recorded | Not recorded |
+| article-edsurge-artificial-intelligence | Not recorded | Not recorded |
+| article-ellis-news | Not recorded | Not recorded |
+| article-epfl-artificial-intelligence-news | Not recorded | Not recorded |
+| article-esa-lab-news | Not recorded | Not recorded |
+| article-eth-ai-center-news | Not recorded | Not recorded |
+| article-european-commission-jrc-digital-transformation-data-and-ai | Not recorded | Not recorded |
+| article-ey-ai-insights | Not recorded | Not recorded |
+| article-federal-reserve-bank-of-san-francisco-economic-letter | Not recorded | Not recorded |
+| article-federal-reserve-bank-of-st-louis-on-the-economy | Not recorded | Not recorded |
+| article-flowise-releases | Not recorded | Not recorded |
+| article-forrester-ai-insights | Not recorded | Not recorded |
+| article-fraunhofer-iais-press | Not recorded | Not recorded |
+| article-fundacion-sadosky-inteligencia-artificial-proyectos | Not recorded | Not recorded |
+| article-gartner-artificial-intelligence-newsroom-survey | Not recorded | Not recorded |
+| article-ge-aerospace-newsroom | Not recorded | Not recorded |
+| article-ge-vernova-energy-insights | Not recorded | Not recorded |
+| article-georgetown-cset-publications | Not recorded | Not recorded |
+| article-georgia-tech-college-of-computing-news | Not recorded | Not recorded |
+| article-github-awesome-copilot-skills | Not recorded | Not recorded |
+| article-goldman-sachs-insights-artificial-intelligence | Not recorded | Not recorded |
+| article-grist-ai-spreadsheet-workflows-blog | Not recorded | Not recorded |
+| article-harvard-gazette-artificial-intelligence | Not recorded | Not recorded |
+| article-haystack-engineering-blog | Not recorded | Not recorded |
+| article-honeywell-industrial-automation-insights | Not recorded | Not recorded |
+| article-hugging-face-skills-repository | Not recorded | Not recorded |
+| article-hugging-face-smolagents-releases | Not recorded | Not recorded |
 | article-ibm-research-ai | 2026-12-02 | 8 |
+| article-idrc-artificial-intelligence-for-development-africa | Not recorded | Not recorded |
+| article-ieee-spectrum-artificial-intelligence | Not recorded | Not recorded |
+| article-iit-madras-ai4bharat | Not recorded | Not recorded |
+| article-ilo-generative-ai-and-jobs-research | Not recorded | Not recorded |
+| article-inria-artificial-intelligence-news | Not recorded | Not recorded |
+| article-instacart-tech-blog-machine-learning | Not recorded | Not recorded |
+| article-iowa-state-digital-ag-innovation-lab | Not recorded | Not recorded |
+| article-john-deere-technology-newsroom | Not recorded | Not recorded |
+| article-journalismai-case-studies | Not recorded | Not recorded |
+| article-jpmorganchase-ai-research-publications | Not recorded | Not recorded |
+| article-knowledge-at-wharton-artificial-intelligence | Not recorded | Not recorded |
+| article-kpmg-ai-quarterly-pulse-survey | Not recorded | Not recorded |
+| article-langgraph-releases | Not recorded | Not recorded |
+| article-maersk-logistics-insights-artificial-intelligence | Not recorded | Not recorded |
+| article-make-community-ai-agents | Not recorded | Not recorded |
+| article-mastercard-newsroom-artificial-intelligence | Not recorded | Not recorded |
+| article-mbzuai-news | Not recorded | Not recorded |
+| article-mercedes-benz-production-technology-news | Not recorded | Not recorded |
+| article-microsoft-adoption-copilot-scenario-library | Not recorded | Not recorded |
+| article-microsoft-agent-framework-releases | Not recorded | Not recorded |
+| article-microsoft-semantic-kernel-releases | Not recorded | Not recorded |
+| article-microsoft-skills-agent-skills-repository | Not recorded | Not recorded |
+| article-mila-news | Not recorded | Not recorded |
+| article-mit-news-artificial-intelligence | Not recorded | Not recorded |
+| article-nasa-earthdata-earth-science-data-news | Not recorded | Not recorded |
+| article-national-laboratory-of-the-rockies-artificial-intelligence-research | Not recorded | Not recorded |
+| article-nature-machine-intelligence-research-articles | Not recorded | Not recorded |
+| article-netflix-technology-blog-machine-learning | Not recorded | Not recorded |
+| article-nielsen-norman-group-ai-topics | Not recorded | Not recorded |
+| article-npj-digital-medicine-research | Not recorded | Not recorded |
 | article-nvidia-technical-ai | Not recorded | Not recorded |
+| article-oecd-ai-ai-wonk | Not recorded | Not recorded |
+| article-one-useful-thing-ethan-mollick | Not recorded | Not recorded |
+| article-open-webui-releases | Not recorded | Not recorded |
+| article-ornl-artificial-intelligence-news | Not recorded | Not recorded |
+| article-oxford-internet-institute-ai-research-news | Not recorded | Not recorded |
+| article-partnership-on-ai-ai-and-media-integrity-case-studies | Not recorded | Not recorded |
+| article-pew-research-center-artificial-intelligence | Not recorded | Not recorded |
+| article-pinterest-engineering-machine-learning | Not recorded | Not recorded |
+| article-plos-digital-health-research | Not recorded | Not recorded |
+| article-purdue-digital-agriculture-news | Not recorded | Not recorded |
+| article-pwc-ai-jobs-barometer | Not recorded | Not recorded |
+| article-pydantic-ai-releases | Not recorded | Not recorded |
+| article-rasa-conversational-ai-blog | Not recorded | Not recorded |
+| article-red-hat-developer-ai-agents | Not recorded | Not recorded |
+| article-rest-of-world-artificial-intelligence | Not recorded | Not recorded |
+| article-riken-center-for-advanced-intelligence-project | Not recorded | Not recorded |
+| article-rockwell-automation-blog | Not recorded | Not recorded |
+| article-salesforce-agentforce-developer-blog | Not recorded | Not recorded |
+| article-schneider-electric-industrial-automation-blog | Not recorded | Not recorded |
+| article-scidev-net-artificial-intelligence | Not recorded | Not recorded |
+| article-shopify-engineering-machine-learning | Not recorded | Not recorded |
+| article-siemens-digital-industries-blog | Not recorded | Not recorded |
+| article-spacex-company-updates | Not recorded | Not recorded |
+| article-stanford-crfm-research-blog | Not recorded | Not recorded |
+| article-stanford-digital-economy-lab-research | Not recorded | Not recorded |
+| article-the-journal-of-open-source-software-papers | Not recorded | Not recorded |
+| article-the-markup-artificial-intelligence-investigations | Not recorded | Not recorded |
+| article-the-robot-report-robotics-news | Not recorded | Not recorded |
+| article-thomson-reuters-labs | Not recorded | Not recorded |
+| article-thoughtworks-technology-radar | Not recorded | Not recorded |
+| article-toyota-research-institute-news | Not recorded | Not recorded |
+| article-u-s-bureau-of-labor-statistics-monthly-labor-review | Not recorded | Not recorded |
+| article-uber-engineering-ai-blog | Not recorded | Not recorded |
+| article-uipath-community-agentic-automation-tutorials | Not recorded | Not recorded |
+| article-university-of-toronto-schwartz-reisman-institute | Not recorded | Not recorded |
+| article-university-of-washington-allen-school-news | Not recorded | Not recorded |
+| article-ut-austin-texas-ai-news | Not recorded | Not recorded |
+| article-vercel-labs-agent-skills-repository | Not recorded | Not recorded |
+| article-walmart-global-tech-engineering-blog | Not recorded | Not recorded |
+| article-yale-insights-artificial-intelligence | Not recorded | Not recorded |
 | arxiv-cs-ai | 2026-12-10 | 0 |
 | arxiv-cs-cl | 2026-12-05 | 5 |
 | arxiv-cs-lg | 2026-12-05 | 5 |
@@ -793,22 +936,74 @@ Unclassified means the original gate is known but no structured cause review is 
 | openreview | 2026-11-19 | 21 |
 | our-world-in-data-ai | Not recorded | Not recorded |
 | podcast-a16z-show | 2026-12-05 | 5 |
+| podcast-acquired-podcast | Not recorded | Not recorded |
 | podcast-agora-briefing | 2026-12-05 | 5 |
+| podcast-agtech-so-what | Not recorded | Not recorded |
 | podcast-ai-daily-brief | 2026-12-05 | 5 |
 | podcast-ai-for-humans | 2026-12-05 | 5 |
 | podcast-ai-future-work | 2026-12-05 | 5 |
 | podcast-ai-inside | Not recorded | Not recorded |
 | podcast-artificial-intelligence-show | 2026-12-10 | 0 |
+| podcast-augmented-ops-podcast-tulip | Not recorded | Not recorded |
+| podcast-bain-dry-powder-podcast | Not recorded | Not recorded |
+| podcast-berkeley-talks-podcast | Not recorded | Not recorded |
+| podcast-big-brains-podcast-university-of-chicago | Not recorded | Not recorded |
+| podcast-brookings-techtank-podcast | Not recorded | Not recorded |
+| podcast-catalyst-with-shayle-kann-podcast | Not recorded | Not recorded |
+| podcast-cfr-the-president-s-inbox-podcast | Not recorded | Not recorded |
+| podcast-chatham-house-independent-thinking-podcast | Not recorded | Not recorded |
+| podcast-chicago-booth-review-podcast | Not recorded | Not recorded |
 | podcast-cognitive-revolution | 2026-11-22 | 18 |
+| podcast-csis-the-ai-policy-podcast | Not recorded | Not recorded |
 | podcast-data-exchange | Not recorded | Not recorded |
+| podcast-dataframed-podcast | Not recorded | Not recorded |
+| podcast-deloitte-ai360 | Not recorded | Not recorded |
 | podcast-everyday-ai | Not recorded | Not recorded |
 | podcast-eye-on-ai | 2026-11-18 | 22 |
+| podcast-forrester-what-it-means-podcast | Not recorded | Not recorded |
+| podcast-future-of-agriculture | Not recorded | Not recorded |
+| podcast-gartner-thinkcast-podcast | Not recorded | Not recorded |
+| podcast-goldman-sachs-exchanges-podcast | Not recorded | Not recorded |
 | podcast-gradient-dissent | Not recorded | Not recorded |
+| podcast-harvard-data-science-review-hdsr-podcast | Not recorded | Not recorded |
+| podcast-ibm-mixture-of-experts | Not recorded | Not recorded |
+| podcast-iot-for-all-podcast | Not recorded | Not recorded |
+| podcast-knowledge-at-wharton-podcast | Not recorded | Not recorded |
 | podcast-latent-space | 2026-12-08 | 2 |
+| podcast-machine-learning-street-talk-podcast | Not recorded | Not recorded |
+| podcast-microsoft-research-podcast | Not recorded | Not recorded |
+| podcast-mit-sloan-sloanies-talking-with-sloanies-podcast | Not recorded | Not recorded |
+| podcast-nature-podcast | Not recorded | Not recorded |
 | podcast-no-priors | 2026-11-20 | 20 |
 | podcast-nvidia-ai | 2026-11-18 | 22 |
+| podcast-odd-lots-podcast | Not recorded | Not recorded |
+| podcast-oxide-and-friends-podcast | Not recorded | Not recorded |
+| podcast-pew-charitable-trusts-after-the-fact | Not recorded | Not recorded |
 | podcast-practical-ai | 2026-12-07 | 3 |
+| podcast-purdue-commercial-agcast | Not recorded | Not recorded |
+| podcast-pwc-take-on-tomorrow | Not recorded | Not recorded |
+| podcast-python-bytes-podcast | Not recorded | Not recorded |
+| podcast-quanta-the-joy-of-why-podcast | Not recorded | Not recorded |
+| podcast-science-magazine-podcast | Not recorded | Not recorded |
+| podcast-software-engineering-daily-machine-learning-podcast | Not recorded | Not recorded |
+| podcast-stanford-engineering-the-future-of-everything-podcast | Not recorded | Not recorded |
+| podcast-super-data-science-podcast | Not recorded | Not recorded |
+| podcast-talk-python-to-me-podcast | Not recorded | Not recorded |
+| podcast-tech-won-t-save-us-podcast-artificial-intelligence | Not recorded | Not recorded |
+| podcast-the-ai-fix-podcast | Not recorded | Not recorded |
+| podcast-the-changelog | Not recorded | Not recorded |
+| podcast-the-energy-gang-podcast | Not recorded | Not recorded |
+| podcast-the-infoq-podcast | Not recorded | Not recorded |
+| podcast-the-manufacturing-happy-hour-podcast | Not recorded | Not recorded |
+| podcast-the-mckinsey-podcast | Not recorded | Not recorded |
+| podcast-the-new-stack-podcast | Not recorded | Not recorded |
+| podcast-the-robot-report-podcast | Not recorded | Not recorded |
+| podcast-the-so-what-from-bcg-podcast | Not recorded | Not recorded |
+| podcast-the-stack-overflow-podcast | Not recorded | Not recorded |
+| podcast-thursdai | Not recorded | Not recorded |
+| podcast-top-class-the-oecd-education-podcast | Not recorded | Not recorded |
 | podcast-twiml | 2026-12-09 | 1 |
+| podcast-your-undivided-attention-podcast-artificial-intelligence | Not recorded | Not recorded |
 | qwen-blog | 2026-12-10 | 0 |
 | reddit-localllama | Not recorded | Not recorded |
 | reddit-machinelearning | Not recorded | Not recorded |
@@ -851,6 +1046,56 @@ Unclassified means the original gate is known but no structured cause review is 
 | video-20261120-mit-embodied-intelligence | 2026-12-06 | 4 |
 | video-20261120-pytorch-foundation | 2026-12-06 | 4 |
 | video-20261120-statquest | 2026-12-06 | 4 |
+| video-acm-techtalks-artificial-intelligence-videos | Not recorded | Not recorded |
+| video-ai-council-talks-data-council-archive | Not recorded | Not recorded |
+| video-ai-jason-agent-workflow-videos | Not recorded | Not recorded |
+| video-alan-turing-institute-turing-lectures-artificial-intelligence | Not recorded | Not recorded |
+| video-amazon-science-robotics-research-videos | Not recorded | Not recorded |
+| video-assemblyai-tutorials-video | Not recorded | Not recorded |
+| video-association-for-advancing-automation-webinars | Not recorded | Not recorded |
+| video-boston-dynamics-videos-atlas-robotics | Not recorded | Not recorded |
+| video-chaos-computer-club-media-ccc-de | Not recorded | Not recorded |
+| video-chi-sigchi-video-archive | Not recorded | Not recorded |
+| video-cole-medin-ai-agents-tutorials | Not recorded | Not recorded |
+| video-computer-history-museum-ai-oral-histories | Not recorded | Not recorded |
+| video-datatalks-club-llm-zoomcamp-videos | Not recorded | Not recorded |
+| video-deep-learning-indaba-recorded-conference-sessions | Not recorded | Not recorded |
+| video-ellis-machine-learning-seminar-recordings | Not recorded | Not recorded |
+| video-esri-ai-geospatial-videos | Not recorded | Not recorded |
+| video-freecodecamp-ai-agent-course-videos | Not recorded | Not recorded |
+| video-ge-aerospace-inspection-artificial-intelligence-videos | Not recorded | Not recorded |
+| video-goto-conferences-artificial-intelligence-talks | Not recorded | Not recorded |
+| video-infoq-ai-ml-data-engineering-presentations | Not recorded | Not recorded |
+| video-institute-for-pure-and-applied-mathematics-videos | Not recorded | Not recorded |
+| video-itu-ai-for-good-videos | Not recorded | Not recorded |
+| video-john-deere-official-technology-videos | Not recorded | Not recorded |
+| video-langflow-agent-workflow-videos | Not recorded | Not recorded |
+| video-machine-learning-and-systems-stanford-mlsys-seminars | Not recorded | Not recorded |
+| video-matt-wolfe-ai-tools-videos | Not recorded | Not recorded |
+| video-microsoft-reactor-agent-workshops | Not recorded | Not recorded |
+| video-microsoft-research-video-lectures-machine-learning | Not recorded | Not recorded |
+| video-mit-opencourseware-artificial-intelligence-lectures | Not recorded | Not recorded |
+| video-nptel-iisc-bengaluru-technical-lectures | Not recorded | Not recorded |
+| video-oecd-oecd-ai-videos-events | Not recorded | Not recorded |
+| video-perimeter-institute-pirsa-recordings-machine-learning | Not recorded | Not recorded |
+| video-pydata-conference-videos | Not recorded | Not recorded |
+| video-royal-institution-artificial-intelligence-lecture-videos | Not recorded | Not recorded |
+| video-royal-statistical-society-event-recordings | Not recorded | Not recorded |
+| video-salesforce-agentforce-videos | Not recorded | Not recorded |
+| video-scipy-conference-proceedings-videos | Not recorded | Not recorded |
+| video-siemens-software-on-demand-industrial-ai-webinars | Not recorded | Not recorded |
+| video-stanford-cs224n-nlp-with-deep-learning | Not recorded | Not recorded |
+| video-stanford-cs25-transformers-united-recordings | Not recorded | Not recorded |
+| video-stanford-cs336-language-modeling-from-scratch-lectures | Not recorded | Not recorded |
+| video-stanford-hci-seminar-recordings | Not recorded | Not recorded |
+| video-the-fields-institute-fields-video-archive | Not recorded | Not recorded |
+| video-the-royal-society-science-events | Not recorded | Not recorded |
+| video-uc-berkeley-simons-institute-videos | Not recorded | Not recorded |
+| video-university-of-washington-allen-school-distinguished-lecture-videos | Not recorded | Not recorded |
+| video-usenix-conference-videos-machine-learning-systems | Not recorded | Not recorded |
+| video-vector-institute-machine-learning-youtube | Not recorded | Not recorded |
+| video-wharton-human-ai-research-events-and-resources | Not recorded | Not recorded |
+| video-world-bank-live-artificial-intelligence-events | Not recorded | Not recorded |
 | x-research-feeds | Not recorded | Not recorded |
 | xai-news | Not recorded | Not recorded |
 | youtube-anthropic | 2026-12-06 | 4 |
