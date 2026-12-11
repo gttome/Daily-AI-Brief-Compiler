@@ -66,7 +66,8 @@ test('upcoming discovery plan uses only admitted records and preserves all story
   assert.ok(activeDiscoveryResources(registry,t).every(r=>r.enabled&&r.content_types.includes(t)));
  for(const q of audit.resources.filter(r=>!r.enabled_after))
   assert.ok(!p.resources.some(r=>r.resource_id===q.resource_id));
- assert.equal(p.video_source_sweep.registered_count,37);
+ assert.equal(novemberSources.filter(r=>r.content_types.includes('video')).length,37);
+ assert.equal(p.video_source_sweep.registered_count,registry.resources.filter(r=>r.content_types.includes('video')).length);
  assert.equal(p.video_source_sweep.enabled_count,registry.resources.filter(r=>r.enabled&&r.content_types.includes('video')).length);
  assert.ok(p.video_source_sweep.observations.every(r=>r.outcome==='NOT_ATTEMPTED'));
 });

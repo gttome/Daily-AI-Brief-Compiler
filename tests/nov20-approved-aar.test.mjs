@@ -9,7 +9,7 @@ import {assessFirstPassPlanningRisks} from '../scripts/preflight-image-firstpass
 import {inspectEditorialIndex} from '../scripts/qualify-editorial-source-items.mjs';
 import {mediaCoverageLabel,neutralVideoCoverageReaderOverlay} from '../compiler/reader-materializer.mjs';
 const edition='2026-11-21',observed='2026-11-21T01:10:00Z',locked='2026-11-21T01:20:00Z';
-const registry=JSON.parse(fs.readFileSync('config/resource-registry.json'));
+const registry=JSON.parse(fs.readFileSync('fixtures/resource-registry-pre-nov21-source-qualification.json'));
 const story={id:'test-original',focus:'Technical AI Engineering',source:{url:'https://example.org/paper',title:'An original paper title',published_at:'2026-11-18T00:00:00Z'}};
 const bundle=()=>({edition_date:edition,stories:[structuredClone(story)],videos:[],editorial_provenance:{selection_locked_at:locked}});
 const candidate={program_url:'https://example.org/video',source_evidence_url:'https://example.org/transcript',title:'Original mechanism demonstration',original_publisher_family:'Original lab',original_date:'2026-11-20',duration_minutes:8,content_kind:'technical_demonstration',review_scope:'COMPLETE_TRANSCRIPT',editorial_value_basis:'The complete transcript explains the evaluated mechanism, its actual comparison and practical limitations in detail.',promotional_risk:'low',disposition:'qualified',reviewed_at:observed};
