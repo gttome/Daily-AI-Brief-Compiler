@@ -3,13 +3,13 @@
   "edition_date": "2026-12-11",
   "execution_id": "compiler-2026-12-11",
   "branch": "shadow/2026-12-11",
-  "state": "RESEARCH",
-  "stage": "RESEARCH",
+  "state": "BUNDLE_READY",
+  "stage": "BUNDLE",
   "started_at": "2026-12-11T01:15:03.000Z",
-  "updated_at": "2026-12-11T02:27:41.000Z",
+  "updated_at": "2026-12-11T03:14:45.000Z",
   "base_commit": "b5ca162bba56435de510ef70bb56f11afa539e2c",
-  "selection_locked_at": null,
-  "sealed_at": null,
+  "selection_locked_at": "2026-12-11T03:14:30.000Z",
+  "sealed_at": "2026-12-11T03:14:40.000Z",
   "producer_receipt": {
     "owner_intervention": false,
     "work_used": true,
@@ -21,15 +21,22 @@
     "mode_observed": "ChatGPT Work Mode with Codex runtime",
     "manual_start": false,
     "edition_date": "2026-12-11",
-    "reviewed_at": "2026-12-11T01:15:03.000Z",
-    "semantic_stages_complete": [],
+    "reviewed_at": "2026-12-11T03:14:40.000Z",
+    "semantic_stages_complete": [
+      "EDITORIAL",
+      "CONTENT",
+      "IMAGE_SPECIFICATIONS"
+    ],
     "note": "The invocation opened the following Chicago date at the observed 7:15 p.m. Central boundary. First-party scheduler run identity and billing provenance were not exposed and remain unknown.",
     "local_computer_used": false,
     "result": "PASS"
   },
+  "editorial_bundle": {
+    "status": "complete"
+  },
   "bundle": {
-    "status": "RESEARCH",
-    "digest": null
+    "status": "BUNDLE_READY",
+    "digest": "3fcb10ef7d6a9b358425faaad002e7c08d59e8d96b2d2841931b50df83e1a2f6"
   },
   "bundle_path": "shadow-runs/2026-12-11/edition-bundle.json",
   "images": {
@@ -39,17 +46,6 @@
     "placeholder_id": "illustration-pending-1200x630-v1"
   },
   "retryable": true,
-  "last_error": {
-    "stage": "PRESEAL_VIDEO",
-    "detected_at": "2026-12-11T02:24:28.115Z",
-    "failing_run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/48697768011",
-    "source_head": "8b83ad4d3eedd1a7e3e341966537c089819ca4df",
-    "diagnostic": "Video outside the seven-day original publication window: Testing on hardware with Claude AI (2026-02-01)",
-    "first_actionable_remaining_error": "No three-program preseal pool currently combines seven-day freshness, distinct original publishers, substantive editorial value and protected signed-out advancing playback. TED passed; Wharton and Superpower exposed inert YouTube privacy embeds; LangChain, Databricks and OpenAI YouTube programs did not advance; FOSDEM and CCC direct files are outside the seven-day maximum.",
-    "attempted_repair": "Preserved the verified TED program, replaced only the two inert publisher embeds with direct FOSDEM and CCC media, and reran the protected gate on the exact saved request. The gate correctly rejected the first stale direct program before playback.",
-    "verification_at": "2026-12-11T02:24:28.115Z",
-    "reader_impact": "The December 11 reader remains unpublished; the December 10 verified reader is unchanged. No image handoff was dispatched and no premium images were generated.",
-    "next_action": "At the next existing owner or Recovery Guard checkpoint, resume from the saved research evidence and replace only the stale direct programs with current, substantive, distinct-publisher native programs; rerun the exact-head protected receipt before selection lock."
-  }
+  "last_error": null
 }
 
