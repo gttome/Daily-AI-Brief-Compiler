@@ -24,6 +24,21 @@
           "endpoint":{"type":["string","null"]},
           "publisher":{"type":["string","null"]},
           "notes":{"type":["string","null"]},
+          "original_publisher_family":{"type":"string"},
+          "video_discovery_class":{"enum":["research_talk","technical_demonstration","practical_explanation","independent_explainer","substantive_interview","news_reporting"]},
+          "video_discovery_fallback":{"type":"object","required":["url","status"]},
+          "discovery_qualification":{
+            "type":"object",
+            "required":["status","effective_from_edition","evidence_urls","verified_at","individual_program_playback_verified","individual_program_selection_qualified"],
+            "properties":{
+              "status":{"type":"string"},
+              "effective_from_edition":{"type":"string","format":"date"},
+              "evidence_urls":{"type":"array","minItems":1,"items":{"type":"string","format":"uri"}},
+              "verified_at":{"type":"string","format":"date-time"},
+              "individual_program_playback_verified":{"type":"boolean"},
+              "individual_program_selection_qualified":{"type":"boolean"}
+            }
+          },
           "health":{
             "type":"object","additionalProperties":false,
             "required":["status","last_checked_at","last_success_at","consecutive_failures","observed_yield_rate","freshness_hit_rate"],

@@ -1,4 +1,5 @@
 // Registry-derived public information page: source inclusion is not proof of live visits.
+import {readFileSync} from 'node:fs';
 const HTML_ESCAPE={'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'};
 const html=s=>String(s??'').replace(/[&<>"']/g,c=>HTML_ESCAPE[c]);
 const roles=['article','video','podcast','research','watchlist'];
@@ -77,7 +78,15 @@ export function renderBriefBuilderSummary(){
   ].join('\n');
 }
 
-export function renderSourcesExperience(registry){
+function renderTop10Sources(){
+  const directory=JSON.parse(readFileSync(new URL('../config/top10-public-directory.json',import.meta.url),'utf8'));
+  const entries=directory.resources.map(row=>'<li>'+extLink(row.url,row.name)+' · '+html(row.role)+'</li>').join('');
+  return '<section class="src-section" id="top10-source-directory"><h2>Top 10 research sources</h2>'
+    +'<p>The standing supplement includes <strong>'+directory.resources.length+'</strong> sources. Each daily scan also checks event-specific sources. Discussion and usage signals measure different kinds of activity. Original documents and benchmarks support claim verification.</p>'
+    +'<details><summary>Browse the '+directory.resources.length+' Top 10 sources</summary><ul>'+entries+'</ul></details>'
+    +'<p>'+extLink(base+'/blob/operations-reports/signals/ai-topic-top10/validation-resources.json','Inspect the Top 10 validation registry')+'</p></section>';
+}
+export function renderSourcesExperience(registry,{includeTop10=true}={}){
   const s=sourceRegistrySummary(registry);
   const directory=[...registry.resources].sort((a,b)=>a.name.localeCompare(b.name,'en',{sensitivity:'base'})||a.resource_id.localeCompare(b.resource_id))
     .map(directoryEntry).join('\n');
@@ -132,7 +141,7 @@ export function renderSourcesExperience(registry){
   '<p class="src-no-results" id="src-no-results" hidden>No sources match these filters. Try a broader search.</p>',
   '<div class="src-directory-footer"><button type="button" id="src-show-more">Show 24 more sources</button><span class="src-fine">The complete directory remains in the page for accessible reading. Filters operate locally in your browser.</span></div></section>',
 
-  '<section class="src-section" id="source-difference"><p class="src-kicker">Different jobs, complementary products</p><h2>What distinguishes the Brief Compiler?</h2>',
+  (includeTop10?renderTop10Sources():'')+'<section class="src-section" id="source-difference"><p class="src-kicker">Different jobs, complementary products</p><h2>What distinguishes the Brief Compiler?</h2>',
   '<p>AI newsletters excel at helping readers catch up quickly; feed tools let individuals follow large streams. The Compiler deliberately combines a fixed professional-audience editorial allocation, auditable research constraints, a source-grounded visual explanation for each story and a longitudinal Watchlist.</p>',
   '<div class="src-scroll"><table class="src-compare"><thead><tr><th>Example service</th><th>What it is built to do</th><th>What the Brief Compiler emphasizes instead</th></tr></thead><tbody>'+contrast+'</tbody></table></div>',
   '<p class="src-fine">This is a comparison of publicly described product emphases, not a feature-by-feature benchmark or a claim that other platforms lack safeguards, original citations or quality journalism. These products are useful for different purposes and can complement one another.</p>',
