@@ -143,4 +143,6 @@ The sealed Explore source citation returns404. The actual publisher article at h
 
 24 actual saved viewport inspections passed at closeout; six accepted SHA256s and twelve live story/image pairings match. Owner artistic acceptance, measured Work usage, billing and scheduler origin remain unknown.
 
+Final Top10 impact table: https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/daily/2026-12-10/combined.md#daily-ai-topic-top-10-and-compiler-handoff . Exact illustrated mapping: alphafold-kinome-dec10 -> dec11-kinome-ranking. Other five illustrations have no recorded exact selected mapping; thematic overlap is not selection evidence.
+
 Owner personal artwork acceptance is not inferred. Preserve all accepted PNG bytes, prior receipts and existing recurrence. Unknown usage never blocks publication.
