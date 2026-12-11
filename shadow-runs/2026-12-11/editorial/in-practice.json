@@ -1,0 +1,89 @@
+{
+  "edition_date": "2026-12-11",
+  "articles": {
+    "dab-story-compiler-2026-12-11-dec11-kinome-ranking": {
+      "publisher": "Google DeepMind",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "title": "Rank kinase candidates before spending a wet-lab experiment",
+      "description": "Use the ranking to choose what to test, not to declare a biological mechanism. Keep the candidate list, confidence, species and wet-lab result together so a structure-derived lead never becomes an unsupported causal claim.",
+      "invitation": "The brief links to the original from Google DeepMind. Read it alongside this commentary for the full context. Would you like to hear In Practice?",
+      "paragraphs": [
+        "Suppose a research team has one protein site and hundreds of possible kinases that might act on it. A ranked model can help decide which experiments to run first, but the ranking is not the experiment. Start your review by writing three labels across a page: candidate, model confidence, and biological confirmation. Put every claim from the story under one of those headings. This prevents a plausible structural match from becoming a claim that two molecules actually met inside a living cell.",
+        "AlphaFold Kinome combines structural representations with known kinase and substrate pairs. The paper reports training on roughly fifteen thousand curated pairs and about forty-four hundred filtered self-training pairs. In a held-out human evaluation, the correct kinase had a median rank of twelve among three hundred seventy-two candidates. A sequence-based baseline had a median rank of thirty-three. Those numbers describe ordering, not a probability that the first candidate is correct.",
+        "Try a simple decision exercise. Give a reviewer ten candidate rows and enough budget to test only three. Ask them to choose using rank, confidence, species and the cost of the assay. Then reveal one low-confidence result that would change an important decision. The team may decide to spend one slot on uncertainty rather than choosing the first three ranks mechanically. Record that policy beside the shortlist so another researcher can understand why each experiment was funded.",
+        "Now add the limits. The preprint was not peer reviewed at selection time. Training emphasized human and mouse data, while the paper also reports a zero-shot yeast evaluation. A structure-derived match cannot prove cellular contact, timing or causality. The Ark1 living-cell work is useful because it shows how selected predictions can move into targeted experiments, but it does not validate every entry in the database.",
+        "Finish with a traceable handoff. Save the model version, candidate list, confidence, species, assay and result in one record. If a result contradicts the ranking, preserve it instead of quietly replacing the candidate. That counterexample can improve the next decision and tells readers exactly where computation ended and biological evidence began."
+      ]
+    },
+    "dab-story-compiler-2026-12-11-dec11-inference-footprint": {
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "title": "Read the distribution, not one “AI query” energy number",
+      "description": "Record median, mean, percentile, measurement month and system boundary before comparing an AI workload. A single typical-query number can hide long-tail requests and cannot answer questions the study excluded from a deployment.",
+      "invitation": "The brief links to the original from OpenAI. Read it alongside this commentary for the full context. Would you like to hear In Practice?",
+      "paragraphs": [
+        "When someone says an AI query uses a certain amount of electricity, ask which query and which boundary. A short text answer and a long reasoning job may sit in the same product while using very different resources. Open a worksheet with columns for median, mean, high percentile, measurement month and included systems. Do not let one number stand in for all five. The goal is to make a comparison that another reviewer can reproduce.",
+        "OpenAI’s report uses a random point-one-percent sample of July twenty twenty-six ChatGPT and Codex queries. It links requests to hourly engine energy, cooling and grid data from three cloud providers representing more than a quarter of inference capacity. The reported median was zero-point-three-three watt-hours, while the mean was two-point-nine. That gap is evidence of a skewed distribution, not a rounding error.",
+        "Direct water tells only part of the story. The report separates water used at facilities from indirect water associated with electricity generation. It also limits some indirect estimates to the United States. API traffic, post-training, embodied impacts and local community effects fall outside important parts of the calculation. Put those exclusions directly below any chart so a reader cannot mistake a bounded operational estimate for a complete lifecycle footprint.",
+        "For a workplace test, take one repeatable task and record request length, model, tool use, response length and elapsed time. Compare the same task after removing unnecessary context or an avoidable retry. You may not have access to supplier energy telemetry, so do not invent a watt-hour saving. Instead, report the measurable workload change and state what additional provider evidence would be needed to estimate environmental effects.",
+        "At review time, reject comparisons that mix medians with means or different system boundaries. If a supplier publishes a lower typical value, ask whether the population, month, hardware coverage and indirect-water method match. A disciplined uncertainty note is more useful than a precise-looking estimate assembled from incompatible denominators."
+      ]
+    },
+    "dab-story-compiler-2026-12-11-dec11-local-transcription": {
+      "publisher": "Tether AI Research",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "title": "Test a small transcription model on the words your team cannot miss",
+      "description": "Build a short evaluation set from real accents, names and domain terms before adopting it. Count deletion and substitution errors separately, and require human review for decisions where one missed word changes the outcome.",
+      "invitation": "The brief links to the original from Tether AI Research. Read it alongside this commentary for the full context. Would you like to hear In Practice?",
+      "paragraphs": [
+        "A small speech model can look attractive because it runs locally and supports many languages. The adoption question is not whether the demo produced readable text. It is whether the model preserves the words your workflow cannot afford to lose. Build a test set before installation. Include names, numbers, abbreviations, accents, background noise and at least one sentence where a single missing word reverses the meaning.",
+        "TranscribePsy2 has six hundred twenty-seven million parameters and covers twenty-five mostly European languages. The publisher reports lower average error than selected open baselines and provides multiple deployment formats. Treat those as model-team results. The release does not supply an independent replication, and the model is designed for batch transcription rather than a live streaming conversation.",
+        "Run the same audio through the candidate model and your current process. Mark deletions, substitutions and insertions separately. A generic word-error rate can hide a serious problem if the missing token is a medicine name, dollar amount or approval condition. Create a critical-term column and give those mistakes a separate count. Keep the original audio available to a reviewer instead of asking them to trust only the transcript.",
+        "Now define a review rule. Routine meeting notes may tolerate a correction after the fact, while a legal, medical or financial decision may require immediate human confirmation. Write the threshold beside each use case. If the model supports a language but your test speakers were not representative of that language community, record the gap instead of treating the language label as complete evidence.",
+        "The deliverable is a one-page admission record: model version, hardware, test clips, error counts, critical-term results and the person responsible for review. Re-run the same set after an update. That gives the team a comparable history and a clear reason to keep, restrict or replace the model."
+      ]
+    },
+    "dab-story-compiler-2026-12-11-dec11-remix-provenance": {
+      "publisher": "Anthropic",
+      "url": "https://claude.com/resources/articles/explore",
+      "title": "Remix an AI artifact without losing its provenance",
+      "description": "Before remixing, save the original link, list what will change and verify every carried-over factual claim. Share the derivative only after checking whether names, files or connected data crossed the intended boundary.",
+      "invitation": "The brief links to the original from Anthropic. Read it alongside this commentary for the full context. Would you like to hear In Practice?",
+      "paragraphs": [
+        "Remixing an AI artifact can save time, but it can also import assumptions that were never meant for your audience. Before copying anything, save the original link and date. Make three lists: content you will keep, content you will change, and evidence you must verify. This turns a visually impressive example into a reviewable starting point rather than an invisible source of facts and permissions.",
+        "Anthropic’s Explore lets people browse artifacts made with Claude and remix a copy. The useful distinction is between discovering an example and creating your own derivative. A copy may preserve layout, prompts or wording, yet its factual claims, files and sharing settings still need a fresh review. Product availability also determines who can open or collaborate on the result.",
+        "Try the method on a harmless template. Copy an artifact, then change the audience, date and one underlying data point. Ask a colleague to identify which parts came from the original and which were newly verified. If they cannot tell, add a short provenance note. The note does not need to expose private prompts; it should identify the source, major changes and evidence checked for the new use.",
+        "Next inspect sharing boundaries. Remove names, uploaded files and connected-app data that the new audience does not need. Check every external link from the copied artifact. If an item depends on a live integration, explain what someone without that connection will see. A public-looking page is not proof that every underlying input was intended for redistribution.",
+        "Finish with a remix checklist attached to the artifact: original URL, copied date, editor, changed sections, verified claims and approved audience. The checklist keeps creative reuse fast while preserving accountability. It also lets the next person update the work without guessing which details were inherited and which were deliberately chosen."
+      ]
+    },
+    "dab-story-compiler-2026-12-11-dec11-eval-run-card": {
+      "publisher": "Hugging Face",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "title": "Ask for the run card before comparing an AI safety score",
+      "description": "When a score reaches a review meeting, ask for the exact prompt, model version, filter state and trace behind it. Compare systems only after those settings match, and label any remaining product differences instead of averaging them away.",
+      "invitation": "The brief links to the original from Hugging Face. Read it alongside this commentary for the full context. Would you like to hear In Practice?",
+      "paragraphs": [
+        "A safety score without its test conditions is like a lab result without a specimen label. Before comparing two systems, ask for the run card: model version, system prompt, enabled tools, content filters, sampling settings and the trace that produced the score. Put those fields beside the result. If one is unknown, mark it unknown rather than assuming the products were tested under equivalent conditions.",
+        "The Hugging Face report organizes nineteen manipulation benchmarks across ten scenarios and publishes configuration and trace evidence. One important lesson is that product choices can change relative results. A content filter may block an answer before the underlying model behavior is visible. A system prompt may alter how the task is interpreted. Those differences matter, but they answer a different question from a model-only comparison.",
+        "Run a paper exercise with two fictional evaluations. Keep the user prompt constant, then change one setting at a time. Ask reviewers whether the observed difference belongs to the model, the surrounding product or the test procedure. If more than one condition changed, the honest answer may be that the cause is unresolved. Write that conclusion explicitly instead of averaging the scores into a winner.",
+        "The benchmarks are controlled evaluations, not direct observations of consumer harm. They can reveal failure modes and support reproduction, but they do not supply a population rate for real deployments. Add a column called decision supported. A benchmark may justify deeper testing or a product control without justifying a broad claim about how often manipulation occurs in the world.",
+        "For the final review, give another person the run card and ask them to recreate the comparison. Record every missing input they have to request. A score becomes more useful when a skeptical colleague can challenge the setup, inspect the trace and explain what would change the conclusion."
+      ]
+    },
+    "dab-story-compiler-2026-12-11-dec11-harness-skill": {
+      "publisher": "Anthropic",
+      "url": "https://claude.dev/blog/unhobbling-agent-harnesses",
+      "title": "Agent Skill: remove one harness rule before adding another",
+      "description": "Choose one optional instruction in an agent skill, run a fixed set of representative tasks with and without it, and record accuracy, tool calls, cost and failure type. Keep the rule only if the evidence justifies its burden.",
+      "invitation": "The brief links to the original from Anthropic. Read it alongside this commentary for the full context. Would you like to hear In Practice?",
+      "paragraphs": [
+        "Agent Skill: begin with one optional instruction that may be adding work. Choose a repeatable task and collect a small fixed set of representative cases, including a success, a common failure and an edge case. Run the current skill and record answer quality, tool calls, elapsed time and cost. This is your baseline. Do not change the model, cases and instruction at the same time.",
+        "The Anthropic practitioner experiment used a forty-four-ticket support benchmark and planted eight harness antipatterns. The reported numbers are illustrative and Claude-specific. Forcing a reviewer after every tool call added eighty-nine percent to cost, while forced delegation added fifty-five percent. The transferable lesson is the controlled removal procedure, not that those percentages will appear in your workflow.",
+        "Copy the skill and remove one rule. Run exactly the same cases in a fresh context. Compare not only average quality but the type of failure. A redundant verification step may cost more without catching anything in your sample, yet it could still protect a rare high-risk task. If that is the reason to keep it, name the risk and create a targeted case that can test the protection.",
+        "Next ask whether the instruction is truly optional. Approval, privacy and authorization rules may belong in always-visible guidance rather than a skill that loads only for certain requests. Task-specific procedure, examples and output format are better candidates for the optional package. Separate those roles before optimizing for fewer tokens or tool calls.",
+        "Save the baseline, changed rule, results and decision beside the skill version. Keep failed tests. On the next revision, another editor can rerun the same acceptance set and see why a rule exists. You finish with a smaller, evidence-backed instruction set and a clear path for restoring a control if the measured failure returns."
+      ]
+    }
+  }
+}
