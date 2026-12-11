@@ -24,7 +24,8 @@ function inventory(root,relative=''){
 }
 export function correctSourcesPage({revisionFile,historySite,outSite}){
   const revision=JSON.parse(fs.readFileSync(revisionFile,'utf8'));
-  const refresh=revision.revision==='2026-12-07-article-source-admissions';
+  const expansion=revision.revision==='2026-12-10-source-expansion';
+  const refresh=expansion||revision.revision==='2026-12-07-article-source-admissions';
   if(revision.schema_version!=='daily-compiler-reading-copy-correction-v1'||
      revision.correction_type!=='SOURCES_TRANSPARENCY_ENHANCEMENT_ONLY'||
      revision.scope!=='SOURCES_INDEX_HTML_ONLY'||
@@ -48,7 +49,7 @@ export function correctSourcesPage({revisionFile,historySite,outSite}){
   if(blob(previous)!==revision.expected_previous_sources_blob_sha)
     fail('public_sources_page_changed_since_owner_review');
   const original=previous.toString('utf8');
-  const updated=refresh?refreshPublishedRegistry(original,registry,revision.added_ids):replacePublishedSourcesPage(original,registry);
+  const updated=refresh?refreshPublishedRegistry(original,registry,revision.added_ids,expansion):replacePublishedSourcesPage(original,registry);
   if(updated===original||updated.includes('two videos, and one podcast')||
      (updated.match(/data-source-id="/g)||[]).length!==s.registered)
     fail('revised_sources_page_missing_inventory_or_had_old_media_count');
@@ -76,18 +77,21 @@ export function correctSourcesPage({revisionFile,historySite,outSite}){
     new_paid_dependencies:0,source_links_rewritten:0};
 }
 // Apply only the registry-derived differences, preserving edits to the live page and its shell.
-function refreshPublishedRegistry(original,registry,addedIds){
-  if(!Array.isArray(addedIds)||addedIds.length!==2||new Set(addedIds).size!==2)
-    fail('expected_two_distinct_admissions');
-  const additions=registry.resources.filter(row=>addedIds.includes(row.resource_id));
-  if(additions.length!==2||additions.some(row=>!row.enabled||row.content_types.join(',')!=='article'))
-    fail('admissions_must_be_enabled_article_sources');
+function refreshPublishedRegistry(original,registry,addedIds,expansion){
+  if(!Array.isArray(addedIds)||!addedIds.length||new Set(addedIds).size!==addedIds.length)
+    fail('expected_distinct_admissions');
+  const ids=new Set(addedIds);
+  const additions=registry.resources.filter(row=>ids.has(row.resource_id));
+  if(additions.length!==ids.size||additions.some(row=>!row.enabled))
+    fail('missing_or_disabled_admission');
+  if(!expansion&&(ids.size!==2||additions.some(row=>row.content_types.join(',')!=='article')))
+    fail('expected_two_enabled_article_admissions');
   const previous={...registry,resources:registry.resources.filter(row=>!addedIds.includes(row.resource_id))};
   // The sorted card grid spans multiple lines but is a single registry-owned block.
-  const publishedLines=r=>renderSourcesExperience(r)
+  const publishedLines=(r,includeTop10)=>renderSourcesExperience(r,{includeTop10})
     .replaceAll('rel="noopener noreferrer">','rel="noopener noreferrer" title="Opens in a new tab">')
     .split(/\n(?!<article class="src-source-card")/);
-  const before=publishedLines(previous),after=publishedLines(registry);
+  const before=publishedLines(previous,false),after=publishedLines(registry,expansion);
   if(before.length!==after.length)fail('registry_render_structure_changed');
   let updated=original;
   for(let i=0;i<before.length;i++){
