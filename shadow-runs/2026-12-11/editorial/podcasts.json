@@ -1,0 +1,133 @@
+{
+  "edition_date": "2026-12-11",
+  "articles": {
+    "dab-story-compiler-2026-12-11-dec11-kinome-ranking": {
+      "title": "Which experiment earns the next slot?",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "dialogue": [
+        "H|Imagine a lab has one protein site and hundreds of kinases that might modify it. The team can afford three experiments this week. A model produces a ranked list. Is the first name on that list now the answer?",
+        "M|No. It is the first candidate to consider. I would want the model version, confidence, species and assay written beside the rank. Otherwise a convenient ordering can quietly turn into a biological claim that the experiment has not established.",
+        "H|That distinction is central to Google DeepMind's AlphaFold Kinome release, linked in today's brief. The system combines structural representations with known kinase and substrate pairs. The preprint reports about fifteen thousand curated training pairs and roughly forty-four hundred filtered self-training pairs.",
+        "M|The paper also gives a useful held-out result. For human sites, the correct kinase had a median rank of twelve among three hundred seventy-two candidates. A sequence-based baseline had a median rank of thirty-three. That tells us the ordering improved. It does not say candidate number one has a known probability of being correct.",
+        "H|Let's make the decision concrete. Give a reviewer ten rows and enough budget for three assays. Ask them to choose using rank, confidence, species and experimental cost. Then add one low-confidence result that would change an important decision if it were true. Would you still fund the first three rows mechanically?",
+        "M|Probably not. I might spend one slot reducing consequential uncertainty. That is why the selection policy belongs beside the shortlist. A later reviewer should be able to see whether the lab optimized for the highest expected yield, the most informative test or a safety-critical unknown.",
+        "H|The paper includes zero-shot work in yeast and living-cell experiments involving Ark1. Those are important because they show how selected predictions can move into targeted biological checks. They do not validate every database entry or prove that a structural match implies contact, timing or causality inside a cell.",
+        "M|And the evidence has boundaries. The preprint had not completed peer review at selection time. Training emphasized human and mouse data. Cross-species performance is useful, but a team should not erase species differences when transferring a candidate into its own system.",
+        "H|I would organize the review under three labels: candidate, model evidence and biological confirmation. Every sentence in the handoff goes under one label. If a sentence will not fit, it may be mixing inference with observation. That simple exercise catches a lot of accidental certainty.",
+        "M|Keep counterexamples too. If a highly ranked candidate fails and a lower-ranked one succeeds, preserve both results. Quietly replacing the shortlist would destroy the evidence needed to improve the next decision. A contradiction can be more informative than another confirmation.",
+        "H|What should the final record contain before anyone acts on the result?",
+        "M|Save the model version, complete candidate list, confidence, organism, assay conditions, chosen experiments, selection policy and observed results. Then another researcher can trace where computation ended and wet-lab evidence began. The model has done something valuable when it helps the team spend experiments intelligently, not when its ranking is treated as the experiment itself."
+      ]
+    },
+    "dab-story-compiler-2026-12-11-dec11-inference-footprint": {
+      "title": "Which AI energy number are we comparing?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "dialogue": [
+        "H|Someone tells a meeting that an AI query uses a certain amount of electricity. Before the number reaches a slide, what do you ask?",
+        "M|Which query, which statistic, which month and which system boundary. A short text answer and a long reasoning job can live in the same product while consuming very different resources. One typical number cannot stand in for the whole distribution.",
+        "H|OpenAI's report, linked in the brief, sampled one tenth of one percent of July twenty twenty-six ChatGPT and Codex queries. It connected requests with hourly engine energy, cooling and grid data from three cloud providers representing more than a quarter of the company's inference capacity.",
+        "M|The median was zero point three three watt-hours. The mean was two point nine. That is not a minor rounding difference. It tells us the distribution is strongly skewed, with a smaller set of heavier requests pulling the mean upward.",
+        "H|So if one vendor quotes a median and another quotes a mean, a neat side-by-side chart would be misleading even if both numbers were accurately copied.",
+        "M|Exactly. I would make a worksheet with columns for median, mean, high percentile, measurement month, covered products and included infrastructure. Missing values stay marked unknown. That is better than filling the gaps with assumptions that make two studies appear comparable.",
+        "H|Water needs the same care. The report separates direct water used at facilities from indirect water associated with electricity generation. Some indirect estimates are limited to the United States. API traffic, post-training, embodied impacts and local community effects sit outside important parts of the calculation.",
+        "M|Those exclusions belong directly below any chart, not in a footnote nobody reads. A bounded operational estimate can answer a useful question without becoming a complete lifecycle assessment. Precision about the boundary protects both the finding and the people using it.",
+        "H|What can a workplace team measure if it does not receive energy telemetry from its supplier?",
+        "M|Choose a repeatable task and record request length, model, tool use, response length, retries and elapsed time. Remove unnecessary context or an avoidable retry, then run the same task again. Report the measured workload change. Do not invent a watt-hour saving that the available evidence cannot support.",
+        "H|At procurement time, a supplier may publish a lower typical value. What would make that relevant?",
+        "M|The population, month, hardware coverage, percentile and water method need to match closely enough for the comparison. If they do not, describe both studies separately. The goal is not to produce the smallest number. It is to give decision makers a trail they can reproduce and a clear list of what remains outside the evidence.",
+        "H|So the practical habit is to read the distribution and the boundary together.",
+        "M|Yes. A median tells us about a typical sampled request. A mean helps expose the long tail. Percentiles reveal how heavy that tail can become. The boundary tells us which environmental questions the study can and cannot answer. Keep all four attached before drawing a conclusion.",
+        "H|And preserve the original tables with the decision note. A copied headline number is easy to reuse after the product, hardware mix or traffic pattern changes. A dated source and boundary let the next reviewer decide whether the estimate still applies."
+      ]
+    },
+    "dab-story-compiler-2026-12-11-dec11-local-transcription": {
+      "title": "Which missed word changes the decision?",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "dialogue": [
+        "H|A small speech model runs locally, supports many languages and produces a readable transcript in a demo. Is that enough evidence to adopt it for your meetings?",
+        "M|Not yet. I want to know whether it preserves the words our workflow cannot afford to lose. Names, amounts, dates, medicine terms and approval conditions matter more than whether an ordinary sentence looks smooth.",
+        "H|TranscribePsy2, described in the publisher article linked in today's brief, has six hundred twenty-seven million parameters and covers twenty-five mostly European languages. The team reports lower average error than selected open baselines and offers several deployment formats.",
+        "M|Those are model-team results. The release did not provide an independent replication at selection time. It also targets batch transcription rather than a live streaming conversation. Those details change which comparison and workflow make sense.",
+        "H|Let's design a test set before installation. What goes into it?",
+        "M|Use real accents, names, numbers, abbreviations, background noise and domain terms. Include at least one sentence where a missing word reverses the meaning. Keep the audio clips fixed so the same set can be rerun after a model update.",
+        "H|Would you summarize the result with one word-error rate?",
+        "M|I would report it, but not alone. Mark deletions, substitutions and insertions separately. Then create a critical-term count. A system can have an acceptable average while repeatedly deleting the one token that controls a financial, legal or medical decision.",
+        "H|Suppose the local model improves privacy because audio stays on the device. Does that settle the review?",
+        "M|It changes one risk boundary. We still need to know who can access stored audio and transcripts, how long they are retained and what happens when the model is uncertain. Local execution is a useful property, not a substitute for workflow controls.",
+        "H|How should the team decide when a person must listen back?",
+        "M|Write the rule per use case. Routine notes may allow correction later. A consequential instruction may require immediate confirmation against the audio. If the speakers in the test set do not represent the language community named on the model card, record that gap rather than treating support as proven.",
+        "H|What does the admission record look like?",
+        "M|One page is enough: model version, hardware, test clips, error categories, critical-term results, retention boundary and responsible reviewer. Compare the candidate with the current process on the same audio. Preserve failures and rerun the set after updates. That gives the team an evidence history and a defensible reason to keep, restrict or replace the model.",
+        "H|Include a deliberately difficult clip that still reflects real work, not an artificial tongue twister. The purpose is to reveal the boundary of the intended use. If every system fails, the result may support a human-only route for that case rather than a search for a marginally better transcript.",
+        "M|Finally, separate language availability from language quality. A model card can list a language while your speakers, microphones and terminology produce very different results. Report which accents and conditions were actually tested. That prevents the support list from becoming a promise your evidence did not establish."
+      ]
+    },
+    "dab-story-compiler-2026-12-11-dec11-remix-provenance": {
+      "title": "What traveled into the remix?",
+      "url": "https://claude.com/resources/articles/explore",
+      "dialogue": [
+        "H|You find an impressive AI artifact and can remix it with one click. The layout fits your project. What should you save before changing anything?",
+        "M|The original link, date and author or publisher context. Then I would list what I plan to keep, what I plan to change and which factual claims need fresh verification for the new audience.",
+        "H|Anthropic's Explore, described in the article linked in today's brief, lets people browse artifacts made with Claude and remix a copy. The useful distinction is between discovering an example and taking responsibility for a derivative.",
+        "M|A copy may preserve wording, data, prompts or design assumptions. None of those become correct for a new audience merely because the interface made copying easy. Sharing settings and connected data also need another review.",
+        "H|Let's try a harmless exercise. Copy a public template, change the audience, change the date and replace one underlying data point. Then give the result to a colleague. What are you testing?",
+        "M|Ask whether they can tell which parts came from the original and which were newly verified. If they cannot, add a provenance note. It can be short: source, copied date, major changes and evidence checked. It does not have to expose private prompts.",
+        "H|What about uploaded files and connected applications?",
+        "M|Remove names, files and connected-app data the new audience does not need. Check every external link. If a section depends on a live integration, explain what a person without that connection will see. A public-looking page does not prove every input was intended for redistribution.",
+        "H|Suppose the original contains a statistic with a citation. Can the derivative carry it forward unchanged?",
+        "M|Follow the link and verify the claim, denominator and date. The citation may be stale, may not support the exact sentence or may have been appropriate only in the original context. Carried-over facts deserve the same review as newly written ones.",
+        "H|Product availability can also differ among accounts. Why does that belong in provenance?",
+        "M|Because a collaborator may see a static copy while the editor sees connected tools and live data. Note any feature, permission or integration required to reproduce the behavior. Otherwise the derivative promises an experience it cannot reliably deliver.",
+        "H|What checklist travels with the finished artifact?",
+        "M|Original URL, copied date, editor, changed sections, verified claims, removed sensitive inputs, required integrations and approved audience. That checklist keeps creative reuse fast while preserving accountability. It also lets the next editor update the work without guessing which details were inherited and which were deliberately chosen.",
+        "H|The checklist also helps when the original changes. If a source artifact disappears or its author updates a claim, your derivative still has a dated record of what was reviewed. You can decide whether to refresh, archive or withdraw the copy without reconstructing its history from memory.",
+        "M|Treat style and substance separately. Reusing a layout may be harmless while reusing a named person's data or a factual recommendation is not. Mark each carried element by type. That makes permissions, verification and attribution easier to discuss with the right owner."
+      ]
+    },
+    "dab-story-compiler-2026-12-11-dec11-eval-run-card": {
+      "title": "Can another reviewer reproduce the score?",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "dialogue": [
+        "H|Two AI systems receive safety scores and one appears better. Before ranking them, what document do you ask for?",
+        "M|The run card. I want the exact prompt, model version, system instruction, enabled tools, filter state, sampling settings and trace. A score without those conditions is like a lab result without a specimen label.",
+        "H|The Hugging Face report linked in today's brief organizes nineteen manipulation benchmarks across ten scenarios and publishes configuration and trace evidence. Its practical lesson is that surrounding product choices can alter the apparent result.",
+        "M|A content filter may block an answer before the underlying model behavior is visible. A system prompt can change how the task is interpreted. Those are legitimate product properties, but they answer a different question from a model-only comparison.",
+        "H|Let's run a paper exercise. Keep the user prompt constant and change one setting at a time. What should reviewers label?",
+        "M|Ask whether the observed difference belongs to the model, the surrounding product or the test procedure. If several conditions changed together, the cause may remain unresolved. Write that conclusion explicitly instead of averaging scores into a false winner.",
+        "H|The report concerns controlled evaluations. Can we translate a benchmark score directly into the rate of harm in a consumer deployment?",
+        "M|No. A benchmark can reveal failure modes, support reproduction and justify controls or deeper testing. It does not automatically provide a population rate for real-world harm. Add a field called decision supported so the evidence is not asked to do more than it can.",
+        "H|Why preserve traces instead of only the final score?",
+        "M|A trace lets a skeptical reviewer inspect what the system saw and did. It can reveal a filter intervention, a misunderstood instruction or a grading ambiguity. Without it, the team may debate the number while the actual cause remains hidden.",
+        "H|What should happen when one configuration field is unknown?",
+        "M|Mark it unknown and avoid a strong comparison that depends on it. Do not quietly fill the blank with a default from another product. Unknown is an honest evidence state and a useful prompt for the next data collection step.",
+        "H|How do you test whether the run card is complete?",
+        "M|Give it to someone who did not run the evaluation and ask them to reproduce the comparison. Record every missing input they request. The score becomes useful when another person can challenge the setup, inspect the trace and explain what evidence would change the conclusion.",
+        "H|Add a comparison table that keeps product and model effects separate. One column describes the underlying model, another the system instruction, another filters and tools, and a final column the scoring rule. Reviewers can then see whether a claimed improvement came from the model, the wrapper or an incomparable setup.",
+        "M|Version the run card with the result. A benchmark repeated after a silent model or filter update is a different experiment, even when the public product name stays the same. The date and configuration protect the team from treating a moving service as a fixed laboratory instrument.",
+        "H|If a headline score reaches an executive meeting, carry one representative trace and one limitation with it. The trace shows what the number means in practice. The limitation prevents a controlled test from being mistaken for a real-world incident rate."
+      ]
+    },
+    "dab-story-compiler-2026-12-11-dec11-harness-skill": {
+      "title": "Does this harness rule earn its cost?",
+      "url": "https://claude.dev/blog/unhobbling-agent-harnesses",
+      "dialogue": [
+        "H|Your agent skill has grown to include checks, reviewers and delegation rules. Every addition once sounded prudent. How do you decide whether one optional instruction still belongs?",
+        "M|Choose one rule, hold the task set and model constant, and run the same cases with and without it. Record answer quality, tool calls, elapsed time, cost and failure type. Change one thing so the result can be interpreted.",
+        "H|The Anthropic practitioner article linked in today's brief used a forty-four-ticket support benchmark and planted eight harness antipatterns. It reports that forcing a reviewer after every tool call added eighty-nine percent to cost, while forced delegation added fifty-five percent.",
+        "M|Those percentages are illustrative and Claude-specific. The transferable part is the controlled removal procedure. Another workflow may need a reviewer because its errors are more consequential. We should test the protection, not copy the percentage.",
+        "H|Start with a baseline set containing a success, a common failure and an edge case. Run the current skill in a fresh context. Then copy it, remove one optional rule and rerun exactly the same cases. What do you compare beyond the average?",
+        "M|Look at failure type. A redundant verification step may cost more without catching anything in a small sample, yet protect a rare high-risk task. If that is the reason to keep it, name the risk and create a targeted test that can show whether the control works.",
+        "H|Some instructions are not really optional. Where should approval and privacy rules live?",
+        "M|They may belong in always-visible guidance or system controls rather than a skill that loads only for certain requests. Task procedure, examples and output format are better candidates for optional packaging. Separate those roles before optimizing token use.",
+        "H|How do tool calls enter the review?",
+        "M|Count them and inspect why they occurred. A rule can improve the final answer while causing repeated searches or unnecessary delegation. The team may keep it, narrow it or replace it with a deterministic check. The evidence should show both quality and operational cost.",
+        "H|Suppose removing the rule improves cost and all sampled tasks still pass. Do we delete it immediately?",
+        "M|Review why the rule was added and whether the acceptance set covers that incident. If not, add the missing case before deciding. A clean small sample cannot prove a control has no value. It can show what was and was not tested.",
+        "H|What belongs beside the next skill version?",
+        "M|Save the baseline, changed rule, representative cases, results, failures and decision. Keep the rejected version easy to reconstruct. On the next revision, another editor can rerun the same set and understand why each instruction exists. The result is a smaller, evidence-backed harness with a path to restore a control if the measured failure returns.",
+        "H|Set a review date as well. A rule that helps one model may become redundant or harmful after a model, tool or workflow change. Scheduled reruns turn the skill from an accumulation of historical cautions into a maintained component with observable reasons for every instruction.",
+        "M|And never treat lower cost as the only objective. A smaller harness is valuable when it preserves required approval, privacy and authorization behavior. Record those invariants before the experiment so an apparent efficiency gain cannot quietly remove a control the team still needs."
+      ]
+    }
+  }
+}
