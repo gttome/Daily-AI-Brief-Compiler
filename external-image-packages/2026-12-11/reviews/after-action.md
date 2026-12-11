@@ -1,6 +1,6 @@
 # 2026-12-11 premium image after-action report
 
-**Status: READY_FOR_PROTECTED_PR**. This is image-lane status, not unattended certification of the editorial producer.
+**Status: PUBLISHED_COMPLETE**. This is image-lane status, not unattended certification of the editorial producer.
 
 | Metric | Observed result |
 |---|---|
@@ -11,9 +11,9 @@
 | First accepted binary commit | b4ad27d7d96ddb2e0106233695f6cd17f309abba |
 | Executor observed run start | 2026-12-11T05:53:47Z (self-attested, not scheduler telemetry) |
 | First native generation clock | 2026-12-11T06:03:03Z (observed before tool call) |
-| Public release | NOT_YET_RELEASED |
-| Public verified time | Not recorded |
-| Final saved-context review | NOT_YET_INSPECTED; 0 targets |
+| Public release | RELEASED_VERIFIED |
+| Public verified time | 2026-12-11T06:45:21.088Z |
+| Final saved-context review | PASS; 24 targets |
 | Weekly usage | UNKNOWN |
 
 ## First export and native effort
@@ -129,7 +129,7 @@ Job SHA-256: d89d22a27c138aa23640240b80d53ee0270c058e4bf054bbbfccf68d91b74e20. O
 
 The actual generation start is 2026-12-11T06:03:03Z; its provenance is executor_observed_before_first_native_call. No precise active native runtime is inferred.
 
-Visual review path: Not recorded. Real pixel inspection is required; neither workflow success nor screenshot counts imply visual PASS.
+Visual review path: external-image-packages/2026-12-11/reviews/live/semantic-pixel-review.json. Real pixel inspection is required; neither workflow success nor screenshot counts imply visual PASS.
 
 All six first exports were measured and inspected at320px; all six failed the40px floor. Six semantic corrections required native redraws, and six final spacing-only exports reused the corrected native sources. Zero accepted-image regeneration.
 
@@ -140,5 +140,7 @@ Five observed layout families, largest repeated family2. The six render treatmen
 December6 reference standard and two rejected pixels inspected; experimentC staysON_HOLD.
 
 The sealed Explore source citation returns404. The actual publisher article at https://claude.com/resources/articles/explore-artifacts was read in full and corroborates copied/private artifact and data-boundary mechanism. Preserve sealed job and route citation metadata through existing reader correction.
+
+24 actual saved viewport inspections passed at closeout; six accepted SHA256s and twelve live story/image pairings match. Owner artistic acceptance, measured Work usage, billing and scheduler origin remain unknown.
 
 Owner personal artwork acceptance is not inferred. Preserve all accepted PNG bytes, prior receipts and existing recurrence. Unknown usage never blocks publication.
