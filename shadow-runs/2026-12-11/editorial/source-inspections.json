@@ -1,0 +1,196 @@
+{
+  "schema_version": "daily-editorial-source-inspections-v1",
+  "edition_date": "2026-12-11",
+  "selection_locked_at": null,
+  "target": 15,
+  "inspection_clock_note": "Observed times are the durable batch-record times for full reads completed in this invocation; the search provider did not expose a separate per-page completion clock.",
+  "inspection_rows": [
+    {
+      "resource_id": "google-deepmind-blog",
+      "original_item_url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "original_date": "2026-12-10",
+      "observed_at": "2026-12-11T01:20:00Z",
+      "scope": "Complete original launch article, release scope, six-species database integration, ranked-candidate interpretation and explicit biological limits.",
+      "outcome": "full_dated_item_read",
+      "decision": "selected_candidate"
+    },
+    {
+      "resource_id": "google-deepmind-blog",
+      "original_item_url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/Structure-based%20prediction%20of%20kinase%20signalling%20across%20evolution.pdf",
+      "original_date": "2026-12-10",
+      "observed_at": "2026-12-11T01:20:00Z",
+      "scope": "Complete 28-page preprint: curated and self-training pairs, held-out human-site ranking, zero-shot yeast evaluation, trust score and living-cell Ark1 tests.",
+      "outcome": "full_dated_item_read",
+      "decision": "selected_candidate",
+      "methods": "Model trained on roughly 15,000 curated kinase-substrate pairs plus about 4,400 filtered self-training pairs; evaluated on held-out sites, ranked 372 human kinases, tested zero-shot on fission yeast and followed with targeted living-cell experiments.",
+      "limitations": "Preprint not peer reviewed; training is human and mouse; rank predictions do not prove cellular contact or causality; confidence supports abstention but wet-lab confirmation remains necessary.",
+      "paper_status": "preprint"
+    },
+    {
+      "resource_id": "openai-news",
+      "original_item_url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "original_date": "2026-12-09",
+      "observed_at": "2026-12-11T01:21:00Z",
+      "scope": "Complete original report summary, median/mean/90th-percentile distinctions, direct versus indirect water, July snapshot and exclusions.",
+      "outcome": "full_dated_item_read",
+      "decision": "selected_candidate"
+    },
+    {
+      "resource_id": "openai-news",
+      "original_item_url": "https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf",
+      "original_date": "2026-12-09",
+      "observed_at": "2026-12-11T01:21:00Z",
+      "scope": "Complete 18-page original paper: sampling, query-to-engine allocation, provider records, grid matching, result distribution, external review and exclusions.",
+      "outcome": "full_dated_item_read",
+      "decision": "selected_candidate",
+      "methods": "Random 0.1% sample of July 2026 ChatGPT and Codex queries linked to hourly engine energy, site cooling and grid data from three cloud providers covering just over a quarter of inference capacity.",
+      "limitations": "One month and partial fleet coverage; U.S.-only indirect water and emissions; excludes API traffic, post-training, embodied impacts and local community footprint; reviewer saw methodology but not underlying records or code.",
+      "paper_status": "company technical report"
+    },
+    {
+      "resource_id": "directory-935fbe5ba89ff5f91fc8c69b",
+      "original_item_url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "original_date": "2026-12-10",
+      "observed_at": "2026-12-11T01:22:00Z",
+      "scope": "Complete release article for the 627M multilingual speech model, leaderboard comparison, datasets, deployment formats, language coverage and high-stakes limits.",
+      "outcome": "full_dated_item_read",
+      "decision": "selected_candidate",
+      "methods": "Publisher-reported Open ASR Leaderboard comparisons across English and multilingual test sets, with architecture, training corpus and deployment formats disclosed.",
+      "limitations": "Internal model-team evaluation; batch transcription only; 25 mostly European languages; no independent replication and no suitability claim for high-stakes transcription.",
+      "paper_status": "model-team release article"
+    },
+    {
+      "resource_id": "anthropic-news",
+      "original_item_url": "https://claude.com/resources/articles/explore",
+      "original_date": "2026-12-09",
+      "observed_at": "2026-12-11T01:23:00Z",
+      "scope": "Complete original workflow article covering Explore discovery, remixing, sharing boundaries and availability rather than launch metadata alone.",
+      "outcome": "full_dated_item_read",
+      "decision": "selected_candidate"
+    },
+    {
+      "resource_id": "directory-935fbe5ba89ff5f91fc8c69b",
+      "original_item_url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "original_date": "2026-12-10",
+      "observed_at": "2026-12-11T01:24:00Z",
+      "scope": "Complete original evaluation-reporting article: nineteen benchmarks, ten scenarios, run cards/traces, model settings and examples where prompt or filter choices change results.",
+      "outcome": "full_dated_item_read",
+      "decision": "selected_candidate",
+      "methods": "Reproduction-oriented reporting around nineteen manipulation benchmarks and ten scenarios, including run-level configuration, traces and comparison of evaluation choices.",
+      "limitations": "Benchmarks are not consumer deployments; system prompts omit some real product tools and protections; content filters can materially alter relative rankings.",
+      "paper_status": "evaluation methods report"
+    },
+    {
+      "resource_id": "anthropic",
+      "original_item_url": "https://claude.dev/blog/unhobbling-agent-harnesses",
+      "original_date": "2026-12-08",
+      "observed_at": "2026-12-11T01:25:00Z",
+      "scope": "Complete practitioner article, 44-ticket support benchmark, cost deltas, planted harness antipatterns and procedure for removing one instruction at a time.",
+      "outcome": "full_dated_item_read",
+      "decision": "selected_agent_skill_candidate",
+      "methods": "Toy support-desk benchmark with 44 tickets and controlled harness changes, plus eight planted antipattern audits.",
+      "limitations": "Illustrative Claude-specific benchmark and author-designed antipatterns; cost and performance changes do not establish transfer to other models or production workflows.",
+      "paper_status": "practitioner experiment"
+    },
+    {
+      "resource_id": "qwen-blog",
+      "original_item_url": "https://github.com/QwenLM/Qwen-SVG",
+      "original_date": "2026-12-10",
+      "observed_at": "2026-12-11T01:26:00Z",
+      "scope": "Complete repository README and public artifacts for the shared image, video, text and audio code representation, nine demonstrated tasks and release gaps.",
+      "outcome": "full_dated_item_read",
+      "decision": "reviewed_not_selected",
+      "methods": "Technical demonstrations of CodeImage, CodeVideo, CodeLanguage and CodeAudio in a shared SVG representation.",
+      "limitations": "Initial exploration; no public model weights, inference code, training recipe, license or quantitative benchmarks observed at review time.",
+      "paper_status": "technical report and demonstration repository"
+    },
+    {
+      "resource_id": "deep-20261026-a02-microsoft-ai",
+      "original_item_url": "https://www.microsoft.com/en-us/research/publication/frontier-ai-and-cybersecurity/",
+      "original_date": "2026-12-08",
+      "observed_at": "2026-12-11T01:27:00Z",
+      "scope": "Complete research landing page and 65-page report on frontier-model use in cybersecurity, organizational controls and survey boundaries.",
+      "outcome": "full_dated_item_read",
+      "decision": "reviewed_not_selected",
+      "methods": "Mixed evidence synthesis and enterprise survey reported by the publisher.",
+      "limitations": "Vendor-supported report; survey measures and deployment claims are not equivalent to independently observed incident outcomes.",
+      "paper_status": "industry report"
+    },
+    {
+      "resource_id": "deep-20261026-a01-google-research",
+      "original_item_url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+      "original_date": "2026-12-09",
+      "observed_at": "2026-12-11T01:28:00Z",
+      "scope": "Complete first-party rollout account for Gemini agent in Workspace, app reach, model options, approval positioning and phased availability.",
+      "outcome": "full_dated_item_read",
+      "decision": "watchlist_update_candidate"
+    },
+    {
+      "resource_id": "youtube-openai",
+      "original_item_url": "https://www.youtube.com/watch?v=2JThQ9PPw7s",
+      "original_date": "2026-12-10",
+      "observed_at": "2026-12-11T01:29:00Z",
+      "scope": "Exact 3:27 program identity and walkthrough of creating, editing and sharing a ChatGPT Space with connected-app updates.",
+      "outcome": "full_dated_item_read",
+      "decision": "qualified_video_candidate"
+    },
+    {
+      "resource_id": "directory-48665d874f6008894d0d9385",
+      "original_item_url": "https://www.youtube.com/watch?v=yZS9o1nhwBw",
+      "original_date": "2026-12-06",
+      "observed_at": "2026-12-11T01:29:30Z",
+      "scope": "Exact 15:59 explainer, chapters and cited Meta-Harness/LAB sources for improving a frozen model by evolving its tools, prompts and code.",
+      "outcome": "full_dated_item_read",
+      "decision": "qualified_video_candidate"
+    },
+    {
+      "resource_id": "directory-ecf69ec2f036e803388f40ca",
+      "original_item_url": "https://www.youtube.com/watch?v=ft1asCiFVGM",
+      "original_date": "2026-12-08",
+      "observed_at": "2026-12-11T01:30:00Z",
+      "scope": "Exact 6:07 program identity, full chapter map and ten practical distinctions for agent evaluations and LLM judges.",
+      "outcome": "full_dated_item_read",
+      "decision": "qualified_reserve_video"
+    },
+    {
+      "resource_id": "directory-f8085f0f6e72cfbdfde3a0f8",
+      "original_item_url": "https://www.youtube.com/watch?v=mdh206KrUkA",
+      "original_date": "2026-12-08",
+      "observed_at": "2026-12-11T01:30:30Z",
+      "scope": "Exact 4:29 Agent Bricks demonstration covering sandboxed code execution, persistent memory and CLI deployment, with internal-evaluation claims kept attributed.",
+      "outcome": "full_dated_item_read",
+      "decision": "qualified_reserve_video"
+    },
+    {
+      "resource_id": null,
+      "original_item_url": "https://www.superdatascience.com/podcast/sds-1051-agents-mcp-and-the-attacks-we-cant-see-coming-with-ibm-chief-data-scientist-kirk-mettler",
+      "original_date": "2026-12-08",
+      "observed_at": "2026-12-11T01:31:00Z",
+      "scope": "Complete 61-minute original episode transcript and timecodes covering data validation, agent governance, MCP prompt injection and model routing.",
+      "outcome": "full_dated_item_read",
+      "decision": "selected_podcast_candidate"
+    },
+    {
+      "resource_id": null,
+      "original_item_url": "https://podcasts.apple.com/us/podcast/build-a-1-person-business-with-ai-agents/id1593424985?i=1000806632127",
+      "original_date": "2026-12-09",
+      "observed_at": "2026-12-11T01:31:30Z",
+      "scope": "Complete 39:56 episode transcript and program metadata covering nine virtual departments, memory files, feedback loops, costs and the guest's company claims.",
+      "outcome": "full_dated_item_read",
+      "decision": "selected_podcast_candidate",
+      "limitations": "Revenue and scale are guest claims, not independently audited; the episode is a founder interview, so operational examples are treated as reported practice rather than general evidence."
+    },
+    {
+      "resource_id": "qwen-blog",
+      "original_item_url": "https://qwen.ai/blog?id=qwen-svg&show-html=home",
+      "original_date": "2026-12-10",
+      "observed_at": "2026-12-11T01:32:00Z",
+      "scope": "Complete original project article, claimed design motivation, demonstrations and explicit description of the work as a starting point.",
+      "outcome": "full_dated_item_read",
+      "decision": "video_corroboration_only"
+    }
+  ],
+  "actual_count": 18,
+  "shortfall": 0,
+  "limitation": "Rows count complete original-item or whole-program reads, not index scans. Two podcast sources were independently discovered and have no matching registry ID; null is preserved rather than inventing one."
+}
