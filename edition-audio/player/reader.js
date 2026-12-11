@@ -17,7 +17,14 @@ function syncMediaSource(){
  if(!link)return;
  link.hidden=true;link.removeAttribute('href');link.removeAttribute('aria-label');
  const item=editions[version].chapters[index];
- if(!item||!['brief','boundary'].includes(state))return;
+ if(!item)return;
+ // The Brief's own article podcast has no external episode; link to its original article.
+ if(state==='external'&&choiceTrack==='podcast'&&item.article&&/^https?:\/\//i.test(item.source?.url||'')){
+  link.href=item.source.url;link.textContent='Read original article';
+  link.setAttribute('aria-label','Read original article — '+item.title+' (opens in a new tab)');link.hidden=false;
+  return;
+ }
+ if(!['brief','boundary'].includes(state))return;
  const kind=nextKind(item);
  if(kind!=='video'&&kind!=='podcast')return;
  const ids=new Set([item.id,item.id.replace('-compiler-','-')]);
