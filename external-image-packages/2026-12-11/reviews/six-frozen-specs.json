@@ -290,15 +290,17 @@
       "The evidence describes July 2026 ChatGPT and Codex inference; training, API traffic and embodied impacts are not all included."
     ],
     "required_labels": [
-      "Typical request",
+      "Request mix",
+      "Electricity",
+      "Direct water",
+      "Grid water",
       "Long requests",
-      "Average rises",
-      "July sample"
+      "Inference only"
     ],
     "source_claim_map": [
       {
         "id": "claim-1",
-        "proposition": "Demanding long queries use much more electricity than typical queries and pull up the average.",
+        "proposition": "Demanding requests use more electricity and lift the average; measurement includes the resources required to serve the inference request.",
         "supporting_source_excerpt": "Demanding long queries use much more electricity than typical queries and pull up the average.",
         "excerpt_context": "Paraphrase of the primary-source finding, not a verbatim quotation.",
         "source_url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
@@ -307,7 +309,7 @@
       },
       {
         "id": "claim-2",
-        "proposition": "The evidence describes July 2026 ChatGPT and Codex inference; training, API traffic and embodied impacts are not all included.",
+        "proposition": "Direct water at the data center and water consumed to generate electricity are separate measures; the July study is not a full lifecycle or community footprint.",
         "supporting_source_excerpt": "The evidence describes July 2026 ChatGPT and Codex inference; training, API traffic and embodied impacts are not all included.",
         "excerpt_context": "Paraphrase of the primary-source finding, not a verbatim quotation.",
         "source_url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
@@ -317,8 +319,8 @@
     ],
     "allowed_causal_edges": [
       {
-        "from": "Long requests",
-        "to": "Average rises",
+        "from": "Request mix",
+        "to": "Electricity",
         "support_claim_id": "claim-1",
         "direction": "conditional",
         "relation_supported_by_semantic_review": true
@@ -388,62 +390,87 @@
       },
       "label_layout": [
         {
-          "label": "Typical request",
+          "label": "Request mix",
           "region_id": "origin",
-          "region": "cluster of short request ribbons",
+          "region": "A fan of varied-length request ribbons; one long ochre request",
           "minimum_font_px": 40,
           "bounding_box_px": {
             "x": 72,
-            "y": 90,
-            "width": 435,
+            "y": 75,
+            "width": 365,
+            "height": 55
+          }
+        },
+        {
+          "label": "Electricity",
+          "region_id": "transition",
+          "region": "Violet electricity conductor passing into the sample processor",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 455,
+            "y": 82,
+            "width": 370,
+            "height": 55
+          }
+        },
+        {
+          "label": "Direct water",
+          "region_id": "facet",
+          "region": "Turquoise cooling channel attached directly to processor",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 75,
+            "y": 470,
+            "width": 370,
+            "height": 55
+          }
+        },
+        {
+          "label": "Grid water",
+          "region_id": "detail",
+          "region": "Separate blue water channel attached to electricity-generation source",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 760,
+            "y": 465,
+            "width": 370,
             "height": 55
           }
         },
         {
           "label": "Long requests",
+          "region_id": "origin",
+          "region": "Long ochre request clearly part of sample fan",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 72,
+            "y": 170,
+            "width": 365,
+            "height": 55
+          }
+        },
+        {
+          "label": "Inference only",
           "region_id": "transition",
-          "region": "one long demanding request ribbon",
+          "region": "Detached boundary qualification below the measured inference section",
           "minimum_font_px": 40,
           "bounding_box_px": {
-            "x": 715,
-            "y": 110,
-            "width": 410,
-            "height": 55
-          }
-        },
-        {
-          "label": "Average rises",
-          "region_id": "facet",
-          "region": "shared gathering seam of the same sample",
-          "minimum_font_px": 40,
-          "bounding_box_px": {
-            "x": 550,
-            "y": 465,
-            "width": 480,
-            "height": 55
-          }
-        },
-        {
-          "label": "July sample",
-          "region_id": "detail",
-          "region": "detached sample-boundary note",
-          "minimum_font_px": 40,
-          "bounding_box_px": {
-            "x": 75,
+            "x": 455,
             "y": 480,
-            "width": 390,
+            "width": 280,
             "height": 55
           }
         }
       ],
       "source_caveat": "No quantitative plot, no invented ratios, no full lifecycle footprint or community-water conclusion, no sum of separate medians.",
       "thumbnail_priority_labels": [
-        "Typical request",
-        "Long requests"
+        "Electricity",
+        "Direct water",
+        "Grid water"
       ],
       "explanatory_substage_labels": [
-        "Typical request",
-        "Long requests"
+        "Request mix",
+        "Electricity"
       ],
       "causal_state_checks": [
         {
@@ -455,13 +482,13 @@
       ],
       "connector_origin_reviews": [
         {
-          "from": "Long requests",
-          "to": "Average rises",
+          "from": "Request mix",
+          "to": "Electricity",
           "support_claim_id": "claim-1",
           "direction": "conditional",
           "relation_supported_by_semantic_review": true,
-          "origin_region": "one long demanding request ribbon",
-          "target_region": "shared gathering seam of the same sample",
+          "origin_region": "Request fan feeding the inference unit",
+          "target_region": "Electrical input of inference unit",
           "disallowed_paths_visually_blocked": true
         }
       ],
@@ -472,13 +499,13 @@
         "perspective": "Frontal unequal-length ribbon fan",
         "information_hierarchy": "A few long demanding requests lift the mean above the typical request; the month and measurement boundary matter.",
         "palette_family": "Charcoal typography, ochre long ribbon, soft slate short ribbons",
-        "subject_specific_visual_thesis": "A few long demanding requests lift the mean above the typical request; the month and measurement boundary matter. Visible substages are cluster of short request ribbons and one long demanding request ribbon. Full size rewards inspection of shared gathering seam of the same sample.",
+        "subject_specific_visual_thesis": "The same request mix consumes electricity and direct cooling water, while generating electricity has a separate water pathway; one demanding request lengthens the shared compute work.",
         "difference_from_earlier_story_images": "Compared with the prior ribbon, paper lane, aerodynamic wedge, bound book, round quota and botanical branch designs, this image is organized by A single continuous fan of many short slate request ribbons occupies the left. One conspicuously long ochre ribbon extends in a broad loose arc across the right. A shared gathering seam joins their ends under Average rises; this is a conceptual distribution, never a quantitative chart or scale. The long ribbon must remain visibly part of the same sample. A separate detached July sample label qualifies all the ribbons. Use strong empty space, no bar chart, axes, data marks, equations, percentages or numeric ratios. Do not depict average as a second independent measured request.",
         "first_pass_risk_mitigation": "No quantitative plot, no invented ratios, no full lifecycle footprint or community-water conclusion, no sum of separate medians. Every surface has a factual explanatory role. Keep detached notes and all objects 72px inside the canvas; no leader ends on labels."
       },
       "structural_layout_plan": {
         "layout_family": "side-by-side",
-        "silhouette": "DD./DDD/..S",
+        "silhouette": "SSD/DDD/S.S",
         "visual_treatment_family": "editorial-type",
         "label_architecture": "typographic-hierarchy"
       },
@@ -487,61 +514,61 @@
         "regions": [
           {
             "id": "origin",
-            "description": "cluster of short request ribbons",
+            "description": "Request fan with its extended member",
             "bounding_box_px": {
               "x": 68,
-              "y": 86,
-              "width": 443,
-              "height": 93
+              "y": 70,
+              "width": 375,
+              "height": 200
             }
           },
           {
             "id": "transition",
-            "description": "one long demanding request ribbon",
+            "description": "Measured inference assembly with electricity feed and detached qualification",
             "bounding_box_px": {
-              "x": 711,
-              "y": 106,
-              "width": 418,
-              "height": 93
+              "x": 450,
+              "y": 70,
+              "width": 380,
+              "height": 500
             }
           },
           {
             "id": "facet",
-            "description": "shared gathering seam of the same sample",
+            "description": "Direct processor cooling path",
             "bounding_box_px": {
-              "x": 546,
-              "y": 461,
-              "width": 488,
-              "height": 93
+              "x": 68,
+              "y": 450,
+              "width": 380,
+              "height": 120
             }
           },
           {
             "id": "detail",
-            "description": "detached sample-boundary note",
+            "description": "Separate electricity-generation water path",
             "bounding_box_px": {
-              "x": 71,
-              "y": 476,
-              "width": 398,
-              "height": 93
+              "x": 750,
+              "y": 450,
+              "width": 385,
+              "height": 120
             }
           }
         ],
         "connector_anchors": [
           {
-            "from": "Long requests",
-            "to": "Average rises",
+            "from": "Request mix",
+            "to": "Electricity",
             "support_claim_id": "claim-1",
             "direction": "conditional",
             "relation_supported_by_semantic_review": true,
-            "from_region_id": "transition",
-            "to_region_id": "facet",
+            "from_region_id": "origin",
+            "to_region_id": "transition",
             "origin_px": {
-              "x": 740,
-              "y": 175
+              "x": 420,
+              "y": 250
             },
             "target_px": {
-              "x": 575,
-              "y": 530
+              "x": 500,
+              "y": 250
             }
           }
         ],
@@ -551,11 +578,11 @@
           "regions_match_composition": true,
           "labels_match_regions": true,
           "connectors_match_source": true,
-          "geometry_sha256": "f6f99de91fc8869008a706a8a9b832604bcfaa3e888850f460532cb5f26b3af9"
+          "geometry_sha256": "cfa351c3e2b73cffeb4db3eb35923e124a2844d9bbed86c12ba4fffd57f1a442"
         }
       }
     },
-    "native_generation_prompt": "Use case: scientific-educational. Create one premium STATIC editorial illustration, final landscape 1200 by 630 on pure white. A single continuous fan of many short slate request ribbons occupies the left. One conspicuously long ochre ribbon extends in a broad loose arc across the right. A shared gathering seam joins their ends under Average rises; this is a conceptual distribution, never a quantitative chart or scale. The long ribbon must remain visibly part of the same sample. A separate detached July sample label qualifies all the ribbons. Use strong empty space, no bar chart, axes, data marks, equations, percentages or numeric ratios. Do not depict average as a second independent measured request. Medium: Editorial typographic sculpture with matte folded ribbons, no charts. A few long demanding requests lift the mean above the typical request; the month and measurement boundary matter. EXACT allowed visible text, printed once each: \"Typical request\", \"Long requests\", \"Average rises\", \"July sample\". All lettering dark high contrast 40px minimum at final size; main labels comfortably readable at 320px. Entire foreground and text inset 72px on all four edges. Four named content zones are integrated into ONE mechanism, not framed pictures or panels. Richly explain these meaningful parts: typical ribbon cluster, short request terminus, short request folds, sample grouping, long request origin, extended request arc, long request folds, long request terminus, common seam, combined grouping, detached date note, open boundary. No quantitative plot, no invented ratios, no full lifecycle footprint or community-water conclusion, no sum of separate medians. No people, faces, robots, human hands, logos, brands, photorealism, dashboards, cards, panels, badges, fake handwriting, extra glyphs, charts, numeric scales, gauges, knobs, success marks or decorative scenery. Use one source-supported connecting relation from one long demanding request ribbon to shared gathering seam of the same sample; if arrowheads are needed use only that relation. All other annotation leaders are unheaded and end on visible object surfaces clear of words. Match the concrete objects to these region locations: Typical request identifies cluster of short request ribbons; Long requests identifies one long demanding request ribbon; Average rises identifies shared gathering seam of the same sample; July sample identifies detached sample-boundary note. Geometry is placement metadata, never artwork text.\n[FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"origin\",\"description\":\"cluster of short request ribbons\",\"bounding_box_px\":{\"x\":68,\"y\":86,\"width\":443,\"height\":93}},{\"id\":\"transition\",\"description\":\"one long demanding request ribbon\",\"bounding_box_px\":{\"x\":711,\"y\":106,\"width\":418,\"height\":93}},{\"id\":\"facet\",\"description\":\"shared gathering seam of the same sample\",\"bounding_box_px\":{\"x\":546,\"y\":461,\"width\":488,\"height\":93}},{\"id\":\"detail\",\"description\":\"detached sample-boundary note\",\"bounding_box_px\":{\"x\":71,\"y\":476,\"width\":398,\"height\":93}}],\"labels\":[{\"label\":\"Typical request\",\"region_id\":\"origin\",\"region\":\"cluster of short request ribbons\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":72,\"y\":90,\"width\":435,\"height\":55}},{\"label\":\"Long requests\",\"region_id\":\"transition\",\"region\":\"one long demanding request ribbon\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":715,\"y\":110,\"width\":410,\"height\":55}},{\"label\":\"Average rises\",\"region_id\":\"facet\",\"region\":\"shared gathering seam of the same sample\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":550,\"y\":465,\"width\":480,\"height\":55}},{\"label\":\"July sample\",\"region_id\":\"detail\",\"region\":\"detached sample-boundary note\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":75,\"y\":480,\"width\":390,\"height\":55}}],\"connector_anchors\":[{\"from\":\"Long requests\",\"to\":\"Average rises\",\"support_claim_id\":\"claim-1\",\"direction\":\"conditional\",\"relation_supported_by_semantic_review\":true,\"from_region_id\":\"transition\",\"to_region_id\":\"facet\",\"origin_px\":{\"x\":740,\"y\":175},\"target_px\":{\"x\":575,\"y\":530}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
+    "native_generation_prompt": "Create one landscape 1200x630 premium static editorial mechanism illustration on pure white, with 72px foreground inset. One continuous integrated illustration, no collage. Use refined matte sculptural paper and typographic hierarchy in slate, ochre, violet and turquoise. At LEFT, a fan of varied-length slate request ribbons includes ONE long ochre member. This same fan enters a broad exposed folded inference-compute assembly across center. Violet electrical conductor enters its upper port from a simple cutaway electricity-generation coil at RIGHT. A turquoise DIRECT cooling channel is visibly connected only to the inference assembly at lower left. A separate BLUE water channel is visibly connected only to the power-generation coil at lower right. These are conceptual resource routes, never quantitative channels. Keep the TWO water pathways physically separate: grid water is not direct cooling water. Show useful internal folds for the request stages, processing layer, electrical contact, thermal plate, cooling entry, cooling return, generation coil and separate water-source port. No invented controls, meters, numerical ratios or decorative parts. The long request remains in the same sample, illustrating why mean can rise above typical use. EXACT visible labels, once each, in bold dark 40px minimum type: \"Request mix\", \"Electricity\", \"Direct water\", \"Grid water\", \"Long requests\", \"Inference only\". Attach each label with an unheaded leader terminating visibly on its named object. NO arrowheads, icons, fake text, writing strokes, logos, people, photo rendering, flat cards, framed panels, heading banners, bar charts, numbers or quantitative plots. The Inference only note is detached, not a process endpoint. Geometry is placement metadata only.\n[FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"origin\",\"description\":\"Request fan with its extended member\",\"bounding_box_px\":{\"x\":68,\"y\":70,\"width\":375,\"height\":200}},{\"id\":\"transition\",\"description\":\"Measured inference assembly with electricity feed and detached qualification\",\"bounding_box_px\":{\"x\":450,\"y\":70,\"width\":380,\"height\":500}},{\"id\":\"facet\",\"description\":\"Direct processor cooling path\",\"bounding_box_px\":{\"x\":68,\"y\":450,\"width\":380,\"height\":120}},{\"id\":\"detail\",\"description\":\"Separate electricity-generation water path\",\"bounding_box_px\":{\"x\":750,\"y\":450,\"width\":385,\"height\":120}}],\"labels\":[{\"label\":\"Request mix\",\"region_id\":\"origin\",\"region\":\"A fan of varied-length request ribbons; one long ochre request\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":72,\"y\":75,\"width\":365,\"height\":55}},{\"label\":\"Electricity\",\"region_id\":\"transition\",\"region\":\"Violet electricity conductor passing into the sample processor\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":455,\"y\":82,\"width\":370,\"height\":55}},{\"label\":\"Direct water\",\"region_id\":\"facet\",\"region\":\"Turquoise cooling channel attached directly to processor\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":75,\"y\":470,\"width\":370,\"height\":55}},{\"label\":\"Grid water\",\"region_id\":\"detail\",\"region\":\"Separate blue water channel attached to electricity-generation source\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":760,\"y\":465,\"width\":370,\"height\":55}},{\"label\":\"Long requests\",\"region_id\":\"origin\",\"region\":\"Long ochre request clearly part of sample fan\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":72,\"y\":170,\"width\":365,\"height\":55}},{\"label\":\"Inference only\",\"region_id\":\"transition\",\"region\":\"Detached boundary qualification below the measured inference section\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":455,\"y\":480,\"width\":280,\"height\":55}}],\"connector_anchors\":[{\"from\":\"Request mix\",\"to\":\"Electricity\",\"support_claim_id\":\"claim-1\",\"direction\":\"conditional\",\"relation_supported_by_semantic_review\":true,\"from_region_id\":\"origin\",\"to_region_id\":\"transition\",\"origin_px\":{\"x\":420,\"y\":250},\"target_px\":{\"x\":500,\"y\":250}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
   },
   {
     "schema_version": "external-image-firstpass-freeze-v1",
