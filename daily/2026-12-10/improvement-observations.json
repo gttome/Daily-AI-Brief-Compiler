@@ -11,7 +11,8 @@
     "image-job.json": "d89d22a27c138aa23640240b80d53ee0270c058e4bf054bbbfccf68d91b74e20",
     "image-manifest.json": "49eb18bd231690b8d4246ec3a6fe88d5da7bc08380a54173415d084c3c51f54f",
     "image-recurring-assignment.json": "88e60ff3e1f3e5a6c5f1bf38142135ef2df795492c6340d40ef14c873e60f45d",
-    "image-timing.json": "ff5b58092c749b440bffd079bf05b2bdc1d962c3f4579d2bf396db8d901f03ef",
+    "image-release.json": "262ec5d1ccf129b4b2cdacf67907f2923d34419d4b7fd08af0562f23754a2e31",
+    "image-timing.json": "7dc4434ba47f55f48d7c7b7b3b041e7b0dcb6f35cadd17c36a4842b1f53e45b9",
     "image-worker-state.json": "7cf016d8cbd28ee5e3b281f722ced2acbf03c33f4b7cf27a7c4561ba388e8cfc",
     "in-practice-playback.json": "ea07478b7a3bc490f0bd8ede930528c191eeca8619e92387daaf3b56f598f34b",
     "in-practice-status.json": "c0975470792619ba3fa7f0bd66785026fb32892387c95350b918154d31894c2c",
@@ -27,12 +28,12 @@
     "top10-after-action.json": "ce23b922845ec0ad2fad0b11c0c0f7b0079781bfa48adc90ec7e2f418cb7d5d1",
     "top10-baseline.json": "bcb0e6514cc428837f729b3590505394e8051610aa9cf8eaa8cd9544bcba2a37",
     "top10-outcome-baseline.json": "c17bf2b7b954838b40b9a8ea71ac49ebd1c7a87a802ba5909c2d5ae4b2cdc4bc",
-    "top10-previous-aar.json": "90bdcbb92f2f10d2fa9085dabc01e1411048367b606c7039e78b2f020e17a0d7",
+    "top10-previous-aar.json": "d70242fd4835e492e0e58b0c641b406800452dded682ba2fd26a4c6bc9f25a11",
     "top10-previous-report.json": "18361f12b6b83b1b4f7387831e6b915ff4b8285cb86ea2400e6accc3611c35cc",
-    "top10-report-source.json": "88332ec1375190f83b09fd581533d78d6e4cd767e06b91cc2fe7375069ba03fa",
+    "top10-report-source.json": "c8460a25094eb86c2a96ab5458242320d0e8f40cedda4d7638d152a8997333f8",
     "top10-report.json": "959facc1b2bbe0daed65364a65065e3c5f26fb6e3c2f8406186aee3ac7595e79",
     "trend-consumed-report.json": "959facc1b2bbe0daed65364a65065e3c5f26fb6e3c2f8406186aee3ac7595e79",
-    "trend-consumed-source.json": "1a9739b315aba3c3ab2cb5d2a00bf5c57aadb33f0cf4eb4d3bab30310c4edc4e",
+    "trend-consumed-source.json": "fd632fe6ca80161f16bc89a89b344678c48efd1ce9955b3587d83232edb28f25",
     "trend-consumed-verification.json": "48604f1d5a00ce1774ac8faaf30fbebd24f6378a41b5581aad7d4c8ad91fe42e",
     "trend-input.json": "1178f55b97c82948bf46e5e6e8d8403427098da817f0e2ddb8bcb2e1454705a8",
     "trend-search-coverage.json": "77b8ad11de47b5750ec6854966987cbadb70f6bf0e8c2965c496617960f11ea7",
@@ -40,7 +41,7 @@
   },
   "production_state": {
     "compiler": "VERIFIED",
-    "premium_images": "RELEASE_NOT_VERIFIED",
+    "premium_images": "NOT_RECORDED",
     "top10_search": "RECEIPTS_OBSERVED",
     "autonomy": "UNPROVEN"
   },
@@ -482,8 +483,8 @@
     "coverage_percent": 3,
     "coverage_numerator": 12,
     "coverage_denominator": 429,
-    "first_pass_accepted": null,
-    "image_attempts": null,
+    "first_pass_accepted": 0,
+    "image_attempts": 12,
     "top10_linked_items": 2,
     "publication_failures": 10
   },
@@ -651,7 +652,67 @@
   ],
   "source_reviews": null,
   "source_review_missing_resource_ids": null,
-  "image_rejections": null,
+  "image_rejections": {
+    "total": 6,
+    "classified": [
+      {
+        "story_id": "dec11-kinome-ranking",
+        "attempt": 1,
+        "defect_codes": [
+          "LAYOUT",
+          "CAUSAL_CONNECTOR"
+        ],
+        "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/b4ad27d7d96ddb2e0106233695f6cd17f309abba/external-image-packages/2026-12-11/reviews/dec11-kinome-ranking-attempt1-rejection.json"
+      },
+      {
+        "story_id": "dec11-inference-footprint",
+        "attempt": 1,
+        "defect_codes": [
+          "OTHER",
+          "LAYOUT"
+        ],
+        "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/b4ad27d7d96ddb2e0106233695f6cd17f309abba/external-image-packages/2026-12-11/reviews/dec11-inference-footprint-attempt1-rejection.json"
+      },
+      {
+        "story_id": "dec11-local-transcription",
+        "attempt": 1,
+        "defect_codes": [
+          "CAUSAL_CONNECTOR",
+          "LAYOUT"
+        ],
+        "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/b4ad27d7d96ddb2e0106233695f6cd17f309abba/external-image-packages/2026-12-11/reviews/dec11-local-transcription-attempt1-rejection.json"
+      },
+      {
+        "story_id": "dec11-remix-provenance",
+        "attempt": 1,
+        "defect_codes": [
+          "CAUSAL_CONNECTOR",
+          "PSEUDO_WRITING"
+        ],
+        "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/b4ad27d7d96ddb2e0106233695f6cd17f309abba/external-image-packages/2026-12-11/reviews/dec11-remix-provenance-attempt1-rejection.json"
+      },
+      {
+        "story_id": "dec11-eval-run-card",
+        "attempt": 1,
+        "defect_codes": [
+          "UNALLOWLISTED_TEXT",
+          "PSEUDO_WRITING",
+          "LAYOUT"
+        ],
+        "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/b4ad27d7d96ddb2e0106233695f6cd17f309abba/external-image-packages/2026-12-11/reviews/dec11-eval-run-card-attempt1-rejection.json"
+      },
+      {
+        "story_id": "dec11-harness-skill",
+        "attempt": 1,
+        "defect_codes": [
+          "UNALLOWLISTED_TEXT",
+          "LAYOUT"
+        ],
+        "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/b4ad27d7d96ddb2e0106233695f6cd17f309abba/external-image-packages/2026-12-11/reviews/dec11-harness-skill-attempt1-rejection.json"
+      }
+    ],
+    "unclassified": 0
+  },
   "resilience": {
     "status": "RECORDED",
     "reviewed_topics": 10,
