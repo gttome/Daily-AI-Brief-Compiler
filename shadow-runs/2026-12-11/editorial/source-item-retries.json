@@ -1,0 +1,116 @@
+{
+  "schema_version": "daily-compiler-editorial-index-retries-v1",
+  "edition_date": "2026-12-11",
+  "execution_id": "compiler-2026-12-11",
+  "created_at": "2026-12-11T04:20:29.712Z",
+  "policy": {
+    "effective_from": "2026-10-30",
+    "max_second_attempts": 16,
+    "second_attempt_timeout_ms": 8000,
+    "second_attempt_concurrency": 3
+  },
+  "first_pass_attempted": 429,
+  "selection": "ROTATING_BOUNDED_TRANSIENT_ONLY",
+  "retries": [
+    {
+      "resource_id": "article-maersk-logistics-insights-artificial-intelligence",
+      "first_attempt": {
+        "resource_id": "article-maersk-logistics-insights-artificial-intelligence",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-11T04:20:03.663Z",
+        "source_index_url": "https://www.maersk.com/insights/logistics-trend-map/artificial-intelligence-in-logistics",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Could not inspect original publisher index: fetch failed; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "article-maersk-logistics-insights-artificial-intelligence",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-11T04:20:21.650Z",
+        "source_index_url": "https://www.maersk.com/insights/logistics-trend-map/artificial-intelligence-in-logistics",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Could not inspect original publisher index: fetch failed; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      }
+    },
+    {
+      "resource_id": "directory-b93e2368e85f0f95c066463e",
+      "first_attempt": {
+        "resource_id": "directory-b93e2368e85f0f95c066463e",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-11T04:19:54.878Z",
+        "source_index_url": "https://www.ibm.com/think/videos",
+        "evidence_method": "video_channel",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "directory-b93e2368e85f0f95c066463e",
+        "outcome": "NO_ELIGIBLE_ITEMS",
+        "checked_at": "2026-12-11T04:20:21.652Z",
+        "source_index_url": "https://www.ibm.com/think/videos",
+        "evidence_method": "video_channel",
+        "items": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment.",
+        "failure_kind": null
+      }
+    },
+    {
+      "resource_id": "video-goto-conferences-artificial-intelligence-talks",
+      "first_attempt": {
+        "resource_id": "video-goto-conferences-artificial-intelligence-talks",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-11T04:20:14.995Z",
+        "source_index_url": "https://gotopia.tech/sessions",
+        "evidence_method": "video_channel",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "video-goto-conferences-artificial-intelligence-talks",
+        "outcome": "NO_ELIGIBLE_ITEMS",
+        "checked_at": "2026-12-11T04:20:21.721Z",
+        "source_index_url": "https://gotopia.tech/sessions",
+        "evidence_method": "video_channel",
+        "items": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment.",
+        "failure_kind": null
+      }
+    },
+    {
+      "resource_id": "article-spacex-company-updates",
+      "first_attempt": {
+        "resource_id": "article-spacex-company-updates",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-11T04:20:10.070Z",
+        "source_index_url": "https://new.spacex.com/updates",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "article-spacex-company-updates",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-11T04:20:21.651Z",
+        "source_index_url": "https://new.spacex.com/updates",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      }
+    }
+  ],
+  "counts": {
+    "attempted": 4,
+    "recovered_to_candidate": 0,
+    "recovered_to_index_read": 2,
+    "still_unavailable": 2,
+    "editorial_content_admission": "NOT_PROVEN_FROM_INDEX_RETRIES"
+  },
+  "qualification_caveat": "INDEX_FETCH_ONLY_NOT_FULL_ARTICLE_READING_OR_MEDIA_PLAYBACK"
+}
