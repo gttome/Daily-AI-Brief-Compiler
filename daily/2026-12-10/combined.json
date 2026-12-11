@@ -1071,9 +1071,9 @@
       "quality_floor_unchanged": true
     },
     "image_review": {
-      "semantic_review_completed_at": null,
-      "review_record_commit_at": null,
-      "review_merge_at": null
+      "semantic_review_completed_at": "2026-12-11T06:51:37Z",
+      "review_record_commit_at": "2026-12-11T06:58:06.000Z",
+      "review_merge_at": "2026-12-11T06:58:06.000Z"
     },
     "usage_percent": null,
     "usage_caveat": "No inferred usage or cost; use independently provided usage evidence only."
@@ -1081,7 +1081,7 @@
   "oct28_source_readiness": null,
   "cycle_date": "2026-12-10",
   "edition_date": "2026-12-11",
-  "result": "PARTIAL",
+  "result": "COMPLETE",
   "top10": {
     "schema_version": "daily-ai-topic-top10-aar-v1",
     "lane": "top10",
@@ -1412,7 +1412,7 @@
       "selection_limits": "This is a provisional research sequence, not measured global popularity. The high-attention Nano Banana carryover remains explicitly deferred for original verification, so even nominal cross-platform count ordering is not claimed.",
       "attention_vs_usefulness": "Attention fields and publisher-family reviews are separate from brief_priority/brief_fit. Those usefulness fields do not create selection quotas."
     },
-    "source_commit": "97aa17a1bef17153a75bb3cc1974f33eafd16d98",
+    "source_commit": "1068dae55ac6326d217eab5e93f5c53f99cf8062",
     "source_blob_sha": "40b5d6019f569412613b37976e5db51561e62d5d",
     "report_sha256": "959facc1b2bbe0daed65364a65065e3c5f26fb6e3c2f8406186aee3ac7595e79",
     "consumed_source_commit": "fb4f89240d504a808f721625efeea60610296404",
@@ -1680,7 +1680,7 @@
       },
       "previous_cycle": "2026-12-09",
       "previous_report_sha256": "18361f12b6b83b1b4f7387831e6b915ff4b8285cb86ea2400e6accc3611c35cc",
-      "previous_aar_sha256": "d70242fd4835e492e0e58b0c641b406800452dded682ba2fd26a4c6bc9f25a11",
+      "previous_aar_sha256": "ef439ade3358957b01c5b935abf894c63afa1e30c9607619a736f76f437e024c",
       "input_delta_from_previous": {
         "topic_count": 0,
         "validation_resource_count": null,
@@ -2095,10 +2095,13 @@
   "latest_publication_health": "READER_VERIFIED",
   "provenance_warnings": [],
   "image_aar_warning": null,
-  "worker_closeout_verified": false,
+  "worker_closeout_verified": true,
   "worker_checkpoint_consistency": {
-    "result": "MISMATCH",
-    "reason": "worker_not_closed_for_exact_job"
+    "result": "PASS",
+    "accepted_images": 6,
+    "actual_generations": 12,
+    "content_changed": false,
+    "first_party_scheduler_attested": false
   },
   "watchlist_title_collisions": 0,
   "postpublication_incidents_recorded": null,
@@ -2113,14 +2116,14 @@
   "postpublication_video_playback_status": "TWO_PUBLISHED_VIDEOS_PLAYBACK_PASS",
   "image_route_preflight_recorded": false,
   "ci_incomplete_staging_failures_audited": false,
-  "publication_and_visual_complete": false,
+  "publication_and_visual_complete": true,
   "compiler_verified": true,
   "images_released": true,
-  "visual_24_pass": false,
+  "visual_24_pass": true,
   "image_count": 6,
   "work_usage_percent": null,
   "work_usage_source": null,
-  "generation_start_observed_at": null,
+  "generation_start_observed_at": "2026-12-11T06:03:03.000Z",
   "scheduler_start_attested": false,
   "scientific_paper_coverage": {
     "status": "NOT_RECORDED",
@@ -2156,7 +2159,7 @@
     },
     {
       "title": "Image review",
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-11/reviews/live/image-element24/semantic-reviews.json"
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-11/reviews/live/semantic-pixel-review.json"
     },
     {
       "title": "Original image AAR",
@@ -2172,11 +2175,11 @@
     },
     {
       "title": "Top 10 ranked topic report",
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/97aa17a1bef17153a75bb3cc1974f33eafd16d98/signals/ai-topic-top10/2026-12-10.json"
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/1068dae55ac6326d217eab5e93f5c53f99cf8062/signals/ai-topic-top10/2026-12-10.json"
     },
     {
       "title": "Top 10 run after-action receipt",
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/97aa17a1bef17153a75bb3cc1974f33eafd16d98/signals/ai-topic-top10/2026-12-10.aar.json"
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/1068dae55ac6326d217eab5e93f5c53f99cf8062/signals/ai-topic-top10/2026-12-10.aar.json"
     },
     {
       "title": "Compiler Top 10 input snapshot",
@@ -2395,153 +2398,153 @@
     "expected_targets": 24,
     "live_hashes_verified": 6,
     "unavailable_target_id_count": 0,
-    "pass_count": 0,
+    "pass_count": 24,
     "issue_count": 0,
-    "gap_count": 24,
+    "gap_count": 0,
     "targets": [
       {
         "target_id": "dec11-kinome-ranking:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "dated_brief desktop: Orange docking site within blue protein beside green kinase is distinct from the separate tube and well; object-bound specimen-to-test route remains visible. Full foreground fits above enlarge control without overlap.",
+        "capture_sha256": "8c4e76062febeb05b7ac1f6e2306999939e8f28a22a6e08fe7b9f031cde1a623"
       },
       {
         "target_id": "dec11-kinome-ranking:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "dated_brief mobile: Orange docking site within blue protein beside green kinase is distinct from the separate tube and well; object-bound specimen-to-test route remains visible. Full foreground fits above enlarge control without overlap.",
+        "capture_sha256": "e64fb88ccf006751d7a5b74187dc7d39a0c505694f365c0e132d1f9446f3fffc"
       },
       {
         "target_id": "dec11-kinome-ranking:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "permanent_story desktop: Orange docking site within blue protein beside green kinase is distinct from the separate tube and well; object-bound specimen-to-test route remains visible. Full foreground fits above enlarge control without overlap.",
+        "capture_sha256": "522826527300c2eb700cb3098f0968752ce8b51128aaa071a0db54ba5b879bd6"
       },
       {
         "target_id": "dec11-kinome-ranking:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "permanent_story mobile: Orange docking site within blue protein beside green kinase is distinct from the separate tube and well; object-bound specimen-to-test route remains visible. Full foreground fits above enlarge control without overlap.",
+        "capture_sha256": "c212e97749f6219f1f227bc237c6a63993731563372e861fe508b164acd5f73f"
       },
       {
         "target_id": "dec11-inference-footprint:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "dated_brief desktop: Request fan feeds the compute cutaway; violet electricity link joins the right coil and turquoise direct-water stays separate from blue grid-water. Full foreground fits above enlarge control without overlap.",
+        "capture_sha256": "3dd5d3801e8e457686724b8d4c83bdd22407b41e0f12be5d670f7ea1e886dfba"
       },
       {
         "target_id": "dec11-inference-footprint:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "dated_brief mobile: Request fan feeds the compute cutaway; violet electricity link joins the right coil and turquoise direct-water stays separate from blue grid-water. Full foreground fits above enlarge control without overlap.",
+        "capture_sha256": "44c33b57c8aa42a8a7cd43278b3207ca5c98b99dab18d9d7d03ce82b7047d464"
       },
       {
         "target_id": "dec11-inference-footprint:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "permanent_story desktop: Request fan feeds the compute cutaway; violet electricity link joins the right coil and turquoise direct-water stays separate from blue grid-water. Full foreground fits above enlarge control without overlap.",
+        "capture_sha256": "7d1e74e800626bd3b7dc8cab167a27ff8870af592026133f2668d8cf06d4f9f2"
       },
       {
         "target_id": "dec11-inference-footprint:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "permanent_story mobile: Request fan feeds the compute cutaway; violet electricity link joins the right coil and turquoise direct-water stays separate from blue grid-water. Full foreground fits above enlarge control without overlap.",
+        "capture_sha256": "cec46a982815c411e1867fd252ee6f1acf81e0a940d197f4752d2ae59dbcb1f1"
       },
       {
         "target_id": "dec11-local-transcription:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "dated_brief desktop: Contained complete waveform enters housing; upper verbatim strip retains coral token while lower clean strip has an empty outlined slot, both under review lens. Full foreground fits above enlarge control without overlap.",
+        "capture_sha256": "f8c5d63deaeffc1de69cd9af1d9acd05df1d2a034f07b40d7e80e5b0b4243abe"
       },
       {
         "target_id": "dec11-local-transcription:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "dated_brief mobile: Contained complete waveform enters housing; upper verbatim strip retains coral token while lower clean strip has an empty outlined slot, both under review lens. Full foreground fits above enlarge control without overlap.",
+        "capture_sha256": "4b7eed073f8c8fcc1ed30b356ed8ee7fcc698ac13b224f24f60f309f30cdcafc"
       },
       {
         "target_id": "dec11-local-transcription:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "permanent_story desktop: Contained complete waveform enters housing; upper verbatim strip retains coral token while lower clean strip has an empty outlined slot, both under review lens. Full foreground fits above enlarge control without overlap.",
+        "capture_sha256": "aa89cabdd49f90b32ea7b1d688b6018bd355e44fc04560dd8e4a6ad405e5f87e"
       },
       {
         "target_id": "dec11-local-transcription:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "permanent_story mobile: Contained complete waveform enters housing; upper verbatim strip retains coral token while lower clean strip has an empty outlined slot, both under review lens. Full foreground fits above enlarge control without overlap.",
+        "capture_sha256": "3350eb456ce08574c80d2b025bb54ffa887e7b74023570e00194541090e05398"
       },
       {
         "target_id": "dec11-remix-provenance:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "dated_brief desktop: Original three shapes recur in private copy with added coral stage; exposed files and dashed access boundary remain separate and leaders meet their named objects. Full foreground fits above enlarge control without overlap.",
+        "capture_sha256": "16c6c468049efac11f995212badec4c686393a4c43a977532014455f6a0f3b60"
       },
       {
         "target_id": "dec11-remix-provenance:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "dated_brief mobile: Original three shapes recur in private copy with added coral stage; exposed files and dashed access boundary remain separate and leaders meet their named objects. Full foreground fits above enlarge control without overlap.",
+        "capture_sha256": "377a6efedadcb87dbcfa8d2a38e48ab6e88092492990e5e02ee855a562bfb888"
       },
       {
         "target_id": "dec11-remix-provenance:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "permanent_story desktop: Original three shapes recur in private copy with added coral stage; exposed files and dashed access boundary remain separate and leaders meet their named objects. Full foreground fits above enlarge control without overlap.",
+        "capture_sha256": "cdf842a596e16c62b1b212f3e373834a36a76ca01a9404383d3026eee10f4af0"
       },
       {
         "target_id": "dec11-remix-provenance:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "permanent_story mobile: Original three shapes recur in private copy with added coral stage; exposed files and dashed access boundary remain separate and leaders meet their named objects. Full foreground fits above enlarge control without overlap.",
+        "capture_sha256": "afabd97a45a2e26d3975834ec608d8e999c42061063c8a6c9870536575d7f5bf"
       },
       {
         "target_id": "dec11-eval-run-card:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "dated_brief desktop: Four evidence layers remain distinct; one blue trace continues while the other stops at red filter boundary; comparison keys correspond to run-setup keys. Full foreground fits above enlarge control without overlap.",
+        "capture_sha256": "523a4dc3f6d5a9942ae31477fb76bc33e6e648a7efb4e98c3f46d3d933e714b4"
       },
       {
         "target_id": "dec11-eval-run-card:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "dated_brief mobile: Four evidence layers remain distinct; one blue trace continues while the other stops at red filter boundary; comparison keys correspond to run-setup keys. Full foreground fits above enlarge control without overlap.",
+        "capture_sha256": "b9a5575dd740ee50a01cd127b109df63c5cab50ad3e3d2d7a49d881f2b74f3a2"
       },
       {
         "target_id": "dec11-eval-run-card:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "permanent_story desktop: Four evidence layers remain distinct; one blue trace continues while the other stops at red filter boundary; comparison keys correspond to run-setup keys. Full foreground fits above enlarge control without overlap.",
+        "capture_sha256": "1ec3c991e0381014a78fd9c26aa53c04100d88db4d3ac8ee1b061ab1c4e35c46"
       },
       {
         "target_id": "dec11-eval-run-card:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "permanent_story mobile: Four evidence layers remain distinct; one blue trace continues while the other stops at red filter boundary; comparison keys correspond to run-setup keys. Full foreground fits above enlarge control without overlap.",
+        "capture_sha256": "6f46e845f40d0e35a9ef0b7b7f5c680b3f4dd6402eaae0ba3d3149613ddbf084"
       },
       {
         "target_id": "dec11-harness-skill:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "dated_brief desktop: Same ticket rack feeds paired green routes; rust optional loop is attached above and removed below, with distinct Quality and Cost output tabs. Full foreground fits above enlarge control without overlap.",
+        "capture_sha256": "c0a78c98d2c0539c1ec1edb991668b5b27eec50783f358d9c976da163fba7a51"
       },
       {
         "target_id": "dec11-harness-skill:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "dated_brief mobile: Same ticket rack feeds paired green routes; rust optional loop is attached above and removed below, with distinct Quality and Cost output tabs. Full foreground fits above enlarge control without overlap.",
+        "capture_sha256": "eec5fe9c49e7685c85aa8211a898c48ed45a1d8a5539eee2de99491071cc1605"
       },
       {
         "target_id": "dec11-harness-skill:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "permanent_story desktop: Same ticket rack feeds paired green routes; rust optional loop is attached above and removed below, with distinct Quality and Cost output tabs. Full foreground fits above enlarge control without overlap.",
+        "capture_sha256": "d9b1429854b29551aa240f66125ef4f95445fb415f95fced0afc5fe83ea6f016"
       },
       {
         "target_id": "dec11-harness-skill:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "permanent_story mobile: Same ticket rack feeds paired green routes; rust optional loop is attached above and removed below, with distinct Quality and Cost output tabs. Full foreground fits above enlarge control without overlap.",
+        "capture_sha256": "65e3d750f38e6e9121d8f56a00710808f81511ff8b0b34e3a0668ca7744a9c9c"
       }
     ]
   },
@@ -2663,7 +2666,7 @@
   },
   "status_dimensions": {
     "publication": "VERIFIED",
-    "images": "INCOMPLETE",
+    "images": "RELEASED_AND_24_CONTEXTS_VERIFIED",
     "top10": "RECEIPTS_OBSERVED",
     "system": "PARTIAL",
     "autonomy": "UNPROVEN",
@@ -4308,7 +4311,7 @@
       "mode": "DAILY_EVIDENCE_LED_TRIAGE",
       "next_cumulative_review": "2026-12-02",
       "cumulative_review_due_today": false,
-      "finding_count": 2,
+      "finding_count": 3,
       "open_production_blockers": 0,
       "findings": [
         {
@@ -4317,8 +4320,17 @@
           "owner": "Compiler / Recovery",
           "observation": "10 failed protected publication gates were recorded (10 unclassified causes).",
           "action": "Read original failed job logs, record real causes and move the relevant existing validation before the next readiness signal; do not replay the released edition.",
-          "timing": "CURRENT_CYCLE_IF_OWNED",
+          "timing": "NEXT_GENUINE_CYCLE",
           "kind": "RECURRENCE_PREVENTION"
+        },
+        {
+          "id": "PREMIUM_IMAGE_REWORK",
+          "priority": "P1",
+          "owner": "Images",
+          "observation": "6 rejected image candidates preceded the verified six-image release.",
+          "action": "Inspect saved rejection evidence and apply source-specific geometry, causal-arrow and label corrections before the next native generation.",
+          "timing": "NEXT_GENUINE_CYCLE",
+          "kind": "EFFICIENCY_LESSON"
         },
         {
           "id": "SCHEDULER_ORIGIN_UNPROVEN",
