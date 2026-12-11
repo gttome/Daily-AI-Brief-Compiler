@@ -2,7 +2,7 @@
   "schema_version": "daily-compiler-recovery-v1",
   "edition_date": "2026-12-11",
   "cycle_date": "2026-12-10",
-  "recorded_at": "2026-12-11T04:51:16.486Z",
+  "recorded_at": "2026-12-11T06:51:37Z",
   "mode": "work_mode_codex_recovery_observed",
   "scheduler_origin": "MIXED_OBSERVED_TASK_RUNS_AND_MANUAL_RECOVERY_INVOCATIONS",
   "owner_prompt_required": false,
@@ -11,14 +11,14 @@
   "source_head": "3d05f024c73f23c59cf9b0423dc242ee3e210862",
   "history_head": "69028695e1001424cd7717e77d6362fc1a349e21",
   "operations_head_before_receipt": "a93f092f264994a583b4db0f15f36d29042de392",
-  "result": "READER_VERIFIED_IMAGES_PENDING_LATE_HANDOFF",
+  "result": "READER_AND_IMAGES_VERIFIED_REPORTING_CLOSEOUT",
   "completion_dimensions": {
     "publication": "VERIFIED",
-    "images": "PUBLISHED_PENDING_SIX_PLACEHOLDERS",
+    "images": "RELEASED_VERIFIED_SIX_ACCEPTED_24_VIEWS_PASS",
     "top10": "VERIFIED",
     "audio": "SIX_TRACKS_TWELVE_SHORT_FULL_PLAYBACK_PASS",
     "video": "TWO_PUBLISHED_VIDEOS_PLAYBACK_PASS",
-    "overall_evidence": "PARTIAL_PENDING_IMAGES_AND_AAR_CLOSEOUT",
+    "overall_evidence": "PUBLICATION_AND_IMAGES_VERIFIED_UNIFIED_REPORT_PENDING_CONVERGENCE",
     "autonomy": "PARTIAL_OWNER_DIRECTED_RECOVERY_SCHEDULER_ORIGIN_NOT_FULLY_ATTESTED",
     "runtime_policy": "WORK_MODE_CODEX_AUTHORIZED_AND_OBSERVED_FOR_RECOVERY",
     "usage": "UNREPORTED",
@@ -32,12 +32,12 @@
     "image_task_active": false,
     "image_task_id": "6ad6310597b0819096a8d0f1b46bffc9",
     "image_task_enabled": true,
-    "image_last_run_id": "bf98a83f-b1dc-832b-9bab-facf854004e1",
-    "image_last_run_status": "completed_outside_authorized_slot_no_generation",
+    "image_last_run_id": "aae02a9d-e394-832c-b543-7ed4120d94ff",
+    "image_last_run_status": "owner_authorized_immediate_recovery_verified",
     "image_next_run_time": "2026-12-11T08:45:00-06:00",
-    "image_lease_status": "UNCLAIMED",
-    "image_worker_phase": "PUBLISHED_PENDING",
-    "checked_at": "2026-12-11T04:48:38.640Z",
+    "image_lease_status": "RELEASED",
+    "image_worker_phase": "PUBLISHED_COMPLETE",
+    "checked_at": "2026-12-11T06:51:37Z",
     "evidence_refs": [
       "https://chatgpt.com/tasks/6ac9868490b88191ac91f84d5f555994",
       "https://chatgpt.com/tasks/6ad6310597b0819096a8d0f1b46bffc9",
@@ -104,6 +104,21 @@
       "source_links": [
         "https://raw.githubusercontent.com/gttome/Daily-AI-Brief-Compiler/shadow-pages-history/site/image-jobs/2026-12-11/job.json"
       ]
+    },
+    {
+      "stage": "IMAGE_RECOVERY",
+      "detected_at": "2026-12-11T04:46:26.236Z",
+      "action_at": "2026-12-11T05:54:29Z",
+      "repaired_at": "2026-12-11T06:45:21.088Z",
+      "verified_at": "2026-12-11T06:51:37Z",
+      "original_error": "Prior late immutable handoff left six placeholders. Owner explicitly authorized immediate existing-worker recovery outside normal slots.",
+      "repair": "Claimed canonical expected-head fenced lease, froze source-specific prompts, used12 native calls with6 rejections and6 same-source spacing exports, passed protected PR514, image-only release and24 actual visual inspections.",
+      "reader_impact": "Six illustration-pending placeholders replaced with six distinct premium illustrations; accepted image bytes preserved.",
+      "source_links": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/pull/514",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/pull/515",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/48729630800"
+      ]
     }
   ],
   "public_verification": {
@@ -136,15 +151,39 @@
   "image_completion": {
     "immutable_job_sha256": "d89d22a27c138aa23640240b80d53ee0270c058e4bf054bbbfccf68d91b74e20",
     "original_bundle_sha256": "4571cd205afa5f44c3b180ee4f82defcc67da2f18731d174e10fa01270b85589",
-    "release_status": "PUBLISHED_PENDING",
+    "release_status": "RELEASED_VERIFIED",
     "required": 6,
-    "accepted": 0,
-    "placeholders": 6,
+    "accepted": 6,
+    "placeholders": 0,
     "source_commit_sha": "3d05f024c73f23c59cf9b0423dc242ee3e210862",
-    "release_verification_time": "2026-12-11T04:46:23.020Z",
-    "native_calls": 0,
+    "release_verification_time": "2026-12-11T06:45:21.088Z",
+    "native_calls": 12,
     "usage_percent": null,
-    "cost_usd": null
+    "cost_usd": null,
+    "first_native_accepts": 0,
+    "first_exports_measured": 6,
+    "first_export_margin_failures": 6,
+    "native_redraws": 6,
+    "spacing_only_exports": 6,
+    "accepted_assets_regenerated": 0,
+    "visual_review_completed_at": "2026-12-11T06:51:37Z",
+    "visual_views_pass": 24,
+    "story_image_pairings": 12,
+    "live_hashes_verified": 6,
+    "image_release_pr": 514,
+    "closeout_pr": 515,
+    "image_release_workflow": 48729630800,
+    "accepted_hashes": [
+      "803ca4f08be4b777b18653cf32ac575c93bac813ba534f23f0d10b8fe4c0499b",
+      "796e85a9a99e41fa39e58b29c2289d2d0d23dfdef962950f9a6a5c45f7523cd8",
+      "1cc5a735b3de0f8c1d3b0986258d208e84e0765cb9cc291431f2d339338814d6",
+      "f409dd2c166d186f16ab3589a4da1cde9495ed53c541558e134f5907ab8e6f4a",
+      "d151c826df5b4e7e5b00ad2169f60f96ec09d37ae2dfc35b9561a9f563dbbbc5",
+      "80203c83e2f8c857a716e9d05f83755af023feecc53461262c582217cace24fb"
+    ],
+    "invocation": "owner_assisted_manual_Run_Now",
+    "scheduler_origin": "UNPROVEN",
+    "runtime": "ChatGPT Work Mode / Codex"
   },
   "recovery_metrics": {
     "owner_prompt_required": false,
@@ -156,14 +195,64 @@
     "image_detected_at": "2026-12-11T04:46:26.236Z",
     "image_task_checked_at": "2026-12-11T04:47:26.636Z",
     "image_detect_to_action_seconds": 60,
-    "image_detect_to_verified_seconds": null
+    "image_detect_to_verified_seconds": 7501,
+    "image_semantic_review_verified_at": "2026-12-11T06:51:37Z"
   },
   "evidence_refs": [
     "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/48712309220",
     "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/3d05f024c73f23c59cf9b0423dc242ee3e210862/shadow-runs/2026-12-11/publication-health.json",
     "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/3d05f024c73f23c59cf9b0423dc242ee3e210862/shadow-runs/2026-12-11/compiler/in-practice-playback.json",
     "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/3d05f024c73f23c59cf9b0423dc242ee3e210862/shadow-runs/2026-12-11/compiler/postpublish-video-playback.json",
-    "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/2026-12-11/"
+    "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/2026-12-11/",
+    "https://github.com/gttome/Daily-AI-Brief-Compiler/pull/515",
+    "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/48729630800"
   ],
-  "next_action": "At the existing 2026-12-11 08:45 America/Chicago image checkpoint, the enabled Daily Brief Images — Fresh Work task owns the immutable six-story job. Generate/review only through that owner, preserve exact bundle/job hashes, require six accepted locked PNGs, protected CI/release, live identity match and 24 visual checks. Then update this receipt and the unified AAR with actual calls, first-native accepts, defects, usage/cost or unreported, release/visual-review/record-commit times, seven-edition publisher/source metrics and the Dec 5–11 evaluation. Do not reopen verified reader editorial content."
+  "next_action": "Preserve released December11 and accepted bytes. Merge reporting-only PR515 and verify unified AAR convergence; existing Compiler/Guard lane owns the documented source-citation metadata correction. Existing image task and schedules continue; no Experiment C.",
+  "history": [
+    {
+      "recorded_at": "2026-12-11T04:51:16.486Z",
+      "result": "READER_VERIFIED_IMAGES_PENDING_LATE_HANDOFF",
+      "image_completion": {
+        "immutable_job_sha256": "d89d22a27c138aa23640240b80d53ee0270c058e4bf054bbbfccf68d91b74e20",
+        "original_bundle_sha256": "4571cd205afa5f44c3b180ee4f82defcc67da2f18731d174e10fa01270b85589",
+        "release_status": "PUBLISHED_PENDING",
+        "required": 6,
+        "accepted": 0,
+        "placeholders": 6,
+        "source_commit_sha": "3d05f024c73f23c59cf9b0423dc242ee3e210862",
+        "release_verification_time": "2026-12-11T04:46:23.020Z",
+        "native_calls": 0,
+        "usage_percent": null,
+        "cost_usd": null
+      },
+      "ownership": {
+        "primary_active": false,
+        "primary_task_id": "6ac9868490b88191ac91f84d5f555994",
+        "primary_last_run_id": "31b3d203-64f8-8326-b390-dba64a0c956d",
+        "primary_last_run_status": "failed_after_30_minute_task_window_while_protected_workflow_continued",
+        "image_task_active": false,
+        "image_task_id": "6ad6310597b0819096a8d0f1b46bffc9",
+        "image_task_enabled": true,
+        "image_last_run_id": "bf98a83f-b1dc-832b-9bab-facf854004e1",
+        "image_last_run_status": "completed_outside_authorized_slot_no_generation",
+        "image_next_run_time": "2026-12-11T08:45:00-06:00",
+        "image_lease_status": "UNCLAIMED",
+        "image_worker_phase": "PUBLISHED_PENDING",
+        "checked_at": "2026-12-11T04:48:38.640Z",
+        "evidence_refs": [
+          "https://chatgpt.com/tasks/6ac9868490b88191ac91f84d5f555994",
+          "https://chatgpt.com/tasks/6ad6310597b0819096a8d0f1b46bffc9",
+          "https://raw.githubusercontent.com/gttome/Daily-AI-Brief-Compiler/shadow-pages-history/site/image-jobs/2026-12-11/job.json"
+        ]
+      },
+      "next_action": "At the existing 2026-12-11 08:45 America/Chicago image checkpoint, the enabled Daily Brief Images — Fresh Work task owns the immutable six-story job. Generate/review only through that owner, preserve exact bundle/job hashes, require six accepted locked PNGs, protected CI/release, live identity match and 24 visual checks. Then update this receipt and the unified AAR with actual calls, first-native accepts, defects, usage/cost or unreported, release/visual-review/record-commit times, seven-edition publisher/source metrics and the Dec 5–11 evaluation. Do not reopen verified reader editorial content."
+    }
+  ],
+  "reader_correction_handoff": {
+    "story_id": "dec11-remix-provenance",
+    "observed_source_url": "https://claude.com/resources/articles/explore",
+    "observed_result": "404",
+    "corroborating_primary_source_url": "https://claude.com/resources/articles/explore-artifacts",
+    "action": "Existing Compiler/Guard metadata-only reader-correction lane should repair the citation. Sealed source/bundle unchanged; source-specific image corroborated from actual primary article."
+  }
 }
