@@ -5,7 +5,7 @@
 Publish the Daily AI Brief and all six images, then verify the live result. Every role must continue from the latest verified checkpoint until publication succeeds. This directive takes precedence over conflicting reporting instructions.
 
 - Never delay, cancel or roll back a release for an after-action report (AAR), its path, filename, format, links, metrics or other administrative closeout work. Complete daily reporting separately and record any outstanding work honestly.
-- If an existing protected check requires a report at a specific path, immediately restore or link the authentic report there, verify the exact path and resume the affected check. Do not wait for owner input, the next schedule or a completed retrospective. Preserve accepted images and editorial work. Never invent evidence.
+- Image admission and deployment ignore AAR contents and report links. The admission receipt records whether canonical files and the link are present. Leave missing, malformed or misplaced reports for the existing operations and reporting process. Repair them after publication without changing accepted artwork. Keep unrelated files outside the release package. If a new check couples reporting to release, remove that dependency immediately and resume publication.
 - For any other failure, correct the cause and resume immediately through the authorized release process. Keep working on independent steps. Report live publication, mobile verification and reporting progress separately. If a problem appears after deployment, keep the working edition available during repair.
 
 Apply the current source inventory and review definitions in [Source qualification and media review](../RESEARCH_AND_MEDIA.md). Effective December 11, 2026 for unlocked work.

@@ -58,3 +58,12 @@ test('automatic release still requires exact matching completed-pr and source hi
  const good={...args};
  assert.equal(deriveProtectedPackageReleaseInputs(good).HISTORY_HEAD,manifest.expected_pages_history_head);
 });
+
+test('report placement does not change release identity or admit executable files',()=>{
+ const prefix='external-image-packages/'+date+'/';
+ const withFile=name=>deriveProtectedPackageReleaseInputs({...args,changedPaths:[...paths,prefix+name]});
+ for(const name of ['after-action.json','after-action.md','reports/after-action.md'])
+   assert.deepEqual(withFile(name),deriveProtectedPackageReleaseInputs(args));
+ for(const name of ['after-action.js','after-action.json.sh','../after-action.md'])
+   assert.throws(()=>withFile(name),/image_only_single_edition/);
+});

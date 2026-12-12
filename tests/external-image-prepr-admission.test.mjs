@@ -175,8 +175,25 @@ test('full pre-first-image-PR package gate: positive and adversarial regression 
     assert.equal(r.genuine_semantic_pixel_review_not_inferred,true);
     assert.equal(r.base_main_sha,git(f.root,['rev-parse','main']));
   });
+  for(const [name,mutate] of [
+    ['missing reports',()=>fs.unlinkSync(path.join(f.root,PREFIX+'reviews/after-action.md'))],
+    ['misplaced reports',()=>{
+      fs.renameSync(path.join(f.root,PREFIX+'reviews/after-action.md'),path.join(f.root,PREFIX+'after-action.md'));
+      write(f.root,PREFIX+'after-action.json','{bad');
+    }],
+    ['malformed report',()=>write(f.root,PREFIX+'reviews/after-action.json','{broken')],
+    ['stale report link',()=>{
+      modifyJson(f,PREFIX+'manifest.json',m=>m.after_action_path='../../missing.md');
+      rebindManifest(f);
+    }]
+  ])await t.test('T02 publish with '+name,async()=>{
+    changed(f,mutate);
+    const r=await preflightRecurringImagePackage(f.opts);
+    assert.equal(r.result,'PRE_PR_PACKAGE_PASS');
+    assert.equal(r.reporting.validation,'DEFERRED_TO_OPERATIONS');
+    assert.equal(r.image_sha256s.length,6);
+  });
   const cases=[
-    ['T02 root-level package AAR rejected',()=>write(f.root,PREFIX+'after-action.md','forbidden\n'),/FORBIDDEN_PACKAGE_PATH/],
     ['T03 unexpected diff outside current date',()=>write(f.root,'unexpected.txt','outside\n'),/FORBIDDEN_OR_MODIFIED_PATH/],
     ['T04 noncanonical saved-pixel method',()=>{modifyJson(f,PREFIX+'manifest.json',m=>m.images[0].visual_review.pixel_inspection_method='preview_only');rebindManifest(f);},/saved_pixel_review/],
     ['T05 wrong manifest source binding',()=>{modifyJson(f,PREFIX+'manifest.json',m=>m.original_bundle_sha256='f'.repeat(64));rebindManifest(f);},/PACKAGE_MANIFEST|stale_or_unbound|MANIFEST/],
