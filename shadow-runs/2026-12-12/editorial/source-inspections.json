@@ -2,9 +2,9 @@
   "schema_version": "daily-compiler-source-inspections-v1",
   "edition_date": "2026-12-12",
   "target": 15,
-  "actual_count": 11,
+  "actual_count": 12,
   "distinct_registered_source_id_count": 6,
-  "item_read_count": 11,
+  "item_read_count": 12,
   "selection_locked_at": null,
   "inspection_clock_note": "Observed times are durable batch-record times for complete reads finished in this invocation. The search provider did not expose a separate per-page completion clock; no earlier time was invented.",
   "inspection_rows": [
@@ -15,7 +15,7 @@
       "observed_at": "2026-12-12T01:38:00Z",
       "scope": "Complete original research article, experiments, footnotes, intervention tables and stated limitations.",
       "outcome": "full_dated_item_read",
-      "decision": "selected_candidate",
+      "decision": "excluded_previous_edition_dec10_canonical_source",
       "methods": "Controlled Claude-only simulations tested shared-rate-limit overuse, rule proliferation, irreversible coordination, information cascades and free-riding. Examples include 50 agents sharing 200 requests per hour for eight hours; 50,000 sampled external sessions judged for rule changes; 8-agent coordination trials; and 30-agent signal-sharing trials.",
       "limitations": "Model-specific simulations and internal traces; an LLM judge and incomplete action visibility affect the rule-proliferation estimate; interventions presume a known desirable rule; no mixed-provider replication or real-organization outcome study.",
       "paper_status": "company research article"
@@ -120,8 +120,18 @@
       "outcome": "full_dated_item_read",
       "decision": "selected_candidate",
       "limitations": "The state statement confirms its own incident and service effects but does not attribute the intrusion method to AI, identify an actor or support national totals. No matching registry ID exists."
+    },
+    {
+      "resource_id": "anthropic",
+      "original_item_url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+      "original_date": "2026-12-10",
+      "observed_at": "2026-12-12T03:10:29.037Z",
+      "scope": "Publisher article model components, index scenarios, uncertainty and translation to real-world outcomes. Working paper not counted as a separate read.",
+      "decision": "replacement_candidate",
+      "outcome": "publisher_article_review",
+      "limitations": "Authors model multiple plausible paths from the same history. Model projections are conditional and exclude uncertainty in several practical constraints."
     }
   ],
-  "shortfall": "The advisory target of 15 distinct registered source IDs was missed: 11 substantive original items were read, but only six distinct registry IDs matched. Four selected or supporting originals are not yet represented in the registry; null is preserved rather than inventing IDs.",
+  "shortfall": "12 reviewed items across six registered sources, including supporting and partial evidence. Unregistered originals remain separate.",
   "limitation": "Rows distinguish complete originals, a substantive partial system-card read and supporting evidence. Search-result snippets, index scans and supplemental handoff assertions are not counted as complete reads."
 }
