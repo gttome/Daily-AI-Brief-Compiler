@@ -19,6 +19,53 @@ SCRIPTS=['commands/reader-commands.js','commands/speech/echo.js','commands/speec
          'commands/answers.js','commands/time-voice.js','on-demand.js','reader.js']
 
 
+def share_speech_model(site, staging, asset, approved):
+    """Only consolidate exact, pinned model copies in the disposable Pages build."""
+    root = Path('reader-assets')
+    suffix = Path('commands/speech/en-015')
+    # December 7 retains its original loader and every model file at its original URL.
+    anchor = root/'ba11eda93c350c97'
+    source = site/anchor/suffix
+    original = source/'model.json'
+    if not original.is_file() or digest(original) != approved.get(str(suffix/'model.json')):
+        return 0
+    rows = json.loads(original.read_text())
+    if not rows or len({r[1] for r in rows}) != len(rows):
+        return 0
+    for _, name, size in rows:
+        if not re.fullmatch(r'[a-zA-Z0-9_.-]+[.]bin', name):
+            return 0
+        f = source/name
+        if not f.is_file() or f.is_symlink() or f.stat().st_size != size or digest(f) != approved.get(str(suffix/name)):
+            return 0
+    saved = 0
+    for runtime_path in sorted({root/'bd53da7906010e68', root/'3801d16d9ef73124', asset}):
+        if runtime_path == anchor or runtime_path.parent != root:
+            continue
+        base = staging if (staging/runtime_path).is_dir() else site
+        folder = base/runtime_path/suffix
+        inventory = folder/'model.json'
+        listener = folder.parent/'listener.js'
+        if not inventory.is_file() or not listener.is_file() or inventory.is_symlink():
+            continue
+        if 'new URL(row[1],inventory)' not in listener.read_text() or inventory.read_bytes() != original.read_bytes():
+            continue
+        if any(not (folder/n).is_file() or (folder/n).is_symlink() or
+               digest(folder/n) != approved[str(suffix/n)] for _, n, _ in rows):
+            continue
+        shared = [[label, os.path.relpath(anchor/suffix/n, runtime_path/suffix), size]
+                  for label, n, size in rows]
+        for (_, relative, _), (_, name, _) in zip(shared, rows, strict=True):
+            if (site/runtime_path/suffix/relative).resolve() != (source/name).resolve():
+                raise ValueError('Shared voice model path mismatch')
+        inventory.write_text(json.dumps(shared))
+        for _, name, size in rows:
+            (folder/name).unlink()
+            saved += size
+    print('Verified duplicate speech model bytes removed from Pages staging:', saved, flush=True)
+    return saved
+
+
 def runtime(staging, site, cache):
     approved=json.loads((HERE/'runtime-assets.json').read_text())
     hashes={str(p.relative_to(HERE/'player')):digest(p) for p in sorted((HERE/'player').rglob('*')) if p.is_file()}
@@ -108,6 +155,7 @@ def stage(site,date,cache,sources):
         if not (site/heart/'worker.mjs').is_file():
             stage_engine(work,cache)
         asset=runtime(work,site,cache/'static')
+        shared_bytes=share_speech_model(site,work,asset,json.loads((HERE/'runtime-assets.json').read_text()))
         dest=work/dated_audio
         dest.mkdir(parents=True)
         args=(title,items,dest,BASE+str(dated_audio)+'/',cache,cache/'pcm',practice)
@@ -165,6 +213,8 @@ def stage(site,date,cache,sources):
             target.write_text(page)
         existing=sum(p.stat().st_size for p in site.rglob('*') if p.is_file())
         additional=sum(p.stat().st_size for p in work.rglob('*') if p.is_file() and package not in p.parents and not (site/p.relative_to(work)).exists())
+        receipt['shared_speech_bytes']=shared_bytes
+        print('Pages bytes, existing and additional:',existing,additional,flush=True)
         if existing+additional > 970_000_000:
             raise ValueError('reader would exceed the Pages publication budget')
         receipt['projected_site_bytes']=existing+additional
