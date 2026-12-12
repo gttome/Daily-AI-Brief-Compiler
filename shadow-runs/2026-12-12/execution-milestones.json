@@ -56,7 +56,11 @@
       "event": "RECOVERY_REQUEST_REBOUND",
       "observed_at": "2026-12-12T02:07:09.000Z",
       "source_ref": "editorial/preseal-video-request.json",
-      "next_candidate_order": ["pbs-state-services", "stripe-agent-wallet", "fli-hinton-banks"],
+      "next_candidate_order": [
+        "pbs-state-services",
+        "stripe-agent-wallet",
+        "fli-hinton-banks"
+      ],
       "owner_intervention": false
     },
     {
@@ -68,7 +72,10 @@
       "request_sha256": "9017f50e6edf2896d30eff7631567d3aebb922a87b9ceb5f2e53113eeb790e34",
       "result": "BLOCKED_ONE_OF_THREE_PASSED",
       "passed_program": "pbs-state-services",
-      "blocked_programs": ["stripe-agent-wallet", "fli-hinton-banks"],
+      "blocked_programs": [
+        "stripe-agent-wallet",
+        "fli-hinton-banks"
+      ],
       "owner_intervention": false
     },
     {
@@ -79,6 +86,15 @@
       "cause": "Only one of the required two distinct video programs has protected playback PASS; no second authorized, fresh, duration-eligible, archive-clear, signed-out playable program remains after bounded recovery.",
       "reader_impact": "No edition, image handoff or live reader was sealed or published.",
       "owner_intervention": false
+    },
+    {
+      "event": "OWNER_DIRECTED_IMMEDIATE_RECOVERY",
+      "observed_at": "2026-12-12T02:48:34.432Z",
+      "owner_intervention": true,
+      "stage": "PRESEAL_VIDEO",
+      "cause": "Previous recovery stopped with one protected playback pass. The next scheduled guard was incorrectly treated as a reason to wait.",
+      "action": "Standing instruction confirmed by George on Dec 11, 2026 CT. A scheduled recovery time is a backstop. When a publication blocker is detected, immediately check current ownership and saved state, act within this role and follow through to verification. Never defer an available recovery to the next scheduled check or wait for another owner request. Respect active writers, preserve work, use existing authorized processes only, avoid duplicate jobs and new charges, and never weaken quality or protected gates. Record actual blocker, intervention, attempted repairs and outcome in the AAR. When signed-out YouTube fails, prioritize original publisher-hosted full players, official conference media and direct publisher MP4/WebM links with verified original dates and durations. Preserve any passing video. Continue through available distinct alternatives and publication within the existing role.\nCompiler resumed inline. Reviewing MacMost and TWiT native programs. Preserve PBS playback evidence.",
+      "source_ref": "editorial/preseal-video-receipt.json"
     }
   ],
   "scheduler_origin_attested": false
