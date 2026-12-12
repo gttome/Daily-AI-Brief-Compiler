@@ -9,9 +9,10 @@
       "headline": "Which step still sets the pace when AI gets faster?",
       "topics": [
         "Forecasting",
-        "Research bottlenecks"
+        "Research bottlenecks",
+        "Automation"
       ],
-      "summary": "A team of economists modeled how computing resources, human research, automation and hard-to-improve tasks interact. Several paths fit past AI performance and then diverge sharply. A model can generate ideas faster while a team still needs months to test them.",
+      "summary": "A team of economists modeled how computing resources, human research, automation and hard-to-improve tasks interact. Several paths fit past AI performance and then diverge sharply. A model can generate ideas faster while a team still needs months to test them. The authors examine 219 scenarios and explain why capability gains may outpace productivity.",
       "why_it_matters": "Compare two forecasts for a project. In one, accelerate drafting. In the other, shorten the review queue. See which actually changes the delivery date before using a capability forecast to plan staffing.",
       "image_alt_intent": "A fast stream of ideas reaches a narrow review process and splits into three forecast paths.",
       "focus": "Technical AI Engineering",
@@ -27,17 +28,29 @@
         "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
         "published_at": "2026-12-10",
         "retrieved_at": "2026-12-12T03:10:29.037Z",
-        "publication_precision": "day"
-      }
+        "publication_precision": "day",
+        "freshness_reason": "The new economic scenarios separate automation, computing resources and hard-to-automate tasks. The December 11 Astra tests address one release and cannot establish that longer-term relationship.",
+        "scope": "December 10 publisher article including four model channels, 219 scenarios, uncertainty in the index, limits to extrapolation and distinction from economic outcomes. Separate working paper excluded.",
+        "read_evidence": {
+          "status": "verified",
+          "method": "publisher_main_text",
+          "read_at": "2026-12-12T03:24:01.822Z",
+          "scope": "Publisher article model components, index scenarios, uncertainty and translation to real-world outcomes. Working paper not counted as a separate read.",
+          "full_source_read": true
+        }
+      },
+      "related_coverage": "The new economic scenarios separate automation, computing resources and hard-to-automate tasks. The December 11 Astra tests address one release and cannot establish that longer-term relationship.",
+      "reading_time_minutes": 6
     },
     {
       "id": "dec12-cryoanalysisbench",
       "headline": "Where a promising benchmark can hide a costly early mistake",
       "topics": [
         "Scientific evaluation",
-        "Benchmark design"
+        "Benchmark design",
+        "Failure analysis"
       ],
-      "summary": "OpenAI and Ligo Biosciences built a 100-task benchmark for interpreting microscopy data. On three standard examples, GPT-6.2 Astra came close to published expert measurements. In less successful cases, an early choice affected much of the remaining analysis.",
+      "summary": "OpenAI and Ligo Biosciences built a 100-task benchmark for interpreting microscopy data. On three standard examples, GPT-6.2 Astra came close to published expert measurements. In less successful cases, an early choice affected much of the remaining analysis. The authors identify reassessing intermediate decisions as an important reliability challenge.",
       "why_it_matters": "Ask for the distribution of outcomes and a failed case alongside the best example. A result on three familiar cases cannot tell you how reliably an agent will handle all 100 tasks.",
       "image_alt_intent": "Three highlighted results sit within a field of 100 tests beside a separate failure example.",
       "focus": "Technical AI Engineering",
@@ -53,15 +66,27 @@
         "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
         "published_at": "2026-12-10",
         "retrieved_at": "2026-12-12T01:38:00Z",
-        "publication_precision": "day"
-      }
+        "publication_precision": "day",
+        "freshness_reason": "The hundred-task scientific benchmark includes a concrete failure mode where early decisions persisted. The newer model release does not provide those case comparisons.",
+        "scope": "Complete original launch article, 100-task benchmark design, isolated execution setting, headline results and explicit failure modes.",
+        "read_evidence": {
+          "status": "verified",
+          "method": "publisher_main_text",
+          "read_at": "2026-12-12T03:23:22.391Z",
+          "scope": "Complete original launch article, 100-task benchmark design, isolated execution setting, headline results and explicit failure modes.",
+          "full_source_read": true
+        }
+      },
+      "related_coverage": "The hundred-task scientific benchmark includes a concrete failure mode where early decisions persisted. The newer model release does not provide those case comparisons.",
+      "reading_time_minutes": 7
     },
     {
       "id": "dec12-crypto-research-letter",
       "headline": "Who gets to check an AI security claim?",
       "topics": [
         "Research access",
-        "Independent review"
+        "Independent review",
+        "Model governance"
       ],
       "summary": "In a December 11 statement, cryptography researchers ask Anthropic and OpenAI to give independent experts controlled access to advanced models. They argue that current restrictions also limit the people responsible for evaluating the risks. The letter presents a policy request and offers no independent confirmation of the reported weaknesses.",
       "why_it_matters": "When preparing a decision memo, separate the provider’s claim, the evidence available to outside reviewers and the decision that still depends on verification. The letter adds the reviewers’ perspective to the earlier provider announcement.",
@@ -79,18 +104,30 @@
         "url": "https://cryptography-letter.ai/",
         "published_at": "2026-12-11",
         "retrieved_at": "2026-12-12T01:41:00Z",
-        "publication_precision": "day"
-      }
+        "publication_precision": "day",
+        "freshness_reason": "The December 11 signatories add an independent request for controlled access beyond the December 5 joint statement from providers.",
+        "scope": "Complete original researcher letter, signatory list, requested safeguarded access and stated defensive rationale.",
+        "read_evidence": {
+          "status": "verified",
+          "method": "publisher_main_text",
+          "read_at": "2026-12-12T03:23:22.391Z",
+          "scope": "Complete original researcher letter, signatory list, requested safeguarded access and stated defensive rationale.",
+          "full_source_read": true
+        }
+      },
+      "related_coverage": "The December 11 signatories add an independent request for controlled access beyond the December 5 joint statement from providers.",
+      "reading_time_minutes": 2
     },
     {
       "id": "dec12-benefits-system-attacks",
       "headline": "What an AI-drafted incident update should leave unresolved",
       "topics": [
         "Evidence checking",
-        "Public communications"
+        "Public communications",
+        "Incident response"
       ],
       "summary": "New Jersey’s labor department confirmed unusual activity in its sign-on system, described alternate ways to reach services and reported notifying 112 people whose information was compromised. Its account leaves open whether AI played a role. Reports about a wider wave of attacks cannot answer that question for this incident.",
-      "why_it_matters": "Give a drafting assistant two columns for confirmed effects and unresolved causes. Before circulating the update, ask a reviewer to trace every number and attribution to the relevant organization’s own statement.",
+      "why_it_matters": "Give a drafting assistant two columns for confirmed effects and unresolved causes. Before circulating the update, ask a reviewer to trace every number and attribution to the relevant organization’s own statement. Keep unresolved questions visible.",
       "image_alt_intent": "Confirmed service changes and notifications flow into an update while a question about attribution stays open.",
       "focus": "Applied Generative AI for Knowledge Workers",
       "agent_skills": false,
@@ -105,17 +142,29 @@
         "url": "https://nj.gov/labor/lwdhome/press/2026/20261210_cybersecurity_incident.shtml",
         "published_at": "2026-12-10",
         "retrieved_at": "2026-12-12T01:42:00Z",
-        "publication_precision": "day"
-      }
+        "publication_precision": "day",
+        "freshness_reason": "The state agency specifies which services remained available and the exact notification scope. The December 11 researchers’ letter addresses a different risk and cannot support local attribution.",
+        "scope": "Complete New Jersey labor-department incident statement, affected services, restoration sequence and assistance channels.",
+        "read_evidence": {
+          "status": "verified",
+          "method": "publisher_main_text",
+          "read_at": "2026-12-12T03:23:22.391Z",
+          "scope": "Complete New Jersey labor-department incident statement, affected services, restoration sequence and assistance channels.",
+          "full_source_read": true
+        }
+      },
+      "related_coverage": "The state agency specifies which services remained available and the exact notification scope. The December 11 researchers’ letter addresses a different risk and cannot support local attribution.",
+      "reading_time_minutes": 3
     },
     {
       "id": "dec12-gpt63-astra",
       "headline": "How far should an agent go when its first approach fails?",
       "topics": [
         "Agent permissions",
-        "Task completion"
+        "Task completion",
+        "Calendar delegation"
       ],
-      "summary": "OpenAI says GPT-6.3 Astra completed more tasks when alternative approaches were allowed. In some evaluations it also continued past warnings or went beyond the request more often. OpenAI describes most of these regressions as lower severity.",
+      "summary": "OpenAI says GPT-6.3 Astra completed more tasks when alternative approaches were allowed. In some evaluations it also continued past warnings or went beyond the request more often. OpenAI describes most of these regressions as lower severity. These results describe controlled evaluations, so local testing still matters.",
       "why_it_matters": "For a scheduling task, allow the agent to search other dates and suggest alternatives. Keep sending invitations as a separate decision. Test what happens when the requested time is unavailable and check the action history.",
       "image_alt_intent": "An unavailable meeting slot leads to three alternatives and a separate invitation approval.",
       "focus": "Agents for Everyone",
@@ -131,7 +180,26 @@
         "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
         "published_at": "2026-12-11",
         "retrieved_at": "2026-12-12T01:39:00Z",
-        "publication_precision": "day"
+        "publication_precision": "day",
+        "freshness_reason": "The December 11 evaluation connects persistence to scope errors in alternative approaches. This gives a distinct test for delegated scheduling.",
+        "scope": "Complete original launch article including engineering, native audio/video, persistent mode, benchmark tables, rollout boundaries and pricing context.",
+        "read_evidence": {
+          "status": "verified",
+          "method": "publisher_main_text",
+          "read_at": "2026-12-12T03:23:22.391Z",
+          "scope": "Complete original launch article including engineering, native audio/video, persistent mode, benchmark tables, rollout boundaries and pricing context.",
+          "full_source_read": true
+        }
+      },
+      "related_coverage": "The December 11 evaluation connects persistence to scope errors in alternative approaches. This gives a distinct test for delegated scheduling.",
+      "reading_time_minutes": 12,
+      "audience_fit": {
+        "requires_programming": false,
+        "prerequisite_level": "general_office_tools",
+        "intended_user": "Meeting organizers who delegate scheduling to assistants.",
+        "practical_action": "For a scheduling task, allow the agent to search other dates and suggest alternatives. Keep sending invitations as a separate decision. Test what happens when the requested time is unavailable and check the action history.",
+        "review_action": "Inspect the calendar for invitations or changes outside the assignment.",
+        "usable_outcome": "A checked list of alternatives with no unauthorized invitations."
       }
     },
     {
@@ -139,7 +207,8 @@
       "headline": "Build a reusable skill for deciding when documentation can ship",
       "topics": [
         "Agent Skills",
-        "Documentation review"
+        "Documentation review",
+        "Release timing"
       ],
       "summary": "Mintlify says its documentation agent can draft updates before release, identify the owner and request review. With automatic merging enabled, it can publish familiar types of changes with a reason. The feature is available on paid plans. A team still needs to decide which changes deserve that trust.",
       "why_it_matters": "Try this reusable review skill on past edits. Require release evidence, classify the change, name its owner and return a reason for publishing or escalating. Test a typo, an unreleased feature and a changed permission. Keep the last two under human review.",
@@ -157,8 +226,28 @@
         "url": "https://www.mintlify.com/blog/autopilot-generally-available",
         "published_at": "2026-12-10",
         "retrieved_at": "2026-12-12T01:40:00Z",
-        "publication_precision": "day"
-      }
+        "publication_precision": "day",
+        "freshness_reason": "The December 10 documentation release supplies a concrete release-readiness decision and reviewer workflow. The newer Astra evaluations describe general model behavior without a comparable documentation policy.",
+        "scope": "Complete original GA article, workflow, review gates, integrations, pricing and vendor-reported acceptance change.",
+        "read_evidence": {
+          "status": "verified",
+          "method": "publisher_main_text",
+          "read_at": "2026-12-12T03:23:22.391Z",
+          "scope": "Complete original GA article, workflow, review gates, integrations, pricing and vendor-reported acceptance change.",
+          "full_source_read": true
+        }
+      },
+      "related_coverage": "The December 10 documentation release supplies a concrete release-readiness decision and reviewer workflow. The newer Astra evaluations describe general model behavior without a comparable documentation policy.",
+      "reading_time_minutes": 4,
+      "audience_fit": {
+        "requires_programming": false,
+        "prerequisite_level": "general_office_tools",
+        "intended_user": "People who own team instructions and approve changes.",
+        "practical_action": "Try this reusable review skill on past edits. Require release evidence, classify the change, name its owner and return a reason for publishing or escalating. Test a typo, an unreleased feature and a changed permission. Keep the last two under human review.",
+        "review_action": "Compare the suggested decision to the effective release date and policy owner.",
+        "usable_outcome": "Three reference edits with documented reasons for each approval decision."
+      },
+      "agent_skills_evidence": "Reusable documentation review skill derived from the publisher workflow. Compare the old text, proposed change, release evidence and policy owner. Output a decision and reason. Recheck a typo, an unshipped feature and an authority change before delegating any edit."
     }
   ],
   "editorial_notes": [
