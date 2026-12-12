@@ -28,7 +28,10 @@ try{
    await page.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))));
    const metrics=await groups.nth(i).evaluate(el=>{
     const panel=document.querySelector('#reader-shell'),box=panel.getBoundingClientRect();
-    const title=el.previousElementSibling;
+    // The share script inserts a toolbar between each h2 and its playback group.
+    let title=el.previousElementSibling;
+    while(title&&!title.matches('h2'))title=title.previousElementSibling;
+    if(!title||!title.textContent.trim().startsWith((Number(el.querySelector('.lab-story').dataset.labStart)+1)+'.'))throw Error('Wrong article heading');
     return {heading:title.tagName,gap:title.getBoundingClientRect().top-box.bottom,
      height:box.height,overflow:Math.max(panel.scrollWidth-panel.clientWidth,document.documentElement.scrollWidth-innerWidth),buttons:el.querySelectorAll('button').length};
    });
