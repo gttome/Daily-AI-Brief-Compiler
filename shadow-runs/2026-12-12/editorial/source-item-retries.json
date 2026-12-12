@@ -1,26 +1,93 @@
 {
-  "schema_version":"daily-compiler-source-item-retries-v1",
-  "edition_date":"2026-12-12",
-  "passes":[
+  "schema_version": "daily-compiler-editorial-index-retries-v1",
+  "edition_date": "2026-12-12",
+  "execution_id": "compiler-2026-12-12",
+  "created_at": "2026-12-12T04:53:51.226Z",
+  "policy": {
+    "effective_from": "2026-10-30",
+    "max_second_attempts": 16,
+    "second_attempt_timeout_ms": 8000,
+    "second_attempt_concurrency": 3
+  },
+  "first_pass_attempted": 429,
+  "selection": "ROTATING_BOUNDED_TRANSIENT_ONLY",
+  "retries": [
     {
-      "pass":"after_discovery",
-      "completed_at":"2026-12-12T01:51:00Z",
-      "gaps":[
-        {"lead":"Amodei 60 Minutes preview","attempted_urls":["https://www.cbsnews.com/news/sunday-60-minutes-dario-amodei/"],"scope":"complete written preview and future broadcast listing","result":"Full program had not aired; no complete video or transcript existed.","substitute":"Anthropic multi-agent-governance research","unresolved_gap":"No complete same-event program before the edition cutoff."},
-        {"lead":"Claude Duet launch film","attempted_urls":["https://www.youtube.com/watch?v=EGV79NQS7O0","https://ai.lounge.ai/learn/v/7f718f56-73de-439a-b9df-eb3e750e9155"],"scope":"exact ID, title, date, 1:37 runtime and promotional scene map","result":"Too short and promotional.","substitute":"Mintlify Autopilot complete workflow article","unresolved_gap":"Independent deployment outcomes for either product remain absent."},
-        {"lead":"Claude Code Review indexed program","attempted_urls":["https://www.youtube.com/watch?v=FGnR--LaNJM","https://claude.com/product/code-review"],"scope":"exact public player, expanded description and transcript control","result":"Actual player runtime was 1:09 rather than the index's 6:57; playback stayed at 0:00 and transcript rows did not expose.","substitute":"Stripe wallet demonstration advanced to protected playback","unresolved_gap":"No eligible complete Anthropic program from this exact item."},
-        {"lead":"State unemployment-system attacks","attempted_urls":["https://nj.gov/labor/lwdhome/press/2026/20261210_cybersecurity_incident.shtml","https://apnews.com/article/dcaa6e2515043c3442e8b0be5e305b6e","https://apnews.com/article/f1b7a062c2e6266ad4f1fb999c92f292"],"scope":"complete state statement and independent national/current coverage","result":"Service disruption and 112 affected New Jersey records are supported; AI assistance and 17-state totals remain attributed to officials without public technical evidence.","substitute":"Keep the story with explicit attribution and a no-technical-attribution caveat.","unresolved_gap":"Actor, attack chain and AI contribution are not public."},
-        {"lead":"Mintlify Autopilot acceptance claim","attempted_urls":["https://www.mintlify.com/blog/autopilot-generally-available","https://www.mintlify.com/autopilot","https://reveneau.com/ainews/mintlify-v2-autopilot-ga-80-percent-doc-traffic-agents"],"scope":"complete publisher workflow/FAQ plus independent claim tracing","result":"Workflow and review gates verified; 70%-to-90% acceptance remains self-reported without denominator or independent replication.","substitute":"Retain only as a bounded Agent Skills workflow; do not present the acceptance figure as independently validated.","unresolved_gap":"No external measured deployment baseline."},
-        {"lead":"CryoAnalysisBench headline","attempted_urls":["https://cdn.openai.com/pdf/cryoanalysisbench.pdf","https://self-attention.org/cryoanalysisbench-expert-level-cryo-em-maps-from-a-coding-agent-and-the-numbers-the-blog-changed/"],"scope":"complete paper plus a direct counter comparing blog claims to the preprint","result":"Paper supports selected successes but reports over 60% map-task failures; counter notes unreconciled launch-blog numbers and no public code/task set.","substitute":"Use paper-level numbers and failure rates, not launch-chart claims.","unresolved_gap":"No independent lab replication or runnable public benchmark verified."}
-      ]
+      "resource_id": "article-maersk-logistics-insights-artificial-intelligence",
+      "first_attempt": {
+        "resource_id": "article-maersk-logistics-insights-artificial-intelligence",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-12T04:53:24.845Z",
+        "source_index_url": "https://www.maersk.com/insights/logistics-trend-map/artificial-intelligence-in-logistics",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Could not inspect original publisher index: fetch failed; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "article-maersk-logistics-insights-artificial-intelligence",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-12T04:53:43.174Z",
+        "source_index_url": "https://www.maersk.com/insights/logistics-trend-map/artificial-intelligence-in-logistics",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Could not inspect original publisher index: fetch failed; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      }
     },
     {
-      "pass":"preselection_recheck",
-      "completed_at":"2026-12-12T01:52:00Z",
-      "gaps":[
-        {"lead":"Three video finalists/reserves","attempted_urls":["https://www.youtube.com/watch?v=Pi0p3AJXNq8","https://www.youtube.com/watch?v=B-HMzJ-ixyg","https://www.youtube.com/watch?v=2JThQ9PPw7s"],"scope":"exact ID, date, duration, complete transcript where available and interactive signed-out player","result":"Complete transcript reads succeeded; all interactive players failed to advance beyond 0:00.","substitute":"Saved exact request for protected runner; captions are not credited as playback.","unresolved_gap":"Final video eligibility depends on receipt PASS bound to the request SHA."},
-        {"lead":"GPT-6.3 Astra launch claims","attempted_urls":["https://openai.com/index/introducing-gpt-6-3-astra/","https://deploymentsafety.openai.com/gpt-6-3-astra/oversight-gaming-and-evaluation-awareness"],"scope":"complete launch article plus selected system-card methods and limits","result":"Capabilities and rollout verified as company claims; system card withholds details for new self-improvement assessments and uses proxy reasoning for a Critical threshold.","substitute":"Reader copy separates release availability from benchmark and safety claims.","unresolved_gap":"No independent field reliability or full disclosed self-improvement method."}
-      ]
+      "resource_id": "video-goto-conferences-artificial-intelligence-talks",
+      "first_attempt": {
+        "resource_id": "video-goto-conferences-artificial-intelligence-talks",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-12T04:53:36.693Z",
+        "source_index_url": "https://gotopia.tech/sessions",
+        "evidence_method": "video_channel",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "video-goto-conferences-artificial-intelligence-talks",
+        "outcome": "NO_ELIGIBLE_ITEMS",
+        "checked_at": "2026-12-12T04:53:43.174Z",
+        "source_index_url": "https://gotopia.tech/sessions",
+        "evidence_method": "video_channel",
+        "items": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment.",
+        "failure_kind": null
+      }
+    },
+    {
+      "resource_id": "article-spacex-company-updates",
+      "first_attempt": {
+        "resource_id": "article-spacex-company-updates",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-12T04:53:31.445Z",
+        "source_index_url": "https://new.spacex.com/updates",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "article-spacex-company-updates",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-12T04:53:43.173Z",
+        "source_index_url": "https://new.spacex.com/updates",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      }
     }
-  ]
+  ],
+  "counts": {
+    "attempted": 3,
+    "recovered_to_candidate": 0,
+    "recovered_to_index_read": 1,
+    "still_unavailable": 2,
+    "editorial_content_admission": "NOT_PROVEN_FROM_INDEX_RETRIES"
+  },
+  "qualification_caveat": "INDEX_FETCH_ONLY_NOT_FULL_ARTICLE_READING_OR_MEDIA_PLAYBACK"
 }
