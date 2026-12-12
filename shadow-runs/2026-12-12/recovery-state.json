@@ -1,0 +1,48 @@
+{
+  "schema_version": "daily-compiler-recovery-state-v1",
+  "edition_date": "2026-12-12",
+  "execution_id": "compiler-2026-12-12",
+  "observed_at": "2026-12-12T02:07:09.000Z",
+  "ownership": {
+    "role": "existing compiler task",
+    "state": "ACTIVE_SAME_INVOCATION_RECOVERY",
+    "owner_intervention": false,
+    "scheduler_origin": "UNKNOWN_NOT_ATTESTED",
+    "runtime": "ChatGPT Work Mode Codex runtime"
+  },
+  "source_head": "40cb4c2476a2bf4372b5ce34956529b3c02dc11c",
+  "failing_run": {
+    "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/48916046487",
+    "stage": "PRESEAL_VIDEO",
+    "result": "BLOCKED",
+    "first_actionable_error": "Three exact YouTube programs required login on the public watch page and yielded duration NaN/currentTime 0/readyState 0 in the supported youtube-nocookie embed."
+  },
+  "preserved_program_evidence": [
+    {
+      "candidate_id": "pbs-state-services",
+      "url": "https://pr.pbs.org/video/news-wrap-1796930443/",
+      "status": "PUBLISHER_NATIVE_RECOVERY_FINALIST",
+      "observed": "Exact 5:30 identity, date and complete publisher transcript; unmuted HTML5 player advanced at 0:23 and 5:24 with visible program frames.",
+      "limit": "Middle and continuous audio were not observed; protected playback remains required."
+    },
+    {
+      "candidate_id": "vimeo-leadsense-agent",
+      "url": "https://vimeo.com/1190935445",
+      "status": "INCONCLUSIVE_NOT_SELECTED",
+      "observed": "Exact video ID, title, publisher, 0:00-6:27 chapter map and complete description.",
+      "limit": "Original date unknown; human-verification challenge blocked the public page; no transcript or playback credit."
+    }
+  ],
+  "named_alternatives_exhausted": [
+    "Stripe Developers: protected YouTube watch/login and inert embed failure",
+    "Future of Life Institute: protected YouTube watch/login and inert embed failure",
+    "OpenAI: protected YouTube watch/login and inert embed failure",
+    "Nate B Jones: complete transcript but no advancing signed-out player evidence",
+    "CNN: complete transcript but news-family reserve and no advancing signed-out player evidence",
+    "Apple Developer: recent native programs were archive-used, over 20 minutes, or lacked an eligible recorded program",
+    "Vimeo LeadSense: date unknown and public page required human verification"
+  ],
+  "next_action": "Run the existing protected preseal route on PBS first and retain exact failure evidence for Stripe and Future of Life Institute. If PBS passes but both underrepresented programs remain blocked, preserve PBS as one eligible slot and record the missing second distinct playable program as the concrete external blocker; do not seal or publish a one-video edition.",
+  "reader_impact": "No live reader or image handoff exists for the edition; all completed editorial and source evidence is preserved.",
+  "checkpoint_status": "RECOVERY_REQUEST_READY"
+}
