@@ -1,5 +1,7 @@
 # Daily Compiler Editorial Contract
 
+For source eligibility, media review scope and daily evidence scoring, follow [Source qualification and media review](automation/RESEARCH_AND_MEDIA.md). Effective December 11, 2026 for unlocked work.
+
 This document defines reader-facing output quality, not orchestration.
 
 ## Edition

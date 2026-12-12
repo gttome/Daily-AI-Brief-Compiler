@@ -1,5 +1,7 @@
 # Current Top 10 task contract
 
+Recover inaccessible media early and verify event-specific attention under [Source qualification and media review](../RESEARCH_AND_MEDIA.md). Effective December 11, 2026 for unlocked work.
+
 ## December 1 owner-approved AAR actions
 
 Read [DEC01_APPROVED_AAR_IMPLEMENTATION.md](../DEC01_APPROVED_AAR_IMPLEMENTATION.md) before the next eligible role stage and apply all relevant actions from its complete sixteen-action list. Use existing canonical receipts and validators; preserve accepted artwork, original history, ownership and protected gates. Record implementation separately from actual production outcomes.

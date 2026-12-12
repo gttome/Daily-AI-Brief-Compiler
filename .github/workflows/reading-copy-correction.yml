@@ -75,6 +75,9 @@ jobs:
           mkdir -p build
           REVISION_KIND="$(node -e 'console.log(require("./"+process.env.REVISION_PATH).correction_type)')"
           case "$REVISION_KIND" in
+            RESEARCH_INFORMATION_PAGES)
+              node scripts/stage-research-pages.mjs "$REVISION_PATH" history/site build/patched build/reading-copy-receipt.json
+              ;;
             READER_MEDIA_SOURCE_LINKS)
               cp -a history/site build/patched
               python3 edition-audio/publish_media_source_links.py build/patched build/reading-copy-receipt.json
@@ -515,6 +518,10 @@ jobs:
             if(r.podcasts.length!==6||new Set(r.podcasts.map(p=>p.file)).size!==6||r.podcasts.some(p=>p.duration<180))throw Error('Incomplete podcast edition');
           }else if(r.schema_version==='dec10-mazda-podcast-pilot-v1'){
             if(r.files_changed<10||r.files_changed>12||!r.changed.some(x=>x.route==='briefs/2026-12-10/audio/mazda-podcast/podcast.mp3'))throw Error('Missing Mazda pilot routes');
+          }else if(r.schema_version==='research-information-pages-v1'){
+            if(process.env.REVISION_KIND!=='RESEARCH_INFORMATION_PAGES'||r.files_changed!==3||
+               JSON.stringify(r.changed.map(f=>f.route))!==JSON.stringify(['sources/index.html','about/index.html','build-your-own-brief-compiler/index.html']))
+              throw Error('Unexpected research documentation scope');
           }else throw Error('Unexpected correction receipt version');
           console.log('READER_TEXT_CORRECTION_PREFLIGHT_PASS',r.files_changed);
           NODE

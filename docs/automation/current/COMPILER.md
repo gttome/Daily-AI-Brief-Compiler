@@ -1,5 +1,7 @@
 # Current Compiler contract
 
+Before selection, check dated companion reports and log actual transcript and playback coverage under [Source qualification and media review](../RESEARCH_AND_MEDIA.md). Effective December 11, 2026 for unlocked work.
+
 ## Video age from December 10, 2026
 
 Prioritize original videos published within 24 hours, then search the 72-hour and seven-day fallback windows. Record why each fallback was used. Seven days is the maximum. Original publication controls, including for publisher-hosted copies. A reupload, later retrieval, topic match or playback shortfall cannot reset the date. If two eligible selections and the preseal backup cannot play signed out, continue discovery and retain the checkpoint. Do not publish older evergreen videos. This supersedes historical evergreen exceptions below.
