@@ -53,8 +53,9 @@ function choiceButtons(i,menu){
  }
  if(menu)add('Next',()=>announceNext(i));
  const note=document.createElement('small'),link=document.createElement('a');
- link.href=sourceAt(i).url;link.target='_blank';link.rel='noopener noreferrer';link.textContent='Read at '+accessFor(sourceAt(i)).name+' ↗';
- note.dataset.articleAccess=String(i);note.append(sourceAt(i).file?(sourceAt(i).credit||'')+' ':'Public article narration unavailable. ',link);group.append(note);
+ link.href=sourceAt(i).url;link.target='_blank';link.rel='noopener noreferrer';link.textContent=accessFor(sourceAt(i)).name+' ↗';
+ if(!sourceAt(i).file)group.querySelector('button').title='Public article narration unavailable';
+ note.dataset.articleAccess=String(i);note.append(sourceAt(i).file?(sourceAt(i).credit||'')+' ':'Original · ',link);group.append(note);
  return group;
 }
 function startEdition(i){
@@ -194,7 +195,7 @@ function persist(){if(yielded||['idle','done','notice'].includes(state))return;t
 const stamp=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0');
 function configure(){
  for(const select of versions)select.value=version;
- const ed=editions[version];chapter.replaceChildren(...ed.chapters.map((c,i)=>new Option(c.title,i)));
+ const ed=editions[version];chapter.replaceChildren(...ed.chapters.map((c,i)=>new Option(c.article&&c.source?.file?'Read article · '+c.title:c.title,i)));
  chapter.value=String(index);syncMediaSource();$('lab-download').href=ed.download;$('lab-download').download=editionName.replace(/[^a-zA-Z0-9]+/g,'_')+'_'+version+'.mp3';
 
 }
@@ -315,7 +316,9 @@ function stopPrompt(){
  if(window.speechSynthesis?.speaking)window.speechSynthesis.cancel();
 }
 function clearFollowup(){stopPrompt();followup=null;}
+let followPanel;
 function cleanup(){
+ followPanel?.disconnect();followPanel=null;
  choiceControls?.remove();choiceControls=null;choiceTrack='';
  articleRun?.pause();articleRun=null;articleInput?.remove();articleInput=null;
  discardSeek();
@@ -530,7 +533,7 @@ async function go(i,play=true,pos=0,alreadyPlaying=false,pageAccepted=false){
  audio.onended=()=>{if(id!==serial||yielded||countdownHeld)return;const current=editions[version].chapters[i],next=editions[version].chapters[i+1];if(current.trend && next?.trend===current.trend+1){go(i+1,true,0,false,true);return}if(sourceAt(i)?.url)ask();else boundary(i)};
  audio.ontimeupdate=()=>{passage();if(state==='brief'&&!audio.ended)persist()};
  audio.onerror=()=>{if(id===serial)$('lab-note').textContent='The recording could not load. Check your connection and press Listen again.'};
- passage();if(align)alignItem(i,id);if(play&&!alreadyPlaying)try{await audio.play()}catch{if(id===serial)$('lab-note').textContent='Select Continue to resume.'}
+ passage();if(align||editions[version].chapters[i].article)alignItem(i,id);if(play&&!alreadyPlaying)try{await audio.play()}catch{if(id===serial)$('lab-note').textContent='Select Continue to resume.'}
 }
 function advance(){
  if(yielded||state==='done')return;
@@ -604,7 +607,7 @@ async function sourceArticle(i,pos=0,part=0,original=false,kind='practice'){
      .catch(()=>{if(serial===id && !audio.error)msg.textContent=deepDive?'Select Continue to hear In Practice.':'Select Continue to hear the source article.'});
  {
   const captions=recording.captions;
-  $('question-slot').after($('source-tools'));showArticleText(captions.map(cue=>cue.text).join('\n'),!!deepDive);if(podcast){articleInput.querySelector('summary').textContent='Read podcast transcript';articleInput.querySelector('textarea').setAttribute('aria-label','Podcast transcript')}
+  $('more-tools').append($('source-tools'));showArticleText(captions.map(cue=>cue.text).join('\n'),!!deepDive);if(podcast){articleInput.querySelector('summary').textContent='Read podcast transcript';articleInput.querySelector('textarea').setAttribute('aria-label','Podcast transcript')}
   const show=()=>{if(id!==serial)return;let j=captions.length-1;while(j>0&&captions[j].start>audio.currentTime)j--;
    $('lab-passage').textContent=captions[j].text};
   audio.ontimeupdate=()=>{show();persist()};show();alignItem(i,id);
@@ -640,7 +643,7 @@ async function readOnDemand(i,position,part,suppliedText){
  $('choice-subtitle').textContent=editions[version].chapters[i].title;
  $('lab-now').textContent=editions[version].chapters[i].title;$('lab-passage').textContent='';
  $('answer-yes').hidden=true;retry.hidden=true;$('answer-no').textContent='Return to the Brief';
- msg.textContent='Opening the publisher’s article…';
+ msg.textContent='Opening the publisher’s article…';alignItem(i,id);
  const current=()=>id===serial&&!signal.aborted;
  articleRun=new OnDemandArticle.Reading(audio,signal,{
   rate:()=>Number(rate.value),
@@ -775,11 +778,11 @@ for(const [i,c] of editions[version].chapters.entries()){
  if(!target)continue;
  if(c.id==='trending')target.id=c.anchor;
  // The General media section also has a heading with the same id as its preceding anchor.
- const heading=target.tagName==='SPAN'?target.parentElement.nextElementSibling:target;
+ const heading=c.article?articleHeading(target):target.tagName==='SPAN'?target.parentElement.nextElementSibling:target;
  if(!heading)continue;
  const button=document.createElement('button');
  button.type='button';button.className='lab-btn lab-story';button.dataset.labStart=String(i);
- button.textContent=c.article?'Play article summary':'Play this section';button.setAttribute('aria-label',button.textContent+' — '+c.title);
+ button.textContent=c.article?'Summary':'Play this section';button.setAttribute('aria-label',(c.article?'Play article summary':button.textContent)+' — '+c.title);
  heading.after(button);
  if(hasChoices(i)){
   const group=choiceButtons(i,false);
@@ -860,7 +863,7 @@ window.addEventListener('pagehide',()=>{if(state!=='done')persist();clearMicAtEn
 function alignItem(i,id){
  const item=editions[version].chapters[i];
  detail.hidden=true;
- if(!item.trend && !document.querySelector('[data-reader-home]'))return;
+ if(!item.article && !item.trend && !document.querySelector('[data-reader-home]'))return;
  if(item.trend){
   // The existing Read along disclosure owns the transcript. Never duplicate it in the page.
   detail.hidden=true;
@@ -876,8 +879,34 @@ function alignItem(i,id){
   target=detail;
  }
  if(!target || serial!==id)return;
- const offset=$('reader-shell').getBoundingClientRect().height+8;
- window.scrollBy({top:target.getBoundingClientRect().top-offset,behavior:'instant'});
+ followPanel?.disconnect();followPanel=null;
+ if(item.article)target=articleHeading(target);
+ const shell=$('reader-shell');
+ shell.scrollTop=0;
+ let previousGap=null;
+ function place(){
+  if(serial!==id||index!==i||panel.hidden||!target.isConnected)return;
+  const gap=target.getBoundingClientRect().top;
+  // Respect manual scrolling after the article comes into view.
+  if(previousGap!==null&&Math.abs(gap-previousGap)>3)return;
+  const offset=shell.getBoundingClientRect().height+10;
+  window.scrollBy({top:gap-offset,behavior:'instant'});
+  previousGap=target.getBoundingClientRect().top;
+ }
+ place();
+ if(item.article&&window.ResizeObserver){
+  followPanel=new ResizeObserver(place);
+  followPanel.observe(shell);
+ }
+}
+function articleHeading(marker){
+ if(marker.matches('h2,h3'))return marker;
+ let node=marker.tagName==='SPAN'?marker.parentElement:marker;
+ for(let n=0;n<3&&node;n++){
+  node=node.nextElementSibling;
+  if(node?.matches('h2,h3'))return node;
+ }
+ return marker;
 }
 function resumePlayback(){
  if(state==='boundary'&&questionFinished){announceNext(index);return}
@@ -1079,7 +1108,7 @@ audio.addEventListener('play',()=>{
 const pageMenu=$('command-page');
 editions[version].chapters.forEach((c,i)=>{
  const li=document.createElement('li');li.textContent=c.title;$('help-pages').append(li);
- pageMenu.add(new Option(c.title,i));
+ pageMenu.add(new Option(c.article&&c.source?.file?'Read article · '+c.title:c.title,i));
 });
 for(const [action,label] of [['Stop','Stop'],['Continue','Continue'],['Jump back','Back 15 seconds'],['Jump forward','Forward 15 seconds'],['Previous','Previous'],['Next','Next'],['Repeat','Repeat item'],['End edition','End edition'],['Slower','Slower'],['Faster','Faster'],['Normal speed','1×']]){
  const b=document.createElement('button');b.type='button';b.textContent=label;

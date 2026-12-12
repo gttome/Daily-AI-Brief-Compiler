@@ -78,6 +78,10 @@ jobs:
             RESEARCH_INFORMATION_PAGES)
               node scripts/stage-research-pages.mjs "$REVISION_PATH" history/site build/patched build/reading-copy-receipt.json
               ;;
+            COMPACT_READER)
+              cp -a history/site build/patched
+              node scripts/stage-compact-reader.mjs
+              ;;
             READER_MEDIA_SOURCE_LINKS)
               cp -a history/site build/patched
               python3 edition-audio/publish_media_source_links.py build/patched build/reading-copy-receipt.json
@@ -501,6 +505,11 @@ jobs:
                r.image_generation_count!==0||r.new_paid_apis!==0||r.new_schedules!==0)
               throw Error('Oct29 owner-requested two independent video media-only correction violated preservation contract');
 
+          }else if(r.schema_version==='compact-reader-v1'){
+            const routes=r.changed.map(row=>row.route);
+            if(routes.length!==5||r.files_changed!==5||!['index.html','latest.html','briefs/2026-12-12/index.html'].every(p=>routes.includes(p))||
+               routes.filter(p=>/^reader-assets\/f130385a456b39b3\/compact-[a-f0-9]{16}\.(js|css)$/.test(p)).length!==2)
+              throw Error('Unexpected compact reader revision scope');
           }else if(r.schema_version==='reader-media-source-links-v1'){
             const dates=['2026-12-10','2026-12-11'];
             if(Object.keys(r.programs).length!==2||!dates.every(d=>Object.keys(r.programs[d]||{}).length===4&&r.changed.some(f=>f.route==='briefs/'+d+'/index.html'))||
@@ -538,6 +547,11 @@ jobs:
             build/oct29-protected-public-playback.json
       - name: Preserve all previously published accepted images during text corrections
         run: node scripts/assert-published-image-continuity.mjs history/site build/patched
+      - name: Check compact reader on five staged screen sizes
+        if: env.REVISION_KIND == 'COMPACT_READER'
+        run: |
+          npm install --no-save --no-audit --no-fund playwright-core@1.51.1
+          node scripts/check-compact-reader.mjs
       - name: Refuse competing history or main changes before deploy
         shell: bash
         run: |
@@ -595,6 +609,9 @@ jobs:
           git -C history commit -m 'Publish verified reader-only copy correction'
           git -C history push origin HEAD:shadow-pages-history
           echo 'READING_COPY_CORRECTION_LIVE_VERIFIED_AND_PERSISTED'
+      - name: Check live reader placement and playback
+        if: env.REVISION_KIND == 'COMPACT_READER'
+        run: node scripts/check-compact-reader.mjs live
       - name: Verify December 7 voice startup on the public reader with a virtual microphone
         if: env.REVISION_KIND == 'DEC07_VOICE_STARTUP'
         run: |
