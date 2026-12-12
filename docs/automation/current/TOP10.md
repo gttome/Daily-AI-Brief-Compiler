@@ -1,5 +1,7 @@
 # Current Top 10 task contract
 
+**December 12 owner approval.** Apply the [publication and recovery runbook](../PUBLICATION_CONTINUITY.md) for the next unlocked edition. Retain verified ranking evidence and publish the dated handoff independently. Missing or invalid ranking input leaves the written edition eligible for publication and later reconciliation.
+
 Recover inaccessible media early and verify event-specific attention under [Source qualification and media review](../RESEARCH_AND_MEDIA.md). Effective December 11, 2026 for unlocked work.
 
 ## December 1 owner-approved AAR actions

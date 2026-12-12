@@ -1,5 +1,7 @@
 # Current Daily Brief task contract
 
+**December 12 owner approval.** Apply the [publication and recovery runbook](../PUBLICATION_CONTINUITY.md) for the next unlocked edition. At every existing checkpoint apply the publication priority, evidence and deadline rules across roles. Continue independent work without scheduling extra runs.
+
 ## Publication comes first — standing owner directive, December 12 edition onward
 
 Publish the Daily AI Brief and all six images, then verify the live result. Every role must continue from the latest verified checkpoint until publication succeeds. This directive takes precedence over conflicting reporting instructions.

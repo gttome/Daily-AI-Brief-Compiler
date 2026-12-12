@@ -1,5 +1,7 @@
 # Daily Compiler Editorial Contract
 
+For new editions follow the [December 12 publication and recovery rules](automation/PUBLICATION_CONTINUITY.md). Preserve the current checkpoints, keep optional reporting separate and use existing workers and budgets.
+
 For source eligibility, media review scope and daily evidence scoring, follow [Source qualification and media review](automation/RESEARCH_AND_MEDIA.md). Effective December 11, 2026 for unlocked work.
 
 This document defines reader-facing output quality, not orchestration.

@@ -63,6 +63,7 @@ state.reader_parity={
 
 const obsDir=path.join(run,'observability');
 const eventsPath=path.join(obsDir,'events.jsonl');
+try{
 if(fs.existsSync(eventsPath)){
   const readJsonDir=dir=>{
     if(!fs.existsSync(dir)) return [];
@@ -104,4 +105,7 @@ if(fs.existsSync(eventsPath)){
   }
 }
 
+}catch(error){
+ console.warn('::warning::Optional run analytics deferred after verified publication:',error.message);
+}
 fs.writeFileSync(statePath,JSON.stringify(state,null,2)+'\n');

@@ -1,5 +1,7 @@
 # Semantic Producer Contract
 
+For new editions follow the [December 12 publication and recovery rules](automation/PUBLICATION_CONTINUITY.md). Preserve the current checkpoints, keep optional reporting separate and use existing workers and budgets.
+
 The Daily Compiler uses one semantic producer for EDITORIAL, CONTENT and the semantic image specifications needed by IMAGES. D1 delegates visual generation/acceptance to a fresh cloud Image Studio and exact-byte repository transport to a narrow Work Cloud Porter. GitHub owns deterministic integrity validation and compilation. The producer operates only in `gttome/Daily-AI-Brief-Compiler`.
 
 ## Edition narration from December 7, 2026

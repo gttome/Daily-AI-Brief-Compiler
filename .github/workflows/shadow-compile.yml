@@ -18,6 +18,7 @@ on:
 
 permissions:
   contents: write
+  actions: read
   pages: write
   id-token: write
 
@@ -71,6 +72,7 @@ jobs:
             grep -q "^bundle_digest=$EXPECTED_DIGEST$" ready.txt
           fi
       - name: Inspect current enabled editorial source indexes with first-party dated evidence
+        continue-on-error: true
         # Pure public HTTPS GET requests within the current existing workflow;
         # never auto-admit stories, activate disabled sources or use paid APIs.
         run: |
@@ -128,12 +130,10 @@ jobs:
         run: |
           if [[ "$TARGET_DATE" < "2026-12-05" ]]; then exit 0; fi
           input="run/shadow-runs/$TARGET_DATE/editorial/trend-input.json"
+          cp site-content/trending-topics.css build/current/assets/css/trending-topics.css
           if [ -s "$input" ]; then
-            node scripts/stage-trending-topics.mjs build/current "$TARGET_DATE" "$input" build/trending-receipt.json \
+            bash scripts/stage-optional-component.sh trends bash -c 'node scripts/stage-trending-topics.mjs "$BRIEF_STAGE_DIR" "$@"' _ "$TARGET_DATE" "$input" build/trending-receipt.json \
               "run/shadow-runs/$TARGET_DATE/edition-bundle.json" "run/shadow-runs/$TARGET_DATE/editorial/trend-search-coverage.json"
-          else
-            # Historical companion pages still need their stylesheet on editions without a report.
-            cp site-content/trending-topics.css build/current/assets/css/trending-topics.css
           fi
       - name: Apply off-page reader link standard with or without a ranking
         shell: bash
@@ -189,8 +189,7 @@ jobs:
             exit 0
           fi
           if [[ "$TARGET_DATE" > "2026-12-09" ]]; then
-            timeout 65m bash edition-audio/build.sh
-            jq -e '.podcasts | length == 6' "build/shadow/briefs/$TARGET_DATE/audio/readiness.json"
+            bash scripts/stage-optional-component.sh audio bash scripts/stage-brief-audio.sh
           elif timeout 30m bash edition-audio/build.sh; then
             cat "build/shadow/briefs/$TARGET_DATE/audio/readiness.json" >> "$GITHUB_STEP_SUMMARY"
           else
@@ -220,19 +219,7 @@ jobs:
           PAGES_ARTIFACT_NAME: daily-compiler-pages-${{ github.run_id }}-${{ github.run_attempt }}
         run: |
           set -euo pipefail
-          for attempt in {1..12}; do
-            if gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts" \
-              --jq '.artifacts[].name' | grep -Fxq "$PAGES_ARTIFACT_NAME"; then
-              echo "PAGES_ARTIFACT_REGISTERED $PAGES_ARTIFACT_NAME attempt=$attempt"
-              # The Pages deployment service uses a separate artifact index that
-              # can lag the Actions API briefly after the upload is finalized.
-              sleep 20
-              exit 0
-            fi
-            if [ "$attempt" -lt 12 ]; then sleep 5; fi
-          done
-          echo "Pages artifact did not register within the bounded wait: $PAGES_ARTIFACT_NAME" >&2
-          exit 1
+          bash scripts/wait-image-pages-artifact.sh "$PAGES_ARTIFACT_NAME" build/brief-upload-visibility.json
       - id: deployment
         uses: actions/deploy-pages@v4
         with:
@@ -240,6 +227,7 @@ jobs:
       - name: Verify exact live canonical reader
         run: node scripts/verify-live.mjs "${{ steps.deployment.outputs.page_url }}" "$TARGET_DATE" build/reader-source build/shadow build/live-verification.json
       - name: Read back the published narration and chapter media
+        continue-on-error: true
         if: success()
         shell: bash
         env:
@@ -277,10 +265,12 @@ jobs:
           echo "::warning::Audio public verification incomplete; see the failed asset above."
           echo "Audio public verification incomplete for $TARGET_DATE" >> "$GITHUB_STEP_SUMMARY"
       - name: Verify the dated Top 10 entry points and linked brief items
+        continue-on-error: true
         run: |
           if [[ "$TARGET_DATE" < '2026-12-06' || ! -f "build/shadow/briefs/$TARGET_DATE/trending-topics/index.html" ]]; then exit 0; fi
           node scripts/late-top10.mjs verify "$TARGET_DATE" build/shadow "$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
       - name: Advisory recheck two links actually published to readers
+        continue-on-error: true
         # Media may become unavailable after a valid deployment. Save evidence,
         # never falsely reverse successful publication or claim metadata is playback.
         run: |
@@ -300,6 +290,12 @@ jobs:
           mkdir -p "run/shadow-runs/$TARGET_DATE/compiler"
           cp build/history-discovery-receipt.json "run/shadow-runs/$TARGET_DATE/compiler/history-discovery-receipt.json"
           cp build/media-freshness-receipt.json "run/shadow-runs/$TARGET_DATE/compiler/media-freshness-receipt.json"
+      - name: Record independent component outcomes
+        continue-on-error: true
+        run: |
+          dir="run/shadow-runs/$TARGET_DATE/compiler"
+          mkdir -p "$dir"
+          jq -n --arg date "$TARGET_DATE" --arg audio "$(cat build/optional-audio 2>/dev/null || echo NOT_STAGED)" --arg trends "$(cat build/optional-trends 2>/dev/null || echo NOT_STAGED)" '{edition_date:$date,audio:$audio,trends:$trends}' > "$dir/optional-components.json"
       - name: Persist parity receipts on the same semantic execution
         run: |
           node scripts/finalize-shadow-state.mjs run "$TARGET_DATE" "${{ steps.deployment.outputs.page_url }}"
@@ -307,6 +303,7 @@ jobs:
             "run/shadow-runs/$TARGET_DATE/publication-health.json" \
             "$TARGET_DATE" READER_VERIFIED READER_PUBLICATION \
             "https://github.com/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          node scripts/brief-continuity.mjs checkpoint "run/shadow-runs/$TARGET_DATE" || echo "::warning::Continuity details deferred"
           git -C run config user.name "Daily Compiler"
           git -C run config user.email "actions@users.noreply.github.com"
           git -C run add "shadow-runs/$TARGET_DATE"
@@ -399,6 +396,9 @@ jobs:
           git -C run config user.name "Daily Brief Publication Health"
           git -C run config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git -C run add "shadow-runs/$TARGET_DATE/publication-health.json"
+          if node scripts/brief-continuity.mjs checkpoint "run/shadow-runs/$TARGET_DATE"; then
+            git -C run add "shadow-runs/$TARGET_DATE/compiler/continuity.json" || echo "::warning::Diagnostic staging deferred"
+          fi
           if test -s "run/shadow-runs/$TARGET_DATE/editorial/video-playback-failure-$GITHUB_RUN_ID.json"; then
             git -C run add "shadow-runs/$TARGET_DATE/editorial/video-playback-failure-$GITHUB_RUN_ID.json"
           fi

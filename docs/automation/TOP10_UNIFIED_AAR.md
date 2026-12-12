@@ -1,5 +1,7 @@
 # Unified AAR: Top 10, Compiler, published Brief and images
 
+For new editions follow the [December 12 publication and recovery rules](PUBLICATION_CONTINUITY.md). Preserve the current checkpoints, keep optional reporting separate and use existing workers and budgets.
+
 Owner directive: November 1, 2026. Effective from the November 2 Chicago research cycle, which targets the November 3 Brief. Earlier cycles are NOT_APPLICABLE for Top 10; do not backfill fictional runs.
 
 The existing deterministic daily-operations-report workflow produces the single management-facing AAR. It now includes the full ranked Top 10 list and its relationship to Compiler research, alongside the existing Compiler, published reader, image and visual-review evidence. No additional schedule, publisher, workflow or paid service is introduced.
