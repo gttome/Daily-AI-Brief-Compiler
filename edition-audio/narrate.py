@@ -87,6 +87,8 @@ def add_sources(items,versions,dest,prefix,models,cache,temp,private_dir=None):
     sources={c['id']:c['source'] for c in items if c.get('source',{}).get('passages')}
     if not sources:
         return {}
+    # Spend the existing bounded rendering time on public originals first.
+    sources=dict(sorted(sources.items(),key=lambda pair:not pair[1].get('public_credit')))
     job=temp/'sources'
     job.mkdir()
     request=temp/'request.json'

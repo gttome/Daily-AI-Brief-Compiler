@@ -4,11 +4,15 @@ The Daily Compiler uses one semantic producer for EDITORIAL, CONTENT and the sem
 
 ## Edition narration from December 7, 2026
 
+Apply the [one publicly readable original goal](automation/current/COMPILER.md) after choosing six provisional articles and before locking them. Keep the six when any qualify. At zero, search the registered article sources for a qualified replacement for the lowest-value compatible slot. Publish on schedule even if none qualifies.
+
 The existing publisher generates Short and Full recordings of the Brief from the final edition. During normal source review, check that each article URL opens the selected item. For each source whose full text may be recorded and distributed, include the approved text and permission evidence in `shadow-runs/YYYY-MM-DD/editorial/reader-sources.json` on the same run branch before signaling the sealed edition. Use the final permanent feedback story ID (for example, `dab-story-compiler-YYYY-MM-DD-<story slug>`) and the exact publisher URL. Only include complete, verified article passages. The Compiler can narrate its own summaries for every story regardless of full-source availability.
 
 ```json
-{"edition_date":"YYYY-MM-DD","articles":{"<feedback story ID>":{"url":"https://publisher.example/article","permission":"License or permission reference for narration and distribution","paragraphs":["First full passage.","Next full passage."]}}}
+{"edition_date":"YYYY-MM-DD","articles":{"<feedback story ID>":{"url":"https://publisher.example/article","public_narration":true,"permission":"Documented public narration and distribution permission, reference and required credit","paragraphs":["First full passage.","Next full passage."]}}}
 ```
+
+Set `public_narration` to true only after verifying the specific grant for public distribution. Omit it or set it to false for private-only recordings. Never include material whose terms do not permit the editorial handoff. Only a completed public recording enables Read article. The publisher prioritizes public originals within the existing rendering time limit.
 
 The existing publication build encodes cleared full articles in Kokoro Heart before activating the reader. From the December 8 edition, full source MP3s go into the owner’s encrypted player in the same Pages release. Both Brief lengths retain their ordinary listening controls. Supply source text in the public editorial handoff only when its terms permit that handoff, narration and encrypted delivery. Record required credit and notices in the narrated passages. The build uses the owner’s public encryption key. Keep the owner’s unlock code outside all branches, logs and site files. Each completed article can publish independently of the other five. Review all six outcomes in the readiness receipt. Investigate any cleared input reported as `recording_incomplete`. The same-run `compiler/verified-article-audio.json` receipt records the successful live byte check.
 
