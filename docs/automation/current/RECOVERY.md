@@ -1,5 +1,7 @@
 # Current Recovery Guard contract
 
+When resuming missing research, preserve completed reviews and follow [Source qualification and media review](../RESEARCH_AND_MEDIA.md). Effective December 11, 2026 for unlocked work.
+
 ## Article listening choices from December 10
 
 At the existing checkpoints reconcile all six selected IDs and URLs with editorial/podcasts.json. Resume missing scripts or recordings, preserve finished work, and verify six distinct public podcasts with the dated playback receipt before closeout. Record the first failing story and retry just the missing work where possible.

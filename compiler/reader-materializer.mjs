@@ -1,3 +1,4 @@
+import {addResearchCopy} from './research-pages.mjs';
 import fs from 'node:fs';
 import {requireDistinctWatchlistTitles} from './watchlist-identity.mjs';
 import path from 'node:path';
@@ -354,6 +355,12 @@ export async function materializeReaderSource({bundle,repoRoot='.',outDir,enviro
     const audience=path.join(outDir,'assets','js','audience.js');
     fs.writeFileSync(audience,
       appendGlobalBriefNavigation(fs.readFileSync(audience,'utf8')),'utf8');
+  }
+  if(bundle.edition_date >= '2026-12-12'){
+    for(const page of ['sources','about','build-your-own-brief-compiler']){
+      const filename=path.join(outDir,page+'.md');
+      writeText(filename,addResearchCopy(page,fs.readFileSync(filename,'utf8'),true));
+    }
   }
   rewriteReaderEnvironment(outDir,environment);
   patchWatchlistImmediateSelection(outDir);
