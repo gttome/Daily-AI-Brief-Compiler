@@ -8,6 +8,7 @@ on:
     paths:
       - 'external-image-packages/**/manifest.json'
       - 'config/image-release-live-resume-2026-11-17.json'
+      - 'config/image-release-live-resume-2026-12-12.json'
   workflow_dispatch:
     inputs:
       edition_date:
@@ -66,7 +67,18 @@ jobs:
         run: |
           set -euo pipefail
           RESUME=config/image-release-live-resume-2026-11-17.json
-          if [[ "$GITHUB_EVENT_NAME" == push ]] && git diff --name-only "$GITHUB_SHA^1" "$GITHUB_SHA" | grep -Fx "$RESUME" >/dev/null; then
+          WRAP=config/image-release-live-resume-2026-12-12.json
+          if [[ "$GITHUB_EVENT_NAME" == push ]] && git diff --name-only "$GITHUB_SHA^1" "$GITHUB_SHA" | grep -Fx "$WRAP" >/dev/null; then
+            test "$(jq -cS . "$WRAP")" = "$(jq -cS . <<< '{"edition_date":"2026-12-12","original_release_run_id":48936554188,"package_pr":520,"package_pr_head":"73bfe5cb2756ef9165456121cdc9b1377194cdf0","package_merge_head":"77a21496a93d911de145734e7ffa081d8d23cb8b","history_head":"32c214e2f18e6c84887f4be26db5df43c8b9bdf6"}')"
+            {
+              echo "TARGET_DATE=2026-12-12"
+              echo "PACKAGE_PR=520"
+              echo "PACKAGE_PR_HEAD=73bfe5cb2756ef9165456121cdc9b1377194cdf0"
+              echo "PACKAGE_MERGE_HEAD=77a21496a93d911de145734e7ffa081d8d23cb8b"
+              echo "HISTORY_HEAD=32c214e2f18e6c84887f4be26db5df43c8b9bdf6"
+              echo "WRAP_RECOVERY=true"
+            } >> "$GITHUB_ENV"
+          elif [[ "$GITHUB_EVENT_NAME" == push ]] && git diff --name-only "$GITHUB_SHA^1" "$GITHUB_SHA" | grep -Fx "$RESUME" >/dev/null; then
             test "$GITHUB_REF" = refs/heads/main
             test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
             jq -e '.edition_date=="2026-11-17" and .original_release_run_id==44010696181 and .package_pr==377' "$RESUME" >/dev/null
@@ -97,7 +109,14 @@ jobs:
           test "$(git ls-remote origin refs/heads/main | awk '{print $1}')" = "$GITHUB_SHA"
           if [[ "$GITHUB_SHA" != "$PACKAGE_MERGE_HEAD" ]]; then
             git merge-base --is-ancestor "$PACKAGE_MERGE_HEAD" "$GITHUB_SHA"
-            if [[ "${EXACT_LIVE_RESUME:-}" == true ]]; then
+            if [[ "${WRAP_RECOVERY:-}" == true ]]; then
+              test "$GITHUB_EVENT_NAME" = push
+              test "$(git diff --name-only --no-renames "$PACKAGE_MERGE_HEAD" "$GITHUB_SHA")" = "$(printf '%s\n' '.github/workflows/external-image-only-replacement.yml' 'config/image-release-live-resume-2026-12-12.json' 'edition-audio/player/reader.css' 'scripts/prepare-external-image-replacement.mjs')"
+              gh api "repos/$GITHUB_REPOSITORY/actions/runs/48936554188" |
+                jq -e --arg merge "$PACKAGE_MERGE_HEAD" '.head_sha==$merge and .path==".github/workflows/external-image-only-replacement.yml" and .conclusion=="failure"' >/dev/null
+              gh api "repos/$GITHUB_REPOSITORY/actions/jobs/150511162371" |
+                jq -e '.run_id==48936554188 and any(.steps[]; .name=="Run actions/deploy-pages@v4" and .conclusion=="success") and any(.steps[]; (.name|startswith("Independently verify changed pages")) and .conclusion=="success") and any(.steps[]; (.name|startswith("I3 actual 24")) and .conclusion=="failure")' >/dev/null
+            elif [[ "${EXACT_LIVE_RESUME:-}" == true ]]; then
               test "$GITHUB_EVENT_NAME" = push
               test "$(git diff --name-only --no-renames "$PACKAGE_MERGE_HEAD" "$GITHUB_SHA")" = "$(printf '%s\n' '.github/workflows/external-image-only-replacement.yml' 'config/image-release-live-resume-2026-11-17.json')"
               gh api "repos/$GITHUB_REPOSITORY/actions/runs/44010696181" |
@@ -172,12 +191,26 @@ jobs:
             "external-image-packages/$TARGET_DATE/manifest.json" . \
             build/evidence/exact-binary-staging.json
       - name: Verify original seven placeholder pages and all 17 Oct 8 historical objects live
-        if: env.EXACT_LIVE_RESUME != 'true'
+        if: env.EXACT_LIVE_RESUME != 'true' && env.WRAP_RECOVERY != 'true'
         run: |
           node scripts/verify-external-image-original-live.mjs \
             "history/site/image-jobs/$TARGET_DATE/job.json" history/site \
             build/evidence/original-public-pages.json
+      - name: Verify the already deployed December 12 originals before the narrow reader correction
+        if: env.WRAP_RECOVERY == 'true'
+        run: |
+          node scripts/prepare-external-image-replacement.mjs \
+            "history/site/image-jobs/$TARGET_DATE/job.json" \
+            "original/shadow-runs/$TARGET_DATE/edition-bundle.json" \
+            "original/shadow-runs/$TARGET_DATE/compiler-state.json" \
+            "external-image-packages/$TARGET_DATE/manifest.json" \
+            build/evidence/exact-binary-staging.json \
+            history/site build/prewrap . "$HISTORY_HEAD" \
+            build/evidence/prewrap.json
+          node scripts/verify-external-image-live.mjs build/evidence/prewrap.json build/prewrap history/site build/evidence/prewrap-live.json
       - name: Stage only exact six images and edition/story HTML, no editorial recompile
+        env:
+          APPLY_DEC12_LINK_WRAP: ${{ env.WRAP_RECOVERY }}
         run: |
           node scripts/prepare-external-image-replacement.mjs \
             "history/site/image-jobs/$TARGET_DATE/job.json" \
