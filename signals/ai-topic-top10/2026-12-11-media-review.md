@@ -40,7 +40,7 @@ Opening, ending and selected material only. At 1:23:18–1:23:45 the course limi
 
 ### Separate same-event transcript
 
-[PBS News Hour, December 10 • 5:30](https://pr.pbs.org/video/news-wrap-1796930443/) — read the entire news wrap from inflation through the closing program preview. It also distinguishes the number of affected sites from established causes. The PBS publisher player advanced from 0:00 to 0:04 with changing program frames after both ads. That confirms startup only. No credit on the CNN ID. This is corroborating research only, no recommendation to reuse PBS in a media slot.
+[PBS News Hour, December 10 • 5:30](https://pr.pbs.org/video/news-wrap-1796930443/) — read the entire news wrap from inflation through the closing program preview. It also distinguishes the number of affected sites from established causes. After two ads the PBS publisher player advanced normally. I switched to 2× at 0:42 without seeking. Program checks included 0:04, 0:31, 1:12, 1:33 (state map), 1:42, 2:23, 3:02, 3:40, 4:18, 4:57 and 5:28 of 5:30 before the player changed to a 9:24 item at 0:00. Verified progression through the transition, full written transcript and sampled visuals. Audio could not be monitored throughout, so zero complete audiovisual reviews. No credit on the CNN ID. This is corroborating research only, no recommendation to reuse PBS in a media slot.
 
 ### Player verification and observations
 
@@ -54,6 +54,10 @@ The four expanded descriptions displayed direct page counters in the Dec 11 even
 | freeCodeCamp | 3:04:43 | 126,975 |
 
 Use the displayed durations for the end check. The latter two are one second shorter than the tracker durations above. Last cue starts are 6–8 seconds before the player ends. Total coverage read in full on the three originals corresponds to 28:38 of program runtime. The PBS transcript adds 5:30 of separate material. The four available caption tracks have 1,604 rows combined. Do not treat these runtimes as time spent watching.
+
+### Capacity check
+
+The ten source records with durations in the original scan total 19,488 seconds (5h 24m 48s), already over the 2h 15m between scheduled starts even at 2× single-stream playback (2h 42m 24s). Twenty records have unknown runtimes. Prioritize early transcript review of the exact finalists and shorter originals. Broad screening, full reading and audiovisual review require different time budgets. No relaxation of selection or playback gates.
 
 ### Repeatable procedure
 
