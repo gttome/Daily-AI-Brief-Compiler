@@ -92,6 +92,10 @@ function replaceHtml(file,stories,urls,alts,updateSocialPreview=false){
       imageUrl:urls.get(story.id),imageAlt:alts.get(story.id)}).html;
   }
   if(next===original)fail('reader_html_unchanged');
+  if(process.env.APPLY_DEC12_LINK_WRAP==='true' && !updateSocialPreview &&
+      original.includes('data-brief-date="2026-12-12"') && original.includes('reader-assets/f130385a456b39b3/reader.css')){
+    next=next.replace('</head>','<style>.article-listen small{min-width:0;max-width:100%}.article-listen small a{white-space:normal;overflow-wrap:anywhere}</style></head>');
+  }
   fs.writeFileSync(file,next,'utf8');
 }
 export function verifyNoOtherChanges(historyRoot,outRoot,allowed){
