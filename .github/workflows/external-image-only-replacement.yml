@@ -69,7 +69,7 @@ jobs:
           RESUME=config/image-release-live-resume-2026-11-17.json
           WRAP=config/image-release-live-resume-2026-12-12.json
           if [[ "$GITHUB_EVENT_NAME" == push ]] && git diff --name-only "$GITHUB_SHA^1" "$GITHUB_SHA" | grep -Fx "$WRAP" >/dev/null; then
-            test "$(jq -cS . "$WRAP")" = "$(jq -cS . <<< '{"edition_date":"2026-12-12","original_release_run_id":48936554188,"package_pr":520,"package_pr_head":"73bfe5cb2756ef9165456121cdc9b1377194cdf0","package_merge_head":"77a21496a93d911de145734e7ffa081d8d23cb8b","history_head":"32c214e2f18e6c84887f4be26db5df43c8b9bdf6"}')"
+            test "$(jq -cS . "$WRAP")" = "$(jq -cS . <<< '{"edition_date":"2026-12-12","original_release_run_id":48936554188,"package_pr":520,"package_pr_head":"73bfe5cb2756ef9165456121cdc9b1377194cdf0","package_merge_head":"77a21496a93d911de145734e7ffa081d8d23cb8b","history_head":"32c214e2f18e6c84887f4be26db5df43c8b9bdf6","publication_policy_commit":"3aeb200c48dbf57f7b6b3cdcf501aea5066f7e92"}')"
             {
               echo "TARGET_DATE=2026-12-12"
               echo "PACKAGE_PR=520"
@@ -111,7 +111,12 @@ jobs:
             git merge-base --is-ancestor "$PACKAGE_MERGE_HEAD" "$GITHUB_SHA"
             if [[ "${WRAP_RECOVERY:-}" == true ]]; then
               test "$GITHUB_EVENT_NAME" = push
-              test "$(git diff --name-only --no-renames "$PACKAGE_MERGE_HEAD" "$GITHUB_SHA")" = "$(printf '%s\n' '.github/workflows/external-image-only-replacement.yml' 'config/image-release-live-resume-2026-12-12.json' 'edition-audio/player/reader.css' 'scripts/prepare-external-image-replacement.mjs')"
+              # Pin the intervening owner directive separately from the four-file repair.
+              policy_commit=3aeb200c48dbf57f7b6b3cdcf501aea5066f7e92
+              test "$(git rev-parse "$policy_commit^1")" = "$PACKAGE_MERGE_HEAD"
+              git merge-base --is-ancestor "$policy_commit" "$GITHUB_SHA"
+              test "$(git diff --name-only --no-renames "$PACKAGE_MERGE_HEAD" "$policy_commit")" = docs/automation/current/COMMON.md
+              test "$(git diff --name-only --no-renames "$policy_commit" "$GITHUB_SHA")" = "$(printf '%s\n' '.github/workflows/external-image-only-replacement.yml' 'config/image-release-live-resume-2026-12-12.json' 'edition-audio/player/reader.css' 'scripts/prepare-external-image-replacement.mjs')"
               gh api "repos/$GITHUB_REPOSITORY/actions/runs/48936554188" |
                 jq -e --arg merge "$PACKAGE_MERGE_HEAD" '.head_sha==$merge and .path==".github/workflows/external-image-only-replacement.yml" and .conclusion=="failure"' >/dev/null
               gh api "repos/$GITHUB_REPOSITORY/actions/jobs/150511162371" |
