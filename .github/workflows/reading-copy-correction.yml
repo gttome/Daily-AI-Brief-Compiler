@@ -8,6 +8,7 @@ on:
 
 permissions:
   contents: write
+  actions: read
   pages: write
   id-token: write
 
@@ -565,6 +566,12 @@ jobs:
         with:
           name: reader-correction-${{ github.run_id }}-${{ github.run_attempt }}
           path: build/patched
+      - name: Confirm the current reader upload is visible to Pages before deployment
+        if: env.REVISION_KIND != 'BRIEF_BUILDER_HISTORY_PERSIST_ONLY'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARTIFACT_NAME: reader-correction-${{ github.run_id }}-${{ github.run_attempt }}
+        run: bash scripts/wait-image-pages-artifact.sh "$ARTIFACT_NAME" build/reader-upload-visibility.json
       - id: deployment
         if: env.REVISION_KIND != 'BRIEF_BUILDER_HISTORY_PERSIST_ONLY'
         uses: actions/deploy-pages@v4
