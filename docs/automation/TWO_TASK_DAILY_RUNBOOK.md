@@ -1,3 +1,5 @@
+> **Schedule recovery • December 12, 2026.** Use the [full scheduler inventory and restore guide](scheduler-recovery/README.md) for the four daily roles, two supporting tasks and two GitHub timers. The October migration below describes the original evening configuration. Images also checks today’s edition at 08:45 Chicago using the same task.
+
 > **November 2 approved improvements:** Apply [NOV02_APPROVED_AAR_IMPROVEMENTS.md](NOV02_APPROVED_AAR_IMPROVEMENTS.md) to recovery evidence, 320px captures, image first-pass monitoring, source coverage, timing and the first Top 10 cycle. Historical bytes and existing schedules remain protected.
 
 For new editions follow the [December 12 publication and recovery rules](PUBLICATION_CONTINUITY.md). Preserve the current checkpoints, keep optional reporting separate and use existing workers and budgets.
@@ -24,12 +26,12 @@ For the October 20 edition onward, the sole image task is `6ad6310597b0819096a8d
 
 **AAR honesty:** A recovered public edition must separately record whether it succeeded without owner prompts or required owner intervention; an editor-reported `owner_intervention:false` is not authoritative evidence of unattended success when contradictory owner incident evidence exists. Maintain exact run/action IDs and stage elapsed times, and classify unobserved scheduler identity and usage as UNKNOWN, rather than declaring AUTONOMY PASS.
 
-## 1. The only production schedules
+## 1. Primary producers and reporting
 
 | Lane | Saved task ID | Daily local time | Required abilities |
 | --- | --- | --- | --- |
 | Compiler | `6ac9868490b88191ac91f84d5f555994` | 19:15 | Genuine source research, connected GitHub branch/file create/update/readback, complete six-story editorial bundle |
-| Premium Images | `6ad6310597b0819096a8d0f1b46bffc9` | 21:15 | Native generation, actual saved-pixel inspection, 1200×630 8-bit RGB/RGBA PNG export, exact GitHub bytes/sha and protected publishing |
+| Premium Images | `6ad6310597b0819096a8d0f1b46bffc9` | 21:15 primary and 08:45 catch-up | Native generation, actual saved-pixel inspection, 1200×630 8-bit RGB/RGBA PNG export, exact GitHub bytes/sha and protected publishing |
 | Deterministic reports | `.github/workflows/daily-operations-report.yml` | Morning | Read-only-source reconciliation of receipts on `operations-reports`; no AI generation, image creation or publishing |
 
 **CHAT-TYPE ADMISSION REMOVED:** Ordinary / Work / Codex / other mode labels, host execution-mode attestation, invocation IDs, C2/C3/C5 proof branches, mode-dependent bans and synthetic diagnostic GitHub writes are NOT preconditions to start, write, compile, create images or publish. Never fabricate those identities. A future diagnostic may record UNKNOWN but must not stop the real production run. Actual availability of substantive research, image and connected GitHub tools is still necessary; unsuccessful writes and absent capabilities must be reported truthfully. No paid model APIs, TinyFish, alternate provider, owner login/file transfer or additional ChatGPT recovery schedules.
