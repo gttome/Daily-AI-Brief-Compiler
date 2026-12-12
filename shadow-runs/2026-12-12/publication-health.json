@@ -1,8 +1,8 @@
 {
   "schema_version": "daily-compiler-publication-health-v1",
   "edition_date": "2026-12-12",
-  "status": "RESEARCH",
-  "observed_at": "2026-12-12T02:53:35.933Z",
+  "status": "BLOCKED_PUBLICATION",
+  "observed_at": "2026-12-12T04:30:54.245Z",
   "events": [
     {
       "status": "BLOCKED_PUBLICATION",
@@ -27,42 +27,29 @@
       "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/48921735835",
       "observed_at": "2026-12-12T02:53:05.909Z",
       "status": "PRESEAL_VIDEO_RECOVERED"
+    },
+    {
+      "status": "BLOCKED_PUBLICATION",
+      "stage": "PUBLICATION_PIPELINE",
+      "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/48928976382",
+      "observed_at": "2026-12-12T04:30:54.245Z"
     }
   ],
-  "outstanding_blocker": null,
+  "outstanding_blocker": {
+    "stage": "PUBLICATION_PIPELINE",
+    "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/48928976382",
+    "first_observed_at": "2026-12-12T04:30:54.245Z",
+    "next_action": "Inspect first failed protected stage and retry only safe idempotent operations."
+  },
   "last_recorded_blocker": {
     "status": "BLOCKED_PUBLICATION",
-    "stage": "PRESEAL_VIDEO",
-    "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/48917390110",
-    "observed_at": "2026-12-12T02:10:44.866Z"
+    "stage": "PUBLICATION_PIPELINE",
+    "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/48928976382",
+    "observed_at": "2026-12-12T04:30:54.245Z"
   },
-  "cause_reviews": [
-    {
-      "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/48915266700",
-      "stage": "PRESEAL_VIDEO",
-      "root_cause_code": "INSUFFICIENT_PRESEAL_POOL",
-      "reason": "The first protected request contained only three substantive candidate records while the active contract required a six-program evidence pool.",
-      "evidence_ref": "editorial/preseal-video-attempts/48915266700.json"
-    },
-    {
-      "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/48916046487",
-      "stage": "PRESEAL_VIDEO",
-      "root_cause_code": "YOUTUBE_SIGNED_OUT_PLAYBACK_UNAVAILABLE",
-      "reason": "All three exact underrepresented YouTube programs required login and produced inert durationless youtube-nocookie embeds in the protected runner.",
-      "evidence_ref": "editorial/preseal-video-attempts/48916046487.json"
-    },
-    {
-      "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/48917390110",
-      "stage": "PRESEAL_VIDEO",
-      "root_cause_code": "SECOND_DISTINCT_PLAYABLE_PROGRAM_MISSING",
-      "reason": "The publisher-native PBS program passed exact protected playback, but both remaining underrepresented YouTube programs repeated the signed-out login and inert-embed failure, leaving only one of two required video slots.",
-      "evidence_ref": "editorial/preseal-video-attempts/48917390110.json"
-    }
-  ],
   "public_reader_verified": false,
   "unattended_recovery_proven": false,
-  "owner_intervention": "Owner directed immediate recovery after previous stop. Standing authorization confirmed.",
+  "owner_intervention": "UNKNOWN_NOT_ATTESTED_BY_GITHUB",
   "image_job_verified": false,
-  "reader_impact": "No reader or image handoff was sealed or published; the prior verified edition remains unchanged.",
-  "evidence_limit": "Observed Work Mode compiler recovery and GitHub Action evidence; scheduler origin and billing remain unknown."
+  "evidence_limit": "GitHub Action observation only, not a new AI executor, invocation proof or successful image release."
 }
