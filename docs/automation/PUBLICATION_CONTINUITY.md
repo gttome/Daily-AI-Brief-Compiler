@@ -2,6 +2,8 @@
 
 Approved December 12, 2026. Apply to the next unlocked cycle. Keep December 13 on the existing production route. Do not start an extra run or change the four existing schedules. A checkpoint records work already done. It never authorizes another writer.
 
+For lost task settings see the [scheduler recovery guide](scheduler-recovery/README.md). The four schedules above refer to Top 10, compiler, guard and images. Separate rights and weekly reviews and two GitHub cron workflows are documented there.
+
 ## Phase 1 • Stabilize
 
 1. **Publication priority.** Publish accurate written content and verify it. Deliver six approved images through the existing independent image release. The public release, images, narration, Top 10, reporting and evidence of autonomous operation each have their own status. Never interpret missing evidence as success. A problem with an optional component requires follow-up but cannot reverse a verified publication.

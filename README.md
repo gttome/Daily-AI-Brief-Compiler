@@ -1,5 +1,7 @@
 # Daily AI Brief Compiler
 
+[Recover the Brief schedules](docs/automation/scheduler-recovery/README.md) · Six ChatGPT tasks, two scheduled GitHub workflows, saved prompts and restore checks.
+
 See the December source expansion, evidence standards and reader guidance in [Source qualification and media review](docs/automation/RESEARCH_AND_MEDIA.md). Effective December 11, 2026 for unlocked work.
 
 The Compiler publishes an immutable editorial edition through deterministic GitHub validation, build and verification. Optional premium images come from an existing external app after publication.
