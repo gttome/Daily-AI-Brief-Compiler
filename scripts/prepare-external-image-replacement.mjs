@@ -1,6 +1,7 @@
 // Deterministic, fail-closed postpublication HTML/media-only staging.
 // Never runs the semantic compiler, editor, image generator or Primary schedule.
 import fs from 'node:fs';
+import {mirrorLatest} from './latest-image-mirror.mjs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import {fileURLToPath} from 'node:url';
@@ -185,6 +186,17 @@ export function prepareExternalImageReplacement({job,jobBytes,bundleBytes,state,
   const homeIsEdition=homeText.includes('data-brief-date="'+date+'"');
   if(homeIsEdition){
     replaceHtml(home,bundle.stories,urls,alts);allowed.add('index.html');
+  }
+  const latest=path.join(output,'latest.html');
+  if(date>='2026-12-13'&&homeIsEdition&&fs.existsSync(latest)){
+    const old=fs.readFileSync(latest,'utf8');
+    let next=old;
+    try{next=mirrorLatest(old,fs.readFileSync(path.join(output,dated),'utf8'),date,images)}
+    catch{console.warn('::warning::Latest mirror could not be bound to all six stories. Preserve it for independent correction.')}
+    if(next!==old){
+      fs.writeFileSync(latest,next);
+      allowed.add('latest.html');
+    }
   }
   const unrelatedVerified=verifyNoOtherChanges(source,output,allowed);
   protectedOctober8(output);

@@ -79,6 +79,10 @@ jobs:
             RESEARCH_INFORMATION_PAGES)
               node scripts/stage-research-pages.mjs "$REVISION_PATH" history/site build/patched build/reading-copy-receipt.json
               ;;
+            LATEST_SIX_DEC12)
+              cp -a history/site build/patched
+              node scripts/latest-image-mirror.mjs
+              ;;
             COMPACT_READER)
               cp -a history/site build/patched
               node scripts/stage-compact-reader.mjs
@@ -506,6 +510,8 @@ jobs:
                r.image_generation_count!==0||r.new_paid_apis!==0||r.new_schedules!==0)
               throw Error('Oct29 owner-requested two independent video media-only correction violated preservation contract');
 
+          }else if(r.schema_version==='latest-six-v1'){
+            if(r.changed.length!==1||r.files_changed!==1||r.changed[0].route!=='latest.html')throw Error('Unexpected latest correction scope');
           }else if(r.schema_version==='compact-reader-v1'){
             const routes=r.changed.map(row=>row.route);
             if(routes.length!==5||r.files_changed!==5||!['index.html','latest.html','briefs/2026-12-12/index.html'].every(p=>routes.includes(p))||
