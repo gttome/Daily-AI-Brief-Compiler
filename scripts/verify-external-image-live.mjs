@@ -1,5 +1,6 @@
 // Independent public HTTP/byte/SHA verification of an actual Pages replacement.
 import fs from 'node:fs';
+import {mirrorLatest} from './latest-image-mirror.mjs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import {fileURLToPath} from 'node:url';
@@ -44,7 +45,7 @@ export async function verifyExternalImageLive({receipt,stagedSiteRoot,priorHisto
   if(receipt?.schema_version!=='external-compiler-image-only-replacement-preparation-v1'||
     receipt.result!=='PREPARED_ONLY'||receipt.publication_verified!==false||
     receipt.images?.length!==6||receipt.oct8_pinned_count!==17||
-    receipt.changed_paths?.length<13||receipt.changed_paths.length>14||
+    receipt.changed_paths?.length<13||receipt.changed_paths.length>15||
     receipt.changed_count!==receipt.changed_paths.length||receipt.semantic_rework!==0||
     receipt.accepted_image_regenerations!==0)fail('unqualified_preparation');
   if(baseUrl!==OCT8_PUBLIC_BASE)fail('wrong_public_repository');
@@ -63,6 +64,13 @@ export async function verifyExternalImageLive({receipt,stagedSiteRoot,priorHisto
   const stories=receipt.changed_paths.filter(row=>row.route.startsWith('stories/'+date+'/')&&row.route.endsWith('/index.html'));
   if(stories.length!==6||new Set(stories.map(s=>s.route)).size!==6)fail('six_story_page_routes');
   const allowed=new Set([dated,'index.html',...stories.map(x=>x.route),...images.map(x=>x.route)]);
+  if(changed.has('latest.html')){
+    if(date<'2026-12-13'||!changed.has('index.html'))fail('unexpected_latest_route');
+    const before=fs.readFileSync(path.join(priorHistoryRoot,'latest.html'),'utf8');
+    const expected=mirrorLatest(before,fs.readFileSync(path.join(stagedSiteRoot,dated),'utf8'),date,images);
+    if(expected===before||expected!==fs.readFileSync(path.join(stagedSiteRoot,'latest.html'),'utf8'))fail('latest_mirror_drift');
+    allowed.add('latest.html');
+  }
   if([...changed.keys()].some(x=>!allowed.has(x)))fail('unapproved_route_in_patch');
   const controls=essentialControls(priorHistoryRoot,date,new Set(changed.keys()));
   const required=[...receipt.changed_paths,...controls.map(route=>localHash(priorHistoryRoot,route))];
