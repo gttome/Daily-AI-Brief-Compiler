@@ -58,6 +58,27 @@
       "source_ref": "editorial/preseal-video-request.json",
       "next_candidate_order": ["pbs-state-services", "stripe-agent-wallet", "fli-hinton-banks"],
       "owner_intervention": false
+    },
+    {
+      "event": "PROTECTED_NATIVE_PLAYBACK_RESULT",
+      "observed_at": "2026-12-12T02:10:44.866Z",
+      "source_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/48917390110",
+      "source_head": "28ec5b0e3d1289d54c16840618dc84b2fe3f3641",
+      "receipt_ref": "editorial/preseal-video-receipt.json",
+      "request_sha256": "9017f50e6edf2896d30eff7631567d3aebb922a87b9ceb5f2e53113eeb790e34",
+      "result": "BLOCKED_ONE_OF_THREE_PASSED",
+      "passed_program": "pbs-state-services",
+      "blocked_programs": ["stripe-agent-wallet", "fli-hinton-banks"],
+      "owner_intervention": false
+    },
+    {
+      "event": "PRESEAL_RECOVERY_BLOCKER_PERSISTED",
+      "observed_at": "2026-12-12T02:12:00.000Z",
+      "source_ref": "recovery-state.json",
+      "stage": "PRESEAL_VIDEO",
+      "cause": "Only one of the required two distinct video programs has protected playback PASS; no second authorized, fresh, duration-eligible, archive-clear, signed-out playable program remains after bounded recovery.",
+      "reader_impact": "No edition, image handoff or live reader was sealed or published.",
+      "owner_intervention": false
     }
   ],
   "scheduler_origin_attested": false

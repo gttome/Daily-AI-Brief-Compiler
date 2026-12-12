@@ -2,30 +2,66 @@
   "schema_version": "daily-compiler-publication-health-v1",
   "edition_date": "2026-12-12",
   "status": "BLOCKED_PUBLICATION",
-  "observed_at": "2026-12-12T01:50:00.922Z",
+  "observed_at": "2026-12-12T02:12:00.000Z",
   "events": [
     {
       "status": "BLOCKED_PUBLICATION",
       "stage": "PRESEAL_VIDEO",
       "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/48915266700",
       "observed_at": "2026-12-12T01:50:00.922Z"
+    },
+    {
+      "status": "BLOCKED_PUBLICATION",
+      "stage": "PRESEAL_VIDEO",
+      "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/48916046487",
+      "observed_at": "2026-12-12T01:57:59.649Z"
+    },
+    {
+      "status": "BLOCKED_PUBLICATION",
+      "stage": "PRESEAL_VIDEO",
+      "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/48917390110",
+      "observed_at": "2026-12-12T02:10:44.866Z"
     }
   ],
   "outstanding_blocker": {
     "stage": "PRESEAL_VIDEO",
-    "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/48915266700",
+    "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/48917390110",
     "first_observed_at": "2026-12-12T01:50:00.922Z",
-    "next_action": "Inspect original failed Action and preserve completed stages."
+    "next_action": "Resume only with a second distinct fresh 3-20 minute archive-clear original-publisher program that passes the existing protected signed-out playback route. PBS is preserved as one PASS; do not seal or publish a one-video edition."
   },
   "last_recorded_blocker": {
     "status": "BLOCKED_PUBLICATION",
     "stage": "PRESEAL_VIDEO",
-    "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/48915266700",
-    "observed_at": "2026-12-12T01:50:00.922Z"
+    "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/48917390110",
+    "observed_at": "2026-12-12T02:10:44.866Z"
   },
+  "cause_reviews": [
+    {
+      "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/48915266700",
+      "stage": "PRESEAL_VIDEO",
+      "root_cause_code": "INSUFFICIENT_PRESEAL_POOL",
+      "reason": "The first protected request contained only three substantive candidate records while the active contract required a six-program evidence pool.",
+      "evidence_ref": "editorial/preseal-video-attempts/48915266700.json"
+    },
+    {
+      "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/48916046487",
+      "stage": "PRESEAL_VIDEO",
+      "root_cause_code": "YOUTUBE_SIGNED_OUT_PLAYBACK_UNAVAILABLE",
+      "reason": "All three exact underrepresented YouTube programs required login and produced inert durationless youtube-nocookie embeds in the protected runner.",
+      "evidence_ref": "editorial/preseal-video-attempts/48916046487.json"
+    },
+    {
+      "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/48917390110",
+      "stage": "PRESEAL_VIDEO",
+      "root_cause_code": "SECOND_DISTINCT_PLAYABLE_PROGRAM_MISSING",
+      "reason": "The publisher-native PBS program passed exact protected playback, but both remaining underrepresented YouTube programs repeated the signed-out login and inert-embed failure, leaving only one of two required video slots.",
+      "evidence_ref": "editorial/preseal-video-attempts/48917390110.json"
+    }
+  ],
   "public_reader_verified": false,
   "unattended_recovery_proven": false,
-  "owner_intervention": "UNKNOWN_NOT_ATTESTED_BY_GITHUB",
+  "owner_intervention": "NONE_OBSERVED_IN_THIS_INVOCATION",
   "image_job_verified": false,
-  "evidence_limit": "GitHub Action observation only, not a new AI executor, invocation proof or successful image release."
+  "reader_impact": "No reader or image handoff was sealed or published; the prior verified edition remains unchanged.",
+  "evidence_limit": "Observed Work Mode compiler recovery and GitHub Action evidence; scheduler origin and billing remain unknown."
 }

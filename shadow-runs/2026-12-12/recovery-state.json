@@ -2,28 +2,28 @@
   "schema_version": "daily-compiler-recovery-state-v1",
   "edition_date": "2026-12-12",
   "execution_id": "compiler-2026-12-12",
-  "observed_at": "2026-12-12T02:07:09.000Z",
+  "observed_at": "2026-12-12T02:12:00.000Z",
   "ownership": {
     "role": "existing compiler task",
-    "state": "ACTIVE_SAME_INVOCATION_RECOVERY",
+    "state": "BLOCKED_PRESEAL_VIDEO",
     "owner_intervention": false,
     "scheduler_origin": "UNKNOWN_NOT_ATTESTED",
     "runtime": "ChatGPT Work Mode Codex runtime"
   },
-  "source_head": "40cb4c2476a2bf4372b5ce34956529b3c02dc11c",
+  "source_head": "398c6b437adf3a011e2bd234bec220690c4f378d",
   "failing_run": {
-    "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/48916046487",
+    "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/48917390110",
     "stage": "PRESEAL_VIDEO",
     "result": "BLOCKED",
-    "first_actionable_error": "Three exact YouTube programs required login on the public watch page and yielded duration NaN/currentTime 0/readyState 0 in the supported youtube-nocookie embed."
+    "first_actionable_error": "PBS passed protected duration-matched signed-out playback, but Stripe and Future of Life Institute required login on the public watch page and yielded duration NaN/currentTime 0/readyState 0 in the supported youtube-nocookie embed; the edition therefore lacks a second playable distinct program."
   },
   "preserved_program_evidence": [
     {
       "candidate_id": "pbs-state-services",
       "url": "https://pr.pbs.org/video/news-wrap-1796930443/",
-      "status": "PUBLISHER_NATIVE_RECOVERY_FINALIST",
-      "observed": "Exact 5:30 identity, date and complete publisher transcript; unmuted HTML5 player advanced at 0:23 and 5:24 with visible program frames.",
-      "limit": "Middle and continuous audio were not observed; protected playback remains required."
+      "status": "PROTECTED_PLAYBACK_PASS_ONE_OF_TWO_REQUIRED",
+      "observed": "Exact 5:30 identity, date and complete publisher transcript; protected runner observed 330.263 seconds duration, readyState 4 and advancement from 0.265 to 2.831 seconds on player.pbs.org.",
+      "limit": "Receipt says full_episode_watched=false; this is a duration-matched advancing-player pass, not a claim that the whole program was continuously watched."
     },
     {
       "candidate_id": "vimeo-leadsense-agent",
@@ -42,7 +42,16 @@
     "Apple Developer: recent native programs were archive-used, over 20 minutes, or lacked an eligible recorded program",
     "Vimeo LeadSense: date unknown and public page required human verification"
   ],
-  "next_action": "Run the existing protected preseal route on PBS first and retain exact failure evidence for Stripe and Future of Life Institute. If PBS passes but both underrepresented programs remain blocked, preserve PBS as one eligible slot and record the missing second distinct playable program as the concrete external blocker; do not seal or publish a one-video edition.",
+  "next_action": "Resume only when a second distinct program can be qualified through an authorized free original-publisher route with exact identity, date, 3-20 minute duration, archive clearance and protected signed-out playback. Preserve PBS as the first eligible slot; do not seal or publish a one-video edition and do not reuse an archived Apple program or select a second news-family video.",
   "reader_impact": "No live reader or image handoff exists for the edition; all completed editorial and source evidence is preserved.",
-  "checkpoint_status": "RECOVERY_REQUEST_READY"
+  "checkpoint_status": "PRECISE_EXTERNAL_MEDIA_BLOCKER",
+  "protected_receipt": {
+    "result": "BLOCKED",
+    "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/48917390110",
+    "source_head": "28ec5b0e3d1289d54c16840618dc84b2fe3f3641",
+    "request_sha256": "9017f50e6edf2896d30eff7631567d3aebb922a87b9ceb5f2e53113eeb790e34",
+    "archive_review": "CLEAR_86_EDITIONS_172_PROGRAMS",
+    "passed": ["pbs-state-services"],
+    "failed": ["stripe-agent-wallet", "fli-hinton-banks"]
+  }
 }
