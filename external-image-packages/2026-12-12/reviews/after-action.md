@@ -1,6 +1,6 @@
 # 2026-12-12 premium image after-action report
 
-**Status: PACKAGE_READY_PENDING_PROTECTED_RELEASE**. This is image-lane status, not unattended certification of the editorial producer.
+**Status: PUBLISHED_COMPLETE**. This is image-lane status, not unattended certification of the editorial producer.
 
 | Metric | Observed result |
 |---|---|
@@ -11,9 +11,9 @@
 | First accepted binary commit | 6826fae196d94bab09440aa6115f45330ad41918 |
 | Executor observed run start | 2026-12-12T05:19:13.006Z (self-attested, not scheduler telemetry) |
 | First native generation clock | 2026-12-12T05:19:29.330Z (observed before tool call) |
-| Public release | PENDING_PROTECTED_RELEASE |
-| Public verified time | Not recorded |
-| Final saved-context review | PENDING_LIVE_PIXEL_REVIEW; 0 targets |
+| Public release | RELEASED_VERIFIED |
+| Public verified time | 2026-12-12T05:46:17.786Z |
+| Final saved-context review | PASS; 24 targets |
 | Weekly usage | UNKNOWN |
 
 ## First export and native effort
@@ -120,6 +120,7 @@ These are source-bound reviewer observations, not computer-vision scores, an ind
 | Publication storage | At 04:30:54 UTC the first build stopped after narration when the site would have exceeded 970 MB. The December 12 reader was unavailable. | Merged PR 518 and reran the same failed job with the original sealed bundle. Share checked speech model bytes across eligible players. The first repair skipped gzip model files because their decoded sizes differed. PR 519 verified compressed SHA-256 instead. 123,544,605 duplicate bytes removed. Projected reader size 898,982,549 bytes. Protected live checks passed at 05:18 UTC. |
 | Native export review | dec12-benefits-system-attacks The central envelope touches and covers part of the o in notified at both sizes. | Reduce headline size by a third. Leave a conspicuous band of white space between the whole first line and the envelope tips, with absolutely no contact. Separate the two lower lines by generous visible white space. Retain the four exact texts in order, illustration and colors. |
 | Protected image admission | The image manifest linked the structured report instead of the required human-readable report. | Pointed the manifest at reviews/after-action.md and recomputed the assignment digest. All six originals retained. |
+| Reader mobile verification | Run 48936554188 deployed all six verified illustrations. A long nonwrapping publisher link caused horizontal overflow at 320 px at 05:33 UTC. | PR 521 enabled wrapping in the current and future readers. PR 523 accounted for the intervening documentation change after run 48937467423. Run 48937794265 checked 14 previous live files and the archive, deployed the correction and passed all 24 browser views. |
 
 ## Evidence and limitations
 
@@ -127,7 +128,7 @@ Job SHA-256: 8b4fefa558778df54bf6507f62909d1f15179402e4210486ca6019575474943e. O
 
 The actual generation start is 2026-12-12T05:19:29.330Z; its provenance is executor_observed_before_first_native_call. No precise active native runtime is inferred.
 
-Visual review path: Not recorded. Real pixel inspection is required; neither workflow success nor screenshot counts imply visual PASS.
+Visual review path: external-image-packages/2026-12-12/reviews/live/semantic-pixel-review.json. Real pixel inspection is required; neither workflow success nor screenshot counts imply visual PASS.
 
 The river pinch, density volume with inset, balanced pans, notification stack, dial and invitation, and rising paper route remain distinguishable in grayscale at 320 px. Five observed layout families, with two side-by-side scenes. The dial reads as a paired comparison in the final image. The balance is distinguished by its joined central pivot and suspended pans. The four other scenes have different dominant contours. All six use different treatments.
 
@@ -148,5 +149,9 @@ dec12-benefits-system-attacks — Visible white space now separates the upper he
 dec12-gpt63-astra — The dial and envelope remain separated at 320 px. The band clearly puts permission before sending the invitation.
 
 dec12-autopilot-agent-skill — At 320 px the lower branch and the higher review route are distinct. Each of the four short leaders meets a paper edge or fold.
+
+Live verification covered 44 public objects and 24 saved browser views. No artwork was changed during the mobile repair. The smallest labels on the balance and folded document are easier to read using Enlarge diagram.
+
+The first image slot had ended. Owner intervention was necessary. Resume from confirmed checkpoints without delaying publication for a report. Retain the archive and monitor remaining capacity daily.
 
 Owner personal artwork acceptance is not inferred. Preserve all accepted PNG bytes, prior receipts and existing recurrence. Unknown usage never blocks publication.
