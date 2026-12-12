@@ -1,5 +1,7 @@
 # Current premium-image requirements
 
+For new editions follow the [December 12 publication and recovery rules](../automation/PUBLICATION_CONTINUITY.md). Preserve the current checkpoints, keep optional reporting separate and use existing workers and budgets.
+
 **Selected contract: Revision 8. Scope: gttome/Daily-AI-Brief-Compiler only.**
 
 This is the single current operational quality reference for the REV8 starter and full prompt. Existing source fidelity, exact bytes, protected publication and real saved-pixel review remain mandatory. Historical AAR documents retain the thresholds effective for their editions; they do not offer weaker alternatives for a new edition. The composition binding and local-export procedure below apply prospectively to editions **2026-11-01 and later**. Older specifications and accepted artifacts are not rewritten.

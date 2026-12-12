@@ -1,0 +1,27 @@
+// Use the Chromium installation already used by media verification. No external fetches.
+const {chromium}=require('playwright-core'),fs=require('node:fs'),path=require('node:path');
+(async()=>{
+ const root=path.resolve(process.env.BRIEF_STAGE_DIR),base='https://gttome.github.io/Daily-AI-Brief-Compiler/';
+ const browser=await chromium.launch({executablePath:'/usr/bin/google-chrome'});
+ try{
+  const page=await browser.newPage({serviceWorkers:'block'});
+  await page.route('**/*',route=>{
+   const url=route.request().url().split('?')[0];
+   if(!url.startsWith(base)||!['document','stylesheet','script'].includes(route.request().resourceType()))return route.abort();
+   const file=path.resolve(root,url.slice(base.length));
+   return file.startsWith(root+'/')&&fs.existsSync(file)&&fs.statSync(file).isFile()?route.fulfill({path:file}):route.abort();
+  });
+  await page.goto(base+'briefs/'+process.env.TARGET_DATE+'/index.html',{waitUntil:'domcontentloaded'});
+  for(const width of [320,768,1440]){
+   await page.setViewportSize({width,height:844});
+   const result=await page.evaluate(()=>{
+    const shell=document.getElementById('reader-shell');
+    return {panel:!!shell,buttons:document.querySelectorAll('.article-listen .lab-story').length,
+     overflow:document.documentElement.scrollWidth-innerWidth,panelOverflow:shell?shell.scrollWidth-shell.clientWidth:null};
+   });
+   console.log('Reader preflight',width,result);
+   if(!result.panel||result.buttons!==6||result.overflow>1||result.panelOverflow>1)
+    console.warn('::warning::Check reader layout at '+width+'px. Keep publication moving.');
+  }
+ }finally{await browser.close()}
+})().catch(e=>{console.error(e.message);process.exitCode=1});

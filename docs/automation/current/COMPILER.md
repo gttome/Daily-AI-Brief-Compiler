@@ -1,5 +1,7 @@
 # Current Compiler contract
 
+**December 12 owner approval.** Apply the [publication and recovery runbook](../PUBLICATION_CONTINUITY.md) for the next unlocked edition. Use the reserve targets during ordinary discovery. Before sealing, run the plan check and existing full validators. Repair the smallest affected selection. A missing audio or ranking companion must never hold the written edition.
+
 Before selection, check dated companion reports and log actual transcript and playback coverage under [Source qualification and media review](../RESEARCH_AND_MEDIA.md). Effective December 11, 2026 for unlocked work.
 
 ## One publicly readable original per brief, beginning with the next unlocked edition

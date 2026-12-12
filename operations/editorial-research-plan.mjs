@@ -1,5 +1,6 @@
 // Planning is not source inspection. Preserve every currently enabled editorial ID.
 import {originalSearchSources} from './readable-original.mjs';
+import {reserveTargets} from './brief-continuity.mjs';
 import crypto from 'node:crypto';
 import {isTop10InputSchema} from './top10-input-identity.mjs';
 import {enabledEditorialResources,validateResourceRegistry} from './resources.mjs';
@@ -36,6 +37,8 @@ export function buildEditorialResearchPlan({editionDate,registry,previousAar=nul
   registry_sha256:crypto.createHash('sha256').update(JSON.stringify(registry)).digest('hex'),
   eligible_count:eligible.length,previously_unreviewed_prioritized:first.length,prior_inaccessible_retry_prioritized:retry.length,
   ...(trendInput && {trend_search_coverage:initializeTrendSearchCoverage(editionDate,trendInput)}),
+  qualified_reserves:{targets:reserveTargets,required:false,additional_research_budget:0,
+    evidence_path:'shadow-runs/'+editionDate+'/editorial/qualified-reserves.json',revalidate_before_use:true},
   readable_original:{target:1,required:false,trigger:'ZERO_PUBLIC_ORIGINALS_IN_PROVISIONAL_SIX',
    decision_tool:'scripts/prefer-readable-original.mjs',sources:originalSearchSources(registry),
    fallback:'KEEP_SIX_AND_PUBLISH'},

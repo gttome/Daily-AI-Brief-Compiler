@@ -1,5 +1,7 @@
 # Current Recovery Guard contract
 
+**December 12 owner approval.** Apply the [publication and recovery runbook](../PUBLICATION_CONTINUITY.md) for the next unlocked edition. Evaluate the recovery controller at each existing guard invocation. Check the original failure, active jobs, actual lease and current head before acting. Use the highest-priority recurring cause and resume only incomplete work.
+
 When resuming missing research, preserve completed reviews and follow [Source qualification and media review](../RESEARCH_AND_MEDIA.md). Effective December 11, 2026 for unlocked work.
 
 ## Article listening choices from December 10

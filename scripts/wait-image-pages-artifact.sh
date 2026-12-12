@@ -5,7 +5,7 @@ artifact="${1:?exact attempt-scoped artifact name required}"
 receipt="${2:?evidence output path required}"
 : "${GITHUB_REPOSITORY:?}" "${GITHUB_RUN_ID:?}" "${GITHUB_RUN_ATTEMPT:?}"
 case "$artifact" in
-  reader-correction-"$GITHUB_RUN_ID"-"$GITHUB_RUN_ATTEMPT"|image-pages-"$GITHUB_RUN_ID"-"$GITHUB_RUN_ATTEMPT"|image-final-metadata-"$GITHUB_RUN_ID"-"$GITHUB_RUN_ATTEMPT"|image-metadata-sync-"$GITHUB_RUN_ID"-"$GITHUB_RUN_ATTEMPT") ;;
+  daily-compiler-pages-"$GITHUB_RUN_ID"-"$GITHUB_RUN_ATTEMPT"|reader-correction-"$GITHUB_RUN_ID"-"$GITHUB_RUN_ATTEMPT"|image-pages-"$GITHUB_RUN_ID"-"$GITHUB_RUN_ATTEMPT"|image-final-metadata-"$GITHUB_RUN_ID"-"$GITHUB_RUN_ATTEMPT"|image-metadata-sync-"$GITHUB_RUN_ID"-"$GITHUB_RUN_ATTEMPT") ;;
   *) echo '::error::ARTIFACT_NOT_BOUND_TO_CURRENT_ATTEMPT'; exit 1;;
 esac
 mkdir -p "$(dirname "$receipt")"

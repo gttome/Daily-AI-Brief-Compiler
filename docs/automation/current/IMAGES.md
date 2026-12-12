@@ -1,5 +1,7 @@
 # Current Image task contract
 
+**December 12 owner approval.** Apply the [publication and recovery runbook](../PUBLICATION_CONTINUITY.md) for the next unlocked edition. Resume the existing image assignment at the first incomplete slot. Verify the immutable six-story handoff and preserve each accepted hash. Repair only the affected stage and keep reporting separate.
+
 ## December 1 owner-approved AAR actions
 
 Read [DEC01_APPROVED_AAR_IMPLEMENTATION.md](../DEC01_APPROVED_AAR_IMPLEMENTATION.md) before the next eligible role stage and apply all relevant actions from its complete sixteen-action list. Use existing canonical receipts and validators; preserve accepted artwork, original history, ownership and protected gates. Record implementation separately from actual production outcomes.

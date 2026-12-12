@@ -22,5 +22,5 @@ PYMODEL
   # This invocation shares files with the runner but has no external network interfaces.
   renderer=(sudo unshare --net -- sudo -u "$(id -un)" env "READER_SOURCE_DEADLINE=$READER_SOURCE_DEADLINE" "$work/env/bin/python")
 fi
-"${renderer[@]}" edition-audio/stage.py build/shadow "$TARGET_DATE" "$work/cache" \
+"${renderer[@]}" edition-audio/stage.py "${BRIEF_STAGE_DIR:-build/shadow}" "$TARGET_DATE" "$work/cache" \
   "run/shadow-runs/$TARGET_DATE/editorial/reader-sources.json"

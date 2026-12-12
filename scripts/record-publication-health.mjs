@@ -11,18 +11,18 @@ export function semanticFailureDetail(log,sourceHead){
   if(!error||!/^[a-f0-9]{40}$/.test(sourceHead||''))return null;
   return {error:error.slice(7,1007),source_head:sourceHead};
 }
-export function nextPublicationHealth({previous=null,editionDate,status,stage,runUrl,observedAt,semanticFailure=null}){
+export function nextPublicationHealth({previous=null,editionDate,status,stage,runUrl,observedAt,semanticFailure=null,attempt=null}){
   if(!date.test(editionDate)||!states.has(status)||!gate.test(stage)||
      typeof runUrl!=='string'||!/^https:\/\/github\.com\/gttome\/Daily-AI-Brief-Compiler\/actions\/runs\/\d+$/.test(runUrl)||
      !Number.isFinite(Date.parse(observedAt)))throw new Error('publication_health_invalid_event');
   if(previous&&(previous.schema_version!==HEALTH_SCHEMA||previous.edition_date!==editionDate||
        !Array.isArray(previous.events)))throw new Error('publication_health_invalid_predecessor');
   const events=[...(previous?.events||[])];
-  if(events.some(e=>e.status===status&&e.stage===stage&&e.run_url===runUrl))return previous;
+  if(events.some(e=>e.status===status&&e.stage===stage&&e.run_url===runUrl&&(e.attempt??1)===(attempt??1)))return previous;
   if(status==='READER_VERIFIED'&&stage!=='READER_PUBLICATION')throw new Error('reader_verified_must_identify_reader_publication');
   const detail=status==='BLOCKED_PUBLICATION'&&stage==='SEMANTIC_PREFLIGHT'&&semanticFailure?
     {validator_failure:semanticFailure}:{};
-  events.push({status,stage,run_url:runUrl,observed_at:observedAt,...detail});
+  events.push({status,stage,run_url:runUrl,observed_at:observedAt,...(attempt?{attempt}:{}),...detail});
   const lastBlock=[...events].reverse().find(e=>e.status==='BLOCKED_PUBLICATION');
   const blocked=status==='BLOCKED_PUBLICATION';
   const plan={
@@ -51,7 +51,7 @@ function main(){
  const previous=fs.existsSync(file)?JSON.parse(fs.readFileSync(file,'utf8')):null;
  const semanticFailure=stage==='SEMANTIC_PREFLIGHT'&&logPath&&fs.existsSync(logPath)?
    semanticFailureDetail(fs.readFileSync(logPath,'utf8'),sourceHead):null;
- const next=nextPublicationHealth({previous,editionDate,status,stage,runUrl,observedAt:new Date().toISOString(),semanticFailure});
+ const next=nextPublicationHealth({previous,editionDate,status,stage,runUrl,observedAt:new Date().toISOString(),attempt:Number(process.env.GITHUB_RUN_ATTEMPT)||null,semanticFailure});
  fs.mkdirSync(path.dirname(file),{recursive:true});
  fs.writeFileSync(file,JSON.stringify(next,null,2)+'\n');
  console.log(JSON.stringify({result:'PUBLICATION_HEALTH_RECORDED',edition_date:editionDate,status,stage,blocked:!!next.outstanding_blocker}));

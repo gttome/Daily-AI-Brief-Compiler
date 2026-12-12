@@ -1,5 +1,7 @@
 # Approved AAR continuous improvement extensions
 
+For new editions follow the [December 12 publication and recovery rules](PUBLICATION_CONTINUITY.md). Preserve the current checkpoints, keep optional reporting separate and use existing workers and budgets.
+
 Owner approved the ten follow-up proposals on November 3, 2026. Reporting can describe the November 3 evidence honestly; new collection instructions apply to November 4 onward. Preserve the frozen November 3 baseline, completed editions and accepted images. This adds deterministic code to the existing reporting job, not a producer, paid service, schedule, publication gate or mandatory historical repair.
 
 ## Ten delivered increments
