@@ -35,8 +35,9 @@ def share_speech_model(site, staging, asset, approved):
     for _, name, size in rows:
         if not re.fullmatch(r'[a-zA-Z0-9_.-]+[.]bin', name):
             return 0
+        # The inventory reports decoded sizes. SHA-256 pins the compressed wire bytes.
         f = source/name
-        if not f.is_file() or f.is_symlink() or f.stat().st_size != size or digest(f) != approved.get(str(suffix/name)):
+        if not f.is_file() or f.is_symlink() or digest(f) != approved.get(str(suffix/name)):
             return 0
     saved = 0
     for runtime_path in sorted({root/'bd53da7906010e68', root/'3801d16d9ef73124', asset}):
@@ -61,7 +62,7 @@ def share_speech_model(site, staging, asset, approved):
         inventory.write_text(json.dumps(shared))
         for _, name, size in rows:
             (folder/name).unlink()
-            saved += size
+            saved += (source/name).stat().st_size
     print('Verified duplicate speech model bytes removed from Pages staging:', saved, flush=True)
     return saved
 
