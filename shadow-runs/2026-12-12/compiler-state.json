@@ -6,12 +6,12 @@
   "state": "RESEARCH",
   "stage": "RESEARCH",
   "started_at": "2026-12-12T01:23:35.000Z",
-  "updated_at": "2026-12-12T01:49:30.000Z",
+  "updated_at": "2026-12-12T02:53:35.933Z",
   "base_commit": "dd99d4234a0a6753ff889059de83ba2497df7bc8",
   "selection_locked_at": null,
   "sealed_at": null,
   "producer_receipt": {
-    "owner_intervention": false,
+    "owner_intervention": true,
     "work_used": true,
     "codex_used": true,
     "paid_model_api_used": false,
@@ -27,17 +27,25 @@
     "local_computer_used": false,
     "result": "PASS"
   },
-  "bundle": {"status":"RESEARCH","digest":null},
+  "bundle": {
+    "status": "RESEARCH",
+    "digest": null
+  },
   "bundle_path": "shadow-runs/2026-12-12/edition-bundle.json",
-  "images": {"required":6,"accepted":[],"mode":"images_pending","placeholder_id":"illustration-pending-1200x630-v1"},
+  "images": {
+    "required": 6,
+    "accepted": [],
+    "mode": "images_pending",
+    "placeholder_id": "illustration-pending-1200x630-v1"
+  },
   "retryable": true,
   "last_error": {
-    "stage":"PRESEAL_VIDEO",
-    "cause":"The first protected push reached the preseal step before compiler-state.json existed, so the guard could not inspect RESEARCH state and exited without probing candidates.",
-    "detected_at":"2026-12-12T01:47:27.434Z",
-    "repair_at":"2026-12-12T01:49:30.000Z",
-    "repair":"Create the truthful RESEARCH state bound to the existing execution and re-run the same saved request.",
-    "verification":null,
-    "reader_impact":"None; selection remains unlocked and nothing was published."
+    "stage": "PRESEAL_VIDEO",
+    "cause": "The first protected push reached the preseal step before compiler-state.json existed, so the guard could not inspect RESEARCH state and exited without probing candidates.",
+    "detected_at": "2026-12-12T01:47:27.434Z",
+    "repair_at": "2026-12-12T01:49:30.000Z",
+    "repair": "Create the truthful RESEARCH state bound to the existing execution and re-run the same saved request.",
+    "verification": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/48921735835",
+    "reader_impact": "None; selection remains unlocked and nothing was published."
   }
 }

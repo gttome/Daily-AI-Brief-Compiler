@@ -2,35 +2,74 @@
   "schema_version": "daily-compiler-recovery-state-v1",
   "edition_date": "2026-12-12",
   "execution_id": "compiler-2026-12-12",
-  "observed_at": "2026-12-12T02:12:00.000Z",
+  "observed_at": "2026-12-12T02:53:35.933Z",
   "ownership": {
     "role": "existing compiler task",
-    "state": "BLOCKED_PRESEAL_VIDEO",
-    "owner_intervention": false,
+    "state": "RESUMABLE_RESEARCH",
+    "owner_intervention": true,
     "scheduler_origin": "UNKNOWN_NOT_ATTESTED",
-    "runtime": "ChatGPT Work Mode Codex runtime"
+    "runtime": "ChatGPT Work Mode Codex runtime",
+    "standing_instruction": "Standing instruction confirmed by George on Dec 11, 2026 CT. A scheduled recovery time is a backstop. When a publication blocker is detected, immediately check current ownership and saved state, act within this role and follow through to verification. Never defer an available recovery to the next scheduled check or wait for another owner request. Respect active writers, preserve work, use existing authorized processes only, avoid duplicate jobs and new charges, and never weaken quality or protected gates. Record actual blocker, intervention, attempted repairs and outcome in the AAR. When signed-out YouTube fails, prioritize original publisher-hosted full players, official conference media and direct publisher MP4/WebM links with verified original dates and durations. Preserve any passing video. Continue through available distinct alternatives and publication within the existing role.\n"
   },
-  "source_head": "398c6b437adf3a011e2bd234bec220690c4f378d",
-  "failing_run": {
-    "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/48917390110",
-    "stage": "PRESEAL_VIDEO",
-    "result": "BLOCKED",
-    "first_actionable_error": "PBS passed protected duration-matched signed-out playback, but Stripe and Future of Life Institute required login on the public watch page and yielded duration NaN/currentTime 0/readyState 0 in the supported youtube-nocookie embed; the edition therefore lacks a second playable distinct program."
-  },
+  "source_head": "a78f5235c168c9bd7c0956e2881e026131937917",
+  "failing_run": null,
   "preserved_program_evidence": [
     {
       "candidate_id": "pbs-state-services",
+      "index": 1,
+      "title": "News Wrap: State unemployment systems disrupted amid reported AI-enabled attacks",
       "url": "https://pr.pbs.org/video/news-wrap-1796930443/",
-      "status": "PROTECTED_PLAYBACK_PASS_ONE_OF_TWO_REQUIRED",
-      "observed": "Exact 5:30 identity, date and complete publisher transcript; protected runner observed 330.263 seconds duration, readyState 4 and advancement from 0.265 to 2.831 seconds on player.pbs.org.",
-      "limit": "Receipt says full_episode_watched=false; this is a duration-matched advancing-player pass, not a claim that the whole program was continuously watched."
+      "result": "SIGNED_OUT_FULL_EPISODE_PLAYBACK_PASS",
+      "checked_at": "2026-12-12T02:53:05.795Z",
+      "signed_out": true,
+      "full_episode_watched": false,
+      "playback_verified": true,
+      "duration_matched_player_advanced": true,
+      "expected_seconds": 330,
+      "observed_duration_seconds": 330.2629999999997,
+      "playback_start_seconds": 0.289968,
+      "playback_end_seconds": 2.85574,
+      "ready_state": 4,
+      "player_status": "NOT_YOUTUBE",
+      "frame_host": "player.pbs.org"
     },
     {
-      "candidate_id": "vimeo-leadsense-agent",
-      "url": "https://vimeo.com/1190935445",
-      "status": "INCONCLUSIVE_NOT_SELECTED",
-      "observed": "Exact video ID, title, publisher, 0:00-6:27 chapter map and complete description.",
-      "limit": "Original date unknown; human-verification challenge blocked the public page; no transcript or playback credit."
+      "candidate_id": "macmost-holiday-scams",
+      "index": 2,
+      "title": "10 Holiday Season Scams And How To Avoid Them",
+      "url": "https://macmost.com/10-holiday-season-scams-and-how-to-avoid-them.html",
+      "result": "SIGNED_OUT_FULL_EPISODE_PLAYBACK_PASS",
+      "checked_at": "2026-12-12T02:53:02.709Z",
+      "signed_out": true,
+      "full_episode_watched": false,
+      "playback_verified": true,
+      "duration_matched_player_advanced": true,
+      "expected_seconds": 816,
+      "observed_duration_seconds": 816.433333,
+      "playback_start_seconds": 7.04746,
+      "playback_end_seconds": 9.659251,
+      "ready_state": 4,
+      "player_status": "NOT_YOUTUBE",
+      "frame_host": "iframe.mediadelivery.net"
+    },
+    {
+      "candidate_id": "ted-human-agency",
+      "index": 3,
+      "title": "Ethereum's cofounder on the future of crypto and AI",
+      "url": "https://www.ted.com/talks/vitalik_buterin_ethereum_s_cofounder_on_the_future_of_crypto_and_ai",
+      "result": "SIGNED_OUT_FULL_EPISODE_PLAYBACK_PASS",
+      "checked_at": "2026-12-12T02:53:01.585Z",
+      "signed_out": true,
+      "full_episode_watched": false,
+      "playback_verified": true,
+      "duration_matched_player_advanced": true,
+      "expected_seconds": 884,
+      "observed_duration_seconds": 884.3199999999985,
+      "playback_start_seconds": 0.013999,
+      "playback_end_seconds": 2.593274,
+      "ready_state": 4,
+      "player_status": "NOT_YOUTUBE",
+      "frame_host": "www.ted.com"
     }
   ],
   "named_alternatives_exhausted": [
@@ -42,16 +81,26 @@
     "Apple Developer: recent native programs were archive-used, over 20 minutes, or lacked an eligible recorded program",
     "Vimeo LeadSense: date unknown and public page required human verification"
   ],
-  "next_action": "Resume only when a second distinct program can be qualified through an authorized free original-publisher route with exact identity, date, 3-20 minute duration, archive clearance and protected signed-out playback. Preserve PBS as the first eligible slot; do not seal or publish a one-video edition and do not reuse an archived Apple program or select a second news-family video.",
+  "next_action": "Resume editorial research immediately from this same run. Preserve the passing preseal request unchanged. Verify original native TED day before locking (Divya Siddarth speaker entry confirms December posting, TED Talks Daily video release Dec 7, April filming). Prefer MacMost and TED with PBS as reserve because Dec 10 Amanpour is news/public affairs. Complete two podcast reviews, source and Top 10 bindings, six analyses and dialogues, bundle, image handoff and live verification. No owner approval needed.",
   "reader_impact": "No live reader or image handoff exists for the edition; all completed editorial and source evidence is preserved.",
-  "checkpoint_status": "PRECISE_EXTERNAL_MEDIA_BLOCKER",
+  "checkpoint_status": "PRESEAL_PLAYBACK_PASS_RESEARCH_UNLOCKED",
   "protected_receipt": {
+    "result": "PASS",
+    "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/48921735835",
+    "source_head": "57c7d117c2fbb6a853f39dc4fc617ca6e8aaec91",
+    "request_sha256": "87e471ad2f8136952665feb214443b60ae0a219729478545ce2234a6a5c91808",
+    "archive_review": "CLEAR",
+    "passed": [
+      "pbs-state-services",
+      "macmost-holiday-scams",
+      "ted-human-agency"
+    ],
+    "failed": []
+  },
+  "previous_failure": {
+    "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/48917390110",
+    "stage": "PRESEAL_VIDEO",
     "result": "BLOCKED",
-    "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/48917390110",
-    "source_head": "28ec5b0e3d1289d54c16840618dc84b2fe3f3641",
-    "request_sha256": "9017f50e6edf2896d30eff7631567d3aebb922a87b9ceb5f2e53113eeb790e34",
-    "archive_review": "CLEAR_86_EDITIONS_172_PROGRAMS",
-    "passed": ["pbs-state-services"],
-    "failed": ["stripe-agent-wallet", "fli-hinton-banks"]
+    "first_actionable_error": "PBS passed protected duration-matched signed-out playback, but Stripe and Future of Life Institute required login on the public watch page and yielded duration NaN/currentTime 0/readyState 0 in the supported youtube-nocookie embed; the edition therefore lacks a second playable distinct program."
   }
 }
