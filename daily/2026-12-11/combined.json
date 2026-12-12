@@ -1500,9 +1500,9 @@
       "quality_floor_unchanged": true
     },
     "image_review": {
-      "semantic_review_completed_at": null,
-      "review_record_commit_at": null,
-      "review_merge_at": null
+      "semantic_review_completed_at": "2026-12-12T05:49:31.643Z",
+      "review_record_commit_at": "2026-12-12T05:52:05.000Z",
+      "review_merge_at": "2026-12-12T05:52:05.000Z"
     },
     "usage_percent": null,
     "usage_caveat": "No inferred usage or cost; use independently provided usage evidence only."
@@ -1510,7 +1510,7 @@
   "oct28_source_readiness": null,
   "cycle_date": "2026-12-11",
   "edition_date": "2026-12-12",
-  "result": "PARTIAL",
+  "result": "COMPLETE",
   "top10": {
     "schema_version": "daily-ai-topic-top10-aar-v1",
     "lane": "top10",
@@ -1824,7 +1824,7 @@
       "measurement": "WITLpostclockDec11 06:02CST, videoclock06:03CST; roundedK/Mvalues. IndexedoriginalYouTubecounters recorded separately below, measurementtimeunknown. HNrendered extracts may differ, never treated aslivegrowth.",
       "limitations": "No exactcross-platformrank, currentvelocity, channelbaseline, CTRorretention. Larger carryovers explicitly deferred; rankuncertainty low. Brief usefulness is separate fromattention."
     },
-    "source_commit": "f57a470db83a9698e6c6f2e2b0fec34a74a1099c",
+    "source_commit": "1f7a24a49dcdb3d29e79f45040ec37d90ccf2058",
     "source_blob_sha": "a4a4528a90e9254f00c8116e9bf90ab674b13494",
     "report_sha256": "f4a982ecfad20e3c64cbba0c60e603819fbfead6671844dd8dba8e7c27cf9aab",
     "consumed_source_commit": "04885de0ac092d245a71578a648dc083e219b872",
@@ -2110,7 +2110,7 @@
       },
       "previous_cycle": "2026-12-10",
       "previous_report_sha256": "959facc1b2bbe0daed65364a65065e3c5f26fb6e3c2f8406186aee3ac7595e79",
-      "previous_aar_sha256": "84315b994c8293f39af7147bcac536c156b02c30a46a0551f78daf6a65c23e50",
+      "previous_aar_sha256": "373b1c2db87076033cee183bd673f4c07e0665708dfe11dcd49b684b8e7a5f4f",
       "input_delta_from_previous": {
         "topic_count": 0,
         "validation_resource_count": null,
@@ -2567,10 +2567,13 @@
   "latest_publication_health": "READER_VERIFIED",
   "provenance_warnings": [],
   "image_aar_warning": null,
-  "worker_closeout_verified": false,
+  "worker_closeout_verified": true,
   "worker_checkpoint_consistency": {
-    "result": "MISMATCH",
-    "reason": "worker_not_closed_for_exact_job"
+    "result": "PASS",
+    "accepted_images": 6,
+    "actual_generations": 7,
+    "content_changed": false,
+    "first_party_scheduler_attested": false
   },
   "watchlist_title_collisions": 0,
   "postpublication_incidents_recorded": null,
@@ -2585,14 +2588,14 @@
   "postpublication_video_playback_status": "TWO_PUBLISHED_VIDEOS_PLAYBACK_PASS",
   "image_route_preflight_recorded": false,
   "ci_incomplete_staging_failures_audited": false,
-  "publication_and_visual_complete": false,
+  "publication_and_visual_complete": true,
   "compiler_verified": true,
   "images_released": true,
-  "visual_24_pass": false,
+  "visual_24_pass": true,
   "image_count": 6,
   "work_usage_percent": null,
   "work_usage_source": null,
-  "generation_start_observed_at": null,
+  "generation_start_observed_at": "2026-12-12T05:19:29.330Z",
   "scheduler_start_attested": false,
   "scientific_paper_coverage": {
     "status": "NOT_RECORDED",
@@ -2628,7 +2631,7 @@
     },
     {
       "title": "Image review",
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-12/reviews/live/image-element24/semantic-reviews.json"
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-12/reviews/live/semantic-pixel-review.json"
     },
     {
       "title": "Original image AAR",
@@ -2644,11 +2647,11 @@
     },
     {
       "title": "Top 10 ranked topic report",
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/f57a470db83a9698e6c6f2e2b0fec34a74a1099c/signals/ai-topic-top10/2026-12-11.json"
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/1f7a24a49dcdb3d29e79f45040ec37d90ccf2058/signals/ai-topic-top10/2026-12-11.json"
     },
     {
       "title": "Top 10 run after-action receipt",
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/f57a470db83a9698e6c6f2e2b0fec34a74a1099c/signals/ai-topic-top10/2026-12-11.aar.json"
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/1f7a24a49dcdb3d29e79f45040ec37d90ccf2058/signals/ai-topic-top10/2026-12-11.aar.json"
     },
     {
       "title": "Compiler Top 10 input snapshot",
@@ -2867,153 +2870,153 @@
     "expected_targets": 24,
     "live_hashes_verified": 6,
     "unavailable_target_id_count": 0,
-    "pass_count": 0,
+    "pass_count": 24,
     "issue_count": 0,
-    "gap_count": 24,
+    "gap_count": 0,
     "targets": [
       {
         "target_id": "dec12-capability-bottlenecks:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Dated edition on desktop. Several blue idea streams converge between ochre rock walls, squeeze through a testing bottleneck and split into possible paths downstream. The entire image fits above the enlargement link.",
+        "capture_sha256": "c9fd5eb26dbefaad84615372f65abc5aebb20286afafbf76a308e3b08dbadbfa"
       },
       {
         "target_id": "dec12-capability-bottlenecks:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Dated edition on mobile. All four labels remain clear at 320 px. The narrow blue gap beneath Hard tasks contrasts with the broad input. The entire image fits above the enlargement link.",
+        "capture_sha256": "60774da54b09e69ba51e54cfb365904d2d60a3821b23f733eec07b2e99b6e57c"
       },
       {
         "target_id": "dec12-capability-bottlenecks:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Permanent article on desktop. Several blue idea streams converge between ochre rock walls, squeeze through a testing bottleneck and split into possible paths downstream. The entire image fits above the enlargement link.",
+        "capture_sha256": "05318dfa601f5d3c0750ad11736d4eade548e266814553509ba36d7565b40f5e"
       },
       {
         "target_id": "dec12-capability-bottlenecks:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Permanent article on mobile. All four labels remain clear at 320 px. The narrow blue gap beneath Hard tasks contrasts with the broad input. The entire image fits above the enlargement link.",
+        "capture_sha256": "25071f2530f12360372362577b225a1af35d6095355857b89e206d19b7f02e5c"
       },
       {
         "target_id": "dec12-cryoanalysisbench:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Dated edition on desktop. Three film views sit above a purple density map with an exposed teal helix. A circular detail enlarges the atomic model, separate from the 100-task benchmark count. The entire image fits above the enlargement link.",
+        "capture_sha256": "f0e3ebfed7fe94c30f8b312a4ebcb498dee191bfca91510e53b7d5c4f0ca990d"
       },
       {
         "target_id": "dec12-cryoanalysisbench:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Dated edition on mobile. Both leaders reach their specimens. The detached count and all labels are readable at 320 px without implying a pass rate. The entire image fits above the enlargement link. Fine lettering is small at phone width, with independent enlargement available.",
+        "capture_sha256": "94d8aa26a1bdb4c940a468973cf41a6c13ae9e5465be093d92d7ef7e7186ff23"
       },
       {
         "target_id": "dec12-cryoanalysisbench:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Permanent article on desktop. Three film views sit above a purple density map with an exposed teal helix. A circular detail enlarges the atomic model, separate from the 100-task benchmark count. The entire image fits above the enlargement link.",
+        "capture_sha256": "807772783a8e120fb0ba5aa05b895742b36ed3a92287362805005c3ac8cf5fa5"
       },
       {
         "target_id": "dec12-cryoanalysisbench:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Permanent article on mobile. Both leaders reach their specimens. The detached count and all labels are readable at 320 px without implying a pass rate. The entire image fits above the enlargement link. Fine lettering is small at phone width, with independent enlargement available.",
+        "capture_sha256": "b619242a0b45105981ff77c38067f285b9841147e543898fab6976edfdba00fc"
       },
       {
         "target_id": "dec12-crypto-research-letter:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Dated edition on desktop. A level engraved balance holds a burgundy reported claim on the left and an access request on the right. Two plaques below say the review remains open. The entire image fits above the enlargement link.",
+        "capture_sha256": "3dec8178ac049d698572b035fad1a0bdb82d8b897b83a92248c8a896d9cea365"
       },
       {
         "target_id": "dec12-crypto-research-letter:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Dated edition on mobile. At 320 px the two pans are distinct, both document titles can be read and Still open remains visible under Review. The entire image fits above the enlargement link. Fine lettering is small at phone width, with independent enlargement available.",
+        "capture_sha256": "ce70a865a6c015b32d5a8a59adde41c68c3b62e067574ddb4343918aff1f1219"
       },
       {
         "target_id": "dec12-crypto-research-letter:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Permanent article on desktop. A level engraved balance holds a burgundy reported claim on the left and an access request on the right. Two plaques below say the review remains open. The entire image fits above the enlargement link.",
+        "capture_sha256": "36da001b3aec95af905dde3aa07e2639714c74058fa56050e6b4a557a7702c38"
       },
       {
         "target_id": "dec12-crypto-research-letter:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Permanent article on mobile. At 320 px the two pans are distinct, both document titles can be read and Still open remains visible under Review. The entire image fits above the enlargement link. Fine lettering is small at phone width, with independent enlargement available.",
+        "capture_sha256": "e6ffe59f7a1d7099e5eec4bc764a69fefc647a68e921446b88fea241293b262a"
       },
       {
         "target_id": "dec12-benefits-system-attacks:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Dated edition on desktop. A row of red envelopes beneath 112 notified separates the service update from the unresolved question of AI involvement in the investigation. The entire image fits above the enlargement link.",
+        "capture_sha256": "6e0ba59e767bd5861a121df06245798c200c81b53ff2007da92b329ff9dafd99"
       },
       {
         "target_id": "dec12-benefits-system-attacks:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Dated edition on mobile. Visible white space now separates the upper headline from the open flap. All four lines are clear at 320 px. The entire image fits above the enlargement link.",
+        "capture_sha256": "8dee1e3f68e96031a565931cbab71588f57007a86c8b109109261cb9e5934f07"
       },
       {
         "target_id": "dec12-benefits-system-attacks:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Permanent article on desktop. A row of red envelopes beneath 112 notified separates the service update from the unresolved question of AI involvement in the investigation. The entire image fits above the enlargement link.",
+        "capture_sha256": "7c01e4d987bd80e59ded3c9a5c5f67c985ebdaf3c8db3222ae838e587b540866"
       },
       {
         "target_id": "dec12-benefits-system-attacks:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Permanent article on mobile. Visible white space now separates the upper headline from the open flap. All four lines are clear at 320 px. The entire image fits above the enlargement link.",
+        "capture_sha256": "1cb366ad0e51afb83af418dc2640a4e5901c0c97c583d1012f92a9ad977362a5"
       },
       {
         "target_id": "dec12-gpt63-astra:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Dated edition on desktop. A clock with one blocked orange sector and three teal alternatives sits beside a closed invitation. An orange band across the envelope says Ask first. The entire image fits above the enlargement link.",
+        "capture_sha256": "d8da4a4b1150a0ab8e4d429d888b0f24316d67e2b2e05e6cb0bc7578986ab808"
       },
       {
         "target_id": "dec12-gpt63-astra:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Dated edition on mobile. The dial and envelope remain separated at 320 px. The band clearly puts permission before sending the invitation. The entire image fits above the enlargement link.",
+        "capture_sha256": "c62b451e2bf3c30c15a40b62892af02043ea663b3afd3e92523681e551a11b12"
       },
       {
         "target_id": "dec12-gpt63-astra:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Permanent article on desktop. A clock with one blocked orange sector and three teal alternatives sits beside a closed invitation. An orange band across the envelope says Ask first. The entire image fits above the enlargement link.",
+        "capture_sha256": "dfd11645b96ed2cea47e8a49822a1b1782d1e96a867aa9ca453cbbe2200af4a8"
       },
       {
         "target_id": "dec12-gpt63-astra:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Permanent article on mobile. The dial and envelope remain separated at 320 px. The band clearly puts permission before sending the invitation. The entire image fits above the enlargement link.",
+        "capture_sha256": "9dcf964b5ac958072b24e709593b285e02cdcc7d84c095252c674b963e80d652"
       },
       {
         "target_id": "dec12-autopilot-agent-skill:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Dated edition on desktop. A green paper fold rises from a draft to a gold owner review pocket. A narrow branch marked Auto merge on leads to the lower pocket for eligible edits. The entire image fits above the enlargement link.",
+        "capture_sha256": "6b86c2ea2ee3aa982ec76860cd11e098754a1ae62d1bf70b8565c9ac952f8ee7"
       },
       {
         "target_id": "dec12-autopilot-agent-skill:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Dated edition on mobile. At 320 px the lower branch and the higher review route are distinct. Each of the four short leaders meets a paper edge or fold. The entire image fits above the enlargement link. Fine lettering is small at phone width, with independent enlargement available.",
+        "capture_sha256": "01b56619982992dc5ea8bded2bb3544a5683cb65d823e5416a20815506cae18a"
       },
       {
         "target_id": "dec12-autopilot-agent-skill:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Permanent article on desktop. A green paper fold rises from a draft to a gold owner review pocket. A narrow branch marked Auto merge on leads to the lower pocket for eligible edits. The entire image fits above the enlargement link.",
+        "capture_sha256": "0776c7a876a7ffe8cdc044aadce0dd8f163f2e1f54a7b2486b4a0e463a9d2b36"
       },
       {
         "target_id": "dec12-autopilot-agent-skill:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Permanent article on mobile. At 320 px the lower branch and the higher review route are distinct. Each of the four short leaders meets a paper edge or fold. The entire image fits above the enlargement link. Fine lettering is small at phone width, with independent enlargement available.",
+        "capture_sha256": "a62eed5a8878bed9b03d8644cf2cf2c98b78cf28b47c521dd3b7c27501f2bd73"
       }
     ]
   },
@@ -3135,7 +3138,7 @@
   },
   "status_dimensions": {
     "publication": "VERIFIED",
-    "images": "INCOMPLETE",
+    "images": "RELEASED_AND_24_CONTEXTS_VERIFIED",
     "top10": "RECEIPTS_OBSERVED",
     "system": "PARTIAL",
     "autonomy": "FAIL_OWNER_RECOVERY",
@@ -4779,7 +4782,7 @@
       "mode": "DAILY_EVIDENCE_LED_TRIAGE",
       "next_cumulative_review": "2026-12-02",
       "cumulative_review_due_today": false,
-      "finding_count": 1,
+      "finding_count": 2,
       "open_production_blockers": 0,
       "findings": [
         {
@@ -4788,8 +4791,17 @@
           "owner": "Compiler / Recovery",
           "observation": "4 failed protected publication gates were recorded (4 unclassified causes).",
           "action": "Read original failed job logs, record real causes and move the relevant existing validation before the next readiness signal; do not replay the released edition.",
-          "timing": "CURRENT_CYCLE_IF_OWNED",
+          "timing": "NEXT_GENUINE_CYCLE",
           "kind": "RECURRENCE_PREVENTION"
+        },
+        {
+          "id": "PREMIUM_IMAGE_REWORK",
+          "priority": "P1",
+          "owner": "Images",
+          "observation": "1 rejected image candidates preceded the verified six-image release.",
+          "action": "Inspect saved rejection evidence and apply source-specific geometry, causal-arrow and label corrections before the next native generation.",
+          "timing": "NEXT_GENUINE_CYCLE",
+          "kind": "EFFICIENCY_LESSON"
         }
       ],
       "limitations": [
