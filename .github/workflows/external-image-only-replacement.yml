@@ -207,7 +207,22 @@ jobs:
             build/evidence/exact-binary-staging.json \
             history/site build/prewrap . "$HISTORY_HEAD" \
             build/evidence/prewrap.json
-          node scripts/verify-external-image-live.mjs build/evidence/prewrap.json build/prewrap history/site build/evidence/prewrap-live.json
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          import crypto from 'node:crypto';
+          import {auditOct8Live,OCT8_PUBLIC_BASE} from './scripts/audit-oct8-live.mjs';
+          const p=JSON.parse(fs.readFileSync('build/evidence/prewrap.json'));
+          if(p.edition_date!=='2026-12-12'||p.changed_paths.length!==14)throw Error('Unexpected prior image release');
+          const old=await auditOct8Live({fetchImpl:fetch});
+          if(old.objects_verified!==17)throw Error('Historical verification incomplete');
+          for(const row of p.changed_paths){
+            const response=await fetch(new URL(row.route,OCT8_PUBLIC_BASE),{headers:{'Cache-Control':'no-cache'}});
+            const data=Buffer.from(await response.arrayBuffer());
+            if(response.status!==200||data.length!==row.bytes||crypto.createHash('sha256').update(data).digest('hex')!==row.sha256)
+              throw Error('Prior image release changed: '+row.route);
+          }
+          fs.writeFileSync('build/evidence/prewrap-live.json',JSON.stringify({prior_release:p.changed_paths,old}));
+          NODE
       - name: Stage only exact six images and edition/story HTML, no editorial recompile
         env:
           APPLY_DEC12_LINK_WRAP: ${{ env.WRAP_RECOVERY }}
