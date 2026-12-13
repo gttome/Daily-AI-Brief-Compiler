@@ -2,30 +2,34 @@
   "schema_version": "daily-compiler-recovery-v1",
   "edition_date": "2026-12-13",
   "cycle_date": "2026-12-12",
-  "recorded_at": "2026-12-13T02:52:03.313Z",
+  "recorded_at": "2026-12-13T03:28:43.481Z",
   "mode": "work_mode_owner_directed_inline_primary_recovery",
   "owner_prompt_required": null,
   "owner_intervention": "OWNER_DIRECTED_EVENING_RELEASE",
   "protected_main_commit": "6dfe3f5de1009d8b2ba98172b5d562f59296297e",
   "source_branch": "shadow/2026-12-13",
-  "result": "VIDEO_BLOCKER_CLEARED_INLINE_PRIMARY_EDITORIAL_VALIDATION",
+  "result": "DEC13_READER_AND_SIX_IMAGES_VERIFIED_LIVE",
   "publication_deadline": {
     "local_date": "2026-12-12",
     "timezone": "America/Chicago",
     "instruction": "Release this December 13 edition as soon as its existing gates pass tonight Central time. Do not hold the written reader or image release for the previous 8:00 a.m. Central target. Scope is this edition only. No recurrence or writer changes."
   },
   "completion_dimensions": {
-    "publication": "NOT_VERIFIED",
-    "images": "NO_DATED_JOB_VERIFIED",
-    "top10": "SAME_CYCLE_REPORT_PRESENT_PARTIAL"
+    "publication": "VERIFIED_LIVE",
+    "images": "SIX_APPROVED_PNG_HASHES_AND_12_DATED_PERMANENT_PAIRINGS_VERIFIED_LIVE",
+    "top10": "SAME_CYCLE_REPORT_PRESENT_PARTIAL",
+    "image_context_closeout": "PROTECTED_CAPTURE_COMPLETED_FINAL_ARTIFACT_REVIEW_PENDING"
   },
   "ownership": {
-    "primary_active": true,
+    "primary_active": false,
     "primary_task_id": "6ac9868490b88191ac91f84d5f555994",
     "primary_last_run_id": "348ab9e0-a7cc-832c-8ce1-4a71c55acf18",
     "primary_last_run_status": "FAILED_TERMINAL",
     "recovery_invocation": "Existing Primary was invoked exactly once after checkpoint and active-writer checks. Its returned inline instructions are executing in the owner conversation, not a background worker.",
-    "checked_at": "2026-12-13T02:52:03.313Z"
+    "checked_at": "2026-12-13T03:28:43.481Z",
+    "image_task_id": "6ad6310597b0819096a8d0f1b46bffc9",
+    "image_writer_branch": "image-package/2026-12-13-native-primary",
+    "image_package_merged": true
   },
   "cause_reviews": [
     {
@@ -78,7 +82,7 @@
       ]
     }
   ],
-  "next_action": "Existing inline Primary must complete the actual editorial and bundle validation without rerunning an already-cleared video gate. Guard should check exact dated ownership and artifact evidence rather than initiate a competing producer. Run the existing image role immediately when the official eligible job exists. Do not hold this edition for 08:00.",
+  "next_action": "Leave the verified reader and six accepted live PNGs unchanged. Complete reporting-only screenshot inspection and status synchronization using the existing release evidence; do not regenerate or redeploy this verified image set.",
   "independent_research": {
     "candidate_status": "TWO_SELECTIONS_AND_RESERVE_ALL_PROTECTED_SIGNED_OUT_PASS",
     "dispositions": [
@@ -109,14 +113,19 @@
     ]
   },
   "last_status_observation": {
-    "checked_at": "2026-12-13T02:52:03.313Z",
-    "writer_liveness": "Existing Primary inline recovery is active in this owner conversation. This is not evidence of an independent background producer.",
-    "source_head": "173520b",
+    "checked_at": "2026-12-13T03:28:43.481Z",
     "preseal_result": "PASS",
     "preseal_run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49058322578",
-    "eligible_image_job_found": false,
-    "publication_verified": false,
-    "pending": "Article, podcast, watchlist and complete semantic seal. No dated reader or image package produced yet."
+    "postpublication_video_result": "TWO_PUBLISHED_VIDEOS_PLAYBACK_PASS",
+    "written_publish_run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49059515398",
+    "eligible_image_job_found": true,
+    "publication_verified": true,
+    "reader_url": "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/2026-12-13/",
+    "image_package_pull_request": "https://github.com/gttome/Daily-AI-Brief-Compiler/pull/533",
+    "image_release_run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49061403091",
+    "live_pngs_verified": 6,
+    "dated_and_permanent_image_pairings_verified": 12,
+    "home_and_latest_image_pairings_verified": 12
   },
   "independent_image_checkpoint": {
     "observed_at": "2026-12-13T03:16:57Z",
