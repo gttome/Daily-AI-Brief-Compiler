@@ -76,7 +76,7 @@ export function controller(input){
  else if(!allowed)next=gate.result;
  return {edition_date:date,deadline:done?'COMPLETE':clock[8].reached?'OVERDUE':clock[7].reached?'FINAL_HOUR':'IN_PROGRESS',
   checkpoint:clock.filter(m=>m.reached).at(-1)?.due??null,stalled:!done&&stalled,reader_verified:verified,
-  image_status:image??'UNKNOWN',guard_write_allowed:allowed,next,existing_gate:gate.result,
+  image_status:image??'UNKNOWN',guard_write_allowed:allowed,next,existing_gate:gate.result,primary_failure:gate.primary_failure??null,
   next_action:repeated?'Inspect first failing log and change input or recovery method.':gate.next_action,
   new_workers:0,regenerate_accepted_images:false};
 }

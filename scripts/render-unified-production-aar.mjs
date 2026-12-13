@@ -1,3 +1,4 @@
+import {editionImprovementEvidence,renderEditionImprovementEvidence} from './edition-improvement-evidence.mjs';
 import {summarizeNov02Evidence} from './nov02-evidence-summary.mjs';
 import {summarizeNov20Evidence,renderNov20Evidence} from './nov20-evidence-review.mjs';
 import {validateImageAfterAction,summarizeImageFirstExports,renderImageFirstExports,summarizeImageLiveFindings,renderImageLiveFindings} from './image-aar-contract.mjs';
@@ -42,6 +43,7 @@ function generateUnified(cycle,e,hashes={}) {
   const d = new Date(cycle+"T00:00:00Z"); if(!Number.isFinite(d.getTime())||d.toISOString().slice(0,10)!==cycle)throw Error("invalid-cycle-date");d.setUTCDate(d.getUTCDate()+1);
   const edition=d.toISOString().slice(0,10), gh="https://github.com/gttome/Daily-AI-Brief-Compiler", pub="https://gttome.github.io/Daily-AI-Brief-Compiler/";
   const top10=summarizeTop10(cycle,edition,e,hashes);
+  const improvements=editionImprovementEvidence(edition,e,top10);
   const reconciled=summarizeNov02Evidence(edition,e);
   const nov20=summarizeNov20Evidence(edition,e);
   const obj=k=>e[k]&&e[k].edition_date===edition?e[k]:null;
@@ -428,6 +430,7 @@ imgCols,
 "**Future reporting rule:** For cycles without an optional owner-usage record, publish the complete AAR with `Not reported`; do not reuse prior percentages, guess remaining weekly credits or delay tomorrow's production.",
 "",
 ...(sourceReadiness?[renderOct27SourceSection(sourceReadiness)]:[]),
+...(improvements?[renderEditionImprovementEvidence(improvements)]:[]),
 "## Next-edition operating handoff",
 "",
 "| Control | Recurring contract |",
@@ -457,6 +460,7 @@ imgCols,
 ].join("\n");
   const json={schema_version:"daily-compiler-unified-aar-v1",evidence_reconciliation:reconciled,oct28_source_readiness:sourceReadiness,cycle_date:cycle,edition_date:edition,result:badge,top10,end_to_end_system_status:systemStatus,autonomy_status:autonomy,confirmed_owner_intervention:confirmedOwnerRecovery,owner_intervention_incident_id:ownerIncidentId,owner_assisted_correction_pr:recoveryPr,protected_publication_failure_count:protectionEvents.length,latest_publication_health:publicationHealth?.status??null,provenance_warnings:[...new Set(provenanceWarnings)],image_aar_warning:aarWarning,worker_closeout_verified:workerClosed,worker_checkpoint_consistency:checkpoint,watchlist_title_collisions:watch?watchCollisions.length:null,postpublication_incidents_recorded:incidentLedger?readerIncidents.length:null,postpublication_video_corrections_verified:incidentLedger?readerIncidents.filter(i=>i.status==="CORRECTED_LIVE_VERIFIED").length:null,editorial_index_retry_counts:indexRetry?.counts??null,postpublication_video_playback_status:publishedVideoCheck?.result??null,image_route_preflight_recorded:reconciled.image_capability_preflight_recorded||originImages?.capability_preflight?.result==='CAPABILITY_ROUTE_PROVEN',ci_incomplete_staging_failures_audited:false,publication_and_visual_complete:!!(compilerOk&&imagesOk&&visualOk),compiler_verified:!!compilerOk,images_released:!!imagesOk,visual_24_pass:!!visualOk,image_count:imgb.length,work_usage_percent:amount,work_usage_source:amount===null?null:"owner_reported",generation_start_observed_at:timingEvents.native_generation_first_observed_at??null,scheduler_start_attested:false,scientific_paper_coverage:paperCoverage,media_topic_diversity:{status:mediaEventStatus,documented_events:eventIds.length===4?new Set(eventIds).size:null,pairwise_reviews:Array.isArray(eventReview?.comparisons)?eventReview.comparisons.length:null,original_source_truth_independently_verified:false},source_urls:sourceInfo.map(([title,url])=>({title,url}))};
   if(charts)json.charts=charts;
+  if(improvements)json.edition_improvement_evidence=improvements;
   if (edition >= '2026-12-09') json.reader_commentary = {
     tracks_in_range: audioAvailable ? 6 : null, verified_listening_paths: playbackVerified ? 12 : null,
     compiler_audio_state: audioStatus?.state ?? null, compiler_run: audioRunLink
@@ -475,7 +479,7 @@ const [cycle,inputDir,outDir] = process.argv.slice(2);
 if(!cycle||!inputDir||!outDir)throw Error("usage: node scripts/render-unified-production-aar.mjs YYYY-MM-DD evidence_dir output_dir");
 const keys=["top10-baseline","top10-outcome-baseline","top10-previous-report","top10-previous-aar","top10-improvement","execution-milestones","fallback-search-evidence","trend-consumed-source","trend-consumed-report","image-route-preflight","compiler-state","compile-receipt","postpublish-integrity","edition-bundle","image-job","image-release","image-manifest","image-after-action","image-context-reviews","image-timing","image-worker-state","owner-usage","image-task-origin","published-watchlist","publication-health","owner-intervention-incident","source-route-coverage","source-item-census","source-qualification","source-item-retries","postpublication-incidents","postpublish-video-playback","top10-report","top10-after-action","top10-report-source","trend-input","trend-search-coverage","scientific-paper-coverage"];
 keys.push('preseal-video-attempts','reader-readiness','in-practice-playback','in-practice-status');
-keys.push('postpublication-source-metadata');
+keys.push('postpublication-source-metadata','pages-budget','recent-article-history','recovery-receipt');
 const ev={},hashes={};for(const k of keys){const p=path.join(inputDir,k+".json");if(!fs.existsSync(p))continue;const bytes=fs.readFileSync(p);hashes[k]=crypto.createHash("sha256").update(bytes).digest("hex");try{ev[k]=JSON.parse(bytes.toString("utf8"));}catch{ev[k]={parse_error:true}}}
 const {markdown,json,charts}=generateUnified(cycle,ev,hashes);
 fs.mkdirSync(outDir,{recursive:true});

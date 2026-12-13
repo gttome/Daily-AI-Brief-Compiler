@@ -220,6 +220,9 @@ jobs:
           fi
       # Retried jobs share a run ID but not the attempt. Keep each Pages artifact
       # unique so deploy-pages never encounters two same-named retry uploads.
+      - id: pages_budget
+        name: Measure final staged Pages bytes and reserve capacity for images
+        run: node scripts/check-pages-budget.mjs build/shadow reader build/pages-budget.json "$TARGET_DATE"
       - uses: actions/upload-pages-artifact@v3
         with:
           name: daily-compiler-pages-${{ github.run_id }}-${{ github.run_attempt }}
@@ -304,6 +307,7 @@ jobs:
         run: |
           mkdir -p "run/shadow-runs/$TARGET_DATE/compiler"
           cp build/history-discovery-receipt.json "run/shadow-runs/$TARGET_DATE/compiler/history-discovery-receipt.json"
+          cp build/pages-budget.json "run/shadow-runs/$TARGET_DATE/compiler/pages-budget.json"
           cp build/media-freshness-receipt.json "run/shadow-runs/$TARGET_DATE/compiler/media-freshness-receipt.json"
       - name: Record independent component outcomes
         continue-on-error: true
@@ -390,7 +394,7 @@ jobs:
         if: ${{ failure() }}
         shell: bash
         env:
-          FAILED_STAGE: ${{ steps.image_handoff.outcome == 'failure' && 'IMAGE_HANDOFF' || steps.video_playback.outcome == 'failure' && 'VIDEO_PLAYBACK' || steps.media_history.outcome == 'failure' && 'MEDIA_HISTORY' || (steps.reader_materialize.outcome == 'failure' || steps.edition_reader_stage.outcome == 'failure' || steps.edition_reader_live.outcome == 'failure') && 'READER_COMPATIBILITY' || 'PUBLICATION_PIPELINE' }}
+          FAILED_STAGE: ${{ steps.image_handoff.outcome == 'failure' && 'IMAGE_HANDOFF' || steps.video_playback.outcome == 'failure' && 'VIDEO_PLAYBACK' || steps.media_history.outcome == 'failure' && 'MEDIA_HISTORY' || (steps.reader_materialize.outcome == 'failure' || steps.edition_reader_stage.outcome == 'failure' || steps.edition_reader_live.outcome == 'failure') && 'READER_COMPATIBILITY' || steps.pages_budget.outcome == 'failure' && 'PAGES_BUDGET' || 'PUBLICATION_PIPELINE' }}
         run: |
           set -euo pipefail
           case "${TARGET_BRANCH:-}" in shadow/20??-??-??) ;; *) exit 0 ;; esac
@@ -411,6 +415,11 @@ jobs:
           git -C run config user.name "Daily Brief Publication Health"
           git -C run config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git -C run add "shadow-runs/$TARGET_DATE/publication-health.json"
+          if [ "$FAILED_STAGE" = PAGES_BUDGET ] && test -s build/pages-budget.json; then
+            mkdir -p "run/shadow-runs/$TARGET_DATE/compiler"
+            cp build/pages-budget.json "run/shadow-runs/$TARGET_DATE/compiler/pages-budget.json"
+            git -C run add "shadow-runs/$TARGET_DATE/compiler/pages-budget.json"
+          fi
           if node scripts/brief-continuity.mjs checkpoint "run/shadow-runs/$TARGET_DATE"; then
             git -C run add "shadow-runs/$TARGET_DATE/compiler/continuity.json" || echo "::warning::Diagnostic staging deferred"
           fi

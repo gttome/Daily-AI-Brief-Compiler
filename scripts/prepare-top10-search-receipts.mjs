@@ -58,7 +58,17 @@ const selected_mappings=validPrior&&Array.isArray(prior?.selected_mappings)&&bun
   return Array.isArray(records)&&records.some(r=>(r?.source?.url??r?.url)===m.url&&
    (r?.id??(r?.source?.url??r?.url))===m.item_id);
  }):[];
+const outcomes=validPrior&&Array.isArray(prior.editorial_outcomes)&&bundle?
+ prior.editorial_outcomes.filter(r=>{
+  if(!expected.searches.some(x=>x.topic_id===r?.topic_id)||typeof r.reason!=='string'||r.reason.trim().length<12)return false;
+  if(prior.editorial_outcomes.filter(x=>x?.topic_id===r.topic_id).length!==1)return false;
+  if(r.outcome==='SKIPPED')return !r.related_url&&!selected_mappings.some(x=>x.topic_id===r.topic_id);
+  return r.outcome==='RELATED'&&https(r.related_url)&&
+   [bundle.stories,bundle.videos,bundle.podcasts].some(items=>Array.isArray(items)&&
+   items.some(x=>(x?.source?.url??x?.url)===r.related_url));
+ }):[];
 const output={...expected,searches:expected.searches,selected_mappings,
+ ...(input.edition_date>='2026-12-14'&&outcomes.length?{editorial_outcomes:outcomes}:{}),
  receipt_recovery:{schema_version:'bounded-top10-recovery-v1',
    source:'exact_consumed_report',genuine_attempts_preserved:preserved,
    invalid_or_duplicate_rows_discarded:discarded,

@@ -1,3 +1,4 @@
+import {editionImprovementEvidence,renderEditionImprovementEvidence} from './edition-improvement-evidence.mjs';
 import {summarizeNov02Evidence} from './nov02-evidence-summary.mjs';
 // Read-only evidence compiler: no network, image generation, site publication, scheduler or AI calls.
 import fs from 'node:fs';
@@ -16,7 +17,7 @@ const FILES=['top10-baseline','top10-outcome-baseline','top10-previous-report','
  'compiler-task-origin','image-task-origin','publication-health','video-playback-failures','owner-intervention-incident',
  'source-route-coverage','source-item-census','source-qualification',
  'source-item-retries','postpublication-incidents','postpublish-video-playback',
- 'top10-report','top10-after-action','top10-report-source','trend-input','trend-search-coverage','scientific-paper-coverage'];
+ 'top10-report','top10-after-action','top10-report-source','trend-input','trend-search-coverage','scientific-paper-coverage','pages-budget','recent-article-history','recovery-receipt','preseal-video-attempts'];
 const TASKS={
  compiler:'6ac9868490b88191ac91f84d5f555994',
  images:'6acac88cff048191ba02e5b2bcb3becb'
@@ -287,6 +288,8 @@ export function compileDailyReports({cycleDate,evidence={},hashes={}}){
  const top10=summarizeTop10(cycleDate,date,evidence,hashes);
  compiler.top10_discovery={report_status:top10.report_status,handoff_status:top10.handoff_status,
   search_status:top10.search_status,source_commit:top10.source_commit,report_sha256:top10.report_sha256};
+ const improvements=editionImprovementEvidence(date,evidence,top10);
+ if(improvements)compiler.edition_improvement_evidence=improvements;
  const trendComplete=top10.end_to_end_ready===true;
  const endToEnd=!top10.applicable?'NOT_APPLICABLE_BEFORE_TOP10':
    (compiler.result==='SUCCESS'&&images.result==='SUCCESS'&&trendComplete?
@@ -354,6 +357,7 @@ export function renderMarkdown(report){
   rows.map(([k,v])=>'| '+k+' | '+String(v??'UNKNOWN').replace(/\|/g,'/')+' |').join('\n')+
   '\n\n## Evidence and limitations\n\n'+defects+'\n\n'+
   (report.oct28_source_readiness?renderOct27SourceSection(report.oct28_source_readiness)+'\n\n':'')+
+  (report.edition_improvement_evidence?renderEditionImprovementEvidence(report.edition_improvement_evidence)+'\n':'')+
   (isRoll&&report.top10?renderTop10Section(report.top10)+'\n\n':'')+
   '## Operational result\n\n'+
   (isRoll?report.note:

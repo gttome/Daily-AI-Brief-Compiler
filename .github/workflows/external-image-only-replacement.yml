@@ -252,6 +252,9 @@ jobs:
           test "$(git ls-remote origin refs/heads/main | awk '{print $1}')" = "$GITHUB_SHA"
           test "$(git ls-remote origin refs/heads/shadow-pages-history | awk '{print $1}')" = "$HISTORY_HEAD"
       - uses: actions/configure-pages@v5
+      - name: Measure completed site size before uploading the six-image release
+        if: env.EXACT_LIVE_RESUME != 'true'
+        run: node scripts/check-pages-budget.mjs build/patched complete build/evidence/image-pages-budget.json "$TARGET_DATE"
       - uses: actions/upload-pages-artifact@v3
         if: env.EXACT_LIVE_RESUME != 'true'
         with:
@@ -337,6 +340,9 @@ jobs:
         run: |
           MODE="$(node --input-type=module -e "import {readImageProcessVersions} from './scripts/image-process-versions.mjs';process.stdout.write(readImageProcessVersions().image_status_sync_mode)")"
           echo "IMAGE_PUBLIC_SYNC_MODE=$MODE" >> "$GITHUB_ENV"
+      - name: Measure final image-status site size before uploading
+        if: env.IMAGE_PUBLIC_SYNC_MODE == 'public_sync_v2'
+        run: node scripts/check-pages-budget.mjs build/patched complete build/evidence/image-final-pages-budget.json "$TARGET_DATE"
       - uses: actions/upload-pages-artifact@v3
         if: env.IMAGE_PUBLIC_SYNC_MODE == 'public_sync_v2'
         with:

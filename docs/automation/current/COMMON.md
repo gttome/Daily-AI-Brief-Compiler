@@ -1,5 +1,7 @@
 # Current Daily Brief task contract
 
+For edition December 14 onward, apply the [December 13 AAR operating changes](../DEC13_AAR_FOLLOW_THROUGH.md) for each role. The existing daily reporter owns the consolidated receipt; no new recurrence is needed.
+
 **December 12 owner approval.** Apply the [publication and recovery runbook](../PUBLICATION_CONTINUITY.md) for the next unlocked edition. At every existing checkpoint apply the publication priority, evidence and deadline rules across roles. Continue independent work without scheduling extra runs.
 
 ## Publication comes first — standing owner directive, December 12 edition onward
