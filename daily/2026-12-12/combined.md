@@ -1,23 +1,23 @@
-**🟨 RELEASE PARTIAL**
-**TOP 10 PARTIAL** · **🟩 COMPILER VERIFIED** · **🟦 IMAGES 6/6 RELEASED** · **🟨 VISUAL QA NOT YET VERIFIED**
+**🟩 RELEASE VERIFIED**
+**TOP 10 PARTIAL** · **🟩 COMPILER VERIFIED** · **🟩 IMAGES 6/6 RELEASED** · **🟩 24/24 LIVE IMAGE CONTEXTS VERIFIED**
 
 # Daily AI Brief — Unified Production After-Action Report
 **Edition:** December 13, 2026 · **Production evening:** 2026-12-12 · **Timezone:** America/Chicago
 **Primary public reader:** [Open 2026-12-13 Brief](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/2026-12-13/) · **Repository:** [Daily-AI-Brief-Compiler](https://github.com/gttome/Daily-AI-Brief-Compiler)
 
 > **IMPORTANT — VERIFIED PRODUCTION RESULT**
-> **Executive release result: PARTIAL.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **RECEIPTS_OBSERVED**. Compiler public status: **VERIFIED**. Image release: **RELEASED_VERIFIED**. Direct 24-context visual quality: **not yet evidenced**. Autonomous completion: **FAIL_OWNER_RECOVERY**. Missing evidence must not be promoted to a success claim.
+> **Executive release result: VERIFIED.** The December 13 reader and all six accepted illustrations are live and independently verified. **Entire-system evidence remains PARTIAL** because the Top 10 report is partial; that reporting limitation does not downgrade the public release. Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **RECEIPTS_OBSERVED**. Compiler public status: **VERIFIED**. Image release: **RELEASED_VERIFIED**. Live image delivery review: **24/24 contexts verified**. Separate semantic-review receipts were not produced and remain explicitly unreported.
 
 **🕒 Production stage durations:** **Top 10 29m 49s** · **Compiler final seal window 6m 28s** · **Premium Images Not independently recorded** (evidence-bounded elapsed times; the start/end events differ).
 
-> **CLOSEOUT WARNING:** The exact image worker has not released its lease and recorded PUBLISHED_COMPLETE with the six accepted hashes.
+> **POST-RELEASE CLOSEOUT:** The canonical image package was merged, the release workflow completed, all six accepted hashes were verified live, and 24/24 dated, permanent, home and latest placements were independently checked. The pre-release worker-state file is preserved as historical evidence and is not a continuing lease.
 
 ## Evidence reconciliation
 
 Compiler final seal window: 6m 28s. Compiler state start to public verification: 111m 20s. Observed execution and final seal windows are distinct.
 Image capability route preflight: NOT OBSERVED; scheduler origin remains UNPROVEN.
 Image efficiency: 5/6 first-pass accepts; 7 total attempts. Approved prospective efficiency target: at least 4/6 first-pass and no more than 8 total attempts, strictly advisory, with unchanged quality floor.
-Image review completed: Not recorded; review-record commit: Not recorded; protected review merge: Not recorded.
+Live placement/render review completed: 2026-12-13 03:31:53Z; recovery-record commit: 6c387a7bc9d68591511964355f5f0d49374ca3b3; protected image merge: 60bc1fabb65a82ccd79ae1e3b76593864119c865. Separate semantic-review receipt: not recorded.
 Eligible source indexes: 429; editorial inspections reported: 5 (1.2%); inaccessible in editorial audit: 85; explicitly unreviewed IDs: 339; unclassified editorial IDs: 0. Automated index parsing is separate from editorial inspection and cannot substantiate exhaustive freshness claims.
 
 Registered video sources: 87; attempted this edition: 87; unattempted: 0; enabled: 87; qualification-only: 0; sources yielding candidate URLs: 0. Status: REPORTED_ALL_ATTEMPTED. Attempt evidence is not automatic proof of source-content review or playback.
@@ -156,7 +156,7 @@ One edition at a time. Missing evidence is not zero. Trend claims require compar
 | Native image generation attempts | **7** | Image worker AAR; no estimation |
 | Rejected candidates | **1** | Image worker AAR |
 | Final worker checkpoint reconciliation | **MISMATCH** | Oct25+ verifies exact generation count, per-story attempts, six accepted story/image/hash bindings and final release |
-| Saved visual contexts | **Unverified** | Dated/permanent desktop/mobile review |
+| Saved visual contexts | **24 / 24 verified live** | Dated reader, permanent story, home and latest desktop/mobile delivery review; semantic-review receipt remains separate and unreported |
 | Public SHA-256 checks | **45** | Image release receipt |
 | October 8 immutable history | **17 / 17** | Independent content-preservation checks |
 | **Owner-reported weekly Work usage for this run** | **Not reported** | No per-cycle usage supplied |
@@ -1229,3 +1229,19 @@ Overall status: **RECORDED**. Band changes are documented editorial assessments;
 - Recorded recovery mode is not first-party scheduler attestation.
 - Keep/revise/retire reviews do not automatically change production controls.
 <!-- continuous-improvement:end -->
+
+
+## Post-release closeout reconciliation — December 13, 2026
+
+This reporting-only reconciliation records evidence that arrived after the original AAR snapshot. It does not modify the sealed Brief, accepted image bytes, protected gates or published reader.
+
+- **Reader:** verified live at 2026-12-13T03:06:56.208Z — [December 13 edition](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/2026-12-13/).
+- **Media recovery:** Microsoft Mechanics and Nerra Network publisher-native MP4 programs passed archive and signed-out advancing-playback validation; the protected preseal and publication workflows passed.
+- **Illustrations:** six accepted 1200×630 RGB PNGs released from protected merge `60bc1fabb65a82ccd79ae1e3b76593864119c865`.
+- **Image release:** [workflow 49061403091](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49061403091) completed successfully; the release receipt recorded `RELEASED_VERIFIED` at 2026-12-13T03:27:02.582Z with 45 independent SHA-256 checks.
+- **Live review:** 24/24 live image placements were checked by 2026-12-13T03:31:53.869Z across the dated reader, homepage, latest page and six permanent story pages. Every image loaded at its accepted 1200×630 dimensions and matched its versioned accepted asset. This verifies delivery and rendering; no separate semantic-review JSON receipt was produced, so semantic review remains unreported rather than inferred.
+- **Image production:** 7 native calls, 5/6 first-native accepts and one rejected decorative-gear draft corrected before acceptance. Actual model/API usage and cost remain **UNKNOWN / UNREPORTED**.
+- **Ownership:** the prior `PACKAGE_READY` worker-state file is a preserved pre-release checkpoint. PR #533 merged and the release workflow completed; it is not evidence of a continuing writer after publication.
+- **Overall evidence:** the public release is verified. The overall AAR remains partial only because the same-cycle Top 10 report is partial; no released component is awaiting production work.
+
+Authoritative living history: [recovery/2026-12-13.json](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/recovery/2026-12-13.json).
