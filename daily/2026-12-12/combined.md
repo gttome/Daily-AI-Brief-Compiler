@@ -136,7 +136,7 @@ One edition at a time. Missing evidence is not zero. Trend claims require compar
 | Video discovery source attempts | **87 / 87** | Attempt evidence across enabled and qualification-only leads; REPORTED_ALL_ATTEMPTED. Not a claim of full content review or player verification | 
 | Duplicate active Watchlist display titles | **0** | Published canonical Watchlist only; historical evidence retained |
 | Original-release video playback (historical) | **TWO_PUBLISHED_VIDEOS_PLAYBACK_PASS** | Later reader corrections may replace these originally verified videos; see incident register | 
-| Postpublication reader incidents | **NOT_RECORDED** | Edition-specific owner reports and corrective PRs, not inferred absence | 
+| Postpublication reader incidents | **1 — RESOLVED** | December 13 initially published without its required reader; protected PRs #535–#537 restored it and run 49066321123 verified the live result | 
 | Verified postpublication video corrections | **NOT_RECORDED** | Incident register tracks correction PR, actual playback evidence and reader preservation |
 | Editorial index second-pass attempts | **5** | Bounded public GET retries only; never proof of original article reading |
 | Editorial index reads recovered | **2** | Successful page fetch can still yield zero eligible dated items |
@@ -146,8 +146,8 @@ One edition at a time. Missing evidence is not zero. Trend claims require compar
 | **Compiler final seal window** | **6m 28s (6.5 min)** | Final sealed-state timestamp → verified public reader; initial execution is separate |
 | **Image processing stage duration** | **31m 57s** | First accepted PNG Git checkpoint to committed review record |
 | First accepted PNG to visual review completion | **19m 19s** | Uses the pixel review completion timestamp |
-| In Practice companion recordings | **Unverified** | [Dated reader manifest](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/2026-12-13/audio/readiness.json) |
-| Public Short and Full listening paths | **Unverified** | [Compiler audio check](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49059515398) |
+| In Practice companion recordings | **6 / 6 LIVE** | Six source-bound tracks, 120.933–132.691 seconds; [verified correction](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49066321123) |
+| Public Short and Full listening paths | **12 / 12 PASS** | Six Short and six Full article-choice checks passed on the public December 13 reader |
 | Image scheduled-to-final-review window | **Not independently recorded** | Only with a saved one-cycle schedule anchor; does not attest exact generation start |
 | Executor-observed generation-to-final-review | **34m 10s** | Only if the worker recorded a same-execution clock before its first native call; not independently verified provider runtime |
 | Accepted premium PNGs | **6 / 6** | Exact package and public release hashes |
@@ -1228,3 +1228,25 @@ Overall status: **RECORDED**. Band changes are documented editorial assessments;
 - Recorded recovery mode is not first-party scheduler attestation.
 - Keep/revise/retire reviews do not automatically change production controls.
 <!-- continuous-improvement:end -->
+
+
+## December 13 reader incident and protected recovery
+
+The first public release contained the written Brief, media and six accepted illustrations but omitted the required reader layer. The protected preflight could not find the dated In Practice handoff; an advisory audio-deferred path incorrectly allowed publication to continue. This was a public functionality failure, not a prepublication candidate rejection.
+
+Protected PRs [#535](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/535), [#536](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/536) and [#537](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/537) restored the existing sealed edition without changing its stories, videos, images or accepted hashes. [Workflow 49066321123](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49066321123) completed successfully. PR [#538](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/538) standardized the compact controls and the current recovery/publication contracts now require the exact six-story handoffs, staged reader and live playback evidence for future editions.
+
+| Story | Podcast | In Practice | Short | Full |
+|---|---:|---:|---|---|
+| Ask a proactive assistant to bring you one real decision | 195.040 s | 124.782 s | PASS | PASS |
+| Build a customer reply skill that knows when to stop | 202.901 s | 124.782 s | PASS | PASS |
+| Use disagreement to find the footage a person should inspect | 200.174 s | 132.691 s | PASS | PASS |
+| Separate urgent response from reporting an AI near miss | 209.510 s | 122.094 s | PASS | PASS |
+| Can the next training stage use what the agent left behind? | 206.644 s | 120.933 s | PASS | PASS |
+| Keep the same agent job when it moves to Kubernetes | 201.277 s | 128.296 s | PASS | PASS |
+
+**Measured result:** six Podcast tracks, six In Practice tracks and **12/12 Short/Full playback paths passed** by 2026-12-13T04:43:27.046Z; the protected history record followed at approximately 2026-12-13T04:43:31Z. The live page exposes the reader shell, Read along, voice-command option, six compact article-control rows and six original-publisher links.
+
+**Rights state:** zero full-source article recordings were authorized. Each **Read article** control is therefore visibly disabled while its **Original** publisher link remains available. This is the expected rights-safe state, not a missing reader feature.
+
+**Runtime and cost:** the correction used the existing protected workflow. Model/API usage, invoice cost and first-party scheduler origin remain **UNKNOWN / UNREPORTED**.
