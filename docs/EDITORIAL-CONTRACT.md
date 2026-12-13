@@ -35,7 +35,7 @@ Each story requires a headline, source date, authoritative/credible source, prof
 
 ## Per-article audio controls
 
-Use the owner-approved compact row on each of the six article items in every new edition. On the edition page, place it directly below the headline and the separate **Share** control, above the article body. Group the controls in this exact order and casing: **Summary**, **Read article**, **Podcast**, **In Practice**. Immediately after the buttons, show **Original · <publisher> ↗** as a separate link to that article's verified original source. Open it in a new tab without replacing the Brief or the reader. Keep the row on one line where space allows. On narrow screens, let it wrap in the same order without clipping or horizontal scrolling.
+Use the owner-approved compact row on each of the six article items in every new edition. On the edition page, place it directly below the headline and the separate **Share** control, above the article body. Group the controls in this exact order and casing: **Summary**, **Read article**, **Podcast**, **In Practice**. Immediately after the buttons, show `Original · <publisher> ↗` as a separate link to that article's verified original source. Open it in a new tab without replacing the Brief or the reader. Keep the row on one line where space allows. On narrow screens, let it wrap in the same order without clipping or horizontal scrolling.
 
 - **Summary** starts that article's Brief summary.
 - **Read article** plays the full original only when public narration is cleared and a playable recording is available. Otherwise keep the button visible in its position, muted and disabled, and leave **Original** active.
