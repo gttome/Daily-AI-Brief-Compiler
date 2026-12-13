@@ -1,6 +1,6 @@
 # 2026-12-13 premium image after-action report
 
-**Status: PACKAGE_READY_PUBLIC_RELEASE_NOT_YET_VERIFIED**. This is image-lane status, not unattended certification of the editorial producer.
+**Status: PUBLISHED_COMPLETE**. This is image-lane status, not unattended certification of the editorial producer.
 
 | Metric | Observed result |
 |---|---|
@@ -11,9 +11,9 @@
 | First accepted binary commit | 32c75fcad99b9c31e28037130fab95ae347f9076 |
 | Executor observed run start | 2026-12-13T03:08:13Z (self-attested, not scheduler telemetry) |
 | First native generation clock | 2026-12-13T03:09:33.430Z (observed before tool call) |
-| Public release | PENDING_PROTECTED_RELEASE |
-| Public verified time | Not recorded |
-| Final saved-context review | STANDALONE_AND_SET_PASS_LIVE_PENDING; 0 targets |
+| Public release | RELEASED_VERIFIED |
+| Public verified time | 2026-12-13T03:27:02.582Z |
+| Final saved-context review | PASS; 24 targets |
 | Weekly usage | UNKNOWN |
 
 ## First export and native effort
@@ -124,10 +124,12 @@ Job SHA-256: 5a15bceafca29166e8904b7e37db3d54a949cce16a6081ef7a9cc23edab45f49. O
 
 The actual generation start is 2026-12-13T03:09:33.430Z; its provenance is executor_observed_before_first_native_call. No precise active native runtime is inferred.
 
-Visual review path: Not recorded. Real pixel inspection is required; neither workflow success nor screenshot counts imply visual PASS.
+Visual review path: external-image-packages/2026-12-13/reviews/live/semantic-pixel-review.json. Real pixel inspection is required; neither workflow success nor screenshot counts imply visual PASS.
 
 User requested the Dec 13 edition on the Dec 12 evening. The source publication unlocked this sole image branch immediately. The scheduled image role was manually invoked once in this conversation.
 
 No owner art approval, live image result, 24-context result or actual provider technical usage is inferred before those observations.
+
+All 24 actual release screenshot image regions were inspected individually in four views per story. The PNGs and mappings were independently rechecked on the dated, permanent, home and Latest routes. No repeated generation or image release was used.
 
 Owner personal artwork acceptance is not inferred. Preserve all accepted PNG bytes, prior receipts and existing recurrence. Unknown usage never blocks publication.
