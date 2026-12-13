@@ -136,7 +136,7 @@ One edition at a time. Missing evidence is not zero. Trend claims require compar
 | Video discovery source attempts | **87 / 87** | Attempt evidence across enabled and qualification-only leads; REPORTED_ALL_ATTEMPTED. Not a claim of full content review or player verification | 
 | Duplicate active Watchlist display titles | **0** | Published canonical Watchlist only; historical evidence retained |
 | Original-release video playback (historical) | **TWO_PUBLISHED_VIDEOS_PLAYBACK_PASS** | Later reader corrections may replace these originally verified videos; see incident register | 
-| Postpublication reader incidents | **NOT_RECORDED** | Edition-specific owner reports and corrective PRs, not inferred absence | 
+| Postpublication reader incidents | **1 — RESOLVED** | December 13 initially published without its required reader; protected PRs #535–#537 restored it and run 49066321123 verified the live result | 
 | Verified postpublication video corrections | **NOT_RECORDED** | Incident register tracks correction PR, actual playback evidence and reader preservation |
 | Editorial index second-pass attempts | **5** | Bounded public GET retries only; never proof of original article reading |
 | Editorial index reads recovered | **2** | Successful page fetch can still yield zero eligible dated items |
@@ -146,8 +146,8 @@ One edition at a time. Missing evidence is not zero. Trend claims require compar
 | **Compiler final seal window** | **6m 28s (6.5 min)** | Final sealed-state timestamp → verified public reader; initial execution is separate |
 | **Image processing stage duration** | **31m 57s** | First accepted PNG Git checkpoint to committed review record |
 | First accepted PNG to visual review completion | **19m 19s** | Uses the pixel review completion timestamp |
-| In Practice companion recordings | **6/6 within 120–180 seconds** | [Dated reader manifest](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/2026-12-13/audio/readiness.json) |
-| Public Short and Full listening paths | **Unverified** | [Compiler audio check](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49059515398) |
+| In Practice companion recordings | **6 / 6 LIVE** | Six source-bound tracks, 120.933–132.691 seconds; [verified correction](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49066321123) |
+| Public Short and Full listening paths | **12 / 12 PASS** | Six Short and six Full article-choice checks passed on the public December 13 reader |
 | Image scheduled-to-final-review window | **Not independently recorded** | Only with a saved one-cycle schedule anchor; does not attest exact generation start |
 | Executor-observed generation-to-final-review | **34m 10s** | Only if the worker recorded a same-execution clock before its first native call; not independently verified provider runtime |
 | Accepted premium PNGs | **6 / 6** | Exact package and public release hashes |
