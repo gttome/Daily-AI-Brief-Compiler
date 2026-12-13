@@ -21,6 +21,8 @@ Prioritize original videos published within 24 hours, then search the 72-hour an
 
 ## Required reader — owner correction after December 13
 
+For every new edition, preserve the [per-article audio controls](../../EDITORIAL-CONTRACT.md#per-article-audio-controls) on all six article items. During the existing reader check verify the compact Summary → Read article → Podcast → In Practice order and adjacent Original publisher link, including the disabled full-read state when no public recording is available.
+
 Always prepare both exact-date editorial handoffs before signaling the bundle. The predispatch and predeploy gates must fail closed for a new edition without the required reader. In Practice and original two-host article Podcasts are not the two featured external podcasts. Verify the Short and Full chapter catalogs, Read Along, voice controls, remaining listening choices, the final transition to video, and the original media links. Keep the separate publisher link available when a full-source narration is not cleared. A written/visual-only publication is not a successful complete Brief. Restore any already-live missing reader through the narrow protected reader correction, preserving images and editorial bytes.
 
 ## Full article podcasts from December 10, 2026
