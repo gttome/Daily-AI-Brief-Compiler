@@ -6,7 +6,7 @@ Before selection, check dated companion reports and log actual transcript and pl
 
 ## One publicly readable original per brief, beginning with the next unlocked edition
 
-This is an editorial goal. Never hold publication, image handoff or recovery for narration research, clearance, rendering, reporting or this optional tool. Do not reopen a locked or published edition. Use the existing producer and source budget. The separate rights trial still runs independently.
+This is an editorial goal. Never hold publication, image handoff or recovery for permission-dependent full-source narration research, clearance, rendering or reporting. This exception does not apply to the mandatory original Brief reader. Do not reopen a locked or published edition. Use the existing producer and source budget. The separate rights trial still runs independently.
 
 1. Select the six strongest articles under the normal editorial rules first. Rank them by reader value from strongest to weakest using the normal editorial assessment, independent of display order. Before selection lock, inspect the six originals and their article-specific terms. Count only reviewed, complete original text with documented permission for the public handoff, narration and public audio distribution, including required notices. An accessible webpage, summary, podcast, private recording or uncertain permission does not count.
 2. If one or more qualify, keep all six and carry every approved original into production. Skip supplemental discovery.
