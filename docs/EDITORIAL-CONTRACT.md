@@ -33,6 +33,17 @@ Use original publication date, not modification time.
 
 Each story requires a headline, source date, authoritative/credible source, professional explanatory diagram, substantive summary, Why it matters, reading-time estimate, focus/category, reader-facing topics/coverage labels where used, and permanent story route.
 
+## Per-article audio controls
+
+Use the owner-approved compact row on each of the six article items in every new edition. On the edition page, place it directly below the headline and the separate **Share** control, above the article body. Group the controls in this exact order and casing: **Summary**, **Read article**, **Podcast**, **In Practice**. Immediately after the buttons, show **Original · <publisher> ↗** as a separate link to that article's verified original source. Open it in a new tab without replacing the Brief or the reader. Keep the row on one line where space allows. On narrow screens, let it wrap in the same order without clipping or horizontal scrolling.
+
+- **Summary** starts that article's Brief summary.
+- **Read article** plays the full original only when public narration is cleared and a playable recording is available. Otherwise keep the button visible in its position, muted and disabled, and leave **Original** active.
+- **Podcast** plays that article's original two-host Brief companion. It is distinct from the edition's featured external podcasts.
+- **In Practice** plays that article's separate practical application recording.
+
+The row acts on its own article. Preserve keyboard access and visible focus for enabled controls, the existing Short and Full reader choices and voice navigation, and the original-source actions for featured videos and podcasts. Do not add article-only buttons to those media items.
+
 ## October 13 and later reader-density requirement
 
 The October 8, 2026 published Brief is the normative *reader-length* exemplar, not a requirement to reduce factual research or source verification. For every **new edition dated October 13, 2026 or later**, each of the six article stories must have:
