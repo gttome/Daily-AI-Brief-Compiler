@@ -25,8 +25,52 @@
       "id": "image-rework",
       "title": "Image attempts and rework",
       "description": "Accepted and rejected candidates for each final image.",
-      "status": "NOT_RECORDED",
-      "rows": null,
+      "status": "OBSERVED",
+      "rows": [
+        {
+          "id": "dec13-carry-training-evidence",
+          "label": "Can the next training stage use what the agent left behind?",
+          "accepted": 1,
+          "rejected": 0
+        },
+        {
+          "id": "dec13-agent-runtime-parity",
+          "label": "Keep the same agent job when it moves to Kubernetes",
+          "accepted": 1,
+          "rejected": 1
+        },
+        {
+          "id": "dec13-disagreeing-object-masks",
+          "label": "Use disagreement to find the footage a person should inspect",
+          "accepted": 1,
+          "rejected": 0
+        },
+        {
+          "id": "dec13-incident-reporting-boundaries",
+          "label": "Separate urgent response from reporting an AI near miss",
+          "accepted": 1,
+          "rejected": 0
+        },
+        {
+          "id": "dec13-one-decision-in-a-brief",
+          "label": "Ask a proactive assistant to bring you one real decision",
+          "accepted": 1,
+          "rejected": 0
+        },
+        {
+          "id": "dec13-customer-reply-routing-skill",
+          "label": "Build a customer reply skill that knows when to stop",
+          "accepted": 1,
+          "rejected": 0
+        }
+      ],
+      "total_attempts": 7,
+      "first_pass_accepted": 5,
+      "target": {
+        "first_pass": 4,
+        "max_total_attempts": 8,
+        "window": "ongoing from November 17"
+      },
       "note": "Generation attempts measure rework, not runtime or cost. Quality and publication checks remain separate."
     },
     {
