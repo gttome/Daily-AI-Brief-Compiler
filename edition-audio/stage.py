@@ -19,7 +19,7 @@ SCRIPTS=['commands/reader-commands.js','commands/speech/echo.js','commands/speec
          'commands/answers.js','commands/time-voice.js','on-demand.js','reader.js']
 
 
-def share_speech_model(site, staging, asset, approved):
+def share_speech_model(site, staging, asset, approved, new_only=False):
     """Only consolidate exact, pinned model copies in the disposable Pages build."""
     root = Path('reader-assets')
     suffix = Path('commands/speech/en-015')
@@ -40,7 +40,10 @@ def share_speech_model(site, staging, asset, approved):
         if not f.is_file() or f.is_symlink() or digest(f) != approved.get(str(suffix/name)):
             return 0
     saved = 0
-    for runtime_path in sorted({root/'bd53da7906010e68', root/'3801d16d9ef73124', asset}):
+    targets = {asset} if new_only else {root/'bd53da7906010e68', root/'3801d16d9ef73124', asset}
+    for runtime_path in sorted(targets):
+        if new_only and ((site/runtime_path).exists() or not (staging/runtime_path).is_dir()):
+            continue
         if runtime_path == anchor or runtime_path.parent != root:
             continue
         base = staging if (staging/runtime_path).is_dir() else site
@@ -157,7 +160,8 @@ def stage(site,date,cache,sources):
             stage_engine(work,cache)
         asset=runtime(work,site,cache/'static')
         # A targeted repair may add assets only. Never consolidate files used by older editions.
-        shared_bytes=0 if os.environ.get('READER_PRESERVE_HISTORY') == '1' else share_speech_model(site,work,asset,json.loads((HERE/'runtime-assets.json').read_text()))
+        shared_bytes=share_speech_model(site,work,asset,json.loads((HERE/'runtime-assets.json').read_text()),
+                                       new_only=os.environ.get('READER_PRESERVE_HISTORY') == '1')
         dest=work/dated_audio
         dest.mkdir(parents=True)
         args=(title,items,dest,BASE+str(dated_audio)+'/',cache,cache/'pcm',practice)
