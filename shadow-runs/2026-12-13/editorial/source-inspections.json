@@ -1,0 +1,200 @@
+{
+  "schema_version": "daily-compiler-source-inspections-v1",
+  "edition_date": "2026-12-13",
+  "target": 15,
+  "actual_count": 18,
+  "distinct_registered_source_id_count": 7,
+  "item_read_count": 18,
+  "selection_locked_at": null,
+  "inspection_clock_note": "Observed times are durable batch-record times for complete or substantively bounded reads finished in this invocation. The research interface did not expose a separate completion clock for every page, so no earlier per-page times were invented.",
+  "inspection_rows": [
+    {
+      "resource_id": "arxiv-cs-ai",
+      "original_item_url": "https://arxiv.org/abs/2612.17333",
+      "original_date": "2026-12-10",
+      "observed_at": "2026-12-13T01:34:22Z",
+      "scope": "Complete abstract plus full HTML paper sections covering the 29-task benchmark, agent framework, 464 trials, full-loop experiment, variance analysis, discussion and limitations.",
+      "outcome": "full_dated_item_read",
+      "decision": "selected_candidate",
+      "methods": "Eight agents were evaluated across 29 long-horizon AI-research tasks on one 8-GPU H100/H200 node. The study reports 464 trials and 3,390 agent-hours, checkpoint sizes from 9B to 36B, one 763B MoE serving task and a five-stage 54-hour end-to-end run.",
+      "limitations": "Preprint, not peer reviewed; tasks run on a single node and often proxy frontier pretraining; public methods may be represented in model training data; the full-loop meta-task had one run per agent; no no-framework control; the human-maintained frontier can move. Reported 49% run-to-run variance and paired r=0.51 limit fine-grained comparisons.",
+      "paper_status": "preprint; CC BY-SA 4.0"
+    },
+    {
+      "resource_id": "arxiv-cs-ai",
+      "original_item_url": "https://aixiv.org/abs/2612.17333",
+      "original_date": "2026-12-10",
+      "observed_at": "2026-12-13T01:34:22Z",
+      "scope": "Extended technical abstract and paper metadata used to cross-check the task counts, compute scale and headline Frontier score.",
+      "outcome": "substantive_independent_rendering_read",
+      "decision": "supporting_evidence",
+      "limitations": "This is an alternate rendering of the same paper, not independent replication or a second evidence family."
+    },
+    {
+      "resource_id": "anthropic-news",
+      "original_item_url": "https://www.anthropic.com/news/risk-report-update",
+      "original_date": "2026-12-10",
+      "observed_at": "2026-12-13T01:34:22Z",
+      "scope": "Complete original overview of the updated Alignment Risk and AI R&D Risk assessments, threshold decisions and planned mitigations.",
+      "outcome": "full_dated_item_read",
+      "decision": "selected_candidate"
+    },
+    {
+      "resource_id": "anthropic-news",
+      "original_item_url": "https://www-cdn.anthropic.com/Alignment_Risk_Update.pdf",
+      "original_date": "2026-12-10",
+      "observed_at": "2026-12-13T01:34:22Z",
+      "scope": "Full report section sweep across evaluation design, red-team evidence, safeguards, uncertainty, model behavior and limitations.",
+      "outcome": "full_original_report_read",
+      "decision": "selected_supporting_evidence",
+      "methods": "Company evaluation combines structured capability tests, alignment evaluations, expert review and deployment safeguards to assess whether current models cross the published risk thresholds.",
+      "limitations": "Company-authored and not independently replicated; many evaluations are proxies for deployment behavior and are sensitive to elicitation and evaluator design; absence of observed behavior does not prove absence of capability.",
+      "paper_status": "company risk report"
+    },
+    {
+      "resource_id": "anthropic-news",
+      "original_item_url": "https://www-cdn.anthropic.com/AI_RnD_Risk_Update.pdf",
+      "original_date": "2026-12-10",
+      "observed_at": "2026-12-13T01:34:22Z",
+      "scope": "Complete report sweep including 206-benchmark/500-version audit, automated-R&D threshold, acceleration estimates, sensitivity analysis, corrections, mitigations and explicit uncertainties.",
+      "outcome": "full_original_report_read",
+      "decision": "selected_supporting_evidence",
+      "methods": "The report estimates algorithmic progress using a benchmark history and an AECI model, reports a central 2.17x acceleration estimate, and audits more than 500 model versions across 206 benchmarks before applying an Automated R&D threshold.",
+      "limitations": "The central estimate is model-sensitive (roughly 1.1x to 4.0x under alternative link functions), excludes 15 computer-use scores and carries about plus/minus 0.2 further uncertainty. The audit found more than 1,000 issues and over 600 corrections; earlier central estimates moved from 2.02 to 1.57 to 2.17. Self-reported 12x impact is treated as a loose likely overestimate.",
+      "paper_status": "company risk report"
+    },
+    {
+      "resource_id": "deepmind",
+      "original_item_url": "https://deepmind.google/models/model-cards/gemini-transcribe-1/",
+      "original_date": "2026-12-10",
+      "observed_at": "2026-12-13T01:34:22Z",
+      "scope": "Complete original model card covering supported uses, multilingual transcription, timestamping, diarization, evaluations and safety limitations.",
+      "outcome": "full_dated_item_read",
+      "decision": "selected_candidate",
+      "limitations": "Vendor evaluations do not establish meeting-room reliability across microphones and speakers; transcription can misidentify words, speakers and timestamps, so high-stakes output requires review."
+    },
+    {
+      "resource_id": "deepmind",
+      "original_item_url": "https://blog.google/technology/ai/gemini-transcribe-1/",
+      "original_date": "2026-12-10",
+      "observed_at": "2026-12-13T01:34:22Z",
+      "scope": "Complete original launch article, product availability, latency and vendor-reported benchmark claims.",
+      "outcome": "full_dated_item_read",
+      "decision": "selected_candidate",
+      "limitations": "Launch claims are vendor reported and clean-speech scores should not be generalized to noisy multi-speaker meetings."
+    },
+    {
+      "resource_id": null,
+      "original_item_url": "https://cloud.google.com/vertex-ai/generative-ai/docs/models/gemini-transcribe-1",
+      "original_date": "2026-12-10",
+      "observed_at": "2026-12-13T01:34:22Z",
+      "scope": "Complete product documentation for regions, inputs, limits, diarization, timestamps and invocation constraints.",
+      "outcome": "full_original_documentation_read",
+      "decision": "selected_supporting_evidence",
+      "limitations": "Documentation establishes product behavior and limits, not independent quality. No exact matching registry route was found, so the registry ID remains null."
+    },
+    {
+      "resource_id": null,
+      "original_item_url": "https://computingforgeeks.com/gemini-transcribe-1-vs-whisper-v3-vs-cohere-transcribe/",
+      "original_date": "2026-12-12",
+      "observed_at": "2026-12-13T01:34:22Z",
+      "scope": "Complete independent comparison including AMI four-speaker meeting audio, LibriSpeech clean audio, German FLEURS, timestamp tolerance, diarization errors and operational limits.",
+      "outcome": "full_dated_item_read",
+      "decision": "selected_independent_evidence",
+      "methods": "The author tested a 17.5-minute four-speaker AMI meeting plus clean English and German samples. Reported meeting WER was 15.39% for Gemini, 21.23% for Whisper and 14.38% for Cohere; far-field WER was 22.46%, 29.88% and 22.28%. Gemini timestamps were 97.4% within 200 ms versus Whisper at 73.6%.",
+      "limitations": "Small, author-run sample without preregistration; long segments merged speakers and single-speaker audio was sometimes over-split; launch-week 429s affected operation; sensitive recordings should not use a free tier without reviewing data handling. No matching registry route was found."
+    },
+    {
+      "resource_id": null,
+      "original_item_url": "https://claude.com/changelog/claude-duet-general-availability",
+      "original_date": "2026-12-10",
+      "observed_at": "2026-12-13T01:34:22Z",
+      "scope": "Complete product changelog confirming general availability and access conditions.",
+      "outcome": "full_dated_item_read",
+      "decision": "selected_candidate",
+      "limitations": "Vendor changelog establishes release status but not comparative effectiveness. No exact matching registry route was found."
+    },
+    {
+      "resource_id": null,
+      "original_item_url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+      "original_date": "2026-12-10",
+      "observed_at": "2026-12-13T01:34:22Z",
+      "scope": "Complete original article describing workflows, routines, connectors, browser use and approval boundaries.",
+      "outcome": "full_dated_item_read",
+      "decision": "selected_candidate",
+      "limitations": "Vendor examples are demonstrations rather than measured operator outcomes; availability and connector support vary."
+    },
+    {
+      "resource_id": "anthropic-news",
+      "original_item_url": "https://www.anthropic.com/news/claude-duet-safety-privacy-security",
+      "original_date": "2026-12-10",
+      "observed_at": "2026-12-13T01:34:22Z",
+      "scope": "Complete original safety, privacy and security article covering approvals, sensitive-data handling, browser isolation, login handoff and known failure modes.",
+      "outcome": "full_dated_item_read",
+      "decision": "selected_supporting_evidence",
+      "limitations": "Sensitive-information classifiers may miss content or flag benign content; routines do not always ask at every step; browser handback can expose fields; company controls are not an independent security audit."
+    },
+    {
+      "resource_id": "directory-6bb864602986d830dee61c52",
+      "original_item_url": "https://blogs.microsoft.com/on-the-issues/2026/12/08/ai-cybersecurity-critical-infrastructure/",
+      "original_date": "2026-12-08",
+      "observed_at": "2026-12-13T01:34:22Z",
+      "scope": "Complete original policy article behind Brad Smith's warning, including the 60-day action request and critical-infrastructure scope.",
+      "outcome": "full_dated_item_read",
+      "decision": "selected_candidate",
+      "limitations": "Policy advocacy from an interested vendor; it does not quantify a new incident rate or establish causal AI impact."
+    },
+    {
+      "resource_id": null,
+      "original_item_url": "https://www.pbs.org/newshour/show/microsoft-president-brad-smith-on-ai-threats-to-critical-infrastructure",
+      "original_date": "2026-12-11",
+      "observed_at": "2026-12-13T01:34:22Z",
+      "scope": "Complete publisher transcript of the PBS interview used to verify the current event, direct wording and policy context.",
+      "outcome": "full_publisher_transcript_read",
+      "decision": "selected_same_event_independent_attention",
+      "limitations": "Interview coverage supplies current attention and direct explanation, not independent validation of the underlying threat estimate. The PBS program is not retained as a video selection."
+    },
+    {
+      "resource_id": null,
+      "original_item_url": "https://developers.googleblog.com/en/agent-development-kit-for-kotlin-20/",
+      "original_date": "2026-12-09",
+      "observed_at": "2026-12-13T01:34:22Z",
+      "scope": "Complete original developer article for ADK for Kotlin 2.0, APIs, orchestration and interoperability changes.",
+      "outcome": "full_dated_item_read",
+      "decision": "independently_discovered_alternative",
+      "limitations": "Product announcement without independent production measurements; outside the 24-hour priority and not selected."
+    },
+    {
+      "resource_id": null,
+      "original_item_url": "https://developers.googleblog.com/en/declare-ai-agent-workloads-once-run-anywhere-with-ax-and-kubernetes/",
+      "original_date": "2026-12-10",
+      "observed_at": "2026-12-13T01:34:22Z",
+      "scope": "Complete original engineering article describing AX task manifests, resumability, Kubernetes execution and portability boundaries.",
+      "outcome": "full_dated_item_read",
+      "decision": "independently_discovered_candidate",
+      "limitations": "Vendor-authored engineering announcement; portability and reliability claims lack independent operator results."
+    },
+    {
+      "resource_id": null,
+      "original_item_url": "https://github.com/unslothai/unsloth/releases",
+      "original_date": "2026-12-11",
+      "observed_at": "2026-12-13T01:34:22Z",
+      "scope": "Full relevant release entry and linked implementation notes for packed-GGUF fine-tuning.",
+      "outcome": "full_dated_release_read",
+      "decision": "near_miss_insufficient_independent_reproduction",
+      "limitations": "Maintainer claims and release notes were available, but a separate complete reproduction with matched settings was not found."
+    },
+    {
+      "resource_id": "deepmind",
+      "original_item_url": "https://deepmind.google/discover/blog/gemini-decisions/",
+      "original_date": "2026-11-11",
+      "observed_at": "2026-12-13T01:34:22Z",
+      "scope": "Complete original Gemini Decisions article checked against the fresh tutorial coverage.",
+      "outcome": "full_original_article_read",
+      "decision": "rejected_stale_original_event",
+      "limitations": "The Dec. 11 tutorial is fresh attention around a Nov. 11 product event; it does not make the original launch eligible as a fresh article story."
+    }
+  ],
+  "shortfall": null,
+  "limitation": "Complete originals, complete publisher transcripts, substantive alternate renderings and release-note reads are labeled separately. Search snippets, index scans, Top 10 assertions and the Dec. 11 media-review supplement are not counted as complete reads or playback."
+}

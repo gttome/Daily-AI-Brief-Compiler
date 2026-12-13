@@ -1,0 +1,467 @@
+{
+  "schema_version": "daily-ai-topic-top10-search-coverage-v1",
+  "cycle_date": "2026-12-12",
+  "edition_date": "2026-12-13",
+  "source_commit": "0285f5693e487d6bbf8ba888a5b29a12e3351162",
+  "report_sha256": "6e5ebe538e70ff602fd267692b5c7ec25aad2c92ab89882d8e0b9de44e778427",
+  "observation_contract": {
+    "writer": "operations/trend-receipt-writer.mjs",
+    "allowed_attempt_outcomes": [
+      "searched",
+      "selected",
+      "rejected",
+      "qualified_not_selected",
+      "not_found",
+      "unavailable"
+    ],
+    "source_urls_required_even_for_no_candidate": true,
+    "selected_mapping_requires_actual_candidate": true,
+    "no_automatic_outcome_conversion": true
+  },
+  "searches": [
+    {
+      "topic_id": "gpt63-astra-dec11",
+      "format": "article",
+      "query": "GPT-6.3 Astra December 11 2026 persistent mode audio video safety regressions original article evidence method limitations",
+      "attempted_at": "2026-12-13T01:25:00.000Z",
+      "source_urls": [
+        "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "https://deploymentsafety.openai.com/gpt-6-3-astra"
+      ],
+      "candidate_ids": [
+        "gpt63-astra-openai",
+        "gpt63-astra-system-card"
+      ],
+      "outcome": "searched",
+      "reason": "The format-specific search found the complete OpenAI launch article and its separate deployment-safety assessment."
+    },
+    {
+      "topic_id": "gpt63-astra-dec11",
+      "format": "video",
+      "query": "GPT-6.3 Astra December 11 2026 persistent mode audio video safety regressions complete original video demonstration interview transcript",
+      "attempted_at": "2026-12-13T01:25:01.000Z",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=DGDYHz6j2-8",
+        "https://www.youtube.com/watch?v=idReCUXgx3M"
+      ],
+      "candidate_ids": [
+        "astra-audio-video",
+        "astra-whats-new"
+      ],
+      "outcome": "searched",
+      "reason": "The video search returned two exact recent programs; both remain subject to transcript, archive and signed-out playback review."
+    },
+    {
+      "topic_id": "gpt63-astra-dec11",
+      "format": "podcast",
+      "query": "GPT-6.3 Astra December 11 2026 persistent mode audio video safety regressions full podcast episode substantive interview",
+      "attempted_at": "2026-12-13T01:25:02.000Z",
+      "source_urls": [
+        "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/"
+      ],
+      "candidate_ids": [],
+      "outcome": "not_found",
+      "reason": "The podcast-specific search returned reporting but no exact current substantive podcast episode with publisher evidence."
+    },
+    {
+      "topic_id": "claude-duet-general-availability-dec10",
+      "format": "article",
+      "query": "Claude Duet general availability December 10 2026 security shared limits approvals original article evidence method limitations",
+      "attempted_at": "2026-12-13T01:25:03.000Z",
+      "source_urls": [
+        "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+        "https://claude.com/resources/articles/claude-duet-safety-privacy-and-security"
+      ],
+      "candidate_ids": [
+        "claude-duet-ga",
+        "claude-duet-safety"
+      ],
+      "outcome": "searched",
+      "reason": "The article search found the complete availability announcement and a separate current safety and permissions explainer."
+    },
+    {
+      "topic_id": "claude-duet-general-availability-dec10",
+      "format": "video",
+      "query": "Claude Duet general availability December 10 2026 security shared limits approvals complete original video demonstration interview transcript",
+      "attempted_at": "2026-12-13T01:25:04.000Z",
+      "source_urls": [
+        "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+      ],
+      "candidate_ids": [],
+      "outcome": "not_found",
+      "reason": "The video query exposed an embedded launch reference but no exact independently dated program URL suitable for protected review."
+    },
+    {
+      "topic_id": "claude-duet-general-availability-dec10",
+      "format": "podcast",
+      "query": "Claude Duet general availability December 10 2026 security shared limits approvals full podcast episode substantive interview",
+      "attempted_at": "2026-12-13T01:25:05.000Z",
+      "source_urls": [
+        "https://www.digitaltrends.com/computing/claude-duet-is-out-of-research-preview-and-open-to-anyone-on-a-paid-plan-in-150-countries/"
+      ],
+      "candidate_ids": [],
+      "outcome": "not_found",
+      "reason": "The podcast query found independent written coverage but no qualifying exact episode with date, duration and substantive review evidence."
+    },
+    {
+      "topic_id": "anthropic-risk-update-dec10",
+      "format": "article",
+      "query": "Anthropic December 10 2026 Risk Report Model 7 automated R&D uncertain alignment January original article evidence method limitations",
+      "attempted_at": "2026-12-13T01:25:06.000Z",
+      "source_urls": [
+        "https://www.anthropic.com/news/risk-report-updates",
+        "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf",
+        "https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf"
+      ],
+      "candidate_ids": [
+        "anthropic-risk-update",
+        "anthropic-rd-risk-pdf",
+        "anthropic-alignment-risk-pdf"
+      ],
+      "outcome": "searched",
+      "reason": "The article search found the publisher overview and both original technical updates needed for methods and limitations review."
+    },
+    {
+      "topic_id": "anthropic-risk-update-dec10",
+      "format": "video",
+      "query": "Anthropic December 10 2026 Risk Report Model 7 automated R&D uncertain alignment January complete original video demonstration interview transcript",
+      "attempted_at": "2026-12-13T01:25:07.000Z",
+      "source_urls": [
+        "https://www.anthropic.com/news/risk-report-updates"
+      ],
+      "candidate_ids": [],
+      "outcome": "not_found",
+      "reason": "The video-specific search found no exact current original program separate from the written risk-report materials."
+    },
+    {
+      "topic_id": "anthropic-risk-update-dec10",
+      "format": "podcast",
+      "query": "Anthropic December 10 2026 Risk Report Model 7 automated R&D uncertain alignment January full podcast episode substantive interview",
+      "attempted_at": "2026-12-13T01:25:08.000Z",
+      "source_urls": [
+        "https://www.reuters.com/legal/legalindustry/anthropic-ceo-amodei-says-tech-leaders-misunderstand-ai-risks-2026-12-11/"
+      ],
+      "candidate_ids": [],
+      "outcome": "not_found",
+      "reason": "The podcast-specific search returned current reporting but no complete exact podcast episode meeting the duration and review requirements."
+    },
+    {
+      "topic_id": "brad-smith-60day-warning-dec11",
+      "format": "article",
+      "query": "Brad Smith Microsoft 60 day infrastructure warning CNN PBS December 11 2026 evidence forecast original article evidence method limitations",
+      "attempted_at": "2026-12-13T01:25:09.000Z",
+      "source_urls": [
+        "https://www.fortune.com/2026/12/10/microsoft-brad-smith-interview-ai-safety-accident-risk/",
+        "https://pr.pbs.org/video/ai-warning-1797016620/"
+      ],
+      "candidate_ids": [
+        "brad-smith-fortune",
+        "brad-smith-pbs-transcript"
+      ],
+      "outcome": "searched",
+      "reason": "The article search found dated reporting and a complete publisher transcript for checking the bounded forecast and caveats."
+    },
+    {
+      "topic_id": "brad-smith-60day-warning-dec11",
+      "format": "video",
+      "query": "Brad Smith Microsoft 60 day infrastructure warning CNN PBS December 11 2026 evidence forecast complete original video demonstration interview transcript",
+      "attempted_at": "2026-12-13T01:25:10.000Z",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=SX5bS9kyXn0",
+        "https://pr.pbs.org/video/ai-warning-1797016620/"
+      ],
+      "candidate_ids": [
+        "brad-smith-cnn-video",
+        "brad-smith-pbs-video"
+      ],
+      "outcome": "searched",
+      "reason": "The video search returned exact CNN and PBS programs; news-family frequency and protected playback remain separate checks."
+    },
+    {
+      "topic_id": "brad-smith-60day-warning-dec11",
+      "format": "podcast",
+      "query": "Brad Smith Microsoft 60 day infrastructure warning CNN PBS December 11 2026 evidence forecast full podcast episode substantive interview",
+      "attempted_at": "2026-12-13T01:25:11.000Z",
+      "source_urls": [
+        "https://pr.pbs.org/video/ai-warning-1797016620/"
+      ],
+      "candidate_ids": [],
+      "outcome": "not_found",
+      "reason": "The podcast query returned the video interview transcript but no distinct current podcast episode for this event."
+    },
+    {
+      "topic_id": "mintlify-autopilot-ga-dec10",
+      "format": "article",
+      "query": "Mintlify Autopilot generally available December 10 2026 documentation review auto merge limits original article evidence method limitations",
+      "attempted_at": "2026-12-13T01:25:20.000Z",
+      "source_urls": [
+        "https://www.mintlify.com/blog/autopilot-generally-available",
+        "https://www.baklib.com/app/help-center/posts/b4b8"
+      ],
+      "candidate_ids": [
+        "mintlify-autopilot-ga",
+        "mintlify-baklib-comparison"
+      ],
+      "outcome": "searched",
+      "reason": "The article search found the complete vendor announcement and an independently authored comparison with stated commercial limits."
+    },
+    {
+      "topic_id": "mintlify-autopilot-ga-dec10",
+      "format": "video",
+      "query": "Mintlify Autopilot generally available December 10 2026 documentation review auto merge limits complete original video demonstration interview transcript",
+      "attempted_at": "2026-12-13T01:25:21.000Z",
+      "source_urls": [
+        "https://www.launchvideo.com/directory/mintlify"
+      ],
+      "candidate_ids": [
+        "mintlify-launchvideo-text"
+      ],
+      "outcome": "searched",
+      "reason": "The video search found a timestamped third-party text copy, not a verified complete original program or playback pass."
+    },
+    {
+      "topic_id": "mintlify-autopilot-ga-dec10",
+      "format": "podcast",
+      "query": "Mintlify Autopilot generally available December 10 2026 documentation review auto merge limits full podcast episode substantive interview",
+      "attempted_at": "2026-12-13T01:25:22.000Z",
+      "source_urls": [
+        "https://www.mintlify.com/blog/autopilot-generally-available"
+      ],
+      "candidate_ids": [],
+      "outcome": "not_found",
+      "reason": "The podcast-specific search found no current exact episode with independent editorial treatment and program evidence."
+    },
+    {
+      "topic_id": "gemini-transcribe1-launch-dec10",
+      "format": "article",
+      "query": "Gemini Transcribe 1 Live December 10 2026 independent WER meeting accented audio test original article evidence method limitations",
+      "attempted_at": "2026-12-13T01:25:23.000Z",
+      "source_urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+        "https://deepmind.google/models/model-cards/gemini-transcribe-1/",
+        "https://wpnews.pro/news/testing-gemini-transcribe-1-and-gemini-transcribe-live-1-on-real-recordings"
+      ],
+      "candidate_ids": [
+        "gemini-transcribe-launch",
+        "gemini-transcribe-model-card",
+        "gemini-transcribe-independent-test"
+      ],
+      "outcome": "searched",
+      "reason": "The article search found the launch, model card and a separate real-recording test with scope and limitations."
+    },
+    {
+      "topic_id": "gemini-transcribe1-launch-dec10",
+      "format": "video",
+      "query": "Gemini Transcribe 1 Live December 10 2026 independent WER meeting accented audio test complete original video demonstration interview transcript",
+      "attempted_at": "2026-12-13T01:25:24.000Z",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=2Qb-km4yklg"
+      ],
+      "candidate_ids": [
+        "gemini-transcribe-video-test"
+      ],
+      "outcome": "searched",
+      "reason": "The video search returned one exact recent practitioner program with a described test segment, pending complete review and playback."
+    },
+    {
+      "topic_id": "gemini-transcribe1-launch-dec10",
+      "format": "podcast",
+      "query": "Gemini Transcribe 1 Live December 10 2026 independent WER meeting accented audio test full podcast episode substantive interview",
+      "attempted_at": "2026-12-13T01:25:25.000Z",
+      "source_urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+      ],
+      "candidate_ids": [],
+      "outcome": "not_found",
+      "reason": "The podcast query did not produce a distinct exact episode with sufficient AI share and complete episode notes."
+    },
+    {
+      "topic_id": "china-ai-chips-explainer-dec11",
+      "format": "article",
+      "query": "Bloomberg How China Is Trying to Catch Up on AI Chips December 11 2026 estimates export controls original article evidence method limitations",
+      "attempted_at": "2026-12-13T01:25:26.000Z",
+      "source_urls": [
+        "https://bloomberg.com/news/articles/2026-12-10/china-s-strategy-in-the-race-for-ai-chip-supremacy",
+        "https://newsfilter.io/interviews/how-china-is-trying-to-break-the-us-ai-chip-chokehold-c6d291236b755a5585e92bde33bddca7"
+      ],
+      "candidate_ids": [
+        "china-chips-bloomberg-article",
+        "china-chips-transcript-copy"
+      ],
+      "outcome": "searched",
+      "reason": "The article search found the original Bloomberg report and a timestamped derivative treatment for claim checking."
+    },
+    {
+      "topic_id": "china-ai-chips-explainer-dec11",
+      "format": "video",
+      "query": "Bloomberg How China Is Trying to Catch Up on AI Chips December 11 2026 estimates export controls complete original video demonstration interview transcript",
+      "attempted_at": "2026-12-13T01:25:27.000Z",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=rXipBpQDQBM"
+      ],
+      "candidate_ids": [
+        "china-chips-bloomberg-video"
+      ],
+      "outcome": "searched",
+      "reason": "The video search found the exact twelve-minute Bloomberg Originals program, pending signed-out playback and archive review."
+    },
+    {
+      "topic_id": "china-ai-chips-explainer-dec11",
+      "format": "podcast",
+      "query": "Bloomberg How China Is Trying to Catch Up on AI Chips December 11 2026 estimates export controls full podcast episode substantive interview",
+      "attempted_at": "2026-12-13T01:25:28.000Z",
+      "source_urls": [
+        "https://podpulse.app/e/1825635"
+      ],
+      "candidate_ids": [
+        "china-chips-podpulse"
+      ],
+      "outcome": "searched",
+      "reason": "The podcast search found a same-program audio listing, which is not yet a distinct qualified podcast episode."
+    },
+    {
+      "topic_id": "unsloth-gguf-training-update-dec11",
+      "format": "article",
+      "query": "Unsloth December 11 2026 Train on GGUFs Monitor LoRA Qwen4 memory limitations original article evidence method limitations",
+      "attempted_at": "2026-12-13T01:25:29.000Z",
+      "source_urls": [
+        "https://github.com/unslothai/unsloth/releases",
+        "https://unsloth.ai/docs/new/changelog",
+        "https://news.flowsynt.com/train-and-fine-tune-ggufs-unsloth-guide/"
+      ],
+      "candidate_ids": [
+        "unsloth-release",
+        "unsloth-changelog",
+        "unsloth-independent-guide"
+      ],
+      "outcome": "searched",
+      "reason": "The article search found the versioned release, changelog and an independent technical guide with a quantified quality tradeoff."
+    },
+    {
+      "topic_id": "unsloth-gguf-training-update-dec11",
+      "format": "video",
+      "query": "Unsloth December 11 2026 Train on GGUFs Monitor LoRA Qwen4 memory limitations complete original video demonstration interview transcript",
+      "attempted_at": "2026-12-13T01:25:30.000Z",
+      "source_urls": [
+        "https://github.com/unslothai/unsloth/releases"
+      ],
+      "candidate_ids": [],
+      "outcome": "not_found",
+      "reason": "The video-specific search found no exact current original program for the December 11 release."
+    },
+    {
+      "topic_id": "unsloth-gguf-training-update-dec11",
+      "format": "podcast",
+      "query": "Unsloth December 11 2026 Train on GGUFs Monitor LoRA Qwen4 memory limitations full podcast episode substantive interview",
+      "attempted_at": "2026-12-13T01:25:31.000Z",
+      "source_urls": [
+        "https://www.mosir.ai/wire/2026-12-11/unsloth-runs-qwen4-35b-a3b-in-about-9-3gb-and-adds-lora-training-on"
+      ],
+      "candidate_ids": [],
+      "outcome": "not_found",
+      "reason": "The podcast query returned written reporting but no exact current episode meeting identity and AI-share requirements."
+    },
+    {
+      "topic_id": "gemini-decisions-program-dec11",
+      "format": "article",
+      "query": "Gemini Decisions API December 11 2026 Thor Schaeff Jack Wotherspoon confidence threshold tutorial original article evidence method limitations",
+      "attempted_at": "2026-12-13T01:25:45.000Z",
+      "source_urls": [
+        "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
+        "https://www.datacamp.com/tutorial/gemini-decisions-api",
+        "https://www.infoq.com/news/2026/12/gemini-decisions-api/"
+      ],
+      "candidate_ids": [
+        "gemini-decisions-launch",
+        "gemini-decisions-datacamp",
+        "gemini-decisions-infoq"
+      ],
+      "outcome": "searched",
+      "reason": "The article search found the original launch, an independent worked comparison and a current technical report."
+    },
+    {
+      "topic_id": "gemini-decisions-program-dec11",
+      "format": "video",
+      "query": "Gemini Decisions API December 11 2026 Thor Schaeff Jack Wotherspoon confidence threshold tutorial complete original video demonstration interview transcript",
+      "attempted_at": "2026-12-13T01:25:46.000Z",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=E02Hngge0zI",
+        "https://developerstv.com/video/wmj9gr13smy5o0z"
+      ],
+      "candidate_ids": [
+        "gemini-decisions-youtube",
+        "gemini-decisions-developerstv"
+      ],
+      "outcome": "searched",
+      "reason": "The video search found the exact Google program and an indexed publisher copy, pending protected playback."
+    },
+    {
+      "topic_id": "gemini-decisions-program-dec11",
+      "format": "podcast",
+      "query": "Gemini Decisions API December 11 2026 Thor Schaeff Jack Wotherspoon confidence threshold tutorial full podcast episode substantive interview",
+      "attempted_at": "2026-12-13T01:25:47.000Z",
+      "source_urls": [
+        "https://www.infoq.com/news/2026/12/gemini-decisions-api/"
+      ],
+      "candidate_ids": [],
+      "outcome": "not_found",
+      "reason": "The podcast query found written technical coverage but no exact current substantive podcast episode."
+    },
+    {
+      "topic_id": "chatgpt-space-video-dec10",
+      "format": "article",
+      "query": "Getting started ChatGPT Space December 10 2026 collaborative pages connected apps permissions original article evidence method limitations",
+      "attempted_at": "2026-12-13T01:25:48.000Z",
+      "source_urls": [
+        "https://learn.chatgpt.com/docs/space/getting-started",
+        "https://learn.chatgpt.com/docs/space/collaboration",
+        "https://help-lb.openai.com/en/articles/20001549-getting-started-with-space-in-chatgpt"
+      ],
+      "candidate_ids": [
+        "chatgpt-space-guide",
+        "chatgpt-space-collaboration",
+        "chatgpt-space-help"
+      ],
+      "outcome": "searched",
+      "reason": "The article search found complete first-party setup, collaboration and permissions documentation."
+    },
+    {
+      "topic_id": "chatgpt-space-video-dec10",
+      "format": "video",
+      "query": "Getting started ChatGPT Space December 10 2026 collaborative pages connected apps permissions complete original video demonstration interview transcript",
+      "attempted_at": "2026-12-13T01:25:49.000Z",
+      "source_urls": [
+        "https://www.youtube.com/watch?v=2JThQ9PPw7s",
+        "https://frontiermodels.cc/video/getting-started-with-chatgpt-space/"
+      ],
+      "candidate_ids": [
+        "chatgpt-space-youtube",
+        "chatgpt-space-transcript-copy"
+      ],
+      "outcome": "searched",
+      "reason": "The video search found the exact OpenAI program and a same-ID transcript treatment, not an independent event."
+    },
+    {
+      "topic_id": "chatgpt-space-video-dec10",
+      "format": "podcast",
+      "query": "Getting started ChatGPT Space December 10 2026 collaborative pages connected apps permissions full podcast episode substantive interview",
+      "attempted_at": "2026-12-13T01:25:50.000Z",
+      "source_urls": [
+        "https://learn.chatgpt.com/docs/space/getting-started"
+      ],
+      "candidate_ids": [],
+      "outcome": "not_found",
+      "reason": "The podcast query did not return a distinct current episode with complete review and duration evidence."
+    }
+  ],
+  "selected_mappings": [],
+  "receipt_recovery": {
+    "schema_version": "bounded-top10-recovery-v1",
+    "source": "exact_consumed_report",
+    "genuine_attempts_preserved": 0,
+    "invalid_or_duplicate_rows_discarded": 0,
+    "remaining_real_searches": 30,
+    "status": "NEEDS_REAL_SEARCH",
+    "no_fabricated_attempts": true
+  }
+}
