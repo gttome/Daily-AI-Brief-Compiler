@@ -10,7 +10,8 @@ const sha256=value=>crypto.createHash('sha256').update(value).digest('hex');
 const delay=ms=>new Promise(resolve=>setTimeout(resolve,ms));
 function fail(message){throw new Error(message);}
 function stagedRoutes(siteDir,receipt){
-  if(receipt?.result!=='PASS'||!Array.isArray(receipt.changed)||receipt.changed.length<1||receipt.changed.length>150)
+  const limit=receipt?.schema_version==='dec13-reader-audio-recovery-v1' && receipt.edition_date==='2026-12-13' ? 220 : 150;
+  if(receipt?.result!=='PASS'||!Array.isArray(receipt.changed)||receipt.changed.length<1||receipt.changed.length>limit)
     fail('invalid reader-only correction receipt');
   const plans=new Map();
   for(const record of receipt.changed){

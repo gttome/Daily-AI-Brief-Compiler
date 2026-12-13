@@ -4,6 +4,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import os from 'node:os';
 import {spawnSync} from 'node:child_process';
+import {verifyReaderLive} from '../scripts/verify-reader-live-readback.mjs';
+import {createHash} from 'node:crypto';
 
 const date='2026-12-13', base='/Daily-AI-Brief-Compiler/', runtime=base+'reader-assets/abcdef0123456789/';
 const dir=`briefs/${date}/audio/`, catalog='edition-1234567890abcdef.js';
@@ -43,4 +45,18 @@ test('changing original content or accepted pixels is refused',t=>{
   assert.notEqual(result.status,0);assert.match(result.stderr,/Unexpected non-reader HTML change/);
   const {result:binary}=setup(t,({next,write})=>write(next,'accepted.png','Unexpected image mutation'));
   assert.notEqual(binary.status,0);assert.match(binary.stderr,/Out-of-scope reader change/);
+});
+
+test('larger protected December 13 receipt still checks every byte without relaxing old revisions',async t=>{
+  const root=fs.mkdtempSync(path.join(os.tmpdir(),'reader-readback-'));t.after(()=>fs.rmSync(root,{force:true,recursive:true}));
+  const changed=Array.from({length:165},(_,i)=>{
+    const route='track-'+i+'.mp3'; const content='fixture track '+i; fs.writeFileSync(path.join(root,route),content);
+    return {route,current_sha256:createHash('sha256').update(content).digest('hex')};
+  });
+  const receipt={result:'PASS',schema_version:'dec13-reader-audio-recovery-v1',edition_date:date,files_changed:changed.length,changed};
+  const siteUrl='https://gttome.github.io/Daily-AI-Brief-Compiler/';
+  const result=await verifyReaderLive({siteDir:root,receipt,siteUrl,revision:'dec13-test',maxAttempts:1,log:()=>{},
+    fetchImpl:async url=>new Response(fs.readFileSync(path.join(root,new URL(url).pathname.split('/').at(-1))))});
+  assert.equal(result.verified_routes,165);
+  await assert.rejects(verifyReaderLive({siteDir:root,receipt:{...receipt,edition_date:'2026-12-12'},siteUrl,revision:'dec13-test'}),/invalid reader-only correction receipt/);
 });
