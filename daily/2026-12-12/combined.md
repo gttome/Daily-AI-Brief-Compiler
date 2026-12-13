@@ -1228,3 +1228,28 @@ Overall status: **RECORDED**. Band changes are documented editorial assessments;
 - Recorded recovery mode is not first-party scheduler attestation.
 - Keep/revise/retire reviews do not automatically change production controls.
 <!-- continuous-improvement:end -->
+
+## December 13 reader incident and protected recovery
+
+The first public release contained the written Brief, media and six accepted illustrations but omitted the required reader layer. The protected preflight could not find the dated In Practice handoff; an advisory audio-deferred path incorrectly allowed publication to continue. This was a public functionality failure, not a prepublication candidate rejection.
+
+Protected PRs [#535](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/535), [#536](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/536) and [#537](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/537) restored the existing sealed edition without changing its stories, videos, images or accepted hashes. [Workflow 49066321123](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49066321123) completed successfully. PR [#538](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/538) standardized the compact controls and the current recovery/publication contracts now require the exact six-story handoffs, staged reader and live playback evidence for future editions.
+
+| Story | Podcast | In Practice | Short | Full |
+|---|---:|---:|---|---|
+| Ask a proactive assistant to bring you one real decision | 195.040 s | 124.782 s | PASS | PASS |
+| Build a customer reply skill that knows when to stop | 202.901 s | 124.782 s | PASS | PASS |
+| Use disagreement to find the footage a person should inspect | 200.174 s | 132.691 s | PASS | PASS |
+| Separate urgent response from reporting an AI near miss | 209.510 s | 122.094 s | PASS | PASS |
+| Can the next training stage use what the agent left behind? | 206.644 s | 120.933 s | PASS | PASS |
+| Keep the same agent job when it moves to Kubernetes | 201.277 s | 128.296 s | PASS | PASS |
+
+**Measured result:** six Podcast tracks, six In Practice tracks and **12/12 Short/Full playback paths passed** by 2026-12-13T04:43:27.046Z; the protected history record followed at approximately 2026-12-13T04:43:31Z. The live page exposes the reader shell, Read along, voice-command option, six compact article-control rows and six original-publisher links.
+
+**Rights state:** zero full-source article recordings were authorized. Each **Read article** control is therefore visibly disabled while its **Original** publisher link remains available. This is the expected rights-safe state, not a missing reader feature.
+
+**Runtime and cost:** the correction used the existing protected workflow. Model/API usage, invoice cost and first-party scheduler origin remain **UNKNOWN / UNREPORTED**.
+
+### December 13 morning evidence reconciliation
+
+At 2026-12-13T12:53:43.164Z, the existing Recovery Guard found that scheduled daily-report run [49084249037](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49084249037) had regenerated this combined AAR and omitted the already verified reader-incident section below. The durable [December 13 recovery record](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/recovery/2026-12-13.json), public reader, six accepted image hashes and protected history remained intact; this was an evidence-record regression with no new reader impact. No active workflow or different writer was present. The guard restored the verified section without changing the live edition, accepted media or protected gates. The image task was observed enabled and active; its latest scheduled run was completed. Model/API usage, invoice cost and scheduler-origin details not directly evidenced remain **UNKNOWN / UNREPORTED**.
