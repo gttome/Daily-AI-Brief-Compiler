@@ -1533,9 +1533,9 @@
       "quality_floor_unchanged": true
     },
     "image_review": {
-      "semantic_review_completed_at": null,
-      "review_record_commit_at": null,
-      "review_merge_at": null
+      "semantic_review_completed_at": "2026-12-13T03:31:05.262Z",
+      "review_record_commit_at": "2026-12-13T03:43:43.000Z",
+      "review_merge_at": "2026-12-13T03:43:43.000Z"
     },
     "usage_percent": null,
     "usage_caveat": "No inferred usage or cost; use independently provided usage evidence only."
@@ -1543,7 +1543,7 @@
   "oct28_source_readiness": null,
   "cycle_date": "2026-12-12",
   "edition_date": "2026-12-13",
-  "result": "PARTIAL",
+  "result": "COMPLETE",
   "top10": {
     "schema_version": "daily-ai-topic-top10-aar-v1",
     "lane": "top10",
@@ -1950,7 +1950,7 @@
       "momentum": "Two same-ID/source/quantity daily X comparisons with rounding caveats. No current live velocity, acceleration, age-normalization, channelbaseline, CTR/retention or exact popularity composite.",
       "research_quality": "Separate100pointowner evidence rubric: halfweight per evidencedtest, zero missingproof, no roundingup. Mean63beforefinalrecovery,68.5after. Notpopularity/truthprobability/editorialscore."
     },
-    "source_commit": "126c74c2bfabb04d01a0ad77c788fe619489e53b",
+    "source_commit": "2949feee643e63f5ee3d9a410e7ec97bb5a93a34",
     "source_blob_sha": "f96ca9741897eec8d815f9bf3ee0cd77cbd4fade",
     "report_sha256": "6e5ebe538e70ff602fd267692b5c7ec25aad2c92ab89882d8e0b9de44e778427",
     "consumed_source_commit": "0285f5693e487d6bbf8ba888a5b29a12e3351162",
@@ -2211,7 +2211,7 @@
       },
       "previous_cycle": "2026-12-11",
       "previous_report_sha256": "f4a982ecfad20e3c64cbba0c60e603819fbfead6671844dd8dba8e7c27cf9aab",
-      "previous_aar_sha256": "f7d905a50fdd5d06b03d404c3e23b56170962384c3e1335f53b605c17ac0973f",
+      "previous_aar_sha256": "3e545a5fba6dd83d1714eb1040b004041951c39048030c5e4c40fe11387bc57a",
       "input_delta_from_previous": {
         "topic_count": 0,
         "validation_resource_count": null,
@@ -2468,10 +2468,13 @@
   "latest_publication_health": "READER_VERIFIED",
   "provenance_warnings": [],
   "image_aar_warning": null,
-  "worker_closeout_verified": false,
+  "worker_closeout_verified": true,
   "worker_checkpoint_consistency": {
-    "result": "MISMATCH",
-    "reason": "worker_not_closed_for_exact_job"
+    "result": "PASS",
+    "accepted_images": 6,
+    "actual_generations": 7,
+    "content_changed": false,
+    "first_party_scheduler_attested": false
   },
   "watchlist_title_collisions": 0,
   "postpublication_incidents_recorded": null,
@@ -2486,14 +2489,14 @@
   "postpublication_video_playback_status": "TWO_PUBLISHED_VIDEOS_PLAYBACK_PASS",
   "image_route_preflight_recorded": false,
   "ci_incomplete_staging_failures_audited": false,
-  "publication_and_visual_complete": false,
+  "publication_and_visual_complete": true,
   "compiler_verified": true,
   "images_released": true,
-  "visual_24_pass": false,
+  "visual_24_pass": true,
   "image_count": 6,
   "work_usage_percent": null,
   "work_usage_source": null,
-  "generation_start_observed_at": null,
+  "generation_start_observed_at": "2026-12-13T03:09:33.430Z",
   "scheduler_start_attested": false,
   "scientific_paper_coverage": {
     "status": "NOT_RECORDED",
@@ -2529,7 +2532,7 @@
     },
     {
       "title": "Image review",
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-13/reviews/live/image-element24/semantic-reviews.json"
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-13/reviews/live/semantic-pixel-review.json"
     },
     {
       "title": "Original image AAR",
@@ -2545,11 +2548,11 @@
     },
     {
       "title": "Top 10 ranked topic report",
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/126c74c2bfabb04d01a0ad77c788fe619489e53b/signals/ai-topic-top10/2026-12-12.json"
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/2949feee643e63f5ee3d9a410e7ec97bb5a93a34/signals/ai-topic-top10/2026-12-12.json"
     },
     {
       "title": "Top 10 run after-action receipt",
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/126c74c2bfabb04d01a0ad77c788fe619489e53b/signals/ai-topic-top10/2026-12-12.aar.json"
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/2949feee643e63f5ee3d9a410e7ec97bb5a93a34/signals/ai-topic-top10/2026-12-12.aar.json"
     },
     {
       "title": "Compiler Top 10 input snapshot",
@@ -2768,153 +2771,153 @@
     "expected_targets": 24,
     "live_hashes_verified": 6,
     "unavailable_target_id_count": 0,
-    "pass_count": 0,
+    "pass_count": 24,
     "issue_count": 0,
-    "gap_count": 24,
+    "gap_count": 0,
     "targets": [
       {
         "target_id": "dec13-carry-training-evidence:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Dated Brief at 1440px. The ceramic steps and amber handoff are complete. The separate blue Clean reference leads to the receiving Next stage and is not clipped.",
+        "capture_sha256": "4252cee3547b641f9fdcc9445a2fa51e5197d5c10f92a19f7d7f7b8c86ec1650"
       },
       {
         "target_id": "dec13-carry-training-evidence:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Dated Brief at 320px. The ceramic steps and amber handoff are complete. The separate blue Clean reference leads to the receiving Next stage and is not clipped.",
+        "capture_sha256": "4429d774f9cfb938c5436d8a9ceb2f28d48bfbb977f192e19b1ce77fe497fd09"
       },
       {
         "target_id": "dec13-carry-training-evidence:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Permanent story at 1440px. The ceramic steps and amber handoff are complete. The separate blue Clean reference leads to the receiving Next stage and is not clipped.",
+        "capture_sha256": "9b86b5a48466754f6173b2f96b7b43bd02302f019fe2eac1004d666ae4e59b1a"
       },
       {
         "target_id": "dec13-carry-training-evidence:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Permanent story at 320px. The ceramic steps and amber handoff are complete. The separate blue Clean reference leads to the receiving Next stage and is not clipped.",
+        "capture_sha256": "28e28a1cb3acc369fdf947b6a9556f5c18ad4b31cbe411be1831fd6bfcf55b4c"
       },
       {
         "target_id": "dec13-agent-runtime-parity:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Dated Brief at 1440px. The paired Local run and Cluster run chambers and their common One task label are visible. Same limits and both physical boundaries remain intact.",
+        "capture_sha256": "9c17c300168ad7647f986a1f4836ffa074d2d52aaec5bf0a03c7a5beca690fac"
       },
       {
         "target_id": "dec13-agent-runtime-parity:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Dated Brief at 320px. The paired Local run and Cluster run chambers and their common One task label are visible. Same limits and both physical boundaries remain intact.",
+        "capture_sha256": "6b1bace52cbf2fab2555efd437bf25574f0b4578f9ce93a6bf544c7b9b7fa135"
       },
       {
         "target_id": "dec13-agent-runtime-parity:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Permanent story at 1440px. The paired Local run and Cluster run chambers and their common One task label are visible. Same limits and both physical boundaries remain intact.",
+        "capture_sha256": "94c0de0390996289686baa7513f32641f8ae186c19ee6d5a7e94bd8ffcd31a4a"
       },
       {
         "target_id": "dec13-agent-runtime-parity:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Permanent story at 320px. The paired Local run and Cluster run chambers and their common One task label are visible. Same limits and both physical boundaries remain intact.",
+        "capture_sha256": "c260984ea4c6918594113a6b884f7be8cc3b128ac12c936ee87f01f0ececb662"
       },
       {
         "target_id": "dec13-disagreeing-object-masks:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Dated Brief at 1440px. The red and turquoise mask disagreement appears in the enlarged Review edge. The whole recorded frame and separate small objects remain visible.",
+        "capture_sha256": "119bbfaeafb2485ff24dbae7d76daff0a895002ed7a13393a74dc0cafae359a0"
       },
       {
         "target_id": "dec13-disagreeing-object-masks:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Dated Brief at 320px. The red and turquoise mask disagreement appears in the enlarged Review edge. The whole recorded frame and separate small objects remain visible.",
+        "capture_sha256": "0171126f8ca8d32b8670ee0ca27fa0a2af39352c91d61abbb2c86ad7edf733d6"
       },
       {
         "target_id": "dec13-disagreeing-object-masks:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Permanent story at 1440px. The red and turquoise mask disagreement appears in the enlarged Review edge. The whole recorded frame and separate small objects remain visible.",
+        "capture_sha256": "02880f82789968580ceaec05aaeb4cff583dde5bab367f4ec9def19ca0376c12"
       },
       {
         "target_id": "dec13-disagreeing-object-masks:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Permanent story at 320px. The red and turquoise mask disagreement appears in the enlarged Review edge. The whole recorded frame and separate small objects remain visible.",
+        "capture_sha256": "fc7c83a4ccc2a9e2909815ff8d243939d734d7a24223fee10e1197fd9a2e091e"
       },
       {
         "target_id": "dec13-incident-reporting-boundaries:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Dated Brief at 1440px. The complete warning hub connects the separate containment, critical report and near-miss terminals. The three distinct destinations remain legible.",
+        "capture_sha256": "d92d7b54df359300a92d22a17c7d83863ea5b45f9dfe99336ba8ba9445d91bdf"
       },
       {
         "target_id": "dec13-incident-reporting-boundaries:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Dated Brief at 320px. The complete warning hub connects the separate containment, critical report and near-miss terminals. The three distinct destinations remain legible.",
+        "capture_sha256": "316249537632839f808c83ede1686aea1ceeec4ff07d3db3c54872ccfdcd5e9e"
       },
       {
         "target_id": "dec13-incident-reporting-boundaries:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Permanent story at 1440px. The complete warning hub connects the separate containment, critical report and near-miss terminals. The three distinct destinations remain legible.",
+        "capture_sha256": "9bd03d4547b930d4ed73549cd8a7dc7998aadac141fd734a510b06d7ca978964"
       },
       {
         "target_id": "dec13-incident-reporting-boundaries:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Permanent story at 320px. The complete warning hub connects the separate containment, critical report and near-miss terminals. The three distinct destinations remain legible.",
+        "capture_sha256": "d5393b5caed7f6b37e4a8a4b29597cf1903b098ed13649a0e2c380dabe5319d7"
       },
       {
         "target_id": "dec13-one-decision-in-a-brief:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Dated Brief at 1440px. The orange One decision tab remains readable between Updates and the two support slots. Missing context and Deadline are both visible.",
+        "capture_sha256": "6d15ea33d38e1761b6a389b05d905e3ed00ecef35db371c5dfa3e87c9c8d5f0c"
       },
       {
         "target_id": "dec13-one-decision-in-a-brief:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Dated Brief at 320px. The orange One decision tab remains readable between Updates and the two support slots. Missing context and Deadline are both visible.",
+        "capture_sha256": "d41cbf51b69005d1291e3580b5f2ce3b9170aab37eb5d904f6343ebf9a46a4b8"
       },
       {
         "target_id": "dec13-one-decision-in-a-brief:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Permanent story at 1440px. The orange One decision tab remains readable between Updates and the two support slots. Missing context and Deadline are both visible.",
+        "capture_sha256": "a3987869aedeebdca27d36f1ce6e9cacfa8401441c7857f4a66e89389948f72e"
       },
       {
         "target_id": "dec13-one-decision-in-a-brief:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Permanent story at 320px. The orange One decision tab remains readable between Updates and the two support slots. Missing context and Deadline are both visible.",
+        "capture_sha256": "c2788b97a7fbefd4d5fb9d468118f103a3b4cc8183c5109d9ec5f7ceae4658be"
       },
       {
         "target_id": "dec13-customer-reply-routing-skill:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Dated Brief at 1440px. The full policy cutaway and three output trays fit. The visible barrier keeps Draft from becoming an implied send action.",
+        "capture_sha256": "585d7aa4d01c7abbc0eec88aaa0ee73166644be3ab20682f7b29e58b8a537976"
       },
       {
         "target_id": "dec13-customer-reply-routing-skill:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Dated Brief at 320px. The full policy cutaway and three output trays fit. The visible barrier keeps Draft from becoming an implied send action.",
+        "capture_sha256": "f9d95d76fe8013892500e254b7eedd0e6bbcaca38e0e51dac59171b0f5d2b97c"
       },
       {
         "target_id": "dec13-customer-reply-routing-skill:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Permanent story at 1440px. The full policy cutaway and three output trays fit. The visible barrier keeps Draft from becoming an implied send action.",
+        "capture_sha256": "d5850c3e42adb9be93f1f0c711ddb372fb9264f5df757cc921490c621f795eee"
       },
       {
         "target_id": "dec13-customer-reply-routing-skill:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Permanent story at 320px. The full policy cutaway and three output trays fit. The visible barrier keeps Draft from becoming an implied send action.",
+        "capture_sha256": "b7de672328d6a34f663c2301628bc231c95ed0044b6b2d54e0b35b6ad4aef8ff"
       }
     ]
   },
@@ -3036,7 +3039,7 @@
   },
   "status_dimensions": {
     "publication": "VERIFIED",
-    "images": "INCOMPLETE",
+    "images": "RELEASED_AND_24_CONTEXTS_VERIFIED",
     "top10": "RECEIPTS_OBSERVED",
     "system": "PARTIAL",
     "autonomy": "FAIL_OWNER_RECOVERY",
@@ -4685,7 +4688,7 @@
       "mode": "DAILY_EVIDENCE_LED_TRIAGE",
       "next_cumulative_review": "2026-12-02",
       "cumulative_review_due_today": false,
-      "finding_count": 1,
+      "finding_count": 2,
       "open_production_blockers": 0,
       "findings": [
         {
@@ -4694,8 +4697,17 @@
           "owner": "Compiler / Recovery",
           "observation": "1 failed protected publication gates were recorded (1 unclassified causes).",
           "action": "Read original failed job logs, record real causes and move the relevant existing validation before the next readiness signal; do not replay the released edition.",
-          "timing": "CURRENT_CYCLE_IF_OWNED",
+          "timing": "NEXT_GENUINE_CYCLE",
           "kind": "RECURRENCE_PREVENTION"
+        },
+        {
+          "id": "PREMIUM_IMAGE_REWORK",
+          "priority": "P1",
+          "owner": "Images",
+          "observation": "1 rejected image candidates preceded the verified six-image release.",
+          "action": "Inspect saved rejection evidence and apply source-specific geometry, causal-arrow and label corrections before the next native generation.",
+          "timing": "NEXT_GENUINE_CYCLE",
+          "kind": "EFFICIENCY_LESSON"
         }
       ],
       "limitations": [

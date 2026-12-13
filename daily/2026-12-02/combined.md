@@ -524,8 +524,8 @@ No current-edition postpublication incident register was available; this is **NO
 | Observed editorial index retries | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-03/shadow-runs/2026-12-03/editorial/source-item-retries.json) |
 | Scientific paper selection review | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-03/shadow-runs/2026-12-03/editorial/scientific-paper-coverage.json) |
 | Published player playback receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-03/shadow-runs/2026-12-03/compiler/postpublish-video-playback.json) |
-| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/126c74c2bfabb04d01a0ad77c788fe619489e53b/signals/ai-topic-top10/2026-12-02.json) |
-| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/126c74c2bfabb04d01a0ad77c788fe619489e53b/signals/ai-topic-top10/2026-12-02.aar.json) |
+| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/2949feee643e63f5ee3d9a410e7ec97bb5a93a34/signals/ai-topic-top10/2026-12-02.json) |
+| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/2949feee643e63f5ee3d9a410e7ec97bb5a93a34/signals/ai-topic-top10/2026-12-02.aar.json) |
 | Compiler Top 10 input snapshot | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-03/shadow-runs/2026-12-03/editorial/trend-input.json) |
 | Top 10 article/video/podcast search coverage | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-03/shadow-runs/2026-12-03/editorial/trend-search-coverage.json) |
 
