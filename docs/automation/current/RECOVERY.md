@@ -10,6 +10,8 @@ At the existing checkpoints reconcile all six selected IDs and URLs with editori
 
 ## In Practice follow-through from December 8
 
+Required reader rule after the December 13 incident: a written page, playable external videos and verified images do not establish a working reader. A new edition cannot pass required reader readiness without both exact six-story handoffs and the staged reader. At the same existing checkpoint, repair the first failed binding, renderer or public-playback check. If the dated page is already live without the reader, recover only its audio and controls via the existing protected reader correction. Keep that edition open until the public assets and both article modes have been verified. Do not substitute a duplicate run, disable a reader silently, or reissue accepted artwork.
+
 At the existing checkpoints reconcile the six selected source IDs and URLs with the dated editorial script handoff, audio readiness, the current run’s `compiler/in-practice-status.json` and the public browser receipt `compiler/in-practice-playback.json`. If the handoff or encoding is incomplete, recover the missing source-bound analysis or track through the authorized ordinary Chat producer and existing protected reader rebuild on the same branch. Retain completed editorial work, accepted images and the last verified site. Check active ownership before retrying. If only the verification failed, test the existing public tracks first. Report actual track durations and the observed Short/Full playback count separately from full-source recordings. An explicitly disabled reader stays disabled.
 
 

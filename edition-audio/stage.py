@@ -156,7 +156,8 @@ def stage(site,date,cache,sources):
         if not (site/heart/'worker.mjs').is_file():
             stage_engine(work,cache)
         asset=runtime(work,site,cache/'static')
-        shared_bytes=share_speech_model(site,work,asset,json.loads((HERE/'runtime-assets.json').read_text()))
+        # A targeted repair may add assets only. Never consolidate files used by older editions.
+        shared_bytes=0 if os.environ.get('READER_PRESERVE_HISTORY') == '1' else share_speech_model(site,work,asset,json.loads((HERE/'runtime-assets.json').read_text()))
         dest=work/dated_audio
         dest.mkdir(parents=True)
         args=(title,items,dest,BASE+str(dated_audio)+'/',cache,cache/'pcm',practice)

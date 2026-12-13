@@ -178,7 +178,8 @@ jobs:
         continue-on-error: true
         with:
           python-version: '3.12'
-      - name: Build and verify optional edition narration
+      - id: edition_reader_stage
+        name: Build and verify the required edition reader for new editions
         shell: bash
         env:
           DISABLED_AUDIO_DATES: ${{ vars.DISABLED_AUDIO_DATES }}
@@ -186,10 +187,21 @@ jobs:
           if [[ "$TARGET_DATE" < "2026-12-07" ]]; then exit 0; fi
           if [[ " ${DISABLED_AUDIO_DATES//,/ } " == *" $TARGET_DATE "* ]]; then
             echo "Reader disabled for $TARGET_DATE" >> "$GITHUB_STEP_SUMMARY"
+            if [[ "$TARGET_DATE" > "2026-12-13" ]]; then
+              echo "::error::A current required reader cannot be silently disabled by a historical date list."
+              exit 1
+            fi
             exit 0
           fi
           if [[ "$TARGET_DATE" > "2026-12-09" ]]; then
             bash scripts/stage-optional-component.sh audio bash scripts/stage-brief-audio.sh
+            if [[ "$TARGET_DATE" > "2026-12-13" ]]; then
+              if [[ "$(cat build/optional-audio)" != STAGED ]]; then
+                echo "::error::Required reader rendering or playback preflight failed. Preserve the last good public edition and recover this edition at the existing checkpoint."
+                exit 1
+              fi
+              test -s "build/shadow/briefs/$TARGET_DATE/audio/readiness.json"
+            fi
           elif timeout 30m bash edition-audio/build.sh; then
             cat "build/shadow/briefs/$TARGET_DATE/audio/readiness.json" >> "$GITHUB_STEP_SUMMARY"
           else
@@ -226,8 +238,8 @@ jobs:
           artifact_name: daily-compiler-pages-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Verify exact live canonical reader
         run: node scripts/verify-live.mjs "${{ steps.deployment.outputs.page_url }}" "$TARGET_DATE" build/reader-source build/shadow build/live-verification.json
-      - name: Read back the published narration and chapter media
-        continue-on-error: true
+      - id: edition_reader_live
+        name: Read back the published narration and chapter media
         if: success()
         shell: bash
         env:
@@ -243,6 +255,7 @@ jobs:
           }
           if [ ! -f "build/shadow/briefs/$TARGET_DATE/audio/readiness.json" ]; then
             status NO_DATED_AUDIO
+            if [[ "$TARGET_DATE" > "2026-12-13" ]]; then exit 1; fi
             exit 0
           fi
           for attempt in 1 2 3; do
@@ -254,7 +267,8 @@ jobs:
                   status SIX_TRACKS_TWELVE_PLAYBACK_PATHS_VERIFIED
                 else
                   status PLAYBACK_CHECK_INCOMPLETE
-                  echo "::warning::In Practice playback incomplete; verify the existing recordings at the recovery checkpoint."
+                  echo "::warning::Reader playback incomplete; verify the exact existing recordings at the recovery checkpoint."
+                  if [[ "$TARGET_DATE" > "2026-12-13" ]]; then exit 1; fi
                 fi
               fi
               exit 0
@@ -264,6 +278,7 @@ jobs:
           status PUBLIC_AUDIO_BYTES_UNVERIFIED
           echo "::warning::Audio public verification incomplete; see the failed asset above."
           echo "Audio public verification incomplete for $TARGET_DATE" >> "$GITHUB_STEP_SUMMARY"
+          if [[ "$TARGET_DATE" > "2026-12-13" ]]; then exit 1; fi
       - name: Verify the dated Top 10 entry points and linked brief items
         continue-on-error: true
         run: |
@@ -375,7 +390,7 @@ jobs:
         if: ${{ failure() }}
         shell: bash
         env:
-          FAILED_STAGE: ${{ steps.image_handoff.outcome == 'failure' && 'IMAGE_HANDOFF' || steps.video_playback.outcome == 'failure' && 'VIDEO_PLAYBACK' || steps.media_history.outcome == 'failure' && 'MEDIA_HISTORY' || steps.reader_materialize.outcome == 'failure' && 'READER_COMPATIBILITY' || 'PUBLICATION_PIPELINE' }}
+          FAILED_STAGE: ${{ steps.image_handoff.outcome == 'failure' && 'IMAGE_HANDOFF' || steps.video_playback.outcome == 'failure' && 'VIDEO_PLAYBACK' || steps.media_history.outcome == 'failure' && 'MEDIA_HISTORY' || (steps.reader_materialize.outcome == 'failure' || steps.edition_reader_stage.outcome == 'failure' || steps.edition_reader_live.outcome == 'failure') && 'READER_COMPATIBILITY' || 'PUBLICATION_PIPELINE' }}
         run: |
           set -euo pipefail
           case "${TARGET_BRANCH:-}" in shadow/20??-??-??) ;; *) exit 0 ;; esac

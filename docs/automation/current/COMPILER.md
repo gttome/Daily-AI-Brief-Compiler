@@ -1,6 +1,6 @@
 # Current Compiler contract
 
-**December 12 owner approval.** Apply the [publication and recovery runbook](../PUBLICATION_CONTINUITY.md) for the next unlocked edition. Use the reserve targets during ordinary discovery. Before sealing, run the plan check and existing full validators. Repair the smallest affected selection. A missing audio or ranking companion must never hold the written edition.
+**December 12 owner approval.** Apply the [publication and recovery runbook](../PUBLICATION_CONTINUITY.md) for the next unlocked edition. Use the reserve targets during ordinary discovery. Before sealing, run the plan check and existing full validators. Repair the smallest affected selection. A missing optional ranking or permission-dependent original-article recording must not hold the edition. The owner’s updated instruction makes the complete voice reader and all six pairs of original companions mandatory starting December 14. See the publication runbook.
 
 Before selection, check dated companion reports and log actual transcript and playback coverage under [Source qualification and media review](../RESEARCH_AND_MEDIA.md). Effective December 11, 2026 for unlocked work.
 
@@ -18,6 +18,10 @@ This is an editorial goal. Never hold publication, image handoff or recovery for
 ## Video age from December 10, 2026
 
 Prioritize original videos published within 24 hours, then search the 72-hour and seven-day fallback windows. Record why each fallback was used. Seven days is the maximum. Original publication controls, including for publisher-hosted copies. A reupload, later retrieval, topic match or playback shortfall cannot reset the date. If two eligible selections and the preseal backup cannot play signed out, continue discovery and retain the checkpoint. Do not publish older evergreen videos. This supersedes historical evergreen exceptions below.
+
+## Required reader — owner correction after December 13
+
+Always prepare both exact-date editorial handoffs before signaling the bundle. The predispatch and predeploy gates must fail closed for a new edition without the required reader. In Practice and original two-host article Podcasts are not the two featured external podcasts. Verify the Short and Full chapter catalogs, Read Along, voice controls, remaining listening choices, the final transition to video, and the original media links. Keep the separate publisher link available when a full-source narration is not cleared. A written/visual-only publication is not a successful complete Brief. Restore any already-live missing reader through the narrow protected reader correction, preserving images and editorial bytes.
 
 ## Full article podcasts from December 10, 2026
 

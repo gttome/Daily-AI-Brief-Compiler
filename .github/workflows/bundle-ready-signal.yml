@@ -87,15 +87,21 @@ jobs:
           node scripts/validate-semantic-bundle.mjs \
             "shadow-runs/$TARGET_DATE/compiler-state.json" \
             "shadow-runs/$TARGET_DATE/edition-bundle.json" 2>&1 | tee "$RUNNER_TEMP/semantic-preflight.log"
-      - name: Bind In Practice scripts to all six approved articles
-        continue-on-error: true
+      - id: edition_reader_handoffs
+        name: Bind all six In Practice and article podcasts before dispatch
         if: steps.ready.outputs.ready == 'true'
         env:
           TARGET_DATE: ${{ steps.ready.outputs.date }}
         run: |
           if [[ "$TARGET_DATE" < "2026-12-08" ]]; then exit 0; fi
           dir="shadow-runs/$TARGET_DATE"
-          node scripts/check-practice-handoff.mjs "$dir/edition-bundle.json" "$dir/editorial/in-practice.json"
+          if ! node scripts/check-practice-handoff.mjs "$dir/edition-bundle.json" "$dir/editorial/in-practice.json"; then
+            if [[ "$TARGET_DATE" > "2026-12-13" ]]; then
+              echo "::error::Missing or invalid required edition reader handoffs for $TARGET_DATE. Repair the exact six signed-off article bindings before publication."
+              exit 1
+            fi
+            echo "::warning::Historical edition reader handoff unavailable."
+          fi
       - id: media_history
         name: Reject previously published media using full history for Oct26+
         if: steps.ready.outputs.ready == 'true'
@@ -160,7 +166,7 @@ jobs:
         if: ${{ failure() && startsWith(github.ref, 'refs/heads/shadow/') }}
         shell: bash
         env:
-          FAILED_STAGE: ${{ steps.semantic_preflight.outcome == 'failure' && 'SEMANTIC_PREFLIGHT' || steps.reader_preflight.outcome == 'failure' && 'READER_COMPATIBILITY' || steps.video_playback.outcome == 'failure' && 'VIDEO_PLAYBACK' || steps.media_history.outcome == 'failure' && 'MEDIA_HISTORY' || steps.preseal_video.outcome == 'failure' && 'PRESEAL_VIDEO' || steps.ready.outcome == 'failure' && 'SOURCE_READY' || 'DISPATCH_FAILED' }}
+          FAILED_STAGE: ${{ steps.semantic_preflight.outcome == 'failure' && 'SEMANTIC_PREFLIGHT' || steps.edition_reader_handoffs.outcome == 'failure' && 'READER_COMPATIBILITY' || steps.reader_preflight.outcome == 'failure' && 'READER_COMPATIBILITY' || steps.video_playback.outcome == 'failure' && 'VIDEO_PLAYBACK' || steps.media_history.outcome == 'failure' && 'MEDIA_HISTORY' || steps.preseal_video.outcome == 'failure' && 'PRESEAL_VIDEO' || steps.ready.outcome == 'failure' && 'SOURCE_READY' || 'DISPATCH_FAILED' }}
         run: |
           set -euo pipefail
           case "$GITHUB_REF_NAME" in shadow/20??-??-??) ;; *) exit 0 ;; esac
