@@ -7,6 +7,7 @@ const plans={
  SEMANTIC_PREFLIGHT:{correction:'REPAIR_EXACT_PRESEAL_VALIDATION_FAILURE',next_action:'Read the exact semantic validator failure, repair only that same-edition evidence or content, recalculate the bundle digest and repeat the existing full validator. Do not change publication rules or historical editions.'},
  DISPATCH_FAILED:{correction:'RETRY_IDEMPOTENT_DISPATCH',next_action:'Retry only exact sealed bundle digest and branch through existing workflow; do not bypass main protection.'},
  IMAGE_HANDOFF:{correction:'REPAIR_SAME_SOURCE_IMAGE_JOB',next_action:'Reconstruct only the exact verified six-story image job from reader release receipts, then compare SHA256s; never regenerate any accepted image.'},
+ PAGES_BUDGET:{correction:'REPAIR_STAGED_SITE_CAPACITY',next_action:'Read the final byte audit, preserve accepted images and archived pages, and restage only necessary assets within the existing reserve.'},
  PUBLICATION_PIPELINE:{correction:'REPAIR_FIRST_PROTECTED_STAGE',next_action:'Identify actual failed gate and replay only safe idempotent dependent steps.'},
  SOURCE_READY:{correction:'RESTORE_EXACT_BUNDLE_READINESS',next_action:'Read the original SOURCE_READY failure and revalidate the same edition stage, identity and exact bundle bytes before signaling again.'}
 };
@@ -34,7 +35,7 @@ export function publicationRecoveryDecision({editionDate,state=null,health=null,
 
 // Admission for the existing Recovery Guard, not a second producer. Every write
 // must still use expectedHead as the compare-and-swap lease in the GitHub API.
-export function recoveryGuardDecision({editionDate,state,health,imageIndex,ownership,presealBlocker,expectedHead,observedHead,attempts=0,observedAt=new Date().toISOString()}){
+export function recoveryGuardDecision({editionDate,state,health,imageIndex,ownership,primaryFailure,presealBlocker,expectedHead,observedHead,attempts=0,observedAt=new Date().toISOString()}){
  const base=publicationRecoveryDecision({editionDate,state,health,imageIndex});
  const readonly=result=>({...base,result,write_allowed:false,unattended_recovery_proven:false});
  if(base.result==='PUBLICATION_AND_IMAGES_RELEASED'||base.result==='PUBLIC_READER_READY_FOR_IMAGE_WORKER')return readonly(base.result);
@@ -57,6 +58,21 @@ export function recoveryGuardDecision({editionDate,state,health,imageIndex,owner
   return {...readonly('ONE_BOUNDED_PRESEAL_VIDEO_RECOVERY_ALLOWED'),write_allowed:true,expected_head:expectedHead,
    correction:'QUALIFY_ONE_NEW_VIDEO_AND_RESUME_SAVED_DRAFT',next_candidate_url:presealBlocker.next_candidate_url,
    next_action:'Use the saved same-edition draft, review one next candidate and submit a changed protected pre-seal request. Preserve unrelated evidence and yield if another writer advances.'};
+ // Scheduler failure can predate any Actions health receipt. Admit only a real,
+ // source-bound saved research checkpoint; no scratch branch or second worker.
+ if(state?.edition_date===editionDate&&state.state==='RESEARCH'&&state.execution_id&&
+    !state.selection_locked_at&&!state.sealed_at&&primaryFailure?.edition_date===editionDate&&
+    primaryFailure.status==='failed'&&primaryFailure.source_head===expectedHead&&
+    typeof primaryFailure.run_id==='string'&&primaryFailure.run_id.trim()&&
+    typeof primaryFailure.failing_step==='string'&&primaryFailure.failing_step.trim()&&
+    /^https:\/\/[^\s]+$/.test(primaryFailure.evidence_ref||'')&&
+    Number.isFinite(Date.parse(primaryFailure.completed_at))&&
+    Date.parse(primaryFailure.completed_at)<=Date.parse(ownership.checked_at)){
+  return {...readonly('ONE_BOUNDED_PRIMARY_CHECKPOINT_RECOVERY_ALLOWED'),write_allowed:true,expected_head:expectedHead,
+   correction:'RESUME_EXISTING_PRIMARY_RESEARCH_CHECKPOINT',
+   primary_failure:{run_id:primaryFailure.run_id,failing_step:primaryFailure.failing_step,evidence_ref:primaryFailure.evidence_ref},
+   next_action:'Resume the saved research in the existing guard invocation. Record the original failure and actual recovery outcome; do not invoke another task.'};
+ }
  if(health?.edition_date!==editionDate||health.status!=='BLOCKED_PUBLICATION')return readonly('NO_FAILED_STAGE_TO_REPAIR');
  return {...base,result:'ONE_BOUNDED_RECOVERY_ALLOWED',write_allowed:true,expected_head:expectedHead,
   requires_new_producer:false,unattended_recovery_proven:false};

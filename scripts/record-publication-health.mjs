@@ -31,6 +31,7 @@ export function nextPublicationHealth({previous=null,editionDate,status,stage,ru
     SEMANTIC_PREFLIGHT:'Read the complete semantic validator error; repair only the same-edition cause and rerun unchanged validation before protected dispatch.',
     SOURCE_READY:'Read the original readiness error. Check the BUNDLE stage, edition identity and exact bundle digest before retrying the same source.',
     DISPATCH_FAILED:'Inspect dispatch transport; retry only exact sealed source branch and digest.',
+    PAGES_BUDGET:'Read the final staged byte receipt and repair only the capacity problem without replacing accepted images or archived editions.',
     READER_COMPATIBILITY:'Read the exact failed job; check original source dates, fallback comparisons, reader and Watchlist schema. Correct only the observed cause and rerun the existing gate.',
     IMAGE_HANDOFF:'Check released reader and regenerate only exact immutable six-story image job; do not create premium images.',
     PUBLICATION_PIPELINE:'Inspect first failed protected stage and retry only safe idempotent operations.'

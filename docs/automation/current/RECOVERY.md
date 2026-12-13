@@ -1,5 +1,7 @@
 # Current Recovery Guard contract
 
+For new editions dated December 14 onward, apply the [December 13 AAR guard input](../DEC13_AAR_FOLLOW_THROUGH.md#guard-input-for-an-early-scheduler-failure) at the existing checkpoints. The verified failed scheduler invocation can precede a GitHub health receipt. Never call an offline decision unattended production proof.
+
 **December 12 owner approval.** Apply the [publication and recovery runbook](../PUBLICATION_CONTINUITY.md) for the next unlocked edition. Evaluate the recovery controller at each existing guard invocation. Check the original failure, active jobs, actual lease and current head before acting. Use the highest-priority recurring cause and resume only incomplete work.
 
 When resuming missing research, preserve completed reviews and follow [Source qualification and media review](../RESEARCH_AND_MEDIA.md). Effective December 11, 2026 for unlocked work.
