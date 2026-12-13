@@ -64,7 +64,7 @@ jobs:
           destination: ./build/brief-builder-built
 
       - name: Select the existing reader's Python runtime for the dated audio recovery
-        if: (env.REVISION_KIND == 'DEC10_TREND_NARRATION' || env.REVISION_KIND == 'DEC10_READER_TRANSITIONS' || env.REVISION_KIND == 'DEC10_FRESH_VIDEOS' || env.REVISION_KIND == 'DEC10_SIX_PODCASTS' || env.REVISION_KIND == 'DEC10_MAZDA_PODCAST' || env.REVISION_KIND == 'DEC08_READER_AUDIO_RECOVERY' || env.REVISION_KIND == 'DEC09_READER_AUDIO_RECOVERY')
+        if: (env.REVISION_KIND == 'DEC10_TREND_NARRATION' || env.REVISION_KIND == 'DEC10_READER_TRANSITIONS' || env.REVISION_KIND == 'DEC10_FRESH_VIDEOS' || env.REVISION_KIND == 'DEC10_SIX_PODCASTS' || env.REVISION_KIND == 'DEC10_MAZDA_PODCAST' || env.REVISION_KIND == 'DEC08_READER_AUDIO_RECOVERY' || env.REVISION_KIND == 'DEC09_READER_AUDIO_RECOVERY' || env.REVISION_KIND == 'DEC13_READER_AUDIO_RECOVERY')
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -115,8 +115,12 @@ jobs:
               cp -a history/site build/patched
               bash edition-audio/mazda-pilot/build.sh
               ;;
-            DEC08_READER_AUDIO_RECOVERY|DEC09_READER_AUDIO_RECOVERY)
-              if [[ "$REVISION_KIND" == DEC09_READER_AUDIO_RECOVERY ]]; then
+            DEC08_READER_AUDIO_RECOVERY|DEC09_READER_AUDIO_RECOVERY|DEC13_READER_AUDIO_RECOVERY)
+              if [[ "$REVISION_KIND" == DEC13_READER_AUDIO_RECOVERY ]]; then
+                date=2026-12-13
+                commit=ad92b28d63b704c24a5af6f4e71b3d72d4fe493c
+                digest=17b5bfe770742b432660b468bcf931fe6dd349f4884d06a99613b6624a339f02
+              elif [[ "$REVISION_KIND" == DEC09_READER_AUDIO_RECOVERY ]]; then
                 date=2026-12-09
                 commit=8ac889d8058684118f4eda5dabb58feb3ba7a33d
                 digest=61c1719b4029831e3f9e89e9e7464ec12810fbcf376e9be5fb6cbd7d75b4e5f8
@@ -131,13 +135,23 @@ jobs:
               mkdir -p "run/shadow-runs/$date/editorial"
               git show "$commit:shadow-runs/$date/edition-bundle.json" > build/dated-sealed-bundle.json
               test "$(sha256sum build/dated-sealed-bundle.json | cut -d ' ' -f1)" = "$digest"
-              git show "$commit:shadow-runs/$date/editorial/reader-sources.json" > "run/shadow-runs/$date/editorial/reader-sources.json"
+              if [[ "$date" == 2026-12-13 ]]; then
+                cp "edition-audio/deep-dives/$date/reader-sources.json" "run/shadow-runs/$date/editorial/reader-sources.json"
+                cp "edition-audio/podcasts/$date/podcasts.json" "run/shadow-runs/$date/editorial/podcasts.json"
+              else
+                git show "$commit:shadow-runs/$date/editorial/reader-sources.json" > "run/shadow-runs/$date/editorial/reader-sources.json"
+              fi
               cp "edition-audio/deep-dives/$date/in-practice.json" "run/shadow-runs/$date/editorial/in-practice.json"
               node scripts/check-practice-handoff.mjs build/dated-sealed-bundle.json "run/shadow-runs/$date/editorial/in-practice.json"
               test ! -e "history/site/briefs/$date/audio/readiness.json"
               cp -a history/site build/shadow
-              if [[ "$date" == 2026-12-09 ]]; then export READER_OFFLINE_RENDER=1; fi
-              TARGET_DATE="$date" timeout 20m bash edition-audio/build.sh
+              if [[ "$date" == 2026-12-13 ]]; then
+                export READER_OFFLINE_RENDER=1 READER_PRESERVE_HISTORY=1
+                TARGET_DATE="$date" timeout 32m bash edition-audio/build.sh
+              else
+                if [[ "$date" == 2026-12-09 ]]; then export READER_OFFLINE_RENDER=1; fi
+                TARGET_DATE="$date" timeout 20m bash edition-audio/build.sh
+              fi
               mv build/shadow build/patched
               node scripts/stage-dec08-reader-audio.mjs history/site build/patched build/reading-copy-receipt.json "$date"
               ;;
@@ -299,6 +313,12 @@ jobs:
             if(r.edition_date!==expected||r.in_practice?.length!==6||r.changed.length!==r.files_changed||
                !r.changed.some(x=>x.route==='briefs/'+expected+'/audio/readiness.json'))
               throw Error('Unexpected dated audio-only release scope');
+          }else if(r.schema_version==='dec13-reader-audio-recovery-v1'){
+            if(r.edition_date!=='2026-12-13'||r.in_practice?.length!==6||r.podcasts?.length!==6||
+               r.changed.length!==r.files_changed||r.original_html_byte_preserved_after_removing_reader!==true||
+               r.accepted_png_files_untouched!==true||
+               !r.changed.some(x=>x.route==='briefs/2026-12-13/audio/readiness.json'))
+              throw Error('December 13 reader repair must preserve published content and supply all twelve tracks');
           }else if(r.schema_version==='dec07-six-in-practice-v1'){
             const paths=r.changed.map(x=>x.route),dir='briefs/2026-12-07/audio/';
             if(paths.slice(0,10).some(x=>!/^briefs\/2026-12-07\/audio\/in-practice\/[a-f0-9]{24}\.mp3$/.test(x))||
@@ -604,6 +624,18 @@ jobs:
         run: |
           npm install --no-save --no-audit --no-fund playwright-core@1.51.1
           node scripts/verify-reader-media-sources.mjs
+      - name: Verify the restored December 13 reader before recording protected history
+        if: env.REVISION_KIND == 'DEC13_READER_AUDIO_RECOVERY'
+        shell: bash
+        env:
+          PUBLIC_BASE: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          set -euo pipefail
+          node edition-audio/verify-live.mjs build/patched "$PUBLIC_BASE" 2026-12-13 > build/dec13-reader-live.json
+          npm install --no-save --no-audit --no-fund playwright-core@1.51.1
+          node edition-audio/check-practice.cjs "${PUBLIC_BASE%/}/briefs/2026-12-13/" build/in-practice-playback.json
+          jq -e '.completed==12 and .recordings==6 and ([.rows[]|.podcast_seconds > 180]|all)' build/in-practice-playback.json
+          cat build/dec13-reader-live.json >> "$GITHUB_STEP_SUMMARY"
       - name: Persist verified correction to cumulative reader history
         shell: bash
         run: |

@@ -17,9 +17,14 @@ const {chromium}=require('playwright-core'),fs=require('node:fs'),path=require('
    const result=await page.evaluate(()=>{
     const shell=document.getElementById('reader-shell');
     return {panel:!!shell,buttons:document.querySelectorAll('.article-listen .lab-story').length,
-     overflow:document.documentElement.scrollWidth-innerWidth,panelOverflow:shell?shell.scrollWidth-shell.clientWidth:null};
+     overflow:document.documentElement.scrollWidth-innerWidth,panelOverflow:shell?shell.scrollWidth-shell.clientWidth:null,
+     editions:document.querySelectorAll('[data-version-picker] option').length,
+     voice:!!document.querySelector('#voice-answer'),readAlong:!!document.querySelector('#read-before'),
+     articles:typeof readerEdition==='object' && readerEdition.versions.short.chapters.filter(c=>c.article && c.source?.podcast && c.source?.deepDive).length};
    });
    console.log('Reader preflight',width,result);
+   if(process.env.BRIEF_READER_REQUIRED==='1'&&(!result.panel||result.buttons!==6||result.editions!==2||!result.voice||!result.readAlong||result.articles!==6))
+    throw Error('Required current-edition reader controls or source-bound tracks are missing at '+width+' pixels');
    if(!result.panel||result.buttons!==6||result.overflow>1||result.panelOverflow>1)
     console.warn('::warning::Check reader layout at '+width+'px. Keep publication moving.');
   }
