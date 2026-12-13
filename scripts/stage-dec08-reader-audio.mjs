@@ -32,7 +32,8 @@ if(ownerRepair){
  const without=(text,fragment)=>{const pos=text.indexOf(fragment);assert(pos>=0&&pos===text.lastIndexOf(fragment),'Reader layer missing or duplicated');return text.slice(0,pos)+text.slice(pos+fragment.length);};
  for(const page of pages){
   const source=read(previous,page).toString('utf8');
-  assert(source.includes('data-brief-date="'+date+'"'),'Live reader page is not the exact December 13 edition');
+  const observedDates=new Set([...source.matchAll(/data-feedback-brief-date="([0-9-]+)"/g)].map(r=>r[1]));
+  assert(observedDates.size===1&&observedDates.has(date),'Published feedback dates do not match the exact December 13 edition: '+page);
   let recovered=read(staged,page).toString('utf8');
   recovered=without(recovered,includes);
   const privatePanel=recovered.match(/<!-- private-article-audio:start -->[^]*?<!-- private-article-audio:end -->\n/);

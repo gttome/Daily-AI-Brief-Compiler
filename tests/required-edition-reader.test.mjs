@@ -14,7 +14,7 @@ const publisherScripts=['commands/reader-commands.js','commands/speech/echo.js',
   'commands/answers.js','commands/time-voice.js','on-demand.js','reader.js'];
 const includes=[`<link rel="stylesheet" href="${runtime}reader.css">`,`<script defer src="${base}${dir}${catalog}"></script>`,
   ...publisherScripts.map(s=>`<script defer src="${runtime}${s}"></script>`)].join('\n')+'\n';
-const raw=`<!doctype html><head></head><body data-brief-date="${date}"><img src="accepted.png" alt="Accepted art"><section class="edition-overview"></section><p>Unchanged canonical copy and sources.</p></body>`;
+const raw=`<!doctype html><head></head><body data-feedback-brief-date="${date}"><img src="accepted.png" alt="Accepted art"><section class="edition-overview"></section><p>Unchanged canonical copy and sources.</p></body>`;
 const pages=['index.html','latest.html',`briefs/${date}/index.html`];
 const setup=(t, alter=()=>{})=>{
   const root=fs.mkdtempSync(path.join(os.tmpdir(),'edition-reader-'));t.after(()=>fs.rmSync(root,{force:true,recursive:true}));
