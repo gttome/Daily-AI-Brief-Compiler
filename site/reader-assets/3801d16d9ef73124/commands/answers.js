@@ -7,7 +7,7 @@ const VoiceAnswers = (() => {
         if (!window.tf) {
           await new Promise((resolve, reject) => {
             const tag = document.createElement('script');
-            tag.src = readerRuntime+'commands/tf.min.js';
+            tag.src = readerRuntime+'../ba11eda93c350c97/commands/tf.min.js';
             tag.onload = resolve;
             tag.onerror = () => { tag.remove(); reject(new Error('Voice software did not load.')); };
             document.head.append(tag);
@@ -15,7 +15,7 @@ const VoiceAnswers = (() => {
         }
         await tf.ready();
         const [net, labels] = await Promise.all([
-          tf.loadLayersModel(readerRuntime+'commands/model.json'),
+          tf.loadLayersModel(readerRuntime+'../ba11eda93c350c97/commands/model.json'),
           fetch(readerRuntime+'commands/metadata.json').then(r => { if (!r.ok) throw Error(); return r.json(); })
         ]);
         model = net;

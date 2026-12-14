@@ -539,7 +539,7 @@
         };
     }
 
-    var WorkerFactory = function () { return new Worker(readerRuntime+'commands/speech/engine-worker.js'); };
+    var WorkerFactory = function () { return new Worker(readerRuntime+'../ba11eda93c350c97/commands/speech/engine-worker.js'); };
     /* eslint-enable */
 
     var ClientMessage;

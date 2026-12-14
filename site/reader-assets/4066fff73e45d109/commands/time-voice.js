@@ -8,7 +8,7 @@ const TimeVoice=(()=>{
   const ready=context.resume();
   if(!bank){
    bank=Promise.all(['mp3','json'].map(async extension=>{
-    const res=await fetch(readerRuntime+'media/time-voice.'+extension);
+    const res=await fetch(readerRuntime+'../ba11eda93c350c97/media/time-voice.'+extension);
     if(!res.ok)throw Error('Time voice unavailable');
     return extension==='json'?res.json():context.decodeAudioData(await res.arrayBuffer());
    })).catch(e=>{bank=null;throw e});
