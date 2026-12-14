@@ -30,14 +30,51 @@
       "stage": "MEDIA_HISTORY",
       "cause": "The protected archive gate found exact article-source reuse for the OpenAI Astra source from December 12 and the Anthropic harness source from December 11.",
       "repair": "Preserved the passing video pair and other four stories; replaced only the two reused agent stories with history-clear original sources from Simon Willison and Moonshot AI, then rebound the reader and audio handoffs.",
-      "outcome": "REPAIRED_PENDING_PROTECTED_RECHECK"
+      "outcome": "REPAIRED_AND_VERIFIED"
+    },
+    {
+      "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49197925132",
+      "stage": "READER_COMPATIBILITY",
+      "cause": "The first rendered In Practice clip measured 115.0 seconds, below the required 120–180-second interval.",
+      "repair": "Added one reproducibility check only to the affected Thinking Machines script and preserved the sealed six-story bundle, video receipt and accepted evidence.",
+      "outcome": "REPAIRED; NEXT_PROTECTED_RUN_ADVANCED_TO_CLIP_TWO"
+    },
+    {
+      "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49199319446",
+      "stage": "READER_COMPATIBILITY",
+      "cause": "The second rendered In Practice clip measured 116.6 seconds.",
+      "repair": "Added one review sentence only to the Unsloth script; the first corrected clip remained accepted.",
+      "outcome": "REPAIRED; NEXT_PROTECTED_RUN_ADVANCED_TO_CLIP_THREE"
+    },
+    {
+      "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49200714562",
+      "stage": "READER_COMPATIBILITY",
+      "cause": "The third rendered In Practice clip measured 116.9 seconds.",
+      "repair": "Corrected that script and calibrated the three shorter remaining scripts from the three protected render rates. The final protected run reached all six podcast renders, which occurs only after all six In Practice duration checks pass.",
+      "outcome": "ALL_SIX_IN_PRACTICE_DURATION_GATES_PASSED_IN_RUN_49202349573; EXACT_FINAL_DURATIONS_NOT_PERSISTED_BECAUSE_THE_LATER_BUDGET_EXCEPTION_PRECEDED_READINESS_WRITE"
+    },
+    {
+      "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49202349573",
+      "stage": "PAGES_BUDGET",
+      "cause": "The protected runner measured 965507245 existing bytes plus 46769643 additional reader bytes, projecting 1012276888 bytes. That exceeds the 970000000-byte reader budget and the 1000000000-byte finished-site ceiling.",
+      "repair": "Inspected the existing sanctioned runtime/model consolidation and audio encoding paths. The run had already removed 41181535 duplicate speech-model bytes. No remaining contract-authorized reclamation can remove at least 42276888 bytes from the new reader while preserving the required audio, archived editions, accepted historical bytes and image reserve.",
+      "outcome": "BLOCKED_EXTERNAL_CAPACITY; NO_DEPLOYMENT; PRIOR_VERIFIED_READER_PRESERVED"
     }
   ],
   "final_checkpoint": {
     "request_sha256": "4a97773e1c9ec1b04ebe14ceb6c89ef877e2a3d0fb256912986b21eacee5a41e",
-    "source_head": "e35f302ebfb7fd35d24b48dee4e99c8693c99880",
-    "result": "PASS",
-    "checked_at": "2026-12-14T01:49:20.289Z"
+    "source_head": "ae55eef80763a4907219cd69641fcb27ce746126",
+    "result": "BLOCKED_EXTERNAL_CAPACITY",
+    "checked_at": "2026-12-14T03:23:15.099Z",
+    "protected_readiness_run": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49202151526",
+    "protected_compile_run": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49202349573",
+    "pages_existing_bytes": 965507245,
+    "pages_additional_bytes": 46769643,
+    "pages_projected_bytes": 1012276888,
+    "reader_budget_bytes": 970000000,
+    "finished_site_ceiling_bytes": 1000000000,
+    "short_full_playback_results": "NOT_RUN_AFTER_CAPACITY_FAILURE",
+    "image_handoff": "NOT_DISPATCHED_BECAUSE_READER_GATE_DID_NOT_PASS"
   },
-  "reader_impact": "None before publication; the edition remained unpublished while the exact runtime mismatch and article-history reuse violations were repaired."
+  "reader_impact": "The December 14 edition was not deployed. The previously verified live reader and its immutable image bytes were preserved; no partial reader, audio or image handoff was published."
 }
