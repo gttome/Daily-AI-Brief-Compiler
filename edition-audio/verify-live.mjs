@@ -95,7 +95,36 @@ export async function verifyAudio(site, base, date) {
       files.add(relative(data.choicePrompts+key+'.mp3'));
     }
   }
-  for (const file of ['reader.js','commands/speech/listener.js','media/ask.mp3','media/time-voice.mp3']) files.add(relative(runtime+file));
+  for (const file of ['reader.js','commands/speech/listener.js','media/ask.mp3']) files.add(relative(runtime+file));
+  if (date < '2026-12-14') {
+    files.add(relative(runtime+'media/time-voice.mp3'));
+  } else {
+    // Check the actual deployed loader and the exact local or shared assets it uses.
+    for (const [loader, dependencies] of [
+      ['commands/time-voice.js',['media/time-voice.']],
+      ['commands/answers.js',['commands/model.json','commands/tf.min.js','commands/metadata.json']],
+      ['commands/speech/vosk.js',['commands/speech/engine-worker.js']]
+    ]) {
+      const script=relative(runtime+loader);
+      urls.push(script);
+      const code=await fs.readFile(path.join(site,script),'utf8');
+      for(const file of dependencies) {
+        const matches=['','../ba11eda93c350c97/'].filter(prefix=>code.includes("readerRuntime+'"+prefix+file+"'"));
+        if(matches.length!==1) throw Error('Ambiguous or missing runtime dependency '+file);
+        const target=runtime+matches[0]+file;
+        if(file==='media/time-voice.') {
+          urls.push(relative(target+'mp3'),relative(target+'json'));
+        } else {
+          urls.push(relative(target));
+          if(file==='commands/model.json') {
+            const model=JSON.parse(await fs.readFile(path.join(site,relative(target)),'utf8'));
+            for(const group of model.weightsManifest) for(const shard of group.paths)
+              urls.push(relative(new URL(shard,new URL(target,root))));
+          }
+        }
+      }
+    }
+  }
   for (const file of urls) {
     const res = await fetch(new URL(file,root),{signal:AbortSignal.timeout(20000)});
     if (!res.ok) throw new Error(file+' HTTP '+res.status);
