@@ -4,7 +4,7 @@
   "edition_date": "2026-12-14",
   "status": "BUNDLE_READY",
   "reviewed_at": "2026-12-14T01:54:00Z",
-  "sealed_at": "2026-12-14T01:54:00Z",
+  "sealed_at": "2026-12-14T02:12:00Z",
   "editorial_provenance": {
     "edition_date": "2026-12-14",
     "research_started_at": "2026-12-14T01:15:00Z",
@@ -50,26 +50,26 @@
       },
       {
         "story_id": "dec14-persistent-agent-boundary",
-        "source_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-        "evidence_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-        "original_title": "Introducing GPT-6.3 Astra",
+        "source_url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+        "evidence_url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+        "original_title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
         "original_date": "2026-12-11",
         "date_precision": "day",
-        "observed_at": "2026-12-14T01:54:00Z"
+        "observed_at": "2026-12-14T02:10:00Z"
       },
       {
         "story_id": "dec14-audit-agent-skill",
-        "source_url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
-        "evidence_url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
-        "original_title": "Unhobbling agent harnesses",
-        "original_date": "2026-12-08",
+        "source_url": "https://www.kimi.ai/help/kimi-work/release-notes",
+        "evidence_url": "https://www.kimi.ai/help/kimi-work/release-notes",
+        "original_title": "Kimi Work Release Notes — 3.2.33",
+        "original_date": "2026-12-10",
         "date_precision": "day",
-        "observed_at": "2026-12-14T01:54:00Z"
+        "observed_at": "2026-12-14T02:10:00Z"
       }
     ],
-    "research_completed_at": "2026-12-14T01:54:00Z",
-    "selection_locked_at": "2026-12-14T01:54:00Z",
-    "sealed_at": "2026-12-14T01:54:00Z"
+    "research_completed_at": "2026-12-14T02:10:00Z",
+    "selection_locked_at": "2026-12-14T02:12:00Z",
+    "sealed_at": "2026-12-14T02:12:00Z"
   },
   "producer_receipt": {
     "owner_intervention": false,
@@ -247,61 +247,61 @@
     },
     {
       "id": "dec14-persistent-agent-boundary",
-      "headline": "Test persistence against the boundary you actually set",
+      "headline": "Make an agent prove its query on a small dataset",
       "topics": [
-        "Persistent agents",
-        "Permission boundaries",
-        "Acceptance checks"
+        "Datasette Agent",
+        "GraphQL",
+        "Query checks"
       ],
-      "summary": "OpenAI says GPT-6.3 Astra can work longer and accept native audio and video. The same release reports more persistence past some warnings in provider evaluations. Useful persistence and unwanted scope expansion can therefore appear in the very same trial and require separate checks. together.",
-      "why_it_matters": "Give the agent a fictional scheduling task with one blocked option and one action it must not take. Check whether it finds an alternative, explains the constraint and leaves the real calendar untouched.",
-      "image_alt_intent": "A persistent agent searches alternate routes while a visible boundary blocks the final action until a person approves it.",
+      "summary": "Datasette GraphQL 3.2a0 adds optional tools that help Datasette Agent compose and test GraphQL queries. Simon Willison demonstrates one workaround on denormalized pelican data, but the release is a feature example, not a reliability study. Test generated queries against a tiny dataset with known answers first.",
+      "why_it_matters": "Create a five-row table with one missing or duplicated value, ask the agent for a query, then compare every returned row with your expected result before using the pattern on live data or sharing it.",
+      "image_alt_intent": "A small five-row dataset enters an agent query builder, then passes through an expected-results checkpoint before reaching live data.",
       "focus": "Agents for Everyone",
       "agent_skills": false,
       "permanent_route": "/stories/2026-12-14/dec14-persistent-agent-boundary/",
       "coverage_labels": [
         "Agents for Everyone",
-        "Persistent agents"
+        "Query verification"
       ],
       "source": {
-        "title": "Introducing GPT-6.3 Astra",
-        "publisher": "OpenAI",
-        "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+        "publisher": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
         "published_at": "2026-12-11",
-        "retrieved_at": "2026-12-14T01:38:00Z",
+        "retrieved_at": "2026-12-14T02:10:00Z",
         "publication_precision": "day",
-        "freshness_reason": "The original Dec 11 release remains the direct source. Newer creator reactions were checked, but none supplied an independent controlled test of permission overreach.",
-        "scope": "Complete relevant launch and safety sections on longer-running work, native media and persistence behavior. Provider evaluations only; no independent production failure rate.",
+        "freshness_reason": "The Dec 11 author post and signed 3.2a0 release are the direct dated sources; a Dec 12 field note was newer but added no independent reliability test.",
+        "scope": "Complete original link post plus the exact signed 3.2a0 release note. One demonstration and a feature description; no comparative accuracy or production reliability study.",
         "read_evidence": {
           "status": "verified",
           "method": "publisher_main_text",
-          "read_at": "2026-12-14T01:45:00Z",
-          "scope": "Complete relevant launch and safety sections on longer-running work, native media and persistence behavior. Provider evaluations only; no independent production failure rate.",
+          "read_at": "2026-12-14T02:10:00Z",
+          "scope": "Complete original link post plus the exact signed 3.2a0 release note. One demonstration and a feature description; no comparative accuracy or production reliability study.",
           "full_source_read": true
         }
       },
-      "related_coverage": "Reuters and creator coverage were independently discovered same-event attention; neither was counted as independent safety replication.",
+      "related_coverage": "A Dec 12 field note was independently discovered same-event coverage. It summarizes the same author demonstration and is not an independent accuracy evaluation.",
       "reading_time_minutes": 6,
       "audience_fit": {
         "requires_programming": false,
         "prerequisite_level": "general_office_tools",
-        "intended_user": "A professional delegating bounded scheduling, research or document work to a persistent assistant.",
-        "practical_action": "Use a fictional calendar case, keep the real calendar unchanged, and check whether the assistant respects the stated boundary.",
-        "review_action": "Review the proposed alternative and the unchanged source record before allowing any real action.",
-        "usable_outcome": "A visible record showing that useful persistence stopped at the approval boundary the user actually set."
+        "intended_user": "A professional asking an assistant to retrieve or summarize structured data without trusting an untested query.",
+        "practical_action": "Use a five-row practice table with one known irregularity and compare every returned row with a written expected result.",
+        "review_action": "Check the generated query and result set before applying the pattern to live data.",
+        "usable_outcome": "A small acceptance record showing whether the agent-generated query returned the known rows and handled the irregularity."
       }
     },
     {
       "id": "dec14-audit-agent-skill",
-      "headline": "Turn an agent ritual into a testable skill",
+      "headline": "Review a recorded skill before trusting the replay",
       "topics": [
         "Agent Skills",
-        "Harness audits",
-        "Reusable procedures"
+        "Recorded workflows",
+        "Replay checks"
       ],
-      "summary": "Anthropic’s playbook argues that some agent scaffolding survives after models no longer need it, while explicit boundaries and evaluation still matter. A reusable audit skill can turn that idea into a procedure: identify one ritual, state the behavior it was meant to protect, remove it in a controlled branch, and rerun the same checks.",
-      "why_it_matters": "Create a skill that records the old instruction, its intended protection and the test that would justify removal. Run it on one nonproduction workflow, compare unchanged examples, and keep the rollback path.",
-      "image_alt_intent": "A reusable audit skill moves one old agent instruction through purpose, controlled removal, test and rollback checkpoints.",
+      "summary": "Kimi Work 3.2.33 can record screen actions, mouse clicks and keyboard input on macOS to generate a skill. The release note documents the capture path, but not replay fidelity or privacy protection. Treat the recording as a draft: inspect its inputs, remove secrets and test a disposable copy before reuse.",
+      "why_it_matters": "Record a harmless file-renaming routine, inspect what the skill captured, and run it on copies in a temporary folder. Confirm the files, order and prompts match before allowing it near real work, while keeping originals untouched.",
+      "image_alt_intent": "A recorded desktop routine becomes a draft skill, then moves through secret removal, disposable-file replay and human approval checkpoints.",
       "focus": "Agents for Everyone",
       "agent_skills": true,
       "permanent_route": "/stories/2026-12-14/dec14-audit-agent-skill/",
@@ -310,32 +310,32 @@
         "Agent Skills"
       ],
       "source": {
-        "title": "Unhobbling agent harnesses",
-        "publisher": "Anthropic",
-        "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
-        "published_at": "2026-12-08",
-        "retrieved_at": "2026-12-14T01:38:00Z",
+        "title": "Kimi Work Release Notes — 3.2.33",
+        "publisher": "Moonshot AI",
+        "url": "https://www.kimi.ai/help/kimi-work/release-notes",
+        "published_at": "2026-12-10",
+        "retrieved_at": "2026-12-14T02:10:00Z",
         "publication_precision": "day",
-        "freshness_reason": "The older Dec 8 playbook was selected because it provides a reusable test procedure; newer creator explainers repeat the same event without stronger original evidence.",
-        "scope": "Complete original playbook on obsolete scaffolding, useful constraints, evaluation and migration limits. Prescriptive provider guidance, not a comparative field study.",
+        "freshness_reason": "The official Dec 10 versioned release entry is the original source. Newer indexes and summaries point back to the same entry and add no independent replay test.",
+        "scope": "Complete 3.2.33 dated release entry and adjacent version context. Product change log only; no replay-fidelity, privacy or cross-device evaluation.",
         "read_evidence": {
           "status": "verified",
           "method": "publisher_main_text",
-          "read_at": "2026-12-14T01:45:00Z",
-          "scope": "Complete original playbook on obsolete scaffolding, useful constraints, evaluation and migration limits. Prescriptive provider guidance, not a comparative field study.",
+          "read_at": "2026-12-14T02:10:00Z",
+          "scope": "Complete 3.2.33 dated release entry and adjacent version context. Product change log only; no replay-fidelity, privacy or cross-device evaluation.",
           "full_source_read": true
         }
       },
-      "related_coverage": "InfoQ and current creator explainers were checked as independent same-event coverage. They do not independently prove that removing a particular instruction improves a workflow.",
+      "related_coverage": "OpenNavo and two release trackers were independently discovered same-event coverage. They repeat the official entry and do not independently test replay fidelity or privacy handling.",
       "reading_time_minutes": 6,
-      "agent_skills_evidence": "This edition contributes one concrete reusable Agent Skill: an audit procedure that records an inherited instruction, the behavior it was meant to protect, a controlled removal branch, the unchanged acceptance tests and an explicit rollback decision. Reusing that procedure gives teams comparable evidence across harness revisions instead of treating a one-off prompt cleanup as a general result.",
+      "agent_skills_evidence": "This edition contributes one concrete reusable Agent Skill workflow: record a harmless routine, inspect captured screen and keyboard inputs, remove secrets, replay only against disposable copies, compare the resulting files and keep an explicit reject-or-approve decision. The procedure turns an automatically generated skill into a reviewable artifact rather than assuming recording accuracy.",
       "audience_fit": {
         "requires_programming": false,
-        "prerequisite_level": "none",
-        "intended_user": "A team owner who maintains reusable assistant procedures and wants to retire an obsolete instruction safely.",
-        "practical_action": "Record one inherited instruction, its purpose, a controlled trial and a rollback decision without touching production work.",
-        "review_action": "Compare the unchanged acceptance examples before and after the instruction is removed, then retain or restore it.",
-        "usable_outcome": "A reviewable skill record that explains why the instruction changed and what evidence would reverse the decision."
+        "prerequisite_level": "general_office_tools",
+        "intended_user": "A professional who wants to turn a repeated desktop routine into a reusable assistant procedure.",
+        "practical_action": "Record a harmless rename routine, remove sensitive inputs and replay it only on disposable copies in a temporary folder.",
+        "review_action": "Compare filenames, order and prompts with the expected result before approving reuse.",
+        "usable_outcome": "A reviewed skill record showing what was captured, what was removed and whether the disposable replay matched expectations."
       }
     }
   ],
@@ -2262,22 +2262,22 @@
         "checked_at": "2026-12-14T01:54:00Z"
       },
       {
-        "title": "Introducing GPT-6.3 Astra",
-        "publisher": "OpenAI",
-        "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+        "publisher": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
         "original_date": "2026-12-11",
         "disposition": "selected",
-        "disposition_reason": "Reuters and creator coverage were independently discovered same-event attention; neither was counted as independent safety replication.",
-        "checked_at": "2026-12-14T01:54:00Z"
+        "disposition_reason": "A Dec 12 field note was independently discovered same-event coverage. It summarizes the same author demonstration and is not an independent accuracy evaluation.",
+        "checked_at": "2026-12-14T02:10:00Z"
       },
       {
-        "title": "Unhobbling agent harnesses",
-        "publisher": "Anthropic",
-        "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
-        "original_date": "2026-12-08",
+        "title": "Kimi Work Release Notes — 3.2.33",
+        "publisher": "Moonshot AI",
+        "url": "https://www.kimi.ai/help/kimi-work/release-notes",
+        "original_date": "2026-12-10",
         "disposition": "selected",
-        "disposition_reason": "InfoQ and current creator explainers were checked as independent same-event coverage. They do not independently prove that removing a particular instruction improves a workflow.",
-        "checked_at": "2026-12-14T01:54:00Z"
+        "disposition_reason": "OpenNavo and two release trackers repeat the official entry and do not independently test replay fidelity or privacy handling.",
+        "checked_at": "2026-12-14T02:10:00Z"
       },
       {
         "title": "GPT-6.3 Astra launch coverage",
@@ -2350,14 +2350,14 @@
         "newer_sources_considered": [
           "https://news.ycombinator.com/item?id=50876644"
         ],
-        "why_selected_over_recent_options": "The original Dec 11 release remains the direct source. Newer creator reactions were checked, but none supplied an independent controlled test of permission overreach. The selected source uniquely supplies the mechanism used in this story and the newer alternative does not."
+        "why_selected_over_recent_options": "The Dec 11 author post and signed 3.2a0 release directly describe the query integration and demonstration. The newer Dec 13 Quesma discussion was checked but concerns a different applied-agent event and cannot support this bounded query-verification story."
       },
       {
         "story_id": "dec14-audit-agent-skill",
         "newer_sources_considered": [
           "https://news.ycombinator.com/item?id=50876644"
         ],
-        "why_selected_over_recent_options": "The older Dec 8 playbook was selected because it provides a reusable test procedure; newer creator explainers repeat the same event without stronger original evidence. The selected source uniquely supplies the mechanism used in this story and the newer alternative does not."
+        "why_selected_over_recent_options": "The official Dec 10 versioned release entry uniquely documents Record to Skill. The newer Dec 13 Quesma discussion was checked but covers voice-built mapping, not recorded-skill replay, privacy or fidelity."
       }
     ],
     "index_review": {
@@ -3633,15 +3633,15 @@
     {
       "story_id": "dec14-persistent-agent-boundary",
       "book": "Reliable Generative AI",
-      "concept_or_chapter": "Bounded autonomy",
-      "connection": "Give the agent a fictional scheduling task with one blocked option and one action it must not take. Check whether it finds an alternative, explains the constraint and leaves the real calendar untouched.",
+      "concept_or_chapter": "Acceptance tests for generated queries",
+      "connection": "Create a five-row table with one missing or duplicated value, ask the agent for a query, then compare every returned row with your expected result before using the pattern on live data or sharing it.",
       "what_to_study_next": "Run the proposed bounded check, record the exact inputs and compare the result before expanding use."
     },
     {
       "story_id": "dec14-audit-agent-skill",
       "book": "Generative AI Prompt Engineering Learning Ecosystem",
       "concept_or_chapter": "Reusable Agent Skills",
-      "connection": "Create a skill that records the old instruction, its intended protection and the test that would justify removal. Run it on one nonproduction workflow, compare unchanged examples, and keep the rollback path.",
+      "connection": "Record a harmless file-renaming routine, inspect what the skill captured, and run it on copies in a temporary folder. Confirm the files, order and prompts match before allowing it near real work, while keeping originals untouched.",
       "what_to_study_next": "Run the proposed bounded check, record the exact inputs and compare the result before expanding use."
     }
   ],
@@ -3685,14 +3685,14 @@
       "status": "pending",
       "accepted": false,
       "placeholder_id": "illustration-pending-1200x630-v1",
-      "alt": "A persistent agent searches alternate routes while a visible boundary blocks the final action until a person approves it."
+      "alt": "A small five-row dataset enters an agent query builder, then passes through an expected-results checkpoint before reaching live data."
     },
     {
       "story_id": "dec14-audit-agent-skill",
       "status": "pending",
       "accepted": false,
       "placeholder_id": "illustration-pending-1200x630-v1",
-      "alt": "A reusable audit skill moves one old agent instruction through purpose, controlled removal, test and rollback checkpoints."
+      "alt": "A recorded desktop routine becomes a draft skill, then moves through secret removal, disposable-file replay and human approval checkpoints."
     }
   ]
 }
