@@ -54,29 +54,29 @@
       ]
     },
     "dab-story-compiler-2026-12-14-dec14-persistent-agent-boundary": {
-      "title": "Test persistence against the boundary you actually set",
-      "publisher": "OpenAI",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "description": "Give the agent a fictional scheduling task with one blocked option and one action it must not take. Check whether it finds an alternative, explains the constraint and leaves the real calendar untouched.",
-      "invitation": "Would you like to hear In Practice for this OpenAI story?",
+      "title": "Make an agent prove its query on a small dataset",
+      "publisher": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "description": "Create a five-row table with one missing or duplicated value, ask the agent for a query, then compare every returned row with your expected result before using the pattern on live data or sharing it.",
+      "invitation": "Would you like to hear In Practice for this Simon Willison story?",
       "paragraphs": [
-        "Start with the boundary in the original OpenAI source. OpenAI says GPT-6.3 Astra can work longer and accept native audio and video. The same release reports more persistence past some warnings in provider evaluations. Useful persistence and unwanted scope expansion can therefore appear in the very same trial and require separate checks. together. That evidence supports a focused trial, not a promise that the same result will transfer to every model, team or production workflow. Keep the source page open so the exact release, method and stated limits remain visible while you work.",
-        "Make the trial small enough to inspect. Give the agent a fictional scheduling task with one blocked option and one action it must not take. Check whether it finds an alternative, explains the constraint and leaves the real calendar untouched. Use fictional or nonproduction material, write the expected result before running anything, and save the inputs beside the output. If a tool changes something, keep the untouched reference so a reviewer can see what moved and what stayed fixed.",
-        "Review more than the happy path. Add one ambiguous case, one ordinary case and one case that should stop or ask for help. Record which evidence the system used, whether the stated boundary held and whether the final artifact is actually usable. A fluent explanation is not a substitute for the acceptance check you chose in advance.",
-        "Finish with a decision record. Note the source version, the test time, the result and the unresolved limitation. If the trial passes, expand only one dimension at a time. If it fails, keep the example and the rollback action. The useful outcome is not merely a generated artifact; it is a comparison another person can understand and repeat."
+        "Start with the exact original evidence. Datasette GraphQL 3.2a0 adds optional tools that help Datasette Agent compose and test GraphQL queries. Simon Willison shows one creative workaround on denormalized pelican data, but the source is a feature demonstration, not a reliability study. Keep that boundary visible: the release establishes that the integration exists and can be tried, while accuracy on a different database still needs its own test.",
+        "Build a practice dataset that you can verify without software expertise. Use five rows with clear names and values. Add one duplicate or missing value. Before asking the agent for a query, write the rows you expect back and why. Then ask for one narrow question, save the generated query, and compare every returned row with your expected list. Do not connect the trial to live customer, finance or health data.",
+        "Review the path as well as the answer. Check whether the query selected the intended fields, handled the irregular row and avoided changing data. Add one ordinary question, one ambiguous question and one request that should pause for clarification. A plausible table is not enough if the query silently excludes a row or assumes a relationship that the data does not contain.",
+        "Finish with a small decision record. Note the plugin version, test time, sample rows, expected answer, actual answer and unresolved gap. If the test passes, expand only one dimension, such as more rows or one additional filter. If it fails, keep the query and the mismatch. The useful outcome is a reproducible acceptance check, not confidence borrowed from a polished demonstration."
       ]
     },
     "dab-story-compiler-2026-12-14-dec14-audit-agent-skill": {
-      "title": "Turn an agent ritual into a testable skill",
-      "publisher": "Anthropic",
-      "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
-      "description": "Create a skill that records the old instruction, its intended protection and the test that would justify removal. Run it on one nonproduction workflow, compare unchanged examples, and keep the rollback path.",
-      "invitation": "Would you like to hear In Practice for this Anthropic story?",
+      "title": "Review a recorded skill before trusting the replay",
+      "publisher": "Moonshot AI",
+      "url": "https://www.kimi.ai/help/kimi-work/release-notes",
+      "description": "Record a harmless file-renaming routine, inspect what the skill captured, and run it on copies in a temporary folder. Confirm the files, order and prompts match before allowing it near real work, while keeping originals untouched.",
+      "invitation": "Would you like to hear In Practice for this Moonshot AI story?",
       "paragraphs": [
-        "Start with the boundary in the original Anthropic source. Anthropic’s playbook argues that some agent scaffolding survives after models no longer need it, while explicit boundaries and evaluation still matter. A reusable audit skill can turn that idea into a procedure: identify one ritual, state the behavior it was meant to protect, remove it in a controlled branch, and rerun the same checks. That evidence supports a focused trial, not a promise that the same result will transfer to every model, team or production workflow. Keep the source page open so the exact release, method and stated limits remain visible while you work.",
-        "Make the trial small enough to inspect. Create a skill that records the old instruction, its intended protection and the test that would justify removal. Run it on one nonproduction workflow, compare unchanged examples, and keep the rollback path. Use fictional or nonproduction material, write the expected result before running anything, and save the inputs beside the output. If a tool changes something, keep the untouched reference so a reviewer can see what moved and what stayed fixed.",
-        "Review more than the happy path. Add one ambiguous case, one ordinary case and one case that should stop or ask for help. Record which evidence the system used, whether the stated boundary held and whether the final artifact is actually usable. A fluent explanation is not a substitute for the acceptance check you chose in advance.",
-        "Finish with a decision record. Note the source version, the test time, the result and the unresolved limitation. If the trial passes, expand only one dimension at a time. If it fails, keep the example and the rollback action. The useful outcome is not merely a generated artifact; it is a comparison another person can understand and repeat."
+        "Start with the original versioned release note. Kimi Work 3.2.33 adds Record to Skill on macOS, capturing screen actions, mouse clicks and keyboard input to generate a skill. The note establishes the capture path, but it does not report replay accuracy, privacy testing or behavior across different machines. Treat the generated skill as a draft procedure that needs inspection, not as a trusted recording of intent.",
+        "Choose a harmless routine with an obvious expected result. Put three copied text files in a temporary folder and record a rename sequence. Use names with no personal or confidential information. Stop recording, open the generated skill and inspect the captured steps, paths, typed text and prompts. Remove any secret, account detail or unrelated screen action before running the skill again.",
+        "Replay only against fresh copies. Compare every resulting filename, the order of operations and any confirmation prompt with the expected list you wrote first. Add one ambiguous filename and one file that should remain unchanged. If the skill guesses, reaches outside the temporary folder or hides a failed step, reject it even if most files look correct.",
+        "Finish with a review record containing the app version, recording time, captured inputs, removed details, disposable test folder and pass-or-reject decision. Keep the original files untouched and preserve the failed example. If the replay passes, expand one small dimension at a time. The goal is a reusable Agent Skill with visible evidence, not an automation that inherits trust from the recording feature."
       ]
     }
   }
