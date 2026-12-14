@@ -44,7 +44,7 @@
 - Runs: last failure https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49202349573; verified https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49202349573.
 - Usage: Compiler Not recorded; Top 10 Not recorded. Image usage and component outcomes are reported in their existing lanes.
 - Final staged Pages budget: PASS · 965150305 of 970000000 bytes.
-- Saved-pixel image detail / comparison evidence: NOT_RECORDED.
+- Saved-pixel image detail / comparison evidence: RECORDED_CHECK_VALIDATED_IMAGE_SECTION.
 - Largest audio assets: briefs/2026-12-13/audio/89c0609fa748e75711c6558d.mp3 (8144300 bytes), briefs/2026-12-14/audio/ab8d7047f2b5457a183e0688.mp3 (8007020 bytes), briefs/2026-12-11/audio/50532e3a876ae116c60929c7.mp3 (7971308 bytes), briefs/2026-12-10/audio/674f53c646788af1f8ced84a.mp3 (7802924 bytes), briefs/2026-12-12/audio/15b0ecf518b0bf1a7b9582f7.mp3 (7793900 bytes), briefs/2026-12-10/audio/mazda-podcast/podcast.mp3 (6049062 bytes), briefs/2026-12-07/audio/33fb0144dc2e927a0d1a10fb.mp3 (5618348 bytes), briefs/2026-12-10/audio/f44812a54133376d9f781e33.mp3 (5555948 bytes)
 
 ### Article candidate yield and publisher rotation

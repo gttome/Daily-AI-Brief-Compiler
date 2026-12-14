@@ -1,14 +1,14 @@
 **🟨 RELEASE PARTIAL**
-**TOP 10 PARTIAL** · **🟩 COMPILER VERIFIED** · **🟦 IMAGES 6/6 RELEASED** · **🟨 VISUAL QA NOT YET VERIFIED**
+**TOP 10 PARTIAL** · **🟩 COMPILER VERIFIED** · **🟦 IMAGES 6/6 RELEASED** · **🟪 VISUAL QA 24/24 PASS**
 
 # Daily AI Brief — Unified Production After-Action Report
 **Edition:** December 14, 2026 · **Production evening:** 2026-12-13 · **Timezone:** America/Chicago
 **Primary public reader:** [Open 2026-12-14 Brief](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/2026-12-14/) · **Repository:** [Daily-AI-Brief-Compiler](https://github.com/gttome/Daily-AI-Brief-Compiler)
 
 > **IMPORTANT — VERIFIED PRODUCTION RESULT**
-> **Executive release result: PARTIAL.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **INVALID**. Compiler public status: **VERIFIED**. Image release: **RELEASED_VERIFIED**. Direct 24-context visual quality: **not yet evidenced**. Autonomous completion: **UNPROVEN**. Missing evidence must not be promoted to a success claim.
+> **Executive release result: PARTIAL.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **INVALID**. Compiler public status: **VERIFIED**. Image release: **RELEASED_VERIFIED**. Direct 24-context visual quality: **24/24 PASS**. Autonomous completion: **UNPROVEN**. Missing evidence must not be promoted to a success claim.
 
-**🕒 Production stage durations:** **Top 10 40m 21s** · **Compiler final seal window 155m 12s** · **Premium Images Not independently recorded** (evidence-bounded elapsed times; the start/end events differ).
+**🕒 Production stage durations:** **Top 10 40m 21s** · **Compiler final seal window 155m 12s** · **Premium Images 17m 27s** (evidence-bounded elapsed times; the start/end events differ).
 
 > **CLOSEOUT WARNING:** The exact image worker has not released its lease and recorded PUBLISHED_COMPLETE with the six accepted hashes.
 
@@ -17,7 +17,7 @@
 Compiler final seal window: 155m 12s. Compiler state start to public verification: 212m 12s. Observed execution and final seal windows are distinct.
 Image capability route preflight: NOT OBSERVED; scheduler origin remains UNPROVEN.
 Image efficiency: 6/6 first-pass accepts; 6 total attempts. Approved prospective efficiency target: at least 4/6 first-pass and no more than 8 total attempts, strictly advisory, with unchanged quality floor.
-Image review completed: Not recorded; review-record commit: Not recorded; protected review merge: Not recorded.
+Image review completed: 2026-12-14T05:04:54.446Z; review-record commit: 2026-12-14T05:06:49.000Z; protected review merge: 2026-12-14T05:06:49.000Z.
 Eligible source indexes: 429; editorial inspections reported: 10 (2.3%); inaccessible in editorial audit: 0; explicitly unreviewed IDs: 419; unclassified editorial IDs: 0. Automated index parsing is separate from editorial inspection and cannot substantiate exhaustive freshness claims.
 
 Registered video sources: 87; attempted this edition: 87; unattempted: 0; enabled: 87; qualification-only: 0; sources yielding candidate URLs: 0. Status: REPORTED_ALL_ATTEMPTED. Attempt evidence is not automatic proof of source-content review or playback.
@@ -127,17 +127,17 @@ One edition at a time. Missing evidence is not zero. Trend claims require compar
 | Avoidable incomplete-staging CI failures | **Not independently audited** | Existing image-package push CI is disabled; exact-head protected PR CI remains required. A failure count requires actual workflow evidence |
 | Media | **2 videos + 2 podcasts** | Sealed bundle |
 | **Compiler final seal window** | **155m 12s (155.2 min)** | Final sealed-state timestamp → verified public reader; initial execution is separate |
-| **Image processing stage duration** | **Not independently recorded** | First accepted PNG Git checkpoint to committed review record |
-| First accepted PNG to visual review completion | **Not independently recorded** | Uses the pixel review completion timestamp |
+| **Image processing stage duration** | **17m 27s** | First accepted PNG Git checkpoint to committed review record |
+| First accepted PNG to visual review completion | **15m 32s** | Uses the pixel review completion timestamp |
 | In Practice companion recordings | **6/6 within 120–180 seconds** | [Dated reader manifest](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/2026-12-14/audio/readiness.json) |
 | Public Short and Full listening paths | **12/12 verified** | [Compiler audio check](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49202349573) |
 | Image scheduled-to-final-review window | **Not independently recorded** | Only with a saved one-cycle schedule anchor; does not attest exact generation start |
-| Executor-observed generation-to-final-review | **Not independently recorded** | Only if the worker recorded a same-execution clock before its first native call; not independently verified provider runtime |
+| Executor-observed generation-to-final-review | **18m 48s** | Only if the worker recorded a same-execution clock before its first native call; not independently verified provider runtime |
 | Accepted premium PNGs | **6 / 6** | Exact package and public release hashes |
 | Native image generation attempts | **6** | Image worker AAR; no estimation |
 | Rejected candidates | **0** | Image worker AAR |
 | Final worker checkpoint reconciliation | **MISMATCH** | Oct25+ verifies exact generation count, per-story attempts, six accepted story/image/hash bindings and final release |
-| Saved visual contexts | **Unverified** | Dated/permanent desktop/mobile review |
+| Saved visual contexts | **24 / 24 PASS** | Dated/permanent desktop/mobile review |
 | Public SHA-256 checks | **45** | Image release receipt |
 | October 8 immutable history | **17 / 17** | Independent content-preservation checks |
 | **Owner-reported weekly Work usage for this run** | **Not reported** | No per-cycle usage supplied |
@@ -159,7 +159,7 @@ flowchart TD
   classDef done fill:#dff6eb,color:#165c39,stroke:#168052,stroke-width:2px
   classDef uncertain fill:#fef3c7,color:#804c14,stroke:#d99412,stroke-width:2px
   class A,B,C,D done
-  class E,F,G uncertain
+  class E,F,G done
   class T uncertain
 ```
 
@@ -341,34 +341,34 @@ First-export margins measured: 0/6. Margin failures: Unknown.
 
 ## Per-context live image findings
 
-Live image hashes verified: 6 / 6. Contexts: 0 passed, 0 issue(s), 24 gap(s) out of 24. Capture is not semantic inspection.
+Live image hashes verified: 6 / 6. Contexts: 24 passed, 0 issue(s), 0 gap(s) out of 24. Capture is not semantic inspection.
 
 | Exact target | Result | Finding or gap |
 |---|---|---|
-| dec14-base-checkpoint-evaluation:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec14-base-checkpoint-evaluation:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec14-base-checkpoint-evaluation:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec14-base-checkpoint-evaluation:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec14-local-training-monitor:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec14-local-training-monitor:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec14-local-training-monitor:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec14-local-training-monitor:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec14-local-music-license-check:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec14-local-music-license-check:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec14-local-music-license-check:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec14-local-music-license-check:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec14-voice-built-map-acceptance:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec14-voice-built-map-acceptance:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec14-voice-built-map-acceptance:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec14-voice-built-map-acceptance:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec14-persistent-agent-boundary:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec14-persistent-agent-boundary:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec14-persistent-agent-boundary:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec14-persistent-agent-boundary:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec14-audit-agent-skill:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec14-audit-agent-skill:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec14-audit-agent-skill:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec14-audit-agent-skill:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec14-base-checkpoint-evaluation:dated_brief:desktop | PASS | dated_brief desktop — Two exposed processors share one prompt below a lens that brings orange and teal responses into view for review. The eye climbs from a single gold feed through twin chips to the overhead lens. |
+| dec14-base-checkpoint-evaluation:dated_brief:mobile | PASS | dated_brief mobile — Two exposed processors share one prompt below a lens that brings orange and teal responses into view for review. At 320 pixels both chip stacks, the common fork and four labels remain separate. |
+| dec14-base-checkpoint-evaluation:permanent_story:desktop | PASS | permanent_story desktop — Two exposed processors share one prompt below a lens that brings orange and teal responses into view for review. The eye climbs from a single gold feed through twin chips to the overhead lens. |
+| dec14-base-checkpoint-evaluation:permanent_story:mobile | PASS | permanent_story mobile — Two exposed processors share one prompt below a lens that brings orange and teal responses into view for review. At 320 pixels both chip stacks, the common fork and four labels remain separate. |
+| dec14-local-training-monitor:dated_brief:desktop | PASS | dated_brief desktop — Fixed sheets split into red and blue training paths and pass through distinct memory banks to a single open comparator. The horizontal path splits at the left clamp and converges inside the black caliper. |
+| dec14-local-training-monitor:dated_brief:mobile | PASS | dated_brief mobile — Fixed sheets split into red and blue training paths and pass through distinct memory banks to a single open comparator. At phone width both run names sit outside the paired tracks. The open jaws show no winner. |
+| dec14-local-training-monitor:permanent_story:desktop | PASS | permanent_story desktop — Fixed sheets split into red and blue training paths and pass through distinct memory banks to a single open comparator. The horizontal path splits at the left clamp and converges inside the black caliper. |
+| dec14-local-training-monitor:permanent_story:mobile | PASS | permanent_story mobile — Fixed sheets split into red and blue training paths and pass through distinct memory banks to a single open comparator. At phone width both run names sit outside the paired tracks. The open jaws show no winner. |
+| dec14-local-music-license-check:dated_brief:desktop | PASS | dated_brief desktop — A plum record at the center connects separately to a license scroll, playback reels and listening headphones. The central record branches into three independent arms with no return loop, ending at the scroll, headphones and top reel. |
+| dec14-local-music-license-check:dated_brief:mobile | PASS | dated_brief mobile — A plum record at the center connects separately to a license scroll, playback reels and listening headphones. The record caption has the lowest contrast but remains readable at 320 pixels alongside all three checks. |
+| dec14-local-music-license-check:permanent_story:desktop | PASS | permanent_story desktop — A plum record at the center connects separately to a license scroll, playback reels and listening headphones. The central record branches into three independent arms with no return loop, ending at the scroll, headphones and top reel. |
+| dec14-local-music-license-check:permanent_story:mobile | PASS | permanent_story mobile — A plum record at the center connects separately to a license scroll, playback reels and listening headphones. The record caption has the lowest contrast but remains readable at 320 pixels alongside all three checks. |
+| dec14-voice-built-map-acceptance:dated_brief:desktop | PASS | dated_brief desktop — A gold voice waveform becomes a hillside route past a library and over a bridge to a test flag. A dashed fork ends at a second roof. The winding line traverses a continuous landscape from lower left toward the high flag. |
+| dec14-voice-built-map-acceptance:dated_brief:mobile | PASS | dated_brief mobile — A gold voice waveform becomes a hillside route past a library and over a bridge to a test flag. A dashed fork ends at a second roof. The route and all four callouts remain distinct at 320 pixels. The smaller fork is secondary. |
+| dec14-voice-built-map-acceptance:permanent_story:desktop | PASS | permanent_story desktop — A gold voice waveform becomes a hillside route past a library and over a bridge to a test flag. A dashed fork ends at a second roof. The winding line traverses a continuous landscape from lower left toward the high flag. |
+| dec14-voice-built-map-acceptance:permanent_story:mobile | PASS | permanent_story mobile — A gold voice waveform becomes a hillside route past a library and over a bridge to a test flag. A dashed fork ends at a second roof. The route and all four callouts remain distinct at 320 pixels. The smaller fork is secondary. |
+| dec14-persistent-agent-boundary:dated_brief:desktop | PASS | dated_brief desktop — Five beads in a rack include one orange exception. A sloping query sieve feeds a magnified pair above two expected outlines. The left rack steps down through the slanted filter into a large right comparison circle. |
+| dec14-persistent-agent-boundary:dated_brief:mobile | PASS | dated_brief mobile — Five beads in a rack include one orange exception. A sloping query sieve feeds a magnified pair above two expected outlines. Five inputs are countable on mobile. The outlined reference pair remains separate from the filled sample. |
+| dec14-persistent-agent-boundary:permanent_story:desktop | PASS | permanent_story desktop — Five beads in a rack include one orange exception. A sloping query sieve feeds a magnified pair above two expected outlines. The left rack steps down through the slanted filter into a large right comparison circle. |
+| dec14-persistent-agent-boundary:permanent_story:mobile | PASS | permanent_story mobile — Five beads in a rack include one orange exception. A sloping query sieve feeds a magnified pair above two expected outlines. Five inputs are countable on mobile. The outlined reference pair remains separate from the filled sample. |
+| dec14-audit-agent-skill:dated_brief:desktop | PASS | dated_brief desktop — A teal recording passes under a lens where a red strip carrying a key peels away. The clean path continues toward test copies. The ribbon rises diagonally past a central lens as the secret branches downward. |
+| dec14-audit-agent-skill:dated_brief:mobile | PASS | dated_brief mobile — A teal recording passes under a lens where a red strip carrying a key peels away. The clean path continues toward test copies. The yellow captions, red diversion and two file shapes stay legible at phone width. |
+| dec14-audit-agent-skill:permanent_story:desktop | PASS | permanent_story desktop — A teal recording passes under a lens where a red strip carrying a key peels away. The clean path continues toward test copies. The ribbon rises diagonally past a central lens as the secret branches downward. |
+| dec14-audit-agent-skill:permanent_story:mobile | PASS | permanent_story mobile — A teal recording passes under a lens where a red strip carrying a key peels away. The clean path continues toward test copies. The yellow captions, red diversion and two file shapes stay legible at phone width. |
 
 
 ## Track 1 — Compiler
@@ -405,19 +405,19 @@ Live image hashes verified: 6 / 6. Contexts: 0 passed, 0 issue(s), 24 gap(s) out
 
 ### Image production duration — Git-verified milestones
 
-**Auditable image stage duration:** **Not independently recorded** (first accepted binary saved in Git → first persisted 24-context quality-review record). **First asset to public image release:** **Not independently recorded**.
+**Auditable image stage duration:** **17m 27s** (first accepted binary saved in Git → first persisted 24-context quality-review record). **First asset to public image release:** **10m 38s**.
 **Scheduled-to-final-review window:** **Not independently recorded**. This is a scheduled-clock comparison only when a separately recorded exact-date schedule exists; it is **not** measured native image-generation runtime.
 
 | Production milestone | Chicago local time | Evidence |
 |---|---|---|
 | Scheduled image start (if exact-date record exists) | Not independently recorded | Time planned, not actual execution start |
-| First executor-observed start | Not independently recorded | Worker self-attestation, not a first-party scheduler event |
-| First native generation observation | Not independently recorded | Worker clock recorded immediately before first native call, not model-provider telemetry |
-| First accepted PNG bytes saved to Git | Not independently recorded | Immutable binary-stage commit |
-| Six-image package / reviews committed | Not independently recorded | Exact-head PR source commit |
-| Protected package merged | Not independently recorded | Merge SHA and required CI |
-| Public images verified | Not independently recorded | Image-release receipt |
-| 24/24 review record committed | Not independently recorded | Immutable first review-approval commit |
+| First executor-observed start | 8:47:54 PM | Worker self-attestation, not a first-party scheduler event |
+| First native generation observation | 10:48:00 PM | Worker clock recorded immediately before first native call, not model-provider telemetry |
+| First accepted PNG bytes saved to Git | 10:49:22 PM | Immutable binary-stage commit |
+| Six-image package / reviews committed | 10:55:26 PM | Exact-head PR source commit |
+| Protected package merged | 10:57:42 PM | Merge SHA and required CI |
+| Public images verified | 11:00:00 PM | Image-release receipt |
+| 24/24 review record committed | 11:06:49 PM | Immutable first review-approval commit |
 
 > **Duration interpretation:** The audited stage excludes unobservable pre-checkpoint creative work. The scheduled-start window includes it but must not be interpreted as precise active processing time. Missing timestamps appear as **Not independently recorded**, never an estimate.
 
@@ -439,7 +439,7 @@ Live image hashes verified: 6 / 6. Contexts: 0 passed, 0 issue(s), 24 gap(s) out
 | Accepted-image Git hash bindings | ✅ |
 | Six live PNGs | 6/6 |
 | Dated/permanent story placements | 12/12 recorded in release evidence |
-| Desktop/mobile visual inspection | Not verified |
+| Desktop/mobile visual inspection | 24/24 PASS |
 | Historical Oct 8 integrity | 17/17 |
 
 ### Published premium illustrations
@@ -487,7 +487,7 @@ No image-stage correction receipts were available for this cycle.
 - Runs: last failure https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49202349573; verified https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49202349573.
 - Usage: Compiler Not recorded; Top 10 Not recorded. Image usage and component outcomes are reported in their existing lanes.
 - Final staged Pages budget: PASS · 965150305 of 970000000 bytes.
-- Saved-pixel image detail / comparison evidence: NOT_RECORDED.
+- Saved-pixel image detail / comparison evidence: RECORDED_CHECK_VALIDATED_IMAGE_SECTION.
 - Largest audio assets: briefs/2026-12-13/audio/89c0609fa748e75711c6558d.mp3 (8144300 bytes), briefs/2026-12-14/audio/ab8d7047f2b5457a183e0688.mp3 (8007020 bytes), briefs/2026-12-11/audio/50532e3a876ae116c60929c7.mp3 (7971308 bytes), briefs/2026-12-10/audio/674f53c646788af1f8ced84a.mp3 (7802924 bytes), briefs/2026-12-12/audio/15b0ecf518b0bf1a7b9582f7.mp3 (7793900 bytes), briefs/2026-12-10/audio/mazda-podcast/podcast.mp3 (6049062 bytes), briefs/2026-12-07/audio/33fb0144dc2e927a0d1a10fb.mp3 (5618348 bytes), briefs/2026-12-10/audio/f44812a54133376d9f781e33.mp3 (5555948 bytes)
 
 ### Article candidate yield and publisher rotation
@@ -552,13 +552,13 @@ No image-stage correction receipts were available for this cycle.
 | Compiler compile receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-14/shadow-runs/2026-12-14/compiler/compile-receipt.json) |
 | Compiler public integrity | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-14/shadow-runs/2026-12-14/compiler/postpublish-integrity.json) |
 | Image release receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow-pages-history/site/image-jobs/2026-12-14/release.json) |
-| Image review | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-14/reviews/live/image-element24/semantic-reviews.json) |
+| Image review | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-14/reviews/live/semantic-pixel-review.json) |
 | Original image AAR | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-14/reviews/after-action.md) |
 | Observed editorial index retries | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-14/shadow-runs/2026-12-14/editorial/source-item-retries.json) |
 | Scientific paper selection review | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-14/shadow-runs/2026-12-14/editorial/scientific-paper-coverage.json) |
 | Published player playback receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-14/shadow-runs/2026-12-14/compiler/postpublish-video-playback.json) |
-| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/920dff18e419247ba8d971c519d554cfac8818c0/signals/ai-topic-top10/2026-12-13.json) |
-| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/920dff18e419247ba8d971c519d554cfac8818c0/signals/ai-topic-top10/2026-12-13.aar.json) |
+| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/34edf06378ec9d15cffb6c46b745346a8d559292/signals/ai-topic-top10/2026-12-13.json) |
+| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/34edf06378ec9d15cffb6c46b745346a8d559292/signals/ai-topic-top10/2026-12-13.aar.json) |
 | Compiler Top 10 input snapshot | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-14/shadow-runs/2026-12-14/editorial/trend-input.json) |
 | Top 10 article/video/podcast search coverage | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-14/shadow-runs/2026-12-14/editorial/trend-search-coverage.json) |
 
@@ -580,7 +580,7 @@ Edition **2026-12-14**. Measurements use 7/7 recorded editions in this window. M
 | Priority | Observed issue | Existing owner / next correction | When |
 |---|---|---|---|
 | P1 | This edition has invalid Top 10 search-coverage receipts. | Compiler: Verify event-to-format searches and actual selected mappings in the next unlocked edition; do not rewrite a sealed historical bundle. | Next genuine run |
-| P1 | 7 failed protected publication gates were recorded (7 unclassified causes). | Compiler / Recovery: Read original failed job logs, record real causes and move the relevant existing validation before the next readiness signal; do not replay the released edition. | Immediate, if ownership and gates allow |
+| P1 | 7 failed protected publication gates were recorded (7 unclassified causes). | Compiler / Recovery: Read original failed job logs, record real causes and move the relevant existing validation before the next readiness signal; do not replay the released edition. | Next genuine run |
 | P2 | Publication success does not independently attest the originating scheduler. | Compiler / Recovery: Capture real first-party scheduler and execution evidence if available; do not convert unknown provenance into a failure or a success. | Next genuine run |
 
 Findings are observational and do not claim a repair was executed by the reporter.
@@ -1170,10 +1170,16 @@ Total rejected: 16; unclassified: 10. A rejected attempt can have several defect
 
 ### Useful image detail and recent artwork comparisons
 
-Review evidence: **NOT_RECORDED**. Stories reviewed: Not recorded; exact earlier-image comparisons: Not recorded. Owner feedback: **UNKNOWN**.
+Review evidence: **RECORDED**. Stories reviewed: 6; exact earlier-image comparisons: 6. Owner feedback: **UNKNOWN**.
 
 | Story | Useful internal detail | Text architecture | Closest earlier image | Recorded assessment |
 |---|---|---|---|---|
+| dec14-base-checkpoint-evaluation | Two exposed processors share one prompt below a lens that brings orange and teal responses into view for review. | Base model, Assistant, Same prompt, Review use leader-callouts and remain separated from the connectors. | 2026-12-13 / dec13-agent-runtime-parity: The earlier paired-engraved-chambers used a side-by-side arrangement. Here The eye climbs from a single gold feed through twin chips to the overhead lens. | inconclusive |
+| dec14-local-training-monitor | Fixed sheets split into red and blue training paths and pass through distinct memory banks to a single open comparator. | Fixed data, Run A, Run B, Compare use direct-type and remain separated from the connectors. | 2026-12-13 / dec13-customer-reply-routing-skill: The earlier green-ink-policy-cutaway used a central-cutaway arrangement. Here The horizontal path splits at the left clamp and converges inside the black caliper. | inconclusive |
+| dec14-local-music-license-check | A plum record at the center connects separately to a license scroll, playback reels and listening headphones. | Local clip, License, Playback, Listen use on-surface and remain separated from the connectors. | 2026-12-13 / dec13-incident-reporting-boundaries: The earlier violet-warning-routes used a radial-loop arrangement. Here The central record branches into three independent arms with no return loop, ending at the scroll, headphones and top reel. | inconclusive |
+| dec14-voice-built-map-acceptance | A gold voice waveform becomes a hillside route past a library and over a bridge to a test flag. A dashed fork ends at a second roof. | Voice, Route, Landmark, Test walk use leader-callouts and remain separated from the connectors. | 2026-12-13 / dec13-disagreeing-object-masks: The earlier excavator-mask-gouache used a asymmetric-inset arrangement. Here The winding line traverses a continuous landscape from lower left toward the high flag. | inconclusive |
+| dec14-persistent-agent-boundary | Five beads in a rack include one orange exception. A sloping query sieve feeds a magnified pair above two expected outlines. | Five rows, Query, Expected, Compare use typographic-hierarchy and remain separated from the connectors. | 2026-12-13 / dec13-disagreeing-object-masks: The earlier excavator-mask-gouache used a asymmetric-inset arrangement. Here The left rack steps down through the slanted filter into a large right comparison circle. | inconclusive |
+| dec14-audit-agent-skill | A teal recording passes under a lens where a red strip carrying a key peels away. The clean path continues toward test copies. | Record, Inspect, Remove, Test copy use badges-or-plaques and remain separated from the connectors. | 2026-12-13 / dec13-carry-training-evidence: The earlier porcelain-checkpoint-stair used a diagonal-depth arrangement. Here The ribbon rises diagonally past a central lens as the secret branches downward. | inconclusive |
 
 ### December 6 benchmark and saved-pixel findings
 
@@ -1188,6 +1194,8 @@ The owner selected the December 6 finals as the quality reference. Each row belo
 | dec14-persistent-agent-boundary | Five beads in a rack include one orange exception. A sloping query sieve feeds a magnified pair above two expected outlines. | Five inputs are countable on mobile. The outlined reference pair remains separate from the filled sample. |
 | dec14-audit-agent-skill | A teal recording passes under a lens where a red strip carrying a key peels away. The clean path continues toward test copies. | The yellow captions, red diversion and two file shapes stay legible at phone width. |
 
+The eye climbs from a single gold feed through twin chips to the overhead lens. The horizontal path splits at the left clamp and converges inside the black caliper. The central record branches into three independent arms with no return loop, ending at the scroll, headphones and top reel. The winding line traverses a continuous landscape from lower left toward the high flag. The left rack steps down through the slanted filter into a large right comparison circle. The ribbon rises diagonally past a central lens as the secret branches downward.
+
 These are source-bound reviewer observations, not computer-vision scores, an independent source audit or owner artwork approval. Missing evidence remains unknown. See the original image AAR for exact PNG hashes, source-claim references, mobile notes and prior-image links.
 
 
@@ -1199,7 +1207,7 @@ These are source-bound reviewer observations, not computer-vision scores, an ind
 | 2026-12-11 | NOT_RECORDED | Not recorded | Not recorded | UNKNOWN |
 | 2026-12-12 | NOT_RECORDED | Not recorded | Not recorded | UNKNOWN |
 | 2026-12-13 | NOT_RECORDED | Not recorded | Not recorded | UNKNOWN |
-| 2026-12-14 | NOT_RECORDED | Not recorded | Not recorded | UNKNOWN |
+| 2026-12-14 | RECORDED | 6 | 6 | UNKNOWN |
 
 Compare the next three genuinely eligible editions; these observations do not establish a causal improvement or create a publication gate.
 
