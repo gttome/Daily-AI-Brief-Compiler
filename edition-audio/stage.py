@@ -93,7 +93,7 @@ def share_command_assets(site, staging, asset, approved):
     for loader, refs, paths in groups:
         if not verified(site/anchor, paths):
             continue
-        for base, runtime_path in [(site, p) for p in sorted((site/root).glob('*'))] + [(staging, asset)]:
+        for base, runtime_path in [(site, p.relative_to(site)) for p in sorted((site/root).glob('*'))] + [(staging, asset)]:
             folder = base/runtime_path
             script = folder/loader
             if (runtime_path == anchor or runtime_path.parent != root or
