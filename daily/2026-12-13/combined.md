@@ -555,8 +555,8 @@ No image-stage correction receipts were available for this cycle.
 | Observed editorial index retries | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-14/shadow-runs/2026-12-14/editorial/source-item-retries.json) |
 | Scientific paper selection review | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-14/shadow-runs/2026-12-14/editorial/scientific-paper-coverage.json) |
 | Published player playback receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-14/shadow-runs/2026-12-14/compiler/postpublish-video-playback.json) |
-| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/8bbd4e282d8129bcf89afb9a466180964a621fbb/signals/ai-topic-top10/2026-12-13.json) |
-| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/8bbd4e282d8129bcf89afb9a466180964a621fbb/signals/ai-topic-top10/2026-12-13.aar.json) |
+| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/af4e7872dbf7bbe4cdfcb7468e3af48a924ca719/signals/ai-topic-top10/2026-12-13.json) |
+| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/af4e7872dbf7bbe4cdfcb7468e3af48a924ca719/signals/ai-topic-top10/2026-12-13.aar.json) |
 | Compiler Top 10 input snapshot | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-14/shadow-runs/2026-12-14/editorial/trend-input.json) |
 | Top 10 article/video/podcast search coverage | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-14/shadow-runs/2026-12-14/editorial/trend-search-coverage.json) |
 
@@ -578,7 +578,7 @@ Edition **2026-12-14**. Measurements use 7/7 recorded editions in this window. M
 | Priority | Observed issue | Existing owner / next correction | When |
 |---|---|---|---|
 | P1 | This edition has invalid Top 10 search-coverage receipts. | Compiler: Verify event-to-format searches and actual selected mappings in the next unlocked edition; do not rewrite a sealed historical bundle. | Next genuine run |
-| P1 | 7 failed protected publication gates were recorded (7 unclassified causes). | Compiler / Recovery: Read original failed job logs, record real causes and move the relevant existing validation before the next readiness signal; do not replay the released edition. | Next genuine run |
+| P1 | 8 failed protected publication gates were recorded (8 unclassified causes). | Compiler / Recovery: Read original failed job logs, record real causes and move the relevant existing validation before the next readiness signal; do not replay the released edition. | Next genuine run |
 | P2 | Publication success does not independently attest the originating scheduler. | Compiler / Recovery: Capture real first-party scheduler and execution evidence if available; do not convert unknown provenance into a failure or a success. | Next genuine run |
 
 Findings are observational and do not claim a repair was executed by the reporter.
@@ -675,7 +675,7 @@ Pending: 0; overdue: 0; reviewed: 63. Implemented controls await measured result
 | 2026-12-11 | 12/429 (3%) | 0 | 12 | 10 | 2 |
 | 2026-12-12 | 51/429 (12%) | 5 | 7 | 4 | 5 |
 | 2026-12-13 | 5/429 (1%) | 5 | 7 | 1 | 0 |
-| 2026-12-14 | 10/429 (2%) | 6 | 6 | 7 | Not recorded |
+| 2026-12-14 | 10/429 (2%) | 6 | 6 | 8 | Not recorded |
 
 | Measure | Recorded editions | Window median |
 |---|---:|---:|
@@ -694,7 +694,7 @@ Pending: 0; overdue: 0; reviewed: 63. Implemented controls await measured result
 | Stage | Recorded cause | Failures | Editions | Recurred | Delay median (seconds; documented samples only) |
 |---|---|---:|---|---|---:|
 | PRESEAL_VIDEO | UNCLASSIFIED | 11 | 2026-12-08, 2026-12-11, 2026-12-12, 2026-12-13, 2026-12-14 | Yes | Not recorded (0 samples) |
-| READER_COMPATIBILITY | UNCLASSIFIED | 6 | 2026-12-11, 2026-12-14 | Yes | Not recorded (0 samples) |
+| READER_COMPATIBILITY | UNCLASSIFIED | 7 | 2026-12-11, 2026-12-14 | Yes | Not recorded (0 samples) |
 | PUBLICATION_PIPELINE | UNCLASSIFIED | 3 | 2026-12-11, 2026-12-12 | Yes | Not recorded (0 samples) |
 | DISPATCH_FAILED | UNCLASSIFIED | 1 | 2026-12-11 | No within observed window | Not recorded (0 samples) |
 | MEDIA_HISTORY | UNCLASSIFIED | 1 | 2026-12-14 | No within observed window | Not recorded (0 samples) |
