@@ -2,10 +2,10 @@
   "schema_version": "daily-compiler-source-inspections-v1",
   "edition_date": "2026-12-14",
   "target": 15,
-  "actual_count": 10,
-  "distinct_registered_source_id_count": 10,
-  "item_read_count": 10,
-  "selection_locked_at": "2026-12-14T01:54:00Z",
+  "actual_count": 12,
+  "distinct_registered_source_id_count": 11,
+  "item_read_count": 12,
+  "selection_locked_at": "2026-12-14T02:12:00Z",
   "inspection_clock_note": "Observed times record the completed bounded reads in this invocation; no earlier per-page completion times were invented.",
   "inspection_rows": [
     {
@@ -55,7 +55,7 @@
       "observed_at": "2026-12-14T01:45:00Z",
       "scope": "Complete relevant launch and safety sections on longer-running work, native media and persistence behavior. Provider evaluations only; no independent production failure rate.",
       "outcome": "full_dated_item_read",
-      "decision": "selected_candidate",
+      "decision": "rejected_after_media_history_reuse_gate",
       "limitations": "Reuters and creator coverage were independently discovered same-event attention; neither was counted as independent safety replication."
     },
     {
@@ -65,7 +65,7 @@
       "observed_at": "2026-12-14T01:45:00Z",
       "scope": "Complete original playbook on obsolete scaffolding, useful constraints, evaluation and migration limits. Prescriptive provider guidance, not a comparative field study.",
       "outcome": "full_dated_item_read",
-      "decision": "selected_candidate",
+      "decision": "rejected_after_media_history_reuse_gate",
       "limitations": "InfoQ and current creator explainers were checked as independent same-event coverage. They do not independently prove that removing a particular instruction improves a workflow."
     },
     {
@@ -107,13 +107,33 @@
       "outcome": "full_publisher_transcript_read",
       "decision": "selected_podcast",
       "limitations": "AI-assisted script and synthetic voices are disclosed; policy analysis is not legal advice."
+    },
+    {
+      "resource_id": "directory-8b0eaafedc559312fb655fc6",
+      "original_item_url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "original_date": "2026-12-11",
+      "observed_at": "2026-12-14T02:10:00Z",
+      "scope": "Complete original link post plus the exact signed datasette-graphql 3.2a0 release note. One demonstration and a feature description; no comparative accuracy or production reliability study.",
+      "outcome": "full_dated_item_read",
+      "decision": "selected_replacement_after_reuse_gate",
+      "limitations": "The demonstration uses one denormalized dataset. A newer field note summarizes the same source and is not an independent evaluation."
+    },
+    {
+      "resource_id": null,
+      "original_item_url": "https://www.kimi.ai/help/kimi-work/release-notes",
+      "original_date": "2026-12-10",
+      "observed_at": "2026-12-14T02:10:00Z",
+      "scope": "Complete Kimi Work 3.2.33 dated release entry and adjacent version context. Product change log only; no replay-fidelity, privacy or cross-device evaluation.",
+      "outcome": "full_dated_item_read",
+      "decision": "selected_replacement_after_reuse_gate",
+      "limitations": "The exact publisher is not represented by a qualified registry ID in the pinned registry; newer trackers repeat the original release note rather than testing the recorded skill."
     }
   ],
   "shortfall": {
     "target": 15,
-    "actual": 10,
-    "missing": 5,
-    "reason": "The cycle completed ten qualified full or transcript reads before selection. Automated source reachability and metadata screens were kept separate and did not inflate the count."
+    "actual": 12,
+    "missing": 3,
+    "reason": "The cycle completed ten qualified full or transcript reads before the first selection lock and two additional complete original reads during same-invocation reuse-gate repair. Automated reachability and metadata screens were kept separate and did not inflate the count."
   },
   "limitation": "Complete originals and complete publisher transcripts are labeled separately. Index scans, Top 10 assertions and caption availability are not credited as playback or full reading."
 }
