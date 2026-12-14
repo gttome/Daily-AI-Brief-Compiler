@@ -194,7 +194,7 @@ jobs:
             exit 0
           fi
           if [[ "$TARGET_DATE" > "2026-12-09" ]]; then
-            bash scripts/stage-optional-component.sh audio bash scripts/stage-brief-audio.sh
+            bash scripts/stage-optional-component.sh audio bash scripts/stage-brief-audio.sh 2>&1 | tee "$RUNNER_TEMP/edition-reader-stage.log"
             if [[ "$TARGET_DATE" > "2026-12-13" ]]; then
               if [[ "$(cat build/optional-audio)" != STAGED ]]; then
                 echo "::error::Required reader rendering or playback preflight failed. Preserve the last good public edition and recover this edition at the existing checkpoint."
@@ -405,7 +405,8 @@ jobs:
           node scripts/record-publication-health.mjs \
             "run/shadow-runs/$TARGET_DATE/publication-health.json" \
             "$TARGET_DATE" BLOCKED_PUBLICATION "$FAILED_STAGE" \
-            "https://github.com/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
+            "https://github.com/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}" \
+            "$RUNNER_TEMP/edition-reader-stage.log" "$(git -C run rev-parse HEAD)"
           if [ "$FAILED_STAGE" = VIDEO_PLAYBACK ] && test -s build/video-public-playback.json; then
             node scripts/record-video-playback-failure.mjs \
               build/video-public-playback.json "$TARGET_DATE" \

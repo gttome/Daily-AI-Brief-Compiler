@@ -1,5 +1,7 @@
 # Current Image task contract
 
+For the next genuinely unlocked edition, apply the first-export evidence for rank 9 and immutable handoff checks for rank 3 in the [December 14 approved improvements](../DEC14_AAR_IMPLEMENTATION.md).
+
 For edition December 14 onward, complete the six source-bound saved-pixel detail and closest-reference comparisons before worker closeout. Use the [December 13 AAR image receipt guidance](../DEC13_AAR_FOLLOW_THROUGH.md). Preserve accepted files and verify the final Pages byte budget before upload.
 
 **December 12 owner approval.** Apply the [publication and recovery runbook](../PUBLICATION_CONTINUITY.md) for the next unlocked edition. Resume the existing image assignment at the first incomplete slot. Verify the immutable six-story handoff and preserve each accepted hash. Repair only the affected stage and keep reporting separate.

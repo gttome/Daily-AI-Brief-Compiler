@@ -1,5 +1,7 @@
 # Current Top 10 task contract
 
+For the next genuinely unlocked edition, apply the original-evidence and provisional ranking checks for rank 8 and exact snapshot binding for rank 5 in the [December 14 approved improvements](../DEC14_AAR_IMPLEMENTATION.md).
+
 For the December 14 edition onward, use the [December 13 attribution rules](../DEC13_AAR_FOLLOW_THROUGH.md) with the existing Compiler handoff. Distinguish related coverage from verified direct event selection; keep rejected high-ranked leads usable as evidence without forcing article or media placement.
 
 **December 12 owner approval.** Apply the [publication and recovery runbook](../PUBLICATION_CONTINUITY.md) for the next unlocked edition. Retain verified ranking evidence and publish the dated handoff independently. Missing or invalid ranking input leaves the written edition eligible for publication and later reconciliation.

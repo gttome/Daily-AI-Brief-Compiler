@@ -114,6 +114,20 @@ jobs:
           git worktree add --detach media-history refs/remotes/origin/shadow-pages-history
           node scripts/verify-media-freshness.mjs \
             "shadow-runs/$TARGET_DATE/edition-bundle.json" media-history/site
+      - name: Forecast reader capacity from the exact current Pages history tree
+        if: steps.ready.outputs.ready == 'true'
+        env:
+          TARGET_DATE: ${{ steps.ready.outputs.date }}
+        run: |
+          if [[ "$TARGET_DATE" < "2026-12-15" ]]; then exit 0; fi
+          if node scripts/check-pages-budget.mjs media-history/site forecast build/pages-capacity-forecast.json "$TARGET_DATE"; then
+            jq -c . build/pages-capacity-forecast.json >> "$GITHUB_STEP_SUMMARY"
+            if [[ "$(jq -r .result build/pages-capacity-forecast.json)" == PROJECTED_OVER_BUDGET ]]; then
+              echo "::warning::Projected reader capacity is tight. Review largest audio and exact assembly bytes. No release limit is waived."
+            fi
+          else
+            echo "::warning::Pages capacity forecast unavailable. Authoritative staged budget checks remain required."
+          fi
       - id: reader_preflight
         name: Check existing reader compatibility against actual history before dispatch
         if: steps.ready.outputs.ready == 'true'

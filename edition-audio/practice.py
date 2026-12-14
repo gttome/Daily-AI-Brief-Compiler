@@ -24,14 +24,37 @@ def load_practice(path, date, articles):
     return entries
 
 
+MIN_PRACTICE_SECONDS = 120
+MAX_PRACTICE_SECONDS = 180
+
+
+def practice_duration(narrator, entry, raw):
+    from narrate import RATE
+    cues = narrator.record(entry['paragraphs'], raw)
+    duration = raw.stat().st_size / (2*RATE)
+    if not MIN_PRACTICE_SECONDS <= duration <= MAX_PRACTICE_SECONDS:
+        raise ValueError(f"In Practice for {entry['title']} ran {duration:.1f} seconds; revise the script to 120–180 seconds")
+    return cues, duration
+
+
+def measure_practice(entries, model_dir, pcm_cache):
+    from narrate import Narrator
+    from tempfile import TemporaryDirectory
+    narrator = Narrator(Path(model_dir), Path(pcm_cache))
+    with TemporaryDirectory() as tmp:
+        pcm=Path(tmp)/'practice.pcm'
+        result={}
+        for key, entry in entries.items():
+            _, duration=practice_duration(narrator, entry, pcm)
+            result[key]=round(duration,3)
+        return result
+
+
 def record_practice(narrator, entry, raw, dest, prefix):
-    from narrate import encode, RATE
+    from narrate import encode
     narrator.record([entry['invitation']],raw)
     prompt = encode(raw,dest,prefix)
-    cues = narrator.record(entry['paragraphs'],raw)
-    duration = raw.stat().st_size / (2*RATE)
-    if not 120 <= duration <= 180:
-        raise ValueError(f"In Practice for {entry['title']} ran {duration:.1f} seconds; revise the script to 120–180 seconds")
+    cues, duration = practice_duration(narrator, entry, raw)
     return {key:entry[key] for key in ('title','publisher','description')} | {
         'question':QUESTION, 'file':encode(raw,dest,prefix), 'prompt':prompt,
         'captions':cues, 'duration':round(duration,3)}
