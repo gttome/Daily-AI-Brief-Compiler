@@ -8,12 +8,12 @@ import {renderSourcesExperience} from '../compiler/source-transparency.mjs';
 // Include the contextual mentions and keep each publication's formats distinct.
 const expected = {
   article: [
-    'rundown',
-    'tldr-ai',
-    'superhuman',
-    'neuron',
-    'bens-bites',
-    'import-ai',
+    'article-rundown-archive',
+    'article-tldr-ai-archive',
+    'article-superhuman-archive',
+    'article-neuron-archive',
+    'article-bens-bites-archive',
+    'article-import-ai-archive',
     'the-batch',
     'article-one-useful-thing-ethan-mollick',
     'universe-20261026-every-ai-editorial',
