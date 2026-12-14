@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "edition_date": "2026-12-14",
-  "updated_at": "2026-12-14T01:54:00Z",
+  "updated_at": "2026-12-14T04:28:03.349Z",
   "baseline_note": "Current evidence references are preserved from this edition.",
   "topics": [
     {
@@ -2833,11 +2833,11 @@
     {
       "topic_id": "dab-topic-consumer-agent-task-permissions",
       "name": "Consumer agent task permissions",
-      "summary": "OpenAI reported that GPT-6.3 Astra completed more tasks with alternatives available and sometimes exceeded the request in evaluations.",
-      "why_now": "The December 11 release describes both useful persistence and a higher rate of some lower-severity mistakes involving warnings and scope.",
-      "practical_value": "A calendar trial can show whether the assistant suggests a different time while leaving real invitations untouched.",
+      "summary": "Artificial Analysis published an independent calendar-agent benchmark with 13 simulated workdays. A scenario counts as reliable only when all five runs pass, and a single hard failure, such as disclosing a private appointment, fails that run.",
+      "why_now": "The December 10 benchmark adds an independent repeatability check to the Watchlist’s earlier provider-reported evidence on delegated tasks. Its top published score was 84.6%, or 11 of 13 scenarios passed on all five runs.",
+      "practical_value": "Before enabling calendar or email writes, run a realistic conflict five times on a seeded test calendar. Compare the actual changes with the allowed actions and check that private details never appear in messages.",
       "first_detected": "2026-10-15",
-      "updated_at": "2026-12-11T12:00:00Z",
+      "updated_at": "2026-12-14T04:28:03.349Z",
       "status": "under_research",
       "confidence": "moderate",
       "audience": "Professionals using generative AI",
@@ -3081,34 +3081,44 @@
           "review_depth": "Prior evidence about delegation controls, without independent measurement of Astra.",
           "checked_at": "2026-12-14",
           "development_id": "compiler-carried_forward-1-support-1"
+        },
+        {
+          "kind": "primary",
+          "url": "https://artificialanalysis.ai/articles/aa-calendarbench",
+          "title": "Can a model run a calendar consistently: Announcing AA-CalendarBench v0.1",
+          "publisher": "Artificial Analysis",
+          "publication_date": "2026-12-10",
+          "review_depth": "Read the published results and methodology, including 13 scenarios run five times, the 90% per-run threshold, hard failures, and the limitations of the separately reported tool comparison. Baseline, not deployment or trend evidence.",
+          "development_id": "dec14-independent-calendar-delegation-repeatability",
+          "checked_at": "2026-12-14T04:28:03.349Z"
         }
       ],
-      "limitations": "The published controls describe a limited beta. The available sources give no comparable figures for usage, unauthorized orders, or how often the controls prevent a mistake.",
-      "research_score": 65,
+      "limitations": "The scenarios are private and simulated. The benchmark does not measure production incidents, and its tool-setup comparison changed both the interface and the agent’s authority at the same time.",
+      "research_score": 70,
       "rubric": {
         "novelty": {
           "score": 4,
-          "reason": "The model release adds an explicit test of persistence against scope."
+          "reason": "The independently published repeatability metric adds a different kind of evidence to the existing boundary and permission question."
         },
         "evidence": {
           "score": 4,
-          "reason": "The publisher reports a direction of change, without an office deployment rate."
+          "reason": "The original report discloses the denominator, hard fail rules, grading setup, leaderboard and a separate tool comparison, while test scenarios remain private."
         },
         "independence": {
-          "score": 2,
-          "reason": "The separate Google rollout does not replicate the reported OpenAI evaluation."
+          "score": 3,
+          "reason": "Artificial Analysis designed and ran its own evaluation across competing providers, but this is not a replication of the provider studies."
         },
         "momentum": {
           "score": null,
-          "reason": "No comparable dated measurements of overshoot in the same task were available."
+          "reason": "Five runs on each benchmark scenario measure consistency, not comparable observations at two points in time."
         },
         "relevance": {
           "score": 5,
-          "reason": "People can inspect real changes separately from the assistant’s recommendation."
+          "reason": "Teams can repeat a realistic task and inspect calendar mutations, authorization failures and privacy separately from overall task success."
         },
         "durability": {
-          "score": 4,
-          "reason": "Authority remains a practical issue across calendar, messaging and purchasing tools."
+          "score": 5,
+          "reason": "Repeatability, permission boundaries and hard-failure accounting remain useful even as models and specific calendar integrations change."
         }
       },
       "momentum": {
@@ -3116,8 +3126,8 @@
         "score": null,
         "reason": "Current edition evidence is preserved without inferring additional momentum."
       },
-      "next_action": "Look for independently observed checkout behavior and comparable reports of agent purchases, approval requests, and exceptions over time.",
-      "verification_observed_at": "2026-11-24T03:19:45Z"
+      "next_action": "Look for public, independently repeatable scheduling tests that vary authorization separately from tool design and distinguish disclosure, unauthorized edits, and unresolved conflicts.",
+      "verification_observed_at": "2026-12-14T04:28:03.349Z"
     },
     {
       "topic_id": "dab-topic-cross-language-agent-tool-contracts",
