@@ -70,6 +70,57 @@ def share_speech_model(site, staging, asset, approved, new_only=False):
     return saved
 
 
+def share_command_assets(site, staging, asset, approved):
+    """Consolidate identical command models on the disposable publication tree."""
+    root = Path('reader-assets')
+    anchor = root/'ba11eda93c350c97'
+    # Keep each version's UI, recognition logic and recorded audio intact.
+    groups = [
+        ('commands/answers.js', ['commands/model.json', 'commands/tf.min.js'],
+         ['commands/group1-shard1of2.bin', 'commands/group1-shard2of2.bin',
+          'commands/tf.min.js', 'commands/model.json']),
+        ('commands/speech/vosk.js', ['commands/speech/engine-worker.js'],
+         ['commands/speech/engine-worker.js']),
+        ('commands/time-voice.js', ['media/time-voice.'],
+         ['media/time-voice.json', 'media/time-voice.mp3']),
+    ]
+
+    def verified(folder, paths):
+        return all((folder/p).is_file() and not (folder/p).is_symlink()
+                   and digest(folder/p) == approved.get(p) for p in paths)
+
+    saved = 0
+    for loader, refs, paths in groups:
+        if not verified(site/anchor, paths):
+            continue
+        for base, runtime_path in [(site, p) for p in sorted((site/root).glob('*'))] + [(staging, asset)]:
+            folder = base/runtime_path
+            script = folder/loader
+            if (runtime_path == anchor or runtime_path.parent != root or
+                    not re.fullmatch('[0-9a-f]{16}', runtime_path.name) or
+                    folder.is_symlink() or script.is_symlink() or not script.is_file()):
+                continue
+            original = script.read_text()
+            if not all(original.count("readerRuntime+'"+ref+"'") == 1 for ref in refs):
+                continue
+            if not verified(folder, paths):
+                continue
+            # Resolve from the runtime URL, never from the dated document.
+            # Loading the shared TF model also resolves both shards beside it.
+            prefix = os.path.relpath(anchor, runtime_path) + '/'
+            if any((site/runtime_path/prefix/p).resolve() != (site/anchor/p).resolve() for p in paths):
+                raise ValueError('Unsafe shared command asset path')
+            updated = original
+            for ref in refs:
+                updated = updated.replace("readerRuntime+'"+ref+"'", "readerRuntime+'"+prefix+ref+"'")
+            script.write_text(updated)
+            for name in paths:
+                saved += (folder/name).stat().st_size
+                (folder/name).unlink()
+    print('Pinned command asset copies removed:', saved, flush=True)
+    return saved
+
+
 def runtime(staging, site, cache):
     approved=json.loads((HERE/'runtime-assets.json').read_text())
     hashes={str(p.relative_to(HERE/'player')):digest(p) for p in sorted((HERE/'player').rglob('*')) if p.is_file()}
@@ -162,6 +213,8 @@ def stage(site,date,cache,sources):
         # A targeted repair may add assets only. Never consolidate files used by older editions.
         shared_bytes=share_speech_model(site,work,asset,json.loads((HERE/'runtime-assets.json').read_text()),
                                        new_only=os.environ.get('READER_PRESERVE_HISTORY') == '1')
+        if date >= '2026-12-14' and os.environ.get('READER_PRESERVE_HISTORY') != '1':
+            shared_bytes += share_command_assets(site, work, asset, json.loads((HERE/'runtime-assets.json').read_text()))
         dest=work/dated_audio
         dest.mkdir(parents=True)
         args=(title,items,dest,BASE+str(dated_audio)+'/',cache,cache/'pcm',practice)
