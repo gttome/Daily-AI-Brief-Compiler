@@ -25,8 +25,52 @@
       "id": "image-rework",
       "title": "Image attempts and rework",
       "description": "Accepted and rejected candidates for each final image.",
-      "status": "NOT_RECORDED",
-      "rows": null,
+      "status": "OBSERVED",
+      "rows": [
+        {
+          "id": "dec14-base-checkpoint-evaluation",
+          "label": "Test a base checkpoint before treating it like an assistant",
+          "accepted": 1,
+          "rejected": 0
+        },
+        {
+          "id": "dec14-local-training-monitor",
+          "label": "Read the training monitor before believing a faster run",
+          "accepted": 1,
+          "rejected": 0
+        },
+        {
+          "id": "dec14-local-music-license-check",
+          "label": "Check the license and the output before adopting local music generation",
+          "accepted": 1,
+          "rejected": 0
+        },
+        {
+          "id": "dec14-voice-built-map-acceptance",
+          "label": "Give a voice-built world an acceptance route",
+          "accepted": 1,
+          "rejected": 0
+        },
+        {
+          "id": "dec14-persistent-agent-boundary",
+          "label": "Make an agent prove its query on a small dataset",
+          "accepted": 1,
+          "rejected": 0
+        },
+        {
+          "id": "dec14-audit-agent-skill",
+          "label": "Review a recorded skill before trusting the replay",
+          "accepted": 1,
+          "rejected": 0
+        }
+      ],
+      "total_attempts": 6,
+      "first_pass_accepted": 6,
+      "target": {
+        "first_pass": 4,
+        "max_total_attempts": 8,
+        "window": "ongoing from November 17"
+      },
       "note": "Generation attempts measure rework, not runtime or cost. Quality and publication checks remain separate."
     },
     {

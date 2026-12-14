@@ -1,12 +1,12 @@
 **🟨 RELEASE PARTIAL**
-**TOP 10 PARTIAL** · **🟩 COMPILER VERIFIED** · **🟨 IMAGES NOT YET COMPLETE** · **🟨 VISUAL QA NOT YET VERIFIED**
+**TOP 10 PARTIAL** · **🟩 COMPILER VERIFIED** · **🟦 IMAGES 6/6 RELEASED** · **🟨 VISUAL QA NOT YET VERIFIED**
 
 # Daily AI Brief — Unified Production After-Action Report
 **Edition:** December 14, 2026 · **Production evening:** 2026-12-13 · **Timezone:** America/Chicago
 **Primary public reader:** [Open 2026-12-14 Brief](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/2026-12-14/) · **Repository:** [Daily-AI-Brief-Compiler](https://github.com/gttome/Daily-AI-Brief-Compiler)
 
 > **IMPORTANT — VERIFIED PRODUCTION RESULT**
-> **Executive release result: PARTIAL.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **INVALID**. Compiler public status: **VERIFIED**. Image release: **not complete**. Direct 24-context visual quality: **not yet evidenced**. Autonomous completion: **UNPROVEN**. Missing evidence must not be promoted to a success claim.
+> **Executive release result: PARTIAL.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **INVALID**. Compiler public status: **VERIFIED**. Image release: **RELEASED_VERIFIED**. Direct 24-context visual quality: **not yet evidenced**. Autonomous completion: **UNPROVEN**. Missing evidence must not be promoted to a success claim.
 
 **🕒 Production stage durations:** **Top 10 40m 21s** · **Compiler final seal window 155m 12s** · **Premium Images Not independently recorded** (evidence-bounded elapsed times; the start/end events differ).
 
@@ -68,9 +68,20 @@ Not inspected includes every index without a recorded editorial inspection; this
 
 ### Image attempts and rework
 
-![Image attempts and rework: not recorded](charts/image-rework.svg)
+![Image attempts and rework: recorded results](charts/image-rework.svg)
 
-**Not recorded:** current-edition evidence is missing or inconsistent.
+**6 attempts; 6 of 6 images accepted on their first attempt.**
+
+Recorded ongoing from November 17 target: at least 4/6 first-pass accepts; no more than 8 total native calls. This is an efficiency target, not a quality cutoff.
+
+| Image | Accepted | Rejected | Total attempts |
+|---|---:|---:|---:|
+| Test a base checkpoint before treating it like an assistant | 1 | 0 | 1 |
+| Read the training monitor before believing a faster run | 1 | 0 | 1 |
+| Check the license and the output before adopting local music generation | 1 | 0 | 1 |
+| Give a voice-built world an acceptance route | 1 | 0 | 1 |
+| Make an agent prove its query on a small dataset | 1 | 0 | 1 |
+| Review a recorded skill before trusting the replay | 1 | 0 | 1 |
 
 Generation attempts measure rework, not runtime or cost. Quality and publication checks remain separate.
 
@@ -122,12 +133,12 @@ One edition at a time. Missing evidence is not zero. Trend claims require compar
 | Public Short and Full listening paths | **12/12 verified** | [Compiler audio check](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49202349573) |
 | Image scheduled-to-final-review window | **Not independently recorded** | Only with a saved one-cycle schedule anchor; does not attest exact generation start |
 | Executor-observed generation-to-final-review | **Not independently recorded** | Only if the worker recorded a same-execution clock before its first native call; not independently verified provider runtime |
-| Accepted premium PNGs | **Not complete / 6** | Exact package and public release hashes |
+| Accepted premium PNGs | **6 / 6** | Exact package and public release hashes |
 | Native image generation attempts | **6** | Image worker AAR; no estimation |
 | Rejected candidates | **0** | Image worker AAR |
 | Final worker checkpoint reconciliation | **MISMATCH** | Oct25+ verifies exact generation count, per-story attempts, six accepted story/image/hash bindings and final release |
 | Saved visual contexts | **Unverified** | Dated/permanent desktop/mobile review |
-| Public SHA-256 checks | **Not recorded** | Image release receipt |
+| Public SHA-256 checks | **45** | Image release receipt |
 | October 8 immutable history | **17 / 17** | Independent content-preservation checks |
 | **Owner-reported weekly Work usage for this run** | **Not reported** | No per-cycle usage supplied |
 
@@ -330,34 +341,34 @@ First-export margins measured: 0/6. Margin failures: Unknown.
 
 ## Per-context live image findings
 
-Live image hashes verified: Unknown / 6. Contexts: 0 passed, 0 issue(s), 24 gap(s) out of 24. Capture is not semantic inspection.
+Live image hashes verified: 6 / 6. Contexts: 0 passed, 0 issue(s), 24 gap(s) out of 24. Capture is not semantic inspection.
 
 | Exact target | Result | Finding or gap |
 |---|---|---|
-| dec14-base-checkpoint-evaluation:dated_brief:desktop | GAP | Live release hashes are not verified. |
-| dec14-base-checkpoint-evaluation:dated_brief:mobile | GAP | Live release hashes are not verified. |
-| dec14-base-checkpoint-evaluation:permanent_story:desktop | GAP | Live release hashes are not verified. |
-| dec14-base-checkpoint-evaluation:permanent_story:mobile | GAP | Live release hashes are not verified. |
-| dec14-local-training-monitor:dated_brief:desktop | GAP | Live release hashes are not verified. |
-| dec14-local-training-monitor:dated_brief:mobile | GAP | Live release hashes are not verified. |
-| dec14-local-training-monitor:permanent_story:desktop | GAP | Live release hashes are not verified. |
-| dec14-local-training-monitor:permanent_story:mobile | GAP | Live release hashes are not verified. |
-| dec14-local-music-license-check:dated_brief:desktop | GAP | Live release hashes are not verified. |
-| dec14-local-music-license-check:dated_brief:mobile | GAP | Live release hashes are not verified. |
-| dec14-local-music-license-check:permanent_story:desktop | GAP | Live release hashes are not verified. |
-| dec14-local-music-license-check:permanent_story:mobile | GAP | Live release hashes are not verified. |
-| dec14-voice-built-map-acceptance:dated_brief:desktop | GAP | Live release hashes are not verified. |
-| dec14-voice-built-map-acceptance:dated_brief:mobile | GAP | Live release hashes are not verified. |
-| dec14-voice-built-map-acceptance:permanent_story:desktop | GAP | Live release hashes are not verified. |
-| dec14-voice-built-map-acceptance:permanent_story:mobile | GAP | Live release hashes are not verified. |
-| dec14-persistent-agent-boundary:dated_brief:desktop | GAP | Live release hashes are not verified. |
-| dec14-persistent-agent-boundary:dated_brief:mobile | GAP | Live release hashes are not verified. |
-| dec14-persistent-agent-boundary:permanent_story:desktop | GAP | Live release hashes are not verified. |
-| dec14-persistent-agent-boundary:permanent_story:mobile | GAP | Live release hashes are not verified. |
-| dec14-audit-agent-skill:dated_brief:desktop | GAP | Live release hashes are not verified. |
-| dec14-audit-agent-skill:dated_brief:mobile | GAP | Live release hashes are not verified. |
-| dec14-audit-agent-skill:permanent_story:desktop | GAP | Live release hashes are not verified. |
-| dec14-audit-agent-skill:permanent_story:mobile | GAP | Live release hashes are not verified. |
+| dec14-base-checkpoint-evaluation:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec14-base-checkpoint-evaluation:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec14-base-checkpoint-evaluation:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec14-base-checkpoint-evaluation:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec14-local-training-monitor:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec14-local-training-monitor:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec14-local-training-monitor:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec14-local-training-monitor:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec14-local-music-license-check:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec14-local-music-license-check:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec14-local-music-license-check:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec14-local-music-license-check:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec14-voice-built-map-acceptance:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec14-voice-built-map-acceptance:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec14-voice-built-map-acceptance:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec14-voice-built-map-acceptance:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec14-persistent-agent-boundary:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec14-persistent-agent-boundary:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec14-persistent-agent-boundary:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec14-persistent-agent-boundary:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec14-audit-agent-skill:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec14-audit-agent-skill:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec14-audit-agent-skill:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec14-audit-agent-skill:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
 
 
 ## Track 1 — Compiler
@@ -390,7 +401,7 @@ Live image hashes verified: Unknown / 6. Contexts: 0 passed, 0 issue(s), 24 gap(
 
 ## Track 2 — Premium images
 
-**Public status:** `NOT_OBSERVED` · **Saved images:** 0/6 · **Actual generation attempts:** 6 · **Rejected candidates:** 0.
+**Public status:** `RELEASED_VERIFIED` · **Saved images:** 6/6 · **Actual generation attempts:** 6 · **Rejected candidates:** 0.
 
 ### Image production duration — Git-verified milestones
 
@@ -413,21 +424,31 @@ Live image hashes verified: Unknown / 6. Contexts: 0 passed, 0 issue(s), 24 gap(
 
 | Source-bound image | Attempts | File size | Public page |
 |---|---:|---:|---|
+| Test a base checkpoint before treating it like an assistant | 1 | 0.73 MiB | [View original](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-14/dab-edition-2026-12-14-m01.png) |
+| Read the training monitor before believing a faster run | 1 | 0.63 MiB | [View original](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-14/dab-edition-2026-12-14-m02.png) |
+| Check the license and the output before adopting local music generation | 1 | 0.63 MiB | [View original](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-14/dab-edition-2026-12-14-m10.png) |
+| Give a voice-built world an acceptance route | 1 | 1.00 MiB | [View original](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-14/dab-edition-2026-12-14-m11.png) |
+| Make an agent prove its query on a small dataset | 1 | 0.48 MiB | [View original](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-14/dab-edition-2026-12-14-m12.png) |
+| Review a recorded skill before trusting the replay | 1 | 0.58 MiB | [View original](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-14/dab-edition-2026-12-14-m14.png) |
 
 **Immutable-release and visual gates:**
 
 | Release gate | Result |
 |---|:---:|
-| Protected public image receipt | Not yet evidenced |
-| Accepted-image Git hash bindings | Not yet evidenced |
-| Six live PNGs | Not verified |
-| Dated/permanent story placements | Not verified |
+| Protected public image receipt | ✅ |
+| Accepted-image Git hash bindings | ✅ |
+| Six live PNGs | 6/6 |
+| Dated/permanent story placements | 12/12 recorded in release evidence |
 | Desktop/mobile visual inspection | Not verified |
-| Historical Oct 8 integrity | Not verified |
+| Historical Oct 8 integrity | 17/17 |
 
 ### Published premium illustrations
 
-No six-image public release gallery available yet.
+<table>
+<tr><td width="50%"><a href="https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-14/dab-edition-2026-12-14-m01.png"><img src="https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-14/dab-edition-2026-12-14-m01.png" alt="Diagram for dec14-base-checkpoint-evaluation" width="420"/></a><br/><b>Test a base checkpoint before treating it like an assistant</b></td><td width="50%"><a href="https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-14/dab-edition-2026-12-14-m02.png"><img src="https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-14/dab-edition-2026-12-14-m02.png" alt="Diagram for dec14-local-training-monitor" width="420"/></a><br/><b>Read the training monitor before believing a faster run</b></td></tr>
+<tr><td width="50%"><a href="https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-14/dab-edition-2026-12-14-m10.png"><img src="https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-14/dab-edition-2026-12-14-m10.png" alt="Diagram for dec14-local-music-license-check" width="420"/></a><br/><b>Check the license and the output before adopting local music generation</b></td><td width="50%"><a href="https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-14/dab-edition-2026-12-14-m11.png"><img src="https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-14/dab-edition-2026-12-14-m11.png" alt="Diagram for dec14-voice-built-map-acceptance" width="420"/></a><br/><b>Give a voice-built world an acceptance route</b></td></tr>
+<tr><td width="50%"><a href="https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-14/dab-edition-2026-12-14-m12.png"><img src="https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-14/dab-edition-2026-12-14-m12.png" alt="Diagram for dec14-persistent-agent-boundary" width="420"/></a><br/><b>Make an agent prove its query on a small dataset</b></td><td width="50%"><a href="https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-14/dab-edition-2026-12-14-m14.png"><img src="https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-14/dab-edition-2026-12-14-m14.png" alt="Diagram for dec14-audit-agent-skill" width="420"/></a><br/><b>Review a recorded skill before trusting the replay</b></td></tr>
+</table>
 
 ## Incidents, corrections and learning
 
@@ -536,12 +557,12 @@ No image-stage correction receipts were available for this cycle.
 | Observed editorial index retries | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-14/shadow-runs/2026-12-14/editorial/source-item-retries.json) |
 | Scientific paper selection review | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-14/shadow-runs/2026-12-14/editorial/scientific-paper-coverage.json) |
 | Published player playback receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-14/shadow-runs/2026-12-14/compiler/postpublish-video-playback.json) |
-| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/5d3d4995847c2091f130a07895c29b488da54110/signals/ai-topic-top10/2026-12-13.json) |
-| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/5d3d4995847c2091f130a07895c29b488da54110/signals/ai-topic-top10/2026-12-13.aar.json) |
+| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/920dff18e419247ba8d971c519d554cfac8818c0/signals/ai-topic-top10/2026-12-13.json) |
+| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/920dff18e419247ba8d971c519d554cfac8818c0/signals/ai-topic-top10/2026-12-13.aar.json) |
 | Compiler Top 10 input snapshot | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-14/shadow-runs/2026-12-14/editorial/trend-input.json) |
 | Top 10 article/video/podcast search coverage | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-14/shadow-runs/2026-12-14/editorial/trend-search-coverage.json) |
 
-**Image workflow:** Not yet available.
+**Image workflow:** [Workflow evidence](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49215914453).
 
 ---
 
@@ -554,11 +575,10 @@ Edition **2026-12-14**. Measurements use 7/7 recorded editions in this window. M
 
 ### Daily corrective-action review
 
-**4 evidence-based findings**; open production blockers: 1. Cumulative evaluation checkpoint: **2026-12-02**. The daily review never waits for that date to act on a safe live problem.
+**3 evidence-based findings**; open production blockers: 0. Cumulative evaluation checkpoint: **2026-12-02**. The daily review never waits for that date to act on a safe live problem.
 
 | Priority | Observed issue | Existing owner / next correction | When |
 |---|---|---|---|
-| P0 | Editorial publication is verified but the image release is not verified. | Images: Use the existing canonical image owner and protected release; do not regenerate accepted assets or create a competing worker. | Immediate, if ownership and gates allow |
 | P1 | This edition has invalid Top 10 search-coverage receipts. | Compiler: Verify event-to-format searches and actual selected mappings in the next unlocked edition; do not rewrite a sealed historical bundle. | Next genuine run |
 | P1 | 7 failed protected publication gates were recorded (7 unclassified causes). | Compiler / Recovery: Read original failed job logs, record real causes and move the relevant existing validation before the next readiness signal; do not replay the released edition. | Immediate, if ownership and gates allow |
 | P2 | Publication success does not independently attest the originating scheduler. | Compiler / Recovery: Capture real first-party scheduler and execution evidence if available; do not convert unknown provenance into a failure or a success. | Next genuine run |
@@ -657,13 +677,13 @@ Pending: 0; overdue: 0; reviewed: 63. Implemented controls await measured result
 | 2026-12-11 | 12/429 (3%) | 0 | 12 | 10 | 2 |
 | 2026-12-12 | 51/429 (12%) | 5 | 7 | 4 | 5 |
 | 2026-12-13 | 5/429 (1%) | 5 | 7 | 1 | 0 |
-| 2026-12-14 | 10/429 (2%) | Not recorded | Not recorded | 7 | Not recorded |
+| 2026-12-14 | 10/429 (2%) | 6 | 6 | 7 | Not recorded |
 
 | Measure | Recorded editions | Window median |
 |---|---:|---:|
 | coverage percent | 7 | 2 |
-| first pass accepted | 6 | 4 |
-| image attempts | 6 | 8 |
+| first pass accepted | 7 | 5 |
+| image attempts | 7 | 7 |
 | top10 linked items | 6 | 1.5 |
 | publication failures | 7 | 1 |
 
