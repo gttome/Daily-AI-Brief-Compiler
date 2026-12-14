@@ -95,17 +95,19 @@ export function collectObservations({combined,evidence={},registry={},evidenceHa
  const rawEvents=health?.schema_version==='daily-compiler-publication-health-v1'&&Array.isArray(health.events)?health.events:null;
  let events=rawEvents?.filter(x=>x.status==='BLOCKED_PUBLICATION')??null;
  if(events?.some(x=>!https(x.run_url)||!stamp(x.observed_at)||!text(x.stage))){invalid.push('publication-health');events=null;}
- if(events){const seen=new Set();events=events.filter(x=>{const id=x.stage+':'+x.run_url;if(seen.has(id))return false;seen.add(id);return true;});}
+ if(events){const seen=new Set();events=events.filter(x=>{const id=x.stage+':'+x.run_url+':'+(x.attempt??1);if(seen.has(id))return false;seen.add(id);return true;});}
  const causeReviews=[...list(recovery?.cause_reviews),...list(coverage?.cause_reviews),...list(scoped(evidence,'owner-intervention-incident',edition)?.cause_reviews)].filter(Boolean);
  const failures=events?.map(event=>{
-  const matches=causeReviews.filter(r=>r.run_url===event.run_url&&r.stage===event.stage&&/^[A-Z][A-Z_]{2,60}$/.test(r.root_cause_code||'')&&https(r.evidence_ref)&&text(r.reason)&&r.reason.length>=40);
+  const matches=causeReviews.filter(r=>r.run_url===event.run_url&&r.stage===event.stage&&(r.attempt??1)===(event.attempt??1)&&/^[A-Z][A-Z_]{2,60}$/.test(r.root_cause_code||'')&&https(r.evidence_ref)&&text(r.reason)&&r.reason.length>=40);
   const review=matches.length===1?matches[0]:null;
   const diagnostic=event.stage==='VIDEO_PLAYBACK'&&list(evidence['video-playback-failures']).find(r=>
    r?.schema_version==='daily-compiler-video-playback-failure-evidence-v1'&&r.edition_date===edition&&r.run_url===event.run_url);
   const codes=list(diagnostic?.failed_videos).map(v=>v.failure_code);
   const playbackCause=codes.length&&codes.every(c=>/^[A-Z][A-Z_]{2,60}$/.test(c||''))?
    (new Set(codes).size===1?codes[0]:'MULTIPLE_VIDEO_PLAYBACK_CAUSES'):null;
-  return {...event,root_cause:review?.root_cause_code??playbackCause??'UNCLASSIFIED',cause_evidence_ref:review?.evidence_ref??(playbackCause?event.run_url:null),
+  const readerCause=event.stage==='READER_COMPATIBILITY'&&['PRACTICE_DURATION_OUT_OF_RANGE','READER_STAGING_OVER_BUDGET'].includes(event.reader_failure?.code)&&
+   /^[a-f0-9]{40}$/.test(event.reader_failure?.source_head||'')?event.reader_failure.code:null;
+  return {...event,root_cause:review?.root_cause_code??playbackCause??readerCause??'UNCLASSIFIED',cause_evidence_ref:review?.evidence_ref??(playbackCause||readerCause?event.run_url:null),
    documented_delay_seconds:review&&number(review.documented_delay_seconds)?review.documented_delay_seconds:null};
  })??null;
  const charts=combined.charts?.charts||[],research=charts.find(x=>x.id==='research-coverage'),image=charts.find(x=>x.id==='image-rework'),selection=charts.find(x=>x.id==='top10-selection');
@@ -495,7 +497,7 @@ export function reconcileImprovementMetrics({dailyDir,evidenceRoot,registry,regi
   const metrics=buildMetrics({edition:combined.edition_date,observations,registry,register});
   fs.mkdirSync(path.join(dir,'charts'),{recursive:true});write(path.join(dir,'improvement-metrics.json'),metrics);
   fs.writeFileSync(path.join(dir,IMPROVEMENT_CHART_FILES[0]),renderTrendSvg(metrics));
-  fs.writeFileSync(path.join(dir,IMPROVEMENT_CHART_FILES[1]),renderCauseSvg('Publishing failures in seven editions',metrics.publication_failures.rows.map(r=>({...r,label:r.stage+' / '+r.cause})),'count',metrics.publication_failures.recorded_editions>0,'Counts are observed gate events, not inferred causes.'));
+  fs.writeFileSync(path.join(dir,IMPROVEMENT_CHART_FILES[1]),renderCauseSvg('Publishing failures in seven editions',metrics.publication_failures.rows.map(r=>({...r,label:r.stage+' / '+r.cause})),'count',metrics.publication_failures.recorded_editions>0,'Counts are observed gate + run + attempt, not inferred causes.'));
   fs.writeFileSync(path.join(dir,IMPROVEMENT_CHART_FILES[2]),renderCauseSvg('Image defects in seven editions',metrics.image_defects.rows,'rejected_attempts',metrics.image_defects.recorded_editions>0,`Unclassified rejected attempts: ${metrics.image_defects.unclassified??'Not recorded'}. Multiple codes per attempt are possible.`));
   const section=renderMetricsMarkdown(metrics),start='<!-- continuous-improvement:start -->',end='<!-- continuous-improvement:end -->';
   const reportFile=path.join(dir,'combined.md'),original=fs.readFileSync(reportFile,'utf8');

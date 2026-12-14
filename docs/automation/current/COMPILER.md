@@ -1,5 +1,7 @@
 # Current Compiler contract
 
+For the next genuinely unlocked edition, apply the capacity and duration checks and the editorial evidence for ranks 1–2 and 4–7 in the [December 14 approved improvements](../DEC14_AAR_IMPLEMENTATION.md).
+
 For new editions dated December 14 onward, follow the [December 13 AAR editorial and publication checks](../DEC13_AAR_FOLLOW_THROUGH.md). Start the two-video-plus-reserve probe early, retain typed review scopes and original-time category evidence, and record the real Watchlist and Top 10 selection outcomes.
 
 **December 12 owner approval.** Apply the [publication and recovery runbook](../PUBLICATION_CONTINUITY.md) for the next unlocked edition. Use the reserve targets during ordinary discovery. Before sealing, run the plan check and existing full validators. Repair the smallest affected selection. A missing optional ranking or permission-dependent original-article recording must not hold the edition. The owner’s updated instruction makes the complete voice reader and all six pairs of original companions mandatory starting December 14. See the publication runbook.

@@ -127,6 +127,10 @@ def build_audio(title,items,dest,prefix,model_dir,cache,practice=None,private_di
         temp=Path(work)
         raw=temp/'chapter.pcm'
         full=temp/'edition.pcm'
+        # Fail on the exact rendered duration before spending time on edition audio.
+        if practice:
+            from practice import record_practice, attach_practice
+            companions={key:record_practice(recording,entry,raw,dest,prefix) for key,entry in practice.items()}
         for version in ('short','full'):
             chapters=[]
             with full.open('wb') as download:
@@ -145,9 +149,6 @@ def build_audio(title,items,dest,prefix,model_dir,cache,practice=None,private_di
                     with raw.open('rb') as track:
                         shutil.copyfileobj(track,download)
             versions[version]=dict(chapters=chapters,duration=full.stat().st_size/(2*RATE),download=encode(full,dest,prefix))
-        if practice:
-            from practice import record_practice, attach_practice
-            companions={key:record_practice(recording,entry,raw,dest,prefix) for key,entry in practice.items()}
         del recording
         private_files=add_sources(items,versions,dest,prefix,model_dir,cache,temp,private_dir)
         if practice:

@@ -6,6 +6,24 @@ import {pathToFileURL} from 'node:url';
 // (image release or a reader correction) use the documented Pages site limit.
 const limits={reader:970_000_000,complete:1_000_000_000};
 
+// Forecast is advisory: compare against actual archived audio files, not a guessed future byte receipt.
+export function forecastPages(root,date){
+ const archived=measurePages(root,'reader');
+ const briefs=path.join(root,'briefs');
+ const dates=fs.existsSync(briefs)?fs.readdirSync(briefs).filter(d=>/^20[0-9]{2}-[0-9]{2}-[0-9]{2}$/.test(d)&&d<date&&
+  fs.existsSync(path.join(briefs,d,'audio','readiness.json'))).sort().slice(-3):[];
+ const samples=dates.map(edition_date=>({edition_date,bytes:measurePages(path.join(briefs,edition_date,'audio'),'complete').site_bytes}));
+ const reader_audio_proxy_bytes=samples.length?Math.max(...samples.map(s=>s.bytes)):null;
+ const projected_site_bytes=reader_audio_proxy_bytes===null?null:archived.site_bytes+reader_audio_proxy_bytes;
+ return {schema_version:'daily-pages-capacity-forecast-v1',edition_date:date,advisory:true,
+  archived_site_bytes:archived.site_bytes,working_limit_bytes:limits.reader,image_reserve_bytes:limits.complete-limits.reader,
+  archived_audio_samples:samples,reader_audio_proxy_bytes,projected_site_bytes,
+  projected_headroom_bytes:projected_site_bytes===null?null:limits.reader-projected_site_bytes,
+  result:projected_site_bytes===null?'NEEDS_SAMPLE':projected_site_bytes>limits.reader?'PROJECTED_OVER_BUDGET':'WITHIN_PROXY_BUDGET',
+  largest_audio:archived.largest_audio,
+  scope:'Largest of up to three prior dated audio trees as a proxy. Excludes future non-audio changes and shared-runtime differences. Final assembled tree remains authoritative.'};
+}
+
 export function measurePages(root,mode,limit=limits[mode]){
  if(!Object.hasOwn(limits,mode)||!Number.isSafeInteger(limit)||limit<1)throw Error('Invalid Pages budget');
  const audio=[]; let total=0, count=0;
@@ -28,9 +46,9 @@ export function measurePages(root,mode,limit=limits[mode]){
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
  const [root,mode,file,date]=process.argv.slice(2);
  if(!root||!file||!/^[0-9]{4}-[0-9]{2}-[0-9]{2}$/.test(date||''))throw Error('Usage: check-pages-budget SITE MODE RECEIPT EDITION');
- const result={edition_date:date,...measurePages(root,mode)};
+ const result=mode==='forecast'?forecastPages(root,date):{edition_date:date,...measurePages(root,mode)};
  fs.mkdirSync(path.dirname(file),{recursive:true});
  fs.writeFileSync(file,JSON.stringify(result,null,2)+'\n');
  console.log(JSON.stringify(result));
- if(result.result!=='PASS')process.exitCode=1;
+ if(mode!=='forecast'&&result.result!=='PASS')process.exitCode=1;
 }
