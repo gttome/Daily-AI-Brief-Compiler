@@ -95,7 +95,20 @@ export async function verifyAudio(site, base, date) {
       files.add(relative(data.choicePrompts+key+'.mp3'));
     }
   }
-  for (const file of ['reader.js','commands/speech/listener.js','media/ask.mp3','media/time-voice.mp3']) files.add(relative(runtime+file));
+  for (const file of ['reader.js','commands/speech/listener.js','media/ask.mp3']) files.add(relative(runtime+file));
+  // The staging deduplicator can rebase both clock prompt assets to the pinned
+  // historical runtime. Verify the loader and the exact URLs it will request.
+  const timeLoader = relative(runtime+'commands/time-voice.js');
+  const timeScript = await fs.readFile(path.join(site,timeLoader),'utf8');
+  const timeRefs = [...timeScript.matchAll(/readerRuntime\+'((?:\.\.\/[a-f0-9]{16}\/)?media\/time-voice\.)'/g)];
+  if (timeRefs.length !== 1) throw new Error('Unexpected time voice loader asset reference');
+  recordings.add(timeLoader);
+  files.add(timeLoader);
+  for (const extension of ['json','mp3']) {
+    const file = relative(runtime+timeRefs[0][1]+extension);
+    files.add(file);
+    recordings.add(file);
+  }
   for (const file of urls) {
     const res = await fetch(new URL(file,root),{signal:AbortSignal.timeout(20000)});
     if (!res.ok) throw new Error(file+' HTTP '+res.status);
