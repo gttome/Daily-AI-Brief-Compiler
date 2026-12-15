@@ -105,7 +105,7 @@ function feedRecords(site,dates,rows){
     return fromUrl?.[1]||'0000-00-00';
   };
   data.items=[...map.values()].sort((a,b)=>dateOf(b).localeCompare(dateOf(a))||String(a.id).localeCompare(String(b.id)));
-  write(jsonFile,JSON.stringify(data,null,2));
+  write(jsonFile,JSON.stringify(data));
   const atomFile=path.join(site,'feed.xml');
   const atom=read(atomFile),entryPattern=/<entry>[\s\S]*?<\/entry>/g;
   const oldEntries=[...atom.matchAll(entryPattern)].map(x=>x[0]),byId=new Map();
@@ -177,7 +177,7 @@ export function rebuildHistoryDiscovery(site,receiptFile=null){
   }
   source.stories=records;
   source.generated_from='canonical-current-index-and-all-preserved-permanent-pages';
-  write(indexFile,JSON.stringify(source,null,2));
+  write(indexFile,JSON.stringify(source));
   archiveMarkup(site,dates,records);
   const feeds=feedRecords(site,dates,records);
   const archiveHtml=read(path.join(site,'briefs-archive','index.html'));

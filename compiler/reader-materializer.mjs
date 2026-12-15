@@ -245,7 +245,7 @@ function mergeReadingSupport(root,bundle,edition,environment,priorArchive){
 
 function writeWatchlistData(root,watchlist){
   writeText(path.join(root,'_data','watchlist.json'),JSON.stringify(watchlist,null,2));
-  writeText(path.join(root,'data','watchlist.json'),JSON.stringify(watchlist,null,2));
+  writeText(path.join(root,'data','watchlist.json'),JSON.stringify(watchlist));
   writeText(path.join(root,'_data','watchlist-history',watchlist.edition_date+'.json'),JSON.stringify(watchlist,null,2));
 }
 

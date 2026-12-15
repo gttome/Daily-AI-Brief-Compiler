@@ -79,6 +79,7 @@ jobs:
           test "$(git branch --show-current)" = main
           tmp="$(mktemp -d)"
           # Use protected main report renderers even if the evidence branch has an older snapshot.
+          cp continuity/catalog.mjs "$tmp/"
           cp scripts/storage-review.py "$tmp/"
           cp scripts/edition-improvement-evidence.mjs "$tmp/"
           cp scripts/compile-daily-aar.mjs "$tmp/compile-daily-aar.mjs"
@@ -274,6 +275,7 @@ jobs:
             "$tmp/resource-registry.json" "$tmp/aar-improvement-register.json"
           # Optional evidence only. A failed observation cannot interrupt reporting.
           GH_TOKEN="${{ github.token }}" timeout 60 python3 "$tmp/storage-review.py" || echo "::warning::Storage observation incomplete"
+          timeout 30 node "$tmp/catalog.mjs" || echo "::warning::Optional archive rehearsal incomplete"
           git add -- daily
           if git diff --cached --quiet; then
             echo 'AAR reports already idempotently current; no commit'
