@@ -314,6 +314,9 @@ jobs:
             # inspection is recorded. Workflow success is NOT 24/24 QA PASS.
             test -s build/evidence/image-element24/status.json
           fi
+      - name: Restore previous verified reader if independent live checks fail
+        if: failure() && steps.deployment.outcome == 'success'
+        run: python3 -I continuity/publish_reader.py undo
       - name: Write revision/index only after real live checks, preserve source branch and October 8
         shell: bash
         run: |

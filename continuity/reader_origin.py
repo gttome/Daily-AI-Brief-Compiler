@@ -10,6 +10,9 @@ def configure():
         for p in Path(folder).rglob('*'):
             if p.is_symlink() or p.suffix not in ('.mjs','.cjs','.js','.py','.sh','.html') or 'node_modules' in p.parts:
                 continue
+            if p.name=='assert-published-image-continuity.mjs':
+                # Prior jobs contain the original permanent URLs, never rewrite the validator.
+                continue
             s=p.read_text()
             t=s.replace(OLD,NEW).replace(OLD.replace('.',r'\.'),NEW.replace('.',r'\.'))
             if p.name in ('verify-live.mjs','verify-reader-live-readback.mjs','verify-publication-preservation.mjs','verify-external-image-live.mjs','audit-oct8-live.mjs'):

@@ -26,7 +26,10 @@ test('protected six-image package merge starts existing release, preserving manu
    'group: daily-compiler-pages-deploy'
  ])assert.ok(yaml.includes(expected),expected);
  assert.equal((yaml.match(/^jobs:/gm)||[]).length,1);
- assert.equal((yaml.match(/continuity\/publish_reader\.py/g)||[]).length,2);
+ assert.equal((yaml.match(/continuity\/publish_reader\.py build\/patched/g)||[]).length,2);
+ assert.equal((yaml.match(/continuity\/publish_reader\.py undo/g)||[]).length,1);
+ assert.equal((yaml.match(/continuity\/publish_reader\.py/g)||[]).length,3);
+ assert.match(yaml,/if: failure\(\) && steps\.deployment\.outcome == 'success'\s+run: python3 -I continuity\/publish_reader\.py undo/);
  assert.equal((yaml.match(/^    steps:/gm)||[]).length,1);
  assert.ok(yaml.trim().endsWith('if-no-files-found: warn'),'no duplicated dangling YAML tail');
  for(const expected of ['PROTECTED_SINGLE_EDITION_PACKAGE_MERGE_AUTO_ROUTE_READY','git','main_moved_or_checkout_not_exact','exactly_one_date_manifest_required',
