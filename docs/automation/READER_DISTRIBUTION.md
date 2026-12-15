@@ -1,0 +1,11 @@
+# Durable reader distributions
+
+The existing daily operations workflow runs continuity/distribute.py from protected main after a verified release. It uses the existing public runner, no additional cadence and no paid API. No deployment, permission change or automatic failover. Publication and evidence reporting keep their own gates. Disable the optional step through a protected revert if needed. Retain all tags and historical files.
+
+The reader ZIP contains the three current pages, dated Brief and Top 10, six articles, two videos, two podcast pages, edition JavaScript, six verified final PNGs, READER.json and instructions. It excludes all recording bytes, account data, credentials and review material. Use actual published HTML and pins without modifying them. Shared assets, original media and access services remain required. This distribution is an online reader build, not a standalone offline edition.
+
+Use daily/CYCLE/distribution.json on operations-reports for the exact release URL, digest, byte count and history. Match the edition and history against delivery.json. A missing or stale record means unknown. For each new build verify the independently downloaded ZIP against the receipt before use. Test the file hashes in READER.json and the matching media and runtime before mounting privately. Never serve the recovery folder.
+
+Release tags include the date and the first 20 hexadecimal characters of the ZIP digest. Only matching draft bytes may resume. Conflicts, missing public assets, malformed paths and mixed revisions fail closed. Each new release requires an anonymous byte comparison. Subsequent checks compare GitHub's inventory digest. A subsequent report retries interrupted work. A correction produces a separate build when its inputs change. Never remove old versions or redirect a historical binary.
+
+This adds storage outside the Pages artifact without reducing the artifact. Retain both byte limits. Monitor the measured nightly growth, GitHub availability and private recovery quota. Treat long-term vendor capacity as unconfirmed. The existing private Sites rehearsal remains isolated. Use the original site and normal recovery procedures if distribution is unavailable.
