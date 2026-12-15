@@ -14,6 +14,19 @@
         "issues": [],
         "advisory": true
       }
+    },
+    {
+      "run": "49444651625",
+      "attempt": "1",
+      "digest": "8f6fa373c24b04c8cf28292f090df9a16246133de9a2e33818f1efc66aa4d876",
+      "verified": false,
+      "observed_at": "2026-12-15T02:12:30.297Z",
+      "stage": "VIDEO_PLAYBACK",
+      "optional": null,
+      "preflight": {
+        "issues": [],
+        "advisory": true
+      }
     }
   ],
   "incidents": [
@@ -22,6 +35,16 @@
       "run": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49444009179",
       "attempt": 1,
       "observed_at": "2026-12-15T02:07:58.191Z",
+      "occurrence": 1,
+      "reason": null,
+      "publication_recovered_at": null,
+      "seconds_to_reader": null
+    },
+    {
+      "stage": "VIDEO_PLAYBACK",
+      "run": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49444651625",
+      "attempt": 1,
+      "observed_at": "2026-12-15T02:12:29.921Z",
       "occurrence": 1,
       "reason": null,
       "publication_recovered_at": null,
@@ -35,6 +58,13 @@
       "prevention": "Run compatibility against the current prior Watchlist",
       "recovery": "Repair the exact field and repeat parity checks",
       "evidence": "built-reader-verification.json"
+    },
+    {
+      "stage": "VIDEO_PLAYBACK",
+      "count": 1,
+      "prevention": "Verify identity, runtime and archive uniqueness",
+      "recovery": "Repair only the failed selection and revalidate",
+      "evidence": "video-public-playback.json"
     }
   ]
 }
