@@ -94,9 +94,34 @@ class Media(unittest.TestCase):
         with patch.object(m,'publish'),patch.object(m,'verify_remote',side_effect=ValueError('mismatch')) as verify:
             with self.assertRaises(ValueError):m.deliver(self.folder,self.index)
             self.assertEqual(verify.call_count,1)
-        with patch.object(m.time,'sleep'),patch.object(m,'publish',side_effect=TimeoutError()) as up:
+        with patch.object(m.time,'sleep'),patch.object(m,'public_metadata',side_effect=TimeoutError()),patch.object(m,'publish',side_effect=TimeoutError()) as up:
             with self.assertRaises(TimeoutError):m.deliver(self.folder,self.index)
             self.assertEqual(up.call_count,2)
+
+    def test_lost_acknowledgment(self):
+        rows=[dict(name=r['name'],state='uploaded',size=r['bytes'],digest='sha256:'+r['sha256'])
+              for r in self.index['assets']]
+        release=dict(id=7,draft=False,published_at='2026-12-16',tag_name=self.index['tag'])
+        with patch.object(m.time,'sleep'),patch.object(m,'publish',side_effect=TimeoutError()), \
+             patch.object(m,'public_metadata',side_effect=[release,rows]),patch.object(m,'verify_remote') as verify:
+            m.deliver(self.folder,self.index)
+            verify.assert_called_once_with(self.index)
+        for meta,items in [(dict(release,draft=True),rows),(dict(release,tag_name='wrong'),rows),
+                           (release,rows[1:]),(release,rows+[rows[0]]),
+                           (release,[dict(rows[0],digest='bad')]+rows[1:])]:
+            with patch.object(m,'public_metadata',side_effect=[meta,items]),self.assertRaises(ValueError):
+                m.published_exactly(self.index)
+        with patch.object(m,'publish',side_effect=ValueError('conflict')),patch.object(m,'public_metadata') as read:
+            with self.assertRaises(ValueError):m.deliver(self.folder,self.index)
+            read.assert_not_called()
+
+    def test_recovery_pagination(self):
+        entries=[dict(name=str(i),bytes=42,sha256='b'*64) for i in range(119)]
+        rows=[dict(name=r['name'],state='uploaded',size=42,digest='sha256:'+r['sha256']) for r in entries]
+        meta=dict(id=5,draft=False,published_at='2026-12-16',tag_name=self.index['tag'])
+        with patch.object(m,'public_metadata',side_effect=[meta,rows[:100],rows[100:]]) as read:
+            m.published_exactly(dict(self.index,assets=entries))
+            self.assertEqual(read.call_count,3)
 
     def test_conflict(self):
         def api(path):

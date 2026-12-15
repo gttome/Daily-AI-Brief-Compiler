@@ -177,6 +177,40 @@ def install(site,date,folder,receipt,data,runtime,index):
     receipt['projected_site_bytes']=sum(p.stat().st_size for p in site.rglob('*') if p.is_file() and p!=report)
     report.write_text(json.dumps(receipt,indent=2)+'\n')
 
+def public_metadata(path):
+    # Public, read-only check after a lost CLI acknowledgment. No credentials.
+    request=Request('https://api.github.com/repos/'+REPO+'/releases/'+path,
+                    headers={'User-Agent':'Daily-Brief-Public-Release-Recovery'})
+    with urlopen(request,timeout=15) as response:
+        if response.status!=200 or response.geturl()!=request.full_url:
+            raise ValueError('Unexpected release metadata response')
+        return json.loads(response.read(2097152))
+
+
+def published_exactly(index):
+    tag=index['tag']
+    if not re.fullmatch(r'audio-\d{4}-\d{2}-\d{2}-[a-f0-9]{20}',tag):
+        raise ValueError('Unexpected recovery tag')
+    release=public_metadata('tags/'+tag)
+    if (release.get('draft') is not False or not release.get('published_at')
+            or release.get('tag_name')!=tag or type(release.get('id')) is not int):
+        raise ValueError('No matching public release')
+    expected={r['name']:(r['bytes'],'sha256:'+r['sha256']) for r in index['assets']}
+    if len(expected)!=len(index['assets']) or not 1<=len(expected)<=200:
+        raise ValueError('Invalid recovery inventory')
+    for page in (1,2,3):
+        rows=public_metadata(str(release['id'])+'/assets?per_page=100&page='+str(page))
+        if not isinstance(rows,list) or len(rows)>100:
+            raise ValueError('Invalid public asset page')
+        for row in rows:
+            if (row.get('state')!='uploaded' or
+                    expected.pop(row.get('name'),None)!=(row.get('size'),row.get('digest'))):
+                raise ValueError('Conflicting public audio inventory')
+        if len(rows)<100:break
+    if expected:raise ValueError('Missing public audio')
+    print('Recovered exact public audio inventory. Rechecking media before installation.',flush=True)
+
+
 def deliver(folder,index):
     """Resume the exact draft or retry verification. Never replay an identity error."""
     for operation,args in ((publish,(folder,index)),(verify_remote,(index,))):
@@ -186,13 +220,20 @@ def deliver(folder,index):
                 break
             except (URLError, TimeoutError, ConnectionError, subprocess.CalledProcessError,
                     subprocess.TimeoutExpired) as exc:
-                if attempt or (isinstance(exc,HTTPError) and exc.code not in (408,429,500,502,503,504)):
+                if (isinstance(exc,HTTPError) and exc.code not in (408,429,500,502,503,504)):
                     raise
                 # Re-entering publish rechecks every existing asset before any upload.
                 # Do not replay a deterministic digest or permission failure.
                 if isinstance(exc,subprocess.CalledProcessError):
                     if not exc.cmd or exc.cmd[0]!='gh':
                         raise
+                if attempt:
+                    if operation is not publish:raise
+                    try:
+                        published_exactly(index)
+                    except (OSError,ValueError,TypeError,KeyError,AttributeError):
+                        raise exc
+                    break  # Always continue to the full verify_remote operation.
                 print('::warning::Rechecking sealed audio '+index['tag']+' after '+type(exc).__name__,flush=True)
                 time.sleep(4)
 
