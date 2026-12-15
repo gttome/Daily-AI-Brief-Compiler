@@ -34,7 +34,10 @@ def report():
         provider_capacity=None,actual_bucket_bytes=None,drive_verification='private monitor receipt required',
         checked=datetime.datetime.now(datetime.timezone.utc).isoformat())
     dest.parent.mkdir(parents=True,exist_ok=True)
-    dest.write_text(json.dumps(result,indent=2)+'\\n')
+    payload=json.dumps(result,indent=2,allow_nan=False)+'\n'
+    if json.loads(payload)!=result:
+        raise ValueError('Sites storage report failed JSON round trip')
+    dest.write_text(payload,encoding='utf-8')
     print(json.dumps(result))
     if suspect:print('::warning::Unexpected Git reader objects. Investigate immediately.')
 if __name__=='__main__':report()
