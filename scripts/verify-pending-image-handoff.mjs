@@ -27,7 +27,8 @@ export function verifyPendingImageHandoff({editionDate,index,job,bundle,bundleBy
     row.bundle_sha256!==source.bundle_sha256||!HASH.test(source.bundle_sha256||'')||
     hash(bundleBytes)!==source.bundle_sha256||hash(jobBytes)!==row.job_sha256)
    fail('source/job/index SHA256 and immutable commit binding differ');
- if(source.verified_reader_url!=='https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/'+editionDate+'/')
+ const origin=editionDate>='2026-12-16'?'https://brief-continuity.gtome.chatgpt.site':'https://gttome.github.io';
+ if(source.verified_reader_url!==origin+'/Daily-AI-Brief-Compiler/briefs/'+editionDate+'/')
    fail('exact dated public reader URL required');
  if(row.story_count!==6||job.execution_id!==row.execution_id)
    fail('source execution mismatch');

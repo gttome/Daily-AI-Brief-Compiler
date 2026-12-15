@@ -29,7 +29,7 @@ def aliases(root, day, stage, previous, entries):
         if not (root/key).exists():
             require(re.fullmatch(r'briefs/images/20[0-9-]+/dab-edition-20[0-9-]+-m[0-9]{2}[.]png',key),'unknown missing image')
             out[key]=meta.split()[2]
-    if stage!='reader':
+    if stage in ('images','final'):
         receipt=json.loads(Path('build/evidence/only-image-paths-prepared.json').read_text())
         require(receipt['edition_date']==day and len({i['route'] for i in receipt['images']})==6,'six images required')
         for item in receipt['images']:
@@ -101,7 +101,8 @@ def run(root, day, stage):
     require(datetime.date.fromisoformat(day).isoformat()==day and day>='2026-12-16','frozen edition')
     require(os.environ.get('GITHUB_REF')=='refs/heads/main' and os.environ.get('GITHUB_REPOSITORY')==REPO,'protected main only')
     require(git('ls-remote','origin','refs/heads/main').split()[0]==git('rev-parse','HEAD')==os.environ['GITHUB_SHA'],'stale code')
-    require(stage in ('reader','images','final') and root==Path('build/shadow' if stage=='reader' else 'build/patched'),'wrong output')
+    outputs={'reader':'build/shadow','images':'build/patched','final':'build/patched','ranking':'history/site'}
+    require(stage in outputs and root==Path(outputs[stage]),'wrong output')
     git('fetch','origin',REF)
     parent=git('rev-parse','FETCH_HEAD')
     old=json.loads(git('show',parent+':active.json'))
@@ -112,9 +113,21 @@ def run(root, day, stage):
     names.extend(str(p.relative_to(root)) for category in ('stories','videos','podcasts','briefs') for p in (root/category/day).rglob('index.html'))
     require(len(set(names))>=21 and day in (root/'index.html').read_text(),'incomplete edition')
     entries={p:hashlib.sha256((root/p).read_bytes()).hexdigest() for p in sorted(set(names))}
+    if stage=='ranking':
+        # Only an additive catch-up on the active edition is permitted.
+        require((root/edition/'trending-topics/index.html').is_file(),'ranking absent')
+        before=git('-C','history','rev-parse','HEAD:site/index.html')
+        require(before==git('rev-parse',old['history']+':site/index.html'),'stale reader backup')
+        for name,digest in old['entries'].items():
+            if name.startswith('briefs/images/'):
+                entries[name]=digest
     images=aliases(root,day,stage,old['history'],entries)
     revision=snapshot(root,parent,stage+' '+day+' '+os.environ['GITHUB_RUN_ID']+'-'+os.environ['GITHUB_RUN_ATTEMPT'],images)
-    record=dict(schema='brief-live-v1',edition=day,sequence=old['sequence']+1,stage=stage,history=revision,entries=entries)
+    if stage=='ranking':
+        delta=set(git('diff','--name-only',old['history'],revision,'--','site').splitlines())
+        allowed={'site/'+x['route'] for x in json.loads(Path('late-top10-changes.json').read_text())['changed']}
+        require(delta and delta<=allowed,'unrelated changes in ranking')
+    record=dict(schema='brief-live-v1',edition=day,sequence=old['sequence']+1,stage=old['stage'] if stage=='ranking' else stage,history=revision,entries=entries)
     # Publish data before advancing the selector. A failed preflight leaves active.json unchanged.
     git('push','origin',revision+':refs/tags/reader-data-'+revision)
     verify(record,False)

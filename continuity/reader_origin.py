@@ -12,7 +12,7 @@ def configure():
                 continue
             s=p.read_text()
             t=s.replace(OLD,NEW).replace(OLD.replace('.',r'\.'),NEW.replace('.',r'\.'))
-            if p.name in ('verify-live.mjs','verify-publication-preservation.mjs','verify-external-image-live.mjs','audit-oct8-live.mjs'):
+            if p.name in ('verify-live.mjs','verify-reader-live-readback.mjs','verify-publication-preservation.mjs','verify-external-image-live.mjs','audit-oct8-live.mjs'):
                 t=t.replace("headers:{'Cache-Control':'no-cache'", "headers:{'X-Brief-Source':'1','Cache-Control':'no-cache'").replace("headers:{'cache-control':'no-cache'", "headers:{'X-Brief-Source':'1','cache-control':'no-cache'")
             if p.name=='verify-external-image-postrelease.mjs':
                 t=t.replace('fetchImpl(p.url)',"fetchImpl(p.url,{headers:{'X-Brief-Source':'1'}})")
