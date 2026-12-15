@@ -1,6 +1,6 @@
 # Daily AI Brief Compiler
 
-[Recover the Brief schedules](docs/automation/scheduler-recovery/README.md) · Six ChatGPT tasks, two scheduled GitHub workflows, saved prompts and restore checks.
+[Recover the Brief schedules](docs/automation/scheduler-recovery/README.md) · [December 14 operating changes](docs/automation/DEC14_OPERATIONS_RECORD.md) · [Eight-to-six validation and rollback](docs/automation/SIX_TASK_TRANSITION.md)
 
 See the December source expansion, evidence standards and reader guidance in [Source qualification and media review](docs/automation/RESEARCH_AND_MEDIA.md). Effective December 11, 2026 for unlocked work.
 
