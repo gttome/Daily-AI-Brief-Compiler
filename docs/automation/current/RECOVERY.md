@@ -1,5 +1,9 @@
 # Current Recovery Guard contract
 
+## December 16 and every later unlocked edition
+
+Follow the [approved Phase One standard](../PHASE_ONE.md). Preserve the dated editorial handoff and image manifest lessons. Check coverage and repair only the affected component under the existing recovery rules.
+
 ## December 14 coordination
 
 The hourly monitor checks GitHub independently. Immediate Failure Recovery can also start on matching email. Inspect the actual failure as soon as observed. Verify work already underway by run, attempt, branch head and writer before taking action. A later successful attempt of the same run supersedes an old failure. A READER_PUBLICATION stage can correspond to READER_VERIFIED in continuity. Compare outcome, time and identity.

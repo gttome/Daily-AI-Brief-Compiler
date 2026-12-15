@@ -22,3 +22,23 @@ if(bundle.edition_date>='2026-12-10'){
  if(checked.status!==0)throw Error(checked.stderr||'Invalid podcast handoff');
  console.log('Six podcast scripts match the selected stories for',bundle.edition_date);
 }
+
+// Same reader preflight, no separate trigger. A missing enhancement is recoverable.
+if(bundle.edition_date>='2026-12-16'){
+ const phase=path.resolve(path.dirname(scriptPath),'phase-one.json');
+ const agents=bundle.stories.filter(s=>s.focus==='Agents for Everyone')
+   .map(s=>compilerStoryFeedbackId(bundle.edition_date,s.id));
+ const review=spawnSync('python3',['-c',`
+import json,sys
+from pathlib import Path
+from phase_one import load
+items,agents=json.load(sys.stdin)
+plan=load(Path(sys.argv[1]),sys.argv[2],items)
+if not plan or {k for k,r in plan['stories'].items() if 'agentLead' in r}!=set(agents):
+    sys.exit(1)
+print("Phase One editorial bindings verified",sys.argv[2],sorted(plan['enabled']))
+`,phase,bundle.edition_date],{cwd:new URL('../edition-audio/',import.meta.url),
+ input:JSON.stringify([articles.map(c=>({...c,article:true})),agents]),encoding:'utf8'});
+ if(review.stdout)console.log(review.stdout.trim());
+ if(review.status!==0)console.warn('::warning::Review editorial/phase-one.json for '+bundle.edition_date+' before selection lock. Preserve required audio and publication.');
+}

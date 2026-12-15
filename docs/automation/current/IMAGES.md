@@ -1,5 +1,9 @@
 # Current Image task contract
 
+## December 16 and every later unlocked edition
+
+Follow the [approved Phase One standard](../PHASE_ONE.md). Inspect each final illustration and bind all six diagram lessons by feedback ID and PNG digest in phaseOne in the existing package manifest before hashing. Check the lessons after normal image delivery.
+
 ## December 14 release reconciliation
 
 Distinguish six accepted files, the protected merge, verified live delivery and final visual review. Check the current main worker record, package branch, history release and Actions logs together. A failed session or stale GENERATING flag does not invalidate a later verified release. If all six hashes and public bindings pass, preserve the images and complete only missing review or reporting. See [December 15 evidence](../DEC14_OPERATIONS_RECORD.md). Coordinate completion notices with the monitor. The December 15 one-time watch is retired.

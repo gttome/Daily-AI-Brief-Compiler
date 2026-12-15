@@ -40,3 +40,9 @@ During narration, say **Article three** or **Page Watchlist** to jump directly. 
 During each video or podcast chapter, the reader displays **Watch original video** or **Listen to original podcast** beside the playback controls, even when Read along is closed. The link uses the current edition’s published source and opens a new tab without replacing the reader. The Brief’s own article podcasts instead display **Read original article**, linking to the source story while the recording plays. Article listening choices remain unchanged.
 
 The Top 10 reader uses the complete dated ranking page: ten ordered topic chapters in Short and Full. Full adds the ranking evidence, confidence and linked Brief coverage. All ten topics play continuously, without intermediate choices; the reader waits after topic ten before leaving the section. Select a chapter or use Stop, Continue, Next, Previous, Repeat or End brief. Spoken text is available only through Read along. The rank is research priority, not measured global popularity.
+
+### Learning and listening from December 16, 2026
+
+Agents for Everyone opens with a teaching example and a visible caution. Expand **How it works** for technical detail. Choose **Podcast** or **In Practice** using the description and measured length at normal speed. **Length unavailable** means timing is missing. Playable audio stays available. Expand **Show explanation** beside a reviewed illustration to check your interpretation. Read Deeper gives you a free exercise and Continue Learning connects two stories.
+
+See the [daily editorial, audio, image and recovery procedure](docs/automation/PHASE_ONE.md).
