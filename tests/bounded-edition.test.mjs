@@ -153,3 +153,17 @@ test('legacy media uses pinned blobs, ranges, HEAD and fails closed on bad bytes
  f.data.set(p,Buffer.alloc(f.tree.get(p).bytes));
  assert.equal((await get()).status,503);
 });
+test('calendar and WebAssembly preserve MIME during verified history failover',async t=>{
+ const f=fixture(),root=temp(t),{key}=stage(root,...f.args);
+ for(const [p,type] of [['calendar.ics','text/calendar'],['voice.wasm','application/wasm']]){
+  const b=Buffer.from('immutable');
+  f.tree.set(p,{bytes:b.length,oid:digest('blob '+b.length+'\0'+b,'sha1')});
+  const url='https://example.invalid/Daily-AI-Brief-Compiler/'+p;
+  const serve=replicas=>editionReader([root],key,historyResolver(ref,f.tree,()=>{throw Error('offline')},replicas))(new Request(url));
+  assert.equal((await serve([()=>Buffer.alloc(b.length)])).status,503);
+  const r=await serve([()=>Buffer.alloc(b.length),name=>name===p?b:null]);
+  assert.equal(r.status,200);
+  assert.equal(r.headers.get('content-type'),type);
+  assert.deepEqual(Buffer.from(await r.arrayBuffer()),b);
+ }
+});
