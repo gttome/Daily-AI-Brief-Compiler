@@ -525,8 +525,8 @@ No current-edition postpublication incident register was available; this is **NO
 | Observed editorial index retries | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-04/shadow-runs/2026-12-04/editorial/source-item-retries.json) |
 | Scientific paper selection review | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-04/shadow-runs/2026-12-04/editorial/scientific-paper-coverage.json) |
 | Published player playback receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-04/shadow-runs/2026-12-04/compiler/postpublish-video-playback.json) |
-| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/7c50ee6c0d1e4543dfbc1a0cd4eb280b06faf6d3/signals/ai-topic-top10/2026-12-03.json) |
-| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/7c50ee6c0d1e4543dfbc1a0cd4eb280b06faf6d3/signals/ai-topic-top10/2026-12-03.aar.json) |
+| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/5b26dd7496bc3e9852567b4a73a562deb12aecd3/signals/ai-topic-top10/2026-12-03.json) |
+| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/5b26dd7496bc3e9852567b4a73a562deb12aecd3/signals/ai-topic-top10/2026-12-03.aar.json) |
 | Compiler Top 10 input snapshot | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-04/shadow-runs/2026-12-04/editorial/trend-input.json) |
 | Top 10 article/video/podcast search coverage | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-04/shadow-runs/2026-12-04/editorial/trend-search-coverage.json) |
 
@@ -690,8 +690,10 @@ Unclassified means the original gate is known but no structured cause review is 
 | article-aei-technology-policy-artificial-intelligence | Not recorded | Not recorded |
 | article-agco-newsroom-precision-agriculture | Not recorded | Not recorded |
 | article-agfundernews-agtech-artificial-intelligence | Not recorded | Not recorded |
+| article-ahead-of-ai | Not recorded | Not recorded |
 | article-ai-incident-database-incident-reports | Not recorded | Not recorded |
 | article-ai-now-institute-publications | Not recorded | Not recorded |
+| article-ai2-news | Not recorded | Not recorded |
 | article-ainews | Not recorded | Not recorded |
 | article-airbnb-tech-blog-artificial-intelligence | Not recorded | Not recorded |
 | article-airbus-newsroom-artificial-intelligence | Not recorded | Not recorded |
@@ -700,9 +702,11 @@ Unclassified means the original gate is known but no structured cause review is 
 | article-amazon-science-research-blog | Not recorded | Not recorded |
 | article-anthropic-financial-services-plugins-repository | Not recorded | Not recorded |
 | article-anthropic-skills-public-example-skills | Not recorded | Not recorded |
+| article-apple-ml-research | Not recorded | Not recorded |
 | article-argonne-artificial-intelligence-news | Not recorded | Not recorded |
 | article-asana-ai-studio-workflows | Not recorded | Not recorded |
 | article-associated-press-ai-in-journalism | Not recorded | Not recorded |
+| article-axios-ai-plus | Not recorded | Not recorded |
 | article-bain-insights | Not recorded | Not recorded |
 | article-bens-bites-archive | Not recorded | Not recorded |
 | article-berkeley-center-for-long-term-cybersecurity-research | Not recorded | Not recorded |
@@ -720,7 +724,9 @@ Unclassified means the original gate is known but no structured cause review is 
 | article-cgspace-agricultural-research-repository-artificial-intelligence | Not recorded | Not recorded |
 | article-chatham-house-artificial-intelligence | Not recorded | Not recorded |
 | article-chicago-booth-review-artificial-intelligence | Not recorded | Not recorded |
+| article-chip-huyen | Not recorded | Not recorded |
 | article-cloudinary-engineering-blog-generative-ai | Not recorded | Not recorded |
+| article-cmu-school-news | Not recorded | Not recorded |
 | article-coda-ai-templates-gallery | Not recorded | Not recorded |
 | article-columbia-business-school-ai-insights | Not recorded | Not recorded |
 | article-council-on-foreign-relations-ai-coverage | Not recorded | Not recorded |
@@ -774,13 +780,17 @@ Unclassified means the original gate is known but no structured cause review is 
 | article-john-deere-technology-newsroom | Not recorded | Not recorded |
 | article-journalismai-case-studies | Not recorded | Not recorded |
 | article-jpmorganchase-ai-research-publications | Not recorded | Not recorded |
+| article-kdnuggets | Not recorded | Not recorded |
 | article-knowledge-at-wharton-artificial-intelligence | Not recorded | Not recorded |
 | article-kpmg-ai-quarterly-pulse-survey | Not recorded | Not recorded |
 | article-langgraph-releases | Not recorded | Not recorded |
 | article-latent-space | Not recorded | Not recorded |
 | article-lennys-newsletter | Not recorded | Not recorded |
+| article-lilian-weng | Not recorded | Not recorded |
+| article-machine-learning-mastery | Not recorded | Not recorded |
 | article-maersk-logistics-insights-artificial-intelligence | Not recorded | Not recorded |
 | article-make-community-ai-agents | Not recorded | Not recorded |
+| article-marktechpost | Not recorded | Not recorded |
 | article-mastercard-newsroom-artificial-intelligence | Not recorded | Not recorded |
 | article-mbzuai-news | Not recorded | Not recorded |
 | article-mercedes-benz-production-technology-news | Not recorded | Not recorded |
@@ -790,6 +800,7 @@ Unclassified means the original gate is known but no structured cause review is 
 | article-microsoft-skills-agent-skills-repository | Not recorded | Not recorded |
 | article-mila-news | Not recorded | Not recorded |
 | article-mit-news-artificial-intelligence | Not recorded | Not recorded |
+| article-mit-technology-review-ai | Not recorded | Not recorded |
 | article-nasa-earthdata-earth-science-data-news | Not recorded | Not recorded |
 | article-national-laboratory-of-the-rockies-artificial-intelligence-research | Not recorded | Not recorded |
 | article-nature-machine-intelligence-research-articles | Not recorded | Not recorded |
@@ -800,10 +811,12 @@ Unclassified means the original gate is known but no structured cause review is 
 | article-npj-digital-medicine-research | Not recorded | Not recorded |
 | article-nvidia-technical-ai | Not recorded | Not recorded |
 | article-oecd-ai-ai-wonk | Not recorded | Not recorded |
+| article-oecd-ai-publications | Not recorded | Not recorded |
 | article-one-useful-thing-ethan-mollick | Not recorded | Not recorded |
 | article-open-webui-releases | Not recorded | Not recorded |
 | article-ornl-artificial-intelligence-news | Not recorded | Not recorded |
 | article-oxford-internet-institute-ai-research-news | Not recorded | Not recorded |
+| article-pai-reports | Not recorded | Not recorded |
 | article-partnership-on-ai-ai-and-media-integrity-case-studies | Not recorded | Not recorded |
 | article-pew-research-center-artificial-intelligence | Not recorded | Not recorded |
 | article-pinterest-engineering-machine-learning | Not recorded | Not recorded |
@@ -812,6 +825,7 @@ Unclassified means the original gate is known but no structured cause review is 
 | article-purdue-digital-agriculture-news | Not recorded | Not recorded |
 | article-pwc-ai-jobs-barometer | Not recorded | Not recorded |
 | article-pydantic-ai-releases | Not recorded | Not recorded |
+| article-quantumblack-insights | Not recorded | Not recorded |
 | article-rasa-conversational-ai-blog | Not recorded | Not recorded |
 | article-red-hat-developer-ai-agents | Not recorded | Not recorded |
 | article-rest-of-world-artificial-intelligence | Not recorded | Not recorded |
@@ -829,6 +843,7 @@ Unclassified means the original gate is known but no structured cause review is 
 | article-stanford-digital-economy-lab-research | Not recorded | Not recorded |
 | article-stratechery | Not recorded | Not recorded |
 | article-superhuman-archive | Not recorded | Not recorded |
+| article-the-decoder | Not recorded | Not recorded |
 | article-the-journal-of-open-source-software-papers | Not recorded | Not recorded |
 | article-the-markup-artificial-intelligence-investigations | Not recorded | Not recorded |
 | article-the-robot-report-robotics-news | Not recorded | Not recorded |
@@ -838,6 +853,7 @@ Unclassified means the original gate is known but no structured cause review is 
 | article-tldr-founders | Not recorded | Not recorded |
 | article-tldr-tech | Not recorded | Not recorded |
 | article-toyota-research-institute-news | Not recorded | Not recorded |
+| article-turing-institute-news | Not recorded | Not recorded |
 | article-u-s-bureau-of-labor-statistics-monthly-labor-review | Not recorded | Not recorded |
 | article-uber-engineering-ai-blog | Not recorded | Not recorded |
 | article-uipath-community-agentic-automation-tutorials | Not recorded | Not recorded |
@@ -977,6 +993,7 @@ Unclassified means the original gate is known but no structured cause review is 
 | podcast-berkeley-talks-podcast | Not recorded | Not recorded |
 | podcast-bg2pod | Not recorded | Not recorded |
 | podcast-big-brains-podcast-university-of-chicago | Not recorded | Not recorded |
+| podcast-big-technology | Not recorded | Not recorded |
 | podcast-brookings-techtank-podcast | Not recorded | Not recorded |
 | podcast-catalyst-with-shayle-kann-podcast | Not recorded | Not recorded |
 | podcast-cfr-the-president-s-inbox-podcast | Not recorded | Not recorded |
@@ -990,6 +1007,7 @@ Unclassified means the original gate is known but no structured cause review is 
 | podcast-deloitte-ai360 | Not recorded | Not recorded |
 | podcast-european-technology-network | Not recorded | Not recorded |
 | podcast-everyday-ai | Not recorded | Not recorded |
+| podcast-exponential-view | Not recorded | Not recorded |
 | podcast-eye-on-ai | 2026-11-18 | 16 |
 | podcast-forrester-what-it-means-podcast | Not recorded | Not recorded |
 | podcast-future-of-agriculture | Not recorded | Not recorded |
@@ -1087,9 +1105,11 @@ Unclassified means the original gate is known but no structured cause review is 
 | video-20261120-statquest | 2026-12-02 | 2 |
 | video-acm-techtalks-artificial-intelligence-videos | Not recorded | Not recorded |
 | video-ai-council-talks-data-council-archive | Not recorded | Not recorded |
+| video-ai-explained | Not recorded | Not recorded |
 | video-ai-jason-agent-workflow-videos | Not recorded | Not recorded |
 | video-alan-turing-institute-turing-lectures-artificial-intelligence | Not recorded | Not recorded |
 | video-amazon-science-robotics-research-videos | Not recorded | Not recorded |
+| video-andrej-karpathy | Not recorded | Not recorded |
 | video-assemblyai-tutorials-video | Not recorded | Not recorded |
 | video-association-for-advancing-automation-webinars | Not recorded | Not recorded |
 | video-boston-dynamics-videos-atlas-robotics | Not recorded | Not recorded |
@@ -1109,8 +1129,10 @@ Unclassified means the original gate is known but no structured cause review is 
 | video-itu-ai-for-good-videos | Not recorded | Not recorded |
 | video-john-deere-official-technology-videos | Not recorded | Not recorded |
 | video-langflow-agent-workflow-videos | Not recorded | Not recorded |
+| video-lex-fridman | Not recorded | Not recorded |
 | video-machine-learning-and-systems-stanford-mlsys-seminars | Not recorded | Not recorded |
 | video-matt-wolfe-ai-tools-videos | Not recorded | Not recorded |
+| video-matthew-berman | Not recorded | Not recorded |
 | video-microsoft-reactor-agent-workshops | Not recorded | Not recorded |
 | video-microsoft-research-video-lectures-machine-learning | Not recorded | Not recorded |
 | video-mit-opencourseware-artificial-intelligence-lectures | Not recorded | Not recorded |
