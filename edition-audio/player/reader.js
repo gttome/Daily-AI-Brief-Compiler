@@ -9,6 +9,7 @@ if(editions.short.chapters.some(c=>c.source?.podcast?.preview||c.source?.deepDiv
  $('reader-help')?.append(hint);
 }
 const promptBase=readerEdition.choicePrompts;
+const transitions=promptBase+(readerEdition.releaseTransitions?'transition-':'transitions/');
 const labelsByKind={article:'Read article',podcast:'Podcast',practice:'In Practice'};
 function optionsFor(i){
  const s=sourceAt(i);
@@ -87,7 +88,7 @@ function startEdition(i){
  cleanup();index=i;state='welcome';showPlayer();const id=serial;
  $('lab-now').textContent='Listen to this edition';
  $('lab-passage').textContent='The reader waits between items. Say End edition or End brief to finish.';
- audio.src=promptBase+'transitions/welcome.mp3';audio.playbackRate=Number(rate.value);
+ audio.src=transitions+'welcome.mp3';audio.playbackRate=Number(rate.value);
  const begin=()=>{if(id===serial&&!yielded&&!countdownHeld)go(i)};
  audio.onended=begin;audio.onerror=begin;audio.play().catch(()=>{if(id===serial)status.textContent='Select Continue to begin.'});
 }
@@ -109,7 +110,7 @@ function boundary(i){
  $('open-publisher').hidden=true;retry.hidden=true;
  const ready=()=>{if(id===serial){questionFinished=true;updatePlayButton()}};
  if(!promptBase){ready();$('answer-yes').focus({preventScroll:true});persist();return}
- audio.src=promptBase+'transitions/offer-'+(i+1)+'.mp3';audio.playbackRate=Number(rate.value);
+ audio.src=transitions+'offer-'+(i+1)+'.mp3';audio.playbackRate=Number(rate.value);
  audio.onended=ready;audio.onerror=ready;audio.play().catch(ready);
  $('answer-yes').focus({preventScroll:true});persist();
 }
@@ -122,7 +123,7 @@ function announceNext(i){
  const id=serial,kind=nextKind(target);
  $('lab-now').textContent='Moving to the next '+kind+' · '+target.title;
  $('lab-passage').textContent=$('lab-now').textContent;
- audio.src=promptBase+'transitions/move-'+kind.replace(/ /g,'-')+'.mp3';audio.playbackRate=Number(rate.value);
+ audio.src=transitions+'move-'+kind.replace(/ /g,'-')+'.mp3';audio.playbackRate=Number(rate.value);
  const next=()=>{if(id===serial&&!yielded&&!countdownHeld)go(i+1,true,0,false,true)};
  audio.onended=next;audio.onerror=next;audio.play().catch(()=>{if(id===serial)status.textContent='Select Continue to move on.'});
 }

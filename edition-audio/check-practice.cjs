@@ -10,7 +10,12 @@ async function check(url){
    const origin=new URL(url);
    await context.route('**/*',route=>{
     const req=route.request(),u=new URL(req.url());
-    return ['GET','HEAD'].includes(req.method())&&u.origin===origin.origin&&u.pathname.startsWith('/Daily-AI-Brief-Compiler/')?route.continue():route.abort();
+    const local=u.origin===origin.origin&&u.pathname.startsWith('/Daily-AI-Brief-Compiler/');
+    const date=origin.pathname.split('/briefs/')[1]?.split('/')[0];
+    const media=req.resourceType()==='media'&&u.origin==='https://github.com'&&
+      u.pathname.startsWith('/gttome/Daily-AI-Brief-Compiler/releases/download/audio-'+date+'-')&&
+      /^[a-f0-9]{20}\/[a-z0-9-]+\.mp3$/.test(u.pathname.split('audio-'+date+'-').at(-1))&&!u.search;
+    return ['GET','HEAD'].includes(req.method())&&(local||media)?route.continue():route.abort();
    });
    await context.routeWebSocket('**/*',ws=>ws.close());
    const page=await context.newPage();
@@ -54,13 +59,14 @@ async function check(url){
      }
      if(chapter.source.file){await menu.getByRole('button',{name:'Read article',exact:true}).click();await playing(chapter.source.file);await finish()}
      const base=await page.evaluate(()=>readerEdition.choicePrompts);
+     const transition=base+await page.evaluate(()=>readerEdition.releaseTransitions?'transition-':'transitions/');
      if(await page.locator('#finish-edition').count()){
-      await playing(base+'transitions/offer-'+(i+1)+'.mp3');
+      await playing(transition+'offer-'+(i+1)+'.mp3');
       await finish();
       await page.waitForFunction(()=>document.getElementById('lab-audio').ended);
       assert.equal(await page.locator('#lab-chapters').inputValue(),String(i));
       await page.locator('#answer-yes').click();
-      await playing(base+'transitions/move-'+(i===5?'video':'article')+'.mp3');
+      await playing(transition+'move-'+(i===5?'video':'article')+'.mp3');
      }else{
       await playing(base+(i===5?'videos':'next')+'.mp3');
      }

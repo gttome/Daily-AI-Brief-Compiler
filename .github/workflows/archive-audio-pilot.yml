@@ -2,7 +2,7 @@ name: archive-audio-pilot
 on:
   push:
     branches: [main]
-    paths: ['config/audio-pilot/dec15.json']
+    paths: ['config/audio-pilot/full-dec15.json']
 permissions:
   contents: write
 concurrency: archive-audio-pilot
@@ -10,34 +10,56 @@ jobs:
   pilot:
     if: github.repository == 'gttome/Daily-AI-Brief-Compiler'
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 25
+    env:
+      NODE_PATH: /tmp/browser/node_modules
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - name: Check pinned public samples and publish a non-latest media prerelease
+      - uses: actions/checkout@v4
+        with:
+          ref: 1c79a3ebee69546afe3c9f8b114b239affac05e7
+          path: history
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /site/index.html
+            /site/latest.html
+            /site/briefs/2026-12-15/
+            /site/reader-assets/
+      - run: npm install --prefix /tmp/browser --no-audit --no-fund playwright-core@1.51.1
+      - name: Copy only the pinned edition's public reader files and verify signed out
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          set -euo pipefail
-          tag=audio-pilot-2026-12-15
-          dir="$RUNNER_TEMP/public-pilot"
-          mkdir -p "$dir"
-          jq -r '.[] | [.sha256,.path,.name] | @tsv' config/audio-pilot/dec15.json |
-          while IFS=$'\t' read -r hash path name; do
-            [[ "$path" =~ ^(podcasts/)?[a-f0-9]{20,24}\.mp3$ && "$name" =~ ^[a-z-]+\.mp3$ ]]
-            curl -fsSL --retry 2 --max-time 90 "https://raw.githubusercontent.com/gttome/Daily-AI-Brief-Compiler/1c79a3ebee69546afe3c9f8b114b239affac05e7/site/briefs/2026-12-15/audio/$path" -o "$dir/$name"
-            echo "$hash  $dir/$name" | sha256sum --check
-          done
-          if ! gh release view "$tag" >/dev/null 2>&1; then
-            gh release create "$tag" --target "$GITHUB_SHA" --prerelease --latest=false --title "December 15 Brief • public audio playback test" --notes "Unchanged samples of the published edition for archive compatibility checks. [Read the edition](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/2026-12-15/)." "$dir"/*.mp3
-          fi
-      - name: Verify public bytes and range requests signed out
+          PYTHONPATH=edition-audio python3 - <<'PY'
+          from release_audio import *
+          cfg=json.loads(Path('config/audio-pilot/full-dec15.json').read_text())
+          date=cfg['date']
+          site=Path('history/site')
+          folder=site/'briefs'/date/'audio'
+          receipt=json.loads((folder/'readiness.json').read_text())
+          runtime,body=(folder/receipt['manifest']).read_text().split('\nconst readerEdition=')
+          data=json.loads(body.strip()[:-1])
+          index=plan(folder,date,data)
+          assert index['tag']==cfg['tag'] and len(index['assets'])==cfg['count']
+          assert sum(r['bytes'] for r in index['assets'])==cfg['bytes']
+          publish(folder,index)
+          verify_remote(index)
+          install(site,date,folder,receipt,data,runtime,index)
+          print('Remaining dated bytes',sum(p.stat().st_size for p in folder.rglob('*') if p.is_file()))
+          PY
+      - name: Check the disposable reader and both article menus without deploying Pages
         run: |
           set -euo pipefail
-          for file in "$RUNNER_TEMP/public-pilot"/*.mp3; do
-            url="https://github.com/gttome/Daily-AI-Brief-Compiler/releases/download/audio-pilot-2026-12-15/${file##*/}"
-            curl -fsSL --retry 3 --max-time 60 "$url" | cmp "$file" -
-            curl -fsSL --retry 3 --max-time 60 --range 512-1023 "$url" | cmp <(dd if="$file" bs=512 skip=1 count=1 status=none) -
-            echo "Read and seek check passed for ${file##*/}"
-          done
+          cp edition-audio/player/reader.js history/site/reader-assets/4066fff73e45d109/reader.js
+          mkdir www
+          ln -s "$PWD/history/site" www/Daily-AI-Brief-Compiler
+          python3 -m http.server 8234 --directory www --bind 127.0.0.1 >"$RUNNER_TEMP/http.log" 2>&1 &
+          pid=$!
+          trap 'kill "$pid"' EXIT
+          url=http://127.0.0.1:8234/Daily-AI-Brief-Compiler/
+          curl --retry 5 --retry-connrefused -fsS "$url" >/dev/null
+          node edition-audio/verify-live.mjs history/site "$url" 2026-12-15
+          node edition-audio/check-practice.cjs "${url}briefs/2026-12-15/"
