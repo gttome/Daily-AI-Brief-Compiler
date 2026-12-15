@@ -40,6 +40,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  actions: read
 concurrency:
   group: compiler-daily-evidence-report
   cancel-in-progress: false
@@ -48,10 +49,6 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 12
     steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: main
-          fetch-depth: 0
       - id: chicago
         shell: bash
         run: |
@@ -64,6 +61,11 @@ jobs:
             echo 'go=true' >> "$GITHUB_OUTPUT"
             echo "Deterministic after-release or morning report reconciliation; no AI, image generation, Pages, or scheduler changes"
           fi
+      - uses: actions/checkout@v4
+        if: steps.chicago.outputs.go == 'true'
+        with:
+          ref: main
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         if: steps.chicago.outputs.go == 'true'
         with:
@@ -77,6 +79,7 @@ jobs:
           test "$(git branch --show-current)" = main
           tmp="$(mktemp -d)"
           # Use protected main report renderers even if the evidence branch has an older snapshot.
+          cp scripts/storage-review.py "$tmp/"
           cp scripts/edition-improvement-evidence.mjs "$tmp/"
           cp scripts/compile-daily-aar.mjs "$tmp/compile-daily-aar.mjs"
           cp scripts/top10-aar.mjs "$tmp/top10-aar.mjs"
@@ -269,6 +272,8 @@ jobs:
           # No new job, cadence, producer, network request or publication trigger.
           node "$tmp/aar-improvement-metrics.mjs" daily "$tmp/evidence" \
             "$tmp/resource-registry.json" "$tmp/aar-improvement-register.json"
+          # Optional evidence only. A failed observation cannot interrupt reporting.
+          GH_TOKEN="${{ github.token }}" timeout 60 python3 "$tmp/storage-review.py" || echo "::warning::Storage observation incomplete"
           git add -- daily
           if git diff --cached --quiet; then
             echo 'AAR reports already idempotently current; no commit'

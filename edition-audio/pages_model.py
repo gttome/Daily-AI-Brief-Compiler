@@ -1,4 +1,4 @@
-"""Move only the verified model out of disposable Pages staging. Keep Git originals."""
+"""Keep the historical model URL alongside the verified, pinned worker."""
 from pathlib import Path
 import os
 import subprocess
@@ -28,10 +28,12 @@ def prepare(site, date, cache):
         raise ValueError('Unexpected Heart staging path')
     data = worker()
     if not model.exists():
-        if script.read_bytes()!=data:
-            raise ValueError('Unknown model delivery state')
+        raise ValueError('Historical model URL missing')
+    if digest(model)!=EXPECTED:
+        raise ValueError('Invalid historical model')
+    if script.read_bytes()==data:
         return
-    if digest(model)!=EXPECTED or script.read_bytes()!=(HERE/'heart/worker.mjs').read_bytes():
+    if script.read_bytes()!=(HERE/'heart/worker.mjs').read_bytes():
         raise ValueError('Unexpected historical model or worker')
     # Check the pinned release before changing staging. Reuse these bytes for rendering.
     checked_file(cache/'model.onnx', URL, EXPECTED)
@@ -42,8 +44,7 @@ def prepare(site, date, cache):
     with tmp.open('xb') as out:
         out.write(data)
     tmp.replace(script)
-    model.unlink()
-    print('Verified pinned model; net Pages bytes saved:',92361271+len((HERE/'heart/worker.mjs').read_bytes())-len(data))
+    print('Verified pinned worker, preserved original model URL and bytes')
 
 if __name__=='__main__':
     import sys

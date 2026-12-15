@@ -1,15 +1,12 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import {createHash} from 'node:crypto';
 
 // Advisory only. Never credit a release transfer to the authoritative site count.
 export function releaseScenario(root,dates,total,limit){
  const bytes=p=>!fs.existsSync(p)?0:fs.readdirSync(p,{recursive:true,withFileTypes:true})
    .reduce((sum,e)=>sum+(e.isFile()?fs.statSync(path.join(e.parentPath??e.path,e.name)).size:0),0);
- const model=path.join(root,'reader-assets/heart-v1/model.onnx');
- const pinned=fs.existsSync(model)&&fs.statSync(model).size===92361271&&
-   createHash('sha256').update(fs.readFileSync(model)).digest('hex')==='6e742170d309016e5891a994e1ce1559c702a2ccd0075e67ef7157974f6406cb';
- const pending_model_savings=pinned?92359870:0;
+ // Historical direct downloads remain chargeable against both gates.
+ const pending_model_savings=0;
  const samples=dates.map(d=>{
    const f=path.join(root,'briefs',d,'audio');
    const r=JSON.parse(fs.readFileSync(path.join(f,'readiness.json'),'utf8'));

@@ -19,7 +19,7 @@ The December 15 repair restores 159 legacy paths for August 24 through September
 
 ## Media storage design
 
-The project uses one production Pages site. The December 15 archive measured 962,807,579 bytes. Moving the pinned voice model out of staging is expected to leave about 870.45 MB before the next edition. At roughly 50 MB a day the margin is temporary. A monthly audio archive could exceed 1 GB. Use measured sizes to choose a boundary.
+The project uses one production Pages site. The December 15 archive measured 962,807,579 bytes. Retaining every direct URL leaves 7.19 MB under the reader gate. See [current capacity](STORAGE_REVIEW.md). At roughly 50 MB a day the margin is temporary. A monthly audio archive could exceed 1 GB. Use measured sizes to choose a boundary.
 
 **Preferred pilot** is a separate public, static archive project for a verified immutable group of already public media. Evaluate a 14-edition or 700 MB ceiling, whichever comes first. Confirm host terms, traffic and no added charges before provisioning. Use real content groups with independent archive indexes. Do not split sites to bypass provider restrictions. Do not expose private payloads or publish Drive links. If hosting cannot meet these conditions, keep the production gate closed and report the capacity shortfall.
 
