@@ -1,0 +1,106 @@
+"""Build private pre-deployment candidates without touching either live upload."""
+import datetime
+import hashlib
+import json
+import os
+from pathlib import Path
+import sys
+import tempfile
+import zipfile
+
+ORIGIN = 'https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/'
+ROOT = 'https://gttome.github.io/Daily-AI-Brief-Compiler/'
+ENTRY = ('index.html','latest.html','briefs-archive/index.html')
+FEEDS = ('feed.json','feed.xml','daily-feed.xml','latest.md','data/archive-index.json')
+
+
+def check(ok, message):
+    if not ok:
+        raise ValueError(message)
+
+
+def blob(data):
+    return hashlib.sha1(f'blob {len(data)}\0'.encode()+data).hexdigest()
+
+
+def bridge(name):
+    suffix = 'briefs-archive/' if name.startswith('briefs-archive/') else ''
+    url = ORIGIN + suffix
+    fallback = ROOT + 'briefs/2026-12-15/'
+    # Only trusted literal destinations. Keep fragments used for reading positions.
+    return (f'<!doctype html><html lang="en"><meta charset="utf-8">'
+            '<meta name="viewport" content="width=device-width,initial-scale=1">'
+            '<title>Daily Generative AI Brief</title><main>'
+            f'<h1>Daily Generative AI Brief</h1><a href="{url}">Continue to the reader</a>'
+            f'<p><a href="{fallback}">Read the December 15 backup edition</a></p></main>'
+            f'<script>const target=new URL("{url}");target.search=location.search;'
+            'target.hash=location.hash;location.replace(target.href)</script></html>').encode()
+
+
+def stage(root, base, day, destination):
+    check(datetime.date.fromisoformat(day).isoformat()==day,'Invalid day')
+    root=root.resolve()
+    check(not destination.exists() and not destination.resolve().is_relative_to(root),'Unsafe output')
+    check(day.encode() in (root/'index.html').read_bytes(),'Stale homepage')
+    required=set(ENTRY+FEEDS) | {f'briefs/{day}/index.html',f'briefs/{day}/trending-topics/index.html',
+                                f'briefs/{day}/audio/readiness.json'}
+    paths={}
+    for p in root.rglob('*'):
+        check(not p.is_symlink(),'Unexpected link')
+        if p.is_dir():
+            continue
+        check(p.is_file(),'Unexpected file type')
+        paths[p.relative_to(root).as_posix()]=p
+    check(set(base)<=paths.keys() and required<=paths.keys(),'Missing historical or release path')
+    budget=sum(row[1] for row in base.values())
+    with tempfile.TemporaryDirectory(dir=destination.parent) as tmp:
+        output=Path(tmp)/'candidate'
+        legacy=output/'pages'
+        legacy.mkdir(parents=True)
+        # The overlay contains every difference against the fixed tree, including
+        # shared assets. It stays private on the runner and is never served as ZIP.
+        overlay=output/'changes.zip'
+        hashes={}
+        size=0
+        with zipfile.ZipFile(overlay,'x') as z:
+            for name,p in sorted(paths.items()):
+                data=p.read_bytes()
+                row=base.get(name)
+                same=row==(blob(data),len(data))
+                if not same or name in ENTRY:
+                    z.writestr(name,data)
+                    hashes[name]=hashlib.sha256(data).hexdigest()
+                if row is None:
+                    continue
+                dest=legacy/name
+                dest.parent.mkdir(parents=True,exist_ok=True)
+                if name in ENTRY:
+                    dest.write_bytes(bridge(name))
+                elif name in FEEDS or not same:
+                    check(name in FEEDS or name.split('/')[0] not in
+                          {'briefs','stories','videos','podcasts','reader-assets'},'Historical drift')
+                    # Keep active XML/JSON subscriptions and shared views current.
+                    dest.write_bytes(data)
+                else:
+                    os.link(p,dest)
+                size+=dest.stat().st_size
+        with zipfile.ZipFile(overlay) as z:
+            check(set(z.namelist())==hashes.keys(),'Overlay inventory')
+            for name,digest in hashes.items():
+                check(hashlib.sha256(z.read(name)).hexdigest()==digest,'Readback mismatch')
+        result=dict(edition=day,publication_authority=False,legacy_paths=len(base),
+                    candidate_bytes=size,baseline_bytes=budget,within_cap=size<=budget,
+                    staged_files=len(hashes),overlay_bytes=overlay.stat().st_size,
+                    overlay_sha256=hashlib.file_digest(overlay.open('rb'),'sha256').hexdigest())
+        (output/'receipt.json').write_text(json.dumps(result,sort_keys=True)+'\n')
+        os.rename(output,destination)
+    return result
+
+
+if __name__=='__main__':
+    sys.path.insert(0,str(Path(__file__).resolve().parent))
+    from split_delivery import legacy
+    site,date,output=sys.argv[1:]
+    receipt=stage(Path(site),legacy(),date,Path(output))
+    print('DELIVERY_REHEARSAL',json.dumps(receipt,sort_keys=True))
+    check(receipt['within_cap'],'Candidate exceeds fixed size. Preserve current routing.')

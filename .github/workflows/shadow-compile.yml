@@ -233,6 +233,9 @@ jobs:
           fi
       # Retried jobs share a run ID but not the attempt. Keep each Pages artifact
       # unique so deploy-pages never encounters two same-named retry uploads.
+      - name: Verify isolated reader delivery before Pages upload
+        continue-on-error: true
+        run: timeout 90 python3 -I continuity/prepare_delivery.py build/shadow "$TARGET_DATE" "build/candidate-reader"
       - id: pages_budget
         name: Measure final staged Pages bytes and reserve capacity for images
         run: node scripts/check-pages-budget.mjs build/shadow reader build/pages-budget.json "$TARGET_DATE"
