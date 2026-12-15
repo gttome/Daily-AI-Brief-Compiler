@@ -95,6 +95,17 @@ def plan(base, current, record, receipt):
             'entries':record['entries']}
 
 
+def preserve_previous(root, old, new):
+    if old['history']==new['history']:
+        return
+    require(old['schema']=='brief-split-v1' and old['publication_authority'] is False
+            and old['legacy']['tree']==TREE and old['edition']<=new['edition']
+            and re.fullmatch('[0-9a-f]{64}',old['package']['sha256']), 'Invalid previous release')
+    with tempfile.NamedTemporaryFile(dir=root,delete=False) as f:
+        f.write((json.dumps(old,sort_keys=True,separators=(',',':'))+chr(10)).encode())
+    os.replace(f.name,root/'previous.json')
+
+
 def emit():
     root = Path('daily/continuity-index')
     record = json.loads((root/'current.json').read_bytes())
@@ -113,6 +124,8 @@ def emit():
                 continue
             require(re.fullmatch('[0-9a-f]{40}',old['history']), 'Invalid predecessor')
             git('merge-base','--is-ancestor',old['history'],ref)
+            if path.parent==root:
+                preserve_previous(root,old,result)
         with tempfile.NamedTemporaryFile(dir=path.parent,delete=False) as f:
             f.write((json.dumps(result,sort_keys=True,separators=(',',':'))+'\n').encode())
         os.replace(f.name,path)

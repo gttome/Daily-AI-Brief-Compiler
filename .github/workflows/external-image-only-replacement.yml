@@ -263,6 +263,10 @@ jobs:
           NODE_PATH="$RUNNER_TEMP/png-preview/node_modules" node scripts/stage-pinned-images.mjs build/patched history/site build/evidence/only-image-paths-prepared.json build/evidence/exact-binary-staging.json
           node scripts/assert-published-image-continuity.mjs history/site build/patched
       - uses: actions/configure-pages@v5
+      - name: Verify isolated images delivery before Pages upload
+        if: env.EXACT_LIVE_RESUME != 'true'
+        continue-on-error: true
+        run: timeout 90 python3 -I continuity/prepare_delivery.py build/patched "$TARGET_DATE" "build/candidate-images"
       - name: Measure completed site size before uploading the six-image release
         if: env.EXACT_LIVE_RESUME != 'true'
         run: node scripts/check-pages-budget.mjs build/patched complete build/evidence/image-pages-budget.json "$TARGET_DATE"
@@ -351,6 +355,10 @@ jobs:
         run: |
           MODE="$(node --input-type=module -e "import {readImageProcessVersions} from './scripts/image-process-versions.mjs';process.stdout.write(readImageProcessVersions().image_status_sync_mode)")"
           echo "IMAGE_PUBLIC_SYNC_MODE=$MODE" >> "$GITHUB_ENV"
+      - name: Verify isolated final delivery before Pages upload
+        if: env.IMAGE_PUBLIC_SYNC_MODE == 'public_sync_v2'
+        continue-on-error: true
+        run: timeout 90 python3 -I continuity/prepare_delivery.py build/patched "$TARGET_DATE" "build/candidate-final"
       - name: Measure final image-status site size before uploading
         if: env.IMAGE_PUBLIC_SYNC_MODE == 'public_sync_v2'
         run: node scripts/check-pages-budget.mjs build/patched complete build/evidence/image-final-pages-budget.json "$TARGET_DATE"
