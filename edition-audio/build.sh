@@ -9,6 +9,7 @@ if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null; then
   sudo apt-get update -qq
   sudo apt-get install -y -qq ffmpeg
 fi
+"$work/env/bin/python" edition-audio/pages_model.py "${BRIEF_STAGE_DIR:-build/shadow}" "$TARGET_DATE" "$work/cache"
 renderer=("$work/env/bin/python")
 if [[ "${READER_OFFLINE_RENDER:-0}" == 1 ]]; then
   # Download and hash-check only the public model files before exposing any edition text.

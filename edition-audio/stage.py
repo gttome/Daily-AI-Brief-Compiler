@@ -354,7 +354,7 @@ def stage(site,date,cache,sources):
             target.write_text(page)
         existing=sum(p.stat().st_size for p in site.rglob('*') if p.is_file())
         additional=sum(p.stat().st_size for p in work.rglob('*') if p.is_file() and package not in p.parents and not (site/p.relative_to(work)).exists())
-        if date >= '2026-12-15' and existing+additional > 970_000_000:
+        if date == '2026-12-15' and existing+additional > 970_000_000:
             receipt['archive_bytes_saved'] = fit_archive(site, date, existing+additional)
             existing = sum(p.stat().st_size for p in site.rglob('*') if p.is_file())
         receipt['shared_speech_bytes']=shared_bytes
