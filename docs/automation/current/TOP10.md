@@ -1,5 +1,9 @@
 # Current Top 10 task contract
 
+## December 14 monitor handoff
+
+Use the preceding Chicago scan date for the next edition. The monitor checks actual start, all ten ranks, source depth, transcript coverage, recovery supplement, AAR, compiler use and 30 searches. Preserve provisional status and miss reasons. Check for an active researcher and selection lock before resuming gaps. Keep advisory scoring independent of the publication gate. See [the operating record](../DEC14_OPERATIONS_RECORD.md).
+
 For the next genuinely unlocked edition, apply the original-evidence and provisional ranking checks for rank 8 and exact snapshot binding for rank 5 in the [December 14 approved improvements](../DEC14_AAR_IMPLEMENTATION.md).
 
 For the December 14 edition onward, use the [December 13 attribution rules](../DEC13_AAR_FOLLOW_THROUGH.md) with the existing Compiler handoff. Distinguish related coverage from verified direct event selection; keep rejected high-ranked leads usable as evidence without forcing article or media placement.

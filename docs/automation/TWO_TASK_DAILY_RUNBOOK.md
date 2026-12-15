@@ -1,4 +1,4 @@
-> **Schedule recovery • December 12, 2026.** Use the [full scheduler inventory and restore guide](scheduler-recovery/README.md) for the four daily roles, two supporting tasks and two GitHub timers. The October migration below describes the original evening configuration. Images also checks today’s edition at 08:45 Chicago using the same task.
+> **Schedule recovery · December 14, 2026.** The two primary producers are part of the [full scheduler inventory](scheduler-recovery/README.md). Use [the phase-specific restore rules](SIX_TASK_TRANSITION.md). Historical role counts below describe earlier configurations. Keep the image catch-up at 08:45 Chicago.
 
 > **November 2 approved improvements:** Apply [NOV02_APPROVED_AAR_IMPROVEMENTS.md](NOV02_APPROVED_AAR_IMPROVEMENTS.md) to recovery evidence, 320px captures, image first-pass monitoring, source coverage, timing and the first Top 10 cycle. Historical bytes and existing schedules remain protected.
 

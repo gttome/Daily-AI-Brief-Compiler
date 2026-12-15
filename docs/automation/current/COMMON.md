@@ -1,5 +1,11 @@
 # Current Daily Brief task contract
 
+## December 14 standing recovery and monitoring policy
+
+Follow the [operating record](../DEC14_OPERATIONS_RECORD.md), [immediate recovery rule](../IMMEDIATE_RECOVERY.md) and [current scheduler inventory](../scheduler-recovery/README.md). A status check that identifies a failure starts recovery. Never wait for 20:55 or a renewed request. Respect a confirmed active writer, examine independent evidence and take over only when authorized. A completed invocation cannot watch future failures by itself.
+
+The [six-task transition](../SIX_TASK_TRANSITION.md) governs current ownership and supersedes older task counts and retirement dates. Keep both backup tasks enabled through the prospective trial. Keep private rights research separate from public editorial decisions. No changes to source, quality, cost or release standards.
+
 For the next genuinely unlocked edition, apply all ten approved changes through the existing roles in the [December 14 approved improvements](../DEC14_AAR_IMPLEMENTATION.md).
 
 For edition December 14 onward, apply the [December 13 AAR operating changes](../DEC13_AAR_FOLLOW_THROUGH.md) for each role. The existing daily reporter owns the consolidated receipt; no new recurrence is needed.

@@ -2,7 +2,7 @@
 
 Approved December 12, 2026. Apply to the next unlocked cycle. Keep December 13 on the existing production route. Do not start an extra run or change the four existing schedules. A checkpoint records work already done. It never authorizes another writer.
 
-For lost task settings see the [scheduler recovery guide](scheduler-recovery/README.md). The four schedules above refer to Top 10, compiler, guard and images. Separate rights and weekly reviews and two GitHub cron workflows are documented there.
+For current ownership use the [scheduler recovery guide](scheduler-recovery/README.md). The four original production roles are part of the expanded inventory. [Immediate intervention](IMMEDIATE_RECOVERY.md) and [the transition protocol](SIX_TASK_TRANSITION.md) govern later changes. The two scheduled repository workflows remain separate. See [December 15 evidence](DEC14_OPERATIONS_RECORD.md).
 
 ## Required reader release gate — owner direction after December 13
 

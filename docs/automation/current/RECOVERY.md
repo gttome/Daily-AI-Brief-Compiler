@@ -1,5 +1,11 @@
 # Current Recovery Guard contract
 
+## December 14 coordination
+
+The hourly monitor checks GitHub independently. Immediate Failure Recovery can also start on matching email. Inspect the actual failure as soon as observed. Verify work already underway by run, attempt, branch head and writer before taking action. A later successful attempt of the same run supersedes an old failure. A READER_PUBLICATION stage can correspond to READER_VERIFIED in continuity. Compare outcome, time and identity.
+
+Apply [the trial protocol](../SIX_TASK_TRANSITION.md). During TRIAL keep each Guard check. Record actual backup intervention for the edition even if it succeeds. Never count a read-only check as rescue. Keep active until all cutover checks pass. See [the incident record](../DEC14_OPERATIONS_RECORD.md) for the real missing-email case.
+
 For the next genuinely unlocked edition, apply the original-failure and immutable handoff checks for rank 3 in the [December 14 approved improvements](../DEC14_AAR_IMPLEMENTATION.md).
 
 For new editions dated December 14 onward, apply the [December 13 AAR guard input](../DEC13_AAR_FOLLOW_THROUGH.md#guard-input-for-an-early-scheduler-failure) at the existing checkpoints. The verified failed scheduler invocation can precede a GitHub health receipt. Never call an offline decision unattended production proof.

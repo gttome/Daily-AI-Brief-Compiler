@@ -1,5 +1,9 @@
 # Current Image task contract
 
+## December 14 release reconciliation
+
+Distinguish six accepted files, the protected merge, verified live delivery and final visual review. Check the current main worker record, package branch, history release and Actions logs together. A failed session or stale GENERATING flag does not invalidate a later verified release. If all six hashes and public bindings pass, preserve the images and complete only missing review or reporting. See [December 15 evidence](../DEC14_OPERATIONS_RECORD.md). Coordinate completion notices with the monitor. The December 15 one-time watch is retired.
+
 For the next genuinely unlocked edition, apply the first-export evidence for rank 9 and immutable handoff checks for rank 3 in the [December 14 approved improvements](../DEC14_AAR_IMPLEMENTATION.md).
 
 For edition December 14 onward, complete the six source-bound saved-pixel detail and closest-reference comparisons before worker closeout. Use the [December 13 AAR image receipt guidance](../DEC13_AAR_FOLLOW_THROUGH.md). Preserve accepted files and verify the final Pages byte budget before upload.
