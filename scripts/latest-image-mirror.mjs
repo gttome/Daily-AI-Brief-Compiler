@@ -1,3 +1,4 @@
+import {attachZoom} from './pinned-images.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
@@ -25,14 +26,14 @@ export function mirrorLatest(latest,dated,date,images){
   assert(row.route.startsWith('briefs/images/'+date+'/')&&!row.route.includes('..'));
   const before=tag(latest,row),after=tag(dated,row);
   assert(before.includes(pending));
-  assert(after.includes('src="https://gttome.github.io/Daily-AI-Brief-Compiler/'+row.route+'?v='+row.sha256.slice(0,12)+'"'));
+  assert(after.includes('src="'+(row.delivery_url||'https://gttome.github.io/Daily-AI-Brief-Compiler/'+row.route+'?v='+row.sha256.slice(0,12))+'"'));
   assert.equal(latest.split(before).length,2);
   seen.add(row.route);
   result=result.replace(before,()=>after);
  }
  assert.equal(seen.size,6);
  assert(!result.includes(pending));
- return result;
+ return images.every(r=>r.delivery_url)?attachZoom(result,images):result;
 }
 if(process.argv[1]&&import.meta.url===pathToFileURL(path.resolve(process.argv[1])).href){
  const root='build/patched/',route='latest.html',date='2026-12-12';

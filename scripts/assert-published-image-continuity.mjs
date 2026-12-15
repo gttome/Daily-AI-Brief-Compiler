@@ -1,3 +1,4 @@
+import {publicImage,packagePath} from './pinned-images.mjs';
 // Fail closed before ANY Pages deploy that could revert a previously accepted
 // premium image. The published history is the authority; no regeneration or
 // editorial recompilation occurs here.
@@ -111,7 +112,16 @@ export function assertPublishedImageContinuity({historyRoot,candidateRoot}){
          !image.route.endsWith('.png')||!/^[a-f0-9]{64}$/.test(image.sha256)||
          !Number.isSafeInteger(image.bytes)||image.bytes<100)
         fail('release_story_identity_incomplete:'+date);
-      const prior=read(historyRoot,image.route),currentImage=read(candidateRoot,image.route);
+      // A pinned original already lives in the protected checkout. Verify its bytes
+      // against the identical prior and candidate receipts, without a second Pages copy.
+      const source=image.delivery_url?packagePath(date,image.story_id):image.route;
+      const prior=read(image.delivery_url?'.':historyRoot,source);
+      const currentImage=image.delivery_url?prior:read(candidateRoot,image.route);
+      if(image.delivery_url){
+        publicImage(image,date,release.staged_package_head);
+        if(job.stories.find(s=>s.story_id===image.story_id)?.expected_stage_path!==source||
+           release.protected_main_commit!==release.staged_package_head)fail('unbound_package:'+source);
+      }
       if(prior.length!==image.bytes||hash(prior)!==image.sha256||
          currentImage.length!==image.bytes||hash(currentImage)!==image.sha256)
         fail('accepted_image_bytes_changed:'+image.route);
@@ -122,7 +132,7 @@ export function assertPublishedImageContinuity({historyRoot,candidateRoot}){
     )||imageByStory;
     for(const story of job.stories){
       const image=pairingByStory.get(story.story_id);
-      const imageUrl=BASE+image.route+'?v='+image.sha256.slice(0,12);
+      const imageUrl=publicImage(image,date,release.staged_package_head);
       for(const [pageName,content] of [
         ['briefs/'+date+'/index.html',datedPage],
         [slug(story.permanent_url),html(candidateRoot,slug(story.permanent_url))]

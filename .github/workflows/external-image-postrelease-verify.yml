@@ -183,7 +183,7 @@ jobs:
           const release=read('history/site/image-jobs/'+date+'/release.json');
           const manifest=read(prefix+'manifest.json');
           const review=read(prefix+'reviews/live/semantic-pixel-review.json');
-          const targets=planImageElementTargets({job,manifest});
+          const targets=planImageElementTargets({job,manifest,prepared:release});
           const rows=new Map(review.targets?.map(row=>[row.target_id,row]));
           if(review.schema_version!=='external-image-semantic-pixel-review-v1'||review.edition_date!==date||
              review.result!=='PASS'||review.expected_targets!==24||review.captured_targets!==24||
@@ -218,7 +218,7 @@ jobs:
             CHROME_BINARY="$BROWSER" node scripts/capture-image-element24.mjs \
               "history/site/image-jobs/$TARGET_DATE/job.json" \
               "external-image-packages/$TARGET_DATE/manifest.json" \
-              build/evidence/image-verify-only/image-element24
+              build/evidence/image-verify-only/image-element24 "history/site/image-jobs/$TARGET_DATE/release.json"
           fi
       - name: Verify history contains accepted images before any metadata redeploy
         if: env.MODE == 'sync_metadata'
@@ -228,6 +228,7 @@ jobs:
           node --input-type=module <<'NODE'
           import fs from 'node:fs';
           import crypto from 'node:crypto';
+          import {packagePath} from './scripts/pinned-images.mjs';
           import {bindAlreadyReleasedJob} from './scripts/verify-external-image-postrelease.mjs';
           const date=process.env.TARGET_DATE;
           const base='https://gttome.github.io/Daily-AI-Brief-Compiler/';
@@ -248,9 +249,11 @@ jobs:
             '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
           }[c]));
           for(const story of stories){
-            const imagePath=relative(story.image_url);
-            if(!imagePath.startsWith('briefs/images/'+date+'/'))throw Error('image route escape');
-            const bytes=fs.readFileSync(history+imagePath);
+            // bindAlreadyReleasedJob authenticates the exact commit URL above.
+            const local=story.image_url.startsWith(base);
+            const imagePath=local?relative(story.image_url):packagePath(date,story.story_id);
+            if(local&&!imagePath.startsWith('briefs/images/'+date+'/'))throw Error('image route escape');
+            const bytes=fs.readFileSync(local?history+imagePath:imagePath);
             const actual=crypto.createHash('sha256').update(bytes).digest('hex');
             if(bytes.length!==story.image_bytes||actual!==story.image_sha256)
               throw Error('history_image_bytes_not_accepted:'+story.story_id);
