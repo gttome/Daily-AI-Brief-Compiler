@@ -1,5 +1,11 @@
 # Approved AAR continuous improvement extensions
 
+## December 14 consolidation evidence
+
+Reconcile first failure, detection, intervention, retry and verified release using the actual run and attempt. Separate a task-session failure from downstream success. Record owner involvement, backup intervention, duplicate prevention, measured resource usage or unknown, actual Top 10 influence and ten ranked recommendations. Distinguish image handoff from release, visual review and report closeout.
+
+The [transition ledger](SIX_TASK_TRANSITION.md) is additional evidence. Neither the offline tests nor December 15 count as live passes. Report scheduled invocation estimates separately from observed usage. Keep private rights evidence out of Git. Record only the permitted completion metadata. See [the December 15 incident timeline](DEC14_OPERATIONS_RECORD.md).
+
 For new editions follow the [December 12 publication and recovery rules](PUBLICATION_CONTINUITY.md). Preserve the current checkpoints, keep optional reporting separate and use existing workers and budgets.
 
 Owner approved the ten follow-up proposals on November 3, 2026. Reporting can describe the November 3 evidence honestly; new collection instructions apply to November 4 onward. Preserve the frozen November 3 baseline, completed editions and accepted images. This adds deterministic code to the existing reporting job, not a producer, paid service, schedule, publication gate or mandatory historical repair.
