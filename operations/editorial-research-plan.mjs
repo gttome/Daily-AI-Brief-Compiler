@@ -1,6 +1,7 @@
 // Planning is not source inspection. Preserve every currently enabled editorial ID.
 import {originalSearchSources} from './readable-original.mjs';
 import {reserveTargets} from './brief-continuity.mjs';
+import {readFileSync} from 'node:fs';
 import crypto from 'node:crypto';
 import {isTop10InputSchema} from './top10-input-identity.mjs';
 import {enabledEditorialResources,validateResourceRegistry} from './resources.mjs';
@@ -16,9 +17,21 @@ function interleave(rows){
  while(pending.length){for(const role of roles){const n=pending.findIndex(r=>r.content_types.includes(role));if(n>=0)out.push(pending.splice(n,1)[0]);}}
  return out;
 }
+// Discovery only. Never count plans as observations or as standing sources.
+export function sourcePilot(editionDate,lane){
+ if(!['brief','top10'].includes(lane)||!validDate(editionDate))throw Error('INVALID_PILOT_REQUEST');
+ const trial=JSON.parse(readFileSync(new URL('../config/dec16-source-pilot.json',import.meta.url),'utf8'));
+ if(editionDate<trial.first_edition||editionDate>trial.last_edition)return null;
+ const scan=new Date(editionDate+'T00:00:00Z');
+ scan.setUTCDate(scan.getUTCDate()-1);
+ return {lane,edition_date:editionDate,scan_date:scan.toISOString().slice(0,10),
+  discovery_only:true,additional_research_budget:0,
+  resources:trial.resources.map(r=>({...r,inspection_status:'NOT_YET_RECORDED'}))};
+}
 export function buildEditorialResearchPlan({editionDate,registry,previousAar=null,trendInput=null,recentScientificPaperEvidence=[]}){
  if(!validDate(editionDate)||validateResourceRegistry(registry).length)throw Error('RESEARCH_PLAN_INVALID_INPUT');
  const previous=validDate(previousAar?.edition_date)&&previousAar.edition_date<editionDate?previousAar:null;
+ const pilot=sourcePilot(editionDate,'brief');
  const priorIds=previous?.evidence_reconciliation?.source_index_coverage?.unreviewed_ids;
  const unreviewed=new Set(Array.isArray(priorIds)?priorIds:[]);
  const eligible=enabledEditorialResources(registry).sort((a,b)=>a.resource_id.localeCompare(b.resource_id));
@@ -33,6 +46,7 @@ export function buildEditorialResearchPlan({editionDate,registry,previousAar=nul
  const scientific_papers=buildScientificPaperCadence({editionDate,registry,recentCoverage:recentScientificPaperEvidence});
  const paperSourceIds=new Set(scientific_papers.eligible_discovery_sources.map(x=>x.resource_id));
  return {schema_version:'daily-compiler-editorial-research-plan-v1',edition_date:editionDate,
+  ...(pilot && {source_pilot:pilot}),
   previous_edition_date:previous?.edition_date??null,
   registry_sha256:crypto.createHash('sha256').update(JSON.stringify(registry)).digest('hex'),
   eligible_count:eligible.length,previously_unreviewed_prioritized:first.length,prior_inaccessible_retry_prioritized:retry.length,

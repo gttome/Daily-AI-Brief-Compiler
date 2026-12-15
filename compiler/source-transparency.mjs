@@ -78,6 +78,13 @@ export function renderBriefBuilderSummary(){
   ].join('\n');
 }
 
+function renderDiscoveryPilot(){
+  const {resources}=JSON.parse(readFileSync(new URL('../config/dec16-source-pilot.json',import.meta.url),'utf8'));
+  const entries=resources.map(r=>'<li>'+extLink(r.url,r.name)+' · '+html(r.section==='Top 10'?'Community discussion':r.section)+'</li>').join('');
+  return '<section class="src-section" id="dec16-source-pilot"><h2>December 16–22 research pilot</h2>'
+    +'<p>The Brief and Top 10 share a trial list of '+resources.length+' research sources. We track these leads separately from the standing totals. Each story still needs its own evidence.</p>'
+    +'<details><summary>Browse the '+resources.length+' trial sources</summary><ul>'+entries+'</ul></details></section>';
+}
 function renderTop10Sources(){
   const directory=JSON.parse(readFileSync(new URL('../config/top10-public-directory.json',import.meta.url),'utf8'));
   const entries=directory.resources.map(row=>'<li>'+extLink(row.url,row.name)+' · '+html(row.role)+'</li>').join('');
@@ -141,7 +148,7 @@ export function renderSourcesExperience(registry,{includeTop10=true}={}){
   '<p class="src-no-results" id="src-no-results" hidden>No sources match these filters. Try a broader search.</p>',
   '<div class="src-directory-footer"><button type="button" id="src-show-more">Show 24 more sources</button><span class="src-fine">The complete directory remains in the page for accessible reading. Filters operate locally in your browser.</span></div></section>',
 
-  (includeTop10?renderTop10Sources():'')+'<section class="src-section" id="source-difference"><p class="src-kicker">Different jobs, complementary products</p><h2>What distinguishes the Brief Compiler?</h2>',
+  (includeTop10?renderTop10Sources()+renderDiscoveryPilot():'')+'<section class="src-section" id="source-difference"><p class="src-kicker">Different jobs, complementary products</p><h2>What distinguishes the Brief Compiler?</h2>',
   '<p>AI newsletters excel at helping readers catch up quickly; feed tools let individuals follow large streams. The Compiler deliberately combines a fixed professional-audience editorial allocation, auditable research constraints, a source-grounded visual explanation for each story and a longitudinal Watchlist.</p>',
   '<div class="src-scroll"><table class="src-compare"><thead><tr><th>Example service</th><th>What it is built to do</th><th>What the Brief Compiler emphasizes instead</th></tr></thead><tbody>'+contrast+'</tbody></table></div>',
   '<p class="src-fine">This is a comparison of publicly described product emphases, not a feature-by-feature benchmark or a claim that other platforms lack safeguards, original citations or quality journalism. These products are useful for different purposes and can complement one another.</p>',

@@ -1,5 +1,9 @@
 # Current Compiler contract
 
+## December 16–22, 2026 source pilot
+
+Before selection, use the 21 source_pilot resources from the editorial plan or config/dec16-source-pilot.json on this revision. Reconcile the Top 10 handoff by ID, follow leads to current originals and log independent editorial dispositions in the existing AAR. Follow the [seven-edition pilot](../../source-expansion/DEC16_PILOT.md) within existing time and cost limits.
+
 ## December 16 and every later unlocked edition
 
 Follow the [approved Phase One standard](../PHASE_ONE.md). Write editorial/phase-one.json with the six exact companion IDs before BUNDLE_READY. Supply both agent leads, 12 track descriptions, six distinct Read Deeper exercises and the paired closing activity.

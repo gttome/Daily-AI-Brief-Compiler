@@ -1,5 +1,9 @@
 # Current Top 10 task contract
 
+## December 16–22, 2026 source pilot
+
+Before ranking, load all 21 routes for the next edition from config/dec16-source-pilot.json on this same main revision. Record actual checks by ID in the dated supplement alongside the separate 22-source review. Only matched and measured discussion qualifies as attention. Follow the [seven-edition pilot](../../source-expansion/DEC16_PILOT.md) within existing time and cost limits.
+
 ## December 16, 2026 and subsequent editions
 
 For the December 15 Chicago scan serving December 16, screen all 22 new routes from the [December 16 review](../source-expansion/DEC16_RESOURCE_REVIEW.md) before ranking. In the operations registry their IDs are top10- followed by the corresponding editorial resource ID. Match the 16 article, two podcast and four video additions by URL against config/top10-public-directory.json and config/resource-registry.json. The standing list grew from 46 to 68. For subsequent scans include these sources in the normal least-recently-inspected rotation and revisit relevant originals.
