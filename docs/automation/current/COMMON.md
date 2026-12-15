@@ -125,3 +125,6 @@ At the next genuine start, read [NOV14_APPROVED_AAR_ACTIONS.md](../NOV14_APPROVE
 ## Owner-approved November 15 follow-through (next unlocked edition)
 
 Read docs/automation/NOV15_APPROVED_AAR_IMPLEMENTATION.md before the next genuine edition. Track NOV15-01 to NOV15-05 in the existing AAR. The new six-up image diversity review and art-direction first-pass gates apply from 2026-11-16 forward; protect historical assets. Validate exact Top 10 bytes/search receipts, preflight original video candidate completeness and Skills novelty before submitting existing protected gates, and preserve first-party scheduler evidence or label it UNPROVEN. No duplicate scheduled work, paid tools or publication bypass.
+
+### Archive continuity
+Use the [retention and recovery procedure](../ARCHIVE_RETENTION.md) for capacity measurements, weekly review and restoration. Preserve historical raw image aliases on main, active reader assets and model pins. This adds no scheduled job or deletion authority.
