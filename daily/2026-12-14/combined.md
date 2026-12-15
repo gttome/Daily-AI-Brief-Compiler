@@ -1,12 +1,12 @@
 **🟨 RELEASE PARTIAL**
-**TOP 10 PARTIAL** · **🟩 COMPILER VERIFIED** · **🟨 IMAGES NOT YET COMPLETE** · **🟨 VISUAL QA NOT YET VERIFIED**
+**TOP 10 PARTIAL** · **🟩 COMPILER VERIFIED** · **🟦 IMAGES 6/6 RELEASED** · **🟨 VISUAL QA NOT YET VERIFIED**
 
 # Daily AI Brief — Unified Production After-Action Report
 **Edition:** December 15, 2026 · **Production evening:** 2026-12-14 · **Timezone:** America/Chicago
 **Primary public reader:** [Open 2026-12-15 Brief](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/2026-12-15/) · **Repository:** [Daily-AI-Brief-Compiler](https://github.com/gttome/Daily-AI-Brief-Compiler)
 
 > **IMPORTANT — VERIFIED PRODUCTION RESULT**
-> **Executive release result: PARTIAL.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **RECEIPTS_OBSERVED**. Compiler public status: **VERIFIED**. Image release: **not complete**. Direct 24-context visual quality: **not yet evidenced**. Autonomous completion: **UNPROVEN**. Missing evidence must not be promoted to a success claim.
+> **Executive release result: PARTIAL.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **RECEIPTS_OBSERVED**. Compiler public status: **VERIFIED**. Image release: **RELEASED_VERIFIED**. Direct 24-context visual quality: **not yet evidenced**. Autonomous completion: **UNPROVEN**. Missing evidence must not be promoted to a success claim.
 
 **🕒 Production stage durations:** **Top 10 11m 37s** · **Compiler final seal window 56m 06s** · **Premium Images Not independently recorded** (evidence-bounded elapsed times; the start/end events differ).
 
@@ -67,9 +67,20 @@ Not inspected includes every index without a recorded editorial inspection; this
 
 ### Image attempts and rework
 
-![Image attempts and rework: not recorded](charts/image-rework.svg)
+![Image attempts and rework: recorded results](charts/image-rework.svg)
 
-**Not recorded:** current-edition evidence is missing or inconsistent.
+**9 attempts; 3 of 6 images accepted on their first attempt.**
+
+Recorded ongoing from November 17 target: at least 4/6 first-pass accepts; no more than 8 total native calls. This is an efficiency target, not a quality cutoff.
+
+| Image | Accepted | Rejected | Total attempts |
+|---|---:|---:|---:|
+| Test agent tool calls without touching the real service | 1 | 1 | 2 |
+| Benchmark the new DeepSeek checkpoint on your longest task | 1 | 0 | 1 |
+| Give the new Gemini agent a reversible first assignment | 1 | 1 | 2 |
+| Separate code correctness from the blast radius of a merge | 1 | 0 | 1 |
+| Interrupt a voice-driven desktop task before trusting it | 1 | 0 | 1 |
+| Put the procedure before examples in an Agent Skill | 1 | 1 | 2 |
 
 Generation attempts measure rework, not runtime or cost. Quality and publication checks remain separate.
 
@@ -127,12 +138,12 @@ One edition at a time. Missing evidence is not zero. Trend claims require compar
 | Public Short and Full listening paths | **12/12 verified** | [Compiler audio check](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49445494935) |
 | Image scheduled-to-final-review window | **Not independently recorded** | Only with a saved one-cycle schedule anchor; does not attest exact generation start |
 | Executor-observed generation-to-final-review | **Not independently recorded** | Only if the worker recorded a same-execution clock before its first native call; not independently verified provider runtime |
-| Accepted premium PNGs | **Not complete / 6** | Exact package and public release hashes |
+| Accepted premium PNGs | **6 / 6** | Exact package and public release hashes |
 | Native image generation attempts | **9** | Image worker AAR; no estimation |
 | Rejected candidates | **3** | Image worker AAR |
 | Final worker checkpoint reconciliation | **MISMATCH** | Oct25+ verifies exact generation count, per-story attempts, six accepted story/image/hash bindings and final release |
 | Saved visual contexts | **Unverified** | Dated/permanent desktop/mobile review |
-| Public SHA-256 checks | **Not recorded** | Image release receipt |
+| Public SHA-256 checks | **45** | Image release receipt |
 | October 8 immutable history | **17 / 17** | Independent content-preservation checks |
 | **Owner-reported weekly Work usage for this run** | **Not reported** | No per-cycle usage supplied |
 
@@ -330,34 +341,34 @@ First-export margins measured: 6/6. Margin failures: 6.
 
 ## Per-context live image findings
 
-Live image hashes verified: Unknown / 6. Contexts: 0 passed, 0 issue(s), 24 gap(s) out of 24. Capture is not semantic inspection.
+Live image hashes verified: 6 / 6. Contexts: 0 passed, 0 issue(s), 24 gap(s) out of 24. Capture is not semantic inspection.
 
 | Exact target | Result | Finding or gap |
 |---|---|---|
-| dec15-isolate-agent-tool-writes:dated_brief:desktop | GAP | Live release hashes are not verified. |
-| dec15-isolate-agent-tool-writes:dated_brief:mobile | GAP | Live release hashes are not verified. |
-| dec15-isolate-agent-tool-writes:permanent_story:desktop | GAP | Live release hashes are not verified. |
-| dec15-isolate-agent-tool-writes:permanent_story:mobile | GAP | Live release hashes are not verified. |
-| dec15-deepseek-long-task-check:dated_brief:desktop | GAP | Live release hashes are not verified. |
-| dec15-deepseek-long-task-check:dated_brief:mobile | GAP | Live release hashes are not verified. |
-| dec15-deepseek-long-task-check:permanent_story:desktop | GAP | Live release hashes are not verified. |
-| dec15-deepseek-long-task-check:permanent_story:mobile | GAP | Live release hashes are not verified. |
-| dec15-gemini-agent-approval-boundary:dated_brief:desktop | GAP | Live release hashes are not verified. |
-| dec15-gemini-agent-approval-boundary:dated_brief:mobile | GAP | Live release hashes are not verified. |
-| dec15-gemini-agent-approval-boundary:permanent_story:desktop | GAP | Live release hashes are not verified. |
-| dec15-gemini-agent-approval-boundary:permanent_story:mobile | GAP | Live release hashes are not verified. |
-| dec15-roblox-review-guardrails:dated_brief:desktop | GAP | Live release hashes are not verified. |
-| dec15-roblox-review-guardrails:dated_brief:mobile | GAP | Live release hashes are not verified. |
-| dec15-roblox-review-guardrails:permanent_story:desktop | GAP | Live release hashes are not verified. |
-| dec15-roblox-review-guardrails:permanent_story:mobile | GAP | Live release hashes are not verified. |
-| dec15-skydive-interruption-test:dated_brief:desktop | GAP | Live release hashes are not verified. |
-| dec15-skydive-interruption-test:dated_brief:mobile | GAP | Live release hashes are not verified. |
-| dec15-skydive-interruption-test:permanent_story:desktop | GAP | Live release hashes are not verified. |
-| dec15-skydive-interruption-test:permanent_story:mobile | GAP | Live release hashes are not verified. |
-| dec15-agent-skill-procedure-test:dated_brief:desktop | GAP | Live release hashes are not verified. |
-| dec15-agent-skill-procedure-test:dated_brief:mobile | GAP | Live release hashes are not verified. |
-| dec15-agent-skill-procedure-test:permanent_story:desktop | GAP | Live release hashes are not verified. |
-| dec15-agent-skill-procedure-test:permanent_story:mobile | GAP | Live release hashes are not verified. |
+| dec15-isolate-agent-tool-writes:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec15-isolate-agent-tool-writes:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec15-isolate-agent-tool-writes:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec15-isolate-agent-tool-writes:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec15-deepseek-long-task-check:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec15-deepseek-long-task-check:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec15-deepseek-long-task-check:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec15-deepseek-long-task-check:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec15-gemini-agent-approval-boundary:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec15-gemini-agent-approval-boundary:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec15-gemini-agent-approval-boundary:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec15-gemini-agent-approval-boundary:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec15-roblox-review-guardrails:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec15-roblox-review-guardrails:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec15-roblox-review-guardrails:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec15-roblox-review-guardrails:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec15-skydive-interruption-test:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec15-skydive-interruption-test:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec15-skydive-interruption-test:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec15-skydive-interruption-test:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec15-agent-skill-procedure-test:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec15-agent-skill-procedure-test:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec15-agent-skill-procedure-test:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec15-agent-skill-procedure-test:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
 
 
 ## Track 1 — Compiler
@@ -392,7 +403,7 @@ Live image hashes verified: Unknown / 6. Contexts: 0 passed, 0 issue(s), 24 gap(
 
 ## Track 2 — Premium images
 
-**Public status:** `NOT_OBSERVED` · **Saved images:** 0/6 · **Actual generation attempts:** 9 · **Rejected candidates:** 3.
+**Public status:** `RELEASED_VERIFIED` · **Saved images:** 6/6 · **Actual generation attempts:** 9 · **Rejected candidates:** 3.
 
 ### Image production duration — Git-verified milestones
 
@@ -415,21 +426,31 @@ Live image hashes verified: Unknown / 6. Contexts: 0 passed, 0 issue(s), 24 gap(
 
 | Source-bound image | Attempts | File size | Public page |
 |---|---:|---:|---|
+| Test agent tool calls without touching the real service | 2 | 0.80 MiB | [View original](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-15/dab-edition-2026-12-15-m01.png) |
+| Benchmark the new DeepSeek checkpoint on your longest task | 1 | 0.66 MiB | [View original](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-15/dab-edition-2026-12-15-m02.png) |
+| Give the new Gemini agent a reversible first assignment | 2 | 0.76 MiB | [View original](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-15/dab-edition-2026-12-15-m10.png) |
+| Separate code correctness from the blast radius of a merge | 1 | 0.38 MiB | [View original](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-15/dab-edition-2026-12-15-m11.png) |
+| Interrupt a voice-driven desktop task before trusting it | 1 | 0.70 MiB | [View original](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-15/dab-edition-2026-12-15-m12.png) |
+| Put the procedure before examples in an Agent Skill | 2 | 0.50 MiB | [View original](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-15/dab-edition-2026-12-15-m14.png) |
 
 **Immutable-release and visual gates:**
 
 | Release gate | Result |
 |---|:---:|
-| Protected public image receipt | Not yet evidenced |
-| Accepted-image Git hash bindings | Not yet evidenced |
-| Six live PNGs | Not verified |
-| Dated/permanent story placements | Not verified |
+| Protected public image receipt | ✅ |
+| Accepted-image Git hash bindings | ✅ |
+| Six live PNGs | 6/6 |
+| Dated/permanent story placements | 12/12 recorded in release evidence |
 | Desktop/mobile visual inspection | Not verified |
-| Historical Oct 8 integrity | Not verified |
+| Historical Oct 8 integrity | 17/17 |
 
 ### Published premium illustrations
 
-No six-image public release gallery available yet.
+<table>
+<tr><td width="50%"><a href="https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-15/dab-edition-2026-12-15-m01.png"><img src="https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-15/dab-edition-2026-12-15-m01.png" alt="Diagram for dec15-isolate-agent-tool-writes" width="420"/></a><br/><b>Test agent tool calls without touching the real service</b></td><td width="50%"><a href="https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-15/dab-edition-2026-12-15-m02.png"><img src="https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-15/dab-edition-2026-12-15-m02.png" alt="Diagram for dec15-deepseek-long-task-check" width="420"/></a><br/><b>Benchmark the new DeepSeek checkpoint on your longest task</b></td></tr>
+<tr><td width="50%"><a href="https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-15/dab-edition-2026-12-15-m10.png"><img src="https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-15/dab-edition-2026-12-15-m10.png" alt="Diagram for dec15-gemini-agent-approval-boundary" width="420"/></a><br/><b>Give the new Gemini agent a reversible first assignment</b></td><td width="50%"><a href="https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-15/dab-edition-2026-12-15-m11.png"><img src="https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-15/dab-edition-2026-12-15-m11.png" alt="Diagram for dec15-roblox-review-guardrails" width="420"/></a><br/><b>Separate code correctness from the blast radius of a merge</b></td></tr>
+<tr><td width="50%"><a href="https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-15/dab-edition-2026-12-15-m12.png"><img src="https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-15/dab-edition-2026-12-15-m12.png" alt="Diagram for dec15-skydive-interruption-test" width="420"/></a><br/><b>Interrupt a voice-driven desktop task before trusting it</b></td><td width="50%"><a href="https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-15/dab-edition-2026-12-15-m14.png"><img src="https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-15/dab-edition-2026-12-15-m14.png" alt="Diagram for dec15-agent-skill-procedure-test" width="420"/></a><br/><b>Put the procedure before examples in an Agent Skill</b></td></tr>
+</table>
 
 ## Incidents, corrections and learning
 
@@ -543,12 +564,12 @@ No current-edition postpublication incident register was available; this is **NO
 | Observed editorial index retries | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-15/shadow-runs/2026-12-15/editorial/source-item-retries.json) |
 | Scientific paper selection review | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-15/shadow-runs/2026-12-15/editorial/scientific-paper-coverage.json) |
 | Published player playback receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-15/shadow-runs/2026-12-15/compiler/postpublish-video-playback.json) |
-| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/3f20220cac01a7c06171bd84d90242c029f720f0/signals/ai-topic-top10/2026-12-14.json) |
-| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/3f20220cac01a7c06171bd84d90242c029f720f0/signals/ai-topic-top10/2026-12-14.aar.json) |
+| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/1f8880064a64463a4b5765e9d7dd8365a38b94f6/signals/ai-topic-top10/2026-12-14.json) |
+| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/1f8880064a64463a4b5765e9d7dd8365a38b94f6/signals/ai-topic-top10/2026-12-14.aar.json) |
 | Compiler Top 10 input snapshot | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-15/shadow-runs/2026-12-15/editorial/trend-input.json) |
 | Top 10 article/video/podcast search coverage | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-15/shadow-runs/2026-12-15/editorial/trend-search-coverage.json) |
 
-**Image workflow:** Not yet available.
+**Image workflow:** [Workflow evidence](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49457252117).
 
 ---
 
@@ -561,11 +582,10 @@ Edition **2026-12-15**. Measurements use 7/7 recorded editions in this window. M
 
 ### Daily corrective-action review
 
-**3 evidence-based findings**; open production blockers: 1. Cumulative evaluation checkpoint: **2026-12-02**. The daily review never waits for that date to act on a safe live problem.
+**2 evidence-based findings**; open production blockers: 0. Cumulative evaluation checkpoint: **2026-12-02**. The daily review never waits for that date to act on a safe live problem.
 
 | Priority | Observed issue | Existing owner / next correction | When |
 |---|---|---|---|
-| P0 | Editorial publication is verified but the image release is not verified. | Images: Use the existing canonical image owner and protected release; do not regenerate accepted assets or create a competing worker. | Immediate, if ownership and gates allow |
 | P1 | 3 failed protected publication gates were recorded (2 unclassified causes). | Compiler / Recovery: Read original failed job logs, record real causes and move the relevant existing validation before the next readiness signal; do not replay the released edition. | Immediate, if ownership and gates allow |
 | P2 | Publication success does not independently attest the originating scheduler. | Compiler / Recovery: Capture real first-party scheduler and execution evidence if available; do not convert unknown provenance into a failure or a success. | Next genuine run |
 
@@ -663,13 +683,13 @@ Pending: 0; overdue: 0; reviewed: 63. Implemented controls await measured result
 | 2026-12-12 | 51/429 (12%) | 5 | 7 | 4 | 5 |
 | 2026-12-13 | 5/429 (1%) | 5 | 7 | 1 | 0 |
 | 2026-12-14 | 10/429 (2%) | 6 | 6 | 8 | Not recorded |
-| 2026-12-15 | 8/459 (2%) | Not recorded | Not recorded | 3 | 5 |
+| 2026-12-15 | 8/459 (2%) | 3 | 9 | 3 | 5 |
 
 | Measure | Recorded editions | Window median |
 |---|---:|---:|
 | coverage percent | 7 | 2 |
-| first pass accepted | 6 | 5 |
-| image attempts | 6 | 7 |
+| first pass accepted | 7 | 5 |
+| image attempts | 7 | 7 |
 | top10 linked items | 6 | 2 |
 | publication failures | 7 | 3 |
 
@@ -1178,13 +1198,13 @@ Only exact inspected source IDs and pre-selection review timestamps count. No ob
 
 | Recorded defect | Rejected attempts with defect | Recurred across editions |
 |---|---:|---|
-| LAYOUT | 5 | No within observed window |
-| CAUSAL_CONNECTOR | 3 | No within observed window |
+| LAYOUT | 8 | Yes |
+| CAUSAL_CONNECTOR | 5 | Yes |
+| OTHER | 2 | Yes |
 | PSEUDO_WRITING | 2 | No within observed window |
 | UNALLOWLISTED_TEXT | 2 | No within observed window |
-| OTHER | 1 | No within observed window |
 
-Total rejected: 12; unclassified: 6. A rejected attempt can have several defect codes.
+Total rejected: 15; unclassified: 6. A rejected attempt can have several defect codes.
 
 ### Useful image detail and recent artwork comparisons
 

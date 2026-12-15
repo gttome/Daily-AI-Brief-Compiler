@@ -25,8 +25,52 @@
       "id": "image-rework",
       "title": "Image attempts and rework",
       "description": "Accepted and rejected candidates for each final image.",
-      "status": "NOT_RECORDED",
-      "rows": null,
+      "status": "OBSERVED",
+      "rows": [
+        {
+          "id": "dec15-isolate-agent-tool-writes",
+          "label": "Test agent tool calls without touching the real service",
+          "accepted": 1,
+          "rejected": 1
+        },
+        {
+          "id": "dec15-deepseek-long-task-check",
+          "label": "Benchmark the new DeepSeek checkpoint on your longest task",
+          "accepted": 1,
+          "rejected": 0
+        },
+        {
+          "id": "dec15-gemini-agent-approval-boundary",
+          "label": "Give the new Gemini agent a reversible first assignment",
+          "accepted": 1,
+          "rejected": 1
+        },
+        {
+          "id": "dec15-roblox-review-guardrails",
+          "label": "Separate code correctness from the blast radius of a merge",
+          "accepted": 1,
+          "rejected": 0
+        },
+        {
+          "id": "dec15-skydive-interruption-test",
+          "label": "Interrupt a voice-driven desktop task before trusting it",
+          "accepted": 1,
+          "rejected": 0
+        },
+        {
+          "id": "dec15-agent-skill-procedure-test",
+          "label": "Put the procedure before examples in an Agent Skill",
+          "accepted": 1,
+          "rejected": 1
+        }
+      ],
+      "total_attempts": 9,
+      "first_pass_accepted": 3,
+      "target": {
+        "first_pass": 4,
+        "max_total_attempts": 8,
+        "window": "ongoing from November 17"
+      },
       "note": "Generation attempts measure rework, not runtime or cost. Quality and publication checks remain separate."
     },
     {
