@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "edition_date": "2026-12-14",
-  "updated_at": "2026-12-14T04:28:03.349Z",
+  "edition_date": "2026-12-15",
+  "updated_at": "2026-12-15T01:53:30Z",
   "baseline_note": "Current evidence references are preserved from this edition.",
   "topics": [
     {
@@ -462,6 +462,16 @@
           "review_depth": "Preserved edition evidence reference.",
           "checked_at": "2026-11-30",
           "development_id": "compiler-carried_forward-6"
+        },
+        {
+          "kind": "primary",
+          "url": "https://blogs.microsoft.com/blog/2026/10/19/securing-the-agentic-insider/",
+          "title": "Agent governance and review points",
+          "publisher": "blogs.microsoft.com",
+          "publication_date": "2026-10-19",
+          "review_depth": "Preserved edition evidence reference.",
+          "checked_at": "2026-12-15",
+          "development_id": "compiler-carried_forward-3"
         }
       ],
       "external_attention": [
@@ -1378,13 +1388,13 @@
       "topic_id": "dab-topic-harness-engineering",
       "name": "AI harness engineering becomes a first-class layer",
       "audience": "Agent builders and AI engineering teams",
-      "summary": "Treat the harness around a model—repository structure, tools, constraints, state, validation, and control loops—as an engineering system in its own right.",
-      "why_now": "Anthropic now reports a production API migration whose agent harness combined local hypothesis tests, deterministic input comparison, production-shadow traffic, memory rules and human review at loop boundaries.",
-      "practical_value": "Teams can separate code generation from parity evidence and assign humans to disputed equivalence and rollout decisions rather than every mechanical change.",
+      "summary": "ToolVisor adds a copy-on-write execution layer for testing agent tool calls, preserving traces and delaying external writes until a plan is chosen.",
+      "why_now": "The December 10 paper reports gains across planning experiments while stating missing service emulation, transaction isolation and sandboxing boundaries.",
+      "practical_value": "Teams can test risky tool sequences against disposable state and compare traces before granting the same workflow live write access.",
       "limitations": "API availability does not by itself prove review quality, low false-positive rates or safe autonomous merge decisions.",
       "next_action": "Measure review quality, latency, cost and false positives when AI review is invoked programmatically inside real CI and approval workflows.",
       "first_detected": "2026-09-19T17:09:07.447Z",
-      "updated_at": "2026-11-25T12:00:00Z",
+      "updated_at": "2026-12-15T12:00:00Z",
       "status": "gaining_evidence",
       "confidence": "strong",
       "evidence": [
@@ -1557,55 +1567,64 @@
           "review_depth": "Preserved edition evidence reference.",
           "checked_at": "2026-12-14",
           "development_id": "compiler-carried_forward-5"
+        },
+        {
+          "kind": "primary",
+          "url": "https://arxiv.org/abs/2612.17637",
+          "title": "Harness engineering",
+          "publisher": "arxiv.org",
+          "publication_date": "2026-12-10",
+          "review_depth": "Preserved edition evidence reference.",
+          "checked_at": "2026-12-15",
+          "development_id": "compiler-updated-2"
+        },
+        {
+          "kind": "primary",
+          "url": "https://arxiv.org/abs/2612.12725",
+          "title": "Separate controlled skill-component study",
+          "publisher": "arxiv.org",
+          "publication_date": "2026-12-08",
+          "review_depth": "Related harness evidence about reusable procedures; it does not replicate ToolVisor execution isolation.",
+          "checked_at": "2026-12-15",
+          "development_id": "compiler-updated-2-support-1"
         }
       ],
       "external_attention": [],
       "momentum": {
-        "classification": "gaining_evidence",
+        "classification": "baseline",
         "score": null,
-        "observations": [
-          {
-            "observed_at": "2026-09-19T17:09:07.447Z",
-            "value": null,
-            "source": "Three current primary developments across applied and research settings."
-          },
-          {
-            "observed_at": "2026-10-05T02:33:36.000Z",
-            "value": null,
-            "source": "Current independent primary development reviewed in the October 5 Watchlist sweep."
-          }
-        ],
-        "reason": "A current independent primary development adds evidence to the tracked mechanism."
+        "observations": [],
+        "reason": "No comparable public metric pair with known observation times was available."
       },
       "rubric": {
         "novelty": {
-          "score": 5,
-          "reason": "The harness is increasingly being studied and explained as a separable source of agent capability and safety."
+          "score": 3,
+          "reason": "A new execution-isolation method adds a specific engineering mechanism to an established harness topic."
         },
         "evidence": {
           "score": 4,
-          "reason": "The dated operator report documents production verification loops, measured resource changes and rollout controls, while acknowledging that the publisher evaluated its own system."
+          "reason": "The complete ToolVisor paper reports method, evaluation tables, ablations and explicit transaction and emulation limits."
         },
         "independence": {
-          "score": 4,
-          "reason": "The production report complements separately authored harness research already tracked under this identity, although the new deployment evidence itself comes from Anthropic."
+          "score": 2,
+          "reason": "The paper is a primary preprint; no independent replication of the reported service and benchmark results was found."
         },
         "momentum": {
           "score": null,
-          "reason": "No two dated observations use the same harness metric, denominator and collection method, so numeric momentum remains unknown rather than inferred from publication frequency."
+          "reason": "No two public observations use the same metric, denominator and collection method, so numeric momentum remains unknown."
         },
         "relevance": {
           "score": 5,
-          "reason": "The evidence gives engineering teams a concrete way to separate generated code from parity checks, rollout controls and human decisions at disputed boundaries."
+          "reason": "Agent builders need safe, inspectable ways to test write-capable tool sequences before touching production services."
         },
         "durability": {
-          "score": 5,
-          "reason": "Repository structure, tools, constraints, state, validation and control loops remain durable engineering concerns even as the underlying language models change."
+          "score": 4,
+          "reason": "Isolation, trace reconstruction and rollback are durable harness concerns beyond one model or benchmark release."
         }
       },
       "trial_story_ids": [],
       "verification_observed_at": "2026-10-05T02:33:36.000Z",
-      "research_score": 77
+      "research_score": 61
     },
     {
       "topic_id": "dab-topic-agentic-edge-inference",
@@ -2833,11 +2852,11 @@
     {
       "topic_id": "dab-topic-consumer-agent-task-permissions",
       "name": "Consumer agent task permissions",
-      "summary": "Artificial Analysis published an independent calendar-agent benchmark with 13 simulated workdays. A scenario counts as reliable only when all five runs pass, and a single hard failure, such as disclosing a private appointment, fails that run.",
-      "why_now": "The December 10 benchmark adds an independent repeatability check to the Watchlist’s earlier provider-reported evidence on delegated tasks. Its top published score was 84.6%, or 11 of 13 scenarios passed on all five runs.",
-      "practical_value": "Before enabling calendar or email writes, run a realistic conflict five times on a seeded test calendar. Compare the actual changes with the allowed actions and check that private details never appear in messages.",
+      "summary": "Google moved proactive consumer-agent work into one continuing Gemini conversation across connected apps, background web tasks and selected real-world errands.",
+      "why_now": "The December 14 rollout adds visible progress, takeover and confirmation controls alongside geographically limited access and device-specific capabilities.",
+      "practical_value": "A fictional calendar and inbox trial can reveal whether progress, connected-app scope and consequential approvals match a team’s policy.",
       "first_detected": "2026-10-15",
-      "updated_at": "2026-12-14T04:28:03.349Z",
+      "updated_at": "2026-12-15T12:00:00Z",
       "status": "under_research",
       "confidence": "moderate",
       "audience": "Professionals using generative AI",
@@ -2874,12 +2893,12 @@
         },
         {
           "kind": "primary",
-          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
           "title": "Consumer agent task permissions",
-          "publisher": "openai.com",
-          "publication_date": "2026-12-11",
+          "publisher": "blog.google",
+          "publication_date": "2026-12-14",
           "review_depth": "Preserved edition evidence reference.",
-          "checked_at": "2026-12-12",
+          "checked_at": "2026-12-15",
           "development_id": "compiler-updated-1"
         },
         {
@@ -3054,12 +3073,12 @@
         },
         {
           "kind": "primary",
-          "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
-          "title": "Earlier cross-app rollout",
-          "publisher": "blog.google",
-          "publication_date": "2026-12-09",
-          "review_depth": "Prior evidence about delegation controls, without independent measurement of Astra.",
-          "checked_at": "2026-12-12",
+          "url": "https://www.reuters.com/business/google-launches-gemini-ai-assistant-handle-emails-errands-2026-12-14/",
+          "title": "Independent launch reporting",
+          "publisher": "reuters.com",
+          "publication_date": "2026-12-14",
+          "review_depth": "Dated independent reporting confirms the rollout event but does not independently test action accuracy or permission controls.",
+          "checked_at": "2026-12-15",
           "development_id": "compiler-updated-1-support-1"
         },
         {
@@ -3094,37 +3113,38 @@
         }
       ],
       "limitations": "The scenarios are private and simulated. The benchmark does not measure production incidents, and its tool-setup comparison changed both the interface and the agent’s authority at the same time.",
-      "research_score": 70,
+      "research_score": 65,
       "rubric": {
         "novelty": {
           "score": 4,
-          "reason": "The independently published repeatability metric adds a different kind of evidence to the existing boundary and permission question."
+          "reason": "A distinct proactive consumer-agent rollout changes availability and control surfaces for ordinary users."
         },
         "evidence": {
           "score": 4,
-          "reason": "The original report discloses the denominator, hard fail rules, grading setup, leaderboard and a separate tool comparison, while test scenarios remain private."
+          "reason": "The complete Google announcement documents geography, connected apps, progress visibility and approval boundaries."
         },
         "independence": {
-          "score": 3,
-          "reason": "Artificial Analysis designed and ran its own evaluation across competing providers, but this is not a replication of the provider studies."
+          "score": 2,
+          "reason": "Reuters independently reported the launch, but no separate error-rate or permissions audit was available."
         },
         "momentum": {
           "score": null,
-          "reason": "Five runs on each benchmark scenario measure consistency, not comparable observations at two points in time."
+          "reason": "No two public observations use the same metric, denominator and collection method, so numeric momentum remains unknown."
         },
         "relevance": {
           "score": 5,
-          "reason": "Teams can repeat a realistic task and inspect calendar mutations, authorization failures and privacy separately from overall task success."
+          "reason": "Connected mail, calendar, purchasing and web actions create immediate permission choices for professional users."
         },
         "durability": {
-          "score": 5,
-          "reason": "Repeatability, permission boundaries and hard-failure accounting remain useful even as models and specific calendar integrations change."
+          "score": 4,
+          "reason": "Approval, progress and connected-app boundaries remain useful even as rollout geography and model versions change."
         }
       },
       "momentum": {
         "classification": "baseline",
         "score": null,
-        "reason": "Current edition evidence is preserved without inferring additional momentum."
+        "observations": [],
+        "reason": "No comparable public metric pair with known observation times was available."
       },
       "next_action": "Look for public, independently repeatable scheduling tests that vary authorization separately from tool design and distinguish disclosure, unauthorized edits, and unresolved conflicts.",
       "verification_observed_at": "2026-12-14T04:28:03.349Z"
@@ -3648,7 +3668,7 @@
           "publisher": "blog.n8n.io",
           "publication_date": "2026-12-07",
           "review_depth": "Preserved edition evidence reference.",
-          "checked_at": "2026-12-12",
+          "checked_at": "2026-12-15",
           "development_id": "compiler-carried_forward-1"
         },
         {
@@ -3868,7 +3888,7 @@
           "publisher": "arxiv.org",
           "publication_date": "2026-12-01",
           "review_depth": "Prior published Watchlist evidence on observed skill uptake. It supplies historical context and does not independently verify the n8n preview.",
-          "checked_at": "2026-12-12",
+          "checked_at": "2026-12-15",
           "development_id": "compiler-carried_forward-1-support-1"
         },
         {
@@ -8346,12 +8366,12 @@
         },
         {
           "kind": "primary",
-          "url": "https://workspaceupdates.googleblog.com/2026/11/skills-in-workspace.html?m=1",
+          "url": "https://blog.n8n.io/skills-over-mcp-support-in-n8n/",
           "title": "Reusable Workspace skills",
-          "publisher": "workspaceupdates.googleblog.com",
-          "publication_date": "2026-11-10",
+          "publisher": "blog.n8n.io",
+          "publication_date": "2026-12-02",
           "review_depth": "Preserved edition evidence reference.",
-          "checked_at": "2026-11-17",
+          "checked_at": "2026-12-15",
           "development_id": "compiler-carried_forward-6"
         },
         {
@@ -8942,7 +8962,7 @@
           "publisher": "hatchery.build",
           "publication_date": "2026-12-02",
           "review_depth": "Preserved edition evidence reference.",
-          "checked_at": "2026-12-12",
+          "checked_at": "2026-12-15",
           "development_id": "compiler-carried_forward-2"
         },
         {
@@ -9382,6 +9402,16 @@
           "review_depth": "Preserved edition evidence reference.",
           "checked_at": "2026-12-14",
           "development_id": "compiler-carried_forward-6"
+        },
+        {
+          "kind": "primary",
+          "url": "https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en/full-report.html",
+          "title": "Workplace AI changes task time before meeting load",
+          "publisher": "oecd.org",
+          "publication_date": "2026-12-01",
+          "review_depth": "Preserved edition evidence reference.",
+          "checked_at": "2026-12-15",
+          "development_id": "compiler-carried_forward-4"
         }
       ],
       "limitations": "The preserved evidence supports monitoring, not a claim of broad adoption or independent validation.",
@@ -9719,6 +9749,16 @@
           "review_depth": "Preserved edition evidence reference.",
           "checked_at": "2026-12-14",
           "development_id": "compiler-carried_forward-7"
+        },
+        {
+          "kind": "primary",
+          "url": "https://vercel.com/blog/introducing-audited-zdr-on-ai-gateway",
+          "title": "Audited inference data retention",
+          "publisher": "vercel.com",
+          "publication_date": "2026-11-30",
+          "review_depth": "Preserved edition evidence reference.",
+          "checked_at": "2026-12-15",
+          "development_id": "compiler-carried_forward-5"
         }
       ],
       "limitations": "The preserved evidence supports monitoring, not a claim of broad adoption or independent validation.",
