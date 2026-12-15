@@ -38,7 +38,7 @@ jobs:
           echo "Published editions awaiting a ready ranking: $dates" >> "$GITHUB_STEP_SUMMARY"
   publish:
     needs: discover
-    if: needs.discover.outputs.dates != '[]'
+    if: ${{ false }} # Pages publishing retired by owner on 2026-12-15
     strategy:
       max-parallel: 1
       fail-fast: false
@@ -52,8 +52,8 @@ jobs:
     environment: github-pages
     permissions:
       contents: write
-      pages: write
-      id-token: write
+      pages: none
+      id-token: none
     env:
       EDITION: ${{ matrix.date }}
       ARTIFACT: late-top10-${{ matrix.date }}-${{ github.run_id }}-${{ github.run_attempt }}

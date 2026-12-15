@@ -15,8 +15,8 @@ permissions:
   contents: write
   actions: read
   pull-requests: read
-  pages: write
-  id-token: write
+  pages: none
+  id-token: none
 concurrency:
   group: daily-compiler-pages-deploy
   cancel-in-progress: false
@@ -48,7 +48,7 @@ jobs:
           test "$(git ls-remote origin refs/heads/shadow-pages-history | awk '{print $1}')" = "$HISTORY_HEAD"
           node -e "let r=require('./build/evidence/staging.json');if(r.changed_count!==13&&r.changed_count!==14)process.exit(1);if(r.images.length!==6||r.original_six_png_bytes_preserved!==true)process.exit(1)"
   owner-nov18-image-revision:
-    if: github.event_name == 'push'
+    if: ${{ false }} # Pages publishing retired by owner on 2026-12-15
     runs-on: ubuntu-latest
     timeout-minutes: 45
     environment:

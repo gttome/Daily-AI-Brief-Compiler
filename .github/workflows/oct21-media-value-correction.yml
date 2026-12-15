@@ -43,13 +43,13 @@ jobs:
           assert r['image_generation_count']==0 and r['source_bundle_modified'] is False
           PY
   publish:
-    if: ${{ github.event_name == 'push' && github.ref == 'refs/heads/main' && github.repository == 'gttome/Daily-AI-Brief-Compiler' }}
+    if: ${{ false }} # Pages publishing retired by owner on 2026-12-15
     runs-on: ubuntu-latest
     timeout-minutes: 25
     permissions:
       contents: write
-      pages: write
-      id-token: write
+      pages: none
+      id-token: none
     concurrency:
       group: daily-compiler-pages-deploy
       cancel-in-progress: false

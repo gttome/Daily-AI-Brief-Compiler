@@ -19,8 +19,8 @@ on:
 permissions:
   contents: write
   actions: read
-  pages: write
-  id-token: write
+  pages: none
+  id-token: none
 
 concurrency:
   group: daily-compiler-pages-deploy
@@ -28,6 +28,7 @@ concurrency:
 
 jobs:
   compile-deploy:
+    if: ${{ false }} # Pages publishing retired by owner on 2026-12-15
     runs-on: ubuntu-latest
     timeout-minutes: 95
     environment:
@@ -67,7 +68,7 @@ jobs:
           if [ "$READER_REBUILD" = "true" ]; then EXTRA="--allow-verified"; fi
           node scripts/check-current-shadow-ready.mjs "$TARGET_BRANCH" run $EXTRA > ready.txt
           cat ready.txt
-          grep -q '^ready=true$' ready.txt
+          grep -q '^ready=true ready.txt
           if [ -n "$EXPECTED_DIGEST" ]; then
             grep -q "^bundle_digest=$EXPECTED_DIGEST$" ready.txt
           fi

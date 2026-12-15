@@ -7,13 +7,14 @@ on:
       - 'config/premium-social-preview-corrections/*.json'
 permissions:
   contents: write
-  pages: write
-  id-token: write
+  pages: none
+  id-token: none
 concurrency:
   group: daily-compiler-pages-deploy
   cancel-in-progress: false
 jobs:
   preview-correction:
+    if: ${{ false }} # Pages publishing retired by owner on 2026-12-15
     runs-on: ubuntu-latest
     timeout-minutes: 30
     environment:
