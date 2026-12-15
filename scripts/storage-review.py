@@ -94,6 +94,12 @@ def main():
                       '.[] | {id,bytes:([.assets[].size]|add // 0)}')),
                   artifact_bytes=optional(lambda: inventory('actions/artifacts',
                       '.artifacts[] | {id,bytes:(if .expired then 0 else .size_in_bytes end)}')))
+    # Examine approved Git objects locally without another checkout or network call.
+    pin = release.get('staged_package_head', '')
+    report['review_bytes'] = None
+    if re.fullmatch('[a-f0-9]{40}',pin):
+        report['review_bytes'] = optional(lambda: totals(output(
+            'git','ls-tree','-rl',pin,'external-image-packages/'+edition+'/reviews/')))
     def duration():
         run = api('actions/workflows/daily-operations-report.yml/runs?status=success&per_page=1',
                   '.workflow_runs[0] | [.run_started_at,.updated_at]')
