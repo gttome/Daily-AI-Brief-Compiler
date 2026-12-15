@@ -37,7 +37,7 @@ def bridge(name):
             'target.hash=location.hash;location.replace(target.href)</script></html>').encode()
 
 
-def stage(root, base, day, destination):
+def stage(root, base, day, destination, discovery=None):
     check(datetime.date.fromisoformat(day).isoformat()==day,'Invalid day')
     root=root.resolve()
     check(not destination.exists() and not destination.resolve().is_relative_to(root),'Unsafe output')
@@ -52,6 +52,7 @@ def stage(root, base, day, destination):
         check(p.is_file(),'Unexpected file type')
         paths[p.relative_to(root).as_posix()]=p
     check(set(base)<=paths.keys() and required<=paths.keys(),'Missing historical or release path')
+    bounded,stats=discovery(lambda n:paths[n].read_bytes(),day) if discovery else ({},None)
     budget=sum(row[1] for row in base.values())
     with tempfile.TemporaryDirectory(dir=destination.parent) as tmp:
         output=Path(tmp)/'candidate'
@@ -67,7 +68,7 @@ def stage(root, base, day, destination):
                 data=p.read_bytes()
                 row=base.get(name)
                 same=row==(blob(data),len(data))
-                if not same or name in ENTRY:
+                if not same or name in ENTRY or name in bounded:
                     z.writestr(name,data)
                     hashes[name]=hashlib.sha256(data).hexdigest()
                 if row is None:
@@ -76,6 +77,8 @@ def stage(root, base, day, destination):
                 dest.parent.mkdir(parents=True,exist_ok=True)
                 if name in ENTRY:
                     dest.write_bytes(bridge(name))
+                elif name in bounded:
+                    dest.write_bytes(bounded[name])
                 elif name in FEEDS or not same:
                     check(name in FEEDS or name.split('/')[0] not in
                           {'briefs','stories','videos','podcasts','reader-assets'},'Historical drift')
@@ -88,7 +91,7 @@ def stage(root, base, day, destination):
             check(set(z.namelist())==hashes.keys(),'Overlay inventory')
             for name,digest in hashes.items():
                 check(hashlib.sha256(z.read(name)).hexdigest()==digest,'Readback mismatch')
-        result=dict(edition=day,publication_authority=False,legacy_paths=len(base),
+        result=dict(edition=day,discovery=stats,publication_authority=False,legacy_paths=len(base),
                     candidate_bytes=size,baseline_bytes=budget,within_cap=size<=budget,
                     staged_files=len(hashes),overlay_bytes=overlay.stat().st_size,
                     overlay_sha256=hashlib.file_digest(overlay.open('rb'),'sha256').hexdigest())
@@ -100,7 +103,8 @@ def stage(root, base, day, destination):
 if __name__=='__main__':
     sys.path.insert(0,str(Path(__file__).resolve().parent))
     from split_delivery import legacy
+    from discovery_window import render
     site,date,output=sys.argv[1:]
-    receipt=stage(Path(site),legacy(),date,Path(output))
+    receipt=stage(Path(site),legacy(),date,Path(output),render)
     print('DELIVERY_REHEARSAL',json.dumps(receipt,sort_keys=True))
     check(receipt['within_cap'],'Candidate exceeds fixed size. Preserve current routing.')
