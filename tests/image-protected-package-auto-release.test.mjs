@@ -22,11 +22,11 @@ test('protected six-image package merge starts existing release, preserving manu
    'check-external-image-release-gates.mjs','stage-external-image-package.mjs',
    'verify-external-image-original-live.mjs','prepare-external-image-replacement.mjs',
    'verify-external-image-live.mjs','finalize-external-image-release.mjs',
-   'image_status_sync_mode','deploy-pages@v4',
+   'image_status_sync_mode','continuity/publish_reader.py',
    'group: daily-compiler-pages-deploy'
  ])assert.ok(yaml.includes(expected),expected);
  assert.equal((yaml.match(/^jobs:/gm)||[]).length,1);
- assert.equal((yaml.match(/uses: actions\/deploy-pages@v4/g)||[]).length,2);
+ assert.equal((yaml.match(/continuity\/publish_reader\.py/g)||[]).length,2);
  assert.equal((yaml.match(/^    steps:/gm)||[]).length,1);
  assert.ok(yaml.trim().endsWith('if-no-files-found: warn'),'no duplicated dangling YAML tail');
  for(const expected of ['PROTECTED_SINGLE_EDITION_PACKAGE_MERGE_AUTO_ROUTE_READY','git','main_moved_or_checkout_not_exact','exactly_one_date_manifest_required',
@@ -35,7 +35,7 @@ test('protected six-image package merge starts existing release, preserving manu
  }
  const derive=yaml.indexOf('Bind exactly one protected image-package merge without manual dispatch');
  const validate=yaml.indexOf('Require protected exact-head PR/CI and active no-bypass ruleset');
- const deployment=yaml.indexOf('uses: actions/deploy-pages@v4');
+ const deployment=yaml.indexOf('continuity/publish_reader.py');
  assert.ok(derive>0&&validate>derive&&deployment>validate);
 });
 test('pre-generation admission permits proven protected merge instead of missing manual dispatch',()=>{

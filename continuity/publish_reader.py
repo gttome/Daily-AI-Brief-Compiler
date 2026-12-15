@@ -20,10 +20,35 @@ def require(ok, message):
 def commit(tree, parent, message):
     return git('commit-tree',tree,'-p',parent,'-m',message)
 
-def snapshot(root, parent, label):
+def aliases(root, day, stage, previous, entries):
+    # Git aliases point at the same reviewed binaries. Never copy media to Pages.
+    out={}
+    for line in git('ls-tree','-r',previous,'site/briefs/images/').splitlines():
+        meta,name=line.split('\t')
+        key=name[5:]
+        if not (root/key).exists():
+            require(re.fullmatch(r'briefs/images/20[0-9-]+/dab-edition-20[0-9-]+-m[0-9]{2}[.]png',key),'unknown missing image')
+            out[key]=meta.split()[2]
+    if stage!='reader':
+        receipt=json.loads(Path('build/evidence/only-image-paths-prepared.json').read_text())
+        require(receipt['edition_date']==day and len({i['route'] for i in receipt['images']})==6,'six images required')
+        for item in receipt['images']:
+            route=item['route']
+            require(re.fullmatch(f'briefs/images/{day}/dab-edition-{day}-m(01|02|10|11|12|14)[.]png',route),'invalid alias')
+            require(re.fullmatch('[a-zA-Z0-9_-]+',item['story_id']),'invalid story')
+            binary=Path('external-image-packages',day,'images',item['story_id']+'.png').read_bytes()
+            digest=hashlib.sha256(binary).hexdigest()
+            require(digest==item['sha256'],'image mismatch')
+            out[route]=git('hash-object','-w','--stdin',data=binary)
+            entries[route]=digest
+    return out
+
+def snapshot(root, parent, label, images=None):
     with tempfile.TemporaryDirectory() as tmp:
         env = dict(os.environ,GIT_INDEX_FILE=tmp+'/index')
         git('--work-tree='+str(root.resolve()),'add','--force','--all','--','.',env=env)
+        for name,obj in (images or {}).items():
+            git('update-index','--add','--cacheinfo','100644',obj,name,env=env)
         tree = git('write-tree',env=env)
     entries=git('ls-tree','-rz',tree).split('\0')
     require(all(not e or e.startswith('100644 blob ') or e.startswith('100755 blob ') for e in entries),'unsafe entry')
@@ -87,7 +112,8 @@ def run(root, day, stage):
     names.extend(str(p.relative_to(root)) for category in ('stories','videos','podcasts','briefs') for p in (root/category/day).rglob('index.html'))
     require(len(set(names))>=21 and day in (root/'index.html').read_text(),'incomplete edition')
     entries={p:hashlib.sha256((root/p).read_bytes()).hexdigest() for p in sorted(set(names))}
-    revision=snapshot(root,parent,stage+' '+day+' '+os.environ['GITHUB_RUN_ID']+'-'+os.environ['GITHUB_RUN_ATTEMPT'])
+    images=aliases(root,day,stage,old['history'],entries)
+    revision=snapshot(root,parent,stage+' '+day+' '+os.environ['GITHUB_RUN_ID']+'-'+os.environ['GITHUB_RUN_ATTEMPT'],images)
     record=dict(schema='brief-live-v1',edition=day,sequence=old['sequence']+1,stage=stage,history=revision,entries=entries)
     # Publish data before advancing the selector. A failed preflight leaves active.json unchanged.
     git('push','origin',revision+':refs/tags/reader-data-'+revision)

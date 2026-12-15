@@ -1,5 +1,7 @@
 # Immediate publication recovery
 
+December 15 owner override for all recovery. Follow [delivery cutover](DELIVERY_CUTOVER.md) first. Never retry a GitHub Pages job. Use protected main and the verified Sites reader exclusively for December 16 onward. Preserve existing history.
+
 Standing owner directive, December 14, 2026, America/Chicago
 
 Dec 14 owner directive. Never wait for the 8:55 p.m. Central Recovery Guard. At first evidence of a blocker, including during a status check, inspect the failed step immediately, start the permitted repair, retry and verify live. The guard is a fallback only. Coordinate with active writers and preserve all gates and cost limits.
