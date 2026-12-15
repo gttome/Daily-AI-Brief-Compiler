@@ -12,7 +12,7 @@ def configure():
                 continue
             s=p.read_text()
             t=s.replace(OLD,NEW).replace(OLD.replace('.',r'\.'),NEW.replace('.',r'\.'))
-            if p.name in ('verify-live.mjs','verify-publication-preservation.mjs','verify-external-image-live.mjs','audit-oct8-live.mjs'):
+            if p.name in ('verify-live.mjs','verify-reader-live-readback.mjs','verify-publication-preservation.mjs','verify-external-image-live.mjs','audit-oct8-live.mjs'):
                 t=t.replace("headers:{'Cache-Control':'no-cache'", "headers:{'X-Brief-Source':'1','Cache-Control':'no-cache'").replace("headers:{'cache-control':'no-cache'", "headers:{'X-Brief-Source':'1','cache-control':'no-cache'")
             if p.name=='verify-external-image-postrelease.mjs':
                 t=t.replace('fetchImpl(p.url)',"fetchImpl(p.url,{headers:{'X-Brief-Source':'1'}})")
@@ -23,6 +23,15 @@ def configure():
 def rendered(root, day):
     if datetime.date.fromisoformat(day).isoformat()!=day or day<'2026-12-16':
         raise ValueError('frozen edition')
+    # Calendar and feed controls contain literal URLs outside the generated HTML.
+    # Preserve calendar identifiers, CRLF and the original archived files.
+    for name in ('assets/js/rss-help.js','assets/js/calendar-reminder.js','calendar.ics'):
+        target=root/name
+        if target.is_file() and not target.is_symlink():
+            data=target.read_bytes()
+            updated=data.replace((OLD+'/Daily-AI-Brief-Compiler/').encode(),(NEW+'/Daily-AI-Brief-Compiler/').encode())
+            if updated!=data:
+                target.write_bytes(updated)
     for p in root.rglob('*'):
         if not p.is_file() or p.suffix not in ('.html','.xml','.md','.json','.ics') or p.is_symlink():
             continue
