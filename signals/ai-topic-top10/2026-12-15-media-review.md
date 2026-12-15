@@ -5821,3 +5821,3047 @@ The following compact receipts preserve exact attempts, count definitions, test 
   ]
 }
 ```
+
+## Same-pass native original recovery addendum
+
+Observed after the preserved checkpoint `c51be445d0dab20df01b0b621263dda1fc5fa619`. This continues recovery pass1 for the same base blob; no second run or job. Earlier scope and failure receipts remain the original checkpoint, not current totals.
+
+Native public HTML supplied exact metadata and counters for13 existing IDs. All13 offered English caption-track requests returned HTTP200 with zero text bytes. Current totals:55 distinct items,13 complete original articles,1 complete publisher segment transcript,0 complete AV programs,13 direct original-HTML counter observations. Research mean56.75→59.75/100; goals remain missed.
+
+The caption requests prove an access gap, not that captions do not exist. No full-read credit follows from track availability, successful requests or a playability flag. No login, token acquisition, sign-in or access-control workaround was used.
+
+| Exact video ID | Original channel | Native duration seconds | Original published timestamp | HTML viewCount | Caption text / playback |
+|---|---|---:|---|---:|---|
+| [drOg1MMECHI](https://www.youtube.com/watch?v=drOg1MMECHI) | 60 Minutes | 4861 | 2026-12-13T16:35:49-08:00 | 1438850 | 0 bytes / not tested |
+| [SNiOGPa752Q](https://www.youtube.com/watch?v=SNiOGPa752Q) | Matt Wolfe | 1508 | 2026-12-14T16:08:48-08:00 | 130339 | 0 bytes / not tested |
+| [dX2Tk0NDMuE](https://www.youtube.com/watch?v=dX2Tk0NDMuE) | Bloomberg Originals | 834 | 2026-12-14T16:00:25-08:00 | 249272 | 0 bytes / not tested |
+| [-TKvXpmISKE](https://www.youtube.com/watch?v=-TKvXpmISKE) | Greg Isenberg | 4216 | 2026-12-14T10:30:27-08:00 | 71330 | 0 bytes / not tested |
+| [hJ92nVuIqRk](https://www.youtube.com/watch?v=hJ92nVuIqRk) | RepoChad | 938 | 2026-12-14T09:00:03-08:00 | 64133 | 0 bytes / not tested |
+| [suIHOhNhgao](https://www.youtube.com/watch?v=suIHOhNhgao) | OpenAI | 1393 | 2026-12-14T11:31:56-08:00 | 2465343 | 0 bytes / not tested |
+| [8CGOcXDFyls](https://www.youtube.com/watch?v=8CGOcXDFyls) | IBM Technology | 711 | 2026-12-13T04:00:04-08:00 | 107235 | 0 bytes / not tested |
+| [AXOGHQcxBY0](https://www.youtube.com/watch?v=AXOGHQcxBY0) | AI News & Strategy Daily | Nate B Jones | 1136 | 2026-12-13T09:00:19-08:00 | 56005 | 0 bytes / not tested |
+| [EAUsj_9fHiw](https://www.youtube.com/watch?v=EAUsj_9fHiw) | Kai | 1679 | 2026-12-12T07:30:21-08:00 | 79966 | 0 bytes / not tested |
+| [CGaI4WC-hZs](https://www.youtube.com/watch?v=CGaI4WC-hZs) | Sharbel A. | 964 | 2026-12-13T07:00:19-08:00 | 56051 | 0 bytes / not tested |
+| [Wb8wy2qBLmQ](https://www.youtube.com/watch?v=Wb8wy2qBLmQ) | Auto Buyers Guide | Alex on Autos | 1106 | 2026-12-15T10:00:35-08:00 | 6971 | 0 bytes / not tested |
+| [S3NO9K2mSmU](https://www.youtube.com/watch?v=S3NO9K2mSmU) | 60 Minutes | 820 | 2026-12-13T16:21:09-08:00 | 1705934 | 0 bytes / not tested |
+| [CIJSsrLGnwI](https://www.youtube.com/watch?v=CIJSsrLGnwI) | 60 Minutes | 69 | 2026-12-11T15:08:29-08:00 | 40696 | 0 bytes / not tested |
+
+Metadata correction: the base shortened the Sharbel program title. Use the exact title in this native receipt. Several tracker/native durations differ by one second. Native counters cannot be compared with tracker or indexed values as a velocity pair.
+
+```json
+{
+  "schema_version": "top10-original-caption-recovery-v1",
+  "cycle_date": "2026-12-15",
+  "edition_date": "2026-12-16",
+  "generated_at": "2026-12-15T23:29:47Z",
+  "base_report": {
+    "commit": "06c8d7adf403646949cb04522f1d1c24ac38a816",
+    "blob_sha": "2b2a30f115ab2ef4758ccac48fdff6c9109158e3",
+    "sha256": "d5af00d15685ddf16f887c79db14465ac33e5f474f3f0a45aa070d518faacade",
+    "bytes": 198239,
+    "exact_bytes_match": true
+  },
+  "same_recovery_pass_for_base": 1,
+  "continuation_not_new_run": true,
+  "preceding_companion_checkpoint": {
+    "commit": "c51be445d0dab20df01b0b621263dda1fc5fa619",
+    "blob_sha": "5ca1e5623cb393868ab02f0c6d22c75f8e0f11af",
+    "sha256": "ab79de68ad2a8933617aed7799419f313706c83aff1beda66ddbfa47435550b3",
+    "bytes": 280188,
+    "exact_bytes_match": true
+  },
+  "prior_receipts_preserved": true,
+  "html_attempts": [
+    {
+      "video_id": "drOg1MMECHI",
+      "url": "https://www.youtube.com/watch?v=drOg1MMECHI",
+      "started_at": "2026-12-15T23:26:04.565581+00:00",
+      "method": "signed-out public original HTML request; no cookies, login or bypass",
+      "http_status": 200,
+      "bytes": 1717930,
+      "final_url": "https://www.youtube.com/watch?v=drOg1MMECHI",
+      "caption_track_field_present": true,
+      "player_details_present": true,
+      "title": "Extended Interview: Anthropic CEO Dario Amodei - YouTube",
+      "access": "public HTML only; captions not yet verified",
+      "finished_at": "2026-12-15T23:26:10.826454+00:00"
+    },
+    {
+      "video_id": "SNiOGPa752Q",
+      "url": "https://www.youtube.com/watch?v=SNiOGPa752Q",
+      "started_at": "2026-12-15T23:26:04.568130+00:00",
+      "method": "signed-out public original HTML request; no cookies, login or bypass",
+      "http_status": 200,
+      "bytes": 1847493,
+      "final_url": "https://www.youtube.com/watch?v=SNiOGPa752Q",
+      "caption_track_field_present": true,
+      "player_details_present": true,
+      "title": "GPT-6.3 Astra is WAY Better Than I Expected! - YouTube",
+      "access": "public HTML only; captions not yet verified",
+      "finished_at": "2026-12-15T23:26:10.816549+00:00"
+    },
+    {
+      "video_id": "dX2Tk0NDMuE",
+      "url": "https://www.youtube.com/watch?v=dX2Tk0NDMuE",
+      "started_at": "2026-12-15T23:26:04.569597+00:00",
+      "method": "signed-out public original HTML request; no cookies, login or bypass",
+      "http_status": 200,
+      "bytes": 1424751,
+      "final_url": "https://www.youtube.com/watch?v=dX2Tk0NDMuE",
+      "caption_track_field_present": true,
+      "player_details_present": true,
+      "title": "When Employees Turn AI Against the Company - YouTube",
+      "access": "public HTML only; captions not yet verified",
+      "finished_at": "2026-12-15T23:26:10.579097+00:00"
+    },
+    {
+      "video_id": "-TKvXpmISKE",
+      "url": "https://www.youtube.com/watch?v=-TKvXpmISKE",
+      "started_at": "2026-12-15T23:26:04.570393+00:00",
+      "method": "signed-out public original HTML request; no cookies, login or bypass",
+      "http_status": 200,
+      "bytes": 1695536,
+      "final_url": "https://www.youtube.com/watch?v=-TKvXpmISKE",
+      "caption_track_field_present": true,
+      "player_details_present": true,
+      "title": "Start 1 Person AI Agency in 2027 ($100k/mo+) - YouTube",
+      "access": "public HTML only; captions not yet verified",
+      "finished_at": "2026-12-15T23:26:10.809615+00:00"
+    },
+    {
+      "video_id": "hJ92nVuIqRk",
+      "url": "https://www.youtube.com/watch?v=hJ92nVuIqRk",
+      "started_at": "2026-12-15T23:26:04.571709+00:00",
+      "method": "signed-out public original HTML request; no cookies, login or bypass",
+      "http_status": 200,
+      "bytes": 1740004,
+      "final_url": "https://www.youtube.com/watch?v=hJ92nVuIqRk",
+      "caption_track_field_present": true,
+      "player_details_present": true,
+      "title": "We Just Got DeepSeek V4.1 Flash 1214: Way Smarter, 2x Faster - YouTube",
+      "access": "public HTML only; captions not yet verified",
+      "finished_at": "2026-12-15T23:26:10.694869+00:00"
+    },
+    {
+      "video_id": "suIHOhNhgao",
+      "url": "https://www.youtube.com/watch?v=suIHOhNhgao",
+      "started_at": "2026-12-15T23:26:04.572485+00:00",
+      "method": "signed-out public original HTML request; no cookies, login or bypass",
+      "http_status": 200,
+      "bytes": 1484308,
+      "final_url": "https://www.youtube.com/watch?v=suIHOhNhgao",
+      "caption_track_field_present": true,
+      "player_details_present": true,
+      "title": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought - YouTube",
+      "access": "public HTML only; captions not yet verified",
+      "finished_at": "2026-12-15T23:26:10.707018+00:00"
+    },
+    {
+      "video_id": "8CGOcXDFyls",
+      "url": "https://www.youtube.com/watch?v=8CGOcXDFyls",
+      "started_at": "2026-12-15T23:26:10.582283+00:00",
+      "method": "signed-out public original HTML request; no cookies, login or bypass",
+      "http_status": 200,
+      "bytes": 1557970,
+      "final_url": "https://www.youtube.com/watch?v=8CGOcXDFyls",
+      "caption_track_field_present": true,
+      "player_details_present": true,
+      "title": "What Is AI’s Dark Genie Problem? When AI Does Exactly What You Ask - YouTube",
+      "access": "public HTML only; captions not yet verified",
+      "finished_at": "2026-12-15T23:26:14.695513+00:00"
+    },
+    {
+      "video_id": "AXOGHQcxBY0",
+      "url": "https://www.youtube.com/watch?v=AXOGHQcxBY0",
+      "started_at": "2026-12-15T23:26:10.695669+00:00",
+      "method": "signed-out public original HTML request; no cookies, login or bypass",
+      "http_status": 200,
+      "bytes": 1674995,
+      "final_url": "https://www.youtube.com/watch?v=AXOGHQcxBY0",
+      "caption_track_field_present": true,
+      "player_details_present": true,
+      "title": "Lean Is The Discovery Of The Year (And It’s Not Just Because Of Security) - YouTube",
+      "access": "public HTML only; captions not yet verified",
+      "finished_at": "2026-12-15T23:26:14.591822+00:00"
+    },
+    {
+      "video_id": "EAUsj_9fHiw",
+      "url": "https://www.youtube.com/watch?v=EAUsj_9fHiw",
+      "started_at": "2026-12-15T23:26:10.708927+00:00",
+      "method": "signed-out public original HTML request; no cookies, login or bypass",
+      "http_status": 200,
+      "bytes": 1766176,
+      "final_url": "https://www.youtube.com/watch?v=EAUsj_9fHiw",
+      "caption_track_field_present": true,
+      "player_details_present": true,
+      "title": "Your Local AI Is Only a Year Behind ChatGPT and Claude - YouTube",
+      "access": "public HTML only; captions not yet verified",
+      "finished_at": "2026-12-15T23:26:15.041623+00:00"
+    },
+    {
+      "video_id": "CGaI4WC-hZs",
+      "url": "https://www.youtube.com/watch?v=CGaI4WC-hZs",
+      "started_at": "2026-12-15T23:26:10.809807+00:00",
+      "method": "signed-out public original HTML request; no cookies, login or bypass",
+      "http_status": 200,
+      "bytes": 1652659,
+      "final_url": "https://www.youtube.com/watch?v=CGaI4WC-hZs",
+      "caption_track_field_present": true,
+      "player_details_present": true,
+      "title": "Give Me 15 Minutes and I&#39;ll Make You Disgustingly Good With Hermes Agent - YouTube",
+      "access": "public HTML only; captions not yet verified",
+      "finished_at": "2026-12-15T23:26:14.850924+00:00"
+    },
+    {
+      "video_id": "Wb8wy2qBLmQ",
+      "url": "https://www.youtube.com/watch?v=Wb8wy2qBLmQ",
+      "started_at": "2026-12-15T23:26:10.817062+00:00",
+      "method": "signed-out public original HTML request; no cookies, login or bypass",
+      "http_status": 200,
+      "bytes": 1541768,
+      "final_url": "https://www.youtube.com/watch?v=Wb8wy2qBLmQ",
+      "caption_track_field_present": true,
+      "player_details_present": true,
+      "title": "Comma: openpilot 1.0 Review | Hands-Free Driving Democratized - YouTube",
+      "access": "public HTML only; captions not yet verified",
+      "finished_at": "2026-12-15T23:26:14.871840+00:00"
+    },
+    {
+      "video_id": "S3NO9K2mSmU",
+      "url": "https://www.youtube.com/watch?v=S3NO9K2mSmU",
+      "started_at": "2026-12-15T23:26:10.826529+00:00",
+      "method": "signed-out public original HTML request; no cookies, login or bypass",
+      "http_status": 200,
+      "bytes": 1495961,
+      "final_url": "https://www.youtube.com/watch?v=S3NO9K2mSmU",
+      "caption_track_field_present": true,
+      "player_details_present": true,
+      "title": "Dario Amodei: The 60 Minutes Interview - YouTube",
+      "access": "public HTML only; captions not yet verified",
+      "finished_at": "2026-12-15T23:26:14.869444+00:00"
+    },
+    {
+      "video_id": "CIJSsrLGnwI",
+      "url": "https://www.youtube.com/watch?v=CIJSsrLGnwI",
+      "started_at": "2026-12-15T23:26:14.592109+00:00",
+      "method": "signed-out public original HTML request; no cookies, login or bypass",
+      "http_status": 200,
+      "bytes": 1474630,
+      "final_url": "https://www.youtube.com/watch?v=CIJSsrLGnwI",
+      "caption_track_field_present": true,
+      "player_details_present": true,
+      "title": "Dario Amodei: “We shouldn’t build” next generation of AI models if they pose a threat - YouTube",
+      "access": "public HTML only; captions not yet verified",
+      "finished_at": "2026-12-15T23:26:18.285700+00:00"
+    }
+  ],
+  "original_program_receipts": [
+    {
+      "video_id": "drOg1MMECHI",
+      "started_at": "2026-12-15T23:27:19.110648+00:00",
+      "method": "public signed-out original HTML and offered caption-track URL, no cookies/login/bypass",
+      "identity_match": true,
+      "title": "Extended Interview: Anthropic CEO Dario Amodei",
+      "channel": "60 Minutes",
+      "duration_seconds": "4861",
+      "views": "1438850",
+      "publish_date": "2026-12-13T16:35:49-08:00",
+      "upload_date": "2026-12-13T16:35:49-08:00",
+      "live": false,
+      "playability": "OK",
+      "chosen_track": {
+        "language": "en",
+        "kind": "asr",
+        "vssId": "a.en"
+      },
+      "caption_http_status": 200,
+      "caption_bytes": 0,
+      "caption_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "cue_count": 0,
+      "caption_access": "empty or unusable offered track; no completeness credit",
+      "finished_at": "2026-12-15T23:27:27.252201+00:00",
+      "url": "https://www.youtube.com/watch?v=drOg1MMECHI",
+      "rank": 3,
+      "event_id": "amodei-60minutes-dec13",
+      "review_scope": "Original HTML metadata and offered track only; no caption body or audiovisual program",
+      "track_count": 1,
+      "direct_counter_scope": "viewCount in exact-ID original player response; HTML snapshot, no UI refresh attestation",
+      "measurement_time": null,
+      "retrieval_window": [
+        "2026-12-15T23:27:19.110648+00:00",
+        "2026-12-15T23:27:27.252201+00:00"
+      ],
+      "completeness": "NOT_PROVED",
+      "full_transcript_credit": 0,
+      "full_av_credit": 0,
+      "playback": "NOT_TESTED; playability OK is not advancing playback",
+      "av_coverage": "NONE",
+      "first_speech": null,
+      "last_speech": null,
+      "cue_order": null,
+      "cue_gaps": "UNKNOWN: offered track returned no text",
+      "timestamped_insight": null,
+      "ads_excluded_observed": null,
+      "archive_status": "NOT_CHECKED",
+      "sponsorship": "UNKNOWN; description and complete program not substantively inspected",
+      "recovery_reason": "Free native HTML remained accessible despite search-reader failures; exact offered caption URL fetched without authentication or bypass."
+    },
+    {
+      "video_id": "SNiOGPa752Q",
+      "started_at": "2026-12-15T23:27:19.111911+00:00",
+      "method": "public signed-out original HTML and offered caption-track URL, no cookies/login/bypass",
+      "identity_match": true,
+      "title": "GPT-6.3 Astra is WAY Better Than I Expected!",
+      "channel": "Matt Wolfe",
+      "duration_seconds": "1508",
+      "views": "130339",
+      "publish_date": "2026-12-14T16:08:48-08:00",
+      "upload_date": "2026-12-14T16:08:48-08:00",
+      "live": false,
+      "playability": "OK",
+      "chosen_track": {
+        "language": "en",
+        "kind": "asr",
+        "vssId": "a.en"
+      },
+      "caption_http_status": 200,
+      "caption_bytes": 0,
+      "caption_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "cue_count": 0,
+      "caption_access": "empty or unusable offered track; no completeness credit",
+      "finished_at": "2026-12-15T23:27:27.204551+00:00",
+      "url": "https://www.youtube.com/watch?v=SNiOGPa752Q",
+      "rank": 7,
+      "event_id": "gpt63-astra-dec11",
+      "review_scope": "Original HTML metadata and offered track only; no caption body or audiovisual program",
+      "track_count": 21,
+      "direct_counter_scope": "viewCount in exact-ID original player response; HTML snapshot, no UI refresh attestation",
+      "measurement_time": null,
+      "retrieval_window": [
+        "2026-12-15T23:27:19.111911+00:00",
+        "2026-12-15T23:27:27.204551+00:00"
+      ],
+      "completeness": "NOT_PROVED",
+      "full_transcript_credit": 0,
+      "full_av_credit": 0,
+      "playback": "NOT_TESTED; playability OK is not advancing playback",
+      "av_coverage": "NONE",
+      "first_speech": null,
+      "last_speech": null,
+      "cue_order": null,
+      "cue_gaps": "UNKNOWN: offered track returned no text",
+      "timestamped_insight": null,
+      "ads_excluded_observed": null,
+      "archive_status": "NOT_CHECKED",
+      "sponsorship": "UNKNOWN; description and complete program not substantively inspected",
+      "recovery_reason": "Free native HTML remained accessible despite search-reader failures; exact offered caption URL fetched without authentication or bypass."
+    },
+    {
+      "video_id": "dX2Tk0NDMuE",
+      "started_at": "2026-12-15T23:27:19.112697+00:00",
+      "method": "public signed-out original HTML and offered caption-track URL, no cookies/login/bypass",
+      "identity_match": true,
+      "title": "When Employees Turn AI Against the Company",
+      "channel": "Bloomberg Originals",
+      "duration_seconds": "834",
+      "views": "249272",
+      "publish_date": "2026-12-14T16:00:25-08:00",
+      "upload_date": "2026-12-14T16:00:25-08:00",
+      "live": false,
+      "playability": "OK",
+      "chosen_track": {
+        "language": "en",
+        "kind": null,
+        "vssId": ".en"
+      },
+      "caption_http_status": 200,
+      "caption_bytes": 0,
+      "caption_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "cue_count": 0,
+      "caption_access": "empty or unusable offered track; no completeness credit",
+      "finished_at": "2026-12-15T23:27:27.249003+00:00",
+      "url": "https://www.youtube.com/watch?v=dX2Tk0NDMuE",
+      "rank": null,
+      "event_id": null,
+      "review_scope": "Original HTML metadata and offered track only; no caption body or audiovisual program",
+      "track_count": 2,
+      "direct_counter_scope": "viewCount in exact-ID original player response; HTML snapshot, no UI refresh attestation",
+      "measurement_time": null,
+      "retrieval_window": [
+        "2026-12-15T23:27:19.112697+00:00",
+        "2026-12-15T23:27:27.249003+00:00"
+      ],
+      "completeness": "NOT_PROVED",
+      "full_transcript_credit": 0,
+      "full_av_credit": 0,
+      "playback": "NOT_TESTED; playability OK is not advancing playback",
+      "av_coverage": "NONE",
+      "first_speech": null,
+      "last_speech": null,
+      "cue_order": null,
+      "cue_gaps": "UNKNOWN: offered track returned no text",
+      "timestamped_insight": null,
+      "ads_excluded_observed": null,
+      "archive_status": "NOT_CHECKED",
+      "sponsorship": "UNKNOWN; description and complete program not substantively inspected",
+      "recovery_reason": "Free native HTML remained accessible despite search-reader failures; exact offered caption URL fetched without authentication or bypass."
+    },
+    {
+      "video_id": "-TKvXpmISKE",
+      "started_at": "2026-12-15T23:27:19.114132+00:00",
+      "method": "public signed-out original HTML and offered caption-track URL, no cookies/login/bypass",
+      "identity_match": true,
+      "title": "Start 1 Person AI Agency in 2027 ($100k/mo+)",
+      "channel": "Greg Isenberg",
+      "duration_seconds": "4216",
+      "views": "71330",
+      "publish_date": "2026-12-14T10:30:27-08:00",
+      "upload_date": "2026-12-14T10:30:27-08:00",
+      "live": false,
+      "playability": "OK",
+      "chosen_track": {
+        "language": "en",
+        "kind": "asr",
+        "vssId": "a.en"
+      },
+      "caption_http_status": 200,
+      "caption_bytes": 0,
+      "caption_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "cue_count": 0,
+      "caption_access": "empty or unusable offered track; no completeness credit",
+      "finished_at": "2026-12-15T23:27:27.192710+00:00",
+      "url": "https://www.youtube.com/watch?v=-TKvXpmISKE",
+      "rank": null,
+      "event_id": null,
+      "review_scope": "Original HTML metadata and offered track only; no caption body or audiovisual program",
+      "track_count": 21,
+      "direct_counter_scope": "viewCount in exact-ID original player response; HTML snapshot, no UI refresh attestation",
+      "measurement_time": null,
+      "retrieval_window": [
+        "2026-12-15T23:27:19.114132+00:00",
+        "2026-12-15T23:27:27.192710+00:00"
+      ],
+      "completeness": "NOT_PROVED",
+      "full_transcript_credit": 0,
+      "full_av_credit": 0,
+      "playback": "NOT_TESTED; playability OK is not advancing playback",
+      "av_coverage": "NONE",
+      "first_speech": null,
+      "last_speech": null,
+      "cue_order": null,
+      "cue_gaps": "UNKNOWN: offered track returned no text",
+      "timestamped_insight": null,
+      "ads_excluded_observed": null,
+      "archive_status": "NOT_CHECKED",
+      "sponsorship": "UNKNOWN; description and complete program not substantively inspected",
+      "recovery_reason": "Free native HTML remained accessible despite search-reader failures; exact offered caption URL fetched without authentication or bypass."
+    },
+    {
+      "video_id": "hJ92nVuIqRk",
+      "started_at": "2026-12-15T23:27:19.116960+00:00",
+      "method": "public signed-out original HTML and offered caption-track URL, no cookies/login/bypass",
+      "identity_match": true,
+      "title": "We Just Got DeepSeek V4.1 Flash 1214: Way Smarter, 2x Faster",
+      "channel": "RepoChad",
+      "duration_seconds": "938",
+      "views": "64133",
+      "publish_date": "2026-12-14T09:00:03-08:00",
+      "upload_date": "2026-12-14T09:00:03-08:00",
+      "live": false,
+      "playability": "OK",
+      "chosen_track": {
+        "language": "en",
+        "kind": "asr",
+        "vssId": "a.en"
+      },
+      "caption_http_status": 200,
+      "caption_bytes": 0,
+      "caption_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "cue_count": 0,
+      "caption_access": "empty or unusable offered track; no completeness credit",
+      "finished_at": "2026-12-15T23:27:27.250453+00:00",
+      "url": "https://www.youtube.com/watch?v=hJ92nVuIqRk",
+      "rank": 2,
+      "event_id": "deepseek-v41-flash-1214",
+      "review_scope": "Original HTML metadata and offered track only; no caption body or audiovisual program",
+      "track_count": 21,
+      "direct_counter_scope": "viewCount in exact-ID original player response; HTML snapshot, no UI refresh attestation",
+      "measurement_time": null,
+      "retrieval_window": [
+        "2026-12-15T23:27:19.116960+00:00",
+        "2026-12-15T23:27:27.250453+00:00"
+      ],
+      "completeness": "NOT_PROVED",
+      "full_transcript_credit": 0,
+      "full_av_credit": 0,
+      "playback": "NOT_TESTED; playability OK is not advancing playback",
+      "av_coverage": "NONE",
+      "first_speech": null,
+      "last_speech": null,
+      "cue_order": null,
+      "cue_gaps": "UNKNOWN: offered track returned no text",
+      "timestamped_insight": null,
+      "ads_excluded_observed": null,
+      "archive_status": "NOT_CHECKED",
+      "sponsorship": "UNKNOWN; description and complete program not substantively inspected",
+      "recovery_reason": "Free native HTML remained accessible despite search-reader failures; exact offered caption URL fetched without authentication or bypass."
+    },
+    {
+      "video_id": "suIHOhNhgao",
+      "started_at": "2026-12-15T23:27:19.118619+00:00",
+      "method": "public signed-out original HTML and offered caption-track URL, no cookies/login/bypass",
+      "identity_match": true,
+      "title": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought",
+      "channel": "OpenAI",
+      "duration_seconds": "1393",
+      "views": "2465343",
+      "publish_date": "2026-12-14T11:31:56-08:00",
+      "upload_date": "2026-12-14T11:31:56-08:00",
+      "live": true,
+      "playability": "OK",
+      "chosen_track": {
+        "language": "en",
+        "kind": "asr",
+        "vssId": "a.en"
+      },
+      "caption_http_status": 200,
+      "caption_bytes": 0,
+      "caption_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "cue_count": 0,
+      "caption_access": "empty or unusable offered track; no completeness credit",
+      "finished_at": "2026-12-15T23:27:27.244908+00:00",
+      "url": "https://www.youtube.com/watch?v=suIHOhNhgao",
+      "rank": 1,
+      "event_id": "skydive-desktop-launch-dec14",
+      "review_scope": "Original HTML metadata and offered track only; no caption body or audiovisual program",
+      "track_count": 21,
+      "direct_counter_scope": "viewCount in exact-ID original player response; HTML snapshot, no UI refresh attestation",
+      "measurement_time": null,
+      "retrieval_window": [
+        "2026-12-15T23:27:19.118619+00:00",
+        "2026-12-15T23:27:27.244908+00:00"
+      ],
+      "completeness": "NOT_PROVED",
+      "full_transcript_credit": 0,
+      "full_av_credit": 0,
+      "playback": "NOT_TESTED; playability OK is not advancing playback",
+      "av_coverage": "NONE",
+      "first_speech": null,
+      "last_speech": null,
+      "cue_order": null,
+      "cue_gaps": "UNKNOWN: offered track returned no text",
+      "timestamped_insight": null,
+      "ads_excluded_observed": null,
+      "archive_status": "NOT_CHECKED",
+      "sponsorship": "UNKNOWN; description and complete program not substantively inspected",
+      "recovery_reason": "Free native HTML remained accessible despite search-reader failures; exact offered caption URL fetched without authentication or bypass."
+    },
+    {
+      "video_id": "8CGOcXDFyls",
+      "started_at": "2026-12-15T23:27:27.193470+00:00",
+      "method": "public signed-out original HTML and offered caption-track URL, no cookies/login/bypass",
+      "identity_match": true,
+      "title": "What Is AI’s Dark Genie Problem? When AI Does Exactly What You Ask",
+      "channel": "IBM Technology",
+      "duration_seconds": "711",
+      "views": "107235",
+      "publish_date": "2026-12-13T04:00:04-08:00",
+      "upload_date": "2026-12-13T04:00:04-08:00",
+      "live": false,
+      "playability": "OK",
+      "chosen_track": {
+        "language": "en",
+        "kind": null,
+        "vssId": ".en"
+      },
+      "caption_http_status": 200,
+      "caption_bytes": 0,
+      "caption_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "cue_count": 0,
+      "caption_access": "empty or unusable offered track; no completeness credit",
+      "finished_at": "2026-12-15T23:27:33.976409+00:00",
+      "url": "https://www.youtube.com/watch?v=8CGOcXDFyls",
+      "rank": null,
+      "event_id": null,
+      "review_scope": "Original HTML metadata and offered track only; no caption body or audiovisual program",
+      "track_count": 2,
+      "direct_counter_scope": "viewCount in exact-ID original player response; HTML snapshot, no UI refresh attestation",
+      "measurement_time": null,
+      "retrieval_window": [
+        "2026-12-15T23:27:27.193470+00:00",
+        "2026-12-15T23:27:33.976409+00:00"
+      ],
+      "completeness": "NOT_PROVED",
+      "full_transcript_credit": 0,
+      "full_av_credit": 0,
+      "playback": "NOT_TESTED; playability OK is not advancing playback",
+      "av_coverage": "NONE",
+      "first_speech": null,
+      "last_speech": null,
+      "cue_order": null,
+      "cue_gaps": "UNKNOWN: offered track returned no text",
+      "timestamped_insight": null,
+      "ads_excluded_observed": null,
+      "archive_status": "NOT_CHECKED",
+      "sponsorship": "UNKNOWN; description and complete program not substantively inspected",
+      "recovery_reason": "Free native HTML remained accessible despite search-reader failures; exact offered caption URL fetched without authentication or bypass."
+    },
+    {
+      "video_id": "AXOGHQcxBY0",
+      "started_at": "2026-12-15T23:27:27.205170+00:00",
+      "method": "public signed-out original HTML and offered caption-track URL, no cookies/login/bypass",
+      "identity_match": true,
+      "title": "Lean Is The Discovery Of The Year (And It’s Not Just Because Of Security)",
+      "channel": "AI News & Strategy Daily | Nate B Jones",
+      "duration_seconds": "1136",
+      "views": "56005",
+      "publish_date": "2026-12-13T09:00:19-08:00",
+      "upload_date": "2026-12-13T09:00:19-08:00",
+      "live": false,
+      "playability": "OK",
+      "chosen_track": {
+        "language": "en",
+        "kind": "asr",
+        "vssId": "a.en"
+      },
+      "caption_http_status": 200,
+      "caption_bytes": 0,
+      "caption_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "cue_count": 0,
+      "caption_access": "empty or unusable offered track; no completeness credit",
+      "finished_at": "2026-12-15T23:27:33.981931+00:00",
+      "url": "https://www.youtube.com/watch?v=AXOGHQcxBY0",
+      "rank": null,
+      "event_id": null,
+      "review_scope": "Original HTML metadata and offered track only; no caption body or audiovisual program",
+      "track_count": 21,
+      "direct_counter_scope": "viewCount in exact-ID original player response; HTML snapshot, no UI refresh attestation",
+      "measurement_time": null,
+      "retrieval_window": [
+        "2026-12-15T23:27:27.205170+00:00",
+        "2026-12-15T23:27:33.981931+00:00"
+      ],
+      "completeness": "NOT_PROVED",
+      "full_transcript_credit": 0,
+      "full_av_credit": 0,
+      "playback": "NOT_TESTED; playability OK is not advancing playback",
+      "av_coverage": "NONE",
+      "first_speech": null,
+      "last_speech": null,
+      "cue_order": null,
+      "cue_gaps": "UNKNOWN: offered track returned no text",
+      "timestamped_insight": null,
+      "ads_excluded_observed": null,
+      "archive_status": "NOT_CHECKED",
+      "sponsorship": "UNKNOWN; description and complete program not substantively inspected",
+      "recovery_reason": "Free native HTML remained accessible despite search-reader failures; exact offered caption URL fetched without authentication or bypass."
+    },
+    {
+      "video_id": "EAUsj_9fHiw",
+      "started_at": "2026-12-15T23:27:27.248292+00:00",
+      "method": "public signed-out original HTML and offered caption-track URL, no cookies/login/bypass",
+      "identity_match": true,
+      "title": "Your Local AI Is Only a Year Behind ChatGPT and Claude",
+      "channel": "Kai",
+      "duration_seconds": "1679",
+      "views": "79966",
+      "publish_date": "2026-12-12T07:30:21-08:00",
+      "upload_date": "2026-12-12T07:30:21-08:00",
+      "live": false,
+      "playability": "OK",
+      "chosen_track": {
+        "language": "en",
+        "kind": "asr",
+        "vssId": "a.en"
+      },
+      "caption_http_status": 200,
+      "caption_bytes": 0,
+      "caption_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "cue_count": 0,
+      "caption_access": "empty or unusable offered track; no completeness credit",
+      "finished_at": "2026-12-15T23:27:33.935665+00:00",
+      "url": "https://www.youtube.com/watch?v=EAUsj_9fHiw",
+      "rank": null,
+      "event_id": null,
+      "review_scope": "Original HTML metadata and offered track only; no caption body or audiovisual program",
+      "track_count": 1,
+      "direct_counter_scope": "viewCount in exact-ID original player response; HTML snapshot, no UI refresh attestation",
+      "measurement_time": null,
+      "retrieval_window": [
+        "2026-12-15T23:27:27.248292+00:00",
+        "2026-12-15T23:27:33.935665+00:00"
+      ],
+      "completeness": "NOT_PROVED",
+      "full_transcript_credit": 0,
+      "full_av_credit": 0,
+      "playback": "NOT_TESTED; playability OK is not advancing playback",
+      "av_coverage": "NONE",
+      "first_speech": null,
+      "last_speech": null,
+      "cue_order": null,
+      "cue_gaps": "UNKNOWN: offered track returned no text",
+      "timestamped_insight": null,
+      "ads_excluded_observed": null,
+      "archive_status": "NOT_CHECKED",
+      "sponsorship": "UNKNOWN; description and complete program not substantively inspected",
+      "recovery_reason": "Free native HTML remained accessible despite search-reader failures; exact offered caption URL fetched without authentication or bypass."
+    },
+    {
+      "video_id": "CGaI4WC-hZs",
+      "started_at": "2026-12-15T23:27:27.249407+00:00",
+      "method": "public signed-out original HTML and offered caption-track URL, no cookies/login/bypass",
+      "identity_match": true,
+      "title": "Give Me 15 Minutes and I'll Make You Disgustingly Good With Hermes Agent",
+      "channel": "Sharbel A.",
+      "duration_seconds": "964",
+      "views": "56051",
+      "publish_date": "2026-12-13T07:00:19-08:00",
+      "upload_date": "2026-12-13T07:00:19-08:00",
+      "live": false,
+      "playability": "OK",
+      "chosen_track": {
+        "language": "en",
+        "kind": "asr",
+        "vssId": "a.en"
+      },
+      "caption_http_status": 200,
+      "caption_bytes": 0,
+      "caption_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "cue_count": 0,
+      "caption_access": "empty or unusable offered track; no completeness credit",
+      "finished_at": "2026-12-15T23:27:33.933907+00:00",
+      "url": "https://www.youtube.com/watch?v=CGaI4WC-hZs",
+      "rank": null,
+      "event_id": null,
+      "review_scope": "Original HTML metadata and offered track only; no caption body or audiovisual program",
+      "track_count": 8,
+      "direct_counter_scope": "viewCount in exact-ID original player response; HTML snapshot, no UI refresh attestation",
+      "measurement_time": null,
+      "retrieval_window": [
+        "2026-12-15T23:27:27.249407+00:00",
+        "2026-12-15T23:27:33.933907+00:00"
+      ],
+      "completeness": "NOT_PROVED",
+      "full_transcript_credit": 0,
+      "full_av_credit": 0,
+      "playback": "NOT_TESTED; playability OK is not advancing playback",
+      "av_coverage": "NONE",
+      "first_speech": null,
+      "last_speech": null,
+      "cue_order": null,
+      "cue_gaps": "UNKNOWN: offered track returned no text",
+      "timestamped_insight": null,
+      "ads_excluded_observed": null,
+      "archive_status": "NOT_CHECKED",
+      "sponsorship": "UNKNOWN; description and complete program not substantively inspected",
+      "recovery_reason": "Free native HTML remained accessible despite search-reader failures; exact offered caption URL fetched without authentication or bypass."
+    },
+    {
+      "video_id": "Wb8wy2qBLmQ",
+      "started_at": "2026-12-15T23:27:27.251868+00:00",
+      "method": "public signed-out original HTML and offered caption-track URL, no cookies/login/bypass",
+      "identity_match": true,
+      "title": "Comma: openpilot 1.0 Review | Hands-Free Driving Democratized",
+      "channel": "Auto Buyers Guide | Alex on Autos",
+      "duration_seconds": "1106",
+      "views": "6971",
+      "publish_date": "2026-12-15T10:00:35-08:00",
+      "upload_date": "2026-12-15T10:00:35-08:00",
+      "live": false,
+      "playability": "OK",
+      "chosen_track": {
+        "language": "en",
+        "kind": "asr",
+        "vssId": "a.en"
+      },
+      "caption_http_status": 200,
+      "caption_bytes": 0,
+      "caption_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "cue_count": 0,
+      "caption_access": "empty or unusable offered track; no completeness credit",
+      "finished_at": "2026-12-15T23:27:34.051687+00:00",
+      "url": "https://www.youtube.com/watch?v=Wb8wy2qBLmQ",
+      "rank": 5,
+      "event_id": "openpilot10-release-dec15",
+      "review_scope": "Original HTML metadata and offered track only; no caption body or audiovisual program",
+      "track_count": 21,
+      "direct_counter_scope": "viewCount in exact-ID original player response; HTML snapshot, no UI refresh attestation",
+      "measurement_time": null,
+      "retrieval_window": [
+        "2026-12-15T23:27:27.251868+00:00",
+        "2026-12-15T23:27:34.051687+00:00"
+      ],
+      "completeness": "NOT_PROVED",
+      "full_transcript_credit": 0,
+      "full_av_credit": 0,
+      "playback": "NOT_TESTED; playability OK is not advancing playback",
+      "av_coverage": "NONE",
+      "first_speech": null,
+      "last_speech": null,
+      "cue_order": null,
+      "cue_gaps": "UNKNOWN: offered track returned no text",
+      "timestamped_insight": null,
+      "ads_excluded_observed": null,
+      "archive_status": "NOT_CHECKED",
+      "sponsorship": "UNKNOWN; description and complete program not substantively inspected",
+      "recovery_reason": "Free native HTML remained accessible despite search-reader failures; exact offered caption URL fetched without authentication or bypass."
+    },
+    {
+      "video_id": "S3NO9K2mSmU",
+      "started_at": "2026-12-15T23:27:27.252471+00:00",
+      "method": "public signed-out original HTML and offered caption-track URL, no cookies/login/bypass",
+      "identity_match": true,
+      "title": "Dario Amodei: The 60 Minutes Interview",
+      "channel": "60 Minutes",
+      "duration_seconds": "820",
+      "views": "1705934",
+      "publish_date": "2026-12-13T16:21:09-08:00",
+      "upload_date": "2026-12-13T16:21:09-08:00",
+      "live": false,
+      "playability": "OK",
+      "chosen_track": {
+        "language": "en",
+        "kind": "asr",
+        "vssId": "a.en"
+      },
+      "caption_http_status": 200,
+      "caption_bytes": 0,
+      "caption_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "cue_count": 0,
+      "caption_access": "empty or unusable offered track; no completeness credit",
+      "finished_at": "2026-12-15T23:27:33.979996+00:00",
+      "url": "https://www.youtube.com/watch?v=S3NO9K2mSmU",
+      "rank": 3,
+      "event_id": "amodei-60minutes-dec13",
+      "review_scope": "Original HTML metadata and offered track only; no caption body or audiovisual program",
+      "track_count": 1,
+      "direct_counter_scope": "viewCount in exact-ID original player response; HTML snapshot, no UI refresh attestation",
+      "measurement_time": null,
+      "retrieval_window": [
+        "2026-12-15T23:27:27.252471+00:00",
+        "2026-12-15T23:27:33.979996+00:00"
+      ],
+      "completeness": "NOT_PROVED",
+      "full_transcript_credit": 0,
+      "full_av_credit": 0,
+      "playback": "NOT_TESTED; playability OK is not advancing playback",
+      "av_coverage": "NONE",
+      "first_speech": null,
+      "last_speech": null,
+      "cue_order": null,
+      "cue_gaps": "UNKNOWN: offered track returned no text",
+      "timestamped_insight": null,
+      "ads_excluded_observed": null,
+      "archive_status": "NOT_CHECKED",
+      "sponsorship": "UNKNOWN; description and complete program not substantively inspected",
+      "recovery_reason": "Free native HTML remained accessible despite search-reader failures; exact offered caption URL fetched without authentication or bypass."
+    },
+    {
+      "video_id": "CIJSsrLGnwI",
+      "started_at": "2026-12-15T23:27:33.934177+00:00",
+      "method": "public signed-out original HTML and offered caption-track URL, no cookies/login/bypass",
+      "identity_match": true,
+      "title": "Dario Amodei: “We shouldn’t build” next generation of AI models if they pose a threat",
+      "channel": "60 Minutes",
+      "duration_seconds": "69",
+      "views": "40696",
+      "publish_date": "2026-12-11T15:08:29-08:00",
+      "upload_date": "2026-12-11T15:08:29-08:00",
+      "live": false,
+      "playability": "OK",
+      "chosen_track": {
+        "language": "en",
+        "kind": "asr",
+        "vssId": "a.en"
+      },
+      "caption_http_status": 200,
+      "caption_bytes": 0,
+      "caption_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "cue_count": 0,
+      "caption_access": "empty or unusable offered track; no completeness credit",
+      "finished_at": "2026-12-15T23:27:43.976551+00:00",
+      "url": "https://www.youtube.com/watch?v=CIJSsrLGnwI",
+      "rank": null,
+      "event_id": null,
+      "review_scope": "Original HTML metadata and offered track only; no caption body or audiovisual program",
+      "track_count": 1,
+      "direct_counter_scope": "viewCount in exact-ID original player response; HTML snapshot, no UI refresh attestation",
+      "measurement_time": null,
+      "retrieval_window": [
+        "2026-12-15T23:27:33.934177+00:00",
+        "2026-12-15T23:27:43.976551+00:00"
+      ],
+      "completeness": "NOT_PROVED",
+      "full_transcript_credit": 0,
+      "full_av_credit": 0,
+      "playback": "NOT_TESTED; playability OK is not advancing playback",
+      "av_coverage": "NONE",
+      "first_speech": null,
+      "last_speech": null,
+      "cue_order": null,
+      "cue_gaps": "UNKNOWN: offered track returned no text",
+      "timestamped_insight": null,
+      "ads_excluded_observed": null,
+      "archive_status": "NOT_CHECKED",
+      "sponsorship": "UNKNOWN; description and complete program not substantively inspected",
+      "recovery_reason": "Free native HTML remained accessible despite search-reader failures; exact offered caption URL fetched without authentication or bypass."
+    }
+  ],
+  "scope_after_native_recovery": {
+    "screened_distinct_items": 55,
+    "retained_distinct_items": 34,
+    "category_counts": {
+      "video": {
+        "screened": 13,
+        "retained": 6
+      },
+      "original_document": {
+        "screened": 17,
+        "retained": 13
+      },
+      "independent_report": {
+        "screened": 5,
+        "retained": 3
+      },
+      "public_discussion": {
+        "screened": 20,
+        "retained": 12
+      }
+    },
+    "new_metadata_screened_records": 13,
+    "new_metadata_distinct_channels": 11,
+    "combined_observation_records": 26,
+    "combined_unique_video_ids": 13,
+    "videos_watched": 0,
+    "full_video_reviews": 0,
+    "full_audiovisual_reviews": 0,
+    "full_original_articles": 13,
+    "complete_original_product_pages": 1,
+    "full_publisher_transcripts_read": 1,
+    "full_transcript_scope": "CBS published 13:40 segment only; no credit to the 81:01 extended interview",
+    "complete_public_discussion_threads_read": 2,
+    "partial_original_articles": 2,
+    "direct_counter_verifications": 13,
+    "direct_youtube_counter_verifications": 13,
+    "public_platform_counter_observations": 7,
+    "all_video_comparable_pairs": 4,
+    "ranked_topics_with_comparable_pairs": 1,
+    "standing_sources_eligible": 68,
+    "standing_additions_attempted": 22,
+    "pilot_routes_attempted": 21,
+    "route_checks_are_not_items": true,
+    "event_candidates_screened": 28,
+    "event_candidate_goal": [
+      30,
+      50
+    ],
+    "limitations": [
+      "This is a bounded, unfinished sample, not global attention measurement.",
+      "43 route checks are counted separately from 55 canonical source items after recovery; base47 preserved.",
+      "All production/selection/playback outcomes remain pending.",
+      "Thirteen original HTML counter snapshots are separate from earlier indexed/tracker data. No direct-source velocity pair exists."
+    ],
+    "base_screened": 47,
+    "new_source_items": 8,
+    "base_full_original_articles": 8,
+    "additional_full_original_articles": 5,
+    "combined_cross_role_counts": null,
+    "direct_counter_scope": "Exact original HTML player-response counters; not UI-refresh counters or playback checks",
+    "native_caption_tracks_offered": 13,
+    "native_caption_requests": 13,
+    "native_caption_requests_with_text": 0,
+    "new_full_transcripts_from_native_route": 0
+  },
+  "quality_after_native_recovery": {
+    "before_base_mean": 56.75,
+    "intermediate_mean": 57.5,
+    "final_mean": 59.75,
+    "topic_denominator": 10,
+    "test_denominator": 100,
+    "goal": 85,
+    "items": [
+      {
+        "rank": 1,
+        "topic_id": "skydive-desktop-launch-dec14",
+        "score": 62.5,
+        "denominator": 100,
+        "tests": [
+          {
+            "test": "primary_inspected",
+            "weight": 10,
+            "passed": true,
+            "awarded": 10,
+            "evidence_urls": [
+              "https://openai.com/index/meet-skydive/",
+              "https://www.youtube.com/watch?v=suIHOhNhgao",
+              "https://x.com/OpenAI/status/2132557293476823050",
+              "https://www.fmkorea.com/10658150222",
+              "https://www.axios.com/newsletters/axios-ai-plus",
+              "https://www.reuters.com/technology/what-is-openais-skydive-how-does-it-let-chatgpt-run-your-computer-2026-12-15/"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "bounded_claim_supported",
+            "weight": 10,
+            "passed": true,
+            "awarded": 10,
+            "evidence_urls": [
+              "https://openai.com/index/meet-skydive/",
+              "https://www.youtube.com/watch?v=suIHOhNhgao",
+              "https://x.com/OpenAI/status/2132557293476823050",
+              "https://www.fmkorea.com/10658150222",
+              "https://www.axios.com/newsletters/axios-ai-plus",
+              "https://www.reuters.com/technology/what-is-openais-skydive-how-does-it-let-chatgpt-run-your-computer-2026-12-15/"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "two_independent_attention_families",
+            "weight": 10,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://openai.com/index/meet-skydive/",
+              "https://www.youtube.com/watch?v=suIHOhNhgao",
+              "https://x.com/OpenAI/status/2132557293476823050",
+              "https://www.fmkorea.com/10658150222",
+              "https://www.axios.com/newsletters/axios-ai-plus",
+              "https://www.reuters.com/technology/what-is-openais-skydive-how-does-it-let-chatgpt-run-your-computer-2026-12-15/"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "three_independent_attention_families",
+            "weight": 10,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://openai.com/index/meet-skydive/",
+              "https://www.youtube.com/watch?v=suIHOhNhgao",
+              "https://x.com/OpenAI/status/2132557293476823050",
+              "https://www.fmkorea.com/10658150222",
+              "https://www.axios.com/newsletters/axios-ai-plus",
+              "https://www.reuters.com/technology/what-is-openais-skydive-how-does-it-let-chatgpt-run-your-computer-2026-12-15/"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "complete_primary",
+            "weight": 7.5,
+            "passed": true,
+            "awarded": 7.5,
+            "evidence_urls": [
+              "https://openai.com/index/meet-skydive/",
+              "https://www.youtube.com/watch?v=suIHOhNhgao",
+              "https://x.com/OpenAI/status/2132557293476823050",
+              "https://www.fmkorea.com/10658150222",
+              "https://www.axios.com/newsletters/axios-ai-plus",
+              "https://www.reuters.com/technology/what-is-openais-skydive-how-does-it-let-chatgpt-run-your-computer-2026-12-15/"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "complete_independent_treatment",
+            "weight": 7.5,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://openai.com/index/meet-skydive/",
+              "https://www.youtube.com/watch?v=suIHOhNhgao",
+              "https://x.com/OpenAI/status/2132557293476823050",
+              "https://www.fmkorea.com/10658150222",
+              "https://www.axios.com/newsletters/axios-ai-plus",
+              "https://www.reuters.com/technology/what-is-openais-skydive-how-does-it-let-chatgpt-run-your-computer-2026-12-15/"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "dated_event_attention",
+            "weight": 7.5,
+            "passed": true,
+            "awarded": 7.5,
+            "evidence_urls": [
+              "https://openai.com/index/meet-skydive/",
+              "https://www.youtube.com/watch?v=suIHOhNhgao",
+              "https://x.com/OpenAI/status/2132557293476823050",
+              "https://www.fmkorea.com/10658150222",
+              "https://www.axios.com/newsletters/axios-ai-plus",
+              "https://www.reuters.com/technology/what-is-openais-skydive-how-does-it-let-chatgpt-run-your-computer-2026-12-15/"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "direct_counter_observed",
+            "weight": 7.5,
+            "passed": true,
+            "awarded": 7.5,
+            "evidence_urls": [
+              "https://openai.com/index/meet-skydive/",
+              "https://www.youtube.com/watch?v=suIHOhNhgao",
+              "https://x.com/OpenAI/status/2132557293476823050",
+              "https://www.fmkorea.com/10658150222",
+              "https://www.axios.com/newsletters/axios-ai-plus",
+              "https://www.reuters.com/technology/what-is-openais-skydive-how-does-it-let-chatgpt-run-your-computer-2026-12-15/"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "event_confirmed_within_24h",
+            "weight": 5,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://openai.com/index/meet-skydive/",
+              "https://www.youtube.com/watch?v=suIHOhNhgao",
+              "https://x.com/OpenAI/status/2132557293476823050",
+              "https://www.fmkorea.com/10658150222",
+              "https://www.axios.com/newsletters/axios-ai-plus",
+              "https://www.reuters.com/technology/what-is-openais-skydive-how-does-it-let-chatgpt-run-your-computer-2026-12-15/"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "valid_same_item_velocity_pair",
+            "weight": 5,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://openai.com/index/meet-skydive/",
+              "https://www.youtube.com/watch?v=suIHOhNhgao",
+              "https://x.com/OpenAI/status/2132557293476823050",
+              "https://www.fmkorea.com/10658150222",
+              "https://www.axios.com/newsletters/axios-ai-plus",
+              "https://www.reuters.com/technology/what-is-openais-skydive-how-does-it-let-chatgpt-run-your-computer-2026-12-15/"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "two_evidence_types",
+            "weight": 5,
+            "passed": true,
+            "awarded": 5,
+            "evidence_urls": [
+              "https://openai.com/index/meet-skydive/",
+              "https://www.youtube.com/watch?v=suIHOhNhgao",
+              "https://x.com/OpenAI/status/2132557293476823050",
+              "https://www.fmkorea.com/10658150222",
+              "https://www.axios.com/newsletters/axios-ai-plus",
+              "https://www.reuters.com/technology/what-is-openais-skydive-how-does-it-let-chatgpt-run-your-computer-2026-12-15/"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "three_evidence_types",
+            "weight": 5,
+            "passed": true,
+            "awarded": 5,
+            "evidence_urls": [
+              "https://openai.com/index/meet-skydive/",
+              "https://www.youtube.com/watch?v=suIHOhNhgao",
+              "https://x.com/OpenAI/status/2132557293476823050",
+              "https://www.fmkorea.com/10658150222",
+              "https://www.axios.com/newsletters/axios-ai-plus",
+              "https://www.reuters.com/technology/what-is-openais-skydive-how-does-it-let-chatgpt-run-your-computer-2026-12-15/"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "contrary_search_logged",
+            "weight": 2.5,
+            "passed": true,
+            "awarded": 2.5,
+            "evidence_urls": [
+              "https://openai.com/index/meet-skydive/",
+              "https://www.youtube.com/watch?v=suIHOhNhgao",
+              "https://x.com/OpenAI/status/2132557293476823050",
+              "https://www.fmkorea.com/10658150222",
+              "https://www.axios.com/newsletters/axios-ai-plus",
+              "https://www.reuters.com/technology/what-is-openais-skydive-how-does-it-let-chatgpt-run-your-computer-2026-12-15/"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "limitation_reflected",
+            "weight": 2.5,
+            "passed": true,
+            "awarded": 2.5,
+            "evidence_urls": [
+              "https://openai.com/index/meet-skydive/",
+              "https://www.youtube.com/watch?v=suIHOhNhgao",
+              "https://x.com/OpenAI/status/2132557293476823050",
+              "https://www.fmkorea.com/10658150222",
+              "https://www.axios.com/newsletters/axios-ai-plus",
+              "https://www.reuters.com/technology/what-is-openais-skydive-how-does-it-let-chatgpt-run-your-computer-2026-12-15/"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "dated_urls",
+            "weight": 2.5,
+            "passed": true,
+            "awarded": 2.5,
+            "evidence_urls": [
+              "https://openai.com/index/meet-skydive/",
+              "https://www.youtube.com/watch?v=suIHOhNhgao",
+              "https://x.com/OpenAI/status/2132557293476823050",
+              "https://www.fmkorea.com/10658150222",
+              "https://www.axios.com/newsletters/axios-ai-plus",
+              "https://www.reuters.com/technology/what-is-openais-skydive-how-does-it-let-chatgpt-run-your-computer-2026-12-15/"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "scope_and_provenance",
+            "weight": 2.5,
+            "passed": true,
+            "awarded": 2.5,
+            "evidence_urls": [
+              "https://openai.com/index/meet-skydive/",
+              "https://www.youtube.com/watch?v=suIHOhNhgao",
+              "https://x.com/OpenAI/status/2132557293476823050",
+              "https://www.fmkorea.com/10658150222",
+              "https://www.axios.com/newsletters/axios-ai-plus",
+              "https://www.reuters.com/technology/what-is-openais-skydive-how-does-it-let-chatgpt-run-your-computer-2026-12-15/"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          }
+        ],
+        "missing_goal": "Below 85; targeted recovery required; score is not popularity or a publication gate."
+      },
+      {
+        "rank": 2,
+        "topic_id": "deepseek-v41-flash-1214",
+        "score": 62.5,
+        "denominator": 100,
+        "tests": [
+          {
+            "test": "primary_inspected",
+            "weight": 10,
+            "passed": true,
+            "awarded": 10,
+            "evidence_urls": [
+              "https://api-docs.deepseek.com/news/news261214/",
+              "https://www.youtube.com/watch?v=hJ92nVuIqRk",
+              "https://x.com/deepseek_ai/status/2132452693746864478",
+              "https://www.reddit.com/r/DeepSeek/comments/1ykl3cz/psa_deepseekv41flash1214_released/",
+              "https://vercel.com/changelog/deepseek-v4-1-flash-1214-now-available-on-ai-gateway"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "bounded_claim_supported",
+            "weight": 10,
+            "passed": true,
+            "awarded": 10,
+            "evidence_urls": [
+              "https://api-docs.deepseek.com/news/news261214/",
+              "https://www.youtube.com/watch?v=hJ92nVuIqRk",
+              "https://x.com/deepseek_ai/status/2132452693746864478",
+              "https://www.reddit.com/r/DeepSeek/comments/1ykl3cz/psa_deepseekv41flash1214_released/",
+              "https://vercel.com/changelog/deepseek-v4-1-flash-1214-now-available-on-ai-gateway"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "two_independent_attention_families",
+            "weight": 10,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://api-docs.deepseek.com/news/news261214/",
+              "https://www.youtube.com/watch?v=hJ92nVuIqRk",
+              "https://x.com/deepseek_ai/status/2132452693746864478",
+              "https://www.reddit.com/r/DeepSeek/comments/1ykl3cz/psa_deepseekv41flash1214_released/",
+              "https://vercel.com/changelog/deepseek-v4-1-flash-1214-now-available-on-ai-gateway"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "three_independent_attention_families",
+            "weight": 10,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://api-docs.deepseek.com/news/news261214/",
+              "https://www.youtube.com/watch?v=hJ92nVuIqRk",
+              "https://x.com/deepseek_ai/status/2132452693746864478",
+              "https://www.reddit.com/r/DeepSeek/comments/1ykl3cz/psa_deepseekv41flash1214_released/",
+              "https://vercel.com/changelog/deepseek-v4-1-flash-1214-now-available-on-ai-gateway"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "complete_primary",
+            "weight": 7.5,
+            "passed": true,
+            "awarded": 7.5,
+            "evidence_urls": [
+              "https://api-docs.deepseek.com/news/news261214/",
+              "https://www.youtube.com/watch?v=hJ92nVuIqRk",
+              "https://x.com/deepseek_ai/status/2132452693746864478",
+              "https://www.reddit.com/r/DeepSeek/comments/1ykl3cz/psa_deepseekv41flash1214_released/",
+              "https://vercel.com/changelog/deepseek-v4-1-flash-1214-now-available-on-ai-gateway"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "complete_independent_treatment",
+            "weight": 7.5,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://api-docs.deepseek.com/news/news261214/",
+              "https://www.youtube.com/watch?v=hJ92nVuIqRk",
+              "https://x.com/deepseek_ai/status/2132452693746864478",
+              "https://www.reddit.com/r/DeepSeek/comments/1ykl3cz/psa_deepseekv41flash1214_released/",
+              "https://vercel.com/changelog/deepseek-v4-1-flash-1214-now-available-on-ai-gateway"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "dated_event_attention",
+            "weight": 7.5,
+            "passed": true,
+            "awarded": 7.5,
+            "evidence_urls": [
+              "https://api-docs.deepseek.com/news/news261214/",
+              "https://www.youtube.com/watch?v=hJ92nVuIqRk",
+              "https://x.com/deepseek_ai/status/2132452693746864478",
+              "https://www.reddit.com/r/DeepSeek/comments/1ykl3cz/psa_deepseekv41flash1214_released/",
+              "https://vercel.com/changelog/deepseek-v4-1-flash-1214-now-available-on-ai-gateway"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "direct_counter_observed",
+            "weight": 7.5,
+            "passed": true,
+            "awarded": 7.5,
+            "evidence_urls": [
+              "https://www.youtube.com/watch?v=hJ92nVuIqRk"
+            ],
+            "reason": "Exact-ID original YouTube player-response viewCount observed; measurement clock unknown, retrieval window recorded. No growth or playback credit."
+          },
+          {
+            "test": "event_confirmed_within_24h",
+            "weight": 5,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://api-docs.deepseek.com/news/news261214/",
+              "https://www.youtube.com/watch?v=hJ92nVuIqRk",
+              "https://x.com/deepseek_ai/status/2132452693746864478",
+              "https://www.reddit.com/r/DeepSeek/comments/1ykl3cz/psa_deepseekv41flash1214_released/",
+              "https://vercel.com/changelog/deepseek-v4-1-flash-1214-now-available-on-ai-gateway"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "valid_same_item_velocity_pair",
+            "weight": 5,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://api-docs.deepseek.com/news/news261214/",
+              "https://www.youtube.com/watch?v=hJ92nVuIqRk",
+              "https://x.com/deepseek_ai/status/2132452693746864478",
+              "https://www.reddit.com/r/DeepSeek/comments/1ykl3cz/psa_deepseekv41flash1214_released/",
+              "https://vercel.com/changelog/deepseek-v4-1-flash-1214-now-available-on-ai-gateway"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "two_evidence_types",
+            "weight": 5,
+            "passed": true,
+            "awarded": 5,
+            "evidence_urls": [
+              "https://api-docs.deepseek.com/news/news261214/",
+              "https://www.youtube.com/watch?v=hJ92nVuIqRk",
+              "https://x.com/deepseek_ai/status/2132452693746864478",
+              "https://www.reddit.com/r/DeepSeek/comments/1ykl3cz/psa_deepseekv41flash1214_released/",
+              "https://vercel.com/changelog/deepseek-v4-1-flash-1214-now-available-on-ai-gateway"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "three_evidence_types",
+            "weight": 5,
+            "passed": true,
+            "awarded": 5,
+            "evidence_urls": [
+              "https://api-docs.deepseek.com/news/news261214/",
+              "https://www.youtube.com/watch?v=hJ92nVuIqRk",
+              "https://x.com/deepseek_ai/status/2132452693746864478",
+              "https://www.reddit.com/r/DeepSeek/comments/1ykl3cz/psa_deepseekv41flash1214_released/",
+              "https://vercel.com/changelog/deepseek-v4-1-flash-1214-now-available-on-ai-gateway"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "contrary_search_logged",
+            "weight": 2.5,
+            "passed": true,
+            "awarded": 2.5,
+            "evidence_urls": [
+              "https://api-docs.deepseek.com/news/news261214/",
+              "https://www.youtube.com/watch?v=hJ92nVuIqRk",
+              "https://x.com/deepseek_ai/status/2132452693746864478",
+              "https://www.reddit.com/r/DeepSeek/comments/1ykl3cz/psa_deepseekv41flash1214_released/",
+              "https://vercel.com/changelog/deepseek-v4-1-flash-1214-now-available-on-ai-gateway"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "limitation_reflected",
+            "weight": 2.5,
+            "passed": true,
+            "awarded": 2.5,
+            "evidence_urls": [
+              "https://api-docs.deepseek.com/news/news261214/",
+              "https://www.youtube.com/watch?v=hJ92nVuIqRk",
+              "https://x.com/deepseek_ai/status/2132452693746864478",
+              "https://www.reddit.com/r/DeepSeek/comments/1ykl3cz/psa_deepseekv41flash1214_released/",
+              "https://vercel.com/changelog/deepseek-v4-1-flash-1214-now-available-on-ai-gateway"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "dated_urls",
+            "weight": 2.5,
+            "passed": true,
+            "awarded": 2.5,
+            "evidence_urls": [
+              "https://api-docs.deepseek.com/news/news261214/",
+              "https://www.youtube.com/watch?v=hJ92nVuIqRk",
+              "https://x.com/deepseek_ai/status/2132452693746864478",
+              "https://www.reddit.com/r/DeepSeek/comments/1ykl3cz/psa_deepseekv41flash1214_released/",
+              "https://vercel.com/changelog/deepseek-v4-1-flash-1214-now-available-on-ai-gateway"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "scope_and_provenance",
+            "weight": 2.5,
+            "passed": true,
+            "awarded": 2.5,
+            "evidence_urls": [
+              "https://api-docs.deepseek.com/news/news261214/",
+              "https://www.youtube.com/watch?v=hJ92nVuIqRk",
+              "https://x.com/deepseek_ai/status/2132452693746864478",
+              "https://www.reddit.com/r/DeepSeek/comments/1ykl3cz/psa_deepseekv41flash1214_released/",
+              "https://vercel.com/changelog/deepseek-v4-1-flash-1214-now-available-on-ai-gateway"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          }
+        ],
+        "missing_goal": "Below 85; targeted recovery required; score is not popularity or a publication gate."
+      },
+      {
+        "rank": 3,
+        "topic_id": "amodei-60minutes-dec13",
+        "score": 77.5,
+        "denominator": 100,
+        "tests": [
+          {
+            "test": "primary_inspected",
+            "weight": 10,
+            "passed": true,
+            "awarded": 10,
+            "evidence_urls": [
+              "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
+              "https://www.youtube.com/watch?v=drOg1MMECHI",
+              "https://www.youtube.com/watch?v=S3NO9K2mSmU",
+              "https://x.com/DavidSacks/status/2132598054641705316"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "bounded_claim_supported",
+            "weight": 10,
+            "passed": true,
+            "awarded": 10,
+            "evidence_urls": [
+              "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
+              "https://www.youtube.com/watch?v=drOg1MMECHI",
+              "https://www.youtube.com/watch?v=S3NO9K2mSmU",
+              "https://x.com/DavidSacks/status/2132598054641705316"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "two_independent_attention_families",
+            "weight": 10,
+            "passed": true,
+            "awarded": 10,
+            "evidence_urls": [
+              "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
+              "https://www.youtube.com/watch?v=drOg1MMECHI",
+              "https://www.youtube.com/watch?v=S3NO9K2mSmU",
+              "https://x.com/DavidSacks/status/2132598054641705316"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "three_independent_attention_families",
+            "weight": 10,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
+              "https://www.youtube.com/watch?v=drOg1MMECHI",
+              "https://www.youtube.com/watch?v=S3NO9K2mSmU",
+              "https://x.com/DavidSacks/status/2132598054641705316"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "complete_primary",
+            "weight": 7.5,
+            "passed": true,
+            "awarded": 7.5,
+            "evidence_urls": [
+              "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
+              "https://www.youtube.com/watch?v=drOg1MMECHI",
+              "https://www.youtube.com/watch?v=S3NO9K2mSmU",
+              "https://x.com/DavidSacks/status/2132598054641705316"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "complete_independent_treatment",
+            "weight": 7.5,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
+              "https://www.youtube.com/watch?v=drOg1MMECHI",
+              "https://www.youtube.com/watch?v=S3NO9K2mSmU",
+              "https://x.com/DavidSacks/status/2132598054641705316"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "dated_event_attention",
+            "weight": 7.5,
+            "passed": true,
+            "awarded": 7.5,
+            "evidence_urls": [
+              "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
+              "https://www.youtube.com/watch?v=drOg1MMECHI",
+              "https://www.youtube.com/watch?v=S3NO9K2mSmU",
+              "https://x.com/DavidSacks/status/2132598054641705316"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "direct_counter_observed",
+            "weight": 7.5,
+            "passed": true,
+            "awarded": 7.5,
+            "evidence_urls": [
+              "https://www.youtube.com/watch?v=drOg1MMECHI",
+              "https://www.youtube.com/watch?v=S3NO9K2mSmU"
+            ],
+            "reason": "Exact-ID original YouTube player-response viewCount observed; measurement clock unknown, retrieval window recorded. No growth or playback credit."
+          },
+          {
+            "test": "event_confirmed_within_24h",
+            "weight": 5,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
+              "https://www.youtube.com/watch?v=drOg1MMECHI",
+              "https://www.youtube.com/watch?v=S3NO9K2mSmU",
+              "https://x.com/DavidSacks/status/2132598054641705316"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "valid_same_item_velocity_pair",
+            "weight": 5,
+            "passed": true,
+            "awarded": 5,
+            "evidence_urls": [
+              "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
+              "https://www.youtube.com/watch?v=drOg1MMECHI",
+              "https://www.youtube.com/watch?v=S3NO9K2mSmU",
+              "https://x.com/DavidSacks/status/2132598054641705316"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "two_evidence_types",
+            "weight": 5,
+            "passed": true,
+            "awarded": 5,
+            "evidence_urls": [
+              "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
+              "https://www.youtube.com/watch?v=drOg1MMECHI",
+              "https://www.youtube.com/watch?v=S3NO9K2mSmU",
+              "https://x.com/DavidSacks/status/2132598054641705316"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "three_evidence_types",
+            "weight": 5,
+            "passed": true,
+            "awarded": 5,
+            "evidence_urls": [
+              "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
+              "https://www.youtube.com/watch?v=drOg1MMECHI",
+              "https://www.youtube.com/watch?v=S3NO9K2mSmU",
+              "https://x.com/DavidSacks/status/2132598054641705316"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "contrary_search_logged",
+            "weight": 2.5,
+            "passed": true,
+            "awarded": 2.5,
+            "evidence_urls": [
+              "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
+              "https://www.youtube.com/watch?v=drOg1MMECHI",
+              "https://www.youtube.com/watch?v=S3NO9K2mSmU",
+              "https://x.com/DavidSacks/status/2132598054641705316"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "limitation_reflected",
+            "weight": 2.5,
+            "passed": true,
+            "awarded": 2.5,
+            "evidence_urls": [
+              "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
+              "https://www.youtube.com/watch?v=drOg1MMECHI",
+              "https://www.youtube.com/watch?v=S3NO9K2mSmU",
+              "https://x.com/DavidSacks/status/2132598054641705316"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "dated_urls",
+            "weight": 2.5,
+            "passed": true,
+            "awarded": 2.5,
+            "evidence_urls": [
+              "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
+              "https://www.youtube.com/watch?v=drOg1MMECHI",
+              "https://www.youtube.com/watch?v=S3NO9K2mSmU",
+              "https://x.com/DavidSacks/status/2132598054641705316"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "scope_and_provenance",
+            "weight": 2.5,
+            "passed": true,
+            "awarded": 2.5,
+            "evidence_urls": [
+              "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
+              "https://www.youtube.com/watch?v=drOg1MMECHI",
+              "https://www.youtube.com/watch?v=S3NO9K2mSmU",
+              "https://x.com/DavidSacks/status/2132598054641705316"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          }
+        ],
+        "missing_goal": "Below 85; targeted recovery required; score is not popularity or a publication gate."
+      },
+      {
+        "rank": 4,
+        "topic_id": "lyria4-coproduction-dec15",
+        "score": 57.5,
+        "denominator": 100,
+        "tests": [
+          {
+            "test": "primary_inspected",
+            "weight": 10,
+            "passed": true,
+            "awarded": 10,
+            "evidence_urls": [
+              "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+              "https://news.ycombinator.com/item?id=50908817",
+              "https://deepmind.google/models/model-cards/lyria-4/",
+              "https://www.musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio/"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "bounded_claim_supported",
+            "weight": 10,
+            "passed": true,
+            "awarded": 10,
+            "evidence_urls": [
+              "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+              "https://news.ycombinator.com/item?id=50908817",
+              "https://deepmind.google/models/model-cards/lyria-4/",
+              "https://www.musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio/"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "two_independent_attention_families",
+            "weight": 10,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+              "https://news.ycombinator.com/item?id=50908817",
+              "https://deepmind.google/models/model-cards/lyria-4/",
+              "https://www.musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio/"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "three_independent_attention_families",
+            "weight": 10,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+              "https://news.ycombinator.com/item?id=50908817",
+              "https://deepmind.google/models/model-cards/lyria-4/",
+              "https://www.musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio/"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "complete_primary",
+            "weight": 7.5,
+            "passed": true,
+            "awarded": 7.5,
+            "evidence_urls": [
+              "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+              "https://news.ycombinator.com/item?id=50908817",
+              "https://deepmind.google/models/model-cards/lyria-4/",
+              "https://www.musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio/"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "complete_independent_treatment",
+            "weight": 7.5,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+              "https://news.ycombinator.com/item?id=50908817",
+              "https://deepmind.google/models/model-cards/lyria-4/",
+              "https://www.musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio/"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "dated_event_attention",
+            "weight": 7.5,
+            "passed": true,
+            "awarded": 7.5,
+            "evidence_urls": [
+              "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+              "https://news.ycombinator.com/item?id=50908817",
+              "https://deepmind.google/models/model-cards/lyria-4/",
+              "https://www.musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio/"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "direct_counter_observed",
+            "weight": 7.5,
+            "passed": true,
+            "awarded": 7.5,
+            "evidence_urls": [
+              "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+              "https://news.ycombinator.com/item?id=50908817",
+              "https://deepmind.google/models/model-cards/lyria-4/",
+              "https://www.musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio/"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "event_confirmed_within_24h",
+            "weight": 5,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+              "https://news.ycombinator.com/item?id=50908817",
+              "https://deepmind.google/models/model-cards/lyria-4/",
+              "https://www.musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio/"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "valid_same_item_velocity_pair",
+            "weight": 5,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+              "https://news.ycombinator.com/item?id=50908817",
+              "https://deepmind.google/models/model-cards/lyria-4/",
+              "https://www.musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio/"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "two_evidence_types",
+            "weight": 5,
+            "passed": true,
+            "awarded": 5,
+            "evidence_urls": [
+              "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+              "https://news.ycombinator.com/item?id=50908817",
+              "https://deepmind.google/models/model-cards/lyria-4/",
+              "https://www.musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio/"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "three_evidence_types",
+            "weight": 5,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+              "https://news.ycombinator.com/item?id=50908817",
+              "https://deepmind.google/models/model-cards/lyria-4/",
+              "https://www.musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio/"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "contrary_search_logged",
+            "weight": 2.5,
+            "passed": true,
+            "awarded": 2.5,
+            "evidence_urls": [
+              "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+              "https://news.ycombinator.com/item?id=50908817",
+              "https://deepmind.google/models/model-cards/lyria-4/",
+              "https://www.musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio/"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "limitation_reflected",
+            "weight": 2.5,
+            "passed": true,
+            "awarded": 2.5,
+            "evidence_urls": [
+              "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+              "https://news.ycombinator.com/item?id=50908817",
+              "https://deepmind.google/models/model-cards/lyria-4/",
+              "https://www.musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio/"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "dated_urls",
+            "weight": 2.5,
+            "passed": true,
+            "awarded": 2.5,
+            "evidence_urls": [
+              "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+              "https://news.ycombinator.com/item?id=50908817",
+              "https://deepmind.google/models/model-cards/lyria-4/",
+              "https://www.musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio/"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "scope_and_provenance",
+            "weight": 2.5,
+            "passed": true,
+            "awarded": 2.5,
+            "evidence_urls": [
+              "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+              "https://news.ycombinator.com/item?id=50908817",
+              "https://deepmind.google/models/model-cards/lyria-4/",
+              "https://www.musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio/"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          }
+        ],
+        "missing_goal": "Below 85; targeted recovery required; score is not popularity or a publication gate."
+      },
+      {
+        "rank": 5,
+        "topic_id": "openpilot10-release-dec15",
+        "score": 62.5,
+        "denominator": 100,
+        "tests": [
+          {
+            "test": "primary_inspected",
+            "weight": 10,
+            "passed": true,
+            "awarded": 10,
+            "evidence_urls": [
+              "https://blog.comma.ai/1.0release-model-card/",
+              "https://www.youtube.com/watch?v=Wb8wy2qBLmQ",
+              "https://news.ycombinator.com/item?id=50909348",
+              "https://blog.comma.ai/openpilot1.0/"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "bounded_claim_supported",
+            "weight": 10,
+            "passed": true,
+            "awarded": 10,
+            "evidence_urls": [
+              "https://blog.comma.ai/1.0release-model-card/",
+              "https://www.youtube.com/watch?v=Wb8wy2qBLmQ",
+              "https://news.ycombinator.com/item?id=50909348",
+              "https://blog.comma.ai/openpilot1.0/"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "two_independent_attention_families",
+            "weight": 10,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://blog.comma.ai/1.0release-model-card/",
+              "https://www.youtube.com/watch?v=Wb8wy2qBLmQ",
+              "https://news.ycombinator.com/item?id=50909348",
+              "https://blog.comma.ai/openpilot1.0/"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "three_independent_attention_families",
+            "weight": 10,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://blog.comma.ai/1.0release-model-card/",
+              "https://www.youtube.com/watch?v=Wb8wy2qBLmQ",
+              "https://news.ycombinator.com/item?id=50909348",
+              "https://blog.comma.ai/openpilot1.0/"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "complete_primary",
+            "weight": 7.5,
+            "passed": true,
+            "awarded": 7.5,
+            "evidence_urls": [
+              "https://blog.comma.ai/1.0release-model-card/",
+              "https://www.youtube.com/watch?v=Wb8wy2qBLmQ",
+              "https://news.ycombinator.com/item?id=50909348",
+              "https://blog.comma.ai/openpilot1.0/"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "complete_independent_treatment",
+            "weight": 7.5,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://blog.comma.ai/1.0release-model-card/",
+              "https://www.youtube.com/watch?v=Wb8wy2qBLmQ",
+              "https://news.ycombinator.com/item?id=50909348",
+              "https://blog.comma.ai/openpilot1.0/"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "dated_event_attention",
+            "weight": 7.5,
+            "passed": true,
+            "awarded": 7.5,
+            "evidence_urls": [
+              "https://blog.comma.ai/1.0release-model-card/",
+              "https://www.youtube.com/watch?v=Wb8wy2qBLmQ",
+              "https://news.ycombinator.com/item?id=50909348",
+              "https://blog.comma.ai/openpilot1.0/"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "direct_counter_observed",
+            "weight": 7.5,
+            "passed": true,
+            "awarded": 7.5,
+            "evidence_urls": [
+              "https://blog.comma.ai/1.0release-model-card/",
+              "https://www.youtube.com/watch?v=Wb8wy2qBLmQ",
+              "https://news.ycombinator.com/item?id=50909348",
+              "https://blog.comma.ai/openpilot1.0/"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "event_confirmed_within_24h",
+            "weight": 5,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://blog.comma.ai/1.0release-model-card/",
+              "https://www.youtube.com/watch?v=Wb8wy2qBLmQ",
+              "https://news.ycombinator.com/item?id=50909348",
+              "https://blog.comma.ai/openpilot1.0/"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "valid_same_item_velocity_pair",
+            "weight": 5,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://blog.comma.ai/1.0release-model-card/",
+              "https://www.youtube.com/watch?v=Wb8wy2qBLmQ",
+              "https://news.ycombinator.com/item?id=50909348",
+              "https://blog.comma.ai/openpilot1.0/"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "two_evidence_types",
+            "weight": 5,
+            "passed": true,
+            "awarded": 5,
+            "evidence_urls": [
+              "https://blog.comma.ai/1.0release-model-card/",
+              "https://www.youtube.com/watch?v=Wb8wy2qBLmQ",
+              "https://news.ycombinator.com/item?id=50909348",
+              "https://blog.comma.ai/openpilot1.0/"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "three_evidence_types",
+            "weight": 5,
+            "passed": true,
+            "awarded": 5,
+            "evidence_urls": [
+              "https://blog.comma.ai/1.0release-model-card/",
+              "https://www.youtube.com/watch?v=Wb8wy2qBLmQ",
+              "https://news.ycombinator.com/item?id=50909348",
+              "https://blog.comma.ai/openpilot1.0/"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "contrary_search_logged",
+            "weight": 2.5,
+            "passed": true,
+            "awarded": 2.5,
+            "evidence_urls": [
+              "https://blog.comma.ai/1.0release-model-card/",
+              "https://www.youtube.com/watch?v=Wb8wy2qBLmQ",
+              "https://news.ycombinator.com/item?id=50909348",
+              "https://blog.comma.ai/openpilot1.0/"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "limitation_reflected",
+            "weight": 2.5,
+            "passed": true,
+            "awarded": 2.5,
+            "evidence_urls": [
+              "https://blog.comma.ai/1.0release-model-card/",
+              "https://www.youtube.com/watch?v=Wb8wy2qBLmQ",
+              "https://news.ycombinator.com/item?id=50909348",
+              "https://blog.comma.ai/openpilot1.0/"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "dated_urls",
+            "weight": 2.5,
+            "passed": true,
+            "awarded": 2.5,
+            "evidence_urls": [
+              "https://blog.comma.ai/1.0release-model-card/",
+              "https://www.youtube.com/watch?v=Wb8wy2qBLmQ",
+              "https://news.ycombinator.com/item?id=50909348",
+              "https://blog.comma.ai/openpilot1.0/"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "scope_and_provenance",
+            "weight": 2.5,
+            "passed": true,
+            "awarded": 2.5,
+            "evidence_urls": [
+              "https://blog.comma.ai/1.0release-model-card/",
+              "https://www.youtube.com/watch?v=Wb8wy2qBLmQ",
+              "https://news.ycombinator.com/item?id=50909348",
+              "https://blog.comma.ai/openpilot1.0/"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          }
+        ],
+        "missing_goal": "Below 85; targeted recovery required; score is not popularity or a publication gate."
+      },
+      {
+        "rank": 6,
+        "topic_id": "go-llm-contribution-policy-dec14",
+        "score": 57.5,
+        "denominator": 100,
+        "tests": [
+          {
+            "test": "primary_inspected",
+            "weight": 10,
+            "passed": true,
+            "awarded": 10,
+            "evidence_urls": [
+              "https://go.dev/blog/llm-era",
+              "https://news.ycombinator.com/item?id=50905666"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "bounded_claim_supported",
+            "weight": 10,
+            "passed": true,
+            "awarded": 10,
+            "evidence_urls": [
+              "https://go.dev/blog/llm-era",
+              "https://news.ycombinator.com/item?id=50905666"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "two_independent_attention_families",
+            "weight": 10,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://go.dev/blog/llm-era",
+              "https://news.ycombinator.com/item?id=50905666"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "three_independent_attention_families",
+            "weight": 10,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://go.dev/blog/llm-era",
+              "https://news.ycombinator.com/item?id=50905666"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "complete_primary",
+            "weight": 7.5,
+            "passed": true,
+            "awarded": 7.5,
+            "evidence_urls": [
+              "https://go.dev/blog/llm-era",
+              "https://news.ycombinator.com/item?id=50905666"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "complete_independent_treatment",
+            "weight": 7.5,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://go.dev/blog/llm-era",
+              "https://news.ycombinator.com/item?id=50905666"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "dated_event_attention",
+            "weight": 7.5,
+            "passed": true,
+            "awarded": 7.5,
+            "evidence_urls": [
+              "https://go.dev/blog/llm-era",
+              "https://news.ycombinator.com/item?id=50905666"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "direct_counter_observed",
+            "weight": 7.5,
+            "passed": true,
+            "awarded": 7.5,
+            "evidence_urls": [
+              "https://go.dev/blog/llm-era",
+              "https://news.ycombinator.com/item?id=50905666"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "event_confirmed_within_24h",
+            "weight": 5,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://go.dev/blog/llm-era",
+              "https://news.ycombinator.com/item?id=50905666"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "valid_same_item_velocity_pair",
+            "weight": 5,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://go.dev/blog/llm-era",
+              "https://news.ycombinator.com/item?id=50905666"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "two_evidence_types",
+            "weight": 5,
+            "passed": true,
+            "awarded": 5,
+            "evidence_urls": [
+              "https://go.dev/blog/llm-era",
+              "https://news.ycombinator.com/item?id=50905666"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "three_evidence_types",
+            "weight": 5,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://go.dev/blog/llm-era",
+              "https://news.ycombinator.com/item?id=50905666"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "contrary_search_logged",
+            "weight": 2.5,
+            "passed": true,
+            "awarded": 2.5,
+            "evidence_urls": [
+              "https://go.dev/blog/llm-era",
+              "https://news.ycombinator.com/item?id=50905666"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "limitation_reflected",
+            "weight": 2.5,
+            "passed": true,
+            "awarded": 2.5,
+            "evidence_urls": [
+              "https://go.dev/blog/llm-era",
+              "https://news.ycombinator.com/item?id=50905666"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "dated_urls",
+            "weight": 2.5,
+            "passed": true,
+            "awarded": 2.5,
+            "evidence_urls": [
+              "https://go.dev/blog/llm-era",
+              "https://news.ycombinator.com/item?id=50905666"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "scope_and_provenance",
+            "weight": 2.5,
+            "passed": true,
+            "awarded": 2.5,
+            "evidence_urls": [
+              "https://go.dev/blog/llm-era",
+              "https://news.ycombinator.com/item?id=50905666"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          }
+        ],
+        "missing_goal": "Below 85; targeted recovery required; score is not popularity or a publication gate."
+      },
+      {
+        "rank": 7,
+        "topic_id": "gpt63-astra-dec11",
+        "score": 57.5,
+        "denominator": 100,
+        "tests": [
+          {
+            "test": "primary_inspected",
+            "weight": 10,
+            "passed": true,
+            "awarded": 10,
+            "evidence_urls": [
+              "https://openai.com/index/introducing-gpt-6-3-astra/",
+              "https://www.youtube.com/watch?v=SNiOGPa752Q"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "bounded_claim_supported",
+            "weight": 10,
+            "passed": true,
+            "awarded": 10,
+            "evidence_urls": [
+              "https://openai.com/index/introducing-gpt-6-3-astra/",
+              "https://www.youtube.com/watch?v=SNiOGPa752Q"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "two_independent_attention_families",
+            "weight": 10,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://openai.com/index/introducing-gpt-6-3-astra/",
+              "https://www.youtube.com/watch?v=SNiOGPa752Q"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "three_independent_attention_families",
+            "weight": 10,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://openai.com/index/introducing-gpt-6-3-astra/",
+              "https://www.youtube.com/watch?v=SNiOGPa752Q"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "complete_primary",
+            "weight": 7.5,
+            "passed": true,
+            "awarded": 7.5,
+            "evidence_urls": [
+              "https://openai.com/index/introducing-gpt-6-3-astra/",
+              "https://www.youtube.com/watch?v=SNiOGPa752Q"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "complete_independent_treatment",
+            "weight": 7.5,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://openai.com/index/introducing-gpt-6-3-astra/",
+              "https://www.youtube.com/watch?v=SNiOGPa752Q"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "dated_event_attention",
+            "weight": 7.5,
+            "passed": true,
+            "awarded": 7.5,
+            "evidence_urls": [
+              "https://openai.com/index/introducing-gpt-6-3-astra/",
+              "https://www.youtube.com/watch?v=SNiOGPa752Q"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "direct_counter_observed",
+            "weight": 7.5,
+            "passed": true,
+            "awarded": 7.5,
+            "evidence_urls": [
+              "https://www.youtube.com/watch?v=SNiOGPa752Q"
+            ],
+            "reason": "Exact-ID original YouTube player-response viewCount observed; measurement clock unknown, retrieval window recorded. No growth or playback credit."
+          },
+          {
+            "test": "event_confirmed_within_24h",
+            "weight": 5,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://openai.com/index/introducing-gpt-6-3-astra/",
+              "https://www.youtube.com/watch?v=SNiOGPa752Q"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "valid_same_item_velocity_pair",
+            "weight": 5,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://openai.com/index/introducing-gpt-6-3-astra/",
+              "https://www.youtube.com/watch?v=SNiOGPa752Q"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "two_evidence_types",
+            "weight": 5,
+            "passed": true,
+            "awarded": 5,
+            "evidence_urls": [
+              "https://openai.com/index/introducing-gpt-6-3-astra/",
+              "https://www.youtube.com/watch?v=SNiOGPa752Q"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "three_evidence_types",
+            "weight": 5,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://openai.com/index/introducing-gpt-6-3-astra/",
+              "https://www.youtube.com/watch?v=SNiOGPa752Q"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "contrary_search_logged",
+            "weight": 2.5,
+            "passed": true,
+            "awarded": 2.5,
+            "evidence_urls": [
+              "https://openai.com/index/introducing-gpt-6-3-astra/",
+              "https://www.youtube.com/watch?v=SNiOGPa752Q"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "limitation_reflected",
+            "weight": 2.5,
+            "passed": true,
+            "awarded": 2.5,
+            "evidence_urls": [
+              "https://openai.com/index/introducing-gpt-6-3-astra/",
+              "https://www.youtube.com/watch?v=SNiOGPa752Q"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "dated_urls",
+            "weight": 2.5,
+            "passed": true,
+            "awarded": 2.5,
+            "evidence_urls": [
+              "https://openai.com/index/introducing-gpt-6-3-astra/",
+              "https://www.youtube.com/watch?v=SNiOGPa752Q"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "scope_and_provenance",
+            "weight": 2.5,
+            "passed": true,
+            "awarded": 2.5,
+            "evidence_urls": [
+              "https://openai.com/index/introducing-gpt-6-3-astra/",
+              "https://www.youtube.com/watch?v=SNiOGPa752Q"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          }
+        ],
+        "missing_goal": "Below 85; targeted recovery required; score is not popularity or a publication gate."
+      },
+      {
+        "rank": 8,
+        "topic_id": "loop-engineering-principles-current-discussion",
+        "score": 57.5,
+        "denominator": 100,
+        "tests": [
+          {
+            "test": "primary_inspected",
+            "weight": 10,
+            "passed": true,
+            "awarded": 10,
+            "evidence_urls": [
+              "https://jonathannen.com/principles-of-loop-engineering/",
+              "https://news.ycombinator.com/item?id=50903585"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "bounded_claim_supported",
+            "weight": 10,
+            "passed": true,
+            "awarded": 10,
+            "evidence_urls": [
+              "https://jonathannen.com/principles-of-loop-engineering/",
+              "https://news.ycombinator.com/item?id=50903585"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "two_independent_attention_families",
+            "weight": 10,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://jonathannen.com/principles-of-loop-engineering/",
+              "https://news.ycombinator.com/item?id=50903585"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "three_independent_attention_families",
+            "weight": 10,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://jonathannen.com/principles-of-loop-engineering/",
+              "https://news.ycombinator.com/item?id=50903585"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "complete_primary",
+            "weight": 7.5,
+            "passed": true,
+            "awarded": 7.5,
+            "evidence_urls": [
+              "https://jonathannen.com/principles-of-loop-engineering/",
+              "https://news.ycombinator.com/item?id=50903585"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "complete_independent_treatment",
+            "weight": 7.5,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://jonathannen.com/principles-of-loop-engineering/",
+              "https://news.ycombinator.com/item?id=50903585"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "dated_event_attention",
+            "weight": 7.5,
+            "passed": true,
+            "awarded": 7.5,
+            "evidence_urls": [
+              "https://jonathannen.com/principles-of-loop-engineering/",
+              "https://news.ycombinator.com/item?id=50903585"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "direct_counter_observed",
+            "weight": 7.5,
+            "passed": true,
+            "awarded": 7.5,
+            "evidence_urls": [
+              "https://jonathannen.com/principles-of-loop-engineering/",
+              "https://news.ycombinator.com/item?id=50903585"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "event_confirmed_within_24h",
+            "weight": 5,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://jonathannen.com/principles-of-loop-engineering/",
+              "https://news.ycombinator.com/item?id=50903585"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "valid_same_item_velocity_pair",
+            "weight": 5,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://jonathannen.com/principles-of-loop-engineering/",
+              "https://news.ycombinator.com/item?id=50903585"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "two_evidence_types",
+            "weight": 5,
+            "passed": true,
+            "awarded": 5,
+            "evidence_urls": [
+              "https://jonathannen.com/principles-of-loop-engineering/",
+              "https://news.ycombinator.com/item?id=50903585"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "three_evidence_types",
+            "weight": 5,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://jonathannen.com/principles-of-loop-engineering/",
+              "https://news.ycombinator.com/item?id=50903585"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "contrary_search_logged",
+            "weight": 2.5,
+            "passed": true,
+            "awarded": 2.5,
+            "evidence_urls": [
+              "https://jonathannen.com/principles-of-loop-engineering/",
+              "https://news.ycombinator.com/item?id=50903585"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "limitation_reflected",
+            "weight": 2.5,
+            "passed": true,
+            "awarded": 2.5,
+            "evidence_urls": [
+              "https://jonathannen.com/principles-of-loop-engineering/",
+              "https://news.ycombinator.com/item?id=50903585"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "dated_urls",
+            "weight": 2.5,
+            "passed": true,
+            "awarded": 2.5,
+            "evidence_urls": [
+              "https://jonathannen.com/principles-of-loop-engineering/",
+              "https://news.ycombinator.com/item?id=50903585"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "scope_and_provenance",
+            "weight": 2.5,
+            "passed": true,
+            "awarded": 2.5,
+            "evidence_urls": [
+              "https://jonathannen.com/principles-of-loop-engineering/",
+              "https://news.ycombinator.com/item?id=50903585"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          }
+        ],
+        "missing_goal": "Below 85; targeted recovery required; score is not popularity or a publication gate."
+      },
+      {
+        "rank": 9,
+        "topic_id": "perplexity-agent-api-browser-current-discussion",
+        "score": 50.0,
+        "denominator": 100,
+        "tests": [
+          {
+            "test": "primary_inspected",
+            "weight": 10,
+            "passed": true,
+            "awarded": 10,
+            "evidence_urls": [
+              "https://www.perplexity.ai/en-GB/hub/blog/introducing-the-browser-in-the-agent-api",
+              "https://news.ycombinator.com/item?id=50905922"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "bounded_claim_supported",
+            "weight": 10,
+            "passed": true,
+            "awarded": 10,
+            "evidence_urls": [
+              "https://www.perplexity.ai/en-GB/hub/blog/introducing-the-browser-in-the-agent-api",
+              "https://news.ycombinator.com/item?id=50905922"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "two_independent_attention_families",
+            "weight": 10,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://www.perplexity.ai/en-GB/hub/blog/introducing-the-browser-in-the-agent-api",
+              "https://news.ycombinator.com/item?id=50905922"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "three_independent_attention_families",
+            "weight": 10,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://www.perplexity.ai/en-GB/hub/blog/introducing-the-browser-in-the-agent-api",
+              "https://news.ycombinator.com/item?id=50905922"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "complete_primary",
+            "weight": 7.5,
+            "passed": true,
+            "awarded": 7.5,
+            "evidence_urls": [
+              "https://www.perplexity.ai/en-GB/hub/blog/introducing-the-browser-in-the-agent-api"
+            ],
+            "reason": "Same-run recovery completed the original locale-route article including methods and caveats."
+          },
+          {
+            "test": "complete_independent_treatment",
+            "weight": 7.5,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://www.perplexity.ai/en-GB/hub/blog/introducing-the-browser-in-the-agent-api",
+              "https://news.ycombinator.com/item?id=50905922"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "dated_event_attention",
+            "weight": 7.5,
+            "passed": true,
+            "awarded": 7.5,
+            "evidence_urls": [
+              "https://www.perplexity.ai/en-GB/hub/blog/introducing-the-browser-in-the-agent-api",
+              "https://news.ycombinator.com/item?id=50905922"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "direct_counter_observed",
+            "weight": 7.5,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://www.perplexity.ai/en-GB/hub/blog/introducing-the-browser-in-the-agent-api",
+              "https://news.ycombinator.com/item?id=50905922"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "event_confirmed_within_24h",
+            "weight": 5,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://www.perplexity.ai/en-GB/hub/blog/introducing-the-browser-in-the-agent-api",
+              "https://news.ycombinator.com/item?id=50905922"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "valid_same_item_velocity_pair",
+            "weight": 5,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://www.perplexity.ai/en-GB/hub/blog/introducing-the-browser-in-the-agent-api",
+              "https://news.ycombinator.com/item?id=50905922"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "two_evidence_types",
+            "weight": 5,
+            "passed": true,
+            "awarded": 5,
+            "evidence_urls": [
+              "https://www.perplexity.ai/en-GB/hub/blog/introducing-the-browser-in-the-agent-api",
+              "https://news.ycombinator.com/item?id=50905922"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "three_evidence_types",
+            "weight": 5,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://www.perplexity.ai/en-GB/hub/blog/introducing-the-browser-in-the-agent-api",
+              "https://news.ycombinator.com/item?id=50905922"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "contrary_search_logged",
+            "weight": 2.5,
+            "passed": true,
+            "awarded": 2.5,
+            "evidence_urls": [
+              "https://www.perplexity.ai/en-GB/hub/blog/introducing-the-browser-in-the-agent-api",
+              "https://news.ycombinator.com/item?id=50905922"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "limitation_reflected",
+            "weight": 2.5,
+            "passed": true,
+            "awarded": 2.5,
+            "evidence_urls": [
+              "https://www.perplexity.ai/en-GB/hub/blog/introducing-the-browser-in-the-agent-api",
+              "https://news.ycombinator.com/item?id=50905922"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "dated_urls",
+            "weight": 2.5,
+            "passed": true,
+            "awarded": 2.5,
+            "evidence_urls": [
+              "https://www.perplexity.ai/en-GB/hub/blog/introducing-the-browser-in-the-agent-api",
+              "https://news.ycombinator.com/item?id=50905922"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "scope_and_provenance",
+            "weight": 2.5,
+            "passed": true,
+            "awarded": 2.5,
+            "evidence_urls": [
+              "https://www.perplexity.ai/en-GB/hub/blog/introducing-the-browser-in-the-agent-api",
+              "https://news.ycombinator.com/item?id=50905922"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          }
+        ],
+        "missing_goal": "Below 85; targeted recovery required; score is not popularity or a publication gate."
+      },
+      {
+        "rank": 10,
+        "topic_id": "n8n-iteration-budget-discussion-dec12",
+        "score": 52.5,
+        "denominator": 100,
+        "tests": [
+          {
+            "test": "primary_inspected",
+            "weight": 10,
+            "passed": true,
+            "awarded": 10,
+            "evidence_urls": [
+              "https://community.n8n.io/t/your-ai-agent-hit-its-iteration-limit-but-did-it-actually-stop/335692",
+              "https://community.n8n.io/t/your-ai-agent-hit-its-iteration-limit-but-did-it-actually-stop/335692"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "bounded_claim_supported",
+            "weight": 10,
+            "passed": true,
+            "awarded": 10,
+            "evidence_urls": [
+              "https://community.n8n.io/t/your-ai-agent-hit-its-iteration-limit-but-did-it-actually-stop/335692",
+              "https://community.n8n.io/t/your-ai-agent-hit-its-iteration-limit-but-did-it-actually-stop/335692"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "two_independent_attention_families",
+            "weight": 10,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://community.n8n.io/t/your-ai-agent-hit-its-iteration-limit-but-did-it-actually-stop/335692",
+              "https://community.n8n.io/t/your-ai-agent-hit-its-iteration-limit-but-did-it-actually-stop/335692"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "three_independent_attention_families",
+            "weight": 10,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://community.n8n.io/t/your-ai-agent-hit-its-iteration-limit-but-did-it-actually-stop/335692",
+              "https://community.n8n.io/t/your-ai-agent-hit-its-iteration-limit-but-did-it-actually-stop/335692"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "complete_primary",
+            "weight": 7.5,
+            "passed": true,
+            "awarded": 7.5,
+            "evidence_urls": [
+              "https://community.n8n.io/t/your-ai-agent-hit-its-iteration-limit-but-did-it-actually-stop/335692",
+              "https://community.n8n.io/t/your-ai-agent-hit-its-iteration-limit-but-did-it-actually-stop/335692"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "complete_independent_treatment",
+            "weight": 7.5,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://community.n8n.io/t/your-ai-agent-hit-its-iteration-limit-but-did-it-actually-stop/335692",
+              "https://community.n8n.io/t/your-ai-agent-hit-its-iteration-limit-but-did-it-actually-stop/335692"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "dated_event_attention",
+            "weight": 7.5,
+            "passed": true,
+            "awarded": 7.5,
+            "evidence_urls": [
+              "https://community.n8n.io/t/your-ai-agent-hit-its-iteration-limit-but-did-it-actually-stop/335692",
+              "https://community.n8n.io/t/your-ai-agent-hit-its-iteration-limit-but-did-it-actually-stop/335692"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "direct_counter_observed",
+            "weight": 7.5,
+            "passed": true,
+            "awarded": 7.5,
+            "evidence_urls": [
+              "https://community.n8n.io/t/your-ai-agent-hit-its-iteration-limit-but-did-it-actually-stop/335692",
+              "https://community.n8n.io/t/your-ai-agent-hit-its-iteration-limit-but-did-it-actually-stop/335692"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "event_confirmed_within_24h",
+            "weight": 5,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://community.n8n.io/t/your-ai-agent-hit-its-iteration-limit-but-did-it-actually-stop/335692",
+              "https://community.n8n.io/t/your-ai-agent-hit-its-iteration-limit-but-did-it-actually-stop/335692"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "valid_same_item_velocity_pair",
+            "weight": 5,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://community.n8n.io/t/your-ai-agent-hit-its-iteration-limit-but-did-it-actually-stop/335692",
+              "https://community.n8n.io/t/your-ai-agent-hit-its-iteration-limit-but-did-it-actually-stop/335692"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "two_evidence_types",
+            "weight": 5,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://community.n8n.io/t/your-ai-agent-hit-its-iteration-limit-but-did-it-actually-stop/335692",
+              "https://community.n8n.io/t/your-ai-agent-hit-its-iteration-limit-but-did-it-actually-stop/335692"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "three_evidence_types",
+            "weight": 5,
+            "passed": false,
+            "awarded": 0,
+            "evidence_urls": [
+              "https://community.n8n.io/t/your-ai-agent-hit-its-iteration-limit-but-did-it-actually-stop/335692",
+              "https://community.n8n.io/t/your-ai-agent-hit-its-iteration-limit-but-did-it-actually-stop/335692"
+            ],
+            "reason": "Required proof is missing or independent provenance/clock is insufficient; no credit."
+          },
+          {
+            "test": "contrary_search_logged",
+            "weight": 2.5,
+            "passed": true,
+            "awarded": 2.5,
+            "evidence_urls": [
+              "https://community.n8n.io/t/your-ai-agent-hit-its-iteration-limit-but-did-it-actually-stop/335692",
+              "https://community.n8n.io/t/your-ai-agent-hit-its-iteration-limit-but-did-it-actually-stop/335692"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "limitation_reflected",
+            "weight": 2.5,
+            "passed": true,
+            "awarded": 2.5,
+            "evidence_urls": [
+              "https://community.n8n.io/t/your-ai-agent-hit-its-iteration-limit-but-did-it-actually-stop/335692",
+              "https://community.n8n.io/t/your-ai-agent-hit-its-iteration-limit-but-did-it-actually-stop/335692"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "dated_urls",
+            "weight": 2.5,
+            "passed": true,
+            "awarded": 2.5,
+            "evidence_urls": [
+              "https://community.n8n.io/t/your-ai-agent-hit-its-iteration-limit-but-did-it-actually-stop/335692",
+              "https://community.n8n.io/t/your-ai-agent-hit-its-iteration-limit-but-did-it-actually-stop/335692"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          },
+          {
+            "test": "scope_and_provenance",
+            "weight": 2.5,
+            "passed": true,
+            "awarded": 2.5,
+            "evidence_urls": [
+              "https://community.n8n.io/t/your-ai-agent-hit-its-iteration-limit-but-did-it-actually-stop/335692",
+              "https://community.n8n.io/t/your-ai-agent-hit-its-iteration-limit-but-did-it-actually-stop/335692"
+            ],
+            "reason": "Supported by the explicitly scoped original, attention or review evidence above."
+          }
+        ],
+        "missing_goal": "Below 85; targeted recovery required; score is not popularity or a publication gate."
+      }
+    ]
+  },
+  "gains": [
+    "13 exact original video IDs, titles, channels, publication timestamps, durations and viewCount values directly recovered from public HTML.",
+    "13 offered caption tracks confirmed, all requests returned 200 with zero text bytes. Caption existence is distinct from readable captions.",
+    "No new canonical source item is counted for rereading the same 13 program IDs; source total stays55.",
+    "Only the direct-counter half-test changes for ranks2,3,7. No full review, independent family, freshness or velocity test changes."
+  ],
+  "remaining_gaps": [
+    "No native timed cues, no caption full reads, no advancing signed-out playback or complete AV.",
+    "The13:40 CBS publisher transcript is still the sole complete original program transcript read.",
+    "Independent family and7/10 retained-topic pair goals remain unmet; all ranks provisional."
+  ],
+  "metadata_corrections": [
+    {
+      "video_id": "CGaI4WC-hZs",
+      "field": "title",
+      "prior": "Base snapshot shortened/paraphrased the supplied title.",
+      "current": "Give Me 15 Minutes and I'll Make You Disgustingly Good With Hermes Agent",
+      "reason": "Replace the initial nonliteral title with the exact original metadata in subsequent use; preserve base bytes."
+    },
+    {
+      "field": "duration_seconds",
+      "reason": "Several native integer durations differ by one second from tracker display. Preserve both sources and prefer observed native values; do not recast this as audience movement."
+    },
+    {
+      "video_id": "suIHOhNhgao",
+      "field": "format",
+      "current": "isLiveContent true in original response; currently-live state and playback not verified",
+      "reason": "Prior tracker long-form classification alone did not establish live/archive format. No comparable-pair calculation uses this ID."
+    }
+  ],
+  "comparison_rules": "Do not calculate delta between tracker/indexed and native counts. Native viewCount has one observed retrieval window per ID; no source measurement time or matched direct pair. Playability OK does not prove playback."
+}
+```
