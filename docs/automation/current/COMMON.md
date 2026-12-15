@@ -1,5 +1,9 @@
 # Current Daily Brief task contract
 
+## December 16–22, 2026 source pilot
+
+The existing monitor and recovery roles must check 21 separate trial dispositions for each lane and, after publication, the 21 names and destinations in #dec16-source-pilot on the live Sources page. Check keyboard expansion, new tabs and mobile layout. Record missing evidence, actual test totals, corrections and retests in the same combined AAR. Preserve the separate 22-source and Phase One checks. Follow the [seven-edition pilot](../../source-expansion/DEC16_PILOT.md) within existing time and cost limits.
+
 ## December 16 and every later unlocked edition
 
 Follow the [approved Phase One standard](../PHASE_ONE.md). The compiler, image worker and recovery role must apply their part of this standard. Report coverage, omissions and defects in the existing AAR. Log additional editorial minutes for the first three editions.
