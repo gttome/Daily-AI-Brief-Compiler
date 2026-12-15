@@ -1,3 +1,5 @@
+> **Historical reference only. The earlier hosting, quota, staging, forecast and rollback procedures below are retired.** [Sites production contract](DELIVERY_CUTOVER.md) takes precedence. Keep the previous public reader during staging. Upload new media to R2 only, verify all hashes and use private Drive recovery. Never publish to Pages or upload media to Releases or Git. Preserve all editorial and quality requirements.
+
 # Publication safety and private restoration
 
 Effective for the December 16, 2026 cycle onward. Continue using [retention](ARCHIVE_RETENTION.md), [public media](MEDIA_DELIVERY.md), [image checks](PINNED_IMAGES.md) and [bounded rehearsal](BOUNDED_EDITION.md). The GitHub entry address and existing workflows remain authoritative. No new cron, cloud service, billing, AI call in CI, user credentials in code or public cutover.

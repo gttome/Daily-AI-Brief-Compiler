@@ -1,3 +1,5 @@
+> **Historical reference only. The earlier hosting, quota, staging, forecast and rollback procedures below are retired.** [Sites production contract](DELIVERY_CUTOVER.md) takes precedence. Keep the previous public reader during staging. Upload new media to R2 only, verify all hashes and use private Drive recovery. Never publish to Pages or upload media to Releases or Git. Preserve all editorial and quality requirements.
+
 # Fixed legacy artifact and private reader delivery
 
 The original 3,387 routes are a fixed Git tree under site/ at 1c79a3ebee69546afe3c9f8b114b239affac05e7. Its 962,807,579 file bytes contain no later edition. Build a clean private export with the following command from a trusted full checkout containing that commit. Choose a fresh destination outside the working tree.

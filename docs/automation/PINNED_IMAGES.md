@@ -1,3 +1,5 @@
+> **Historical reference only. The earlier hosting, quota, staging, forecast and rollback procedures below are retired.** [Sites production contract](DELIVERY_CUTOVER.md) takes precedence. Keep the previous public reader during staging. Upload new media to R2 only, verify all hashes and use private Drive recovery. Never publish to Pages or upload media to Releases or Git. Preserve all editorial and quality requirements.
+
 # Image delivery and recovery from December 16, 2026
 
 The existing protected package contains the six reviewed, unmodified 1200 × 630 PNG files. Reuse the commit already verified by the image worker. No new host, upload, scheduled process or second deployment is required. This reduces Pages growth only. Git continues storing the approved package and review evidence.

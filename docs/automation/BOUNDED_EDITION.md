@@ -1,3 +1,5 @@
+> **Historical reference only. The earlier hosting, quota, staging, forecast and rollback procedures below are retired.** [Sites production contract](DELIVERY_CUTOVER.md) takes precedence. Keep the previous public reader during staging. Upload new media to R2 only, verify all hashes and use private Drive recovery. Never publish to Pages or upload media to Releases or Git. Preserve all editorial and quality requirements.
+
 # Bounded reader rehearsal • December 15, 2026
 
 The active publisher, image stage, Pages origin, current URLs, schedules, rights controls, both byte limits and recovery roles retain their existing authority. No hosting change. The private Sites rehearsal stays private. No new provider, billable runner or paid API. See [prior pilot](PUBLICATION_CONTINUITY_PILOT.md), [media](MEDIA_DELIVERY.md) and [retention](ARCHIVE_RETENTION.md).

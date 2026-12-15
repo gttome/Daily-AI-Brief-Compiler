@@ -1,3 +1,5 @@
+> **For December 16 onward use the current transport and release sequence.** [Sites production contract](../DELIVERY_CUTOVER.md) takes precedence. Keep the previous public reader during staging. Upload new media to R2 only, verify all hashes and use private Drive recovery. Never publish to Pages or upload media to Releases or Git. Preserve all editorial and quality requirements.
+
 # Current Top 10 task contract
 
 ## December 16–22, 2026 source pilot

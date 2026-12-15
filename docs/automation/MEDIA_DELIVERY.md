@@ -1,3 +1,5 @@
+> **Historical reference only. The earlier hosting, quota, staging, forecast and rollback procedures below are retired.** [Sites production contract](DELIVERY_CUTOVER.md) takes precedence. Keep the previous public reader during staging. Upload new media to R2 only, verify all hashes and use private Drive recovery. Never publish to Pages or upload media to Releases or Git. Preserve all editorial and quality requirements.
+
 # Daily Brief media delivery and recovery
 
 Effective for qualifying new editions beginning December 16, 2026. [Archive retention](ARCHIVE_RETENTION.md) still governs every historical path and approval. This implementation uses a public release of the Brief in the existing repository instead of provisioning a second site. The reader uses native HTML audio and download links. Cross-origin JavaScript fetch is not a dependency for normal streaming. Always test seeking on the delivery host.
