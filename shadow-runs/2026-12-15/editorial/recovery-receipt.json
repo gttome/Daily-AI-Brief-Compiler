@@ -17,6 +17,13 @@
       "cause": "The canonical reader accepts empty observations only when unmeasured momentum is classified as baseline; both updated topics used the producer-facing unknown label with null scores and empty arrays.",
       "repair": "Changed only the two unmeasured classifications from unknown to baseline, retained null momentum scores and empty observation arrays, updated the bundle digest, and reran canonical reader and semantic validation.",
       "outcome": "LOCAL PASS; PROTECTED RETRY PENDING"
+    },
+    {
+      "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49444651625",
+      "stage": "VIDEO_PLAYBACK_PROVENANCE",
+      "cause": "The saved preseal receipt was semantically identical to, but byte-formatted differently from, the immutable protected artifact; the exact-byte comparison correctly rejected it before playback.",
+      "repair": "Restored the receipt byte-for-byte from protected artifact 16833966124 without changing any program, duration, playback observation or selection.",
+      "outcome": "EXACT ARTIFACT BYTES RESTORED; PROTECTED RETRY PENDING"
     }
   ],
   "final_checkpoint": {
