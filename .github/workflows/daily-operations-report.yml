@@ -1,5 +1,5 @@
 name: daily-operations-report
-# Only deterministic GitHub evidence reconciliation, NEVER reader/image publication.
+# Evidence reconciliation and post-verification reader distribution. Never deploys Pages.
 on:
   # Refresh after the actual approved 24-context review or a new optional usage entry.
   # Paths are restricted; report writes only to operations-reports, not main or Pages.
@@ -80,6 +80,8 @@ jobs:
           tmp="$(mktemp -d)"
           # Use protected main report renderers even if the evidence branch has an older snapshot.
           cp continuity/catalog.mjs "$tmp/"
+          cp continuity/distribute.py "$tmp/"
+          protected_head="$(git rev-parse HEAD)"
           cp scripts/storage-review.py "$tmp/"
           cp scripts/edition-improvement-evidence.mjs "$tmp/"
           cp scripts/compile-daily-aar.mjs "$tmp/compile-daily-aar.mjs"
@@ -276,6 +278,10 @@ jobs:
           # Optional evidence only. A failed observation cannot interrupt reporting.
           GH_TOKEN="${{ github.token }}" timeout 60 python3 "$tmp/storage-review.py" || echo "::warning::Storage observation incomplete"
           timeout 30 node "$tmp/catalog.mjs" || echo "::warning::Optional archive rehearsal incomplete"
+          # Archive only the released reader. A distribution error leaves Pages and reporting intact.
+          if [[ "$GITHUB_REF" == refs/heads/main && "${{ github.event.repository.private }}" == false ]]; then
+            GH_TOKEN="${{ github.token }}" timeout 120 python3 -I "$tmp/distribute.py" "$protected_head" || echo "::warning::Reader distribution incomplete. Check distribution.json against current history."
+          fi
           git add -- daily
           if git diff --cached --quiet; then
             echo 'AAR reports already idempotently current; no commit'
