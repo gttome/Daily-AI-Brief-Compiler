@@ -82,6 +82,9 @@ function archiveMarkup(site,dates,records){
     '</div>\n<p id="archive-editions-empty"',editions);
   html=html.replace(/(<p id="archive-result-count"[^>]*>)[^<]*/,'$1'+records.length+' items');
   html=html.replace(/(<p id="archive-edition-count"[^>]*>)[^<]*/,'$1'+dates.length+' complete editions');
+  // Include padding and borders in the archive search field's 100% width.
+  html=html.replace('<input id="archive-query" type="search" placeholder=',
+    '<input id="archive-query" type="search" style="box-sizing:border-box" placeholder=');
   write(file,html);
 }
 function feedRecords(site,dates,rows){
