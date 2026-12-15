@@ -214,7 +214,8 @@ export function editionPack(catalog,archive,base,now,read){
  const data=encode(bundle);
  assert.ok(data.length<=32*1024*1024);
  const packed=gzipSync(data);
- return {packed,receipt:{...receipt,package_bytes:packed.length,
+ const routesByHash=Object.fromEntries(Object.entries(bundle).map(([name,x])=>[name,x.digest]));
+ return {packed,routesByHash,receipt:{...receipt,package_bytes:packed.length,
   package_sha256:digest(packed),package_files:Object.keys(bundle).length}};
 }
 
@@ -278,7 +279,7 @@ export function safetySnapshot(dest,catalog){
 function auditCurrent(dest,catalog){
  const ref=catalog.history;
  const read=p=>git('show',ref+':site/'+p);
- const {receipt}=editionPack(catalog,JSON.parse(read('data/archive-index.json')),treeAt(baseline),treeAt(ref),read);
+ const {receipt,routesByHash}=editionPack(catalog,JSON.parse(read('data/archive-index.json')),treeAt(baseline),treeAt(ref),read);
  const file=path.join(dest,'bounded.json');
  const bytes=JSON.stringify(receipt,null,2)+'\n';
  if(!fs.existsSync(file)||fs.readFileSync(file,'utf8')!==bytes){
@@ -288,7 +289,47 @@ function auditCurrent(dest,catalog){
  }
  if(receipt.missing_paths||receipt.fallback_alert||!receipt.overlay_within_target||receipt.reader_margin<1500000)
   console.warn('::warning::Inspect bounded.json for '+catalog.edition+' before relying on fallback or projected capacity');
+ try{recordDelivery(dest,deliveryRecord(catalog,receipt,routesByHash),gitAncestor)}
+ catch{console.warn('::warning::Delivery index unavailable. Retain the previous private reader.')}
  try{safetySnapshot(dest,catalog)}
  catch{console.warn('::warning::Safety summary incomplete. Check matching edition and revision before use.')}
 }
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href)collect();
+
+// The reporter persists identities only. Reconstruct content from trusted history.
+export function deliveryRecord(catalog,receipt,routes){
+ assert.equal(receipt.history,catalog.history);
+ assert.equal(receipt.edition,catalog.edition);
+ assert.equal(receipt.publication_authority,false);
+ assert.equal(receipt.missing_paths,0);
+ assert.ok(receipt.overlay_within_target&&receipt.reader_margin>=0&&receipt.final_margin>=0);
+ assert.equal(Object.keys(routes).length,17);
+ assert.equal(routes['window.json'],receipt.window_sha256);
+ return {schema:'brief-delivery-v1',publication_authority:false,edition:catalog.edition,
+  history:catalog.history,routes,months:catalog.months,entries:catalog.entries,
+  audio:catalog.released_audio,pinned_images:catalog.pinned_pngs};
+}
+function gitAncestor(old,next){
+ git('merge-base','--is-ancestor',old,next);
+}
+export function recordDelivery(dest,record,ancestor){
+ const folder=path.join(path.dirname(dest),'continuity-index');
+ const file=path.join(folder,'current.json');
+ const data=JSON.stringify(record)+'\n';
+ assert.match(record.history,/^[a-f0-9]{40}$/);
+ if(fs.existsSync(file)){
+  const old=JSON.parse(fs.readFileSync(file,'utf8'));
+  assert.equal(old.schema,record.schema);
+  assert.match(old.history,/^[a-f0-9]{40}$/);
+  assert.ok(old.edition<=record.edition,'Stale edition');
+  if(old.history===record.history)assert.deepEqual(old,record);
+  else ancestor(old.history,record.history);
+ }
+ // Both files are published together by the existing single Git commit.
+ for(const target of [path.join(dest,'delivery.json'),file]){
+  if(fs.existsSync(target)&&fs.readFileSync(target,'utf8')===data)continue;
+  const tmp=path.join(path.dirname(target),'.delivery-'+process.pid);
+  try{fs.writeFileSync(tmp,data,{flag:'wx'});fs.renameSync(tmp,target)}
+  finally{fs.rmSync(tmp,{force:true})}
+ }
+}

@@ -114,3 +114,42 @@ test('media receipts reject missing audio, wrong pin, private prefix and inconsi
  rows[0].path='private/1.mp3';assert.throws(()=>mediaBudget(day,images,audio));
  rows.pop();assert.throws(()=>mediaBudget(day,images,audio));
 });
+
+import {editionPack,deliveryRecord,recordDelivery,splitIndex} from '../continuity/catalog.mjs';
+import {install,historyResolver} from '../continuity/delivery.mjs';
+test('delivery reconstructs all routes and refuses mixed revisions and corrupted month data',t=>{
+ const f=fixture(),root=temp(t),{receipt,routesByHash}=editionPack(...f.args);
+ const record=deliveryRecord(f.args[0],receipt,routesByHash);
+ const month=()=>Buffer.from(splitIndex(f.archive.stories)[0].content);
+ const run=(r,m,prev)=>install(root,r,ref,f.base,f.tree,f.args[4],m,prev);
+ const key=run(record,month,null);
+ assert.equal(run(record,month,key),key);
+ assert.throws(()=>run({...record,history:'d'.repeat(40)},month,key));
+ assert.throws(()=>run({...record,routes:{}},month,key));
+ assert.throws(()=>run(record,()=>Buffer.from('[]'),key));
+ assert.throws(()=>run(record,month,null));
+ assert.equal(openEdition(root).key,key);
+ const dest=path.join(root,'cycle');
+ fs.mkdirSync(dest);fs.mkdirSync(path.join(root,'continuity-index'));
+ recordDelivery(dest,record);
+ recordDelivery(dest,record);
+ assert.throws(()=>recordDelivery(dest,{...record,edition:'2026-12-14'}));
+ assert.throws(()=>recordDelivery(dest,{...record,history:'d'.repeat(40)},()=>{throw Error('fork')}));
+ assert.deepEqual(JSON.parse(fs.readFileSync(path.join(root,'continuity-index/current.json'))),record);
+});
+test('legacy media uses pinned blobs, ranges, HEAD and fails closed on bad bytes',async t=>{
+ const f=fixture(),root=temp(t),{key}=stage(root,...f.args);
+ const resolver=historyResolver(ref,f.tree,f.args[4]);
+ const reader=editionReader([root],key,resolver);
+ const p='legacy/foo.mp3';
+ const get=(range,method='GET')=>reader(new Request('https://example.org/Daily-AI-Brief-Compiler/'+p,
+  {headers:range?{range}:{},method}));
+ assert.equal((await get(null,'HEAD')).headers.get('content-type'),'audio/mpeg');
+ assert.equal((await get('bytes=2-5')).status,206);
+ assert.equal(await (await get('bytes=-2')).text(),'v1');
+ assert.equal((await get('bytes=99-')).status,416);
+ assert.equal((await get('bytes=-0')).status,416);
+ assert.equal(resolver('x',p,'GET').status,404);
+ f.data.set(p,Buffer.alloc(f.tree.get(p).bytes));
+ assert.equal((await get()).status,503);
+});

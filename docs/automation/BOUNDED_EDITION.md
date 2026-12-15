@@ -40,3 +40,19 @@ node continuity/edition-store.mjs "$store" "$previous_key" "$current_key"
 The December 15 isolated run matched all 17 response bodies. The 30-day window added 44,885 bytes to a modeled 962,807,579-byte baseline. Local Chromium at 390 and 1280 pixels exercised Read Along, archive search and December 14 navigation. Audio seeking used an intercepted sample. The December 15 readiness record had zero approved source recordings. A separate metadata replay matched the 119-asset pilot release tag and six original PNG hashes. These are not December 16 live results.
 
 Before public promotion, require three real consecutive post-release observations, complete route and feature parity, an edition with actual licensed and private audio, real playback and microphone testing, an approved durable free destination for future paths and review evidence, independent recovery of media and service data, and working origin permissions. Keep original interactive services on the original origin. No automatic public switch is installed. The measured reader margin remains 7,192,421 bytes until a new actual release is measured.
+
+## Revision-pinned delivery for the private reader
+
+The existing post-release pass now also saves daily/CYCLE/delivery.json and daily/continuity-index/current.json in one operations-reports commit. These small records identify 17 route digests, shared entries, month hashes and the exact published history revision. The records contain no page bodies or additional media. A stale or divergent history cannot advance the index. A correction retains earlier records in Git history. A missing record, a failed optional pass or mixed report revisions must leave the private reader on its last verified key.
+
+Use continuity/delivery.mjs from reviewed main with an existing full local mirror containing both histories. Independently pin the released history and reports commit from verified production receipts. Supply an empty private directory outside the checkout for first use. Never accept these arguments from HTTP requests.
+
+~~~js
+import {privateReader} from './continuity/delivery.mjs';
+const candidate = privateReader(storeDirectory, historyCommit, reportsCommit, previousKey);
+const response = await candidate.fetch(new Request('https://example.invalid/Daily-AI-Brief-Compiler/'));
+~~~
+
+Use null as previousKey only at initialization. Retain the returned key and the prior in-memory reader. Install verifies the archive months byte for byte, rebuilds the pack, checks the route map and advances the local store by compare and swap. Run smoke checks before replacing the in-memory reader. On failure retain the prior reader and use the explicit local rollback command above if the store advanced. Reverting this code through a protected change disables future records without removing old reports.
+
+The resolver reads only regular blobs from the pinned site tree, checks identity and length and supports single byte ranges for archived audio. External release media still require the production transport and rights checks. Keep this adapter internal. It starts no server, grants no rights, cannot promote production and provides no independent Git backup or reduction in Pages usage. Continue the three-edition observation and full acceptance review before changing any production origin.
