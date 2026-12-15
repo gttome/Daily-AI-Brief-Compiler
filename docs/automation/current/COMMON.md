@@ -128,3 +128,7 @@ Read docs/automation/NOV15_APPROVED_AAR_IMPLEMENTATION.md before the next genuin
 
 ### Archive continuity
 Use the [retention and recovery procedure](../ARCHIVE_RETENTION.md) for capacity measurements, weekly review and restoration. Preserve historical raw image aliases on main, active reader assets and model pins. This adds no scheduled job or deletion authority.
+
+## Media delivery from December 16, 2026
+
+Use [Media delivery and recovery](../MEDIA_DELIVERY.md) for new public narration. The existing publisher performs the transfer. Preserve dated release URLs, all local history and the image reserve. Include the release tag, measured bytes, playback results, fallback status and remaining capacity in the normal AAR. Weekly review must include release files outside Git bundles.
