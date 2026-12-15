@@ -186,6 +186,52 @@ def source_recording_results(items,versions,private_files=None):
     return rows
 
 
+def fit_archive(site, date, projected):
+    """Compact older public narration only in the disposable Pages copy."""
+    import subprocess
+    if projected <= 970_000_000 or os.environ.get('READER_PRESERVE_HISTORY') == '1':
+        return 0
+    def probe(track):
+        data = subprocess.check_output([
+            'ffprobe','-v','error','-show_entries',
+            'stream=codec_name,sample_rate,channels,bit_rate,duration_ts,time_base',
+            '-of','json',str(track)])
+        stream, = json.loads(data)['streams']
+        return stream
+
+    saved = 0
+    for folder in sorted((site/'briefs').glob('*/audio')):
+        day = folder.parent.name
+        if not re.fullmatch(r'20[0-9]{2}-[0-9]{2}-[0-9]{2}', day) or day >= date:
+            continue
+        if folder.resolve() != site.resolve()/'briefs'/day/'audio':
+            continue
+        # Largest files first. Never touch sealed content, models or artwork.
+        tracks = [p for p in folder.glob('*.mp3') if re.fullmatch('[0-9a-f]{24}[.]mp3', p.name)
+                  and not p.is_symlink() and p.is_file() and p.stat().st_size >= 100000]
+        for track in sorted(tracks, key=lambda p: (-p.stat().st_size, p.name)):
+            if projected - saved <= 945_000_000:
+                return saved
+            old = probe(track)
+            if (old.get('codec_name'), old.get('channels'), old.get('bit_rate')) != ('mp3', 1, '64000'):
+                continue
+            with tempfile.TemporaryDirectory(dir=folder) as tmp:
+                out = Path(tmp)/track.name
+                subprocess.run(['ffmpeg','-nostdin','-v','error','-xerror','-i',str(track),
+                                '-codec:a','libmp3lame','-b:a','48k',str(out)],check=True)
+                new = probe(out)
+                if (not old.get('duration_ts') or new.get('bit_rate') != '48000' or
+                    any(new.get(k) != old[k] for k in ('duration_ts','time_base','sample_rate','channels','codec_name'))):
+                    continue
+                delta = track.stat().st_size - out.stat().st_size
+                if delta > 0:
+                    subprocess.run(['ffmpeg','-v','error','-nostdin','-xerror','-i',str(out),
+                                    '-f','null','-'],check=True)
+                    os.replace(out, track)
+                    saved += delta
+    return saved
+
+
 def stage(site,date,cache,sources):
     from narrate import build_audio
     routes=[Path('index.html'),Path('latest.html'),Path('briefs')/date/'index.html']
@@ -272,6 +318,9 @@ def stage(site,date,cache,sources):
             target.write_text(page)
         existing=sum(p.stat().st_size for p in site.rglob('*') if p.is_file())
         additional=sum(p.stat().st_size for p in work.rglob('*') if p.is_file() and package not in p.parents and not (site/p.relative_to(work)).exists())
+        if date >= '2026-12-15' and existing+additional > 970_000_000:
+            receipt['archive_bytes_saved'] = fit_archive(site, date, existing+additional)
+            existing = sum(p.stat().st_size for p in site.rglob('*') if p.is_file())
         receipt['shared_speech_bytes']=shared_bytes
         print('Pages bytes, existing and additional:',existing,additional,flush=True)
         if existing+additional > 970_000_000:
