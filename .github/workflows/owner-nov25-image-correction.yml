@@ -19,8 +19,8 @@ permissions:
   contents: write
   actions: read
   pull-requests: read
-  pages: write
-  id-token: write
+  pages: none
+  id-token: none
 concurrency:
   group: daily-compiler-pages-deploy
   cancel-in-progress: false
@@ -69,7 +69,7 @@ jobs:
           test "$(git ls-remote origin refs/heads/shadow-pages-history | awk '{print $1}')" = "$HISTORY_HEAD"
           node -e "let r=require('./build/evidence/staging.json');const expected=process.env.REVISION_DATE==='2026-11-27'?4:3;if(r.changed_count!==expected*2+1+Number(r.homepage_changed))process.exit(1);if(r.images.length!==6||r.original_six_png_bytes_preserved!==true)process.exit(1)"
   owner-nov25-image-revision:
-    if: github.event_name == 'push'
+    if: ${{ false }} # Pages publishing retired by owner on 2026-12-15
     runs-on: ubuntu-latest
     timeout-minutes: 45
     environment:
@@ -96,7 +96,7 @@ jobs:
           else
             CHANGED="$(git diff --name-only "$GITHUB_SHA^1" "$GITHUB_SHA")"
           fi
-          mapfile -t MANIFESTS < <(grep -E '^external-image-revisions/2026-11-(25|27)/owner-layout-r2/manifest[.]json$' <<< "$CHANGED")
+          mapfile -t MANIFESTS < <(grep -E '^external-image-revisions/2026-11-(25|27)/owner-layout-r2/manifest[.]json <<< "$CHANGED")
           test "${#MANIFESTS[@]}" -eq 1
           PACKAGE_PATH="${MANIFESTS[0]}"
           REVISION_DATE="$(cut -d/ -f2 <<< "$PACKAGE_PATH")"
