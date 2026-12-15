@@ -1,5 +1,9 @@
 # Current Compiler contract
 
+## December 14 release checks
+
+Check [reader staging capacity](../IMMEDIATE_RECOVERY.md) before expensive retries. Compare the protected preseal artifact with the recorded receipt before classifying a playback failure. A receipt mismatch alone does not invalidate a video. Inspect the failing command, preserve qualified content, validate both players and retry only with the verified current bundle. Distinguish missing Watchlist observations from reader audio errors. Follow [the recovery checklist](../DEC14_OPERATIONS_RECORD.md) even when the original compiler session ends.
+
 For the next genuinely unlocked edition, apply the capacity and duration checks and the editorial evidence for ranks 1–2 and 4–7 in the [December 14 approved improvements](../DEC14_AAR_IMPLEMENTATION.md).
 
 For new editions dated December 14 onward, follow the [December 13 AAR editorial and publication checks](../DEC13_AAR_FOLLOW_THROUGH.md). Start the two-video-plus-reserve probe early, retain typed review scopes and original-time category evidence, and record the real Watchlist and Top 10 selection outcomes.
