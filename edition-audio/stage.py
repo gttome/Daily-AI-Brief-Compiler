@@ -19,7 +19,7 @@ SCRIPTS=['commands/reader-commands.js','commands/speech/echo.js','commands/speec
          'commands/answers.js','commands/time-voice.js','on-demand.js','reader.js']
 
 
-def share_speech_model(site, staging, asset, approved, new_only=False):
+def share_speech_model(site, staging, asset, approved, new_only=False, staged_only=False):
     """Only consolidate exact, pinned model copies in the disposable Pages build."""
     root = Path('reader-assets')
     suffix = Path('commands/speech/en-015')
@@ -40,8 +40,10 @@ def share_speech_model(site, staging, asset, approved, new_only=False):
         if not f.is_file() or f.is_symlink() or digest(f) != approved.get(str(suffix/name)):
             return 0
     saved = 0
-    targets = {asset} if new_only else {root/'bd53da7906010e68', root/'3801d16d9ef73124', asset}
+    targets = {asset} if new_only or staged_only else {root/'bd53da7906010e68', root/'3801d16d9ef73124', asset}
     for runtime_path in sorted(targets):
+        if staged_only and not (staging/runtime_path).is_dir():
+            continue
         if new_only and ((site/runtime_path).exists() or not (staging/runtime_path).is_dir()):
             continue
         if runtime_path == anchor or runtime_path.parent != root:
@@ -70,7 +72,7 @@ def share_speech_model(site, staging, asset, approved, new_only=False):
     return saved
 
 
-def share_command_assets(site, staging, asset, approved):
+def share_command_assets(site, staging, asset, approved, staged_only=False):
     """Consolidate identical command models on the disposable publication tree."""
     root = Path('reader-assets')
     anchor = root/'ba11eda93c350c97'
@@ -93,7 +95,8 @@ def share_command_assets(site, staging, asset, approved):
     for loader, refs, paths in groups:
         if not verified(site/anchor, paths):
             continue
-        for base, runtime_path in [(site, p.relative_to(site)) for p in sorted((site/root).glob('*'))] + [(staging, asset)]:
+        prior = [] if staged_only else [(site, p.relative_to(site)) for p in sorted((site/root).glob('*'))]
+        for base, runtime_path in prior + [(staging, asset)]:
             folder = base/runtime_path
             script = folder/loader
             if (runtime_path == anchor or runtime_path.parent != root or
@@ -282,9 +285,9 @@ def stage(site,date,cache,sources):
         asset=runtime(work,site,cache/'static')
         # A targeted repair may add assets only. Never consolidate files used by older editions.
         shared_bytes=share_speech_model(site,work,asset,json.loads((HERE/'runtime-assets.json').read_text()),
-                                       new_only=os.environ.get('READER_PRESERVE_HISTORY') == '1')
+                                       new_only=os.environ.get('READER_PRESERVE_HISTORY') == '1', staged_only=True)
         if date >= '2026-12-14' and os.environ.get('READER_PRESERVE_HISTORY') != '1':
-            shared_bytes += share_command_assets(site, work, asset, json.loads((HERE/'runtime-assets.json').read_text()))
+            shared_bytes += share_command_assets(site, work, asset, json.loads((HERE/'runtime-assets.json').read_text()), staged_only=True)
         dest=work/dated_audio
         dest.mkdir(parents=True)
         args=(title,items,dest,BASE+str(dated_audio)+'/',cache,cache/'pcm',practice)

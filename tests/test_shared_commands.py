@@ -35,6 +35,9 @@ class SharedCommands(unittest.TestCase):
                     (folder/name).write_text(scripts.get(name, name))
             approved = {p:digest(site/anchor/p) for p in assets}
             (site/other/assets[2]).write_text('different')
+            self.assertGreater(share_command_assets(site, work, current, approved, staged_only=True), 0)
+            self.assertTrue(all((site/other/p).exists() for p in assets))
+            self.assertEqual((site/other/'commands/speech/vosk.js').read_text(), scripts['commands/speech/vosk.js'])
             self.assertGreater(share_command_assets(site, work, current, approved), 0)
             self.assertFalse((site/other/assets[4]).exists())
             self.assertIn("../ba11eda93c350c97/", (site/other/"commands/speech/vosk.js").read_text())

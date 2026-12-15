@@ -136,3 +136,7 @@ Use [Media delivery and recovery](../MEDIA_DELIVERY.md) for new public narration
 ## Image delivery from December 16, 2026
 
 Follow [image delivery and recovery](../PINNED_IMAGES.md). For a release with delivery_url, use the verified commit URL for checks, reporting and recovery. Preserve the reviewed source package and legacy links. Record actual Pages growth and fallback in the daily AAR.
+
+## Storage continuity
+
+Use the [daily storage companion and weekly review](../STORAGE_REVIEW.md). Preserve the original model URL. Never count its removal as available space.
