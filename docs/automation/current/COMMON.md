@@ -132,3 +132,7 @@ Use the [retention and recovery procedure](../ARCHIVE_RETENTION.md) for capacity
 ## Media delivery from December 16, 2026
 
 Use [Media delivery and recovery](../MEDIA_DELIVERY.md) for new public narration. The existing publisher performs the transfer. Preserve dated release URLs, all local history and the image reserve. Include the release tag, measured bytes, playback results, fallback status and remaining capacity in the normal AAR. Weekly review must include release files outside Git bundles.
+
+## Image delivery from December 16, 2026
+
+Follow [image delivery and recovery](../PINNED_IMAGES.md). For a release with delivery_url, use the verified commit URL for checks, reporting and recovery. Preserve the reviewed source package and legacy links. Record actual Pages growth and fallback in the daily AAR.

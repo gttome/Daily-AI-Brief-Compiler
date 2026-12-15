@@ -1,3 +1,4 @@
+import {publicImage} from './pinned-images.mjs';
 // Offline companion to the unified AAR: package the six *original* released PNGs
 // from protected Git, not scraped pages or rendered screenshots. No network/actions.
 import fs from 'node:fs';
@@ -54,7 +55,7 @@ export function createOfflinePackage(cycle,markdownFile,evidenceDirectory,output
     throw Error('original RGB/RGBA 1200x630 PNG signature/IHDR invalid: '+im.story_id);
   fs.writeFileSync(path.join(output,'images',bname),data);
   // Keep clicked links online, but make embedded report images work fully offline.
-  const sourceUrl='https://gttome.github.io/Daily-AI-Brief-Compiler/'+im.route;
+  const sourceUrl=im.delivery_url?publicImage(im,edition,release.staged_package_head):'https://gttome.github.io/Daily-AI-Brief-Compiler/'+im.route;
   const embedded='<img src="'+sourceUrl+'"';
   if(!modified.includes(embedded))throw Error('expected exact embedded image not present in report: '+im.story_id);
   modified=modified.replaceAll(embedded,'<img src="images/'+bname+'"');

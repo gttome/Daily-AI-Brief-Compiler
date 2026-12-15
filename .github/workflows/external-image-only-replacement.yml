@@ -251,6 +251,17 @@ jobs:
           echo "CHROME_BINARY=$BROWSER" >> "$GITHUB_ENV"
           test "$(git ls-remote origin refs/heads/main | awk '{print $1}')" = "$GITHUB_SHA"
           test "$(git ls-remote origin refs/heads/shadow-pages-history | awk '{print $1}')" = "$HISTORY_HEAD"
+      - name: Test approved commit-pinned PNGs before moving new copies outside Pages
+        if: env.EXACT_LIVE_RESUME != 'true'
+        env:
+          GH_TOKEN: ''
+          BRIEF_LOCAL_IMAGES: ${{ vars.BRIEF_LOCAL_IMAGES }}
+        run: |
+          set -euo pipefail
+          if [[ "$TARGET_DATE" < "2026-12-16" || "$BRIEF_LOCAL_IMAGES" == "1" ]]; then exit 0; fi
+          npm install --prefix "$RUNNER_TEMP/png-preview" --ignore-scripts --no-audit --no-fund playwright-core@1.56.1
+          NODE_PATH="$RUNNER_TEMP/png-preview/node_modules" node scripts/stage-pinned-images.mjs build/patched history/site build/evidence/only-image-paths-prepared.json build/evidence/exact-binary-staging.json
+          node scripts/assert-published-image-continuity.mjs history/site build/patched
       - uses: actions/configure-pages@v5
       - name: Measure completed site size before uploading the six-image release
         if: env.EXACT_LIVE_RESUME != 'true'
@@ -304,7 +315,7 @@ jobs:
             node scripts/capture-image-element24.mjs \
               "history/site/image-jobs/$TARGET_DATE/job.json" \
               "external-image-packages/$TARGET_DATE/manifest.json" \
-              build/evidence/image-element24
+              build/evidence/image-element24 build/evidence/only-image-paths-prepared.json
             # The saved receipt is CAPTURED_UNREVIEWED until actual pixel
             # inspection is recorded. Workflow success is NOT 24/24 QA PASS.
             test -s build/evidence/image-element24/status.json

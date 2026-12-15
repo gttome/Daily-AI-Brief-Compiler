@@ -1,3 +1,4 @@
+import {publicImage,packagePath} from './pinned-images.mjs';
 // Independent public HTTP/byte/SHA verification of an actual Pages replacement.
 import fs from 'node:fs';
 import {mirrorLatest} from './latest-image-mirror.mjs';
@@ -32,8 +33,8 @@ function essentialControls(historyRoot,date,changed){
   if(dated.filter(x=>x.startsWith('videos/')).length!==2||dated.filter(x=>x.startsWith('podcasts/')).length!==2)fail('published_media_route_count');
   return [...new Set([...fixed,...dated])].filter(relative=>!changed.has(relative));
 }
-export async function checkLiveBinary({route,sha256,bytes,baseUrl=OCT8_PUBLIC_BASE,fetchImpl=fetch}){
-  const url=new URL(route,baseUrl).href;
+export async function checkLiveBinary({route,sha256,bytes,verifiedUrl,baseUrl=OCT8_PUBLIC_BASE,fetchImpl=fetch}){
+  const url=verifiedUrl??new URL(route,baseUrl).href;
   const res=await fetchImpl(url,{headers:{'Cache-Control':'no-cache','User-Agent':'DailyCompilerExternalImageExactLiveReadback/1'}});
   if(res.status!==200)fail('live_http_'+res.status+':'+route);
   const received=Buffer.from(await res.arrayBuffer());
@@ -54,10 +55,16 @@ export async function verifyExternalImageLive({receipt,stagedSiteRoot,priorHisto
   const changed=new Map(receipt.changed_paths.map(row=>[row.route,row]));
   if(changed.size!==receipt.changed_paths.length)fail('duplicate_changed_file');
   const images=receipt.images;
+  const remote=new Map();
   for(const img of images){
+    if(img.delivery_url){
+      if(img.url!==publicImage(img,date,receipt.staged_package_head)||receipt.delivery!=='reviewed-git-png-v1')fail('wrong_commit');
+      remote.set(img.route,img);
+    }
     if(!changed.has(img.route)||changed.get(img.route).sha256!==img.sha256||
-      changed.get(img.route).bytes!==img.bytes||!img.url.startsWith(OCT8_PUBLIC_BASE+img.route+'?v='))fail('changed_png_missing');
+      changed.get(img.route).bytes!==img.bytes||(!img.delivery_url&&!img.url.startsWith(OCT8_PUBLIC_BASE+img.route+'?v=')))fail('changed_png_missing');
   }
+  if(remote.size&&remote.size!==6)fail('incomplete_delivery_set');
   const dated='briefs/'+date+'/index.html';
   if(!changed.has(dated))fail('dated_reader_must_change');
   const pageRoutes=new Set([dated,...images.map(img=>'stories/'+date+'/')]); // matched exactly below
@@ -75,7 +82,8 @@ export async function verifyExternalImageLive({receipt,stagedSiteRoot,priorHisto
   const controls=essentialControls(priorHistoryRoot,date,new Set(changed.keys()));
   const required=[...receipt.changed_paths,...controls.map(route=>localHash(priorHistoryRoot,route))];
   for(const row of receipt.changed_paths){
-    const candidate=localHash(stagedSiteRoot,row.route);
+    const image=remote.get(row.route);
+    const candidate=image?localHash('.',packagePath(date,image.story_id)):localHash(stagedSiteRoot,row.route);
     if(candidate.sha256!==row.sha256||candidate.bytes!==row.bytes)fail('staged_site_changed_since_approval:'+row.route);
   }
   for(const route of controls){
@@ -85,7 +93,7 @@ export async function verifyExternalImageLive({receipt,stagedSiteRoot,priorHisto
   const readbacks=[];
   for(let i=0;i<required.length;i+=6){
     const group=required.slice(i,i+6);
-    readbacks.push(...await Promise.all(group.map(row=>checkLiveBinary({...row,baseUrl,fetchImpl}))));
+    readbacks.push(...await Promise.all(group.map(row=>checkLiveBinary({...row,baseUrl,fetchImpl,verifiedUrl:remote.get(row.route)?.delivery_url}))));
   }
   const october8=await auditOct8Live({fetchImpl});
   const seen=new Set(readbacks.map(row=>row.route));
@@ -97,7 +105,7 @@ export async function verifyExternalImageLive({receipt,stagedSiteRoot,priorHisto
     staged_package_head:receipt.staged_package_head,expected_pages_history_head:receipt.expected_pages_history_head,
     verified_at:new Date().toISOString(),changed_checked:receipt.changed_paths.length,
     controls_checked:controls.length,oct8_checked:17,total_http_sha256_checks:readbacks.length+17,
-    image_sha256s:images.map(img=>({story_id:img.story_id,route:img.route,sha256:img.sha256,bytes:img.bytes})),
+    image_sha256s:images.map(img=>({story_id:img.story_id,route:img.route,sha256:img.sha256,bytes:img.bytes,...(img.delivery_url?{delivery_url:img.delivery_url}:{})})),
     live_changed_and_control_checks:readbacks,oct8_live_checks:october8.objects,
     independent_network_byte_checks:true,visual_browser_review_separate:true,
     semantic_rework:0,accepted_image_regenerations:0};

@@ -1,3 +1,4 @@
+import {publicImage} from './pinned-images.mjs';
 // I4: read-only proof for an ALREADY DEPLOYED six-image edition. Never patch placeholders.
 // Metadata synchronization is separately selectable and guarded by current Pages history.
 import fs from 'node:fs';
@@ -38,7 +39,7 @@ export function bindAlreadyReleasedJob({jobBytes,index,release,manifest}){
      !story.permanent_url?.startsWith(BASE+'stories/'+date+'/'))
      fail('immutable_published_image_pair_mismatch:'+story.story_id);
    stories.push({story_id:story.story_id,permanent_url:story.permanent_url,headline:story.complete_compiler_story.headline,
-     image_url:BASE+row.route+'?v='+row.sha256.slice(0,12),image_sha256:row.sha256,image_bytes:row.bytes,
+     image_url:publicImage(row,date,release.staged_package_head),image_sha256:row.sha256,image_bytes:row.bytes,
      image_alt_text:m.alt_text});
  }
  return {date,stories,job_sha256:sha(jobBytes),release_sha256:sha(Buffer.from(JSON.stringify(release)))};

@@ -45,6 +45,7 @@ function run(overrides={},relocated=false){
  if(relocated){
   executable=path.join(tmp,'render-unified-production-aar.mjs');
   fs.copyFileSync(script,executable);
+  fs.copyFileSync(path.join(root,'scripts/pinned-images.mjs'),path.join(tmp,'pinned-images.mjs'));
   fs.copyFileSync(path.join(root,'scripts/edition-improvement-evidence.mjs'),path.join(tmp,'edition-improvement-evidence.mjs'));
   fs.copyFileSync(path.join(root,'scripts/aar-charts.mjs'),path.join(tmp,'aar-charts.mjs'));
   fs.copyFileSync(path.join(root,'scripts/image-aar-contract.mjs'),path.join(tmp,'image-aar-contract.mjs'));

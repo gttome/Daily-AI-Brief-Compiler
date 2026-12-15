@@ -1,3 +1,4 @@
+import {publicImage} from './pinned-images.mjs';
 import {editionImprovementEvidence,renderEditionImprovementEvidence} from './edition-improvement-evidence.mjs';
 import {summarizeNov02Evidence} from './nov02-evidence-summary.mjs';
 import {summarizeNov20Evidence,renderNov20Evidence} from './nov20-evidence-review.mjs';
@@ -221,7 +222,8 @@ function generateUnified(cycle,e,hashes={}) {
   if(e['top10-after-action'])sourceInfo.push(["Top 10 run after-action receipt",`${gh}/blob/${top10SourceRef}/signals/ai-topic-top10/${cycle}.aar.json`]);
   if(e['trend-input'])sourceInfo.push(["Compiler Top 10 input snapshot",`${gh}/blob/shadow/${edition}/shadow-runs/${edition}/editorial/trend-input.json`]);
   if(e['trend-search-coverage'])sourceInfo.push(["Top 10 article/video/podcast search coverage",`${gh}/blob/shadow/${edition}/shadow-runs/${edition}/editorial/trend-search-coverage.json`]);
-  const imgCols=imgb.length===6?["<table>"].concat([0,2,4].map(n=>`<tr><td width="50%"><a href="${pub}${imgb[n].route}"><img src="${pub}${imgb[n].route}" alt="Diagram for ${imgb[n].story_id}" width="420"/></a><br/><b>${nice(imgb[n].label)}</b></td><td width="50%"><a href="${pub}${imgb[n+1].route}"><img src="${pub}${imgb[n+1].route}" alt="Diagram for ${imgb[n+1].story_id}" width="420"/></a><br/><b>${nice(imgb[n+1].label)}</b></td></tr>`)).concat(["</table>"]).join("\n"):"No six-image public release gallery available yet.";
+  const imageLink=im=>im.delivery_url?publicImage(im,edition,release.staged_package_head):pub+im.route;
+  const imgCols=imgb.length===6?["<table>"].concat([0,2,4].map(n=>`<tr><td width="50%"><a href="${imageLink(imgb[n])}"><img src="${imageLink(imgb[n])}" alt="Diagram for ${imgb[n].story_id}" width="420"/></a><br/><b>${nice(imgb[n].label)}</b></td><td width="50%"><a href="${imageLink(imgb[n+1])}"><img src="${imageLink(imgb[n+1])}" alt="Diagram for ${imgb[n+1].story_id}" width="420"/></a><br/><b>${nice(imgb[n+1].label)}</b></td></tr>`)).concat(["</table>"]).join("\n"):"No six-image public release gallery available yet.";
   const charts=buildAarCharts({edition,coverage:reconciled.source_index_coverage,bundle,imageAar,
     imageEvidenceVerified:imagesOk&&!aarWarning,top10,compilerVerified:compilerOk});
   const md=[
@@ -375,7 +377,7 @@ renderTop10Section(top10),
 "",
 "| Source-bound image | Attempts | File size | Public page |",
 "|---|---:|---:|---|",
-...imgb.map(im=>`| ${nice(im.label)} | ${im.attempts??"—"} | ${(im.bytes/1048576).toFixed(2)} MiB | [View original](${pub}${im.route}) |`),
+...imgb.map(im=>`| ${nice(im.label)} | ${im.attempts??"—"} | ${(im.bytes/1048576).toFixed(2)} MiB | [View original](${imageLink(im)}) |`),
 "",
 "**Immutable-release and visual gates:**",
 "",

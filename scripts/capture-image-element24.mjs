@@ -1,3 +1,4 @@
+import {publicImage} from './pinned-images.mjs';
 // I3: actual loaded image-region evidence, not header screenshot counts.
 // No semantic image PASS is inferred from browser automation.
 import fs from 'node:fs';
@@ -16,7 +17,7 @@ const FOCUS_SLOTS={
  'Applied Generative AI for Knowledge Workers':['m10','m11'],
  'Agents for Everyone':['m12','m14']
 };
-export function planImageElementTargets({job,manifest}){
+export function planImageElementTargets({job,manifest,prepared}){
  if(job?.schema_version!=='external-compiler-image-job-v1'||manifest?.schema_version!=='external-compiler-image-package-v1'||
    job.edition_date!==manifest.edition_date||job.execution_id!==manifest.execution_id||
    !Array.isArray(job.stories)||job.stories.length!==6||
@@ -35,7 +36,9 @@ export function planImageElementTargets({job,manifest}){
      fail('unreviewed_or_incorrect_story_binding:'+story.story_id);
    slots.add(slot);
    const imageRoute='briefs/images/'+job.edition_date+'/dab-edition-'+job.edition_date+'-'+slot+'.png';
-   const imageUrl=BASE+imageRoute+'?v='+img.sha256.slice(0,12);
+   const row=prepared?.images.find(x=>x.story_id===story.story_id);
+   if(prepared&&(row?.sha256!==img.sha256||row?.route!==imageRoute||prepared.edition_date!==job.edition_date))fail('unbound_capture');
+   const imageUrl=row?.delivery_url?publicImage(row,job.edition_date,prepared.staged_package_head):BASE+imageRoute+'?v='+img.sha256.slice(0,12);
    for(const context of ['dated_brief','permanent_story']){
      const pageUrl=context==='dated_brief'?BASE+'briefs/'+job.edition_date+'/':story.permanent_url;
      for(const viewport of Object.keys(VIEWPORTS)){
@@ -60,7 +63,7 @@ export function evaluateImageTargetEvidence({targets,rows,reviews=[]}){
  if(reviewed.size!==reviews.length)defects.push('duplicate_review');
  for(const [key,t] of expected){
    const row=captured.get(key),r=reviewed.get(key);
-   const date=t.image_url.match(/briefs\/images\/(\d{4}-\d{2}-\d{2})\//)?.[1];
+   const date=t.image_url.match(/(?:briefs\/images|external-image-packages)\/(\d{4}-\d{2}-\d{2})\//)?.[1];
    if(date>='2026-11-03'&&JSON.stringify(row?.viewport_size)!==JSON.stringify(imageViewports(date)[t.viewport]))defects.push('viewport_not_proven:'+key);
    if(!row||row.page_url!==t.page_url||row.image_url!==t.image_url||
      row.live_image_sha256!==t.expected_sha256||row.alt_text!==t.expected_alt_text||
@@ -68,7 +71,7 @@ export function evaluateImageTargetEvidence({targets,rows,reviews=[]}){
      row.img_complete!==true||row.image_in_capture!==true||
      row.horizontal_overflow!==false||!row.screenshot_sha256||!row.screenshot_path||
      row.clip_pass!==true||
-     (t.image_url.match(/briefs\/images\/(\d{4}-\d{2}-\d{2})\//)?.[1]>='2026-10-29'&&
+     (t.image_url.match(/(?:briefs\/images|external-image-packages)\/(\d{4}-\d{2}-\d{2})\//)?.[1]>='2026-10-29'&&
        row.image_pixel_proof?.result!=='PASS'))defects.push('target_unproven:'+key);
    if(!r||r.result!=='PASS'||!['human','semantic_pixel_inspection'].includes(r.inspection_method)||
      typeof r.reviewer!=='string'||r.reviewer.length<3||
@@ -84,8 +87,8 @@ export function evaluateImageTargetEvidence({targets,rows,reviews=[]}){
    reviewed_pass:24-defects.filter(x=>x.startsWith('pixel_review_unproven:')).length,
    defects,automatic_screenshot_count_not_visual_pass:true};
 }
-export async function captureImageTargetEvidence({job,manifest,outDir,chromium,fetchImpl=fetch}){
- const targets=planImageElementTargets({job,manifest});
+export async function captureImageTargetEvidence({job,manifest,prepared,outDir,chromium,fetchImpl=fetch}){
+ const targets=planImageElementTargets({job,manifest,prepared});
  if(!chromium)fail('real_chromium_driver_required');
  fs.mkdirSync(outDir,{recursive:true});
  const browser=await chromium.launch({executablePath:process.env.CHROME_BINARY,
@@ -99,7 +102,7 @@ export async function captureImageTargetEvidence({job,manifest,outDir,chromium,f
     // assets. Exclude unrelated external widgets and feedback submissions.
     await page.route('**/*',route=>{
       const request=route.request();
-      return request.url().startsWith(BASE)&&['GET','HEAD'].includes(request.method())
+      return (request.url().startsWith(BASE)||(request.resourceType()==='image'&&targets.some(t=>t.image_url===request.url())))&&['GET','HEAD'].includes(request.method())
         ?route.continue():route.abort();
     });
     const response=await page.goto(target.page_url,{waitUntil:'domcontentloaded',timeout:45000});
@@ -181,14 +184,14 @@ export async function captureImageTargetEvidence({job,manifest,outDir,chromium,f
  return output;
 }
 async function main(){
- const [jobFile,manifestFile,outDir]=process.argv.slice(2);
+ const [jobFile,manifestFile,outDir,receipt]=process.argv.slice(2);
  if(!outDir)fail('usage: node scripts/capture-image-element24.mjs <job> <manifest> <output-dir>');
  if(readImageProcessVersions().image_target_capture_policy!=='element24_v1'){
    console.log(JSON.stringify({result:'LEGACY_CAPTURE_SELECTED_NO_NEW_TARGETS'}));return;
  }
  const {chromium}=await import('playwright-core');
  const result=await captureImageTargetEvidence({job:JSON.parse(fs.readFileSync(jobFile)),
-   manifest:JSON.parse(fs.readFileSync(manifestFile)),outDir,chromium});
+   manifest:JSON.parse(fs.readFileSync(manifestFile)),prepared:receipt?JSON.parse(fs.readFileSync(receipt)):undefined,outDir,chromium});
  const assessment=evaluateImageTargetEvidence({targets:result.targets,rows:result.rows});
  fs.writeFileSync(path.join(outDir,'status.json'),JSON.stringify(assessment,null,2)+'\n');
  console.log(JSON.stringify(assessment));
