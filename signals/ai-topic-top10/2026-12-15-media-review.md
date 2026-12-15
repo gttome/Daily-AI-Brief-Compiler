@@ -8865,3 +8865,190 @@ Metadata correction: the base shortened the Sharbel program title. Use the exact
   "comparison_rules": "Do not calculate delta between tracker/indexed and native counts. Native viewCount has one observed retrieval window per ID; no source measurement time or matched direct pair. Playability OK does not prove playback."
 }
 ```
+
+## Final same-pass query and throttling receipts
+
+Six caption-format fallback attempts were throttled (HTTP429); no new caption text or playback result. The route stopped. The16 dedicated X query attempts below predate ranking;15 query strings are distinct. No extra posts or independent attention are inferred from search failures.
+
+```json
+{
+  "same_recovery_pass_for_base": 1,
+  "recorded_at": "2026-12-15T23:38:15.934812+00:00",
+  "dedicated_X_search_attempts": [
+    {
+      "q": "site:x.com \"Lyria 4\" December 15 2026",
+      "engine": "system2",
+      "window": [
+        "2026-12-15T23:04:13Z",
+        "2026-12-15T23:05:14Z"
+      ]
+    },
+    {
+      "q": "site:x.com \"openpilot 1.0\" December 15 2026",
+      "engine": "system2",
+      "window": [
+        "2026-12-15T23:04:13Z",
+        "2026-12-15T23:05:14Z"
+      ]
+    },
+    {
+      "q": "site:x.com \"Skydive\" \"December 14\" 2026",
+      "engine": "system2",
+      "window": [
+        "2026-12-15T23:04:13Z",
+        "2026-12-15T23:05:14Z"
+      ]
+    },
+    {
+      "q": "site:x.com \"DeepSeek\" \"1214\" 2026",
+      "engine": "system2",
+      "window": [
+        "2026-12-15T23:04:13Z",
+        "2026-12-15T23:05:14Z"
+      ]
+    },
+    {
+      "q": "site:x.com/status OR site:x.com \"Lyria 4\"",
+      "engine": "system2",
+      "recorded_batch_start": {
+        "current_time": "2026-12-15 23:04:37 UTC"
+      }
+    },
+    {
+      "q": "site:x.com \"openpilot 1.0\"",
+      "engine": "system2",
+      "recorded_batch_start": {
+        "current_time": "2026-12-15 23:04:37 UTC"
+      }
+    },
+    {
+      "q": "site:x.com \"Go Contributions\" \"LLM\"",
+      "engine": "system2",
+      "recorded_batch_start": {
+        "current_time": "2026-12-15 23:04:37 UTC"
+      }
+    },
+    {
+      "q": "site:x.com \"Skydive\" OpenAI -site:whatisthelatest.ai",
+      "engine": "system2",
+      "recorded_batch_start": {
+        "current_time": "2026-12-15 23:04:37 UTC"
+      }
+    },
+    {
+      "q": "site:x.com \"Browser\" \"Agent API\" Perplexity",
+      "engine": "system2",
+      "recorded_batch_start": {
+        "current_time": "2026-12-15 23:04:37 UTC"
+      }
+    },
+    {
+      "q": "site:x.com \"Lyria 4\"",
+      "engine": "system1",
+      "recency_days": 7,
+      "window": [
+        "2026-12-15T23:04:13Z",
+        "2026-12-15T23:05:14Z"
+      ]
+    },
+    {
+      "q": "site:x.com \"openpilot 1.0\"",
+      "engine": "system1",
+      "recency_days": 7,
+      "window": [
+        "2026-12-15T23:04:13Z",
+        "2026-12-15T23:05:14Z"
+      ]
+    },
+    {
+      "q": "site:x.com \"Skydive\" OpenAI",
+      "engine": "system1",
+      "recency_days": 7,
+      "window": [
+        "2026-12-15T23:04:13Z",
+        "2026-12-15T23:05:14Z"
+      ]
+    },
+    {
+      "q": "site:twitter.com \"Skydive\" \"OpenAI\"",
+      "engine": "system2",
+      "window": [
+        "2026-12-15T23:05:14Z",
+        "2026-12-15T23:07:28Z"
+      ]
+    },
+    {
+      "q": "site:x.com \"AI\" \"December 15\" 2026 research demonstration",
+      "engine": "system2",
+      "window": [
+        "2026-12-15T23:05:14Z",
+        "2026-12-15T23:07:28Z"
+      ]
+    },
+    {
+      "q": "site:x.com \"Amodei\" \"60 Minutes\" December 2026",
+      "engine": "system2",
+      "window": [
+        "2026-12-15T23:05:14Z",
+        "2026-12-15T23:07:28Z"
+      ]
+    },
+    {
+      "q": "site:x.com \"Lyria\" \"4\" -help.x.com",
+      "engine": "system2",
+      "window": [
+        "2026-12-15T23:05:14Z",
+        "2026-12-15T23:07:28Z"
+      ]
+    }
+  ],
+  "dedicated_X_queries_total": 16,
+  "distinct_dedicated_X_queries": 15,
+  "search_limit": "No qualifying original X body opened; tracker/mirror posts and older irrelevant trend pages remain distinct. General event recovery searches are separately logged.",
+  "caption_format_fallbacks": [
+    {
+      "video_id": "drOg1MMECHI",
+      "started_at": "2026-12-15T23:36:06.675252+00:00",
+      "method": "bounded original offered caption URL with JSON3 format negotiation only; no authentication changes",
+      "error": "HTTP Error 429: Too Many Requests",
+      "finished_at": "2026-12-15T23:36:17.719003+00:00"
+    },
+    {
+      "video_id": "SNiOGPa752Q",
+      "started_at": "2026-12-15T23:36:06.676276+00:00",
+      "method": "bounded original offered caption URL with JSON3 format negotiation only; no authentication changes",
+      "error": "HTTP Error 429: Too Many Requests",
+      "finished_at": "2026-12-15T23:36:17.583720+00:00"
+    },
+    {
+      "video_id": "dX2Tk0NDMuE",
+      "started_at": "2026-12-15T23:36:06.677120+00:00",
+      "method": "bounded original offered caption URL with JSON3 format negotiation only; no authentication changes",
+      "error": "HTTP Error 429: Too Many Requests",
+      "finished_at": "2026-12-15T23:36:17.771785+00:00"
+    },
+    {
+      "video_id": "hJ92nVuIqRk",
+      "started_at": "2026-12-15T23:36:06.678247+00:00",
+      "method": "bounded original offered caption URL with JSON3 format negotiation only; no authentication changes",
+      "error": "HTTP Error 429: Too Many Requests",
+      "finished_at": "2026-12-15T23:36:17.720838+00:00"
+    },
+    {
+      "video_id": "suIHOhNhgao",
+      "started_at": "2026-12-15T23:36:06.679402+00:00",
+      "method": "bounded original offered caption URL with JSON3 format negotiation only; no authentication changes",
+      "error": "HTTP Error 429: Too Many Requests",
+      "finished_at": "2026-12-15T23:36:17.575654+00:00"
+    },
+    {
+      "video_id": "Wb8wy2qBLmQ",
+      "started_at": "2026-12-15T23:36:06.680556+00:00",
+      "method": "bounded original offered caption URL with JSON3 format negotiation only; no authentication changes",
+      "error": "HTTP Error 429: Too Many Requests",
+      "finished_at": "2026-12-15T23:36:17.796529+00:00"
+    }
+  ],
+  "fallback_limit": "Six attempts ended with HTTP429 and no usable content. Exact failing HTTP subrequest stage was not recorded, so this is not claimed as six completed caption-format requests. No retry or access-control workaround follows. Verified publisher text already recovered in this run remains available."
+}
+```
