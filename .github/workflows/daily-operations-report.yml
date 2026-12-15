@@ -81,6 +81,7 @@ jobs:
           # Use protected main report renderers even if the evidence branch has an older snapshot.
           cp continuity/catalog.mjs "$tmp/"
           cp continuity/distribute.py "$tmp/"
+          cp continuity/split_delivery.py "$tmp/"
           protected_head="$(git rev-parse HEAD)"
           cp scripts/storage-review.py "$tmp/"
           cp scripts/edition-improvement-evidence.mjs "$tmp/"
@@ -282,6 +283,7 @@ jobs:
           if [[ "$GITHUB_REF" == refs/heads/main && "${{ github.event.repository.private }}" == false ]]; then
             GH_TOKEN="${{ github.token }}" timeout 120 python3 -I "$tmp/distribute.py" "$protected_head" || echo "::warning::Reader distribution incomplete. Check distribution.json against current history."
           fi
+          timeout 40 python3 -I "$tmp/split_delivery.py" --report || echo "::warning::Split delivery unavailable. Preserve the last verified reader."
           git add -- daily
           if git diff --cached --quiet; then
             echo 'AAR reports already idempotently current; no commit'
