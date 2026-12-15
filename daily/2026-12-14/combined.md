@@ -1,23 +1,21 @@
-**🟨 RELEASE PARTIAL**
-**TOP 10 PARTIAL** · **🟩 COMPILER VERIFIED** · **🟦 IMAGES 6/6 RELEASED** · **🟨 VISUAL QA NOT YET VERIFIED**
+**🟩 RELEASE COMPLETE**
+**TOP 10 PARTIAL** · **🟩 COMPILER VERIFIED** · **🟦 IMAGES 6/6 RELEASED** · **🟪 VISUAL QA 24/24 PASS**
 
 # Daily AI Brief — Unified Production After-Action Report
 **Edition:** December 15, 2026 · **Production evening:** 2026-12-14 · **Timezone:** America/Chicago
 **Primary public reader:** [Open 2026-12-15 Brief](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/2026-12-15/) · **Repository:** [Daily-AI-Brief-Compiler](https://github.com/gttome/Daily-AI-Brief-Compiler)
 
 > **IMPORTANT — VERIFIED PRODUCTION RESULT**
-> **Executive release result: PARTIAL.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **RECEIPTS_OBSERVED**. Compiler public status: **VERIFIED**. Image release: **RELEASED_VERIFIED**. Direct 24-context visual quality: **not yet evidenced**. Autonomous completion: **UNPROVEN**. Missing evidence must not be promoted to a success claim.
+> **Executive release result: COMPLETE.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **RECEIPTS_OBSERVED**. Compiler public status: **VERIFIED**. Image release: **RELEASED_VERIFIED**. Direct 24-context visual quality: **24/24 PASS**. Autonomous completion: **UNPROVEN**. Missing evidence must not be promoted to a success claim.
 
-**🕒 Production stage durations:** **Top 10 11m 37s** · **Compiler final seal window 56m 06s** · **Premium Images Not independently recorded** (evidence-bounded elapsed times; the start/end events differ).
-
-> **CLOSEOUT WARNING:** The exact image worker has not released its lease and recorded PUBLISHED_COMPLETE with the six accepted hashes.
+**🕒 Production stage durations:** **Top 10 11m 37s** · **Compiler final seal window 56m 06s** · **Premium Images 17m 06s** (evidence-bounded elapsed times; the start/end events differ).
 
 ## Evidence reconciliation
 
 Compiler final seal window: 56m 06s. Compiler state start to public verification: 110m 15s. Observed execution and final seal windows are distinct.
 Image capability route preflight: NOT OBSERVED; scheduler origin remains UNPROVEN.
 Image efficiency: 3/6 first-pass accepts; 9 total attempts. Approved prospective efficiency target: at least 4/6 first-pass and no more than 8 total attempts, strictly advisory, with unchanged quality floor.
-Image review completed: Not recorded; review-record commit: Not recorded; protected review merge: Not recorded.
+Image review completed: 2026-12-15T03:51:15Z; review-record commit: 2026-12-15T03:52:20.000Z; protected review merge: 2026-12-15T03:55:04.000Z.
 Eligible source indexes: 459; editorial inspections reported: 8 (1.7%); inaccessible in editorial audit: 0; explicitly unreviewed IDs: 451; unclassified editorial IDs: 0. Automated index parsing is separate from editorial inspection and cannot substantiate exhaustive freshness claims.
 
 Registered video sources: 87; attempted this edition: 87; unattempted: 0; enabled: 87; qualification-only: 0; sources yielding candidate URLs: 0. Status: REPORTED_ALL_ATTEMPTED. Attempt evidence is not automatic proof of source-content review or playback.
@@ -132,17 +130,17 @@ One edition at a time. Missing evidence is not zero. Trend claims require compar
 | Avoidable incomplete-staging CI failures | **Not independently audited** | Existing image-package push CI is disabled; exact-head protected PR CI remains required. A failure count requires actual workflow evidence |
 | Media | **2 videos + 2 podcasts** | Sealed bundle |
 | **Compiler final seal window** | **56m 06s (56.1 min)** | Final sealed-state timestamp → verified public reader; initial execution is separate |
-| **Image processing stage duration** | **Not independently recorded** | First accepted PNG Git checkpoint to committed review record |
-| First accepted PNG to visual review completion | **Not independently recorded** | Uses the pixel review completion timestamp |
+| **Image processing stage duration** | **17m 06s** | First accepted PNG Git checkpoint to committed review record |
+| First accepted PNG to visual review completion | **16m 01s** | Uses the pixel review completion timestamp |
 | In Practice companion recordings | **6/6 within 120–180 seconds** | [Dated reader manifest](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/2026-12-15/audio/readiness.json) |
 | Public Short and Full listening paths | **12/12 verified** | [Compiler audio check](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49445494935) |
 | Image scheduled-to-final-review window | **Not independently recorded** | Only with a saved one-cycle schedule anchor; does not attest exact generation start |
-| Executor-observed generation-to-final-review | **Not independently recorded** | Only if the worker recorded a same-execution clock before its first native call; not independently verified provider runtime |
+| Executor-observed generation-to-final-review | **28m 51s** | Only if the worker recorded a same-execution clock before its first native call; not independently verified provider runtime |
 | Accepted premium PNGs | **6 / 6** | Exact package and public release hashes |
 | Native image generation attempts | **9** | Image worker AAR; no estimation |
 | Rejected candidates | **3** | Image worker AAR |
-| Final worker checkpoint reconciliation | **MISMATCH** | Oct25+ verifies exact generation count, per-story attempts, six accepted story/image/hash bindings and final release |
-| Saved visual contexts | **Unverified** | Dated/permanent desktop/mobile review |
+| Final worker checkpoint reconciliation | **PASS** | Oct25+ verifies exact generation count, per-story attempts, six accepted story/image/hash bindings and final release |
+| Saved visual contexts | **24 / 24 PASS** | Dated/permanent desktop/mobile review |
 | Public SHA-256 checks | **45** | Image release receipt |
 | October 8 immutable history | **17 / 17** | Independent content-preservation checks |
 | **Owner-reported weekly Work usage for this run** | **Not reported** | No per-cycle usage supplied |
@@ -164,7 +162,7 @@ flowchart TD
   classDef done fill:#dff6eb,color:#165c39,stroke:#168052,stroke-width:2px
   classDef uncertain fill:#fef3c7,color:#804c14,stroke:#d99412,stroke-width:2px
   class A,B,C,D done
-  class E,F,G uncertain
+  class E,F,G done
   class T uncertain
 ```
 
@@ -341,34 +339,34 @@ First-export margins measured: 6/6. Margin failures: 6.
 
 ## Per-context live image findings
 
-Live image hashes verified: 6 / 6. Contexts: 0 passed, 0 issue(s), 24 gap(s) out of 24. Capture is not semantic inspection.
+Live image hashes verified: 6 / 6. Contexts: 24 passed, 0 issue(s), 0 gap(s) out of 24. Capture is not semantic inspection.
 
 | Exact target | Result | Finding or gap |
 |---|---|---|
-| dec15-isolate-agent-tool-writes:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec15-isolate-agent-tool-writes:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec15-isolate-agent-tool-writes:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec15-isolate-agent-tool-writes:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec15-deepseek-long-task-check:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec15-deepseek-long-task-check:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec15-deepseek-long-task-check:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec15-deepseek-long-task-check:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec15-gemini-agent-approval-boundary:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec15-gemini-agent-approval-boundary:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec15-gemini-agent-approval-boundary:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec15-gemini-agent-approval-boundary:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec15-roblox-review-guardrails:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec15-roblox-review-guardrails:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec15-roblox-review-guardrails:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec15-roblox-review-guardrails:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec15-skydive-interruption-test:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec15-skydive-interruption-test:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec15-skydive-interruption-test:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec15-skydive-interruption-test:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec15-agent-skill-procedure-test:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec15-agent-skill-procedure-test:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec15-agent-skill-procedure-test:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec15-agent-skill-procedure-test:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec15-isolate-agent-tool-writes:dated_brief:desktop | PASS | dated_brief desktop — At 320 px I can point to the new square above the unchanged live plate and the closed red shutter, which show private speculative effects separated from live writes. The navy live plate retains a circle and triangle. Above it, the private jade plate adds a square, and the lifted merged-read plate contains all three shapes. One arrow attaches to the private circle and the other leaves the new square for the closed red commit shutter; neither bypasses that shutter. |
+| dec15-isolate-agent-tool-writes:dated_brief:mobile | PASS | dated_brief mobile — At 320 px I can point to the new square above the unchanged live plate and the closed red shutter, which show private speculative effects separated from live writes. The navy live plate retains a circle and triangle. Above it, the private jade plate adds a square, and the lifted merged-read plate contains all three shapes. One arrow attaches to the private circle and the other leaves the new square for the closed red commit shutter; neither bypasses that shutter. |
+| dec15-isolate-agent-tool-writes:permanent_story:desktop | PASS | permanent_story desktop — At 320 px I can point to the new square above the unchanged live plate and the closed red shutter, which show private speculative effects separated from live writes. The navy live plate retains a circle and triangle. Above it, the private jade plate adds a square, and the lifted merged-read plate contains all three shapes. One arrow attaches to the private circle and the other leaves the new square for the closed red commit shutter; neither bypasses that shutter. |
+| dec15-isolate-agent-tool-writes:permanent_story:mobile | PASS | permanent_story mobile — At 320 px I can point to the new square above the unchanged live plate and the closed red shutter, which show private speculative effects separated from live writes. The navy live plate retains a circle and triangle. Above it, the private jade plate adds a square, and the lifted merged-read plate contains all three shapes. One arrow attaches to the private circle and the other leaves the new square for the closed red commit shutter; neither bypasses that shutter. |
+| dec15-deepseek-long-task-check:dated_brief:desktop | PASS | dated_brief desktop — At 320 px I can point to the common folded task feeding both checkpoints and the open review spread, which show matched testing without a claimed winner. A single accordion task branches into two matched curved lanes carrying identical folded task strips. Prior and new checkpoints remain separate, and the lower inspection spread contains an edit square, retained circle, unnumbered elapsed-time dial and test specimen. No result is declared superior. |
+| dec15-deepseek-long-task-check:dated_brief:mobile | PASS | dated_brief mobile — At 320 px I can point to the common folded task feeding both checkpoints and the open review spread, which show matched testing without a claimed winner. A single accordion task branches into two matched curved lanes carrying identical folded task strips. Prior and new checkpoints remain separate, and the lower inspection spread contains an edit square, retained circle, unnumbered elapsed-time dial and test specimen. No result is declared superior. |
+| dec15-deepseek-long-task-check:permanent_story:desktop | PASS | permanent_story desktop — At 320 px I can point to the common folded task feeding both checkpoints and the open review spread, which show matched testing without a claimed winner. A single accordion task branches into two matched curved lanes carrying identical folded task strips. Prior and new checkpoints remain separate, and the lower inspection spread contains an edit square, retained circle, unnumbered elapsed-time dial and test specimen. No result is declared superior. |
+| dec15-deepseek-long-task-check:permanent_story:mobile | PASS | permanent_story mobile — At 320 px I can point to the common folded task feeding both checkpoints and the open review spread, which show matched testing without a claimed winner. A single accordion task branches into two matched curved lanes carrying identical folded task strips. Prior and new checkpoints remain separate, and the lower inspection spread contains an edit square, retained circle, unnumbered elapsed-time dial and test specimen. No result is declared superior. |
+| dec15-gemini-agent-approval-boundary:dated_brief:desktop | PASS | dated_brief desktop — At 320 px I can point to the three research leaves stopping at Confirm first, which shows research proceeding while consequential actions stay behind a boundary. Two overlapping event blocks on the lower-left calendar feed three content-bearing research leaves. A separate three-bead Activity trace stays above. The envelope, ticket and calendar are held inside a thick closed confirmation boundary on the right; the research arrow stops at its edge. |
+| dec15-gemini-agent-approval-boundary:dated_brief:mobile | PASS | dated_brief mobile — At 320 px I can point to the three research leaves stopping at Confirm first, which shows research proceeding while consequential actions stay behind a boundary. Two overlapping event blocks on the lower-left calendar feed three content-bearing research leaves. A separate three-bead Activity trace stays above. The envelope, ticket and calendar are held inside a thick closed confirmation boundary on the right; the research arrow stops at its edge. |
+| dec15-gemini-agent-approval-boundary:permanent_story:desktop | PASS | permanent_story desktop — At 320 px I can point to the three research leaves stopping at Confirm first, which shows research proceeding while consequential actions stay behind a boundary. Two overlapping event blocks on the lower-left calendar feed three content-bearing research leaves. A separate three-bead Activity trace stays above. The envelope, ticket and calendar are held inside a thick closed confirmation boundary on the right; the research arrow stops at its edge. |
+| dec15-gemini-agent-approval-boundary:permanent_story:mobile | PASS | permanent_story mobile — At 320 px I can point to the three research leaves stopping at Confirm first, which shows research proceeding while consequential actions stay behind a boundary. Two overlapping event blocks on the lower-left calendar feed three content-bearing research leaves. A separate three-bead Activity trace stays above. The envelope, ticket and calendar are held inside a thick closed confirmation boundary on the right; the research arrow stops at its edge. |
+| dec15-roblox-review-guardrails:dated_brief:desktop | PASS | dated_brief desktop — At 320 px I can point to the two distinct arrows and the separated repository cells, which show correctness and impact assessed separately before limited merging. Two arrows from the folded proposed change reach separate correctness and blast-radius leaves of one open aperture. A changed square is compared with an expected outline above; a small affected cell is separated from three neighboring repository cells on the right. The limited output slot remains restricted. |
+| dec15-roblox-review-guardrails:dated_brief:mobile | PASS | dated_brief mobile — At 320 px I can point to the two distinct arrows and the separated repository cells, which show correctness and impact assessed separately before limited merging. Two arrows from the folded proposed change reach separate correctness and blast-radius leaves of one open aperture. A changed square is compared with an expected outline above; a small affected cell is separated from three neighboring repository cells on the right. The limited output slot remains restricted. |
+| dec15-roblox-review-guardrails:permanent_story:desktop | PASS | permanent_story desktop — At 320 px I can point to the two distinct arrows and the separated repository cells, which show correctness and impact assessed separately before limited merging. Two arrows from the folded proposed change reach separate correctness and blast-radius leaves of one open aperture. A changed square is compared with an expected outline above; a small affected cell is separated from three neighboring repository cells on the right. The limited output slot remains restricted. |
+| dec15-roblox-review-guardrails:permanent_story:mobile | PASS | permanent_story mobile — At 320 px I can point to the two distinct arrows and the separated repository cells, which show correctness and impact assessed separately before limited merging. Two arrows from the folded proposed change reach separate correctness and blast-radius leaves of one open aperture. A changed square is compared with an expected outline above; a small affected cell is separated from three neighboring repository cells on the right. The limited output slot remains restricted. |
+| dec15-skydive-interruption-test:dated_brief:desktop | PASS | dated_brief desktop — At 320 px I can point to the triangle stopped by the coral band and the alternate folder above, which show interruption followed by a changed instruction. Three disposable shape files enter a continuous paper path. A coral band stops the triangle; an upper correction inset directs the triangle to a different folder. At right the inspection fan juxtaposes three tokens with expected shape silhouettes, without a pass mark. |
+| dec15-skydive-interruption-test:dated_brief:mobile | PASS | dated_brief mobile — At 320 px I can point to the triangle stopped by the coral band and the alternate folder above, which show interruption followed by a changed instruction. Three disposable shape files enter a continuous paper path. A coral band stops the triangle; an upper correction inset directs the triangle to a different folder. At right the inspection fan juxtaposes three tokens with expected shape silhouettes, without a pass mark. |
+| dec15-skydive-interruption-test:permanent_story:desktop | PASS | permanent_story desktop — At 320 px I can point to the triangle stopped by the coral band and the alternate folder above, which show interruption followed by a changed instruction. Three disposable shape files enter a continuous paper path. A coral band stops the triangle; an upper correction inset directs the triangle to a different folder. At right the inspection fan juxtaposes three tokens with expected shape silhouettes, without a pass mark. |
+| dec15-skydive-interruption-test:permanent_story:mobile | PASS | permanent_story mobile — At 320 px I can point to the triangle stopped by the coral band and the alternate folder above, which show interruption followed by a changed instruction. Three disposable shape files enter a continuous paper path. A coral band stops the triangle; an upper correction inset directs the triangle to a different folder. At right the inspection fan juxtaposes three tokens with expected shape silhouettes, without a pass mark. |
+| dec15-agent-skill-procedure-test:dated_brief:desktop | PASS | dated_brief desktop — At 320 px I can point to the large Procedure spine and the detached Examples group, which show an ordered action path and supporting examples as separate roles. The magnifier isolates the square among circle and triangle at the top of a vertical procedure spine. Two downward arrows connect localization, the ordered inspection/change/check zigzag and verification. The bottom square meets its expected outline through a plain comparison line; examples remain detached at left. |
+| dec15-agent-skill-procedure-test:dated_brief:mobile | PASS | dated_brief mobile — At 320 px I can point to the large Procedure spine and the detached Examples group, which show an ordered action path and supporting examples as separate roles. The magnifier isolates the square among circle and triangle at the top of a vertical procedure spine. Two downward arrows connect localization, the ordered inspection/change/check zigzag and verification. The bottom square meets its expected outline through a plain comparison line; examples remain detached at left. |
+| dec15-agent-skill-procedure-test:permanent_story:desktop | PASS | permanent_story desktop — At 320 px I can point to the large Procedure spine and the detached Examples group, which show an ordered action path and supporting examples as separate roles. The magnifier isolates the square among circle and triangle at the top of a vertical procedure spine. Two downward arrows connect localization, the ordered inspection/change/check zigzag and verification. The bottom square meets its expected outline through a plain comparison line; examples remain detached at left. |
+| dec15-agent-skill-procedure-test:permanent_story:mobile | PASS | permanent_story mobile — At 320 px I can point to the large Procedure spine and the detached Examples group, which show an ordered action path and supporting examples as separate roles. The magnifier isolates the square among circle and triangle at the top of a vertical procedure spine. Two downward arrows connect localization, the ordered inspection/change/check zigzag and verification. The bottom square meets its expected outline through a plain comparison line; examples remain detached at left. |
 
 
 ## Track 1 — Compiler
@@ -407,19 +405,19 @@ Live image hashes verified: 6 / 6. Contexts: 0 passed, 0 issue(s), 24 gap(s) out
 
 ### Image production duration — Git-verified milestones
 
-**Auditable image stage duration:** **Not independently recorded** (first accepted binary saved in Git → first persisted 24-context quality-review record). **First asset to public image release:** **Not independently recorded**.
+**Auditable image stage duration:** **17m 06s** (first accepted binary saved in Git → first persisted 24-context quality-review record). **First asset to public image release:** **10m 20s**.
 **Scheduled-to-final-review window:** **Not independently recorded**. This is a scheduled-clock comparison only when a separately recorded exact-date schedule exists; it is **not** measured native image-generation runtime.
 
 | Production milestone | Chicago local time | Evidence |
 |---|---|---|
 | Scheduled image start (if exact-date record exists) | Not independently recorded | Time planned, not actual execution start |
-| First executor-observed start | Not independently recorded | Worker self-attestation, not a first-party scheduler event |
-| First native generation observation | Not independently recorded | Worker clock recorded immediately before first native call, not model-provider telemetry |
-| First accepted PNG bytes saved to Git | Not independently recorded | Immutable binary-stage commit |
-| Six-image package / reviews committed | Not independently recorded | Exact-head PR source commit |
-| Protected package merged | Not independently recorded | Merge SHA and required CI |
-| Public images verified | Not independently recorded | Image-release receipt |
-| 24/24 review record committed | Not independently recorded | Immutable first review-approval commit |
+| First executor-observed start | 9:16:22 PM | Worker self-attestation, not a first-party scheduler event |
+| First native generation observation | 9:23:29 PM | Worker clock recorded immediately before first native call, not model-provider telemetry |
+| First accepted PNG bytes saved to Git | 9:35:14 PM | Immutable binary-stage commit |
+| Six-image package / reviews committed | 9:39:39 PM | Exact-head PR source commit |
+| Protected package merged | 9:43:12 PM | Merge SHA and required CI |
+| Public images verified | 9:45:33 PM | Image-release receipt |
+| 24/24 review record committed | 9:52:20 PM | Immutable first review-approval commit |
 
 > **Duration interpretation:** The audited stage excludes unobservable pre-checkpoint creative work. The scheduled-start window includes it but must not be interpreted as precise active processing time. Missing timestamps appear as **Not independently recorded**, never an estimate.
 
@@ -441,7 +439,7 @@ Live image hashes verified: 6 / 6. Contexts: 0 passed, 0 issue(s), 24 gap(s) out
 | Accepted-image Git hash bindings | ✅ |
 | Six live PNGs | 6/6 |
 | Dated/permanent story placements | 12/12 recorded in release evidence |
-| Desktop/mobile visual inspection | Not verified |
+| Desktop/mobile visual inspection | 24/24 PASS |
 | Historical Oct 8 integrity | 17/17 |
 
 ### Published premium illustrations
@@ -559,13 +557,13 @@ No current-edition postpublication incident register was available; this is **NO
 | Compiler compile receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-15/shadow-runs/2026-12-15/compiler/compile-receipt.json) |
 | Compiler public integrity | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-15/shadow-runs/2026-12-15/compiler/postpublish-integrity.json) |
 | Image release receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow-pages-history/site/image-jobs/2026-12-15/release.json) |
-| Image review | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-15/reviews/live/image-element24/semantic-reviews.json) |
+| Image review | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-15/reviews/live/semantic-pixel-review.json) |
 | Original image AAR | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-15/reviews/after-action.md) |
 | Observed editorial index retries | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-15/shadow-runs/2026-12-15/editorial/source-item-retries.json) |
 | Scientific paper selection review | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-15/shadow-runs/2026-12-15/editorial/scientific-paper-coverage.json) |
 | Published player playback receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-15/shadow-runs/2026-12-15/compiler/postpublish-video-playback.json) |
-| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/1f8880064a64463a4b5765e9d7dd8365a38b94f6/signals/ai-topic-top10/2026-12-14.json) |
-| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/1f8880064a64463a4b5765e9d7dd8365a38b94f6/signals/ai-topic-top10/2026-12-14.aar.json) |
+| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/7c50ee6c0d1e4543dfbc1a0cd4eb280b06faf6d3/signals/ai-topic-top10/2026-12-14.json) |
+| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/7c50ee6c0d1e4543dfbc1a0cd4eb280b06faf6d3/signals/ai-topic-top10/2026-12-14.aar.json) |
 | Compiler Top 10 input snapshot | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-15/shadow-runs/2026-12-15/editorial/trend-input.json) |
 | Top 10 article/video/podcast search coverage | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-15/shadow-runs/2026-12-15/editorial/trend-search-coverage.json) |
 
@@ -582,11 +580,12 @@ Edition **2026-12-15**. Measurements use 7/7 recorded editions in this window. M
 
 ### Daily corrective-action review
 
-**2 evidence-based findings**; open production blockers: 0. Cumulative evaluation checkpoint: **2026-12-02**. The daily review never waits for that date to act on a safe live problem.
+**3 evidence-based findings**; open production blockers: 0. Cumulative evaluation checkpoint: **2026-12-02**. The daily review never waits for that date to act on a safe live problem.
 
 | Priority | Observed issue | Existing owner / next correction | When |
 |---|---|---|---|
-| P1 | 3 failed protected publication gates were recorded (2 unclassified causes). | Compiler / Recovery: Read original failed job logs, record real causes and move the relevant existing validation before the next readiness signal; do not replay the released edition. | Immediate, if ownership and gates allow |
+| P1 | 3 failed protected publication gates were recorded (2 unclassified causes). | Compiler / Recovery: Read original failed job logs, record real causes and move the relevant existing validation before the next readiness signal; do not replay the released edition. | Next genuine run |
+| P1 | 3 rejected image candidates preceded the verified six-image release. | Images: Inspect saved rejection evidence and apply source-specific geometry, causal-arrow and label corrections before the next native generation. | Next genuine run |
 | P2 | Publication success does not independently attest the originating scheduler. | Compiler / Recovery: Capture real first-party scheduler and execution evidence if available; do not convert unknown provenance into a failure or a success. | Next genuine run |
 
 Findings are observational and do not claim a repair was executed by the reporter.

@@ -1400,9 +1400,9 @@
       "quality_floor_unchanged": true
     },
     "image_review": {
-      "semantic_review_completed_at": null,
-      "review_record_commit_at": null,
-      "review_merge_at": null
+      "semantic_review_completed_at": "2026-12-15T03:51:15Z",
+      "review_record_commit_at": "2026-12-15T03:52:20.000Z",
+      "review_merge_at": "2026-12-15T03:55:04.000Z"
     },
     "usage_percent": null,
     "usage_caveat": "No inferred usage or cost; use independently provided usage evidence only."
@@ -1410,7 +1410,7 @@
   "oct28_source_readiness": null,
   "cycle_date": "2026-12-14",
   "edition_date": "2026-12-15",
-  "result": "PARTIAL",
+  "result": "COMPLETE",
   "top10": {
     "schema_version": "daily-ai-topic-top10-aar-v1",
     "lane": "top10",
@@ -1648,7 +1648,7 @@
       "freshness": "24h first, widened72h/7days with dates retained."
     },
     "ranking_basis": "Qualitative attention breadth, dated public metrics and freshness; one comparable rounded video pair. Popularity separate from research quality and editorial fit.",
-    "source_commit": "1f8880064a64463a4b5765e9d7dd8365a38b94f6",
+    "source_commit": "7c50ee6c0d1e4543dfbc1a0cd4eb280b06faf6d3",
     "source_blob_sha": "be801e9ea1b261ae32213afd140caa14dc235cad",
     "report_sha256": "7e6eed06fc52de5d4a5e8e3151eb4467b12898443b1b1117e717096f60d15898",
     "consumed_source_commit": "06bc22b8e56b7adb94cbb080b067aa6035e9934b",
@@ -1953,7 +1953,7 @@
       },
       "previous_cycle": "2026-12-13",
       "previous_report_sha256": "a59d9775e25be49642507c4cd1f7abbeb48866c070dfbb94c46c1ad4d1d0bad1",
-      "previous_aar_sha256": "37963b1b66a147242a5ad8bffacd621b122c380cf47d4c4740b3c3a6b055c2de",
+      "previous_aar_sha256": "e653f0640ef0214576deb40201a6c8380ca523203053b75b092ee23baefedc5a",
       "input_delta_from_previous": {
         "topic_count": 0,
         "validation_resource_count": null,
@@ -2066,10 +2066,13 @@
   "latest_publication_health": "READER_VERIFIED",
   "provenance_warnings": [],
   "image_aar_warning": null,
-  "worker_closeout_verified": false,
+  "worker_closeout_verified": true,
   "worker_checkpoint_consistency": {
-    "result": "MISMATCH",
-    "reason": "worker_not_closed_for_exact_job"
+    "result": "PASS",
+    "accepted_images": 6,
+    "actual_generations": 9,
+    "content_changed": false,
+    "first_party_scheduler_attested": false
   },
   "watchlist_title_collisions": 0,
   "postpublication_incidents_recorded": null,
@@ -2084,14 +2087,14 @@
   "postpublication_video_playback_status": "TWO_PUBLISHED_VIDEOS_PLAYBACK_PASS",
   "image_route_preflight_recorded": false,
   "ci_incomplete_staging_failures_audited": false,
-  "publication_and_visual_complete": false,
+  "publication_and_visual_complete": true,
   "compiler_verified": true,
   "images_released": true,
-  "visual_24_pass": false,
+  "visual_24_pass": true,
   "image_count": 6,
   "work_usage_percent": null,
   "work_usage_source": null,
-  "generation_start_observed_at": null,
+  "generation_start_observed_at": "2026-12-15T03:23:29.000Z",
   "scheduler_start_attested": false,
   "scientific_paper_coverage": {
     "status": "PRODUCER_REPORTED_BUNDLE_MATCH",
@@ -2130,7 +2133,7 @@
     },
     {
       "title": "Image review",
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-15/reviews/live/image-element24/semantic-reviews.json"
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-15/reviews/live/semantic-pixel-review.json"
     },
     {
       "title": "Original image AAR",
@@ -2150,11 +2153,11 @@
     },
     {
       "title": "Top 10 ranked topic report",
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/1f8880064a64463a4b5765e9d7dd8365a38b94f6/signals/ai-topic-top10/2026-12-14.json"
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/7c50ee6c0d1e4543dfbc1a0cd4eb280b06faf6d3/signals/ai-topic-top10/2026-12-14.json"
     },
     {
       "title": "Top 10 run after-action receipt",
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/1f8880064a64463a4b5765e9d7dd8365a38b94f6/signals/ai-topic-top10/2026-12-14.aar.json"
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/7c50ee6c0d1e4543dfbc1a0cd4eb280b06faf6d3/signals/ai-topic-top10/2026-12-14.aar.json"
     },
     {
       "title": "Compiler Top 10 input snapshot",
@@ -2553,6 +2556,30 @@
           "verified_at": "2026-12-15T03:06:08Z",
           "remaining_risk": "Savings are finite. Additional archive capacity will be needed for future editions."
         }
+      },
+      "image_verification_followup": {
+        "observed_at": "2026-12-15T03:50:20Z",
+        "protected_main_commit": "042f18b189706ee80fc4e0879c1fe2250cabf154",
+        "result": "SIX_LIVE_HASHES_PASS_SEMANTIC_CLOSEOUT_PENDING",
+        "release_workflow_run": 49457252117,
+        "release_workflow_conclusion": "success",
+        "image_index_status": "RELEASED_VERIFIED",
+        "independent_live_checks": {
+          "http_200": 6,
+          "accepted_sha256_matches": 6
+        },
+        "canonical_worker": {
+          "owner_token": "images-dec15-w8pinur2rh",
+          "lease_status": "ACTIVE",
+          "lease_expires_at": "2026-12-15T04:07:33Z",
+          "last_progress_at": "2026-12-15T03:47:33Z",
+          "phase": "LIVE_HASHES_VERIFIED_PENDING_SEMANTIC_QA"
+        },
+        "ownership_action": "No competing package writes, generation or deployment. Existing unexpired owner retained. Automation run state in_progress is not independently proof of liveness.",
+        "next_action": "Canonical image owner to inspect all 24 exact-release pixel contexts and complete reporting-only protected closeout. If owner ceases progress, use existing expired-lease takeover proof.",
+        "semantic_reviews_claimed_by_this_followup": 0,
+        "accepted_image_regenerations": 0,
+        "original_evidence_preserved": true
       }
     },
     "compiler_timing": {
@@ -2674,153 +2701,153 @@
     "expected_targets": 24,
     "live_hashes_verified": 6,
     "unavailable_target_id_count": 0,
-    "pass_count": 0,
+    "pass_count": 24,
     "issue_count": 0,
-    "gap_count": 24,
+    "gap_count": 0,
     "targets": [
       {
         "target_id": "dec15-isolate-agent-tool-writes:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "dated_brief desktop — At 320 px I can point to the new square above the unchanged live plate and the closed red shutter, which show private speculative effects separated from live writes. The navy live plate retains a circle and triangle. Above it, the private jade plate adds a square, and the lifted merged-read plate contains all three shapes. One arrow attaches to the private circle and the other leaves the new square for the closed red commit shutter; neither bypasses that shutter.",
+        "capture_sha256": "565ada9b6ba82dd83c007174c016f79cb4f7d9720dd7fedbeb20f74bb0c20552"
       },
       {
         "target_id": "dec15-isolate-agent-tool-writes:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "dated_brief mobile — At 320 px I can point to the new square above the unchanged live plate and the closed red shutter, which show private speculative effects separated from live writes. The navy live plate retains a circle and triangle. Above it, the private jade plate adds a square, and the lifted merged-read plate contains all three shapes. One arrow attaches to the private circle and the other leaves the new square for the closed red commit shutter; neither bypasses that shutter.",
+        "capture_sha256": "33b8ad90907d0d0af255c3c080006466014a4333bf903598a4c01e9b0dc6f9c3"
       },
       {
         "target_id": "dec15-isolate-agent-tool-writes:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "permanent_story desktop — At 320 px I can point to the new square above the unchanged live plate and the closed red shutter, which show private speculative effects separated from live writes. The navy live plate retains a circle and triangle. Above it, the private jade plate adds a square, and the lifted merged-read plate contains all three shapes. One arrow attaches to the private circle and the other leaves the new square for the closed red commit shutter; neither bypasses that shutter.",
+        "capture_sha256": "c4f3c52dce0520f04c6b0d65047bc412c29c02195526cd5275e67701944c305f"
       },
       {
         "target_id": "dec15-isolate-agent-tool-writes:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "permanent_story mobile — At 320 px I can point to the new square above the unchanged live plate and the closed red shutter, which show private speculative effects separated from live writes. The navy live plate retains a circle and triangle. Above it, the private jade plate adds a square, and the lifted merged-read plate contains all three shapes. One arrow attaches to the private circle and the other leaves the new square for the closed red commit shutter; neither bypasses that shutter.",
+        "capture_sha256": "16c8eb84f3bbc3f41709c85dd3c2257f20f8a96fca0f070c000128eee59a7f88"
       },
       {
         "target_id": "dec15-deepseek-long-task-check:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "dated_brief desktop — At 320 px I can point to the common folded task feeding both checkpoints and the open review spread, which show matched testing without a claimed winner. A single accordion task branches into two matched curved lanes carrying identical folded task strips. Prior and new checkpoints remain separate, and the lower inspection spread contains an edit square, retained circle, unnumbered elapsed-time dial and test specimen. No result is declared superior.",
+        "capture_sha256": "28555bc3bcd67cf461268c6daf9a8123471b2be933a154d1d5c9f6c99abf3086"
       },
       {
         "target_id": "dec15-deepseek-long-task-check:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "dated_brief mobile — At 320 px I can point to the common folded task feeding both checkpoints and the open review spread, which show matched testing without a claimed winner. A single accordion task branches into two matched curved lanes carrying identical folded task strips. Prior and new checkpoints remain separate, and the lower inspection spread contains an edit square, retained circle, unnumbered elapsed-time dial and test specimen. No result is declared superior.",
+        "capture_sha256": "b96e08677dcb28d4bb2ae54c944c7c496830690a276dc20c67c37608cd669602"
       },
       {
         "target_id": "dec15-deepseek-long-task-check:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "permanent_story desktop — At 320 px I can point to the common folded task feeding both checkpoints and the open review spread, which show matched testing without a claimed winner. A single accordion task branches into two matched curved lanes carrying identical folded task strips. Prior and new checkpoints remain separate, and the lower inspection spread contains an edit square, retained circle, unnumbered elapsed-time dial and test specimen. No result is declared superior.",
+        "capture_sha256": "74a190ac7ecf2dc8e1df7e4b9afaeabc2073c4564676fa5f6fde474cfd20710b"
       },
       {
         "target_id": "dec15-deepseek-long-task-check:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "permanent_story mobile — At 320 px I can point to the common folded task feeding both checkpoints and the open review spread, which show matched testing without a claimed winner. A single accordion task branches into two matched curved lanes carrying identical folded task strips. Prior and new checkpoints remain separate, and the lower inspection spread contains an edit square, retained circle, unnumbered elapsed-time dial and test specimen. No result is declared superior.",
+        "capture_sha256": "76a1ec73a7846cdaf386a1603dac770ce216ac2657b5ba96b0fbbbca19d76e91"
       },
       {
         "target_id": "dec15-gemini-agent-approval-boundary:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "dated_brief desktop — At 320 px I can point to the three research leaves stopping at Confirm first, which shows research proceeding while consequential actions stay behind a boundary. Two overlapping event blocks on the lower-left calendar feed three content-bearing research leaves. A separate three-bead Activity trace stays above. The envelope, ticket and calendar are held inside a thick closed confirmation boundary on the right; the research arrow stops at its edge.",
+        "capture_sha256": "15361446336f3dbe82ece924e2dc73d22a01e779c9deb4a8305f93d4d642e857"
       },
       {
         "target_id": "dec15-gemini-agent-approval-boundary:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "dated_brief mobile — At 320 px I can point to the three research leaves stopping at Confirm first, which shows research proceeding while consequential actions stay behind a boundary. Two overlapping event blocks on the lower-left calendar feed three content-bearing research leaves. A separate three-bead Activity trace stays above. The envelope, ticket and calendar are held inside a thick closed confirmation boundary on the right; the research arrow stops at its edge.",
+        "capture_sha256": "e5fd665ed3036952aacdd8053b6918eebab594e9f63fed163bdea0d9369848f0"
       },
       {
         "target_id": "dec15-gemini-agent-approval-boundary:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "permanent_story desktop — At 320 px I can point to the three research leaves stopping at Confirm first, which shows research proceeding while consequential actions stay behind a boundary. Two overlapping event blocks on the lower-left calendar feed three content-bearing research leaves. A separate three-bead Activity trace stays above. The envelope, ticket and calendar are held inside a thick closed confirmation boundary on the right; the research arrow stops at its edge.",
+        "capture_sha256": "aa5ed5fc648990afac36380daf9d4f0b09b8a5c639ef83229234cf2b4cdd089e"
       },
       {
         "target_id": "dec15-gemini-agent-approval-boundary:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "permanent_story mobile — At 320 px I can point to the three research leaves stopping at Confirm first, which shows research proceeding while consequential actions stay behind a boundary. Two overlapping event blocks on the lower-left calendar feed three content-bearing research leaves. A separate three-bead Activity trace stays above. The envelope, ticket and calendar are held inside a thick closed confirmation boundary on the right; the research arrow stops at its edge.",
+        "capture_sha256": "dc8c0015816ce0660071794748b6aaf15bb45a4fb8c897829b078f31769994fa"
       },
       {
         "target_id": "dec15-roblox-review-guardrails:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "dated_brief desktop — At 320 px I can point to the two distinct arrows and the separated repository cells, which show correctness and impact assessed separately before limited merging. Two arrows from the folded proposed change reach separate correctness and blast-radius leaves of one open aperture. A changed square is compared with an expected outline above; a small affected cell is separated from three neighboring repository cells on the right. The limited output slot remains restricted.",
+        "capture_sha256": "933419393ffef01875e4c1094729cce1f67e524f200a156c311a8ccded684b83"
       },
       {
         "target_id": "dec15-roblox-review-guardrails:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "dated_brief mobile — At 320 px I can point to the two distinct arrows and the separated repository cells, which show correctness and impact assessed separately before limited merging. Two arrows from the folded proposed change reach separate correctness and blast-radius leaves of one open aperture. A changed square is compared with an expected outline above; a small affected cell is separated from three neighboring repository cells on the right. The limited output slot remains restricted.",
+        "capture_sha256": "3ace25a55ac44ce1af57eb0bbc91ef89c715877a8d1e7bd254f28f7f37ec5649"
       },
       {
         "target_id": "dec15-roblox-review-guardrails:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "permanent_story desktop — At 320 px I can point to the two distinct arrows and the separated repository cells, which show correctness and impact assessed separately before limited merging. Two arrows from the folded proposed change reach separate correctness and blast-radius leaves of one open aperture. A changed square is compared with an expected outline above; a small affected cell is separated from three neighboring repository cells on the right. The limited output slot remains restricted.",
+        "capture_sha256": "ff992b9f931835a96269084e741ff92fcd65bb862cb20adb4bf394035c719cf1"
       },
       {
         "target_id": "dec15-roblox-review-guardrails:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "permanent_story mobile — At 320 px I can point to the two distinct arrows and the separated repository cells, which show correctness and impact assessed separately before limited merging. Two arrows from the folded proposed change reach separate correctness and blast-radius leaves of one open aperture. A changed square is compared with an expected outline above; a small affected cell is separated from three neighboring repository cells on the right. The limited output slot remains restricted.",
+        "capture_sha256": "a01101881e826fbf57a915ee511cd2726ebc6ed1b233a2a7f44e1ffd1043ea5a"
       },
       {
         "target_id": "dec15-skydive-interruption-test:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "dated_brief desktop — At 320 px I can point to the triangle stopped by the coral band and the alternate folder above, which show interruption followed by a changed instruction. Three disposable shape files enter a continuous paper path. A coral band stops the triangle; an upper correction inset directs the triangle to a different folder. At right the inspection fan juxtaposes three tokens with expected shape silhouettes, without a pass mark.",
+        "capture_sha256": "4419c8ec0d3d0e2a04fb0b7e6d637854a3c5cce78daec5a7757f0a6648844fd4"
       },
       {
         "target_id": "dec15-skydive-interruption-test:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "dated_brief mobile — At 320 px I can point to the triangle stopped by the coral band and the alternate folder above, which show interruption followed by a changed instruction. Three disposable shape files enter a continuous paper path. A coral band stops the triangle; an upper correction inset directs the triangle to a different folder. At right the inspection fan juxtaposes three tokens with expected shape silhouettes, without a pass mark.",
+        "capture_sha256": "a8ba86432d3b4a0f5cf1b12034eb768a9d437c49174b8cb4551761181acc962d"
       },
       {
         "target_id": "dec15-skydive-interruption-test:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "permanent_story desktop — At 320 px I can point to the triangle stopped by the coral band and the alternate folder above, which show interruption followed by a changed instruction. Three disposable shape files enter a continuous paper path. A coral band stops the triangle; an upper correction inset directs the triangle to a different folder. At right the inspection fan juxtaposes three tokens with expected shape silhouettes, without a pass mark.",
+        "capture_sha256": "245589c5025940d3e79e0745791430add4a824d0ac80d468085f84eb01ab5f4e"
       },
       {
         "target_id": "dec15-skydive-interruption-test:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "permanent_story mobile — At 320 px I can point to the triangle stopped by the coral band and the alternate folder above, which show interruption followed by a changed instruction. Three disposable shape files enter a continuous paper path. A coral band stops the triangle; an upper correction inset directs the triangle to a different folder. At right the inspection fan juxtaposes three tokens with expected shape silhouettes, without a pass mark.",
+        "capture_sha256": "16422406dd028ff53a0d68719ac47aac6eb3b7bb9d4848ee9e5ae2718bca4ffb"
       },
       {
         "target_id": "dec15-agent-skill-procedure-test:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "dated_brief desktop — At 320 px I can point to the large Procedure spine and the detached Examples group, which show an ordered action path and supporting examples as separate roles. The magnifier isolates the square among circle and triangle at the top of a vertical procedure spine. Two downward arrows connect localization, the ordered inspection/change/check zigzag and verification. The bottom square meets its expected outline through a plain comparison line; examples remain detached at left.",
+        "capture_sha256": "00126f11e3b39b5398e339d7ca4e0ca95dfe6e3ce168e6a76e03bc9c06a008c3"
       },
       {
         "target_id": "dec15-agent-skill-procedure-test:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "dated_brief mobile — At 320 px I can point to the large Procedure spine and the detached Examples group, which show an ordered action path and supporting examples as separate roles. The magnifier isolates the square among circle and triangle at the top of a vertical procedure spine. Two downward arrows connect localization, the ordered inspection/change/check zigzag and verification. The bottom square meets its expected outline through a plain comparison line; examples remain detached at left.",
+        "capture_sha256": "45fdfe172b396f3703756287f8749df80cc04dec0d909283e6309f682dffde3f"
       },
       {
         "target_id": "dec15-agent-skill-procedure-test:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "permanent_story desktop — At 320 px I can point to the large Procedure spine and the detached Examples group, which show an ordered action path and supporting examples as separate roles. The magnifier isolates the square among circle and triangle at the top of a vertical procedure spine. Two downward arrows connect localization, the ordered inspection/change/check zigzag and verification. The bottom square meets its expected outline through a plain comparison line; examples remain detached at left.",
+        "capture_sha256": "6a152009c3618f33130c906ad7a345d32d854a2c5076c1dae0ad242ce5e09e45"
       },
       {
         "target_id": "dec15-agent-skill-procedure-test:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "permanent_story mobile — At 320 px I can point to the large Procedure spine and the detached Examples group, which show an ordered action path and supporting examples as separate roles. The magnifier isolates the square among circle and triangle at the top of a vertical procedure spine. Two downward arrows connect localization, the ordered inspection/change/check zigzag and verification. The bottom square meets its expected outline through a plain comparison line; examples remain detached at left.",
+        "capture_sha256": "339fca5ac02c1ca0d3b0d5946866742feb72b0e3e170de56f4cfff57be9c77b0"
       }
     ]
   },
@@ -2943,7 +2970,7 @@
   },
   "status_dimensions": {
     "publication": "VERIFIED",
-    "images": "INCOMPLETE",
+    "images": "RELEASED_AND_24_CONTEXTS_VERIFIED",
     "top10": "RECEIPTS_OBSERVED",
     "system": "PARTIAL",
     "autonomy": "UNPROVEN",
@@ -4590,7 +4617,7 @@
       "mode": "DAILY_EVIDENCE_LED_TRIAGE",
       "next_cumulative_review": "2026-12-02",
       "cumulative_review_due_today": false,
-      "finding_count": 2,
+      "finding_count": 3,
       "open_production_blockers": 0,
       "findings": [
         {
@@ -4599,8 +4626,17 @@
           "owner": "Compiler / Recovery",
           "observation": "3 failed protected publication gates were recorded (2 unclassified causes).",
           "action": "Read original failed job logs, record real causes and move the relevant existing validation before the next readiness signal; do not replay the released edition.",
-          "timing": "CURRENT_CYCLE_IF_OWNED",
+          "timing": "NEXT_GENUINE_CYCLE",
           "kind": "RECURRENCE_PREVENTION"
+        },
+        {
+          "id": "PREMIUM_IMAGE_REWORK",
+          "priority": "P1",
+          "owner": "Images",
+          "observation": "3 rejected image candidates preceded the verified six-image release.",
+          "action": "Inspect saved rejection evidence and apply source-specific geometry, causal-arrow and label corrections before the next native generation.",
+          "timing": "NEXT_GENUINE_CYCLE",
+          "kind": "EFFICIENCY_LESSON"
         },
         {
           "id": "SCHEDULER_ORIGIN_UNPROVEN",
