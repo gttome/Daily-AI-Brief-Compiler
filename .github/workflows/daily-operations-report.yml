@@ -83,6 +83,7 @@ jobs:
           cp continuity/distribute.py "$tmp/"
           cp continuity/split_delivery.py "$tmp/"
           cp continuity/discovery_window.py "$tmp/"
+          cp continuity/release_audit.py "$tmp/"
           protected_head="$(git rev-parse HEAD)"
           cp scripts/storage-review.py "$tmp/"
           cp scripts/edition-improvement-evidence.mjs "$tmp/"
@@ -286,6 +287,7 @@ jobs:
           fi
           timeout 40 python3 -I "$tmp/split_delivery.py" --report || echo "::warning::Split delivery unavailable. Preserve the last verified reader."
           timeout 60 python3 -I "$tmp/discovery_window.py" || echo "::warning::Discovery rehearsal incomplete. Keep the live feeds."
+          timeout 60 python3 -I "$tmp/release_audit.py" || echo "::warning::Release audit incomplete. Ignore any earlier audit for this cycle."
           git add -- daily
           if git diff --cached --quiet; then
             echo 'AAR reports already idempotently current; no commit'
