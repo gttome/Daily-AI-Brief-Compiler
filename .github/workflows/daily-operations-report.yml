@@ -82,6 +82,7 @@ jobs:
           cp continuity/catalog.mjs "$tmp/"
           cp continuity/distribute.py "$tmp/"
           cp continuity/split_delivery.py "$tmp/"
+          cp continuity/discovery_window.py "$tmp/"
           protected_head="$(git rev-parse HEAD)"
           cp scripts/storage-review.py "$tmp/"
           cp scripts/edition-improvement-evidence.mjs "$tmp/"
@@ -284,6 +285,7 @@ jobs:
             GH_TOKEN="${{ github.token }}" timeout 120 python3 -I "$tmp/distribute.py" "$protected_head" || echo "::warning::Reader distribution incomplete. Check distribution.json against current history."
           fi
           timeout 40 python3 -I "$tmp/split_delivery.py" --report || echo "::warning::Split delivery unavailable. Preserve the last verified reader."
+          timeout 60 python3 -I "$tmp/discovery_window.py" || echo "::warning::Discovery rehearsal incomplete. Keep the live feeds."
           git add -- daily
           if git diff --cached --quiet; then
             echo 'AAR reports already idempotently current; no commit'
