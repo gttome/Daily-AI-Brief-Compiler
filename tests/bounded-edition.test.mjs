@@ -1,0 +1,116 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import os from 'node:os';
+import {createHash} from 'node:crypto';
+import {build,mediaBudget,observe} from '../continuity/catalog.mjs';
+import {stage,switchTo,openEdition} from '../continuity/edition-store.mjs';
+import {editionReader} from '../continuity/edition-reader.mjs';
+const day='2026-12-15',ref='c'.repeat(40);
+const digest=(s,alg='sha256')=>createHash(alg).update(s).digest('hex');
+function fixture(revision='v1'){
+ const data=new Map(),tree=new Map();
+ function add(p,s=day+revision){
+  const b=Buffer.from(s);data.set(p,b);
+  tree.set(p,{bytes:b.length,oid:digest(Buffer.concat([Buffer.from('blob '+b.length+'\0'),b]),'sha1')});
+ }
+ const images={result:'RELEASED_VERIFIED',edition_date:day,staged_package_head:ref,images:[]};
+ const archive={stories:[]};
+ for(let i=0;i<10;i++){
+  const type=i<6?'stories':i<8?'videos':'podcasts';
+  const url='/'+type+'/'+day+'/'+i+'/';
+  archive.stories.push({story_id:'id'+i,brief_date:day,url,headline:'story '+i,
+   content_type:i<6?'Article':i<8?'Video':'Podcast'});
+  add(url.slice(1)+'index.html');
+  if(i<6){
+   const route='briefs/images/'+day+'/'+i+'.png';
+   add(route,'png');
+   images.images.push({route,story_id:'id'+i,bytes:3,sha256:digest('png')});
+  }
+ }
+ const audio={date:day,manifest:'edition-aaaaaaaaaaaaaaaa.js'};
+ const prefix='briefs/'+day+'/';
+ add('image-jobs/'+day+'/release.json',JSON.stringify(images));
+ add(prefix+'audio/readiness.json',JSON.stringify(audio));
+ add('data/archive-index.json',JSON.stringify(archive));
+ for(const p of ['index.html','latest.html','latest.md',prefix+'index.html',prefix+'trending-topics/index.html',
+  prefix+'audio/'+audio.manifest,'briefs-archive/index.html','feed.json','feed.xml','daily-feed.xml',
+  'sources/index.html','subscribe/index.html','legacy/foo.mp3'])add(p);
+ const read=p=>data.get(p);
+ const {catalog}=build(ref,new Set(tree.keys()),read);
+ const base=new Map(tree);
+ return {images,audio,archive,tree,base,data,args:[catalog,archive,base,tree,read]};
+}
+function temp(t){
+ const root=fs.mkdtempSync(path.join(os.tmpdir(),'brief-package-'));
+ t.after(()=>fs.rmSync(root,{recursive:true,force:true}));
+ return root;
+}
+test('stage is idempotent, overlays only current files and supports explicit rollback',t=>{
+ const root=temp(t),f=fixture(),a=stage(root,...f.args);
+ assert.equal(a.files.size,17);
+ assert.equal(a.meta.receipt.publication_authority,false);
+ assert.equal(stage(root,...f.args).key,a.key);
+ assert.equal(fs.readdirSync(root).length,2);
+ switchTo(root,a.key,null);
+ const b=stage(root,...fixture('v2').args);
+ assert.notEqual(b.key,a.key);
+ assert.throws(()=>switchTo(root,b.key,null),/Stale/);
+ assert.equal(openEdition(root).key,a.key);
+ switchTo(root,b.key,a.key);switchTo(root,a.key,b.key);
+ assert.equal(openEdition(root).key,a.key);
+});
+test('reject lost historical paths, mismatched home, excess bytes and missing article',t=>{
+ const root=temp(t);
+ for(const mutate of [f=>f.tree.delete('legacy/foo.mp3'),f=>f.data.set('index.html',Buffer.from(day+'xx')),
+  f=>f.tree.set('large',{bytes:971000000}),f=>f.archive.stories.pop()]){
+  const f=fixture();mutate(f);assert.throws(()=>stage(root,...f.args));
+ }
+ assert.deepEqual(fs.readdirSync(root),[]);
+});
+test('read through a missing or corrupt replica, fail closed on double loss',async t=>{
+ const a=temp(t),b=temp(t),f=fixture();
+ const {key,meta}=stage(a,...f.args);
+ stage(b,...f.args);
+ fs.writeFileSync(path.join(a,meta.pack),'corrupt');
+ assert.throws(()=>switchTo(a,key,null));
+ const call=(p,o)=>new Request('https://example.org/Daily-AI-Brief-Compiler/'+p,o);
+ const get=editionReader([a,b],key,async(...args)=>{
+  assert.deepEqual(args,[ref,'legacy/foo.mp3','GET','bytes=1-2']);
+  return new Response('bc',{status:206});
+ });
+ for(const [p,v] of f.data)if(p.startsWith('stories/')||p==='index.html')
+  assert.equal(await (await get(call(p))).text(),v.toString());
+ assert.equal((await get(call(''))).status,200);
+ assert.equal((await get(call('latest.html',{method:'HEAD'}))).body,null);
+ assert.equal((await get(call('index.html',{method:'POST'}))).status,405);
+ assert.equal((await get(call('a%2fb'))).status,404);
+ assert.equal((await get(call('legacy/foo.mp3',{headers:{range:'bytes=1-2',cookie:'ignored'}}))).status,206);
+ fs.unlinkSync(path.join(b,meta.pack));
+ assert.equal((await editionReader([a,b],key)(call(''))).status,503);
+});
+test('30-day window omits older summaries only, all historical paths remain counted',()=>{
+ const f=fixture();
+ for(let i=1;i<=60;i++){
+  const d=new Date(Date.parse(day)-86400000*i).toISOString().slice(0,10);
+  f.archive.stories.push({brief_date:d,story_id:d,url:'/stories/'+d+'/x/',headline:d});
+  f.tree.set('briefs/'+d+'/index.html',{bytes:10,oid:ref});
+ }
+ const {window,receipt}=observe(...f.args);
+ assert.equal(window.dates.length,30);assert.equal(receipt.extra_paths,60);
+ assert.equal(receipt.extra_path_bytes,600);
+});
+test('media receipts reject missing audio, wrong pin, private prefix and inconsistent tag',()=>{
+ const {images,audio}=fixture();
+ images.images[0].delivery_url='https://example.org/bad.png';
+ assert.throws(()=>mediaBudget(day,images,audio));
+ delete images.images[0].delivery_url;
+ const rows=['short','full',...Array(6).fill('podcast'),...Array(6).fill('deepDive')].map((kind,i)=>({
+  bytes:555,kind,name:i+'.mp3',path:'podcasts/'+i+'.mp3',sha256:digest('audio')}));
+ audio.audio_release={assets:rows,date:day,tag:'audio-'+day+'-'+digest(JSON.stringify(rows)).slice(0,20)};
+ assert.equal(mediaBudget(day,images,audio).audio_assets,14);
+ rows[0].bytes++;assert.throws(()=>mediaBudget(day,images,audio));
+ rows[0].path='private/1.mp3';assert.throws(()=>mediaBudget(day,images,audio));
+ rows.pop();assert.throws(()=>mediaBudget(day,images,audio));
+});
