@@ -15,7 +15,8 @@ test('every active edition or correction publisher checks accepted image continu
   for(const workflow of protectedPublishers){
     const source=fs.readFileSync(dir+workflow,'utf8');
     const guard=source.indexOf('node scripts/assert-published-image-continuity.mjs');
-    const upload=source.indexOf('actions/upload-pages-artifact@v3');
+    assert.doesNotMatch(source,/pages: +write/);
+    const upload=source.includes('continuity/publish_reader.py')?source.indexOf('continuity/publish_reader.py'):source.indexOf('actions/upload-pages-artifact@v3');
     assert.ok(guard>0,'accepted-image preservation gate missing: '+workflow);
     assert.ok(upload>guard,'accepted-image gate must precede any Pages upload: '+workflow);
     assert.ok(source.includes('group: daily-compiler-pages-deploy'),

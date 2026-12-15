@@ -28,13 +28,11 @@ concurrency:
 
 jobs:
   compile-deploy:
-    if: ${{ false }} # Pages publishing retired by owner on 2026-12-15
+    if: github.ref == 'refs/heads/main' && github.repository == 'gttome/Daily-AI-Brief-Compiler' && github.event.repository.private == false
     runs-on: ubuntu-latest
     timeout-minutes: 95
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     env:
+      BRIEF_SITES: '1'
       TARGET_BRANCH: ${{ github.event.client_payload.branch || inputs.branch }}
       EXPECTED_DIGEST: ${{ github.event.client_payload.bundle_digest || '' }}
       READER_REBUILD: ${{ github.event.client_payload.reader_rebuild || inputs.reader_rebuild || false }}
@@ -43,6 +41,8 @@ jobs:
         with:
           ref: main
           fetch-depth: 0
+      - name: Bind disposable publisher checkout to the production reader
+        run: python3 -I continuity/reader_origin.py
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
@@ -68,7 +68,7 @@ jobs:
           if [ "$READER_REBUILD" = "true" ]; then EXTRA="--allow-verified"; fi
           node scripts/check-current-shadow-ready.mjs "$TARGET_BRANCH" run $EXTRA > ready.txt
           cat ready.txt
-          grep -q '^ready=true ready.txt
+          grep -q '^ready=true$' ready.txt
           if [ -n "$EXPECTED_DIGEST" ]; then
             grep -q "^bundle_digest=$EXPECTED_DIGEST$" ready.txt
           fi
@@ -118,8 +118,6 @@ jobs:
             --prior-watchlist prior-watchlist.json \
             --prior-archive prior-archive.json \
             --release1-production true
-      - id: pages
-        uses: actions/configure-pages@v5
       - name: Build canonical reader with GitHub Pages Jekyll
         uses: actions/jekyll-build-pages@v1
         with:
@@ -144,7 +142,7 @@ jobs:
       - name: Verify built reader parity surfaces
         run: node scripts/verify-built-reader.mjs build/current build/reader-source build/built-verification.json
       - id: video_playback
-        name: Recheck evidence-backed public video availability before Pages deployment
+        name: Recheck evidence-backed public video availability before Sites activation
         shell: bash
         run: |
           set -euo pipefail
@@ -224,38 +222,23 @@ jobs:
           jq -c '{date,release:.audio_release.tag,public_mp3_count:(.audio_release.assets|length),released_bytes:([.audio_release.assets[]?.bytes]|add // 0)}' "build/shadow/briefs/$TARGET_DATE/audio/readiness.json" >> "$GITHUB_STEP_SUMMARY"
       - name: Rebuild complete preserved archive and all reader subscription feeds
         run: node scripts/rebuild-history-discovery.mjs build/shadow build/history-discovery-receipt.json
+      - name: Check current edition links and freeze historical routes
+        run: python3 -I continuity/reader_origin.py build/shadow "$TARGET_DATE"
       - name: Preserve every previously accepted premium image and story pairing
         run: node scripts/assert-published-image-continuity.mjs "$HISTORY_DIR" build/shadow
       - name: Fail closed if October 8 local or currently live historical bytes drift
         run: |
           IMAGE_MODE="$(node -p "require('./build/reader-source/build-manifest.json').image_representation")"
           if [ "$IMAGE_MODE" = 'images_pending' ]; then
-            node scripts/verify-publication-preservation.mjs preflight "$HISTORY_DIR" build/shadow build/reader-source/build-manifest.json 'https://gttome.github.io/Daily-AI-Brief-Compiler/' build/prepublish-integrity.json
+            node scripts/verify-publication-preservation.mjs preflight "$HISTORY_DIR" build/shadow build/reader-source/build-manifest.json 'https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/' build/prepublish-integrity.json
           fi
-      # Retried jobs share a run ID but not the attempt. Keep each Pages artifact
-      # unique so deploy-pages never encounters two same-named retry uploads.
-      - name: Verify isolated reader delivery before Pages upload
-        continue-on-error: true
-        run: timeout 90 python3 -I continuity/prepare_delivery.py build/shadow "$TARGET_DATE" "build/candidate-reader"
+      - name: Verify isolated reader delivery before Sites activation
+        run: timeout 180 python3 -I continuity/prepare_delivery.py build/shadow "$TARGET_DATE" "build/candidate-reader"
       - id: pages_budget
         name: Measure final staged Pages bytes and reserve capacity for images
         run: node scripts/check-pages-budget.mjs build/shadow reader build/pages-budget.json "$TARGET_DATE"
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          name: daily-compiler-pages-${{ github.run_id }}-${{ github.run_attempt }}
-          path: build/shadow
-      - name: Wait for Pages artifact registration
-        shell: bash
-        env:
-          GH_TOKEN: ${{ github.token }}
-          PAGES_ARTIFACT_NAME: daily-compiler-pages-${{ github.run_id }}-${{ github.run_attempt }}
-        run: |
-          set -euo pipefail
-          bash scripts/wait-image-pages-artifact.sh "$PAGES_ARTIFACT_NAME" build/brief-upload-visibility.json
       - id: deployment
-        uses: actions/deploy-pages@v4
-        with:
-          artifact_name: daily-compiler-pages-${{ github.run_id }}-${{ github.run_attempt }}
+        run: python3 -I continuity/publish_reader.py build/shadow "$TARGET_DATE" reader
       - name: Verify exact live canonical reader
         run: node scripts/verify-live.mjs "${{ steps.deployment.outputs.page_url }}" "$TARGET_DATE" build/reader-source build/shadow build/live-verification.json
       - id: edition_reader_live

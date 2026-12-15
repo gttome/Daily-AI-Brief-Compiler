@@ -176,8 +176,8 @@ test('new edition manifest requires the same six pending figure routes and all c
 test('protected publisher enforces full integrity checks before and after actual deploy and never invokes generator',()=>{
  const wf=fs.readFileSync('.github/workflows/shadow-compile.yml','utf8');
  const before=wf.indexOf('verify-publication-preservation.mjs preflight');
- const upload=wf.indexOf('actions/upload-pages-artifact@v3');
- const deploy=wf.indexOf('actions/deploy-pages@v4');
+ const upload=wf.indexOf('scripts/check-pages-budget.mjs');
+ const deploy=wf.indexOf('continuity/publish_reader.py');
  const after=wf.indexOf('verify-publication-preservation.mjs postdeploy');
  const finalize=wf.indexOf('scripts/finalize-shadow-state.mjs');
  assert.ok(before>0&&before<upload&&upload<deploy&&deploy<after&&after<finalize);

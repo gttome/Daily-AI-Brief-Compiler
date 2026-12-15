@@ -68,5 +68,9 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
  fs.writeFileSync(file,JSON.stringify(result,null,2)+'\n');
  console.log(JSON.stringify(result));
  if(result.media_delivery?.estimated_editions<=14)console.warn('::warning::At most 14 estimated editions of Pages space remain after audio delivery. Review residual media growth now.');
- if(mode!=='forecast'&&result.result!=='PASS')process.exitCode=1;
+ if(process.env.BRIEF_SITES==='1'&&protectedStage&&date>='2026-12-16'){
+  if(!result.history?.pass)process.exitCode=1;
+  else if(result.result==='OVER_BUDGET')console.warn('Legacy Pages capacity exceeded. No Pages upload is authorized.');
+  else if(result.result!=='PASS')process.exitCode=1;
+ }else if(mode!=='forecast'&&result.result!=='PASS')process.exitCode=1;
 }

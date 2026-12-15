@@ -42,13 +42,11 @@ concurrency:
   cancel-in-progress: false
 jobs:
   image-only:
-    if: ${{ false }} # Pages publishing retired by owner on 2026-12-15
+    if: github.ref == 'refs/heads/main' && github.repository == 'gttome/Daily-AI-Brief-Compiler' && github.event.repository.private == false
     runs-on: ubuntu-latest
     timeout-minutes: 50
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     env:
+      BRIEF_SITES: '1'
       TARGET_DATE: ${{ inputs.edition_date }}
       PACKAGE_PR: ${{ inputs.package_pr_number }}
       PACKAGE_PR_HEAD: ${{ inputs.package_pr_head_sha }}
@@ -60,6 +58,8 @@ jobs:
         with:
           ref: main
           fetch-depth: 0
+      - name: Bind disposable publisher checkout to the production reader
+        run: python3 -I continuity/reader_origin.py
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
@@ -263,32 +263,15 @@ jobs:
           npm install --prefix "$RUNNER_TEMP/png-preview" --ignore-scripts --no-audit --no-fund playwright-core@1.56.1
           NODE_PATH="$RUNNER_TEMP/png-preview/node_modules" node scripts/stage-pinned-images.mjs build/patched history/site build/evidence/only-image-paths-prepared.json build/evidence/exact-binary-staging.json
           node scripts/assert-published-image-continuity.mjs history/site build/patched
-      - uses: actions/configure-pages@v5
-      - name: Verify isolated images delivery before Pages upload
+      - name: Verify isolated images delivery before Sites activation
         if: env.EXACT_LIVE_RESUME != 'true'
-        continue-on-error: true
-        run: timeout 90 python3 -I continuity/prepare_delivery.py build/patched "$TARGET_DATE" "build/candidate-images"
+        run: timeout 180 python3 -I continuity/prepare_delivery.py build/patched "$TARGET_DATE" "build/candidate-images"
       - name: Measure completed site size before uploading the six-image release
         if: env.EXACT_LIVE_RESUME != 'true'
         run: node scripts/check-pages-budget.mjs build/patched complete build/evidence/image-pages-budget.json "$TARGET_DATE"
-      - uses: actions/upload-pages-artifact@v3
-        if: env.EXACT_LIVE_RESUME != 'true'
-        with:
-          path: build/patched
-          name: image-pages-${{ github.run_id }}-${{ github.run_attempt }}
-      - name: Wait for exact initial image artifact before Pages deployment
-        if: env.EXACT_LIVE_RESUME != 'true'
-        env:
-          ARTIFACT_NAME: image-pages-${{ github.run_id }}-${{ github.run_attempt }}
-        shell: bash
-        run: |
-          bash scripts/wait-image-pages-artifact.sh "$ARTIFACT_NAME" build/evidence/image-pages-artifact-visibility.json
       - id: deployment
         if: env.EXACT_LIVE_RESUME != 'true'
-        uses: actions/deploy-pages@v4
-        with:
-          artifact_name: image-pages-${{ github.run_id }}-${{ github.run_attempt }}
-          timeout: 1200000
+        run: python3 -I continuity/publish_reader.py build/patched "$TARGET_DATE" images
       - name: Independently verify changed pages/PNGs, unchanged controls and Oct 8 live SHA-256
         shell: bash
         run: |
@@ -336,7 +319,7 @@ jobs:
             "history/site/image-jobs/$TARGET_DATE/job.json" \
             build/evidence/only-image-paths-prepared.json \
             build/evidence/live-postdeploy.json \
-            "https://gttome.github.io/Daily-AI-Brief-Compiler/" \
+            "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/" \
             "$PACKAGE_PR_HEAD" "$PACKAGE_MERGE_HEAD" \
             "https://github.com/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" \
             build/released-image-jobs
@@ -356,30 +339,15 @@ jobs:
         run: |
           MODE="$(node --input-type=module -e "import {readImageProcessVersions} from './scripts/image-process-versions.mjs';process.stdout.write(readImageProcessVersions().image_status_sync_mode)")"
           echo "IMAGE_PUBLIC_SYNC_MODE=$MODE" >> "$GITHUB_ENV"
-      - name: Verify isolated final delivery before Pages upload
+      - name: Verify isolated final delivery before Sites activation
         if: env.IMAGE_PUBLIC_SYNC_MODE == 'public_sync_v2'
-        continue-on-error: true
-        run: timeout 90 python3 -I continuity/prepare_delivery.py build/patched "$TARGET_DATE" "build/candidate-final"
+        run: timeout 180 python3 -I continuity/prepare_delivery.py build/patched "$TARGET_DATE" "build/candidate-final"
       - name: Measure final image-status site size before uploading
         if: env.IMAGE_PUBLIC_SYNC_MODE == 'public_sync_v2'
         run: node scripts/check-pages-budget.mjs build/patched complete build/evidence/image-final-pages-budget.json "$TARGET_DATE"
-      - uses: actions/upload-pages-artifact@v3
+      - id: final_delivery
         if: env.IMAGE_PUBLIC_SYNC_MODE == 'public_sync_v2'
-        with:
-          path: build/patched
-          name: image-final-metadata-${{ github.run_id }}-${{ github.run_attempt }}
-      - name: Wait for exact final metadata artifact before Pages deployment
-        if: env.IMAGE_PUBLIC_SYNC_MODE == 'public_sync_v2'
-        env:
-          ARTIFACT_NAME: image-final-metadata-${{ github.run_id }}-${{ github.run_attempt }}
-        shell: bash
-        run: |
-          bash scripts/wait-image-pages-artifact.sh "$ARTIFACT_NAME" build/evidence/image-final-metadata-artifact-visibility.json
-      - uses: actions/deploy-pages@v4
-        if: env.IMAGE_PUBLIC_SYNC_MODE == 'public_sync_v2'
-        with:
-          artifact_name: image-final-metadata-${{ github.run_id }}-${{ github.run_attempt }}
-          timeout: 1200000
+        run: python3 -I continuity/publish_reader.py build/patched "$TARGET_DATE" final
       - name: I4 independently confirm index and receipt public status
         if: env.IMAGE_PUBLIC_SYNC_MODE == 'public_sync_v2'
         shell: bash

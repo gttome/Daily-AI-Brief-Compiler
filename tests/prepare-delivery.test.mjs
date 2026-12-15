@@ -8,7 +8,7 @@ test('three pre-upload candidates retain mandatory production checks',()=>{
   assert.equal(y.split('continuity/prepare_delivery.py').length-1,count);
   for(const part of y.split('continuity/prepare_delivery.py').slice(1)){
    assert.ok(part.includes('scripts/check-pages-budget.mjs'));
-   assert.ok(part.indexOf('scripts/check-pages-budget.mjs')<part.indexOf('actions/upload-pages-artifact'));
+   assert.ok(part.indexOf('scripts/check-pages-budget.mjs')<part.indexOf('continuity/publish_reader.py'));
   }
  }
 });
