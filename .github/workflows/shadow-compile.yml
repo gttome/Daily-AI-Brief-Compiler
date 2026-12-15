@@ -182,6 +182,7 @@ jobs:
         name: Build and verify the required edition reader for new editions
         shell: bash
         env:
+          BRIEF_RELEASE_PENDING: '1'
           DISABLED_AUDIO_DATES: ${{ vars.DISABLED_AUDIO_DATES }}
         run: |
           if [[ "$TARGET_DATE" < "2026-12-07" ]]; then exit 0; fi
@@ -208,6 +209,18 @@ jobs:
             echo "::warning::Edition narration could not be staged; publishing the verified written Brief."
             echo "Edition audio unavailable for $TARGET_DATE" >> "$GITHUB_STEP_SUMMARY"
           fi
+      - id: release_audio
+        name: Verify new public MP3s outside Pages before switching the reader
+        if: github.repository == 'gttome/Daily-AI-Brief-Compiler' && github.event.repository.private == false && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NODE_PATH: /tmp/browser/node_modules
+        run: |
+          set -euo pipefail
+          if [[ "$TARGET_DATE" < "2026-12-16" ]]; then exit 0; fi
+          if [[ "$HISTORY_DIR" == "-" ]]; then echo "::error::Missing permanent history"; exit 1; fi
+          python3 edition-audio/release_audio.py build/shadow "$TARGET_DATE" "$HISTORY_DIR"
+          jq -c '{date,release:.audio_release.tag,public_mp3_count:(.audio_release.assets|length),released_bytes:([.audio_release.assets[]?.bytes]|add // 0)}' "build/shadow/briefs/$TARGET_DATE/audio/readiness.json" >> "$GITHUB_STEP_SUMMARY"
       - name: Rebuild complete preserved archive and all reader subscription feeds
         run: node scripts/rebuild-history-discovery.mjs build/shadow build/history-discovery-receipt.json
       - name: Preserve every previously accepted premium image and story pairing
@@ -394,7 +407,7 @@ jobs:
         if: ${{ failure() }}
         shell: bash
         env:
-          FAILED_STAGE: ${{ steps.image_handoff.outcome == 'failure' && 'IMAGE_HANDOFF' || steps.video_playback.outcome == 'failure' && 'VIDEO_PLAYBACK' || steps.media_history.outcome == 'failure' && 'MEDIA_HISTORY' || (steps.reader_materialize.outcome == 'failure' || steps.edition_reader_stage.outcome == 'failure' || steps.edition_reader_live.outcome == 'failure') && 'READER_COMPATIBILITY' || steps.pages_budget.outcome == 'failure' && 'PAGES_BUDGET' || 'PUBLICATION_PIPELINE' }}
+          FAILED_STAGE: ${{ steps.image_handoff.outcome == 'failure' && 'IMAGE_HANDOFF' || steps.video_playback.outcome == 'failure' && 'VIDEO_PLAYBACK' || steps.media_history.outcome == 'failure' && 'MEDIA_HISTORY' || (steps.reader_materialize.outcome == 'failure' || steps.edition_reader_stage.outcome == 'failure' || steps.release_audio.outcome == 'failure' || steps.edition_reader_live.outcome == 'failure') && 'READER_COMPATIBILITY' || steps.pages_budget.outcome == 'failure' && 'PAGES_BUDGET' || 'PUBLICATION_PIPELINE' }}
         run: |
           set -euo pipefail
           case "${TARGET_BRANCH:-}" in shadow/20??-??-??) ;; *) exit 0 ;; esac

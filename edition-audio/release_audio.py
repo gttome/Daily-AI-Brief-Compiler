@@ -132,6 +132,11 @@ def verify_remote(index):
     samples=[]
     for kind in ('chapter','short','full','podcast','deepDive','transition'):
         r=next(row for row in index['assets'] if row['kind']==kind)
+        if kind in ('short','full'):
+            request=Request(root+r['name'],headers={'Range':'bytes=512-1023'})
+            with urlopen(request,timeout=30) as resp:
+                if resp.status!=206 or resp.headers.get('Content-Range')!=f"bytes 512-1023/{r['bytes']}" or len(resp.read(513))!=512:
+                    raise ValueError('Download is not seekable')
         samples.append({'name':r['name'],'download':kind in ('short','full'),'sha256':r['sha256']})
     with tempfile.TemporaryDirectory() as tmp:
         check=Path(tmp)/'checks.json'
@@ -174,7 +179,10 @@ def install(site,date,folder,receipt,data,runtime,index):
 def run(site,date,history):
     if date<'2026-12-16' or os.environ.get('READER_PRESERVE_HISTORY')=='1':return
     folder=site/'briefs'/date/'audio'
-    if (history/'briefs'/date/'audio').exists():
+    if site.resolve()/'briefs'/date/'audio'!=folder.resolve():
+        raise ValueError('Unexpected staging path')
+    previous=history/'briefs'/date/'audio'
+    if previous.exists() and not json.loads((previous/'readiness.json').read_text()).get('audio_release'):
         print('Keep existing dated media unchanged');return
     receipt=json.loads((folder/'readiness.json').read_text())
     if receipt['date']!=date or not re.fullmatch(r'edition-[0-9a-f]{16}\.js',receipt['manifest']):
@@ -184,14 +192,22 @@ def run(site,date,history):
     runtime,body=raw.split('\nconst readerEdition=')
     data=json.loads(body.strip()[:-1])
     index=plan(folder,date,data)
+    if previous.exists():
+        prior=json.loads((previous/'readiness.json').read_text())['audio_release']
+        if prior['tag']!=index['tag']:
+            print('Rebuilt audio has new content. Preserve the earlier release and all its URLs.')
+
     total=sum(r['bytes'] for r in index['assets'])
     print('Public audio candidate bytes',total,flush=True)
+    before=sum(p.stat().st_size for p in site.rglob('*') if p.is_file())
+    if before-total>970000000:
+        raise ValueError('Even a complete release would exceed the reader budget')
     try:
         publish(folder,index)
         verify_remote(index)
     except Exception as exc:
         print('::warning::Audio release check failed ('+type(exc).__name__+'). Keeping all local audio. Enforce the original Pages limit.',flush=True)
-        if sum(p.stat().st_size for p in site.rglob('*') if p.is_file())>970000000:raise
+        if before>970000000:raise
         return
     install(site,date,folder,receipt,data,runtime,index)
     print('Verified remote audio',index['tag'],total,flush=True)

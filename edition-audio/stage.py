@@ -359,7 +359,12 @@ def stage(site,date,cache,sources):
             existing = sum(p.stat().st_size for p in site.rglob('*') if p.is_file())
         receipt['shared_speech_bytes']=shared_bytes
         print('Pages bytes, existing and additional:',existing,additional,flush=True)
-        if existing+additional > 970_000_000:
+        deferred=0
+        if (date >= '2026-12-16' and os.environ.get('BRIEF_RELEASE_PENDING')=='1'
+                and os.environ.get('READER_PRESERVE_HISTORY')!='1' and not (site/dated_audio).exists()):
+            from release_audio import plan as release_plan
+            deferred=sum(r['bytes'] for r in release_plan(dest,date,data)['assets'])
+        if existing+additional-deferred > 970_000_000:
             raise ValueError('reader would exceed the Pages publication budget')
         receipt['projected_site_bytes']=existing+additional
         (dest/'readiness.json').write_text(json.dumps(receipt,indent=2)+'\n')

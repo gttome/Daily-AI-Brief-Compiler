@@ -1,3 +1,4 @@
+import {releaseScenario} from './release-capacity.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import {pathToFileURL} from 'node:url';
@@ -13,11 +14,16 @@ export function forecastPages(root,date){
  const dates=fs.existsSync(briefs)?fs.readdirSync(briefs).filter(d=>/^20[0-9]{2}-[0-9]{2}-[0-9]{2}$/.test(d)&&d<date&&
   fs.existsSync(path.join(briefs,d,'audio','readiness.json'))).sort().slice(-3):[];
  const samples=dates.map(edition_date=>({edition_date,bytes:measurePages(path.join(briefs,edition_date,'audio'),'complete').site_bytes}));
+ let media_delivery=null;
+ if(date>='2026-12-16'){
+  try{media_delivery=releaseScenario(root,dates,archived.site_bytes,limits.reader)}
+  catch{console.warn('::warning::Release scenario unavailable. Keep the full Pages checks.')}
+ }
  const reader_audio_proxy_bytes=samples.length?Math.max(...samples.map(s=>s.bytes)):null;
  const projected_site_bytes=reader_audio_proxy_bytes===null?null:archived.site_bytes+reader_audio_proxy_bytes;
  return {schema_version:'daily-pages-capacity-forecast-v1',edition_date:date,advisory:true,
   archived_site_bytes:archived.site_bytes,working_limit_bytes:limits.reader,image_reserve_bytes:limits.complete-limits.reader,
-  archived_audio_samples:samples,reader_audio_proxy_bytes,projected_site_bytes,
+  media_delivery,archived_audio_samples:samples,reader_audio_proxy_bytes,projected_site_bytes,
   projected_headroom_bytes:projected_site_bytes===null?null:limits.reader-projected_site_bytes,
   result:projected_site_bytes===null?'NEEDS_SAMPLE':projected_site_bytes>limits.reader?'PROJECTED_OVER_BUDGET':'WITHIN_PROXY_BUDGET',
   largest_audio:archived.largest_audio,
@@ -50,5 +56,6 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
  fs.mkdirSync(path.dirname(file),{recursive:true});
  fs.writeFileSync(file,JSON.stringify(result,null,2)+'\n');
  console.log(JSON.stringify(result));
+ if(result.media_delivery?.estimated_editions<=14)console.warn('::warning::At most 14 estimated editions of Pages space remain after audio delivery. Review residual media growth now.');
  if(mode!=='forecast'&&result.result!=='PASS')process.exitCode=1;
 }
