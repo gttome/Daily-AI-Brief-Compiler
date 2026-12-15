@@ -64,10 +64,30 @@ def build(tree,day,out,read,previous=None,remote=get):
             known[r['sha']]=h
         paths[p]=h
     aliases=dict(old.get('aliases',{}))
+    if 'data/media.json' in paths:
+        raw=read('data/media.json',16777216)
+        check(digest(raw)==paths['data/media.json'],'corrupt R2 map')
+        table=json.loads(raw)
+        from objects import validate,BASE
+        validate(table)
+        for route,key in table.items():
+            url=BASE+'media/'+key
+            h=key[:64]
+            if h not in objects:
+                b=remote(url,33554432)
+                check(digest(b)==h,'corrupt R2 asset '+key)
+                record(b)
+            check(paths.get(route,h)==h and old.get('paths',{}).get(route,h)==h,route)
+            paths[route]=h
+            aliases[url]=route
     for path in list(paths):
         m=re.fullmatch(r'briefs/(20\d\d-\d\d-\d\d)/audio/readiness.json',path)
         if not m or m[1]<'2026-12-16':continue
         date=m[1]
+        if 'data/media.json' in paths:
+            check(sum(n.startswith('briefs/images/'+date+'/') and n.endswith('.png') for n in paths)==6,'missing images')
+            check(any(n.startswith('briefs/'+date+'/audio/') and n.endswith('.mp3') for n in paths),'missing audio')
+            continue
         job='image-jobs/'+date+'/release.json'
         if all(paths.get(n) and paths[n]==old.get('paths',{}).get(n) for n in (path,job)):
             for n in old['paths']:

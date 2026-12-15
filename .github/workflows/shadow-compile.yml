@@ -181,7 +181,8 @@ jobs:
         name: Build and verify the required edition reader for new editions
         shell: bash
         env:
-          BRIEF_RELEASE_PENDING: '1'
+          BRIEF_RELEASE_PENDING: '0'
+          READER_PRESERVE_HISTORY: '1'
           DISABLED_AUDIO_DATES: ${{ vars.DISABLED_AUDIO_DATES }}
         run: |
           if [[ "$TARGET_DATE" < "2026-12-07" ]]; then exit 0; fi
@@ -218,8 +219,8 @@ jobs:
           set -euo pipefail
           if [[ "$TARGET_DATE" < "2026-12-16" ]]; then exit 0; fi
           if [[ "$HISTORY_DIR" == "-" ]]; then echo "::error::Missing permanent history"; exit 1; fi
-          python3 edition-audio/release_audio.py build/shadow "$TARGET_DATE" "$HISTORY_DIR"
-          jq -c '{date,release:.audio_release.tag,public_mp3_count:(.audio_release.assets|length),released_bytes:([.audio_release.assets[]?.bytes]|add // 0)}' "build/shadow/briefs/$TARGET_DATE/audio/readiness.json" >> "$GITHUB_STEP_SUMMARY"
+          python3 -I continuity/objects.py prior "$TARGET_DATE"
+          python3 -I continuity/objects.py prepare "$TARGET_DATE"
       - name: Rebuild complete preserved archive and all reader subscription feeds
         run: node scripts/rebuild-history-discovery.mjs build/shadow build/history-discovery-receipt.json
       - name: Check current edition links and freeze historical routes
@@ -238,8 +239,15 @@ jobs:
         name: Measure final staged Pages bytes and reserve capacity for images
         run: node scripts/check-pages-budget.mjs build/shadow reader build/pages-budget.json "$TARGET_DATE"
       - id: deployment
-        run: python3 -I continuity/publish_reader.py build/shadow "$TARGET_DATE" reader
-      - name: Verify exact live canonical reader
+        name: Isolated reader parity only. Final activation requires image approval
+        run: |
+          python3 -I continuity/publish_reader.py build/shadow "$TARGET_DATE" reader
+          mkdir -p "$RUNNER_TEMP/preview"
+          ln -s "$PWD/build/shadow" "$RUNNER_TEMP/preview/Daily-AI-Brief-Compiler"
+          python3 -I continuity/serve.py "$RUNNER_TEMP/preview" > "$RUNNER_TEMP/preview.log" 2>&1 < /dev/null &
+          curl --retry 8 --retry-connrefused --fail -sS http://127.0.0.1:8765/Daily-AI-Brief-Compiler/ -o /dev/null
+          echo "page_url=http://127.0.0.1:8765/Daily-AI-Brief-Compiler/" >> "$GITHUB_OUTPUT"
+      - name: Verify isolated canonical reader
         run: node scripts/verify-live.mjs "${{ steps.deployment.outputs.page_url }}" "$TARGET_DATE" build/reader-source build/shadow build/live-verification.json
       - id: edition_reader_live
         name: Read back the published narration and chapter media
@@ -320,12 +328,13 @@ jobs:
           node scripts/finalize-shadow-state.mjs run "$TARGET_DATE" "${{ steps.deployment.outputs.page_url }}"
           node scripts/record-publication-health.mjs \
             "run/shadow-runs/$TARGET_DATE/publication-health.json" \
-            "$TARGET_DATE" READER_VERIFIED READER_PUBLICATION \
+            "$TARGET_DATE" READER_STAGED ISOLATED_READER \
             "https://github.com/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
           node scripts/brief-continuity.mjs checkpoint "run/shadow-runs/$TARGET_DATE" || echo "::warning::Continuity details deferred"
           git -C run config user.name "Daily Compiler"
           git -C run config user.email "actions@users.noreply.github.com"
           git -C run add "shadow-runs/$TARGET_DATE"
+          python3 -I continuity/objects.py check-run "$TARGET_DATE"
           if git -C run diff --cached --quiet; then
             echo "Shadow receipts already current"
           else
@@ -355,7 +364,7 @@ jobs:
           test -s build/external-work-postverify/image-jobs/index.json
           test -s "build/external-work-postverify/image-jobs/$TARGET_DATE/job.json"
           cp -a build/external-work-postverify/image-jobs build/shadow/
-          echo "PUBLIC_SAFE_IMAGE_JOB_PREPARED_AFTER_VERIFIED_RELEASE $TARGET_DATE $SOURCE_COMMIT"
+          echo "IMAGE_JOB_PREPARED_AFTER_ISOLATED_PARITY $TARGET_DATE $SOURCE_COMMIT"
       - id: image_handoff
         name: Require Oct 26+ exact six-image source job before declaring ready for 21:15
         shell: bash
@@ -373,13 +382,13 @@ jobs:
           if [ "$HISTORY_EXISTS" = "true" ]; then
             rm -rf history/site
             mkdir -p history/site
-            cp -a build/shadow/. history/site/
+            python3 -I continuity/objects.py history build/shadow
           else
             git worktree add --detach history main
             git -C history switch --orphan shadow-pages-history
             git -C history rm -rf . >/dev/null 2>&1 || true
             mkdir -p history/site
-            cp -a build/shadow/. history/site/
+            python3 -I continuity/objects.py history build/shadow
           fi
           git -C history config user.name "Daily Compiler"
           git -C history config user.email "actions@users.noreply.github.com"
@@ -427,6 +436,7 @@ jobs:
           if test -s "run/shadow-runs/$TARGET_DATE/editorial/video-playback-failure-$GITHUB_RUN_ID.json"; then
             git -C run add "shadow-runs/$TARGET_DATE/editorial/video-playback-failure-$GITHUB_RUN_ID.json"
           fi
+          python3 -I continuity/objects.py check-run "$TARGET_DATE"
           if ! git -C run diff --cached --quiet; then
             git -C run commit -m "Record authentic blocked protected publishing stage $FAILED_STAGE"
             git -C run push origin "HEAD:refs/heads/$TARGET_BRANCH"

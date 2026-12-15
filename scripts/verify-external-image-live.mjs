@@ -58,7 +58,7 @@ export async function verifyExternalImageLive({receipt,stagedSiteRoot,priorHisto
   const remote=new Map();
   for(const img of images){
     if(img.delivery_url){
-      if(img.url!==publicImage(img,date,receipt.staged_package_head)||receipt.delivery!=='reviewed-git-png-v1')fail('wrong_commit');
+      if(img.url!==publicImage(img,date,receipt.staged_package_head)||receipt.delivery!==(date>='2026-12-16'?'reviewed-r2-png-v1':'reviewed-git-png-v1'))fail('wrong_commit');
       remote.set(img.route,img);
     }
     if(!changed.has(img.route)||changed.get(img.route).sha256!==img.sha256||

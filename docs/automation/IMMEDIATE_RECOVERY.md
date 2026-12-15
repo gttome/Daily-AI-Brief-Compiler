@@ -1,3 +1,5 @@
+**December 16 onward.** Read [the controlling Sites and R2 cutover](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/docs/automation/DELIVERY_CUTOVER.md) first. It supersedes prior binary transport, activation and recovery instructions. Keep staged work off the public reader until image approval.
+
 # Immediate publication recovery
 
 December 15 owner override for all recovery. Follow [delivery cutover](DELIVERY_CUTOVER.md) first. Never retry a GitHub Pages job. Use protected main and the verified Sites reader exclusively for December 16 onward. Preserve existing history.

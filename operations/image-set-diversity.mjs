@@ -19,7 +19,7 @@ export function verifyEditorialDiversityEvidence(manifest){
   if(imageMap.size!==6||[...imageMap.values()].some(s=>!hex(s)))fail('six_unique_source_bound_images_required');
   const r=manifest.set_review?.editorial_diversity;
   if(r?.schema_version!=='external-image-editorial-diversity-v1'||r.status!=='PASS'||
-    r.method!=='six_up_saved_png_pixel_comparison'||r.source!=='saved_committed_png_pixels'||
+    r.method!=='six_up_saved_png_pixel_comparison'||r.source!==(edition>='2026-12-16'?'saved_r2_png_pixels':'saved_committed_png_pixels')||
     r.owner_acceptance_not_inferred!==true||!validTime(r.reviewed_at)||
     !note(r.reviewer,3)||!Array.isArray(r.reviewed_sha256s)||r.reviewed_sha256s.length!==6||
     new Set(r.reviewed_sha256s).size!==6||

@@ -8,13 +8,19 @@ export function packagePath(date,id){
  assert.match(id,/^[a-zA-Z0-9_-]+$/);
  return 'external-image-packages/'+date+'/images/'+id+'.png';
 }
-export function pinned(date,id,commit){
+export function pinned(date,id,commit,digest){
+ if(date>='2026-12-16'){
+  packagePath(date,id);
+  assert.match(digest,/^[0-9a-f]{64}$/);
+  assert.match(commit,/^[0-9a-f]{40}$/);
+  return 'https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/'+digest+'.png';
+ }
  assert.match(commit,/^[0-9a-f]{40}$/);
  return raw+commit+'/'+packagePath(date,id);
 }
 export function publicImage(row,date,commit){
  if(!Object.hasOwn(row,'delivery_url'))return siteBase+row.route+'?v='+row.sha256.slice(0,12);
- assert.equal(row.delivery_url,pinned(date,row.story_id,commit));
+ assert.equal(row.delivery_url,pinned(date,row.story_id,commit,row.sha256));
  return row.delivery_url;
 }
 export function attachZoom(html,images){
@@ -23,7 +29,7 @@ export function attachZoom(html,images){
  const marker="return u.protocol==='https:'";
  assert.equal(viewer.split(marker).length,2);
  const allowed=images.map(r=>r.delivery_url);
- assert.ok(allowed.every(u=>typeof u==='string'&&u.startsWith(raw)&&!/[<>"'\\]/.test(u)));
+ assert.ok(allowed.every(u=>typeof u==='string'&&(u.startsWith(raw)||u.startsWith('https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/'))&&!/[<>"'\\]/.test(u)));
  const script=viewer.replace(marker,'if('+JSON.stringify(allowed)+'.includes(u.href))return true;\n        '+marker);
  assert.ok(html.includes('</body>')&&html.includes('</head>')&&!html.includes('data-pinned-viewer'));
  if(!html.includes('/assets/css/premium-image-zoom.css'))

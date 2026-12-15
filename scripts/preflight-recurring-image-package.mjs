@@ -44,6 +44,7 @@ function enforceChangedPaths(root,date,mainRef,manifest){
   for(const [status,relative] of rows){
     if(status!=='A'||!relative?.startsWith(prefix))fail('FORBIDDEN_OR_MODIFIED_PATH:'+relative);
     const tail=relative.slice(prefix.length);
+    if(date>='2026-12-16'&&!/\.(json|md)$/.test(tail))fail('metadata_only');
     if(/^(?:[A-Za-z0-9_-]+\/)*after-action\.(md|json)$/.test(tail)){}
     else if(tail==='manifest.json'||tail==='recurring-assignment.json'){}
     else if(/^images\/[A-Za-z0-9][A-Za-z0-9_-]*\.png$/.test(tail))imagePaths.add(relative);
@@ -51,6 +52,7 @@ function enforceChangedPaths(root,date,mainRef,manifest){
     else fail('FORBIDDEN_PACKAGE_PATH:'+relative);
     changes.add(relative);
   }
+  if(date>='2026-12-16')for(const img of manifest.images)imagePaths.add(prefix+'images/'+img.story_id+'.png');
   if(imagePaths.size!==6||!changes.has(prefix+'manifest.json')||
     !changes.has(prefix+'recurring-assignment.json'))fail('REQUIRED_SIX_IMAGE_MANIFEST_ASSIGNMENT_DIFF');
   const claimed=new Set(manifest.images?.map(x=>x.path));
@@ -125,6 +127,7 @@ export async function preflightRecurringImagePackage({
   const manifestBytes=committedFile(root,prefix+'manifest.json');
   const manifest=readJson(manifestBytes,'MANIFEST');
   const assignment=readJson(committedFile(root,prefix+'recurring-assignment.json'),'ASSIGNMENT');
+  if(date>='2026-12-16')execFileSync('python3',['-I','continuity/objects.py','hydrate',date],{cwd:root});
   const changed=enforceChangedPaths(root,date,mainRef,manifest);
   if(manifest.expected_pages_history_head!==historyHead)
     fail('STALE_PAGES_HISTORY_HEAD');
@@ -144,8 +147,8 @@ export async function preflightRecurringImagePackage({
     // The six-up sheet is committed with this exact six-image package and
     // shares its immutable job/hash provenance. It cannot be a remote link,
     // uncommitted screenshot, or another edition's review.
-    if(!changed.includes(diversity.contact_sheet_path))fail('SIX_UP_CONTACT_SHEET_NOT_IN_PR');
-    const sheet=committedFile(root,diversity.contact_sheet_path);
+    if(date<'2026-12-16'&&!changed.includes(diversity.contact_sheet_path))fail('SIX_UP_CONTACT_SHEET_NOT_IN_PR');
+    const sheet=date>='2026-12-16'?fs.readFileSync(path.join(root,diversity.contact_sheet_path)):committedFile(root,diversity.contact_sheet_path);
     if(hash(sheet)!==diversity.contact_sheet_sha256||
        !sheet.subarray(0,8).equals(Buffer.from([137,80,78,71,13,10,26,10])))
        fail('SIX_UP_CONTACT_SHEET_HASH_OR_PNG_INVALID');
@@ -157,12 +160,12 @@ export async function preflightRecurringImagePackage({
   }
   // Reports are handled by daily operations. Never open a manifest-supplied report path.
   const staged=validateExternalImagePackage({job,jobBytes,manifest,repoRoot:root});
-  if(staged.package_head_sha!==head||staged.exact_git_readback!==true)
+  if(staged.package_head_sha!==head||(date>='2026-12-16'?staged.local_digest_verified:staged.exact_git_readback)!==true)
     fail('NOT_EXACT_CANDIDATE_COMMIT');
   // Exact immutable GitHub readback is required before the FIRST PR, not only
   // after merging. The caller must push/fetch the candidate branch first.
   const remote=await verifyRemoteStagedPackage(staged,{fetchImpl});
-  if(remote.remote_git_readback!==true||remote.remote_assets.length!==6)
+  if((date>='2026-12-16'?remote.remote_r2_readback:remote.remote_git_readback)!==true||remote.remote_assets.length!==6)
     fail('SIX_REMOTE_GIT_READBACK_MISSING');
   return {schema_version:'external-image-prepr-package-v1',result:'PRE_PR_PACKAGE_PASS',
     reporting:{validation:'DEFERRED_TO_OPERATIONS',

@@ -63,7 +63,7 @@ export function evaluateImageTargetEvidence({targets,rows,reviews=[]}){
  if(reviewed.size!==reviews.length)defects.push('duplicate_review');
  for(const [key,t] of expected){
    const row=captured.get(key),r=reviewed.get(key);
-   const date=t.image_url.match(/(?:briefs\/images|external-image-packages)\/(\d{4}-\d{2}-\d{2})\//)?.[1];
+   const date=t.page_url.match(/[/](20[0-9-]{8})[/]/)?.[1]??t.image_url.match(/(?:briefs\/images|external-image-packages)\/(\d{4}-\d{2}-\d{2})\//)?.[1];
    if(date>='2026-11-03'&&JSON.stringify(row?.viewport_size)!==JSON.stringify(imageViewports(date)[t.viewport]))defects.push('viewport_not_proven:'+key);
    if(!row||row.page_url!==t.page_url||row.image_url!==t.image_url||
      row.live_image_sha256!==t.expected_sha256||row.alt_text!==t.expected_alt_text||
@@ -71,7 +71,7 @@ export function evaluateImageTargetEvidence({targets,rows,reviews=[]}){
      row.img_complete!==true||row.image_in_capture!==true||
      row.horizontal_overflow!==false||!row.screenshot_sha256||!row.screenshot_path||
      row.clip_pass!==true||
-     (t.image_url.match(/(?:briefs\/images|external-image-packages)\/(\d{4}-\d{2}-\d{2})\//)?.[1]>='2026-10-29'&&
+     (date>='2026-10-29'&&
        row.image_pixel_proof?.result!=='PASS'))defects.push('target_unproven:'+key);
    if(!r||r.result!=='PASS'||!['human','semantic_pixel_inspection'].includes(r.inspection_method)||
      typeof r.reviewer!=='string'||r.reviewer.length<3||

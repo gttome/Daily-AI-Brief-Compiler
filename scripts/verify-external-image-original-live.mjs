@@ -29,7 +29,7 @@ export async function checkOriginalImageTargetLive({job,historyRoot,fetchImpl=fe
     const bytes=fs.readFileSync(p);
     if(!bytes.toString('utf8').includes('illustration-pending.svg'))
       fail('target_does_not_have_original_placeholders:'+route);
-    pages.push(await checkLiveBinary({route,sha256:sha(bytes),bytes:bytes.length,fetchImpl}));
+    pages.push(await checkLiveBinary({route,...(date>='2026-12-16'?{verifiedUrl:'https://raw.githubusercontent.com/gttome/Daily-AI-Brief-Compiler/'+process.env.HISTORY_HEAD+'/site/'+route}:{}),sha256:sha(bytes),bytes:bytes.length,fetchImpl}));
   }
   const old=await auditOct8Live({fetchImpl});
   return {schema_version:'external-compiler-image-original-live-preflight-v1',result:'PASS',

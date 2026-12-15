@@ -57,7 +57,9 @@ export function inspectCommittedImage({repoRoot,relative,expectedSha256,expected
   const localFile=path.resolve(repoRoot,relative),root=path.resolve(repoRoot);
   if(!localFile.startsWith(root+path.sep))fail('path_escape');
   const local=fs.readFileSync(localFile);
-  const committed=exactGitBytes(root,relative,expectedBlob);
+  const external=relative.startsWith('external-image-packages/')&&relative.split('/')[1]>='2026-12-16';
+  if(external&&git(root,['ls-files','--',relative]))fail('binary_in_git');
+  const committed=external?local:exactGitBytes(root,relative,expectedBlob);
   if(!local.equals(committed))fail('worktree_differs_from_committed_blob');
   const check=checkRealPng(committed);
   if(check.sha256!==expectedSha256||check.git_blob_sha!==expectedBlob||check.bytes!==expectedBytes)fail('committed_png_digest_mismatch');
@@ -102,7 +104,7 @@ export function validateExternalImagePackage({job,jobBytes,manifest,repoRoot}){
     const review=image.visual_review;
     if(image.accepted_locked!==true||review?.result!=='PASS'||
       review.inspected_png_sha256!==image.sha256||
-      review.pixel_inspection_method!=='persisted_git_binary'||
+      review.pixel_inspection_method!==(job.edition_date>='2026-12-16'?'persisted_r2_binary':'persisted_git_binary')||
       review.story_id!==story.story_id||
       review.verified_original_source_url!==story.primary_source.url||
       review.factual_fidelity_verified!==true||
@@ -117,23 +119,23 @@ export function validateExternalImagePackage({job,jobBytes,manifest,repoRoot}){
   if(shaSet.size!==6)fail('six_different_binary_assets_required');
   return {schema_version:'external-compiler-image-staging-check-v1',result:'STAGED_ONLY',edition_date:job.edition_date,execution_id:job.execution_id,job_sha256:manifest.job_sha256,source_commit_sha:job.source.commit_sha,original_bundle_sha256:job.source.bundle_sha256,
     package_head_sha:git(repoRoot,['rev-parse','HEAD']),expected_pages_history_head:manifest.expected_pages_history_head,
-    images:verified,exact_git_readback:true,remote_git_readback:false,visual_approval_not_inferred:true,
+    images:verified,exact_git_readback:job.edition_date<'2026-12-16',local_digest_verified:true,remote_r2_readback:false,remote_git_readback:false,visual_approval_not_inferred:true,
     publication_verified:false,release_ready:false};
 }
 export async function verifyRemoteStagedPackage(receipt,{fetchImpl=fetch}={}){
   if(receipt?.result!=='STAGED_ONLY'||receipt.images?.length!==6||!SHA1.test(receipt.package_head_sha||''))fail('staging_receipt_required');
   const seen=[];
   for(const image of receipt.images){
-    const url='https://raw.githubusercontent.com/gttome/Daily-AI-Brief-Compiler/'+receipt.package_head_sha+'/'+image.path;
+    const url=receipt.edition_date>='2026-12-16'?'https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/'+image.sha256+'.png':'https://raw.githubusercontent.com/gttome/Daily-AI-Brief-Compiler/'+receipt.package_head_sha+'/'+image.path;
     const response=await fetchImpl(url,{headers:{'Cache-Control':'no-cache'}});
-    if(response.status!==200)fail('remote_git_readback_http_'+response.status+':'+image.story_id);
+    if(response.status!==200||response.redirected)fail('remote_git_readback_http_'+response.status+':'+image.story_id);
     const bytes=Buffer.from(await response.arrayBuffer());
     const actual=checkRealPng(bytes);
     if(actual.sha256!==image.sha256||actual.git_blob_sha!==image.git_blob_sha||actual.bytes!==image.bytes)
       fail('remote_git_blob_bytes_mismatch:'+image.story_id);
     seen.push({story_id:image.story_id,source_url:url,sha256:actual.sha256,bytes:actual.bytes,git_blob_sha:actual.git_blob_sha});
   }
-  return {...receipt,remote_git_readback:true,remote_assets:seen,checked_at:new Date().toISOString(),release_ready:false};
+  return {...receipt,remote_git_readback:receipt.edition_date<'2026-12-16',remote_r2_readback:receipt.edition_date>='2026-12-16',remote_assets:seen,checked_at:new Date().toISOString(),release_ready:false};
 }
 async function main(){
   const [jobPath,manifestPath,repoRoot='.',receiptPath]=process.argv.slice(2);

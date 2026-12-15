@@ -133,7 +133,7 @@ export function prepareExternalImageReplacement({job,jobBytes,bundleBytes,state,
     digest(bundleBytes)!==job.source.bundle_sha256||state.bundle.digest!==job.source.bundle_sha256||
     manifest.job_sha256!==digest(jobBytes)||manifest.original_bundle_sha256!==job.source.bundle_sha256||
     manifest.original_source_commit_sha!==job.source.commit_sha||
-    stagingReceipt?.result!=='STAGED_ONLY'||stagingReceipt.remote_git_readback!==true||
+    stagingReceipt?.result!=='STAGED_ONLY'||(job.edition_date>='2026-12-16'?stagingReceipt.remote_r2_readback:stagingReceipt.remote_git_readback)!==true||
     stagingReceipt.images?.length!==6||stagingReceipt.job_sha256!==manifest.job_sha256||
     stagingReceipt.original_bundle_sha256!==job.source.bundle_sha256||
     stagingReceipt.expected_pages_history_head!==manifest.expected_pages_history_head)
