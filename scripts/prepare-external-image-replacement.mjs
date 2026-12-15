@@ -1,3 +1,4 @@
+import {refreshFigures} from './figure-lesson.mjs';
 // Deterministic, fail-closed postpublication HTML/media-only staging.
 // Never runs the semantic compiler, editor, image generator or Primary schedule.
 import fs from 'node:fs';
@@ -196,6 +197,18 @@ export function prepareExternalImageReplacement({job,jobBytes,bundleBytes,state,
     if(next!==old){
       fs.writeFileSync(latest,next);
       allowed.add('latest.html');
+    }
+  }
+  for(const relative of allowed){
+    if(!relative.endsWith('.html'))continue;
+    const file=path.join(output,relative),before=fs.readFileSync(file,'utf8');
+    const after=refreshFigures(before,date,images,manifest.phaseOne);
+    if(after!==before)fs.writeFileSync(file,after,'utf8');
+    if(date>='2026-12-16'){
+      const count=(after.match(/<!--p1-figure-->/g)||[]).length;
+      const expected=relative.startsWith('stories/')?1:6;
+      console.log('Phase One diagram lessons',relative,count);
+      if(count!==expected)console.warn('::warning::Check diagram coverage for '+relative);
     }
   }
   const unrelatedVerified=verifyNoOtherChanges(source,output,allowed);

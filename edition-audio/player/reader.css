@@ -115,3 +115,15 @@ html:has(#lab-panel:not([hidden])){scroll-behavior:auto}
  #reader-shell #voice-indicator{grid-column:1/-1}
  #reader-shell .reader-actions button{min-width:0}
 }
+.article-listen:has(.track-preview){display:flex;flex-wrap:wrap;gap:.45rem;min-width:0;max-width:100%}
+.article-listen .track-preview{box-sizing:border-box;flex:1 0 100%;display:grid;grid-template-columns:8rem minmax(0,1fr);align-items:center;gap:.6rem;padding:.45rem;background:#edf6f2;border-radius:.5rem;min-width:0}
+.track-preview span{font:400 .93rem/1.45 system-ui;color:#183e34;overflow-wrap:anywhere}
+.track-preview strong{display:block;font-variant-numeric:tabular-nums;color:#10584c}
+#reader-shell .article-listen .lab-btn,.article-listen .lab-btn,.article-listen small a{min-height:44px}
+.article-listen small a{display:inline-flex;align-items:center}
+.article-listen :focus-visible{outline:3px solid #a04713;outline-offset:2px}
+#question-slot:has(.track-preview){min-width:0}
+@media(max-width:540px){
+ .article-listen .track-preview{grid-template-columns:minmax(0,1fr);gap:.25rem}
+ .track-preview strong{text-align:center}
+}

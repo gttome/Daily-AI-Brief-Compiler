@@ -244,6 +244,30 @@ def stage(site,date,cache,sources):
         other_title,other_items=read_edition(originals[r],date,sources,trend_page)
         if title!=other_title or other_items!=items:
             raise ValueError('homepage, latest and dated editions do not match')
+    baseline=originals.copy()
+    import phase_one
+    plan=phase_one.load(sources.with_name('phase-one.json'), date, items) if sources else {}
+    initial=title,items
+    try:
+        if plan:
+            originals={r:phase_one.render(body.decode(),plan,site).encode() for r,body in originals.items()}
+            title,items=read_edition(originals[routes[-1]],date,sources,trend_page)
+            if any(read_edition(originals[r],date,sources,trend_page)!=(title,items) for r in routes[:2]):
+                raise ValueError('inconsistent Phase One chapters')
+            for story in (site/'stories'/date).glob('*/index.html'):
+                if any(('data-feedback-story-id="'+key+'"') in story.read_text() for key in plan['stories']):
+                    rel=story.relative_to(site)
+                    baseline[rel]=story.read_bytes()
+                    originals[rel]=phase_one.render(story.read_text(),plan,site).encode()
+                    routes.append(rel)
+            if len(routes)!=9:
+                print('::warning::Check Phase One permanent routes',len(routes)-3)
+    except (OSError, ValueError, KeyError, IndexError, TypeError) as exc:
+        print('::warning::Using baseline reader for',date,type(exc).__name__)
+        routes=routes[:3]
+        originals={r:baseline[r] for r in routes}
+        title,items=initial
+        plan={}
     practice=None
     if date >= '2026-12-08':
         from practice import load_practice
@@ -286,6 +310,7 @@ def stage(site,date,cache,sources):
             from transitions import render_transitions
             render_transitions(versions['short']['chapters'],dest/'podcasts/transitions',cache)
             data['choicePrompts'],podcasts=render_podcasts(handoff,date,versions,dest,BASE+str(dated_audio)+'/',cache)
+        phase_one.bind(versions,plan,dest,BASE+str(dated_audio)+'/')
         catalog='const readerRuntime='+json.dumps(prefix)+';\nconst readerEdition='+json.dumps(data,ensure_ascii=True,separators=(',',':'))+';\n'
         name='edition-'+hashlib.sha256(catalog.encode()).hexdigest()[:16]+'.js'
         (dest/name).write_text(catalog)
@@ -293,6 +318,14 @@ def stage(site,date,cache,sources):
         receipt=dict(date=date,chapters=len(items),source_recordings=sum(r['state']=='recorded' for r in recordings),
                      requested_source_recordings=sum(r['state']!='no_approved_text' for r in recordings),
                      article_recordings=recordings,versions=['short','full'],manifest=name)
+        if plan:
+            page=originals[routes[2]].decode()
+            previews=[c['source'][k].get('preview',{}) for c in versions['short']['chapters']
+                      if c.get('article') for k in ('podcast','deepDive') if k in c['source']]
+            receipt['phase_one']=dict(leads=page.count('<summary>How it works</summary>'),
+                tasks=page.count('<strong>Your output</strong>'),closing=page.count('id="p1-close"'),
+                timed=sum(bool(m.get('durationSeconds')) for m in previews),stories=len(routes)-3)
+            print('Phase One coverage',receipt['phase_one'])
         if podcasts:
             receipt['podcasts']=[dict(story_id=k,file=v['file'],duration=v['duration']) for k,v in podcasts.items()]
         if package is not None:
@@ -306,6 +339,9 @@ def stage(site,date,cache,sources):
         for r in routes:
             target=work/'html'/r
             target.parent.mkdir(parents=True,exist_ok=True)
+            if r.parts[0]=='stories':
+                target.write_bytes(originals[r])
+                continue
             page=decorate(originals[r].decode(),r==routes[0],prefix,BASE+str(dated_audio)+'/'+name)
             page,private_assets=render_private_audio(page,date,site,urls,package)
             if private_files:
@@ -338,7 +374,7 @@ def stage(site,date,cache,sources):
                 installed.append(r)
         except BaseException:
             for r in installed:
-                (site/r).write_bytes(originals[r])
+                (site/r).write_bytes(baseline[r])
             raise
         print(json.dumps(receipt))
 

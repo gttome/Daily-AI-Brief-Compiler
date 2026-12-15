@@ -3,12 +3,26 @@
 const $ = id => document.getElementById(id);
 const audio=$('lab-audio'),panel=$('lab-panel'),versions=[...document.querySelectorAll('[data-version-picker]')],chapter=$('lab-chapters'),rate=$('lab-speed'),stage=$('choice'),msg=$('choice-msg');
 const editions=readerEdition.versions;
+if(editions.short.chapters.some(c=>c.source?.podcast?.preview||c.source?.deepDive?.preview)){
+ const hint=document.createElement('p');
+ hint.textContent='Podcast and In Practice show the length at normal speed and what you will hear. Choose Next to move on. Open How it works or Show explanation to read optional details.';
+ $('reader-help')?.append(hint);
+}
 const promptBase=readerEdition.choicePrompts;
 const labelsByKind={article:'Read article',podcast:'Podcast',practice:'In Practice'};
-function optionsFor(i){return Object.keys(labelsByKind).filter(k=>k!=='article'||sourceAt(i)?.file)}
+function optionsFor(i){
+ const s=sourceAt(i);
+ return Object.keys(labelsByKind).filter(k=>(k==='article'?s:k==='practice'?s?.deepDive:s?.podcast)?.file);
+}
+function trackTime(seconds){
+ if(!Number.isFinite(seconds)||Math.round(seconds)<1)return 'Length unavailable';
+ const n=Math.round(seconds),h=Math.floor(n/3600),m=Math.floor(n/60)%60;
+ const pad=x=>String(x).padStart(2,'0');
+ return (h?h+':'+pad(m):m)+':'+pad(n%60)+' at 1×';
+}
 const heardChoices = new Set();
 let choiceTrack = '', choiceControls;
-function hasChoices(i){return !!sourceAt(i)?.podcast}
+function hasChoices(i){return !!(sourceAt(i)?.podcast||sourceAt(i)?.deepDive?.preview)}
 function sourceAt(i){return editions[version].chapters[i]?.source}
 // Resolve the currently published program, not a stale audio-manifest URL.
 // Editorial corrections can change a media source while preserving narration.
@@ -45,11 +59,22 @@ function choiceButtons(i,menu){
  function add(label,action,disabled=false){
   const button=document.createElement('button');
   button.type='button';button.className='lab-btn';button.textContent=label;button.disabled=disabled;button.setAttribute('aria-label',label);
-  button.onclick=()=>{claimPlayback();if(!menu)heardChoices.clear();action()};group.append(button);
+  button.onclick=()=>{claimPlayback();if(!menu)heardChoices.clear();action()};group.append(button);return button;
  }
  if(!sourceAt(i).file)add('Read article',()=>{},true);
  for(const kind of optionsFor(i)){
-  if(!menu||!heardChoices.has(kind))add(labelsByKind[kind],()=>sourceArticle(i,0,0,kind==='article',kind));
+  if(menu&&heardChoices.has(kind))continue;
+  const button=add(labelsByKind[kind],()=>sourceArticle(i,0,0,kind==='article',kind));
+  if(kind==='article')continue;
+  const key=kind==='practice'?'deepDive':'podcast',track=sourceAt(i)[key],meta=track.preview;
+  if(!meta||meta.story!==editions[version].chapters[i].id||meta.kind!==key)continue;
+  const row=document.createElement('div'),info=document.createElement('span'),time=document.createElement('strong');
+  row.className='track-preview';info.id='track-'+(menu?'menu':'story')+'-'+i+'-'+key;
+  const valid=meta.file===track.file&&/^[a-f0-9]{64}$/.test(meta.audioRevision);
+  time.textContent=trackTime(valid?meta.durationSeconds:null);
+  info.append(time,document.createTextNode(valid?' '+meta.description:''));
+  button.setAttribute('aria-describedby',info.id);
+  group.append(row);row.append(button,info);
  }
  if(menu)add('Next',()=>announceNext(i));
  const note=document.createElement('small'),link=document.createElement('a');
@@ -113,7 +138,7 @@ function listeningMenu(i,notice=''){
  $('lab-now').textContent=editions[version].chapters[i].title;
  $('lab-passage').textContent=$('choice-subtitle').textContent;msg.textContent='';
  choiceControls=choiceButtons(i,true);stage.append(choiceControls);
- choiceControls.querySelector('button:enabled').focus({preventScroll:true});
+ choiceControls.querySelector('button:enabled').focus();
  const clip=!sourceAt(i).file&&remaining.length===2?'intro':remaining.join('-');
  function prompt(name,done){
   audio.src=promptBase+name+'.mp3';audio.playbackRate=Number(rate.value);
@@ -584,6 +609,7 @@ function showArticleText(text,deepDive=false){
 async function sourceArticle(i,pos=0,part=0,original=false,kind='practice'){
  if(hasChoices(i)&&original&&!sourceAt(i).file)return listeningMenu(i,'unavailable');
  if(original)kind='article';
+ if(hasChoices(i)&&!optionsFor(i).includes(kind))return listeningMenu(i);
  const podcast=hasChoices(i)&&kind==='podcast';
  if(!sourceAt(i)?.url)return;
  if(accessFor(sourceAt(i)).readAtPublisher)return showUnavailable(i);
@@ -986,7 +1012,7 @@ function execute(raw){
    if(words==='next')announceNext(index);
    else if(words!=='options'&&(!words.includes('article')||sourceAt(index).file)){
     const kind=words==='podcast'?'podcast':words==='in practice'?'practice':'article';
-    if(heardChoices.has(kind))listeningMenu(index);else sourceArticle(index,0,0,kind==='article',kind);
+    if(!optionsFor(index).includes(kind)||heardChoices.has(kind))listeningMenu(index);else sourceArticle(index,0,0,kind==='article',kind);
    }else listeningMenu(index,words==='options'?'':'unavailable');
    return true;
   }

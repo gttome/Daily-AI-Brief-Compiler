@@ -1,5 +1,9 @@
 # Current Compiler contract
 
+## December 16 and every later unlocked edition
+
+Follow the [approved Phase One standard](../PHASE_ONE.md). Write editorial/phase-one.json with the six exact companion IDs before BUNDLE_READY. Supply both agent leads, 12 track descriptions, six distinct Read Deeper exercises and the paired closing activity.
+
 ## December 14 release checks
 
 Check [reader staging capacity](../IMMEDIATE_RECOVERY.md) before expensive retries. Compare the protected preseal artifact with the recorded receipt before classifying a playback failure. A receipt mismatch alone does not invalidate a video. Inspect the failing command, preserve qualified content, validate both players and retry only with the verified current bundle. Distinguish missing Watchlist observations from reader audio errors. Follow [the recovery checklist](../DEC14_OPERATIONS_RECORD.md) even when the original compiler session ends.

@@ -1,5 +1,9 @@
 # Current Daily Brief task contract
 
+## December 16 and every later unlocked edition
+
+Follow the [approved Phase One standard](../PHASE_ONE.md). The compiler, image worker and recovery role must apply their part of this standard. Report coverage, omissions and defects in the existing AAR. Log additional editorial minutes for the first three editions.
+
 ## December 14 standing recovery and monitoring policy
 
 Follow the [operating record](../DEC14_OPERATIONS_RECORD.md), [immediate recovery rule](../IMMEDIATE_RECOVERY.md) and [current scheduler inventory](../scheduler-recovery/README.md). A status check that identifies a failure starts recovery. Never wait for 20:55 or a renewed request. Respect a confirmed active writer, examine independent evidence and take over only when authorized. A completed invocation cannot watch future failures by itself.
