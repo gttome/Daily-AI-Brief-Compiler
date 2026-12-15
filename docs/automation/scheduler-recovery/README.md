@@ -1,5 +1,33 @@
 # Daily AI Brief scheduler recovery
 
+## Current restore guide · December 14, 2026
+
+Check [live transition status](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/consolidation/v1/control.json) and actual enabled tasks first. The [eight-task snapshot](2026-12-14.json) supersedes the December 12 settings for current recovery. The two scheduled GitHub workflows remain separate. The older six-task snapshot and the proposed six-task configuration have different members.
+
+| Role | Central timing | Trial | After verified cutover |
+| --- | --- | --- | --- |
+| Top 10 | Daily 17:00 | Active | Active |
+| Compiler | Daily 19:15 | Active | Active |
+| Images | Daily 21:15 and 08:45 catch-up | Active | Active |
+| End-to-End Production Monitor | Hourly at :35 | Active | Active |
+| Immediate Failure Recovery | Matching incoming Gmail event | Active | Active |
+| Weekly review | Friday 16:00 | Active | Active |
+| Recovery Guard | Daily 06:55, 20:55 and 23:55 | Backup enabled | Paused |
+| Narration rights | Hourly at :15 | Backup enabled | Paused |
+
+### Restore without duplicate work
+
+1. Inventory active, paused and completed tasks by identity and scope. Restore missing roles only. Treat an unconfirmed state as a reason to inspect. Never enable a retired duplicate. The one-time December 15 image notice was paused and requires no replacement.
+2. Match the current phase to [trial and rollback instructions](../SIX_TASK_TRANSITION.md). Preserve the six continuing roles shown above. The five unchanged during wrapping include email recovery. Use the private pre-consolidation backup only for restoring original monitor, rights and Guard settings. A deleted task needs new identity bindings.
+3. The snapshot is JSON data. Read each prompt as a literal template. Resolve every TASK placeholder to its current authorized task ID by role, including self-references. Resolve PRIVATE_RIGHTS_REPORT and DEC09_PRIVATE_AAR privately to the existing living report and December 9 AAR. Never create replacement reports. RETIRED_DEC15_NOTICE identifies an expired coordination exception. Preserve its original ID privately when available or omit the expired sentence. Never create that alert. Never publish resolved bindings.
+4. Use the recorded timezone, thread, environment, timing mode and decoded recurrence. Images requires a new chat each run. For email recovery use the saved Gmail message trigger with an empty schedule. X-UNSCHEDULED is its exported representation. Verify sender and subject filters against an actual message and the current authorized Gmail account. The expressions are from task creation. The scheduler inventory does not independently expose delivery evidence.
+5. Compare restored prompts, environment, enabled state and next occurrences. Verify that the monitor can read the private comparison report, GitHub jobs and the trial ledger. Reconcile locks before enabling a missing writer. Do not rely on a manual event replay to prove webhook delivery. Use [the operating record](../DEC14_OPERATIONS_RECORD.md) to distinguish a missing alert from an unresolved deployment.
+6. Keep the prompt versions in this snapshot distinct from subsequent changes. Confirm any current amendments with the owner-approved records. The verification script below checks the legacy snapshot only.
+
+## Historical restore material · December 12, 2026
+
+The following section describes the earlier configuration. Use it for historical comparison, existing workflow definitions and unchanged recovery safeguards only.
+
 **Snapshot • December 12, 2026 • gttome/Daily-AI-Brief-Compiler**
 
 The live scheduler returned **six enabled Brief tasks**. Four support daily production and recovery. Two handle private comparison and weekly review. GitHub also defines **two timed workflows**. Restoring a repository does not recreate the six ChatGPT tasks. Restoring a task does not restore branch history, private files or permissions.
