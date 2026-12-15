@@ -4,7 +4,7 @@ Effective December 11, 2026 for the next unlocked research stage. Use this proce
 
 ## December 16 source review
 
-Use the [58-entry review](../source-expansion/DEC16_RESOURCE_REVIEW.md) for December 16 and later unlocked editions. The registry adds 16 article routes, two podcasts and four video channels. Include them in normal discovery, with existing selection standards and no extra jobs. Treat secondary reports and roundups as leads. Check public access, original publication dates and primary evidence. Deduplicate across formats and newsroom aliases, preserve news-channel rotation and verify playback separately. Report actual inspection and yield in the existing AAR.
+Use the [58-entry review](../source-expansion/DEC16_RESOURCE_REVIEW.md) for December 16 and later unlocked editions. The registry adds 16 article routes, two podcasts and four video channels. Include all 22 in the December 15 Chicago Top 10 scan for December 16, then rotate them under the [Top 10 procedure](current/TOP10.md). Record actual coverage in the research supplement and AAR. Include them in normal Brief discovery, with existing selection standards and no extra jobs. Treat secondary reports and roundups as leads. Check public access, original publication dates and primary evidence. Deduplicate across formats and newsroom aliases, preserve news-channel rotation and verify playback separately. Report actual inspection and yield in the existing AAR.
 
 ## December 10 qualification review
 

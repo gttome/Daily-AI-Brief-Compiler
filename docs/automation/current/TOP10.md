@@ -1,5 +1,11 @@
 # Current Top 10 task contract
 
+## December 16, 2026 and subsequent editions
+
+For the December 15 Chicago scan serving December 16, screen all 22 new routes from the [December 16 review](../source-expansion/DEC16_RESOURCE_REVIEW.md) before ranking. In the operations registry their IDs are top10- followed by the corresponding editorial resource ID. Match the 16 article, two podcast and four video additions by URL against config/top10-public-directory.json and config/resource-registry.json. The standing list grew from 46 to 68. For subsequent scans include these sources in the normal least-recently-inspected rotation and revisit relevant originals.
+
+Use the existing public research budget and handoff. Attempt a real recent-item check for each addition on the first scan. When the index is inaccessible try a targeted public search. Log each ID, actual check time, access method, item URL and date when found, scope, topic, publisher family and contribution or reason for non-use in the dated research supplement. Separate blocked and not attempted from no relevant item. Report coverage, substantive reviews, unique leads, duplicates, evidence retained by rank and outstanding gaps in the Top 10 AAR. Preserve the ten ranks and thirty format searches. Never award points for inclusion or force a placement. Verify original claims, distinguish commentary, and count only independent time-bound attention. Preserve normal deadlines, permissions and fallback rules.
+
 ## December 14 monitor handoff
 
 Use the preceding Chicago scan date for the next edition. The monitor checks actual start, all ten ranks, source depth, transcript coverage, recovery supplement, AAR, compiler use and 30 searches. Preserve provisional status and miss reasons. Check for an active researcher and selection lock before resuming gaps. Keep advisory scoring independent of the publication gate. See [the operating record](../DEC14_OPERATIONS_RECORD.md).

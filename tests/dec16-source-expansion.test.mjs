@@ -55,3 +55,20 @@ for(let day=16;day<=22;day++){
   }
  });
 }
+
+test('Top 10 includes each December 16 source once with an evidence role and separate public link',()=>{
+ const rows=JSON.parse(readFileSync('config/top10-public-directory.json','utf8')).resources;
+ const html=renderSourcesExperience(registry).split('id="top10-source-directory"')[1].split('</section>')[0];
+ assert.ok(rows.length>=68);
+ assert.ok(html.includes('Browse the '+rows.length+' Top 10 sources'));
+ for(const id of additions){
+  const source=registry.resources.find(r=>r.resource_id===id);
+  const matches=rows.filter(r=>r.url===source.url);
+  assert.equal(matches.length,1,id);
+  const [entry]=matches;
+  assert.equal(entry.name,source.name);
+  assert.match(entry.role,/claim|background/);
+  assert.equal(entry.role.includes('attention when explicitly measured'),id.startsWith('video-'));
+  assert.equal(html.split('href="'+new URL(entry.url).href.replaceAll('&','&amp;')+'"').length,2,id);
+ }
+});
