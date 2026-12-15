@@ -140,3 +140,7 @@ Follow [image delivery and recovery](../PINNED_IMAGES.md). For a release with de
 ## Storage continuity
 
 Use the [daily storage companion and weekly review](../STORAGE_REVIEW.md). Preserve the original model URL. Never count its removal as available space.
+
+## Publication continuity rehearsal
+
+Review the [monthly archive catalog](../PUBLICATION_CONTINUITY_PILOT.md) alongside daily storage and weekly performance evidence. The rehearsal supplies no publication authority. Verify the three compact JSON outputs and actual headroom on the next normal run. Preserve every URL and both capacity gates.
