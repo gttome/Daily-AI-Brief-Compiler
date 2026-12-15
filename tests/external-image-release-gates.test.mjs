@@ -63,8 +63,9 @@ test('replacement workflow is manual-only; protected exact-head gates before any
     if(phrase==='audit-oct8-live'||phrase==='finish')continue;
     assert.ok(yml.includes(phrase),phrase);
   }
+  assert.doesNotMatch(yml,/uses: actions\/(deploy-pages|upload-pages-artifact|configure-pages)|pages: write/);
   const gate=yml.indexOf('check-external-image-release-gates.mjs');
-  const deploy=yml.indexOf('uses: actions/deploy-pages@v4');
+  const deploy=yml.indexOf('continuity/publish_reader.py');
   const verify=yml.indexOf('verify-external-image-live.mjs');
   assert.ok(gate>0&&deploy>gate&&verify>deploy);
   assert.doesNotMatch(yml,/github\.com\/gttome\/Daily-AI-Brief(?:\/|["'])/);

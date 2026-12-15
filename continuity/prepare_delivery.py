@@ -105,6 +105,24 @@ if __name__=='__main__':
     from split_delivery import legacy
     from discovery_window import render
     site,date,output=sys.argv[1:]
+    if os.environ.get('BRIEF_SITES')=='1':
+        # No legacy bridge, discovery window or Pages artifact is built in production.
+        root=Path(site)
+        check(datetime.date.fromisoformat(date).isoformat()==date and date>='2026-12-16','Historical release')
+        check(date.encode() in (root/'index.html').read_bytes(),'Stale homepage')
+        paths=set()
+        for p in root.rglob('*'):
+            check(not p.is_symlink(),'Unexpected link')
+            if not p.is_dir():
+                check(p.is_file() and p.stat().st_size<100000000,'Unsupported public object')
+                paths.add(p.relative_to(root).as_posix())
+        required=set(ENTRY+FEEDS) | {f'briefs/{date}/index.html',f'briefs/{date}/trending-topics/index.html',
+                                   f'briefs/{date}/audio/readiness.json'}
+        check(required<=paths and set(legacy())<=paths,'Incomplete reader')
+        out=Path(output)
+        out.mkdir(parents=True)
+        (out/'receipt.json').write_text(json.dumps(dict(date=date,files=len(paths),origin=ORIGIN)))
+        sys.exit(0)
     receipt=stage(Path(site),legacy(),date,Path(output),render)
     print('DELIVERY_REHEARSAL',json.dumps(receipt,sort_keys=True))
     check(receipt['within_cap'],'Candidate exceeds fixed size. Preserve current routing.')
