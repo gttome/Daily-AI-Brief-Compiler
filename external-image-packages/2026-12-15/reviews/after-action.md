@@ -1,6 +1,6 @@
 # 2026-12-15 premium image after-action report
 
-**Status: PACKAGE_READY_LIVE_QA_PENDING**. This is image-lane status, not unattended certification of the editorial producer.
+**Status: PUBLISHED_COMPLETE**. This is image-lane status, not unattended certification of the editorial producer.
 
 | Metric | Observed result |
 |---|---|
@@ -12,8 +12,8 @@
 | Executor observed run start | 2026-12-15T03:16:22Z (self-attested, not scheduler telemetry) |
 | First native generation clock | 2026-12-15T03:23:29Z (observed before tool call) |
 | Public release | Not recorded |
-| Public verified time | Not recorded |
-| Final saved-context review | Not recorded; Not recorded targets |
+| Public verified time | 2026-12-15T03:45:33.715Z |
+| Final saved-context review | PASS; 24 targets |
 | Weekly usage | UNKNOWN |
 
 ## First export and native effort
@@ -135,6 +135,22 @@ Job SHA-256: 34053c2661dd30cf34d9e857c776a030a1ca3afff5544b4671f0013b069324cf. O
 
 The actual generation start is 2026-12-15T03:23:29Z; its provenance is executor_observed_before_first_native_call. No precise active native runtime is inferred.
 
-Visual review path: Not recorded. Real pixel inspection is required; neither workflow success nor screenshot counts imply visual PASS.
+Visual review path: external-image-packages/2026-12-15/reviews/live/semantic-pixel-review.json. Real pixel inspection is required; neither workflow success nor screenshot counts imply visual PASS.
+
+All six first native exports failed the saved-pixel edge floor despite passing planned geometry. Same-original spacing exports corrected margins; this is an observed recurring prevention gap, not evidence that the prompting fix improved first-export results.
+
+Three first-native candidates required redraw: ToolVisor connector origin, Gemini decorative foliage and Agent Skill comparison arrowheads. All three corrected specs were preflighted again before native correction.
+
+A transient third-image worker checkpoint contained an invalid digest literal. The immediately following expected-head update corrected it to the completed export hash before the next native call. No accepted bytes or publication bindings changed.
+
+The pinned Top 10 coverage receipt is marked NEEDS_REAL_SEARCH; recorded selected associations are not proof of direct search influence. See the complete ten-row image impact note.
+
+No authoritative usage or billing measurement was exposed. Scheduler origin remains independently unproven.
+
+Separate actual pixel inspection of all 24 captured dated/permanent desktop/mobile views passed after six live binary hashes and twelve story pairings passed. Primary explanatory labels remain recognizable at 320 px; full-size zoom remains available for fine hatching.
+
+Complete ten-topic influence/limitation table: reviews/top10-impact.md. The prior cycle metrics were consulted during closeout, not retroactively claimed as pre-generation work. Prior six-call efficiency did not carry over: current nine calls and three first-native accepts miss both advisory goals.
+
+All accepted PNG bytes and the package manifest remain immutable. Existing release workflow completed successfully; protected October 8 live objects passed independent verification.
 
 Owner personal artwork acceptance is not inferred. Preserve all accepted PNG bytes, prior receipts and existing recurrence. Unknown usage never blocks publication.
