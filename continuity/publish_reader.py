@@ -155,10 +155,28 @@ def run(root, day, stage):
     # Publish data before advancing the selector. A failed preflight leaves active.json unchanged.
     git('push','origin',revision+':refs/tags/reader-data-'+revision)
     verify(record,False)
+    if stage=='images':
+        Path('build/previous-reader.json').write_text(json.dumps(dict(old=old,candidate=revision,sequence=record['sequence'])))
     promote(old,record,revision)
     with open(os.environ['GITHUB_OUTPUT'],'a') as f:
         print('page_url='+BASE,file=f)
         print('revision='+revision,file=f)
 
+def undo_candidate(path):
+    require(os.environ.get('GITHUB_REF')=='refs/heads/main' and os.environ.get('GITHUB_REPOSITORY')==REPO,'protected main only')
+    saved=json.loads(path.read_bytes())
+    git('fetch','origin',REF)
+    parent=git('rev-parse','FETCH_HEAD')
+    current=json.loads(git('show',parent+':active.json'))
+    if current.get('history')!=saved['candidate'] or current.get('sequence')!=saved['sequence']:
+        print('Selector changed or rollback already complete. No write.')
+        return
+    restored=dict(saved['old'],sequence=current['sequence']+1)
+    switch(parent,restored)
+    verify(restored,True)
+
 if __name__=='__main__':
-    run(Path(sys.argv[1]),*sys.argv[2:])
+    if sys.argv[1]=='undo':
+        undo_candidate(Path('build/previous-reader.json'))
+    else:
+        run(Path(sys.argv[1]),*sys.argv[2:])

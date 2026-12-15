@@ -19,10 +19,11 @@ const read=(root,relative)=>{
 };
 const json=(root,relative)=>JSON.parse(read(root,relative).toString('utf8'));
 const html=(root,relative)=>read(root,relative).toString('utf8');
-const slug=url=>{
-  if(typeof url!=='string'||!url.startsWith(BASE+'stories/'))
+const slug=(url,date)=>{
+  const origin=date>='2026-12-16'?'https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/':BASE;
+  if(typeof url!=='string'||!url.startsWith(origin+'stories/'+date+'/'))
     fail('untrusted_permanent_story_url');
-  const rest=url.slice(BASE.length);
+  const rest=url.slice(origin.length);
   if(!/^stories\/\d{4}-\d{2}-\d{2}\/[a-z0-9-]+\/$/.test(rest))
     fail('invalid_permanent_story_route');
   return rest+'index.html';
@@ -132,10 +133,11 @@ export function assertPublishedImageContinuity({historyRoot,candidateRoot}){
     )||imageByStory;
     for(const story of job.stories){
       const image=pairingByStory.get(story.story_id);
-      const imageUrl=publicImage(image,date,release.staged_package_head);
+      const imageUrl=date<'2026-12-16'&&!image.delivery_url?
+        BASE+image.route+'?v='+image.sha256.slice(0,12):publicImage(image,date,release.staged_package_head);
       for(const [pageName,content] of [
         ['briefs/'+date+'/index.html',datedPage],
-        [slug(story.permanent_url),html(candidateRoot,slug(story.permanent_url))]
+        [slug(story.permanent_url,date),html(candidateRoot,slug(story.permanent_url,date))]
       ]){
         const tags=[...content.matchAll(/<img\b[^>]*>/g)].map(m=>m[0]);
         if(tags.filter(tag=>tag.includes('src="'+imageUrl+'"')).length!==1||

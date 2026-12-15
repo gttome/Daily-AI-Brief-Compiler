@@ -18,7 +18,7 @@ def worker():
     return (loader + source.replace(token, 'await verifiedHeartModel()')).encode()
 
 def prepare(site, date, cache):
-    if date < '2026-12-16' or os.environ.get('READER_PRESERVE_HISTORY') == '1':
+    if date < '2026-12-16' or os.environ.get('READER_PRESERVE_HISTORY') == '1' or os.environ.get('BRIEF_SITES')=='1':
         return
     root = site/'reader-assets/heart-v1'
     model, script = root/'model.onnx', root/'worker.mjs'

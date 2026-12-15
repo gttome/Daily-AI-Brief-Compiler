@@ -182,7 +182,7 @@ jobs:
         shell: bash
         env:
           BRIEF_RELEASE_PENDING: '0'
-          READER_PRESERVE_HISTORY: '1'
+          READER_PRESERVE_HISTORY: '0'
           DISABLED_AUDIO_DATES: ${{ vars.DISABLED_AUDIO_DATES }}
         run: |
           if [[ "$TARGET_DATE" < "2026-12-07" ]]; then exit 0; fi

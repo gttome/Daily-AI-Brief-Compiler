@@ -46,3 +46,19 @@ with tempfile.TemporaryDirectory() as tmp:
  else:raise AssertionError('digest drift')
 `]);
 });
+
+test('production origin preserves historical job URLs in the continuity check',()=>{
+ execFileSync('python3',['-I','-c',String.raw`
+import os,runpy,tempfile,shutil
+from pathlib import Path as P
+configure=runpy.run_path('continuity/reader_origin.py')['configure']
+src=P('scripts').resolve()
+with tempfile.TemporaryDirectory() as tmp:
+ os.chdir(tmp)
+ P('scripts').mkdir()
+ for f in ('assert-published-image-continuity.mjs','pinned-images.mjs'):shutil.copy(src/f,'scripts')
+ configure()
+ assert (src/'assert-published-image-continuity.mjs').read_bytes()==P('scripts/assert-published-image-continuity.mjs').read_bytes()
+ assert 'gttome.github.io' not in P('scripts/pinned-images.mjs').read_text()
+`]);
+});
