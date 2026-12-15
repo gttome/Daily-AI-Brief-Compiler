@@ -16,7 +16,7 @@ The additions include 16 article sources, two podcast feeds and four video chann
 | Research role | 89 | 91 | +2 |
 | Watchlist role | 63 | 64 | +1 |
 
-Roles overlap. The separate Top 10 validation registry is unchanged. See the [production registry](../../config/resource-registry.json) and [public Sources page](https://gttome.github.io/Daily-AI-Brief-Compiler/sources/), which refreshes on publication.
+Roles overlap. The same 22 sources also enter the separate Top 10 validation registry, taking it from 46 to 68 for December 16. They are counted once in each directory. See the [production registry](../../config/resource-registry.json) and [public Sources page](https://gttome.github.io/Daily-AI-Brief-Compiler/sources/), which refreshes on publication.
 
 ## Editorial decisions
 
