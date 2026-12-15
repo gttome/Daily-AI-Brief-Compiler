@@ -23,6 +23,15 @@ def configure():
 def rendered(root, day):
     if datetime.date.fromisoformat(day).isoformat()!=day or day<'2026-12-16':
         raise ValueError('frozen edition')
+    # Calendar and feed controls contain literal URLs outside the generated HTML.
+    # Preserve calendar identifiers, CRLF and the original archived files.
+    for name in ('assets/js/rss-help.js','assets/js/calendar-reminder.js','calendar.ics'):
+        target=root/name
+        if target.is_file() and not target.is_symlink():
+            data=target.read_bytes()
+            updated=data.replace((OLD+'/Daily-AI-Brief-Compiler/').encode(),(NEW+'/Daily-AI-Brief-Compiler/').encode())
+            if updated!=data:
+                target.write_bytes(updated)
     for p in root.rglob('*'):
         if not p.is_file() or p.suffix not in ('.html','.xml','.md','.json','.ics') or p.is_symlink():
             continue
