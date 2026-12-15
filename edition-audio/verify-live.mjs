@@ -17,7 +17,22 @@ export async function verifyAudio(site, base, date) {
   const root = new URL(base);
   const files = new Set();
   const recordings = new Set();
+  const release=receipt.audio_release;
+  const remote=new Map();
+  if(release){
+    if(release.date!==date||!/^audio-20[0-9]{2}-[0-9]{2}-[0-9]{2}-[0-9a-f]{20}$/.test(release.tag)||
+       !release.tag.startsWith('audio-'+date+'-')||!data.releaseTransitions)throw Error('Incorrect public audio release');
+    const prefix='https://github.com/gttome/Daily-AI-Brief-Compiler/releases/download/'+release.tag+'/';
+    if(data.choicePrompts!==prefix||!release.assets.length||release.assets.length>200)throw Error('Wrong release URL or size');
+    for(const row of release.assets){
+      if(!/^[a-z0-9-]+\.mp3$/.test(row.name)||!/^[a-f0-9]{64}$/.test(row.sha256)||
+         !Number.isSafeInteger(row.bytes)||row.bytes<512||remote.has(prefix+row.name))throw Error('Invalid release entry');
+      remote.set(prefix+row.name,row);
+      files.add(prefix+row.name);
+    }
+  }
   const relative = file => {
+    if(remote.has(file))return file;
     const u = new URL(file,root);
     if (u.origin !== root.origin || !u.pathname.startsWith(root.pathname)) throw new Error('Unexpected audio asset URL');
     return u.pathname.slice(root.pathname.length);
@@ -138,6 +153,14 @@ export async function verifyAudio(site, base, date) {
   async function checkFiles() {
     while(queue.length) {
       const file=queue.pop();
+      if(remote.has(file)){
+        const r=remote.get(file);
+        const res=await fetch(file,{signal:AbortSignal.timeout(60000)});
+        if(res.status!==200)throw Error('Audio missing '+r.name);
+        const bytes=Buffer.from(await res.arrayBuffer());
+        if(bytes.length!==r.bytes||hash(bytes)!==r.sha256)throw Error('Released audio mismatch '+r.name);
+        continue;
+      }
       if (recordings.has(file)) {
         const res=await fetch(new URL(file,root),{signal:AbortSignal.timeout(90000)});
         if (res.status!==200) throw new Error('Could not read whole recording '+file);
@@ -157,6 +180,6 @@ export async function verifyAudio(site, base, date) {
     }
   }
   await Promise.all(Array.from({length:4},checkFiles));
-  return {date,pages:3,assets:files.size,in_practice:receipt.in_practice?.length||0,source_recordings:receipt.source_recordings,private_source_recordings:receipt.private_source_recordings,article_recordings:receipt.article_recordings};
+  return {date,pages:3,assets:files.size,released_mp3s:remote.size,release_tag:release?.tag,in_practice:receipt.in_practice?.length||0,source_recordings:receipt.source_recordings,private_source_recordings:receipt.private_source_recordings,article_recordings:receipt.article_recordings};
 }
 if (import.meta.url===pathToFileURL(process.argv[1]).href) console.log(JSON.stringify(await verifyAudio(...process.argv.slice(2))));
