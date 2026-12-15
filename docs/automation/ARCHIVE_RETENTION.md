@@ -1,3 +1,5 @@
+> **Historical reference only. The earlier hosting, quota, staging, forecast and rollback procedures below are retired.** [Sites production contract](DELIVERY_CUTOVER.md) takes precedence. Keep the previous public reader during staging. Upload new media to R2 only, verify all hashes and use private Drive recovery. Never publish to Pages or upload media to Releases or Git. Preserve all editorial and quality requirements.
+
 # Brief archive retention and release recovery
 
 Effective December 15, 2026. Review during the existing weekly review and after any storage incident. No extra job, purchase or automatic deletion.

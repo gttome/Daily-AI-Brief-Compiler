@@ -1,3 +1,5 @@
+> **For December 16 onward use the current transport and release sequence.** [Sites production contract](../DELIVERY_CUTOVER.md) takes precedence. Keep the previous public reader during staging. Upload new media to R2 only, verify all hashes and use private Drive recovery. Never publish to Pages or upload media to Releases or Git. Preserve all editorial and quality requirements.
+
 # Current Image task contract
 
 ## December 16 and every later unlocked edition
@@ -101,7 +103,7 @@ For new editions after November 7, track the owner-approved efficiency goals of 
 
 ## Protected package and real closeout
 
-Persist authentic PNG binaries, exact manifest, recurring assignment, frozen specs, individual and six-set saved-pixel reviews, truthful canonical after-action.json and rendered after-action.md. Verify complete PNG decoding, lengths, SHA256, Git blob and exact GitHub binary readbacks. Preserve first accepted-PNG Git commit, original job/source bindings, accepted/rejected totals and all six attempt counts.
+Persist the original PNGs and contact sheet in R2. Keep only metadata, frozen specs, human or semantic pixel reviews, recurring assignment and truthful after-action JSON and Markdown in Git. Verify decoded PNG bytes, lengths and SHA-256 after R2 retrieval. Compute git_blob_sha locally as an identity check. Record the first reviewed digest, grant and metadata commit with all story bindings and six attempt counts.
 
 Complete all six assets and receipts on the sole canonical package branch **before** opening one image package PR. Incomplete branch pushes intentionally do not run compiler-validation. Require PRE_PR_PACKAGE_PASS from exact-head pull-request CI, normal required validate checks and required approvals before permitted merge. Do not wait for nonexistent push CI. Repair only the candidate branch on failure without bypasses or accepted-image regeneration.
 

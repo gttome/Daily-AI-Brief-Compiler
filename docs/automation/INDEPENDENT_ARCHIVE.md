@@ -1,6 +1,10 @@
+> **For December 16 onward use the current transport and release sequence.** [Sites production contract](DELIVERY_CUTOVER.md) takes precedence. Keep the previous public reader during staging. Upload new media to R2 only, verify all hashes and use private Drive recovery. Never publish to Pages or upload media to Releases or Git. Preserve all editorial and quality requirements.
+
 # Independent reader archive
 
 Use the private owner-only archive folder identified by the production monitor. Never put its IDs, private receipts, keys or credentials in the public repository. Never publish a test edition. This archive is outside the publishing path and cannot block a Brief.
+
+Use Brief_Offline_Recovery_v2.zip for the new R2-aware vault and independent restoration. Match the revision, media map and private receipt. Verify only after the final release selector is active. Never archive an isolated candidate as a release.
 
 After a verified edition or correction, confirm the dated release, six images, approved media, public readback and matching shadow-pages-history commit. Use that full history commit, including image-jobs release.json. Obtain the latest complete verified snapshot from the private archive. Verify its digest against the private receipt. Stop on missing history, untrusted files, or an unexpected predecessor. Resume at the last complete snapshot. Process intervening missed editions in date order.
 

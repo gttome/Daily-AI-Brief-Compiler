@@ -1,3 +1,5 @@
+> **For December 16 onward use the current transport and release sequence.** [Sites production contract](../DELIVERY_CUTOVER.md) takes precedence. Keep the previous public reader during staging. Upload new media to R2 only, verify all hashes and use private Drive recovery. Never publish to Pages or upload media to Releases or Git. Preserve all editorial and quality requirements.
+
 # Daily AI Brief scheduler recovery
 
 ## Current restore guide · December 14, 2026
