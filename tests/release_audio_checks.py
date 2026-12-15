@@ -85,6 +85,19 @@ class Media(unittest.TestCase):
             self.assertEqual((target/r['path']).read_bytes(),(self.folder/r['path']).read_bytes())
         self.index['assets'][0]['path']='../private.bin'
         with self.assertRaises(ValueError):export_release.validate(self.index)
+    def test_retry_same_inventory(self):
+        with patch.object(m.time,'sleep'),patch.object(m,'publish',side_effect=[TimeoutError(),None]) as up,patch.object(m,'verify_remote',side_effect=[ConnectionError(),None]) as verify:
+            m.deliver(self.folder,self.index)
+            self.assertEqual(up.call_count,2)
+            self.assertEqual(verify.call_count,2)
+            self.assertEqual(up.call_args_list[0],up.call_args_list[1])
+        with patch.object(m,'publish'),patch.object(m,'verify_remote',side_effect=ValueError('mismatch')) as verify:
+            with self.assertRaises(ValueError):m.deliver(self.folder,self.index)
+            self.assertEqual(verify.call_count,1)
+        with patch.object(m.time,'sleep'),patch.object(m,'publish',side_effect=TimeoutError()) as up:
+            with self.assertRaises(TimeoutError):m.deliver(self.folder,self.index)
+            self.assertEqual(up.call_count,2)
+
     def test_conflict(self):
         def api(path):
             if '/' not in path[9:]:return dict(tag_name=self.index['tag'],draft=False)

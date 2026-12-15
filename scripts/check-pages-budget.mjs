@@ -53,6 +53,17 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
  const [root,mode,file,date]=process.argv.slice(2);
  if(!root||!file||!/^[0-9]{4}-[0-9]{2}-[0-9]{2}$/.test(date||''))throw Error('Usage: check-pages-budget SITE MODE RECEIPT EDITION');
  const result=mode==='forecast'?forecastPages(root,date):{edition_date:date,...measurePages(root,mode)};
+ const publisher=process.env.GITHUB_WORKFLOW;
+ const protectedStage=(mode==='reader'&&publisher==='shadow-compile'&&root==='build/shadow')||
+   (mode==='complete'&&publisher==='external-image-only-replacement'&&root==='build/patched');
+ if(protectedStage&&date>='2026-12-16'){
+  const {historicalParity}=await import('./publication-safety.mjs');
+  result.history=historicalParity('history/site',root,date);
+  if(!result.history.pass){
+   console.error('::error::Historical paths or immutable bytes would be lost. Preserve the live edition.');
+   if(result.result==='PASS')result.result='HISTORY_MISMATCH';
+  }
+ }
  fs.mkdirSync(path.dirname(file),{recursive:true});
  fs.writeFileSync(file,JSON.stringify(result,null,2)+'\n');
  console.log(JSON.stringify(result));

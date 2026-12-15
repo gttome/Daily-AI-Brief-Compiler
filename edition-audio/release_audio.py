@@ -3,6 +3,7 @@ import concurrent.futures as futures
 import datetime, hashlib, json, os, re, shutil, subprocess, sys, tempfile, time
 from pathlib import Path
 from urllib.request import Request,urlopen
+from urllib.error import HTTPError, URLError
 
 REPO='gttome/Daily-AI-Brief-Compiler'
 HOST=f'https://github.com/{REPO}/releases/download/'
@@ -176,6 +177,26 @@ def install(site,date,folder,receipt,data,runtime,index):
     receipt['projected_site_bytes']=sum(p.stat().st_size for p in site.rglob('*') if p.is_file() and p!=report)
     report.write_text(json.dumps(receipt,indent=2)+'\n')
 
+def deliver(folder,index):
+    """Resume the exact draft or retry verification. Never replay an identity error."""
+    for operation,args in ((publish,(folder,index)),(verify_remote,(index,))):
+        for attempt in range(2):
+            try:
+                operation(*args)
+                break
+            except (URLError, TimeoutError, ConnectionError, subprocess.CalledProcessError,
+                    subprocess.TimeoutExpired) as exc:
+                if attempt or (isinstance(exc,HTTPError) and exc.code not in (408,429,500,502,503,504)):
+                    raise
+                # Re-entering publish rechecks every existing asset before any upload.
+                # Do not replay a deterministic digest or permission failure.
+                if isinstance(exc,subprocess.CalledProcessError):
+                    if not exc.cmd or exc.cmd[0]!='gh':
+                        raise
+                print('::warning::Rechecking sealed audio '+index['tag']+' after '+type(exc).__name__,flush=True)
+                time.sleep(4)
+
+
 def run(site,date,history):
     if date<'2026-12-16' or os.environ.get('READER_PRESERVE_HISTORY')=='1':return
     folder=site/'briefs'/date/'audio'
@@ -200,11 +221,13 @@ def run(site,date,history):
     total=sum(r['bytes'] for r in index['assets'])
     print('Public audio candidate bytes',total,flush=True)
     before=sum(p.stat().st_size for p in site.rglob('*') if p.is_file())
+    print('Audio staging margins', json.dumps(dict(local_bytes=before,
+          local_margin=970000000-before, best_possible_margin=970000000-before+total,
+          excluded_from_transfer=before-total)),flush=True)
     if before-total>970000000:
         raise ValueError('Even a complete release would exceed the reader budget')
     try:
-        publish(folder,index)
-        verify_remote(index)
+        deliver(folder,index)
     except Exception as exc:
         print('::warning::Audio release check failed ('+type(exc).__name__+'). Keeping all local audio. Enforce the original Pages limit.',flush=True)
         if before>970000000:raise

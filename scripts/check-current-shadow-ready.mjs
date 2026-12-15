@@ -49,3 +49,9 @@ if(ready){
   console.log('date='+date);
   console.log('bundle_digest='+state.bundle.digest);
 }
+
+// Existing full checkout only. Do not modify the machine-readable ready output.
+if(ready&&date>='2026-12-16'&&process.env.GITHUB_WORKFLOW==='shadow-compile'){
+ try{(await import('./publication-safety.mjs')).earlyWarning(date)}
+ catch{console.error('::warning::Early capacity probe unavailable. Final gates remain mandatory.')}
+}

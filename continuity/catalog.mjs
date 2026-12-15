@@ -218,6 +218,63 @@ export function editionPack(catalog,archive,base,now,read){
   package_sha256:digest(packed),package_files:Object.keys(bundle).length}};
 }
 
+// Three distinct consecutive completed editions, never three checks of one date.
+// A transport observation cannot authorize a cutover or prove offsite recovery.
+export function transportWindow(day,fetchDay){
+ const observations=[];
+ for(let lag=0;lag<3;lag++){
+  const d=new Date(Date.parse(day+'T00:00:00Z')-lag*86400000).toISOString().slice(0,10);
+  let status='UNKNOWN';
+  try{
+   const {bounded:b,storage:s,continuity:c,combined:a}=fetchDay(d);
+   const checks=[b.edition===d,c.edition===d,s.edition===d,a.edition_date===d,
+    /^[0-9a-f]{40}$/.test(c.history),c.history===s.history,c.history===b.history,
+    a.compiler_verified===true,a.images_released===true,b.publication_authority===false,
+    b.missing_paths===0,b.overlay_within_target===true,b.package_files===17,
+    /^[0-9a-f]{64}$/.test(b.package_sha256),b.media.pinned_images===6,c.pinned_pngs===6,
+    s.pinned_images===6,b.media.audio_assets>0,b.media.audio_bytes>0,
+    b.media.audio_bytes===s.audio_release_bytes,s.audio_tag===c.released_audio,
+    typeof s.audio_tag==='string'&&s.audio_tag.startsWith('audio-'+d+'-'),
+    b.actual_bytes===s.site_bytes&&s.site_bytes>0&&s.site_bytes<=1000000000];
+   status=checks.every(Boolean)?'OBSERVED':'CHECK';
+  }catch{/* Missing, malformed or stale data cannot count as a pass. */}
+  observations.push({edition:d,status});
+ }
+ const gap=observations.findIndex(o=>o.status!=='OBSERVED');
+ return {observations,consecutive:gap===-1?3:gap,publication_authority:false};
+}
+
+export function safetySnapshot(dest,catalog){
+ const json=(dir,name)=>JSON.parse(fs.readFileSync(path.join(dir,name+'.json'),'utf8'));
+ const receipt=json(dest,'bounded'),storage=json(dest,'storage');
+ if(receipt.history!==catalog.history||storage.history!==catalog.history)throw Error('Stale history');
+ const series=transportWindow(catalog.edition,d=>{
+  const cycle=new Date(Date.parse(d+'T00:00:00Z')-86400000).toISOString().slice(0,10);
+  const dir=path.join(path.dirname(dest),cycle);
+  return Object.fromEntries(['bounded','storage','continuity','combined'].map(k=>[k,json(dir,k)]));
+ });
+ const alerts=[];
+ if(receipt.missing_paths)alerts.push('HISTORY_GAP');
+ if(receipt.fallback_alert)alerts.push('LOCAL_FALLBACK_AT_RISK');
+ if(!receipt.overlay_within_target)alerts.push('OVERLAY_TARGET');
+ if(storage.estimated_days<=14)alerts.push('CAPACITY');
+ if(series.consecutive<3)alerts.push('TRANSPORT_WINDOW_INCOMPLETE');
+ if(storage.backup_verified!==true)alerts.push('CHECK_PRIVATE_RECOVERY_RECEIPT');
+ const result={schema:'brief-safety-v1',edition:catalog.edition,history:catalog.history,
+  publication_authority:false,alerts,transport_window:series,actual_site_bytes:receipt.actual_bytes,
+  reader_margin:receipt.reader_margin,final_margin:receipt.final_margin,
+  fallback_margin_before_overhead:receipt.local_media_margin_before_overhead,
+  forecast_days:storage.estimated_days,observed_growth:storage.growth_bytes,
+  repository_kib_delta:storage.repo_kib_delta,review_bytes:storage.review_bytes??null,
+  recovery:'Private verification is separate. Never infer coverage from a public release.'};
+ const file=path.join(dest,'safety.json'),bytes=JSON.stringify(result,null,2)+'\n';
+ if(!fs.existsSync(file)||fs.readFileSync(file,'utf8')!==bytes){
+  const tmp=file+'.tmp';
+  fs.writeFileSync(tmp,bytes,{flag:'wx'});fs.renameSync(tmp,file);
+ }
+ console.log('SAFETY',catalog.edition,series.consecutive,'consecutive transport observations',alerts.join(','));
+}
+
 function auditCurrent(dest,catalog){
  const ref=catalog.history;
  const read=p=>git('show',ref+':site/'+p);
@@ -231,5 +288,7 @@ function auditCurrent(dest,catalog){
  }
  if(receipt.missing_paths||receipt.fallback_alert||!receipt.overlay_within_target||receipt.reader_margin<1500000)
   console.warn('::warning::Inspect bounded.json for '+catalog.edition+' before relying on fallback or projected capacity');
+ try{safetySnapshot(dest,catalog)}
+ catch{console.warn('::warning::Safety summary incomplete. Check matching edition and revision before use.')}
 }
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href)collect();
