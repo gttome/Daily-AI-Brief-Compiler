@@ -23,7 +23,7 @@ export function verifyRecurringImageReleaseAdmission({jobBytes,index,manifestByt
  const expectedTask=date<policy.task_transition_edition_date?policy.previous_task_id:policy.task_id;
  const a=assignment;
  if(a?.schema_version!=='external-compiler-recurring-assignment-v8'||a.prompt_version!=='rev8'||
-    a.scope!=='image_only_postpublication'||a.owner_personal_artwork_review_claimed!==false||
+    a.scope!==(date>='2026-12-16'?'image_only_staged':'image_only_postpublication')||a.owner_personal_artwork_review_claimed!==false||
     a.task_id!==expectedTask||a.edition_date!==date||a.execution_id!==job.execution_id||
     a.job_sha256!==jobHash||a.manifest_sha256!==manifestHash||
     a.original_source_commit_sha!==job.source?.commit_sha||
@@ -42,7 +42,7 @@ export function verifyRecurringImageReleaseAdmission({jobBytes,index,manifestByt
  if(!evidence||!Number.isInteger(evidence.actual_generation_count)||
    evidence.actual_generation_count<6||
    evidence.exact_png_1200x630_export_observed!==true||
-   evidence.github_binary_sha256_readback_observed!==true||
+   (date>='2026-12-16'?evidence.r2_sha256_readback_observed:evidence.github_binary_sha256_readback_observed)!==true||
    evidence.six_actual_saved_pixel_reviews_passed!==true||
    evidence.original_manifest_sha256!==manifestHash)
    fail('REAL_IMAGE_EXPORT_GITHUB_AND_PIXEL_EVIDENCE_REQUIRED');

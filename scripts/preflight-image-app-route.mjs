@@ -30,7 +30,10 @@ export function evaluateImageAppPreflight({capabilities,versions=readImageProces
    typeof c.evidence_ref==='string'&&c.evidence_ref.length>=8&&
    typeof c.method==='string'&&c.method.length>=3;
  let release_start_mode=null;
- for(const operation of REQUIRED_OPERATIONS){
+ const required=job?.edition_date>='2026-12-16'?REQUIRED_OPERATIONS.map(o=>({
+  github_authenticated_binary_upload:'r2_grant_upload',exact_commit_binary_readback:'r2_sha256_readback'
+ }[o]||o)):REQUIRED_OPERATIONS;
+ for(const operation of required){
    if(operation==='existing_workflow_dispatch'){
      // The protected main package-merge trigger eliminates a redundant manual
      // dispatch. Both are optional alternatives; neither may be invented.

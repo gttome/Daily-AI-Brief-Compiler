@@ -21,7 +21,7 @@ for name, (remote, digest) in MODELS.items():
     checked_file(Path(sys.argv[1]) / name, MODEL + remote, digest)
 PYMODEL
   # This invocation shares files with the runner but has no external network interfaces.
-  renderer=(sudo unshare --net -- sudo -u "$(id -un)" env "READER_SOURCE_DEADLINE=$READER_SOURCE_DEADLINE" "BRIEF_RELEASE_PENDING=${BRIEF_RELEASE_PENDING:-0}" "READER_PRESERVE_HISTORY=${READER_PRESERVE_HISTORY:-0}" "$work/env/bin/python")
+  renderer=(sudo unshare --net -- sudo -u "$(id -un)" env "BRIEF_SITES=${BRIEF_SITES:-0}" "READER_SOURCE_DEADLINE=$READER_SOURCE_DEADLINE" "BRIEF_RELEASE_PENDING=${BRIEF_RELEASE_PENDING:-0}" "READER_PRESERVE_HISTORY=${READER_PRESERVE_HISTORY:-0}" "$work/env/bin/python")
 fi
 "${renderer[@]}" edition-audio/stage.py "${BRIEF_STAGE_DIR:-build/shadow}" "$TARGET_DATE" "$work/cache" \
   "run/shadow-runs/$TARGET_DATE/editorial/reader-sources.json"

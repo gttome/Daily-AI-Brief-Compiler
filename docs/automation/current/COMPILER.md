@@ -1,3 +1,5 @@
+**December 16 onward.** Read [the controlling Sites and R2 cutover](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/docs/automation/DELIVERY_CUTOVER.md) first. It supersedes prior binary transport, activation and recovery instructions. Keep staged work off the public reader until image approval.
+
 # Current Compiler contract
 
 ## December 16–22, 2026 source pilot

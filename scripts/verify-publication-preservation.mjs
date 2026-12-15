@@ -91,6 +91,7 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
  const [mode,historyDir,siteDir,manifestPath,baseUrl,receiptPath]=process.argv.slice(2);
  if(!receiptPath)fail('usage: node scripts/verify-publication-preservation.mjs <preflight|postdeploy> <history-dir> <site-dir> <build-manifest> <public-base-url> <receipt>');
  const result=await verifyProductionPublication({mode,historyDir,siteDir,manifestPath,baseUrl});
+ if(baseUrl.startsWith('http://127.'))result.scope='isolated_candidate';
  fs.mkdirSync(path.dirname(receiptPath),{recursive:true});
  fs.writeFileSync(receiptPath,JSON.stringify(result,null,2)+'\n');
  console.log(JSON.stringify({result:result.result,mode,edition_date:result.edition_date,oct8_protected_count:17,current_required_routes:result.current_required_routes,live_checked:result.live_checked}));

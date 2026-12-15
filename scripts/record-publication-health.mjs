@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {pathToFileURL} from 'node:url';
 export const HEALTH_SCHEMA='daily-compiler-publication-health-v1';
-const states=new Set(['BLOCKED_PUBLICATION','READER_VERIFIED']);
+const states=new Set(['READER_STAGED','BLOCKED_PUBLICATION','READER_VERIFIED']);
 const date=/^20\d\d-\d\d-\d\d$/;
 const gate=/^[A-Z][A-Z_]{2,60}$/;
 export function semanticFailureDetail(log,sourceHead){

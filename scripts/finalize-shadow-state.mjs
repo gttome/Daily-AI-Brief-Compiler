@@ -49,7 +49,7 @@ state.stage='VERIFY';
 state.updated_at=new Date().toISOString();
 state.retryable=false;
 state.last_error=null;
-state.preview={url:pageUrl,bundle_digest:compile.bundle_sha256};
+state.preview={scope:pageUrl.startsWith("http://127.")?"isolated":"public",url:pageUrl,bundle_digest:compile.bundle_sha256};
 state.reader_parity={
   result:'PASS',
   image_representation:release1Pending?'images_pending':'accepted',

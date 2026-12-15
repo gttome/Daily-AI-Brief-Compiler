@@ -367,7 +367,7 @@ def stage(site,date,cache,sources):
                 and os.environ.get('READER_PRESERVE_HISTORY')!='1' and not (site/dated_audio).exists()):
             from release_audio import plan as release_plan
             deferred=sum(r['bytes'] for r in release_plan(dest,date,data)['assets'])
-        if existing+additional-deferred > 970_000_000:
+        if existing+additional-deferred > 970_000_000 and not (date >= '2026-12-16' and os.environ.get('BRIEF_SITES')=='1'):
             raise ValueError('reader would exceed the Pages publication budget')
         receipt['projected_site_bytes']=existing+additional
         (dest/'readiness.json').write_text(json.dumps(receipt,indent=2)+'\n')

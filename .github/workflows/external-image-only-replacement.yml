@@ -150,6 +150,9 @@ jobs:
           git fetch origin '+refs/heads/shadow-pages-history:refs/remotes/origin/shadow-pages-history'
           test "$(git rev-parse refs/remotes/origin/shadow-pages-history)" = "$HISTORY_HEAD"
           git worktree add --detach history "$HISTORY_HEAD"
+          python3 -I continuity/objects.py prior "$TARGET_DATE"
+          python3 -I continuity/objects.py hydrate "$TARGET_DATE"
+          python3 -I continuity/objects.py audio "$TARGET_DATE"
           test -s "history/site/image-jobs/$TARGET_DATE/job.json"
           test -s history/site/image-jobs/index.json
           SOURCE_SHA="$(node -e "const j=require('./history/site/image-jobs/$TARGET_DATE/job.json');console.log(j.source.commit_sha)")"
@@ -190,7 +193,7 @@ jobs:
             "external-image-packages/$TARGET_DATE/manifest.json" \
             "$IMAGE_ASSIGNMENT_FILE" \
             build/evidence/image-release-admission.json
-      - name: Verify six real Git PNG bytes and exact immutable remote commit readback
+      - name: Verify six reviewed PNGs by R2 readback against protected metadata
         run: |
           node scripts/stage-external-image-package.mjs \
             "history/site/image-jobs/$TARGET_DATE/job.json" \
@@ -256,7 +259,7 @@ jobs:
         if: env.EXACT_LIVE_RESUME != 'true'
         env:
           GH_TOKEN: ''
-          BRIEF_LOCAL_IMAGES: ${{ vars.BRIEF_LOCAL_IMAGES }}
+          BRIEF_LOCAL_IMAGES: '0'
         run: |
           set -euo pipefail
           if [[ "$TARGET_DATE" < "2026-12-16" || "$BRIEF_LOCAL_IMAGES" == "1" ]]; then exit 0; fi
@@ -272,6 +275,9 @@ jobs:
       - id: deployment
         if: env.EXACT_LIVE_RESUME != 'true'
         run: python3 -I continuity/publish_reader.py build/patched "$TARGET_DATE" images
+      - name: Confirm live audio after complete activation
+        run: |
+          node edition-audio/verify-live.mjs build/patched https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/ "$TARGET_DATE"
       - name: Independently verify changed pages/PNGs, unchanged controls and Oct 8 live SHA-256
         shell: bash
         run: |
@@ -312,6 +318,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
+          python3 -I continuity/objects.py captures "$TARGET_DATE"
           mkdir -p build/released-image-jobs
           cp -a history/site/image-jobs/. build/released-image-jobs/
           node scripts/finalize-external-image-release.mjs \
@@ -328,7 +335,7 @@ jobs:
           test "$(git ls-remote origin refs/heads/shadow-pages-history | awk '{print $1}')" = "$HISTORY_HEAD"
           rm -rf history/site
           mkdir -p history/site
-          cp -a build/patched/. history/site/
+          python3 -I continuity/objects.py history build/patched
           git -C history config user.name "Daily Compiler"
           git -C history config user.email "actions@users.noreply.github.com"
           git -C history add site
@@ -379,6 +386,8 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: external-image-only-release-evidence
-          path: build/evidence/
+          path: |
+            build/evidence/
+            !build/evidence/**/*.png
           retention-days: 30
           if-no-files-found: warn

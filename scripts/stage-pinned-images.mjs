@@ -11,14 +11,14 @@ const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
 export function plan(root,history,receipt,stage){
  const date=receipt.edition_date;
  assert.equal(receipt.result,'PREPARED_ONLY');
- assert.equal(stage.remote_git_readback,true);
+ assert.equal((date>='2026-12-16'?stage.remote_r2_readback:stage.remote_git_readback),true);
  assert.equal(stage.package_head_sha,receipt.staged_package_head);
  assert.equal(stage.job_sha256,receipt.job_sha256);
  assert.equal(receipt.images.length,6);
  assert.equal(new Set(receipt.images.map(r=>r.story_id)).size,6);
  assert.equal(new Set(receipt.images.map(r=>r.route)).size,6);
  const images=receipt.images.map(row=>{
-  const delivery_url=pinned(date,row.story_id,stage.package_head_sha);
+  const delivery_url=pinned(date,row.story_id,stage.package_head_sha,row.sha256);
   const match=stage.remote_assets.find(x=>x.story_id===row.story_id);
   assert.equal(match.source_url,delivery_url);
   for(const key of ['sha256','bytes','git_blob_sha'])assert.equal(match[key],row[key]);
@@ -104,14 +104,14 @@ export function install(root,receiptPath,receipt,{pages,images}){
   Object.assign(receipt.changed_paths.find(r=>r.route===route),{bytes:Buffer.byteLength(body),sha256:hash(body)});
  }
  receipt.images=images.map(r=>({...r,url:r.delivery_url}));
- receipt.delivery='reviewed-git-png-v1';
+ receipt.delivery=receipt.edition_date>='2026-12-16'?'reviewed-r2-png-v1':'reviewed-git-png-v1';
  fs.writeFileSync(receiptPath,JSON.stringify(receipt,null,2)+'\n');
  console.log('Verified six original PNGs on desktop and mobile. PNG bytes outside Pages',images.reduce((s,r)=>s+r.bytes,0));
 }
 async function main(){
  const [root,history,receiptPath,stagePath]=process.argv.slice(2);
  const receipt=read(receiptPath);
- if(receipt.edition_date<'2026-12-16'||process.env.BRIEF_LOCAL_IMAGES==='1')return;
+ if(receipt.edition_date<'2026-12-16')return;
  assert.equal(receipt.staged_package_head,process.env.GITHUB_SHA);
  assert.equal(path.resolve(root),path.resolve('build/patched'));
  assert.equal(path.resolve(history),path.resolve('history/site'));
@@ -122,8 +122,7 @@ async function main(){
   browser=await chromium.launch({executablePath:process.env.CHROME_BINARY,args:['--no-sandbox']});
   await preview(candidate,browser);
  }catch(error){
-  console.warn('::warning::Image delivery rehearsal failed. Retaining all six local PNGs under the full site limit.',error.message.slice(0,240));
-  return;
+  throw error;
  }finally{await browser?.close()}
  install(root,receiptPath,receipt,candidate);
 }

@@ -10,6 +10,9 @@ REPO = 'gttome/Daily-AI-Brief-Compiler'
 RAW = 'https://raw.githubusercontent.com/'+REPO+'/'
 AUTHOR = ['-c','user.name=Daily Brief','-c','user.email=actions@users.noreply.github.com']
 
+sys.path.insert(0,str(Path(__file__).resolve().parent))
+import objects
+
 def git(*args, data=None, env=None):
     return subprocess.check_output(['git',*AUTHOR,*args],input=data,env=env).decode().strip()
 
@@ -39,7 +42,7 @@ def aliases(root, day, stage, previous, entries):
             binary=Path('external-image-packages',day,'images',item['story_id']+'.png').read_bytes()
             digest=hashlib.sha256(binary).hexdigest()
             require(digest==item['sha256'],'image mismatch')
-            out[route]=git('hash-object','-w','--stdin',data=binary)
+            require(objects.inventory(root).get(route)==digest+'.png','missing R2 image alias')
             entries[route]=digest
     return out
 
@@ -75,6 +78,8 @@ def verify(record, live):
     rev=record['history']
     def one(path):
         url=(BASE if live else RAW+rev+'/site/')+path+'?readback='+str(time.time_ns())
+        if not live and path.startswith('briefs/images/') and record.get('media'):
+            url=BASE+'media/'+record['entries'][path]+'.png'
         read(url,rev if live else None,record['entries'][path])
     pending=set(record['entries'])
     with ThreadPoolExecutor(4) as pool:
@@ -103,10 +108,17 @@ def run(root, day, stage):
     require(git('ls-remote','origin','refs/heads/main').split()[0]==git('rev-parse','HEAD')==os.environ['GITHUB_SHA'],'stale code')
     outputs={'reader':'build/shadow','images':'build/patched','final':'build/patched','ranking':'history/site'}
     require(stage in outputs and root==Path(outputs[stage]),'wrong output')
+    if stage=='reader':
+        table=objects.inventory(root)
+        objects.validate(table)
+        require(any(n.startswith('briefs/'+day+'/audio/') and n.endswith('.mp3') for n in table),'no external audio')
+        require((root/'briefs'/day/'trending-topics/index.html').is_file(),'missing Top 10')
+        print('Isolated candidate only. Activation requires protected image merge.')
+        return
     git('fetch','origin',REF)
     parent=git('rev-parse','FETCH_HEAD')
     old=json.loads(git('show',parent+':active.json'))
-    require(old['schema']=='brief-live-v1' and old['edition']<=day and (stage=='reader' or old['edition']==day),'stale or premature release')
+    require(old['schema']=='brief-live-v1' and old['edition']<=day and (stage=='images' or old['edition']==day),'stale or premature release')
     require(not (day==old['edition'] and stage=='reader' and old['stage'] in ('images','final')),'would overwrite released images')
     edition='briefs/'+day+'/'
     names=['index.html','latest.html','daily-feed.xml','feed.xml','feed.json','data/archive-index.json','briefs-archive/index.html','sources/index.html','subscribe/index.html',edition+'index.html',edition+'audio/readiness.json']
@@ -121,13 +133,25 @@ def run(root, day, stage):
         for name,digest in old['entries'].items():
             if name.startswith('briefs/images/'):
                 entries[name]=digest
+    if stage=='final':
+        names=['image-jobs/index.json','image-jobs/'+day+'/release.json']
+        entries.update({n:objects.digest(root/n) for n in names})
+    if stage!='ranking':
+        objects.prepare(root,day,stage)
+    table=objects.inventory(root)
+    objects.validate(table)
+    require(table and (root/edition/'trending-topics/index.html').is_file(),'incomplete staged reader')
+    entries[objects.INDEX]=objects.digest(root/objects.INDEX)
     images=aliases(root,day,stage,old['history'],entries)
-    revision=snapshot(root,parent,stage+' '+day+' '+os.environ['GITHUB_RUN_ID']+'-'+os.environ['GITHUB_RUN_ATTEMPT'],images)
+    with tempfile.TemporaryDirectory() as tmp:
+        view=Path(tmp)/'site'
+        objects.copy_text(root,view)
+        revision=snapshot(view,parent,stage+' '+day+' '+os.environ['GITHUB_RUN_ID']+'-'+os.environ['GITHUB_RUN_ATTEMPT'],images)
     if stage=='ranking':
         delta=set(git('diff','--name-only',old['history'],revision,'--','site').splitlines())
         allowed={'site/'+x['route'] for x in json.loads(Path('late-top10-changes.json').read_text())['changed']}
         require(delta and delta<=allowed,'unrelated changes in ranking')
-    record=dict(schema='brief-live-v1',edition=day,sequence=old['sequence']+1,stage=old['stage'] if stage=='ranking' else stage,history=revision,entries=entries)
+    record=dict(schema='brief-live-v1',edition=day,sequence=old['sequence']+1,stage=old['stage'] if stage=='ranking' else stage,history=revision,entries=entries,media=entries[objects.INDEX])
     # Publish data before advancing the selector. A failed preflight leaves active.json unchanged.
     git('push','origin',revision+':refs/tags/reader-data-'+revision)
     verify(record,False)

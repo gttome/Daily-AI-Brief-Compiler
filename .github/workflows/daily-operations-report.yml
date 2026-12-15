@@ -80,7 +80,7 @@ jobs:
           tmp="$(mktemp -d)"
           # Use protected main report renderers even if the evidence branch has an older snapshot.
           cp continuity/catalog.mjs "$tmp/"
-          cp continuity/distribute.py "$tmp/"
+          cp continuity/storage_status.py "$tmp/"
           cp continuity/split_delivery.py "$tmp/"
           cp continuity/discovery_window.py "$tmp/"
           cp continuity/release_audit.py "$tmp/"
@@ -281,14 +281,10 @@ jobs:
           # Optional evidence only. A failed observation cannot interrupt reporting.
           GH_TOKEN="${{ github.token }}" timeout 60 python3 "$tmp/storage-review.py" || echo "::warning::Storage observation incomplete"
           timeout 30 node "$tmp/catalog.mjs" || echo "::warning::Optional archive rehearsal incomplete"
-          # Archive only the released reader. A distribution error leaves Pages and reporting intact.
-          if [[ "$GITHUB_REF" == refs/heads/main && "${{ github.event.repository.private }}" == false ]]; then
-            GH_TOKEN="${{ github.token }}" timeout 120 python3 -I "$tmp/distribute.py" "$protected_head" || echo "::warning::Reader distribution incomplete. Check distribution.json against current history."
-          fi
-          timeout 40 python3 -I "$tmp/split_delivery.py" --report || echo "::warning::Split delivery unavailable. Preserve the last verified reader."
-          timeout 60 python3 -I "$tmp/discovery_window.py" || echo "::warning::Discovery rehearsal incomplete. Keep the live feeds."
-          timeout 60 python3 -I "$tmp/release_audit.py" || echo "::warning::Release audit incomplete. Ignore any earlier audit for this cycle."
+          # Private Drive archival is performed by the monitor, never by a public runner.
+          GH_TOKEN="${{ github.token }}" timeout 180 python3 -I "$tmp/storage_status.py" || echo "::warning::Sites storage reconciliation incomplete"
           git add -- daily
+          if git diff --cached --numstat | grep -qE '^-[[:space:]]+-[[:space:]]'; then echo "::error::Binary report refused"; exit 1; fi
           if git diff --cached --quiet; then
             echo 'AAR reports already idempotently current; no commit'
           else

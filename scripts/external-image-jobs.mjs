@@ -72,7 +72,7 @@ function validateInput({bundle,bundleBytes,state,sourceCommit,liveReceipt}){
       fail('pending_figure_identity_or_status');
     seen.add(image.story_id);
   }
-  const roots=liveReceipt.live_http_and_sha256.map(row=>row.url);
+  const roots=liveReceipt.live_http_and_sha256.map(row=>row.url.replace('http://127.0.0.1:8765/Daily-AI-Brief-Compiler/',BASE));
   if(!roots.some(u=>u===BASE+'briefs/'+date+'/'))fail('dated_reader_not_in_live_receipt');
   for(const route of routes)if(!roots.includes(BASE+route.slice(1)))fail('permanent_story_not_in_live_receipt');
   return date;
@@ -108,6 +108,7 @@ export function buildExternalImageJob({bundleBytes,state,sourceCommit,liveReceip
     edition_date:date,
     execution_id:state.execution_id,
     lifecycle:'PUBLISHED_PENDING',
+    ...(date>='2026-12-16'?{publication_scope:'isolated_candidate'}:{}),
     accepted_images:0,
     source:{
       branch:state.branch,

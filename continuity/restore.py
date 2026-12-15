@@ -21,7 +21,7 @@ def load(p):
 def validpath(p):
     return re.fullmatch('[A-Za-z0-9_.-]+(?:/[A-Za-z0-9_.-]+)*',p) and all(x not in ('.','..') for x in p.split('/'))
 
-def restore(manifest,output,additional=None,local=False):
+def restore(manifest,output,additional=None,local=False,verify_only=False):
     m=load(manifest)
     require(not output.exists(),'choose a new directory')
     require(len({n.casefold() for n in m['paths']})==len(m['paths']),'case collision')
@@ -52,6 +52,7 @@ def restore(manifest,output,additional=None,local=False):
                     data.extend(z.read(item))
                 require(len(data)==row['size'] and hashlib.sha256(data).hexdigest()==sha and
                         hashlib.sha1(b'blob %d\0'%len(data)+data).hexdigest()==row['git'],'invalid bytes '+sha)
+                if verify_only:continue
                 for name in paths:
                     f=root/name
                     f.parent.mkdir(parents=True,exist_ok=True)
@@ -59,6 +60,9 @@ def restore(manifest,output,additional=None,local=False):
                     require(hashed(f)==sha,'write verification failed')
         finally:
             for z in files.values():z.close()
+        if verify_only:
+            print('Verified all',len(m['paths']),'paths without writing files')
+            return
         if local:
             base='http://127.0.0.1:8765/Daily-AI-Brief-Compiler/'
             links={k:base+v for k,v in m['aliases'].items()}
