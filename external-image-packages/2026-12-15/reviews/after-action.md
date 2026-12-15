@@ -11,7 +11,7 @@
 | First accepted binary commit | 802d5153bd6f574e99d547856d17ca95679f5b23 |
 | Executor observed run start | 2026-12-15T03:16:22Z (self-attested, not scheduler telemetry) |
 | First native generation clock | 2026-12-15T03:23:29Z (observed before tool call) |
-| Public release | Not recorded |
+| Public release | RELEASED_VERIFIED |
 | Public verified time | 2026-12-15T03:45:33.715Z |
 | Final saved-context review | PASS; 24 targets |
 | Weekly usage | UNKNOWN |
