@@ -80,3 +80,9 @@ The existing unified AAR compares input coverage, actual search coverage, dedupl
 ## December 10 source expansion
 
 The standing supplement now contains 46 records. The 32 additions cover 17 claim or context routes, 10 discussion or attention routes and five usage proxies. Check a role-appropriate subset for the day's named events. Record the original item, observation time, measurement window, unit and source family in the daily evidence ledger. Counts from multiple hosts of one program represent one underlying event. Treat absent measurements as unknown. Registry admission itself contributes no ranking points.
+
+## December 16, 2026 source expansion
+
+The [standing registry](validation-resources.json) now contains 68 sources. The 22 additions are the same 16 article routes, two podcasts and four video channels added to Brief discovery. Their IDs prefix the Brief resource ID with `top10-`. For the December 15 Chicago scan serving December 16, check all 22 for dated event leads before ranking. For later editions rotate them by relevance and prior inspection. Follow the [current Top 10 contract](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/docs/automation/current/TOP10.md).
+
+Log per-source evidence and failures in the dated supplement. Include actual attempts, substantive reviews, duplicate events, unique leads, contributions by topic and remaining gaps in the AAR. Registry access information reflects initial qualification only. A mention carries no ranking points. Count attention only from explicit event-specific measurements with a documented source and observation window.
