@@ -2,7 +2,7 @@
   "schema_version": "daily-compiler-recovery-v1",
   "edition_date": "2026-12-16",
   "cycle_date": "2026-12-15",
-  "recorded_at": "2026-12-16T03:31:42Z",
+  "recorded_at": "2026-12-16T03:33:57Z",
   "result": "TOP10_INPUT_RESTORED_RETEST_ACTIVE",
   "protected_main_commit": "613f2aa98fe8fabe9a591244649622fbea6448de",
   "immediate_recovery": {
@@ -539,6 +539,60 @@
     "ownership": "Recovery Guard currently active and sole image worker active. Provided exact cause and pinned report here; no competing source write, PR, trigger, lease transfer or old job retry. Recheck active owner and successor before action.",
     "current_build_failed_after_required_reader_pass": true,
     "public_reader_verified": false,
-    "image_job_verified": false
+    "image_job_verified": false,
+    "monitor_retest": {
+      "observed_at": "2026-12-16T03:33:57Z",
+      "corrected_head": "7459a5f70c9d343f1587dc897eb6120a0cd05502",
+      "restored_input": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/7459a5f70c9d343f1587dc897eb6120a0cd05502/shadow-runs/2026-12-16/editorial/trend-input.json",
+      "report_commit": "06c8d7adf403646949cb04522f1d1c24ac38a816",
+      "report_blob": "2b2a30f115ab2ef4758ccac48fdff6c9109158e3",
+      "report_sha256": "d5af00d15685ddf16f887c79db14465ac33e5f474f3f0a45aa070d518faacade",
+      "actual_retrieved_at": "2026-12-16T03:30:59Z",
+      "report_ranks": 10,
+      "receipt_scope": "Late rendering input recovered after lock, not proof of prospective searches. Coverage receipt remains absent.",
+      "signal": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49710703871/job/153130278355",
+      "signal_result": "PUBLIC_VIDEO_AVAILABILITY_PASS 2026-12-16 2",
+      "successor": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49710995529",
+      "protected_main": "f16de6cd56dacd7a8b20925d1591b2baa3f08613",
+      "successor_attempt": 1,
+      "successor_status": "in_progress",
+      "source_writer": "Existing recovery path updated the input during an active Guard invocation. Exact actor is not independently attested. The image worker separately attests no source writes, no job/lease and no generation. Do not infer trial success.",
+      "storage_reconcile": {
+        "head": "0761a1ce0a80edd6bd955dff238d4d33596b1f5f",
+        "grants": [
+          {
+            "path": "grants/273143b472a668b79f8ddaa56bf59695dee09d5e246e5c76b14f404fafb2d117.json",
+            "objects": 104,
+            "bytes": 53458400
+          },
+          {
+            "path": "grants/aeba8aaa4744d2e8bfc7bbacc1b78a62d1e79537da962e29b58598c1be55e082.json",
+            "objects": 2,
+            "bytes": 1094926
+          },
+          {
+            "path": "grants/db86b9234adc02afc6844fd110a881adf0f3ab009b13e1ea025615f7c1aa0b47.json",
+            "objects": 104,
+            "bytes": 52903697
+          }
+        ],
+        "distinct": 188,
+        "authorized_bytes": 106829456,
+        "previous_baseline_test_grant_bytes": 1094926,
+        "incremental_unreferenced_authorized_bytes": 105734530,
+        "readback_first": 52903697,
+        "readback_second": 53458400,
+        "readback_refs": [
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49699834690/job/153094165541",
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49706065638/job/153114896745"
+        ],
+        "public_new_edition_objects": 0,
+        "actual_bucket_bytes": null,
+        "capacity": null,
+        "concern": "Repeated full audio builds changed object digests; union exceeds one normal edition. Reuse exact accepted assets on safe future recoveries and report actual published vs authorized unreferenced objects. No deletion or paid overflow."
+      },
+      "public_reader_verified": false,
+      "image_job_verified": false
+    }
   }
 }
