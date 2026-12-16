@@ -14,13 +14,13 @@
 <link rel="canonical" href="https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/stories/2026-12-16/dec16-agent-iteration-ledger/" />
 <meta property="og:url" content="https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/stories/2026-12-16/dec16-agent-iteration-ledger/" />
 <meta property="og:site_name" content="Daily Generative AI Brief" />
-<meta property="og:image" content="https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/images/2026-12-16/illustration-pending.svg?v=fe54b845623b" />
+<meta property="og:image" content="https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/798b38bc684b690798d5a336a6701463ecebf118060ed2977575fa07a6943e85.png" />
 <meta property="og:type" content="website" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta property="twitter:image" content="https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/images/2026-12-16/illustration-pending.svg?v=fe54b845623b" />
+<meta property="twitter:image" content="https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/798b38bc684b690798d5a336a6701463ecebf118060ed2977575fa07a6943e85.png" />
 <meta property="twitter:title" content="Make an agent’s last side effect recoverable" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebPage","description":"An n8n community analysis shows why an iteration limit is not enough: a tool call may succeed even when the agent never records the result. The proposed pattern uses a stable operation ID, persisted states, a bounded budget and explicit reconciliation for unknown outcomes before any retry.","headline":"Make an agent’s last side effect recoverable","image":"https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/images/2026-12-16/illustration-pending.svg?v=fe54b845623b","url":"https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/stories/2026-12-16/dec16-agent-iteration-ledger/"}</script>
+{"@context":"https://schema.org","@type":"WebPage","description":"An n8n community analysis shows why an iteration limit is not enough: a tool call may succeed even when the agent never records the result. The proposed pattern uses a stable operation ID, persisted states, a bounded budget and explicit reconciliation for unknown outcomes before any retry.","headline":"Make an agent’s last side effect recoverable","image":"https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/798b38bc684b690798d5a336a6701463ecebf118060ed2977575fa07a6943e85.png","url":"https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/stories/2026-12-16/dec16-agent-iteration-ledger/"}</script>
 <!-- End Jekyll SEO tag -->
 
     <link rel="alternate" type="application/rss+xml" title="Daily AI Brief — Daily editions" href="https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/daily-feed.xml">
@@ -107,7 +107,7 @@ padding:.75rem 1rem;margin:1rem 0;overflow-wrap:anywhere}
 <strong>Topics:</strong> Agent Skills, Idempotency, Workflow recovery<br />
 <strong>Evidence:</strong> Publisher Authored<br />
 <strong>Availability:</strong> Available</p>
-<p><img src="https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/images/2026-12-16/illustration-pending.svg?v=fe54b845623b" alt="Illustration pending for Make an agent’s last side effect recoverable. Planned illustration: An agent skill card tracks a stable operation ID through pending, succeeded, failed, and unknown states with reconciliation and escalation." /></p>
+<p><img data-brief-image="dab-edition-2026-12-16-m14.png" src="https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/798b38bc684b690798d5a336a6701463ecebf118060ed2977575fa07a6943e85.png" alt="Matching orange triangles and the break at the bottom barrier. The matching triangles identify the same order. Check its recorded status first. If the result remains uncertain, pause and escalate." /></p><!--p1-figure--><div class="p1" data-revision="798b38bc684b690798d5a336a6701463ecebf118060ed2977575fa07a6943e85"><strong>Look closely</strong><p>What should happen before a second order is sent?</p><details><summary>Show explanation</summary><p>The matching triangles identify the same order. Check its recorded status first. If the result remains uncertain, pause and escalate.</p></details></div><!--/p1-figure-->
 <p><strong>Summary:</strong> Teaching example. An order agent can submit the same order twice when a confirmation goes missing. Teach it to check the order record before retrying and count duplicate orders in ten paper simulations. An n8n community contributor describes the recovery pattern. The exercise measures simulated outcomes and does not establish a production success rate.</p><details class="p1"><summary>How it works</summary><p>Persist a stable operation ID and pending status before the call. Reconcile unknown outcomes with the receiving system before any repeat attempt.</p></details>
 <p><strong>Why it matters:</strong> Turn the recovery pattern into one reusable skill: create an idempotency key before the call, persist pending and terminal states, reconcile unknowns, and stop or escalate when the budget is exhausted safely.</p>
 <!-- reader-release:start -->
@@ -164,5 +164,84 @@ padding:.75rem 1rem;margin:1rem 0;overflow-wrap:anywhere}
   <script defer src="/Daily-AI-Brief-Compiler/assets/js/subscription-guidance.js?v=eb1f8e598ee907e849eb6615875112bb6c54f516"></script>
   <script defer src="/Daily-AI-Brief-Compiler/assets/js/premium-image-zoom.js?v=eb1f8e598ee907e849eb6615875112bb6c54f516"></script>
     
+<script data-pinned-viewer>/* Source-faithful full-resolution explanatory diagram viewer.
+ * Adds accessible controls without changing accepted image URL, alt, bytes,
+ * underlying story copy or initial placeholder images.
+ */
+(()=>{
+  'use strict';
+  function install(){
+    const content=document.querySelector('main#content');
+    if(!content)return;
+    const images=[...content.querySelectorAll('img')].filter(img=>{
+      try{const u=new URL(img.currentSrc||img.src,document.baseURI);
+        if(["https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/798b38bc684b690798d5a336a6701463ecebf118060ed2977575fa07a6943e85.png"].includes(u.href))return true;
+        return u.protocol==='https:' && u.hostname==='brief-continuity.gtome.chatgpt.site' &&
+          /^\/Daily-AI-Brief-Compiler\/briefs\/images\/20\d{2}-\d{2}-\d{2}\/dab-edition-20\d{2}-\d{2}-\d{2}-m(01|02|10|11|12|14)\.png$/.test(u.pathname);
+      }catch{return false;}
+    });
+    if(!images.length)return;
+    const dialog=document.createElement('dialog');
+    dialog.className='premium-image-viewer';
+    dialog.setAttribute('aria-label','Full-size explanatory diagram');
+    const toolbar=document.createElement('div');
+    toolbar.className='premium-image-viewer-toolbar';
+    const heading=document.createElement('strong');
+    heading.textContent='Full-size explanatory diagram';
+    const external=document.createElement('a');
+    external.textContent='Open original PNG';
+    external.target='_blank';
+    external.rel='noopener noreferrer';
+    const close=document.createElement('button');
+    close.type='button';close.textContent='Close';
+    close.addEventListener('click',()=>dialog.close());
+    toolbar.append(heading,external,close);
+    const help=document.createElement('p');
+    help.textContent='Pan horizontally and vertically to read the original labels at full size. The accepted image has not been altered.';
+    help.className='premium-image-viewer-help';
+    const viewport=document.createElement('div');
+    viewport.className='premium-image-viewer-viewport';
+    viewport.setAttribute('role','region');
+    viewport.setAttribute('aria-label','Scrollable full-resolution diagram');
+    viewport.tabIndex=0;
+    dialog.append(toolbar,help,viewport);
+    dialog.addEventListener('close',()=>{viewport.replaceChildren();});
+    document.body.append(dialog);
+    for(const img of images){
+      if(img.dataset.premiumImageViewer==='ready')continue;
+      img.dataset.premiumImageViewer='ready';
+      const controls=document.createElement('div');
+      controls.className='premium-image-enlarge-controls';
+      const btn=document.createElement('button');
+      btn.type='button';btn.className='premium-image-enlarge-button';
+      btn.textContent='Enlarge diagram to read labels';
+      btn.setAttribute('aria-label','Enlarge full-size explanatory diagram');
+      btn.addEventListener('click',()=>{
+        const url=img.currentSrc||img.src;
+        if(typeof dialog.showModal!=='function'){window.open(url,'_blank','noopener,noreferrer');return;}
+        const full=document.createElement('img');
+        full.src=url;full.alt=img.alt;full.width=1200;full.height=630;
+        full.decoding='async';
+        full.className='premium-image-full-resolution';
+        viewport.replaceChildren(full);
+        external.href=url;
+        dialog.showModal();
+        viewport.scrollTop=0;viewport.scrollLeft=0;
+        viewport.focus();
+      });
+      const link=document.createElement('a');
+      link.className='premium-image-open-original';
+      link.href=img.currentSrc||img.src;
+      link.textContent='Open original image in new tab';
+      link.target='_blank';link.rel='noopener noreferrer';
+      controls.append(btn,link);
+      // Keep original image markup, article HTML and story text untouched.
+      const figure=img.parentElement?.tagName==='P'?img.parentElement:img;
+      figure.insertAdjacentElement('afterend',controls);
+    }
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',install,{once:true});
+  else install();
+})();</script>
 </body>
 </html>
