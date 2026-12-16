@@ -13654,10 +13654,10 @@
     "actual_feature_outcomes": {
       "expected": 45,
       "totals": {
-        "fail": 2,
+        "fail": 3,
         "pass": 16,
         "partial": 21,
-        "unverified": 5,
+        "unverified": 4,
         "blocked": 1
       },
       "items": [
@@ -13948,9 +13948,9 @@
         {
           "feature": 21,
           "name": "Choice menus",
-          "outcome": "unverified",
-          "observed": "No full-track completion to confirm remaining choices or last-choice advance.",
-          "next_action": "Resume only missing evidence; no duplicate publication.",
+          "outcome": "partial",
+          "observed": "No full-track completion to confirm remaining choices or last-choice advance. Follow-up: Flow Short natural playback of both companion tracks at 2x (135.262667s and 545.044331s); completed In Practice removed, remaining Podcast chosen, last choice produced correct named n8n Next/Repeat/End prompt. Explicit chapter revisit after resume/reload offered both anew; persistence unknown. 1/12 article-mode completion cycles.",
+          "next_action": "Test remaining 11 article-mode cycles and completion persistence as distinct from intentional replay.",
           "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
           "inspection_window_utc": "2026-12-16T06:25:50Z–06:39:00Z",
           "environment": "Live Sites / Microsoft Windows not presumed; cloud Chrome desktop and protected exact-revision evidence where noted",
@@ -13991,8 +13991,8 @@
           "feature": 24,
           "name": "Next and transitions",
           "outcome": "partial",
-          "observed": "Next command menu clicked from first story; transition announced n8n and then correct n8n audio advanced 1.09s with one element; Top10 advanced without intervening user prompts. Full article end-choice transition not exercised.",
-          "next_action": "Exercise completion/automatic transitions across all items.",
+          "observed": "Next command menu clicked from first story; transition announced n8n and then correct n8n audio advanced 1.09s with one element; Top10 advanced without intervening user prompts. Full article end-choice transition not exercised. Follow-up: after natural completion of both Flow Short companions, next named n8n correctly and user Next played transition then n8n 27.306667s short narration advancing at 2×.",
+          "next_action": "Complete remaining article-mode cycles and regression checks.",
           "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
           "inspection_window_utc": "2026-12-16T06:25:50Z–06:43:21Z",
           "environment": "Live Sites / Microsoft Windows not presumed; cloud Chrome desktop and protected exact-revision evidence where noted",
@@ -14079,7 +14079,7 @@
           "feature": 30,
           "name": "Resume and preferences",
           "outcome": "pass",
-          "observed": "Paused n8n short summary at 22.798s. Reload showed Resume; clicked and correct n8n chapter/path restored, playback 23.579s at 1x. Other rates, tracks and saved preferences not retested. Follow-up 2026-12-16T07:34:10.628Z — Paused the first story at 1.25×, reloaded and observed Resume with the same story and rate. Resume returned to active playback at 1.25×. Prior offset test restored n8n. Explicit End edition clears saved state and resets rate by design.",
+          "observed": "Paused n8n short summary at 22.798s. Reload showed Resume; clicked and correct n8n chapter/path restored, playback 23.579s at 1x. Other rates, tracks and saved preferences not retested. Follow-up 2026-12-16T07:34:10.628Z — Paused the first story at 1.25×, reloaded and observed Resume with the same story and rate. Resume returned to active playback at 1.25×. Prior offset test restored n8n. Explicit End edition clears saved state and resets rate by design. Follow-up: after both Flow companions completed, n8n paused; reload offered Resume, correctly restored Short n8n and 2×; audio advanced. Explicit Flow revisit offered both choices again; not proof of cross-session completion persistence.",
           "next_action": "Keep the paused and ended session tests separate.",
           "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
           "inspection_window_utc": "2026-12-16T06:25:50Z–06:43:21Z",
@@ -14245,7 +14245,7 @@
           "feature": 41,
           "name": "Responsive layouts",
           "outcome": "partial",
-          "observed": "Cloud Chrome desktop 1363×936; no horizontal clipping, control heights ≥44px for sampled Sources controls; worker 320 image contexts; 390/768/1440 and 200% independent reader test pending.",
+          "observed": "Cloud Chrome desktop 1363×936; no horizontal clipping, control heights ≥44px for sampled Sources controls; worker 320 image contexts; 390/768/1440 and 200% independent reader test pending. Follow-up: 24/24 story buttons exactly 44px tall, but compact player 15/16 sampled visible controls under 44px. Ctrl+plus did not change viewport/scale; 200% and mobile still untested.",
           "next_action": "Resume only missing evidence; no duplicate publication.",
           "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
           "inspection_window_utc": "2026-12-16T06:25:50Z–06:39:00Z",
@@ -14258,22 +14258,23 @@
         {
           "feature": 42,
           "name": "Accessibility",
-          "outcome": "partial",
-          "observed": "Actual skip link, headings, images alt and 12/12 corresponding keyboard explanation disclosures plus 4/4 dated/permanent How it works toggles. Full focus sequence, screen reader, touch targets and 200% zoom pending. Follow-up 2026-12-16T07:34:10.628Z — Escape closed Help and Share. Zoom restored focus to the launching control. Six image descriptions and skip link present.",
-          "next_action": "Complete mobile and assistive-technology coverage.",
+          "outcome": "fail",
+          "observed": "Actual skip link, headings, images alt and 12/12 corresponding keyboard explanation disclosures plus 4/4 dated/permanent How it works toggles. Full focus sequence, screen reader, touch targets and 200% zoom pending. Follow-up 2026-12-16T07:34:10.628Z — Escape closed Help and Share. Zoom restored focus to the launching control. Six image descriptions and skip link present. Follow-up: 15/16 sampled active reader controls under 44px min height at measured 1363×936 desktop; 24/24 article-choice controls met 44px. Share/enlarge/section buttons under 44px. PR #594 root CSS fix proposed/under existing CI; no live correction yet.",
+          "next_action": "Verify protected PR and actual final corrected release; test 320/390/768/1440 + 200% and real assistive technology when available.",
           "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
           "inspection_window_utc": "2026-12-16T06:25:50Z–06:43:21Z",
           "environment": "Live Sites / Microsoft Windows not presumed; cloud Chrome desktop and protected exact-revision evidence where noted",
           "evidence": [
             "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/",
-            "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c16efd90bb2736e1d611d46812f4b7d460ed3865/site/image-jobs/2026-12-16/release.json"
+            "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c16efd90bb2736e1d611d46812f4b7d460ed3865/site/image-jobs/2026-12-16/release.json",
+            "https://github.com/gttome/Daily-AI-Brief-Compiler/pull/594"
           ]
         },
         {
           "feature": 43,
           "name": "Browser recovery",
           "outcome": "partial",
-          "observed": "Actual browser stop, reload and resume tested; offline restoration 3604 paths, loopback homepage/6 routes/6 permanent pages/6 images hashes/byte range passed. Destructive network failure simulation and offline browser layout/audio interaction not run. Follow-up 2026-12-16T07:34:10.628Z — A paused session survived reload with chapter and playback speed intact.",
+          "observed": "Actual browser stop, reload and resume tested; offline restoration 3604 paths, loopback homepage/6 routes/6 permanent pages/6 images hashes/byte range passed. Destructive network failure simulation and offline browser layout/audio interaction not run. Follow-up 2026-12-16T07:34:10.628Z — A paused session survived reload with chapter and playback speed intact. Follow-up after PR #593 vault change: both offline original and portable reconstructions 3604/3604 paths; 6 permanent story HTTP200, six images exact hash, one loopback range byte match and decoded duration; no external network in restoration.",
           "next_action": "Offline fault injection remains untested.",
           "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
           "inspection_window_utc": "2026-12-16T06:25:50Z–06:39:00Z",
@@ -14349,7 +14350,7 @@
             "difference_seconds": 0.04433100000005652,
             "short": "PASS advancing at 1x",
             "full": "PASS advancing at 1x",
-            "full_listen": "UNTESTED",
+            "full_listen": "Short: natural playback completed at 2× on live final revision; actual full auditory semantic review unknown, Full mode natural completion still UNTESTED.",
             "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865"
           },
           {
@@ -14363,7 +14364,7 @@
             "difference_seconds": 0.2626669999999933,
             "short": "PASS advancing at 1x",
             "full": "PASS advancing at 1x",
-            "full_listen": "UNTESTED",
+            "full_listen": "Short: natural playback completed at 2× on live final revision; actual full auditory semantic review unknown, Full mode natural completion still UNTESTED.",
             "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865"
           },
           {
@@ -14520,7 +14521,10 @@
         "resume_reload": "PASS n8n short at paused22.798 → reload Resume → 23.579s correct chapter and source; other tracks/rates untested",
         "all_speeds": "5/5 0.85,1,1.25,1.5,2 exact actual playbackRate",
         "read_along": "PARTIAL opened correct summary, scrollY3536; highlighting unverified",
-        "continuous_top10": "Started rank1 and automatic progression through rank10, samples 1,2,4–10; rank3 not directly sampled, no extra prompt seen; not full audio review"
+        "continuous_top10": "Started rank1 and automatic progression through rank10, samples 1,2,4–10; rank3 not directly sampled, no extra prompt seen; not full audio review",
+        "natural_completion": "2/24 track-mode natural completions (both Flow Short; 22 not completed). Existing 24/24 start evidence retained; start is not completion.",
+        "choice_menu_followup": "1/12 article-mode cycles tested: PASS at end of first track and normal last-choice named transition. The user is intentionally offered Next/Repeat/End and the reader waits, consistent with the current help contract; no automatic playback of next story claimed.",
+        "completion_history_followup": "Paused n8n, reload showed Resume, restored correct n8n Short chapter and 2x rate; resumed through a transition then correct short audio. Revisited completed Flow via explicit chapter selection after reload, both companions offered anew. This proves session completion removal, not persistent across reload/explicit revisit; design intent for explicit replay remains unknown."
       },
       "images": {
         "expected": 6,
@@ -14592,10 +14596,102 @@
           768,
           1440
         ],
-        "zoom_200": "UNTESTED",
+        "zoom_200": "UNTESTED (Ctrl+plus did not alter cloud Chrome viewport or scale)",
         "real_devices": "NONE",
         "keyboard": "Enter disclosures tested",
-        "screen_reader": "UNTESTED"
+        "screen_reader": "UNTESTED",
+        "touch_target_followup": {
+          "article_groups": "24/24 buttons each ≥44 CSS px (6 groups ×4, including disabled Read article controls).",
+          "active_reader_16_visible": {
+            "pass": 1,
+            "fail": 15,
+            "measurements": [
+              [
+                "Chapter",
+                353,
+                34
+              ],
+              [
+                "Speed",
+                62,
+                34
+              ],
+              [
+                "Read original article",
+                166,
+                31
+              ],
+              [
+                "Pause",
+                61,
+                36
+              ],
+              [
+                "More controls",
+                115,
+                36
+              ],
+              [
+                "End edition",
+                97,
+                36
+              ],
+              [
+                "Read along",
+                351,
+                36
+              ],
+              [
+                "Reading length",
+                65,
+                30
+              ],
+              [
+                "Commands",
+                97,
+                36
+              ],
+              [
+                "Enable voice",
+                105,
+                36
+              ],
+              [
+                "Reader help",
+                102,
+                36
+              ],
+              [
+                "Download MP3",
+                97,
+                19
+              ],
+              [
+                "Listening choices",
+                151,
+                37
+              ],
+              [
+                "Hear article time",
+                149,
+                37
+              ],
+              [
+                "Read original at Google Labs",
+                183,
+                19
+              ],
+              [
+                "Read podcast transcript",
+                831,
+                44
+              ]
+            ]
+          },
+          "other_sample": "Ten share buttons 39px high; six enlarge buttons 41px high; seven Play this section buttons 39px high; private save-code button 37px high. No restricted audio fetched.",
+          "minimum": "44 × 44 CSS px",
+          "result": "FAIL live measured controls; not a claim about actual mobile target sizes"
+        }
       },
       "added_editorial_minutes": null,
       "editorial_extra_minutes": null
@@ -16304,6 +16400,13 @@
         "status": "OPEN",
         "actual": "10/10 current Atom/JSON targets exact revision; first tracked RSS URL shell denied HTTP403/1010; RSS date appears in titles but no pubDate; current feed instant is 18:00Z, not actual early publication; 1080 older date comparisons absent.",
         "next": "Check real reader tracking-link route and distinguish edition clock from publication clock. Use approved protected Sites correction only on confirmed defect."
+      },
+      {
+        "issue": "Reader interactive targets below required 44 CSS px",
+        "status": "OPEN",
+        "actual": "15/16 current active reader controls under 44px height; 24/24 story-choice targets pass; share/enlarge/section buttons also under 44. Desktop browser 1363×936, actual mobile untested.",
+        "protected_fix": "https://github.com/gttome/Daily-AI-Brief-Compiler/pull/594",
+        "next": "Review and merge only after protected exact-head validation. No active Dec16 Sites correction route; recheck affected live surface after authorized corrected release and next unlocked edition."
       }
     ],
     "ranked_improvements": [
@@ -16778,7 +16881,153 @@
       "live_revision_matches": 4,
       "private_rights_preflight": "Existing private report version 11 unchanged, Dec16 partial, 1 confirmed strict current-text result and 5 unresolved slots; no evidence to redo. No private report mutation.",
       "result": "PASS_OFFLINE_REHEARSAL_AFTER_RECOVERY_CODE_CHANGE",
-      "limitations": "Verified restoration of existing archive, not a new production run. Prior known unmarked extra 3 packs and 1 snapshot unchanged; no duplicate transfers. Capacity remains unknown. Existing public correction and closer test gaps remain open. No Phase One completion claim."
+      "limitations": "Verified restoration of existing archive, not a new production run. Prior known unmarked extra 3 packs and 1 snapshot unchanged; no duplicate transfers. Capacity remains unknown. Existing public correction and closer test gaps remain open. No Phase One completion claim.",
+      "preview_permanent_story_http_200": 6,
+      "preview_images_exact_digest": 6,
+      "preview_audio_range": {
+        "status": 206,
+        "range": "bytes 100000-101023/4360820",
+        "matches_full": true,
+        "decoded_seconds": 545.07102
+      }
+    },
+    "followup_companion_completion_touch_targets": {
+      "observed_at": "2026-12-16T07:44:38Z",
+      "window_utc": "2026-12-16T07:35Z–07:43Z",
+      "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
+      "environment": "Actual public Sites rendered cloud Chrome desktop 1363×936 CSS px DPR1; playback through real UI. No real phone or screen reader, and no viewport resize or successful browser zoom. Isolated local rehearsal is not production.",
+      "story": "dec16-flow-agent-preview",
+      "page": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/",
+      "permanent_page": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/stories/2026-12-16/dec16-flow-agent-preview/",
+      "track_tests": [
+        {
+          "track": "In Practice",
+          "version": "Short",
+          "rate": 2,
+          "displayed_seconds": 135,
+          "decoded_seconds": 135.262667,
+          "logical_route": "briefs/2026-12-16/audio/d3d21d2aed329594c1477f36.mp3",
+          "start_and_completion": "PASS natural playback completion, one audio element observed at samples; remaining menu showed disabled Read article, Podcast and Next only, In Practice disappeared.",
+          "auditory_semantics": "NOT independently heard or scored"
+        },
+        {
+          "track": "Podcast",
+          "version": "Short",
+          "rate": 2,
+          "displayed_seconds": 545,
+          "decoded_seconds": 545.044331,
+          "logical_route": "briefs/2026-12-16/audio/podcasts/a5fd159255bfd5f6e1c3.mp3",
+          "start_and_completion": "PASS natural playback through 518.851166 s then completion, correct Up next n8n offer, not repeat of completed choices. Offer transition audio 10.410667s, one player element. Click Next -> transition -> n8n short 9f91691ebed17f12138b7ff7.mp3, duration 27.306667s, t=3.005365s advancing at 2x.",
+          "auditory_semantics": "NOT independently heard or scored"
+        }
+      ],
+      "completed_track_mode_denominator": "2/24 track-mode natural completions (both Flow Short; 22 not completed). Existing 24/24 start evidence retained; start is not completion.",
+      "remaining_choice_cycle": "1/12 article-mode cycles tested: PASS at end of first track and normal last-choice named transition. The user is intentionally offered Next/Repeat/End and the reader waits, consistent with the current help contract; no automatic playback of next story claimed.",
+      "reload": "Paused n8n, reload showed Resume, restored correct n8n Short chapter and 2x rate; resumed through a transition then correct short audio. Revisited completed Flow via explicit chapter selection after reload, both companions offered anew. This proves session completion removal, not persistent across reload/explicit revisit; design intent for explicit replay remains unknown.",
+      "end": "End edition during prompt returned status End of the edition; one player paused t=0. End Brief voice still blocked.",
+      "touch_targets": {
+        "article_groups": "24/24 buttons each ≥44 CSS px (6 groups ×4, including disabled Read article controls).",
+        "active_reader_16_visible": {
+          "pass": 1,
+          "fail": 15,
+          "measurements": [
+            [
+              "Chapter",
+              353,
+              34
+            ],
+            [
+              "Speed",
+              62,
+              34
+            ],
+            [
+              "Read original article",
+              166,
+              31
+            ],
+            [
+              "Pause",
+              61,
+              36
+            ],
+            [
+              "More controls",
+              115,
+              36
+            ],
+            [
+              "End edition",
+              97,
+              36
+            ],
+            [
+              "Read along",
+              351,
+              36
+            ],
+            [
+              "Reading length",
+              65,
+              30
+            ],
+            [
+              "Commands",
+              97,
+              36
+            ],
+            [
+              "Enable voice",
+              105,
+              36
+            ],
+            [
+              "Reader help",
+              102,
+              36
+            ],
+            [
+              "Download MP3",
+              97,
+              19
+            ],
+            [
+              "Listening choices",
+              151,
+              37
+            ],
+            [
+              "Hear article time",
+              149,
+              37
+            ],
+            [
+              "Read original at Google Labs",
+              183,
+              19
+            ],
+            [
+              "Read podcast transcript",
+              831,
+              44
+            ]
+          ]
+        },
+        "other_sample": "Ten share buttons 39px high; six enlarge buttons 41px high; seven Play this section buttons 39px high; private save-code button 37px high. No restricted audio fetched.",
+        "minimum": "44 × 44 CSS px",
+        "result": "FAIL live measured controls; not a claim about actual mobile target sizes"
+      },
+      "zoom": "Ctrl+plus produced no observed viewport or scale change (1363×936 DPR1, visual viewport scale 1); 200% zoom remains untested.",
+      "fix": {
+        "pr": "https://github.com/gttome/Daily-AI-Brief-Compiler/pull/594",
+        "head": "f4368e1a09f0719241cf4722aefe8751575154bd",
+        "validation": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49746369789",
+        "source_scope": "Core reader CSS plus dated-page share/enlarge targets and isolated four-width fixture. Preserve existing shell bound and suppressed source links. No production deployment, no release or historical mutation.",
+        "local_static_test": "PASS",
+        "local_rendered_test": "BLOCKED (Chromium wrapper executable missing /usr/lib/chromium/chromium; no installed browser launch); existing protected CI pending.",
+        "live_retest": "OPEN after protected correction route exists; origin selector unchanged."
+      },
+      "limits": "No new actual mobile widths; Full natural track completions remain untested, no auditory/voice claims."
     }
   }
 }
