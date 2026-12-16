@@ -100,6 +100,29 @@ def stage(root, base, day, destination, discovery=None):
     return result
 
 
+def complete_history(root, paths, required, base, prior):
+    # The compiler copies selected history directories. Keep omitted routes from
+    # the verified previous reader, never substituting for this edition's work.
+    check(not required-paths, 'Missing release paths: '+repr(sorted(required-paths)))
+    missing = sorted(base.keys()-paths)
+    for name in missing:
+        expected, size = base[name]
+        source = prior/name
+        check(source.resolve().is_relative_to(prior.resolve()) and not source.is_symlink()
+              and source.is_file(), 'Missing history source: '+name)
+        data = source.read_bytes()
+        check(len(data)==size and blob(data)==expected, 'History digest mismatch: '+name)
+        target = root/name
+        target.parent.mkdir(parents=True, exist_ok=True)
+        with target.open('xb') as out:
+            out.write(data)
+        check(blob(target.read_bytes())==expected, 'History readback failed: '+name)
+        paths.add(name)
+    if missing:
+        print('Restored pinned historical routes', len(missing), missing[:20])
+    check(required<=paths and set(base)<=paths,'Incomplete reader')
+
+
 if __name__=='__main__':
     sys.path.insert(0,str(Path(__file__).resolve().parent))
     from split_delivery import legacy
@@ -118,7 +141,7 @@ if __name__=='__main__':
                 paths.add(p.relative_to(root).as_posix())
         required=set(ENTRY+FEEDS) | {f'briefs/{date}/index.html',f'briefs/{date}/trending-topics/index.html',
                                    f'briefs/{date}/audio/readiness.json'}
-        check(required<=paths and set(legacy())<=paths,'Incomplete reader')
+        complete_history(root, paths, required, legacy(), Path('history/site'))
         out=Path(output)
         out.mkdir(parents=True)
         (out/'receipt.json').write_text(json.dumps(dict(date=date,files=len(paths),origin=ORIGIN)))
