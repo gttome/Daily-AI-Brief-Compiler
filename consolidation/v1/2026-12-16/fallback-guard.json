@@ -1,0 +1,27 @@
+{
+  "schema_version": "consolidation-fallback-v1",
+  "edition": "2026-12-16",
+  "phase": "TRIAL",
+  "owner": "legacy_guard",
+  "observed_at": "2026-12-16T00:21:26-06:00",
+  "result": "FALLBACK_INTERVENTION",
+  "blocker": "The post-release daily operations report tried to read an intentionally R2-only December 16 PNG from Git and failed after its text report commit. Publication and live bytes were unaffected.",
+  "ownership_check": {
+    "legacy_guard_run": "ended_failed_without_result",
+    "monitor": "active_on_private_archive_and_comprehensive_closeout",
+    "image_owner": "completed_and_released",
+    "competing_reporting_repair": false
+  },
+  "intervention": {
+    "action": "Merged the existing protected reporting-only repair after exact-head CI success; did not retry the failed job, dispatch publication, alter the Sites selector, upload binaries, or start another producer.",
+    "outcome": "PROTECTED_REPAIR_MERGED",
+    "verified_at": "2026-12-16T00:22:33-06:00"
+  },
+  "trial_effect": "The date cannot satisfy no_fallback and is not eligible for the three-date retirement streak.",
+  "public_impact": "None. December 16 remained live on the already verified final selector and exact R2 image bytes.",
+  "evidence": [
+    "https://github.com/gttome/Daily-AI-Brief-Compiler/pull/592",
+    "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49733910777",
+    "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/recovery/2026-12-16.json"
+  ]
+}
