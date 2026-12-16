@@ -2,8 +2,8 @@
   "schema_version": "daily-compiler-recovery-v1",
   "edition_date": "2026-12-16",
   "cycle_date": "2026-12-15",
-  "recorded_at": "2026-12-16T05:18:16Z",
-  "result": "READER_PLAYBACK_PASSED_SUCCESSOR_RUNNING",
+  "recorded_at": "2026-12-16T05:40:05Z",
+  "result": "READER_STAGED_IMAGE_HANDOFF_VERIFIED_NOT_PUBLISHED",
   "protected_main_commit": "613f2aa98fe8fabe9a591244649622fbea6448de",
   "immediate_recovery": {
     "workflow": "bundle-ready-signal",
@@ -711,5 +711,149 @@
     },
     "ownership": "Primary and Guard task last runs failed; exact active protected compile continues. No competing semantic writes. No verified staged job yet, prior image owner completed without generation. Keep guard and rights fallback enabled; no trial pass, future assessment not yet due.",
     "next_action": "Monitor active successor to exact staged job; no reissue. Verify final images, public bytes, Sources/Phase One, archive and report only when actual activation occurs."
+  },
+  "staged_image_handoff_monitor": {
+    "observed_at": "2026-12-16T05:40:05Z",
+    "workflow_run": 49716756315,
+    "attempt": 1,
+    "job_id": 153167786420,
+    "workflow_completed": "2026-12-16T05:38:39Z",
+    "protected_main": "eb1f8e598ee907e849eb6615875112bb6c54f516",
+    "verified_source_sha": "58409f9cfac0819d81493d3cda630aaf25ca256d",
+    "staged_history_sha": "2cdffba988b49428b0aa54b1611b878b36430f9c",
+    "job_sha256": "0f64866234ce743daf0974b349f99874f0a925ad0cc126775aca53847933f664",
+    "bundle_sha256": "a42f03e25baad33f8a71a8246319df06187a64c7840ce835fb44cc17738a0c14",
+    "exact_job_sha_matches_index": true,
+    "exact_bundle_sha_matches_job": true,
+    "six_story_ids_match": true,
+    "story_ids": [
+      "dec16-go-review-ai-changes",
+      "dec16-browser-agent-eval",
+      "dec16-openpilot-model-card",
+      "dec16-lyria4-editing-boundaries",
+      "dec16-flow-agent-preview",
+      "dec16-agent-iteration-ledger"
+    ],
+    "scope": "isolated_candidate",
+    "job_status": "PUBLISHED_PENDING",
+    "accepted_images": 0,
+    "placeholder_count": 6,
+    "job_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/2cdffba988b49428b0aa54b1611b878b36430f9c/site/image-jobs/2026-12-16/job.json",
+    "reader_state": "SHADOW_VERIFIED; READER_STAGED, NOT PUBLIC",
+    "isolated_audio": {
+      "six_practice_tracks": true,
+      "six_podcast_tracks": true,
+      "short_and_full_rows": [
+        {
+          "version": "short",
+          "story": "dab-story-compiler-2026-12-16-dec16-flow-agent-preview",
+          "seconds": 135.263,
+          "podcast_seconds": 545.044
+        },
+        {
+          "version": "short",
+          "story": "dab-story-compiler-2026-12-16-dec16-agent-iteration-ledger",
+          "seconds": 135.625,
+          "podcast_seconds": 553.698
+        },
+        {
+          "version": "short",
+          "story": "dab-story-compiler-2026-12-16-dec16-openpilot-model-card",
+          "seconds": 139.529,
+          "podcast_seconds": 602.2
+        },
+        {
+          "version": "short",
+          "story": "dab-story-compiler-2026-12-16-dec16-lyria4-editing-boundaries",
+          "seconds": 136.585,
+          "podcast_seconds": 560.848
+        },
+        {
+          "version": "short",
+          "story": "dab-story-compiler-2026-12-16-dec16-go-review-ai-changes",
+          "seconds": 136.948,
+          "podcast_seconds": 583.33
+        },
+        {
+          "version": "short",
+          "story": "dab-story-compiler-2026-12-16-dec16-browser-agent-eval",
+          "seconds": 139.295,
+          "podcast_seconds": 597.208
+        },
+        {
+          "version": "full",
+          "story": "dab-story-compiler-2026-12-16-dec16-flow-agent-preview",
+          "seconds": 135.263,
+          "podcast_seconds": 545.044
+        },
+        {
+          "version": "full",
+          "story": "dab-story-compiler-2026-12-16-dec16-agent-iteration-ledger",
+          "seconds": 135.625,
+          "podcast_seconds": 553.698
+        },
+        {
+          "version": "full",
+          "story": "dab-story-compiler-2026-12-16-dec16-openpilot-model-card",
+          "seconds": 139.529,
+          "podcast_seconds": 602.2
+        },
+        {
+          "version": "full",
+          "story": "dab-story-compiler-2026-12-16-dec16-lyria4-editing-boundaries",
+          "seconds": 136.585,
+          "podcast_seconds": 560.848
+        },
+        {
+          "version": "full",
+          "story": "dab-story-compiler-2026-12-16-dec16-go-review-ai-changes",
+          "seconds": 136.948,
+          "podcast_seconds": 583.33
+        },
+        {
+          "version": "full",
+          "story": "dab-story-compiler-2026-12-16-dec16-browser-agent-eval",
+          "seconds": 139.295,
+          "podcast_seconds": 597.208
+        }
+      ],
+      "article_recordings_approved": 0,
+      "receipt": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/58409f9cfac0819d81493d3cda630aaf25ca256d/shadow-runs/2026-12-16/compiler/in-practice-playback.json"
+    },
+    "videos": {
+      "protected_signed_out_advance_pass": 2,
+      "scope": "isolated/preactivation not final live"
+    },
+    "trends": "STAGED; advisory public readback before activation must be redone after final release",
+    "storage": {
+      "staged_routes": 135,
+      "distinct_objects": 135,
+      "exact_grant_matches": 135,
+      "bytes": 61193524,
+      "grant_reused": true,
+      "new_grant_head": "6b31d9f47e4d29ff5994d1b1b49608291b139e31",
+      "history_commit_changed_files": 61,
+      "new_binary_changes": 0,
+      "actual_bucket_capacity": null,
+      "actual_bucket_bytes": null,
+      "staging_legacy_size_bytes": 1024422982,
+      "legacy_size_receipt": "OVER_BUDGET",
+      "scope": "Sites R2 delivery verified; legacy size report not current publication capacity. No legacy-host activity authorized."
+    },
+    "ownership": {
+      "sole_image_worker_last_completed": "2026-12-16T03:32:00.621371Z",
+      "last_result": "WAITING_SOURCE_NO_GENERATION",
+      "worker_state_absent": true,
+      "package_branch_absent": true,
+      "image_release_absent": true,
+      "next_existing_worker_scheduled": "2026-12-16T14:45:00Z",
+      "action": "Immediate handoff is now available. Existing image worker must pick up this exact staged job; no other writer may generate, no public activation before six approved images. Current Recovery role contract prohibits starting/restarting image task and no duplicate job is authorized. Do not launch a second compiler or alter schedules; if no authorized image invocation picks it up before target, report actionable risk. Existing owner may resume from this exact job."
+    },
+    "selector": {
+      "edition": "2026-12-15",
+      "history": "1c79a3ebee69546afe3c9f8b114b239affac05e7",
+      "sequence": 1
+    },
+    "outstanding": "Six actual final approved images, actual Sites activation and exact final bytes, 45-feature and Phase One tests, Sources including standing22 and pilot21, independent archive, private comparison and full combined AAR. No publication claim."
   }
 }
