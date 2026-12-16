@@ -3,7 +3,7 @@
   "edition_date": "2026-12-16",
   "cycle_date": "2026-12-15",
   "recorded_at": "2026-12-16T01:49:20Z",
-  "result": "BLOCKED_PUBLICATION",
+  "result": "BLOCKED_PRESEAL_VIDEO_PLAYBACK",
   "protected_main_commit": "613f2aa98fe8fabe9a591244649622fbea6448de",
   "immediate_recovery": {
     "workflow": "bundle-ready-signal",
@@ -77,5 +77,60 @@
         "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49695300055"
       ]
     }
-  ]
+  ],
+  "preseal_followup": {
+    "observed_at": "2026-12-16T01:51:35Z",
+    "original_run_id": 49695300055,
+    "run_id": 49696106927,
+    "attempt": 1,
+    "job_id": 153081647177,
+    "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49696106927",
+    "source_head": "ef0c46875f99ef5c72076023a83f852c909ed838",
+    "request_sha256": "c348508ba116c5b116b15cbc2973c29daf468ecab68f484d0507142131c4f5bf",
+    "receipt_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/eaa24ed57e728cef8c806d8a6bc592fe206e1f1c/shadow-runs/2026-12-16/editorial/preseal-video-attempts/49696106927.json",
+    "checked_at": "2026-12-16T01:51:09.919Z",
+    "workflow_conclusion": "success",
+    "result": "BLOCKED",
+    "archive_result": "CLEAR",
+    "repair": "A subsequent writer expanded the request to six candidates. Protected validation advanced to the three signed-out probes.",
+    "checks": [
+      {
+        "index": 1,
+        "title": "Microsoft Execution Containers | Security and Controls",
+        "url": "https://techcommunity.microsoft.com/blog/microsoftmechanicsblog/microsoft-execution-containers--security-and-controls/4582422",
+        "result": "PUBLIC_VIDEO_PLAYBACK_UNVERIFIED",
+        "expected_seconds": 480,
+        "observed_seconds": null,
+        "playback_start_seconds": null,
+        "playback_end_seconds": null,
+        "error": "Public publisher page HTTP 403"
+      },
+      {
+        "index": 2,
+        "title": "Claude Code Review, explained",
+        "url": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
+        "result": "PUBLIC_VIDEO_PLAYBACK_UNVERIFIED",
+        "expected_seconds": 417,
+        "observed_seconds": null,
+        "playback_start_seconds": null,
+        "playback_end_seconds": null,
+        "error": "Video 2 (Claude Code Review, explained): full-episode playback UNVERIFIED; status=WATCH_LOGIN_REQUIRED_EMBED_ATTEMPTED; advancing_short_player=false; player_evidence=[{\"host\":\"www.youtube-nocookie.com\",\"players\":[{\"duration\":\"NaN\",\"currentTime\":0,\"readyState\":0,\"paused\":true,\"errorCode\":null,\"networkState\":0}]}]; no observed advancing duration-matched HTML5 episode; previews and metadata insufficient"
+      },
+      {
+        "index": 3,
+        "title": "Google just turned its AI into something that checks in on you like a helpful friend who remembers everything.",
+        "url": "https://audio.nerranetwork.com/video/models_agents_beginners/MAB_Ep258_20261215.mp4",
+        "result": "SIGNED_OUT_FULL_EPISODE_PLAYBACK_PASS",
+        "expected_seconds": 495,
+        "observed_seconds": 535.766667,
+        "playback_start_seconds": 7.397805,
+        "playback_end_seconds": 10.005393,
+        "error": null
+      }
+    ],
+    "ownership_action": "Primary active again with recent changed editorial input. Yield source ownership. No duplicate job, retry, selection or activation by immediate recovery.",
+    "next_action": "Preserve the passing Nerra program, reconcile its measured runtime, and correct the two failed sources before rechecking three distinct current publishers. Microsoft returned HTTP 403. The Claude embed did not advance. The earlier Microsoft official video ID is a lead only. No playback credit for it. Require verified changed request, playback and archive clearance before seal.",
+    "public_reader_verified": false,
+    "image_job_verified": false
+  }
 }
