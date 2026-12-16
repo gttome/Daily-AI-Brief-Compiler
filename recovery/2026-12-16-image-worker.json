@@ -1,0 +1,55 @@
+{
+  "observed_at": "2026-12-16T03:30:54Z",
+  "status": "WAITING_SOURCE_NO_GENERATION",
+  "assignment_scope": "image_only_staged",
+  "edition_date": "2026-12-16",
+  "cycle_date": "2026-12-15",
+  "protected_main": "f16de6cd56dacd7a8b20925d1591b2baa3f08613",
+  "history_sha": "1c79a3ebee69546afe3c9f8b114b239affac05e7",
+  "job_present": false,
+  "index_entry_present": false,
+  "canonical_package_branch_present": false,
+  "image_lease_claimed": false,
+  "native_calls": 0,
+  "accepted_images": 0,
+  "capabilities": {
+    "native_image_creation": "exposed_not_invoked",
+    "r2_grant_upload": "route_read_not_exercised",
+    "r2_sha256_readback": "route_read_not_exercised"
+  },
+  "blocker": {
+    "run_id": 49706065638,
+    "job_id": 153114896745,
+    "failure_at": "2026-12-16T03:29:31.9646086Z",
+    "failed_step": "Verify isolated reader delivery before Sites activation",
+    "diagnostic": "Missing release paths: ['briefs/2026-12-16/trending-topics/index.html']",
+    "finding": "The workflow stage tests run/shadow-runs/2026-12-16/editorial/trend-input.json. That file is absent in the observed editorial directory. The step therefore skipped staging silently. No trends STAGED or DEFERRED line appears before the later required-route failure.",
+    "evidence": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49706065638/job/153114896745",
+    "passed": [
+      "Narration build and responsive reader preflights",
+      "PUBLIC_VIDEO_AVAILABILITY_PASS 2",
+      "Verified R2 objects 104 bytes 53458400",
+      "History discovery 119 editions",
+      "408 historical images and 816 pairings",
+      "17 historical live objects"
+    ]
+  },
+  "intervention": "Inspected the failure immediately. No old retry, duplicate compiler or image producer, binary Git upload, activation or quality bypass. Sealed editorial content preserved.",
+  "next_action": "Existing compiler/recovery owner must supply the canonical exact-commit verified Top 10 trend-input.json and applicable trend-search-coverage.json on the original shadow branch using the current handoff writer, preserve the sealed bundle, then resume current-main protected staging. Verify the dated Top 10 route before repeating expensive narration. Image owner resumes only after the exact immutable six-story job reaches shadow-pages-history.",
+  "live": {
+    "edition": "2026-12-15",
+    "revision": "1c79a3ebee69546afe3c9f8b114b239affac05e7",
+    "homepage_http": 200,
+    "homepage_bytes": 73903,
+    "homepage_sha256": "0fed2928e0de2286d90d7541752e990ffcf3c6d9fb84ef2caa8ecf35fdafc7dd",
+    "selector_hash_match": true,
+    "dec16_http": 404
+  },
+  "private_recovery": "Existing December 15 marker and pack inventory observed in owner-private Drive; no new verified edition to archive.",
+  "usage": null,
+  "reporting_write": {
+    "shared_record_write": "409 rejected stale blob; reread and preserved active guard update",
+    "active_recovery_recorded_at": "2026-12-16T03:31:04Z",
+    "ownership_action": "Yield compiler repair to active guard; independent image receipt only."
+  }
+}
