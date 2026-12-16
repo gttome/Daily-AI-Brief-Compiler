@@ -2,8 +2,8 @@
   "schema_version": "daily-compiler-recovery-v1",
   "edition_date": "2026-12-16",
   "cycle_date": "2026-12-15",
-  "recorded_at": "2026-12-16T02:55:04Z",
-  "result": "STAGING_REPAIR_MERGED_PENDING_RETEST",
+  "recorded_at": "2026-12-16T02:59:10Z",
+  "result": "PROTECTED_READER_REBUILD_ACTIVE",
   "protected_main_commit": "613f2aa98fe8fabe9a591244649622fbea6448de",
   "immediate_recovery": {
     "workflow": "bundle-ready-signal",
@@ -412,8 +412,16 @@
     "step": "Verify isolated reader delivery before Sites activation",
     "failure": "Incomplete reader",
     "repair_pr": 586,
-    "protected_main": "c40582aeefcc5620618ad389e477abb43215a78c",
+    "protected_main": "f16de6cd56dacd7a8b20925d1591b2baa3f08613",
     "phase_one_commit": "cc9f162b766d6497fd8be4886a902a09442ef5c1",
-    "action": "Inline recovery is issuing the same-edition ready signal. Do not duplicate. Verify the next protected staging run and phase-one coverage before activation. Preserve the accepted video receipt and exact sealed digest."
+    "action": "Monitor current run 49706065638. Both repairs merged before dispatch. Do not issue another signal. Confirm coverage and history readback, then verify the staged job for the image worker.",
+    "superseded_signal": 49705599868,
+    "successful_signal": 49705725149,
+    "parity_fix_pr": 587,
+    "validation_runs": [
+      49705269948,
+      49705779684
+    ],
+    "active_run": 49706065638
   }
 }
