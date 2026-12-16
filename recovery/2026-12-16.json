@@ -2,8 +2,8 @@
   "schema_version": "daily-compiler-recovery-v1",
   "edition_date": "2026-12-16",
   "cycle_date": "2026-12-15",
-  "recorded_at": "2026-12-16T03:31:04Z",
-  "result": "BLOCKED_REQUIRED_TOP10_ROUTE_ACTIVE_GUARD",
+  "recorded_at": "2026-12-16T03:31:42Z",
+  "result": "TOP10_INPUT_RESTORED_RETEST_ACTIVE",
   "protected_main_commit": "613f2aa98fe8fabe9a591244649622fbea6448de",
   "immediate_recovery": {
     "workflow": "bundle-ready-signal",
@@ -432,13 +432,13 @@
     "observed_at": "2026-12-16T02:23:57Z"
   },
   "staging_recovery": {
-    "failed_run": 49699834690,
+    "failed_run": 49706065638,
     "step": "Verify isolated reader delivery before Sites activation",
-    "failure": "Incomplete reader",
+    "failure": "Missing release paths: briefs/2026-12-16/trending-topics/index.html",
     "repair_pr": 586,
     "protected_main": "f16de6cd56dacd7a8b20925d1591b2baa3f08613",
     "phase_one_commit": "cc9f162b766d6497fd8be4886a902a09442ef5c1",
-    "action": "Monitor current run 49706065638. Both repairs merged before dispatch. Do not issue another signal. Confirm coverage and history readback, then verify the staged job for the image worker.",
+    "action": "Restored dated report. Exact Git hash, blob and report validator passed. Local five-route fixture staged. Monitor signal 49710703871 and its successor only.",
     "superseded_signal": 49705599868,
     "successful_signal": 49705725149,
     "parity_fix_pr": 587,
@@ -446,7 +446,7 @@
       49705269948,
       49705779684
     ],
-    "active_run": 49706065638,
+    "active_run": 49710703871,
     "monitor_retest": {
       "observed_at": "2026-12-16T03:17:19Z",
       "source_commit": "dcef261219ae973994313f39848ad21c0a591a1f",
@@ -505,7 +505,15 @@
       },
       "owner_state": "One protected compiler build active. Recovery Guard active, image worker just started; no staged job yet. Actual guard intervention attribution still unknown.",
       "next_action": "Track current build, verify staged job before image work, then detect final activation and perform live, private archive, rights and AAR checks. Do not retry old runs or compete with writers."
-    }
+    },
+    "reader_coverage": {
+      "leads": 2,
+      "tasks": 6,
+      "closing": 1,
+      "timed": 12,
+      "stories": 6
+    },
+    "repair": "d11ec7d89e2369ce8d6bca24d1883f4645c97087"
   },
   "top10_route_recovery": {
     "observed_at": "2026-12-16T03:31:04Z",
