@@ -127,3 +127,32 @@ html:has(#lab-panel:not([hidden])){scroll-behavior:auto}
  .article-listen .track-preview{grid-template-columns:minmax(0,1fr);gap:.25rem}
  .track-preview strong{text-align:center}
 }
+
+/* Keep the compact reader's actionable controls at the owner-required 44 CSS px.
+   The shell retains its existing height limit, overflow and responsive wrapping. */
+.lab-btn,
+#reader-shell .lab-btn,
+#reader-shell button:not([hidden]),
+#reader-shell #lab-panel summary.read-switch,
+#reader-shell .read-switch,
+#reader-shell #basic-controls select,
+#reader-shell #more-tools select,
+#reader-shell #choice button:not([hidden]),
+#reader-help button,
+#command-menu button,
+.brief-share-button,
+.premium-image-enlarge-button {
+  box-sizing:border-box;
+  min-height:44px;
+  min-width:44px;
+}
+#reader-shell #lab-media-source:not([hidden]),
+#reader-shell #lab-download:not([hidden]),
+#reader-shell #choice #open-publisher:not([hidden]),
+#reader-shell #source-tools a:not([hidden]) {
+  min-height:44px;
+  min-width:44px;
+  display:inline-flex;
+  align-items:center;
+  box-sizing:border-box;
+}
