@@ -13844,15 +13844,18 @@
           "feature": 11,
           "name": "Emerging Watchlist",
           "outcome": "partial",
-          "observed": "64 active, 18 archived; dated 0/0/64; 8/8 carried bundle with reasons; registry two changed records from prior but not dated 0/0 label; chronology/reasons need reconciliation.",
-          "next_action": "Resume only missing evidence; no duplicate publication.",
+          "observed": "64 active, 18 archived; dated 0/0/64; 8/8 carried bundle with reasons; registry two changed records from prior but not dated 0/0 label; chronology/reasons need reconciliation. Follow-up 17:19–17:24 CT: exact live data 200/active sequence4 matched Git blob; both changed records identical across sealed bundle objects, so 0 new/0 updated is not contradicted by these differences. Registry timestamps moved backward and 2 prior accessible URLs disappeared; no rationale established.",
+          "next_action": "Existing compiler/correction owner: investigate publication-date versus last-assessment timestamp semantics and reason for excluded prior evidence, distinguish repeated provenance rows from unintended duplicates, correct only confirmed data/presentation errors through existing protected Sites procedure, retain historic evidence/accepted assets, validate dated classification and live rendered page on final revision and archive any correction. No extra dispatch, no rollback or blind restoration of prior links.",
           "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
           "inspection_window_utc": "2026-12-16T06:25:50Z–06:39:00Z",
           "environment": "Live Sites / Microsoft Windows not presumed; cloud Chrome desktop and protected exact-revision evidence where noted",
           "evidence": [
             "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/",
-            "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c16efd90bb2736e1d611d46812f4b7d460ed3865/site/image-jobs/2026-12-16/release.json"
-          ]
+            "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c16efd90bb2736e1d611d46812f4b7d460ed3865/site/image-jobs/2026-12-16/release.json",
+            "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/data/watchlist.json",
+            "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/fff16a3c0fe27d7aedaae7921bcffa9fdf0e8ce2/recovery/2026-12-16.json"
+          ],
+          "current_revision": "43ba44f33462be392d103622e91f2a0dadfb74bd"
         },
         {
           "feature": 12,
@@ -16886,7 +16889,7 @@
           }
         ]
       },
-      "disposition": "PARTIAL: two registry records differ from previous final snapshot; needs dating reconciliation, do not infer new updates."
+      "disposition": "PARTIAL: two records' previous-versus-current evidence/date differences reconciled as no new material development in sealed bundle; registry chronology and evidence exclusion rationale remain open."
     },
     "open_issues": [
       {
@@ -17019,7 +17022,7 @@
         "rank": 8,
         "priority": "P1",
         "title": "Reconcile Watchlist active vs date deltas",
-        "evidence_and_action": "Dated 0/0/64 despite two global registry changes from prior; compare change identities, reasons and source dates before classifying.",
+        "evidence_and_action": "Exact live registry and prior/current sealed bundles identify the 2 record changes: no material Dec16 development established, dates regress and one topic loses two accessible prior URLs. Require clear assessment/publication timestamps, exclusion rationale, and evidence lineage/deduplication before counting an update.",
         "owner": "Compiler"
       },
       {
@@ -21355,6 +21358,65 @@
         "trial": "Dec16 previously assessed FAIL, streak 0; both backups active, no retirement. Dec17 early branch absent before 17:00 CT."
       },
       "status": "PARTIAL_OPEN"
+    },
+    "followup_20261216_1715_CT": {
+      "observed_at": "2026-12-16 23:20:50 UTC",
+      "revision": "43ba44f33462be392d103622e91f2a0dadfb74bd",
+      "selector_sequence": 4,
+      "prior_revision": "1c79a3ebee69546afe3c9f8b114b239affac05e7",
+      "live_url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/data/watchlist.json",
+      "live_http": 200,
+      "live_sha256": "82da897ca4d0607fbfc9f27b8ecfad6b7cd9070fb6e810fee1bc7d5a4e2ce161",
+      "current_blob": "8d3483e847c1a822e5733ed048a3272a9f526651",
+      "prior_blob": "ce162747ebb39649e0a33d0d1e5caffcfe7672dd",
+      "current_bundle_blob": "0cdd7141a441d47ba302dc6a5a8b2807b1cadfe3",
+      "prior_bundle_blob": "149c5891a8947f77746a1e8227275342b2c3c8c8",
+      "expected": "Reconcile material changes and current evidence dates against prior published records, preserve evidence history and explain exclusions; count only independently supported new or updated topics.",
+      "actual": "82 total records in both registry snapshots, 64 active and 18 archived live. Earlier rendered dated UI 0 new/0 updated/64 carried. Both changed full-registry records were updated in the Dec 15 bundle; each Dec 16 carried record is byte-equivalent JSON to its prior bundle object with same updated_at 2026-12-15T01:53:30Z, source and carry reason, not evidence of a new Dec 16 development.",
+      "records": [
+        {
+          "id": "dab-topic-harness-engineering",
+          "prior_updated_at": "2026-12-15T12:00:00Z",
+          "current_updated_at": "2026-12-10T12:00:00Z",
+          "source_publication_date": "2026-12-10",
+          "prior_references": 19,
+          "current_references": 20,
+          "prior_distinct_urls": 16,
+          "current_distinct_urls": 16,
+          "removed_urls": [],
+          "new_urls": [],
+          "change": "Prior/current evidence URL sets identical; dated re-check metadata changes and duplicate source references, including the 2 arXiv URLs repeated in current list. No new independent event established."
+        },
+        {
+          "id": "dab-topic-consumer-agent-task-permissions",
+          "prior_updated_at": "2026-12-15T12:00:00Z",
+          "current_updated_at": "2026-12-14T12:00:00Z",
+          "source_publication_date": "2026-12-14",
+          "prior_references": 25,
+          "current_references": 25,
+          "prior_distinct_urls": 12,
+          "current_distinct_urls": 10,
+          "removed_urls": [
+            "https://openai.com/index/introducing-gpt-6-3-astra/",
+            "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+          ],
+          "new_urls": [],
+          "change": "Both removed destinations retrieved in public web search; relevance and editorial exclusion rationale not established. Current primary Gemini page and supporting Reuters URL duplicated, with recheck metadata and carried_forward identifiers. No new independent event established."
+        }
+      ],
+      "environment": "Public Sites HTTP exact data bytes matching current Git blob and X-Brief-Revision; prior rendered browser review at same revision; exact protected prior/current bundle comparison. Removed URLs opened via public web retrieval. No new vote or test traffic.",
+      "status": "PARTIAL_CLASSIFICATION_RECONCILED_EVIDENCE_PROVENANCE_OPEN",
+      "limits": "The two registry differences do not establish Dec 16 substantive updates; no basis to manufacture a nonzero count. Backdated registry updated_at and two excluded accessible evidence links need owner rationale; repeated URL rows can represent distinct development IDs; do not delete records based on URL count alone.",
+      "next_action": "Existing compiler/correction owner: investigate publication-date versus last-assessment timestamp semantics and reason for excluded prior evidence, distinguish repeated provenance rows from unintended duplicates, correct only confirmed data/presentation errors through existing protected Sites procedure, retain historic evidence/accepted assets, validate dated classification and live rendered page on final revision and archive any correction. No extra dispatch, no rollback or blind restoration of prior links.",
+      "recovery_readback_blob": "e7cf3da1a3b25fead9ae6f39ce669629ed3a6b4e",
+      "recovery_evidence": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/fff16a3c0fe27d7aedaae7921bcffa9fdf0e8ce2/recovery/2026-12-16.json",
+      "verification_totals_unchanged": {
+        "pass": 22,
+        "partial": 17,
+        "fail": 2,
+        "blocked": 1,
+        "unverified": 3
+      }
     }
   }
 }
