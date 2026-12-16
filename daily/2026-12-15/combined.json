@@ -16711,6 +16711,74 @@
         "blocked": 1
       },
       "limitations": "No retroactive rebuild. Protected December 16 corrections remain open. Future real workflow, platform permission and backup results require observation."
+    },
+    "post_pr593_offline_restore": {
+      "observed_at": "2026-12-16T07:35:29Z",
+      "edition": "2026-12-16",
+      "history": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
+      "protected_main": "9f69b8bcca84937847b86e0dc3074e07c0bc6e3a",
+      "reason": "INDEPENDENT_ARCHIVE requires offline restoration after recovery-code changes. PR #593 fixes deterministic ZIP timestamps in vault builder, avoiding same-input pack duplication; no old release or archive replay.",
+      "main_validation_run": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49744453399",
+      "main_validation": "PASS, exact protected main commit, completed 07:32:41Z",
+      "restore_script_git_blob": "8c9dbaa98172ad12b606b3cc1fb4772b0c8bde76",
+      "serve_script_git_blob": "8c03a53a9823b6d4035a60a2aa2085b3cca1073a",
+      "environment": "Local Python 3 standard library, fresh empty destinations, cached previously read-back packs, no external network or paid dependency in restoration. Original bytes then separate local preview; loopback only.",
+      "pack_requirements": 30,
+      "pack_catalog_bytes": 904203878,
+      "folder_exact_pack_name_size_owneronly_matches": 30,
+      "missing_packs": 0,
+      "pack_metadata_mismatches": 0,
+      "canonical_snapshot_sha256": "b1893dabc24fbb348b29120ad0f3cfaf46e9e1c911e138277c8905509a27488f",
+      "private_marker_readback_sha256": "9a0b57cf0541b591452c6486e243e806905b38f59332b322cb1d3dc2beaf0850",
+      "original_paths_restored": 3604,
+      "preview_paths_restored": 3604,
+      "preview_http": [
+        {
+          "route": "/",
+          "code": 200,
+          "bytes": 79748
+        },
+        {
+          "route": "briefs/2026-12-16/",
+          "code": 200,
+          "bytes": 74966
+        },
+        {
+          "route": "sources/",
+          "code": 200,
+          "bytes": 352548
+        }
+      ],
+      "live_get": [
+        {
+          "route": "/",
+          "code": 200,
+          "bytes": 80421,
+          "sha256": "119dd457198d8e09ad6b8919686e9d866ab4e5d72d460546fa8008a5681c581f"
+        },
+        {
+          "route": "briefs/2026-12-16/",
+          "code": 200,
+          "bytes": 75595,
+          "sha256": "35a78bfaa7b25c0e325bfe78eaedcdf08a94ff723e287b9cec410e8c6551bfdf"
+        },
+        {
+          "route": "sources/",
+          "code": 200,
+          "bytes": 352636,
+          "sha256": "1fd9493722851674f81d76a39c376be1c388cf4a77b935f94353a903f6d172b9"
+        },
+        {
+          "route": "briefs-archive/",
+          "code": 200,
+          "bytes": 1078510,
+          "sha256": "1635bc484e25ea85ddb9ca0d8aff533124db09fe4ea8543911d853101d6d642a"
+        }
+      ],
+      "live_revision_matches": 4,
+      "private_rights_preflight": "Existing private report version 11 unchanged, Dec16 partial, 1 confirmed strict current-text result and 5 unresolved slots; no evidence to redo. No private report mutation.",
+      "result": "PASS_OFFLINE_REHEARSAL_AFTER_RECOVERY_CODE_CHANGE",
+      "limitations": "Verified restoration of existing archive, not a new production run. Prior known unmarked extra 3 packs and 1 snapshot unchanged; no duplicate transfers. Capacity remains unknown. Existing public correction and closer test gaps remain open. No Phase One completion claim."
     }
   }
 }
