@@ -79,13 +79,13 @@ jobs:
           test "$(git branch --show-current)" = main
           tmp="$(mktemp -d)"
           # Use protected main report renderers even if the evidence branch has an older snapshot.
-          cp continuity/catalog.mjs "$tmp/"
+
           cp continuity/storage_status.py "$tmp/"
-          cp continuity/split_delivery.py "$tmp/"
-          cp continuity/discovery_window.py "$tmp/"
-          cp continuity/release_audit.py "$tmp/"
+
+
+
           protected_head="$(git rev-parse HEAD)"
-          cp scripts/storage-review.py "$tmp/"
+
           cp scripts/edition-improvement-evidence.mjs "$tmp/"
           cp scripts/compile-daily-aar.mjs "$tmp/compile-daily-aar.mjs"
           cp scripts/top10-aar.mjs "$tmp/top10-aar.mjs"
@@ -109,7 +109,7 @@ jobs:
           cp scripts/worker-checkpoint-consistency.mjs "$tmp/worker-checkpoint-consistency.mjs"
           cp scripts/owner-usage.mjs "$tmp/owner-usage.mjs"
           cp scripts/derive-image-stage-timing.mjs "$tmp/derive-image-stage-timing.mjs"
-          cp scripts/package-offline-unified-aar.mjs "$tmp/package-offline-unified-aar.mjs"
+
           git fetch -q origin '+refs/heads/main:refs/remotes/origin/main'
           git config user.name 'Daily Compiler Report Reconciler'
           git config user.email 'actions@users.noreply.github.com'
@@ -278,9 +278,7 @@ jobs:
           # No new job, cadence, producer, network request or publication trigger.
           node "$tmp/aar-improvement-metrics.mjs" daily "$tmp/evidence" \
             "$tmp/resource-registry.json" "$tmp/aar-improvement-register.json"
-          # Optional evidence only. A failed observation cannot interrupt reporting.
-          GH_TOKEN="${{ github.token }}" timeout 60 python3 "$tmp/storage-review.py" || echo "::warning::Storage observation incomplete"
-          timeout 30 node "$tmp/catalog.mjs" || echo "::warning::Optional archive rehearsal incomplete"
+          # Legacy Pages/Release capacity and catalog audits are frozen at December 15.
           # Private Drive archival is performed by the monitor, never by a public runner.
           GH_TOKEN="${{ github.token }}" timeout 180 python3 -I "$tmp/storage_status.py" || echo "::warning::Sites storage reconciliation incomplete"
           git add -- daily
@@ -291,23 +289,8 @@ jobs:
             git commit -m "Reconcile evidence-backed daily Compiler and image AARs"
             git push origin HEAD:refs/heads/operations-reports
           fi
-          # Portable report archives: original published PNG bytes are read from
-          # current protected main and independently SHA-256 checked. They never
-          # change published content or add binaries to operations-reports.
-          for lag in 0 1 2; do
-            current="$(TZ=America/Chicago date +%F)"
-            cycle="$(date -u -d "$current -$lag days" +%F)"
-            report_path="daily/$cycle/combined.md"
-            if [ -s "$report_path" ]; then
-              node "$tmp/package-offline-unified-aar.mjs" "$cycle" "$report_path" \
-                "$tmp/evidence/$cycle" "$RUNNER_TEMP/unified-aar-offline/$cycle"
-            fi
-          done
-      - name: Upload standalone Markdown + original PNGs for offline Typora
-        if: steps.chicago.outputs.go == 'true'
-        uses: actions/upload-artifact@v4
-        with:
-          name: unified-aar-offline-${{ github.run_id }}
-          path: ${{ runner.temp }}/unified-aar-offline/
-          if-no-files-found: ignore
-          retention-days: 90
+          # From Dec 16 originals and captures are R2 objects, never Git binaries.
+          # Historical offline artifacts remain untouched; the independent monitor
+          # archives final released content to private Drive. Do not repackage binary
+          # archives into Actions storage or fetch originals via git show.
+          echo "Text AAR reconciled; independent private archive tracked separately"

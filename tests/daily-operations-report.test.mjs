@@ -129,3 +129,33 @@ test('edition-scoped AAR separates route, index, retry and original video dates 
  const historical=compileDailyReports({cycleDate:'2026-10-18',evidence:{}});
  assert.equal(historical.images.task_id,'6acac88cff048191ba02e5b2bcb3becb');
 });
+
+test('Sites final byte proof supersedes stage-only evidence but not missing or altered final objects',()=>{
+ const date='2026-12-16',cycleDate='2026-12-15',bundle='a'.repeat(64),jobSha='b'.repeat(64),source='c'.repeat(40);
+ const base='https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/';
+ const images=Array.from({length:6},(_,i)=>({story_id:'story-'+i,route:'briefs/images/'+date+'/'+i+'.png',sha256:String(i).repeat(64),delivery_url:base+'media/'+String(i).repeat(64)+'.png'}));
+ const entries=Object.fromEntries(['index.html','latest.html','sources/index.html','data/media.json','briefs/'+date+'/index.html','briefs/'+date+'/trending-topics/index.html','briefs/'+date+'/audio/readiness.json','image-jobs/'+date+'/release.json','image-jobs/index.json',...images.map(i=>'stories/'+date+'/'+i.story_id+'/index.html')].map(k=>[k,'f'.repeat(64)]));
+ for(const i of images)entries[i.route]=i.sha256;
+ const e={
+  'compiler-state':{edition_date:date,execution_id:'r',state:'SHADOW_VERIFIED',bundle:{status:'BUNDLE_READY',digest:bundle},reader_parity:{result:'PASS'}},
+  'compile-receipt':{edition_date:date,result:'PASS',bundle_sha256:bundle},
+  'image-job':{edition_date:date,source:{commit_sha:source,bundle_sha256:bundle}},
+  'image-release':{edition_date:date,result:'RELEASED_VERIFIED',deployed_pages_url:base,original_bundle_sha256:bundle,original_source_commit_sha:source,immutable_job_sha256:jobSha,protected_oct8_objects_verified:17,verified_at:'2026-12-16T06:08:00Z',images},
+  'image-manifest':{edition_date:date,job_sha256:jobSha,images:images.map(i=>({...i,accepted_locked:true}))}
+ };
+ const run=()=>compileDailyReports({cycleDate,evidence:e,hashes:{'image-job':jobSha}}).compiler;
+ assert.equal(run().publication,'PARTIAL');
+ e['recovery-receipt']={edition_date:date,sites_final_live_verification:{stage:'final',history:'d'.repeat(40),selector_commit:'e'.repeat(40),sequence:3,checked_at:'2026-12-16T06:20:00Z',entries,passed:Object.keys(entries).length,expected:Object.keys(entries).length}};
+ assert.equal(run().publication,'VERIFIED');
+ assert.equal(run().sites_final_byte_verification.proof_scope,'FINAL_SELECTOR_BYTES_ONLY');
+ entries[images[0].route]='f'.repeat(64);
+ assert.equal(run().publication,'PARTIAL');
+ entries[images[0].route]=images[0].sha256;
+ e['recovery-receipt'].sites_final_live_verification.stage='images';
+ assert.equal(run().publication,'PARTIAL');
+});
+test('Cutover reporter no longer reads Git PNGs or runs legacy release audits',()=>{
+ const wf=fs.readFileSync('.github/workflows/daily-operations-report.yml','utf8');
+ assert.doesNotMatch(wf,/package-offline-unified-aar\.mjs|continuity\/release_audit\.py|continuity\/split_delivery\.py|storage-review\.py|actions\/upload-artifact/);
+ assert.match(wf,/continuity\/storage_status\.py/);
+});

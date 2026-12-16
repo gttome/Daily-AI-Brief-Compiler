@@ -1,5 +1,5 @@
 import {publicImage} from './pinned-images.mjs';
-import {editionImprovementEvidence,renderEditionImprovementEvidence} from './edition-improvement-evidence.mjs';
+import {editionImprovementEvidence,renderEditionImprovementEvidence,sitesCompilerPublicationProof} from './edition-improvement-evidence.mjs';
 import {summarizeNov02Evidence} from './nov02-evidence-summary.mjs';
 import {summarizeNov20Evidence,renderNov20Evidence} from './nov20-evidence-review.mjs';
 import {validateImageAfterAction,summarizeImageFirstExports,renderImageFirstExports,summarizeImageLiveFindings,renderImageLiveFindings} from './image-aar-contract.mjs';
@@ -42,7 +42,7 @@ function renderPresealEvidence(evidence) {
 
 function generateUnified(cycle,e,hashes={}) {
   const d = new Date(cycle+"T00:00:00Z"); if(!Number.isFinite(d.getTime())||d.toISOString().slice(0,10)!==cycle)throw Error("invalid-cycle-date");d.setUTCDate(d.getUTCDate()+1);
-  const edition=d.toISOString().slice(0,10), gh="https://github.com/gttome/Daily-AI-Brief-Compiler", pub="https://gttome.github.io/Daily-AI-Brief-Compiler/";
+  const edition=d.toISOString().slice(0,10), gh="https://github.com/gttome/Daily-AI-Brief-Compiler", pub=edition>="2026-12-16"?"https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/":"https://gttome.github.io/Daily-AI-Brief-Compiler/";
   const top10=summarizeTop10(cycle,edition,e,hashes);
   const improvements=editionImprovementEvidence(edition,e,top10);
   const reconciled=summarizeNov02Evidence(edition,e);
@@ -74,7 +74,8 @@ function generateUnified(cycle,e,hashes={}) {
   const usage=e["owner-usage"]&&e["owner-usage"].cycle_date===cycle&&e["owner-usage"].edition_date===edition?e["owner-usage"]:null;
   const amount=ownerReportedWorkUsage(usage,cycle,edition);
   const usageDisplay=amount===null?"**Not reported**":`**${amount}%** (owner reported)`;
-  const compilerOk=state?.state==="SHADOW_VERIFIED"&&state?.bundle?.status==="BUNDLE_READY"&&compile?.result==="PASS"&&integrity?.result==="PASS"&&integrity?.oct8_protected_count===17&&Array.isArray(integrity?.live_http_and_sha256)&&integrity.live_http_and_sha256.some(p=>p.url===pub+"briefs/"+edition+"/"&&p.status===200);
+  const sitesProof=sitesCompilerPublicationProof(edition,e,hashes);
+  const compilerOk=edition>="2026-12-16"?!!sitesProof:state?.state==="SHADOW_VERIFIED"&&state?.bundle?.status==="BUNDLE_READY"&&compile?.result==="PASS"&&integrity?.result==="PASS"&&integrity?.oct8_protected_count===17&&Array.isArray(integrity?.live_http_and_sha256)&&integrity.live_http_and_sha256.some(p=>p.url===pub+"briefs/"+edition+"/"&&p.status===200);
   const images=Array.isArray(release?.images)?release.images:[];
   const imagesOk=release?.result==="RELEASED_VERIFIED"&&images.length===6&&new Set(images.map(i=>i.story_id)).size===6&&manifest?.images?.length===6&&manifest.images.every(i=>images.some(v=>v.story_id===i.story_id&&v.sha256===i.sha256));
   const oldVisualOk=reviews?.result==="PASS"&&reviews.reviewed_targets===24&&reviews.expected_targets===24&&reviews.criteria?.semantic_defects===0&&Array.isArray(reviews.stories)&&reviews.stories.length===6&&reviews.stories.every(i=>i.result==="PASS"&&i.targets?.length===4&&images.some(v=>v.story_id===i.story_id&&v.sha256===i.live_image_sha256)&&i.targets.every(t=>t.result==="PASS"));
@@ -213,6 +214,7 @@ function generateUnified(cycle,e,hashes={}) {
   const aarPath=typeof requestedAarPath==='string'&&requestedAarPath.startsWith('external-image-packages/'+edition+'/reviews/')&&
     !requestedAarPath.split('/').includes('..')?requestedAarPath:'external-image-packages/'+edition+'/reviews/after-action.md';
   const sourceInfo=[["Compiler state",`${gh}/blob/shadow/${edition}/shadow-runs/${edition}/compiler-state.json`],["Compiler compile receipt",`${gh}/blob/shadow/${edition}/shadow-runs/${edition}/compiler/compile-receipt.json`],["Compiler public integrity",`${gh}/blob/shadow/${edition}/shadow-runs/${edition}/compiler/postpublish-integrity.json`],["Image release receipt",`${gh}/blob/shadow-pages-history/site/image-jobs/${edition}/release.json`],["Image review",`${gh}/blob/main/external-image-packages/${edition}/reviews/live/${pixelVisualOk?"semantic-pixel-review.json":"image-element24/semantic-reviews.json"}`],["Original image AAR",`${gh}/blob/main/${aarPath}`]];
+  if(edition>="2026-12-16")sourceInfo.push(["Independent Sites final byte verification and reporting recovery",`${gh}/blob/operations-reports/recovery/${edition}.json`]);
   if(indexRetry)sourceInfo.push(["Observed editorial index retries",`${gh}/blob/shadow/${edition}/shadow-runs/${edition}/editorial/source-item-retries.json`]);
   if(scientificPaperReceipt)sourceInfo.push(["Scientific paper selection review",`${gh}/blob/shadow/${edition}/shadow-runs/${edition}/editorial/scientific-paper-coverage.json`]);
   if(incidentLedger)sourceInfo.push(["Postpublication incident register",`${gh}/blob/main/docs/after-action/incidents/${edition}.json`]);
@@ -337,6 +339,7 @@ renderTop10Section(top10),
 `| Canonical reader build | ${line(compile?.result==="PASS")} |`,
 `| Reader parity | ${line(state?.reader_parity?.result==="PASS")} |`,
 `| Public verification of dated edition | ${line(compilerOk)} |`,
+...(edition>="2026-12-16"?[`| Final selector byte verification | ${sitesProof?sitesProof.passed+"/"+sitesProof.expected+" exact bytes at "+sitesProof.history:"NOT VERIFIED"} |`,`| Scope | Byte-level delivery evidence only; full live feature checks, source-directory interactions and private archive verification remain independently reported by the monitor. |`]:[]),
 `| Previous editions preserved | ${line(integrity?.oct8_protected_count===17)} |`,
 `| Permanent story routes and feeds | ${line(integrity?.result==="PASS")} |`,
 "",
@@ -461,6 +464,7 @@ imgCols,
 ""
 ].join("\n");
   const json={schema_version:"daily-compiler-unified-aar-v1",evidence_reconciliation:reconciled,oct28_source_readiness:sourceReadiness,cycle_date:cycle,edition_date:edition,result:badge,top10,end_to_end_system_status:systemStatus,autonomy_status:autonomy,confirmed_owner_intervention:confirmedOwnerRecovery,owner_intervention_incident_id:ownerIncidentId,owner_assisted_correction_pr:recoveryPr,protected_publication_failure_count:protectionEvents.length,latest_publication_health:publicationHealth?.status??null,provenance_warnings:[...new Set(provenanceWarnings)],image_aar_warning:aarWarning,worker_closeout_verified:workerClosed,worker_checkpoint_consistency:checkpoint,watchlist_title_collisions:watch?watchCollisions.length:null,postpublication_incidents_recorded:incidentLedger?readerIncidents.length:null,postpublication_video_corrections_verified:incidentLedger?readerIncidents.filter(i=>i.status==="CORRECTED_LIVE_VERIFIED").length:null,editorial_index_retry_counts:indexRetry?.counts??null,postpublication_video_playback_status:publishedVideoCheck?.result??null,image_route_preflight_recorded:reconciled.image_capability_preflight_recorded||originImages?.capability_preflight?.result==='CAPABILITY_ROUTE_PROVEN',ci_incomplete_staging_failures_audited:false,publication_and_visual_complete:!!(compilerOk&&imagesOk&&visualOk),compiler_verified:!!compilerOk,images_released:!!imagesOk,visual_24_pass:!!visualOk,image_count:imgb.length,work_usage_percent:amount,work_usage_source:amount===null?null:"owner_reported",generation_start_observed_at:timingEvents.native_generation_first_observed_at??null,scheduler_start_attested:false,scientific_paper_coverage:paperCoverage,media_topic_diversity:{status:mediaEventStatus,documented_events:eventIds.length===4?new Set(eventIds).size:null,pairwise_reviews:Array.isArray(eventReview?.comparisons)?eventReview.comparisons.length:null,original_source_truth_independently_verified:false},source_urls:sourceInfo.map(([title,url])=>({title,url}))};
+  if(edition>="2026-12-16")json.sites_final_byte_verification=sitesProof;
   if(charts)json.charts=charts;
   if(improvements)json.edition_improvement_evidence=improvements;
   if (edition >= '2026-12-09') json.reader_commentary = {
