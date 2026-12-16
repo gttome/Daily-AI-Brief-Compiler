@@ -14259,7 +14259,7 @@
           "feature": 42,
           "name": "Accessibility",
           "outcome": "fail",
-          "observed": "Actual skip link, headings, images alt and 12/12 corresponding keyboard explanation disclosures plus 4/4 dated/permanent How it works toggles. Full focus sequence, screen reader, touch targets and 200% zoom pending. Follow-up 2026-12-16T07:34:10.628Z — Escape closed Help and Share. Zoom restored focus to the launching control. Six image descriptions and skip link present. Follow-up: 15/16 sampled active reader controls under 44px min height at measured 1363×936 desktop; 24/24 article-choice controls met 44px. Share/enlarge/section buttons under 44px. PR #594 root CSS fix proposed/under existing CI; no live correction yet. Protected PR #594 actual isolated CI target check: 88/88 sizes at 320/390/768/1440, no horizontal overflow beyond 1px and hidden states preserved; merged on protected main. Current Dec16 public controls still fail until corrected release.",
+          "observed": "Actual skip link, headings, images alt and 12/12 corresponding keyboard explanation disclosures plus 4/4 dated/permanent How it works toggles. Full focus sequence, screen reader, touch targets and 200% zoom pending. Follow-up 2026-12-16T07:34:10.628Z — Escape closed Help and Share. Zoom restored focus to the launching control. Six image descriptions and skip link present. Follow-up: 15/16 sampled active reader controls under 44px min height at measured 1363×936 desktop; 24/24 article-choice controls met 44px. Share/enlarge/section buttons under 44px. PR #594 root CSS fix proposed/under existing CI; no live correction yet. Protected PR #594 actual isolated CI target check: 88/88 sizes at 320/390/768/1440, no horizontal overflow beyond 1px and hidden states preserved; merged on protected main. Current Dec16 public controls still fail until corrected release. Post-merge protected main CI run 49746640793 completed success on actual merge commit; repeated real isolated fixture 88/88. Not treated as live pass.",
           "next_action": "Verify protected PR and actual final corrected release; test 320/390/768/1440 + 200% and real assistive technology when available.",
           "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
           "inspection_window_utc": "2026-12-16T06:25:50Z–06:43:21Z",
@@ -16422,7 +16422,7 @@
         "actual": "15/16 current active reader controls under 44px height; 24/24 story-choice targets pass; share/enlarge/section buttons also under 44. Desktop browser 1363×936, actual mobile untested.",
         "protected_fix": "https://github.com/gttome/Daily-AI-Brief-Compiler/pull/594",
         "next": "Review and merge only after protected exact-head validation. No active Dec16 Sites correction route; recheck affected live surface after authorized corrected release and next unlocked edition.",
-        "protected_source_status": "MERGED; exact-head validated (88/88 isolated target checks). Await main check and authorized live correction; current public revision unchanged."
+        "protected_source_status": "MERGED; exact PR and final protected-main CI passed, 88/88 isolated checks. Current live Dec16 selector unchanged; authorized correction and actual mobile retest remain open."
       }
     ],
     "ranked_improvements": [
@@ -17066,10 +17066,25 @@
           },
           "merge_commit": "856cf9977f3f55ac53436fa83334743058ee0744",
           "protected_main_readback": true,
-          "main_push_run": "Not yet observed when inspected",
+          "main_push_run": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49746640793",
           "effect": "Merged source fix for future eligible build, not activated on current Dec16 final revision. No old job retry, new deployment, duplicate producer, added service or new binary.",
           "live_feature_status": "FAIL remains on Dec16; permanent-page share/zoom target sizes and current live correction route open.",
-          "next": "Verify protected main validation; retest actual dated and permanent live once approved Sites correction route or next unlocked publication. Do not report a deployed fix."
+          "next": "Verify protected main validation; retest actual dated and permanent live once approved Sites correction route or next unlocked publication. Do not report a deployed fix.",
+          "main_validation": {
+            "status": "PASS",
+            "run": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49746640793",
+            "commit": "856cf9977f3f55ac53436fa83334743058ee0744",
+            "completed_at": "2026-12-16T07:47:05Z",
+            "job": 153247755783,
+            "tests": 945,
+            "passed": 944,
+            "failed": 0,
+            "skipped": 1,
+            "isolated_target_checks_passed": 88,
+            "isolated_target_checks_total": 88,
+            "actual_live_revision_unchanged": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
+            "actual_live_correction_status": "OPEN"
+          }
         }
       },
       "limits": "No new actual mobile widths; Full natural track completions remain untested, no auditory/voice claims."
@@ -17098,10 +17113,25 @@
       },
       "merge_commit": "856cf9977f3f55ac53436fa83334743058ee0744",
       "protected_main_readback": true,
-      "main_push_run": "Not yet observed when inspected",
+      "main_push_run": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49746640793",
       "effect": "Merged source fix for future eligible build, not activated on current Dec16 final revision. No old job retry, new deployment, duplicate producer, added service or new binary.",
       "live_feature_status": "FAIL remains on Dec16; permanent-page share/zoom target sizes and current live correction route open.",
-      "next": "Verify protected main validation; retest actual dated and permanent live once approved Sites correction route or next unlocked publication. Do not report a deployed fix."
+      "next": "Verify protected main validation; retest actual dated and permanent live once approved Sites correction route or next unlocked publication. Do not report a deployed fix.",
+      "main_validation": {
+        "status": "PASS",
+        "run": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49746640793",
+        "commit": "856cf9977f3f55ac53436fa83334743058ee0744",
+        "completed_at": "2026-12-16T07:47:05Z",
+        "job": 153247755783,
+        "tests": 945,
+        "passed": 944,
+        "failed": 0,
+        "skipped": 1,
+        "isolated_target_checks_passed": 88,
+        "isolated_target_checks_total": 88,
+        "actual_live_revision_unchanged": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
+        "actual_live_correction_status": "OPEN"
+      }
     }
   }
 }
