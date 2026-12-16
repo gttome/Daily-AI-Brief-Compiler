@@ -21,5 +21,29 @@
   "evidence": [
     "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49710995529",
     "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49715833938"
+  ],
+  "additional_collisions": [
+    {
+      "observed_at": "2026-12-16T04:17:15Z",
+      "event": "duplicate_dispatch",
+      "edition": "2026-12-16",
+      "bundle_digest": "a42f03e25baad33f8a71a8246319df06187a64c7840ce835fb44cc17738a0c14",
+      "protected_main": "eb1f8e598ee907e849eb6615875112bb6c54f516",
+      "active_run": 49716383265,
+      "active_attempt": 1,
+      "active_signal": 49716121911,
+      "pending_run": 49716756315,
+      "pending_attempt": 1,
+      "duplicate_signal": 49716496803,
+      "duplicate_source_head": "b9bf80ef7da9783809f08a343a6d48d9a38500c8",
+      "observed_state": "first compile in progress; duplicate pending behind cancel-in-progress:false global concurrency; both actual signal job logs contain identical target and digest",
+      "evidence": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49716121911",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49716496803",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49716383265",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49716756315"
+      ],
+      "action": "Do not trigger or retry. Existing Guard active; retain first live repair, prevent a queued redundant attempt if authorized cancellation is available and still safe. If not cancellable, verify protected compiler's duplicate exit and record actual impact; never cancel the active first attempt."
+    }
   ]
 }
