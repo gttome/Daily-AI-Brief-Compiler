@@ -57,6 +57,24 @@
         "effect": "Second compile now runs against corrected latest head; no duplicate additional trigger, old retry or competing shadow write. First run did not deposit image job.",
         "evidence": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49716383265/job/153149014670"
       }
+    },
+    {
+      "observed_at": "2026-12-16T00:40:10-06:00",
+      "event": "concurrent_private_archive_collision",
+      "edition": "2026-12-16",
+      "observed_state": "The monitor reported private recovery pending at completion, but its already-running private transfer later produced a verified snapshot and marker while the legacy fallback archive was in progress.",
+      "action": "Stopped fallback after its four immutable uploads, wrote no second marker, retained the monitor-owned verified set, independently re-read all referenced packs and verified every archived path, and preserved duplicate bytes for owner-controlled cleanup.",
+      "actual_impact": {
+        "public_release": "none",
+        "verified_monitor_archive": true,
+        "duplicate_private_uploads": "three packs and one snapshot",
+        "additional_cost": "none observed",
+        "trial_effect": "Date remains failed for no_duplicate and no_fallback."
+      },
+      "evidence": [
+        "consolidation/v1/2026-12-16/fallback-guard.json",
+        "recovery/2026-12-16.json"
+      ]
     }
   ]
 }
