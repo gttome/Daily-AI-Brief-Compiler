@@ -914,7 +914,7 @@
     "image_role_status": "COMPLETE"
   },
   "sites_reporting_recovery": {
-    "status": "PROTECTED_REPORTING_CORRECTION_PR_OPEN",
+    "status": "PROTECTED_REPORTING_CORRECTION_MERGED_SUCCESSOR_RUNNING",
     "observed_at": "2026-12-16 06:17:02 UTC",
     "workflow": "daily-operations-report",
     "run_id": 49732969913,
@@ -979,7 +979,7 @@
       "actual_sealed_job_and_final_bytes": "compiler publication VERIFIED, full rollup PARTIAL",
       "ruby_yaml_parser": "unavailable locally; protected CI required"
     },
-    "next": "Wait for exact-head CI and approved merge; existing report reconciler automatically follows main push. No replay of failed run. Read back final combined AAR, preserve other writers.",
+    "next": "Monitor existing successor reporting run, confirm saved report and actual open status. No old job retries or new producer.",
     "audio_range_readback": {
       "checked_at": "2026-12-16 06:20:43 UTC",
       "status": "PASS_TRANSPORT_ONLY",
@@ -1127,6 +1127,23 @@
       "dec16_marker_present": false,
       "status": "PENDING_INDEPENDENT_MONITOR",
       "action": "Did not start duplicate vault; monitor owns snapshot/pack readback."
-    }
+    },
+    "same_root_duplicate": {
+      "run_id": 49733839068,
+      "attempt": 1,
+      "job_id": 153206062386,
+      "source_main": "0af59229612bc6a5c69b3e322dac505dac0fae01",
+      "failure_at": "2026-12-16T06:20:41Z",
+      "prior_report_commit": "8570fa4a5",
+      "disposition": "same deterministic legacy Git PNG lookup after report save; deduplicated to PR 592; no retry"
+    },
+    "protected_validation": {
+      "run_id": 49733910777,
+      "head": "78b503685b0b4d2c2ef74ddf031e1bef66b9d85a",
+      "conclusion": "success"
+    },
+    "merged_main": "09baa20d9817f36e4e0622811463be4ef83ad39f",
+    "merged_at": "2026-12-16T06:22:33Z",
+    "successor_report_run": 49734296327
   }
 }
