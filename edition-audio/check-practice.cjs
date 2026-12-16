@@ -25,10 +25,15 @@ async function check(url){
    await page.locator('.listen-setup [data-lab-start]').click();
    await page.locator('[data-version-picker]').first().selectOption(version,{force:true});
    const audio=page.locator('#lab-audio');
-   const playing=file=>page.waitForFunction(href=>{
+   const until=async(predicate,arg)=>{
+    const deadline=Date.now()+50000;
+    while(Date.now()<deadline){if(await page.evaluate(predicate,arg))return;await page.waitForTimeout(100)}
+    throw new Error('Timed out waiting for reader state');
+   };
+   const playing=file=>until(href=>{
     const a=document.getElementById('lab-audio');
     return a.currentSrc===new URL(href,location.href).href&&!a.paused&&a.currentTime>.04;
-   },file,{timeout:50000});
+   },file);
    const finish=()=>audio.evaluate(a=>{
     if(a.seekable.length&&a.seekable.end(a.seekable.length-1)>=a.duration-.3)a.currentTime=a.duration-.15;
     else a.playbackRate=16;
@@ -63,7 +68,7 @@ async function check(url){
      if(await page.locator('#finish-edition').count()){
       await playing(transition+'offer-'+(i+1)+'.mp3');
       await finish();
-      await page.waitForFunction(()=>document.getElementById('lab-audio').ended);
+      await until(()=>document.getElementById('lab-audio').ended);
       assert.equal(await page.locator('#lab-chapters').inputValue(),String(i));
       await page.locator('#answer-yes').click();
       await playing(transition+'move-'+(i===5?'video':'article')+'.mp3');
@@ -71,7 +76,7 @@ async function check(url){
       await playing(base+(i===5?'videos':'next')+'.mp3');
      }
      await finish();
-     await page.waitForFunction(j=>document.getElementById('lab-chapters').value===String(j),i+1);
+     await until(j=>document.getElementById('lab-chapters').value===String(j),i+1);
      rows.push({version,story:chapter.id,seconds:track.duration,podcast_seconds:episode.duration});files.add(track.file);
      console.log('ARTICLE_CHOICES_PASS',version,chapter.id);continue;
     }
@@ -88,7 +93,7 @@ async function check(url){
     const nextFile=await page.evaluate(i=>readerRuntime+'media/'+(i===5?'ask-section.mp3':'ask-next.mp3'),i);
     await playing(nextFile);
     await page.locator('#answer-yes').click();
-    await page.waitForFunction(j=>document.getElementById('lab-chapters').value===String(j),i+1);
+    await until(j=>document.getElementById('lab-chapters').value===String(j),i+1);
     rows.push({version,story:chapter.id,seconds});files.add(track.file);
     console.log('IN_PRACTICE_PLAYBACK',JSON.stringify(rows.at(-1)));
    }
