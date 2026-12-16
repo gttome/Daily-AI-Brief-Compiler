@@ -2,8 +2,8 @@
   "schema_version": "daily-compiler-recovery-v1",
   "edition_date": "2026-12-16",
   "cycle_date": "2026-12-15",
-  "recorded_at": "2026-12-16T04:19:36Z",
-  "result": "CSP_PLAYBACK_CHECK_REPAIRED_RETEST_ACTIVE",
+  "recorded_at": "2026-12-16T04:55:33Z",
+  "result": "READER_PLAYBACK_PASSED_SUCCESSOR_RUNNING",
   "protected_main_commit": "613f2aa98fe8fabe9a591244649622fbea6448de",
   "immediate_recovery": {
     "workflow": "bundle-ready-signal",
@@ -432,13 +432,13 @@
     "observed_at": "2026-12-16T02:23:57Z"
   },
   "staging_recovery": {
-    "failed_run": 49710995529,
-    "step": "Read back the published narration and chapter media",
-    "failure": "Playwright waitForFunction blocked by CSP",
+    "failed_run": 49716383265,
+    "step": "Persist parity receipts",
+    "failure": "Another recovery signal changed the branch, rejecting the first receipt push. All twelve article endings passed. Advisory Top 10 live check preceded activation. Recheck after activation.",
     "repair_pr": 588,
     "protected_main": "eb1f8e598ee907e849eb6615875112bb6c54f516",
     "phase_one_commit": "cc9f162b766d6497fd8be4886a902a09442ef5c1",
-    "action": "Monitor 9a0c5a420674deaa63efde06bdca3eab879e863a and successor. Unchanged CSP and playback assertions. Resume image work from verified staged job only.",
+    "action": "Do not resignal while successor is active. Inspect immutable image job after receipt persistence and resume the existing worker.",
     "superseded_signal": 49705599868,
     "successful_signal": 49705725149,
     "parity_fix_pr": 587,
@@ -446,7 +446,7 @@
       49705269948,
       49705779684
     ],
-    "active_run": 49710703871,
+    "active_run": 49716756315,
     "monitor_retest": {
       "observed_at": "2026-12-16T03:17:19Z",
       "source_commit": "dcef261219ae973994313f39848ad21c0a591a1f",
