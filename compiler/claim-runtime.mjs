@@ -11,7 +11,8 @@ function direction(s,i){
  return 'up';
 }
 export function verifyClaims(bundle,proof){
- for(const story of bundle.stories){
+ // Video-only replays have no story rows. Production validates all six before this step.
+ for(const story of bundle.stories ?? []){
   const prose=story.summary+' '+story.why_it_matters;
   for(const [value,i] of rates(prose)){
    const fail=reason=>{throw Error('Percentage evidence: '+story.id+' '+value+'% '+reason)};
