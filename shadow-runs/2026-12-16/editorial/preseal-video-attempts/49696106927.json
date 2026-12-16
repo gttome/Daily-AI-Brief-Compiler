@@ -1,0 +1,83 @@
+{
+  "schema_version": "daily-compiler-preseal-video-receipt-v1",
+  "edition_date": "2026-12-16",
+  "result": "BLOCKED",
+  "request_sha256": "c348508ba116c5b116b15cbc2973c29daf468ecab68f484d0507142131c4f5bf",
+  "source_head": "ef0c46875f99ef5c72076023a83f852c909ed838",
+  "checked_at": "2026-12-16T01:51:09.919Z",
+  "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49696106927",
+  "archive_review": {
+    "result": "CLEAR",
+    "history_commit": "1c79a3ebee69546afe3c9f8b114b239affac05e7",
+    "checked_editions": 90,
+    "archived_programs": 180,
+    "programs": [
+      {
+        "url": "https://techcommunity.microsoft.com/blog/microsoftmechanicsblog/microsoft-execution-containers--security-and-controls/4582422",
+        "matches": [],
+        "title": "Microsoft Execution Containers | Security and Controls",
+        "publisher": "microsoft"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
+        "matches": [],
+        "title": "Claude Code Review, explained",
+        "publisher": "youtube-channel:UCV03SRZXJEz-hchIAogeJOg"
+      },
+      {
+        "url": "https://audio.nerranetwork.com/video/models_agents_beginners/MAB_Ep258_20261215.mp4",
+        "matches": [],
+        "title": "Google just turned its AI into something that checks in on you like a helpful friend who remembers everything.",
+        "publisher": "nerranetwork.com"
+      }
+    ]
+  },
+  "checks": [
+    {
+      "index": 1,
+      "title": "Microsoft Execution Containers | Security and Controls",
+      "url": "https://techcommunity.microsoft.com/blog/microsoftmechanicsblog/microsoft-execution-containers--security-and-controls/4582422",
+      "expected_seconds": 480,
+      "result": "PUBLIC_VIDEO_PLAYBACK_UNVERIFIED",
+      "checked_at": "2026-12-16T01:50:30.414Z",
+      "signed_out": true,
+      "full_episode_watched": false,
+      "playback_verified": false,
+      "duration_matched_player_advanced": false,
+      "error": "Public publisher page HTTP 403",
+      "headless_browser_limitation": "Public publisher page HTTP 403"
+    },
+    {
+      "index": 2,
+      "title": "Claude Code Review, explained",
+      "url": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
+      "expected_seconds": 417,
+      "result": "PUBLIC_VIDEO_PLAYBACK_UNVERIFIED",
+      "checked_at": "2026-12-16T01:51:09.852Z",
+      "signed_out": true,
+      "full_episode_watched": false,
+      "playback_verified": false,
+      "duration_matched_player_advanced": false,
+      "error": "Video 2 (Claude Code Review, explained): full-episode playback UNVERIFIED; status=WATCH_LOGIN_REQUIRED_EMBED_ATTEMPTED; advancing_short_player=false; player_evidence=[{\"host\":\"www.youtube-nocookie.com\",\"players\":[{\"duration\":\"NaN\",\"currentTime\":0,\"readyState\":0,\"paused\":true,\"errorCode\":null,\"networkState\":0}]}]; no observed advancing duration-matched HTML5 episode; previews and metadata insufficient",
+      "headless_browser_limitation": "Video 2 (Claude Code Review, explained): full-episode playback UNVERIFIED; status=WATCH_LOGIN_REQUIRED_EMBED_ATTEMPTED; advancing_short_player=false; player_evidence=[{\"host\":\"www.youtube-nocookie.com\",\"players\":[{\"duration\":\"NaN\",\"currentTime\":0,\"readyState\":0,\"paused\":true,\"errorCode\":null,\"networkState\":0}]}]; no observed advancing duration-matched HTML5 episode; previews and metadata insufficient"
+    },
+    {
+      "index": 3,
+      "title": "Google just turned its AI into something that checks in on you like a helpful friend who remembers everything.",
+      "url": "https://audio.nerranetwork.com/video/models_agents_beginners/MAB_Ep258_20261215.mp4",
+      "result": "SIGNED_OUT_FULL_EPISODE_PLAYBACK_PASS",
+      "checked_at": "2026-12-16T01:50:40.843Z",
+      "signed_out": true,
+      "full_episode_watched": false,
+      "playback_verified": true,
+      "duration_matched_player_advanced": true,
+      "expected_seconds": 495,
+      "observed_duration_seconds": 535.766667,
+      "playback_start_seconds": 7.397805,
+      "playback_end_seconds": 10.005393,
+      "ready_state": 4,
+      "player_status": "NOT_YOUTUBE",
+      "frame_host": "audio.nerranetwork.com"
+    }
+  ]
+}
