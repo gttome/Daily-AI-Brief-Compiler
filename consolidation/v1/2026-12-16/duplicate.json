@@ -43,7 +43,20 @@
         "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49716383265",
         "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49716756315"
       ],
-      "action": "Do not trigger or retry. Existing Guard active; retain first live repair, prevent a queued redundant attempt if authorized cancellation is available and still safe. If not cancellable, verify protected compiler's duplicate exit and record actual impact; never cancel the active first attempt."
+      "action": "Do not trigger or retry. Existing Guard active; retain first live repair, prevent a queued redundant attempt if authorized cancellation is available and still safe. If not cancellable, verify protected compiler's duplicate exit and record actual impact; never cancel the active first attempt.",
+      "actual_impact": {
+        "observed_at": "2026-12-16T05:17:56Z",
+        "first_attempt_result": "Failed at 04:55:01 UTC after successful isolated narration/readback and all required staging checks; non-fast-forward push of parity receipts and failure receipt because second same-digest signal advanced source head b9bf80ef. Actual failed job logs prove collision.",
+        "first_run": 49716383265,
+        "job": 153149014670,
+        "source_head": "b9bf80ef7da9783809f08a343a6d48d9a38500c8",
+        "successor": 49716756315,
+        "successor_started": "2026-12-16T04:55:07Z",
+        "successor_job": 153167786420,
+        "successor_status": "in_progress at required edition reader build",
+        "effect": "Second compile now runs against corrected latest head; no duplicate additional trigger, old retry or competing shadow write. First run did not deposit image job.",
+        "evidence": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49716383265/job/153149014670"
+      }
     }
   ]
 }
