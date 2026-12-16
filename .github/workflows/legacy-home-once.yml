@@ -1,0 +1,50 @@
+name: Forward the legacy homepage once
+on:
+  push:
+    branches: [main]
+    paths: ['continuity/legacy-home.html']
+permissions:
+  contents: read
+concurrency:
+  group: daily-compiler-pages-deploy
+  cancel-in-progress: false
+jobs:
+  forward:
+    if: github.repository == 'gttome/Daily-AI-Brief-Compiler' && github.ref == 'refs/heads/main' && github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    environment: github-pages
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: continuity/legacy-home.html
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 1c79a3ebee69546afe3c9f8b114b239affac05e7
+          path: frozen
+          persist-credentials: false
+      - name: Require the live target, original homepage and unchanged archive
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fsS --max-time 40 --retry 2 'https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/' -o "$RUNNER_TEMP/current.html"
+          grep -q 'href="/Daily-AI-Brief-Compiler/briefs-archive/"' "$RUNNER_TEMP/current.html"
+          curl -fsS --max-time 40 --retry 2 'https://gttome.github.io/Daily-AI-Brief-Compiler/' -o "$RUNNER_TEMP/previous.html"
+          cmp "$RUNNER_TEMP/previous.html" frozen/site/index.html
+          test "$(git -C frozen rev-parse HEAD:site/index.html)" = f28b576d9a7b6c35ce28f6f50b5ecb9b357593d7
+          test "$(find frozen/site -type f | wc -l)" = 3387
+          test -z "$(find frozen/site -type l -print -quit)"
+          cp continuity/legacy-home.html frozen/site/index.html
+          test "$(git -C frozen diff --name-only -- site)" = site/index.html
+          test "$(du -sb frozen/site | cut -f1)" -lt 1073741824
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: frozen/site
+          include-hidden-files: true
+      - uses: actions/deploy-pages@v4
