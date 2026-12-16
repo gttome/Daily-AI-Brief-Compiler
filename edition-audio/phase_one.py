@@ -77,8 +77,17 @@ def figure(tag,row,key,site):
     return ''
 
 def render(page,plan,site,figures_only=False):
-    if not plan or 'data-brief-date="'+plan['date']+'"' not in page:
+    if not plan:
         return page
+    # latest.html can have an empty body date. Bind it to the complete
+    # same-day feedback set and all six sealed story IDs before rendering.
+    if 'data-brief-date="'+plan['date']+'"' not in page:
+        dates = re.findall(r'data-feedback-brief-date="([^"]*)"', page)
+        ids = set(re.findall(r'data-feedback-story-id="([^"]+)"', page))
+        if ('data-brief-date=""' not in page or len(dates)!=10 or
+                set(dates)!={plan['date']} or len(ids)!=10 or
+                len(plan['stories'])!=6 or not set(plan['stories'])<=ids):
+            return page
     flags=plan['enabled']
     raw=re.sub(r'<!--p1-figure-->.*?<!--/p1-figure-->','',page,flags=re.S)
     parts=re.split(r'(<div [^>]*data-feedback-story-id="[^"]+"[^>]*>)',raw)
