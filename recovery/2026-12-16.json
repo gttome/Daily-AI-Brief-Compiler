@@ -1229,10 +1229,10 @@
       "published_bytes": 74081637
     },
     "feature_totals": {
-      "partial": 22,
-      "pass": 11,
+      "partial": 24,
+      "pass": 12,
       "fail": 1,
-      "unverified": 10,
+      "unverified": 7,
       "blocked": 1
     },
     "phase_one": {
@@ -2777,6 +2777,12 @@
         "expected": "Business problem, observable outcome and limits lead on dated and six permanent surfaces.",
         "observed": "Both permanent page banners and archive cards use original technical-first descriptions; approved teaching examples appear only below image. Dated main-body content passes.",
         "next": "Repair presentation source via protected correction route; preserve accepted art, source and old URLs; retest."
+      },
+      {
+        "issue": "Feed timing and tracking-link verification gap",
+        "status": "OPEN",
+        "actual": "10/10 current Atom/JSON targets exact revision; first tracked RSS URL shell denied HTTP403/1010; RSS date appears in titles but no pubDate; current feed instant is 18:00Z, not actual early publication; 1080 older date comparisons absent.",
+        "next": "Check real reader tracking-link route and distinguish edition clock from publication clock. Use approved protected Sites correction only on confirmed defect."
       }
     ],
     "features": [
@@ -2882,15 +2888,16 @@
         "feature": 8,
         "name": "Top 10",
         "outcome": "partial",
-        "observed": "10 rank options and actual continuous automatic playback from rank1 to rank10 at 2x; sampled ranks 1,2,4,5,6,7,8,9,10 advancing without extra prompt. Rank3 was not caught in sample, full audio review not performed. Partial source scan/30 consumer searches missing.",
+        "observed": "10 rank options and actual continuous automatic playback from rank1 to rank10 at 2x; sampled ranks 1,2,4,5,6,7,8,9,10 advancing without extra prompt. Rank3 was not caught in sample, full audio review not performed. Partial source scan/30 consumer searches missing. Follow-up: Rank3 separately played and advanced 5.289 seconds at 2x, then automatically progressed to rank4. All ten ranks now sampled; separately initiated third, not proof of one continuous all-ten capture. Consumer-source gaps remain.",
         "next_action": "Confirm rank3 and complete ranking evidence, no duplicate production.",
         "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
-        "inspection_window_utc": "2026-12-16T06:25:50Z–06:43:21Z",
-        "environment": "Live Sites / Microsoft Windows not presumed; cloud Chrome desktop and protected exact-revision evidence where noted",
+        "inspection_window_utc": "2026-12-16T07:15:02Z–07:20:15Z",
+        "environment": "Live Sites / Microsoft Windows not presumed; cloud Chrome desktop and protected exact-revision evidence where noted; follow-up: public HTTPS and live cloud Chrome desktop.",
         "evidence": [
           "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/",
           "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c16efd90bb2736e1d611d46812f4b7d460ed3865/site/image-jobs/2026-12-16/release.json"
-        ]
+        ],
+        "followup_observed_at": "2026-12-16T07:20:15Z"
       },
       {
         "feature": 9,
@@ -2910,15 +2917,16 @@
         "feature": 10,
         "name": "Podcast recommendations",
         "outcome": "partial",
-        "observed": "Two distinct recommendations and publishers/durations shown, original links in sealed data; complete independent live destination/listening checks not performed.",
+        "observed": "Two distinct recommendations and publishers/durations shown, original links in sealed data; complete independent live destination/listening checks not performed. Follow-up: Both permanent podcast routes re-fetched HTTP200 exact revision; complete external listening remains unverified.",
         "next_action": "Resume only missing evidence; no duplicate publication.",
         "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
-        "inspection_window_utc": "2026-12-16T06:25:50Z–06:39:00Z",
-        "environment": "Live Sites / Microsoft Windows not presumed; cloud Chrome desktop and protected exact-revision evidence where noted",
+        "inspection_window_utc": "2026-12-16T07:15:02Z–07:20:15Z",
+        "environment": "Live Sites / Microsoft Windows not presumed; cloud Chrome desktop and protected exact-revision evidence where noted; follow-up: public HTTPS and live cloud Chrome desktop.",
         "evidence": [
           "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/",
           "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c16efd90bb2736e1d611d46812f4b7d460ed3865/site/image-jobs/2026-12-16/release.json"
-        ]
+        ],
+        "followup_observed_at": "2026-12-16T07:20:15Z"
       },
       {
         "feature": 11,
@@ -3119,16 +3127,17 @@
       {
         "feature": 25,
         "name": "Article and Page",
-        "outcome": "unverified",
-        "observed": "Valid/invalid Article and Page commands not exercised.",
+        "outcome": "partial",
+        "observed": "Valid/invalid Article and Page commands not exercised. Follow-up: Commands > Go to page successfully selected the third story and named Watchlist prompt; invalid spoken Article/Page inputs remain untested.",
         "next_action": "Resume only missing evidence; no duplicate publication.",
         "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
-        "inspection_window_utc": "2026-12-16T06:25:50Z–06:39:00Z",
-        "environment": "Live Sites / Microsoft Windows not presumed; cloud Chrome desktop and protected exact-revision evidence where noted",
+        "inspection_window_utc": "2026-12-16T07:15:02Z–07:20:15Z",
+        "environment": "Live Sites / Microsoft Windows not presumed; cloud Chrome desktop and protected exact-revision evidence where noted; follow-up: public HTTPS and live cloud Chrome desktop.",
         "evidence": [
           "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/",
           "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c16efd90bb2736e1d611d46812f4b7d460ed3865/site/image-jobs/2026-12-16/release.json"
-        ]
+        ],
+        "followup_observed_at": "2026-12-16T07:20:15Z"
       },
       {
         "feature": 26,
@@ -3176,15 +3185,18 @@
         "feature": 29,
         "name": "Streaming and seeking",
         "outcome": "partial",
-        "observed": "Full 180 media bytes checked via archive vault, one portable-loopback MP3 midtrack byte-range 206 bytes100000-101023/4360820 with exact 1024-byte match, decode duration545.071s. Live 206/content-range and actual player midtrack seek not independently exercised.",
+        "observed": "Full 180 media bytes checked via archive vault, one portable-loopback MP3 midtrack byte-range 206 bytes100000-101023/4360820 with exact 1024-byte match, decode duration545.071s. Live 206/content-range and actual player midtrack seek not independently exercised. Follow-up: Actual public alias and digest route returned 206 bytes100000–101023/4360820, identical 1024 bytes to full exact SHA-256 decoded file; direct R2 digest immutable cache verified. Actual Forward 15 seconds advanced 7.327→23.101s at 2x; midtrack native scrubber focus failure remains unverified.",
         "next_action": "Resume only missing evidence; no duplicate publication.",
         "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
-        "inspection_window_utc": "2026-12-16T06:25:50Z–06:39:00Z",
-        "environment": "Live Sites / Microsoft Windows not presumed; cloud Chrome desktop and protected exact-revision evidence where noted",
+        "inspection_window_utc": "2026-12-16T07:15:02Z–07:20:15Z",
+        "environment": "Live Sites / Microsoft Windows not presumed; cloud Chrome desktop and protected exact-revision evidence where noted; follow-up: public HTTPS and live cloud Chrome desktop.",
         "evidence": [
           "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/",
-          "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c16efd90bb2736e1d611d46812f4b7d460ed3865/site/image-jobs/2026-12-16/release.json"
-        ]
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c16efd90bb2736e1d611d46812f4b7d460ed3865/site/image-jobs/2026-12-16/release.json",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/podcasts/a5fd159255bfd5f6e1c3.mp3",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/83afefa1126a1a35f36757d121ba44adfe4ec7a05a584c9ddd366a3f3661aa6d.mp3"
+        ],
+        "followup_observed_at": "2026-12-16T07:20:15Z"
       },
       {
         "feature": 30,
@@ -3204,29 +3216,32 @@
         "feature": 31,
         "name": "Help and setup",
         "outcome": "partial",
-        "observed": "About/Build Your Own guidance inspected, keyboard disclosures tested; full Help setup and permission denial not exercised.",
+        "observed": "About/Build Your Own guidance inspected, keyboard disclosures tested; full Help setup and permission denial not exercised. Follow-up: Actual Help dialog included microphone setup and all commands; keyboard Enter on Close dismissed. Permission denial remains untested.",
         "next_action": "Resume only missing evidence; no duplicate publication.",
         "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
-        "inspection_window_utc": "2026-12-16T06:25:50Z–06:39:00Z",
-        "environment": "Live Sites / Microsoft Windows not presumed; cloud Chrome desktop and protected exact-revision evidence where noted",
+        "inspection_window_utc": "2026-12-16T07:15:02Z–07:20:15Z",
+        "environment": "Live Sites / Microsoft Windows not presumed; cloud Chrome desktop and protected exact-revision evidence where noted; follow-up: public HTTPS and live cloud Chrome desktop.",
         "evidence": [
           "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/",
           "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c16efd90bb2736e1d611d46812f4b7d460ed3865/site/image-jobs/2026-12-16/release.json"
-        ]
+        ],
+        "followup_observed_at": "2026-12-16T07:20:15Z"
       },
       {
         "feature": 32,
         "name": "Permanent URLs",
         "outcome": "partial",
-        "observed": "All six new live permanent URLs navigated, matching titles, image R2 digest and keyboard answer disclosure; Dec15 predecessor archive verified. Historical routes not independently re-exercised; no Pages checks per cutover.",
+        "observed": "All six new live permanent URLs navigated, matching titles, image R2 digest and keyboard answer disclosure; Dec15 predecessor archive verified. Historical routes not independently re-exercised; no Pages checks per cutover. Follow-up: Dec15 Sites date and six distinct permanent story links confirmed in actual HTTP200; no legacy host test.",
         "next_action": "Test representative historical routes on approved Sites only.",
         "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
-        "inspection_window_utc": "2026-12-16T06:25:50Z–06:43:21Z",
-        "environment": "Live Sites / Microsoft Windows not presumed; cloud Chrome desktop and protected exact-revision evidence where noted",
+        "inspection_window_utc": "2026-12-16T07:15:02Z–07:20:15Z",
+        "environment": "Live Sites / Microsoft Windows not presumed; cloud Chrome desktop and protected exact-revision evidence where noted; follow-up: public HTTPS and live cloud Chrome desktop.",
         "evidence": [
           "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/",
-          "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c16efd90bb2736e1d611d46812f4b7d460ed3865/site/image-jobs/2026-12-16/release.json"
-        ]
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c16efd90bb2736e1d611d46812f4b7d460ed3865/site/image-jobs/2026-12-16/release.json",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-15/"
+        ],
+        "followup_observed_at": "2026-12-16T07:20:15Z"
       },
       {
         "feature": 33,
@@ -3246,43 +3261,51 @@
         "feature": 34,
         "name": "Feeds",
         "outcome": "partial",
-        "observed": "Feed paths included in revision-bound byte check; semantic RSS/Atom/JSON unique IDs outstanding.",
+        "observed": "Feed paths included in revision-bound byte check; semantic RSS/Atom/JSON unique IDs outstanding. Follow-up: Actual parsed 119 unique RSS GUIDs and 1090 unique Atom/JSON IDs, 10/10 current date/link instants matching, all 10 permanent targets live HTTP200 revision. 1080 historical date comparisons missing; RSS no explicit pubDate; current timestamp 18:00Z later than actual release; query-tracked RSS link blocked by shell 403/1010 (canonical URL verified); actual tracking link browser usability remains unknown.",
         "next_action": "Resume only missing evidence; no duplicate publication.",
         "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
-        "inspection_window_utc": "2026-12-16T06:25:50Z–06:39:00Z",
-        "environment": "Live Sites / Microsoft Windows not presumed; cloud Chrome desktop and protected exact-revision evidence where noted",
+        "inspection_window_utc": "2026-12-16T07:15:02Z–07:20:15Z",
+        "environment": "Live Sites / Microsoft Windows not presumed; cloud Chrome desktop and protected exact-revision evidence where noted; follow-up: public HTTPS and live cloud Chrome desktop.",
         "evidence": [
           "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/",
-          "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c16efd90bb2736e1d611d46812f4b7d460ed3865/site/image-jobs/2026-12-16/release.json"
-        ]
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c16efd90bb2736e1d611d46812f4b7d460ed3865/site/image-jobs/2026-12-16/release.json",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/daily-feed.xml",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/feed.xml",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/feed.json",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/?dab_source=rss"
+        ],
+        "followup_observed_at": "2026-12-16T07:20:15Z"
       },
       {
         "feature": 35,
         "name": "Social sharing",
-        "outcome": "unverified",
-        "observed": "Social share links not exercised.",
+        "outcome": "partial",
+        "observed": "Social share links not exercised. Follow-up: Flow article Share popup generated exact encoded LinkedIn destination and copied story permalink; button UI incremented visible share count 0→1 (internal test only; no external publication). Other targets untested.",
         "next_action": "Resume only missing evidence; no duplicate publication.",
         "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
-        "inspection_window_utc": "2026-12-16T06:25:50Z–06:39:00Z",
-        "environment": "Live Sites / Microsoft Windows not presumed; cloud Chrome desktop and protected exact-revision evidence where noted",
+        "inspection_window_utc": "2026-12-16T07:15:02Z–07:20:15Z",
+        "environment": "Live Sites / Microsoft Windows not presumed; cloud Chrome desktop and protected exact-revision evidence where noted; follow-up: public HTTPS and live cloud Chrome desktop.",
         "evidence": [
           "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/",
           "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c16efd90bb2736e1d611d46812f4b7d460ed3865/site/image-jobs/2026-12-16/release.json"
-        ]
+        ],
+        "followup_observed_at": "2026-12-16T07:20:15Z"
       },
       {
         "feature": 36,
         "name": "Calendar",
-        "outcome": "unverified",
-        "observed": "ICS validity/time zone not parsed in this invocation.",
-        "next_action": "Resume only missing evidence; no duplicate publication.",
+        "outcome": "pass",
+        "observed": "ICS validity/time zone not parsed in this invocation. Follow-up: Actual downloaded generated ICS verified VCALENDAR 2.0, VEVENT UID, 09:00 floating-local time, 5min, 30 daily occurrences, URL and alarm. Google link explicitly America/Chicago; no event created.",
+        "next_action": null,
         "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
-        "inspection_window_utc": "2026-12-16T06:25:50Z–06:39:00Z",
-        "environment": "Live Sites / Microsoft Windows not presumed; cloud Chrome desktop and protected exact-revision evidence where noted",
+        "inspection_window_utc": "2026-12-16T07:15:02Z–07:20:15Z",
+        "environment": "Live Sites / Microsoft Windows not presumed; cloud Chrome desktop and protected exact-revision evidence where noted; follow-up: public HTTPS and live cloud Chrome desktop.",
         "evidence": [
           "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/",
-          "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c16efd90bb2736e1d611d46812f4b7d460ed3865/site/image-jobs/2026-12-16/release.json"
-        ]
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c16efd90bb2736e1d611d46812f4b7d460ed3865/site/image-jobs/2026-12-16/release.json",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/subscribe/"
+        ],
+        "followup_observed_at": "2026-12-16T07:20:15Z"
       },
       {
         "feature": 37,
@@ -3330,15 +3353,16 @@
         "feature": 40,
         "name": "Analytics",
         "outcome": "unverified",
-        "observed": "No genuine audience analytics evidence; usage unknown.",
+        "observed": "No genuine audience analytics evidence; usage unknown. Follow-up: Internal share UI test increased display count; never include that count as genuine reader engagement.",
         "next_action": "Resume only missing evidence; no duplicate publication.",
         "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
-        "inspection_window_utc": "2026-12-16T06:25:50Z–06:39:00Z",
-        "environment": "Live Sites / Microsoft Windows not presumed; cloud Chrome desktop and protected exact-revision evidence where noted",
+        "inspection_window_utc": "2026-12-16T07:15:02Z–07:20:15Z",
+        "environment": "Live Sites / Microsoft Windows not presumed; cloud Chrome desktop and protected exact-revision evidence where noted; follow-up: public HTTPS and live cloud Chrome desktop.",
         "evidence": [
           "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/",
           "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c16efd90bb2736e1d611d46812f4b7d460ed3865/site/image-jobs/2026-12-16/release.json"
-        ]
+        ],
+        "followup_observed_at": "2026-12-16T07:20:15Z"
       },
       {
         "feature": 41,
@@ -3386,15 +3410,17 @@
         "feature": 44,
         "name": "Historical readers",
         "outcome": "partial",
-        "observed": "Dec15 predecessor verified 27 packs/3387 paths; earlier historical reader live interactions not re-exercised.",
+        "observed": "Dec15 predecessor verified 27 packs/3387 paths; earlier historical reader live interactions not re-exercised. Follow-up: Dec15 date/6 permanent story links are live; complete historical playback/zoom not retested.",
         "next_action": "Resume only missing evidence; no duplicate publication.",
         "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
-        "inspection_window_utc": "2026-12-16T06:25:50Z–06:39:00Z",
-        "environment": "Live Sites / Microsoft Windows not presumed; cloud Chrome desktop and protected exact-revision evidence where noted",
+        "inspection_window_utc": "2026-12-16T07:15:02Z–07:20:15Z",
+        "environment": "Live Sites / Microsoft Windows not presumed; cloud Chrome desktop and protected exact-revision evidence where noted; follow-up: public HTTPS and live cloud Chrome desktop.",
         "evidence": [
           "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/",
-          "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c16efd90bb2736e1d611d46812f4b7d460ed3865/site/image-jobs/2026-12-16/release.json"
-        ]
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c16efd90bb2736e1d611d46812f4b7d460ed3865/site/image-jobs/2026-12-16/release.json",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-15/"
+        ],
+        "followup_observed_at": "2026-12-16T07:20:15Z"
       },
       {
         "feature": 45,
@@ -3489,7 +3515,142 @@
       "verified_publication": 1,
       "fully_verified_editions": 0,
       "trial": "TRIAL, 0 qualified dates, fallback-guard and duplicate evidence present; formal result at first due invocation after 15:00 CT. Morning window not yet due. No retirements."
-    }
+    },
+    "followup_0715": {
+      "observed_at": "2026-12-16T07:20:15Z",
+      "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
+      "environment": "Actual public HTTPS GET plus Chrome cloud desktop; no emulator/device claim. No deployment, extra job or archive transfer.",
+      "current_dated_exact_readback": {
+        "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/",
+        "http": 200,
+        "bytes": 75595,
+        "sha256": "35a78bfaa7b25c0e325bfe78eaedcdf08a94ff723e287b9cec410e8c6551bfdf",
+        "matches_selector": true
+      },
+      "feeds": {
+        "expected": "RSS, Atom and JSON parse; unique IDs, coherent dates and matching actual current targets",
+        "observed": {
+          "rss_items": 119,
+          "rss_unique_guids": 119,
+          "rss_title_date_guid_route_match": 119,
+          "rss_pubdate_fields": 0,
+          "atom_items": 1090,
+          "atom_unique_ids": 1090,
+          "json_items": 1090,
+          "json_unique_ids": 1090,
+          "atom_json_identical_ID_sets": true,
+          "atom_json_current_link_and_instant_matches": 10,
+          "older_missing_date_or_comparison_fields": 1080,
+          "atom_json_mismatching_link_or_parsed_date": 0,
+          "current_permanent_targets_http_200": 10,
+          "current_permanent_targets_exact_revision": 10,
+          "current_instant": "2026-12-16T18:00:00Z (future relative to observed 06:08Z release; actual publication clock not proven by feed timestamp)",
+          "rss_tracking_link_probe": "403 error code 1010 in shell both on ordinary and X-Brief-Source GET; direct unparameterized dated page HTTP 200 and hash exact; browser tracking link not tested. Access limitation, not verified application defect."
+        },
+        "links": [
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/daily-feed.xml",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/feed.xml",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/feed.json",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/?dab_source=rss"
+        ],
+        "status": "PARTIAL"
+      },
+      "calendar": {
+        "expected": "Valid generated ICS, local time semantics, unique stable event identity and correct Sites destination; no event created",
+        "observed": "Actual rendered Calendar reminder default 09:00 local (Dec16-Jan14, 30 days); Google URL ctz=America/Chicago, 09:00-09:05, COUNT=30 and correct encoded Sites link. Apple option generated an actual downloaded valid iCalendar text: VCALENDAR 2.0, one VEVENT, stable UID, DTSTAMP current, floating-local DTSTART 20261216T090000, DURATION PT5M, RRULE FREQ=DAILY;COUNT=30, TRANSP TRANSPARENT, VALARM PT0S, folded description/URL decode to exact Sites home with calendar_personal source. Source suffix in UID is an identifier only, not a host link. No calendar or notification created.",
+        "links": [
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/subscribe/"
+        ],
+        "status": "PASS"
+      },
+      "streaming": {
+        "expected": "Actual 206, exact content-range, same bytes as full hashed file, immutable digest route and player seeking",
+        "observed": {
+          "story": "dec16-flow-agent-preview",
+          "track": "podcast",
+          "logical_path": "briefs/2026-12-16/audio/podcasts/a5fd159255bfd5f6e1c3.mp3",
+          "alias_http": 206,
+          "content_range": "bytes 100000-101023/4360820",
+          "range_bytes": 1024,
+          "range_sha256": "638e17aa937d889ff681dfe76ee54edb2dd3529d7a14797ff450d9f583a19b47",
+          "complete_http": 200,
+          "complete_bytes": 4360820,
+          "complete_sha256": "83afefa1126a1a35f36757d121ba44adfe4ec7a05a584c9ddd366a3f3661aa6d",
+          "range_matches_complete": true,
+          "direct_digest_http": 206,
+          "direct_digest_cache": "public, max-age=31536000, immutable",
+          "alias_cache": "no-cache",
+          "decoded_in_browser_seconds": 545.044331,
+          "player_command": "Forward 15 seconds",
+          "before_seconds": 7.327005,
+          "after_seconds": 23.100746,
+          "rate": 2,
+          "midtrack_scrubber": "Not completed; native focus was lost."
+        },
+        "status": "PARTIAL",
+        "links": [
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/podcasts/a5fd159255bfd5f6e1c3.mp3",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/83afefa1126a1a35f36757d121ba44adfe4ec7a05a584c9ddd366a3f3661aa6d.mp3"
+        ]
+      },
+      "reader_controls": {
+        "rank3": {
+          "expected": "Actual advancing rank 3 and auto progression",
+          "observed": "Short selected rank3 audio cf3a0294bba4a37f62a57628.mp3, 9.109333s, readyState4, 2x, t=5.288905s and unpaused; automatically progressed to rank4. With prior sample all ranks were observed in actual playback, though rank3 was separately initiated.",
+          "status": "PASS for rank3 only"
+        },
+        "page_navigation": {
+          "expected": "Valid and invalid Article/Page commands",
+          "observed": "Touch/keyboard Commands > Go to page > third story opened correct openpilot Short chapter and audio 6e16b8b1d90bfc5f2fecec00.mp3; named Watchlist opened correct Yes/Skip prompt, clicked Yes, then End edition restored End of the edition. Invalid inputs and spoken commands unavailable; Watchlist audio completion not observed.",
+          "status": "PARTIAL"
+        },
+        "help": {
+          "expected": "Reader help and keyboard dismissal plus permission denial",
+          "observed": "Reader Help dialog displayed microphone setup, Stop/Continue, jump, numbered article, named page, speed and both end commands; Close activated by Enter, dialog hidden. Microphone permission and denial not exercised.",
+          "status": "PARTIAL"
+        },
+        "share": {
+          "expected": "Encoded sharing destinations and real target; no unsolicited publishing",
+          "observed": "Flow story Share opened real popup: LinkedIn destination URL percent-encoded the exact permanent Sites link; clipboard read contained exact same permanent URL. Opening share UI itself increased displayed count 0→1, an internal monitor test, not genuine readership, and no social publication was made. External social targets not opened.",
+          "status": "PARTIAL"
+        },
+        "historical": {
+          "expected": "Historical dated page and durable permanent links",
+          "observed": "Dec15 current Sites URL returned HTTP200 revision matching current selector, correct dated title and six distinct permanent story links; specific historical audio/zoom and all old paths not retested.",
+          "status": "PARTIAL",
+          "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-15/"
+        }
+      },
+      "operations": {
+        "late_top10_run": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49736681851",
+        "late_top10_result": "discover completed, publish job skipped (not a new public release or consumer search evidence)",
+        "daily_report_run": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49738983596",
+        "daily_report_result": "reconcile success; canonical AAR remains PARTIAL with prior Sites closeout retained",
+        "main_head": "09baa20d9817f36e4e0622811463be4ef83ad39f",
+        "old_correction": "Confirmed current reading-copy-correction.yml job still condition false; no active eligible correction PR, no old workflow retries.",
+        "private_rights": "Existing private report version read; unchanged partial Dec16, no new actionable evidence; fallback not competing at read. No report write.",
+        "trial": "Prior genuine collisions and fallback already recorded. Morning and formal assessment not yet due. No retirement."
+      },
+      "storage": {
+        "final_selector_sequence": 3,
+        "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
+        "matching_history_branch": "3e5f49192aa16bcb9b7a17dcb293ae8ac88a79e9",
+        "media_grant_head": "bbe0d1d27f34d94b1824dfeaaf31eb492da2f1f9",
+        "private_marker_exact_sha256_recheck": true,
+        "private_packs_canonical": 30,
+        "private_pack_bytes_canonical": 904203878,
+        "private_folder_listed_pack_count": 33,
+        "private_folder_listed_pack_bytes": 973675989,
+        "private_folder_total_listed_files": 41,
+        "private_folder_total_listed_bytes": 977184898,
+        "folder_listed_nonshared": 41,
+        "extra_pack_bytes": 69472111,
+        "extra_snapshot_bytes": 401942,
+        "known_collision": "Already recorded; preserve canonical verified marker and unmarked extras, no additional transfer.",
+        "capacity": "Unknown; no new paid overflow or destructive cleanup."
+      }
+    },
+    "current_AAR_commit": "6ccbb6b6340c2f373b65e2a41266c8667dfd42e2"
   },
   "private_drive_recovery": {
     "status": "VERIFIED_READBACK",
@@ -3511,6 +3672,25 @@
     "failed_checks": [],
     "collision": "The monitor transfer completed after reporting archive pending while the legacy fallback was already building. Fallback wrote three duplicate packs and one snapshot but no marker; monitor-owned marker remains canonical. See consolidation collision record.",
     "additional_cost": "none observed",
-    "privacy": "No private folder identifier, file identifier, contents or report data recorded publicly."
+    "privacy": "No private folder identifier, file identifier, contents or report data recorded publicly.",
+    "monitor_marker_revalidated_at": "2026-12-16T07:20:15Z",
+    "current_listed_folder_totals": {
+      "final_selector_sequence": 3,
+      "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
+      "matching_history_branch": "3e5f49192aa16bcb9b7a17dcb293ae8ac88a79e9",
+      "media_grant_head": "bbe0d1d27f34d94b1824dfeaaf31eb492da2f1f9",
+      "private_marker_exact_sha256_recheck": true,
+      "private_packs_canonical": 30,
+      "private_pack_bytes_canonical": 904203878,
+      "private_folder_listed_pack_count": 33,
+      "private_folder_listed_pack_bytes": 973675989,
+      "private_folder_total_listed_files": 41,
+      "private_folder_total_listed_bytes": 977184898,
+      "folder_listed_nonshared": 41,
+      "extra_pack_bytes": 69472111,
+      "extra_snapshot_bytes": 401942,
+      "known_collision": "Already recorded; preserve canonical verified marker and unmarked extras, no additional transfer.",
+      "capacity": "Unknown; no new paid overflow or destructive cleanup."
+    }
   }
 }
