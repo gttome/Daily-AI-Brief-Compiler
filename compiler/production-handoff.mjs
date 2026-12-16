@@ -1,3 +1,4 @@
+import {verifyClaims} from './claim-runtime.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import {createHash} from 'node:crypto';
@@ -37,6 +38,8 @@ export function ensureRanking(dir,edition){
 
 // Apply only to the reader copy, after verifying the immutable selection.
 export function readerBundle(dir,bundle){
+  const proof=path.join(dir,'percentage-evidence.json');
+  verifyClaims(bundle,fs.existsSync(proof)?read(proof):null);
   const requestBytes=fs.readFileSync(path.join(dir,'preseal-video-request.json'));
   const receipt=read(path.join(dir,'preseal-video-receipt.json'));
   verifyPresealReceipt({requestBytes,receipt,bundle});
