@@ -2,8 +2,8 @@
   "schema_version": "daily-compiler-recovery-v1",
   "edition_date": "2026-12-16",
   "cycle_date": "2026-12-15",
-  "recorded_at": "2026-12-16T02:23:57Z",
-  "result": "VIDEO_GATE_RECOVERED_READER_BUILD_IN_PROGRESS",
+  "recorded_at": "2026-12-16T02:55:04Z",
+  "result": "STAGING_REPAIR_MERGED_PENDING_RETEST",
   "protected_main_commit": "613f2aa98fe8fabe9a591244649622fbea6448de",
   "immediate_recovery": {
     "workflow": "bundle-ready-signal",
@@ -406,5 +406,14 @@
       "live_directory_status": "Pending final deployment. No live result inferred from the registry or December 15 site."
     },
     "observed_at": "2026-12-16T02:23:57Z"
+  },
+  "staging_recovery": {
+    "failed_run": 49699834690,
+    "step": "Verify isolated reader delivery before Sites activation",
+    "failure": "Incomplete reader",
+    "repair_pr": 586,
+    "protected_main": "c40582aeefcc5620618ad389e477abb43215a78c",
+    "phase_one_commit": "cc9f162b766d6497fd8be4886a902a09442ef5c1",
+    "action": "Inline recovery is issuing the same-edition ready signal. Do not duplicate. Verify the next protected staging run and phase-one coverage before activation. Preserve the accepted video receipt and exact sealed digest."
   }
 }
