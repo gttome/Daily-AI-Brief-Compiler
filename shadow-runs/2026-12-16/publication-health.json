@@ -2,7 +2,7 @@
   "schema_version": "daily-compiler-publication-health-v1",
   "edition_date": "2026-12-16",
   "status": "BLOCKED_PUBLICATION",
-  "observed_at": "2026-12-16T02:11:58.456Z",
+  "observed_at": "2026-12-16T02:50:58.322Z",
   "events": [
     {
       "status": "BLOCKED_PUBLICATION",
@@ -17,19 +17,26 @@
       "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49699166622",
       "observed_at": "2026-12-16T02:11:58.456Z",
       "attempt": 1
+    },
+    {
+      "status": "BLOCKED_PUBLICATION",
+      "stage": "PUBLICATION_PIPELINE",
+      "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49699834690",
+      "observed_at": "2026-12-16T02:50:58.322Z",
+      "attempt": 1
     }
   ],
   "outstanding_blocker": {
-    "stage": "VIDEO_PLAYBACK",
-    "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49699166622",
-    "first_observed_at": "2026-12-16T02:11:58.456Z",
-    "next_action": "Reselect only failed videos from actual publisher-reviewed backups; require advancing duration-matched signed-out player."
+    "stage": "PUBLICATION_PIPELINE",
+    "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49699834690",
+    "first_observed_at": "2026-12-16T02:50:58.322Z",
+    "next_action": "Inspect first failed protected stage and retry only safe idempotent operations."
   },
   "last_recorded_blocker": {
     "status": "BLOCKED_PUBLICATION",
-    "stage": "VIDEO_PLAYBACK",
-    "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49699166622",
-    "observed_at": "2026-12-16T02:11:58.456Z",
+    "stage": "PUBLICATION_PIPELINE",
+    "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49699834690",
+    "observed_at": "2026-12-16T02:50:58.322Z",
     "attempt": 1
   },
   "public_reader_verified": false,

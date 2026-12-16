@@ -14,6 +14,19 @@
         "issues": [],
         "advisory": true
       }
+    },
+    {
+      "run": "49699834690",
+      "attempt": "1",
+      "digest": "a42f03e25baad33f8a71a8246319df06187a64c7840ce835fb44cc17738a0c14",
+      "verified": false,
+      "observed_at": "2026-12-16T02:50:59.542Z",
+      "stage": "PUBLICATION_PIPELINE",
+      "optional": null,
+      "preflight": {
+        "issues": [],
+        "advisory": true
+      }
     }
   ],
   "incidents": [
@@ -36,6 +49,16 @@
       "reason": null,
       "publication_recovered_at": null,
       "seconds_to_reader": null
+    },
+    {
+      "stage": "PUBLICATION_PIPELINE",
+      "run": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49699834690",
+      "attempt": 1,
+      "observed_at": "2026-12-16T02:50:58.322Z",
+      "occurrence": 1,
+      "reason": null,
+      "publication_recovered_at": null,
+      "seconds_to_reader": null
     }
   ],
   "priorities": [
@@ -45,6 +68,13 @@
       "prevention": "Check signed-out advancing playback before lock",
       "recovery": "Review the next distinct qualified reserve and preserve other selections",
       "evidence": "preseal-video-receipt.json"
+    },
+    {
+      "stage": "PUBLICATION_PIPELINE",
+      "count": 1,
+      "prevention": "Identify the first failing command",
+      "recovery": "Compare live and archived hashes before resuming the affected stage",
+      "evidence": "postpublish-integrity.json"
     },
     {
       "stage": "VIDEO_PLAYBACK",
