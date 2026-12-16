@@ -2,7 +2,7 @@
   "schema_version": "daily-compiler-recovery-v1",
   "edition_date": "2026-12-16",
   "cycle_date": "2026-12-15",
-  "recorded_at": "2026-12-16T02:19:42Z",
+  "recorded_at": "2026-12-16T02:23:57Z",
   "result": "VIDEO_GATE_RECOVERED_READER_BUILD_IN_PROGRESS",
   "protected_main_commit": "613f2aa98fe8fabe9a591244649622fbea6448de",
   "immediate_recovery": {
@@ -198,5 +198,213 @@
     "aar_path": "daily/2026-12-15/combined.json",
     "aar_status": "Not yet assembled at this checkpoint. Preserve these causes and retest results for the cycle reporter.",
     "next_action": "Verify the staged reader, job digest and final image delivery separately. No activation before six approvals. The earlier publication-health failure remains historical evidence until reconciled with the new receipts."
+  },
+  "phase_one_handoff_review": {
+    "scope": "Sealed handoff only. Public tests pending activation of the final approved data revision.",
+    "edition_date": "2026-12-16",
+    "cycle_date": "2026-12-15",
+    "source_head": "c412b3e5874c3d4aed691ab7b8391fb29ac412a8",
+    "protected_main": "613f2aa98fe8fabe9a591244649622fbea6448de",
+    "reader_run": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49699834690",
+    "evidence": [
+      "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c412b3e5874c3d4aed691ab7b8391fb29ac412a8/shadow-runs/2026-12-16/editorial/phase-one.json",
+      "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c412b3e5874c3d4aed691ab7b8391fb29ac412a8/shadow-runs/2026-12-16/edition-bundle.json",
+      "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c412b3e5874c3d4aed691ab7b8391fb29ac412a8/shadow-runs/2026-12-16/editorial/in-practice.json",
+      "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c412b3e5874c3d4aed691ab7b8391fb29ac412a8/shadow-runs/2026-12-16/editorial/podcasts.json",
+      "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/613f2aa98fe8fabe9a591244649622fbea6448de/compiler/reader-adapter.mjs",
+      "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/613f2aa98fe8fabe9a591244649622fbea6448de/edition-audio/phase_one.py"
+    ],
+    "editorial_minutes_added": null,
+    "findings": [
+      "All six handoff IDs and URLs agree across Phase One, podcasts and In Practice. There are twelve distinct but templated companion descriptions. Timing and actual track readback pending.",
+      "Two leads repeat In Practice descriptions, with no measurable outcome target. The second puts technical implementation in the opening. The limitations repeat a generic sentence.",
+      "Six exercises vary case count and topic but repeat the same activity and output. Three book URLs disagree with the sealed mappings. The renderer requires a matching href to insert each exercise.",
+      "Closing activity references two real stories. Spoken counts and figures await final verification. The staged handoff marks figures off. Verify the final image manifest enables all six after pixel review."
+    ],
+    "book_mismatches": [
+      {
+        "id": "dab-story-compiler-2026-12-16-dec16-openpilot-model-card",
+        "observed": "https://leanpub.com/genaipro",
+        "expected": "https://leanpub.com/genaipromptingguide"
+      },
+      {
+        "id": "dab-story-compiler-2026-12-16-dec16-flow-agent-preview",
+        "observed": "https://leanpub.com/GenAILearn",
+        "expected": "https://leanpub.com/genaipromptingguide"
+      },
+      {
+        "id": "dab-story-compiler-2026-12-16-dec16-agent-iteration-ledger",
+        "observed": "https://leanpub.com/genaipro",
+        "expected": "https://leanpub.com/GenAILearn"
+      }
+    ],
+    "status": "AWAITING_PRIMARY_CORRECTION_AND_RENDERED_RETEST",
+    "owner": "Existing compiler and sole image worker for final figure bindings. No source lease transfer.",
+    "next_action": "Reconcile the proposed fields with the owner’s current accepted handoff on the protected correction path. Preserve all selections, URLs and valid media. Retest the affected summaries, narrations, transcripts, book blocks, exercises and timings. No second publication for an enhancement.",
+    "proposed_fields_by_story": {
+      "dab-story-compiler-2026-12-16-dec16-go-review-ai-changes": {
+        "book": "https://leanpub.com/reliablegenerativeai",
+        "podcast": "How Go’s review policy assigns responsibility when submissions rise faster than accepted changes.",
+        "deepDive": "Prepare a change explanation and evidence a reviewer can check before accepting a patch.",
+        "nextTask": "Invent a one-line change to a form. Write a review comment explaining one edge case the author missed.",
+        "expectedOutput": "An annotated change with a question and a test that would answer it."
+      },
+      "dab-story-compiler-2026-12-16-dec16-browser-agent-eval": {
+        "book": "https://leanpub.com/reliable-context-engineering",
+        "podcast": "What Perplexity’s browser benchmarks measure and where vendor scores leave uncertainty.",
+        "deepDive": "Separate research, reversible edits and commitments in a small test plan.",
+        "nextTask": "Draw the steps from comparing two prices to confirming an order. Mark the first step that would spend money.",
+        "expectedOutput": "An annotated decision map with one approval boundary."
+      },
+      "dab-story-compiler-2026-12-16-dec16-openpilot-model-card": {
+        "book": "https://leanpub.com/genaipromptingguide",
+        "podcast": "Which parts of the openpilot evaluation allow a fair comparison between versions?",
+        "deepDive": "Check what the model card establishes and where human oversight remains necessary.",
+        "nextTask": "Use the published model card to find two results. Compare the test populations and units before comparing their values.",
+        "expectedOutput": "A two-row evidence table and one sentence explaining whether the comparison holds."
+      },
+      "dab-story-compiler-2026-12-16-dec16-lyria4-editing-boundaries": {
+        "book": "https://leanpub.com/genaipromptingguide",
+        "podcast": "What Lyria’s editing tools and watermark tell a creator about a generated track.",
+        "deepDive": "Identify the provenance and review details a team should retain for a music draft.",
+        "nextTask": "Sketch a 15-second soundtrack on paper. Divide it into three segments and change just the middle segment to suit a second audience.",
+        "expectedOutput": "Two cue sheets showing the exact edit and what stays fixed."
+      },
+      "dab-story-compiler-2026-12-16-dec16-flow-agent-preview": {
+        "book": "https://leanpub.com/genaipromptingguide",
+        "podcast": "How Flow combines planning and editing, and where access and credit limits matter.",
+        "deepDive": "Plan a short sequence with explicit review points before spending credits.",
+        "nextTask": "Draw three frames of an imaginary product demo. Swap the order of two frames and identify one continuity error.",
+        "expectedOutput": "A corrected storyboard with the continuity rule written beneath it.",
+        "agentLead": "A marketing team loses time redoing video drafts that skip required shots. Give the agent a three-shot brief and measure how many shots the reviewer accepts on the first pass.",
+        "limitation": "Google Labs describes a desktop preview for eligible Ultra subscribers that consumes credits. The acceptance rate is a proposed team measure. Google does not promise a specific result.",
+        "technicalNote": "Keep a shot list with source assets, continuity rules and a limit on revisions. Require approval before another render."
+      },
+      "dab-story-compiler-2026-12-16-dec16-agent-iteration-ledger": {
+        "book": "https://leanpub.com/GenAILearn",
+        "podcast": "Why a workflow can reach its step limit after an external action has already succeeded.",
+        "deepDive": "Record an operation ID and decide when to pause, check the result or retry.",
+        "nextTask": "Role-play a missing order confirmation with a colleague or on paper. Write one response if the order exists and another if its status is unknown.",
+        "expectedOutput": "Two customer updates and a rule for escalating an uncertain order.",
+        "agentLead": "An order agent can submit the same order twice when a confirmation goes missing. Teach it to check the order record before retrying and count duplicate orders in ten paper simulations.",
+        "limitation": "An n8n community contributor describes the recovery pattern. The exercise measures simulated outcomes and does not establish a production success rate.",
+        "technicalNote": "Persist a stable operation ID and pending status before the call. Reconcile unknown outcomes with the receiving system before any repeat attempt."
+      }
+    },
+    "scan": {
+      "report": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/4c23de9d12399a122b000c4b8d7dc3580e7818b0/signals/ai-topic-top10/2026-12-15.json",
+      "dispositions": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/4c23de9d12399a122b000c4b8d7dc3580e7818b0/signals/ai-topic-top10/2026-12-15-media-review.md",
+      "aar": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/4c23de9d12399a122b000c4b8d7dc3580e7818b0/signals/ai-topic-top10/2026-12-15.aar.json",
+      "status": "partial",
+      "ranks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "source_ids": [
+        {
+          "id": "top10-article-apple-ml-research",
+          "outcome": "no_new_item"
+        },
+        {
+          "id": "top10-article-cmu-school-news",
+          "outcome": "no_new_item"
+        },
+        {
+          "id": "top10-article-mit-technology-review-ai",
+          "outcome": "blocked"
+        },
+        {
+          "id": "top10-article-ai2-news",
+          "outcome": "no_new_item"
+        },
+        {
+          "id": "top10-article-pai-reports",
+          "outcome": "no_new_item"
+        },
+        {
+          "id": "top10-article-turing-institute-news",
+          "outcome": "no_new_item"
+        },
+        {
+          "id": "top10-article-oecd-ai-publications",
+          "outcome": "no_new_item"
+        },
+        {
+          "id": "top10-article-quantumblack-insights",
+          "outcome": "rejected"
+        },
+        {
+          "id": "top10-article-lilian-weng",
+          "outcome": "rejected"
+        },
+        {
+          "id": "top10-article-ahead-of-ai",
+          "outcome": "rejected"
+        },
+        {
+          "id": "top10-article-chip-huyen",
+          "outcome": "no_new_item"
+        },
+        {
+          "id": "top10-article-machine-learning-mastery",
+          "outcome": "no_new_item"
+        },
+        {
+          "id": "top10-article-marktechpost",
+          "outcome": "no_new_item"
+        },
+        {
+          "id": "top10-article-kdnuggets",
+          "outcome": "rejected"
+        },
+        {
+          "id": "top10-article-the-decoder",
+          "outcome": "no_new_item"
+        },
+        {
+          "id": "top10-article-axios-ai-plus",
+          "outcome": "duplicate"
+        },
+        {
+          "id": "top10-podcast-exponential-view",
+          "outcome": "no_new_item"
+        },
+        {
+          "id": "top10-podcast-big-technology",
+          "outcome": "no_new_item"
+        },
+        {
+          "id": "top10-video-lex-fridman",
+          "outcome": "blocked"
+        },
+        {
+          "id": "top10-video-andrej-karpathy",
+          "outcome": "blocked"
+        },
+        {
+          "id": "top10-video-ai-explained",
+          "outcome": "blocked"
+        },
+        {
+          "id": "top10-video-matthew-berman",
+          "outcome": "blocked"
+        }
+      ],
+      "registered_additions": 22,
+      "distinct_dated_attempts": 22,
+      "matching_destinations_in_main": 22,
+      "scope": "Dated bounded access records only. Five blocked, twelve without a new item, four rejected, one duplicate. Three complete KDnuggets originals and one partial Raschka article provide four unique leads. No ranked discovery from the additions. Axios duplicates rank 1.",
+      "pilot": "The separate pilot n8n thread at rank 10 is the same original as the sealed Agent Skills article. No causal selection claim.",
+      "live_directory_status": "Pending final deployment. No live result inferred from the registry or December 15 site."
+    },
+    "observed_at": "2026-12-16T02:23:57Z"
   }
 }
