@@ -2,7 +2,7 @@
   "schema_version": "daily-compiler-recovery-v1",
   "edition_date": "2026-12-16",
   "cycle_date": "2026-12-15",
-  "recorded_at": "2026-12-16T04:55:33Z",
+  "recorded_at": "2026-12-16T05:18:16Z",
   "result": "READER_PLAYBACK_PASSED_SUCCESSOR_RUNNING",
   "protected_main_commit": "613f2aa98fe8fabe9a591244649622fbea6448de",
   "immediate_recovery": {
@@ -645,5 +645,71 @@
       "missing_verified_revisions": 0
     },
     "next_action": "Continue existing protected retest. Verify staged handoff and sole image worker, final activation, Phase One 45 checks, Sources, private archive, rights and complete AAR after actual final release. No new dispatch or old retry."
+  },
+  "staging_receipt_collision_monitor": {
+    "observed_at": "2026-12-16T05:18:16Z",
+    "failed_run": 49716383265,
+    "attempt": 1,
+    "job": 153149014670,
+    "exact_error": "Persist parity receipts push rejected non-fast-forward at 04:55:01 UTC; failure receipt push also rejected. Source head changed to b9bf80ef via duplicate reissue of the unchanged digest. Prior isolated playback verification step succeeded 04:51:32 UTC; R2 verification 135 objects/61,154,917 bytes.",
+    "advisory_defect": "The Top 10 readback step calls the public reader before images/final activation; ten routes were unverified (old bytes/404). It is continue-on-error, not the blocking failure. Verify the exact staged ranking locally and final public routes after image activation. Future protected fix should pass explicit loopback base in staged verify and retain independent final live verification; no new build or PR in competition with current staging.",
+    "active": {
+      "run": 49716756315,
+      "job": 153167786420,
+      "status": "in_progress",
+      "started": "2026-12-16T04:55:07Z",
+      "reader_build_started": "2026-12-16T04:57:53Z",
+      "source_head": "b9bf80ef7da9783809f08a343a6d48d9a38500c8",
+      "main": "eb1f8e598ee907e849eb6615875112bb6c54f516"
+    },
+    "duplicate_record": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/893afa9aa0899cabec3ce0b6a8dcee1b2e789aca/consolidation/v1/2026-12-16/duplicate.json",
+    "storage": {
+      "grant_head": "6b31d9f47e4d29ff5994d1b1b49608291b139e31",
+      "grants": 5,
+      "distinct_objects": 259,
+      "authorized_bytes": 140673540,
+      "incremental_versus_prior_monitor_bytes": 17713096,
+      "authorized_unreferenced_new_bytes": 139578614,
+      "github_kib": 1703727,
+      "delta_from_baseline_kib": 1631,
+      "actual_bucket_bytes": null,
+      "capacity": null,
+      "published_new_objects": 0,
+      "scope": "Fifth grant 135 objects 61,154,917 bytes read back by actual failed staging run. Union deduplicated across grants, not bucket usage. No additional paid storage allowed."
+    },
+    "archive": {
+      "owner_only": true,
+      "predecessor": "2026-12-15",
+      "history": "1c79a3ebee69546afe3c9f8b114b239affac05e7",
+      "marker_readback": true,
+      "snapshot_hash_match": true,
+      "pack_names_and_exact_sizes_match": true,
+      "packs": 27,
+      "pack_bytes": 834731767,
+      "snapshot_bytes": 1044153,
+      "missing_verified_versions": 0
+    },
+    "live": {
+      "edition": "2026-12-15",
+      "history": "1c79a3ebee69546afe3c9f8b114b239affac05e7",
+      "previous_five_routes_exact_match": true,
+      "dec16_http": 404,
+      "phase_one_live": "blocked until actual final activation",
+      "image_job_absent": true
+    },
+    "pilot": {
+      "top10_actual_21_attempts": 21,
+      "blocked": 7,
+      "no_new_item": 9,
+      "qualified": 1,
+      "rejected": 3,
+      "duplicate": 1,
+      "unique_leads": 2,
+      "new_rank_discovery": 1,
+      "compiler_lane": "No separate 21-disposition receipt located in sealed bundle/source audit/editorial directory at current head; no pilot IDs in inspected/eligible ledger. n8n Top10 rank10 original matches selected Skills story, causal selection unknown. Do not backfill invented prelock evidence. Check final source census and pilot directory after handoff.",
+      "standing22": "Prior recovery record retains actual 22/22 attempts and source outcomes."
+    },
+    "ownership": "Primary and Guard task last runs failed; exact active protected compile continues. No competing semantic writes. No verified staged job yet, prior image owner completed without generation. Keep guard and rights fallback enabled; no trial pass, future assessment not yet due.",
+    "next_action": "Monitor active successor to exact staged job; no reissue. Verify final images, public bytes, Sources/Phase One, archive and report only when actual activation occurs."
   }
 }
