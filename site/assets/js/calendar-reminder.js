@@ -1,4 +1,4 @@
-const homepage = 'https://gttome.github.io/Daily-AI-Brief-Compiler/?dab_source=calendar_personal';
+const homepage = 'https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/?dab_source=calendar_personal';
 const pad = n => String(n).padStart(2, '0');
 const localStamp = d => `${d.getFullYear()}${pad(d.getMonth()+1)}${pad(d.getDate())}T${pad(d.getHours())}${pad(d.getMinutes())}00`;
 export function reminderDuration(quantity=1,period='months') {
