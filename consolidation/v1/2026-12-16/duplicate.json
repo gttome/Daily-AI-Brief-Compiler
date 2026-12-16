@@ -1,0 +1,25 @@
+{
+  "schema_version": "consolidation-duplicate-v1",
+  "edition": "2026-12-16",
+  "phase": "TRIAL",
+  "observed_at": "2026-12-16T22:10:17-06:00",
+  "event": "concurrent_repair_collision",
+  "scope": "protected narration playback readback under the existing Sites content security policy",
+  "first_repair": {
+    "pull_request": "https://github.com/gttome/Daily-AI-Brief-Compiler/pull/588",
+    "head": "356c05e7ac57914740b68f2b72842cad375338ca",
+    "outcome": "validated_and_merged"
+  },
+  "duplicate_repair": {
+    "pull_request": "https://github.com/gttome/Daily-AI-Brief-Compiler/pull/589",
+    "head": "c75205b722d86a5fb8d802798a3506a36e0fcf0d",
+    "outcome_at_observation": "open_with_validation_running"
+  },
+  "production_impact": "No public activation occurred. The previous verified edition remained live. A fresh sealed-bundle retest was queued from the merged repair.",
+  "coordination_action": "Do not advance the superseded duplicate repair. Verify the merged repair through the fresh compile and close or leave the duplicate unmerged under its existing owner.",
+  "fallback_intervention": false,
+  "evidence": [
+    "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49710995529",
+    "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49715833938"
+  ]
+}
