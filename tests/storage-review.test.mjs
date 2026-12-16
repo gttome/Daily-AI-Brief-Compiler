@@ -21,6 +21,7 @@ test('reporter checks time before full provenance checkout and restricts staging
  const flow=readFileSync('.github/workflows/daily-operations-report.yml','utf8');
  assert.ok(flow.indexOf('id: chicago')<flow.indexOf('uses: actions/checkout'));
  assert.match(flow,/checkout@v4\s+if: steps.chicago.outputs.go == 'true'/);
- assert.match(flow,/storage-review.py" \|\| echo/);
+ assert.match(flow,/storage_status.py" \|\| echo/);
+ assert.doesNotMatch(flow,/storage-review\.py|release_audit\.py|split_delivery\.py/);
  assert.equal(readFileSync('edition-audio/stage.py','utf8').match(/staged_only=True/g).length,2);
 });

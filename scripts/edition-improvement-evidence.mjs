@@ -99,3 +99,44 @@ export function renderEditionImprovementEvidence(r){
    '- Existing recovery receipt: '+(r.recovery?'recorded; inspect the edition-scoped recovery JSON for actual runner and outcome.':'not recorded.')]),
   ''].join('\n');
 }
+
+
+/** Cutover proof is separate from staging and from the 45 live feature outcomes.
+ * The independent monitor writes actual final-selector readback in the dated
+ * recovery receipt. Missing evidence stays unknown; a green job is insufficient.
+ */
+export function sitesCompilerPublicationProof(date,e,hashes={}){
+ if(date<'2026-12-16')return null;
+ const current=k=>e[k]?.edition_date===date?e[k]:null;
+ const state=current('compiler-state'),compile=current('compile-receipt'),job=current('image-job');
+ const release=current('image-release'),manifest=current('image-manifest'),recovery=current('recovery-receipt');
+ const p=recovery?.sites_final_live_verification??recovery?.sites_reporting_recovery?.final_reader;
+ const hex=(v,n)=>typeof v==='string'&&v.length===n&&/^[a-f0-9]+$/.test(v);
+ const img=release?.images, entries=p?.entries;
+ const base='https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/';
+ if(state?.state!=='SHADOW_VERIFIED'||state.reader_parity?.result!=='PASS'||state.bundle?.status!=='BUNDLE_READY'||
+    compile?.result!=='PASS'||!hex(compile.bundle_sha256,64)||state.bundle.digest!==compile.bundle_sha256||
+    release?.result!=='RELEASED_VERIFIED'||release.deployed_pages_url!==base||
+    release.original_bundle_sha256!==compile.bundle_sha256||job?.source?.bundle_sha256!==compile.bundle_sha256||
+    !hex(job?.source?.commit_sha,40)||release.original_source_commit_sha!==job.source.commit_sha||
+    !hex(hashes['image-job'],64)||release.immutable_job_sha256!==hashes['image-job']||
+    manifest?.job_sha256!==hashes['image-job']||release.protected_oct8_objects_verified!==17||
+    !Array.isArray(img)||img.length!==6||new Set(img.map(i=>i.story_id)).size!==6||
+    !Array.isArray(manifest?.images)||manifest.images.length!==6||
+    p?.stage!=='final'||!hex(p.history,40)||!hex(p.selector_commit,40)||!Number.isSafeInteger(p.sequence)||
+    !Number.isFinite(Date.parse(p.checked_at))||!Number.isFinite(Date.parse(release.verified_at))||
+    Date.parse(p.checked_at)<Date.parse(release.verified_at)||
+    !entries||typeof entries!=='object'||Array.isArray(entries)||
+    !Number.isSafeInteger(p.passed)||p.passed!==p.expected||p.passed!==Object.keys(entries).length||
+    !Object.values(entries).every(v=>hex(v,64)))return null;
+ const required=['index.html','latest.html','sources/index.html','data/media.json',
+  'briefs/'+date+'/index.html','briefs/'+date+'/trending-topics/index.html','briefs/'+date+'/audio/readiness.json',
+  'image-jobs/'+date+'/release.json','image-jobs/index.json'];
+ if(!required.every(route=>hex(entries[route],64))||
+    !img.every(i=>hex(i.sha256,64)&&i.delivery_url===base+'media/'+i.sha256+'.png'&&
+      entries[i.route]===i.sha256&&hex(entries['stories/'+date+'/'+i.story_id+'/index.html'],64)&&
+      manifest.images.some(m=>m.story_id===i.story_id&&m.sha256===i.sha256&&m.accepted_locked===true)))return null;
+ return {history:p.history,selector_commit:p.selector_commit,sequence:p.sequence,stage:p.stage,
+   checked_at:p.checked_at,passed:p.passed,expected:p.expected,proof_scope:'FINAL_SELECTOR_BYTES_ONLY',
+   release_run:release.actions_run_url,dated_url:base+'briefs/'+date+'/'};
+}

@@ -1,4 +1,4 @@
-import {editionImprovementEvidence,renderEditionImprovementEvidence} from './edition-improvement-evidence.mjs';
+import {editionImprovementEvidence,renderEditionImprovementEvidence,sitesCompilerPublicationProof} from './edition-improvement-evidence.mjs';
 import {summarizeNov02Evidence} from './nov02-evidence-summary.mjs';
 // Read-only evidence compiler: no network, image generation, site publication, scheduler or AI calls.
 import fs from 'node:fs';
@@ -45,7 +45,7 @@ const minutes=(from,to)=>{
  const a=Date.parse(from||''),b=Date.parse(to||'');
  return Number.isFinite(a)&&Number.isFinite(b)&&b>=a?Number(((b-a)/60000).toFixed(2)):null;
 };
-function compilerAar(cycle,date,e){
+function compilerAar(cycle,date,e,hashes={}){
  const state=validFor(e['compiler-state'],date)?e['compiler-state']:null;
  const producer=validFor(e['producer-receipt'],date)?e['producer-receipt']:null;
  const compile=validFor(e['compile-receipt'],date)?e['compile-receipt']:null;
@@ -82,8 +82,9 @@ function compilerAar(cycle,date,e){
      'UNATTENDED_SOURCE_ATTESTED':'UNPROVEN';
  const seen=!!(state||producer||compile);
  const publicChecks=integrity?.live_http_and_sha256;
- const datedUrl='https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/'+date+'/';
- const publicProof=integrity?.result==='PASS'&&integrity.mode==='postdeploy'&&
+ const datedUrl=(date>='2026-12-16'?'https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/':'https://gttome.github.io/Daily-AI-Brief-Compiler/')+'briefs/'+date+'/';
+ const sitesProof=sitesCompilerPublicationProof(date,e,hashes);
+ const publicProof=date>='2026-12-16'?!!sitesProof:integrity?.result==='PASS'&&integrity.mode==='postdeploy'&&
    integrity.oct8_protected_count===17&&Array.isArray(publicChecks)&&
    publicChecks.some(x=>x.url===datedUrl&&x.status===200&&/^[a-f0-9]{64}$/.test(x.sha256||''));
  const verified=state?.state==='SHADOW_VERIFIED'&&
@@ -140,6 +141,7 @@ function compilerAar(cycle,date,e){
   compiler_state:state?.state??null,
   compile_result:compile?.result??null,
   published_reader_url:verified?datedUrl:null,
+  ...(date>='2026-12-16'?{sites_final_byte_verification:sitesProof}:{}),
   oct8_protected_objects_verified:integrity?.oct8_protected_count??null,
   articles_total:verified?6:null,
   articles_focus_mix_verified:verified?'SOURCE_RECEIPT_ONLY':null,
@@ -283,7 +285,7 @@ function imageAar(cycle,date,e,hashes={}){
 export function compileDailyReports({cycleDate,evidence={},hashes={}}){
  const date=datePlusOne(cycleDate);
  // Missing or stale evidence can never be silently adopted for a different edition.
- const compiler=compilerAar(cycleDate,date,evidence);
+ const compiler=compilerAar(cycleDate,date,evidence,hashes);
  const images=imageAar(cycleDate,date,evidence,hashes);
  const top10=summarizeTop10(cycleDate,date,evidence,hashes);
  compiler.top10_discovery={report_status:top10.report_status,handoff_status:top10.handoff_status,
