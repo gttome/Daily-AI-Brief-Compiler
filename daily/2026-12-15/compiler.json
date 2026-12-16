@@ -1494,9 +1494,34 @@
     "image_scheduler_origin_attested": false,
     "image_efficiency": {
       "measurement_window": true,
-      "first_pass_accepted": null,
-      "total_attempts": null,
-      "per_image": null,
+      "first_pass_accepted": 6,
+      "total_attempts": 6,
+      "per_image": [
+        {
+          "story_id": "dec16-go-review-ai-changes",
+          "attempts": 1
+        },
+        {
+          "story_id": "dec16-browser-agent-eval",
+          "attempts": 1
+        },
+        {
+          "story_id": "dec16-openpilot-model-card",
+          "attempts": 1
+        },
+        {
+          "story_id": "dec16-lyria4-editing-boundaries",
+          "attempts": 1
+        },
+        {
+          "story_id": "dec16-flow-agent-preview",
+          "attempts": 1
+        },
+        {
+          "story_id": "dec16-agent-iteration-ledger",
+          "attempts": 1
+        }
+      ],
       "target_first_pass": 4,
       "target_total_attempts": 8,
       "target_max_attempts_per_image": 2,
@@ -1504,9 +1529,9 @@
       "quality_floor_unchanged": true
     },
     "image_review": {
-      "semantic_review_completed_at": null,
-      "review_record_commit_at": null,
-      "review_merge_at": null
+      "semantic_review_completed_at": "2026-12-16T06:13:02.105718+00:00",
+      "review_record_commit_at": "2026-12-16T06:19:26.000Z",
+      "review_merge_at": "2026-12-16T06:19:26.000Z"
     },
     "usage_percent": null,
     "usage_caveat": "No inferred usage or cost; use independently provided usage evidence only."
@@ -1589,7 +1614,7 @@
     "report_status": "partial",
     "handoff_status": "RECEIVED_SNAPSHOT_BOUND",
     "search_status": "NOT_OBSERVED",
-    "source_commit": "5b5468eeec383473f42753f58998956e6f705864",
+    "source_commit": "707becd2bf581af541fdd8db2d502d7eac1095b8",
     "report_sha256": "d5af00d15685ddf16f887c79db14465ac33e5f474f3f0a45aa070d518faacade"
   },
   "edition_improvement_evidence": {
@@ -1862,7 +1887,7 @@
       "edition_date": "2026-12-16",
       "cycle_date": "2026-12-15",
       "recorded_at": "2026-12-16T05:51:02Z",
-      "result": "READER_STAGED_SIX_LOCAL_EXPORTS_AWAITING_UPLOAD_APPROVAL",
+      "result": "RELEASED_VERIFIED_IMAGES_24_REVIEWED_MONITOR_CLOSEOUT_PENDING",
       "protected_main_commit": "613f2aa98fe8fabe9a591244649622fbea6448de",
       "immediate_recovery": {
         "workflow": "bundle-ready-signal",
@@ -2735,7 +2760,7 @@
         "outstanding": "Six actual final approved images, actual Sites activation and exact final bytes, 45-feature and Phase One tests, Sources including standing22 and pilot21, independent archive, private comparison and full combined AAR. No publication claim."
       },
       "image_r2_release_recovery": {
-        "observed_at": "2026-12-16 06:07:48 UTC",
+        "observed_at": "2026-12-16 06:15:30 UTC",
         "owner_token": "images-dec16-bzyu4198jmf",
         "metadata_pr": 590,
         "protected_merge": "5eb81e75f7fe96e75cf333f09a1e7351ea12c897",
@@ -2745,13 +2770,100 @@
         "seven_r2_upload_and_sha256_readbacks": "PASS",
         "fullsize_and_320_saved_pixel_review": "PASS",
         "native_regenerations": 0,
-        "public_status": "NOT_VERIFIED",
+        "public_status": "RELEASED_VERIFIED",
         "candidate_history": "a006044c8ce85b52ec3e65741424618ac37e9ac1",
         "candidate_sequence": 2,
-        "actual_public_history": "1c79a3ebee69546afe3c9f8b114b239affac05e7",
-        "actual_dated_http": 404,
-        "diagnosis": "Original release worker active in publish_reader images readback. Exact candidate raw homepage passes SHA-256; local read-only execution of deployed worker source selects candidate successfully. Actual Sites endpoint retains prior revision; no cause claimed and no host change or competing writer. Preserve original run and images. Do not retry old jobs.",
-        "next_action": "Continue actual release worker; inspect adoption/readback and rollback result. Host owner may need to diagnose actual selector fetch/caching after terminal result. Then finish 24 saved capture reviews and final receipts."
+        "actual_public_history": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
+        "actual_dated_http": 200,
+        "diagnosis": "Initial host adoption lag resolved in the original release worker's bounded readback; no host changes, duplicate dispatches or old retries. Root cause unknown.",
+        "next_action": "Image delivery complete; preserve accepted manifest and R2 hashes. Existing monitor: check final history/media and new private Drive recovery snapshot/pack hashes/restore; complete 45-feature/Phase One and Sources interaction checks, review second video duration discrepancy, narration rights and unified AAR. Do not regenerate or republish images.",
+        "final_history": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
+        "final_sequence": 3,
+        "visual_24": "VISUAL_24_VERIFIED",
+        "page_screenshots_inspected": 14,
+        "context_screenshots_inspected": 24,
+        "capture_artifact_id": 16968213337,
+        "closeout_pr": 591,
+        "release_conclusion": "success",
+        "closeout_pr_status": "MERGED",
+        "closeout_merge": "0af59229612bc6a5c69b3e322dac505dac0fae01",
+        "closeout_ci_run": 49733564757,
+        "all_final_selector_entries_exact_match": 31,
+        "worker_phase": "PUBLISHED_COMPLETE",
+        "lease_status": "RELEASED",
+        "reporting_limits": [
+          "Missing separately persisted original host/pre-native observations; remain null",
+          "Legacy image AAR validator demands Git binary-stage commit, incompatible with R2-only production; record null, never fake a Git stage"
+        ],
+        "image_role_status": "COMPLETE"
+      },
+      "sites_reporting_recovery": {
+        "status": "PROTECTED_REPORTING_CORRECTION_PR_OPEN",
+        "observed_at": "2026-12-16 06:17:02 UTC",
+        "workflow": "daily-operations-report",
+        "run_id": 49732969913,
+        "attempt": 1,
+        "job_id": 153203224329,
+        "source_main": "5eb81e75f7fe96e75cf333f09a1e7351ea12c897",
+        "failed_step": "Reconcile previous 14 cycles without publication triggers",
+        "failure_at": "2026-12-16T06:14:42Z",
+        "failure": "package-offline-unified-aar.mjs:50 attempts git show of intentionally R2-only PNG external-image-packages/2026-12-16/images/dec16-go-review-ai-changes.png; exit 128. Report commit 9898976ee51e2c373a75715c1eb5b1cf6de14d9f had already pushed. Optional legacy catalog assertion failed but was caught.",
+        "report_cycle": "2026-12-15",
+        "final_reader": {
+          "history": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
+          "selector_commit": "db0bd741071f2b241d9ecd60efa52279ef08634e",
+          "sequence": 3,
+          "stage": "final",
+          "checked_at": "2026-12-16 06:17:02 UTC",
+          "method": "Independent HTTPS GET X-Brief-Source:1 and SHA-256; all selector entries 200 and exact matching X-Brief-Revision and hashes",
+          "passed": 31,
+          "expected": 31,
+          "entries": {
+            "briefs-archive/index.html": "1635bc484e25ea85ddb9ca0d8aff533124db09fe4ea8543911d853101d6d642a",
+            "briefs/2026-12-16/audio/readiness.json": "bc68d7caeb14e933777682ca43ababa8f0d494c3561df427a552d0cc9f0e7369",
+            "briefs/2026-12-16/index.html": "35a78bfaa7b25c0e325bfe78eaedcdf08a94ff723e287b9cec410e8c6551bfdf",
+            "briefs/2026-12-16/trending-topics/index.html": "918292769d3680af20edc877436254aea2e16f8ddcb0721444711fe85a7e528b",
+            "daily-feed.xml": "41dc1992a14ef56d818162641bd2e6c0df3123d479ea7878a4b1255652e8c384",
+            "data/archive-index.json": "b8f084f79479a0eaead6b8fd33d937e769597f5efbb290b7e12c9d21514258ee",
+            "feed.json": "5670c5be51b62dd68c3174f24ff038380f1192a01c44751a4ff1358d5ad7ce96",
+            "feed.xml": "aa45100bd8c32deda879a3d96da0767eb1e4d34709a22f1b0b71017fc56619ca",
+            "index.html": "119dd457198d8e09ad6b8919686e9d866ab4e5d72d460546fa8008a5681c581f",
+            "latest.html": "1d86664e34a82f0a76cc5c84a31ddb64023e224328be747bc4f05eca64250c80",
+            "podcasts/2026-12-16/ai-coding-agents-vs-your-ai-career/index.html": "de8836aea1fadf4ad674b443bfcca9bbd8cca3bd291cd9e94da7ba5262569e2b",
+            "podcasts/2026-12-16/comma-launches-openpilot-1-0-with-an-end-to-end-model/index.html": "93b99638688b0830015d3332fa5bbab0d511fb2eb99ad5326941e30c0f6c19d1",
+            "sources/index.html": "1fd9493722851674f81d76a39c376be1c388cf4a77b935f94353a903f6d172b9",
+            "stories/2026-12-16/dec16-agent-iteration-ledger/index.html": "135b47b93a8a39235ae8308635fa20d28a280e05689a787effd0e3e7526c6818",
+            "stories/2026-12-16/dec16-browser-agent-eval/index.html": "4f8c5a786919022de7b2181903546b82aa5ef104f8d289a65ad1f11e71e22986",
+            "stories/2026-12-16/dec16-flow-agent-preview/index.html": "1a8e03549ada997e4f2f349e0bfac29779390c276dcde1dbfa2d4cf3a300aa38",
+            "stories/2026-12-16/dec16-go-review-ai-changes/index.html": "dd896b9b85e7ae5381a85e65fcb83875b067a19e1d0175e5c29eb95a7a07dfea",
+            "stories/2026-12-16/dec16-lyria4-editing-boundaries/index.html": "0cab169ae2f5f9f94da32589f4202e22ab2384754271788764fe60bb0fa3eab6",
+            "stories/2026-12-16/dec16-openpilot-model-card/index.html": "5e18fac75e86e2e8de821058822318f728c85d1d5b441ebef681308d0baf2176",
+            "subscribe/index.html": "1a8bfd609716379d793a6ccebc5c2724c678e2b0d69845ff4c8b669a86241f87",
+            "videos/2026-12-16/agent-skills/index.html": "649cd97dc60b7467429277160ed6eae1475400ff9ca0146e18636033d4ec4726",
+            "videos/2026-12-16/general/index.html": "af181fb0cbad685352d97f7f7d79c93d3a4379eeb67cb0a6aee366b3a1cd88d8",
+            "image-jobs/index.json": "d6e32e73dbdbb7dd606123a3f7a4e8c459e90c397983d6439a10f1b3521d632b",
+            "image-jobs/2026-12-16/release.json": "826c7e53ddbb1ba0eaa05af7b083e6a7850f898ac77a1d61c8db067bcf3ea290",
+            "data/media.json": "c5922898e98342b0f7c58c77db9fc75f100e0e03e79e868f512b8c8e62199237",
+            "briefs/images/2026-12-16/dab-edition-2026-12-16-m01.png": "7cd8e4a11d17bf1af91b6b84c18686a24d2784756a5ae495955b431af06cdf16",
+            "briefs/images/2026-12-16/dab-edition-2026-12-16-m02.png": "4a268d035fadedeaf49687aef0b939f058d2973710e1a74a0f205ba3ead22540",
+            "briefs/images/2026-12-16/dab-edition-2026-12-16-m10.png": "39e1c4e4bbd098ca97ab69a6420ab92add4264f9a7e2aba263fd23de3b42be21",
+            "briefs/images/2026-12-16/dab-edition-2026-12-16-m11.png": "3973eacdd017b6108229c0647004da36391da91eb1aa8527fbf1a1bee87be536",
+            "briefs/images/2026-12-16/dab-edition-2026-12-16-m12.png": "3ede47c8242804d95c382cee398aef5b3ab7dafd77c8ed0956effb647df3e0f7",
+            "briefs/images/2026-12-16/dab-edition-2026-12-16-m14.png": "798b38bc684b690798d5a336a6701463ecebf118060ed2977575fa07a6943e85"
+          },
+          "image_count": 6,
+          "semantic_tests": "not performed by webhook"
+        },
+        "repair_scope": "Reporting pipeline only, preserve PR 591 and live selector; no repeat of old run, no binaries copied to Git/Pages/Releases, no duplicate producer; protected PR only. Independent monitor owns Drive archive and comprehensive closeout.",
+        "correction_pr": 592,
+        "correction_head": "78b503685b0b4d2c2ef74ddf031e1bef66b9d85a",
+        "local_validation": {
+          "tests_passed": 24,
+          "tests_total": 24,
+          "actual_sealed_job_and_final_bytes": "compiler publication VERIFIED, full rollup PARTIAL",
+          "ruby_yaml_parser": "unavailable locally; protected CI required"
+        },
+        "next": "Wait for exact-head CI and approved merge; existing report reconciler automatically follows main push. No replay of failed run. Read back final combined AAR, preserve other writers."
       }
     },
     "compiler_timing": {

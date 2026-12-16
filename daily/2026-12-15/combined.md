@@ -1,12 +1,12 @@
 **🟨 RELEASE PARTIAL**
-**TOP 10 PARTIAL** · **🟨 COMPILER UNVERIFIED** · **🟦 IMAGES 6/6 RELEASED** · **🟨 VISUAL QA NOT YET VERIFIED**
+**TOP 10 PARTIAL** · **🟨 COMPILER UNVERIFIED** · **🟦 IMAGES 6/6 RELEASED** · **🟪 VISUAL QA 24/24 PASS**
 
 # Daily AI Brief — Unified Production After-Action Report
 **Edition:** December 16, 2026 · **Production evening:** 2026-12-15 · **Timezone:** America/Chicago
 **Primary public reader:** [Open 2026-12-16 Brief](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/2026-12-16/) · **Repository:** [Daily-AI-Brief-Compiler](https://github.com/gttome/Daily-AI-Brief-Compiler)
 
 > **IMPORTANT — VERIFIED PRODUCTION RESULT**
-> **Executive release result: PARTIAL.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **NOT_OBSERVED**. Compiler public status: **NOT VERIFIED**. Image release: **RELEASED_VERIFIED**. Direct 24-context visual quality: **not yet evidenced**. Autonomous completion: **UNPROVEN**. Missing evidence must not be promoted to a success claim.
+> **Executive release result: PARTIAL.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **NOT_OBSERVED**. Compiler public status: **NOT VERIFIED**. Image release: **RELEASED_VERIFIED**. Direct 24-context visual quality: **24/24 PASS**. Autonomous completion: **UNPROVEN**. Missing evidence must not be promoted to a success claim.
 
 **🕒 Production stage durations:** **Top 10 40m 01s** · **Compiler final seal window 210m 51s** · **Premium Images Not independently recorded** (evidence-bounded elapsed times; the start/end events differ).
 
@@ -18,8 +18,8 @@
 
 Compiler final seal window: 210m 51s. Compiler state start to public verification: 260m 21s. Observed execution and final seal windows are distinct.
 Image capability route preflight: NOT OBSERVED; scheduler origin remains UNPROVEN.
-Image efficiency: Unknown/6 first-pass accepts; Unknown total attempts. Approved prospective efficiency target: at least 4/6 first-pass and no more than 8 total attempts, strictly advisory, with unchanged quality floor.
-Image review completed: Not recorded; review-record commit: Not recorded; protected review merge: Not recorded.
+Image efficiency: 6/6 first-pass accepts; 6 total attempts. Approved prospective efficiency target: at least 4/6 first-pass and no more than 8 total attempts, strictly advisory, with unchanged quality floor.
+Image review completed: 2026-12-16T06:13:02.105718+00:00; review-record commit: 2026-12-16T06:19:26.000Z; protected review merge: 2026-12-16T06:19:26.000Z.
 Eligible source indexes: 481; editorial inspections reported: 13 (2.7%); inaccessible in editorial audit: 0; explicitly unreviewed IDs: 468; unclassified editorial IDs: 0. Automated index parsing is separate from editorial inspection and cannot substantiate exhaustive freshness claims.
 
 Registered video sources: 91; attempted this edition: 91; unattempted: 0; enabled: 91; qualification-only: 0; sources yielding candidate URLs: 0. Status: REPORTED_ALL_ATTEMPTED. Attempt evidence is not automatic proof of source-content review or playback.
@@ -128,10 +128,10 @@ One edition at a time. Missing evidence is not zero. Trend claims require compar
 | Image scheduled-to-final-review window | **Not independently recorded** | Only with a saved one-cycle schedule anchor; does not attest exact generation start |
 | Executor-observed generation-to-final-review | **Not independently recorded** | Only if the worker recorded a same-execution clock before its first native call; not independently verified provider runtime |
 | Accepted premium PNGs | **6 / 6** | Exact package and public release hashes |
-| Native image generation attempts | **Not reported** | Image worker AAR; no estimation |
-| Rejected candidates | **Not reported** | Image worker AAR |
+| Native image generation attempts | **6** | Image worker AAR; no estimation |
+| Rejected candidates | **0** | Image worker AAR |
 | Final worker checkpoint reconciliation | **MISMATCH** | Oct25+ verifies exact generation count, per-story attempts, six accepted story/image/hash bindings and final release |
-| Saved visual contexts | **Unverified** | Dated/permanent desktop/mobile review |
+| Saved visual contexts | **24 / 24 PASS** | Dated/permanent desktop/mobile review |
 | Public SHA-256 checks | **45** | Image release receipt |
 | October 8 immutable history | **17 / 17** | Independent content-preservation checks |
 | **Owner-reported weekly Work usage for this run** | **Not reported** | No per-cycle usage supplied |
@@ -153,7 +153,7 @@ flowchart TD
   classDef done fill:#dff6eb,color:#165c39,stroke:#168052,stroke-width:2px
   classDef uncertain fill:#fef3c7,color:#804c14,stroke:#d99412,stroke-width:2px
   class A,B,C,D uncertain
-  class E,F,G uncertain
+  class E,F,G done
   class T uncertain
 ```
 
@@ -319,7 +319,7 @@ Report, source-readback and search receipts are separate observations. Snapshot 
 
 ## First export and native effort
 
-First-native accepts: Unknown/6 (target ≥4). Native calls: Unknown (target ≤8). Rejections: Unknown. Export-only re-exports: Unknown. Work usage: Unknown.
+First-native accepts: 6/6 (target ≥4). Native calls: 6 (target ≤8). Rejections: 0. Export-only re-exports: Unknown. Work usage: Unknown.
 First-export margins measured: 0/6. Margin failures: Unknown.
 
 | Story | First-export inset L/T/R/B px | 320 px check | Export-only re-exports | Evidence |
@@ -333,34 +333,34 @@ First-export margins measured: 0/6. Margin failures: Unknown.
 
 ## Per-context live image findings
 
-Live image hashes verified: 6 / 6. Contexts: 0 passed, 0 issue(s), 24 gap(s) out of 24. Capture is not semantic inspection.
+Live image hashes verified: 6 / 6. Contexts: 24 passed, 0 issue(s), 0 gap(s) out of 24. Capture is not semantic inspection.
 
 | Exact target | Result | Finding or gap |
 |---|---|---|
-| dec16-go-review-ai-changes:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec16-go-review-ai-changes:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec16-go-review-ai-changes:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec16-go-review-ai-changes:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec16-browser-agent-eval:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec16-browser-agent-eval:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec16-browser-agent-eval:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec16-browser-agent-eval:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec16-openpilot-model-card:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec16-openpilot-model-card:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec16-openpilot-model-card:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec16-openpilot-model-card:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec16-lyria4-editing-boundaries:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec16-lyria4-editing-boundaries:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec16-lyria4-editing-boundaries:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec16-lyria4-editing-boundaries:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec16-flow-agent-preview:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec16-flow-agent-preview:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec16-flow-agent-preview:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec16-flow-agent-preview:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec16-agent-iteration-ledger:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec16-agent-iteration-ledger:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec16-agent-iteration-ledger:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec16-agent-iteration-ledger:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec16-go-review-ai-changes:dated_brief:desktop | PASS | At 320 px I can point to the orange cross enlarged in the central brass lens. The lens enlarges an orange cross. Its author should explain the change and its tests even when an AI tool drafted it. The complete illustration is visible within the article width; labels and enlarge controls are separate and clear. |
+| dec16-go-review-ai-changes:dated_brief:mobile | PASS | At 320 px I can point to the orange cross enlarged in the central brass lens. The lens enlarges an orange cross. Its author should explain the change and its tests even when an AI tool drafted it. The complete illustration is visible within the article width; labels and enlarge controls are separate and clear. |
+| dec16-go-review-ai-changes:permanent_story:desktop | PASS | At 320 px I can point to the orange cross enlarged in the central brass lens. The lens enlarges an orange cross. Its author should explain the change and its tests even when an AI tool drafted it. The complete illustration is visible within the article width; labels and enlarge controls are separate and clear. |
+| dec16-go-review-ai-changes:permanent_story:mobile | PASS | At 320 px I can point to the orange cross enlarged in the central brass lens. The lens enlarges an orange cross. Its author should explain the change and its tests even when an AI tool drafted it. The complete illustration is visible within the article width; labels and enlarge controls are separate and clear. |
+| dec16-browser-agent-eval:dated_brief:desktop | PASS | At 320 px I can point to the orange barrier in front of the sealed envelope. The pencil and eraser identify a reversible draft. The striped barrier marks where a person decides whether to send the message. The complete illustration is visible within the article width; labels and enlarge controls are separate and clear. |
+| dec16-browser-agent-eval:dated_brief:mobile | PASS | At 320 px I can point to the orange barrier in front of the sealed envelope. The pencil and eraser identify a reversible draft. The striped barrier marks where a person decides whether to send the message. The complete illustration is visible within the article width; labels and enlarge controls are separate and clear. |
+| dec16-browser-agent-eval:permanent_story:desktop | PASS | At 320 px I can point to the orange barrier in front of the sealed envelope. The pencil and eraser identify a reversible draft. The striped barrier marks where a person decides whether to send the message. The complete illustration is visible within the article width; labels and enlarge controls are separate and clear. |
+| dec16-browser-agent-eval:permanent_story:mobile | PASS | At 320 px I can point to the orange barrier in front of the sealed envelope. The pencil and eraser identify a reversible draft. The striped barrier marks where a person decides whether to send the message. The complete illustration is visible within the article width; labels and enlarge controls are separate and clear. |
+| dec16-openpilot-model-card:dated_brief:desktop | PASS | At 320 px I can point to the two blue paths split above the film frames. One route is straight and the other bends sharply. Compare the test conditions before ranking the results. The complete illustration is visible within the article width; labels and enlarge controls are separate and clear. |
+| dec16-openpilot-model-card:dated_brief:mobile | PASS | At 320 px I can point to the two blue paths split above the film frames. One route is straight and the other bends sharply. Compare the test conditions before ranking the results. The complete illustration is visible within the article width; labels and enlarge controls are separate and clear. |
+| dec16-openpilot-model-card:permanent_story:desktop | PASS | At 320 px I can point to the two blue paths split above the film frames. One route is straight and the other bends sharply. Compare the test conditions before ranking the results. The complete illustration is visible within the article width; labels and enlarge controls are separate and clear. |
+| dec16-openpilot-model-card:permanent_story:mobile | PASS | At 320 px I can point to the two blue paths split above the film frames. One route is straight and the other bends sharply. Compare the test conditions before ranking the results. The complete illustration is visible within the article width; labels and enlarge controls are separate and clear. |
+| dec16-lyria4-editing-boundaries:dated_brief:desktop | PASS | At 320 px I can point to the coral middle passage in the bottom waveform. The coral middle passage marks the edit. The separate watermark illustrates provenance. It cannot establish permission to use the recording. The complete illustration is visible within the article width; labels and enlarge controls are separate and clear. |
+| dec16-lyria4-editing-boundaries:dated_brief:mobile | PASS | At 320 px I can point to the coral middle passage in the bottom waveform. The coral middle passage marks the edit. The separate watermark illustrates provenance. It cannot establish permission to use the recording. The complete illustration is visible within the article width; labels and enlarge controls are separate and clear. |
+| dec16-lyria4-editing-boundaries:permanent_story:desktop | PASS | At 320 px I can point to the coral middle passage in the bottom waveform. The coral middle passage marks the edit. The separate watermark illustrates provenance. It cannot establish permission to use the recording. The complete illustration is visible within the article width; labels and enlarge controls are separate and clear. |
+| dec16-lyria4-editing-boundaries:permanent_story:mobile | PASS | At 320 px I can point to the coral middle passage in the bottom waveform. The coral middle passage marks the edit. The separate watermark illustrates provenance. It cannot establish permission to use the recording. The complete illustration is visible within the article width; labels and enlarge controls are separate and clear. |
+| dec16-flow-agent-preview:dated_brief:desktop | PASS | At 320 px I can point to the coral pennant on the right mast. The revised mast carries a coral pennant. Compare details like this across shots before approving a sequence or spending more credits. The complete illustration is visible within the article width; labels and enlarge controls are separate and clear. |
+| dec16-flow-agent-preview:dated_brief:mobile | PASS | At 320 px I can point to the coral pennant on the right mast. The revised mast carries a coral pennant. Compare details like this across shots before approving a sequence or spending more credits. The complete illustration is visible within the article width; labels and enlarge controls are separate and clear. |
+| dec16-flow-agent-preview:permanent_story:desktop | PASS | At 320 px I can point to the coral pennant on the right mast. The revised mast carries a coral pennant. Compare details like this across shots before approving a sequence or spending more credits. The complete illustration is visible within the article width; labels and enlarge controls are separate and clear. |
+| dec16-flow-agent-preview:permanent_story:mobile | PASS | At 320 px I can point to the coral pennant on the right mast. The revised mast carries a coral pennant. Compare details like this across shots before approving a sequence or spending more credits. The complete illustration is visible within the article width; labels and enlarge controls are separate and clear. |
+| dec16-agent-iteration-ledger:dated_brief:desktop | PASS | At 320 px I can point to the matching orange triangles and the break at the bottom barrier. The matching triangles identify the same order. Check its recorded status first. If the result remains uncertain, pause and escalate. The complete illustration is visible within the article width; labels and enlarge controls are separate and clear. |
+| dec16-agent-iteration-ledger:dated_brief:mobile | PASS | At 320 px I can point to the matching orange triangles and the break at the bottom barrier. The matching triangles identify the same order. Check its recorded status first. If the result remains uncertain, pause and escalate. The complete illustration is visible within the article width; labels and enlarge controls are separate and clear. |
+| dec16-agent-iteration-ledger:permanent_story:desktop | PASS | At 320 px I can point to the matching orange triangles and the break at the bottom barrier. The matching triangles identify the same order. Check its recorded status first. If the result remains uncertain, pause and escalate. The complete illustration is visible within the article width; labels and enlarge controls are separate and clear. |
+| dec16-agent-iteration-ledger:permanent_story:mobile | PASS | At 320 px I can point to the matching orange triangles and the break at the bottom barrier. The matching triangles identify the same order. Check its recorded status first. If the result remains uncertain, pause and escalate. The complete illustration is visible within the article width; labels and enlarge controls are separate and clear. |
 
 
 ## Track 1 — Compiler
@@ -393,7 +393,7 @@ Live image hashes verified: 6 / 6. Contexts: 0 passed, 0 issue(s), 24 gap(s) out
 
 ## Track 2 — Premium images
 
-**Public status:** `RELEASED_VERIFIED` · **Saved images:** 6/6 · **Actual generation attempts:** Not reported · **Rejected candidates:** Not reported.
+**Public status:** `RELEASED_VERIFIED` · **Saved images:** 6/6 · **Actual generation attempts:** 6 · **Rejected candidates:** 0.
 
 ### Image production duration — Git-verified milestones
 
@@ -416,12 +416,12 @@ Live image hashes verified: 6 / 6. Contexts: 0 passed, 0 issue(s), 24 gap(s) out
 
 | Source-bound image | Attempts | File size | Public page |
 |---|---:|---:|---|
-| Make authors explain every AI-assisted code change | — | 0.74 MiB | [View original](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/7cd8e4a11d17bf1af91b6b84c18686a24d2784756a5ae495955b431af06cdf16.png) |
-| Evaluate browser agents on the actions that can hurt | — | 0.51 MiB | [View original](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/4a268d035fadedeaf49687aef0b939f058d2973710e1a74a0f205ba3ead22540.png) |
-| Read the model card before trusting a driving upgrade | — | 0.98 MiB | [View original](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/39e1c4e4bbd098ca97ab69a6420ab92add4264f9a7e2aba263fd23de3b42be21.png) |
-| Treat music generation as an editable draft, not a rights answer | — | 0.64 MiB | [View original](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/3973eacdd017b6108229c0647004da36391da91eb1aa8527fbf1a1bee87be536.png) |
-| Give a video agent a shot list and a stop rule | — | 0.72 MiB | [View original](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/3ede47c8242804d95c382cee398aef5b3ab7dafd77c8ed0956effb647df3e0f7.png) |
-| Make an agent’s last side effect recoverable | — | 0.41 MiB | [View original](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/798b38bc684b690798d5a336a6701463ecebf118060ed2977575fa07a6943e85.png) |
+| Make authors explain every AI-assisted code change | 1 | 0.74 MiB | [View original](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/7cd8e4a11d17bf1af91b6b84c18686a24d2784756a5ae495955b431af06cdf16.png) |
+| Evaluate browser agents on the actions that can hurt | 1 | 0.51 MiB | [View original](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/4a268d035fadedeaf49687aef0b939f058d2973710e1a74a0f205ba3ead22540.png) |
+| Read the model card before trusting a driving upgrade | 1 | 0.98 MiB | [View original](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/39e1c4e4bbd098ca97ab69a6420ab92add4264f9a7e2aba263fd23de3b42be21.png) |
+| Treat music generation as an editable draft, not a rights answer | 1 | 0.64 MiB | [View original](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/3973eacdd017b6108229c0647004da36391da91eb1aa8527fbf1a1bee87be536.png) |
+| Give a video agent a shot list and a stop rule | 1 | 0.72 MiB | [View original](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/3ede47c8242804d95c382cee398aef5b3ab7dafd77c8ed0956effb647df3e0f7.png) |
+| Make an agent’s last side effect recoverable | 1 | 0.41 MiB | [View original](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/798b38bc684b690798d5a336a6701463ecebf118060ed2977575fa07a6943e85.png) |
 
 **Immutable-release and visual gates:**
 
@@ -431,7 +431,7 @@ Live image hashes verified: 6 / 6. Contexts: 0 passed, 0 issue(s), 24 gap(s) out
 | Accepted-image Git hash bindings | ✅ |
 | Six live PNGs | 6/6 |
 | Dated/permanent story placements | 12/12 recorded in release evidence |
-| Desktop/mobile visual inspection | Not verified |
+| Desktop/mobile visual inspection | 24/24 PASS |
 | Historical Oct 8 integrity | 17/17 |
 
 ### Published premium illustrations
@@ -452,7 +452,11 @@ No current-edition postpublication incident register was available; this is **NO
 **Editor recovery classification:** UNPROVEN. **Owner intervention:** Unproven either way. **Protected same-edition failures recorded:** 5. 
 **Latest failed protected stage:** READER_COMPATIBILITY; [Action evidence](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49710995529). Exact stage durations are available only where real source timestamps exist.
 
-No image-stage correction receipts were available for this cycle.
+| Stage | Verified issue | Corrective action |
+|---|---|---|
+| External upload authorization | Original invocation stopped after automatic approval review rejected the seven-file upload. | Owner explicitly authorized the exact seven files; resumed same owner token with grant and verified R2 readback. |
+| Sites activation readback | Selector advanced before the live host adopted the new revision. Exact raw candidate bytes matched. | Original publisher bounded readback eventually succeeded; no host edit, duplicate dispatch or old job retry. |
+| Reporting provenance and legacy schema | Original pre-native clock provenance is not separately persisted; the legacy reporting validator also demands a Git binary-stage commit despite R2-only delivery. | Retain null clock and Git-binary fields; record exact metadata commit and actual R2/capture proofs without weakening checks or regenerating images. |
 
 > **OPERATIONAL NOTE**
 > This report distinguishes a published and verified production outcome from scheduler metadata exposed to another conversation. Lack of a live host heartbeat in a separate normal chat is not a Compiler production failure.
@@ -463,9 +467,9 @@ No image-stage correction receipts were available for this cycle.
 |---|---|
 | **Weekly Work usage reported by owner** | **Not reported** |
 | Internal weekly usage reference | Target under 5% |
-| Genuine image-generation attempts | Not reported |
+| Genuine image-generation attempts | 6 |
 | Accepted diagrams | 6 |
-| Regeneration after acceptance | Not reported |
+| Regeneration after acceptance | 0 |
 | Top 10 reported usage | Not reported |
 | Top 10 reported cost | Not reported |
 | Account-level billing telemetry | Not independently accessible to deterministic GitHub reporting |
@@ -544,12 +548,12 @@ No image-stage correction receipts were available for this cycle.
 | Compiler compile receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-16/shadow-runs/2026-12-16/compiler/compile-receipt.json) |
 | Compiler public integrity | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-16/shadow-runs/2026-12-16/compiler/postpublish-integrity.json) |
 | Image release receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow-pages-history/site/image-jobs/2026-12-16/release.json) |
-| Image review | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-16/reviews/live/image-element24/semantic-reviews.json) |
+| Image review | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-16/reviews/live/semantic-pixel-review.json) |
 | Original image AAR | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-16/reviews/after-action.md) |
 | Observed editorial index retries | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-16/shadow-runs/2026-12-16/editorial/source-item-retries.json) |
 | Published player playback receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-16/shadow-runs/2026-12-16/compiler/postpublish-video-playback.json) |
-| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/5b5468eeec383473f42753f58998956e6f705864/signals/ai-topic-top10/2026-12-15.json) |
-| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/5b5468eeec383473f42753f58998956e6f705864/signals/ai-topic-top10/2026-12-15.aar.json) |
+| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/707becd2bf581af541fdd8db2d502d7eac1095b8/signals/ai-topic-top10/2026-12-15.json) |
+| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/707becd2bf581af541fdd8db2d502d7eac1095b8/signals/ai-topic-top10/2026-12-15.aar.json) |
 | Compiler Top 10 input snapshot | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-16/shadow-runs/2026-12-16/editorial/trend-input.json) |
 
 **Image workflow:** [Workflow evidence](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49731165428).
