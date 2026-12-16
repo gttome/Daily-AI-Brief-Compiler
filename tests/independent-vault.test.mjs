@@ -19,6 +19,8 @@ def tree():
 with tempfile.TemporaryDirectory() as d:
  d=P(d)
  m=v.build(tree(),day,d/'first',lambda p,n:files[p])
+ replay=v.build(tree(),day,d/'replay',lambda p,n:files[p])
+ assert replay.name==m.name and replay.read_bytes()==m.read_bytes()
  snap=r.load(m)
  assert len(snap['objects'])==len(files)-1
  r.restore(m,d/'copy')

@@ -205,8 +205,15 @@ export async function compileShadow({statePath,bundlePath,outDir,repoRoot='.',al
   // Pre-October-17 historical rebuilds have no separately frozen archive file.
   // Future production still fails closed on a missing supplied archive.
   const priorArchive=priorArchivePath&&(continuityRequired||fs.existsSync(priorArchivePath))?readJson(priorArchivePath):null;
+  let rendering=validation;
+  if(release1Production&&validation.bundle.edition_date>='2026-12-17'){
+    const {ensureRanking,readerBundle}=await import('./production-handoff.mjs');
+    const dir=path.join(path.dirname(bundlePath),'editorial');
+    ensureRanking(dir,validation.bundle.edition_date);
+    rendering={...validation,bundle:readerBundle(dir,validation.bundle)};
+  }
   const parity=await checkGoldenReaderParity();
-  const built=await buildSite({validation,outDir,repoRoot,priorWatchlist,priorArchive});
+  const built=await buildSite({validation:rendering,outDir,repoRoot,priorWatchlist,priorArchive});
   // No first-party scheduled host adapter is supplied by this deterministic workflow.
   // Producer receipts alone cannot certify an unattended invocation.
   const unattended=assessUnattendedCertification(validation.bundle.producer_receipt);
