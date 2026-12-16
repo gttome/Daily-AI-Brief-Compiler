@@ -2,7 +2,7 @@
   "schema_version": "daily-compiler-recovery-v1",
   "edition_date": "2026-12-16",
   "cycle_date": "2026-12-15",
-  "recorded_at": "2026-12-16T04:10:58Z",
+  "recorded_at": "2026-12-16T04:19:36Z",
   "result": "CSP_PLAYBACK_CHECK_REPAIRED_RETEST_ACTIVE",
   "protected_main_commit": "613f2aa98fe8fabe9a591244649622fbea6448de",
   "immediate_recovery": {
@@ -595,5 +595,55 @@
       "public_reader_verified": false,
       "image_job_verified": false
     }
+  },
+  "csp_readback_monitor": {
+    "observed_at": "2026-12-16T04:19:36Z",
+    "failed_run": 49710995529,
+    "attempt": 1,
+    "job": 153131231866,
+    "failed_step": "Read back the published narration and chapter media",
+    "actual_error": "04:07:45 UTC page.waitForFunction: EvalError; CSP disallows unsafe-eval in check-practice.cjs playing() line 28",
+    "protected_main": "eb1f8e598ee907e849eb6615875112bb6c54f516",
+    "validation_runs": [
+      49715833938,
+      49716030450,
+      49716117346
+    ],
+    "active_run": 49716383265,
+    "duplicate_run": 49716756315,
+    "duplicate_status": "Waiting for exact same-digest active run; observed via GitHub UI and API. Connector lacks cancellation, CLI not authenticated and UI signed out. Existing Guard active; if authorized, cancel queued duplicate only. Otherwise check early ready-state exit. Never cancel active repair.",
+    "duplicate_record": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/e2dc90a738ea5f93afdbf3c5cba21d2ae5c39ea3/consolidation/v1/2026-12-16/duplicate.json",
+    "storage": {
+      "grant_head": "35c2fbaae7c150ab3aa0f47411b5689ddd5e6f88",
+      "github_kib": 1703648,
+      "delta_kib": 1552,
+      "grants": 4,
+      "union_objects": 221,
+      "union_bytes": 122960444,
+      "incremental_authorized_unreferenced_bytes": 121865518,
+      "third_grant_R2_readback": "135 objects / 61,193,524 bytes, run 49710995529 job 153131231866",
+      "public_new_objects": 0,
+      "provider_capacity": null,
+      "actual_bucket_bytes": null
+    },
+    "public": {
+      "edition": "2026-12-15",
+      "history": "1c79a3ebee69546afe3c9f8b114b239affac05e7",
+      "selector_sequence": 1,
+      "source_bytes": "five prior live routes: HTTP 200, revision and hashes match; Dec16 HTTP 404",
+      "image_job": false
+    },
+    "archive": {
+      "owner_only": true,
+      "marker_readback": true,
+      "predecessor": "2026-12-15",
+      "pack_count": 27,
+      "pack_bytes": 834731767,
+      "snapshot_bytes": 1044153,
+      "snapshot_hash_match": true,
+      "pack_digests_present": 27,
+      "missing_verified_revisions": 0
+    },
+    "next_action": "Continue existing protected retest. Verify staged handoff and sole image worker, final activation, Phase One 45 checks, Sources, private archive, rights and complete AAR after actual final release. No new dispatch or old retry."
   }
 }
