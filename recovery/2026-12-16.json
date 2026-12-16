@@ -2,8 +2,8 @@
   "schema_version": "daily-compiler-recovery-v1",
   "edition_date": "2026-12-16",
   "cycle_date": "2026-12-15",
-  "recorded_at": "2026-12-16T01:49:20Z",
-  "result": "BLOCKED_PRESEAL_VIDEO_PLAYBACK",
+  "recorded_at": "2026-12-16T02:19:42Z",
+  "result": "VIDEO_GATE_RECOVERED_READER_BUILD_IN_PROGRESS",
   "protected_main_commit": "613f2aa98fe8fabe9a591244649622fbea6448de",
   "immediate_recovery": {
     "workflow": "bundle-ready-signal",
@@ -64,6 +64,13 @@
       "root_cause_code": "INSUFFICIENT_PREQUALIFIED_VIDEO_CANDIDATES",
       "reason": "The submitted request contained only three candidate records. The protected validator requires at least six before checking the three proposed URLs.",
       "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49695300055/job/153078936006"
+    },
+    {
+      "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49699166622",
+      "stage": "VIDEO_PLAYBACK",
+      "root_cause_code": "PRESEAL_VIDEO_FINAL_SELECTION_CHANGED",
+      "reason": "Both URLs stayed fixed. The sealed bundle used measured durations where the protected identity comparison required the original request durations. The mismatch stopped the signal before its new playback probe.",
+      "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49699166622/job/153091949297"
     }
   ],
   "timing_observations": [
@@ -75,6 +82,17 @@
       "evidence_refs": [
         "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49695300055/job/153078936006",
         "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49695300055"
+      ]
+    },
+    {
+      "failure_run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49699166622",
+      "failure_at": "2026-12-16T02:11:58.456Z",
+      "detected_at": "2026-12-16T02:14:50Z",
+      "mode": "unknown",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49699166622/job/153091949297",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49699550696/job/153093239646",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49699834690/job/153094165541"
       ]
     }
   ],
@@ -132,5 +150,53 @@
     "next_action": "Preserve the passing Nerra program, reconcile its measured runtime, and correct the two failed sources before rechecking three distinct current publishers. Microsoft returned HTTP 403. The Claude embed did not advance. The earlier Microsoft official video ID is a lead only. No playback credit for it. Require verified changed request, playback and archive clearance before seal.",
     "public_reader_verified": false,
     "image_job_verified": false
+  },
+  "video_gate_followup": {
+    "observed_at": "2026-12-16T02:19:42Z",
+    "edition_date": "2026-12-16",
+    "workflow": "bundle-ready-signal",
+    "branch": "shadow/2026-12-16",
+    "run_id": 49699166622,
+    "attempt": 1,
+    "job_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49699166622/job/153091949297",
+    "failed_step": "Check signed-out advancing public video playback before reader dispatch",
+    "source_commit": "ebf2925868e0c7b983dd7a5021e04168b4f1c86d",
+    "diagnostic": "PRESEAL_VIDEO_FINAL_SELECTION_CHANGED",
+    "preseal_pass": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49697121297",
+    "receipt": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c412b3e5874c3d4aed691ab7b8391fb29ac412a8/shadow-runs/2026-12-16/editorial/preseal-video-receipt.json",
+    "source_correction": "The primary writer restored request durations with the same two selected URLs and updated the bundle digest. No duplicate producer, dispatch or old retry by the monitor.",
+    "corrected_head": "c412b3e5874c3d4aed691ab7b8391fb29ac412a8",
+    "corrected_bundle_sha256": "a42f03e25baad33f8a71a8246319df06187a64c7840ce835fb44cc17738a0c14",
+    "successor": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49699550696/job/153093239646",
+    "successor_attempt": 1,
+    "successor_result": "PUBLIC_VIDEO_AVAILABILITY_PASS 2026-12-16 2",
+    "compiler": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49699834690/job/153094165541",
+    "compiler_step": "Build and verify the required edition reader for new editions",
+    "ownership": "Primary compiler remains active on protected main. No recovery lease taken. No active image package or staged job observed.",
+    "public_reader_verified": false,
+    "image_job_verified": false,
+    "observed_reader": {
+      "edition": "2026-12-15",
+      "revision": "1c79a3ebee69546afe3c9f8b114b239affac05e7",
+      "selector_commit": "b495127ba817188bcfb6cddeb51e5afb92916014",
+      "source_sha256_matches": 12,
+      "selector_entries": 12,
+      "transient": "Archive and feed.xml initially returned 503. Ordinary and source GETs returned 200 on recheck and both source hashes matched.",
+      "next_edition_http": 404
+    },
+    "open_duration_review": {
+      "request_seconds": [
+        1194,
+        495
+      ],
+      "observed_seconds": [
+        1193.781,
+        535.766667
+      ],
+      "action": "Check the second video label and narration against the measured 8m56s in the preview. The sealed 8m15s is 40.77 seconds short. Preserve both accepted videos and receipt. Use the protected correction route if the discrepancy survives rendering."
+    },
+    "aar_path": "daily/2026-12-15/combined.json",
+    "aar_status": "Not yet assembled at this checkpoint. Preserve these causes and retest results for the cycle reporter.",
+    "next_action": "Verify the staged reader, job digest and final image delivery separately. No activation before six approvals. The earlier publication-health failure remains historical evidence until reconciled with the new receipts."
   }
 }
