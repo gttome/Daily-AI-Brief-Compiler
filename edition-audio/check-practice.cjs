@@ -25,7 +25,21 @@ async function check(url){
    await page.locator('.listen-setup [data-lab-start]').click();
    await page.locator('[data-version-picker]').first().selectOption(version,{force:true});
    const audio=page.locator('#lab-audio');
-   const playing=file=>page.waitForFunction(href=>{
+   // Poll from Node so the page never needs dynamic code evaluation under CSP.
+   const waitForPlaybackState=async(predicate,arg,{timeout=30000}={})=>{
+    const deadline=Date.now()+timeout;
+    do {
+     if(await page.evaluate(predicate,arg))return;
+     await new Promise(resolve=>setTimeout(resolve,60));
+    } while(Date.now()<deadline);
+    const state=await page.evaluate(()=>{
+     const a=document.getElementById('lab-audio');
+     return {chapter:document.getElementById('lab-chapters')?.value,
+      paused:a?.paused,ended:a?.ended,time:a?.currentTime,error:a?.error?.code};
+    });
+    throw Error('Playback condition timed out '+JSON.stringify(state));
+   };
+   const playing=file=>waitForPlaybackState(href=>{
     const a=document.getElementById('lab-audio');
     return a.currentSrc===new URL(href,location.href).href&&!a.paused&&a.currentTime>.04;
    },file,{timeout:50000});
@@ -63,7 +77,7 @@ async function check(url){
      if(await page.locator('#finish-edition').count()){
       await playing(transition+'offer-'+(i+1)+'.mp3');
       await finish();
-      await page.waitForFunction(()=>document.getElementById('lab-audio').ended);
+      await waitForPlaybackState(()=>document.getElementById('lab-audio').ended);
       assert.equal(await page.locator('#lab-chapters').inputValue(),String(i));
       await page.locator('#answer-yes').click();
       await playing(transition+'move-'+(i===5?'video':'article')+'.mp3');
@@ -71,7 +85,7 @@ async function check(url){
       await playing(base+(i===5?'videos':'next')+'.mp3');
      }
      await finish();
-     await page.waitForFunction(j=>document.getElementById('lab-chapters').value===String(j),i+1);
+     await waitForPlaybackState(j=>document.getElementById('lab-chapters').value===String(j),i+1);
      rows.push({version,story:chapter.id,seconds:track.duration,podcast_seconds:episode.duration});files.add(track.file);
      console.log('ARTICLE_CHOICES_PASS',version,chapter.id);continue;
     }
@@ -88,7 +102,7 @@ async function check(url){
     const nextFile=await page.evaluate(i=>readerRuntime+'media/'+(i===5?'ask-section.mp3':'ask-next.mp3'),i);
     await playing(nextFile);
     await page.locator('#answer-yes').click();
-    await page.waitForFunction(j=>document.getElementById('lab-chapters').value===String(j),i+1);
+    await waitForPlaybackState(j=>document.getElementById('lab-chapters').value===String(j),i+1);
     rows.push({version,story:chapter.id,seconds});files.add(track.file);
     console.log('IN_PRACTICE_PLAYBACK',JSON.stringify(rows.at(-1)));
    }
