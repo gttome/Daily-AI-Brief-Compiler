@@ -914,7 +914,7 @@
     "image_role_status": "COMPLETE"
   },
   "sites_reporting_recovery": {
-    "status": "PROTECTED_REPORTING_CORRECTION_MERGED_SUCCESSOR_RUNNING",
+    "status": "REPORT_WORKFLOW_RECOVERED_CLOSEOUT_PARTIAL",
     "observed_at": "2026-12-16 06:17:02 UTC",
     "workflow": "daily-operations-report",
     "run_id": 49732969913,
@@ -979,7 +979,7 @@
       "actual_sealed_job_and_final_bytes": "compiler publication VERIFIED, full rollup PARTIAL",
       "ruby_yaml_parser": "unavailable locally; protected CI required"
     },
-    "next": "Monitor existing successor reporting run, confirm saved report and actual open status. No old job retries or new producer.",
+    "next": "Reporting job failure recovered without retry. Existing monitor/reporting owner retains final closeout reconciliation; do not regenerate or redeploy verified media, do not announce comprehensive completion.",
     "audio_range_readback": {
       "checked_at": "2026-12-16 06:20:43 UTC",
       "status": "PASS_TRANSPORT_ONLY",
@@ -1144,6 +1144,34 @@
     },
     "merged_main": "09baa20d9817f36e4e0622811463be4ef83ad39f",
     "merged_at": "2026-12-16T06:22:33Z",
-    "successor_report_run": 49734296327
+    "successor_report_run": 49734296327,
+    "successor": {
+      "run": 49734296327,
+      "head": "09baa20d9817f36e4e0622811463be4ef83ad39f",
+      "updated_at": "2026-12-16T06:23:56Z",
+      "conclusion": "success",
+      "report_commit": "36ce771b92eaecce4f47109d1df36d9dde4f33eb",
+      "report_blob": "a300301930f7d76324072cf632a5ca644094eb75",
+      "result": "PARTIAL",
+      "dimensions": {
+        "publication": "VERIFIED",
+        "images": "RELEASED_AND_24_CONTEXTS_VERIFIED",
+        "top10": "NOT_OBSERVED",
+        "system": "PARTIAL",
+        "autonomy": "UNPROVEN",
+        "runtime_policy": "DECLARED_AUTHORIZED_EDITORIAL_RUNTIME",
+        "usage": "UNKNOWN"
+      },
+      "job_id": 153207537210,
+      "attempt": 1,
+      "reconciler_step": "success"
+    },
+    "open_closeout_issues": [
+      "AAR worker_checkpoint_consistency MISMATCH generation_count_or_rejected_count_disagrees_with_aar; new R2 receipt field reconciliation still required by existing reporting owner",
+      "AAR source-bound image facts warning; independent first-native clock evidence remains missing, do not fabricate",
+      "Top 10 report status NOT_OBSERVED; existing monitor to reconcile dated evidence",
+      "Full Phase One/45 feature interaction verification and private independent archive readback remain existing monitor duties; transport/readback is not proof of feature interaction or decoded durations",
+      "Actual usage remains UNKNOWN"
+    ]
   }
 }
