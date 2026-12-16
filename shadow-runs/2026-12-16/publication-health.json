@@ -2,7 +2,7 @@
   "schema_version": "daily-compiler-publication-health-v1",
   "edition_date": "2026-12-16",
   "status": "BLOCKED_PUBLICATION",
-  "observed_at": "2026-12-16T03:29:32.015Z",
+  "observed_at": "2026-12-16T04:07:45.359Z",
   "events": [
     {
       "status": "BLOCKED_PUBLICATION",
@@ -31,19 +31,26 @@
       "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49706065638",
       "observed_at": "2026-12-16T03:29:32.015Z",
       "attempt": 1
+    },
+    {
+      "status": "BLOCKED_PUBLICATION",
+      "stage": "READER_COMPATIBILITY",
+      "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49710995529",
+      "observed_at": "2026-12-16T04:07:45.359Z",
+      "attempt": 1
     }
   ],
   "outstanding_blocker": {
-    "stage": "PUBLICATION_PIPELINE",
-    "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49706065638",
-    "first_observed_at": "2026-12-16T02:50:58.322Z",
-    "next_action": "Inspect first failed protected stage and retry only safe idempotent operations."
+    "stage": "READER_COMPATIBILITY",
+    "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49710995529",
+    "first_observed_at": "2026-12-16T04:07:45.359Z",
+    "next_action": "Read the exact failed job; check original source dates, fallback comparisons, reader and Watchlist schema. Correct only the observed cause and rerun the existing gate."
   },
   "last_recorded_blocker": {
     "status": "BLOCKED_PUBLICATION",
-    "stage": "PUBLICATION_PIPELINE",
-    "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49706065638",
-    "observed_at": "2026-12-16T03:29:32.015Z",
+    "stage": "READER_COMPATIBILITY",
+    "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49710995529",
+    "observed_at": "2026-12-16T04:07:45.359Z",
     "attempt": 1
   },
   "public_reader_verified": false,
