@@ -13661,15 +13661,15 @@
     "final_selector_sequence": 4,
     "release_verified_at": "2026-12-16T06:08:26.840Z",
     "monitor_started_at": "2026-12-16T06:25:50Z",
-    "monitor_checkpoint_at": "2026-12-16T16:25:12.398Z",
+    "monitor_checkpoint_at": "2026-12-16T17:21Z",
     "live_permalink": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/",
     "run": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49731165428",
     "actual_feature_outcomes": {
       "expected": 45,
       "totals": {
-        "pass": 18,
-        "partial": 21,
-        "fail": 1,
+        "pass": 20,
+        "partial": 18,
+        "fail": 2,
         "blocked": 1,
         "unverified": 4
       },
@@ -13824,17 +13824,21 @@
         {
           "feature": 10,
           "name": "Podcast recommendations",
-          "outcome": "partial",
-          "observed": "Two distinct recommendations and publishers/durations shown, original links in sealed data; complete independent live destination/listening checks not performed. Follow-up: Both permanent podcast routes re-fetched HTTP200 exact revision; complete external listening remains unverified. Follow-up 2026-12-16T07:34:10.628Z — Show, duration and links are visible. The two external publisher requests returned HTTP 403 to automated GET. This does not establish a reader-facing outage.",
-          "next_action": "Check publisher playback in a supported signed-out session.",
+          "outcome": "fail",
+          "observed": "Two distinct recommendations and publishers/durations shown, original links in sealed data; complete independent live destination/listening checks not performed. Follow-up: Both permanent podcast routes re-fetched HTTP200 exact revision; complete external listening remains unverified. Follow-up 2026-12-16T07:34:10.628Z — Show, duration and links are visible. The two external publisher requests returned HTTP 403 to automated GET. This does not establish a reader-facing outage. Follow-up 2026-12-16T17:21Z — Both recommendations and exact destinations reached and both external publisher players advanced signed out (2/2). FAIL original duration labels: Super Data Science displays 1:01:00, publisher nominal 62 minutes, linked Megaphone seek End 1:05:39; variable/ad-dependent runtime not reconciled. Driverless Digest displays 40:00, linked audio-mode player measured 43:45.4321, advanced at 1×. No claim of full listen or exact original variant.",
+          "next_action": "Existing authorized correction owner: reconcile both actual publisher-player durations against exact sealed source/variant (distinguish ad-variable or rounded duration), correct dated, home/latest, archive/permanent metadata and any spoken durations through protected current Sites correction procedure, preserve accepted six images and article assets, regenerate only changed eligible audio if necessary; then bind fresh source/reader revision, retest both linked players and public surfaces and complete independent private backup. Do not overwrite existing verified final revision until the correction is approved and checked.",
           "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
           "inspection_window_utc": "2026-12-16T07:15:02Z–07:20:15Z",
           "environment": "Live Sites / Microsoft Windows not presumed; cloud Chrome desktop and protected exact-revision evidence where noted; follow-up: public HTTPS and live cloud Chrome desktop.",
           "evidence": [
             "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/",
-            "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c16efd90bb2736e1d611d46812f4b7d460ed3865/site/image-jobs/2026-12-16/release.json"
+            "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c16efd90bb2736e1d611d46812f4b7d460ed3865/site/image-jobs/2026-12-16/release.json",
+            "https://www.superdatascience.com/podcast/sds-1053-ai-coding-agents-vs-your-ai-career-with-josh-starmer-and-luis-serrano",
+            "https://www.thedriverlessdigest.com/p/comma-launches-openpilot-10-with?showTranscript=true",
+            "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/5cc7ad4c81faa46cc028f07bba326811435e175f/recovery/2026-12-16.json"
           ],
-          "followup_observed_at": "2026-12-16T07:20:15Z"
+          "followup_observed_at": "2026-12-16T17:21Z",
+          "current_revision": "43ba44f33462be392d103622e91f2a0dadfb74bd"
         },
         {
           "feature": 11,
@@ -14102,9 +14106,9 @@
         {
           "feature": 29,
           "name": "Streaming and seeking",
-          "outcome": "partial",
-          "observed": "Full 180 media bytes checked via archive vault, one portable-loopback MP3 midtrack byte-range 206 bytes100000-101023/4360820 with exact 1024-byte match, decode duration545.071s. Live 206/content-range and actual player midtrack seek not independently exercised. Follow-up: Actual public alias and digest route returned 206 bytes100000–101023/4360820, identical 1024 bytes to full exact SHA-256 decoded file; direct R2 digest immutable cache verified. Actual Forward 15 seconds advanced 7.327→23.101s at 2x; midtrack native scrubber focus failure remains unverified. Follow-up 2026-12-16T08:26:17Z — After Site v10, three affected complete MP3 bytes match R2 hashes, three 1024-byte range requests and all 12 companion range requests return 206 and exact restored bytes, current final revision. Browser seeking coverage otherwise remains partial. Follow-up 2026-12-16 06:15–06:30 CT: corrected Go Podcast and In Practice both reading modes naturally completed at 2×, current revision 43ba44f33462be392d103622e91f2a0dadfb74bd. 14/24 cumulative natural completion passes; 6/12 complete same-session choice cycles (Go Full added; Short separated by explicit revisit). Both exact public current MP3s 200/full digest and 206 range exact 1024 bytes. No auditory semantic score.",
-          "next_action": "Resume only missing evidence; no duplicate publication.",
+          "outcome": "pass",
+          "observed": "Full 180 media bytes checked via archive vault, one portable-loopback MP3 midtrack byte-range 206 bytes100000-101023/4360820 with exact 1024-byte match, decode duration545.071s. Live 206/content-range and actual player midtrack seek not independently exercised. Follow-up: Actual public alias and digest route returned 206 bytes100000–101023/4360820, identical 1024 bytes to full exact SHA-256 decoded file; direct R2 digest immutable cache verified. Actual Forward 15 seconds advanced 7.327→23.101s at 2x; midtrack native scrubber focus failure remains unverified. Follow-up 2026-12-16T08:26:17Z — After Site v10, three affected complete MP3 bytes match R2 hashes, three 1024-byte range requests and all 12 companion range requests return 206 and exact restored bytes, current final revision. Browser seeking coverage otherwise remains partial. Follow-up 2026-12-16 06:15–06:30 CT: corrected Go Podcast and In Practice both reading modes naturally completed at 2×, current revision 43ba44f33462be392d103622e91f2a0dadfb74bd. 14/24 cumulative natural completion passes; 6/12 complete same-session choice cycles (Go Full added; Short separated by explicit revisit). Both exact public current MP3s 200/full digest and 206 range exact 1024 bytes. No auditory semantic score. Follow-up 2026-12-16T17:21Z — Exact current Go companion played at 1×, native timeline pointer seek 1.241617→264.945353s, left-arrow seek to 261.942618s then advancement to 264.659663s. End edition successful. Full digest, Content-Range exact bytes and immutable caching previously verified.",
+          "next_action": "Preserve exact bytes; no further unchanged seeking replay.",
           "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
           "inspection_window_utc": "2026-12-16T07:15:02Z–07:20:15Z",
           "environment": "Live Sites / Microsoft Windows not presumed; cloud Chrome desktop and protected exact-revision evidence where noted; follow-up: public HTTPS and live cloud Chrome desktop.",
@@ -14112,9 +14116,11 @@
             "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/",
             "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c16efd90bb2736e1d611d46812f4b7d460ed3865/site/image-jobs/2026-12-16/release.json",
             "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/podcasts/a5fd159255bfd5f6e1c3.mp3",
-            "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/83afefa1126a1a35f36757d121ba44adfe4ec7a05a584c9ddd366a3f3661aa6d.mp3"
+            "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/83afefa1126a1a35f36757d121ba44adfe4ec7a05a584c9ddd366a3f3661aa6d.mp3",
+            "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/podcasts/ade552ddc437fef0cf6b3244.mp3"
           ],
-          "followup_observed_at": "2026-12-16T08:26:17Z"
+          "followup_observed_at": "2026-12-16T17:21Z",
+          "current_revision": "43ba44f33462be392d103622e91f2a0dadfb74bd"
         },
         {
           "feature": 30,
@@ -14330,18 +14336,21 @@
         {
           "feature": 44,
           "name": "Historical readers",
-          "outcome": "partial",
-          "observed": "Dec15 predecessor verified 27 packs/3387 paths; earlier historical reader live interactions not re-exercised. Follow-up: Dec15 date/6 permanent story links are live; complete historical playback/zoom not retested. Follow-up 2026-12-16T07:34:10.628Z — Historical Sites HTML and reader controls were available for Dec 8, 12 and 15.",
-          "next_action": "Check archived playback, zoom and hash parity.",
+          "outcome": "pass",
+          "observed": "Dec15 predecessor verified 27 packs/3387 paths; earlier historical reader live interactions not re-exercised. Follow-up: Dec15 date/6 permanent story links are live; complete historical playback/zoom not retested. Follow-up 2026-12-16T07:34:10.628Z — Historical Sites HTML and reader controls were available for Dec 8, 12 and 15. Follow-up 2026-12-16T17:21Z — Dec15 actual prior companion progressed 1.663523→5.63639s at 1×, decoded 241.932041s and complete 1,936,029 bytes exact restored SHA256; actual 1200×630 diagram opened and dismissed, focus restored; six of six historical original PNGs from Sites paths byte-identical to original approved receipt. Bounded Dec15 sample; all older items and physical devices not asserted.",
+          "next_action": "Retain bounded Dec15 sample; investigate older historical pages only on new evidence or scoped checks.",
           "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
           "inspection_window_utc": "2026-12-16T07:15:02Z–07:20:15Z",
           "environment": "Live Sites / Microsoft Windows not presumed; cloud Chrome desktop and protected exact-revision evidence where noted; follow-up: public HTTPS and live cloud Chrome desktop.",
           "evidence": [
             "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/",
             "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c16efd90bb2736e1d611d46812f4b7d460ed3865/site/image-jobs/2026-12-16/release.json",
-            "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-15/"
+            "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-15/",
+            "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-15/audio/podcasts/470f24f226b4e9e774d5.mp3",
+            "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow-pages-history/site/image-jobs/2026-12-15/release.json"
           ],
-          "followup_observed_at": "2026-12-16T07:20:15Z"
+          "followup_observed_at": "2026-12-16T17:21Z",
+          "current_revision": "43ba44f33462be392d103622e91f2a0dadfb74bd"
         },
         {
           "feature": 45,
@@ -14957,6 +14966,11 @@
           "natural_completion_pass": 4,
           "natural_completion_expected": 4,
           "current_followup": "See followup_0615 (actual live bytes and natural end, corrected Go full transcripts and pause/continue)."
+        },
+        "native_scrubber_followup": {
+          "status": "PASS",
+          "reference": "sites_verification.followup_20261216_1115_CT.current_companion_seek",
+          "current_revision": "43ba44f33462be392d103622e91f2a0dadfb74bd"
         }
       },
       "images": {
@@ -16936,6 +16950,14 @@
         "protected_source_status": "MERGED; exact PR and final protected-main CI passed, 88/88 isolated checks. Current live Dec16 selector unchanged; authorized correction and actual mobile retest remain open.",
         "current_revision_retest": "FAIL: active Pause/More/End 36px; Share 39.4375, Enlarge 40.890625, article listening buttons 44px on 1363×936 cloud desktop. Mobile not tested.",
         "current_revision": "43ba44f33462be392d103622e91f2a0dadfb74bd"
+      },
+      {
+        "issue": "External podcast duration labels differ from currently linked signed-out players",
+        "status": "OPEN",
+        "revision": "43ba44f33462be392d103622e91f2a0dadfb74bd",
+        "actual": "2/2 linked players advance; Super Data Science displayed 61:00 vs player 65:39 and publisher nominal 62 minutes; Driverless Digest displayed 40:00 vs actual 43:45.4321. Dynamic ads or version differences remain unknown.",
+        "next": "Existing authorized correction owner: reconcile both actual publisher-player durations against exact sealed source/variant (distinguish ad-variable or rounded duration), correct dated, home/latest, archive/permanent metadata and any spoken durations through protected current Sites correction procedure, preserve accepted six images and article assets, regenerate only changed eligible audio if necessary; then bind fresh source/reader revision, retest both linked players and public surfaces and complete independent private backup. Do not overwrite existing verified final revision until the correction is approved and checked.",
+        "recovery": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/5cc7ad4c81faa46cc028f07bba326811435e175f/recovery/2026-12-16.json"
       }
     ],
     "ranked_improvements": [
@@ -17396,6 +17418,16 @@
         },
         "remaining": "Source label differs from current publisher title (correct link); technical-first permanent agent headers, touch targets, other Phase One evidence gaps, Top 10 search receipt, Watchlist and provider capacity remain open; no full closeout claim.",
         "recovery_readback_blob": "447e629141b1ae59127b87fb06b4166528065023"
+      },
+      "podcast_duration_followup": {
+        "status": "OPEN",
+        "receipt": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/5cc7ad4c81faa46cc028f07bba326811435e175f/recovery/2026-12-16.json",
+        "observed_at": "2026-12-16T17:18Z–17:21Z (minute-bounded browser observations)",
+        "revision": "43ba44f33462be392d103622e91f2a0dadfb74bd",
+        "confirmed_advancing": 2,
+        "expected": 2,
+        "current_player_duration_discrepancies": 2,
+        "no_release_or_retry": true
       }
     },
     "followup_0715": {
@@ -20186,6 +20218,222 @@
         "production": "Final selector unchanged; image worker prior verified six hashes; expired production and vault leases; no Dec17 shadow branch before 17 CT; no retry, dispatch, Drive write or task change."
       },
       "outstanding": "All companion same-session cycles are now checked; 45-feature report remains PARTIAL_OPEN. Prior unresolved and untested elements preserved including current live 44px controls, permanent agent leads, Go publisher label, provider capacity, Top10 consumer mapping, mobile/zoom/voice/semantics, rights, and independent audio listening. No new production defect confirmed."
+    },
+    "followup_20261216_1115_CT": {
+      "observed_at": "2026-12-16T17:21Z",
+      "page": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/",
+      "revision": "43ba44f33462be392d103622e91f2a0dadfb74bd",
+      "selector_sequence": 4,
+      "selector_commit": "9da4060c91fb80a679fb59f93f8fe894d0ed480a",
+      "current_companion_seek": {
+        "status": "PASS",
+        "expected": "Current public companion complete digest + 206 Content-Range byte parity, immutable digest route, actual pointer midpoint seek and native keyboard seek, time advances after seek.",
+        "story": "dec16-go-review-ai-changes",
+        "track": "Podcast",
+        "page": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/",
+        "media": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/podcasts/ade552ddc437fef0cf6b3244.mp3",
+        "revision": "43ba44f33462be392d103622e91f2a0dadfb74bd",
+        "observed_at": "2026-12-16T17:17:19Z–17:17:33Z",
+        "environment": "Actual live Sites cloud Chrome desktop 1363×936 CSS px, signed-out; 1×.",
+        "decoded_seconds": 583.33034,
+        "preplay_display_seconds": 583,
+        "preplay_delta_seconds": 0.33034,
+        "active_total_seconds": 584,
+        "samples": [
+          {
+            "at": "2026-12-16T17:17:22.181Z",
+            "seconds": 1.241617,
+            "paused": false
+          },
+          {
+            "at": "2026-12-16T17:17:26.814Z",
+            "action": "Click actual visible native timeline at x427 y29 in viewport; AX focus audio time scrubber",
+            "seconds": 264.945353,
+            "ready_state": 4,
+            "paused": false
+          },
+          {
+            "at": "2026-12-16T17:17:29.966Z",
+            "action": "Left arrow with native slider focused",
+            "seconds": 261.942618,
+            "ready_state": 4,
+            "paused": false
+          },
+          {
+            "at": "2026-12-16T17:17:32.675Z",
+            "seconds": 264.659663,
+            "ready_state": 4,
+            "paused": false
+          }
+        ],
+        "end_edition": "Correctly returned to Listen to this edition.",
+        "continuity": "Reused exact corrected Go companion hash and range bytes from existing 06:15 CT and 10:15 CT evidence; prior 12/12 companion 206 range and immutable digested media checks retained. No restricted narration touched."
+      },
+      "historical_reader": {
+        "status": "PASS_PRIOR_EDITION_SAMPLE",
+        "expected": "Actual prior-lesson public playback, full-size zoom viewer and original asset hash parity.",
+        "edition": "2026-12-15",
+        "revision": "43ba44f33462be392d103622e91f2a0dadfb74bd",
+        "page": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-15/",
+        "observed_at": "2026-12-16T17:17:38Z–17:20:28Z",
+        "environment": "Live Sites actual cloud Chrome desktop and bounded public HTTPS GET; no true mobile/200% zoom or all historical dates",
+        "title": "Interrupt a voice-driven desktop task before trusting it",
+        "track": "Podcast",
+        "audio": {
+          "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-15/audio/podcasts/470f24f226b4e9e774d5.mp3",
+          "decoded_seconds": 241.932041,
+          "samples": [
+            {
+              "at": "2026-12-16T17:17:45.629Z",
+              "seconds": 1.663523
+            },
+            {
+              "at": "2026-12-16T17:17:49.605Z",
+              "seconds": 5.63639
+            }
+          ],
+          "http": 200,
+          "bytes": 1936029,
+          "sha256": "8f697c8783a74c4753c5331bd914822ae1cc88b96fa2dafbf5a64f9daff4baa5",
+          "matches_preserved_offline_restore": true
+        },
+        "zoom": {
+          "at": "2026-12-16T17:17:51.863Z",
+          "opened": true,
+          "natural_width": 1200,
+          "natural_height": 630,
+          "original_png_present": true,
+          "close_at": "2026-12-16T17:17:54.911Z",
+          "closed": true,
+          "focus_restored_to_enlarge": true,
+          "decoded_images_on_page": 6
+        },
+        "image_hashes": [
+          {
+            "path": "briefs/images/2026-12-15/dab-edition-2026-12-15-m01.png",
+            "sha256": "d783fe51bb18c762b1111cff09000be6b533c5e4a632aabd3b61c96d66d63189",
+            "bytes": 833954,
+            "http": 200,
+            "match": true,
+            "revision": "43ba44f33462be392d103622e91f2a0dadfb74bd"
+          },
+          {
+            "path": "briefs/images/2026-12-15/dab-edition-2026-12-15-m02.png",
+            "sha256": "bb2b49e3ef4eeaf3d6814e69108613cb5399497d88735f9e5dde0e231ebfbaeb",
+            "bytes": 692920,
+            "http": 200,
+            "match": true,
+            "revision": "43ba44f33462be392d103622e91f2a0dadfb74bd"
+          },
+          {
+            "path": "briefs/images/2026-12-15/dab-edition-2026-12-15-m10.png",
+            "sha256": "3fa986a874c9693731dfc6c39837859e4664d1c4cefea92df6e16bd06f884600",
+            "bytes": 798658,
+            "http": 200,
+            "match": true,
+            "revision": "43ba44f33462be392d103622e91f2a0dadfb74bd"
+          },
+          {
+            "path": "briefs/images/2026-12-15/dab-edition-2026-12-15-m11.png",
+            "sha256": "0673afe4a8dd8a0382552cfac790c2466ab8a4f7c27daa974548eef8cf9ebaca",
+            "bytes": 398973,
+            "http": 200,
+            "match": true,
+            "revision": "43ba44f33462be392d103622e91f2a0dadfb74bd"
+          },
+          {
+            "path": "briefs/images/2026-12-15/dab-edition-2026-12-15-m12.png",
+            "sha256": "1b4875457c9fb3c5ccd0552ac5d0cf80f9794c5f70f477026bea896f47df7977",
+            "bytes": 734007,
+            "http": 200,
+            "match": true,
+            "revision": "43ba44f33462be392d103622e91f2a0dadfb74bd"
+          },
+          {
+            "path": "briefs/images/2026-12-15/dab-edition-2026-12-15-m14.png",
+            "sha256": "286abe435b8888d08f020d96a03e8763fa6a1f1f0493107883647898526ef164",
+            "bytes": 527472,
+            "http": 200,
+            "match": true,
+            "revision": "43ba44f33462be392d103622e91f2a0dadfb74bd"
+          }
+        ],
+        "image_receipt": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow-pages-history/site/image-jobs/2026-12-15/release.json",
+        "image_receipt_blob": "cc672b750d32f20b50e34edceb65c5d57d965983",
+        "limits": "One prior edition, one public companion, one zoom-dialog interaction and six image bytes. Previous historical HTML checks for Dec8,12,15 preserved. Does not assert every older item or actual mobile screen."
+      },
+      "external_podcast": {
+        "observed_at": "2026-12-16T17:18Z–17:21Z (minute-bounded browser observations)",
+        "revision": "43ba44f33462be392d103622e91f2a0dadfb74bd",
+        "selector_sequence": 4,
+        "scope": "Actual current Sites public December 16 edition and exact two linked publisher destinations, signed-out cloud Chrome desktop, no account or restricted narration fetched.",
+        "expected": "Two distinct podcasts, correct show, source and duration. Reviewed transcript alone is not playback evidence.",
+        "items": [
+          {
+            "title": "AI Coding Agents vs. Your AI Career",
+            "publisher": "Super Data Science",
+            "url": "https://www.superdatascience.com/podcast/sds-1053-ai-coding-agents-vs-your-ai-career-with-josh-starmer-and-luis-serrano",
+            "displayed_seconds": 3660,
+            "publisher_nominal_minutes": 62,
+            "player_end_seconds": 3939,
+            "delta_seconds": 279,
+            "method": "Megaphone embedded public player Play, elapsed 00:00:00 to 00:00:04, pause; keyboard End on Seek slider exposes 01:05:39 / aria-valuetext 65 minutes 39 seconds; reset Home and left paused. Publisher transcript has time codes past 1:02:00. Exact historical sealed ad delivery unknown; variable ads may explain some difference.",
+            "playback": "PASS_ADVANCING",
+            "duration": "FAIL_LINKED_PLAYER_MISMATCH"
+          },
+          {
+            "title": "Comma launches openpilot 1.0 with an end-to-end model",
+            "publisher": "The Driverless Digest",
+            "url": "https://www.thedriverlessdigest.com/p/comma-launches-openpilot-10-with?showTranscript=true",
+            "displayed_seconds": 2400,
+            "decoded_seconds": 2625.4321,
+            "delta_seconds": 225.4321,
+            "method": "Exact public publisher redirects to article without query; visible Headphones mode switched to audio presentation, HTML video under player readyState 4, advancing 2.490835 at 17:18:50.771Z to 6.783579 at 17:18:55.064Z, paused at 11.084812 at 17:18:59.423Z. Displayed player total 43:45. Site has separate video-upgrade button, no upgrade, login or permission accepted.",
+            "playback": "PASS_ADVANCING",
+            "duration": "FAIL_LINKED_PLAYER_MISMATCH"
+          }
+        ],
+        "classification": "POSTPUBLICATION_METADATA_DEFECT_OPEN",
+        "first_observer": "monitor",
+        "production_ownership": "Current verified selector sequence 4 unchanged; existing Dec16 production lease expired, no live correction PR or active published revision change found. The previous correction was performed by the existing authorized correction owner. No new repair job, old retry or direct selector mutation; this is a reporting and correction handoff, not a release blocker.",
+        "next_action": "Existing authorized correction owner: reconcile both actual publisher-player durations against exact sealed source/variant (distinguish ad-variable or rounded duration), correct dated, home/latest, archive/permanent metadata and any spoken durations through protected current Sites correction procedure, preserve accepted six images and article assets, regenerate only changed eligible audio if necessary; then bind fresh source/reader revision, retest both linked players and public surfaces and complete independent private backup. Do not overwrite existing verified final revision until the correction is approved and checked.",
+        "report_path": "daily/2026-12-15/combined.json",
+        "status": "OPEN",
+        "recovery_record": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/5cc7ad4c81faa46cc028f07bba326811435e175f/recovery/2026-12-16.json"
+      },
+      "actual_feature_outcomes": {
+        "pass": 20,
+        "partial": 18,
+        "fail": 2,
+        "blocked": 1,
+        "unverified": 4
+      },
+      "preflight": {
+        "observed_at": "2026-12-16T17:15:57.411Z",
+        "exact_six_selector_routes_match": 6,
+        "expected": 6,
+        "storage_blob": "3d1816ea922d8030e69f59601edb4cc7926adf27",
+        "grant_union": 310,
+        "published": 186,
+        "published_bytes": 92110705,
+        "unreferenced": 124,
+        "unreferenced_bytes": 79480016,
+        "private_folder_files": 44,
+        "owner_only": 44,
+        "listed_bytes": 996242153,
+        "packs": 31,
+        "pack_bytes": 922855095,
+        "objects": 3125,
+        "paths": 3611,
+        "verified_marker_readback": true,
+        "predecessor_readback": true,
+        "missed_versions": 0,
+        "capacity": "Unknown actual provider quota remaining; no paid overflow",
+        "trial": "TRIAL, zero qualifying dates. Due first assessment after 15:00 CT; no pause or new task.",
+        "private_comparison": "Existing report v11 unchanged (1/6 confirmed rights for Dec16), prior rights checkpoint reused; no new evidence.",
+        "production": "Final verified sequence 4, six final images intact and no new revision; Dec17 not started before 17 CT. No new dispatch, generation, retry, storage or Drive write."
+      },
+      "outstanding": "First verification report still PARTIAL_OPEN. New duration defect handed to the existing correction owner in dated recovery record. No new authorized protected correction activation independently verified. All prior limits remain; no completion announcement."
     }
   }
 }
