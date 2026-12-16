@@ -199,5 +199,11 @@ export function rebuildHistoryDiscovery(site,receiptFile=null){
 }
 if(process.argv[1]&&import.meta.url===pathToFileURL(path.resolve(process.argv[1])).href){
   if(!process.argv[2])throw new Error('usage: rebuild-history-discovery.mjs <merged-site-dir> [receipt-file]');
+  const day=process.env.TARGET_DATE;
+  if(day>='2026-12-17' && process.env.BRIEF_SITES==='1'){
+    const {verifyRendered}=await import('../compiler/claim-runtime.mjs');
+    const read=p=>JSON.parse(fs.readFileSync(path.join('run/shadow-runs',day,p)));
+    verifyRendered(process.argv[2],day,read('edition-bundle.json'),read('editorial/preseal-video-receipt.json'));
+  }
   console.log(JSON.stringify(rebuildHistoryDiscovery(process.argv[2],process.argv[3]||null)));
 }

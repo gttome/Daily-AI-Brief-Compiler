@@ -25,3 +25,17 @@ Owner approval covers only the reviewed six public 1200×630 PNGs and their cont
 Only Monitor writes private Drive. Recheck verified revision and media map under vault lease. Inventory existing and incomplete uploads before generating or uploading. Reuse identical rehashed objects by digest regardless of file name. Resolve ambiguous or failed uploads by re-listing and verifying before retry. Never delete or share. Require restore verification before a single verified marker per revision. Other roles report gaps only.
 
 For each of the next three editions report actual Primary duration, failure reason if known, checkpoint resume, duplicate signals, ranking proof, measured runtimes, image wait and dispatch, seven verified objects, Drive reuse and restore, and all 45 feature outcomes. Retain safety schedules until demonstrated successful.
+
+## Percentages and rendered video runtimes
+
+Before locking selection, Primary and any recovery writer must check every percentage in the six summaries and why-it-matters paragraphs against the original publisher. Compare the population, time period, baseline, direction and endpoint. A rate that halved to 30% did not remain near 30% or fall by 30%. Do not infer causality. If unclear, consult the original context, rewrite with supported wording or replace the candidate before sealing.
+
+For any such percentage, save editorial/percentage-evidence.json beside the preseal receipt on shadow/D before sealing. Use this structure with the actual edition, story ID and original URL.
+
+```json
+{"edition_date":"2026-12-16","claims":[{"story_id":"dec16-go-review-ai-changes","url":"https://go.dev/blog/llm-era","metric":"casual contribution acceptance rate","scope":"last three months versus a year earlier","phrase":"their acceptance rate halved to 30%","evidence":"their rate of successfully landing has halved to only 30%"}]}
+```
+
+Use the exact reader phrase and a short verbatim source clause for each occurrence. Write the same direction clearly in both. Run verifyClaims from compiler/claim-runtime.mjs against the draft before sealing. Recheck independently against the publisher in the final readback, including companion scripts. If rejected, repair the cited claim and corresponding recordings through the normal revision process. Never change evidence to agree with copy.
+
+Use the rounded observed seconds of the same URL in the signed advancing playback receipt for display. Preserve the original request in the seal. Check both video duration labels on home and dated pages and the duration on each permanent page before release and again live. Investigate discrepancies and repair the reader copy or requalify the video. Log the measured and displayed durations in the AAR.
