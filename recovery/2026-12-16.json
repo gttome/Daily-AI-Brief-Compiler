@@ -2,8 +2,8 @@
   "schema_version": "daily-compiler-recovery-v1",
   "edition_date": "2026-12-16",
   "cycle_date": "2026-12-15",
-  "recorded_at": "2026-12-16T03:17:19Z",
-  "result": "PROTECTED_READER_REBUILD_ACTIVE",
+  "recorded_at": "2026-12-16T03:31:04Z",
+  "result": "BLOCKED_REQUIRED_TOP10_ROUTE_ACTIVE_GUARD",
   "protected_main_commit": "613f2aa98fe8fabe9a591244649622fbea6448de",
   "immediate_recovery": {
     "workflow": "bundle-ready-signal",
@@ -78,6 +78,13 @@
       "root_cause_code": "INCOMPLETE_READER_HISTORICAL_ROUTES",
       "reason": "The protected staging validator required all current and legacy paths. The build reached verified R2 readback but failed the required historical route inventory. PR 586 restores only missing baseline files using exact blob identities, size and readback. PR 587 separately repairs latest route Phase One date detection.",
       "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49699834690/job/153094165541"
+    },
+    {
+      "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49706065638",
+      "stage": "PUBLICATION_PIPELINE",
+      "root_cause_code": "MISSING_DATED_TOP10_ROUTE",
+      "reason": "The exact protected validator reports that briefs/2026-12-16/trending-topics/index.html is absent. The earlier historical-route repair succeeded, but the source branch has no editorial/trend-input.json; the workflow conditionally stages trends only if that file exists. The valid dated rank report exists on operations-reports.",
+      "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49706065638/job/153114896745"
     }
   ],
   "timing_observations": [
@@ -100,6 +107,16 @@
         "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49699166622/job/153091949297",
         "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49699550696/job/153093239646",
         "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49699834690/job/153094165541"
+      ]
+    },
+    {
+      "failure_run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49706065638",
+      "failure_at": "2026-12-16T03:29:31.9732398Z",
+      "detected_at": "2026-12-16T03:29:51Z",
+      "mode": "unknown",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49706065638/job/153114896745",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/f16de6cd56dacd7a8b20925d1591b2baa3f08613/.github/workflows/shadow-compile.yml"
       ]
     }
   ],
@@ -489,5 +506,31 @@
       "owner_state": "One protected compiler build active. Recovery Guard active, image worker just started; no staged job yet. Actual guard intervention attribution still unknown.",
       "next_action": "Track current build, verify staged job before image work, then detect final activation and perform live, private archive, rights and AAR checks. Do not retry old runs or compete with writers."
     }
+  },
+  "top10_route_recovery": {
+    "observed_at": "2026-12-16T03:31:04Z",
+    "workflow_attempt": 1,
+    "run_id": 49706065638,
+    "job_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49706065638/job/153114896745",
+    "failed_step": "Verify isolated reader delivery before Sites activation",
+    "diagnostic": "Missing release paths: ['briefs/2026-12-16/trending-topics/index.html']",
+    "source_head": "9371f6ea9c790c6fff7fc9ac23fa3d13627dbd1e",
+    "main": "f16de6cd56dacd7a8b20925d1591b2baa3f08613",
+    "report_source": {
+      "sha256": "d5af00d15685ddf16f887c79db14465ac33e5f474f3f0a45aa070d518faacade",
+      "blob": "2b2a30f115ab2ef4758ccac48fdff6c9109158e3",
+      "gitMatch": true,
+      "ref": "5fad891cdde2495c13a0c37411223a4508fc4c50",
+      "path": "signals/ai-topic-top10/2026-12-15.json"
+    },
+    "report_status": "partial",
+    "rank_count": 10,
+    "observed_missing_input": "shadow-runs/2026-12-16/editorial/trend-input.json",
+    "observed_missing_search_coverage": "shadow-runs/2026-12-16/editorial/trend-search-coverage.json",
+    "repair_proposal": "Recover actual dated Top 10 rendering with exact pinned report bytes, source commit/blob/digest and honest current retrieval time under the existing owner. Use the normal stage-trending-topics path and preserve all six locked selections, approved videos and prior history. A display-only recovery after lock does not prove pre-lock consumption; if a coverage receipt is missing, record the gap and retain only contemporaneous evidence. Do not manufacture the 30 queries or ten editorial dispositions. Keep the current required route gate. Check the rendered 10 topics, links, latest/home/permalink parity and optional report receipt before a fresh authorized main dispatch. Reuse verified R2 objects where digests match.",
+    "ownership": "Recovery Guard currently active and sole image worker active. Provided exact cause and pinned report here; no competing source write, PR, trigger, lease transfer or old job retry. Recheck active owner and successor before action.",
+    "current_build_failed_after_required_reader_pass": true,
+    "public_reader_verified": false,
+    "image_job_verified": false
   }
 }
