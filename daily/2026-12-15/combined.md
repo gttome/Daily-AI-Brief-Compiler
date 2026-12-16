@@ -1,12 +1,12 @@
 **🟨 RELEASE PARTIAL**
-**TOP 10 PARTIAL** · **🟨 COMPILER UNVERIFIED** · **🟦 IMAGES 6/6 RELEASED** · **🟪 VISUAL QA 24/24 PASS**
+**TOP 10 PARTIAL** · **🟩 COMPILER VERIFIED** · **🟦 IMAGES 6/6 RELEASED** · **🟪 VISUAL QA 24/24 PASS**
 
 # Daily AI Brief — Unified Production After-Action Report
 **Edition:** December 16, 2026 · **Production evening:** 2026-12-15 · **Timezone:** America/Chicago
-**Primary public reader:** [Open 2026-12-16 Brief](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/2026-12-16/) · **Repository:** [Daily-AI-Brief-Compiler](https://github.com/gttome/Daily-AI-Brief-Compiler)
+**Primary public reader:** [Open 2026-12-16 Brief](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/) · **Repository:** [Daily-AI-Brief-Compiler](https://github.com/gttome/Daily-AI-Brief-Compiler)
 
 > **IMPORTANT — VERIFIED PRODUCTION RESULT**
-> **Executive release result: PARTIAL.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **NOT_OBSERVED**. Compiler public status: **NOT VERIFIED**. Image release: **RELEASED_VERIFIED**. Direct 24-context visual quality: **24/24 PASS**. Autonomous completion: **UNPROVEN**. Missing evidence must not be promoted to a success claim.
+> **Executive release result: PARTIAL.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **NOT_OBSERVED**. Compiler public status: **VERIFIED**. Image release: **RELEASED_VERIFIED**. Direct 24-context visual quality: **24/24 PASS**. Autonomous completion: **UNPROVEN**. Missing evidence must not be promoted to a success claim.
 
 **🕒 Production stage durations:** **Top 10 40m 01s** · **Compiler final seal window 210m 51s** · **Premium Images Not independently recorded** (evidence-bounded elapsed times; the start/end events differ).
 
@@ -100,7 +100,7 @@ One edition at a time. Missing evidence is not zero. Trend claims require compar
 | Top 10 received by Compiler | **RECEIVED_SNAPSHOT_BOUND** | Exact report snapshot bytes; consumed commit separately corroborated: YES |
 | Top 10 guided article/video/podcast searches | **NOT_OBSERVED** | Actual source-search receipts and selected/rejected topic outcomes |
 | Top 10 stage duration | **40m 01s** | Same-cycle run receipt only; no runtime or usage estimate |
-| Editorial publication | **NOT VERIFIED** | State and public reader integrity receipt |
+| Editorial publication | **PASS** | State and public reader integrity receipt |
 | **Unattended autonomy (separate from publication)** | **UNPROVEN** | Owner incident receipt takes precedence over unverified producer self-attestation |
 | Recorded protected publishing gate failures | **5** | Actual same-edition GitHub failure sidecar only; earlier unrecorded failures remain unknown |
 | Articles | **6** | Exactly 2 technical / 2 knowledge-worker / 2 agents required |
@@ -123,7 +123,7 @@ One edition at a time. Missing evidence is not zero. Trend claims require compar
 | **Compiler final seal window** | **210m 51s (210.9 min)** | Final sealed-state timestamp → verified public reader; initial execution is separate |
 | **Image processing stage duration** | **Not independently recorded** | First accepted PNG Git checkpoint to committed review record |
 | First accepted PNG to visual review completion | **Not independently recorded** | Uses the pixel review completion timestamp |
-| In Practice companion recordings | **6/6 within 120–180 seconds** | [Dated reader manifest](https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/readiness.json) |
+| In Practice companion recordings | **6/6 within 120–180 seconds** | [Dated reader manifest](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/readiness.json) |
 | Public Short and Full listening paths | **Unverified** | [Compiler audio check](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49716756315) |
 | Image scheduled-to-final-review window | **Not independently recorded** | Only with a saved one-cycle schedule anchor; does not attest exact generation start |
 | Executor-observed generation-to-final-review | **Not independently recorded** | Only if the worker recorded a same-execution clock before its first native call; not independently verified provider runtime |
@@ -152,7 +152,7 @@ flowchart TD
   F --> G["Pages release and 24 visual reviews"]
   classDef done fill:#dff6eb,color:#165c39,stroke:#168052,stroke-width:2px
   classDef uncertain fill:#fef3c7,color:#804c14,stroke:#d99412,stroke-width:2px
-  class A,B,C,D uncertain
+  class A,B,C,D done
   class E,F,G done
   class T uncertain
 ```
@@ -371,7 +371,9 @@ Live image hashes verified: 6 / 6. Contexts: 24 passed, 0 issue(s), 0 gap(s) out
 |---|:---:|
 | Canonical reader build | ✅ |
 | Reader parity | ✅ |
-| Public verification of dated edition | Not yet evidenced |
+| Public verification of dated edition | ✅ |
+| Final selector byte verification | 31/31 exact bytes at c16efd90bb2736e1d611d46812f4b7d460ed3865 |
+| Scope | Byte-level delivery evidence only; full live feature checks, source-directory interactions and private archive verification remain independently reported by the monitor. |
 | Previous editions preserved | ✅ |
 | Permanent story routes and feeds | ✅ |
 
@@ -550,10 +552,11 @@ No current-edition postpublication incident register was available; this is **NO
 | Image release receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow-pages-history/site/image-jobs/2026-12-16/release.json) |
 | Image review | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-16/reviews/live/semantic-pixel-review.json) |
 | Original image AAR | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-16/reviews/after-action.md) |
+| Independent Sites final byte verification and reporting recovery | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/recovery/2026-12-16.json) |
 | Observed editorial index retries | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-16/shadow-runs/2026-12-16/editorial/source-item-retries.json) |
 | Published player playback receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-16/shadow-runs/2026-12-16/compiler/postpublish-video-playback.json) |
-| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/707becd2bf581af541fdd8db2d502d7eac1095b8/signals/ai-topic-top10/2026-12-15.json) |
-| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/707becd2bf581af541fdd8db2d502d7eac1095b8/signals/ai-topic-top10/2026-12-15.aar.json) |
+| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/12061f204733bc6683b53f51c6c787e2915a4da0/signals/ai-topic-top10/2026-12-15.json) |
+| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/12061f204733bc6683b53f51c6c787e2915a4da0/signals/ai-topic-top10/2026-12-15.aar.json) |
 | Compiler Top 10 input snapshot | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-16/shadow-runs/2026-12-16/editorial/trend-input.json) |
 
 **Image workflow:** [Workflow evidence](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49731165428).
@@ -573,7 +576,7 @@ Edition **2026-12-16**. Measurements use 7/7 recorded editions in this window. M
 
 | Priority | Observed issue | Existing owner / next correction | When |
 |---|---|---|---|
-| P1 | 5 failed protected publication gates were recorded (2 unclassified causes). | Compiler / Recovery: Read original failed job logs, record real causes and move the relevant existing validation before the next readiness signal; do not replay the released edition. | Immediate, if ownership and gates allow |
+| P1 | 5 failed protected publication gates were recorded (2 unclassified causes). | Compiler / Recovery: Read original failed job logs, record real causes and move the relevant existing validation before the next readiness signal; do not replay the released edition. | Next genuine run |
 | P2 | Publication success does not independently attest the originating scheduler. | Compiler / Recovery: Capture real first-party scheduler and execution evidence if available; do not convert unknown provenance into a failure or a success. | Next genuine run |
 
 Findings are observational and do not claim a repair was executed by the reporter.
@@ -1242,15 +1245,15 @@ Compare the next three genuinely eligible editions; these observations do not es
 
 ### Video publisher diversity and candidate qualification
 
-Seven-edition measurement: **INCOMPLETE**. Publisher families: **11**; largest family's slots: **2**; HHI: **0.0972**; prospective variety target: **NOT_EVALUABLE**.
+Seven-edition measurement: **COMPLETE**. Publisher families: **11**; largest family's slots: **2**; HHI: **0.102**; prospective variety target: **MET**.
 
-Apple Developer and PBS share: unreported until all seven editions have verified publisher identities.
+Apple Developer filled 2 slots and PBS filled 0. Together they filled 2/14 (14.3%).
 
 | Verified family | Actual selections in window |
 |---|---:|
-| publisher-host:audio.nerranetwork.com | 1 |
+| publisher-host:audio.nerranetwork.com | 2 |
 | publisher-host:cdn.media.ccc.de | 1 |
-| publisher-host:developer.apple.com | 1 |
+| publisher-host:developer.apple.com | 2 |
 | publisher-host:macmost.com | 1 |
 | publisher-host:makertube.net | 1 |
 | publisher-host:peertube.eom.dev | 1 |

@@ -1805,7 +1805,7 @@
       ]
     },
     "ranking_basis": "Event-matched public tracker observations, bounded original platform counters and original source checks. Exact ordering and independent breadth remain incomplete.",
-    "source_commit": "707becd2bf581af541fdd8db2d502d7eac1095b8",
+    "source_commit": "12061f204733bc6683b53f51c6c787e2915a4da0",
     "source_blob_sha": "2b2a30f115ab2ef4758ccac48fdff6c9109158e3",
     "report_sha256": "d5af00d15685ddf16f887c79db14465ac33e5f474f3f0a45aa070d518faacade",
     "consumed_source_commit": "06c8d7adf403646949cb04522f1d1c24ac38a816",
@@ -2093,7 +2093,7 @@
       },
       "previous_cycle": "2026-12-14",
       "previous_report_sha256": "7e6eed06fc52de5d4a5e8e3151eb4467b12898443b1b1117e717096f60d15898",
-      "previous_aar_sha256": "d7d54afc715631574d1fb1acfbeeb0fdc6e309730d73621d5d00bbe02e6c2e62",
+      "previous_aar_sha256": "01400a2fe8e11041ea8dd3555f2673e8c64b919d2cf20f4c8e777767f0090eac",
       "input_delta_from_previous": {
         "topic_count": 0,
         "validation_resource_count": null,
@@ -2237,8 +2237,8 @@
   "postpublication_video_playback_status": "TWO_PUBLISHED_VIDEOS_PLAYBACK_PASS",
   "image_route_preflight_recorded": false,
   "ci_incomplete_staging_failures_audited": false,
-  "publication_and_visual_complete": false,
-  "compiler_verified": false,
+  "publication_and_visual_complete": true,
+  "compiler_verified": true,
   "images_released": true,
   "visual_24_pass": true,
   "image_count": 6,
@@ -2287,6 +2287,10 @@
       "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-16/reviews/after-action.md"
     },
     {
+      "title": "Independent Sites final byte verification and reporting recovery",
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/recovery/2026-12-16.json"
+    },
+    {
       "title": "Observed editorial index retries",
       "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-16/shadow-runs/2026-12-16/editorial/source-item-retries.json"
     },
@@ -2296,17 +2300,29 @@
     },
     {
       "title": "Top 10 ranked topic report",
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/707becd2bf581af541fdd8db2d502d7eac1095b8/signals/ai-topic-top10/2026-12-15.json"
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/12061f204733bc6683b53f51c6c787e2915a4da0/signals/ai-topic-top10/2026-12-15.json"
     },
     {
       "title": "Top 10 run after-action receipt",
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/707becd2bf581af541fdd8db2d502d7eac1095b8/signals/ai-topic-top10/2026-12-15.aar.json"
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/12061f204733bc6683b53f51c6c787e2915a4da0/signals/ai-topic-top10/2026-12-15.aar.json"
     },
     {
       "title": "Compiler Top 10 input snapshot",
       "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-16/shadow-runs/2026-12-16/editorial/trend-input.json"
     }
   ],
+  "sites_final_byte_verification": {
+    "history": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
+    "selector_commit": "db0bd741071f2b241d9ecd60efa52279ef08634e",
+    "sequence": 3,
+    "stage": "final",
+    "checked_at": "2026-12-16 06:17:02 UTC",
+    "passed": 31,
+    "expected": 31,
+    "proof_scope": "FINAL_SELECTOR_BYTES_ONLY",
+    "release_run": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49731165428",
+    "dated_url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/"
+  },
   "charts": {
     "schema_version": "daily-ai-brief-aar-charts-v1",
     "edition_date": "2026-12-16",
@@ -3530,7 +3546,7 @@
         "image_role_status": "COMPLETE"
       },
       "sites_reporting_recovery": {
-        "status": "PROTECTED_REPORTING_CORRECTION_PR_OPEN",
+        "status": "PROTECTED_REPORTING_CORRECTION_MERGED_SUCCESSOR_RUNNING",
         "observed_at": "2026-12-16 06:17:02 UTC",
         "workflow": "daily-operations-report",
         "run_id": 49732969913,
@@ -3595,7 +3611,172 @@
           "actual_sealed_job_and_final_bytes": "compiler publication VERIFIED, full rollup PARTIAL",
           "ruby_yaml_parser": "unavailable locally; protected CI required"
         },
-        "next": "Wait for exact-head CI and approved merge; existing report reconciler automatically follows main push. No replay of failed run. Read back final combined AAR, preserve other writers."
+        "next": "Monitor existing successor reporting run, confirm saved report and actual open status. No old job retries or new producer.",
+        "audio_range_readback": {
+          "checked_at": "2026-12-16 06:20:43 UTC",
+          "status": "PASS_TRANSPORT_ONLY",
+          "passed": 12,
+          "expected": 12,
+          "rows": [
+            {
+              "story": "dab-story-compiler-2026-12-16-dec16-flow-agent-preview",
+              "kind": "podcast",
+              "duration": 545.044,
+              "status": 206,
+              "range": "bytes 0-1023/4360820",
+              "content_type": "audio/mpeg",
+              "bytes": 1024,
+              "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
+              "pass_range": true
+            },
+            {
+              "story": "dab-story-compiler-2026-12-16-dec16-agent-iteration-ledger",
+              "kind": "podcast",
+              "duration": 553.698,
+              "status": 206,
+              "range": "bytes 0-1023/4430201",
+              "content_type": "audio/mpeg",
+              "bytes": 1024,
+              "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
+              "pass_range": true
+            },
+            {
+              "story": "dab-story-compiler-2026-12-16-dec16-openpilot-model-card",
+              "kind": "podcast",
+              "duration": 602.2,
+              "status": 206,
+              "range": "bytes 0-1023/4818067",
+              "content_type": "audio/mpeg",
+              "bytes": 1024,
+              "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
+              "pass_range": true
+            },
+            {
+              "story": "dab-story-compiler-2026-12-16-dec16-lyria4-editing-boundaries",
+              "kind": "podcast",
+              "duration": 560.848,
+              "status": 206,
+              "range": "bytes 0-1023/4487252",
+              "content_type": "audio/mpeg",
+              "bytes": 1024,
+              "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
+              "pass_range": true
+            },
+            {
+              "story": "dab-story-compiler-2026-12-16-dec16-go-review-ai-changes",
+              "kind": "podcast",
+              "duration": 583.33,
+              "status": 206,
+              "range": "bytes 0-1023/4667184",
+              "content_type": "audio/mpeg",
+              "bytes": 1024,
+              "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
+              "pass_range": true
+            },
+            {
+              "story": "dab-story-compiler-2026-12-16-dec16-browser-agent-eval",
+              "kind": "podcast",
+              "duration": 597.208,
+              "status": 206,
+              "range": "bytes 0-1023/4778152",
+              "content_type": "audio/mpeg",
+              "bytes": 1024,
+              "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
+              "pass_range": true
+            },
+            {
+              "story": "dab-story-compiler-2026-12-16-dec16-flow-agent-preview",
+              "kind": "practice",
+              "duration": 135.263,
+              "status": 206,
+              "range": "bytes 0-1023/1082732",
+              "content_type": "audio/mpeg",
+              "bytes": 1024,
+              "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
+              "pass_range": true
+            },
+            {
+              "story": "dab-story-compiler-2026-12-16-dec16-agent-iteration-ledger",
+              "kind": "practice",
+              "duration": 135.625,
+              "status": 206,
+              "range": "bytes 0-1023/1085804",
+              "content_type": "audio/mpeg",
+              "bytes": 1024,
+              "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
+              "pass_range": true
+            },
+            {
+              "story": "dab-story-compiler-2026-12-16-dec16-openpilot-model-card",
+              "kind": "practice",
+              "duration": 139.529,
+              "status": 206,
+              "range": "bytes 0-1023/1116908",
+              "content_type": "audio/mpeg",
+              "bytes": 1024,
+              "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
+              "pass_range": true
+            },
+            {
+              "story": "dab-story-compiler-2026-12-16-dec16-lyria4-editing-boundaries",
+              "kind": "practice",
+              "duration": 136.585,
+              "status": 206,
+              "range": "bytes 0-1023/1093484",
+              "content_type": "audio/mpeg",
+              "bytes": 1024,
+              "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
+              "pass_range": true
+            },
+            {
+              "story": "dab-story-compiler-2026-12-16-dec16-go-review-ai-changes",
+              "kind": "practice",
+              "duration": 136.948,
+              "status": 206,
+              "range": "bytes 0-1023/1096364",
+              "content_type": "audio/mpeg",
+              "bytes": 1024,
+              "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
+              "pass_range": true
+            },
+            {
+              "story": "dab-story-compiler-2026-12-16-dec16-browser-agent-eval",
+              "kind": "practice",
+              "duration": 139.295,
+              "status": 206,
+              "range": "bytes 0-1023/1114988",
+              "content_type": "audio/mpeg",
+              "bytes": 1024,
+              "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
+              "pass_range": true
+            }
+          ],
+          "limit": "Readiness durations are reported not independently decoded here; no restricted narration requested; browser interaction and voice checks remain monitor duty."
+        },
+        "private_archive_observation": {
+          "checked_at": "2026-12-16 06:20:43 UTC",
+          "latest_verified_edition": "2026-12-15",
+          "dec16_marker_present": false,
+          "status": "PENDING_INDEPENDENT_MONITOR",
+          "action": "Did not start duplicate vault; monitor owns snapshot/pack readback."
+        },
+        "same_root_duplicate": {
+          "run_id": 49733839068,
+          "attempt": 1,
+          "job_id": 153206062386,
+          "source_main": "0af59229612bc6a5c69b3e322dac505dac0fae01",
+          "failure_at": "2026-12-16T06:20:41Z",
+          "prior_report_commit": "8570fa4a5",
+          "disposition": "same deterministic legacy Git PNG lookup after report save; deduplicated to PR 592; no retry"
+        },
+        "protected_validation": {
+          "run_id": 49733910777,
+          "head": "78b503685b0b4d2c2ef74ddf031e1bef66b9d85a",
+          "conclusion": "success"
+        },
+        "merged_main": "09baa20d9817f36e4e0622811463be4ef83ad39f",
+        "merged_at": "2026-12-16T06:22:33Z",
+        "successor_report_run": 49734296327
       }
     },
     "compiler_timing": {
@@ -3954,7 +4135,7 @@
     }
   },
   "status_dimensions": {
-    "publication": "NOT_VERIFIED",
+    "publication": "VERIFIED",
     "images": "RELEASED_AND_24_CONTEXTS_VERIFIED",
     "top10": "NOT_OBSERVED",
     "system": "PARTIAL",
@@ -5611,7 +5792,7 @@
           "owner": "Compiler / Recovery",
           "observation": "5 failed protected publication gates were recorded (2 unclassified causes).",
           "action": "Read original failed job logs, record real causes and move the relevant existing validation before the next readiness signal; do not replay the released edition.",
-          "timing": "CURRENT_CYCLE_IF_OWNED",
+          "timing": "NEXT_GENUINE_CYCLE",
           "kind": "RECURRENCE_PREVENTION"
         },
         {
@@ -13040,17 +13221,17 @@
       ]
     },
     "video_publisher_diversity": {
-      "status": "INCOMPLETE",
+      "status": "COMPLETE",
       "window_first": "2026-12-10",
       "window_last": "2026-12-16",
-      "recorded_editions": 6,
+      "recorded_editions": 7,
       "required_editions": 7,
-      "selected_slots": 12,
+      "selected_slots": 14,
       "distinct_families": 11,
       "selected_family_counts": {
-        "publisher-host:audio.nerranetwork.com": 1,
+        "publisher-host:audio.nerranetwork.com": 2,
         "publisher-host:cdn.media.ccc.de": 1,
-        "publisher-host:developer.apple.com": 1,
+        "publisher-host:developer.apple.com": 2,
         "publisher-host:macmost.com": 1,
         "publisher-host:makertube.net": 1,
         "publisher-host:peertube.eom.dev": 1,
@@ -13061,10 +13242,10 @@
         "ted": 2
       },
       "largest_family_selections": 2,
-      "largest_family_share": 0.1667,
-      "concentration_hhi": 0.0972,
+      "largest_family_share": 0.1429,
+      "concentration_hhi": 0.102,
       "adjacent_edition_family_repeats": 1,
-      "variety_target_status": "NOT_EVALUABLE",
+      "variety_target_status": "MET",
       "goals": {
         "minimum_distinct_families": 5,
         "maximum_one_family_in_fourteen": 4
