@@ -47,7 +47,10 @@ def build(tree,day,out,read,previous=None,remote=get):
                 if z and z.fp.tell()+len(piece)>BLOCK:close()
                 if not z:z=zipfile.ZipFile(out/'pending.tmp','x',zipfile.ZIP_DEFLATED,compresslevel=2)
                 key=sha+'.'+str(k//BLOCK)
-                z.writestr(key,piece)
+                # Use a fixed ZIP timestamp so independent retries converge on one pack.
+                entry=zipfile.ZipInfo(key,(1980,1,1,0,0,0))
+                entry.create_system=3
+                z.writestr(entry,piece,compress_type=zipfile.ZIP_DEFLATED,compresslevel=2)
                 pieces.append(key)
                 pending.append(sha)
                 if k+BLOCK<len(b):close()

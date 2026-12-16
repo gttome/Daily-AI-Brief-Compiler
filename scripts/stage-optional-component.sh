@@ -9,7 +9,9 @@ case "$kind" in
 esac
 shift
 [[ "$TARGET_DATE" =~ ^20[0-9]{2}-[0-9]{2}-[0-9]{2}$ && -s "$tree/briefs/$TARGET_DATE/index.html" ]] || exit 2
-work=$(mktemp -d build/component.XXXXXXXX) || { echo "::warning::No staging space for $kind"; exit 0; }
+required=false
+if [[ $kind == trends && ! $TARGET_DATE < 2026-12-17 ]]; then required=true; fi
+work=$(mktemp -d build/component.XXXXXXXX) || { echo "::warning::No staging space for $kind"; if $required; then exit 1; fi; exit 0; }
 candidate="$work/site"
 cleanup(){ rm -rf -- "$work/site"; }
 trap cleanup EXIT
@@ -32,3 +34,9 @@ if [[ "$result" == DEFERRED ]]; then
 fi
 printf '%s\n' "$result" > "build/optional-$kind" || :
 echo "$kind $result"
+if $required; then
+  [[ $result == STAGED && -s "$tree/briefs/$TARGET_DATE/trending-topics/index.html" ]] || {
+    echo "::error::Repair the dated ranking before audio staging"
+    exit 1
+  }
+fi

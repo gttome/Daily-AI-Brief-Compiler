@@ -51,7 +51,7 @@ def request(url,data=None):
     with urlopen(req,timeout=75) as r:
         check(r.url==url and r.status==(200 if data is None else 201),'unexpected media response')
         return r.read(33554433)
-def transfer(files,sign=False,download=False):
+def transfer(files,sign=False,download=False,resume=False):
     if not files:return
     if not download:
         key,ticket=grant(files)
@@ -62,7 +62,16 @@ def transfer(files,sign=False,download=False):
         for delay in (0,4,10,20,40):
             time.sleep(delay)
             try:
-                if not download:request(BASE+'upload/'+key+'/'+k,f.read_bytes())
+                if resume and not download:
+                    try:
+                        check(sha(request(url))==k[:64],'existing media mismatch '+k)
+                        return
+                    except HTTPError as e:
+                        if e.code!=404:raise
+                if not download:
+                    payload=f.read_bytes()
+                    check(sha(payload)==k[:64],'media changed after grant')
+                    request(BASE+'upload/'+key+'/'+k,payload)
                 data=request(url)
                 check(sha(data)==k[:64],'stored media mismatch '+k)
                 if download:
@@ -225,5 +234,5 @@ if __name__=='__main__':
             key,ticket=grant(files)
             print('grants/'+key+'.json')
             print(ticket.decode())
-        else:transfer(files,download=mode=='hydrate')
+        else:transfer(files,download=mode=='hydrate',resume=mode=='upload')
     else:raise ValueError(mode)

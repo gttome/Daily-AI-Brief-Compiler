@@ -63,3 +63,17 @@ test('reject later evidence, changed request and a backup that only has metadata
  const g=fixture();g.bundle.editorial_provenance.selection_locked_at='2026-11-09T01:25:00Z';
  assert.throws(()=>verifyPresealReceipt(g),/BOUND_FRESH/);
 });
+
+test('reader displays verified seconds without rewriting signed selection',async t=>{
+ const {readerBundle}=await import('../compiler/production-handoff.mjs');
+ const dir=fs.mkdtempSync(path.join(os.tmpdir(),'runtime-'));
+ t.after(()=>fs.rmSync(dir,{recursive:true,force:true}));
+ const {requestBytes,receipt,bundle}=fixture();
+ receipt.checks[1].observed_duration_seconds=320.9;
+ fs.writeFileSync(path.join(dir,'preseal-video-request.json'),requestBytes);
+ fs.writeFileSync(path.join(dir,'preseal-video-receipt.json'),JSON.stringify(receipt));
+ assert.equal(Math.round(readerBundle(dir,bundle).videos[1].duration_minutes*60),321);
+ assert.equal(bundle.videos[1].duration_minutes,5);
+ bundle.videos[1].duration_minutes=321/60;
+ assert.throws(()=>readerBundle(dir,bundle),/FINAL_SELECTION_CHANGED/);
+});

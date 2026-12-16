@@ -25,6 +25,12 @@ with tempfile.TemporaryDirectory() as tmp:
  table,files=o.collect(root,{})
  o.validate(table)
  assert len(files)==1
+ with patch.object(o,'request',return_value=b) as get:
+  o.transfer(files,resume=True)
+  assert get.call_count==1 and len(get.call_args.args)==1
+ with patch.object(o,'request',side_effect=[o.HTTPError('url',404,'absent',{},None),b'',b]) as send:
+  o.transfer(files,resume=True)
+  assert send.call_count==3 and send.call_args_list[1].args[1]==b
  with patch.object(o.time,'sleep'),patch.object(o,'request',side_effect=[ConnectionResetError(),b'',b'bad',b'',b]):
   o.transfer(files)
  for err in (OSError(),ValueError()):
