@@ -914,7 +914,7 @@
     "image_role_status": "COMPLETE"
   },
   "sites_reporting_recovery": {
-    "status": "REPORTING_ONLY_REPAIR_CLAIMED",
+    "status": "PROTECTED_REPORTING_CORRECTION_PR_OPEN",
     "observed_at": "2026-12-16 06:17:02 UTC",
     "workflow": "daily-operations-report",
     "run_id": 49732969913,
@@ -970,6 +970,15 @@
       "image_count": 6,
       "semantic_tests": "not performed by webhook"
     },
-    "repair_scope": "Reporting pipeline only, preserve PR 591 and live selector; no repeat of old run, no binaries copied to Git/Pages/Releases, no duplicate producer; protected PR only. Independent monitor owns Drive archive and comprehensive closeout."
+    "repair_scope": "Reporting pipeline only, preserve PR 591 and live selector; no repeat of old run, no binaries copied to Git/Pages/Releases, no duplicate producer; protected PR only. Independent monitor owns Drive archive and comprehensive closeout.",
+    "correction_pr": 592,
+    "correction_head": "78b503685b0b4d2c2ef74ddf031e1bef66b9d85a",
+    "local_validation": {
+      "tests_passed": 24,
+      "tests_total": 24,
+      "actual_sealed_job_and_final_bytes": "compiler publication VERIFIED, full rollup PARTIAL",
+      "ruby_yaml_parser": "unavailable locally; protected CI required"
+    },
+    "next": "Wait for exact-head CI and approved merge; existing report reconciler automatically follows main push. No replay of failed run. Read back final combined AAR, preserve other writers."
   }
 }
