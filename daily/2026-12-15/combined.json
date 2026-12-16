@@ -14259,7 +14259,7 @@
           "feature": 42,
           "name": "Accessibility",
           "outcome": "fail",
-          "observed": "Actual skip link, headings, images alt and 12/12 corresponding keyboard explanation disclosures plus 4/4 dated/permanent How it works toggles. Full focus sequence, screen reader, touch targets and 200% zoom pending. Follow-up 2026-12-16T07:34:10.628Z — Escape closed Help and Share. Zoom restored focus to the launching control. Six image descriptions and skip link present. Follow-up: 15/16 sampled active reader controls under 44px min height at measured 1363×936 desktop; 24/24 article-choice controls met 44px. Share/enlarge/section buttons under 44px. PR #594 root CSS fix proposed/under existing CI; no live correction yet.",
+          "observed": "Actual skip link, headings, images alt and 12/12 corresponding keyboard explanation disclosures plus 4/4 dated/permanent How it works toggles. Full focus sequence, screen reader, touch targets and 200% zoom pending. Follow-up 2026-12-16T07:34:10.628Z — Escape closed Help and Share. Zoom restored focus to the launching control. Six image descriptions and skip link present. Follow-up: 15/16 sampled active reader controls under 44px min height at measured 1363×936 desktop; 24/24 article-choice controls met 44px. Share/enlarge/section buttons under 44px. PR #594 root CSS fix proposed/under existing CI; no live correction yet. Protected PR #594 actual isolated CI target check: 88/88 sizes at 320/390/768/1440, no horizontal overflow beyond 1px and hidden states preserved; merged on protected main. Current Dec16 public controls still fail until corrected release.",
           "next_action": "Verify protected PR and actual final corrected release; test 320/390/768/1440 + 200% and real assistive technology when available.",
           "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
           "inspection_window_utc": "2026-12-16T06:25:50Z–06:43:21Z",
@@ -14691,6 +14691,21 @@
           "other_sample": "Ten share buttons 39px high; six enlarge buttons 41px high; seven Play this section buttons 39px high; private save-code button 37px high. No restricted audio fetched.",
           "minimum": "44 × 44 CSS px",
           "result": "FAIL live measured controls; not a claim about actual mobile target sizes"
+        },
+        "source_fix_rehearsal": {
+          "widths_css_px": [
+            320,
+            390,
+            768,
+            1440
+          ],
+          "controls_each": 22,
+          "total_control_size_checks": 88,
+          "pass": 88,
+          "fail": 0,
+          "hidden_states_preserved": true,
+          "horizontal_overflow_within_one_px": true,
+          "environment": "Protected CI Chrome isolated markup/style fixture; not live reader, real phone, 200% zoom or screen-reader evidence."
         }
       },
       "added_editorial_minutes": null,
@@ -16406,7 +16421,8 @@
         "status": "OPEN",
         "actual": "15/16 current active reader controls under 44px height; 24/24 story-choice targets pass; share/enlarge/section buttons also under 44. Desktop browser 1363×936, actual mobile untested.",
         "protected_fix": "https://github.com/gttome/Daily-AI-Brief-Compiler/pull/594",
-        "next": "Review and merge only after protected exact-head validation. No active Dec16 Sites correction route; recheck affected live surface after authorized corrected release and next unlocked edition."
+        "next": "Review and merge only after protected exact-head validation. No active Dec16 Sites correction route; recheck affected live surface after authorized corrected release and next unlocked edition.",
+        "protected_source_status": "MERGED; exact-head validated (88/88 isolated target checks). Await main check and authorized live correction; current public revision unchanged."
       }
     ],
     "ranked_improvements": [
@@ -17025,9 +17041,67 @@
         "source_scope": "Core reader CSS plus dated-page share/enlarge targets and isolated four-width fixture. Preserve existing shell bound and suppressed source links. No production deployment, no release or historical mutation.",
         "local_static_test": "PASS",
         "local_rendered_test": "BLOCKED (Chromium wrapper executable missing /usr/lib/chromium/chromium; no installed browser launch); existing protected CI pending.",
-        "live_retest": "OPEN after protected correction route exists; origin selector unchanged."
+        "live_retest": "OPEN after protected correction route exists; origin selector unchanged.",
+        "protected_result": {
+          "observed_at": "2026-12-16T07:45:46Z",
+          "pr": "https://github.com/gttome/Daily-AI-Brief-Compiler/pull/594",
+          "exact_pr_head": "f4368e1a09f0719241cf4722aefe8751575154bd",
+          "exact_head_run": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49746369789",
+          "validation_job": 153246875258,
+          "ci_result": "PASS, 944 pass, 0 failures, 1 unrelated skip of 945 tests. Actual new rendered fixture and static target rule both passed.",
+          "fixture": {
+            "widths_css_px": [
+              320,
+              390,
+              768,
+              1440
+            ],
+            "controls_each": 22,
+            "total_control_size_checks": 88,
+            "pass": 88,
+            "fail": 0,
+            "hidden_states_preserved": true,
+            "horizontal_overflow_within_one_px": true,
+            "environment": "Protected CI Chrome isolated markup/style fixture; not live reader, real phone, 200% zoom or screen-reader evidence."
+          },
+          "merge_commit": "856cf9977f3f55ac53436fa83334743058ee0744",
+          "protected_main_readback": true,
+          "main_push_run": "Not yet observed when inspected",
+          "effect": "Merged source fix for future eligible build, not activated on current Dec16 final revision. No old job retry, new deployment, duplicate producer, added service or new binary.",
+          "live_feature_status": "FAIL remains on Dec16; permanent-page share/zoom target sizes and current live correction route open.",
+          "next": "Verify protected main validation; retest actual dated and permanent live once approved Sites correction route or next unlocked publication. Do not report a deployed fix."
+        }
       },
       "limits": "No new actual mobile widths; Full natural track completions remain untested, no auditory/voice claims."
+    },
+    "post_pr594_preventive_fix": {
+      "observed_at": "2026-12-16T07:45:46Z",
+      "pr": "https://github.com/gttome/Daily-AI-Brief-Compiler/pull/594",
+      "exact_pr_head": "f4368e1a09f0719241cf4722aefe8751575154bd",
+      "exact_head_run": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49746369789",
+      "validation_job": 153246875258,
+      "ci_result": "PASS, 944 pass, 0 failures, 1 unrelated skip of 945 tests. Actual new rendered fixture and static target rule both passed.",
+      "fixture": {
+        "widths_css_px": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "controls_each": 22,
+        "total_control_size_checks": 88,
+        "pass": 88,
+        "fail": 0,
+        "hidden_states_preserved": true,
+        "horizontal_overflow_within_one_px": true,
+        "environment": "Protected CI Chrome isolated markup/style fixture; not live reader, real phone, 200% zoom or screen-reader evidence."
+      },
+      "merge_commit": "856cf9977f3f55ac53436fa83334743058ee0744",
+      "protected_main_readback": true,
+      "main_push_run": "Not yet observed when inspected",
+      "effect": "Merged source fix for future eligible build, not activated on current Dec16 final revision. No old job retry, new deployment, duplicate producer, added service or new binary.",
+      "live_feature_status": "FAIL remains on Dec16; permanent-page share/zoom target sizes and current live correction route open.",
+      "next": "Verify protected main validation; retest actual dated and permanent live once approved Sites correction route or next unlocked publication. Do not report a deployed fix."
     }
   }
 }
