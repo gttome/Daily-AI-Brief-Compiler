@@ -13661,17 +13661,17 @@
     "final_selector_sequence": 4,
     "release_verified_at": "2026-12-16T06:08:26.840Z",
     "monitor_started_at": "2026-12-16T06:25:50Z",
-    "monitor_checkpoint_at": "2026-12-16T19:21:09.199Z",
+    "monitor_checkpoint_at": "2026-12-16T20:19:33Z",
     "live_permalink": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/",
     "run": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49731165428",
     "actual_feature_outcomes": {
       "expected": 45,
       "totals": {
         "pass": 22,
-        "partial": 16,
+        "partial": 17,
         "fail": 2,
         "blocked": 1,
-        "unverified": 4
+        "unverified": 3
       },
       "items": [
         {
@@ -14266,15 +14266,16 @@
         {
           "feature": 39,
           "name": "Watchlist feedback",
-          "outcome": "unverified",
-          "observed": "Watchlist feedback persistence not exercised.",
-          "next_action": "Resume only missing evidence; no duplicate publication.",
-          "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
+          "outcome": "partial",
+          "observed": "Watchlist feedback persistence not exercised. Follow-up 2026-12-16T20:19:33Z — 64/64 unique active topic IDs across eight real pages, 64/64 matching scoring anchors and voting control triplets, 55 numeric existing response summaries. Reader-interest sorting changed ordering; Refresh interest returned 8/8 same summaries; 18 archived topics. No submitted test votes. Persistence of new feedback remains untested.",
+          "next_action": "Use an authorized designated non-public persistence probe only, if available; do not insert public synthetic votes.",
+          "revision": "43ba44f33462be392d103622e91f2a0dadfb74bd",
           "inspection_window_utc": "2026-12-16T06:25:50Z–06:39:00Z",
           "environment": "Live Sites / Microsoft Windows not presumed; cloud Chrome desktop and protected exact-revision evidence where noted",
           "evidence": [
             "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/",
-            "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c16efd90bb2736e1d611d46812f4b7d460ed3865/site/image-jobs/2026-12-16/release.json"
+            "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c16efd90bb2736e1d611d46812f4b7d460ed3865/site/image-jobs/2026-12-16/release.json",
+            "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/watchlist/"
           ]
         },
         {
@@ -14326,9 +14327,9 @@
           "feature": 43,
           "name": "Browser recovery",
           "outcome": "partial",
-          "observed": "Actual browser stop, reload and resume tested; offline restoration 3604 paths, loopback homepage/6 routes/6 permanent pages/6 images hashes/byte range passed. Destructive network failure simulation and offline browser layout/audio interaction not run. Follow-up 2026-12-16T07:34:10.628Z — A paused session survived reload with chapter and playback speed intact. Follow-up after PR #593 vault change: both offline original and portable reconstructions 3604/3604 paths; 6 permanent story HTTP200, six images exact hash, one loopback range byte match and decoded duration; no external network in restoration. Follow-up 2026-12-16T08:26:17Z — Cross-request selector Promise runtime failure reproduced in v9, repaired v10; exact 31/31 selector paths, 3/3 affected full/ranges, 12/12 companion ranges, four agent chapter paths and Full closing verified. Other browser recovery scenarios remain partial.",
-          "next_action": "Offline fault injection remains untested.",
-          "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
+          "observed": "Actual browser stop, reload and resume tested; offline restoration 3604 paths, loopback homepage/6 routes/6 permanent pages/6 images hashes/byte range passed. Destructive network failure simulation and offline browser layout/audio interaction not run. Follow-up 2026-12-16T07:34:10.628Z — A paused session survived reload with chapter and playback speed intact. Follow-up after PR #593 vault change: both offline original and portable reconstructions 3604/3604 paths; 6 permanent story HTTP200, six images exact hash, one loopback range byte match and decoded duration; no external network in restoration. Follow-up 2026-12-16T08:26:17Z — Cross-request selector Promise runtime failure reproduced in v9, repaired v10; exact 31/31 selector paths, 3/3 affected full/ranges, 12/12 companion ranges, four agent chapter paths and Full closing verified. Other browser recovery scenarios remain partial. Follow-up 2026-12-16T20:19:33Z — four isolated current-revision recovery tests passed: missing, truncated and same-length corrupt pack rejected with no output; approved m01 missing PNG HTTP404 then restored HTTP200/exact SHA. Originals unchanged; no production mutations. Full browser offline mode remains untested.",
+          "next_action": "Retain isolation-only fault acceptance; browser offline-mode and recovery UI still untested.",
+          "revision": "43ba44f33462be392d103622e91f2a0dadfb74bd",
           "inspection_window_utc": "2026-12-16T06:25:50Z–06:39:00Z",
           "environment": "Live Sites / Microsoft Windows not presumed; cloud Chrome desktop and protected exact-revision evidence where noted",
           "evidence": [
@@ -20817,6 +20818,106 @@
         "unverified": 4
       },
       "outstanding": "Read-along marking, unsupported real-device/voice, publication metadata issues and remaining evidence gaps remain open. First full report still PARTIAL_OPEN."
+    },
+    "followup_20261216_1415_CT": {
+      "observed_at": "2026-12-16T20:16:08Z–2026-12-16T20:19:33Z",
+      "revision": "43ba44f33462be392d103622e91f2a0dadfb74bd",
+      "selector_sequence": 4,
+      "watchlist_feedback": {
+        "status": "PARTIAL",
+        "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/watchlist/",
+        "environment": "Actual cloud Chrome desktop 1363×936; public rendered UI, no votes or public comments submitted.",
+        "http": 200,
+        "revision": "43ba44f33462be392d103622e91f2a0dadfb74bd",
+        "html_sha256": "ab9373bc4f233c8987345b0f58e886264ba0228686923c093329ca414dca5801",
+        "expected_active": 64,
+        "actual_active": 64,
+        "pages": 8,
+        "unique_topic_ids": 64,
+        "matching_score_anchors": 64,
+        "three_vote_choices": 64,
+        "displayed_existing_numeric_response_summaries": 55,
+        "no_numeric_response_summary": 9,
+        "example_no_responses": "Page 8 showed No responses yet; 9 without positive numeric summaries not separately classified.",
+        "interest_sort": "Selected Reader interest; sorted view changed from first Single-cell topic to AI-assisted foundational vulnerability discovery.",
+        "refresh": "Refresh interest clicked; 8/8 displayed topic IDs and existing response summaries unchanged following retrieval.",
+        "archive": "18 topics, page 1 of 3; first 8 displayed",
+        "pagination": "All 8 pages individually observed; two fast clicks were not accepted during dynamic rerender, then advanced from fresh page state without submitting feedback.",
+        "daily_change_label": "0 new · 0 updated · 64 carried forward; existing chronology discrepancies remain open.",
+        "limits": "Persistence on a newly inserted vote and designated ratings/comment API probe not tested; no public test traffic counted as readership."
+      },
+      "isolated_faults": {
+        "status": "PASS_ISOLATED_FAILURE_DETECTION_ONLY",
+        "environment": "Protected main continuity/restore.py blob 8c9dbaa98172ad12b606b3cc1fb4772b0c8bde76 verified against local source. Python standard-library only, fresh temporary folder and local loopback server, no remote requests during injection.",
+        "actual_current_snapshot_sha256": "71b13bf805840d2627fae3cbfb5c9396c94bdf248787f5daf820133481d7ee67",
+        "paths": 3611,
+        "packs": 31,
+        "tests": [
+          {
+            "test": "Missing first required pack",
+            "expected": "Reject and leave output absent",
+            "observed": "FileNotFoundError; output absent",
+            "outcome": "pass"
+          },
+          {
+            "test": "Truncated copy of first pack to 100 bytes",
+            "expected": "Reject corrupt pack and leave output absent",
+            "observed": "ValueError corrupt pack; output absent",
+            "outcome": "pass"
+          },
+          {
+            "test": "Bitflip at same length in disposable pack copy",
+            "expected": "Reject checksum mismatch and leave output absent",
+            "observed": "ValueError corrupt pack; output absent",
+            "outcome": "pass"
+          },
+          {
+            "test": "Missing isolated approved PNG",
+            "path": "briefs/images/2026-12-16/dab-edition-2026-12-16-m01.png",
+            "expected": "404 while absent, 200 and exact digest following isolated restore",
+            "observed": "404 then 200; 776168 bytes; exact SHA256 matched",
+            "sha256": "7cd8e4a11d17bf1af91b6b84c18686a24d2784756a5ae495955b431af06cdf16",
+            "outcome": "pass"
+          }
+        ],
+        "totals": {
+          "pass": 4,
+          "fail": 0,
+          "expected": 4
+        },
+        "preservation": "Actual original pack and exact current snapshot rehashed unchanged; no Drive, R2, selector, production, live asset or past portable copy modified.",
+        "limits": "Isolated HTTP recovery, not full browser offline mode or layout/playback. Keep feature 43 partial."
+      },
+      "preflight": {
+        "six_current_exact_http_routes": "6/6 HTTP200 and matching pinned bytes/revision (home, latest, dated, Sources, archive, archive-index)",
+        "selector_sha": "7aba6158ad3fbde53b7f5e294581c85d5784ae9f",
+        "storage_record_blob": "3d1816ea922d8030e69f59601edb4cc7926adf27",
+        "grants_unchanged": true,
+        "grants": 310,
+        "published_objects": 186,
+        "published_bytes": 92110705,
+        "authorized_unreferenced_objects": 124,
+        "authorized_unreferenced_bytes": 79480016,
+        "private_folder_files": 44,
+        "all_nonshared": true,
+        "listed_bytes": 996242153,
+        "marker_and_predecessor_rehashed_match": true,
+        "canonical_packs": 31,
+        "canonical_pack_bytes": 922855095,
+        "missed_versions": 0,
+        "capacity": "Unknown actual remaining quota, no cost increase",
+        "comparison": "Private report v11; Dec16 partial 1/6, no new evidence. Legacy worker last completed 13:42 CT; no duplicate.",
+        "trial": "TRIAL no qualifying dates; due after 15:00 CT. Existing fallback and duplicate receipts preserved; no pauses.",
+        "production": "No Dec17 shadow branch before 17:00 CT. Only unrelated Oct10 PR open; existing correction handoff remains. No dispatch."
+      },
+      "outstanding": "No new persistence write, no browser offline/device/voice test. Existing known defects unchanged. Keep all closeout duties open.",
+      "actual_feature_outcomes": {
+        "pass": 22,
+        "partial": 17,
+        "fail": 2,
+        "blocked": 1,
+        "unverified": 3
+      }
     }
   }
 }
