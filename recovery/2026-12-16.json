@@ -2,8 +2,8 @@
   "schema_version": "daily-compiler-recovery-v1",
   "edition_date": "2026-12-16",
   "cycle_date": "2026-12-15",
-  "recorded_at": "2026-12-16T05:40:05Z",
-  "result": "READER_STAGED_IMAGE_HANDOFF_VERIFIED_NOT_PUBLISHED",
+  "recorded_at": "2026-12-16T05:40:56Z",
+  "result": "READER_STAGED_IMAGE_OWNER_CLAIMED_NOT_PUBLISHED",
   "protected_main_commit": "613f2aa98fe8fabe9a591244649622fbea6448de",
   "immediate_recovery": {
     "workflow": "bundle-ready-signal",
@@ -847,7 +847,20 @@
       "package_branch_absent": true,
       "image_release_absent": true,
       "next_existing_worker_scheduled": "2026-12-16T14:45:00Z",
-      "action": "Immediate handoff is now available. Existing image worker must pick up this exact staged job; no other writer may generate, no public activation before six approved images. Current Recovery role contract prohibits starting/restarting image task and no duplicate job is authorized. Do not launch a second compiler or alter schedules; if no authorized image invocation picks it up before target, report actionable risk. Existing owner may resume from this exact job."
+      "action": "Claim now observed by exact sole image owner against the verified staged job; wait for genuine six accepted assets and manifest. Do not start another worker or compile.",
+      "new_claim": {
+        "observed_at": "2026-12-16T05:40:56Z",
+        "branch": "image-package/2026-12-16-native-primary",
+        "commit": "794ec920ce287985676541f6e59e744ca5175c29",
+        "claimed_at": "2026-12-16T05:40:35.017Z",
+        "lease_expires_at": "2026-12-16T06:00:35.017Z",
+        "lease_status": "ACTIVE",
+        "phase": "CLAIMED",
+        "job_identity_exact": true,
+        "accepted_hash_count": 0,
+        "generation_count": 0,
+        "scope": "Worker state expressly records manual recovery/resumption. Existing worker claim outranks completed earlier scheduler result. Respect claim; no competing action. Actual source of manual request not independently confirmed."
+      }
     },
     "selector": {
       "edition": "2026-12-15",
