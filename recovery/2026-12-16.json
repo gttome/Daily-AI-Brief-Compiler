@@ -2,8 +2,8 @@
   "schema_version": "daily-compiler-recovery-v1",
   "edition_date": "2026-12-16",
   "cycle_date": "2026-12-15",
-  "recorded_at": "2026-12-16T03:33:57Z",
-  "result": "TOP10_INPUT_RESTORED_RETEST_ACTIVE",
+  "recorded_at": "2026-12-16T04:10:58Z",
+  "result": "CSP_PLAYBACK_CHECK_REPAIRED_RETEST_ACTIVE",
   "protected_main_commit": "613f2aa98fe8fabe9a591244649622fbea6448de",
   "immediate_recovery": {
     "workflow": "bundle-ready-signal",
@@ -432,13 +432,13 @@
     "observed_at": "2026-12-16T02:23:57Z"
   },
   "staging_recovery": {
-    "failed_run": 49706065638,
-    "step": "Verify isolated reader delivery before Sites activation",
-    "failure": "Missing release paths: briefs/2026-12-16/trending-topics/index.html",
-    "repair_pr": 586,
-    "protected_main": "f16de6cd56dacd7a8b20925d1591b2baa3f08613",
+    "failed_run": 49710995529,
+    "step": "Read back the published narration and chapter media",
+    "failure": "Playwright waitForFunction blocked by CSP",
+    "repair_pr": 588,
+    "protected_main": "eb1f8e598ee907e849eb6615875112bb6c54f516",
     "phase_one_commit": "cc9f162b766d6497fd8be4886a902a09442ef5c1",
-    "action": "Restored dated report. Exact Git hash, blob and report validator passed. Local five-route fixture staged. Monitor signal 49710703871 and its successor only.",
+    "action": "Monitor 9a0c5a420674deaa63efde06bdca3eab879e863a and successor. Unchanged CSP and playback assertions. Resume image work from verified staged job only.",
     "superseded_signal": 49705599868,
     "successful_signal": 49705725149,
     "parity_fix_pr": 587,
@@ -513,7 +513,8 @@
       "timed": 12,
       "stories": 6
     },
-    "repair": "d11ec7d89e2369ce8d6bca24d1883f4645c97087"
+    "repair": "d11ec7d89e2369ce8d6bca24d1883f4645c97087",
+    "top10": "Staged 5 routes; reader inventory passed"
   },
   "top10_route_recovery": {
     "observed_at": "2026-12-16T03:31:04Z",
