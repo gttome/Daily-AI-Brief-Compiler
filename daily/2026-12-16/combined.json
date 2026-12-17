@@ -13158,9 +13158,9 @@
         "id": 12,
         "feature": "Continue Learning",
         "status": "partial",
-        "observed": "Six distinct no-purchase tasks, six output descriptions, matching Leanpub links/disclosures on permanent pages and one valid cross-story activity. Now 5/5 distinct external destinations rendered on official publisher, 6/6 dated book links and disclosures, 2/2 author links, 1/1 actual new-tab navigation confirmed. Full voiced closing uniqueness remains untested in both versions.",
+        "observed": "Six distinct no-purchase tasks, six output descriptions, matching Leanpub links/disclosures on permanent pages and one valid cross-story activity. Now 5/5 distinct external destinations rendered on official publisher, 6/6 dated book links and disclosures, 2/2 author links, 1/1 actual new-tab navigation confirmed. Full voiced closing uniqueness remains untested in both versions. Both versions now played naturally at 1× and transitioned to Subscribe offer without overlapping audio in samples (25.237333s Short and 33.066667s Full). Semantic spoken-once uniqueness still unverified.",
         "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
-        "checked_at": "2026-12-17T12:19:36Z",
+        "checked_at": "2026-12-17T17:22:30Z",
         "environment": "Actual public Sites Chrome cloud desktop, 1363×936 CSS px; signed-out public audio; keyboard Enter/End/ArrowRight and native select. No actual mobile, exact emulated widths, 200% zoom, microphone, assistive technology or destructive tests; no restricted audio fetched; no production writes, no test comments.",
         "evidence": [
           "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
@@ -13185,15 +13185,63 @@
           "checked_at": "2026-12-17T10:28:13Z",
           "environment": "Actual public Sites Chrome cloud desktop, 1363×936 CSS px; signed-out public audio; keyboard Enter/End/ArrowRight and native select. No actual mobile, exact emulated widths, 200% zoom, microphone, assistive technology or destructive tests; no restricted audio fetched; no production writes, no test comments.",
           "remediation": "Retain open scope stated above; do not infer untested outcomes."
+        },
+        "natural_closing_retest": {
+          "checked_at": "2026-12-17T17:22:30Z",
+          "inspection_window_utc": "2026-12-17 17:17–17:20 UTC (11:17–11:20 CT)",
+          "edition": "2026-12-17",
+          "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+          "sequence": 6,
+          "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/",
+          "environment": "Actual public signed-out cloud Chrome; visible Reader commands dialog, Chapter and Reading length fields, real Yes and End edition, read-only native HTMLMediaElement. No seek or modified playback rate.",
+          "expected": "Short and Full naturally advance after Continue Learning at 1×; one connected-story activity in each, no overlap or unexpected prompt.",
+          "short": {
+            "file": "060edea9bea892096a85ea82.mp3",
+            "duration_seconds": 25.237333,
+            "advancing_sample_seconds": 2.583922,
+            "active_audio": 1,
+            "after": {
+              "file": "podcasts/transitions/offer-23.mp3",
+              "duration_seconds": 8.277333,
+              "time_seconds": 4.457168,
+              "visible": "Up next · page · Subscribe",
+              "active_audio": 1
+            }
+          },
+          "full": {
+            "file": "81f3ccfce1cf3adb7a46de10.mp3",
+            "duration_seconds": 33.066667,
+            "advancing_sample_seconds": 2.849089,
+            "active_audio": 1,
+            "after": {
+              "file": "podcasts/transitions/offer-23.mp3",
+              "duration_seconds": 8.277333,
+              "time_seconds": 3.330553,
+              "visible": "Up next · page · Subscribe",
+              "active_audio": 1
+            }
+          },
+          "actual_end_edition": "Both ended without ongoing audio; final UI End of the edition and setup button.",
+          "totals": {
+            "natural_closing_transitions": {
+              "pass": 2,
+              "total": 2
+            },
+            "spoken_semantic_uniqueness": {
+              "untested": 2,
+              "total": 2
+            }
+          },
+          "result": "PASS natural playback and transitions; PARTIAL overall spoken-once requirement. No independent semantic audio listening or full transcript-to-audio alignment claimed."
         }
       },
       {
         "id": 13,
         "feature": "Sources",
         "status": "partial",
-        "observed": "Live 515/504/11 registry; 287/103/91/91/64 role counts and 68 Top10, pending 11/11, podcast all statuses 107, Microsoft 18, Show more 24→48, 21/21 pilot visible names/links, original 22 standing additions prior exact matching retained. External 21 pilot destination access and phone untested.",
+        "observed": "Live 515/504/11 registry; 287/103/91/91/64 role counts and 68 Top10, pending 11/11, podcast all statuses 107, Microsoft 18, Show more 24→48, 21/21 pilot visible names/links, original 22 standing additions prior exact matching retained. External 21 pilot destination access and phone untested. Current shared Sources page standing additions: cumulative 16/22 exact separate-tab destinations observed, 6 unverified after single click, no confirmed broken links. Prior 44/44 membership/hrefs remain valid.",
         "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
-        "checked_at": "2026-12-17T10:28:13Z",
+        "checked_at": "2026-12-17T17:22:30Z",
         "environment": "Actual public Sites Chrome cloud desktop, 1363×936 CSS px; signed-out public audio; keyboard Enter/End/ArrowRight and native select. No actual mobile, exact emulated widths, 200% zoom, microphone, assistive technology or destructive tests; no restricted audio fetched; no production writes, no test comments.",
         "evidence": [
           "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
@@ -13208,6 +13256,15 @@
           "checked_at": "2026-12-17T08:31:04.137911+00:00",
           "environment": "actual public HTTP HTML and canonical Git blob match; no JavaScript browser available",
           "remediation": "Keep partial: retest interactive search, role/status filters, show-more, new-tab and responsive layouts, pilot destinations as applicable."
+        },
+        "source_destination_retest_summary": {
+          "observed_at": "2026-12-17T17:22:30Z",
+          "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+          "expected": 22,
+          "actual_new_tab_urls": 16,
+          "unverified": 6,
+          "confirmed_broken": 0,
+          "detail": "See Dec16 canonical combined AAR source_expansion.live_link_destination_click_retest_20261217; same current global directory and exact selector; separate 21 research pilot remains distinct."
         }
       },
       {
@@ -16856,6 +16913,82 @@
         "permanent_expected": 4
       },
       "current_remaining": "Both source podcast starts now confirmed; full natural episode listening and independent AI Edge decoded duration remain untested. Original access error retained. Other AAR open requirements unchanged."
+    },
+    "live_closing_natural_followup": {
+      "checked_at": "2026-12-17T17:22:30Z",
+      "inspection_window_utc": "2026-12-17 17:17–17:20 UTC (11:17–11:20 CT)",
+      "edition": "2026-12-17",
+      "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+      "sequence": 6,
+      "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/",
+      "environment": "Actual public signed-out cloud Chrome; visible Reader commands dialog, Chapter and Reading length fields, real Yes and End edition, read-only native HTMLMediaElement. No seek or modified playback rate.",
+      "expected": "Short and Full naturally advance after Continue Learning at 1×; one connected-story activity in each, no overlap or unexpected prompt.",
+      "short": {
+        "file": "060edea9bea892096a85ea82.mp3",
+        "duration_seconds": 25.237333,
+        "advancing_sample_seconds": 2.583922,
+        "active_audio": 1,
+        "after": {
+          "file": "podcasts/transitions/offer-23.mp3",
+          "duration_seconds": 8.277333,
+          "time_seconds": 4.457168,
+          "visible": "Up next · page · Subscribe",
+          "active_audio": 1
+        }
+      },
+      "full": {
+        "file": "81f3ccfce1cf3adb7a46de10.mp3",
+        "duration_seconds": 33.066667,
+        "advancing_sample_seconds": 2.849089,
+        "active_audio": 1,
+        "after": {
+          "file": "podcasts/transitions/offer-23.mp3",
+          "duration_seconds": 8.277333,
+          "time_seconds": 3.330553,
+          "visible": "Up next · page · Subscribe",
+          "active_audio": 1
+        }
+      },
+      "actual_end_edition": "Both ended without ongoing audio; final UI End of the edition and setup button.",
+      "totals": {
+        "natural_closing_transitions": {
+          "pass": 2,
+          "total": 2
+        },
+        "spoken_semantic_uniqueness": {
+          "untested": 2,
+          "total": 2
+        }
+      },
+      "result": "PASS natural playback and transitions; PARTIAL overall spoken-once requirement. No independent semantic audio listening or full transcript-to-audio alignment claimed."
+    },
+    "live_source_expansion_destination_retest": {
+      "observed_at": "2026-12-17T17:22:30Z",
+      "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+      "expected": 22,
+      "actual_new_tab_urls": 16,
+      "unverified": 6,
+      "confirmed_broken": 0,
+      "detail": "See Dec16 canonical combined AAR source_expansion.live_link_destination_click_retest_20261217; same current global directory and exact selector; separate 21 research pilot remains distinct."
+    },
+    "capacity_observation_followup": {
+      "checked_at": "2026-12-17T17:22:30Z",
+      "current_repo_kib": 1708889,
+      "release_measurement_kib": 1706944,
+      "aggregate_delta_kib": 1945,
+      "unchanged_protected_main": true,
+      "unchanged_selector": true,
+      "unchanged_media_intake": true,
+      "archive_inventory_files": 48,
+      "archive_inventory_bytes": 1061336890,
+      "grants": 13,
+      "granted_objects": 437,
+      "granted_bytes": 234441906,
+      "published_distinct_objects": 344,
+      "published_routes": 366,
+      "published_bytes": 158577490,
+      "provider_capacity": null,
+      "note": "Repository metadata growth is an aggregate observation since the release report, not attribution to new media; protected production, media-intake, selector and history heads unchanged. No new verified edition or correction; verified archive reused. Actual owner-only Drive free space and R2 quota remain unknown."
     }
   }
 }
