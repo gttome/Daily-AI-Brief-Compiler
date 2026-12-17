@@ -4,12 +4,12 @@
   "edition_date": "2026-12-17",
   "execution_id": "b95c615a-61e4-8330-8334-9bf14a7e4b89",
   "owner": "manual-dec17-0604-8f56cb13",
-  "shadow_sha": "4905e3bd1871a8ac21b90b2535dc09011db32bed",
-  "heartbeat_utc": "2026-12-17T06:05:47.866Z",
+  "shadow_sha": "939d180f6b80e767eeea8c384954367cb4f681d3",
+  "heartbeat_utc": "2026-12-17T06:08:26.145Z",
   "lease": {
     "path": "recovery/leases/2026-12-17-production.json",
-    "blob_sha": "405582126d703738c59e6d065e22cd6e85feb155",
-    "until": "2026-12-17T06:19:54.603Z"
+    "blob_sha": "f4020482a0fdc19d5394e49e0eac2a9071dc0c61",
+    "until": "2026-12-17T06:23:23.982Z"
   },
   "completed_paths": [
     {
@@ -93,7 +93,7 @@
       "saved_at_utc": "2026-12-17T05:59:40.445Z"
     }
   ],
-  "pending_stage": "PRESEAL_VIDEO_PROBE",
+  "pending_stage": "ASSEMBLE_EDITION",
   "handoff": {
     "target_automation_id": "Automation_c174373f53d081918a6d9a6e0c2c0cbb",
     "target_role": "existing Monitor",
@@ -108,18 +108,10 @@
     "monitor_next_owner": "Existing scheduled Monitor/Guard or authorized owner after lease release. No recursive run request.",
     "recursive_run_requested": false
   },
-  "next_concrete_action": "Read run 49988965872 and exact receipt for 4905e3bd1871a8ac21b90b2535dc09011db32bed. Preserve approved programs. Public MP4s found for Microsoft, PBS and Nerra. Continue selection and complete reader handoffs after verification.",
+  "next_concrete_action": "Three signed-out players passed. Use Microsoft and PBS with Nerra as tested alternate. Finish source review, reader handoffs and Watchlist. Preserve the exact request and receipt.",
   "workflow_id": 49988965872,
   "workflow_attempt": null,
-  "blocker": {
-    "detected_at": "2026-12-17T01:23:15.590Z",
-    "stage": "signed_out_video_qualification",
-    "candidate": "https://www.youtube.com/watch?v=bQp756z71R0",
-    "observed": "Exact 58:25 (3505-second) AI Engineer program resolved but remained at 0:00 with readyState 0; no audio/visual coverage and transcript export did not yield rows.",
-    "intervention": "Fresh exact candidate tested; duration and observed states preserved. Minute-22 continuation saved, production lease released, and existing Monitor immediate run requested.",
-    "outcome": "Rejected for selection and reserve. December 17 remains undispatched and unactivated; healthy December 16 Sites revision 10 and six live image bytes verified.",
-    "current_observation": "Late Guard re-read the complete official Microsoft transcript, exact ID, Dec 14 listing date, Dec 15 companion date and official chapters through 07:12. Supported browser was unavailable and the public video route was not accessible through the approved read surface, so exact measured duration, actual signed-out advancement, audio and visual coverage remain unverified. Final video pair 0/2, reserve 0/1; no seal, staging, image dispatch or activation."
-  },
+  "blocker": null,
   "monitor_continuation": {
     "received_primary_handoff": true,
     "qualification_count": 0,
@@ -223,5 +215,66 @@
       "drive_writes": false,
       "added_cost": false
     }
-  ]
+  ],
+  "protected_video": {
+    "result": "PASS",
+    "run": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49988965872",
+    "request_sha256": "b9695684b8fd5ee0ce8ae7b945aacee7b586422b569872b3b0f72270bb3d0c37",
+    "checks": [
+      {
+        "index": 1,
+        "title": "Microsoft Execution Containers | Security and Controls",
+        "url": "https://traffic.libsyn.com/secure/microsoftmechanics/Microsoft_Execution_Containers___Security_and_Controls.mp4?dest-id=411333",
+        "result": "SIGNED_OUT_FULL_EPISODE_PLAYBACK_PASS",
+        "checked_at": "2026-12-17T06:06:42.394Z",
+        "signed_out": true,
+        "full_episode_watched": false,
+        "playback_verified": true,
+        "duration_matched_player_advanced": true,
+        "expected_seconds": 459,
+        "observed_duration_seconds": 459.128163,
+        "playback_start_seconds": 7.263303,
+        "playback_end_seconds": 9.869503,
+        "ready_state": 4,
+        "player_status": "NOT_YOUTUBE",
+        "frame_host": "content.libsyn.com"
+      },
+      {
+        "index": 2,
+        "title": "Raimondo says Lutnick unwound chip export safeguards",
+        "url": "https://urs.pbs.org/redirect/18487f80fac94903b89f0a3776747baf/p/pbs-cs/",
+        "result": "SIGNED_OUT_FULL_EPISODE_PLAYBACK_PASS",
+        "checked_at": "2026-12-17T06:06:42.254Z",
+        "signed_out": true,
+        "full_episode_watched": false,
+        "playback_verified": true,
+        "duration_matched_player_advanced": true,
+        "expected_seconds": 400,
+        "observed_duration_seconds": 400.066333,
+        "playback_start_seconds": 7.110628,
+        "playback_end_seconds": 9.716084,
+        "ready_state": 4,
+        "player_status": "NOT_YOUTUBE",
+        "frame_host": "ga.pbs-video.pbs.org"
+      },
+      {
+        "index": 3,
+        "title": "Ep 257: Ethan Mollick's 6.3 Astra Analyzes Drone Safety Footage",
+        "url": "https://audio.nerranetwork.com/video/models_agents_beginners/MAB_Ep257_20261214.mp4",
+        "result": "SIGNED_OUT_FULL_EPISODE_PLAYBACK_PASS",
+        "checked_at": "2026-12-17T06:06:42.090Z",
+        "signed_out": true,
+        "full_episode_watched": false,
+        "playback_verified": true,
+        "duration_matched_player_advanced": true,
+        "expected_seconds": 345,
+        "observed_duration_seconds": 345.333333,
+        "playback_start_seconds": 6.953966,
+        "playback_end_seconds": 9.559279,
+        "ready_state": 4,
+        "player_status": "NOT_YOUTUBE",
+        "frame_host": "audio.nerranetwork.com"
+      }
+    ]
+  }
 }
