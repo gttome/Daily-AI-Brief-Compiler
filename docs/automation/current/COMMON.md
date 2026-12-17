@@ -1,5 +1,7 @@
 **December 16 onward.** Read [the controlling Sites and R2 cutover](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/docs/automation/DELIVERY_CUTOVER.md) first. It supersedes prior binary transport, activation and recovery instructions. Keep staged work off the public reader until image approval.
 
+Every role must apply the [standing December 17 reader standard](../DEC17.md#standing-december-17-reader-standard) to every future edition, including retries and restored runs. Follow DEC17.md for ownership and recovery.
+
 # Current Daily Brief task contract
 
 ## December 16–22, 2026 source pilot
