@@ -5,7 +5,7 @@
   "execution_id": "b95c615a-61e4-8330-8334-9bf14a7e4b89",
   "owner": "primary-20261217T011415616Z-b95c615a",
   "shadow_sha": "88ac815b3d02bdd57c9e500a9d470ba722167548",
-  "heartbeat_utc": "2026-12-17T01:36:21.176Z",
+  "heartbeat_utc": "2026-12-17T01:36:57.601Z",
   "lease": {
     "path": "recovery/leases/2026-12-17-production.json",
     "blob_sha": "e4e74f68275ca9691aad8bc48b009f4aa7b6eeee",
@@ -43,15 +43,19 @@
       "saved_at_utc": "2026-12-17T01:35:04.310Z"
     }
   ],
-  "pending_stage": "MONITOR_RUN_REQUEST_PENDING",
+  "pending_stage": "HANDED_OFF_TO_EXISTING_MONITOR",
   "handoff": {
     "target_automation_id": "Automation_c174373f53d081918a6d9a6e0c2c0cbb",
     "target_role": "existing Monitor",
     "continuation_commit": "88ac815b3d02bdd57c9e500a9d470ba722167548",
     "lease_released_at": "2026-12-17T01:36:21.176Z",
-    "run_requested": false
+    "run_requested": true,
+    "run_requested_at": "2026-12-17T01:36:57.601Z",
+    "run_request_result": "success",
+    "message": "Immediate run requested. The saved schedule is unchanged.",
+    "completion_not_claimed": true
   },
-  "next_concrete_action": "Run the existing Monitor once now; exit without waiting for CI or Monitor completion.",
+  "next_concrete_action": "Monitor acquires ownership if eligible and continues from the exact continuation. Primary exits now without waiting for Monitor completion or CI.",
   "workflow_id": null,
   "workflow_attempt": null,
   "blocker": {
@@ -59,7 +63,7 @@
     "stage": "signed_out_video_qualification",
     "candidate": "https://www.youtube.com/watch?v=bQp756z71R0",
     "observed": "Exact 58:25 (3505-second) AI Engineer program resolved but remained at 0:00 with readyState 0; no audio/visual coverage and transcript export did not yield rows.",
-    "intervention": "Fresh exact candidate tested; duration and observed states preserved. Minute-22 continuation saved and production lease released for Monitor.",
+    "intervention": "Fresh exact candidate tested; duration and observed states preserved. Minute-22 continuation saved, production lease released, and existing Monitor immediate run requested.",
     "outcome": "Rejected for selection and reserve. December 17 remains undispatched and unactivated; healthy December 16 Sites revision 10 and six live image bytes verified."
   }
 }
