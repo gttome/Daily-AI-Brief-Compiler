@@ -13714,15 +13714,256 @@
         "id": 44,
         "feature": "Historical readers",
         "status": "partial",
-        "observed": "17 historic Oct8 object hashes and 13 unchanged controls in release workflow; actual historic playback/zoom not fully re-exercised.",
+        "observed": "17 historic Oct8 object hashes and 13 unchanged controls in release workflow; actual historic playback/zoom not fully re-exercised. Historical Dec15 retest now confirms 6/6 rendered and keyboard enlarged images, 12/12 exact image byte hashes across both originals and Sites, advancing welcome, one summary and both companion tracks; other historical dates and modes untested.",
         "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
-        "checked_at": "2026-12-17T07:33:41.289315+00:00",
+        "checked_at": "2026-12-17T14:20:31Z",
         "environment": "direct live bytes, protected evidence; limits as stated",
         "evidence": [
           "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
           "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/"
         ],
-        "remediation": "Keep open; retest missing acceptance evidence using existing authorized runtime."
+        "remediation": "Retain partial: additional historical dates/modes, full natural playback and mobile not exercised.",
+        "historical_reader_followup": {
+          "status": "partial",
+          "checked_at": "2026-12-17T14:20:31Z",
+          "inspection_window_utc": "2026-12-17 14:18–14:20 UTC",
+          "edition_under_test": "2026-12-15",
+          "current_revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+          "selector_sequence": 6,
+          "environment": "Actual signed-out live cloud Chrome desktop 1363×936 CSS px; direct HTTP byte comparison with frozen legacy and active Sites origins. No microphone, mobile or full-length natural listening claimed.",
+          "expected": "Preserve historical edition and original asset bytes; verify actual playback, image enlargement and focus return.",
+          "page": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-15/",
+          "release_receipt": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/ec555cef6e34b0171f7beaaf17ccd18d3c8c9201/site/image-jobs/2026-12-15/release.json",
+          "image_checks": {
+            "rendered_1200x630": 6,
+            "rendered_expected": 6,
+            "keyboard_zoom_open": 6,
+            "keyboard_zoom_close_and_focus_return": 6,
+            "expected": 6,
+            "initial_transient": "Third diagram's dialog was open before image node became visible in first inspection; on focused retest it showed the matching original 1200×630 image and closed with focus returned.",
+            "actual_legacy_touch_target_height_css_px": 40.890625,
+            "minimum_target_css_px": 44,
+            "note": "Historical pre-Phase One page; preserved as published, not a new defect in Dec16/17."
+          },
+          "hash_checks": {
+            "expected": 12,
+            "passed": 12,
+            "results": [
+              {
+                "story": "dec15-isolate-agent-tool-writes",
+                "origin": "https://gttome.github.io/Daily-AI-Brief-Compiler/",
+                "status": 200,
+                "url": "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-15/dab-edition-2026-12-15-m01.png",
+                "sha": "d783fe51bb18c762b1111cff09000be6b533c5e4a632aabd3b61c96d66d63189",
+                "match": true,
+                "bytes": 833954,
+                "size": [
+                  1200,
+                  630
+                ],
+                "revision": null
+              },
+              {
+                "story": "dec15-deepseek-long-task-check",
+                "origin": "https://gttome.github.io/Daily-AI-Brief-Compiler/",
+                "status": 200,
+                "url": "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-15/dab-edition-2026-12-15-m02.png",
+                "sha": "bb2b49e3ef4eeaf3d6814e69108613cb5399497d88735f9e5dde0e231ebfbaeb",
+                "match": true,
+                "bytes": 692920,
+                "size": [
+                  1200,
+                  630
+                ],
+                "revision": null
+              },
+              {
+                "story": "dec15-gemini-agent-approval-boundary",
+                "origin": "https://gttome.github.io/Daily-AI-Brief-Compiler/",
+                "status": 200,
+                "url": "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-15/dab-edition-2026-12-15-m10.png",
+                "sha": "3fa986a874c9693731dfc6c39837859e4664d1c4cefea92df6e16bd06f884600",
+                "match": true,
+                "bytes": 798658,
+                "size": [
+                  1200,
+                  630
+                ],
+                "revision": null
+              },
+              {
+                "story": "dec15-roblox-review-guardrails",
+                "origin": "https://gttome.github.io/Daily-AI-Brief-Compiler/",
+                "status": 200,
+                "url": "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-15/dab-edition-2026-12-15-m11.png",
+                "sha": "0673afe4a8dd8a0382552cfac790c2466ab8a4f7c27daa974548eef8cf9ebaca",
+                "match": true,
+                "bytes": 398973,
+                "size": [
+                  1200,
+                  630
+                ],
+                "revision": null
+              },
+              {
+                "story": "dec15-skydive-interruption-test",
+                "origin": "https://gttome.github.io/Daily-AI-Brief-Compiler/",
+                "status": 200,
+                "url": "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-15/dab-edition-2026-12-15-m12.png",
+                "sha": "1b4875457c9fb3c5ccd0552ac5d0cf80f9794c5f70f477026bea896f47df7977",
+                "match": true,
+                "bytes": 734007,
+                "size": [
+                  1200,
+                  630
+                ],
+                "revision": null
+              },
+              {
+                "story": "dec15-agent-skill-procedure-test",
+                "origin": "https://gttome.github.io/Daily-AI-Brief-Compiler/",
+                "status": 200,
+                "url": "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-15/dab-edition-2026-12-15-m14.png",
+                "sha": "286abe435b8888d08f020d96a03e8763fa6a1f1f0493107883647898526ef164",
+                "match": true,
+                "bytes": 527472,
+                "size": [
+                  1200,
+                  630
+                ],
+                "revision": null
+              },
+              {
+                "story": "dec15-isolate-agent-tool-writes",
+                "origin": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/",
+                "status": 200,
+                "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/images/2026-12-15/dab-edition-2026-12-15-m01.png",
+                "sha": "d783fe51bb18c762b1111cff09000be6b533c5e4a632aabd3b61c96d66d63189",
+                "match": true,
+                "bytes": 833954,
+                "size": [
+                  1200,
+                  630
+                ],
+                "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201"
+              },
+              {
+                "story": "dec15-deepseek-long-task-check",
+                "origin": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/",
+                "status": 200,
+                "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/images/2026-12-15/dab-edition-2026-12-15-m02.png",
+                "sha": "bb2b49e3ef4eeaf3d6814e69108613cb5399497d88735f9e5dde0e231ebfbaeb",
+                "match": true,
+                "bytes": 692920,
+                "size": [
+                  1200,
+                  630
+                ],
+                "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201"
+              },
+              {
+                "story": "dec15-gemini-agent-approval-boundary",
+                "origin": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/",
+                "status": 200,
+                "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/images/2026-12-15/dab-edition-2026-12-15-m10.png",
+                "sha": "3fa986a874c9693731dfc6c39837859e4664d1c4cefea92df6e16bd06f884600",
+                "match": true,
+                "bytes": 798658,
+                "size": [
+                  1200,
+                  630
+                ],
+                "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201"
+              },
+              {
+                "story": "dec15-roblox-review-guardrails",
+                "origin": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/",
+                "status": 200,
+                "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/images/2026-12-15/dab-edition-2026-12-15-m11.png",
+                "sha": "0673afe4a8dd8a0382552cfac790c2466ab8a4f7c27daa974548eef8cf9ebaca",
+                "match": true,
+                "bytes": 398973,
+                "size": [
+                  1200,
+                  630
+                ],
+                "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201"
+              },
+              {
+                "story": "dec15-skydive-interruption-test",
+                "origin": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/",
+                "status": 200,
+                "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/images/2026-12-15/dab-edition-2026-12-15-m12.png",
+                "sha": "1b4875457c9fb3c5ccd0552ac5d0cf80f9794c5f70f477026bea896f47df7977",
+                "match": true,
+                "bytes": 734007,
+                "size": [
+                  1200,
+                  630
+                ],
+                "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201"
+              },
+              {
+                "story": "dec15-agent-skill-procedure-test",
+                "origin": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/",
+                "status": 200,
+                "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/images/2026-12-15/dab-edition-2026-12-15-m14.png",
+                "sha": "286abe435b8888d08f020d96a03e8763fa6a1f1f0493107883647898526ef164",
+                "match": true,
+                "bytes": 527472,
+                "size": [
+                  1200,
+                  630
+                ],
+                "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201"
+              }
+            ]
+          },
+          "audio": [
+            {
+              "story": "dec15-skydive-interruption-test",
+              "kind": "welcome",
+              "src": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-15/audio/podcasts/transitions/welcome.mp3",
+              "duration_s": 11.797333,
+              "observed_time_s": [
+                5.134651,
+                8.739978
+              ],
+              "result": "PASS advancing; followed automatically by story summary"
+            },
+            {
+              "story": "dec15-skydive-interruption-test",
+              "kind": "default summary",
+              "src": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-15/audio/ec31da0404fec2e15f6f3f6e.mp3",
+              "duration_s": 35.072,
+              "observed_time_s": [
+                0.111729,
+                4.00696
+              ],
+              "rate": 1,
+              "result": "PASS advancing at 1×; End edition reset to 0/paused"
+            },
+            {
+              "story": "dec15-skydive-interruption-test",
+              "kind": "Podcast",
+              "src": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-15/audio/podcasts/470f24f226b4e9e774d5.mp3",
+              "duration_s": 241.932041,
+              "display": "4:02 total",
+              "observed_time_s": 3.275679,
+              "result": "PASS actual selected track started and advanced from 0; ended by user control"
+            },
+            {
+              "story": "dec15-skydive-interruption-test",
+              "kind": "In Practice",
+              "src": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-15/audio/2b8355fa1095d73a948e9acc.mp3",
+              "duration_s": 137.417333,
+              "display": "2:18 total",
+              "observed_time_s": 6.92172,
+              "result": "PASS actual selected track started and advanced from 0; End edition resets and pauses"
+            }
+          ],
+          "remaining": "Other historical dates, all historic tracks/modes, natural completion and mobile interactions remain untested. This is a historical regression sample only, not a blanket feature pass or new edition credit. No restricted audio fetched, no feedback/subscription/publication writes."
+        }
       },
       {
         "id": 45,
@@ -16089,6 +16330,247 @@
         "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/watchlist/#dab-topic-reusable-agent-skills-become-observable",
         "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/ec555cef6e34b0171f7beaaf17ccd18d3c8c9201/site/briefs/2026-12-17/index.html"
       ]
+    },
+    "historical_reader_live_followup": {
+      "status": "partial",
+      "checked_at": "2026-12-17T14:20:31Z",
+      "inspection_window_utc": "2026-12-17 14:18–14:20 UTC",
+      "edition_under_test": "2026-12-15",
+      "current_revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+      "selector_sequence": 6,
+      "environment": "Actual signed-out live cloud Chrome desktop 1363×936 CSS px; direct HTTP byte comparison with frozen legacy and active Sites origins. No microphone, mobile or full-length natural listening claimed.",
+      "expected": "Preserve historical edition and original asset bytes; verify actual playback, image enlargement and focus return.",
+      "page": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-15/",
+      "release_receipt": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/ec555cef6e34b0171f7beaaf17ccd18d3c8c9201/site/image-jobs/2026-12-15/release.json",
+      "image_checks": {
+        "rendered_1200x630": 6,
+        "rendered_expected": 6,
+        "keyboard_zoom_open": 6,
+        "keyboard_zoom_close_and_focus_return": 6,
+        "expected": 6,
+        "initial_transient": "Third diagram's dialog was open before image node became visible in first inspection; on focused retest it showed the matching original 1200×630 image and closed with focus returned.",
+        "actual_legacy_touch_target_height_css_px": 40.890625,
+        "minimum_target_css_px": 44,
+        "note": "Historical pre-Phase One page; preserved as published, not a new defect in Dec16/17."
+      },
+      "hash_checks": {
+        "expected": 12,
+        "passed": 12,
+        "results": [
+          {
+            "story": "dec15-isolate-agent-tool-writes",
+            "origin": "https://gttome.github.io/Daily-AI-Brief-Compiler/",
+            "status": 200,
+            "url": "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-15/dab-edition-2026-12-15-m01.png",
+            "sha": "d783fe51bb18c762b1111cff09000be6b533c5e4a632aabd3b61c96d66d63189",
+            "match": true,
+            "bytes": 833954,
+            "size": [
+              1200,
+              630
+            ],
+            "revision": null
+          },
+          {
+            "story": "dec15-deepseek-long-task-check",
+            "origin": "https://gttome.github.io/Daily-AI-Brief-Compiler/",
+            "status": 200,
+            "url": "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-15/dab-edition-2026-12-15-m02.png",
+            "sha": "bb2b49e3ef4eeaf3d6814e69108613cb5399497d88735f9e5dde0e231ebfbaeb",
+            "match": true,
+            "bytes": 692920,
+            "size": [
+              1200,
+              630
+            ],
+            "revision": null
+          },
+          {
+            "story": "dec15-gemini-agent-approval-boundary",
+            "origin": "https://gttome.github.io/Daily-AI-Brief-Compiler/",
+            "status": 200,
+            "url": "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-15/dab-edition-2026-12-15-m10.png",
+            "sha": "3fa986a874c9693731dfc6c39837859e4664d1c4cefea92df6e16bd06f884600",
+            "match": true,
+            "bytes": 798658,
+            "size": [
+              1200,
+              630
+            ],
+            "revision": null
+          },
+          {
+            "story": "dec15-roblox-review-guardrails",
+            "origin": "https://gttome.github.io/Daily-AI-Brief-Compiler/",
+            "status": 200,
+            "url": "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-15/dab-edition-2026-12-15-m11.png",
+            "sha": "0673afe4a8dd8a0382552cfac790c2466ab8a4f7c27daa974548eef8cf9ebaca",
+            "match": true,
+            "bytes": 398973,
+            "size": [
+              1200,
+              630
+            ],
+            "revision": null
+          },
+          {
+            "story": "dec15-skydive-interruption-test",
+            "origin": "https://gttome.github.io/Daily-AI-Brief-Compiler/",
+            "status": 200,
+            "url": "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-15/dab-edition-2026-12-15-m12.png",
+            "sha": "1b4875457c9fb3c5ccd0552ac5d0cf80f9794c5f70f477026bea896f47df7977",
+            "match": true,
+            "bytes": 734007,
+            "size": [
+              1200,
+              630
+            ],
+            "revision": null
+          },
+          {
+            "story": "dec15-agent-skill-procedure-test",
+            "origin": "https://gttome.github.io/Daily-AI-Brief-Compiler/",
+            "status": 200,
+            "url": "https://gttome.github.io/Daily-AI-Brief-Compiler/briefs/images/2026-12-15/dab-edition-2026-12-15-m14.png",
+            "sha": "286abe435b8888d08f020d96a03e8763fa6a1f1f0493107883647898526ef164",
+            "match": true,
+            "bytes": 527472,
+            "size": [
+              1200,
+              630
+            ],
+            "revision": null
+          },
+          {
+            "story": "dec15-isolate-agent-tool-writes",
+            "origin": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/",
+            "status": 200,
+            "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/images/2026-12-15/dab-edition-2026-12-15-m01.png",
+            "sha": "d783fe51bb18c762b1111cff09000be6b533c5e4a632aabd3b61c96d66d63189",
+            "match": true,
+            "bytes": 833954,
+            "size": [
+              1200,
+              630
+            ],
+            "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201"
+          },
+          {
+            "story": "dec15-deepseek-long-task-check",
+            "origin": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/",
+            "status": 200,
+            "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/images/2026-12-15/dab-edition-2026-12-15-m02.png",
+            "sha": "bb2b49e3ef4eeaf3d6814e69108613cb5399497d88735f9e5dde0e231ebfbaeb",
+            "match": true,
+            "bytes": 692920,
+            "size": [
+              1200,
+              630
+            ],
+            "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201"
+          },
+          {
+            "story": "dec15-gemini-agent-approval-boundary",
+            "origin": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/",
+            "status": 200,
+            "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/images/2026-12-15/dab-edition-2026-12-15-m10.png",
+            "sha": "3fa986a874c9693731dfc6c39837859e4664d1c4cefea92df6e16bd06f884600",
+            "match": true,
+            "bytes": 798658,
+            "size": [
+              1200,
+              630
+            ],
+            "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201"
+          },
+          {
+            "story": "dec15-roblox-review-guardrails",
+            "origin": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/",
+            "status": 200,
+            "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/images/2026-12-15/dab-edition-2026-12-15-m11.png",
+            "sha": "0673afe4a8dd8a0382552cfac790c2466ab8a4f7c27daa974548eef8cf9ebaca",
+            "match": true,
+            "bytes": 398973,
+            "size": [
+              1200,
+              630
+            ],
+            "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201"
+          },
+          {
+            "story": "dec15-skydive-interruption-test",
+            "origin": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/",
+            "status": 200,
+            "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/images/2026-12-15/dab-edition-2026-12-15-m12.png",
+            "sha": "1b4875457c9fb3c5ccd0552ac5d0cf80f9794c5f70f477026bea896f47df7977",
+            "match": true,
+            "bytes": 734007,
+            "size": [
+              1200,
+              630
+            ],
+            "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201"
+          },
+          {
+            "story": "dec15-agent-skill-procedure-test",
+            "origin": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/",
+            "status": 200,
+            "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/images/2026-12-15/dab-edition-2026-12-15-m14.png",
+            "sha": "286abe435b8888d08f020d96a03e8763fa6a1f1f0493107883647898526ef164",
+            "match": true,
+            "bytes": 527472,
+            "size": [
+              1200,
+              630
+            ],
+            "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201"
+          }
+        ]
+      },
+      "audio": [
+        {
+          "story": "dec15-skydive-interruption-test",
+          "kind": "welcome",
+          "src": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-15/audio/podcasts/transitions/welcome.mp3",
+          "duration_s": 11.797333,
+          "observed_time_s": [
+            5.134651,
+            8.739978
+          ],
+          "result": "PASS advancing; followed automatically by story summary"
+        },
+        {
+          "story": "dec15-skydive-interruption-test",
+          "kind": "default summary",
+          "src": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-15/audio/ec31da0404fec2e15f6f3f6e.mp3",
+          "duration_s": 35.072,
+          "observed_time_s": [
+            0.111729,
+            4.00696
+          ],
+          "rate": 1,
+          "result": "PASS advancing at 1×; End edition reset to 0/paused"
+        },
+        {
+          "story": "dec15-skydive-interruption-test",
+          "kind": "Podcast",
+          "src": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-15/audio/podcasts/470f24f226b4e9e774d5.mp3",
+          "duration_s": 241.932041,
+          "display": "4:02 total",
+          "observed_time_s": 3.275679,
+          "result": "PASS actual selected track started and advanced from 0; ended by user control"
+        },
+        {
+          "story": "dec15-skydive-interruption-test",
+          "kind": "In Practice",
+          "src": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-15/audio/2b8355fa1095d73a948e9acc.mp3",
+          "duration_s": 137.417333,
+          "display": "2:18 total",
+          "observed_time_s": 6.92172,
+          "result": "PASS actual selected track started and advanced from 0; End edition resets and pauses"
+        }
+      ],
+      "remaining": "Other historical dates, all historic tracks/modes, natural completion and mobile interactions remain untested. This is a historical regression sample only, not a blanket feature pass or new edition credit. No restricted audio fetched, no feedback/subscription/publication writes."
     }
   }
 }
