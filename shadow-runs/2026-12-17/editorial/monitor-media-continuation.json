@@ -1,7 +1,7 @@
 {
   "schema_version": "monitor-media-continuation-v1",
   "edition_date": "2026-12-17",
-  "observed_utc": "2026-12-17T02:20:59Z",
+  "observed_utc": "2026-12-17T02:25:11Z",
   "prior_continuation_commit": "88ac815b3d02bdd57c9e500a9d470ba722167548",
   "owner_role": "existing Monitor",
   "runtime": "ChatGPT unified Work runtime; cloud browser signed out; no paid service requested",
@@ -145,15 +145,60 @@
       "publisher": "Sky News",
       "date": "2026-12-12",
       "duration_seconds": 681,
-      "observed": "Official directory and native player opened signed out. Publisher page displays 12th December; syndication dated December 11, exact original timestamp remains unresolved. Native Video.js control clicked and samples showed program at 0:00, 0:05, 0:08 with displayed duration 11:21, and Show Captions. Complete transcript not exposed in rendered page or in focused search. Chip export controls, an adjacent AI infrastructure topic; news fallback and editorial suitability require adjudication. No program-wide content, audible sound or visual review claimed.",
+      "observed": "Official directory and native player opened signed out. Publisher page displays 12th December; syndication dated December 11, exact original timestamp remains unresolved. Native Video.js control clicked and samples showed program at 0:00, 0:05, 0:08 with displayed duration 11:21, and Show Captions. Complete transcript not exposed in rendered page or in focused search. Chip export controls, an adjacent AI infrastructure topic; news fallback and editorial suitability require adjudication. No program-wide content, audible sound or visual review claimed. Later observed 1:14, 1:26 and 2:45 actual native progression; DOM showed 681.68 s decoded duration, 768×432 active video dimensions, unmuted, paused=false, at 81.813 seconds; toggled captions but native textTracks empty. No complete transcript or audible monitor observation.",
       "disposition": "ADVANCING_PLAYBACK_CANDIDATE_NOT_FINAL_QUALIFIED",
       "observed_utc": "2026-12-17T02:20:59Z"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=WlCz8NFnyM4",
+      "publisher": "Prompt Engineering",
+      "title": "AI Evals Explained: Traces, Error Analysis & LLM Judges",
+      "duration_seconds": 1238,
+      "observed": "Duration 20:38 exceeds limit; no advancement credited.",
+      "disposition": "REJECT_DURATION",
+      "observed_utc": "2026-12-17T02:25:11Z"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=jqRJYfaDUGs",
+      "publisher": "LangChain",
+      "title": "How to Build a QA Testing Agent with LangSmith Managed Agents",
+      "duration_seconds": 143,
+      "observed": "Duration 2:23 below minimum; no advancement credited.",
+      "disposition": "REJECT_DURATION",
+      "observed_utc": "2026-12-17T02:25:11Z"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=hAdwkfMoUBs",
+      "publisher": "NVIDIA Developer",
+      "title": "How to Optimize Inference for a Retail Shopping Assistant",
+      "duration_seconds": 222,
+      "observed": "Native exact watch page rendered signed out, two DOM samples time=0 readyState=0 width=height=0, captions unavailable. No advancement, no full program review.",
+      "disposition": "REJECT_NO_ADVANCEMENT",
+      "observed_utc": "2026-12-17T02:25:11Z"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=pNcwtjTQe0U",
+      "publisher": "Databricks",
+      "title": "Unity Gateway CLI: How to securely roll out coding agents at scale",
+      "duration_seconds": 180,
+      "observed": "Original watch page 3:00, signed out, DOM time=0 readyState=0 width=height=0, captions unavailable. No advancement, no full program review.",
+      "disposition": "REJECT_NO_ADVANCEMENT",
+      "observed_utc": "2026-12-17T02:25:11Z"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=doT2Ngir3KA",
+      "publisher": "Cole Medin",
+      "title": "Why AI Agents Break in Production (And How to Make Them Unbreakable)",
+      "duration_seconds": null,
+      "observed": "Original description chapter starts 40:52; exceeds limit and sponsored interview.",
+      "disposition": "REJECT_DURATION",
+      "observed_utc": "2026-12-17T02:25:11Z"
     }
   ],
   "qualified_video_count": 0,
   "qualified_reserve_count": 0,
   "unchanged_assets_preserved": true,
-  "next_action": "Determine exact dated original and whole-program coverage (including complete official captions or direct program review) for newly advancing Sky and previous OpenAI candidate; find third distinct qualified publisher and prioritize non-news; use actual protected playback probe and final editorial checks. Prior CBS transcript exists but native playback timed out twice, do not blindly retry.",
+  "next_action": "Preserve new actual Sky and podcast progress; prioritize fresh non-YouTube publisher native video/CBS transcript-linked alternative, qualify two plus reserve fully and exact protected probe; no blind replay of prior stalled IDs. Map podcast takeaways distinctly from cyber and team scaling shortlist stories before final seal. Continue source sweep, remaining Watchlist dispositions and final editorial diversity.",
   "advancing_playback_candidates": 2,
   "podcast_crosschecks": [
     {
@@ -182,5 +227,44 @@
     "sha256": "3c18536eaa96b1201ed2d61715629623bda7ac0b6003537ad7b7cbbf44ec815e",
     "media_entries": 365,
     "observed": "Textual archive comparisons did not match Skydive, Beyond the task, Autonomous Hardware Exploits or AI hacking wave. AI Edge previously in October; Observability Layer most recent November 12. Seven latest editions include Apple, Nerra, TED and MacMost twice each. CBS absent in these seven. Exact final candidate and canonical URL novelty checks still required."
-  }
+  },
+  "discovery_path_notes": [
+    "AI Shorts dated candidate links inspected; exact four YouTube originals independently opened and duration observed. Non-news fresh source searches included Stanford, TechCrunch, FT, IEEE, Euronews, DW, France24; no further original eligible native full player located. IEEE, DW and France24 search restrictions noted.",
+    "FT original transcript still returned subscriber wall; no full review credited or new paid access requested. Ability AI transcript directory newest Dec8 outside 168h. Stanford HAI Dec14 summary covers older seminars, no dated eligible runtime established.",
+    "Sky candidate is still fallback only; exact source date and independent whole content review pending."
+  ],
+  "podcast_playback_observations": [
+    {
+      "candidate_id": "observability-layer-2026-12-15",
+      "publisher_page": "https://theobservabilitylayer.com/podcast/2026-12-15",
+      "signed_out": true,
+      "declared_duration_seconds": 272,
+      "decoded_duration_seconds": 272.472,
+      "observed_current_time_seconds": [
+        0.033484,
+        3.953339,
+        8.341852
+      ],
+      "ready_state": 4,
+      "muted": false,
+      "paused": false,
+      "review_scope": "Full publisher transcript previously reviewed; actual native HTML audio advances, audible output not directly heard.",
+      "qualification": "ADVANCING_AUDIO_TRANSCRIPT_CANDIDATE_PENDING_FINAL_TOPIC_MAPPING",
+      "source_scope_correction": "BIS official 2026 rules include Nov remote-access rule and Dec15 new quantum/semiconductor rule; avoid unqualified statement that 2022/2023 controls unchanged. Semantic fidelity preprint original listing September17. No unverified statistics."
+    },
+    {
+      "candidate_id": "ai-edge-2026-12-15",
+      "publisher_page": "https://aiedgebriefing.com/2026-12-15/",
+      "signed_out": true,
+      "declared_duration_seconds": 848,
+      "displayed_duration_seconds": 848,
+      "observed_current_time_seconds": [
+        0,
+        2,
+        5
+      ],
+      "review_scope": "Visible publisher player and Now playing counter advanced; no DOM HTML audio element, decoded duration and audible output not independently verified. Complete publisher transcript previously reviewed.",
+      "qualification": "ADVANCING_PLAYER_COUNTER_TRANSCRIPT_CANDIDATE_PENDING_FINAL_TOPIC_MAPPING"
+    }
+  ]
 }
