@@ -7410,7 +7410,12 @@
             "issue": "Feed timing and tracking-link verification gap",
             "status": "OPEN",
             "actual": "10/10 current Atom/JSON targets exact revision; first tracked RSS URL shell denied HTTP403/1010; RSS date appears in titles but no pubDate; current feed instant is 18:00Z, not actual early publication; 1080 older date comparisons absent.",
-            "next": "Check real reader tracking-link route and distinguish edition clock from publication clock. Use approved protected Sites correction only on confirmed defect."
+            "next": "Check real reader tracking-link route and distinguish edition clock from publication clock. Use approved protected Sites correction only on confirmed defect.",
+            "latest_retest": {
+              "observed_at": "2026-12-17T11:25:44Z",
+              "tracking_link": "HTTP 200 current final selector, actual Dec16 title; former denial not reproduced",
+              "remaining": "D16 historical Atom synthetic 00:00Z; no date_published in historical JSON; RSS pubDate optional absent. Distinguish edition-clock from actual publication time. No authenticated real-device feed subscription tested."
+            }
           }
         ],
         "features": [
@@ -7902,7 +7907,33 @@
               "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/feed.json",
               "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/?dab_source=rss"
             ],
-            "followup_observed_at": "2026-12-16T07:20:15Z"
+            "followup_observed_at": "2026-12-16T07:20:15Z",
+            "latest_incremental_retest": {
+              "observed_at": "2026-12-17T11:25:44Z",
+              "environment": "Independent actual public signed-out HTTPS, not historical replay or preflight. Current selector D17 after historical D16 correction.",
+              "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+              "historical_correction": "43ba44f33462be392d103622e91f2a0dadfb74bd",
+              "tracked_rss": {
+                "name": "rss-d16",
+                "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/?dab_source=rss",
+                "observed_at": "2026-12-17T11:20:23.541764+00:00",
+                "status": 200,
+                "final_url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/?dab_source=rss",
+                "length": 76672,
+                "sha256": "b4fd9f3cc3518241a0e88e915b220290fb0f33dacb8bf75267ab71417741332a",
+                "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+                "title": "Daily Generative AI Brief - December 16, 2026 | Daily Generative AI Brief"
+              },
+              "observed": "D16 tracked RSS permalink now HTTP 200 with exact Dec16 title and final current revision; previous 403/1010 is no longer reproducible. Current RSS 120/120 unique date-matched GUID/link pairs; Atom/JSON 1100/1100 cross-format unique IDs and links. Historical D16 Atom now 00:00Z rather than original report’s 18:00Z; actual publication receipt not reflected. Older JSON lacks optional date_published; RSS lacks optional pubDate.",
+              "outcome": "partial",
+              "next_action": "Close tracked-route access gap for tested HTTPS environment; retain receipt timestamp and historical date semantics issue. No new release needed for this retest.",
+              "evidence": [
+                "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/?dab_source=rss",
+                "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/daily-feed.xml",
+                "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/feed.xml",
+                "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/feed.json"
+              ]
+            }
           },
           {
             "feature": 35,
