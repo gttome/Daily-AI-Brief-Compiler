@@ -50,6 +50,20 @@ For each public edition attach these 45 outcomes to its AAR. Record pass, fail, 
 | 44 | Historical readers | Check prior playback, zoom and original asset hashes. |
 | 45 | Automation and rollback | Verify actual writer, trigger, CI, selector, recovery, archive receipt and no new Git binaries, Releases or Pages. |
 
+## December 17 refinement evidence
+
+Apply the [standing reader standard](DEC17.md#standing-december-17-reader-standard) on every edition, including recovery runs. Add evidence to the existing rows below. Keep all 45 outcomes and their numbering. A passing file check alone cannot establish usability or editorial quality.
+
+| Existing rows | What to record in the daily AAR |
+|---|---|
+| 1–5, 12, 14 | For each story ID, identify the decision, supporting source, practical action, relevant book and exercise output. Check both agent teaching examples, the reusable skill, the closing takeaway and the two IDs joined in the final exercise. |
+| 6–7, 15, 41–42 | Match each question and revealed answer to a visible feature. Record the image hash, desktop and mobile capture references and results for zoom, original, focus and return. Compare home, latest, dated and permanent views. |
+| 8–11, 13–15, 37, 39 | Follow all ten index links. Reconcile runtime labels and attribution, ranking evidence and overlap links, watchlist changes and voting, Sources and feedback. Record replacements and retests. |
+| 16–31 | Test both reading lengths. Record six podcast and six practical track checks by story, rights states and source links, remaining choices, navigation, continuous Top 10, Read Along, seeking and single-voice resume. Distinguish actual microphone tests from simulated commands. |
+| 32–45 | Retain the full historical, accessibility, service and recovery checks. Cite the final revision, public release receipt, protected controls and independent backup status separately. |
+
+If a refinement is missing, identify the affected item, owner, repair and retest evidence. Use partial, blocked or unverified when appropriate. Preserve the known-good release during recovery. Complete reporting independently of publication.
+
 ## Scheduled task recovery
 
 Retain the December 14 scheduler backup. Restore only missing tasks after checking identities. Apply the [cutover](DELIVERY_CUTOVER.md) to all eight roles before enabling any restored writer. Preserve Chicago clocks, event filters, the single image worker and current leases. Restore the private destination from the private recovery configuration only. Verify effective saved prompts, timestamps and actual run state. Treat publication as incomplete until the dated page, reader revision, asset hashes and backup receipt agree.

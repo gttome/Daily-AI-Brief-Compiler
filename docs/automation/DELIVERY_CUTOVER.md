@@ -1,5 +1,7 @@
 ## December 16 and future editions • controlling production contract
 
+Every role must apply the [standing December 17 reader standard](DEC17.md#standing-december-17-reader-standard) to every future edition, including retries and restored runs. Follow DEC17.md for ownership and recovery.
+
 This supersedes older transport, order of activation and retry instructions in every role. Chicago cycle C produces edition D on the next calendar day. Keep the same task owners, recovery locks, schedules, protected checks, editorial approvals, image QA and cost limits. Treat an isolated preview as unpublished, even if an older field says PUBLISHED_PENDING or verified_reader_url. Do not wait for live placeholders.
 
 1. Resolve protected main and get the current reader-live active.json, shadow-pages-history SHA and shadow/D writer state. Keep the previous verified edition live. Use only the Sites project brief-continuity with its existing BUCKET. New binaries, including captures, must never enter Git or Releases. No Pages, commercial API, paid hosting or paid expansion. Never send raw protected text or plaintext restricted audio to storage. Keep encryption and recipient keys unchanged.
