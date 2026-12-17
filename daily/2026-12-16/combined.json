@@ -12797,9 +12797,9 @@
     "counts": {
       "pass": 17,
       "fail": 0,
-      "partial": 18,
+      "partial": 20,
       "blocked": 2,
-      "unverified": 8
+      "unverified": 6
     },
     "denominator": 45,
     "rows": [
@@ -12926,14 +12926,15 @@
         "id": 8,
         "feature": "Top 10",
         "status": "pass",
-        "observed": "10 ranked topics, provisional metrics and labels, four overlaps (#2/#3/#4/#8), source links with _blank target; 18/18 continuous transitions across Short/Full with one active audio and no mid-rank prompts. External tab navigation not exercised; research remains provisional.",
+        "observed": "10 ranked topics, provisional metrics and labels, four overlaps (#2/#3/#4/#8), source links with _blank target; 18/18 continuous transitions across Short/Full with one active audio and no mid-rank prompts. Actual dated Top 10 link opened separately; all ten Original source anchors _blank; rank #2 click opened Anthropic's scaling-agents page separately. Research remains provisional; other nine external destinations not independently opened.",
         "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
-        "checked_at": "2026-12-17T10:28:13Z",
+        "checked_at": "2026-12-17T10:33:38Z",
         "environment": "Actual public Sites Chrome cloud desktop, 1363×936 CSS px; signed-out public audio; keyboard Enter/End/ArrowRight and native select. No actual mobile, exact emulated widths, 200% zoom, microphone, assistive technology or destructive tests; no restricted audio fetched; no production writes, no test comments.",
         "evidence": [
           "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
           "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/",
-          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/trending-topics/"
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/trending-topics/",
+          "https://www.anthropic.com/institute/scaling-agents"
         ],
         "remediation": "No feature defect identified in the tested scope; retain limits and exact evidence.",
         "prior_observation": {
@@ -13033,16 +13034,22 @@
       {
         "id": 14,
         "feature": "Takeaways and navigation",
-        "status": "unverified",
-        "observed": "Interactive navigation and return not exercised.",
+        "status": "partial",
+        "observed": "Interactive navigation and return not exercised. Live named Page jump to Editorial takeaway and Next to Continue Learning previously exercised; Top 10 navigation opens separately while the reader stays open.",
         "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
-        "checked_at": "2026-12-17T07:33:41.289315+00:00",
-        "environment": "direct live bytes, protected evidence; limits as stated",
+        "checked_at": "2026-12-17T10:33:38Z",
+        "environment": "Live public cloud Chrome desktop, 1363×936 CSS px, signed-out; no calendar event created, no feed subscription registered, no test feedback or social posts.",
         "evidence": [
           "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
-          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/"
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/trending-topics/"
         ],
-        "remediation": "Keep open; retest missing acceptance evidence using existing authorized runtime."
+        "remediation": "Retest open topic, inspect linked takeaway and return to exact original story.",
+        "followup_observation": {
+          "status": "unverified",
+          "observed": "Interactive navigation and return not exercised.",
+          "checked_at": "2026-12-17T07:33:41.289315+00:00"
+        }
       },
       {
         "id": 15,
@@ -13420,15 +13427,22 @@
         "id": 34,
         "feature": "Feeds",
         "status": "partial",
-        "observed": "RSS/Atom/JSON route hashes match final selector; semantic parsing and unique-ID checks not independently completed.",
+        "observed": "RSS/Atom/JSON route hashes match final selector; semantic parsing and unique-ID checks not independently completed. Actual RSS option revealed feed guidance, link rel=alternate and Copy daily-edition feed address copied exact canonical URL, with success feedback.",
         "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
-        "checked_at": "2026-12-17T07:33:41.289315+00:00",
-        "environment": "direct live bytes, protected evidence; limits as stated",
+        "checked_at": "2026-12-17T10:33:38Z",
+        "environment": "Live public cloud Chrome desktop, 1363×936 CSS px, signed-out; no calendar event created, no feed subscription registered, no test feedback or social posts.",
         "evidence": [
           "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
-          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/"
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/daily-feed.xml",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/#subscribe"
         ],
-        "remediation": "Keep open; retest missing acceptance evidence using existing authorized runtime."
+        "remediation": "Still parse actual RSS, Atom and JSON dates/links/unique IDs.",
+        "followup_observation": {
+          "status": "partial",
+          "observed": "RSS/Atom/JSON route hashes match final selector; semantic parsing and unique-ID checks not independently completed.",
+          "checked_at": "2026-12-17T07:33:41.289315+00:00"
+        }
       },
       {
         "id": 35,
@@ -13447,44 +13461,62 @@
       {
         "id": 36,
         "feature": "Calendar",
-        "status": "unverified",
-        "observed": "ICS parsing/time zone not independently tested.",
+        "status": "partial",
+        "observed": "ICS parsing/time zone not independently tested. Actual controls changed 1 month to 2 weeks, rendered 14 days December 17–30 and generated Google Calendar RRULE count 14, local 09:00–09:05, America/Chicago, canonical link. Apple/Outlook choices visible; no event saved.",
         "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
-        "checked_at": "2026-12-17T07:33:41.289315+00:00",
-        "environment": "direct live bytes, protected evidence; limits as stated",
+        "checked_at": "2026-12-17T10:33:38Z",
+        "environment": "Live public cloud Chrome desktop, 1363×936 CSS px, signed-out; no calendar event created, no feed subscription registered, no test feedback or social posts.",
         "evidence": [
           "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
-          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/"
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/#subscribe"
         ],
-        "remediation": "Keep open; retest missing acceptance evidence using existing authorized runtime."
+        "remediation": "Still validate actual ICS bytes/identity/time zone offline; no calendar account modifications.",
+        "followup_observation": {
+          "status": "unverified",
+          "observed": "ICS parsing/time zone not independently tested.",
+          "checked_at": "2026-12-17T07:33:41.289315+00:00"
+        }
       },
       {
         "id": 37,
         "feature": "Ratings and comments",
         "status": "unverified",
-        "observed": "No authorized live persistence probe run; no public test comment created.",
+        "observed": "No authorized live persistence probe run; no public test comment created. Rendered 1–5 star controls, Add a comment and anonymous disclosure visible on 6 article + 4 media cards.",
         "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
-        "checked_at": "2026-12-17T07:33:41.289315+00:00",
-        "environment": "direct live bytes, protected evidence; limits as stated",
+        "checked_at": "2026-12-17T10:33:38Z",
+        "environment": "Live public cloud Chrome desktop, 1363×936 CSS px, signed-out; no calendar event created, no feed subscription registered, no test feedback or social posts.",
         "evidence": [
           "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
-          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/"
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/"
         ],
-        "remediation": "Keep open; retest missing acceptance evidence using existing authorized runtime."
+        "remediation": "Use designated approved nonpublic API probe; never post a test comment.",
+        "followup_observation": {
+          "status": "unverified",
+          "observed": "No authorized live persistence probe run; no public test comment created.",
+          "checked_at": "2026-12-17T07:33:41.289315+00:00"
+        }
       },
       {
         "id": 38,
         "feature": "Subscription",
         "status": "unverified",
-        "observed": "Signup page exact final hash; no real signup.",
+        "observed": "Signup page exact final hash; no real signup. Live reminder/RSS panel opens correctly, feed-copy success verified; no actual email signup was attempted.",
         "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
-        "checked_at": "2026-12-17T07:33:41.289315+00:00",
-        "environment": "direct live bytes, protected evidence; limits as stated",
+        "checked_at": "2026-12-17T10:33:38Z",
+        "environment": "Live public cloud Chrome desktop, 1363×936 CSS px, signed-out; no calendar event created, no feed subscription registered, no test feedback or social posts.",
         "evidence": [
           "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
-          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/"
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/#subscribe"
         ],
-        "remediation": "Keep open; retest missing acceptance evidence using existing authorized runtime."
+        "remediation": "Per contract, email signup remains unverified absent authorized genuine end-to-end test.",
+        "followup_observation": {
+          "status": "unverified",
+          "observed": "Signup page exact final hash; no real signup.",
+          "checked_at": "2026-12-17T07:33:41.289315+00:00"
+        }
       },
       {
         "id": 39,
@@ -14574,6 +14606,58 @@
           "briefs-archive/index.html",
           "sources/index.html"
         ]
+      },
+      "additional_navigation_and_subscription": {
+        "observed_at": "2026-12-17T10:33:38Z",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "environment": "Live public cloud Chrome desktop, 1363×936 CSS px, signed-out; no calendar event created, no feed subscription registered, no test feedback or social posts.",
+        "top10_new_tab": {
+          "expected": "Dated topic page and original source open in separate tabs",
+          "observed": "Reader remained open; dated Top 10 opened in separate tab with 10 ranks, 4 linked articles (#2/#3/#4/#8), metrics and provisional label; all 10 Original source anchors had target=_blank; clicked rank #2 and a new tab resolved to Anthropic's evidence from scaling agents (exact URL). No assertion of access for other 9.",
+          "status": "pass",
+          "page": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/trending-topics/",
+          "sample_destination": "https://www.anthropic.com/institute/scaling-agents"
+        },
+        "subscribe": {
+          "expected": "Choose reminder or feed reader; no unapproved signup",
+          "observed": "Subscribe opened separate homepage #subscribe; Calendar reminder default 09:00 CT 30 days Dec17–Jan15; changed quantity 2 and weeks, saw 14 days Dec17–Dec30. Generated Google Calendar template recurrence FREQ=DAILY;COUNT=14, local 09:00–09:05, ctz America/Chicago, public canonical homepage in description. Apple/Outlook choices shown; no ICS downloaded, imported, or event saved. Switched to RSS reader using actual button after correcting selector; clicked copy; clipboard exactly canonical daily-feed.xml and success message. No email signup functionality tested.",
+          "status": "partial",
+          "page": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/#subscribe",
+          "feed": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/daily-feed.xml"
+        },
+        "rating_controls": {
+          "observed": "Home actually displays six article and four media cards with 1–5-star controls, anonymous feedback disclosure and Add a comment. No feedback submitted and no live persistence probe.",
+          "status": "unverified"
+        },
+        "workflows": [
+          {
+            "id": 49991216017,
+            "job": "compile-deploy",
+            "status": "success"
+          },
+          {
+            "id": 49999129110,
+            "job": "image-only",
+            "status": "success"
+          },
+          {
+            "id": 50001617157,
+            "job": "reconcile",
+            "status": "success"
+          },
+          {
+            "id": 50000145868,
+            "job": "discover",
+            "status": "success",
+            "publish": "skipped"
+          },
+          {
+            "id": 49990894392,
+            "job": "signal",
+            "status": "success"
+          }
+        ],
+        "branch_observation": "main and shadow/2026-12-17 and native image branch readable; no shadow/2026-12-18 yet (404 before scan), latest 10 runs completed, no relevant open PR or new detected production failure. No action dispatched."
       }
     }
   }
