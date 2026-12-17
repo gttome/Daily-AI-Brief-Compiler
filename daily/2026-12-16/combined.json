@@ -13456,15 +13456,17 @@
       "conflicts": []
     },
     "archive": {
-      "status": "PENDING",
+      "status": "PARTIAL_CHECKPOINT",
       "predecessor_verified": true,
       "predecessor_packs_verified": 31,
       "predecessor_paths": 3611,
-      "drive_inventory_files": 44,
+      "drive_inventory_files": 45,
       "drive_inventory_bytes": 996242153,
       "owner_only": true,
       "provider_capacity": null,
-      "new_snapshot_marker": false
+      "new_snapshot_marker": false,
+      "new_packs_uploaded_and_hash_verified": 1,
+      "next_action": "Monitor alone under vault lease: inventory and rehash sealed pack if interrupted, ensure final snapshot and all pack readbacks, offline verify before verified marker. No duplicate backups or paid overflow."
     },
     "companion_audio": [
       {
@@ -13721,6 +13723,12 @@
         "Record usage and autonomous trial coverage accurately",
         "Keep owner intervention, fallback and unknown usage visible; do not count this date toward streak."
       ]
-    ]
+    ],
+    "private_comparison": {
+      "status": "PREFLIGHT_COMPLETE_COMPARISON_PENDING",
+      "prior_saved_markers_verified": true,
+      "reason": "New edition became final during urgent production, image and archive checks; no new row research started after private comparison execution budget."
+    },
+    "storage_reconciliation": "13 grants 437 objects, 366 published routes mapping to 344 distinct objects, 158577490 published bytes, 75864416 authorized unreferenced bytes, zero missing/conflicts. Actual bucket bytes/quota unknown."
   }
 }
