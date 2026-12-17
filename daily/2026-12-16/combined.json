@@ -12795,9 +12795,9 @@
   "sites_verification_45": {
     "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
     "counts": {
-      "pass": 21,
+      "pass": 22,
       "fail": 0,
-      "partial": 17,
+      "partial": 16,
       "blocked": 2,
       "unverified": 5
     },
@@ -13034,11 +13034,11 @@
       {
         "id": 10,
         "feature": "Podcast recommendations",
-        "status": "partial",
-        "observed": "Two distinct published recommendation records show matching metadata, source links opened new tabs; 2/2 permanent pages matched exact selector revision. The Observability Layer source title/date/hosts, 4:32 display and 272.472s decoded duration agree; actual signed-out playback advanced. The AI Edge destination resulted in cloud browser internal error URL and observation policy refusal, external playback blocked/unverified.",
+        "status": "pass",
+        "observed": "Two distinct recommendations shown on dated and permanent pages with correct show/date/hosts/duration/source links; both exact permanent bytes verified. Observability Layer 4:32 (272.472s native decoded) and AI Edge 14:08 (publisher UI clock 0→13s; decoded duration unavailable) both advanced in actual public browser. Previous AI Edge browser access gap resolved on eligible observation.",
         "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
-        "checked_at": "2026-12-17T15:21:30Z",
-        "environment": "Actual public signed-out cloud Chrome; rendered dated page, clicked original program links in new tabs; read-only live native media properties including advancing playback, duration and ready state. Direct public HTTP source-byte verification of four permanent pages. No restricted media fetched. No test feedback, shares, subscription or production writes.",
+        "checked_at": "2026-12-17T16:21:30Z",
+        "environment": "Actual public signed-out cloud Chrome, already-open valid HTTPS publisher page; actual rendered player button and elapsed clock. No restricted media, authentication, browser-policy bypass, or production action. Earlier exact revision, native audio and new-tab evidence retained.",
         "evidence": [
           "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
           "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/",
@@ -13047,7 +13047,7 @@
           "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/podcasts/2026-12-17/autonomous-hardware-exploits-multi-agent-debate-collapse-and-rbi-financial-guidance/",
           "https://theobservabilitylayer.com/podcast/2026-12-15"
         ],
-        "remediation": "Keep partial; investigate source in a permitted reader environment when actionable, no bypass or unconfirmed replacement.",
+        "remediation": "No production repair required. Full natural listening and independent AI Edge decoded seconds not asserted.",
         "prior_program_observation": {
           "status": "partial",
           "observed": "Two distinct published recommendation pages exact; complete actual third-party playback unavailable.",
@@ -13104,6 +13104,30 @@
             "permanent_expected": 4
           },
           "remaining": "The AI Edge external access and playback remain unverified. Full natural end-to-end listening of recommended episodes not exercised. Other AAR open requirements unchanged. No confirmed new publication blocker; no replacements, reactivation or rerun."
+        },
+        "podcast_source_retest": {
+          "checked_at": "2026-12-17T16:21:30Z",
+          "inspection_window_utc": "2026-12-17 16:15–16:21 UTC (10:15–10:21 CT), same invocation",
+          "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+          "sequence": 6,
+          "environment": "Actual public signed-out cloud Chrome, already-open valid HTTPS publisher page; actual rendered player button and elapsed clock. No restricted media, authentication, browser-policy bypass, or production action.",
+          "title": "AI hacking wave reaches NASA and the Energy Department",
+          "show": "The AI Edge",
+          "source": "https://aiedgebriefing.com/2026-12-15/script/",
+          "published_date": "2026-12-15",
+          "hosts": "Maya and Alex (AI voices)",
+          "expected": "Distinct matching recommendation, show, duration, source destination and accessible playback.",
+          "observed": "Rendered date, episode title, transcript and host identity match the edition; visible total 14:08, Play changed to Pause, elapsed clock advanced from 0:00 to 0:03, 0:09 and 0:13. Paused at 0:13; Play returned. Previous internal error URL not present in this valid public tab.",
+          "displayed": "14:08",
+          "advancement_ui_seconds": [
+            0,
+            3,
+            9,
+            13
+          ],
+          "decoded_seconds": null,
+          "limitation": "No native audio element exposed for independent decoded duration; natural full listen not attempted. Actual UI playback start and advancement verified, not a claim of full-duration decoding or semantic review.",
+          "result": "PASS for feature 10 acceptance (two distinct recommendations with show, duration and source links); both publishers' playback starts now observed."
         }
       },
       {
@@ -14387,7 +14411,8 @@
       "No paid overflow or new jobs; trial failed autonomy.",
       "10:18–10:26 UTC live desktop browser now available: all 24 companion starts, 12 choice sequences, 18 Top10 transitions, 12 summary starts, six previews/permanent images, five rates, reload, keyboard and source/archive checks exercised; remaining mobile/voice, protected narration, signed-out independent third-party playback, external destination and backend probes remain open; no new release or asset changes.",
       "Cloud driver provided only 1363×936 actual desktop, not mobile or 200% zoom. Do not declare the 45-feature or three-edition trial complete.",
-      "Independent live program follow-up: two signed-out source videos and one of two podcast recommendation playback checks passed. The AI Edge source tab's internal error URL could not be observed due browser policy; not a confirmed source outage or release defect. Keep external playback open."
+      "Independent live program follow-up: two signed-out source videos and one of two podcast recommendation playback checks passed. The AI Edge source tab's internal error URL could not be observed due browser policy; not a confirmed source outage or release defect. Keep external playback open.",
+      "16:15–16:21 UTC follow-up supersedes only the earlier AI Edge external access gap: valid public publisher page matched 14:08 and actual UI playback clock advanced to 0:13. Both recommendations verified for feature 10; full natural listening and independent AI Edge decoded duration remain untested."
     ],
     "ranked_improvements": [
       [
@@ -16794,7 +16819,43 @@
         "permanent_exact": 4,
         "permanent_expected": 4
       },
-      "remaining": "The AI Edge external access and playback remain unverified. Full natural end-to-end listening of recommended episodes not exercised. Other AAR open requirements unchanged. No confirmed new publication blocker; no replacements, reactivation or rerun."
+      "remaining": "The AI Edge external access and playback remain unverified. Full natural end-to-end listening of recommended episodes not exercised. Other AAR open requirements unchanged. No confirmed new publication blocker; no replacements, reactivation or rerun.",
+      "podcast_source_retest": {
+        "checked_at": "2026-12-17T16:21:30Z",
+        "inspection_window_utc": "2026-12-17 16:15–16:21 UTC (10:15–10:21 CT), same invocation",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "sequence": 6,
+        "environment": "Actual public signed-out cloud Chrome, already-open valid HTTPS publisher page; actual rendered player button and elapsed clock. No restricted media, authentication, browser-policy bypass, or production action.",
+        "title": "AI hacking wave reaches NASA and the Energy Department",
+        "show": "The AI Edge",
+        "source": "https://aiedgebriefing.com/2026-12-15/script/",
+        "published_date": "2026-12-15",
+        "hosts": "Maya and Alex (AI voices)",
+        "expected": "Distinct matching recommendation, show, duration, source destination and accessible playback.",
+        "observed": "Rendered date, episode title, transcript and host identity match the edition; visible total 14:08, Play changed to Pause, elapsed clock advanced from 0:00 to 0:03, 0:09 and 0:13. Paused at 0:13; Play returned. Previous internal error URL not present in this valid public tab.",
+        "displayed": "14:08",
+        "advancement_ui_seconds": [
+          0,
+          3,
+          9,
+          13
+        ],
+        "decoded_seconds": null,
+        "limitation": "No native audio element exposed for independent decoded duration; natural full listen not attempted. Actual UI playback start and advancement verified, not a claim of full-duration decoding or semantic review.",
+        "result": "PASS for feature 10 acceptance (two distinct recommendations with show, duration and source links); both publishers' playback starts now observed."
+      },
+      "current_totals": {
+        "videos_passed": 2,
+        "videos_expected": 2,
+        "podcast_pages_matched": 2,
+        "podcast_pages_expected": 2,
+        "podcast_playback_passed": 2,
+        "podcast_playback_blocked": 0,
+        "podcast_playback_expected": 2,
+        "permanent_exact": 4,
+        "permanent_expected": 4
+      },
+      "current_remaining": "Both source podcast starts now confirmed; full natural episode listening and independent AI Edge decoded duration remain untested. Original access error retained. Other AAR open requirements unchanged."
     }
   }
 }
