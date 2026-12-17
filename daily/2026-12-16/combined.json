@@ -13422,20 +13422,21 @@
         "id": 45,
         "feature": "Automation and rollback",
         "status": "partial",
-        "observed": "Final CI and actual selector 31/31; owner rescue and backup intervention, vault still open, provider quota not visible; no host switch.",
+        "observed": "Final CI and independently checked actual selector 31/31; owner rescue and guard fallback invalidate autonomy. Independent vault now verified: 33 packs, 3827 paths, returned snapshot/marker and offline verify-only pass; provider quota remains unknown, no host switch.",
         "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
-        "checked_at": "2026-12-17T07:33:41.289315+00:00",
+        "checked_at": "2026-12-17 08:28:58 UTC",
         "environment": "direct live bytes, protected evidence; limits as stated",
         "evidence": [
           "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
-          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/"
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/",
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/99dee67f813b8d23a648aa2bba1fcd3f72a30c45/daily/2026-12-16/storage-sites.json"
         ],
-        "remediation": "Keep open; retest missing acceptance evidence using existing authorized runtime."
+        "remediation": "Keep partial until trial/autonomy criteria and actual capacity telemetry established; no schedule retirement or host switch."
       }
     ]
   },
   "monitor_dec17_closeout": {
-    "status": "PARTIAL_OPEN",
+    "status": "PARTIAL_OPEN_INTERACTIVE_CHECKS",
     "observed_at": "2026-12-17T07:33:41.289315+00:00",
     "public_link": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/",
     "actual_final_commit": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
@@ -13456,17 +13457,50 @@
       "conflicts": []
     },
     "archive": {
-      "status": "PARTIAL_CHECKPOINT",
+      "status": "VERIFIED_OWNER_ONLY_FINAL_SNAPSHOT_READBACK_AND_OFFLINE_VERIFY",
+      "history": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+      "predecessor_edition": "2026-12-16",
+      "predecessor_history": "43ba44f33462be392d103622e91f2a0dadfb74bd",
       "predecessor_verified": true,
-      "predecessor_packs_verified": 31,
-      "predecessor_paths": 3611,
-      "drive_inventory_files": 45,
-      "drive_inventory_bytes": 996242153,
+      "verified_packs": 33,
+      "new_packs": 2,
+      "verified_objects": 3300,
+      "verified_paths": 3827,
+      "external_aliases": 344,
+      "new_pack_bytes": 64657415,
+      "total_pack_bytes": 987512510,
+      "snapshot_bytes": 435115,
+      "private_readback": true,
+      "marker_readback": true,
+      "offline_restore_verify_only": true,
+      "offline_restore": "PASS_3827_PATHS_VERIFY_ONLY; December 16 monthly materialized offline restore and post-recovery-code rehearsal retained",
+      "all_old_paths_preserved": true,
+      "all_old_packs_preserved": true,
+      "all_old_objects_preserved": true,
+      "all_old_aliases_preserved": true,
       "owner_only": true,
+      "missed_final_editions": 0,
+      "missed_verified_corrections": 0,
+      "remaining_capacity": null,
+      "capacity_alert": "Actual provider free capacity unavailable; no paid overflow or deletion authorized.",
+      "reused_prior_new_pack": true,
+      "verified_at": "2026-12-17 08:28:25 UTC",
+      "matching_shadow_pages_history": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+      "folder_reconciliation": {
+        "files": 48,
+        "bytes": 1061336890,
+        "nonshared": 48,
+        "verified_release_markers": 4,
+        "canonical_packs": 33,
+        "canonical_pack_bytes": 987512510
+      },
+      "drive_inventory_files": 48,
+      "drive_inventory_bytes": 1061336890,
       "provider_capacity": null,
-      "new_snapshot_marker": false,
-      "new_packs_uploaded_and_hash_verified": 1,
-      "next_action": "Monitor alone under vault lease: inventory and rehash sealed pack if interrupted, ensure final snapshot and all pack readbacks, offline verify before verified marker. No duplicate backups or paid overflow."
+      "new_snapshot_marker": true,
+      "new_packs_uploaded_and_hash_verified": 2,
+      "next_action": "Reuse verified pack/snapshot for this exact history. Restore offline monthly and after recovery-code changes; reconcile current archive marker, quota and gap status on every cycle.",
+      "storage_receipt": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/99dee67f813b8d23a648aa2bba1fcd3f72a30c45/daily/2026-12-16/storage-sites.json"
     },
     "companion_audio": [
       {
@@ -13668,8 +13702,8 @@
     ],
     "usage_percent": null,
     "known_limitations": [
-      "Final public bytes now pass but private independent archive not yet closed.",
-      "No current independent interactive browser due to missing Chromium binary; historical and Dec 16 permanent correction checks remain open.",
+      "Independent archive closed: exact predecessor, new pack/snapshot/marker readbacks and offline verify-only succeeded. Remaining provider quota still unknown.",
+      "Connected browser returned Unknown tool browser.js this invocation; local runtime previously lacked Chromium. Rendered interaction tests for Dec 17 and Dec 16 correction/Sources remain open; no untested feature marked passed.",
       "No paid overflow or new jobs; trial failed autonomy."
     ],
     "ranked_improvements": [
@@ -13732,6 +13766,7 @@
       "public_receipt": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c307e17643ad60157e8a25e625a8e23d8f2030c4/consolidation/v1/2026-12-17/rights.json",
       "scope": "Private comparison only; source-pool evidence remains partial. Readback verified; no restrictions bypassed or production changed."
     },
-    "storage_reconciliation": "13 grants 437 objects, 366 published routes mapping to 344 distinct objects, 158577490 published bytes, 75864416 authorized unreferenced bytes, zero missing/conflicts. Actual bucket bytes/quota unknown."
+    "storage_reconciliation": "13 grants 437 objects, 366 published routes mapping to 344 distinct objects, 158577490 published bytes, 75864416 authorized unreferenced bytes, zero missing/conflicts. Actual bucket bytes/quota unknown. Exact Git final tree had no new/changed binary files, no removed historical paths; aggregate repo-size reading recorded in storage receipt.",
+    "archive_observed_at": "2026-12-17 08:28:58 UTC"
   }
 }
