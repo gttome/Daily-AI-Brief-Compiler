@@ -19,7 +19,7 @@
   },
   "provider_capacity": null,
   "actual_bucket_bytes": null,
-  "drive_verification": "PENDING: predecessor snapshot readback verified; 31 prior pack hashes verified; final archival builder in progress; no final marker",
+  "drive_verification": "PARTIAL_CHECKPOINT: predecessor snapshot and 31 prior packs rehashed; first new sealed pack uploaded and re-downloaded exact SHA-256; final snapshot pending. No final verified marker.",
   "checked": "2026-12-17 07:36:19 UTC",
   "grants": 13,
   "granted_objects": 437,
@@ -32,13 +32,19 @@
   "selector_commit": "e0d5b9a127e83c8d15079ffab8dd3e1fd0b8ca57",
   "github_inventory_note": "Prior stored Git size belonged to Dec16; final repo size and full Git delta not independently established.",
   "drive_owner_only": true,
-  "drive_inventory_files": 44,
-  "drive_inventory_bytes": 996242153,
+  "drive_inventory_files": 45,
+  "drive_inventory_bytes": 1029695826,
   "trial_streak": 0,
   "capacity_note": "Grant inventory is not authoritative bucket-wide usage or quota; no paid overflow. Final map has no ungranted objects or conflicts.",
   "prior_stale_record": {
     "edition": "2026-12-16",
     "history": "43ba44f33462be392d103622e91f2a0dadfb74bd",
     "checked": "2026-12-17T07:16:47.563555+00:00"
+  },
+  "archive_checkpoint": {
+    "completed_new_packs": 1,
+    "new_pack_bytes": 33453673,
+    "final_snapshot": "not yet generated",
+    "resume": "Under Monitor vault lease inventory current owner-only destination; reuse exact readback-verified pack by SHA, rerun protected vault builder only if needed with predecessor and final history; upload missing sealed packs, then snapshot, re-download/hash and restore verify before marker."
   }
 }
