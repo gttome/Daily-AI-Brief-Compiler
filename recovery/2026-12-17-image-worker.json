@@ -1,0 +1,46 @@
+{
+  "schema_version": "daily-image-worker-handoff-v1",
+  "edition_date": "2026-12-17",
+  "cycle_date": "2026-12-16",
+  "status": "WAITING_FOR_READER",
+  "observed_at_utc": "2026-12-17 03:16:51 UTC",
+  "role": "existing native image worker",
+  "automation_id": "6ad6310597b0819096a8d0f1b46bffc9",
+  "protected_main_commit": "f15ff2f7f069041f35ff31f4411b1498a21da2a2",
+  "staged_history_sha": "43ba44f33462be392d103622e91f2a0dadfb74bd",
+  "shadow_sha": "519e84c7292a60f6d7ff8d02b2f5a7bcf42c709c",
+  "observations": {
+    "dated_job": "404_NOT_FOUND",
+    "index_blob_sha": "866115c5a7b3734d94345cb0b8329da337c9e0a1",
+    "exact_index_entry": false,
+    "latest_eligible_date": null,
+    "canonical_image_branch_present": false,
+    "native_lease_claimed": false,
+    "matching_active_workflow_count": 0,
+    "unrelated_old_queued_workflow_id": 47899669745,
+    "production_owner": "guard-20261217T025814Z-be0ba63d",
+    "production_lease_until": "2026-12-17T03:01:56.435Z",
+    "reader_selector_edition": "2026-12-16",
+    "reader_selector_history": "43ba44f33462be392d103622e91f2a0dadfb74bd",
+    "reader_selector_stage": "final"
+  },
+  "blocker": {
+    "stage": "SIGNED_OUT_VIDEO_QUALIFICATION",
+    "checkpoint_path": "recovery/checkpoints/2026-12-17.json",
+    "checkpoint_blob_sha": "7125aeb1ca607d2a271646fc571d3f0b1495bfd4",
+    "qualified_videos": 0,
+    "qualified_reserves": 0,
+    "sealed_bundle": false,
+    "reader_staged": false
+  },
+  "actions": {
+    "native_calls": 0,
+    "uploads": 0,
+    "public_activation": false,
+    "drive_writes": false,
+    "old_job_retries": false
+  },
+  "next_action": "Existing Monitor/Recovery resumes compiler checkpoint. Once READER_STAGED and exact immutable six-story job/index/seal match, request existing image worker once per staged revision. Image worker acquires native fenced lease, resumes saved work and preserves accepted bytes. R2 grant/upload/hydrate and seven exact SHA-256 readbacks precede protected metadata PR and activation.",
+  "usage": "UNKNOWN",
+  "completion_claimed": false
+}
