@@ -12795,9 +12795,9 @@
   "sites_verification_45": {
     "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
     "counts": {
-      "pass": 20,
+      "pass": 21,
       "fail": 0,
-      "partial": 18,
+      "partial": 17,
       "blocked": 2,
       "unverified": 5
     },
@@ -12948,30 +12948,163 @@
       {
         "id": 9,
         "feature": "Videos",
-        "status": "partial",
-        "observed": "Signed-out advancing playback receipt both pass; measured 459.128/345.333 seconds; current final route exact; independent playback not repeated in this runtime.",
+        "status": "pass",
+        "observed": "Both final source video links opened in new tabs signed out; both native videos advanced (459.128163s and 345.333333s), 7:39 and 5:45 display agree within one second, dates, lineage, AI voice disclosure and exact permanent pages verified.",
         "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
-        "checked_at": "2026-12-17T07:33:41.289315+00:00",
-        "environment": "direct live bytes, protected evidence; limits as stated",
+        "checked_at": "2026-12-17T15:21:30Z",
+        "environment": "Actual public signed-out cloud Chrome; rendered dated page, clicked original program links in new tabs; read-only live native media properties including advancing playback, duration and ready state. Direct public HTTP source-byte verification of four permanent pages. No restricted media fetched. No test feedback, shares, subscription or production writes.",
         "evidence": [
           "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
-          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/"
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/videos/2026-12-17/general/",
+          "https://traffic.libsyn.com/secure/microsoftmechanics/Microsoft_Execution_Containers___Security_and_Controls.mp4?dest-id=411333",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/videos/2026-12-17/agent-skills/",
+          "https://audio.nerranetwork.com/video/models_agents_beginners/MAB_Ep257_20261214.mp4"
         ],
-        "remediation": "Keep open; retest missing acceptance evidence using existing authorized runtime."
+        "remediation": "No confirmed defect in tested scope; preserve qualified videos.",
+        "prior_program_observation": {
+          "status": "partial",
+          "observed": "Signed-out advancing playback receipt both pass; measured 459.128/345.333 seconds; current final route exact; independent playback not repeated in this runtime.",
+          "checked_at": "2026-12-17T07:33:41.289315+00:00",
+          "environment": "direct live bytes, protected evidence; limits as stated",
+          "remediation": "Keep open; retest missing acceptance evidence using existing authorized runtime."
+        },
+        "program_playback_followup": {
+          "checked_at": "2026-12-17T15:21:30Z",
+          "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+          "sequence": 6,
+          "edition": "2026-12-17",
+          "environment": "Actual public signed-out cloud Chrome; rendered dated page, clicked original program links in new tabs; read-only live native media properties including advancing playback, duration and ready state. Direct public HTTP source-byte verification of four permanent pages. No restricted media fetched. No test feedback, shares, subscription or production writes.",
+          "observed_at_utc": "2026-12-17 15:18–15:21 UTC (browser inspection; save time separately recorded)",
+          "expected": "Both videos play with correct displayed durations, dates and source attribution. Both podcast recommendations show distinct correct episode/show/date/duration/host disclosures, original links in new tabs and working playback where accessible.",
+          "videos": [
+            {
+              "title": "Microsoft Execution Containers | Security and Controls",
+              "channel": "Microsoft Mechanics",
+              "published_date": "2026-12-14",
+              "source": "https://traffic.libsyn.com/secure/microsoftmechanics/Microsoft_Execution_Containers___Security_and_Controls.mp4?dest-id=411333",
+              "permanent": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/videos/2026-12-17/general/",
+              "displayed": "7:39",
+              "decoded_seconds": 459.128163,
+              "advancement_seconds": [
+                10.40551,
+                14.535633
+              ],
+              "ready_state": 4,
+              "resolution": [
+                1920,
+                1080
+              ],
+              "result": "PASS signed-out advancing, within one second of display, original source link opened in new tab; permanent page 200 exact selector SHA-256 and revision"
+            },
+            {
+              "title": "Ep 257: Ethan Mollick's 6.3 Astra Analyzes Drone Safety Footage",
+              "channel": "Models & Agents for Beginners / Nerra Network",
+              "published_date": "2026-12-14",
+              "source": "https://audio.nerranetwork.com/video/models_agents_beginners/MAB_Ep257_20261214.mp4",
+              "permanent": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/videos/2026-12-17/agent-skills/",
+              "displayed": "5:45",
+              "decoded_seconds": 345.333333,
+              "advancement_seconds": [
+                8.839399,
+                12.274112
+              ],
+              "ready_state": 4,
+              "resolution": [
+                1920,
+                1080
+              ],
+              "result": "PASS signed-out advancing, within one second of display, original link opened in new tab; permanent page 200 exact selector SHA-256 and revision; AI narration disclosed on dated and permanent pages"
+            }
+          ],
+          "totals": {
+            "videos_passed": 2,
+            "videos_expected": 2,
+            "podcast_pages_matched": 2,
+            "podcast_pages_expected": 2,
+            "podcast_playback_passed": 1,
+            "podcast_playback_blocked": 1,
+            "podcast_playback_expected": 2,
+            "permanent_exact": 4,
+            "permanent_expected": 4
+          },
+          "remaining": "The AI Edge external access and playback remain unverified. Full natural end-to-end listening of recommended episodes not exercised. Other AAR open requirements unchanged. No confirmed new publication blocker; no replacements, reactivation or rerun."
+        }
       },
       {
         "id": 10,
         "feature": "Podcast recommendations",
         "status": "partial",
-        "observed": "Two distinct published recommendation pages exact; complete actual third-party playback unavailable.",
+        "observed": "Two distinct published recommendation records show matching metadata, source links opened new tabs; 2/2 permanent pages matched exact selector revision. The Observability Layer source title/date/hosts, 4:32 display and 272.472s decoded duration agree; actual signed-out playback advanced. The AI Edge destination resulted in cloud browser internal error URL and observation policy refusal, external playback blocked/unverified.",
         "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
-        "checked_at": "2026-12-17T07:33:41.289315+00:00",
-        "environment": "direct live bytes, protected evidence; limits as stated",
+        "checked_at": "2026-12-17T15:21:30Z",
+        "environment": "Actual public signed-out cloud Chrome; rendered dated page, clicked original program links in new tabs; read-only live native media properties including advancing playback, duration and ready state. Direct public HTTP source-byte verification of four permanent pages. No restricted media fetched. No test feedback, shares, subscription or production writes.",
         "evidence": [
           "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
-          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/"
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/podcasts/2026-12-17/ai-hacking-wave-reaches-nasa-and-the-energy-department/",
+          "https://aiedgebriefing.com/2026-12-15/script/",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/podcasts/2026-12-17/autonomous-hardware-exploits-multi-agent-debate-collapse-and-rbi-financial-guidance/",
+          "https://theobservabilitylayer.com/podcast/2026-12-15"
         ],
-        "remediation": "Keep open; retest missing acceptance evidence using existing authorized runtime."
+        "remediation": "Keep partial; investigate source in a permitted reader environment when actionable, no bypass or unconfirmed replacement.",
+        "prior_program_observation": {
+          "status": "partial",
+          "observed": "Two distinct published recommendation pages exact; complete actual third-party playback unavailable.",
+          "checked_at": "2026-12-17T07:33:41.289315+00:00",
+          "environment": "direct live bytes, protected evidence; limits as stated",
+          "remediation": "Keep open; retest missing acceptance evidence using existing authorized runtime."
+        },
+        "program_playback_followup": {
+          "checked_at": "2026-12-17T15:21:30Z",
+          "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+          "sequence": 6,
+          "edition": "2026-12-17",
+          "environment": "Actual public signed-out cloud Chrome; rendered dated page, clicked original program links in new tabs; read-only live native media properties including advancing playback, duration and ready state. Direct public HTTP source-byte verification of four permanent pages. No restricted media fetched. No test feedback, shares, subscription or production writes.",
+          "observed_at_utc": "2026-12-17 15:18–15:21 UTC (browser inspection; save time separately recorded)",
+          "expected": "Both videos play with correct displayed durations, dates and source attribution. Both podcast recommendations show distinct correct episode/show/date/duration/host disclosures, original links in new tabs and working playback where accessible.",
+          "podcasts": [
+            {
+              "title": "AI hacking wave reaches NASA and the Energy Department",
+              "show": "The AI Edge",
+              "hosts": "Maya and Alex (AI voices)",
+              "published_date": "2026-12-15",
+              "source": "https://aiedgebriefing.com/2026-12-15/script/",
+              "permanent": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/podcasts/2026-12-17/ai-hacking-wave-reaches-nasa-and-the-energy-department/",
+              "displayed": "14:08",
+              "result": "PARTIAL — current dated rendered link opened new tab, matching permanent page 200 exact selector SHA-256 and revision. External navigation ended at chrome-error://chromewebdata/; browser policy refused observation of that protocol. External episode playback and source-side duration unverified, no retry or alternate browser bypass; source outage or broken destination not confirmed. Keep open for eligible authorized recheck."
+            },
+            {
+              "title": "Autonomous Hardware Exploits, Multi-Agent Debate Collapse, and RBI Financial Guidance",
+              "show": "The Observability Layer",
+              "hosts": "Arthur and Trillian (AI hosts)",
+              "published_date": "2026-12-15",
+              "source": "https://theobservabilitylayer.com/podcast/2026-12-15",
+              "permanent": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/podcasts/2026-12-17/autonomous-hardware-exploits-multi-agent-debate-collapse-and-rbi-financial-guidance/",
+              "displayed": "4:32",
+              "decoded_seconds": 272.472,
+              "advancement_seconds": [
+                0.031322,
+                3.049316
+              ],
+              "playback_rate": 1,
+              "ready_state": 4,
+              "result": "PASS — source title/date/hosts/duration matched, transcript available, actual signed-out 1× audio advanced, no error; new tab link and permanent exact response verified. Natural full episode not listened."
+            }
+          ],
+          "totals": {
+            "videos_passed": 2,
+            "videos_expected": 2,
+            "podcast_pages_matched": 2,
+            "podcast_pages_expected": 2,
+            "podcast_playback_passed": 1,
+            "podcast_playback_blocked": 1,
+            "podcast_playback_expected": 2,
+            "permanent_exact": 4,
+            "permanent_expected": 4
+          },
+          "remaining": "The AI Edge external access and playback remain unverified. Full natural end-to-end listening of recommended episodes not exercised. Other AAR open requirements unchanged. No confirmed new publication blocker; no replacements, reactivation or rerun."
+        }
       },
       {
         "id": 11,
@@ -14253,7 +14386,8 @@
       "Connected browser returned Unknown tool browser.js this invocation; local runtime previously lacked Chromium. Rendered interaction tests for Dec 17 and Dec 16 correction/Sources remain open; no untested feature marked passed.",
       "No paid overflow or new jobs; trial failed autonomy.",
       "10:18–10:26 UTC live desktop browser now available: all 24 companion starts, 12 choice sequences, 18 Top10 transitions, 12 summary starts, six previews/permanent images, five rates, reload, keyboard and source/archive checks exercised; remaining mobile/voice, protected narration, signed-out independent third-party playback, external destination and backend probes remain open; no new release or asset changes.",
-      "Cloud driver provided only 1363×936 actual desktop, not mobile or 200% zoom. Do not declare the 45-feature or three-edition trial complete."
+      "Cloud driver provided only 1363×936 actual desktop, not mobile or 200% zoom. Do not declare the 45-feature or three-edition trial complete.",
+      "Independent live program follow-up: two signed-out source videos and one of two podcast recommendation playback checks passed. The AI Edge source tab's internal error URL could not be observed due browser policy; not a confirmed source outage or release defect. Keep external playback open."
     ],
     "ranked_improvements": [
       [
@@ -16571,6 +16705,96 @@
         }
       ],
       "remaining": "Other historical dates, all historic tracks/modes, natural completion and mobile interactions remain untested. This is a historical regression sample only, not a blanket feature pass or new edition credit. No restricted audio fetched, no feedback/subscription/publication writes."
+    },
+    "live_program_playback_followup": {
+      "checked_at": "2026-12-17T15:21:30Z",
+      "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+      "sequence": 6,
+      "edition": "2026-12-17",
+      "environment": "Actual public signed-out cloud Chrome; rendered dated page, clicked original program links in new tabs; read-only live native media properties including advancing playback, duration and ready state. Direct public HTTP source-byte verification of four permanent pages. No restricted media fetched. No test feedback, shares, subscription or production writes.",
+      "observed_at_utc": "2026-12-17 15:18–15:21 UTC (browser inspection; save time separately recorded)",
+      "expected": "Both videos play with correct displayed durations, dates and source attribution. Both podcast recommendations show distinct correct episode/show/date/duration/host disclosures, original links in new tabs and working playback where accessible.",
+      "videos": [
+        {
+          "title": "Microsoft Execution Containers | Security and Controls",
+          "channel": "Microsoft Mechanics",
+          "published_date": "2026-12-14",
+          "source": "https://traffic.libsyn.com/secure/microsoftmechanics/Microsoft_Execution_Containers___Security_and_Controls.mp4?dest-id=411333",
+          "permanent": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/videos/2026-12-17/general/",
+          "displayed": "7:39",
+          "decoded_seconds": 459.128163,
+          "advancement_seconds": [
+            10.40551,
+            14.535633
+          ],
+          "ready_state": 4,
+          "resolution": [
+            1920,
+            1080
+          ],
+          "result": "PASS signed-out advancing, within one second of display, original source link opened in new tab; permanent page 200 exact selector SHA-256 and revision"
+        },
+        {
+          "title": "Ep 257: Ethan Mollick's 6.3 Astra Analyzes Drone Safety Footage",
+          "channel": "Models & Agents for Beginners / Nerra Network",
+          "published_date": "2026-12-14",
+          "source": "https://audio.nerranetwork.com/video/models_agents_beginners/MAB_Ep257_20261214.mp4",
+          "permanent": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/videos/2026-12-17/agent-skills/",
+          "displayed": "5:45",
+          "decoded_seconds": 345.333333,
+          "advancement_seconds": [
+            8.839399,
+            12.274112
+          ],
+          "ready_state": 4,
+          "resolution": [
+            1920,
+            1080
+          ],
+          "result": "PASS signed-out advancing, within one second of display, original link opened in new tab; permanent page 200 exact selector SHA-256 and revision; AI narration disclosed on dated and permanent pages"
+        }
+      ],
+      "podcasts": [
+        {
+          "title": "AI hacking wave reaches NASA and the Energy Department",
+          "show": "The AI Edge",
+          "hosts": "Maya and Alex (AI voices)",
+          "published_date": "2026-12-15",
+          "source": "https://aiedgebriefing.com/2026-12-15/script/",
+          "permanent": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/podcasts/2026-12-17/ai-hacking-wave-reaches-nasa-and-the-energy-department/",
+          "displayed": "14:08",
+          "result": "PARTIAL — current dated rendered link opened new tab, matching permanent page 200 exact selector SHA-256 and revision. External navigation ended at chrome-error://chromewebdata/; browser policy refused observation of that protocol. External episode playback and source-side duration unverified, no retry or alternate browser bypass; source outage or broken destination not confirmed. Keep open for eligible authorized recheck."
+        },
+        {
+          "title": "Autonomous Hardware Exploits, Multi-Agent Debate Collapse, and RBI Financial Guidance",
+          "show": "The Observability Layer",
+          "hosts": "Arthur and Trillian (AI hosts)",
+          "published_date": "2026-12-15",
+          "source": "https://theobservabilitylayer.com/podcast/2026-12-15",
+          "permanent": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/podcasts/2026-12-17/autonomous-hardware-exploits-multi-agent-debate-collapse-and-rbi-financial-guidance/",
+          "displayed": "4:32",
+          "decoded_seconds": 272.472,
+          "advancement_seconds": [
+            0.031322,
+            3.049316
+          ],
+          "playback_rate": 1,
+          "ready_state": 4,
+          "result": "PASS — source title/date/hosts/duration matched, transcript available, actual signed-out 1× audio advanced, no error; new tab link and permanent exact response verified. Natural full episode not listened."
+        }
+      ],
+      "totals": {
+        "videos_passed": 2,
+        "videos_expected": 2,
+        "podcast_pages_matched": 2,
+        "podcast_pages_expected": 2,
+        "podcast_playback_passed": 1,
+        "podcast_playback_blocked": 1,
+        "podcast_playback_expected": 2,
+        "permanent_exact": 4,
+        "permanent_expected": 4
+      },
+      "remaining": "The AI Edge external access and playback remain unverified. Full natural end-to-end listening of recommended episodes not exercised. Other AAR open requirements unchanged. No confirmed new publication blocker; no replacements, reactivation or rerun."
     }
   }
 }
