@@ -69,7 +69,7 @@
       },
       "captions": "{'total': 0, 'data': []}",
       "caption_file_sha256": null,
-      "observed": "Rejected: exact short URL ID b5x1WMJfBfCpdWRRASkV17 found in verified offline Dec 15 dated HTML; title metadata conflict requires investigation, not novelty credit.",
+      "observed": "Rejected: matching exact title and short URL ID in Dec 15 offline verified archive; full UUID absent, no conflict in title. No repeat.",
       "selection_credit": false,
       "advancing_browser_verified": false
     },
@@ -102,9 +102,30 @@
       },
       "captions": "{'total': 0, 'data': []}",
       "caption_file_sha256": null,
-      "observed": "Provisional lead only. Original description and chapter timestamps read; model team simulations of known NASA asteroid mission, matched some known parameters but prior model knowledge, catalogue and dates confound comparison; three near misses and human bug fix. Independent personal project, not NASA mission. No native captions; exact narration and advancing signed-out player not yet verified.",
+      "observed": "REJECTED: actual December 14 archived edition contained both title and same short URL identifier. Publisher direct discussion confirms exact 10:18 program and separately linked same-event YouTube version JTDEUnHfHSc; do not retry. Source script fully read but only planned narrated portion (human addendum not included). Original program has no captions. Direct public HLS transport decoded first four-second fragment, not browser playback or complete A/V.",
       "selection_credit": false,
-      "advancing_browser_verified": false
+      "advancing_browser_verified": false,
+      "additional_evidence": {
+        "publisher_discussion": "https://discourse.eom.dev/t/861",
+        "planned_voiceover_script": "https://gitea.eom.dev/api/v1/repos/claude/orrery/contents/docs/video/script.md?ref=main",
+        "script_blob": "57a5cb3e966223e3136386562e2824200ff75db0",
+        "scope": "Nine sections and source card; script timestamps through 7:00 differ from exact public program chapters (human addendum starts 6:03); no full program transcript credit.",
+        "manifest": {
+          "http": 200,
+          "segments": 155,
+          "duration_seconds": 618.133334,
+          "endlist": true
+        },
+        "range": {
+          "http": 206,
+          "bytes": "0–443852",
+          "fragment_decoded_seconds": 4.021016,
+          "video": "H264 1920x1080",
+          "audio": "AAC",
+          "decode_test": "3s decoded without ffmpeg error",
+          "actual_signed_out_browser_advancement": false
+        }
+      }
     },
     {
       "host": "peer.madiator.cloud",
@@ -148,5 +169,27 @@
   "qualified_final_videos": 0,
   "qualified_reserves": 0,
   "eligible_dispatch": false,
-  "next_action": "Find exact full original narration/script and advance the eom.dev program on the signed-out player, if available; continue publisher-distinct candidates, preserve existing PBS and Microsoft receipts, complete protected preseal only when all requirements are met."
+  "next_action": "Do not retry either duplicate or the two promotional Runpod candidates. Continue publisher-distinct credible non-news discovery; retain PBS and Microsoft receipts; authenticate actual signed-out progression only in authorized browser or existing protected production check. Direct bare HTTP AI Edge publisher/feed/script returned 403 on this invocation; previous actual advancing counter/transcript remains saved, no decode credit. No final seal or dispatch.",
+  "retest_at_utc": "2026-12-17T04:28:17Z",
+  "archive_readback": {
+    "scope": "30 prior dated restored HTML pages; title, short UUID and full UUID independently compared. Full UUID alone would miss two exact duplicates.",
+    "confirmed_duplicate_programs": [
+      {
+        "id": "ac53207d-f45c-4f35-8384-5a08a1a92bf1",
+        "date": "2026-12-14",
+        "page": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-14/",
+        "short_id": "nhcSqt8CR68sCA4DtJg58T",
+        "matching_title": "Can AI Design and Fly a NASA Bennu Mission?"
+      },
+      {
+        "id": "519d79e4-af7a-4ea8-9e0d-d6c5311e7492",
+        "date": "2026-12-15",
+        "page": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-15/",
+        "short_id": "b5x1WMJfBfCpdWRRASkV17",
+        "matching_title": "Can My £200 Trash Can Mac Pro Run YOUR Suggested Local AI Models in 2026? (Linux Part 2)"
+      }
+    ],
+    "other_four_exact_title_or_id_matches": 0,
+    "limits": "Exact title/URL screen, not independent semantic novelty for other leads."
+  }
 }
