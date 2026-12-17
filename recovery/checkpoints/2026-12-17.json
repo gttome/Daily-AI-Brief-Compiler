@@ -3,14 +3,13 @@
   "cycle_date": "2026-12-16",
   "edition_date": "2026-12-17",
   "execution_id": "b95c615a-61e4-8330-8334-9bf14a7e4b89",
-  "owner": "primary-20261217T011415616Z-b95c615a",
-  "shadow_sha": "88ac815b3d02bdd57c9e500a9d470ba722167548",
-  "heartbeat_utc": "2026-12-17T01:36:57.601Z",
+  "owner": "monitor-20261217T013824Z-875b1e61",
+  "shadow_sha": "2489c218e28986e74481ff4a3feaeee7c1ac618a",
+  "heartbeat_utc": "2026-12-17T01:43:25Z",
   "lease": {
     "path": "recovery/leases/2026-12-17-production.json",
-    "blob_sha": "e4e74f68275ca9691aad8bc48b009f4aa7b6eeee",
-    "released_at": "2026-12-17T01:36:21.176Z",
-    "released_by": "primary-20261217T011415616Z-b95c615a"
+    "blob_sha": "73b780ca589ac30c32a658f5dddf53845557af14",
+    "until": "2026-12-17T01:58:00.000Z"
   },
   "completed_paths": [
     {
@@ -41,9 +40,14 @@
       "path": "shadow-runs/2026-12-17/execution/primary-continuation.json",
       "digest": "commit:88ac815b3d02bdd57c9e500a9d470ba722167548",
       "saved_at_utc": "2026-12-17T01:35:04.310Z"
+    },
+    {
+      "path": "shadow-runs/2026-12-17/editorial/monitor-media-continuation.json",
+      "digest": "blob:03dd2c3ac123a0f366926ecdc733e834791390e8",
+      "saved_at_utc": "2026-12-17T01:43:25Z"
     }
   ],
-  "pending_stage": "HANDED_OFF_TO_EXISTING_MONITOR",
+  "pending_stage": "SIGNED_OUT_VIDEO_QUALIFICATION",
   "handoff": {
     "target_automation_id": "Automation_c174373f53d081918a6d9a6e0c2c0cbb",
     "target_role": "existing Monitor",
@@ -55,7 +59,7 @@
     "message": "Immediate run requested. The saved schedule is unchanged.",
     "completion_not_claimed": true
   },
-  "next_concrete_action": "Monitor acquires ownership if eligible and continues from the exact continuation. Primary exits now without waiting for Monitor completion or CI.",
+  "next_concrete_action": "Continue from monitor-media-continuation.json: different fresh publisher-hosted short recordings, avoiding all previously rejected video IDs; continue podcast evidence/source checks, preserve shortlist, no dispatch before sealed handoff.",
   "workflow_id": null,
   "workflow_attempt": null,
   "blocker": {
@@ -65,5 +69,11 @@
     "observed": "Exact 58:25 (3505-second) AI Engineer program resolved but remained at 0:00 with readyState 0; no audio/visual coverage and transcript export did not yield rows.",
     "intervention": "Fresh exact candidate tested; duration and observed states preserved. Minute-22 continuation saved, production lease released, and existing Monitor immediate run requested.",
     "outcome": "Rejected for selection and reserve. December 17 remains undispatched and unactivated; healthy December 16 Sites revision 10 and six live image bytes verified."
+  },
+  "monitor_continuation": {
+    "received_primary_handoff": true,
+    "qualification_count": 0,
+    "reserve_count": 0,
+    "media_evidence_commit": "2489c218e28986e74481ff4a3feaeee7c1ac618a"
   }
 }
