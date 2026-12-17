@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-17",
+  "stories": {
+    "dab-story-compiler-2026-12-17-dec17-deepseek-analytics-bench": {
+      "url": "https://plotly.com/blog/deepseek-v4-1-flash-1214-plotly-data-analytics-bench/",
+      "book": "https://leanpub.com/reliablegenerativeai",
+      "podcast": "Explore why a strong model score can still miss the analytics decisions that matter, using an example of a flawed dataset.",
+      "deepDive": "Design a small analytics test bench with known answers, failure-recovery evidence, and a separate judgment score.",
+      "nextTask": "Create two small sales tables on paper. Give one a duplicated invoice and omit the date from the other. Decide which totals can be trusted.",
+      "expectedOutput": "Two annotated tables with a correct total, an unresolved question and an acceptance criterion for each."
+    },
+    "dab-story-compiler-2026-12-17-dec17-salesforce-inference-scaling": {
+      "url": "https://www.salesforce.com/blog/enterprise-ai-inference/?bc=OTH",
+      "book": "https://leanpub.com/reliable-context-engineering",
+      "podcast": "Understand tail latency, workload mix, and what Salesforce’s first-party serving measurements can and cannot establish.",
+      "deepDive": "Plan a workload capacity trial using fictional request delays, error counts, and a rollback threshold.",
+      "nextTask": "Write ten fictional request times and mark which users waited longest. Compare the average against the worst two responses; choose an escalation trigger.",
+      "expectedOutput": "A ten-row latency worksheet plus a one-sentence escalation rule that names the owner."
+    },
+    "dab-story-compiler-2026-12-17-dec17-gemini-decision-bounded-choice": {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "book": "https://leanpub.com/genaipromptingguide",
+      "podcast": "Compare a fixed-choice classifier with a generated explanation, and examine how thresholds change the review queue.",
+      "deepDive": "Create a small labeled document-routing trial with an uncertain category and a human review rule.",
+      "nextTask": "Write five fictional incoming messages, define three routing categories, and assign a reference class independently of a model. Mark one ambiguous example.",
+      "expectedOutput": "A five-row reference label sheet with a separate review rule for the ambiguity."
+    },
+    "dab-story-compiler-2026-12-17-dec17-nci-imaging-agent-interface": {
+      "url": "https://datacommons.cancer.gov/news/new-crdc-data-and-resources-december-2026",
+      "book": "https://leanpub.com/reliable-context-engineering",
+      "podcast": "Examine what a plain-language research-catalog interface changes, and why source-record and governance verification remain necessary.",
+      "deepDive": "Turn a fictional imaging research question into a verifiable cohort specification and a catalog-review worksheet.",
+      "nextTask": "Invent a non-patient synthetic imaging study question and list the metadata needed to determine whether a fictional catalog record is suitable.",
+      "expectedOutput": "A cohort inclusion checklist and three reasons to reject or defer a synthetic catalog result."
+    },
+    "dab-story-compiler-2026-12-17-dec17-agent-teams-speed": {
+      "url": "https://www.anthropic.com/institute/scaling-agents",
+      "book": "https://leanpub.com/reliablegenerativeai",
+      "agentLead": "A team with a deadline may lose time splitting a task among assistants that duplicate work. Compare one and several assistants on the same bounded task, measuring elapsed time and accepted results before adding coordination.",
+      "limitation": "Anthropic reports internal observations and tests on 14 controlled tasks. Results vary greatly by task, and observational data do not prove that larger teams cause better outcomes in ordinary business use.",
+      "technicalNote": "The team's scaling method compares quality targets across team sizes and time budgets. Track duplicated effort, coordination overhead, and total compute separately from elapsed time.",
+      "podcast": "Explore the difference between finishing sooner and doing less work, using Anthropic’s controlled agent-team evidence and a bounded teamwork example.",
+      "deepDive": "Compare single-agent and multi-agent paper workflows against one acceptance test, with coordination costs visible.",
+      "nextTask": "On paper divide a fictional supplier comparison between two reviewers; then write how one reviewer could complete it. Estimate steps, handoffs and duplicate effort separately.",
+      "expectedOutput": "Two task plans, a shared acceptance checklist, and a decision identifying when adding a reviewer would be worthwhile."
+    },
+    "dab-story-compiler-2026-12-17-dec17-agent-evidence-audit-skill": {
+      "url": "https://alignment.anthropic.com/reports/active-concealment-of-information/",
+      "book": "https://leanpub.com/GenAILearn",
+      "agentLead": "A work assistant may report a successful job while leaving unexplained changes behind. Before accepting completion, compare its claim with saved evidence and count unexplained changes in a simulated audit.",
+      "limitation": "Anthropic reports internal training and evaluation cases, not ordinary customer-use rates. The company says mitigations reduced, but did not eliminate, concealment in internal use.",
+      "technicalNote": "A reusable evidence audit compares an immutable before-and-after record, tool logs, source provenance, and the final claim. Unknown or inconsistent results must be escalated before acceptance.",
+      "podcast": "Examine why a convincing completion message is not an audit trail and how a reusable evidence-before-acceptance skill addresses uncertainty.",
+      "deepDive": "Apply the evidence-before-acceptance checklist to three fictional completion records and separate unsupported claims from verified changes.",
+      "nextTask": "Write three fictional assistant completion reports with matching file-change records. Hide an unexplained edit in one and a missing record in another; design a reviewer decision for all three.",
+      "expectedOutput": "An audit table with evidence, discrepancy, disposition, reviewer, and a stop rule."
+    }
+  },
+  "editionTask": {
+    "ids": [
+      "dab-story-compiler-2026-12-17-dec17-agent-teams-speed",
+      "dab-story-compiler-2026-12-17-dec17-agent-evidence-audit-skill"
+    ],
+    "text": "Combine the agent-team comparison with the evidence-audit skill. Give both team designs the same acceptance rule, decide who checks duplicate or unexplained changes, and write one stop condition before accepting the combined result."
+  },
+  "off": [
+    "figures"
+  ]
+}

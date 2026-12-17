@@ -1,0 +1,408 @@
+{
+  "schema_version": "daily-compiler-editorial-index-retries-v1",
+  "edition_date": "2026-12-17",
+  "execution_id": "b95c615a-61e4-8330-8334-9bf14a7e4b89",
+  "created_at": "2026-12-17T06:12:56.499Z",
+  "policy": {
+    "effective_from": "2026-10-30",
+    "max_second_attempts": 16,
+    "second_attempt_timeout_ms": 8000,
+    "second_attempt_concurrency": 3
+  },
+  "first_pass_attempted": 481,
+  "selection": "ROTATING_BOUNDED_TRANSIENT_ONLY",
+  "retries": [
+    {
+      "resource_id": "directory-ecf69ec2f036e803388f40ca",
+      "first_attempt": {
+        "resource_id": "directory-ecf69ec2f036e803388f40ca",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-17T06:09:02.166Z",
+        "source_index_url": "https://www.youtube.com/@LangChain/videos",
+        "evidence_method": "video_channel",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "directory-ecf69ec2f036e803388f40ca",
+        "outcome": "ACCESS_BLOCKED",
+        "checked_at": "2026-12-17T06:12:25.300Z",
+        "source_index_url": "https://www.youtube.com/@LangChain/videos",
+        "evidence_method": "video_channel",
+        "items": [],
+        "reason": "Original publisher index refused a public reading with HTTP 403; no item is qualified.",
+        "failure_kind": "ACCESS_BLOCKED"
+      }
+    },
+    {
+      "resource_id": "directory-e2f33b502b264e51983a338a",
+      "first_attempt": {
+        "resource_id": "directory-e2f33b502b264e51983a338a",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-17T06:09:07.166Z",
+        "source_index_url": "https://www.youtube.com/@AWSDevelopers",
+        "evidence_method": "video_channel",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "directory-e2f33b502b264e51983a338a",
+        "outcome": "ACCESS_BLOCKED",
+        "checked_at": "2026-12-17T06:12:25.300Z",
+        "source_index_url": "https://www.youtube.com/@AWSDevelopers",
+        "evidence_method": "video_channel",
+        "items": [],
+        "reason": "Original publisher index refused a public reading with HTTP 403; no item is qualified.",
+        "failure_kind": "ACCESS_BLOCKED"
+      }
+    },
+    {
+      "resource_id": "directory-e7b100b6b999ac748e052327",
+      "first_attempt": {
+        "resource_id": "directory-e7b100b6b999ac748e052327",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-17T06:09:01.687Z",
+        "source_index_url": "https://www.youtube.com/@GoogleWorkspace/videos",
+        "evidence_method": "video_channel",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "directory-e7b100b6b999ac748e052327",
+        "outcome": "ACCESS_BLOCKED",
+        "checked_at": "2026-12-17T06:12:25.300Z",
+        "source_index_url": "https://www.youtube.com/@GoogleWorkspace/videos",
+        "evidence_method": "video_channel",
+        "items": [],
+        "reason": "Original publisher index refused a public reading with HTTP 403; no item is qualified.",
+        "failure_kind": "ACCESS_BLOCKED"
+      }
+    },
+    {
+      "resource_id": "github-generative-ai",
+      "first_attempt": {
+        "resource_id": "github-generative-ai",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-17T06:07:43.647Z",
+        "source_index_url": "https://github.com/topics/generative-ai",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "github-generative-ai",
+        "outcome": "NO_ELIGIBLE_ITEMS",
+        "checked_at": "2026-12-17T06:12:32.951Z",
+        "source_index_url": "https://github.com/topics/generative-ai",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment.",
+        "failure_kind": null
+      }
+    },
+    {
+      "resource_id": "github-ai-agents",
+      "first_attempt": {
+        "resource_id": "github-ai-agents",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-17T06:07:40.779Z",
+        "source_index_url": "https://github.com/topics/ai-agents",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "github-ai-agents",
+        "outcome": "NO_ELIGIBLE_ITEMS",
+        "checked_at": "2026-12-17T06:12:32.757Z",
+        "source_index_url": "https://github.com/topics/ai-agents",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment.",
+        "failure_kind": null
+      }
+    },
+    {
+      "resource_id": "github-llm",
+      "first_attempt": {
+        "resource_id": "github-llm",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-17T06:07:43.652Z",
+        "source_index_url": "https://github.com/topics/llm",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "github-llm",
+        "outcome": "NO_ELIGIBLE_ITEMS",
+        "checked_at": "2026-12-17T06:12:37.099Z",
+        "source_index_url": "https://github.com/topics/llm",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment.",
+        "failure_kind": null
+      }
+    },
+    {
+      "resource_id": "github-trending",
+      "first_attempt": {
+        "resource_id": "github-trending",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-17T06:07:43.719Z",
+        "source_index_url": "https://github.com/trending",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "github-trending",
+        "outcome": "NO_ELIGIBLE_ITEMS",
+        "checked_at": "2026-12-17T06:12:37.419Z",
+        "source_index_url": "https://github.com/trending",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment.",
+        "failure_kind": null
+      }
+    },
+    {
+      "resource_id": "directory-f8085f0f6e72cfbdfde3a0f8",
+      "first_attempt": {
+        "resource_id": "directory-f8085f0f6e72cfbdfde3a0f8",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-17T06:09:11.689Z",
+        "source_index_url": "https://www.youtube.com/@Databricks",
+        "evidence_method": "video_channel",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "directory-f8085f0f6e72cfbdfde3a0f8",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-17T06:12:31.587Z",
+        "source_index_url": "https://www.youtube.com/@Databricks",
+        "evidence_method": "video_channel",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      }
+    },
+    {
+      "resource_id": "google-deepmind-blog",
+      "first_attempt": {
+        "resource_id": "google-deepmind-blog",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-17T06:07:44.168Z",
+        "source_index_url": "https://deepmind.google/discover/blog/",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "google-deepmind-blog",
+        "outcome": "NO_ELIGIBLE_ITEMS",
+        "checked_at": "2026-12-17T06:12:38.002Z",
+        "source_index_url": "https://deepmind.google/discover/blog/",
+        "evidence_method": "publisher_index",
+        "items": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment.",
+        "failure_kind": null
+      }
+    },
+    {
+      "resource_id": "podcast-future-of-agriculture",
+      "first_attempt": {
+        "resource_id": "podcast-future-of-agriculture",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-17T06:09:44.571Z",
+        "source_index_url": "https://podcasts.apple.com/us/podcast/id1137767458",
+        "evidence_method": "podcast_show",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "podcast-future-of-agriculture",
+        "outcome": "NO_ELIGIBLE_ITEMS",
+        "checked_at": "2026-12-17T06:12:38.459Z",
+        "source_index_url": "https://podcasts.apple.com/us/podcast/id1137767458",
+        "evidence_method": "podcast_show",
+        "items": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment.",
+        "failure_kind": null
+      }
+    },
+    {
+      "resource_id": "podcast-latent-space",
+      "first_attempt": {
+        "resource_id": "podcast-latent-space",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-17T06:08:00.947Z",
+        "source_index_url": "https://www.latent.space/podcast",
+        "evidence_method": "podcast_show",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "podcast-latent-space",
+        "outcome": "CANDIDATES_FOUND",
+        "checked_at": "2026-12-17T06:12:39.593Z",
+        "source_index_url": "https://www.latent.space/podcast",
+        "evidence_method": "podcast_show",
+        "items": [
+          {
+            "url": "https://www.latent.space/p/dyno/",
+            "title": "A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+            "original_date": "2026-12-17T02:22:56.000Z"
+          },
+          {
+            "url": "https://www.latent.space/p/harbor/",
+            "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+            "original_date": "2026-12-15T21:51:03.000Z"
+          },
+          {
+            "url": "https://www.latent.space/p/lovable/",
+            "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+            "original_date": "2026-12-10T21:51:50.000Z"
+          }
+        ],
+        "reason": "Visited first-party index; found 3 linked items with explicit original dates within 168 hours; content and media are not verified.",
+        "failure_kind": null
+      }
+    },
+    {
+      "resource_id": "podcast-microsoft-research-podcast",
+      "first_attempt": {
+        "resource_id": "podcast-microsoft-research-podcast",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-17T06:11:43.517Z",
+        "source_index_url": "https://www.microsoft.com/en-us/research/podcast/",
+        "evidence_method": "podcast_show",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "podcast-microsoft-research-podcast",
+        "outcome": "NO_ELIGIBLE_ITEMS",
+        "checked_at": "2026-12-17T06:12:44.134Z",
+        "source_index_url": "https://www.microsoft.com/en-us/research/podcast/",
+        "evidence_method": "podcast_show",
+        "items": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment.",
+        "failure_kind": null
+      }
+    },
+    {
+      "resource_id": "podcast-nature-podcast",
+      "first_attempt": {
+        "resource_id": "podcast-nature-podcast",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-17T06:11:53.528Z",
+        "source_index_url": "https://www.nature.com/nature/podcasts",
+        "evidence_method": "podcast_show",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "podcast-nature-podcast",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-17T06:12:45.114Z",
+        "source_index_url": "https://www.nature.com/nature/podcasts",
+        "evidence_method": "podcast_show",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      }
+    },
+    {
+      "resource_id": "podcast-oxide-and-friends-podcast",
+      "first_attempt": {
+        "resource_id": "podcast-oxide-and-friends-podcast",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-17T06:11:54.895Z",
+        "source_index_url": "https://oxide.computer/podcasts/oxide-and-friends",
+        "evidence_method": "podcast_show",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "podcast-oxide-and-friends-podcast",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-17T06:12:47.431Z",
+        "source_index_url": "https://oxide.computer/podcasts/oxide-and-friends",
+        "evidence_method": "podcast_show",
+        "items": [],
+        "reason": "Could not inspect original publisher index: cross publisher redirect not independently verified; no items qualified.",
+        "failure_kind": "PARSER_OR_OTHER"
+      }
+    },
+    {
+      "resource_id": "podcast-science-magazine-podcast",
+      "first_attempt": {
+        "resource_id": "podcast-science-magazine-podcast",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-17T06:11:55.363Z",
+        "source_index_url": "https://podcasts.apple.com/us/podcast/id120329020",
+        "evidence_method": "podcast_show",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "podcast-science-magazine-podcast",
+        "outcome": "NO_ELIGIBLE_ITEMS",
+        "checked_at": "2026-12-17T06:12:47.540Z",
+        "source_index_url": "https://podcasts.apple.com/us/podcast/id120329020",
+        "evidence_method": "podcast_show",
+        "items": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment.",
+        "failure_kind": null
+      }
+    },
+    {
+      "resource_id": "podcast-super-data-science-podcast",
+      "first_attempt": {
+        "resource_id": "podcast-super-data-science-podcast",
+        "outcome": "SOURCE_ERROR",
+        "checked_at": "2026-12-17T06:11:31.212Z",
+        "source_index_url": "https://podcasts.apple.com/us/podcast/id1163599059",
+        "evidence_method": "podcast_show",
+        "items": [],
+        "reason": "Could not inspect original publisher index: This operation was aborted; no items qualified.",
+        "failure_kind": "TRANSIENT_NETWORK"
+      },
+      "second_attempt": {
+        "resource_id": "podcast-super-data-science-podcast",
+        "outcome": "NO_ELIGIBLE_ITEMS",
+        "checked_at": "2026-12-17T06:12:53.115Z",
+        "source_index_url": "https://podcasts.apple.com/us/podcast/id1163599059",
+        "evidence_method": "podcast_show",
+        "items": [],
+        "reason": "Visited first-party index but found no qualifying dated first-party linked item within 168 hours; this is not a full-content assessment.",
+        "failure_kind": null
+      }
+    }
+  ],
+  "counts": {
+    "attempted": 16,
+    "recovered_to_candidate": 1,
+    "recovered_to_index_read": 10,
+    "still_unavailable": 6,
+    "editorial_content_admission": "NOT_PROVEN_FROM_INDEX_RETRIES"
+  },
+  "qualification_caveat": "INDEX_FETCH_ONLY_NOT_FULL_ARTICLE_READING_OR_MEDIA_PLAYBACK"
+}
