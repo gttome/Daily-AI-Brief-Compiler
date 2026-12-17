@@ -1,0 +1,30 @@
+{
+  "schema_version": "consolidation-fallback-v1",
+  "edition": "2026-12-17",
+  "phase": "TRIAL",
+  "owner": "legacy_guard",
+  "observed_at": "2026-12-17T03:01:40.820Z",
+  "result": "FALLBACK_INTERVENTION",
+  "blocker": "The primary and monitor checkpoints ended with no qualified videos or reserve, so no sealed bundle, staged reader or image job existed. The production lease was idle.",
+  "ownership_check": {
+    "primary": "completed_with_durable_handoff",
+    "monitor": "completed_with_lease_released",
+    "image_owner": "not_eligible_no_job",
+    "competing_production_writer": false
+  },
+  "intervention": {
+    "action": "Claimed the idle production lease, resumed only the missing video-qualification stage, tested the recorded incomplete Apple publisher-native candidate, and saved version-checked evidence plus the updated checkpoint.",
+    "candidate": "Apple Developer Tech Talk 111478",
+    "finding": "Signed-out native playback advanced and decoded at 25:01, outside the protected 3–20 minute limit. Complete transcript and whole-program audio/visual review were not credited.",
+    "outcome": "REJECTED_DURATION; qualified videos remain 0/2 and reserve 0/1. No sealing, staging, image dispatch or public activation occurred."
+  },
+  "trial_effect": "This genuine legacy Guard production intervention invalidates December 17 for no_fallback and breaks any retirement streak.",
+  "public_impact": "None. The verified December 16 Sites revision remained live.",
+  "costs": "No added paid service or new automation.",
+  "drive_writes": false,
+  "evidence": [
+    "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/519e84c7292a60f6d7ff8d02b2f5a7bcf42c709c/shadow-runs/2026-12-17/editorial/guard-media-continuation.json",
+    "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/recovery/checkpoints/2026-12-17.json",
+    "https://developer.apple.com/videos/play/tech-talks/111478/"
+  ]
+}
