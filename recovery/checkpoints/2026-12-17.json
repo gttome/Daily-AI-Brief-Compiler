@@ -4,8 +4,8 @@
   "edition_date": "2026-12-17",
   "execution_id": "b95c615a-61e4-8330-8334-9bf14a7e4b89",
   "owner": "primary-20261217T011415616Z-b95c615a",
-  "shadow_sha": "0e07331ada962ce54a308fd732d2fb23468b731e",
-  "heartbeat_utc": "2026-12-17T01:18:28.506Z",
+  "shadow_sha": "152437dbf71ad8caad4d3aa537dee605ce773709",
+  "heartbeat_utc": "2026-12-17T01:23:30.777Z",
   "completed_paths": [
     {
       "path": "shadow-runs/2026-12-17/editorial/trend-input.json",
@@ -14,12 +14,27 @@
     },
     {
       "path": "shadow-runs/2026-12-17/editorial/selection-shortlist.json",
-      "digest": "commit:0e07331ada962ce54a308fd732d2fb23468b731e"
+      "digest": "blob:792164c2a66393110090a3ec9eb02343817675a0"
+    },
+    {
+      "path": "shadow-runs/2026-12-17/editorial/targeted-second-pass.json",
+      "digest": "commit:e7d9693c0f5d477077e86f4e0a055cb5b56a5ae0"
+    },
+    {
+      "path": "shadow-runs/2026-12-17/editorial/media-qualification.json",
+      "digest": "commit:152437dbf71ad8caad4d3aa537dee605ce773709"
     }
   ],
-  "pending_stage": "TARGETED_SECOND_PASS_AND_MEDIA_QUALIFICATION",
-  "next_concrete_action": "Challenge the six-story shortlist for publisher concentration and exact-source limits; qualify two videos, two podcasts and two reserves with archive and signed advancing playback before bundle lock.",
+  "pending_stage": "MEDIA_QUALIFICATION_AND_BUNDLE_COMPLETION",
+  "next_concrete_action": "Do not reuse failed YouTube pools. Continue with publisher-native players or official conference media for two exact videos plus reserves, qualify two podcasts, then validate the six-story bundle and seal only after all gates pass.",
   "workflow_id": null,
   "workflow_attempt": null,
-  "blocker": null
+  "blocker": {
+    "detected_at": "2026-12-17T01:23:30.777Z",
+    "stage": "signed_out_video_qualification",
+    "candidate": "https://www.youtube.com/watch?v=bQp756z71R0",
+    "observed": "Exact 58:25 program resolved, but signed-out player stayed at 0:00 with readyState 0; no audio/visual coverage and transcript export did not yield rows.",
+    "intervention": "Tested exact fresh AI Engineer/PostHog program once in the supported unmetered signed-out browser and preserved measured duration and failure states.",
+    "outcome": "Rejected for selection and reserve; no playback credit. Editorial shortlist and ranking input preserved."
+  }
 }
