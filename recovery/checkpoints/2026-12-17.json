@@ -4,19 +4,19 @@
   "edition_date": "2026-12-17",
   "execution_id": "b95c615a-61e4-8330-8334-9bf14a7e4b89",
   "owner": "primary-20261217T011415616Z-b95c615a",
-  "shadow_sha": "298546b47ecf4f5c3c8b0695493a9b7c4b405e02",
-  "heartbeat_utc": "2026-12-17T01:33:02.000Z",
+  "shadow_sha": "88ac815b3d02bdd57c9e500a9d470ba722167548",
+  "heartbeat_utc": "2026-12-17T01:35:12.000Z",
   "lease": {
     "path": "recovery/leases/2026-12-17-production.json",
     "blob_sha": "b1891df3f7fd181b3989b3bc99987d87e1c768df",
     "renewed_at": "2026-12-17T01:31:20.000Z",
-    "until": "2026-12-17T01:46:20.000Z"
+    "until": "2026-12-17T01:46:20.000Z",
+    "release_pending": true
   },
   "completed_paths": [
     {
       "path": "shadow-runs/2026-12-17/editorial/trend-input.json",
-      "digest": "f2da9c730465db63d47ac814b706776eabebc5188bd5ba4f0b0f1ee0e4925f93",
-      "source_blob_sha": "8c49dc4500c36d66b186725bdb86dae6054eb10b"
+      "digest": "sha256:f2da9c730465db63d47ac814b706776eabebc5188bd5ba4f0b0f1ee0e4925f93"
     },
     {
       "path": "shadow-runs/2026-12-17/editorial/selection-shortlist.json",
@@ -28,7 +28,7 @@
     },
     {
       "path": "shadow-runs/2026-12-17/editorial/media-qualification.json",
-      "digest": "commit:152437dbf71ad8caad4d3aa537dee605ce773709"
+      "digest": "blob:5a0299644a957f66b988b5c2aadc85412eb6bd6a"
     },
     {
       "path": "shadow-runs/2026-12-17/editorial/podcast-qualification.json",
@@ -37,10 +37,15 @@
     {
       "path": "shadow-runs/2026-12-17/execution/live-verification.json",
       "digest": "commit:ade527484eb04873dfb65b2bdab03736097e79d1"
+    },
+    {
+      "path": "shadow-runs/2026-12-17/execution/primary-continuation.json",
+      "digest": "commit:88ac815b3d02bdd57c9e500a9d470ba722167548",
+      "saved_at_utc": "2026-12-17T01:35:04.310Z"
     }
   ],
-  "pending_stage": "MEDIA_QUALIFICATION_AND_BUNDLE_COMPLETION",
-  "next_concrete_action": "At minute 22 save the exact continuation artifact, then at or before minute 25 release this production lease and run the existing Monitor once. Monitor must not reuse failed YouTube pools; continue publisher-native or official conference video qualification for two selections plus reserves, cross-check podcast sources, finish watchlist and bundle validation, then dispatch only after protected gates pass.",
+  "pending_stage": "HANDOFF_TO_EXISTING_MONITOR",
+  "next_concrete_action": "Release the production lease, record the handoff, and run the existing Monitor automation once before minute 25. Monitor continues from the exact continuation and must not replay failed YouTube pools.",
   "workflow_id": null,
   "workflow_attempt": null,
   "blocker": {
@@ -48,7 +53,7 @@
     "stage": "signed_out_video_qualification",
     "candidate": "https://www.youtube.com/watch?v=bQp756z71R0",
     "observed": "Exact 58:25 (3505-second) AI Engineer program resolved but remained at 0:00 with readyState 0; no audio/visual coverage and transcript export did not yield rows.",
-    "intervention": "One exact fresh candidate tested in the supported unmetered signed-out browser. Signed duration and every observed playback state were preserved.",
-    "outcome": "Rejected for selection and reserve. Current public Sites revision 10 remains on the healthy December 16 edition; its six live content-addressed images were downloaded and matched their filenames byte-for-byte."
+    "intervention": "Fresh exact candidate tested; duration and observed states preserved. Continuation saved at minute 22 with independent publisher/conference/direct-media recovery route.",
+    "outcome": "Rejected for selection and reserve. December 17 remains undispatched and unactivated; healthy December 16 Sites revision 10 and six live image bytes verified."
   }
 }
