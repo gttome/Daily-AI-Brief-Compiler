@@ -4,12 +4,12 @@
   "edition_date": "2026-12-17",
   "execution_id": "b95c615a-61e4-8330-8334-9bf14a7e4b89",
   "owner": "manual-dec17-0604-8f56cb13",
-  "shadow_sha": "1c7866cf64a26d5c5bdcc2effbffaefbf36d71c8",
-  "heartbeat_utc": "2026-12-17T06:19:02.844Z",
+  "shadow_sha": "9f299dbe7d2e8a868f64e79650b13b3df364b159",
+  "heartbeat_utc": "2026-12-17T06:58:03.089Z",
   "lease": {
     "path": "recovery/leases/2026-12-17-production.json",
-    "blob_sha": "d21c5dbf1fd7d7cbf23452256cc29d538c48b6f0",
-    "until": "2026-12-17T06:33:43.308Z"
+    "blob_sha": "3c5d524ecc3bc9b18cbff3e51693db375c915608",
+    "until": "2026-12-17T07:12:49.095Z"
   },
   "completed_paths": [
     {
@@ -93,7 +93,7 @@
       "saved_at_utc": "2026-12-17T05:59:40.445Z"
     }
   ],
-  "pending_stage": "BUNDLE_READY_SIGNAL",
+  "pending_stage": "IMAGE_WORKER_DISPATCHED",
   "handoff": {
     "target_automation_id": "Automation_c174373f53d081918a6d9a6e0c2c0cbb",
     "target_role": "existing Monitor",
@@ -108,9 +108,9 @@
     "monitor_next_owner": "Existing scheduled Monitor/Guard or authorized owner after lease release. No recursive run request.",
     "recursive_run_requested": false
   },
-  "next_concrete_action": "PBS timed out during run 49990408885. Promoted tested Nerra reserve, all local validations passed. Observe new exact-head workflow. Only dispatch images on staged reader.",
-  "workflow_id": 49990894392,
-  "workflow_attempt": null,
+  "next_concrete_action": "Inline image worker owns the staged revision. Verify native claim and do not duplicate.",
+  "workflow_id": 49991216017,
+  "workflow_attempt": 1,
   "blocker": null,
   "monitor_continuation": {
     "received_primary_handoff": true,
@@ -277,5 +277,12 @@
       }
     ]
   },
-  "sealed_digest": "cafff804fb6f47f4c6353da456b5cb2e132b4b50780945ae5681fbeabef0aad4"
+  "sealed_digest": "cafff804fb6f47f4c6353da456b5cb2e132b4b50780945ae5681fbeabef0aad4",
+  "image_dispatch": {
+    "status": "DISPATCHED_INLINE",
+    "dispatched_at": "2026-12-17T06:58:00.441Z",
+    "history": "6bfaf0d41236f03a8ee3541a69eed30e09eb3a97",
+    "job_sha256": "b29f401e777fddb38f702b282591e92fb5a59255db57e0d7a5e65fa6d585a343",
+    "run": 49991216017
+  }
 }
