@@ -1,7 +1,7 @@
 {
   "schema_version": "monitor-media-continuation-v1",
   "edition_date": "2026-12-17",
-  "observed_utc": "2026-12-17T01:43:00Z",
+  "observed_utc": "2026-12-17T01:47:50Z",
   "prior_continuation_commit": "88ac815b3d02bdd57c9e500a9d470ba722167548",
   "owner_role": "existing Monitor",
   "runtime": "ChatGPT unified Work runtime; cloud browser signed out; no paid service requested",
@@ -54,10 +54,66 @@
       "url": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo",
       "observed": "Dec 15 lead listed at 1:06, below minimum; no direct playback tested.",
       "disposition": "DURATION_REJECT"
+    },
+    {
+      "url": "https://openai.com/index/meet-skydive/?video=1255223692",
+      "publisher": "OpenAI",
+      "exact_program_id": "Vimeo 1255223692",
+      "title": "Steve and Danny discuss Skydive",
+      "original_date": "2026-12-14 publisher launch page; exact embedded recording upload timestamp not independently proven",
+      "duration_seconds": 246,
+      "signed_out_player_progression_seconds": [
+        0,
+        3,
+        8,
+        73
+      ],
+      "observed": "Clicked real public publisher embedded play. Player switched to Pause and Mute with elapsed time advancing from 0:00 to 1:13 of 4:06, no sign-in prompt. Exact video player and title observed. Publisher launch article read; complete video transcript and full A/V not verified; vendor-promotion risk, novelty/final protected probe pending.",
+      "disposition": "ADVANCING_PLAYBACK_CANDIDATE_NOT_FINAL_QUALIFIED"
+    },
+    {
+      "url": "https://developer.apple.com/videos/play/tech-talks/111478/",
+      "title": "Beyond the task | Agentic coding practice (Episode 5)",
+      "publisher": "Apple",
+      "observed": "Official video page and MP4 links exposed. Player controls appeared after interaction; renderer crashed before duration or advancement could be established. Original date also not independently substantiated. No eligibility credit; previous edition used Episode 4.",
+      "disposition": "INCOMPLETE_NATIVE_PLAYER_TEST"
+    },
+    {
+      "url": "https://munich.aitinkerers.org/talks/rsvp_T-Rdlfli2J0",
+      "observed": "Dec 15 demo description and date, no replay confirmed by search.",
+      "disposition": "RESEARCH_LEAD_ONLY"
+    },
+    {
+      "url": "https://amsterdam.aitinkerers.org/p/recap-of-agent-failures-throughout-2026-ft-moyai",
+      "observed": "Dec 15 agenda with seven-minute lightning demos, not recordings.",
+      "disposition": "RESEARCH_LEAD_ONLY"
     }
   ],
   "qualified_video_count": 0,
   "qualified_reserve_count": 0,
   "unchanged_assets_preserved": true,
-  "next_action": "Seek different fresh exact publisher-hosted short recordings, with independent families and signed-out advancing playback; do not retry the previously rejected IDs. Continue remaining podcast and source evidence in parallel within production ownership."
+  "next_action": "Seek different fresh exact publisher-hosted short recordings, with independent families and signed-out advancing playback; do not retry the previously rejected IDs. Continue remaining podcast and source evidence in parallel within production ownership.",
+  "advancing_playback_candidates": 1,
+  "podcast_crosschecks": [
+    {
+      "candidate_id": "ai-edge-2026-12-15",
+      "source_urls": [
+        "https://aiedgebriefing.com/2026-12-15/",
+        "https://www.reuters.com/legal/government/us-space-energy-patent-agencies-hit-by-new-ai-hacking-wave-data-shows-2026-12-14/",
+        "https://openai.com/index/meet-skydive/?video=1255223692"
+      ],
+      "observed": "Source-linked edition and two distinct original sources agree broadly on the reported cyber incident and vendor self-reported desktop responsiveness; neither establishes independent performance or attack severity. Map to cyber governance rather than duplicate the Skydive video. Prior full transcript scope preserved, not audio credit. Final archive/topic/format checks pending."
+    },
+    {
+      "candidate_id": "observability-layer-2026-12-15",
+      "source_urls": [
+        "https://theobservabilitylayer.com/daily/2026-12-15",
+        "https://arxiv.org/abs/2612.16737",
+        "https://arxiv.org/abs/2612.15896",
+        "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13782&Mode=0",
+        "https://arxiv.org/abs/2612.17398"
+      ],
+      "observed": "Primary abstract verifies automated lab fault research in broad terms; EviMAD paper supports uncertainty-aware aggregation but recovery is limited; central bank guidance confirms proportional human oversight and independent intervention. Semantic-fidelity paper original listing says September 17 rather than treating Dec 15 commentary as research publication date. Do not assert exact cost or other unverified claims; distinguish benchmark and policy from deployment. Prior full transcript scope preserved; no actual audio credit. Check BIS current scope and exact archive/topic/format before final selection."
+    }
+  ]
 }
