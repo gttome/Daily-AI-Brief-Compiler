@@ -1,6 +1,6 @@
 # December 17 image review
 
-Six native calls yielded six accepted first exports. All seven public files matched after clean retrieval. No regeneration was needed. Account usage is unavailable. Live checks follow protected activation.
+Six native calls yielded six accepted first exports. All seven public files matched after clean retrieval. No regeneration was needed. Account usage is unavailable. Release 49999129110 passed. The live release record returned RELEASED_VERIFIED. All 38 saved captures matched their hashes. I reviewed the 14 page views and 24 image placements. Every diagram matched the story and fit above the controls. Semantic review completed at 2026-12-17T07:30:24.196013+00:00. The final release record took longer to reach the public site than the reader pages. Retry the receipt check before considering any republication.
 
 - At 320 px I can point to the orange block above the empty circular opening under the lens, which shows how to read the illustration. The return track lets the tool try again. The magnifier checks whether the completed answer fits the key. A tool can recover while a judgment error remains.
 - At 320 px I can point to the blue balls splitting into two channels beside the stopwatch, which shows how to read the illustration. Requests share a limited pool of capacity. Follow the split past the queue and measure how long each route takes when demand rises.
