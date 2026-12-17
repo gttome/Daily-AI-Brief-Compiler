@@ -14192,8 +14192,8 @@
           "feature": 34,
           "name": "Feeds",
           "outcome": "partial",
-          "observed": "Feed paths included in revision-bound byte check; semantic RSS/Atom/JSON unique IDs outstanding. Follow-up: Actual parsed 119 unique RSS GUIDs and 1090 unique Atom/JSON IDs, 10/10 current date/link instants matching, all 10 permanent targets live HTTP200 revision. 1080 historical date comparisons missing; RSS no explicit pubDate; current timestamp 18:00Z later than actual release; query-tracked RSS link blocked by shell 403/1010 (canonical URL verified); actual tracking link browser usability remains unknown. Follow-up 2026-12-16T07:34:10.628Z — Parsed live RSS, Atom and JSON. All IDs unique, 119/1090/1090. All JSON URLs are on Sites. Ten current JSON publication dates present, 1080 historical dates absent. RSS has no explicit pubDate on the first entry. Follow-up 09:20:54Z — actual first current tracked RSS link opens correct current dated page with all six stories and six 1200px loaded media images; shell denial not reproduced in cloud browser. Feed clock/historical dates remain partial.",
-          "next_action": "Investigate date completeness and publication instant.",
+          "observed": "Feed paths included in revision-bound byte check; semantic RSS/Atom/JSON unique IDs outstanding. Follow-up: Actual parsed 119 unique RSS GUIDs and 1090 unique Atom/JSON IDs, 10/10 current date/link instants matching, all 10 permanent targets live HTTP200 revision. 1080 historical date comparisons missing; RSS no explicit pubDate; current timestamp 18:00Z later than actual release; query-tracked RSS link blocked by shell 403/1010 (canonical URL verified); actual tracking link browser usability remains unknown. Follow-up 2026-12-16T07:34:10.628Z — Parsed live RSS, Atom and JSON. All IDs unique, 119/1090/1090. All JSON URLs are on Sites. Ten current JSON publication dates present, 1080 historical dates absent. RSS has no explicit pubDate on the first entry. Follow-up 09:20:54Z — actual first current tracked RSS link opens correct current dated page with all six stories and six 1200px loaded media images; shell denial not reproduced in cloud browser. Feed clock/historical dates remain partial. Follow-up 18:15 CT: exact live RSS/Atom/JSON and archive bytes match final selector; 1090/1090 JSON and Atom IDs, normalized Sites paths and edition dates reconcile (Atom 1080 midnight technical placeholders; JSON omits unverified historical clock per protected generator), 119/119 RSS GUID/tracked paths and archive dates match; 6/6 selected older article/video/podcast live heading checks passed. Current 18:00Z later than verified early publication; no invented historical times.",
+          "next_action": "Retain deliberate historical clock omission; confirm current timestamp semantics and bind new dated feed clocks to authoritative release evidence through existing protected correction owner. Do not falsify historical times. Remaining historical actual HTTP destinations not all individually tested.",
           "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
           "inspection_window_utc": "2026-12-16T07:15:02Z–07:20:15Z",
           "environment": "Live Sites / Microsoft Windows not presumed; cloud Chrome desktop and protected exact-revision evidence where noted; follow-up: public HTTPS and live cloud Chrome desktop.",
@@ -14203,9 +14203,15 @@
             "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/daily-feed.xml",
             "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/feed.xml",
             "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/feed.json",
-            "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/?dab_source=rss"
+            "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/?dab_source=rss",
+            "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/feed.json",
+            "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/feed.xml",
+            "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/daily-feed.xml",
+            "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/data/archive-index.json",
+            "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/f15ff2f7f069041f35ff31f4411b1498a21da2a2/scripts/rebuild-history-discovery.mjs#L92-L125"
           ],
-          "followup_observed_at": "2026-12-16T09:20:54.872Z"
+          "followup_observed_at": "2026-12-16T09:20:54.872Z",
+          "current_revision": "43ba44f33462be392d103622e91f2a0dadfb74bd"
         },
         {
           "feature": 35,
@@ -16946,8 +16952,8 @@
       {
         "issue": "Feed timing and tracking-link verification gap",
         "status": "OPEN",
-        "actual": "10/10 current Atom/JSON targets exact revision; first tracked RSS URL shell denied HTTP403/1010; RSS date appears in titles but no pubDate; current feed instant is 18:00Z, not actual early publication; 1080 older date comparisons absent. Follow-up: Current first RSS tracking link rendered successfully in cloud Chrome with six named stories and six images. Earlier shell restriction retained as environment-specific.",
-        "next": "Investigate 1080 historical date gaps and actual publication clock; current tracked-link browser usability resolved; remaining historical links untested."
+        "actual": "10/10 current Atom/JSON targets exact revision; first tracked RSS URL shell denied HTTP403/1010; RSS date appears in titles but no pubDate; current feed instant is 18:00Z, not actual early publication; 1080 older date comparisons absent. Follow-up: Current first RSS tracking link rendered successfully in cloud Chrome with six named stories and six images. Earlier shell restriction retained as environment-specific. Follow-up: all 1090 canonical paths/IDs and date-only fields reconcile against live archive, all 119 RSS day records match; 1080 JSON clocks intentionally omitted per protected recovery generator, Atom supplies midnight placeholders, not actual observed publication times. Six historical route/heading probes pass.",
+        "next": "Retain deliberate historical clock omission; confirm current timestamp semantics and bind new dated feed clocks to authoritative release evidence through existing protected correction owner. Do not falsify historical times. Remaining historical actual HTTP destinations not all individually tested."
       },
       {
         "issue": "Reader interactive targets below required 44 CSS px",
@@ -21417,6 +21423,104 @@
         "blocked": 1,
         "unverified": 3
       }
+    },
+    "followup_20261216_1815_CT": {
+      "observed_at": "2026-12-17 00:20:50 UTC",
+      "revision": "43ba44f33462be392d103622e91f2a0dadfb74bd",
+      "selector_sequence": 4,
+      "environment": "Direct public HTTPS, X-Brief-Source 1, XML/JSON parsing and HTML heading comparison; not additional browser interaction.",
+      "expected": "Unique feed records, correct archive identity and canonical reader paths, valid edition dates without invented publication clocks.",
+      "source_routes": [
+        [
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/feed.json",
+          "dc60741b4efead54c087535d72dae5e3f422e27d98f411da26710204a5634d13",
+          200
+        ],
+        [
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/feed.xml",
+          "caa45001dafb40b3d9b7eb4e86e3ead179e103fb711be06ce27d975277fb1a71",
+          200
+        ],
+        [
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/daily-feed.xml",
+          "41dc1992a14ef56d818162641bd2e6c0df3123d479ea7878a4b1255652e8c384",
+          200
+        ],
+        [
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/data/archive-index.json",
+          "3c18536eaa96b1201ed2d61715629623bda7ac0b6003537ad7b7cbbf44ec815e",
+          200
+        ]
+      ],
+      "actual": {
+        "archive_unique_id_dates": 1090,
+        "archive_unique_edition_dates": 119,
+        "date_range": [
+          "2026-08-17",
+          "2026-12-16"
+        ],
+        "json_unique_ids": 1090,
+        "json_archive_id_path_and_date_parity": 1090,
+        "json_explicit_dates": 10,
+        "json_missing_clock_historical": 1080,
+        "atom_unique_ids": 1090,
+        "atom_archive_id_path_and_date_parity": 1090,
+        "atom_historical_midnight_placeholders": 1080,
+        "rss_unique_ids_and_archive_dates": 119,
+        "rss_date_title_matches": 119,
+        "rss_tracking_path_guid_matches": 119,
+        "rss_explicit_pubDate": 0,
+        "historical_live_sample_200_heading_match": 6,
+        "historical_live_sample": [
+          [
+            "dab-story-2026-12-15-m01",
+            "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/stories/2026-12-15/dec15-isolate-agent-tool-writes/",
+            "42180f95dd81f6689a332ab85c22c218ac4ea0c4f218bd34c13d8ceb13a8da75",
+            200,
+            "heading matches"
+          ],
+          [
+            "dab-story-2026-08-17-f72cbc5e",
+            "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/stories/2026-08-17/self-evolving-coding-agents-formalize-a-feedback-loop-view-of-agentic-software-d/",
+            "2161169c9329bd39ead7f9930eb0384123cea3a6402f335218a72b042407c407",
+            200,
+            "heading matches"
+          ],
+          [
+            "dab-video-2026-12-15-agent-skills",
+            "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/videos/2026-12-15/agent-skills/",
+            "752129fbd833823c6dd6091ee7b21444e0723055f859c494691ebf890cd75981",
+            200,
+            "heading matches"
+          ],
+          [
+            "dab-video-2026-09-09-general",
+            "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/videos/2026-09-09/general/",
+            "4adad800efe264fe3a43db8f10dbb71d36876bd1e6efb4e29e856d20b9f0d128",
+            200,
+            "heading matches"
+          ],
+          [
+            "dab-podcast-2026-12-15-1",
+            "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/podcasts/2026-12-15/gpt-6-3-astra-how-i-d-make-money-with-it/",
+            "25c8e23bf42d79cc1f0c01132ec544d4d98c0b63d3db26c59f9df67c16d73934",
+            200,
+            "heading matches"
+          ],
+          [
+            "dab-podcast-2026-09-09-agentic-loops",
+            "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/podcasts/2026-09-09/agentic-loops-for-knowledge-workers/",
+            "aada11628789b1d7beec9c3d8d8cde497fceb1824e296ce3273f32935f2f8427",
+            200,
+            "heading matches"
+          ]
+        ],
+        "historical_remaining_live_links_unchecked": 1074
+      },
+      "protected_source": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/f15ff2f7f069041f35ff31f4411b1498a21da2a2/scripts/rebuild-history-discovery.mjs#L92-L125",
+      "root_cause": "Protected reconstruction intentionally omits JSON date_published when actual historical publication clock is unproven. Atom historical updated uses edition-day midnight as a technical required value. The 1080 recovered items are not missing identities/days; exact historical times remain unknown. Do not invent them.",
+      "current_issue": "All ten Dec16 current feeds claim 18:00 UTC, while original completed release independently verified at 06:08:26.840Z and corrected final at 11:21:08Z; exact original activation instant may be earlier. RSS has no explicit pubDate. Confirm date field semantics and use authoritative observed actual publication time for new editions where available; retain unknown historic times, no fabricated timestamp.",
+      "outcome": "PARTIAL; full date/identity/path cross-reconciliation passed; six older representative live targets passed. Actual historical times, remaining links and current time accuracy open. No production write, no second release."
     }
   }
 }
