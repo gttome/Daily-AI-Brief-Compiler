@@ -2122,10 +2122,10 @@
   "owner_intervention_incident_id": null,
   "owner_assisted_correction_pr": null,
   "protected_publication_failure_count": 1,
-  "latest_publication_health": "READER_STAGED",
+  "latest_publication_health": "FINAL_SITES_PUBLICATION_VERIFIED",
   "provenance_warnings": [],
   "image_aar_warning": "image_aar:missing_or_inconsistent_source_bound_facts",
-  "worker_closeout_verified": false,
+  "worker_closeout_verified": true,
   "worker_checkpoint_consistency": {
     "result": "MISMATCH",
     "reason": "generation_count_or_rejected_count_disagrees_with_aar"
@@ -2143,7 +2143,7 @@
   "postpublication_video_playback_status": "TWO_PUBLISHED_VIDEOS_PLAYBACK_PASS",
   "image_route_preflight_recorded": false,
   "ci_incomplete_staging_failures_audited": false,
-  "publication_and_visual_complete": false,
+  "publication_and_visual_complete": true,
   "compiler_verified": false,
   "images_released": true,
   "visual_24_pass": true,
@@ -2221,7 +2221,302 @@
       "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-17/shadow-runs/2026-12-17/editorial/trend-search-coverage.json"
     }
   ],
-  "sites_final_byte_verification": null,
+  "sites_final_byte_verification": {
+    "result": "PASS",
+    "history": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+    "selector_sequence": 6,
+    "selector_commit": "e0d5b9a127e83c8d15079ffab8dd3e1fd0b8ca57",
+    "protected_main_merge": "8a66d583a213fcf52444089e26808420a8224c1d",
+    "workflow_run": 49999129110,
+    "workflow_job": 154120864008,
+    "workflow_live_checks": 45,
+    "independent_expected": 31,
+    "independent_passed": 31,
+    "checked_at": "2026-12-17T07:33:41.289315+00:00",
+    "records": [
+      {
+        "route": "briefs-archive/index.html",
+        "status": 200,
+        "sha256": "a311b858dd689735066707e6b0c1657eb4a58217bff9027e414d49841d977ad9",
+        "expected": "a311b858dd689735066707e6b0c1657eb4a58217bff9027e414d49841d977ad9",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "bytes": 1087602,
+        "match": true
+      },
+      {
+        "route": "briefs/2026-12-17/audio/readiness.json",
+        "status": 200,
+        "sha256": "06bc20ae77fc969d8daf35706be8963b9bbc99e1737a527166b8be678dcf460c",
+        "expected": "06bc20ae77fc969d8daf35706be8963b9bbc99e1737a527166b8be678dcf460c",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "bytes": 5086,
+        "match": true
+      },
+      {
+        "route": "briefs/2026-12-17/index.html",
+        "status": 200,
+        "sha256": "35baaf0b85b69219d2e13b6b07a9bbbeba383a9434c949c275957e4643fb02f8",
+        "expected": "35baaf0b85b69219d2e13b6b07a9bbbeba383a9434c949c275957e4643fb02f8",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "bytes": 77145,
+        "match": true
+      },
+      {
+        "route": "briefs/2026-12-17/trending-topics/index.html",
+        "status": 200,
+        "sha256": "0ed48ce393b0eaa64c769a35f0a90a4fc179f2cce2b35358d16774bd3ca59bc8",
+        "expected": "0ed48ce393b0eaa64c769a35f0a90a4fc179f2cce2b35358d16774bd3ca59bc8",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "bytes": 22266,
+        "match": true
+      },
+      {
+        "route": "daily-feed.xml",
+        "status": 200,
+        "sha256": "8e52365e89316d1619cdb17b249a9f3d373cfebc6a849622d7946d54367a3e8e",
+        "expected": "8e52365e89316d1619cdb17b249a9f3d373cfebc6a849622d7946d54367a3e8e",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "bytes": 100968,
+        "match": true
+      },
+      {
+        "route": "data/archive-index.json",
+        "status": 200,
+        "sha256": "c8ad0eb089682de940d7585a218ece2cd55dd6d99465c0df97d7237c78acec93",
+        "expected": "c8ad0eb089682de940d7585a218ece2cd55dd6d99465c0df97d7237c78acec93",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "bytes": 965883,
+        "match": true
+      },
+      {
+        "route": "feed.json",
+        "status": 200,
+        "sha256": "ab61baed1a3cfa4b30b72497c4e2add9b13373cfd6fca534e659194a36c18295",
+        "expected": "ab61baed1a3cfa4b30b72497c4e2add9b13373cfd6fca534e659194a36c18295",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "bytes": 924220,
+        "match": true
+      },
+      {
+        "route": "feed.xml",
+        "status": 200,
+        "sha256": "019154beab6d49c326d984ad4afb191fcabcbdee5472d780ae5ee1d2071b05ab",
+        "expected": "019154beab6d49c326d984ad4afb191fcabcbdee5472d780ae5ee1d2071b05ab",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "bytes": 797001,
+        "match": true
+      },
+      {
+        "route": "index.html",
+        "status": 200,
+        "sha256": "db2544c9d1888825195ebe5ff9972af3af5595007fe6d35cf5cdef8b373d79fe",
+        "expected": "db2544c9d1888825195ebe5ff9972af3af5595007fe6d35cf5cdef8b373d79fe",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "bytes": 81971,
+        "match": true
+      },
+      {
+        "route": "latest.html",
+        "status": 200,
+        "sha256": "0ecd6c85352bc3327428c47db698fa6d072ed27341f8efc0abb0ec7872a452e7",
+        "expected": "0ecd6c85352bc3327428c47db698fa6d072ed27341f8efc0abb0ec7872a452e7",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "bytes": 73937,
+        "match": true
+      },
+      {
+        "route": "podcasts/2026-12-17/ai-hacking-wave-reaches-nasa-and-the-energy-department/index.html",
+        "status": 200,
+        "sha256": "551d3761f009827e2acca8f10368c27965d417b290599b573832179f320bd4fc",
+        "expected": "551d3761f009827e2acca8f10368c27965d417b290599b573832179f320bd4fc",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "bytes": 13092,
+        "match": true
+      },
+      {
+        "route": "podcasts/2026-12-17/autonomous-hardware-exploits-multi-agent-debate-collapse-and-rbi-financial-guidance/index.html",
+        "status": 200,
+        "sha256": "23136430493f863c170a75fbd1715738a72527b10094dd35e0cb4889f730a7ed",
+        "expected": "23136430493f863c170a75fbd1715738a72527b10094dd35e0cb4889f730a7ed",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "bytes": 13670,
+        "match": true
+      },
+      {
+        "route": "sources/index.html",
+        "status": 200,
+        "sha256": "5110de2c061cc3d57e8155cef69877953cddbbd8bebee19f842a9fdd4bdb1dfe",
+        "expected": "5110de2c061cc3d57e8155cef69877953cddbbd8bebee19f842a9fdd4bdb1dfe",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "bytes": 352636,
+        "match": true
+      },
+      {
+        "route": "stories/2026-12-17/dec17-agent-evidence-audit-skill/index.html",
+        "status": 200,
+        "sha256": "92428ac88bb8cd0d90121a23b54e11d2b0507118dc81844eaddabfde28d6068a",
+        "expected": "92428ac88bb8cd0d90121a23b54e11d2b0507118dc81844eaddabfde28d6068a",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "bytes": 20318,
+        "match": true
+      },
+      {
+        "route": "stories/2026-12-17/dec17-agent-teams-speed/index.html",
+        "status": 200,
+        "sha256": "ac6f8f212e5a6cf74439dce949884aaccaf7f69aef235188a3c6941a1cd4f6a5",
+        "expected": "ac6f8f212e5a6cf74439dce949884aaccaf7f69aef235188a3c6941a1cd4f6a5",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "bytes": 20148,
+        "match": true
+      },
+      {
+        "route": "stories/2026-12-17/dec17-deepseek-analytics-bench/index.html",
+        "status": 200,
+        "sha256": "b8023151d854ab7cdf5daa8197460d572065815fbd2a05c8c6d49ec01b1c7211",
+        "expected": "b8023151d854ab7cdf5daa8197460d572065815fbd2a05c8c6d49ec01b1c7211",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "bytes": 19222,
+        "match": true
+      },
+      {
+        "route": "stories/2026-12-17/dec17-gemini-decision-bounded-choice/index.html",
+        "status": 200,
+        "sha256": "dde14b9179456ad75139e5cf126f4cd9547c184f36aa1ea6146432399682934c",
+        "expected": "dde14b9179456ad75139e5cf126f4cd9547c184f36aa1ea6146432399682934c",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "bytes": 19222,
+        "match": true
+      },
+      {
+        "route": "stories/2026-12-17/dec17-nci-imaging-agent-interface/index.html",
+        "status": 200,
+        "sha256": "8e6ad24ffb9d624054a7f5c3cd7292d2be163ac0b9863aa5acb7b8e1617a5c98",
+        "expected": "8e6ad24ffb9d624054a7f5c3cd7292d2be163ac0b9863aa5acb7b8e1617a5c98",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "bytes": 19401,
+        "match": true
+      },
+      {
+        "route": "stories/2026-12-17/dec17-salesforce-inference-scaling/index.html",
+        "status": 200,
+        "sha256": "367d63e7b26bae793e2d9fa94508d7dd91a0663f2424dceab40b6ba026fbfbfc",
+        "expected": "367d63e7b26bae793e2d9fa94508d7dd91a0663f2424dceab40b6ba026fbfbfc",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "bytes": 19629,
+        "match": true
+      },
+      {
+        "route": "subscribe/index.html",
+        "status": 200,
+        "sha256": "f923db8ba07fb8c649a9a3b804ef8ab28890ab616fe07fce0719e5db7bbf4a82",
+        "expected": "f923db8ba07fb8c649a9a3b804ef8ab28890ab616fe07fce0719e5db7bbf4a82",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "bytes": 13783,
+        "match": true
+      },
+      {
+        "route": "videos/2026-12-17/agent-skills/index.html",
+        "status": 200,
+        "sha256": "e7020719ef97c7b2a18b2a817926f25d843665db7eeb5c05d55922ec5647ac93",
+        "expected": "e7020719ef97c7b2a18b2a817926f25d843665db7eeb5c05d55922ec5647ac93",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "bytes": 12766,
+        "match": true
+      },
+      {
+        "route": "videos/2026-12-17/general/index.html",
+        "status": 200,
+        "sha256": "d2a456a21ad0df6455063f46e5ba4d7007bfdd1e03fa0e1aa90f73b20b2bbb32",
+        "expected": "d2a456a21ad0df6455063f46e5ba4d7007bfdd1e03fa0e1aa90f73b20b2bbb32",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "bytes": 12322,
+        "match": true
+      },
+      {
+        "route": "image-jobs/index.json",
+        "status": 200,
+        "sha256": "87b41efdacc1f65ef1c4f7b25c629d928ca344bb196b6bd68d7d8fdefd6daeb9",
+        "expected": "87b41efdacc1f65ef1c4f7b25c629d928ca344bb196b6bd68d7d8fdefd6daeb9",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "bytes": 43936,
+        "match": true
+      },
+      {
+        "route": "image-jobs/2026-12-17/release.json",
+        "status": 200,
+        "sha256": "79089b75596785f15fbe4fd3738f4efc0f5831cff4d5ef0d1154958133596411",
+        "expected": "79089b75596785f15fbe4fd3738f4efc0f5831cff4d5ef0d1154958133596411",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "bytes": 3650,
+        "match": true
+      },
+      {
+        "route": "data/media.json",
+        "status": 200,
+        "sha256": "ce288fd7b87ba86fcf3ebd32688962324066674905df9e7ca968513506d92206",
+        "expected": "ce288fd7b87ba86fcf3ebd32688962324066674905df9e7ca968513506d92206",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "bytes": 49064,
+        "match": true
+      },
+      {
+        "route": "briefs/images/2026-12-17/dab-edition-2026-12-17-m01.png",
+        "status": 200,
+        "sha256": "e4d79efeca5ccf087ec1d59f38a85c88adf7d2ff4bce7ac07dab2552b232e152",
+        "expected": "e4d79efeca5ccf087ec1d59f38a85c88adf7d2ff4bce7ac07dab2552b232e152",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "bytes": 795084,
+        "match": true
+      },
+      {
+        "route": "briefs/images/2026-12-17/dab-edition-2026-12-17-m02.png",
+        "status": 200,
+        "sha256": "1bedaf925e202e7110585322446a085e04f654735540b5c2310b7d3bfebc8f18",
+        "expected": "1bedaf925e202e7110585322446a085e04f654735540b5c2310b7d3bfebc8f18",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "bytes": 580244,
+        "match": true
+      },
+      {
+        "route": "briefs/images/2026-12-17/dab-edition-2026-12-17-m10.png",
+        "status": 200,
+        "sha256": "fcf677f37a9d8843ae4a7adae71ac1f4d89ce408ba9c2f1367ab99629ace8dfe",
+        "expected": "fcf677f37a9d8843ae4a7adae71ac1f4d89ce408ba9c2f1367ab99629ace8dfe",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "bytes": 693289,
+        "match": true
+      },
+      {
+        "route": "briefs/images/2026-12-17/dab-edition-2026-12-17-m11.png",
+        "status": 200,
+        "sha256": "32f0793a3f679a12c1755a91c673fc9c40cb4a16dc9c81d67afc3fd684982f34",
+        "expected": "32f0793a3f679a12c1755a91c673fc9c40cb4a16dc9c81d67afc3fd684982f34",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "bytes": 641249,
+        "match": true
+      },
+      {
+        "route": "briefs/images/2026-12-17/dab-edition-2026-12-17-m12.png",
+        "status": 200,
+        "sha256": "53b9bbf6fc25be75b6b33948b02454e20783aa84fe6997dc50f711add6f51335",
+        "expected": "53b9bbf6fc25be75b6b33948b02454e20783aa84fe6997dc50f711add6f51335",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "bytes": 673605,
+        "match": true
+      },
+      {
+        "route": "briefs/images/2026-12-17/dab-edition-2026-12-17-m14.png",
+        "status": 200,
+        "sha256": "0e7e44187d4179833934003c3e079e5a6bdcde9a4959786495d4d3359cc7318c",
+        "expected": "0e7e44187d4179833934003c3e079e5a6bdcde9a4959786495d4d3359cc7318c",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "bytes": 646047,
+        "match": true
+      }
+    ],
+    "original_failure": "Three stale selector bytes from monitor region after protected final workflow success; retained previous good reader; no blind rerun.",
+    "retest": "All 31 matched final selector at 07:33:41Z; public propagation recovered."
+  },
   "charts": {
     "schema_version": "daily-ai-brief-aar-charts-v1",
     "edition_date": "2026-12-17",
@@ -2907,7 +3202,10 @@
         "finding": "Orange sector filling the gap in the lower comparison print. The entire illustration fits above the enlarge control on mobile.",
         "capture_sha256": "f6fd576ec704d63ec178eff999559255fb8a30f8327818a03210eaa7051c3f65"
       }
-    ]
+    ],
+    "semantic_receipt": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-17/reviews/live/semantic-pixel-review.json",
+    "independent_capture_hashes_verified": 24,
+    "independent_actual_screenshot_inspection": "Six four-panel montages of all 24 immutable captures, correct story asset and full diagram, no placeholder or overlap; mobile labels small but recognizable."
   },
   "approved_nov20_improvements": {
     "schema_version": "nov20-approved-aar-evidence-v1",
@@ -3026,8 +3324,8 @@
     }
   },
   "status_dimensions": {
-    "publication": "NOT_VERIFIED",
-    "images": "RELEASED_AND_24_CONTEXTS_VERIFIED",
+    "publication": "VERIFIED",
+    "images": "COMPLETE",
     "top10": "RECEIPTS_OBSERVED",
     "system": "PARTIAL",
     "autonomy": "FAIL_OWNER_RECOVERY",
@@ -12492,6 +12790,937 @@
       "Image defects may have multiple codes per rejected attempt; category totals are not attempt totals.",
       "Recorded recovery mode is not first-party scheduler attestation.",
       "Keep/revise/retire reviews do not automatically change production controls."
+    ]
+  },
+  "sites_verification_45": {
+    "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+    "counts": {
+      "pass": 8,
+      "partial": 19,
+      "unverified": 16,
+      "blocked": 2
+    },
+    "denominator": 45,
+    "rows": [
+      {
+        "id": 1,
+        "feature": "Six articles",
+        "status": "pass",
+        "observed": "Six sealed IDs and sources/title pages match final HTTP hashes; dated plus all six permanent routes 200.",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "checked_at": "2026-12-17T07:33:41.289315+00:00",
+        "environment": "direct live bytes, protected evidence; limits as stated",
+        "evidence": [
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/"
+        ],
+        "remediation": null
+      },
+      {
+        "id": 2,
+        "feature": "Technical AI Engineering",
+        "status": "pass",
+        "observed": "Two: analytics benchmark traps and Salesforce inference scaling; editorial depth verified in sealed stories.",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "checked_at": "2026-12-17T07:33:41.289315+00:00",
+        "environment": "direct live bytes, protected evidence; limits as stated",
+        "evidence": [
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/"
+        ],
+        "remediation": null
+      },
+      {
+        "id": 3,
+        "feature": "Applied AI",
+        "status": "pass",
+        "observed": "Two: bounded Gemini choice and NCI imaging interfaces; practical decisions in selected stories.",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "checked_at": "2026-12-17T07:33:41.289315+00:00",
+        "environment": "direct live bytes, protected evidence; limits as stated",
+        "evidence": [
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/"
+        ],
+        "remediation": null
+      },
+      {
+        "id": 4,
+        "feature": "Agents for nontechnical users",
+        "status": "pass",
+        "observed": "Two: agent teams speed and evidence audit; lead with business problems and constraints.",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "checked_at": "2026-12-17T07:33:41.289315+00:00",
+        "environment": "direct live bytes, protected evidence; limits as stated",
+        "evidence": [
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/"
+        ],
+        "remediation": null
+      },
+      {
+        "id": 5,
+        "feature": "Agent Skills",
+        "status": "pass",
+        "observed": "One concrete audit-evidence skill, tagged in seal.",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "checked_at": "2026-12-17T07:33:41.289315+00:00",
+        "environment": "direct live bytes, protected evidence; limits as stated",
+        "evidence": [
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/"
+        ],
+        "remediation": null
+      },
+      {
+        "id": 6,
+        "feature": "Premium illustrations",
+        "status": "pass",
+        "observed": "Six unique 1200x630 final hashes, approved contact sheet, 24 actual captured pixels reviewed independently; protected semantic receipt 24/24.",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "checked_at": "2026-12-17T07:33:41.289315+00:00",
+        "environment": "actual workflow browser captures plus monitor pixel review",
+        "evidence": [
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-17/reviews/live/semantic-pixel-review.json"
+        ],
+        "remediation": null
+      },
+      {
+        "id": 7,
+        "feature": "Zoom and previews",
+        "status": "partial",
+        "observed": "Enlarge control is visible in each captured layout; actual open/dismiss, all social metadata and JSON-LD not exercised.",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "checked_at": "2026-12-17T07:33:41.289315+00:00",
+        "environment": "direct live bytes, protected evidence; limits as stated",
+        "evidence": [
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/"
+        ],
+        "remediation": "Keep open; retest missing acceptance evidence using existing authorized runtime."
+      },
+      {
+        "id": 8,
+        "feature": "Top 10",
+        "status": "partial",
+        "observed": "Ten ranks and exact dated report consumed; qualitative partial research and no independent continuous audio/new-tab exercise.",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "checked_at": "2026-12-17T07:33:41.289315+00:00",
+        "environment": "direct live bytes, protected evidence; limits as stated",
+        "evidence": [
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/"
+        ],
+        "remediation": "Keep open; retest missing acceptance evidence using existing authorized runtime."
+      },
+      {
+        "id": 9,
+        "feature": "Videos",
+        "status": "partial",
+        "observed": "Signed-out advancing playback receipt both pass; measured 459.128/345.333 seconds; current final route exact; independent playback not repeated in this runtime.",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "checked_at": "2026-12-17T07:33:41.289315+00:00",
+        "environment": "direct live bytes, protected evidence; limits as stated",
+        "evidence": [
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/"
+        ],
+        "remediation": "Keep open; retest missing acceptance evidence using existing authorized runtime."
+      },
+      {
+        "id": 10,
+        "feature": "Podcast recommendations",
+        "status": "partial",
+        "observed": "Two distinct published recommendation pages exact; complete actual third-party playback unavailable.",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "checked_at": "2026-12-17T07:33:41.289315+00:00",
+        "environment": "direct live bytes, protected evidence; limits as stated",
+        "evidence": [
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/"
+        ],
+        "remediation": "Keep open; retest missing acceptance evidence using existing authorized runtime."
+      },
+      {
+        "id": 11,
+        "feature": "Emerging Watchlist",
+        "status": "partial",
+        "observed": "Published Watchlist exists with compiler evidence; independent every-change prior comparison not completed.",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "checked_at": "2026-12-17T07:33:41.289315+00:00",
+        "environment": "direct live bytes, protected evidence; limits as stated",
+        "evidence": [
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/"
+        ],
+        "remediation": "Keep open; retest missing acceptance evidence using existing authorized runtime."
+      },
+      {
+        "id": 12,
+        "feature": "Continue Learning",
+        "status": "partial",
+        "observed": "Published resources visible; external book link destinations not independently tested this cycle.",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "checked_at": "2026-12-17T07:33:41.289315+00:00",
+        "environment": "direct live bytes, protected evidence; limits as stated",
+        "evidence": [
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/"
+        ],
+        "remediation": "Keep open; retest missing acceptance evidence using existing authorized runtime."
+      },
+      {
+        "id": 13,
+        "feature": "Sources",
+        "status": "partial",
+        "observed": "Final Sources route 200 and exact digest; rendered interactive directory and 21 pilot destinations not retested.",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "checked_at": "2026-12-17T07:33:41.289315+00:00",
+        "environment": "direct live bytes, protected evidence; limits as stated",
+        "evidence": [
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/"
+        ],
+        "remediation": "Keep open; retest missing acceptance evidence using existing authorized runtime."
+      },
+      {
+        "id": 14,
+        "feature": "Takeaways and navigation",
+        "status": "unverified",
+        "observed": "Interactive navigation and return not exercised.",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "checked_at": "2026-12-17T07:33:41.289315+00:00",
+        "environment": "direct live bytes, protected evidence; limits as stated",
+        "evidence": [
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/"
+        ],
+        "remediation": "Keep open; retest missing acceptance evidence using existing authorized runtime."
+      },
+      {
+        "id": 15,
+        "feature": "Home and latest",
+        "status": "pass",
+        "observed": "Current homepage/latest/dated and six image route bytes match final selector on retest.",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "checked_at": "2026-12-17T07:33:41.289315+00:00",
+        "environment": "direct live bytes, protected evidence; limits as stated",
+        "evidence": [
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/"
+        ],
+        "remediation": null
+      },
+      {
+        "id": 16,
+        "feature": "Full and short narration",
+        "status": "partial",
+        "observed": "Compiler records isolated playback paths; live actual full/short chapter transitions not independently exercised.",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "checked_at": "2026-12-17T07:33:41.289315+00:00",
+        "environment": "direct live bytes, protected evidence; limits as stated",
+        "evidence": [
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/"
+        ],
+        "remediation": "Keep open; retest missing acceptance evidence using existing authorized runtime."
+      },
+      {
+        "id": 17,
+        "feature": "Read the Article",
+        "status": "partial",
+        "observed": "Six originals lack approved exact text; disabled rights state recorded, no restricted media downloaded; publisher links not independently exercised.",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "checked_at": "2026-12-17T07:33:41.289315+00:00",
+        "environment": "direct live bytes, protected evidence; limits as stated",
+        "evidence": [
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/"
+        ],
+        "remediation": "Keep open; retest missing acceptance evidence using existing authorized runtime."
+      },
+      {
+        "id": 18,
+        "feature": "Encrypted audio",
+        "status": "blocked",
+        "observed": "No approved original text for this edition; no authorized encrypted original to test; do not fetch restricted material.",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "checked_at": "2026-12-17T07:33:41.289315+00:00",
+        "environment": "direct live bytes, protected evidence; limits as stated",
+        "evidence": [
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/"
+        ],
+        "remediation": "Keep open; retest missing acceptance evidence using existing authorized runtime."
+      },
+      {
+        "id": 19,
+        "feature": "Article podcasts",
+        "status": "pass",
+        "observed": "Six actual public companion files hash and duration match (within 0.064 s), mid-file HTTP range succeeds; live interactive path separately partial.",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "checked_at": "2026-12-17T07:33:41.289315+00:00",
+        "environment": "direct live HTTP and ffprobe",
+        "evidence": [
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/"
+        ],
+        "remediation": null
+      },
+      {
+        "id": 20,
+        "feature": "In Practice",
+        "status": "partial",
+        "observed": "Six actual files hash/duration and HTTP ranges pass; both isolated version paths evidenced, live reader interactions not repeated.",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "checked_at": "2026-12-17T07:33:41.289315+00:00",
+        "environment": "direct live HTTP and ffprobe",
+        "evidence": [
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/"
+        ],
+        "remediation": "Keep open; retest missing acceptance evidence using existing authorized runtime."
+      },
+      {
+        "id": 21,
+        "feature": "Choice menus",
+        "status": "unverified",
+        "observed": "Live remaining-choice and advance behavior not exercised.",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "checked_at": "2026-12-17T07:33:41.289315+00:00",
+        "environment": "direct live bytes, protected evidence; limits as stated",
+        "evidence": [
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/"
+        ],
+        "remediation": "Keep open; retest missing acceptance evidence using existing authorized runtime."
+      },
+      {
+        "id": 22,
+        "feature": "Voice answers",
+        "status": "blocked",
+        "observed": "Local browser binary unavailable; no microphone or independent live injected voice test.",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "checked_at": "2026-12-17T07:33:41.289315+00:00",
+        "environment": "direct live bytes, protected evidence; limits as stated",
+        "evidence": [
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/"
+        ],
+        "remediation": "Keep open; retest missing acceptance evidence using existing authorized runtime."
+      },
+      {
+        "id": 23,
+        "feature": "Stop and Continue",
+        "status": "unverified",
+        "observed": "Live stop/resume behavior not exercised.",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "checked_at": "2026-12-17T07:33:41.289315+00:00",
+        "environment": "direct live bytes, protected evidence; limits as stated",
+        "evidence": [
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/"
+        ],
+        "remediation": "Keep open; retest missing acceptance evidence using existing authorized runtime."
+      },
+      {
+        "id": 24,
+        "feature": "Next and transitions",
+        "status": "unverified",
+        "observed": "Live transitions not independently exercised.",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "checked_at": "2026-12-17T07:33:41.289315+00:00",
+        "environment": "direct live bytes, protected evidence; limits as stated",
+        "evidence": [
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/"
+        ],
+        "remediation": "Keep open; retest missing acceptance evidence using existing authorized runtime."
+      },
+      {
+        "id": 25,
+        "feature": "Article and Page",
+        "status": "unverified",
+        "observed": "Live valid/invalid commands not exercised.",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "checked_at": "2026-12-17T07:33:41.289315+00:00",
+        "environment": "direct live bytes, protected evidence; limits as stated",
+        "evidence": [
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/"
+        ],
+        "remediation": "Keep open; retest missing acceptance evidence using existing authorized runtime."
+      },
+      {
+        "id": 26,
+        "feature": "End Brief and End edition",
+        "status": "unverified",
+        "observed": "Live cancellation/timers not exercised.",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "checked_at": "2026-12-17T07:33:41.289315+00:00",
+        "environment": "direct live bytes, protected evidence; limits as stated",
+        "evidence": [
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/"
+        ],
+        "remediation": "Keep open; retest missing acceptance evidence using existing authorized runtime."
+      },
+      {
+        "id": 27,
+        "feature": "Speed and chapter menu",
+        "status": "unverified",
+        "observed": "Live rates/menu not exercised.",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "checked_at": "2026-12-17T07:33:41.289315+00:00",
+        "environment": "direct live bytes, protected evidence; limits as stated",
+        "evidence": [
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/"
+        ],
+        "remediation": "Keep open; retest missing acceptance evidence using existing authorized runtime."
+      },
+      {
+        "id": 28,
+        "feature": "Read Along",
+        "status": "unverified",
+        "observed": "Live highlight/scroll/toggle not exercised.",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "checked_at": "2026-12-17T07:33:41.289315+00:00",
+        "environment": "direct live bytes, protected evidence; limits as stated",
+        "evidence": [
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/"
+        ],
+        "remediation": "Keep open; retest missing acceptance evidence using existing authorized runtime."
+      },
+      {
+        "id": 29,
+        "feature": "Streaming and seeking",
+        "status": "partial",
+        "observed": "12/12 full bytes and HTTP 206 Content-Range plus actual mid-file bytes verified; browser seek/cache behavior not independently exercised.",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "checked_at": "2026-12-17T07:33:41.289315+00:00",
+        "environment": "direct live HTTP and ffprobe",
+        "evidence": [
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/"
+        ],
+        "remediation": "Keep open; retest missing acceptance evidence using existing authorized runtime."
+      },
+      {
+        "id": 30,
+        "feature": "Resume and preferences",
+        "status": "unverified",
+        "observed": "Live browser reload and saved preferences not exercised.",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "checked_at": "2026-12-17T07:33:41.289315+00:00",
+        "environment": "direct live bytes, protected evidence; limits as stated",
+        "evidence": [
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/"
+        ],
+        "remediation": "Keep open; retest missing acceptance evidence using existing authorized runtime."
+      },
+      {
+        "id": 31,
+        "feature": "Help and setup",
+        "status": "partial",
+        "observed": "Final reader static routes verified; keyboard and permission denial not exercised.",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "checked_at": "2026-12-17T07:33:41.289315+00:00",
+        "environment": "direct live bytes, protected evidence; limits as stated",
+        "evidence": [
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/"
+        ],
+        "remediation": "Keep open; retest missing acceptance evidence using existing authorized runtime."
+      },
+      {
+        "id": 32,
+        "feature": "Permanent URLs",
+        "status": "partial",
+        "observed": "Six new Sites story routes pass; historical origin coverage only workflow's 17 preserved Oct8 object checks, not exhaustive.",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "checked_at": "2026-12-17T07:33:41.289315+00:00",
+        "environment": "direct live bytes, protected evidence; limits as stated",
+        "evidence": [
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/"
+        ],
+        "remediation": "Keep open; retest missing acceptance evidence using existing authorized runtime."
+      },
+      {
+        "id": 33,
+        "feature": "Archive search",
+        "status": "partial",
+        "observed": "Archive and index exact final hashes; interactive filters/open result not exercised.",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "checked_at": "2026-12-17T07:33:41.289315+00:00",
+        "environment": "direct live bytes, protected evidence; limits as stated",
+        "evidence": [
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/"
+        ],
+        "remediation": "Keep open; retest missing acceptance evidence using existing authorized runtime."
+      },
+      {
+        "id": 34,
+        "feature": "Feeds",
+        "status": "partial",
+        "observed": "RSS/Atom/JSON route hashes match final selector; semantic parsing and unique-ID checks not independently completed.",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "checked_at": "2026-12-17T07:33:41.289315+00:00",
+        "environment": "direct live bytes, protected evidence; limits as stated",
+        "evidence": [
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/"
+        ],
+        "remediation": "Keep open; retest missing acceptance evidence using existing authorized runtime."
+      },
+      {
+        "id": 35,
+        "feature": "Social sharing",
+        "status": "unverified",
+        "observed": "No live share interaction.",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "checked_at": "2026-12-17T07:33:41.289315+00:00",
+        "environment": "direct live bytes, protected evidence; limits as stated",
+        "evidence": [
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/"
+        ],
+        "remediation": "Keep open; retest missing acceptance evidence using existing authorized runtime."
+      },
+      {
+        "id": 36,
+        "feature": "Calendar",
+        "status": "unverified",
+        "observed": "ICS parsing/time zone not independently tested.",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "checked_at": "2026-12-17T07:33:41.289315+00:00",
+        "environment": "direct live bytes, protected evidence; limits as stated",
+        "evidence": [
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/"
+        ],
+        "remediation": "Keep open; retest missing acceptance evidence using existing authorized runtime."
+      },
+      {
+        "id": 37,
+        "feature": "Ratings and comments",
+        "status": "unverified",
+        "observed": "No authorized live persistence probe run; no public test comment created.",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "checked_at": "2026-12-17T07:33:41.289315+00:00",
+        "environment": "direct live bytes, protected evidence; limits as stated",
+        "evidence": [
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/"
+        ],
+        "remediation": "Keep open; retest missing acceptance evidence using existing authorized runtime."
+      },
+      {
+        "id": 38,
+        "feature": "Subscription",
+        "status": "unverified",
+        "observed": "Signup page exact final hash; no real signup.",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "checked_at": "2026-12-17T07:33:41.289315+00:00",
+        "environment": "direct live bytes, protected evidence; limits as stated",
+        "evidence": [
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/"
+        ],
+        "remediation": "Keep open; retest missing acceptance evidence using existing authorized runtime."
+      },
+      {
+        "id": 39,
+        "feature": "Watchlist feedback",
+        "status": "unverified",
+        "observed": "No actual persistence probe.",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "checked_at": "2026-12-17T07:33:41.289315+00:00",
+        "environment": "direct live bytes, protected evidence; limits as stated",
+        "evidence": [
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/"
+        ],
+        "remediation": "Keep open; retest missing acceptance evidence using existing authorized runtime."
+      },
+      {
+        "id": 40,
+        "feature": "Analytics",
+        "status": "unverified",
+        "observed": "No audience event validation; usage unknown.",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "checked_at": "2026-12-17T07:33:41.289315+00:00",
+        "environment": "direct live bytes, protected evidence; limits as stated",
+        "evidence": [
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/"
+        ],
+        "remediation": "Keep open; retest missing acceptance evidence using existing authorized runtime."
+      },
+      {
+        "id": 41,
+        "feature": "Responsive layouts",
+        "status": "partial",
+        "observed": "24 desktop 1440 and mobile 320 actual screenshot reviews, no clipped diagrams; 390/768 and whole-page interaction not completed.",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "checked_at": "2026-12-17T07:33:41.289315+00:00",
+        "environment": "direct live bytes, protected evidence; limits as stated",
+        "evidence": [
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/"
+        ],
+        "remediation": "Keep open; retest missing acceptance evidence using existing authorized runtime."
+      },
+      {
+        "id": 42,
+        "feature": "Accessibility",
+        "status": "partial",
+        "observed": "Image alt text/correct placements evidenced; full keyboard/focus/zoom and assistive technology untested.",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "checked_at": "2026-12-17T07:33:41.289315+00:00",
+        "environment": "direct live bytes, protected evidence; limits as stated",
+        "evidence": [
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/"
+        ],
+        "remediation": "Keep open; retest missing acceptance evidence using existing authorized runtime."
+      },
+      {
+        "id": 43,
+        "feature": "Browser recovery",
+        "status": "unverified",
+        "observed": "Destructive/offline tests not on live; isolated test not rerun.",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "checked_at": "2026-12-17T07:33:41.289315+00:00",
+        "environment": "direct live bytes, protected evidence; limits as stated",
+        "evidence": [
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/"
+        ],
+        "remediation": "Keep open; retest missing acceptance evidence using existing authorized runtime."
+      },
+      {
+        "id": 44,
+        "feature": "Historical readers",
+        "status": "partial",
+        "observed": "17 historic Oct8 object hashes and 13 unchanged controls in release workflow; actual historic playback/zoom not fully re-exercised.",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "checked_at": "2026-12-17T07:33:41.289315+00:00",
+        "environment": "direct live bytes, protected evidence; limits as stated",
+        "evidence": [
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/"
+        ],
+        "remediation": "Keep open; retest missing acceptance evidence using existing authorized runtime."
+      },
+      {
+        "id": 45,
+        "feature": "Automation and rollback",
+        "status": "partial",
+        "observed": "Final CI and actual selector 31/31; owner rescue and backup intervention, vault still open, provider quota not visible; no host switch.",
+        "revision": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+        "checked_at": "2026-12-17T07:33:41.289315+00:00",
+        "environment": "direct live bytes, protected evidence; limits as stated",
+        "evidence": [
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
+          "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/"
+        ],
+        "remediation": "Keep open; retest missing acceptance evidence using existing authorized runtime."
+      }
+    ]
+  },
+  "monitor_dec17_closeout": {
+    "status": "PARTIAL_OPEN",
+    "observed_at": "2026-12-17T07:33:41.289315+00:00",
+    "public_link": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/",
+    "actual_final_commit": "ec555cef6e34b0171f7beaaf17ccd18d3c8c9201",
+    "workflow": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49999129110",
+    "owner_assisted": true,
+    "trial_streak": 0,
+    "storage": {
+      "grants": 13,
+      "granted_objects": 437,
+      "granted_bytes": 234441906,
+      "published_routes": 366,
+      "distinct_objects": 344,
+      "published_object_bytes": 158577490,
+      "deduplicated_bytes": 556527,
+      "unreferenced_objects": 93,
+      "authorized_unreferenced_bytes": 75864416,
+      "missing": [],
+      "conflicts": []
+    },
+    "archive": {
+      "status": "PENDING",
+      "predecessor_verified": true,
+      "predecessor_packs_verified": 31,
+      "predecessor_paths": 3611,
+      "drive_inventory_files": 44,
+      "drive_inventory_bytes": 996242153,
+      "owner_only": true,
+      "provider_capacity": null,
+      "new_snapshot_marker": false
+    },
+    "companion_audio": [
+      {
+        "track": "podcasts",
+        "story": "dab-story-compiler-2026-12-17-dec17-agent-teams-speed",
+        "expected_duration": 322.598,
+        "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/audio/podcasts/3e56df34cae22949c836.mp3",
+        "expected_hash": "5db6125153372fb3f0a693c1787ba01d9e1d9b28d10177753d03126b82b58565",
+        "status": 200,
+        "bytes": 2581358,
+        "cache": "no-cache",
+        "sha256": "5db6125153372fb3f0a693c1787ba01d9e1d9b28d10177753d03126b82b58565",
+        "decoded_seconds": 322.638367,
+        "range_status": 206,
+        "content_range": "bytes 1290679-1290742/2581358",
+        "range_bytes_match": true,
+        "match": true
+      },
+      {
+        "track": "podcasts",
+        "story": "dab-story-compiler-2026-12-17-dec17-agent-evidence-audit-skill",
+        "expected_duration": 351.968,
+        "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/audio/podcasts/50e00de4d337e1e60408.mp3",
+        "expected_hash": "89c558004d1eb57d7f211577510c7c2405737102e8cf5b95d324da5a947c553d",
+        "status": 200,
+        "bytes": 2816252,
+        "cache": "no-cache",
+        "sha256": "89c558004d1eb57d7f211577510c7c2405737102e8cf5b95d324da5a947c553d",
+        "decoded_seconds": 352,
+        "range_status": 206,
+        "content_range": "bytes 1408126-1408189/2816252",
+        "range_bytes_match": true,
+        "match": true
+      },
+      {
+        "track": "podcasts",
+        "story": "dab-story-compiler-2026-12-17-dec17-gemini-decision-bounded-choice",
+        "expected_duration": 357.015,
+        "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/audio/podcasts/d3301eeef160f1d17985.mp3",
+        "expected_hash": "f291a5f8870f2fee75186bc46b3933007e00708948a89950e014d3c896d730d9",
+        "status": 200,
+        "bytes": 2856585,
+        "cache": "no-cache",
+        "sha256": "f291a5f8870f2fee75186bc46b3933007e00708948a89950e014d3c896d730d9",
+        "decoded_seconds": 357.041633,
+        "range_status": 206,
+        "content_range": "bytes 1428292-1428355/2856585",
+        "range_bytes_match": true,
+        "match": true
+      },
+      {
+        "track": "podcasts",
+        "story": "dab-story-compiler-2026-12-17-dec17-nci-imaging-agent-interface",
+        "expected_duration": 369.261,
+        "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/audio/podcasts/ddf6ec6d49eb9faff8a3.mp3",
+        "expected_hash": "e94a6b8edb2332f50f1e39227a77d1edf6f40312e000a27e215dfe7767d0ca47",
+        "status": 200,
+        "bytes": 2954596,
+        "cache": "no-cache",
+        "sha256": "e94a6b8edb2332f50f1e39227a77d1edf6f40312e000a27e215dfe7767d0ca47",
+        "decoded_seconds": 369.293061,
+        "range_status": 206,
+        "content_range": "bytes 1477298-1477361/2954596",
+        "range_bytes_match": true,
+        "match": true
+      },
+      {
+        "track": "podcasts",
+        "story": "dab-story-compiler-2026-12-17-dec17-deepseek-analytics-bench",
+        "expected_duration": 370.117,
+        "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/audio/podcasts/4cbe801324ae8ef96160.mp3",
+        "expected_hash": "8a5bed12c9574beb30c9d6e474027b04fe3a6044fcb0d8b75aba8b5d2a353f62",
+        "status": 200,
+        "bytes": 2961492,
+        "cache": "no-cache",
+        "sha256": "8a5bed12c9574beb30c9d6e474027b04fe3a6044fcb0d8b75aba8b5d2a353f62",
+        "decoded_seconds": 370.155102,
+        "range_status": 206,
+        "content_range": "bytes 1480746-1480809/2961492",
+        "range_bytes_match": true,
+        "match": true
+      },
+      {
+        "track": "podcasts",
+        "story": "dab-story-compiler-2026-12-17-dec17-salesforce-inference-scaling",
+        "expected_duration": 356.02,
+        "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/audio/podcasts/66f3daa1b6278589f2b0.mp3",
+        "expected_hash": "ea6f1e7a44b9e116788f56cf416b20735905fc43f7d13b86e223c786b017e03d",
+        "status": 200,
+        "bytes": 2848643,
+        "cache": "no-cache",
+        "sha256": "ea6f1e7a44b9e116788f56cf416b20735905fc43f7d13b86e223c786b017e03d",
+        "decoded_seconds": 356.04898,
+        "range_status": 206,
+        "content_range": "bytes 1424321-1424384/2848643",
+        "range_bytes_match": true,
+        "match": true
+      },
+      {
+        "track": "in_practice",
+        "story": "dab-story-compiler-2026-12-17-dec17-agent-teams-speed",
+        "expected_duration": 158.12,
+        "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/audio/cdb631b0b52409c7b68b7039.mp3",
+        "expected_hash": "7af659a029623966db0888ca6ed2d55eda8a0ec1454208967b43c949de3e549c",
+        "status": 200,
+        "bytes": 1265708,
+        "cache": "no-cache",
+        "sha256": "7af659a029623966db0888ca6ed2d55eda8a0ec1454208967b43c949de3e549c",
+        "decoded_seconds": 158.184,
+        "range_status": 206,
+        "content_range": "bytes 632854-632917/1265708",
+        "range_bytes_match": true,
+        "match": true
+      },
+      {
+        "track": "in_practice",
+        "story": "dab-story-compiler-2026-12-17-dec17-agent-evidence-audit-skill",
+        "expected_duration": 164.392,
+        "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/audio/908acf58ac0999ca0d844320.mp3",
+        "expected_hash": "fc9fa3cf32f5937068f832907fced25ca06305b83b2e91db2ec19504b6809dc6",
+        "status": 200,
+        "bytes": 1315820,
+        "cache": "no-cache",
+        "sha256": "fc9fa3cf32f5937068f832907fced25ca06305b83b2e91db2ec19504b6809dc6",
+        "decoded_seconds": 164.448,
+        "range_status": 206,
+        "content_range": "bytes 657910-657973/1315820",
+        "range_bytes_match": true,
+        "match": true
+      },
+      {
+        "track": "in_practice",
+        "story": "dab-story-compiler-2026-12-17-dec17-gemini-decision-bounded-choice",
+        "expected_duration": 149.949,
+        "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/audio/590259b3257d7ff8b6d9da75.mp3",
+        "expected_hash": "1e151414625998e1b15f7247a740a9d71afe52f973bb97a9e3b11cf71060f64d",
+        "status": 200,
+        "bytes": 1200236,
+        "cache": "no-cache",
+        "sha256": "1e151414625998e1b15f7247a740a9d71afe52f973bb97a9e3b11cf71060f64d",
+        "decoded_seconds": 150,
+        "range_status": 206,
+        "content_range": "bytes 600118-600181/1200236",
+        "range_bytes_match": true,
+        "match": true
+      },
+      {
+        "track": "in_practice",
+        "story": "dab-story-compiler-2026-12-17-dec17-nci-imaging-agent-interface",
+        "expected_duration": 168.467,
+        "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/audio/c6f9d2c1310b83e6e8197900.mp3",
+        "expected_hash": "6cf0efbf995d93f40f4cfe70a38c2b1d106891029e9187dc4b13e54debbdd466",
+        "status": 200,
+        "bytes": 1348460,
+        "cache": "no-cache",
+        "sha256": "6cf0efbf995d93f40f4cfe70a38c2b1d106891029e9187dc4b13e54debbdd466",
+        "decoded_seconds": 168.528,
+        "range_status": 206,
+        "content_range": "bytes 674230-674293/1348460",
+        "range_bytes_match": true,
+        "match": true
+      },
+      {
+        "track": "in_practice",
+        "story": "dab-story-compiler-2026-12-17-dec17-deepseek-analytics-bench",
+        "expected_duration": 163.24,
+        "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/audio/e980134ab250eb43ce50acd5.mp3",
+        "expected_hash": "1cfba78089f7d7bade3ab6542c5264491a62f4f43821faff7dea86477aaeecd9",
+        "status": 200,
+        "bytes": 1306604,
+        "cache": "no-cache",
+        "sha256": "1cfba78089f7d7bade3ab6542c5264491a62f4f43821faff7dea86477aaeecd9",
+        "decoded_seconds": 163.296,
+        "range_status": 206,
+        "content_range": "bytes 653302-653365/1306604",
+        "range_bytes_match": true,
+        "match": true
+      },
+      {
+        "track": "in_practice",
+        "story": "dab-story-compiler-2026-12-17-dec17-salesforce-inference-scaling",
+        "expected_duration": 168.717,
+        "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/audio/28c844e87419c91eecb74ece.mp3",
+        "expected_hash": "2184296c492e82bcc01c258371547c30f35eb71eafddb4be4103bce43e863cf5",
+        "status": 200,
+        "bytes": 1350380,
+        "cache": "no-cache",
+        "sha256": "2184296c492e82bcc01c258371547c30f35eb71eafddb4be4103bce43e863cf5",
+        "decoded_seconds": 168.768,
+        "range_status": 206,
+        "content_range": "bytes 675190-675253/1350380",
+        "range_bytes_match": true,
+        "match": true
+      }
+    ],
+    "video_seconds": [
+      459.128,
+      345.333
+    ],
+    "usage_percent": null,
+    "known_limitations": [
+      "Final public bytes now pass but private independent archive not yet closed.",
+      "No current independent interactive browser due to missing Chromium binary; historical and Dec 16 permanent correction checks remain open.",
+      "No paid overflow or new jobs; trial failed autonomy."
+    ],
+    "ranked_improvements": [
+      [
+        "1",
+        "Make compiler checkpoint resume deterministic",
+        "Recover first missing artifact under production lease, not manual owner rescue."
+      ],
+      [
+        "2",
+        "Persist exact staged image handoff immediately",
+        "Dispatch sole existing worker once when seal and reader-stage hashes agree."
+      ],
+      [
+        "3",
+        "Require public selector convergence",
+        "Verify final index, release and map from independent fetch before notification; preserve previous release on propagation lag."
+      ],
+      [
+        "4",
+        "Make combined AAR regeneration revision-aware",
+        "Prevent stale stage, image GAP and incorrect storage date from overwriting validated receipts."
+      ],
+      [
+        "5",
+        "Finish private archive before healthy exit",
+        "Rehash predecessor and newly uploaded packs; preserve completed pack bytes and confirm offline restore."
+      ],
+      [
+        "6",
+        "Improve zero-cost browser availability",
+        "Repair missing local Chrome runtime or authorized existing browser path; distinguish live tests from sealed rehearsal."
+      ],
+      [
+        "7",
+        "Reconcile actual R2 quota",
+        "Use existing provider telemetry for capacity and retention projections, no purchase or deletion."
+      ],
+      [
+        "8",
+        "Verify all voice/reader interactions",
+        "Use existing authorized browser harness with full/short, pause/resume, menus and keyboard test evidence."
+      ],
+      [
+        "9",
+        "Improve dated research precision",
+        "Keep exact original timestamps, 390/481 inspection evidence and rank limitations; address 91 inaccessible sources."
+      ],
+      [
+        "10",
+        "Record usage and autonomous trial coverage accurately",
+        "Keep owner intervention, fallback and unknown usage visible; do not count this date toward streak."
+      ]
     ]
   }
 }
