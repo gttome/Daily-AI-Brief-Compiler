@@ -46,5 +46,26 @@
       },
       "next_action": "Existing reporting path must reconcile historical evidence on its next eligible check using current head without publication triggers; preserve new final-evidence fields. Remaining feature checks 18 partial/17 unverified. Do not retry failed older report run."
     }
+  ],
+  "postpublication_quality_incidents": [
+    {
+      "id": "watchlist-carried-chronology-2026-12-18",
+      "scope": "POSTPUBLICATION_METADATA; reader already verified",
+      "publication_blocker": false,
+      "detected_at": "2026-12-18T21:20:00Z",
+      "observed_at": "2026-12-18T21:25:22Z",
+      "revision": "a6351c2e75eec571c99ce350f06052611a637a50",
+      "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/data/watchlist.json",
+      "diagnostic": "One retained topic regressed from Dec17 updated_at to Dec15 source publication date during carry-forward; exact source-byte live check and isolated protected adapter reproduction.",
+      "owner": "monitor",
+      "intervention": "Scoped protected source PR with regression test; no production activation, no duplicated image/reader worker, production lease released after handoff.",
+      "pr": 602,
+      "pr_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/pull/602",
+      "head": "3434ae7897b87752b6801c79274fa7a7dffe559e",
+      "validation_run": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/50391477583",
+      "outcome": "LOCAL_REGRESSION_FIXED_PROTECTED_VALIDATION_PENDING_LIVE_UNCHANGED",
+      "aar_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/305fa5f0fd55f1c6dc6e48517e06d6733d62c137/daily/2026-12-17/combined.json",
+      "next_action": "Verify normal protected checks and approved merge; use narrow authorized Sites correction where available, preserve approved media and verify final live selector before backup. Do not relaunch existing publication."
+    }
   ]
 }
