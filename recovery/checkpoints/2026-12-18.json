@@ -4,11 +4,11 @@
   "edition_date": "2026-12-18",
   "execution_id": "monitor-20261218T0143Z",
   "owner": "monitor-20261218T0146Z",
-  "shadow_sha": "ff6cee67f3f82f61d19fb7f4de3a41477d39df89",
-  "heartbeat_utc": "2026-12-18T01:50:19Z",
+  "shadow_sha": "578961779cf11778a061541e9f5fc3ccd407eaf1",
+  "heartbeat_utc": "2026-12-18T02:03:42Z",
   "lease": {
-    "blob_sha": "69dc4c5b255383f3ff1626bed7f0177708e66c37",
-    "until": "2026-12-18T02:01:55.000Z"
+    "blob_sha": "9bc3ffe2d3202eeac1a18c1e88101cd740f47af9",
+    "until": "2026-12-18T02:15:00.000Z"
   },
   "completed_paths": [
     {
@@ -40,10 +40,25 @@
       "path": "shadow-runs/2026-12-18/editorial/source-read-receipts.json",
       "digest": "git-blob:e9ebe9ec691f0aad2b3075f91743b9b01033655c",
       "commit": "ff6cee67f3f82f61d19fb7f4de3a41477d39df89"
+    },
+    {
+      "path": "shadow-runs/2026-12-18/editorial/video-source-discovery.json",
+      "digest": "git-blob:531d47b122e1327baa64ecff693dcf1650fb443f",
+      "commit": "4e5d20a7a5712d7db18372cd023e5182168e2906"
+    },
+    {
+      "path": "shadow-runs/2026-12-18/editorial/source-read-receipts.json",
+      "digest": "git-blob:016aa557f6186479499b9df8e9cced807d456246",
+      "commit": "168a988d4138e5e76f9bf7bd61eab0c736567807"
+    },
+    {
+      "path": "shadow-runs/2026-12-18/execution/aar-draft.json",
+      "digest": "git-blob:e8705d115e565e58eed572fdf93133b32e12e019",
+      "commit": "578961779cf11778a061541e9f5fc3ccd407eaf1"
     }
   ],
   "pending_stage": "MEDIA_QUALIFICATION",
-  "next_concrete_action": "Resume current source-read-receipts monitor_continuation: qualify three publisher-distinct programs from complete six-candidate pool, then run existing preseal probe. PI1 player reached end but AV review remains unverified; new n8n Skills, Vogue/OpenAI, PaperDive candidate evidence preserved. No activation or image work until proper handoff.",
+  "next_concrete_action": "Read exact saved sweep and monitor followup; qualify three publisher-distinct timely programs from six-candidate pool (full original transcript or AV and signed-out advancement <=20 min), run protected preseal only when eligible. Do not repeat 91 discovery queries, retry Datasette/YouTube stall blindly, use 45:44 InfoQ or unavailable PBS, or assert Pi1 full AV. Then finish independent article/podcast qualification, percentages, 2/2/2 plus one Agent Skill, stage reader and dispatch existing image job when eligible. No selection lock or activation.",
   "workflow_id": null,
   "workflow_attempt": null,
   "live_state": {
@@ -104,6 +119,57 @@
         "seconds": 201,
         "playback": "PARTIAL_0_00_to_0_16",
         "full_av_pass": false
+      },
+      {
+        "id": "pi1-film",
+        "seconds": 201.907394,
+        "playback": "PARTIAL_ADVANCEMENT_AND_END_REACHED",
+        "full_av_pass": false
+      },
+      {
+        "id": "infoq-production-rag",
+        "seconds": 2743.978,
+        "playback": "ADVANCING_7.504945_TO_11.809722",
+        "full_av_pass": false,
+        "content_review": "complete original transcript",
+        "disposition": "EXCEEDS_20MIN_CAP"
+      },
+      {
+        "id": "pbs-raimondo",
+        "seconds": 400,
+        "playback": "FAIL_PUBLISHER_PLAYER_UNAVAILABLE",
+        "full_av_pass": false,
+        "duration_basis": "publisher label; not decoded"
+      },
+      {
+        "id": "datasette-day15",
+        "seconds": 229,
+        "playback": "FAIL_STUCK_0_00",
+        "full_av_pass": false,
+        "content_review": "complete original transcript and screenshots",
+        "duration_basis": "player displayed duration"
+      }
+    ],
+    "source_sweep": {
+      "attempts": 91,
+      "total": 91,
+      "attributable": 49,
+      "no_attributable": 42,
+      "artifact": "shadow-runs/2026-12-18/editorial/video-source-discovery.json",
+      "qualified_preseal_candidates": 0
+    },
+    "podcast_candidates": [
+      {
+        "id": "paperdive-318",
+        "content_review": "complete original transcript",
+        "duration": "22 min rounded",
+        "status": "pending exact duration, playability, source and novelty"
+      },
+      {
+        "id": "sandrise-mistral",
+        "content_review": "complete original transcript",
+        "duration": "5:38 publisher listing",
+        "status": "pending exact playability, source and novelty"
       }
     ]
   },
@@ -119,5 +185,15 @@
     "execution_id": "primary-20261218T011942Z-6ac98684",
     "owner": "primary-20261218T012200Z-6ac98684",
     "shadow_sha": "cb7c8060a5ae181f486d0d1045d8c8ddc8ab22e0"
+  },
+  "monitor_resume": {
+    "at_utc": "2026-12-18T02:03:42Z",
+    "owner": "monitor-20261218T0146Z",
+    "state": "CHECKPOINTED_FOR_EXISTING_SCHEDULE",
+    "reason": "Actual progress saved; video content/playability candidates do not yet satisfy protected preseal. No self-dispatch and no duplicate producer.",
+    "handoff": "Existing monitor's next eligible scheduled invocation, or existing authorized recovery owner after lease release. Recheck current owners and revision.",
+    "reader_staged": false,
+    "image_dispatch_eligible": false,
+    "production_lease_release_pending": true
   }
 }
