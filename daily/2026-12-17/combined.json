@@ -2527,8 +2527,24 @@
         "final_snapshot_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/a6351c2e75eec571c99ce350f06052611a637a50/site/data/watchlist.json",
         "sealed_bundle_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/df6510761aa69a4f9c1c2308dc2c121fdf801435/shadow-runs/2026-12-18/edition-bundle.json",
         "result": "CONFIRMED_FAIL: exactly one backward updated_at among 82 retained topics; other current evidence preserved. Original source date and observation date must not overwrite the Watchlist update date.",
-        "repair_status": "OPEN, no new publication mutation; protected correction or next unlocked compiler must preserve the prior updated_at on carry-forward, test against both actual retained records, then read back live. Current correct six images, selector and private snapshot unchanged. Do not retry the existing completed production or use legacy Pages.",
-        "follow_up_owner": "Primary and Monitor through current protected Sites recovery path; no duplicate producer or direct history edit."
+        "repair_status": "Narrow source correction opened in existing protected PR; normal validation queued. Current released revision unchanged; no historical activation or trial-pass claim.",
+        "follow_up_owner": "Primary and Monitor through current protected Sites recovery path; no duplicate producer or direct history edit.",
+        "root_cause": "compiler/reader-adapter.mjs adaptWatchTopic sets current.updated_at from evidence publication date and then overwrites previous material update for carried-forward topics.",
+        "protected_correction": {
+          "pr": 602,
+          "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/pull/602",
+          "head": "3434ae7897b87752b6801c79274fa7a7dffe559e",
+          "validation_run": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/50391477583",
+          "validation_status": "QUEUED",
+          "observed_at": "2026-12-18T21:25:07Z",
+          "local_test": {
+            "environment": "Isolated local Node.js v24.24.0, protected source modules and concrete immutable input records",
+            "before": "FAIL original exact regression; 2026-12-15T12:00:00Z observed instead of 2026-12-17T12:00:00Z",
+            "after": "PASS last material update equals prior, source publication date remains 2026-12-15, two Dec18 evidence observations and 82/82 topic identities preserved",
+            "added_test": "Existing watchlist-history-continuity test extended; syntax checked; full suite awaiting protected validation."
+          },
+          "next": "Recheck exact head protected validation, merge only approved passing checks; then next unlocked edition and any separately authorized narrow Sites correction must be verified live. No reactivation of known good reader or duplicate image generation."
+        }
       }
     },
     "pages_budget": {
