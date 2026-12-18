@@ -248,6 +248,101 @@
     "prior_seven_review": {
       "scope": "Exact saved bundles Dec11–17 plus Dec10 read. Final live correction and full archive matching pending. Recent two Apple/Nerra Dec16 and Microsoft/Nerra Dec17. Prior seven TED 2, Nerra 3, Microsoft 2, Apple 2, no ABC in Dec13–17. Prefer independent non-news family."
     },
-    "next": "Complete media content evidence and six-candidate pool with three publisher-distinct programs before real preseal request. No selection lock, dispatch or activation yet."
+    "next": "Complete media content evidence and six-candidate pool with three publisher-distinct programs before real preseal request. No selection lock, dispatch or activation yet.",
+    "followup": {
+      "observed_at_utc": "2026-12-18T02:01:08Z",
+      "video_source_sweep": {
+        "path": "shadow-runs/2026-12-18/editorial/video-source-discovery.json",
+        "commit": "4e5d20a7a5712d7db18372cd023e5182168e2906",
+        "blob": "531d47b122e1327baa64ecff693dcf1650fb443f",
+        "registry_blob": "0b6f16057e0c65fe4112f77608c792076e5f2b30",
+        "queries": 91,
+        "expected": 91,
+        "attributable_results": 49,
+        "no_attributable_results": 42,
+        "qualification": "Discovery attempts, not 91 completed media reviews; no protected video pass."
+      },
+      "additional_reads": [
+        {
+          "url": "https://openai.com/uk-UA/business/customer-stories/perfectted/",
+          "date": "2026-12-17",
+          "scope": "Full publisher story rendered in Ukrainian; English search excerpts corroborate. Agent gathers event request details, proposes products and allocations; human approves before inventory and logistics. Reported approximately 600 hours freed. Case study vendor/self-reported; independent verification and English full source pending.",
+          "disposition": "Possible nontechnical business agent story; not locked."
+        }
+      ],
+      "media": [
+        {
+          "id": "infoq-production-rag",
+          "url": "https://www.infoq.com/presentations/production-rag-retrieval-architecture-evals/",
+          "date": "2026-12-16",
+          "content_scope": "Complete original transcript including Q&A. Rabobank case: 10k+ documents/300 users, parsing 72% to 90% (reported), section chunking, temporal retrieval, confirmation on ambiguous query parameters, bootstrapped evals. Asset filename suggests March recording; publication date distinct.",
+          "native_playback": {
+            "observed_signed_out": true,
+            "seconds": 2743.978,
+            "advancing_sample": [
+              7.504945,
+              11.809722
+            ],
+            "paused_at": 15.119133,
+            "dimension": "1920x1080"
+          },
+          "disposition": "EXCLUDED_DURATION: 45:44 exceeds 20-minute maximum; not protected pass."
+        },
+        {
+          "id": "pbs-raimondo",
+          "url": "https://pr.pbs.org/video/ai-chips-china-1797368413/",
+          "date": "2026-12-15",
+          "content_scope": "Complete publisher transcript, shown 6m40; news source, original reporting.",
+          "playback": "Publisher-signed-out native player displayed 'This video is currently not available'.",
+          "disposition": "FAIL_AVAILABILITY; no alternate bypass."
+        },
+        {
+          "id": "datasette-day15",
+          "url": "https://datasette.io/videos/day-15-fly-sprites",
+          "original": "https://www.youtube.com/watch?v=qYDOK5alwy8",
+          "date": "2026-12-15",
+          "content_scope": "Complete original transcript and timestamped screenshots from 0:10 to 3:40. Agent loads 30 feed entries with specific host approval; second offline sandbox cleans observation copy, mounts read-only temporary output; seven-day expiry, early prompt reliability noted. Prior Fly sponsorship disclosed in author's link post, no sponsorship for this video.",
+          "duration_label_s": 228,
+          "player_duration_s": 229,
+          "playback": "Embedded signed-out player loaded exact program and captions; pressing Play remained at 0:00 with spinner. No advancement observed.",
+          "disposition": "FAIL_PLAYBACK despite full content; no blind retry."
+        },
+        {
+          "id": "paperdive-318",
+          "url": "https://paperdive.ai/episodes/318-when-the-agent-grades-itself-quant-code-false-discoveries-an.html",
+          "date": "2026-12-16",
+          "content_scope": "Complete original transcript now read contiguous (including previously missing 2:42–8:34 and 16:11–18:03). Three research sources: separate held-out audit reduced observed false claims to <=1.3% in synthetic-heavy design; invariant tests catch silent quant bugs; paired predeclared control evaluation; private platform evidence limited. Product segment repeats Skydive; sponsored/affiliate status not asserted; synthetic ElevenLabs voices disclosed.",
+          "duration": "22 min rounded; final transcript time 21:55",
+          "disposition": "Podcast candidate, exact audio duration, advancement, source checks and novelty final disposition pending."
+        },
+        {
+          "id": "sandrise-mistral",
+          "date": "2026-12-17",
+          "content_scope": "Full original audio-episode transcript read, 5:38 listed, Mistral Nano/Flash synthetic cohosts; promotional claims and same-event duplication risk.",
+          "disposition": "Podcast lead only; not video, exact playback/novelty pending."
+        },
+        {
+          "id": "apple-111478",
+          "url": "https://developer.apple.com/videos/play/tech-talks/111478/",
+          "scope": "Original page rechecked listing and HD/SD; no complete transcript in returned page, recent Apple overexposure.",
+          "disposition": "NO_PASS, no blind retry."
+        }
+      ],
+      "other_leads": [
+        {
+          "url": "https://www.youtube.com/watch?v=orzfno7-BBo",
+          "context": "PerfectTed case film, 3:22 aggregator only; exact original playback/full content not verified."
+        },
+        {
+          "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+          "context": "Advent Day16 agent-assisted enrichment lead, no complete transcript or playback yet."
+        },
+        {
+          "url": "https://feeds.simonwillison.net/2026/Dec/17/datasette-paper/",
+          "context": "Advent Day17 collaborative markdown demo, source topic not necessarily AI; avoid treating as qualified."
+        }
+      ],
+      "pending": "Qualify 3 publisher-distinct eligible fully reviewed programs from at least six substantive candidates, then protected preseal. No actual six-image job yet. Preserve editorial research and unlock only when gates met."
+    }
   }
 }
