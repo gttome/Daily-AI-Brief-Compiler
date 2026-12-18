@@ -1,0 +1,311 @@
+{
+  "edition_date": "2026-12-18",
+  "status": "PROVISIONAL",
+  "stories": [
+    {
+      "id": "dec18-robot-horizon",
+      "focus": "Technical AI Engineering",
+      "agent_skills": false,
+      "top10_rank": 3,
+      "topic_id": "pi1-physical-horizon",
+      "headline": "What does a seven-minute robot task actually measure?",
+      "topics": [
+        "Robot evaluation",
+        "Technical AI Engineering"
+      ],
+      "summary": "Physical Intelligence reports that its π1 robot reached a task horizon of just under seven minutes. The clock belongs to an expert human operating the robot. Researchers timed reference tasks, scored how much of each task the model completed and fitted a curve to find where expected progress fell to halfway. The team evaluated more than 300 prompts across over 10,000 episodes.",
+      "why_it_matters": "A warehouse planner needs to know whether a robot can finish a particular job without help. The headline number cannot answer that question. A robot could complete most of a packing sequence and still leave every box unsealed. Measure successful handoffs separately from partial progress.",
+      "limitations": "The authors report some resemblance between test prompts and training examples. Some household results used extra training data. The benchmark cannot predict shift throughput.",
+      "image_alt_intent": "Draw a human stopwatch above a row of increasingly long packing tasks. A falling progress curve crosses a halfway line near the longest example while an unsealed parcel waits for help.",
+      "permanent_route": "/stories/2026-12-18/dec18-robot-horizon/",
+      "coverage_labels": [
+        "Technical AI Engineering",
+        "Robot evaluation"
+      ],
+      "reading_time_minutes": 7,
+      "related_coverage": "The authors report some resemblance between test prompts and training examples. Some household results used extra training data. The benchmark cannot predict shift throughput.",
+      "source": {
+        "title": "π1: Expanding the Horizon of Physical Autonomy",
+        "publisher": "Physical Intelligence",
+        "url": "https://www.pi.website/blog/pi1",
+        "published_at": "2026-12-16",
+        "scope": "Complete original page read through the signed-out interactive browser; methods, 300+ prompt construction, 10,000+ episodes/600 hours, duration quartiles, fitted 50% task-progress horizon, training-similarity rates, cross-embodiment results and stated limitations inspected.",
+        "full_source_read": true,
+        "retrieved_at": "2026-12-18T03:05:13.000Z",
+        "publication_precision": "day",
+        "freshness_reason": "2026-12-16 publisher date. A warehouse planner needs to know whether a robot can finish a particular job without help. The headline number cannot answer that question. A robot could complete most of a packing sequence and still leave every box unsealed. Measure successful handoffs separately from partial progress.",
+        "read_evidence": {
+          "status": "verified",
+          "method": "publisher_main_text",
+          "read_at": "2026-12-18T03:05:13.000Z",
+          "scope": "Complete original page read through the signed-out interactive browser; methods, 300+ prompt construction, 10,000+ episodes/600 hours, duration quartiles, fitted 50% task-progress horizon, training-similarity rates, cross-embodiment results and stated limitations inspected.",
+          "full_source_read": true
+        }
+      }
+    },
+    {
+      "id": "dec18-trace-evidence",
+      "focus": "Technical AI Engineering",
+      "agent_skills": false,
+      "top10_rank": 5,
+      "topic_id": "raven-1-trajectories",
+      "headline": "Can the evaluator point to the step that went wrong?",
+      "topics": [
+        "Agent evaluation",
+        "Technical AI Engineering"
+      ],
+      "summary": "LangChain’s raven-1 evaluates the sequence of messages and tool calls behind an agent’s answer. Ask whether the agent checked an outside source and the evaluator can highlight the part of the record that supports its judgment. LangChain tested questions like these against other evaluators on an internal benchmark and reports a cost advantage.",
+      "why_it_matters": "Two agents can produce the same correct answer while only one consulted the required record. A highlighted passage gives an engineer a starting point for investigating that difference. Check whether the passage shows a successful response, an attempted call or just a promise to look.",
+      "limitations": "The comparison comes from LangChain. Its test questions and workload may differ from yours. A highlighted passage can also omit context that changes the verdict.",
+      "image_alt_intent": "Show two equal answers beneath parallel timelines. Magnify the gap between a request and its missing response on one timeline, with a complete evidence trail on the other.",
+      "permanent_route": "/stories/2026-12-18/dec18-trace-evidence/",
+      "coverage_labels": [
+        "Technical AI Engineering",
+        "Agent evaluation"
+      ],
+      "reading_time_minutes": 5,
+      "related_coverage": "The comparison comes from LangChain. Its test questions and workload may differ from yours. A highlighted passage can also omit context that changes the verdict.",
+      "source": {
+        "title": "raven-1: a model for evaluating agent trajectories",
+        "publisher": "LangChain",
+        "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
+        "published_at": "2026-12-16",
+        "scope": "Complete original page retrieved (130 lines); trajectory format, internal benchmark, pricing, evidence spans and data handling inspected.",
+        "full_source_read": true,
+        "retrieved_at": "2026-12-18T03:05:13.000Z",
+        "publication_precision": "day",
+        "freshness_reason": "2026-12-16 publisher date. Two agents can produce the same correct answer while only one consulted the required record. A highlighted passage gives an engineer a starting point for investigating that difference. Check whether the passage shows a successful response, an attempted call or just a promise to look.",
+        "read_evidence": {
+          "status": "verified",
+          "method": "publisher_main_text",
+          "read_at": "2026-12-18T03:05:13.000Z",
+          "scope": "Complete original page retrieved (130 lines); trajectory format, internal benchmark, pricing, evidence spans and data handling inspected.",
+          "full_source_read": true
+        }
+      }
+    },
+    {
+      "id": "dec18-muse-motion",
+      "focus": "Applied Generative AI for Knowledge Workers",
+      "agent_skills": false,
+      "top10_rank": 4,
+      "topic_id": "muse-image-video-2",
+      "headline": "Test the fastest movement before approving an AI video",
+      "topics": [
+        "Synthetic video",
+        "Applied Generative AI for Knowledge Workers"
+      ],
+      "summary": "DataCamp’s review of Meta’s Muse Video 2 walks through building a sequence one shot at a time with sound. It also flags fast movement as a weakness despite strong overall rankings. A team making a training clip can use that distinction to decide which part of a storyboard to test first.",
+      "why_it_matters": "A convincing opening frame tells you little about what happens when a hand moves across a control panel. If the finger lands on the wrong switch for a moment, the lesson changes. Review the critical action frame by frame before spending time on titles, music or transitions.",
+      "limitations": "Rankings aggregate preferences across examples. They do not establish that an instructional sequence is correct. Check retention settings before using company material.",
+      "image_alt_intent": "Arrange three film frames around a simple switch panel. Trace a fingertip across the frames and enlarge the middle frame where it briefly crosses the wrong switch.",
+      "permanent_route": "/stories/2026-12-18/dec18-muse-motion/",
+      "coverage_labels": [
+        "Applied Generative AI for Knowledge Workers",
+        "Synthetic video"
+      ],
+      "reading_time_minutes": 8,
+      "related_coverage": "Rankings aggregate preferences across examples. They do not establish that an instructional sequence is correct. Check retention settings before using company material.",
+      "source": {
+        "title": "Muse Video 2 and Muse Image 2: Benchmarks and Pricing",
+        "publisher": "DataCamp",
+        "url": "https://www.datacamp.com/blog/muse-video-2-muse-image-2",
+        "published_at": "2026-12-17",
+        "scope": "Complete 410-line independent treatment retrieved; product docs, benchmark margins, pricing, resolution, retention, continuity and fast-motion limitations inspected.",
+        "full_source_read": true,
+        "retrieved_at": "2026-12-18T03:05:13.000Z",
+        "publication_precision": "day",
+        "freshness_reason": "2026-12-17 publisher date. A convincing opening frame tells you little about what happens when a hand moves across a control panel. If the finger lands on the wrong switch for a moment, the lesson changes. Review the critical action frame by frame before spending time on titles, music or transitions.",
+        "read_evidence": {
+          "status": "verified",
+          "method": "publisher_main_text",
+          "read_at": "2026-12-18T03:05:13.000Z",
+          "scope": "Complete 410-line independent treatment retrieved; product docs, benchmark margins, pricing, resolution, retention, continuity and fast-motion limitations inspected.",
+          "full_source_read": true
+        }
+      }
+    },
+    {
+      "id": "dec18-word-redlines",
+      "focus": "Applied Generative AI for Knowledge Workers",
+      "agent_skills": false,
+      "top10_rank": 7,
+      "topic_id": "claude-m365-dec16",
+      "headline": "Which tracked edit changes the commitment?",
+      "topics": [
+        "Document review",
+        "Applied Generative AI for Knowledge Workers"
+      ],
+      "summary": "Anthropic has grouped Claude’s suggested changes in Word so reviewers can accept or reject individual edits and ask about them beside the conversation. The same Microsoft 365 update lets Outlook users save feedback on draft style. These features address different review decisions that often get bundled into a single request to improve a document.",
+      "why_it_matters": "A reviewer can welcome shorter sentences and still reject a change from “aim to deliver” to “will deliver.” Separate wording preferences from commitments about dates, scope and ownership. Resolve the consequential edits with the person responsible before accepting the remaining cleanup.",
+      "limitations": "Anthropic illustrates the feature with demonstration data. The examples provide no measured error rate for spotting changes in meaning.",
+      "image_alt_intent": "Place three marked edits along the margin of a document. Route two wording edits to a pen and the changed delivery date to a calendar with a review flag.",
+      "permanent_route": "/stories/2026-12-18/dec18-word-redlines/",
+      "coverage_labels": [
+        "Applied Generative AI for Knowledge Workers",
+        "Document review"
+      ],
+      "reading_time_minutes": 4,
+      "related_coverage": "Anthropic illustrates the feature with demonstration data. The examples provide no measured error rate for spotting changes in meaning.",
+      "source": {
+        "title": "Advancing Claude for Microsoft 365",
+        "publisher": "Anthropic",
+        "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+        "published_at": "2026-12-16",
+        "scope": "Complete publisher page retrieved (325 lines); Outlook availability, recurring meetings, Word redlining, PowerPoint changes and human-review language inspected.",
+        "full_source_read": true,
+        "retrieved_at": "2026-12-18T03:05:13.000Z",
+        "publication_precision": "day",
+        "freshness_reason": "2026-12-16 publisher date. A reviewer can welcome shorter sentences and still reject a change from “aim to deliver” to “will deliver.” Separate wording preferences from commitments about dates, scope and ownership. Resolve the consequential edits with the person responsible before accepting the remaining cleanup.",
+        "read_evidence": {
+          "status": "verified",
+          "method": "publisher_main_text",
+          "read_at": "2026-12-18T03:05:13.000Z",
+          "scope": "Complete publisher page retrieved (325 lines); Outlook availability, recurring meetings, Word redlining, PowerPoint changes and human-review language inspected.",
+          "full_source_read": true
+        }
+      }
+    },
+    {
+      "id": "dec18-mac-draft",
+      "focus": "Agents for Everyone",
+      "agent_skills": false,
+      "top10_rank": 8,
+      "topic_id": "gemini-mac-computer-use",
+      "headline": "Give a desktop agent a clear stopping point",
+      "topics": [
+        "Desktop agents",
+        "Agents for Everyone"
+      ],
+      "summary": "Google is extending Gemini’s computer use on Mac to eligible free accounts. The agent can work in a separate display while you watch and control which apps it can use. Google describes tasks such as reading specifications from a PDF and filling out forms to compare shipping quotes.",
+      "why_it_matters": "A form can move from a harmless estimate to a purchase with one click. Tell the agent where the job ends before it starts. Watch the first run and check the address, units and service level yourself before anyone commits to a shipment.",
+      "limitations": "Google lists an English rollout for adults with personal accounts in the US, India, Japan and Korea. Available controls do not guarantee that every risky action will trigger a prompt.",
+      "image_alt_intent": "Show a sample parcel, a specification sheet and two quote forms inside a second display. A prominent stop marker separates the completed comparison from the purchase button.",
+      "permanent_route": "/stories/2026-12-18/dec18-mac-draft/",
+      "coverage_labels": [
+        "Agents for Everyone",
+        "Desktop agents"
+      ],
+      "reading_time_minutes": 3,
+      "related_coverage": "Google lists an English rollout for adults with personal accounts in the US, India, Japan and Korea. Available controls do not guarantee that every risky action will trigger a prompt.",
+      "source": {
+        "title": "‎Gemini Apps’ release updates & improvements",
+        "publisher": "Google",
+        "url": "https://gemini.google/release-notes/",
+        "published_at": "2026-12-15",
+        "scope": "Original release-note page retrieved; Dec. 15 Mac computer-use terms, regions, virtual display, user controls and related Apple-app connections inspected.",
+        "full_source_read": true,
+        "retrieved_at": "2026-12-18T03:05:13.000Z",
+        "publication_precision": "day",
+        "freshness_reason": "2026-12-15 publisher date. A form can move from a harmless estimate to a purchase with one click. Tell the agent where the job ends before it starts. Watch the first run and check the address, units and service level yourself before anyone commits to a shipment.",
+        "read_evidence": {
+          "status": "verified",
+          "method": "publisher_main_text",
+          "read_at": "2026-12-18T03:05:13.000Z",
+          "scope": "Original release-note page retrieved; Dec. 15 Mac computer-use terms, regions, virtual display, user controls and related Apple-app connections inspected.",
+          "full_source_read": true
+        }
+      },
+      "audience_fit": {
+        "requires_programming": false,
+        "prerequisite_level": "general_office_tools",
+        "intended_user": "Office staff comparing delivery quotes for a small business.",
+        "practical_action": "Use a fictional parcel and a blank worksheet. Ask for two sample quotes, allow only the necessary apps and stop at the comparison without submitting a form.",
+        "review_action": "A form can move from a harmless estimate to a purchase with one click. Tell the agent where the job ends before it starts. Watch the first run and check the address, units and service level yourself before anyone commits to a shipment.",
+        "usable_outcome": "A checked comparison sheet with no purchase made."
+      }
+    },
+    {
+      "id": "dec18-order-lookup",
+      "focus": "Agents for Everyone",
+      "agent_skills": true,
+      "top10_rank": null,
+      "topic_id": null,
+      "headline": "Require a fresh order lookup before drafting a reply",
+      "topics": [
+        "Agent Skills",
+        "Agents for Everyone"
+      ],
+      "summary": "In a preview from n8n, a reusable skill can call a shared workflow to retrieve an order. The skill explains when a lookup matters. The workflow performs the same defined steps each time and uses its own saved credentials. A reviewer can inspect the execution record to see what actually ran.",
+      "why_it_matters": "A confident answer about a shipment may come from yesterday’s email. Require a current order record before anyone promises delivery. When a lookup fails, the safest useful response is a draft asking for help, with the missing information clearly identified.",
+      "limitations": "This feature is in preview. For n8n agents the workflow needs the correct trigger and must share the project. A workflow owner should review access before a trial.",
+      "image_alt_intent": "Follow a request through a reusable instruction card to a shared order ledger. A successful lookup unlocks a draft while a missing record sends the request to a person.",
+      "permanent_route": "/stories/2026-12-18/dec18-order-lookup/",
+      "coverage_labels": [
+        "Agents for Everyone",
+        "Agent Skills"
+      ],
+      "reading_time_minutes": 3,
+      "related_coverage": "This feature is in preview. For n8n agents the workflow needs the correct trigger and must share the project. A workflow owner should review access before a trial.",
+      "source": {
+        "title": "Workflows in your skills – n8n Blog",
+        "publisher": "n8n",
+        "url": "https://blog.n8n.io/workflows-in-your-skills/",
+        "published_at": "2026-12-15",
+        "scope": "Complete original source inspected; reusable skills workflow with project-scoped credentials, preview, explicit human validation.",
+        "full_source_read": true,
+        "retrieved_at": "2026-12-18T03:05:13.000Z",
+        "publication_precision": "day",
+        "freshness_reason": "2026-12-15 publisher date. A confident answer about a shipment may come from yesterday’s email. Require a current order record before anyone promises delivery. When a lookup fails, the safest useful response is a draft asking for help, with the missing information clearly identified.",
+        "read_evidence": {
+          "status": "verified",
+          "method": "publisher_main_text",
+          "read_at": "2026-12-18T03:05:13.000Z",
+          "scope": "Complete original source inspected; reusable skills workflow with project-scoped credentials, preview, explicit human validation.",
+          "full_source_read": true
+        }
+      },
+      "audience_fit": {
+        "requires_programming": false,
+        "prerequisite_level": "general_office_tools",
+        "intended_user": "Customer service staff reviewing shipment inquiries.",
+        "practical_action": "Use two fictional orders and one missing number. Ask the workflow owner to show each lookup record. Check the two drafts and confirm that the missing order goes to a person.",
+        "review_action": "A confident answer about a shipment may come from yesterday’s email. Require a current order record before anyone promises delivery. When a lookup fails, the safest useful response is a draft asking for help, with the missing information clearly identified.",
+        "usable_outcome": "A verified reply or a clear request for a human review."
+      },
+      "agent_skills_evidence": "Save a reusable order status skill. When a customer asks about delivery, require an order number and a successful current lookup using the shared workflow. Draft a reply only from the returned status and date. If the record is missing, stale or ambiguous, stop and send the request to a person. Keep the lookup reference attached for review."
+    }
+  ],
+  "actions": [
+    "Pick three jobs of different lengths. Time the human reference run and log completion, elapsed robot time and every human intervention on separate lines.",
+    "Label ten traces by hand, including a timeout and a stale response. Compare each machine judgment and its cited evidence with your labels.",
+    "Sketch a fictional two-switch panel. Mark the intended switch, render one short movement and compare the first, middle and last frames against the sketch.",
+    "Write a fictional project update with one tentative date. Request a shorter version and check every changed verb, owner and date against the original.",
+    "Use a fictional parcel and a blank worksheet. Ask for two sample quotes, allow only the necessary apps and stop at the comparison without submitting a form.",
+    "Use two fictional orders and one missing number. Ask the workflow owner to show each lookup record. Check the two drafts and confirm that the missing order goes to a person."
+  ],
+  "media": {
+    "signed_run": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/50213848223",
+    "videos": [
+      "https://thecircle.ai/media/podcast/technology/2026/from-sorting-emails-to-booking-fuel-agentic-ai-in-aviation-e869b6c1.mp4",
+      "https://urs.pbs.org/redirect/18487f80fac94903b89f0a3776747baf/p/pbs-cs/"
+    ],
+    "podcasts": [
+      {
+        "show": "Exploring Next",
+        "title": "Mistral 5. Nano and Flash | Mistral",
+        "episode_url": "https://www.sandrise.io/exploring-next/1263/",
+        "published": "2026-12-17",
+        "provider_show_home": "https://www.sandrise.io/exploring-next/",
+        "duration_seconds": 337.684898,
+        "round_seconds": 338,
+        "player": "signed-out native audio, readyState 4, time 0.022111 -> 1.984967 -> 20.55505",
+        "review": "Complete original transcript, AI models/inference, benchmark caveats and license. AI-synthesized hosts disclosed. Substantive transcript appears entirely AI; no timecoded transcript, >90% time-coded coverage not proven and license claim needs careful comparison to actual modified MIT. No complete listening credit.",
+        "status": "pending timecode/quality/registry admission; no selection"
+      },
+      {
+        "show": "AI Papers: A Deep Dive / PaperDive",
+        "title": "Why Half an Agent’s Discoveries Are False, and the Audit That Fixes It",
+        "episode_url": "https://paperdive.ai/episodes/318-when-the-agent-grades-itself-quant-code-false-discoveries-an.html",
+        "published": "2026-12-16",
+        "provider_show_id": "1896196705",
+        "duration_seconds": 1329.2,
+        "round_seconds": 1329,
+        "player": "signed-out native audio; metadata loaded, readyState 4, 4.126343 -> 7.889299",
+        "review": "Complete timecoded original transcript including opening 0:00, 3:32–9:22 false discoveries, 9:22–13:50 quant code, 13:50–17:41 paired testing, 17:41–20:51 Skydive, recap through 21:55 AI-host disclosure. 1315/1329.2=98.93% through start of final statement; substantive duration overwhelmingly AI, conservatively >95%. No complete listening credit. 22:09 excludes this episode as video; embedded video links to YouTube.",
+        "status": "provisional podcast candidate; pending novelty of topic against prior edition, source qualification and selection; seven prior published episode identities checked"
+      }
+    ]
+  },
+  "pilot_ids_found_in_report": []
+}
