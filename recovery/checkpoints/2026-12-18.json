@@ -4,11 +4,11 @@
   "edition_date": "2026-12-18",
   "execution_id": "primary-20261218T011942Z-6ac98684",
   "owner": "primary-20261218T012200Z-6ac98684",
-  "shadow_sha": "0fdbcb586f4f139ed70c8e4b6f008095674b5933",
-  "heartbeat_utc": "2026-12-18T01:31:30.000Z",
+  "shadow_sha": "3e50eacf0b0710612539a0ef00ce33fa0794ed5d",
+  "heartbeat_utc": "2026-12-18T01:35:15.000Z",
   "lease": {
-    "blob_sha": "dd2b9c4d078ef3444396f042af7527dd269862d4",
-    "until": "2026-12-18T01:53:00.000Z"
+    "blob_sha": "53d5cfa42419bdccdeae904fb2832c8adc492d35",
+    "until": "2026-12-18T01:55:00.000Z"
   },
   "completed_paths": [
     {
@@ -23,10 +23,14 @@
     {
       "path": "shadow-runs/2026-12-18/execution/live-verification.json",
       "digest": "commit:b5a9c8008d51724825fbe5139bbcf9018b3ccbaf"
+    },
+    {
+      "path": "shadow-runs/2026-12-18/editorial/source-read-receipts.json",
+      "digest": "commit:3e50eacf0b0710612539a0ef00ce33fa0794ed5d"
     }
   ],
   "pending_stage": "EDITORIAL_EVIDENCE_RECOVERY",
-  "next_concrete_action": "Complete and challenge current-cycle originals, then qualify fresh publisher-native media with signed durations and advancing playback. Exact ranking and all 30 searches are durable; selection is still unlocked.",
+  "next_concrete_action": "Prioritize non-news publisher-native programs and reserves; complete full AV playback and archive checks. Then finish source challenges and select 2/2/2. ABC is only a partially checked news lead and is not qualified.",
   "workflow_id": null,
   "workflow_attempt": null,
   "live_state": {
@@ -61,5 +65,27 @@
       "scope": "long original page retrieved; architecture and cross-embodiment sections inspected, not yet full contiguous read",
       "disposition": "candidate; full limitations read pending"
     }
-  ]
+  ],
+  "full_reads_summary": {
+    "complete_original_pages": 7,
+    "complete_independent_treatments": 1,
+    "partial_original_pages": 1,
+    "access_failures": 2
+  },
+  "media_state": {
+    "protected_video_passes": 0,
+    "preserved_signed_durations": [
+      {
+        "id": "WROpppUJ_Hc",
+        "seconds": 344,
+        "playback": "FAIL_stuck_0_00"
+      },
+      {
+        "id": "abc-138973813",
+        "seconds": 474,
+        "playback": "PARTIAL_0_00_to_0_28_after_ad",
+        "full_av_pass": false
+      }
+    ]
+  }
 }
