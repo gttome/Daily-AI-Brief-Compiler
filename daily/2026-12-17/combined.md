@@ -1,3 +1,17 @@
+# December 18 final-release reconciliation — December 17, 10:18–10:24 p.m. Central
+
+**Public release VERIFIED; entire-system AAR PARTIAL.** [Live edition](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-18/) · [Actual final selector](https://github.com/gttome/Daily-AI-Brief-Compiler/commit/5d67cb76e6885c2c8aded4c82089da0613cfa9d0) · [Successful image release](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/50222102927).
+
+- Final history `a6351c2e75eec571c99ce350f06052611a637a50`, sequence 8: 31/31 independent direct HTTP byte and revision comparisons matched, including all six new image hashes. [Protected 24-context image review and 14 route captures](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/7d876964b099ad8b58f6f33c6849ecbe90979b1c/external-image-packages/2026-12-18/reviews/live/semantic-pixel-review.json); exact worker completed and released ownership; six first-pass native accepts, zero accepted-image regeneration.
+- [Actual 45 feature outcomes](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/daily/2026-12-18/sites-verification.json): 10 pass, 18 partial, 17 unverified. No new claims for untested player, voice, accessibility, interaction, or subscription tests. The private backup is attested by the monitor in the linked receipt, not independently re-read by immediate recovery.
+- [Canonical Sites storage record](storage-sites.json) now corresponds to December 18: 214,823,729 published-object bytes; 471 distinct objects; 531 routes; actual bucket occupancy and provider capacity unknown.
+- [Reporting-only workflow failure](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/50223899025), 10:21 p.m. Central: the reconciliation generated a local report commit but its non-fast-forward push was rejected because the operations-reports branch advanced. The final live publication was unaffected. The current cycle machine-readable [combined AAR](combined.json) and storage evidence were reconciled directly through version checks. No stale job retry, publication dispatch, or Drive write. Prior-cycle generated changes were not blindly replayed.
+- Persistent improvement: make reporting reconcile from the latest branch and fail safely on write conflict; retain manual final evidence across regeneration. Existing report-only path should reconcile unchanged historical cycles without re-triggering production.
+
+The generated report snapshot follows; its earlier publication/visual status fields reflect pre-closeout collection, not the final release. Its unrelated findings, unresolved metrics, and provenance warnings remain preserved. Use the final reconciliation above and the linked machine-readable fields for current status.
+
+---
+
 **🟨 RELEASE PARTIAL**
 **TOP 10 PARTIAL** · **🟨 COMPILER UNVERIFIED** · **🟦 IMAGES 6/6 RELEASED** · **🟨 VISUAL QA NOT YET VERIFIED**
 
