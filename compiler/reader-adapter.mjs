@@ -289,7 +289,8 @@ function adaptWatchTopic(item,{date,kind,index,fallbackEvidence,topicId,prior}){
     topic_id:prior.topic_id,
     name:prior.name||item.topic,
     ...editorial,
-    updated_at:current.updated_at,
+    // Carry-forward adds observation evidence without moving the last material update date.
+    updated_at:kind==='carried_forward'?(prior.updated_at||current.updated_at):current.updated_at,
     status:archived?'archived':(prior.status==='archived'?'under_research':prior.status),
     archive_reason:archived?reason:undefined,
     evidence:[...evidenceByDevelopment.values()],

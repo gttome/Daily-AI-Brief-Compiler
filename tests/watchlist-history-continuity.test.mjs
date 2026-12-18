@@ -73,3 +73,21 @@ test('carried-forward topics reuse prior rubric; attempted re-scoring requires U
   carried.rubric.novelty.score=carried.rubric.novelty.score===5?4:5;
   assert.throws(()=>adaptCompilerBundle(bundle,{priorWatchlist:prior}),/rubric changed without Updated classification/);
 });
+
+test('carried-forward observation preserves last material update independent of earlier source publication date',()=>{
+  const prior=previous(),bundle=nextBundle();
+  const carried=bundle.watchlist.carried_forward[0];
+  carried.topic=prior.topics[0].name;
+  delete carried.rubric;
+  const id=canonicalWatchTopicId(carried);
+  const previousTopic=prior.topics.find(t=>t.topic_id===id);
+  assert.ok(previousTopic);
+  previousTopic.updated_at='2026-10-16T12:00:00Z';
+  carried.evidence={url:'https://research.example.org/carried-observation',date:'2026-10-15'};
+  const adapted=adaptCompilerBundle(bundle,{priorWatchlist:prior}).watchlist;
+  const retained=adapted.topics.find(t=>t.topic_id===id);
+  assert.equal(retained.updated_at,'2026-10-16T12:00:00Z');
+  assert.ok(retained.evidence.some(e=>e.url===carried.evidence.url&&
+    e.publication_date==='2026-10-15'&&e.checked_at==='2026-10-17'));
+  assert.equal(previousTopic.updated_at,'2026-10-16T12:00:00Z');
+});
