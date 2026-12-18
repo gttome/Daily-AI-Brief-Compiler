@@ -4,8 +4,8 @@
   "edition_date": "2026-12-18",
   "execution_id": "monitor-20261218T0215Z",
   "owner": "monitor-20261218T0215Z",
-  "shadow_sha": "c766858863c57850920d4b1182467c401da2a033",
-  "heartbeat_utc": "2026-12-18T02:32:32Z",
+  "shadow_sha": "3ab8c7935f165b41bf13811373e9016ca4af6b26",
+  "heartbeat_utc": "2026-12-18T02:35:53Z",
   "lease": {
     "blob_sha": "e29780830f842bfddad30969b37ece0116b0b80d",
     "until": "2026-12-18T02:47:12.000Z"
@@ -70,10 +70,20 @@
       "path": "shadow-runs/2026-12-18/execution/aar-draft.json",
       "digest": "git-blob:050c3350cb4689ec9d096e73a353eea09d018042",
       "commit": "c766858863c57850920d4b1182467c401da2a033"
+    },
+    {
+      "path": "shadow-runs/2026-12-18/editorial/source-read-receipts.json",
+      "digest": "git-blob:987044f73019d2df13885f65f3f43361c1a587ec",
+      "commit": "bc6d10a2b4918e87bdd431cb27089baf4550364f"
+    },
+    {
+      "path": "shadow-runs/2026-12-18/execution/aar-draft.json",
+      "digest": "git-blob:f19f39ebe86c4bbfea817797d3ce0e4aea789ec4",
+      "commit": "3ab8c7935f165b41bf13811373e9016ca4af6b26"
     }
   ],
   "pending_stage": "MEDIA_QUALIFICATION",
-  "next_concrete_action": "Qualify two additional distinct original video publishers from saved discovery candidates (six reviewed candidate pool), at least one low promotion risk, then protected preseal. Reuse original verified durations. Review podcast source eligibility/timecode and current story/topic novelty; preserve exact native playback. Complete 2/2/2 and one Agent Skills before staging and legal image dispatch. No blind retry or duplicate work.",
+  "next_concrete_action": "Resume saved checkpoint on next eligible existing Guard/Monitor check, no recursive monitor dispatch. Use new native video publishers with complete transcript/AV and signed out advancement; saved 91-source sweep and 30 searches are complete; do not repeat. Verify protected preseal only when qualification pool exists; resolve podcast timecode and article lanes. No image dispatch before staged verified reader at eligible 21:15 CT+; preserve Dec17 selector, assets and all gates.",
   "workflow_id": null,
   "workflow_attempt": null,
   "live_state": {
@@ -196,6 +206,30 @@
         "playback": "actual start, advancing and terminal state",
         "status": "pending protected signature and medium promotional risk review"
       }
+    ],
+    "excluded_additional": [
+      {
+        "id": "agenticpod-108",
+        "seconds": 260,
+        "playback": "FAIL_0_seconds_readyState_0",
+        "full_transcript": true
+      },
+      {
+        "id": "aiskimiq-2026-12-17",
+        "seconds": 496.56,
+        "listed": 516,
+        "last_transcript_timecode": 508,
+        "playback": "ADVANCED_BUT_EXCLUDED_TIME_MISMATCH"
+      },
+      {
+        "id": "agenticpod-109",
+        "reason": "PROMOTIONAL_RISK"
+      },
+      {
+        "id": "paperdive-318-as-video",
+        "seconds": 1329.2,
+        "reason": "EXCEEDS_20MIN"
+      }
     ]
   },
   "monitor_handoff": {
@@ -212,10 +246,10 @@
     "shadow_sha": "cb7c8060a5ae181f486d0d1045d8c8ddc8ab22e0"
   },
   "monitor_resume": {
-    "at_utc": "2026-12-18T02:32:32Z",
+    "at_utc": "2026-12-18T02:35:53Z",
     "owner": "monitor-20261218T0215Z",
-    "state": "CONTINUING_MEDIA_QUALIFICATION",
-    "reason": "Native aviation video ended at measured duration; two original podcasts advanced and seven prior media records checked, no exact reuse. No protected video PASS or sealed bundle.",
+    "state": "DURABLE_CONTINUATION_REQUIRED",
+    "reason": "Actual candidate evidence and failed media exclusions saved, no protected video PASS. Do not repeat deterministic failures without changed evidence.",
     "reader_staged": false,
     "image_dispatch_eligible": false
   },
@@ -223,5 +257,11 @@
     "observed_at": "2026-12-17T20:30:08-06:00",
     "ref": "consolidation/v1/2026-12-18/evening.json",
     "commit": "592f59580370b4c9f35a74e7a2eef137c856f85e"
+  },
+  "continuation": {
+    "reason": "Bounded monitor invocation; release production ownership after readback, next existing eligible check resumes first missing media qualification",
+    "deadline_contract": "DEC17.md",
+    "prepared_at": "2026-12-18T02:35:53Z",
+    "dispatch_self": false
   }
 }
