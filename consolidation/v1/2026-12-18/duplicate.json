@@ -1,0 +1,28 @@
+{
+  "schema_version": "six-task-transition-duplicate-v1",
+  "edition_date": "2026-12-18",
+  "observed_at": "2026-12-18T03:57:24Z",
+  "classification": "duplicate_dispatch_race_no_competing_write",
+  "staged_revision": {
+    "source_commit_sha": "df6510761aa69a4f9c1c2308dc2c121fdf801435",
+    "bundle_sha256": "63fb4e56dc98c9bac05fbe98d9d093f3ce71a3d52afbf9e6959a72035a1be2b7",
+    "image_job_sha256": "24650eeb141627eafab8048dc7bff7f4054b09256f9d1cc3afb4f3be2371bea8"
+  },
+  "evidence": {
+    "reader_staged_at": "2026-12-18T03:52:45.855Z",
+    "native_worker_claimed_at": "2026-12-18T03:53:50.000Z",
+    "later_dispatch_readback_observed_by": "2026-12-18T03:54:10Z",
+    "worker_phase_at_collision": "GENERATING",
+    "accepted_images_at_collision": 0
+  },
+  "outcome": {
+    "concurrent_invocation_detected_active_native_lease": true,
+    "competing_writes": false,
+    "competing_binary_uploads": false,
+    "active_worker_preserved": true,
+    "public_activation_attempted": false,
+    "production_impact": "none"
+  },
+  "corrective_action": "Immediately before any delayed-image signal, re-read the native worker state as well as the production lease, image job, index and automation run state. Treat any active native lease as conclusive ownership and do not signal again.",
+  "privacy": "No private prompts, task identifiers or private report data recorded."
+}
