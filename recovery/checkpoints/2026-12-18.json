@@ -2,13 +2,13 @@
   "schema_version": "daily-compiler-checkpoint-v1",
   "cycle_date": "2026-12-17",
   "edition_date": "2026-12-18",
-  "execution_id": "monitor-20261218T0215Z",
-  "owner": "monitor-20261218T0215Z",
-  "shadow_sha": "3ab8c7935f165b41bf13811373e9016ca4af6b26",
-  "heartbeat_utc": "2026-12-18T02:35:53Z",
+  "execution_id": "f67b1eff-8cc0-468f-b8a1-b12d4da99890",
+  "owner": "monitor-user-20261218T0300Z",
+  "shadow_sha": "14116c3962a11a0e87893cb64923ef33a77c91fb",
+  "heartbeat_utc": "2026-12-18T03:01:35.000Z",
   "lease": {
-    "blob_sha": "e29780830f842bfddad30969b37ece0116b0b80d",
-    "until": "2026-12-18T02:47:12.000Z"
+    "blob_sha": "2de1d3aac0881bae61670456c981b454221132c2",
+    "until": "2026-12-18T03:14:43.000Z"
   },
   "completed_paths": [
     {
@@ -80,10 +80,20 @@
       "path": "shadow-runs/2026-12-18/execution/aar-draft.json",
       "digest": "git-blob:f19f39ebe86c4bbfea817797d3ce0e4aea789ec4",
       "commit": "3ab8c7935f165b41bf13811373e9016ca4af6b26"
+    },
+    {
+      "path": "shadow-runs/2026-12-18/editorial/preseal-video-request.json",
+      "digest": "commit:021da18c2812bd44cca427f3b7f184b17139d7b8",
+      "commit": "021da18c2812bd44cca427f3b7f184b17139d7b8"
+    },
+    {
+      "path": "shadow-runs/2026-12-18/compiler-state.json",
+      "digest": "commit:14116c3962a11a0e87893cb64923ef33a77c91fb",
+      "commit": "14116c3962a11a0e87893cb64923ef33a77c91fb"
     }
   ],
-  "pending_stage": "MEDIA_QUALIFICATION",
-  "next_concrete_action": "Resume saved checkpoint on next eligible existing Guard/Monitor check, no recursive monitor dispatch. Use new native video publishers with complete transcript/AV and signed out advancement; saved 91-source sweep and 30 searches are complete; do not repeat. Verify protected preseal only when qualification pool exists; resolve podcast timecode and article lanes. No image dispatch before staged verified reader at eligible 21:15 CT+; preserve Dec17 selector, assets and all gates.",
+  "pending_stage": "PRESEAL_REQUEST_SAVED",
+  "next_concrete_action": "Check exact head 14116c3962a11a0e87893cb64923ef33a77c91fb for bundle-ready-signal and protected receipt. Research state initially absent, now initialized. Do not submit duplicate request. PBS direct rendition passed prior cycle only. Confirm all three current results before selection.",
   "workflow_id": null,
   "workflow_attempt": null,
   "live_state": {
@@ -246,10 +256,9 @@
     "shadow_sha": "cb7c8060a5ae181f486d0d1045d8c8ddc8ab22e0"
   },
   "monitor_resume": {
-    "at_utc": "2026-12-18T02:35:53Z",
-    "owner": "monitor-20261218T0215Z",
-    "state": "DURABLE_CONTINUATION_REQUIRED",
-    "reason": "Actual candidate evidence and failed media exclusions saved, no protected video PASS. Do not repeat deterministic failures without changed evidence.",
+    "at_utc": "2026-12-18T03:01:35.000Z",
+    "owner": "monitor-user-20261218T0300Z",
+    "state": "PRESEAL_REQUEST_SAVED",
     "reader_staged": false,
     "image_dispatch_eligible": false
   },
@@ -259,9 +268,7 @@
     "commit": "592f59580370b4c9f35a74e7a2eef137c856f85e"
   },
   "continuation": {
-    "reason": "Bounded monitor invocation; release production ownership after readback, next existing eligible check resumes first missing media qualification",
-    "deadline_contract": "DEC17.md",
-    "prepared_at": "2026-12-18T02:35:53Z",
+    "reason": "Check exact head 14116c3962a11a0e87893cb64923ef33a77c91fb for bundle-ready-signal and protected receipt. Research state initially absent, now initialized. Do not submit duplicate request. PBS direct rendition passed prior cycle only. Confirm all three current results before selection.",
     "dispatch_self": false
   }
 }
