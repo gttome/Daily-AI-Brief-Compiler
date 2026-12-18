@@ -5,10 +5,11 @@
   "execution_id": "primary-20261218T011942Z-6ac98684",
   "owner": "primary-20261218T012200Z-6ac98684",
   "shadow_sha": "cb7c8060a5ae181f486d0d1045d8c8ddc8ab22e0",
-  "heartbeat_utc": "2026-12-18T01:42:05.000Z",
+  "heartbeat_utc": "2026-12-18T01:42:55.000Z",
   "lease": {
-    "blob_sha": "c6dfc4eeccb7cebadda1cfe4a6c903490ce4c82d",
-    "until": "2026-12-18T01:58:00.000Z"
+    "blob_sha": "33150b95133ddd97613844c4e638bb1477876048",
+    "until": "2026-12-18T01:42:40.000Z",
+    "released_by": "primary-20261218T012200Z-6ac98684"
   },
   "completed_paths": [
     {
@@ -37,8 +38,8 @@
       "digest": "commit:40c980a94825f32740b5e97be0a7a005f2a64a1f"
     }
   ],
-  "pending_stage": "MINUTE_22_CONTINUATION_SAVED",
-  "next_concrete_action": "Dispatch the existing Monitor by minute 25 and release the production lease without waiting for CI. Monitor resumes exact continuation cb7c8060.",
+  "pending_stage": "HANDED_OFF_TO_EXISTING_MONITOR",
+  "next_concrete_action": "Existing Monitor must claim ownership, resume continuation cb7c8060, finish full non-news media qualification and remaining protected gates, and activate Sites only after six approved images.",
   "workflow_id": null,
   "workflow_attempt": null,
   "live_state": {
@@ -101,5 +102,13 @@
         "full_av_pass": false
       }
     ]
+  },
+  "monitor_handoff": {
+    "automation_id": "Automation_c174373f53d081918a6d9a6e0c2c0cbb",
+    "continuation_path": "shadow-runs/2026-12-18/execution/primary-continuation.json",
+    "continuation_commit": "cb7c8060a5ae181f486d0d1045d8c8ddc8ab22e0",
+    "dispatch_requested_at_utc": "2026-12-18T01:42:55.000Z",
+    "dispatch_result": "pending_tool_call",
+    "wait_for_ci": false
   }
 }
