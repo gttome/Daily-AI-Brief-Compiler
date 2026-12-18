@@ -1,0 +1,50 @@
+{
+  "schema_version": "daily-compiler-recovery-v1",
+  "edition_date": "2026-12-18",
+  "cycle_date": "2026-12-17",
+  "recorded_at": "2026-12-18T04:26:22Z",
+  "result": "REPORTING_ONLY_RECOVERY_CURRENT_CYCLE_VERIFIED_PUBLIC_RELEASE",
+  "protected_main_commit": "7d876964b099ad8b58f6f33c6849ecbe90979b1c",
+  "aar_path": "daily/2026-12-17/combined.json",
+  "reporting_recovery_incidents": [
+    {
+      "workflow": "daily-operations-report",
+      "run_id": 50223899025,
+      "attempt": 1,
+      "job_id": 154897700987,
+      "source_commit": "7d876964b099ad8b58f6f33c6849ecbe90979b1c",
+      "branch": "main",
+      "failed_step": "Reconcile previous 14 cycles without publication triggers",
+      "original_diagnostic": "Non-fast-forward push to operations-reports, fetch first; generated local commit 31e1f5904 was not pushed.",
+      "failure_at": "2026-12-18T04:21:18Z",
+      "detected_at": "2026-12-18T04:21:50Z",
+      "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/50223899025",
+      "status": "CURRENT_CYCLE_REPORT_RECONCILED_NO_PUBLICATION_RETRY",
+      "publication_blocker": false,
+      "ownership": "Existing compiler and image worker complete; matching production lease claimed after release, no Drive access for this incident.",
+      "repair": {
+        "storage_commit": "e8413d29f8185e0c5c3cc55b1fd715de8af6e472",
+        "aar_json_commit": "adada57440182eb807c7c394368c1b911174c3e7",
+        "aar_md_commit": "4a6abd2dd6e79dbca2982deef1ac3f4721892050",
+        "readback_verified": true,
+        "no_force_push": true,
+        "reruns": 0,
+        "paid_services": false,
+        "drive_writes": false
+      },
+      "live_check": {
+        "edition_date": "2026-12-18",
+        "history": "a6351c2e75eec571c99ce350f06052611a637a50",
+        "selector_commit": "5d67cb76e6885c2c8aded4c82089da0613cfa9d0",
+        "sequence": 8,
+        "exact_bytes_passed": 31,
+        "exact_bytes_expected": 31,
+        "images_sha256_match": 6,
+        "protected_image_contexts_passed": 24,
+        "release_run": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/50222102927",
+        "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-18/"
+      },
+      "next_action": "Existing reporting path must reconcile historical evidence on its next eligible check using current head without publication triggers; preserve new final-evidence fields. Remaining feature checks 18 partial/17 unverified. Do not retry failed older report run."
+    }
+  ]
+}
