@@ -2527,7 +2527,7 @@
         "final_snapshot_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/a6351c2e75eec571c99ce350f06052611a637a50/site/data/watchlist.json",
         "sealed_bundle_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/df6510761aa69a4f9c1c2308dc2c121fdf801435/shadow-runs/2026-12-18/edition-bundle.json",
         "result": "CONFIRMED_FAIL: exactly one backward updated_at among 82 retained topics; other current evidence preserved. Original source date and observation date must not overwrite the Watchlist update date.",
-        "repair_status": "Narrow source correction opened in existing protected PR; normal validation queued. Current released revision unchanged; no historical activation or trial-pass claim.",
+        "repair_status": "PROTECTED_SOURCE_FIXED: exact PR validation success, merged protected main and new code/test bytes read back. Current Dec18 live selector unchanged; historical release defect remains open pending narrow Sites correction or next verified revision; no claim of live retest pass.",
         "follow_up_owner": "Primary and Monitor through current protected Sites recovery path; no duplicate producer or direct history edit.",
         "root_cause": "compiler/reader-adapter.mjs adaptWatchTopic sets current.updated_at from evidence publication date and then overwrites previous material update for carried-forward topics.",
         "protected_correction": {
@@ -2535,7 +2535,7 @@
           "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/pull/602",
           "head": "3434ae7897b87752b6801c79274fa7a7dffe559e",
           "validation_run": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/50391477583",
-          "validation_status": "QUEUED",
+          "validation_status": "SUCCESS",
           "observed_at": "2026-12-18T21:25:07Z",
           "local_test": {
             "environment": "Isolated local Node.js v24.24.0, protected source modules and concrete immutable input records",
@@ -2543,7 +2543,13 @@
             "after": "PASS last material update equals prior, source publication date remains 2026-12-15, two Dec18 evidence observations and 82/82 topic identities preserved",
             "added_test": "Existing watchlist-history-continuity test extended; syntax checked; full suite awaiting protected validation."
           },
-          "next": "Recheck exact head protected validation, merge only approved passing checks; then next unlocked edition and any separately authorized narrow Sites correction must be verified live. No reactivation of known good reader or duplicate image generation."
+          "next": "Retest next unlocked edition against the immediately preceding published topic snapshot, and coordinate any eligible narrow current-edition correction through existing Sites delivery and private vault path. Do not use old Pages correction workflow or repeat production.",
+          "verified_at": "2026-12-18T21:26:46Z",
+          "merge_commit": "82294bc8607aae1bfaebb07762677644b88aa829",
+          "protected_main_exact_code_readback": true,
+          "protected_main_exact_test_readback": true,
+          "live_selector_unchanged": true,
+          "live_correction_verified": false
         }
       }
     },
