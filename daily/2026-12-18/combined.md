@@ -1,12 +1,12 @@
 **🟨 RELEASE PARTIAL**
-**TOP 10 PARTIAL** · **🟨 COMPILER UNVERIFIED** · **🟦 IMAGES 6/6 RELEASED** · **🟨 VISUAL QA NOT YET VERIFIED**
+**TOP 10 PARTIAL** · **🟨 COMPILER UNVERIFIED** · **🟦 IMAGES 6/6 RELEASED** · **🟪 VISUAL QA 24/24 PASS**
 
 # Daily AI Brief — Unified Production After-Action Report
 **Edition:** December 19, 2026 · **Production evening:** 2026-12-18 · **Timezone:** America/Chicago
 **Primary public reader:** [Open 2026-12-19 Brief](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-19/) · **Repository:** [Daily-AI-Brief-Compiler](https://github.com/gttome/Daily-AI-Brief-Compiler)
 
 > **IMPORTANT — VERIFIED PRODUCTION RESULT**
-> **Executive release result: PARTIAL.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **INVALID**. Compiler public status: **NOT VERIFIED**. Image release: **RELEASED_VERIFIED**. Direct 24-context visual quality: **not yet evidenced**. Autonomous completion: **FAIL_OWNER_RECOVERY**. Missing evidence must not be promoted to a success claim.
+> **Executive release result: PARTIAL.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **INVALID**. Compiler public status: **NOT VERIFIED**. Image release: **RELEASED_VERIFIED**. Direct 24-context visual quality: **24/24 PASS**. Autonomous completion: **FAIL_OWNER_RECOVERY**. Missing evidence must not be promoted to a success claim.
 
 **🕒 Production stage durations:** **Top 10 35m 46s** · **Compiler final seal window 63m 59s** · **Premium Images Not independently recorded** (evidence-bounded elapsed times; the start/end events differ).
 
@@ -19,7 +19,7 @@
 Compiler final seal window: 63m 59s. Compiler state start to public verification: 259m 45s. Initial execution start not established; final seal window is not total runtime.
 Image capability route preflight: NOT OBSERVED; scheduler origin remains UNPROVEN.
 Image efficiency: Unknown/6 first-pass accepts; Unknown total attempts. Approved prospective efficiency target: at least 4/6 first-pass and no more than 8 total attempts, strictly advisory, with unchanged quality floor.
-Image review completed: Not recorded; review-record commit: Not recorded; protected review merge: Not recorded.
+Image review completed: 2026-12-19T06:04:29.918Z; review-record commit: 2026-12-19T06:06:07.000Z; protected review merge: 2026-12-19T06:07:50.000Z.
 Eligible source indexes: 481; editorial inspections reported: 353 (73.4%); inaccessible in editorial audit: 78; explicitly unreviewed IDs: 50; unclassified editorial IDs: 0. Automated index parsing is separate from editorial inspection and cannot substantiate exhaustive freshness claims.
 
 Registered video sources: 91; attempted this edition: 91; unattempted: 0; enabled: 91; qualification-only: 0; sources yielding candidate URLs: 0. Status: REPORTED_ALL_ATTEMPTED. Attempt evidence is not automatic proof of source-content review or playback.
@@ -127,7 +127,7 @@ One edition at a time. Missing evidence is not zero. Trend claims require compar
 | Native image generation attempts | **Not reported** | Image worker AAR; no estimation |
 | Rejected candidates | **Not reported** | Image worker AAR |
 | Final worker checkpoint reconciliation | **MISMATCH** | Oct25+ verifies exact generation count, per-story attempts, six accepted story/image/hash bindings and final release |
-| Saved visual contexts | **Unverified** | Dated/permanent desktop/mobile review |
+| Saved visual contexts | **24 / 24 PASS** | Dated/permanent desktop/mobile review |
 | Public SHA-256 checks | **45** | Image release receipt |
 | October 8 immutable history | **17 / 17** | Independent content-preservation checks |
 | **Owner-reported weekly Work usage for this run** | **Not reported** | No per-cycle usage supplied |
@@ -149,7 +149,7 @@ flowchart TD
   classDef done fill:#dff6eb,color:#165c39,stroke:#168052,stroke-width:2px
   classDef uncertain fill:#fef3c7,color:#804c14,stroke:#d99412,stroke-width:2px
   class A,B,C,D uncertain
-  class E,F,G uncertain
+  class E,F,G done
   class T uncertain
 ```
 
@@ -329,34 +329,34 @@ First-export margins measured: 0/6. Margin failures: Unknown.
 
 ## Per-context live image findings
 
-Live image hashes verified: 6 / 6. Contexts: 0 passed, 0 issue(s), 24 gap(s) out of 24. Capture is not semantic inspection.
+Live image hashes verified: 6 / 6. Contexts: 24 passed, 0 issue(s), 0 gap(s) out of 24. Capture is not semantic inspection.
 
 | Exact target | Result | Finding or gap |
 |---|---|---|
-| dec19-helium-cost:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec19-helium-cost:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec19-helium-cost:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec19-helium-cost:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec19-score-audit:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec19-score-audit:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec19-score-audit:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec19-score-audit:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec19-spoken-draft:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec19-spoken-draft:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec19-spoken-draft:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec19-spoken-draft:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec19-parallel-brief:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec19-parallel-brief:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec19-parallel-brief:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec19-parallel-brief:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec19-break-review:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec19-break-review:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec19-break-review:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec19-break-review:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec19-quote-skill:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec19-quote-skill:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec19-quote-skill:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec19-quote-skill:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec19-helium-cost:dated_brief:desktop | PASS | I can see the copper stitches along the rising receipt in the desktop dated brief capture. All four labels fit above the enlargement control. |
+| dec19-helium-cost:dated_brief:mobile | PASS | I can see the copper stitches along the rising receipt in the mobile dated brief capture. All four labels fit above the enlargement control. |
+| dec19-helium-cost:permanent_story:desktop | PASS | I can see the copper stitches along the rising receipt in the desktop permanent story capture. All four labels fit above the enlargement control. |
+| dec19-helium-cost:permanent_story:mobile | PASS | I can see the copper stitches along the rising receipt in the mobile permanent story capture. All four labels fit above the enlargement control. |
+| dec19-score-audit:dated_brief:desktop | PASS | I can see the orange disc beside the square opening in the desktop dated brief capture. All four labels fit above the enlargement control. |
+| dec19-score-audit:dated_brief:mobile | PASS | I can see the orange disc beside the square opening in the mobile dated brief capture. All four labels fit above the enlargement control. |
+| dec19-score-audit:permanent_story:desktop | PASS | I can see the orange disc beside the square opening in the desktop permanent story capture. All four labels fit above the enlargement control. |
+| dec19-score-audit:permanent_story:mobile | PASS | I can see the orange disc beside the square opening in the mobile permanent story capture. All four labels fit above the enlargement control. |
+| dec19-spoken-draft:dated_brief:desktop | PASS | I can see the solid dot under the pencil on the right in the desktop dated brief capture. All four labels fit above the enlargement control. |
+| dec19-spoken-draft:dated_brief:mobile | PASS | I can see the solid dot under the pencil on the right in the mobile dated brief capture. All four labels fit above the enlargement control. |
+| dec19-spoken-draft:permanent_story:desktop | PASS | I can see the solid dot under the pencil on the right in the desktop permanent story capture. All four labels fit above the enlargement control. |
+| dec19-spoken-draft:permanent_story:mobile | PASS | I can see the solid dot under the pencil on the right in the mobile permanent story capture. All four labels fit above the enlargement control. |
+| dec19-parallel-brief:dated_brief:desktop | PASS | I can see the round mark on the bottom browser window in the desktop dated brief capture. All four labels fit above the enlargement control. |
+| dec19-parallel-brief:dated_brief:mobile | PASS | I can see the round mark on the bottom browser window in the mobile dated brief capture. All four labels fit above the enlargement control. |
+| dec19-parallel-brief:permanent_story:desktop | PASS | I can see the round mark on the bottom browser window in the desktop permanent story capture. All four labels fit above the enlargement control. |
+| dec19-parallel-brief:permanent_story:mobile | PASS | I can see the round mark on the bottom browser window in the mobile permanent story capture. All four labels fit above the enlargement control. |
+| dec19-break-review:dated_brief:desktop | PASS | I can see the empty dotted outline at lower right in the desktop dated brief capture. All four labels fit above the enlargement control. |
+| dec19-break-review:dated_brief:mobile | PASS | I can see the empty dotted outline at lower right in the mobile dated brief capture. All four labels fit above the enlargement control. |
+| dec19-break-review:permanent_story:desktop | PASS | I can see the empty dotted outline at lower right in the desktop permanent story capture. All four labels fit above the enlargement control. |
+| dec19-break-review:permanent_story:mobile | PASS | I can see the empty dotted outline at lower right in the mobile permanent story capture. All four labels fit above the enlargement control. |
+| dec19-quote-skill:dated_brief:desktop | PASS | I can see the cord from the upright tag to the tray on the right in the desktop dated brief capture. All four labels fit above the enlargement control. |
+| dec19-quote-skill:dated_brief:mobile | PASS | I can see the cord from the upright tag to the tray on the right in the mobile dated brief capture. All four labels fit above the enlargement control. |
+| dec19-quote-skill:permanent_story:desktop | PASS | I can see the cord from the upright tag to the tray on the right in the desktop permanent story capture. All four labels fit above the enlargement control. |
+| dec19-quote-skill:permanent_story:mobile | PASS | I can see the cord from the upright tag to the tray on the right in the mobile permanent story capture. All four labels fit above the enlargement control. |
 
 
 ## Track 1 — Compiler
@@ -429,7 +429,7 @@ Live image hashes verified: 6 / 6. Contexts: 0 passed, 0 issue(s), 24 gap(s) out
 | Accepted-image Git hash bindings | ✅ |
 | Six live PNGs | 6/6 |
 | Dated/permanent story placements | 12/12 recorded in release evidence |
-| Desktop/mobile visual inspection | Not verified |
+| Desktop/mobile visual inspection | 24/24 PASS |
 | Historical Oct 8 integrity | 17/17 |
 
 ### Published premium illustrations
@@ -477,7 +477,7 @@ No image-stage correction receipts were available for this cycle.
 - Runs: last failure https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/50444099490; verified Not recorded.
 - Usage: Compiler Not recorded; Top 10 Not recorded. Image usage and component outcomes are reported in their existing lanes.
 - Final staged Pages budget: OVER_BUDGET · 1009564104 of 970000000 bytes.
-- Saved-pixel image detail / comparison evidence: NOT_RECORDED.
+- Saved-pixel image detail / comparison evidence: RECORDED_CHECK_VALIDATED_IMAGE_SECTION.
 - Largest audio assets: briefs/2026-12-19/audio/f43046fd20d4c2dce2adec64.mp3 (8059820 bytes), briefs/2026-12-15/audio/d50428d91f74036384f7e8aa.mp3 (7924460 bytes), briefs/2026-12-13/audio/89c0609fa748e75711c6558d.mp3 (6108284 bytes), briefs/2026-12-10/audio/mazda-podcast/podcast.mp3 (6049062 bytes), briefs/2026-12-14/audio/ab8d7047f2b5457a183e0688.mp3 (6005324 bytes), briefs/2026-12-11/audio/50532e3a876ae116c60929c7.mp3 (5978540 bytes), briefs/2026-12-10/audio/674f53c646788af1f8ced84a.mp3 (5852252 bytes), briefs/2026-12-12/audio/15b0ecf518b0bf1a7b9582f7.mp3 (5845484 bytes)
 
 ### Article candidate yield and publisher rotation
@@ -542,13 +542,13 @@ No image-stage correction receipts were available for this cycle.
 | Compiler compile receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-19/shadow-runs/2026-12-19/compiler/compile-receipt.json) |
 | Compiler public integrity | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-19/shadow-runs/2026-12-19/compiler/postpublish-integrity.json) |
 | Image release receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow-pages-history/site/image-jobs/2026-12-19/release.json) |
-| Image review | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-19/reviews/live/image-element24/semantic-reviews.json) |
+| Image review | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-19/reviews/live/semantic-pixel-review.json) |
 | Original image AAR | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-19/reviews/after-action.json) |
 | Independent Sites final byte verification and reporting recovery | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/recovery/2026-12-19.json) |
 | Observed editorial index retries | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-19/shadow-runs/2026-12-19/editorial/source-item-retries.json) |
 | Published player playback receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-19/shadow-runs/2026-12-19/compiler/postpublish-video-playback.json) |
-| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/29d7face6223f0489dd6a0201c02aaf6665f4bd0/signals/ai-topic-top10/2026-12-18.json) |
-| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/29d7face6223f0489dd6a0201c02aaf6665f4bd0/signals/ai-topic-top10/2026-12-18.aar.json) |
+| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/e8de7d7333a2f94d5d79caa362a7ff2c3000509e/signals/ai-topic-top10/2026-12-18.json) |
+| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/e8de7d7333a2f94d5d79caa362a7ff2c3000509e/signals/ai-topic-top10/2026-12-18.aar.json) |
 | Compiler Top 10 input snapshot | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-19/shadow-runs/2026-12-19/editorial/trend-input.json) |
 | Top 10 article/video/podcast search coverage | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-19/shadow-runs/2026-12-19/editorial/trend-search-coverage.json) |
 
@@ -1212,10 +1212,18 @@ Total rejected: 4; unclassified: 1. A rejected attempt can have several defect c
 
 ### Useful image detail and recent artwork comparisons
 
-Review evidence: **NOT_RECORDED**. Stories reviewed: Not recorded; exact earlier-image comparisons: Not recorded. Owner feedback: **UNKNOWN**.
+Review evidence: **RECORDED**. Stories reviewed: 6; exact earlier-image comparisons: 6. Owner feedback: **UNKNOWN**.
 
 | Story | Useful internal detail | Text architecture | Closest earlier image | Recorded assessment |
 |---|---|---|---|---|
+| dec19-helium-cost | The copper stitches along the rising receipt. The stitches represent repairs that take time before a change survives review. Count that time when comparing the cost of changes you keep. Google reports internal results. The cost comparison used medium thinking and the fastest coding turns used the higher xhigh setting. | Serif labels follow the roll and mark the tray separately. | 2026-12-18 / dec18-robot-horizon: Shared engraved lens detail, now embedded in a stitched diagonal. Compared with the earlier engraved carton detail, this composition uses the copper stitches along the rising receipt as its distinguishing feature. | inconclusive |
+| dec19-score-audit | The orange disc beside the square opening. The round answer catches at the square filter. A grader can reject good work for a missing word. Investigate the separate timeout on its own. The authors chose examples to illustrate failure modes. Their audit does not estimate how often each failure occurs across all benchmark tasks. | Reversed type sits above the aperture. The timer has a separate caption. | 2026-12-18 / dec18-trace-evidence: Shared geometric mismatch, now a thick relief aperture with a separate timer. Compared with the earlier vector part transfer, this composition uses the orange disc beside the square opening as its distinguishing feature. | inconclusive |
+| dec19-spoken-draft | The solid dot under the pencil on the right. The pencil fills in the circle on the right. Check whether a tentative suggestion turned into a commitment before you send the message. The beta excludes Team and Enterprise accounts. The publisher reports feature availability and gives examples without measuring time saved. | Bold type flanks the microphone, with the date check under both calendars. | 2026-12-18 / dec18-trace-evidence: Shared navy contour drawing and linked geometric objects, now forked around two calendar grids. Compared with the earlier vector part transfer, this composition uses the solid dot under the pencil on the right as its distinguishing feature. | inconclusive |
+| dec19-parallel-brief | The round mark on the bottom browser window. The chart and model carry the calendar’s triangular mark. The web page lacks it. Check each draft when an instruction changes. The publisher demonstrates a research system. Playground access and partner API access differ. The proposed correction test is an editorial exercise. | Large aligned nouns sit to the left of each output shape. | 2026-12-18 / dec18-word-redlines: Shared three-tier text arrangement, now aligned with distinct output silhouettes. Compared with the earlier serif clause cutout, this composition uses the round mark on the bottom browser window as its distinguishing feature. | inconclusive |
+| dec19-break-review | The empty dotted outline at lower right. The lens shows two matching corners. The dotted outline marks an absent record. Keep that case open until someone checks the evidence. This joint customer account provides no independent error rate, baseline review time or count of issues resolved without correction. | Four serif labels identify the pile, lens, pair and empty footprint. | 2026-12-18 / dec18-robot-horizon: Shared optical enlargement, now centered over flat loose papers. Compared with the earlier engraved carton detail, this composition uses the empty dotted outline at lower right as its distinguishing feature. | inconclusive |
+| dec19-quote-skill | The cord from the upright tag to the tray on the right. The cord ends in the manager’s tray. The skill can flag the quote for a decision. A manager still has to decide whether to approve it. The December 15 release requires Claude Team or Enterprise and the relevant Salesforce license. The exercise uses fictional prices and grants no authority to issue a quote. | Black type on tags and signs marks the boundary and destination. | 2026-12-18 / dec18-mac-draft: Shared physical stop and price tags, now tied to a tray by a cord. Compared with the earlier miniature parcel conveyor, this composition uses the cord from the upright tag to the tray on the right as its distinguishing feature. | inconclusive |
+
+The rising stitched receipt and overhead records both use lenses. The receipt follows a diagonal tear while the records spread around a large central lens. The aperture, forked microphone, stacked proofs and desk routing remain distinct at 320 pixels in grayscale.
 
 These are source-bound reviewer observations, not computer-vision scores, an independent source audit or owner artwork approval. Missing evidence remains unknown. See the original image AAR for exact PNG hashes, source-claim references, mobile notes and prior-image links.
 
@@ -1228,7 +1236,7 @@ These are source-bound reviewer observations, not computer-vision scores, an ind
 | 2026-12-16 | NOT_RECORDED | Not recorded | Not recorded | UNKNOWN |
 | 2026-12-17 | NOT_RECORDED | Not recorded | Not recorded | UNKNOWN |
 | 2026-12-18 | NOT_RECORDED | Not recorded | Not recorded | UNKNOWN |
-| 2026-12-19 | NOT_RECORDED | Not recorded | Not recorded | UNKNOWN |
+| 2026-12-19 | RECORDED | 6 | 6 | UNKNOWN |
 
 Compare the next three genuinely eligible editions; these observations do not establish a causal improvement or create a publication gate.
 
