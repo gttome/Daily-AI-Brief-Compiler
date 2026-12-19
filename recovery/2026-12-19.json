@@ -1,0 +1,53 @@
+{
+  "schema_version": "daily-compiler-recovery-v1",
+  "edition_date": "2026-12-19",
+  "cycle_date": "2026-12-18",
+  "recorded_at": "2026-12-19T02:28:56Z",
+  "result": "RECOVERY_CHECKPOINT_SAVED_EDITORIAL_AND_MEDIA_GATES_OPEN",
+  "protected_main_commit": "78d9f45d683a179acca2929aee748b3dbc344ed7",
+  "production_recovery_incidents": [
+    {
+      "id": "d19-primary-incomplete-before-selection",
+      "detected_at": "2026-12-19T02:15:03Z",
+      "primary_completed_at": "2026-12-19T01:27:48Z",
+      "diagnostic": "Primary ended without executing saved 30 topic-format searches or sealed selections. Recovery Guard completed 30 actual searches at 01:32:50Z, 18 discovery leads and 12 no candidate. Primary and Guard were idle before monitor claimed exact existing production lease. No confirmed failed workflow to retry.",
+      "fallback_intervention_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/consolidation/v1/2026-12-19/fallback-guard.json",
+      "publication_blocker": "EDITORIAL_AND_SIGNED_OUT_MEDIA_GATES_NOT_COMPLETE",
+      "repair": {
+        "source_plan_blob": "e38b260c0479d85de70e57de57986923fce70849",
+        "source_receipt_commit": "24b1673283a9a49bb796f78f88db0ae68b75548a",
+        "source_receipt_blob": "11af5de4bc68a36f5929aa355557b2560d2a80af",
+        "checkpoint_path": "recovery/checkpoints/2026-12-19.json",
+        "pilot_attempts": 21,
+        "substantive_originals": 13,
+        "independent_items": 2,
+        "access_limited_source_shells": 1,
+        "additional_pnas_candidate": "source receipt records results, methods and limitations, not selected",
+        "archive": {
+          "dates": 30,
+          "articles": 180,
+          "podcasts": 60,
+          "videos": 60,
+          "related_permanent_page_checks": 8,
+          "live_revision": "a6351c2e75eec571c99ce350f06052611a637a50"
+        },
+        "watchlist_baseline": {
+          "active": 64,
+          "archived": 18,
+          "candidate_updates": 3
+        },
+        "qualified_signed_out_video_passes": 0,
+        "media_environment": "Two original candidates stalled 0:00. New candidate browser unavailable locally, connected tool unavailable, cloud navigation rejected due to potential unapproved metered cost; no workaround. Publisher transcript evidence for two podcast leads saved but full media qualification remains open.",
+        "readback_verified": true,
+        "no_force_push": true,
+        "reruns": 0,
+        "paid_services": false,
+        "drive_writes": false,
+        "selection_locked": false,
+        "site_activation": false,
+        "image_dispatch": false
+      },
+      "next_action": "Existing eligible compiler/recovery invocations to resume exact checkpoint once authorized no-cost advancing-video validation is available, complete six compliant editorial selections and 2/2 media, Watchlist and seal; dispatch existing image worker only after time and exact staged reader. Preserve current verified D18 release. No duplicate work or paid overflow."
+    }
+  ]
+}
