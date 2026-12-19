@@ -1423,8 +1423,8 @@
     "image_scheduler_origin_attested": false,
     "image_efficiency": {
       "measurement_window": true,
-      "first_pass_accepted": 6,
-      "total_attempts": 6,
+      "first_pass_accepted": null,
+      "total_attempts": null,
       "per_image": null,
       "target_first_pass": 4,
       "target_total_attempts": 8,
@@ -1434,8 +1434,8 @@
     },
     "image_review": {
       "semantic_review_completed_at": "2026-12-18T04:18:19.445802+00:00",
-      "review_record_commit_at": null,
-      "review_merge_at": null
+      "review_record_commit_at": "2026-12-18T04:20:17.000Z",
+      "review_merge_at": "2026-12-18T04:20:17.000Z"
     },
     "usage_percent": null,
     "usage_caveat": "No inferred usage or cost; use independently provided usage evidence only."
@@ -1746,7 +1746,7 @@
       }
     },
     "ranking_basis": "Current exact-event evidence, bounded original-source depth and reader value; heterogeneous sparse attention cannot support a precise popularity order.",
-    "source_commit": "25d0a316736827102a142b1e7a7add89d3298174",
+    "source_commit": "485c0b971ba32a68098dc7fad6ece3dd0c7f9aef",
     "source_blob_sha": "f3c502bc12d0ba17f3a4526f5a731fbf7c356806",
     "report_sha256": "e47c88bbef0a4d48973568a0bcd751911713e751dba49ff14f42f8284b4aee1d",
     "consumed_source_commit": "a3609c07e5e93145bca1a113540994969a36005a",
@@ -1966,7 +1966,7 @@
       },
       "previous_cycle": "2026-12-16",
       "previous_report_sha256": "f2da9c730465db63d47ac814b706776eabebc5188bd5ba4f0b0f1ee0e4925f93",
-      "previous_aar_sha256": "b80f299fcb43830cf75566a00e0902c9abbd6ba1a54d48038e044efee0817ffa",
+      "previous_aar_sha256": "678fb4f9a371524aaaff9a3299b006b6ea670b116d426f54b293de06c5d1f4d4",
       "input_delta_from_previous": {
         "topic_count": 0,
         "validation_resource_count": null,
@@ -2087,16 +2087,14 @@
   "owner_assisted_correction_pr": null,
   "protected_publication_failure_count": 0,
   "latest_publication_health": "READER_STAGED",
-  "provenance_warnings": [
-    "Protected final image closeout and independent direct-byte readback supersede earlier READER_STAGED status for publication. The 45 feature results (10 pass, 18 partial, 17 unverified) remain incomplete. Reporting workflow 50223899025 failed only on concurrent branch push; no deployment retry. Image AAR schema warning and other raw evidence fields retain their original scope until renderer reconciliation."
-  ],
+  "provenance_warnings": [],
   "image_aar_warning": "image_aar:missing_or_inconsistent_source_bound_facts",
-  "worker_closeout_verified": true,
+  "worker_closeout_verified": false,
   "worker_checkpoint_consistency": {
-    "result": "MATCH",
-    "reason": "Exact job, bundle, six accepted hashes and completed release matched protected worker-state; lease RELEASED."
+    "result": "MISMATCH",
+    "reason": "generation_count_or_rejected_count_disagrees_with_aar"
   },
-  "watchlist_title_collisions": 0,
+  "watchlist_title_collisions": null,
   "postpublication_incidents_recorded": null,
   "postpublication_video_corrections_verified": null,
   "editorial_index_retry_counts": {
@@ -2109,8 +2107,8 @@
   "postpublication_video_playback_status": "TWO_PUBLISHED_VIDEOS_PLAYBACK_PASS",
   "image_route_preflight_recorded": false,
   "ci_incomplete_staging_failures_audited": false,
-  "publication_and_visual_complete": true,
-  "compiler_verified": true,
+  "publication_and_visual_complete": false,
+  "compiler_verified": false,
   "images_released": true,
   "visual_24_pass": true,
   "image_count": 6,
@@ -2152,7 +2150,7 @@
     },
     {
       "title": "Image review",
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-18/reviews/live/image-element24/semantic-reviews.json"
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-18/reviews/live/semantic-pixel-review.json"
     },
     {
       "title": "Original image AAR",
@@ -2172,11 +2170,11 @@
     },
     {
       "title": "Top 10 ranked topic report",
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/25d0a316736827102a142b1e7a7add89d3298174/signals/ai-topic-top10/2026-12-17.json"
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/485c0b971ba32a68098dc7fad6ece3dd0c7f9aef/signals/ai-topic-top10/2026-12-17.json"
     },
     {
       "title": "Top 10 run after-action receipt",
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/25d0a316736827102a142b1e7a7add89d3298174/signals/ai-topic-top10/2026-12-17.aar.json"
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/485c0b971ba32a68098dc7fad6ece3dd0c7f9aef/signals/ai-topic-top10/2026-12-17.aar.json"
     },
     {
       "title": "Compiler Top 10 input snapshot",
@@ -2187,73 +2185,7 @@
       "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-18/shadow-runs/2026-12-18/editorial/trend-search-coverage.json"
     }
   ],
-  "sites_final_byte_verification": {
-    "history": "a6351c2e75eec571c99ce350f06052611a637a50",
-    "selector_commit": "5d67cb76e6885c2c8aded4c82089da0613cfa9d0",
-    "sequence": 8,
-    "stage": "final",
-    "checked_at": "2026-12-18 04:18 UTC",
-    "passed": 31,
-    "expected": 31,
-    "proof_scope": "FINAL_SELECTOR_BYTES_ONLY",
-    "release_run": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/50222102927",
-    "dated_url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-18/",
-    "feature_evidence": {
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/daily/2026-12-18/sites-verification.json",
-      "pass": 10,
-      "partial": 18,
-      "unverified": 17,
-      "total": 45
-    },
-    "reporting_recovery": {
-      "run_id": 50223899025,
-      "attempt": 1,
-      "workflow": "daily-operations-report",
-      "job": "reconcile",
-      "failure": "Non-fast-forward operations-reports push after local 94-file reconciliation; concurrent closeout records advanced branch. No remote push from failed job.",
-      "failed_at": "2026-12-18T04:21:18Z",
-      "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/50223899025",
-      "scope": "REPORTING_ONLY; no publication blocker",
-      "disposition": "Reconciled current canonical cycle storage and final/AAR evidence with version checks, preserving partial and unknown findings. No old retry, publication, new job or Drive write.",
-      "remaining": "Generated historical 14-cycle report changes not replayed; reconcile only changed/missing evidence on normal reporting path. Full feature checks remain open."
-    },
-    "monitor_reconciliation": {
-      "observed_at": "2026-12-18T05:25:00Z",
-      "selector_sequence": 8,
-      "live_recheck": "Homepage, dated edition and data/media.json HTTP 200, exact SHA-256 and X-Brief-Revision; seven image grant objects HTTP 200, exact size and SHA-256 including contact sheet. Protected main worker PUBLISHED_COMPLETE and lease RELEASED.",
-      "archive": {
-        "private_owner_only": true,
-        "verified_history": "a6351c2e75eec571c99ce350f06052611a637a50",
-        "verified_packs": 35,
-        "reused_packs": 33,
-        "new_packs": 2,
-        "paths": 4009,
-        "objects": 3466,
-        "external_aliases": 471,
-        "unbroken_verified_marker_chain": true,
-        "missing_final_versions": 0,
-        "provider_free_capacity": null,
-        "proof": "Current marker and snapshot re-downloaded and SHA-256 verified, actual predecessor marker matched, all 35 required pack names and lengths present, two newly added packs have matching provider SHA-256 and original archival owner byte readback; offline verify-only PASS in saved receipt. No duplicate vault transfer."
-      },
-      "storage_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/5bdf289cb8039f44cc9385223c64a4db2e9b0c1e/daily/2026-12-17/storage-sites.json",
-      "rights_trial_receipt": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/3ddff5df168a9e030f9cd9c1598964b0ec5290bc/consolidation/v1/2026-12-18/rights.json",
-      "trial_status": "TRIAL; Dec16/17 already failed, Dec18 known actual Guard fallback and owner-assisted production; formal result not due until 15:00 CT. No retirement. Fully verified first-three streak 0, 3 public final editions; remaining 45-check evidence not inferred.",
-      "runtime_limits": "Actual browser renderer crash during subsequent current Sources UI check; no new mobile/voice/zoom/device or natural completion claim. Provider capacity unknown (no cost authorization).",
-      "formal_trial_assessment": {
-        "status": "FAIL",
-        "assessed_at": "2026-12-18T21:19:55Z",
-        "result_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/858b88cc002f4910302972e9221f46df097b27f3/consolidation/v1/2026-12-18/result.json",
-        "latest_due_dates": [
-          "2026-12-16",
-          "2026-12-17",
-          "2026-12-18"
-        ],
-        "qualifying_streak": 0,
-        "enabled_tasks": 8,
-        "retirement": false
-      }
-    }
-  },
+  "sites_final_byte_verification": null,
   "charts": {
     "schema_version": "daily-ai-brief-aar-charts-v1",
     "edition_date": "2026-12-18",
@@ -2510,48 +2442,7 @@
       "decision_reason": null,
       "carry_reasons": [
         "Prior assessment retained; this edition did not establish a material independent change for this topic."
-      ],
-      "current_live_chronology_retest": {
-        "observed_at": "2026-12-18T21:21:35Z",
-        "scope": "Current live data readback against final and preceding immutable revisions; JSON source request, not a rendered interaction test.",
-        "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/data/watchlist.json",
-        "revision": "a6351c2e75eec571c99ce350f06052611a637a50",
-        "http_status": 200,
-        "topic": "Agent safeguards tailored to the task",
-        "expected": "A carried-forward topic keeps the most recent prior updated_at separately from original evidence publication_date; preserve evidence and don't invent a material change.",
-        "prior_updated_at": "2026-12-17T12:00:00Z",
-        "actual_live_updated_at": "2026-12-15T12:00:00Z",
-        "sealed_bundle_updated_at": "2026-12-17T06:18:44.508Z",
-        "source_publication_date": "2026-12-15",
-        "prior_snapshot_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/ec555cef6e34b0171f7beaaf17ccd18d3c8c9201/site/data/watchlist.json",
-        "final_snapshot_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/a6351c2e75eec571c99ce350f06052611a637a50/site/data/watchlist.json",
-        "sealed_bundle_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/df6510761aa69a4f9c1c2308dc2c121fdf801435/shadow-runs/2026-12-18/edition-bundle.json",
-        "result": "CONFIRMED_FAIL: exactly one backward updated_at among 82 retained topics; other current evidence preserved. Original source date and observation date must not overwrite the Watchlist update date.",
-        "repair_status": "PROTECTED_SOURCE_FIXED: exact PR validation success, merged protected main and new code/test bytes read back. Current Dec18 live selector unchanged; historical release defect remains open pending narrow Sites correction or next verified revision; no claim of live retest pass.",
-        "follow_up_owner": "Primary and Monitor through current protected Sites recovery path; no duplicate producer or direct history edit.",
-        "root_cause": "compiler/reader-adapter.mjs adaptWatchTopic sets current.updated_at from evidence publication date and then overwrites previous material update for carried-forward topics.",
-        "protected_correction": {
-          "pr": 602,
-          "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/pull/602",
-          "head": "3434ae7897b87752b6801c79274fa7a7dffe559e",
-          "validation_run": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/50391477583",
-          "validation_status": "SUCCESS",
-          "observed_at": "2026-12-18T21:25:07Z",
-          "local_test": {
-            "environment": "Isolated local Node.js v24.24.0, protected source modules and concrete immutable input records",
-            "before": "FAIL original exact regression; 2026-12-15T12:00:00Z observed instead of 2026-12-17T12:00:00Z",
-            "after": "PASS last material update equals prior, source publication date remains 2026-12-15, two Dec18 evidence observations and 82/82 topic identities preserved",
-            "added_test": "Existing watchlist-history-continuity test extended; syntax checked; full suite awaiting protected validation."
-          },
-          "next": "Retest next unlocked edition against the immediately preceding published topic snapshot, and coordinate any eligible narrow current-edition correction through existing Sites delivery and private vault path. Do not use old Pages correction workflow or repeat production.",
-          "verified_at": "2026-12-18T21:26:46Z",
-          "merge_commit": "82294bc8607aae1bfaebb07762677644b88aa829",
-          "protected_main_exact_code_readback": true,
-          "protected_main_exact_test_readback": true,
-          "live_selector_unchanged": true,
-          "live_correction_verified": false
-        }
-      }
+      ]
     },
     "pages_budget": {
       "edition_date": "2026-12-18",
@@ -2606,7 +2497,82 @@
         "pass": true
       }
     },
-    "recovery": null,
+    "recovery": {
+      "schema_version": "daily-compiler-recovery-v1",
+      "edition_date": "2026-12-18",
+      "cycle_date": "2026-12-17",
+      "recorded_at": "2026-12-18T04:26:22Z",
+      "result": "REPORTING_ONLY_RECOVERY_CURRENT_CYCLE_VERIFIED_PUBLIC_RELEASE",
+      "protected_main_commit": "7d876964b099ad8b58f6f33c6849ecbe90979b1c",
+      "aar_path": "daily/2026-12-17/combined.json",
+      "reporting_recovery_incidents": [
+        {
+          "workflow": "daily-operations-report",
+          "run_id": 50223899025,
+          "attempt": 1,
+          "job_id": 154897700987,
+          "source_commit": "7d876964b099ad8b58f6f33c6849ecbe90979b1c",
+          "branch": "main",
+          "failed_step": "Reconcile previous 14 cycles without publication triggers",
+          "original_diagnostic": "Non-fast-forward push to operations-reports, fetch first; generated local commit 31e1f5904 was not pushed.",
+          "failure_at": "2026-12-18T04:21:18Z",
+          "detected_at": "2026-12-18T04:21:50Z",
+          "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/50223899025",
+          "status": "CURRENT_CYCLE_REPORT_RECONCILED_NO_PUBLICATION_RETRY",
+          "publication_blocker": false,
+          "ownership": "Existing compiler and image worker complete; matching production lease claimed after release, no Drive access for this incident.",
+          "repair": {
+            "storage_commit": "e8413d29f8185e0c5c3cc55b1fd715de8af6e472",
+            "aar_json_commit": "adada57440182eb807c7c394368c1b911174c3e7",
+            "aar_md_commit": "4a6abd2dd6e79dbca2982deef1ac3f4721892050",
+            "readback_verified": true,
+            "no_force_push": true,
+            "reruns": 0,
+            "paid_services": false,
+            "drive_writes": false
+          },
+          "live_check": {
+            "edition_date": "2026-12-18",
+            "history": "a6351c2e75eec571c99ce350f06052611a637a50",
+            "selector_commit": "5d67cb76e6885c2c8aded4c82089da0613cfa9d0",
+            "sequence": 8,
+            "exact_bytes_passed": 31,
+            "exact_bytes_expected": 31,
+            "images_sha256_match": 6,
+            "protected_image_contexts_passed": 24,
+            "release_run": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/50222102927",
+            "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-18/"
+          },
+          "next_action": "Existing reporting path must reconcile historical evidence on its next eligible check using current head without publication triggers; preserve new final-evidence fields. Remaining feature checks 18 partial/17 unverified. Do not retry failed older report run."
+        }
+      ],
+      "postpublication_quality_incidents": [
+        {
+          "id": "watchlist-carried-chronology-2026-12-18",
+          "scope": "POSTPUBLICATION_METADATA; reader already verified",
+          "publication_blocker": false,
+          "observed_at": "2026-12-18T21:25:22Z",
+          "revision": "a6351c2e75eec571c99ce350f06052611a637a50",
+          "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/data/watchlist.json",
+          "diagnostic": "One retained topic regressed from Dec17 updated_at to Dec15 source publication date during carry-forward; exact source-byte live check and isolated protected adapter reproduction.",
+          "owner": "monitor",
+          "intervention": "Scoped protected source PR with regression test; no production activation, no duplicated image/reader worker, production lease released after handoff.",
+          "pr": 602,
+          "pr_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/pull/602",
+          "head": "3434ae7897b87752b6801c79274fa7a7dffe559e",
+          "validation_run": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/50391477583",
+          "outcome": "PROTECTED_SOURCE_FIX_MERGED_AND_READBACK_VERIFIED_CURRENT_LIVE_CORRECTION_OPEN",
+          "aar_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/b6f81d48efec00db99dfeb5864462a251e08b0a6/daily/2026-12-17/combined.json",
+          "next_action": "Retest next unlocked edition against the immediately preceding published topic snapshot, and coordinate any eligible narrow current-edition correction through existing Sites delivery and private vault path. Do not use old Pages correction workflow or repeat production.",
+          "live_retest_recorded_at": "2026-12-18T21:21:35Z",
+          "timing_caveat": "Recorded AAR recheck timestamp; original exact first detection clock not separately captured.",
+          "merge_commit": "82294bc8607aae1bfaebb07762677644b88aa829",
+          "source_fix_verified_at": "2026-12-18T21:26:46Z",
+          "validation_status": "SUCCESS",
+          "live_selector_unchanged": true
+        }
+      ]
+    },
     "compiler_timing": {
       "start_central": "Dec 17, 2026, 7:19:42 PM CST",
       "seal_central": "Dec 17, 2026, 9:11:15 PM CST",
@@ -2630,9 +2596,9 @@
   },
   "image_first_exports": {
     "edition_date": "2026-12-18",
-    "first_native_accepts": 6,
-    "native_calls": 6,
-    "rejected_native_candidates": 0,
+    "first_native_accepts": null,
+    "native_calls": null,
+    "rejected_native_candidates": null,
     "first_export_margins_measured": 0,
     "first_export_margin_failures": null,
     "export_only_reexports": null,
@@ -2701,78 +2667,6 @@
     "gap_count": 0,
     "targets": [
       {
-        "target_id": "dec18-mac-draft:dated_brief:desktop",
-        "result": "PASS",
-        "finding": "The striped post before the basket on the right is visible in the desktop dated brief view.",
-        "capture_sha256": "128f1ab41baf201c0fd16fb18c6d6b96f864ee3d451d27d7d75ea9dd360e0867"
-      },
-      {
-        "target_id": "dec18-mac-draft:dated_brief:mobile",
-        "result": "PASS",
-        "finding": "The striped post before the basket on the right is visible in the mobile dated brief view.",
-        "capture_sha256": "10f972d1e29ee98eb673615a8c4cb4b6e64036b844dbedbc519192964a88f972"
-      },
-      {
-        "target_id": "dec18-mac-draft:permanent_story:desktop",
-        "result": "PASS",
-        "finding": "The striped post before the basket on the right is visible in the desktop permanent story view.",
-        "capture_sha256": "82821277b04a7ab22b8fd0b86afa1989702e516d7074098906e585a9fc5bf66b"
-      },
-      {
-        "target_id": "dec18-mac-draft:permanent_story:mobile",
-        "result": "PASS",
-        "finding": "The striped post before the basket on the right is visible in the mobile permanent story view.",
-        "capture_sha256": "e006a2b1bf8faa0e3e8781fc9ee946aa78fd590c501015c3cfd668a0662e4137"
-      },
-      {
-        "target_id": "dec18-muse-motion:dated_brief:desktop",
-        "result": "PASS",
-        "finding": "The yellow pointer touching the triangle in the center frame is visible in the desktop dated brief view.",
-        "capture_sha256": "c197f57b29bd67117aa7cc6d61676b1826a1b1906f51b0e65093711e57be2e67"
-      },
-      {
-        "target_id": "dec18-muse-motion:dated_brief:mobile",
-        "result": "PASS",
-        "finding": "The yellow pointer touching the triangle in the center frame is visible in the mobile dated brief view.",
-        "capture_sha256": "a0b949ef5e0691001df181508b8c6945cebf9352b9f8864bc1799eaed16e1805"
-      },
-      {
-        "target_id": "dec18-muse-motion:permanent_story:desktop",
-        "result": "PASS",
-        "finding": "The yellow pointer touching the triangle in the center frame is visible in the desktop permanent story view.",
-        "capture_sha256": "8c68b4d74a28bd505955a942579e63a129c3311341bc1fc4c3c38a6fd80efd81"
-      },
-      {
-        "target_id": "dec18-muse-motion:permanent_story:mobile",
-        "result": "PASS",
-        "finding": "The yellow pointer touching the triangle in the center frame is visible in the mobile permanent story view.",
-        "capture_sha256": "39855725f0e820fc456ba9cc6d75c15581024220938774c73e125111cfe82166"
-      },
-      {
-        "target_id": "dec18-order-lookup:dated_brief:desktop",
-        "result": "PASS",
-        "finding": "The dashed star above the orange staff tray is visible in the desktop dated brief view.",
-        "capture_sha256": "78e619d1ba5b6653e4b5577af94881d7c44be28a558dbd250d898da526475520"
-      },
-      {
-        "target_id": "dec18-order-lookup:dated_brief:mobile",
-        "result": "PASS",
-        "finding": "The dashed star above the orange staff tray is visible in the mobile dated brief view.",
-        "capture_sha256": "e12ca939c5641518bb858c7a80843464db5d0b2f26c8071847d800b394466cd3"
-      },
-      {
-        "target_id": "dec18-order-lookup:permanent_story:desktop",
-        "result": "PASS",
-        "finding": "The dashed star above the orange staff tray is visible in the desktop permanent story view.",
-        "capture_sha256": "947bd961a8b04c1041dc76840cff7d807119b2f7aa2d8daaf842af647972b561"
-      },
-      {
-        "target_id": "dec18-order-lookup:permanent_story:mobile",
-        "result": "PASS",
-        "finding": "The dashed star above the orange staff tray is visible in the mobile permanent story view.",
-        "capture_sha256": "2d6759eb61d283eadbc8a110100efe98731a71e121f2b7c6dbad8aeca79d0f3e"
-      },
-      {
         "target_id": "dec18-robot-horizon:dated_brief:desktop",
         "result": "PASS",
         "finding": "The raised lid above the right-hand carton is visible in the desktop dated brief view.",
@@ -2821,6 +2715,30 @@
         "capture_sha256": "f2b46ff3a92c8525d713f3ae1b24a4f2925a2c1185cfb338ed2a3616ff087405"
       },
       {
+        "target_id": "dec18-muse-motion:dated_brief:desktop",
+        "result": "PASS",
+        "finding": "The yellow pointer touching the triangle in the center frame is visible in the desktop dated brief view.",
+        "capture_sha256": "c197f57b29bd67117aa7cc6d61676b1826a1b1906f51b0e65093711e57be2e67"
+      },
+      {
+        "target_id": "dec18-muse-motion:dated_brief:mobile",
+        "result": "PASS",
+        "finding": "The yellow pointer touching the triangle in the center frame is visible in the mobile dated brief view.",
+        "capture_sha256": "a0b949ef5e0691001df181508b8c6945cebf9352b9f8864bc1799eaed16e1805"
+      },
+      {
+        "target_id": "dec18-muse-motion:permanent_story:desktop",
+        "result": "PASS",
+        "finding": "The yellow pointer touching the triangle in the center frame is visible in the desktop permanent story view.",
+        "capture_sha256": "8c68b4d74a28bd505955a942579e63a129c3311341bc1fc4c3c38a6fd80efd81"
+      },
+      {
+        "target_id": "dec18-muse-motion:permanent_story:mobile",
+        "result": "PASS",
+        "finding": "The yellow pointer touching the triangle in the center frame is visible in the mobile permanent story view.",
+        "capture_sha256": "39855725f0e820fc456ba9cc6d75c15581024220938774c73e125111cfe82166"
+      },
+      {
         "target_id": "dec18-word-redlines:dated_brief:desktop",
         "result": "PASS",
         "finding": "The red condition tab beside the empty notch on the left is visible in the desktop dated brief view.",
@@ -2843,10 +2761,56 @@
         "result": "PASS",
         "finding": "The red condition tab beside the empty notch on the left is visible in the mobile permanent story view.",
         "capture_sha256": "a1c92fa571764d033fc9c98415c22f3db16104ad7b28376ee4179b4dbab1b850"
+      },
+      {
+        "target_id": "dec18-mac-draft:dated_brief:desktop",
+        "result": "PASS",
+        "finding": "The striped post before the basket on the right is visible in the desktop dated brief view.",
+        "capture_sha256": "128f1ab41baf201c0fd16fb18c6d6b96f864ee3d451d27d7d75ea9dd360e0867"
+      },
+      {
+        "target_id": "dec18-mac-draft:dated_brief:mobile",
+        "result": "PASS",
+        "finding": "The striped post before the basket on the right is visible in the mobile dated brief view.",
+        "capture_sha256": "10f972d1e29ee98eb673615a8c4cb4b6e64036b844dbedbc519192964a88f972"
+      },
+      {
+        "target_id": "dec18-mac-draft:permanent_story:desktop",
+        "result": "PASS",
+        "finding": "The striped post before the basket on the right is visible in the desktop permanent story view.",
+        "capture_sha256": "82821277b04a7ab22b8fd0b86afa1989702e516d7074098906e585a9fc5bf66b"
+      },
+      {
+        "target_id": "dec18-mac-draft:permanent_story:mobile",
+        "result": "PASS",
+        "finding": "The striped post before the basket on the right is visible in the mobile permanent story view.",
+        "capture_sha256": "e006a2b1bf8faa0e3e8781fc9ee946aa78fd590c501015c3cfd668a0662e4137"
+      },
+      {
+        "target_id": "dec18-order-lookup:dated_brief:desktop",
+        "result": "PASS",
+        "finding": "The dashed star above the orange staff tray is visible in the desktop dated brief view.",
+        "capture_sha256": "78e619d1ba5b6653e4b5577af94881d7c44be28a558dbd250d898da526475520"
+      },
+      {
+        "target_id": "dec18-order-lookup:dated_brief:mobile",
+        "result": "PASS",
+        "finding": "The dashed star above the orange staff tray is visible in the mobile dated brief view.",
+        "capture_sha256": "e12ca939c5641518bb858c7a80843464db5d0b2f26c8071847d800b394466cd3"
+      },
+      {
+        "target_id": "dec18-order-lookup:permanent_story:desktop",
+        "result": "PASS",
+        "finding": "The dashed star above the orange staff tray is visible in the desktop permanent story view.",
+        "capture_sha256": "947bd961a8b04c1041dc76840cff7d807119b2f7aa2d8daaf842af647972b561"
+      },
+      {
+        "target_id": "dec18-order-lookup:permanent_story:mobile",
+        "result": "PASS",
+        "finding": "The dashed star above the orange staff tray is visible in the mobile permanent story view.",
+        "capture_sha256": "2d6759eb61d283eadbc8a110100efe98731a71e121f2b7c6dbad8aeca79d0f3e"
       }
-    ],
-    "evidence_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/7d876964b099ad8b58f6f33c6849ecbe90979b1c/external-image-packages/2026-12-18/reviews/live/semantic-pixel-review.json",
-    "proof_scope": "Protected image worker recorded individual saved-pixel review; separate monitor direct-byte verification is not a second visual review."
+    ]
   },
   "approved_nov20_improvements": {
     "schema_version": "nov20-approved-aar-evidence-v1",
@@ -2965,7 +2929,7 @@
     }
   },
   "status_dimensions": {
-    "publication": "VERIFIED",
+    "publication": "NOT_VERIFIED",
     "images": "RELEASED_AND_24_CONTEXTS_VERIFIED",
     "top10": "INVALID",
     "system": "PARTIAL",

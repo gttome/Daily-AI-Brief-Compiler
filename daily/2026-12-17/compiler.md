@@ -85,7 +85,7 @@
 ### Watchlist and recovery
 
 - Sealed Watchlist: 0 new / 2 updated / 6 carried / 0 dropped. Prior assessment retained; this edition did not establish a material independent change for this topic.
-- Existing recovery receipt: not recorded.
+- Existing recovery receipt: recorded; inspect the edition-scoped recovery JSON for actual runner and outcome.
 
 ## Operational result
 

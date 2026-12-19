@@ -1453,9 +1453,9 @@
       "quality_floor_unchanged": true
     },
     "image_review": {
-      "semantic_review_completed_at": null,
-      "review_record_commit_at": null,
-      "review_merge_at": null
+      "semantic_review_completed_at": "2026-12-18T04:18:19.445802+00:00",
+      "review_record_commit_at": "2026-12-18T04:20:17.000Z",
+      "review_merge_at": "2026-12-18T04:20:17.000Z"
     },
     "usage_percent": null,
     "usage_caveat": "No inferred usage or cost; use independently provided usage evidence only."
@@ -1539,7 +1539,7 @@
     "report_status": "partial",
     "handoff_status": "RECEIVED_SNAPSHOT_BOUND",
     "search_status": "INVALID",
-    "source_commit": "25d0a316736827102a142b1e7a7add89d3298174",
+    "source_commit": "485c0b971ba32a68098dc7fad6ece3dd0c7f9aef",
     "report_sha256": "e47c88bbef0a4d48973568a0bcd751911713e751dba49ff14f42f8284b4aee1d"
   },
   "edition_improvement_evidence": {
@@ -1811,7 +1811,82 @@
         "pass": true
       }
     },
-    "recovery": null,
+    "recovery": {
+      "schema_version": "daily-compiler-recovery-v1",
+      "edition_date": "2026-12-18",
+      "cycle_date": "2026-12-17",
+      "recorded_at": "2026-12-18T04:26:22Z",
+      "result": "REPORTING_ONLY_RECOVERY_CURRENT_CYCLE_VERIFIED_PUBLIC_RELEASE",
+      "protected_main_commit": "7d876964b099ad8b58f6f33c6849ecbe90979b1c",
+      "aar_path": "daily/2026-12-17/combined.json",
+      "reporting_recovery_incidents": [
+        {
+          "workflow": "daily-operations-report",
+          "run_id": 50223899025,
+          "attempt": 1,
+          "job_id": 154897700987,
+          "source_commit": "7d876964b099ad8b58f6f33c6849ecbe90979b1c",
+          "branch": "main",
+          "failed_step": "Reconcile previous 14 cycles without publication triggers",
+          "original_diagnostic": "Non-fast-forward push to operations-reports, fetch first; generated local commit 31e1f5904 was not pushed.",
+          "failure_at": "2026-12-18T04:21:18Z",
+          "detected_at": "2026-12-18T04:21:50Z",
+          "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/50223899025",
+          "status": "CURRENT_CYCLE_REPORT_RECONCILED_NO_PUBLICATION_RETRY",
+          "publication_blocker": false,
+          "ownership": "Existing compiler and image worker complete; matching production lease claimed after release, no Drive access for this incident.",
+          "repair": {
+            "storage_commit": "e8413d29f8185e0c5c3cc55b1fd715de8af6e472",
+            "aar_json_commit": "adada57440182eb807c7c394368c1b911174c3e7",
+            "aar_md_commit": "4a6abd2dd6e79dbca2982deef1ac3f4721892050",
+            "readback_verified": true,
+            "no_force_push": true,
+            "reruns": 0,
+            "paid_services": false,
+            "drive_writes": false
+          },
+          "live_check": {
+            "edition_date": "2026-12-18",
+            "history": "a6351c2e75eec571c99ce350f06052611a637a50",
+            "selector_commit": "5d67cb76e6885c2c8aded4c82089da0613cfa9d0",
+            "sequence": 8,
+            "exact_bytes_passed": 31,
+            "exact_bytes_expected": 31,
+            "images_sha256_match": 6,
+            "protected_image_contexts_passed": 24,
+            "release_run": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/50222102927",
+            "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-18/"
+          },
+          "next_action": "Existing reporting path must reconcile historical evidence on its next eligible check using current head without publication triggers; preserve new final-evidence fields. Remaining feature checks 18 partial/17 unverified. Do not retry failed older report run."
+        }
+      ],
+      "postpublication_quality_incidents": [
+        {
+          "id": "watchlist-carried-chronology-2026-12-18",
+          "scope": "POSTPUBLICATION_METADATA; reader already verified",
+          "publication_blocker": false,
+          "observed_at": "2026-12-18T21:25:22Z",
+          "revision": "a6351c2e75eec571c99ce350f06052611a637a50",
+          "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/data/watchlist.json",
+          "diagnostic": "One retained topic regressed from Dec17 updated_at to Dec15 source publication date during carry-forward; exact source-byte live check and isolated protected adapter reproduction.",
+          "owner": "monitor",
+          "intervention": "Scoped protected source PR with regression test; no production activation, no duplicated image/reader worker, production lease released after handoff.",
+          "pr": 602,
+          "pr_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/pull/602",
+          "head": "3434ae7897b87752b6801c79274fa7a7dffe559e",
+          "validation_run": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/50391477583",
+          "outcome": "PROTECTED_SOURCE_FIX_MERGED_AND_READBACK_VERIFIED_CURRENT_LIVE_CORRECTION_OPEN",
+          "aar_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/b6f81d48efec00db99dfeb5864462a251e08b0a6/daily/2026-12-17/combined.json",
+          "next_action": "Retest next unlocked edition against the immediately preceding published topic snapshot, and coordinate any eligible narrow current-edition correction through existing Sites delivery and private vault path. Do not use old Pages correction workflow or repeat production.",
+          "live_retest_recorded_at": "2026-12-18T21:21:35Z",
+          "timing_caveat": "Recorded AAR recheck timestamp; original exact first detection clock not separately captured.",
+          "merge_commit": "82294bc8607aae1bfaebb07762677644b88aa829",
+          "source_fix_verified_at": "2026-12-18T21:26:46Z",
+          "validation_status": "SUCCESS",
+          "live_selector_unchanged": true
+        }
+      ]
+    },
     "compiler_timing": {
       "start_central": "Dec 17, 2026, 7:19:42 PM CST",
       "seal_central": "Dec 17, 2026, 9:11:15 PM CST",

@@ -1,26 +1,12 @@
-# December 18 final-release reconciliation — December 17, 10:18–10:24 p.m. Central
-
-**Public release VERIFIED; entire-system AAR PARTIAL.** [Live edition](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-18/) · [Actual final selector](https://github.com/gttome/Daily-AI-Brief-Compiler/commit/5d67cb76e6885c2c8aded4c82089da0613cfa9d0) · [Successful image release](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/50222102927).
-
-- Final history `a6351c2e75eec571c99ce350f06052611a637a50`, sequence 8: 31/31 independent direct HTTP byte and revision comparisons matched, including all six new image hashes. [Protected 24-context image review and 14 route captures](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/7d876964b099ad8b58f6f33c6849ecbe90979b1c/external-image-packages/2026-12-18/reviews/live/semantic-pixel-review.json); exact worker completed and released ownership; six first-pass native accepts, zero accepted-image regeneration.
-- [Actual 45 feature outcomes](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/daily/2026-12-18/sites-verification.json): 10 pass, 18 partial, 17 unverified. No new claims for untested player, voice, accessibility, interaction, or subscription tests. The private backup is attested by the monitor in the linked receipt, not independently re-read by immediate recovery.
-- [Canonical Sites storage record](storage-sites.json) now corresponds to December 18: 214,823,729 published-object bytes; 471 distinct objects; 531 routes; actual bucket occupancy and provider capacity unknown.
-- [Reporting-only workflow failure](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/50223899025), 10:21 p.m. Central: the reconciliation generated a local report commit but its non-fast-forward push was rejected because the operations-reports branch advanced. The final live publication was unaffected. The current cycle machine-readable [combined AAR](combined.json) and storage evidence were reconciled directly through version checks. No stale job retry, publication dispatch, or Drive write. Prior-cycle generated changes were not blindly replayed.
-- Persistent improvement: make reporting reconcile from the latest branch and fail safely on write conflict; retain manual final evidence across regeneration. Existing report-only path should reconcile unchanged historical cycles without re-triggering production.
-
-The generated report snapshot follows; its earlier publication/visual status fields reflect pre-closeout collection, not the final release. Its unrelated findings, unresolved metrics, and provenance warnings remain preserved. Use the final reconciliation above and the linked machine-readable fields for current status.
-
----
-
 **🟨 RELEASE PARTIAL**
-**TOP 10 PARTIAL** · **🟨 COMPILER UNVERIFIED** · **🟦 IMAGES 6/6 RELEASED** · **🟨 VISUAL QA NOT YET VERIFIED**
+**TOP 10 PARTIAL** · **🟨 COMPILER UNVERIFIED** · **🟦 IMAGES 6/6 RELEASED** · **🟪 VISUAL QA 24/24 PASS**
 
 # Daily AI Brief — Unified Production After-Action Report
 **Edition:** December 18, 2026 · **Production evening:** 2026-12-17 · **Timezone:** America/Chicago
 **Primary public reader:** [Open 2026-12-18 Brief](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-18/) · **Repository:** [Daily-AI-Brief-Compiler](https://github.com/gttome/Daily-AI-Brief-Compiler)
 
 > **IMPORTANT — VERIFIED PRODUCTION RESULT**
-> **Executive release result: PARTIAL.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **INVALID**. Compiler public status: **NOT VERIFIED**. Image release: **RELEASED_VERIFIED**. Direct 24-context visual quality: **not yet evidenced**. Autonomous completion: **FAIL_OWNER_RECOVERY**. Missing evidence must not be promoted to a success claim.
+> **Executive release result: PARTIAL.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **INVALID**. Compiler public status: **NOT VERIFIED**. Image release: **RELEASED_VERIFIED**. Direct 24-context visual quality: **24/24 PASS**. Autonomous completion: **FAIL_OWNER_RECOVERY**. Missing evidence must not be promoted to a success claim.
 
 **🕒 Production stage durations:** **Top 10 30m 17s** · **Compiler final seal window 41m 30s** · **Premium Images Not independently recorded** (evidence-bounded elapsed times; the start/end events differ).
 
@@ -33,7 +19,7 @@ The generated report snapshot follows; its earlier publication/visual status fie
 Compiler final seal window: 41m 30s. Compiler state start to public verification: 153m 04s. Initial execution start not established; final seal window is not total runtime.
 Image capability route preflight: NOT OBSERVED; scheduler origin remains UNPROVEN.
 Image efficiency: Unknown/6 first-pass accepts; Unknown total attempts. Approved prospective efficiency target: at least 4/6 first-pass and no more than 8 total attempts, strictly advisory, with unchanged quality floor.
-Image review completed: Not recorded; review-record commit: Not recorded; protected review merge: Not recorded.
+Image review completed: 2026-12-18T04:18:19.445802+00:00; review-record commit: 2026-12-18T04:20:17.000Z; protected review merge: 2026-12-18T04:20:17.000Z.
 Eligible source indexes: 481; editorial inspections reported: 442 (91.9%); inaccessible in editorial audit: 39; explicitly unreviewed IDs: 0; unclassified editorial IDs: 0. Automated index parsing is separate from editorial inspection and cannot substantiate exhaustive freshness claims.
 
 Registered video sources: 91; attempted this edition: 91; unattempted: 0; enabled: 91; qualification-only: 0; sources yielding candidate URLs: 49. Status: REPORTED_ALL_ATTEMPTED. Attempt evidence is not automatic proof of source-content review or playback.
@@ -175,7 +161,7 @@ One edition at a time. Missing evidence is not zero. Trend claims require compar
 | Distinct selected video publishers | **2** | One channel is one publisher even across multiple videos |
 | Cross-media topic diversity | **FOUR_DISTINCT_EVENTS_REVIEW_RECORDED** | Four video/podcast events and six pairwise original-source comparisons; editorial claims remain producer-attested |
 | Video discovery source attempts | **91 / 91** | Attempt evidence across enabled and qualification-only leads; REPORTED_ALL_ATTEMPTED. Not a claim of full content review or player verification | 
-| Duplicate active Watchlist display titles | **0** | Published canonical Watchlist only; historical evidence retained |
+| Duplicate active Watchlist display titles | **Not recorded** | Published canonical Watchlist only; historical evidence retained |
 | Original-release video playback (historical) | **TWO_PUBLISHED_VIDEOS_PLAYBACK_PASS** | Later reader corrections may replace these originally verified videos; see incident register | 
 | Postpublication reader incidents | **NOT_RECORDED** | Edition-specific owner reports and corrective PRs, not inferred absence | 
 | Verified postpublication video corrections | **NOT_RECORDED** | Incident register tracks correction PR, actual playback evidence and reader preservation |
@@ -195,7 +181,7 @@ One edition at a time. Missing evidence is not zero. Trend claims require compar
 | Native image generation attempts | **Not reported** | Image worker AAR; no estimation |
 | Rejected candidates | **Not reported** | Image worker AAR |
 | Final worker checkpoint reconciliation | **MISMATCH** | Oct25+ verifies exact generation count, per-story attempts, six accepted story/image/hash bindings and final release |
-| Saved visual contexts | **Unverified** | Dated/permanent desktop/mobile review |
+| Saved visual contexts | **24 / 24 PASS** | Dated/permanent desktop/mobile review |
 | Public SHA-256 checks | **45** | Image release receipt |
 | October 8 immutable history | **17 / 17** | Independent content-preservation checks |
 | **Owner-reported weekly Work usage for this run** | **Not reported** | No per-cycle usage supplied |
@@ -217,7 +203,7 @@ flowchart TD
   classDef done fill:#dff6eb,color:#165c39,stroke:#168052,stroke-width:2px
   classDef uncertain fill:#fef3c7,color:#804c14,stroke:#d99412,stroke-width:2px
   class A,B,C,D uncertain
-  class E,F,G uncertain
+  class E,F,G done
   class T uncertain
 ```
 
@@ -390,34 +376,34 @@ First-export margins measured: 0/6. Margin failures: Unknown.
 
 ## Per-context live image findings
 
-Live image hashes verified: 6 / 6. Contexts: 0 passed, 0 issue(s), 24 gap(s) out of 24. Capture is not semantic inspection.
+Live image hashes verified: 6 / 6. Contexts: 24 passed, 0 issue(s), 0 gap(s) out of 24. Capture is not semantic inspection.
 
 | Exact target | Result | Finding or gap |
 |---|---|---|
-| dec18-robot-horizon:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec18-robot-horizon:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec18-robot-horizon:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec18-robot-horizon:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec18-trace-evidence:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec18-trace-evidence:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec18-trace-evidence:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec18-trace-evidence:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec18-muse-motion:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec18-muse-motion:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec18-muse-motion:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec18-muse-motion:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec18-word-redlines:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec18-word-redlines:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec18-word-redlines:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec18-word-redlines:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec18-mac-draft:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec18-mac-draft:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec18-mac-draft:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec18-mac-draft:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec18-order-lookup:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec18-order-lookup:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec18-order-lookup:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec18-order-lookup:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec18-robot-horizon:dated_brief:desktop | PASS | The raised lid above the right-hand carton is visible in the desktop dated brief view. |
+| dec18-robot-horizon:dated_brief:mobile | PASS | The raised lid above the right-hand carton is visible in the mobile dated brief view. |
+| dec18-robot-horizon:permanent_story:desktop | PASS | The raised lid above the right-hand carton is visible in the desktop permanent story view. |
+| dec18-robot-horizon:permanent_story:mobile | PASS | The raised lid above the right-hand carton is visible in the mobile permanent story view. |
+| dec18-trace-evidence:dated_brief:desktop | PASS | The coral cylinder across the triangle on the right is visible in the desktop dated brief view. |
+| dec18-trace-evidence:dated_brief:mobile | PASS | The coral cylinder across the triangle on the right is visible in the mobile dated brief view. |
+| dec18-trace-evidence:permanent_story:desktop | PASS | The coral cylinder across the triangle on the right is visible in the desktop permanent story view. |
+| dec18-trace-evidence:permanent_story:mobile | PASS | The coral cylinder across the triangle on the right is visible in the mobile permanent story view. |
+| dec18-muse-motion:dated_brief:desktop | PASS | The yellow pointer touching the triangle in the center frame is visible in the desktop dated brief view. |
+| dec18-muse-motion:dated_brief:mobile | PASS | The yellow pointer touching the triangle in the center frame is visible in the mobile dated brief view. |
+| dec18-muse-motion:permanent_story:desktop | PASS | The yellow pointer touching the triangle in the center frame is visible in the desktop permanent story view. |
+| dec18-muse-motion:permanent_story:mobile | PASS | The yellow pointer touching the triangle in the center frame is visible in the mobile permanent story view. |
+| dec18-word-redlines:dated_brief:desktop | PASS | The red condition tab beside the empty notch on the left is visible in the desktop dated brief view. |
+| dec18-word-redlines:dated_brief:mobile | PASS | The red condition tab beside the empty notch on the left is visible in the mobile dated brief view. |
+| dec18-word-redlines:permanent_story:desktop | PASS | The red condition tab beside the empty notch on the left is visible in the desktop permanent story view. |
+| dec18-word-redlines:permanent_story:mobile | PASS | The red condition tab beside the empty notch on the left is visible in the mobile permanent story view. |
+| dec18-mac-draft:dated_brief:desktop | PASS | The striped post before the basket on the right is visible in the desktop dated brief view. |
+| dec18-mac-draft:dated_brief:mobile | PASS | The striped post before the basket on the right is visible in the mobile dated brief view. |
+| dec18-mac-draft:permanent_story:desktop | PASS | The striped post before the basket on the right is visible in the desktop permanent story view. |
+| dec18-mac-draft:permanent_story:mobile | PASS | The striped post before the basket on the right is visible in the mobile permanent story view. |
+| dec18-order-lookup:dated_brief:desktop | PASS | The dashed star above the orange staff tray is visible in the desktop dated brief view. |
+| dec18-order-lookup:dated_brief:mobile | PASS | The dashed star above the orange staff tray is visible in the mobile dated brief view. |
+| dec18-order-lookup:permanent_story:desktop | PASS | The dashed star above the orange staff tray is visible in the desktop permanent story view. |
+| dec18-order-lookup:permanent_story:mobile | PASS | The dashed star above the orange staff tray is visible in the mobile permanent story view. |
 
 
 ## Track 1 — Compiler
@@ -490,7 +476,7 @@ Live image hashes verified: 6 / 6. Contexts: 0 passed, 0 issue(s), 24 gap(s) out
 | Accepted-image Git hash bindings | ✅ |
 | Six live PNGs | 6/6 |
 | Dated/permanent story placements | 12/12 recorded in release evidence |
-| Desktop/mobile visual inspection | Not verified |
+| Desktop/mobile visual inspection | 24/24 PASS |
 | Historical Oct 8 integrity | 17/17 |
 
 ### Published premium illustrations
@@ -579,7 +565,7 @@ No image-stage correction receipts were available for this cycle.
 ### Watchlist and recovery
 
 - Sealed Watchlist: 0 new / 2 updated / 6 carried / 0 dropped. Prior assessment retained; this edition did not establish a material independent change for this topic.
-- Existing recovery receipt: not recorded.
+- Existing recovery receipt: recorded; inspect the edition-scoped recovery JSON for actual runner and outcome.
 
 ## Next-edition operating handoff
 
@@ -603,13 +589,13 @@ No image-stage correction receipts were available for this cycle.
 | Compiler compile receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-18/shadow-runs/2026-12-18/compiler/compile-receipt.json) |
 | Compiler public integrity | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-18/shadow-runs/2026-12-18/compiler/postpublish-integrity.json) |
 | Image release receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow-pages-history/site/image-jobs/2026-12-18/release.json) |
-| Image review | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-18/reviews/live/image-element24/semantic-reviews.json) |
+| Image review | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-18/reviews/live/semantic-pixel-review.json) |
 | Original image AAR | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-18/reviews/after-action.md) |
 | Independent Sites final byte verification and reporting recovery | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/recovery/2026-12-18.json) |
 | Observed editorial index retries | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-18/shadow-runs/2026-12-18/editorial/source-item-retries.json) |
 | Published player playback receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-18/shadow-runs/2026-12-18/compiler/postpublish-video-playback.json) |
-| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/25d0a316736827102a142b1e7a7add89d3298174/signals/ai-topic-top10/2026-12-17.json) |
-| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/25d0a316736827102a142b1e7a7add89d3298174/signals/ai-topic-top10/2026-12-17.aar.json) |
+| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/485c0b971ba32a68098dc7fad6ece3dd0c7f9aef/signals/ai-topic-top10/2026-12-17.json) |
+| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/485c0b971ba32a68098dc7fad6ece3dd0c7f9aef/signals/ai-topic-top10/2026-12-17.aar.json) |
 | Compiler Top 10 input snapshot | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-18/shadow-runs/2026-12-18/editorial/trend-input.json) |
 | Top 10 article/video/podcast search coverage | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-18/shadow-runs/2026-12-18/editorial/trend-search-coverage.json) |
 
