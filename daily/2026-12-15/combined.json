@@ -5491,11 +5491,11 @@
           },
           {
             "issue": "Last remaining article companion waits rather than automatically advancing",
-            "status": "OPEN_CONFIRMED_ACCEPTANCE_GAP",
+            "status": "PROTECTED_SOURCE_REPAIRED_LIVE_OPEN",
             "expected": "DEC17 and SITES_VERIFICATION row21: advance after last choice; name next item and respect response.",
             "observed": "Full n8n podcast + practice naturally finished; after practice offer-2.mp3 ended and paused on Next / Repeat / End; explicit keyboard Next passed.",
-            "source": "reader.js listeningMenu() zero remaining → boundary() deliberate wait; prior PR#508 supports boundaries. No source or deployment fix yet.",
-            "next": "PR #603 open: source-only narrow correction, 3/3 local tests; wait exact-head protected CI and coordinated existing Sites correction; no final live proof yet.",
+            "source": "reader.js listeningMenu() zero remaining → boundary() deliberate wait; prior PR508 other explicit boundaries preserved. Source patched and merged on protected main; no live correction.",
+            "next": "PR603 protected CI passed and merged at 78d9f45d683a179acca2929aee748b3dbc344ed7. Existing Sites-only historical deployment route and actual live retest still missing. Preserve selector and accepted assets; future unlocked build uses main.",
             "repair_pr": "https://github.com/gttome/Daily-AI-Brief-Compiler/pull/603"
           }
         ],
@@ -5835,7 +5835,7 @@
             "name": "Choice menus",
             "outcome": "fail",
             "observed": "No full-track completion to confirm remaining choices or last-choice advance.",
-            "next_action": "PR #603 source repair open; require protected exact-head CI and existing Sites correction then verify actual final commit, both lengths and regressions.",
+            "next_action": "PR603 protected main merged, CI success; live #21 remains fail until actual final Sites correction and both reading lengths reverified.",
             "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
             "inspection_window_utc": "2026-12-16T06:25:50Z–06:39:00Z",
             "environment": "Live Sites / Microsoft Windows not presumed; cloud Chrome desktop and protected exact-revision evidence where noted",
@@ -8981,13 +8981,24 @@
             "prior_boundary_PR": "https://github.com/gttome/Daily-AI-Brief-Compiler/pull/508",
             "source_cause": "listeningMenu(i) calls boundary(i) when remaining.length is zero; boundary() plays offer prompt and deliberately waits.",
             "repair": {
-              "status": "PROTECTED_PR_OPEN_AWAITING_EXACT_HEAD_CI_AND_EXISTING_SITES_CORRECTION",
+              "status": "PROTECTED_MAIN_MERGED_LIVE_CORRECTION_PENDING",
               "pr": "https://github.com/gttome/Daily-AI-Brief-Compiler/pull/603",
               "head": "8fe0e9d7929aef2931a3c783b5e908e57dfd5f31",
               "base": "82294bc8607aae1bfaebb07762677644b88aa829",
               "local_validation": "Exact branch readback, node --check PASS, node --test 3/3 tests (10 callback cases)",
               "scope": "Only naturally exhausted companion choices use existing named announceNext; other explicit waits, Options/error/rights/control paths preserved. No live activation or publication retry.",
-              "next": "Check exact-head CI, confirm safe existing protected Sites correction lane and current owner before merge/deploy; preserve accepted assets, final selector and prior private backup. Retest affected current live paths, including both modes and final natural completion."
+              "next": "Use existing protected day-specific Sites correction if available while owner idle; currently no verified authorized historical deployment path. D19 primary must consume protected main. No old workflows or bypasses. Retest actual final committed public edition, natural end in both modes and unchanged controls.",
+              "merge_commit": "78d9f45d683a179acca2929aee748b3dbc344ed7",
+              "protected_ci": {
+                "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/50419132766",
+                "run_id": 50419132766,
+                "job_id": 155564717243,
+                "head": "8fe0e9d7929aef2931a3c783b5e908e57dfd5f31",
+                "conclusion": "success",
+                "checks": "npm test, isolated real browser video rehearsal, bootstrap, fixture:e2e, reader parity and immutable Oct8 live bytes passed; actual choice browser not credited."
+              },
+              "main_source_blob": "29204dfc7337853e15c40ffef179b874112badc0",
+              "selector_readback_unchanged": true
             }
           },
           "keyboard": {
