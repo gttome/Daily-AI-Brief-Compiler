@@ -8,6 +8,8 @@ async function check(url){
   for(const version of ['short','full']){
    const context=await browser.newContext({serviceWorkers:'block'});
    const origin=new URL(url);
+   const edition=origin.pathname.split('/briefs/')[1]?.split('/')[0];
+   const naturalAdvance=edition >= '2026-12-19';
    await context.route('**/*',route=>{
     const req=route.request(),u=new URL(req.url());
     const local=u.origin===origin.origin&&u.pathname.startsWith('/Daily-AI-Brief-Compiler/');
@@ -75,17 +77,30 @@ async function check(url){
      const base=await page.evaluate(()=>readerEdition.choicePrompts);
      const transition=base+await page.evaluate(()=>readerEdition.releaseTransitions?'transition-':'transitions/');
      if(await page.locator('#finish-edition').count()){
-      await playing(transition+'offer-'+(i+1)+'.mp3');
-      await finish();
-      await waitForPlaybackState(()=>document.getElementById('lab-audio').ended);
-      assert.equal(await page.locator('#lab-chapters').inputValue(),String(i));
-      await page.locator('#answer-yes').click();
+      // Older published readers ask for confirmation. After the final available
+      // choice the current reader must announce the move without another click.
+      if(!naturalAdvance){
+       await playing(transition+'offer-'+(i+1)+'.mp3');
+       await finish();
+       await waitForPlaybackState(()=>document.getElementById('lab-audio').ended);
+       assert.equal(await page.locator('#lab-chapters').inputValue(),String(i));
+       await page.locator('#answer-yes').click();
+      }
       await playing(transition+'move-'+(i===5?'video':'article')+'.mp3');
+      if(naturalAdvance){
+       assert.equal(await page.locator('#lab-chapters').inputValue(),String(i));
+       assert.equal(await menu.isVisible(),false);
+       assert.equal(await page.locator('#answer-yes').isVisible(),false);
+      }
      }else{
       await playing(base+(i===5?'videos':'next')+'.mp3');
      }
      await finish();
      await waitForPlaybackState(j=>document.getElementById('lab-chapters').value===String(j),i+1);
+     if(naturalAdvance){
+      const next=await page.evaluate(([v,j])=>readerEdition.versions[v].chapters[j].file,[version,i+1]);
+      await playing(next);
+     }
      rows.push({version,story:chapter.id,seconds:track.duration,podcast_seconds:episode.duration});files.add(track.file);
      console.log('ARTICLE_CHOICES_PASS',version,chapter.id);continue;
     }
