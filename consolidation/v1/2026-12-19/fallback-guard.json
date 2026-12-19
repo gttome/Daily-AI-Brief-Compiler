@@ -1,0 +1,41 @@
+{
+  "schema_version": "six-task-transition-fallback-v1",
+  "edition": "2026-12-19",
+  "role": "legacy_guard",
+  "observed_at": "2026-12-19T01:28:00Z",
+  "action_started_at": "2026-12-19T01:30:10Z",
+  "action_completed_at": "2026-12-19T01:32:50Z",
+  "reason": "Primary completed its bounded handoff with the production lease released and all 30 saved topic-format searches still unattempted.",
+  "ownership": {
+    "primary_run_complete": true,
+    "production_lease_claimed_after_expiry": true,
+    "competing_writer_observed": false,
+    "collision_observed": false
+  },
+  "intervention": {
+    "type": "resume_saved_editorial_search_coverage",
+    "source_branch": "shadow/2026-12-19",
+    "source_handoff_commit": "4674592050f69936f57ecf2dafe63f7468e120c8",
+    "result_commit": "ce4d059eaebf202574d2e1e34c6b607630796c24",
+    "path": "shadow-runs/2026-12-19/editorial/trend-search-coverage.json",
+    "saved_queries": 30,
+    "attempted_queries": 30,
+    "observed_candidate_queries": 18,
+    "no_exact_format_candidate_queries": 12,
+    "selected_mappings": 0
+  },
+  "verification": {
+    "readback_blob": "a9ce78d2e3395f5e5bec4a6ceaefe68a975e2557",
+    "attempted_queries_readback": 30,
+    "not_attempted_queries_readback": 0,
+    "full_item_reviews_added": 0,
+    "playback_passes_added": 0,
+    "public_activation": false
+  },
+  "remaining_blocker": "Primary-source full reads, limitations and challenge checks, archive uniqueness, complete transcript or program review, signed-out advancing playback, editorial selection, sealing and image handoff remain incomplete.",
+  "next_action": "Resume from the recorded search coverage under the next idle production lease. Do not infer qualification from search results and do not activate the Site before six approved images.",
+  "costs": "No added paid or metered service.",
+  "drive_write": false,
+  "old_job_retry": false,
+  "binary_transport": "none"
+}
