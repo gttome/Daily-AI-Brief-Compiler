@@ -627,7 +627,7 @@ async function sourceArticle(i,pos=0,part=0,original=false,kind='practice'){
  audio.src=recording.file;
  audio.onloadedmetadata=()=>{if(serial===id && pos>0)seekRecording(pos,!audio.paused&&!countdownHeld)};audio.playbackRate=Number(rate.value);
  $('article-clock').hidden=false;$('hear-time').hidden=false;updateArticleClock();
- audio.onended=()=>{if(serial!==id||countdownHeld||yielded)return;if(hasChoices(i)){heardChoices.add(kind);listeningMenu(i)}else if(i+1<editions[version].chapters.length)ask(true);else advance()};
+ audio.onended=()=>{if(serial!==id||countdownHeld||yielded)return;if(hasChoices(i)){heardChoices.add(kind);if(optionsFor(i).some(option=>!heardChoices.has(option)))listeningMenu(i);else announceNext(i)}else if(i+1<editions[version].chapters.length)ask(true);else advance()};
  audio.onerror=()=>{if(serial===id && hasChoices(i)){listeningMenu(i);msg.textContent='Playback failed. Choose an option to retry.';return}if(serial===id)showUnavailable(i,'The audio file for this article could not be played. You can read the original at the publisher.');};
  const play=audio.play();
  play.then(()=>{if(serial===id)msg.textContent=podcast?'Playing the full two-host podcast.':deepDive?'Playing the Brief’s original analysis in Kokoro Heart.':'Reading the source article in Kokoro Heart.'})
