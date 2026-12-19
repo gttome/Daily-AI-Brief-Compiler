@@ -1,0 +1,48 @@
+{
+  "schema_version": "daily-image-worker-handoff-v1",
+  "edition_date": "2026-12-19",
+  "cycle_date": "2026-12-18",
+  "recorded_at": "2026-12-19T03:14:26Z",
+  "status": "WAITING_FOR_READER",
+  "owner_task": "6ad6310597b0819096a8d0f1b46bffc9",
+  "invocation_owner": "images-20261219T031426Z",
+  "protected_main_commit": "78d9f45d683a179acca2929aee748b3dbc344ed7",
+  "contracts": {
+    "DEC17": "dda3bae4149f955226e80e303d24c9f6df59f500",
+    "DELIVERY_CUTOVER": "4ddee04d94c8dca3d2bc5bb18070e79c79465878",
+    "COMMON": "9db36b03d7467ed389de63028b18d36867d2db2a",
+    "IMAGES": "4ae2b45d0a238f461d1bcd167380a877c910c457",
+    "objects": "a7ca37b987059a94d714723092d67eb94c058172"
+  },
+  "evidence": {
+    "staged_history_sha": "4236d4958c2b7b192ea6fbf01a6643221738ca2d",
+    "job_path": "site/image-jobs/2026-12-19/job.json",
+    "job_result": "NOT_FOUND",
+    "index_blob_sha": "6daf9db463833d32960bde43c8724adc087d9ab5",
+    "index_edition_present": false,
+    "latest_eligible_date": null,
+    "compiler_checkpoint_blob": "1d25164548b29031347c849ecd1b41dcb87a9ff9",
+    "compiler_pending_stage": "EDITORIAL_AND_MEDIA_VALIDATION_BLOCKED_AT_SIGNED_OUT_PLAYBACK",
+    "production_lease_blob": "a291fd7717f993f2362b59a0d141b65d28910613",
+    "production_lease_until": "2026-12-19T02:31:35Z",
+    "live": {
+      "edition": "2026-12-18",
+      "revision": "a6351c2e75eec571c99ce350f06052611a637a50",
+      "sequence": 8,
+      "http_status": 200,
+      "homepage_sha256": "3d986c0506502aba1db73ecd4f88a633b7a035ddb6c25f7307dcbcbb061bd80f",
+      "homepage_bytes": 81177,
+      "selector_digest_match": true
+    }
+  },
+  "intervention": "Read controlling contracts, pinned staged history and exact index/job, saved compiler recovery state and live selector; independently fetched actual public homepage bytes and matched active.json digest and revision.",
+  "image_worker_lease_claimed": false,
+  "generation_calls": 0,
+  "r2_uploads": 0,
+  "public_activation": false,
+  "workflow_retries": 0,
+  "blocker": "Exact immutable six-story reader/image handoff absent; compiler selection and media qualification unsealed.",
+  "next_action": "Existing compiler/recovery owner resumes saved editorial/media checkpoint. After READER_STAGED and exact six-ID job/index/seal bindings are verified, existing image task resumes under its native fenced worker lease. Reuse accepted assets; upload only seven reviewed PNGs through grant/upload/hydrate and real SHA-256 readback.",
+  "usage": "UNKNOWN",
+  "no_added_costs_incurred_by_this_run": true
+}
