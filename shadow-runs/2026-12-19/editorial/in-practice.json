@@ -1,0 +1,100 @@
+{
+  "edition_date": "2026-12-19",
+  "articles": {
+    "dab-story-compiler-2026-12-19-dec19-helium-cost": {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "publisher": "Google",
+      "title": "Measure the cost of a change that survives review",
+      "description": "Build a cost ledger with model settings, retries, review minutes and reversions. Your output is a cost per retained change for each model.",
+      "invitation": "Read the original from Google using the source link. Look for which settings Google used in each comparison. Would you like to hear In Practice?",
+      "paragraphs": [
+        "Which of two coding assistants would you keep if one returns a patch in half the time but makes your best reviewer stay late? Imagine a team maintaining a booking system. Every Friday they change a fare rule. One assistant edits three lines. Another rewrites a helper used by several routes. Both patches pass the fare test. Only one leaves the rest of the system alone.",
+        "Google’s Helium report gives us a reason to run that comparison. It also gives us a trap to avoid. Read the thinking setting next to each result. The speed figure and the cost figure come from different settings. You cannot put the fastest time and the lowest bill together and assume you bought that combination.",
+        "Choose ten resolved tickets that your team understands. Keep the original answers out of the prompt. Start each run from the same revision with the same test budget. Give each assistant the same acceptance criteria and access to the same tools. Alternate the order so the reviewer does not always see the same assistant first.",
+        "For the fare change, try a normal booking, a refund and a trip that crosses midnight. Ask a reviewer to inspect unrelated files too. Record every extra attempt and minute of human attention. If an answer fails, keep its cost on the sheet. Dropping failed runs is an easy way to make an unreliable assistant look inexpensive.",
+        "Here is some invented arithmetic. One set of runs costs twelve dollars and takes forty minutes to review. Another costs twenty dollars and takes fifteen minutes. At an illustrative dollar per minute of staff time, the totals become fifty two and thirty five dollars. Now ask how many changes actually survived. Seven retained changes in the second group would cost five dollars each. A single expensive failure could change that comparison.",
+        "Return to the tickets a week later. Mark reversions separately from unrelated product changes. Give both assistants credit under the same rule. Compare small edits and risky changes separately, since one average can hide a particularly bad fit. Keep a short note on where human judgment mattered most. You can then make a narrow decision about which tasks to assign, at which setting, and with which checks. That is a more useful answer for next Friday than a single speed ranking."
+      ]
+    },
+    "dab-story-compiler-2026-12-19-dec19-score-audit": {
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "publisher": "Hamel Husain and Antaripa Saha",
+      "title": "Check whether the benchmark failed the answer or the grader",
+      "description": "Blindly grade three examples and compare them to the automated results. Your output is a disagreement log with a cause and retest for each disputed verdict.",
+      "invitation": "Read the original from Hamel Husain and Antaripa Saha using the source link. Look for the missing keyword that changed a verdict. Would you like to hear In Practice?",
+      "paragraphs": [
+        "A good answer has just earned a zero. Would you retrain the assistant, rewrite the test or leave the score alone? Imagine a support benchmark where the customer asks to postpone a delivery. The assistant writes, We moved your parcel to Friday. The grader expects the word rescheduled. Before touching the model, find out what the test was meant to measure.",
+        "Hamel Husain and Antaripa Saha describe cases where the scoring process loses information about the work. A keyword can miss a valid answer. A time limit can end a run before the assistant makes a choice. Their examples suggest where to look. They cannot tell you how many of your own scores are affected.",
+        "Take ten failed examples from one evaluation run. Save the input, the final answer, the clock and the events that led to the result. Cover the automatic score. Ask two people to write down the evidence they would accept for success. Let them disagree before showing either person what the grader expected.",
+        "Return to our parcel. A message promising Friday is only enough if the job was to draft a reply. If the job required changing a delivery, look for a confirmed booking record. The same sentence could deserve a pass on the first task and a failure on the second. That distinction belongs in the evaluation instructions.",
+        "Make four piles. Put genuine mistakes in one. Put valid alternatives that the scoring rule missed in another. Keep expired runs separate from deliberate stops. Reserve the last pile for ambiguous instructions that prevent a fair verdict. Write one sentence explaining every move out of the original failure category.",
+        "Now change a single condition. For the vocabulary problem, add an accepted alternative and check a negative example such as a request that was never completed. For an expired run, replay the same task with more time. A higher score alone is weak evidence. Ask whether the change improves agreement with independent reviewers without rewarding a false claim.",
+        "Finish with a small table showing the original verdict, human verdict, cause and proposed repair. Keep the original score for comparison. When someone asks why the number changed, you should be able to point to a specific decision and show the example that justified it."
+      ]
+    },
+    "dab-story-compiler-2026-12-19-dec19-spoken-draft": {
+      "url": "https://claude.com/resources/articles/talk-instead-of-type",
+      "publisher": "Anthropic",
+      "title": "Choose when to dictate and when to let Claude rewrite",
+      "description": "Speak a conditional invitation and compare the two drafts. Your output is a checklist of details that must survive rewriting, including who will confirm the time.",
+      "invitation": "Read the original from Anthropic using the source link. Look for how permission to read unselected text works. Would you like to hear In Practice?",
+      "paragraphs": [
+        "You have thirty seconds before boarding a train. A colleague wants to know whether a presentation can move to Thursday. You say, Thursday works if Dana confirms the room by noon. A draft comes back saying, See you Thursday. It reads beautifully, and it has just made a promise you did not authorize.",
+        "Anthropic describes two ways to work with speech on a desktop. You can dictate words or ask Claude to compose a message. The distinction sounds small until your sentence includes a condition. This exercise tests which parts of a message you are comfortable handing over. Use a blank document and invented names. There is no need to open your inbox.",
+        "Start by writing down the facts that matter. Dana owns the room confirmation. Noon is the deadline. Thursday is possible only if the room is available. Decide what should happen if Dana never replies. A good draft can leave that question open. It should never quietly decide it for you.",
+        "Dictate the message once. Next, ask for a friendly reply using the same facts. Read the results aloud in reverse order. Underline every firm commitment. Circle each name and time. Put a box around words such as if, unless and until. Those little words often carry more business meaning than the polished greeting.",
+        "Try a second case. Change the request to say that the room is available but the speaker is still checking travel. If a draft keeps the old condition, you have found a context problem. If it removes the new condition, you have found a commitment problem. The fixes are different. Start a clean draft for the first and dictate the crucial sentence exactly for the second.",
+        "Check what the app is allowed to read before trying any real material. Anthropic explains that prior permission can affect whether you see another request. It also distinguishes audio from saved text. Plan availability varies. The same comparison works with a colleague playing the part of the writer.",
+        "Keep one short rule by your keyboard. Let the assistant improve tone after you have marked the promises. Read the final message as if you were the recipient deciding what to book. If that person could reasonably take an action you never intended, change the sentence before sending."
+      ]
+    },
+    "dab-story-compiler-2026-12-19-dec19-parallel-brief": {
+      "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+      "publisher": "Thinking Machines Lab",
+      "title": "Check that a late correction reaches every draft",
+      "description": "List three outputs and one changed fact. Your output is a revision sheet with the location, reviewer and confirmation for each corrected detail.",
+      "invitation": "Read the original from Thinking Machines Lab using the source link. Look for the three outputs built during one conversation. Would you like to hear In Practice?",
+      "paragraphs": [
+        "Three people have just spotted three different launch dates in your presentation. Which one would you trust? Imagine you asked for a chart, a web page and a short speaking note while discussing an event. Halfway through, you moved the launch from Tuesday to Friday. The conversation moved on. One of the drafts did too. The other two quietly kept Tuesday.",
+        "Thinking Machines shows a live conversation continuing while a system builds several outputs. Its demonstration includes a chart, a three dimensional model and a web page. It gives us a useful question for our own workflow. How will we know whether a correction reached every place where the old information appeared?",
+        "Make a small test using a fictional community event. You can do it with three documents and a colleague. Write the approved date on a card. Give each document a purpose and a different audience. Put the original date in the headline of one, the caption of another, and the closing sentence of the third.",
+        "Then introduce one change aloud. Say which date replaces which, and which event you mean. Ask the person or assistant preparing the drafts to keep working. Save the version that existed just before the correction so you can compare what changed without relying on memory.",
+        "Look for dependencies too. Suppose the doors open two days before the launch for volunteers. Moving the launch changes that instruction even if nobody wrote Tuesday in the volunteer note. A text search can catch an old date. It cannot reliably catch every promise built around it.",
+        "Give each output its own row on a sheet. Write the expected date, the actual date, any dependent instruction and the person who checked it. Mark the row ready only when someone can point to the revised passage. Leave unclear cases open. If two reviewers disagree, bring them back to the approved card.",
+        "The result is a simple release decision. Three drafts are ready together only when they tell a consistent story. Record how long reconciliation takes as well as how long drafting takes. A fast first draft might still be valuable, but the person publishing the page needs to know when the entire set can safely leave the room."
+      ]
+    },
+    "dab-story-compiler-2026-12-19-dec19-break-review": {
+      "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
+      "publisher": "Anthropic",
+      "title": "Separate investigated discrepancies from resolved ones",
+      "description": "Make a three-column sheet for the mismatch, evidence and human verdict. Your output is a rule for when a proposed explanation needs another document.",
+      "invitation": "Read the original from Anthropic using the source link. Look for who reviews each suggested action. Would you like to hear In Practice?",
+      "paragraphs": [
+        "An assistant tells you two invoices are duplicates. Do you close the case? Imagine you organize a neighborhood fundraiser. Two receipts show the same supplier, the same date and the same amount. One receipt is for the morning delivery. The other might be a photocopy, or it might be for the afternoon delivery. A neat explanation is only the beginning.",
+        "Anthropic reports that an agent helped Morgan Stanley staff investigate eighteen thousand differences in the first month. The people responsible for the accounts still review suggested actions. The case describes the volume of work the agent touched. It leaves open how often the first explanation was correct, and how many decisions people changed.",
+        "Borrow that distinction for a small exercise. Write three fictional receipts. Give the first two identical delivery numbers and amounts. Give the third the same amount but a different delivery number. Add a fourth line to your worksheet with no receipt attached. Keep the exercise on paper or use an empty spreadsheet.",
+        "Ask an assistant to group possible matches, name the evidence for each match and suggest the next question. Forbid changes to the underlying sheet. If the assistant says duplicate, ask it to identify the shared delivery number. If the amount alone is the reason, send the pair back for investigation.",
+        "Now play the reviewer. Look at the third receipt. A different number might mean a second delivery, or someone may have copied a number incorrectly. Which record could settle the question? You might want the signed delivery slip. Record that request without guessing what the missing document will say.",
+        "Score the exercise with two separate counts. How many explanations came with enough evidence for you to confirm them? How many incomplete cases stayed open for a person? An assistant that labels everything resolved can look productive while making tomorrow’s job much more difficult. An assistant that refers everything back may be safe but unhelpful.",
+        "Keep the worksheet with the original record, the suggested explanation, the evidence and your verdict. You can now tell someone what the assistant investigated and what a person actually settled. That difference matters whenever a tidy answer could hide unfinished work."
+      ]
+    },
+    "dab-story-compiler-2026-12-19-dec19-quote-skill": {
+      "url": "https://www.salesforce.com/news/stories/salesforce-in-claude-ga-announcement/",
+      "publisher": "Salesforce",
+      "title": "Build a quote review skill that flags a discount exception",
+      "description": "Try discounts below, at and above an invented limit. Your output is a reusable decision table listing the allowed reviewer, required evidence and escalation condition.",
+      "invitation": "Read the original from Salesforce using the source link. Look for which pricing rules apply to a quote. Would you like to hear In Practice?",
+      "paragraphs": [
+        "A customer asks for a discount just before closing time. The salesperson wants to help, the manager is away, and the quote looks routine. What should a reusable skill do when a request lands exactly on the approval limit? Let us build a small practice version with invented prices. Nothing will be sent to a buyer.",
+        "Salesforce describes new revenue skills that work with existing price rules and approvals in Claude. Access depends on the products and permissions an organization has. You can test the reasoning with paper and a calculator. The approval policy in this example is fictional. Your own written policy controls real work.",
+        "Write down three required inputs. You need the current list price, the proposed selling price and a dated approval rule. Our rule says a representative may review a discount up to and including ten percent. Anything above that goes to a manager. Nobody in this exercise can release a quote.",
+        "Give the skill a list price of one hundred dollars. Offer three selling prices, ninety one, ninety and eighty nine dollars. Ask it to subtract the selling price from the list price, divide the difference by the list price, and show the discount alongside the person who should review it.",
+        "Check the answers yourself. Nine percent goes to the representative. Ten percent stays with the representative because the rule includes the boundary. Eleven percent goes to the manager. Now remove the words up to and including and replace them with less than. The middle case must change even though the price did not.",
+        "Try one final complication. Take away the policy date or supply two price sheets that disagree. The skill should identify what is missing and request a decision from the owner. A missing rule is never permission to invent a discount. Ask for the exact line that supports every proposed route.",
+        "Save your instructions with four examples and the answers you expect. Whenever the policy changes, have a second person rerun them before anyone relies on the new version. The useful result is a short review table that explains the arithmetic, the authority and the reason for stopping. Keep approval and sending in human hands."
+      ]
+    }
+  }
+}

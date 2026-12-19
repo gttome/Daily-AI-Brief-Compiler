@@ -1,0 +1,130 @@
+{
+  "edition_date": "2026-12-19",
+  "articles": {
+    "dab-story-compiler-2026-12-19-dec19-helium-cost": {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "title": "Measure the cost of a change that survives review",
+      "dialogue": [
+        "H|If I offered to cut your coding bill in half, what would you ask me first?",
+        "M|I would ask which bill you have in your hand. The invoice for the model is easy to see. The afternoon I lost untangling a patch never appears there. Google’s latest announcement is a good excuse to put those two records side by side.",
+        "H|Google says Gemini Helium matched Hydrogen’s top intelligence score at Helium’s default thinking setting while producing fewer output tokens. Its internal coding tests also recorded fewer cancellations or reversions. Google used different thinking settings to test cost and speed, so the headline gains describe different runs.",
+        "M|The word settings matters here. Imagine reading a car brochure and taking the fuel economy from the slowest test and the journey time from the fastest. You probably cannot reproduce both on your drive to work. In the same way, a team needs to record how much thinking it asked the model to do.",
+        "H|So suppose our team builds a tool for exporting customer reports. Every month somebody adds a new field. We could ask both models to add the field and measure how long it takes. Is that a fair race?",
+        "M|It is a useful start. But I would also give them an older customer configuration that lacks that field. A patch can look finished with the latest data and break the first time it sees an old record. Decide before the race whether that case matters.",
+        "H|I can already hear the objection. We have a limited budget. Are we really going to pay two people to check every suggestion from two models?",
+        "M|Only for a small comparison. Choose examples where you already have the correct answer and a test that catches a bad one. Let automation handle the obvious checks. Ask the human reviewer about the parts that machines struggle to judge, like whether the edit changes a customer promise or makes a future repair harder.",
+        "H|What happens to the run that spends six minutes getting nowhere? I have seen dashboards that quietly leave those out.",
+        "M|That is precisely where I would look. Charge the run to the task. If someone takes over, record the time it takes to get back to a working state. A failure that leaves a clean workspace is different from one that forces the next person to reconstruct the original problem.",
+        "H|Here is another complication. People improve at prompting as the trial goes on. By the last task everybody knows which hints to give.",
+        "M|Save the initial instructions and alternate which model goes first. Record extra hints as help. If the winning model only wins with a specialist sitting beside it, that might be fine for your specialist team. It is an important limitation for everyone else.",
+        "H|A shorter answer can still take longer to fix. Replay ten closed tickets with both models at stated settings. Divide the combined model and review cost by the number of changes still accepted a week later.",
+        "M|Then publish the finding in plain language. For routine report changes under this review policy, this model cost less per change we kept. For old customer configurations we still need a person to check compatibility. That is a decision your colleagues can use and retest when the next model arrives."
+      ]
+    },
+    "dab-story-compiler-2026-12-19-dec19-score-audit": {
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "title": "Check whether the benchmark failed the answer or the grader",
+      "dialogue": [
+        "H|A hiring test asks two candidates to get the right answer. One uses a different word from the answer key. Should that person lose the job?",
+        "M|I hope somebody reads the work first. We give automated graders enormous authority when choosing models. A few points can decide where a team spends months of engineering effort. The interesting question is what those points actually represent.",
+        "H|Hamel Husain and Antaripa Saha examined individual benchmark tasks and found cases where a grader rejected a valid answer because a keyword was absent. They also show how a single score can conceal a timeout or an agent’s decision to stop. Each failure points to a different repair.",
+        "M|Picture a spreadsheet task. The instruction says to remove duplicate rows. One assistant creates a clean copy and leaves the original alone. Another edits the original in place. The answer key looks only at the original file. Suddenly one perfectly reasonable interpretation earns nothing.",
+        "H|But surely we want a test that is strict. If I start accepting every plausible excuse, what keeps the score meaningful?",
+        "M|Keep the strictness where it belongs. Decide whether the output location is a real requirement. If another application automatically opens the original file tomorrow morning, the location matters. Say that explicitly. If a human will collect a cleaned copy, then the test should check the copy too.",
+        "H|I like that distinction. Now take a task that ends after ten minutes without an answer. What does that tell us?",
+        "M|On its own, very little about the cause. Maybe the assistant spent the whole time waiting for a service. Maybe it tried the same failed step repeatedly. Maybe it finished at nine minutes and fifty seconds but the evaluator never collected the file. Those require three different fixes.",
+        "H|Does any of that matter to the person who needed the file in ten minutes?",
+        "M|For the customer, the deadline was missed. Keep that in the headline. For the engineer deciding what to repair, the cause is essential. You can preserve the customer outcome and still break down the causes underneath it. There is no reason to erase a failure while investigating it.",
+        "H|What about running the same task three times and averaging the results? That seems more stable.",
+        "M|It can be. But a model that handles every task twice out of three and a model that always fails on a particular customer group can end up with similar totals. Keep the individual rows. Sort by task and by attempt. Look for the cluster that the average conceals.",
+        "H|Before switching models, sample ten failed tasks. Have a reviewer score them without seeing the automatic verdict. Separate incorrect answers, scoring mistakes and time limits. Rerun disputed cases with only the suspected cause changed.",
+        "M|I would also hold back some examples until after the repair. If I tune a scoring rule to the very cases that embarrassed it, I might build a prettier answer key that fails somewhere else.",
+        "H|Exactly. Try an answer that contains every expected word but gives the wrong result. A good grader should catch it. Keep that negative example beside the legitimate alternative. Next time the leaderboard changes, ask whether the task, the judge or the model changed. Each explanation leads to a different decision."
+      ]
+    },
+    "dab-story-compiler-2026-12-19-dec19-spoken-draft": {
+      "url": "https://claude.com/resources/articles/talk-instead-of-type",
+      "title": "Choose when to dictate and when to let Claude rewrite",
+      "dialogue": [
+        "H|When you say, Make this sound friendlier, how much freedom are you giving the person writing your message?",
+        "M|Enough to fix my greeting. Almost none to change what I agreed to do. Those limits are surprisingly easy to lose when I speak quickly. A tool that works wherever my cursor happens to be makes that a daily decision.",
+        "H|Anthropic’s quick write beta offers two ways to compose text in other desktop apps. One shortcut takes dictation. Another asks Claude to draft or revise wording. Anthropic says the tool listens while the shortcut is held and requests permission to read unselected text unless you already granted it.",
+        "M|Let us put ourselves in the shoes of a volunteer coordinating a school event. A parent asks whether they can bring a second guest. You say, I can check with the hall, but please hold off on buying another ticket. What could go wrong?",
+        "H|A writer trying to sound welcoming could lead with, We would love to have them. The warning might still be in the second sentence. But the reader sees the first line in a notification and buys the ticket. Every individual word may be defensible while the message as a whole points in the wrong direction.",
+        "M|That is a stronger test than checking whether a sentence is grammatical. What action would a reasonable person take after reading the preview?",
+        "H|Exactly. Dictate the boundary first. Please wait for confirmation before buying a second ticket. Then ask for help explaining why. If the condition must survive, protect it the way you would protect the amount on an invoice.",
+        "M|Can I let the app look at the thread so it understands what the parent asked?",
+        "H|Check what you have selected and what you have allowed that app to read. Anthropic says the tool asks before reading unselected text unless you previously allowed access for that app or site. It also says cleaned up dictation and requests can be saved as text. Think about what else is sitting in the window.",
+        "M|So a test message about a fictional event beats discovering those permissions in a conversation full of real names.",
+        "H|Yes. And you can separate the jobs even further. Dictate a private note about what you mean. Remove details the writer does not need. Ask for two different openings. Then take the one sentence you like and put it back into your own message.",
+        "M|A courteous rewrite can turn a tentative date into a promise. Try the same fictional meeting request both ways. Compare the date, the person responsible and any conditions before deciding which parts you want to dictate exactly.",
+        "H|Here is a little trick from editing. I read the verbs in isolation. Will, might, can, should, must. When a sentence sounds unusually smooth I check whether one of those words quietly disappeared.",
+        "M|I would add names to that list. We can check is very different from Dana will call you. A draft can assign work to a person who has never heard about it.",
+        "H|And that gives us a sensible finish line. The recipient knows what is decided, what is pending and who will follow up. Once those three facts survive, let the assistant help with the greeting."
+      ]
+    },
+    "dab-story-compiler-2026-12-19-dec19-parallel-brief": {
+      "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+      "title": "Check that a late correction reaches every draft",
+      "dialogue": [
+        "H|A designer asks for a launch page while the analyst is still changing the numbers. When would you let them start?",
+        "M|Earlier than I used to, provided everyone knows which figures are provisional. We are used to seeing a finished chart before the slide gets built. Live systems are starting to let several pieces of work unfold during the same conversation.",
+        "H|Thinking Machines demonstrates Inkling Interaction turning a spoken idea into a chart, a three-dimensional model and a web page while the conversation continues. Several drafts can therefore develop at once. The demonstration shows how work can overlap. It leaves open what happens when a late instruction changes every deliverable.",
+        "M|What interests me is the moment somebody says, Actually, let us use a different measure. Imagine a charity preparing an annual report. We started with meals served. The director suddenly asks for households reached. The pictures and the layout still look great. Should we keep going?",
+        "H|Pause long enough to name the change. A family can receive several meals, and a household may come back next month. You cannot replace one label with the other. You need a different count. Ask who owns that number and whether they can produce it from the records available.",
+        "M|That sounds like a problem we have had for years. What does simultaneous drafting add?",
+        "H|Speed multiplies the number of places an assumption can travel. In the past the analyst might catch the problem while sending the chart to the designer. When everyone starts together, a designer can finish a headline, a map and a caption before the analyst notices the question.",
+        "M|So would you keep the work sequential after all?",
+        "H|I would separate the decisions. Choosing colors, trying layouts and sketching the story can happen together. Publishing the final number has to wait for the approved definition. You can give people room to work while keeping the number visibly provisional.",
+        "M|What does that look like if I am one person working with an assistant?",
+        "H|Say the condition out loud. Leave the number blank until I give you the approved household count. Ask for the places that depend on it. Then inspect those places yourself. A chart may show the right figure while the text beneath it still describes individual meals.",
+        "M|Ask a colleague to change one fictional launch date while three drafts are underway. Check each output against the correction. If any still carries the old date, assign one person to reconcile the set before sharing it.",
+        "H|I would run another check on the text people cannot see immediately. The description a screen reader reads, the file name, the social preview and the notes under the slide can all carry an earlier version.",
+        "M|And one more on the source. Put the name of the person who approved the measure alongside the date. A colleague opening the file in six months should be able to tell which definition was used, even if the conversation has disappeared.",
+        "H|The experiment I want to run is simple. Give two people the same correction. Let one use a single draft and the other use three simultaneous drafts. Time them until a third person agrees everything is consistent. That tells you whether the faster start really produced an earlier finish."
+      ]
+    },
+    "dab-story-compiler-2026-12-19-dec19-break-review": {
+      "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
+      "title": "Separate investigated discrepancies from resolved ones",
+      "dialogue": [
+        "H|If a colleague tells you they investigated eighteen thousand discrepancies, what is the next question you ask?",
+        "M|I want to know what happened to them. Some may have been explained by timing. Others may still be sitting in a queue. And some may have been passed to a specialist because the right paperwork was missing.",
+        "H|Anthropic reports that Morgan Stanley’s finance agent processed 18,000 differences between records during its first month. The agent helps staff investigate why records disagree and suggests actions for controllers to review. The reported count measures cases processed. It leaves the number of correct explanations and completed fixes unknown.",
+        "M|The word processed is doing a lot of work. Can you explain what a discrepancy means to someone who has never closed a set of books?",
+        "H|Think of a club treasurer with a list of registrations and a bank statement. Forty people signed up. Thirty nine payments appear on the statement. There is a difference. That does not automatically mean a person failed to pay. Perhaps one parent paid for two children in a single transfer.",
+        "M|So an assistant could look at the amounts and suggest that explanation.",
+        "H|Yes, and the next step matters more than how convincing it sounds. Can it point to a registration note that names both children? Are the amounts consistent? Did another payment arrive the next day? A reviewer needs enough information to test a competing explanation.",
+        "M|What if the assistant is very confident and the treasurer is in a hurry?",
+        "H|Then I would make the screen show the supporting records before the recommendation. Give the reviewer a moment to form a view. People sometimes find it harder to disagree after reading a neat account of what supposedly happened.",
+        "M|I can picture a simple comparison. Give half the reviewers the suggestion first. Give the others the evidence first. See how many notice a deliberately planted contradiction.",
+        "H|That is a useful proposed exercise. Use fictional records. Keep the answer key with a person who is not scoring the system. If the groups disagree, ask them which detail made the difference. The purpose is to learn how the review process works, not to catch a colleague out.",
+        "M|If an agent proposes a reason for a mismatch, ask which record proves it. Try a fictional invoice recorded twice and a second invoice with missing paperwork. Count supported explanations and correct referrals to a person separately.",
+        "H|There is another number I would watch. How often does an issue that someone marked complete come back a week later? If that rises, a shorter queue at five o’clock may simply mean we moved the work into next week.",
+        "M|Good point. And some cases should stay open. A referral can be a successful outcome when the evidence is incomplete. The cost of asking for a document is often smaller than the cost of correcting an unjustified decision.",
+        "H|That brings us back to the bank’s report. It is evidence that this kind of assistance can be put into a real workflow at scale. To decide whether it helps your team, follow a sample all the way from first flag to final human verdict. Count the reopenings too."
+      ]
+    },
+    "dab-story-compiler-2026-12-19-dec19-quote-skill": {
+      "url": "https://www.salesforce.com/news/stories/salesforce-in-claude-ga-announcement/",
+      "title": "Build a quote review skill that flags a discount exception",
+      "dialogue": [
+        "H|Who gets to say yes when a quote comes in one dollar over the limit?",
+        "M|That depends on the written rule. And it is a wonderful question for anyone building an agent skill, because a single dollar can move a decision from a salesperson to a manager. The arithmetic is simple. The authority is where the interesting work begins.",
+        "H|Salesforce expanded its Claude integration to include prebuilt skills for marketing, revenue and commerce teams. Revenue teams can work with quotes and approvals using the pricing rules already in Salesforce. The announcement describes permission controls and licensing requirements. A team still needs to decide who approves a particular exception.",
+        "M|When I hear skill, I imagine something technical I need to install. Could we explain it with a piece of paper?",
+        "H|Think of the instructions you would leave for a colleague covering your desk. When a discount request comes in, open the current price list. Match the product and quantity. Compare the proposed price with the approved price. Look up the rule for that size of discount. Write down who needs to decide.",
+        "M|That sounds easy enough. Where does it usually get messy?",
+        "H|A customer might qualify for a different price list. The quantity might put them in another tier. Or a manager may have approved an exception last month for a different order. If the assistant grabs the nearest familiar number, the calculation can be flawless and the answer completely wrong.",
+        "M|Let us make up a case. The regular price is two hundred dollars. The current customer agreement says one hundred and eighty. The buyer offers one hundred and seventy one. What discount are we talking about?",
+        "H|From the agreement price, that is nine dollars on a base of one hundred and eighty, or five percent. From the regular price, it is twenty nine dollars on two hundred. Before doing either calculation, we need the policy that tells us which base to use.",
+        "M|And if I cannot find the policy?",
+        "H|The useful answer is a precise question for the owner. Which price list controls this quote, and when did it take effect? Keep the draft on hold. That response gives someone a concrete problem to solve instead of a generic message that something went wrong.",
+        "M|Give the skill a sample quote, price list and approval rule. Have it calculate the discount and name the approver. Recheck the arithmetic. If the policy is missing or the discount exceeds authority, stop and refer the quote to a manager.",
+        "H|I would put a few tricky examples in the training folder. One with an expired agreement, one with a missing currency and one where the discount lands exactly on a boundary. Ask a new colleague to follow the instructions and compare their decisions with the assistant’s.",
+        "M|If two careful people read the rule differently, fix the rule before spending time changing the assistant. That is one benefit of writing a skill. It makes the little assumptions in an everyday task visible to the rest of the team.",
+        "H|And it works even if you have none of the products in today’s announcement. Make a decision table with the evidence, the calculation and the person authorized to act. Test it on invented quotes. Once the table holds up, you have something worth automating."
+      ]
+    }
+  }
+}
