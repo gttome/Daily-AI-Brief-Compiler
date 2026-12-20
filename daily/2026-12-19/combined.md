@@ -1,4 +1,4 @@
-**🟨 RELEASE PARTIAL**
+**🟩 RELEASE COMPLETE**
 **TOP 10 PARTIAL** · **🟩 COMPILER VERIFIED** · **🟦 IMAGES 6/6 RELEASED** · **🟪 VISUAL QA 24/24 PASS**
 
 # Daily AI Brief — Unified Production After-Action Report
@@ -6,19 +6,15 @@
 **Primary public reader:** [Open 2026-12-20 Brief](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-20/) · **Repository:** [Daily-AI-Brief-Compiler](https://github.com/gttome/Daily-AI-Brief-Compiler)
 
 > **IMPORTANT — VERIFIED PRODUCTION RESULT**
-> **Executive release result: PARTIAL.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **RECEIPTS_OBSERVED**. Compiler public status: **VERIFIED**. Image release: **RELEASED_VERIFIED**. Direct 24-context visual quality: **24/24 PASS**. Autonomous completion: **FAIL_OWNER_RECOVERY**. Missing evidence must not be promoted to a success claim.
+> **Executive release result: COMPLETE.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **RECEIPTS_OBSERVED**. Compiler public status: **VERIFIED**. Image release: **RELEASED_VERIFIED**. Direct 24-context visual quality: **24/24 PASS**. Autonomous completion: **FAIL_OWNER_RECOVERY**. Missing evidence must not be promoted to a success claim.
 
-**🕒 Production stage durations:** **Top 10 14m 40s** · **Compiler final seal window 32m 17s** · **Premium Images Not independently recorded** (evidence-bounded elapsed times; the start/end events differ).
-
-> **AAR SCHEMA WARNING:** image_aar:missing_or_inconsistent_source_bound_facts
-
-> **CLOSEOUT WARNING:** The exact image worker has not released its lease and recorded PUBLISHED_COMPLETE with the six accepted hashes.
+**🕒 Production stage durations:** **Top 10 14m 40s** · **Compiler final seal window 32m 17s** · **Premium Images 18m 24s** (evidence-bounded elapsed times; the start/end events differ).
 
 ## Evidence reconciliation
 
 Compiler final seal window: 32m 17s. Compiler state start to public verification: 110m 48s. Initial execution start not established; final seal window is not total runtime.
 Image capability route preflight: NOT OBSERVED; scheduler origin remains UNPROVEN.
-Image efficiency: Unknown/6 first-pass accepts; Unknown total attempts. Approved prospective efficiency target: at least 4/6 first-pass and no more than 8 total attempts, strictly advisory, with unchanged quality floor.
+Image efficiency: 6/6 first-pass accepts; 6 total attempts. Approved prospective efficiency target: at least 4/6 first-pass and no more than 8 total attempts, strictly advisory, with unchanged quality floor.
 Image review completed: 2026-12-20T03:28:59.508Z; review-record commit: 2026-12-20T03:31:55.000Z; protected review merge: 2026-12-20T03:33:51.000Z.
 Eligible source indexes: 481; editorial inspections reported: 433 (90%); inaccessible in editorial audit: 48; explicitly unreviewed IDs: 0; unclassified editorial IDs: 0. Automated index parsing is separate from editorial inspection and cannot substantiate exhaustive freshness claims.
 
@@ -71,9 +67,20 @@ Not inspected includes every index without a recorded editorial inspection; this
 
 ### Image attempts and rework
 
-![Image attempts and rework: not recorded](charts/image-rework.svg)
+![Image attempts and rework: recorded results](charts/image-rework.svg)
 
-**Not recorded:** current-edition evidence is missing or inconsistent.
+**6 attempts; 6 of 6 images accepted on their first attempt.**
+
+Recorded ongoing from November 17 target: at least 4/6 first-pass accepts; no more than 8 total native calls. This is an efficiency target, not a quality cutoff.
+
+| Image | Accepted | Rejected | Total attempts |
+|---|---:|---:|---:|
+| Can reviewers identify the choices an agent made? | 1 | 0 | 1 |
+| Record which model actually completed the run | 1 | 0 | 1 |
+| Tell the editor where the assignment ends | 1 | 0 | 1 |
+| Check whether the lesson survives a change of format | 1 | 0 | 1 |
+| Check what an agent can still do after a project ends | 1 | 0 | 1 |
+| Give a morning briefing skill a stopping rule | 1 | 0 | 1 |
 
 Generation attempts measure rework, not runtime or cost. Quality and publication checks remain separate.
 
@@ -125,16 +132,16 @@ One edition at a time. Missing evidence is not zero. Trend claims require compar
 | Avoidable incomplete-staging CI failures | **Not independently audited** | Existing image-package push CI is disabled; exact-head protected PR CI remains required. A failure count requires actual workflow evidence |
 | Media | **2 videos + 2 podcasts** | Sealed bundle |
 | **Compiler final seal window** | **32m 17s (32.3 min)** | Final sealed-state timestamp → verified public reader; initial execution is separate |
-| **Image processing stage duration** | **Not independently recorded** | First accepted PNG Git checkpoint to committed review record |
-| First accepted PNG to visual review completion | **Not independently recorded** | Uses the pixel review completion timestamp |
+| **Image processing stage duration** | **18m 24s** | First accepted PNG Git checkpoint to committed review record |
+| First accepted PNG to visual review completion | **15m 29s** | Uses the pixel review completion timestamp |
 | In Practice companion recordings | **6/6 within 120–180 seconds** | [Dated reader manifest](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-20/audio/readiness.json) |
 | Public Short and Full listening paths | **Unverified** | [Compiler audio check](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/50571284052) |
 | Image scheduled-to-final-review window | **Not independently recorded** | Only with a saved one-cycle schedule anchor; does not attest exact generation start |
-| Executor-observed generation-to-final-review | **Not independently recorded** | Only if the worker recorded a same-execution clock before its first native call; not independently verified provider runtime |
+| Executor-observed generation-to-final-review | **23m 11s** | Only if the worker recorded a same-execution clock before its first native call; not independently verified provider runtime |
 | Accepted premium PNGs | **6 / 6** | Exact package and public release hashes |
-| Native image generation attempts | **Not reported** | Image worker AAR; no estimation |
-| Rejected candidates | **Not reported** | Image worker AAR |
-| Final worker checkpoint reconciliation | **MISMATCH** | Oct25+ verifies exact generation count, per-story attempts, six accepted story/image/hash bindings and final release |
+| Native image generation attempts | **6** | Image worker AAR; no estimation |
+| Rejected candidates | **0** | Image worker AAR |
+| Final worker checkpoint reconciliation | **PASS** | Oct25+ verifies exact generation count, per-story attempts, six accepted story/image/hash bindings and final release |
 | Saved visual contexts | **24 / 24 PASS** | Dated/permanent desktop/mobile review |
 | Public SHA-256 checks | **45** | Image release receipt |
 | October 8 immutable history | **17 / 17** | Independent content-preservation checks |
@@ -327,17 +334,17 @@ Report, source-readback and search receipts are separate observations. Snapshot 
 
 ## First export and native effort
 
-First-native accepts: Unknown/6 (target ≥4). Native calls: Unknown (target ≤8). Rejections: Unknown. Export-only re-exports: Unknown. Work usage: Unknown.
-First-export margins measured: 0/6. Margin failures: Unknown.
+First-native accepts: 6/6 (target ≥4). Native calls: 6 (target ≤8). Rejections: 0. Export-only re-exports: 0. Work usage: Unknown.
+First-export margins measured: 6/6. Margin failures: 0.
 
 | Story | First-export inset L/T/R/B px | 320 px check | Export-only re-exports | Evidence |
 |---|---|---|---:|---|
-| dec20-oversight-recall | Unknown | UNKNOWN | Unknown | Unknown |
-| dec20-model-fallback | Unknown | UNKNOWN | Unknown | Unknown |
-| dec20-assignment-boundary | Unknown | UNKNOWN | Unknown | Unknown |
-| dec20-notebook-recall | Unknown | UNKNOWN | Unknown | Unknown |
-| dec20-saved-access | Unknown | UNKNOWN | Unknown | Unknown |
-| dec20-morning-brief-skill | Unknown | UNKNOWN | Unknown | Unknown |
+| dec20-oversight-recall | 127/99/129/77 | PASS | 0 | c8c79513b674 · external-image-packages/2026-12-20/reviews/after-action.json |
+| dec20-model-fallback | 154/71/151/60 | PASS | 0 | 1a6f024909fd · external-image-packages/2026-12-20/reviews/after-action.json |
+| dec20-assignment-boundary | 139/94/144/77 | PASS | 0 | 02e23f658a61 · external-image-packages/2026-12-20/reviews/after-action.json |
+| dec20-notebook-recall | 136/108/136/92 | PASS | 0 | 14ebbdac6df1 · external-image-packages/2026-12-20/reviews/after-action.json |
+| dec20-saved-access | 115/85/116/69 | PASS | 0 | 0d55bb869539 · external-image-packages/2026-12-20/reviews/after-action.json |
+| dec20-morning-brief-skill | 143/79/142/77 | PASS | 0 | 641ce98d255d · external-image-packages/2026-12-20/reviews/after-action.json |
 
 ## Per-context live image findings
 
@@ -403,35 +410,35 @@ Live image hashes verified: 6 / 6. Contexts: 24 passed, 0 issue(s), 0 gap(s) out
 
 ## Track 2 — Premium images
 
-**Public status:** `RELEASED_VERIFIED` · **Saved images:** 6/6 · **Actual generation attempts:** Not reported · **Rejected candidates:** Not reported.
+**Public status:** `RELEASED_VERIFIED` · **Saved images:** 6/6 · **Actual generation attempts:** 6 · **Rejected candidates:** 0.
 
 ### Image production duration — Git-verified milestones
 
-**Auditable image stage duration:** **Not independently recorded** (first accepted binary saved in Git → first persisted 24-context quality-review record). **First asset to public image release:** **Not independently recorded**.
+**Auditable image stage duration:** **18m 24s** (first accepted binary saved in Git → first persisted 24-context quality-review record). **First asset to public image release:** **13m 06s**.
 **Scheduled-to-final-review window:** **Not independently recorded**. This is a scheduled-clock comparison only when a separately recorded exact-date schedule exists; it is **not** measured native image-generation runtime.
 
 | Production milestone | Chicago local time | Evidence |
 |---|---|---|
 | Scheduled image start (if exact-date record exists) | Not independently recorded | Time planned, not actual execution start |
-| First executor-observed start | Not independently recorded | Worker self-attestation, not a first-party scheduler event |
-| First native generation observation | Not independently recorded | Worker clock recorded immediately before first native call, not model-provider telemetry |
-| First accepted PNG bytes saved to Git | Not independently recorded | Immutable binary-stage commit |
-| Six-image package / reviews committed | Not independently recorded | Exact-head PR source commit |
-| Protected package merged | Not independently recorded | Merge SHA and required CI |
-| Public images verified | Not independently recorded | Image-release receipt |
-| 24/24 review record committed | Not independently recorded | Immutable first review-approval commit |
+| First executor-observed start | 9:08:13 PM | Worker self-attestation, not a first-party scheduler event |
+| First native generation observation | 9:08:44 PM | Worker clock recorded immediately before first native call, not model-provider telemetry |
+| First accepted PNG bytes saved to Git | 9:13:31 PM | Immutable binary-stage commit |
+| Six-image package / reviews committed | 9:15:21 PM | Exact-head PR source commit |
+| Protected package merged | 9:18:53 PM | Merge SHA and required CI |
+| Public images verified | 9:26:37 PM | Image-release receipt |
+| 24/24 review record committed | 9:31:55 PM | Immutable first review-approval commit |
 
 > **Duration interpretation:** The audited stage excludes unobservable pre-checkpoint creative work. The scheduled-start window includes it but must not be interpreted as precise active processing time. Missing timestamps appear as **Not independently recorded**, never an estimate.
 
 
 | Source-bound image | Attempts | File size | Public page |
 |---|---:|---:|---|
-| Can reviewers identify the choices an agent made? | — | 0.65 MiB | [View original](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/c8c79513b674de882e4439f6adf5fc03bffd442185cdad361baa3974b16c0194.png) |
-| Record which model actually completed the run | — | 0.61 MiB | [View original](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/1a6f024909fdfb50a2797d5302767ccd64e678e286a181cffa019687d749996b.png) |
-| Tell the editor where the assignment ends | — | 0.62 MiB | [View original](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/02e23f658a61177d964d961f4c761187c14c1e7017b3a71e5877f8493f0c1fce.png) |
-| Check whether the lesson survives a change of format | — | 0.48 MiB | [View original](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/14ebbdac6df13d2b5a1fa1f0da0d2f7ce75a0e4fa507271e2dcd085d64a8fddf.png) |
-| Check what an agent can still do after a project ends | — | 0.73 MiB | [View original](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/0d55bb8695397e4c28457e8076b04b388c16bacccf879b9b72238cca3a3c3172.png) |
-| Give a morning briefing skill a stopping rule | — | 0.44 MiB | [View original](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/641ce98d255d6aca4019ed56b57bfabfd39ce2fef7d340fed53febe8947777ae.png) |
+| Can reviewers identify the choices an agent made? | 1 | 0.65 MiB | [View original](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/c8c79513b674de882e4439f6adf5fc03bffd442185cdad361baa3974b16c0194.png) |
+| Record which model actually completed the run | 1 | 0.61 MiB | [View original](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/1a6f024909fdfb50a2797d5302767ccd64e678e286a181cffa019687d749996b.png) |
+| Tell the editor where the assignment ends | 1 | 0.62 MiB | [View original](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/02e23f658a61177d964d961f4c761187c14c1e7017b3a71e5877f8493f0c1fce.png) |
+| Check whether the lesson survives a change of format | 1 | 0.48 MiB | [View original](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/14ebbdac6df13d2b5a1fa1f0da0d2f7ce75a0e4fa507271e2dcd085d64a8fddf.png) |
+| Check what an agent can still do after a project ends | 1 | 0.73 MiB | [View original](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/0d55bb8695397e4c28457e8076b04b388c16bacccf879b9b72238cca3a3c3172.png) |
+| Give a morning briefing skill a stopping rule | 1 | 0.44 MiB | [View original](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/641ce98d255d6aca4019ed56b57bfabfd39ce2fef7d340fed53febe8947777ae.png) |
 
 **Immutable-release and visual gates:**
 
@@ -462,7 +469,10 @@ No current-edition postpublication incident register was available; this is **NO
 **Editor recovery classification:** FAIL_OWNER_RECOVERY. **Owner intervention:** Documented and required. **Protected same-edition failures recorded:** 0. 
 **Latest failed protected stage:** Not in same-edition receipts; [Action evidence](https://github.com/gttome/Daily-AI-Brief-Compiler/actions). Exact stage durations are available only where real source timestamps exist.
 
-No image-stage correction receipts were available for this cycle.
+| Stage | Verified issue | Corrective action |
+|---|---|---|
+| Video selection before sealing | Recurring P0. Players stalled or required login. A missing research state also prevented early verification. | Preserved passes and verified publisher-hosted alternatives. Both published links advanced in Edge. Keep open for three unassisted editions. |
+| After-action reporting | First report omitted the final selector receipt and required structured fields for six accepted images. | Bound the exact release to 31 live checks and supplied per-story image hashes, original clocks and counts from the recorded receipts. |
 
 > **OPERATIONAL NOTE**
 > This report distinguishes a published and verified production outcome from scheduler metadata exposed to another conversation. Lack of a live host heartbeat in a separate normal chat is not a Compiler production failure.
@@ -473,9 +483,9 @@ No image-stage correction receipts were available for this cycle.
 |---|---|
 | **Weekly Work usage reported by owner** | **Not reported** |
 | Internal weekly usage reference | Target under 5% |
-| Genuine image-generation attempts | Not reported |
+| Genuine image-generation attempts | 6 |
 | Accepted diagrams | 6 |
-| Regeneration after acceptance | Not reported |
+| Regeneration after acceptance | 0 |
 | Top 10 reported usage | Not reported |
 | Top 10 reported cost | Not reported |
 | Account-level billing telemetry | Not independently accessible to deterministic GitHub reporting |
@@ -559,8 +569,8 @@ No image-stage correction receipts were available for this cycle.
 | Independent Sites final byte verification and reporting recovery | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/recovery/2026-12-20.json) |
 | Observed editorial index retries | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-20/shadow-runs/2026-12-20/editorial/source-item-retries.json) |
 | Published player playback receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-20/shadow-runs/2026-12-20/compiler/postpublish-video-playback.json) |
-| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/f7a47ff90d178ba72cc539f17fcfa798a27a2362/signals/ai-topic-top10/2026-12-19.json) |
-| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/f7a47ff90d178ba72cc539f17fcfa798a27a2362/signals/ai-topic-top10/2026-12-19.aar.json) |
+| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/2c187d87a7681627013f28754d64a2f97cc38516/signals/ai-topic-top10/2026-12-19.json) |
+| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/2c187d87a7681627013f28754d64a2f97cc38516/signals/ai-topic-top10/2026-12-19.aar.json) |
 | Compiler Top 10 input snapshot | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-20/shadow-runs/2026-12-20/editorial/trend-input.json) |
 | Top 10 article/video/podcast search coverage | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-20/shadow-runs/2026-12-20/editorial/trend-search-coverage.json) |
 
@@ -676,13 +686,13 @@ Pending: 0; overdue: 0; reviewed: 63. Implemented controls await measured result
 | 2026-12-17 | 390/481 (81%) | Not recorded | Not recorded | 1 | Not recorded |
 | 2026-12-18 | 442/481 (92%) | Not recorded | Not recorded | 0 | Not recorded |
 | 2026-12-19 | 353/481 (73%) | Not recorded | Not recorded | 1 | Not recorded |
-| 2026-12-20 | 433/481 (90%) | Not recorded | Not recorded | 0 | 2 |
+| 2026-12-20 | 433/481 (90%) | 6 | 6 | 0 | 2 |
 
 | Measure | Recorded editions | Window median |
 |---|---:|---:|
 | coverage percent | 7 | 73 |
-| first pass accepted | 2 | 4.5 |
-| image attempts | 2 | 7.5 |
+| first pass accepted | 3 | 6 |
+| image attempts | 3 | 6 |
 | top10 linked items | 2 | 3.5 |
 | publication failures | 7 | 1 |
 

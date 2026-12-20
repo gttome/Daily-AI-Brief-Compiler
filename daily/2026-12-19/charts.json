@@ -25,8 +25,52 @@
       "id": "image-rework",
       "title": "Image attempts and rework",
       "description": "Accepted and rejected candidates for each final image.",
-      "status": "NOT_RECORDED",
-      "rows": null,
+      "status": "OBSERVED",
+      "rows": [
+        {
+          "id": "dec20-oversight-recall",
+          "label": "Can reviewers identify the choices an agent made?",
+          "accepted": 1,
+          "rejected": 0
+        },
+        {
+          "id": "dec20-model-fallback",
+          "label": "Record which model actually completed the run",
+          "accepted": 1,
+          "rejected": 0
+        },
+        {
+          "id": "dec20-assignment-boundary",
+          "label": "Tell the editor where the assignment ends",
+          "accepted": 1,
+          "rejected": 0
+        },
+        {
+          "id": "dec20-notebook-recall",
+          "label": "Check whether the lesson survives a change of format",
+          "accepted": 1,
+          "rejected": 0
+        },
+        {
+          "id": "dec20-saved-access",
+          "label": "Check what an agent can still do after a project ends",
+          "accepted": 1,
+          "rejected": 0
+        },
+        {
+          "id": "dec20-morning-brief-skill",
+          "label": "Give a morning briefing skill a stopping rule",
+          "accepted": 1,
+          "rejected": 0
+        }
+      ],
+      "total_attempts": 6,
+      "first_pass_accepted": 6,
+      "target": {
+        "first_pass": 4,
+        "max_total_attempts": 8,
+        "window": "ongoing from November 17"
+      },
       "note": "Generation attempts measure rework, not runtime or cost. Quality and publication checks remain separate."
     },
     {

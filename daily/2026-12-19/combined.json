@@ -1498,9 +1498,34 @@
     "image_scheduler_origin_attested": false,
     "image_efficiency": {
       "measurement_window": true,
-      "first_pass_accepted": null,
-      "total_attempts": null,
-      "per_image": null,
+      "first_pass_accepted": 6,
+      "total_attempts": 6,
+      "per_image": [
+        {
+          "story_id": "dec20-oversight-recall",
+          "attempts": 1
+        },
+        {
+          "story_id": "dec20-model-fallback",
+          "attempts": 1
+        },
+        {
+          "story_id": "dec20-assignment-boundary",
+          "attempts": 1
+        },
+        {
+          "story_id": "dec20-notebook-recall",
+          "attempts": 1
+        },
+        {
+          "story_id": "dec20-saved-access",
+          "attempts": 1
+        },
+        {
+          "story_id": "dec20-morning-brief-skill",
+          "attempts": 1
+        }
+      ],
       "target_first_pass": 4,
       "target_total_attempts": 8,
       "target_max_attempts_per_image": 2,
@@ -1518,7 +1543,7 @@
   "oct28_source_readiness": null,
   "cycle_date": "2026-12-19",
   "edition_date": "2026-12-20",
-  "result": "PARTIAL",
+  "result": "COMPLETE",
   "top10": {
     "schema_version": "daily-ai-topic-top10-aar-v1",
     "lane": "top10",
@@ -1830,7 +1855,7 @@
       "definition": "Deduplicated explicitly ledgered item sample only; indexes43 and tracker1 are separate; complete captions are not full AV. Other fleeting/truncated search results excluded."
     },
     "ranking_basis": "Current event-matched community counters, original-source substance and uncertainty; no tracker totals or source-coverage ranking points.",
-    "source_commit": "f7a47ff90d178ba72cc539f17fcfa798a27a2362",
+    "source_commit": "2c187d87a7681627013f28754d64a2f97cc38516",
     "source_blob_sha": "54642940a18eda830425bf5a40f6bac976a7e687",
     "report_sha256": "2d4836a9e65d11a53d6c9fd39b18fb416f286783ec2bc1f0c09f612e3b7f7ab0",
     "consumed_source_commit": "cde2b25d2b0ed9dadac67f6f4f5db730d3942af0",
@@ -2121,7 +2146,7 @@
       },
       "previous_cycle": "2026-12-18",
       "previous_report_sha256": "e214d673fd5555ae1c3655466ee6e92d95277f839af3b7e938867a09cf51e57e",
-      "previous_aar_sha256": "70b303a5db50656ffdf29ae017a7f8aa2fc07638156cb5af996b64fbfaac0a64",
+      "previous_aar_sha256": "c9f27ef533947069eb7273bad0771f7a458eefb0420a7203e5693756ad9c6d62",
       "input_delta_from_previous": {
         "topic_count": 0,
         "validation_resource_count": null,
@@ -2242,11 +2267,14 @@
   "protected_publication_failure_count": 0,
   "latest_publication_health": "READER_STAGED",
   "provenance_warnings": [],
-  "image_aar_warning": "image_aar:missing_or_inconsistent_source_bound_facts",
-  "worker_closeout_verified": false,
+  "image_aar_warning": null,
+  "worker_closeout_verified": true,
   "worker_checkpoint_consistency": {
-    "result": "MISMATCH",
-    "reason": "generation_count_or_rejected_count_disagrees_with_aar"
+    "result": "PASS",
+    "accepted_images": 6,
+    "actual_generations": 6,
+    "content_changed": false,
+    "first_party_scheduler_attested": false
   },
   "watchlist_title_collisions": 0,
   "postpublication_incidents_recorded": null,
@@ -2268,7 +2296,7 @@
   "image_count": 6,
   "work_usage_percent": null,
   "work_usage_source": null,
-  "generation_start_observed_at": null,
+  "generation_start_observed_at": "2026-12-20T03:08:44.094Z",
   "scheduler_start_attested": false,
   "scientific_paper_coverage": {
     "status": "NOT_RECORDED",
@@ -2324,11 +2352,11 @@
     },
     {
       "title": "Top 10 ranked topic report",
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/f7a47ff90d178ba72cc539f17fcfa798a27a2362/signals/ai-topic-top10/2026-12-19.json"
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/2c187d87a7681627013f28754d64a2f97cc38516/signals/ai-topic-top10/2026-12-19.json"
     },
     {
       "title": "Top 10 run after-action receipt",
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/f7a47ff90d178ba72cc539f17fcfa798a27a2362/signals/ai-topic-top10/2026-12-19.aar.json"
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/2c187d87a7681627013f28754d64a2f97cc38516/signals/ai-topic-top10/2026-12-19.aar.json"
     },
     {
       "title": "Compiler Top 10 input snapshot",
@@ -2378,8 +2406,52 @@
         "id": "image-rework",
         "title": "Image attempts and rework",
         "description": "Accepted and rejected candidates for each final image.",
-        "status": "NOT_RECORDED",
-        "rows": null,
+        "status": "OBSERVED",
+        "rows": [
+          {
+            "id": "dec20-oversight-recall",
+            "label": "Can reviewers identify the choices an agent made?",
+            "accepted": 1,
+            "rejected": 0
+          },
+          {
+            "id": "dec20-model-fallback",
+            "label": "Record which model actually completed the run",
+            "accepted": 1,
+            "rejected": 0
+          },
+          {
+            "id": "dec20-assignment-boundary",
+            "label": "Tell the editor where the assignment ends",
+            "accepted": 1,
+            "rejected": 0
+          },
+          {
+            "id": "dec20-notebook-recall",
+            "label": "Check whether the lesson survives a change of format",
+            "accepted": 1,
+            "rejected": 0
+          },
+          {
+            "id": "dec20-saved-access",
+            "label": "Check what an agent can still do after a project ends",
+            "accepted": 1,
+            "rejected": 0
+          },
+          {
+            "id": "dec20-morning-brief-skill",
+            "label": "Give a morning briefing skill a stopping rule",
+            "accepted": 1,
+            "rejected": 0
+          }
+        ],
+        "total_attempts": 6,
+        "first_pass_accepted": 6,
+        "target": {
+          "first_pass": 4,
+          "max_total_attempts": 8,
+          "window": "ongoing from November 17"
+        },
         "note": "Generation attempts measure rework, not runtime or cost. Quality and publication checks remain separate."
       },
       {
@@ -2990,12 +3062,12 @@
   },
   "image_first_exports": {
     "edition_date": "2026-12-20",
-    "first_native_accepts": null,
-    "native_calls": null,
-    "rejected_native_candidates": null,
-    "first_export_margins_measured": 0,
-    "first_export_margin_failures": null,
-    "export_only_reexports": null,
+    "first_native_accepts": 6,
+    "native_calls": 6,
+    "rejected_native_candidates": 0,
+    "first_export_margins_measured": 6,
+    "first_export_margin_failures": 0,
+    "export_only_reexports": 0,
     "advisory_targets": {
       "first_native_accepts_minimum": 4,
       "native_calls_maximum": 8
@@ -3004,51 +3076,81 @@
     "rows": [
       {
         "story_id": "dec20-oversight-recall",
-        "first_export_sha256": null,
-        "insets_px": null,
-        "mobile_320": "UNKNOWN",
-        "export_only_reexports": null,
-        "evidence_path": null
+        "first_export_sha256": "c8c79513b674de882e4439f6adf5fc03bffd442185cdad361baa3974b16c0194",
+        "insets_px": {
+          "left": 127,
+          "top": 99,
+          "right": 129,
+          "bottom": 77
+        },
+        "mobile_320": "PASS",
+        "export_only_reexports": 0,
+        "evidence_path": "external-image-packages/2026-12-20/reviews/after-action.json"
       },
       {
         "story_id": "dec20-model-fallback",
-        "first_export_sha256": null,
-        "insets_px": null,
-        "mobile_320": "UNKNOWN",
-        "export_only_reexports": null,
-        "evidence_path": null
+        "first_export_sha256": "1a6f024909fdfb50a2797d5302767ccd64e678e286a181cffa019687d749996b",
+        "insets_px": {
+          "left": 154,
+          "top": 71,
+          "right": 151,
+          "bottom": 60
+        },
+        "mobile_320": "PASS",
+        "export_only_reexports": 0,
+        "evidence_path": "external-image-packages/2026-12-20/reviews/after-action.json"
       },
       {
         "story_id": "dec20-assignment-boundary",
-        "first_export_sha256": null,
-        "insets_px": null,
-        "mobile_320": "UNKNOWN",
-        "export_only_reexports": null,
-        "evidence_path": null
+        "first_export_sha256": "02e23f658a61177d964d961f4c761187c14c1e7017b3a71e5877f8493f0c1fce",
+        "insets_px": {
+          "left": 139,
+          "top": 94,
+          "right": 144,
+          "bottom": 77
+        },
+        "mobile_320": "PASS",
+        "export_only_reexports": 0,
+        "evidence_path": "external-image-packages/2026-12-20/reviews/after-action.json"
       },
       {
         "story_id": "dec20-notebook-recall",
-        "first_export_sha256": null,
-        "insets_px": null,
-        "mobile_320": "UNKNOWN",
-        "export_only_reexports": null,
-        "evidence_path": null
+        "first_export_sha256": "14ebbdac6df13d2b5a1fa1f0da0d2f7ce75a0e4fa507271e2dcd085d64a8fddf",
+        "insets_px": {
+          "left": 136,
+          "top": 108,
+          "right": 136,
+          "bottom": 92
+        },
+        "mobile_320": "PASS",
+        "export_only_reexports": 0,
+        "evidence_path": "external-image-packages/2026-12-20/reviews/after-action.json"
       },
       {
         "story_id": "dec20-saved-access",
-        "first_export_sha256": null,
-        "insets_px": null,
-        "mobile_320": "UNKNOWN",
-        "export_only_reexports": null,
-        "evidence_path": null
+        "first_export_sha256": "0d55bb8695397e4c28457e8076b04b388c16bacccf879b9b72238cca3a3c3172",
+        "insets_px": {
+          "left": 115,
+          "top": 85,
+          "right": 116,
+          "bottom": 69
+        },
+        "mobile_320": "PASS",
+        "export_only_reexports": 0,
+        "evidence_path": "external-image-packages/2026-12-20/reviews/after-action.json"
       },
       {
         "story_id": "dec20-morning-brief-skill",
-        "first_export_sha256": null,
-        "insets_px": null,
-        "mobile_320": "UNKNOWN",
-        "export_only_reexports": null,
-        "evidence_path": null
+        "first_export_sha256": "641ce98d255d6aca4019ed56b57bfabfd39ce2fef7d340fed53febe8947777ae",
+        "insets_px": {
+          "left": 143,
+          "top": 79,
+          "right": 142,
+          "bottom": 77
+        },
+        "mobile_320": "PASS",
+        "export_only_reexports": 0,
+        "evidence_path": "external-image-packages/2026-12-20/reviews/after-action.json"
       }
     ]
   },
@@ -3406,8 +3508,8 @@
         "coverage_percent": 90,
         "coverage_numerator": 433,
         "coverage_denominator": 481,
-        "first_pass_accepted": null,
-        "image_attempts": null,
+        "first_pass_accepted": 6,
+        "image_attempts": 6,
         "top10_linked_items": 2,
         "publication_failures": 0
       }
@@ -3418,12 +3520,12 @@
         "median": 73
       },
       "first_pass_accepted": {
-        "recorded_editions": 2,
-        "median": 4.5
+        "recorded_editions": 3,
+        "median": 6
       },
       "image_attempts": {
-        "recorded_editions": 2,
-        "median": 7.5
+        "recorded_editions": 3,
+        "median": 6
       },
       "top10_linked_items": {
         "recorded_editions": 2,
@@ -12314,7 +12416,7 @@
       }
     ],
     "image_defects": {
-      "recorded_editions": 2,
+      "recorded_editions": 3,
       "total_rejected": 3,
       "unclassified": 0,
       "rows": [

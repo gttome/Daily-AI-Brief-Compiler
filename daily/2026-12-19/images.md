@@ -9,9 +9,9 @@
 | Publication | VERIFIED |
 | Scheduled runtime | UNPROVEN |
 | GitHub capability | UNPROVEN |
-| Started | UNKNOWN |
+| Started | 2026-12-20T03:13:31.000Z |
 | Finished | 2026-12-20T03:31:55.000Z |
-| Duration (min) | UNKNOWN |
+| Duration (min) | 18.4 |
 | Autonomy independent of publication | UNPROVEN |
 | Owner intervention required | UNKNOWN |
 | Prior protected gate failures recorded | NOT_RECORDED |
