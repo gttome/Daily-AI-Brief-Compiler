@@ -68,6 +68,19 @@
   "dec20_activation_attempted": false,
   "notes": [
     "Actual live image binaries were downloaded and hashed; all six digests matched their content-addressed URLs.",
-    "No Dec 20 staged reader or image job exists. The verified Dec 19 final remains live."
+    "No Dec 20 staged reader or image job exists. The verified Dec 19 final remains live.",
+    "Near-handoff recheck kept the same Dec 19 revision and 81235-byte length, but response SHA/source header changed; both observations are preserved."
+  ],
+  "rechecks": [
+    {
+      "observed_at": "2026-12-20T01:33:48Z",
+      "status": 200,
+      "x_brief_revision": "c8f52a3a5dcbdc31cd11042f789e2a30877cebd7",
+      "x_brief_source": "home200",
+      "x_brief_delivery": "direct",
+      "html_bytes": 81235,
+      "html_sha256": "41752f7ff1ab8ea165c5408c2da5d68210c44a19ef533b42f4ccdfcd3296a477",
+      "comparison": "Same revision and byte length; response-body SHA changed from the 01:19Z fetch. Recorded as dynamic response variation, not a Dec20 activation."
+    }
   ]
 }
