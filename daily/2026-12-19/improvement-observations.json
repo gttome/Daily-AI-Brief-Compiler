@@ -25,25 +25,25 @@
     "published-watchlist.json": "d9ccbb062ac57f30145e13e4eb2cff7b7a43d18d11f0a9faeb081bcd8a5c48a5",
     "reader-readiness.json": "3f1e6cd7967755d0fbb3cde18b1ff7aa83e8e675a5f43849c2b0fe7f1b5e0ea5",
     "recent-article-history.json": "d0357460646e85e1839e18e265dc1a7af3b8471f3eabd2115658e9a32fb15a7e",
-    "recovery-receipt.json": "0f581e8a0e259dc90efc6832ffacb163343f22042899e33cce57442254a155aa",
+    "recovery-receipt.json": "cce6f5629184419ef8ececedfb1e5ebf62163fcd73642690069afaec43365bcc",
     "source-item-census.json": "212f8051b787a288b295f4113cef49f84838eb532461890dd15ab164625c7ba3",
     "source-item-retries.json": "88baacda0743076730a539a56dbeca04fa17ead864d5fbf3654a7b8109de45b2",
     "top10-after-action.json": "29b666349e352364e33237595fb8389fcb881ff60a2887266c789d32e0f70a2a",
     "top10-baseline.json": "bcb0e6514cc428837f729b3590505394e8051610aa9cf8eaa8cd9544bcba2a37",
     "top10-outcome-baseline.json": "c17bf2b7b954838b40b9a8ea71ac49ebd1c7a87a802ba5909c2d5ae4b2cdc4bc",
-    "top10-previous-aar.json": "d9cde4ab25b7d1175cbe9200cb4e043df9dec077386573abbdf78f3f77453bf6",
+    "top10-previous-aar.json": "70b303a5db50656ffdf29ae017a7f8aa2fc07638156cb5af996b64fbfaac0a64",
     "top10-previous-report.json": "e214d673fd5555ae1c3655466ee6e92d95277f839af3b7e938867a09cf51e57e",
-    "top10-report-source.json": "4f44217acd54646d9d0ab42b2be404443b4775ae21a18bfc2a94f03f4ee2d8a1",
+    "top10-report-source.json": "263c47042c47cab436871b5001a3aa2d6e1bde3e02e2f9297d743ec72e1823cb",
     "top10-report.json": "2d4836a9e65d11a53d6c9fd39b18fb416f286783ec2bc1f0c09f612e3b7f7ab0",
     "trend-consumed-report.json": "2d4836a9e65d11a53d6c9fd39b18fb416f286783ec2bc1f0c09f612e3b7f7ab0",
-    "trend-consumed-source.json": "9b9bbce901c107e41cef40099b058126816fc108a2fce3ae9afc277397470a9f",
+    "trend-consumed-source.json": "60aaa36132dbd101e607db38056b49e27366ae4290df672e58fe42169b1309f6",
     "trend-consumed-verification.json": "5edf78d113c7aec12a82fcbb128762c6d9c7e4f747f792db3338d767c770cc00",
     "trend-input.json": "156512ecb062802c7687c4863ba4d503c69e1663a34018d433bb1661ddac2d68",
     "trend-search-coverage.json": "8437f5dced6986e895c65f878b6d980baed629958590f863f6e5d690e2c9ae1c",
     "video-playback-failures.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
   },
   "production_state": {
-    "compiler": "NOT_VERIFIED",
+    "compiler": "VERIFIED",
     "premium_images": "RELEASE_AND_VISUAL_VERIFIED",
     "top10_search": "RECEIPTS_OBSERVED",
     "autonomy": "FAIL_OWNER_RECOVERY"
@@ -540,7 +540,7 @@
     "coverage_denominator": 481,
     "first_pass_accepted": null,
     "image_attempts": null,
-    "top10_linked_items": null,
+    "top10_linked_items": 2,
     "publication_failures": 0
   },
   "failures": [],
@@ -2917,9 +2917,17 @@
     }
   ],
   "video_publisher_families": {
-    "status": "NOT_RECORDED",
-    "families": [],
-    "original_programs": 0
+    "status": "VERIFIED",
+    "families": [
+      "publisher-host:thecircle.ai",
+      "publisher-host:audio.nerranetwork.com"
+    ],
+    "original_programs": 2,
+    "source_urls": [
+      "https://thecircle.ai/media/podcast/technology/2026/anthropics-100m-bet-when-ai-agents-hit-the-real-world-bottleneck-de0240c9.mp4",
+      "https://audio.nerranetwork.com/video/models_agents_beginners/MAB_Ep259_20261216.mp4"
+    ],
+    "evidence": "validated_original_publisher_identity_in_selected_edition_bundle"
   },
   "video_discovery": {
     "status": "RECORDED",

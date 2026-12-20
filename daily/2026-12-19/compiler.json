@@ -1539,7 +1539,7 @@
   "started_at": "2026-12-20T01:16:39Z",
   "finished_at": "2026-12-20T03:07:27.223Z",
   "elapsed_minutes": 110.8,
-  "publication": "PARTIAL",
+  "publication": "VERIFIED",
   "autonomy_status": "FAIL_OWNER_RECOVERY",
   "owner_intervention_required": true,
   "publication_health_status": "READER_STAGED",
@@ -1584,16 +1584,27 @@
   ],
   "last_failed_gate": null,
   "last_failed_gate_url": null,
-  "result": "PARTIAL",
+  "result": "SUCCESS",
   "aar_status": "BACKFILLED",
   "original_source_receipt": null,
   "compiler_state": "SHADOW_VERIFIED",
   "compile_result": "PASS",
-  "published_reader_url": null,
-  "sites_final_byte_verification": null,
+  "published_reader_url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-20/",
+  "sites_final_byte_verification": {
+    "history": "484103d8ada5c4e2df468e66fd58407b4daaddc3",
+    "selector_commit": "9796b9cc9fce4577862c01b06fe509d121e37d50",
+    "sequence": 12,
+    "stage": "final",
+    "checked_at": "2026-12-20T03:35:47.421Z",
+    "passed": 31,
+    "expected": 31,
+    "proof_scope": "FINAL_SELECTOR_BYTES_ONLY",
+    "release_run": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/50574919377",
+    "dated_url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-20/"
+  },
   "oct8_protected_objects_verified": 17,
-  "articles_total": null,
-  "articles_focus_mix_verified": null,
+  "articles_total": 6,
+  "articles_focus_mix_verified": "SOURCE_RECEIPT_ONLY",
   "videos_required": 2,
   "podcasts_required": 2,
   "source_job_exists": true,
@@ -1605,16 +1616,14 @@
   "claims_not_promoted": [
     "Host scheduler identity not independently attested in GitHub; no effect on verified public publication"
   ],
-  "defects": [
-    "Complete protected public Compiler verification evidence is missing"
-  ],
+  "defects": [],
   "next_run": "UNKNOWN",
   "next_run_reason": "The reporter cannot authenticate the next ordinary scheduled host or GitHub connector; previous-cycle failure does not block next date by itself",
   "top10_discovery": {
     "report_status": "partial",
     "handoff_status": "RECEIVED_SNAPSHOT_BOUND",
     "search_status": "RECEIPTS_OBSERVED",
-    "source_commit": "47d37a8873ea21b6b5d325480404a95dc906da2b",
+    "source_commit": "f7a47ff90d178ba72cc539f17fcfa798a27a2362",
     "report_sha256": "2d4836a9e65d11a53d6c9fd39b18fb416f286783ec2bc1f0c09f612e3b7f7ab0"
   },
   "edition_improvement_evidence": {
@@ -1881,7 +1890,298 @@
         "pass": true
       }
     },
-    "recovery": null,
+    "recovery": {
+      "schema_version": "daily-brief-recovery-v1",
+      "edition": "2026-12-20",
+      "cycle_date": "2026-12-19",
+      "observed_at": "2026-12-20T03:35:47.421Z",
+      "status": "RELEASED_VERIFIED",
+      "stage": "FINAL_READER",
+      "source_branch": "shadow/2026-12-20",
+      "source_head": "425765a3c74103eccbe28efdda3c88cfc6da2363",
+      "live_baseline": {
+        "edition": "2026-12-19",
+        "sequence": 10,
+        "revision": "c8f52a3a5dcbdc31cd11042f789e2a30877cebd7",
+        "six_live_images_verified": true,
+        "total_image_bytes": 3363613
+      },
+      "original_failure": {
+        "passing_video_candidates": 0,
+        "selection_started": false,
+        "image_handoff": false,
+        "public_activation": false
+      },
+      "intervention": {
+        "type": "one_bounded_candidate_check",
+        "candidate": "https://www.youtube.com/watch?v=hVP5BnCtm5o",
+        "result": "REJECTED",
+        "evidence_ref": "shadow-runs/2026-12-20/editorial/media-recovery.json"
+      },
+      "outstanding_blocker": null,
+      "result": "RELEASED_VERIFIED",
+      "owner_prompt_required": false,
+      "no_added_cost": true,
+      "old_job_retry": false,
+      "drive_write": false,
+      "handoff": {
+        "target": "existing_monitor",
+        "requested_at": "2026-12-20T01:47:27Z",
+        "status": "REQUEST_ACCEPTED_ASYNCHRONOUS",
+        "schedule_changed": false
+      },
+      "monitor_continuation": {
+        "inspection_started_at": "2026-12-20T01:47:35Z",
+        "observed_at": "2026-12-20T01:54:32Z",
+        "status": "OPEN_BLOCKER",
+        "source_commit": "1421ea4804bceb3edc42c99289d7279d94aed929",
+        "evidence_path": "shadow-runs/2026-12-20/editorial/monitor-media-recovery.json",
+        "evidence_blob": "6efbeff4a0bd4aaaab74660f95da567a3897c66a",
+        "evidence_sha256": "7ccdf16434de1eb218231743f15597a8ffe7e1ff90e4fa53f769dbd2e0980e80",
+        "checkpoint_blob": "571ac49bce26d928409f05d9a877291ee1ec1cd0",
+        "prior_source_work_preserved": true,
+        "additional_candidate_records": 16,
+        "passing_signed_out_playback": 0,
+        "actual_checks": "Publisher-native and other source-specific discovery, dated duration and transcript checks, separate browser failures and origin denial. No full AV pass, no cost-risk bypass or new CI.",
+        "remaining_scope": "Full sweep, complete video content, archive and rotation, genuine signed-out advancing video measurements and protected preseal; then remaining compiler and image handoff.",
+        "no_activation": true,
+        "no_dispatch": true,
+        "lease_handoff": "Release own lease and resume on next normal eligible check; no recursive run request."
+      },
+      "prior_blocker": {
+        "cause": "No video candidate has a passing protected signed-out advancing-playback and AV receipt. The third saved lead also had an incorrect publisher attribution.",
+        "reader_impact": "None; December 20 is unpublished and December 19 remains live.",
+        "next_owner_action": "Existing owner resumes saved evidence in the next eligible check, prioritizes new LangChain lead (3:38 reported, no AV verification) and independent qualified native sources using genuinely authorized no-cost route. Do not reopen three previous rejected leads or retry cost-risk origin denial. Preserve existing research."
+      },
+      "protected_video_recovery": {
+        "receipt": "shadow-runs/2026-12-20/editorial/preseal-video-receipt.json",
+        "run": 50568695418,
+        "prior_run": 50568386067,
+        "request_sha256": "f9ba8cc55073797a6b87d6ee278da1aad0eb87f0cc600d1ac2e7bf71e237eb89",
+        "archive": "CLEAR",
+        "passing": 3,
+        "aar": "daily/2026-12-19/video-incident.md",
+        "owner_intervention": true
+      },
+      "editorial_continuation": {
+        "inspection_started_at": "2026-12-20T02:15:02Z",
+        "evidence": {
+          "path": "shadow-runs/2026-12-20/editorial/monitor-editorial-continuation.json",
+          "commit": "f1f113351037756f8abb31b4d2fad960612c9023",
+          "blob": "96c0bc7ec2179d8f488dd473c05b147f213eb1c8",
+          "hash": "6867da22ea69e6fd49ec5f39d5baa0271d453647e7211efaf64c7af56969c31d"
+        },
+        "checkpoint_blob": "c056ac7528bf0b717b0b809383efabdb2fd246c5",
+        "reused_prior_seven_preseal_requests_and_outcomes": [
+          {
+            "edition": "2026-12-13",
+            "request_blob": "49aff18b42d234602790574656b1419f75b010c5",
+            "receipt_blob": "4d2be8c5451eeba612370e9969dae9b66f699633",
+            "result": "PASS",
+            "candidate_count": 8,
+            "protected_checks": 3,
+            "archive_result": "CLEAR"
+          },
+          {
+            "edition": "2026-12-14",
+            "request_blob": "5aee7b60b430364e6ac1227da3639f3c85fd4019",
+            "receipt_blob": "a6107876914864a293d5a48282fb14dba86977d1",
+            "result": "PASS",
+            "candidate_count": 6,
+            "protected_checks": 3,
+            "archive_result": "CLEAR"
+          },
+          {
+            "edition": "2026-12-15",
+            "request_blob": "beadb6ce8e1dba3b90d5eb600d42e04f16002bb6",
+            "receipt_blob": "aec35a1cbc90988770abc3f01f7e205a9df13759",
+            "result": "PASS",
+            "candidate_count": 6,
+            "protected_checks": 3,
+            "archive_result": "CLEAR"
+          },
+          {
+            "edition": "2026-12-16",
+            "request_blob": "20f4def02dfe9a77ef9dee5fe50ccd1babceb2b5",
+            "receipt_blob": "89730b326343f0e5a2272113900688020c034721",
+            "result": "PASS",
+            "candidate_count": 6,
+            "protected_checks": 3,
+            "archive_result": "CLEAR"
+          },
+          {
+            "edition": "2026-12-17",
+            "request_blob": "f06f713911137d1654c6402f3cc370f83e128031",
+            "receipt_blob": "70a28c647c8df3211b928a30e5552731b49b77c7",
+            "result": "PASS",
+            "candidate_count": 6,
+            "protected_checks": 3,
+            "archive_result": "CLEAR"
+          },
+          {
+            "edition": "2026-12-18",
+            "request_blob": "c7dd0b3bb46bd4b2590eb3b37b91a978a52fac41",
+            "receipt_blob": "e279a1b5414bbe0970fb715523430edc4ff186d0",
+            "result": "PASS",
+            "candidate_count": 6,
+            "protected_checks": 3,
+            "archive_result": "CLEAR"
+          },
+          {
+            "edition": "2026-12-19",
+            "request_blob": "a84159328e6e4292f5a0ab40583698e15d7bf138",
+            "receipt_blob": "ba10c6c0caa5c8096f451d752e1e29ac96c32482",
+            "result": "PASS",
+            "candidate_count": 6,
+            "protected_checks": 3,
+            "archive_result": "CLEAR"
+          }
+        ],
+        "prior_unused_fresh_leads": [
+          {
+            "title": "OpenAI's Skydive wows users: Watch the YF demo",
+            "publisher": "Yahoo Finance Video",
+            "original_date": "2026-12-15",
+            "url": "https://finance.yahoo.com/video/openais-skydive-wows-users-watch-the-yf-demo-212301839.html"
+          },
+          {
+            "title": "OpenAI's Skydive feature rolls out today in the ChatGPT desktop app for Pro users on macOS.",
+            "publisher": "Models & Agents / Nerra Network",
+            "original_date": "2026-12-15",
+            "url": "https://audio.nerranetwork.com/video/models_agents/MA_Ep265_20261215.mp4"
+          },
+          {
+            "title": "Ep 259: Google Lyria 4 Adds Text Editing for User Recordings",
+            "publisher": "Models & Agents for Beginners / Nerra Network",
+            "original_date": "2026-12-16",
+            "url": "https://audio.nerranetwork.com/video/models_agents_beginners/MAB_Ep259_20261216.mp4",
+            "source_url": "https://nerranetwork.com/blog/models_agents_beginners/ep259.html"
+          }
+        ],
+        "disposition": "Only Nerra mixed music and Yahoo already in current protected pool, another Nerra episode overlaps Skydive; no distinct independent non-news reserve recovered. Prior passes are not carried over.",
+        "actual_qualified_nonnews_reserves": 0,
+        "completed_bundle": false,
+        "dispatch_eligible": false,
+        "novelty_scope": "seven prior actual bundles reviewed; complete 30-day story and archive media checks still pending",
+        "actual_edition_date": "2026-12-20",
+        "reconciled_new_handoff": {
+          "path": "daily/2026-12-19/video-incident-evidence.json",
+          "blob": "5e008dca97c0ddaaaedacacaf71b9a808f06e069",
+          "podcast_candidates": 2,
+          "measured_seconds": [
+            333.521,
+            2916.021
+          ],
+          "source_pilot_rows": 21,
+          "scope": "reused existing saved actual measurements, transcript and draft validations, no new duplicate review or final release claim"
+        },
+        "video_incident_blob": "c3d0168725eb5f917bc64330b8cd515995a4abd9",
+        "actual_final_live_video_results": 0
+      },
+      "current_delivery_reconciliation": {
+        "selector": {
+          "edition": "2026-12-19",
+          "sequence": 10,
+          "history": "c8f52a3a5dcbdc31cd11042f789e2a30877cebd7",
+          "live_http": 200
+        },
+        "storage": {
+          "report": "daily/2026-12-18/storage-sites.json",
+          "grant_head": "90f3f863fa2d02e35c77f3ea0330aae7e997f985",
+          "current_grant_head_matches": true,
+          "grants_verified_last_report": 76,
+          "missing_grants_last_report": 0,
+          "published_objects_last_report": 598,
+          "published_bytes_last_report": 265632923,
+          "actual_provider_capacity": null
+        },
+        "drive": {
+          "private_owner_only": true,
+          "visible_file_count": 56,
+          "private_total_bytes": 1168958972,
+          "current_verified_marker_matches_selector": true,
+          "visible_marker_count": 6,
+          "new_final_snapshot_needed": false,
+          "prior_verified_bytes_reused": true,
+          "monthly_offline_restore_not_due": true
+        },
+        "transition": {
+          "latest_three_due": [
+            "2026-12-17",
+            "2026-12-18",
+            "2026-12-19"
+          ],
+          "verified_results": [
+            "FAIL",
+            "FAIL",
+            "FAIL"
+          ],
+          "streak": 0,
+          "pause_authorized": false
+        },
+        "private_comparison_preflight": "Current private report read; December 19 partial preserved, no new published edition or new delivery evidence; no duplicated comparison."
+      },
+      "edition_date": "2026-12-20",
+      "previous_checkpoint": {
+        "status": "PRESEAL_VIDEO_PASS_RESEARCH_PARTIAL",
+        "observed_at": "2026-12-20T02:25:18.517Z",
+        "source_head": "f1f113351037756f8abb31b4d2fad960612c9023",
+        "outstanding_blocker": {
+          "cause": "No sealed editorial bundle. Protected video pass is valid; two candidate podcasts and 21 pilot index rows recovered. Independent non-news reserves, final story novelty/qualification (including Agent Skills), Watchlist, audio and images remain open.",
+          "next_owner_action": "Resume exact checkpoint evidence and existing media handoff; qualify missing reserves or document policy-compliant dispositions, complete six story selection and required audio then dispatch sole image job immediately when eligible. No redoing valid playback or podcast work.",
+          "reader_impact": "December 19 remains active; December 20 not yet activated."
+        },
+        "result": "PROTECTED_PLAYBACK_RECOVERED_EDITION_INCOMPLETE"
+      },
+      "sites_final_live_verification": {
+        "stage": "final",
+        "history": "484103d8ada5c4e2df468e66fd58407b4daaddc3",
+        "selector_commit": "9796b9cc9fce4577862c01b06fe509d121e37d50",
+        "sequence": 12,
+        "checked_at": "2026-12-20T03:35:47.421Z",
+        "passed": 31,
+        "expected": 31,
+        "entries": {
+          "briefs-archive/index.html": "90f2fedad2b913027f14704e91f8c03b2bad80a8a2601ad07d6d9d867b539b32",
+          "briefs/2026-12-20/audio/readiness.json": "3f1e6cd7967755d0fbb3cde18b1ff7aa83e8e675a5f43849c2b0fe7f1b5e0ea5",
+          "briefs/2026-12-20/index.html": "0ca5aa2efbff07aaca8926a06cbb4da6d9862c15b1f2992d3e3487147b77d231",
+          "briefs/2026-12-20/trending-topics/index.html": "c8161cf608960548fc4025747910847a5ddfbf3071f1a587a1bcd7bd1f32f251",
+          "daily-feed.xml": "895f34c72da5d3af1400d6409891328ff9a07ac13ca64f715af2a78eca24e3d1",
+          "data/archive-index.json": "845befcff8f5ac470ba04dc5bb936806e05637cdb405c5548dc602c6d8b73275",
+          "feed.json": "e3cf56ffdf357eee2ee3c136f7da4c924cfe81b5950561c8daff6393c2ca5468",
+          "feed.xml": "83dcb7b3574952b6efcabe2bd94bda88f54252a317824b242819c6bf77e76cfe",
+          "index.html": "ac29b94959aa479094c4a6021272165cfd80d9e9b9df02755e2029fef3b57b8c",
+          "latest.html": "3141d93bb162de9484bd73c0138c99fed2660b19a7fac353809c20c7ee8e0f87",
+          "podcasts/2026-12-20/meta-s-30b-model-runs-agents-on-one-gpu/index.html": "71ea91ce2ba86b410878b5d471506272b0ceebb6a3899fd3756ebdaeba4352f9",
+          "podcasts/2026-12-20/rules-plus-reasoning-for-automating-your-business/index.html": "04943e6c4d8232c346cd97f710d249ba1455aabf7851a893029835c8263b0a61",
+          "sources/index.html": "da56852a6a3a9a054f0cab2cbeb6303541b6d9ce08d984cf4517474116c9431d",
+          "stories/2026-12-20/dec20-assignment-boundary/index.html": "8e701c5f8bc81d15dca50e3f407c31643142b7b84761ad2d8a95d17fc236804c",
+          "stories/2026-12-20/dec20-model-fallback/index.html": "6ecebb2ead8b43bfddd495f80225973c8ad4c0d08267227814c3611ee4c6f2d0",
+          "stories/2026-12-20/dec20-morning-brief-skill/index.html": "61457bfb07e06d6209f61c98aae19fd4cf97f1939fed81bf0a5db0649d1e9e19",
+          "stories/2026-12-20/dec20-notebook-recall/index.html": "aa1b6563dd6050e1f2d016c8f7a96c3b5b2d364c546f86d07e20c0d312b470bf",
+          "stories/2026-12-20/dec20-oversight-recall/index.html": "44a24c6bf8844b8bccecd04ce7f797fb8d67f67404cc57d5ffb4fa16a75a406c",
+          "stories/2026-12-20/dec20-saved-access/index.html": "9a236854fac5b41cbc423ccd3161d1c66b93cb4d6938bab62eab23734b353d35",
+          "subscribe/index.html": "67bd371b36af85ec990c38779d90c443b092c18b43d668eda692094c5b72b62e",
+          "videos/2026-12-20/agent-skills/index.html": "7b5ae562ee023a0ea42ad972c5a97fc5883952e0a144b4c8d8370f30633f5bda",
+          "videos/2026-12-20/general/index.html": "aaf0b5614cc078184dba4c1ce29be32cb273794f15832392e70644223fece366",
+          "image-jobs/index.json": "73c80c21e244eb4e997a44662a4a2d21954b38e88b5530a41ce642986668aa45",
+          "image-jobs/2026-12-20/release.json": "8a4be3204f465c5336e8300552b272d23f0fd1f18e7e6c8a9c2b360a40a2b5af",
+          "data/media.json": "05ff50335bef1fdf5993dad92c6f8f968b7335a93edbe29651ded71764f2e29c",
+          "briefs/images/2026-12-20/dab-edition-2026-12-20-m01.png": "c8c79513b674de882e4439f6adf5fc03bffd442185cdad361baa3974b16c0194",
+          "briefs/images/2026-12-20/dab-edition-2026-12-20-m02.png": "1a6f024909fdfb50a2797d5302767ccd64e678e286a181cffa019687d749996b",
+          "briefs/images/2026-12-20/dab-edition-2026-12-20-m10.png": "02e23f658a61177d964d961f4c761187c14c1e7017b3a71e5877f8493f0c1fce",
+          "briefs/images/2026-12-20/dab-edition-2026-12-20-m11.png": "14ebbdac6df13d2b5a1fa1f0da0d2f7ce75a0e4fa507271e2dcd085d64a8fddf",
+          "briefs/images/2026-12-20/dab-edition-2026-12-20-m12.png": "0d55bb8695397e4c28457e8076b04b388c16bacccf879b9b72238cca3a3c3172",
+          "briefs/images/2026-12-20/dab-edition-2026-12-20-m14.png": "641ce98d255d6aca4019ed56b57bfabfd39ce2fef7d340fed53febe8947777ae"
+        },
+        "verified_public_readback_at": "2026-12-20T03:29:16.523Z",
+        "method": "Reconfirmed exact final selector after 31 HTTP 200, X-Brief-Revision and SHA-256 matches."
+      },
+      "video_incident_path": "daily/2026-12-19/video-incident.md",
+      "protected_image_release_run": 50574919377,
+      "image_closeout_pr": 609,
+      "video_playback_confirmed_live": 2
+    },
     "compiler_timing": {
       "start_central": "Dec 19, 2026, 7:16:39 PM CST",
       "seal_central": "Dec 19, 2026, 8:35:10 PM CST",
