@@ -2,7 +2,7 @@
   "schema_version": "compiler-source-read-evidence-v1",
   "cycle_date": "2026-12-19",
   "edition_date": "2026-12-20",
-  "recorded_at": "2026-12-20T01:30:00Z",
+  "recorded_at": "2026-12-20T01:30:30Z",
   "runtime": "ChatGPT Work Mode (Codex runtime); scheduler provenance and billing unknown",
   "ranking_input": {
     "path": "signals/ai-topic-top10/2026-12-19.json",
@@ -99,10 +99,29 @@
         "A brief secondary report based mainly on Raycast's announcement and demo, not an independent product test.",
         "The page includes promotional commerce and publisher navigation outside the article body."
       ]
+    },
+    {
+      "registry_id": null,
+      "canonical_url": "https://ai.meta.com/blog/muse-glimmer-1-5-local-agentic-model/",
+      "publisher": "Meta AI",
+      "published_date": "2026-12-18",
+      "read_scope": "Complete publisher announcement and tables, contiguous lines 0-341; overlap checked across 1/40/60/80/120/128/140/160/200/240/280/298/320 anchors.",
+      "completion": "COMPLETE",
+      "key_findings": [
+        "Meta describes Muse Glimmer 1.5 as a 30B dense multimodal model available in full precision plus INT4/NVFP4 variants, with an open-source local inference package.",
+        "The publisher reports benchmark gains across agent, coding, multimodal and multilingual suites; an external Artificial Analysis index/output-token comparison is included.",
+        "Meta says 32 GB can hold weights plus a 1M-token KV cache under 4-bit KV-cache quantization; the stated ~22 GiB figure excludes roughly 2.5–3.5 GiB of runtime compute and activation buffers.",
+        "Reported quantization degradation averages 2.0% for INT4 and 1.3% for NVFP4 across 16 benchmarks; throughput tables cover RTX 5090, A100, MI300X and Apple M5 Max."
+      ],
+      "limitations": [
+        "Publisher-authored release and benchmark report; no independent hardware reproduction was read.",
+        "'Best-in-class' comparisons depend on Meta's harness/evaluation methodology and selected model set.",
+        "The 32 GB context claim depends on quantization and excludes runtime buffers; 24 GiB GPUs require shorter context or CPU vision offload."
+      ]
     }
   ],
   "totals": {
-    "complete_original_articles": 5,
+    "complete_original_articles": 6,
     "partial_originals": 0,
     "bounded_searches": 30,
     "selections": 0
@@ -153,7 +172,7 @@
     }
   ],
   "gaps": [
-    "Advisory target of 15 complete dated-item reads was not met before the DEC17 time-box; actual complete originals: 5.",
+    "Advisory target of 15 complete dated-item reads was not met before the DEC17 time-box; actual complete originals: 6.",
     "No exact video has a passing protected signed-out playback receipt; captions are not playback.",
     "No editorial selection, bundle, image request, workflow dispatch or public activation has occurred."
   ],
