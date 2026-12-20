@@ -50,3 +50,16 @@ Also reused the later candidate handoff: two podcasts with measured player times
 The [additional protected check](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/50570480367) verified two more non-news choices, Nerra 261 and TheCircle’s Google classifiers video. Yahoo was a control only. The selected pair from [the first passing check](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/50568695418) remained unchanged. Both passed again at [bundle admission](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/50571152224). The sealed edition has six articles and two podcasts. The [reader build](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/50571284052) is a separate verification stage. The percentage evidence for the oversight story was added to the source branch before reader compilation.
 
 [PR 607](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/607) merged. The standing procedures now require early playback verification, retained passes and distinct alternatives. The combined AAR tracks recurring video disruption separately. This assisted recovery does not count toward the three autonomous editions needed to close the issue.
+
+## Live verification • 2026-12-20T03:25:31.102Z
+
+Both staged links passed the [protected anonymous playback check](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/425765a3c74103eccbe28efdda3c88cfc6da2363/shadow-runs/2026-12-20/compiler/postpublish-video-playback.json). The reader staged at 03:07:27 UTC. [Release PR 608](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/608) merged at 03:18:54 UTC. The live selector served the new [December 20 edition](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-20/) at sequence 11 by 03:22:08 UTC. Independent live revision and digest checks passed for 29/29 entries and 17/17 protected controls.
+
+I tested the exact video links from the public edition in the connected Edge browser. This check is separate from the signed-out release checks. The local command-line Chromium launcher was unavailable.
+
+| Published source | Actual playback in seconds | Runtime | Video width |
+| --- | --- | --- | --- |
+| TheCircle.ai | 5.757826 to 11.415798 | 302.760 s | 1920 px |
+| Models & Agents for Beginners 259 | 0.008080 to 6.036168 | 512.655011 s | 1920 px |
+
+Both advanced without player errors. All six diagrams opened at 1200 × 630 and returned focus to the enlargement control on dismissal. The recurring process incident remains open. The immediate video blocker is resolved.
