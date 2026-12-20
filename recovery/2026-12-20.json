@@ -1,0 +1,39 @@
+{
+  "schema_version": "daily-brief-recovery-v1",
+  "edition": "2026-12-20",
+  "cycle_date": "2026-12-19",
+  "observed_at": "2026-12-20T01:45:27Z",
+  "status": "BLOCKED_PRESEAL_VIDEO_POOL",
+  "stage": "PRESEAL_VIDEO",
+  "source_branch": "shadow/2026-12-20",
+  "source_head": "29c0116ce11f341406155f419b51a78f422d9d80",
+  "live_baseline": {
+    "edition": "2026-12-19",
+    "sequence": 10,
+    "revision": "c8f52a3a5dcbdc31cd11042f789e2a30877cebd7",
+    "six_live_images_verified": true,
+    "total_image_bytes": 3363613
+  },
+  "original_failure": {
+    "passing_video_candidates": 0,
+    "selection_started": false,
+    "image_handoff": false,
+    "public_activation": false
+  },
+  "intervention": {
+    "type": "one_bounded_candidate_check",
+    "candidate": "https://www.youtube.com/watch?v=hVP5BnCtm5o",
+    "result": "REJECTED",
+    "evidence_ref": "shadow-runs/2026-12-20/editorial/media-recovery.json"
+  },
+  "outstanding_blocker": {
+    "cause": "No video candidate has a passing protected signed-out advancing-playback and AV receipt. The third saved lead also had an incorrect publisher attribution.",
+    "reader_impact": "None; December 20 is unpublished and December 19 remains live.",
+    "next_owner_action": "Resume saved evidence without repeating completed searches or reads; qualify a different publisher-native or official-conference program and complete the required final/reserve video pool before selection."
+  },
+  "result": "BOUNDED_FALLBACK_ATTEMPT_COMPLETE_BLOCKER_REMAINS",
+  "owner_prompt_required": false,
+  "no_added_cost": true,
+  "old_job_retry": false,
+  "drive_write": false
+}
