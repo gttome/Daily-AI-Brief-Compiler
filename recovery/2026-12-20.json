@@ -2,11 +2,11 @@
   "schema_version": "daily-brief-recovery-v1",
   "edition": "2026-12-20",
   "cycle_date": "2026-12-19",
-  "observed_at": "2026-12-20T01:54:32Z",
-  "status": "BLOCKED_PRESEAL_VIDEO_POOL",
-  "stage": "PRESEAL_VIDEO",
+  "observed_at": "2026-12-20T02:11:10.070Z",
+  "status": "PRESEAL_VIDEO_PASS",
+  "stage": "EDITORIAL_RESEARCH",
   "source_branch": "shadow/2026-12-20",
-  "source_head": "1421ea4804bceb3edc42c99289d7279d94aed929",
+  "source_head": "6ffeee9a931f7727625df5e2af516040eef0a544",
   "live_baseline": {
     "edition": "2026-12-19",
     "sequence": 10,
@@ -27,11 +27,11 @@
     "evidence_ref": "shadow-runs/2026-12-20/editorial/media-recovery.json"
   },
   "outstanding_blocker": {
-    "cause": "No video candidate has a passing protected signed-out advancing-playback and AV receipt. The third saved lead also had an incorrect publisher attribution.",
-    "reader_impact": "None; December 20 is unpublished and December 19 remains live.",
-    "next_owner_action": "Existing owner resumes saved evidence in the next eligible check, prioritizes new LangChain lead (3:38 reported, no AV verification) and independent qualified native sources using genuinely authorized no-cost route. Do not reopen three previous rejected leads or retry cost-risk origin denial. Preserve existing research."
+    "cause": "No sealed editorial bundle yet.",
+    "next_owner_action": "Protected preseal PASS 50568695418, three signed-out passes archive clear, retain exact request and receipt. Use saved index and sweep. Complete independent reserves, podcasts, story and Watchlist checks, source pilot, editorial bundle, audio and image staging. Check AAR incident.",
+    "reader_impact": "December 19 remains active."
   },
-  "result": "MONITOR_CHECKPOINT_SAVED_BLOCKER_REMAINS",
+  "result": "PROTECTED_PLAYBACK_RECOVERED_EDITION_INCOMPLETE",
   "owner_prompt_required": false,
   "no_added_cost": true,
   "old_job_retry": false,
@@ -59,5 +59,20 @@
     "no_activation": true,
     "no_dispatch": true,
     "lease_handoff": "Release own lease and resume on next normal eligible check; no recursive run request."
+  },
+  "prior_blocker": {
+    "cause": "No video candidate has a passing protected signed-out advancing-playback and AV receipt. The third saved lead also had an incorrect publisher attribution.",
+    "reader_impact": "None; December 20 is unpublished and December 19 remains live.",
+    "next_owner_action": "Existing owner resumes saved evidence in the next eligible check, prioritizes new LangChain lead (3:38 reported, no AV verification) and independent qualified native sources using genuinely authorized no-cost route. Do not reopen three previous rejected leads or retry cost-risk origin denial. Preserve existing research."
+  },
+  "protected_video_recovery": {
+    "receipt": "shadow-runs/2026-12-20/editorial/preseal-video-receipt.json",
+    "run": 50568695418,
+    "prior_run": 50568386067,
+    "request_sha256": "f9ba8cc55073797a6b87d6ee278da1aad0eb87f0cc600d1ac2e7bf71e237eb89",
+    "archive": "CLEAR",
+    "passing": 3,
+    "aar": "daily/2026-12-19/video-incident.md",
+    "owner_intervention": true
   }
 }
