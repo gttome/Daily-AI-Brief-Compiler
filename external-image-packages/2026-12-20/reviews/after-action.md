@@ -17,3 +17,5 @@ The switch sends a diagonal rail under a fold. The other fork is a balanced pape
 ## Publication verified
 
 [Release checks](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/50574919377) passed. Six image hashes, twelve article pairings, 24 desktop and mobile placements, 14 route captures and 17 historical controls verified. Both published videos advanced in Edge. All six enlargements returned focus on dismissal. The recurring video issue remains open for three autonomous cycles.
+
+The first accepted R2 digest record was bd7169fd0fc83ce04fbfd4f509a14bc5d2ae2b94. Only metadata was committed to Git. The final selector verified 31 of 31 entries at sequence 12. The original report lacked structured per-story counts. This reconciliation binds the six existing approvals to the published hashes and the original generation clocks.
