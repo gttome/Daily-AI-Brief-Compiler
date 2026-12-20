@@ -420,6 +420,41 @@ function publisherRepeatSummary(diversity) {
  const pbs = counts.pbs ?? 0;
  return `Apple Developer filled ${apple} slots and PBS filled ${pbs}. Together they filled ${apple + pbs}/14 (${(100 * (apple + pbs) / 14).toFixed(1)}%).`;
 }
+// Report completed probes separately from pre-probe discovery stalls.
+// No gate, selection or publication decision depends on this diagnostic.
+export function videoReliability(report) {
+ const rows=list(report?.evidence_reconciliation?.video_preseal_attempts?.attempts);
+ const runs=new Map();
+ for(const row of rows){
+  if(!row?.run_url||!row.url||!row.result)continue;
+  if(!runs.has(row.run_url))runs.set(row.run_url,new Map());
+  const group=runs.get(row.run_url);
+  const prior=group.get(row.url);
+  group.set(row.url,prior&&prior!==row.result?'CONFLICT':row.result);
+ }
+ let complete=0,failed=0,archive=0,unknown=0;
+ for(const group of runs.values()){
+  const results=[...group.values()];
+  if(results.includes('ARCHIVE_REPEAT'))archive++;
+  else if(results.includes('PLAYBACK_UNVERIFIED'))failed++;
+  else if(results.length===3&&results.every(x=>x==='PLAYBACK_PASS'))complete++;
+  else unknown++;
+ }
+ return {edition_date:report.edition_date,owner:'Daily Compiler Primary',priority:'P0',
+  recorded_probes:runs.size||null,all_three_passed:runs.size?complete:null,
+  playback_failures:runs.size?failed:null,archive_blocks:runs.size?archive:null,
+  unresolved_probes:runs.size?unknown:null,
+  manual_intervention:typeof report.confirmed_owner_intervention==='boolean'?report.confirmed_owner_intervention:null,
+  published_verified:typeof report.compiler_verified==='boolean'?report.compiler_verified:null};
+}
+export function renderVideoReliability(v){
+ const show=x=>x==null?'unknown':String(x);
+ return ['### P0 recurring issue — signed-out video playback','',
+  'Protected probes recorded '+show(v.recorded_probes)+'. All three players passed in '+show(v.all_three_passed)+
+  '. Playback failures '+show(v.playback_failures)+'. Archive blocks '+show(v.archive_blocks)+'. Incomplete or conflicting probes '+show(v.unresolved_probes)+'.',
+  'Daily Compiler Primary owns the repair. Test a publisher-native player early. If a player stalls or requires login, retain passing candidates, replace the failed slot and verify a new protected receipt.',
+  'Check the recovery log for delays before the first probe. Confirm both live players after release. Track three consecutive editions without manual rescue before closing this issue.',''].join('\n');
+}
 export function renderMetricsMarkdown(m){
  const actions=m.daily_action_review??{findings:[],finding_count:0,next_cumulative_review:null,open_production_blockers:0};
  const supplementalReviews = m.change_register.filter(r => r.latest_review?.available_from_edition);
@@ -495,11 +530,12 @@ export function reconcileImprovementMetrics({dailyDir,evidenceRoot,registry,regi
   // Historical records can supply observations, but only collected cycles are rerendered.
   if(!fs.existsSync(evidenceDir))continue;
   const metrics=buildMetrics({edition:combined.edition_date,observations,registry,register});
+  if(combined.edition_date>='2026-12-20')metrics.video_reliability=videoReliability(combined);
   fs.mkdirSync(path.join(dir,'charts'),{recursive:true});write(path.join(dir,'improvement-metrics.json'),metrics);
   fs.writeFileSync(path.join(dir,IMPROVEMENT_CHART_FILES[0]),renderTrendSvg(metrics));
   fs.writeFileSync(path.join(dir,IMPROVEMENT_CHART_FILES[1]),renderCauseSvg('Publishing failures in seven editions',metrics.publication_failures.rows.map(r=>({...r,label:r.stage+' / '+r.cause})),'count',metrics.publication_failures.recorded_editions>0,'Counts are observed gate + run + attempt, not inferred causes.'));
   fs.writeFileSync(path.join(dir,IMPROVEMENT_CHART_FILES[2]),renderCauseSvg('Image defects in seven editions',metrics.image_defects.rows,'rejected_attempts',metrics.image_defects.recorded_editions>0,`Unclassified rejected attempts: ${metrics.image_defects.unclassified??'Not recorded'}. Multiple codes per attempt are possible.`));
-  const section=renderMetricsMarkdown(metrics),start='<!-- continuous-improvement:start -->',end='<!-- continuous-improvement:end -->';
+  const section=renderMetricsMarkdown(metrics)+(metrics.video_reliability?'\n'+renderVideoReliability(metrics.video_reliability):''),start='<!-- continuous-improvement:start -->',end='<!-- continuous-improvement:end -->';
   const reportFile=path.join(dir,'combined.md'),original=fs.readFileSync(reportFile,'utf8');
   const before=original.includes(start)?original.slice(0,original.indexOf(start)).trimEnd():original.trimEnd();
   fs.writeFileSync(reportFile,before+'\n\n'+start+'\n'+section+end+'\n');
