@@ -1,12 +1,12 @@
 **🟨 RELEASE PARTIAL**
-**TOP 10 PARTIAL** · **🟨 COMPILER UNVERIFIED** · **🟦 IMAGES 6/6 RELEASED** · **🟨 VISUAL QA NOT YET VERIFIED**
+**TOP 10 PARTIAL** · **🟨 COMPILER UNVERIFIED** · **🟦 IMAGES 6/6 RELEASED** · **🟪 VISUAL QA 24/24 PASS**
 
 # Daily AI Brief — Unified Production After-Action Report
 **Edition:** December 20, 2026 · **Production evening:** 2026-12-19 · **Timezone:** America/Chicago
 **Primary public reader:** [Open 2026-12-20 Brief](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-20/) · **Repository:** [Daily-AI-Brief-Compiler](https://github.com/gttome/Daily-AI-Brief-Compiler)
 
 > **IMPORTANT — VERIFIED PRODUCTION RESULT**
-> **Executive release result: PARTIAL.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **RECEIPTS_OBSERVED**. Compiler public status: **NOT VERIFIED**. Image release: **RELEASED_VERIFIED**. Direct 24-context visual quality: **not yet evidenced**. Autonomous completion: **FAIL_OWNER_RECOVERY**. Missing evidence must not be promoted to a success claim.
+> **Executive release result: PARTIAL.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **RECEIPTS_OBSERVED**. Compiler public status: **NOT VERIFIED**. Image release: **RELEASED_VERIFIED**. Direct 24-context visual quality: **24/24 PASS**. Autonomous completion: **FAIL_OWNER_RECOVERY**. Missing evidence must not be promoted to a success claim.
 
 **🕒 Production stage durations:** **Top 10 14m 40s** · **Compiler final seal window 32m 17s** · **Premium Images Not independently recorded** (evidence-bounded elapsed times; the start/end events differ).
 
@@ -19,7 +19,7 @@
 Compiler final seal window: 32m 17s. Compiler state start to public verification: 110m 48s. Initial execution start not established; final seal window is not total runtime.
 Image capability route preflight: NOT OBSERVED; scheduler origin remains UNPROVEN.
 Image efficiency: Unknown/6 first-pass accepts; Unknown total attempts. Approved prospective efficiency target: at least 4/6 first-pass and no more than 8 total attempts, strictly advisory, with unchanged quality floor.
-Image review completed: Not recorded; review-record commit: Not recorded; protected review merge: Not recorded.
+Image review completed: 2026-12-20T03:28:59.508Z; review-record commit: 2026-12-20T03:31:55.000Z; protected review merge: 2026-12-20T03:33:51.000Z.
 Eligible source indexes: 481; editorial inspections reported: 433 (90%); inaccessible in editorial audit: 48; explicitly unreviewed IDs: 0; unclassified editorial IDs: 0. Automated index parsing is separate from editorial inspection and cannot substantiate exhaustive freshness claims.
 
 Registered video sources: 91; attempted this edition: 91; unattempted: 0; enabled: 91; qualification-only: 0; sources yielding candidate URLs: 0. Status: REPORTED_ALL_ATTEMPTED. Attempt evidence is not automatic proof of source-content review or playback.
@@ -129,7 +129,7 @@ One edition at a time. Missing evidence is not zero. Trend claims require compar
 | Native image generation attempts | **Not reported** | Image worker AAR; no estimation |
 | Rejected candidates | **Not reported** | Image worker AAR |
 | Final worker checkpoint reconciliation | **MISMATCH** | Oct25+ verifies exact generation count, per-story attempts, six accepted story/image/hash bindings and final release |
-| Saved visual contexts | **Unverified** | Dated/permanent desktop/mobile review |
+| Saved visual contexts | **24 / 24 PASS** | Dated/permanent desktop/mobile review |
 | Public SHA-256 checks | **45** | Image release receipt |
 | October 8 immutable history | **17 / 17** | Independent content-preservation checks |
 | **Owner-reported weekly Work usage for this run** | **Not reported** | No per-cycle usage supplied |
@@ -151,7 +151,7 @@ flowchart TD
   classDef done fill:#dff6eb,color:#165c39,stroke:#168052,stroke-width:2px
   classDef uncertain fill:#fef3c7,color:#804c14,stroke:#d99412,stroke-width:2px
   class A,B,C,D uncertain
-  class E,F,G uncertain
+  class E,F,G done
   class T uncertain
 ```
 
@@ -335,34 +335,34 @@ First-export margins measured: 0/6. Margin failures: Unknown.
 
 ## Per-context live image findings
 
-Live image hashes verified: 6 / 6. Contexts: 0 passed, 0 issue(s), 24 gap(s) out of 24. Capture is not semantic inspection.
+Live image hashes verified: 6 / 6. Contexts: 24 passed, 0 issue(s), 0 gap(s) out of 24. Capture is not semantic inspection.
 
 | Exact target | Result | Finding or gap |
 |---|---|---|
-| dec20-oversight-recall:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec20-oversight-recall:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec20-oversight-recall:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec20-oversight-recall:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec20-model-fallback:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec20-model-fallback:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec20-model-fallback:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec20-model-fallback:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec20-assignment-boundary:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec20-assignment-boundary:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec20-assignment-boundary:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec20-assignment-boundary:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec20-notebook-recall:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec20-notebook-recall:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec20-notebook-recall:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec20-notebook-recall:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec20-saved-access:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec20-saved-access:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec20-saved-access:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec20-saved-access:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec20-morning-brief-skill:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec20-morning-brief-skill:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec20-morning-brief-skill:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec20-morning-brief-skill:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec20-oversight-recall:dated_brief:desktop | PASS | I can see the gold ticket partly covered by the lower fold in the desktop dated brief capture. All four labels and the full illustration fit. |
+| dec20-oversight-recall:dated_brief:mobile | PASS | I can see the gold ticket partly covered by the lower fold in the mobile dated brief capture. All four labels and the full illustration fit. |
+| dec20-oversight-recall:permanent_story:desktop | PASS | I can see the gold ticket partly covered by the lower fold in the desktop permanent story capture. All four labels and the full illustration fit. |
+| dec20-oversight-recall:permanent_story:mobile | PASS | I can see the gold ticket partly covered by the lower fold in the mobile permanent story capture. All four labels and the full illustration fit. |
+| dec20-model-fallback:dated_brief:desktop | PASS | I can see the orange token in the right ledger well in the desktop dated brief capture. All four labels and the full illustration fit. |
+| dec20-model-fallback:dated_brief:mobile | PASS | I can see the orange token in the right ledger well in the mobile dated brief capture. All four labels and the full illustration fit. |
+| dec20-model-fallback:permanent_story:desktop | PASS | I can see the orange token in the right ledger well in the desktop permanent story capture. All four labels and the full illustration fit. |
+| dec20-model-fallback:permanent_story:mobile | PASS | I can see the orange token in the right ledger well in the mobile permanent story capture. All four labels and the full illustration fit. |
+| dec20-assignment-boundary:dated_brief:desktop | PASS | I can see the red strands gathering at the stopwatch in the desktop dated brief capture. All four labels and the full illustration fit. |
+| dec20-assignment-boundary:dated_brief:mobile | PASS | I can see the red strands gathering at the stopwatch in the mobile dated brief capture. All four labels and the full illustration fit. |
+| dec20-assignment-boundary:permanent_story:desktop | PASS | I can see the red strands gathering at the stopwatch in the desktop permanent story capture. All four labels and the full illustration fit. |
+| dec20-assignment-boundary:permanent_story:mobile | PASS | I can see the red strands gathering at the stopwatch in the mobile permanent story capture. All four labels and the full illustration fit. |
+| dec20-notebook-recall:dated_brief:desktop | PASS | I can see the violet triangle above the wave and in the last frame in the desktop dated brief capture. All four labels and the full illustration fit. |
+| dec20-notebook-recall:dated_brief:mobile | PASS | I can see the violet triangle above the wave and in the last frame in the mobile dated brief capture. All four labels and the full illustration fit. |
+| dec20-notebook-recall:permanent_story:desktop | PASS | I can see the violet triangle above the wave and in the last frame in the desktop permanent story capture. All four labels and the full illustration fit. |
+| dec20-notebook-recall:permanent_story:mobile | PASS | I can see the violet triangle above the wave and in the last frame in the mobile permanent story capture. All four labels and the full illustration fit. |
+| dec20-saved-access:dated_brief:desktop | PASS | I can see the brass key hanging above the empty tray in the desktop dated brief capture. All four labels and the full illustration fit. |
+| dec20-saved-access:dated_brief:mobile | PASS | I can see the brass key hanging above the empty tray in the mobile dated brief capture. All four labels and the full illustration fit. |
+| dec20-saved-access:permanent_story:desktop | PASS | I can see the brass key hanging above the empty tray in the desktop permanent story capture. All four labels and the full illustration fit. |
+| dec20-saved-access:permanent_story:mobile | PASS | I can see the brass key hanging above the empty tray in the mobile permanent story capture. All four labels and the full illustration fit. |
+| dec20-morning-brief-skill:dated_brief:desktop | PASS | I can see the pink bar across the sealed envelope in the desktop dated brief capture. All four labels and the full illustration fit. |
+| dec20-morning-brief-skill:dated_brief:mobile | PASS | I can see the pink bar across the sealed envelope in the mobile dated brief capture. All four labels and the full illustration fit. |
+| dec20-morning-brief-skill:permanent_story:desktop | PASS | I can see the pink bar across the sealed envelope in the desktop permanent story capture. All four labels and the full illustration fit. |
+| dec20-morning-brief-skill:permanent_story:mobile | PASS | I can see the pink bar across the sealed envelope in the mobile permanent story capture. All four labels and the full illustration fit. |
 
 
 ## Track 1 — Compiler
@@ -435,7 +435,7 @@ Live image hashes verified: 6 / 6. Contexts: 0 passed, 0 issue(s), 24 gap(s) out
 | Accepted-image Git hash bindings | ✅ |
 | Six live PNGs | 6/6 |
 | Dated/permanent story placements | 12/12 recorded in release evidence |
-| Desktop/mobile visual inspection | Not verified |
+| Desktop/mobile visual inspection | 24/24 PASS |
 | Historical Oct 8 integrity | 17/17 |
 
 ### Published premium illustrations
@@ -548,13 +548,13 @@ No image-stage correction receipts were available for this cycle.
 | Compiler compile receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-20/shadow-runs/2026-12-20/compiler/compile-receipt.json) |
 | Compiler public integrity | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-20/shadow-runs/2026-12-20/compiler/postpublish-integrity.json) |
 | Image release receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow-pages-history/site/image-jobs/2026-12-20/release.json) |
-| Image review | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-20/reviews/live/image-element24/semantic-reviews.json) |
+| Image review | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-20/reviews/live/semantic-pixel-review.json) |
 | Original image AAR | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-20/reviews/after-action.md) |
 | Independent Sites final byte verification and reporting recovery | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/recovery/2026-12-20.json) |
 | Observed editorial index retries | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-20/shadow-runs/2026-12-20/editorial/source-item-retries.json) |
 | Published player playback receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-20/shadow-runs/2026-12-20/compiler/postpublish-video-playback.json) |
-| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/36196ca41a61551eb04c85d1730ec78ad35bcbec/signals/ai-topic-top10/2026-12-19.json) |
-| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/36196ca41a61551eb04c85d1730ec78ad35bcbec/signals/ai-topic-top10/2026-12-19.aar.json) |
+| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/47d37a8873ea21b6b5d325480404a95dc906da2b/signals/ai-topic-top10/2026-12-19.json) |
+| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/47d37a8873ea21b6b5d325480404a95dc906da2b/signals/ai-topic-top10/2026-12-19.aar.json) |
 | Compiler Top 10 input snapshot | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-20/shadow-runs/2026-12-20/editorial/trend-input.json) |
 | Top 10 article/video/podcast search coverage | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-20/shadow-runs/2026-12-20/editorial/trend-search-coverage.json) |
 
