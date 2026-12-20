@@ -36,8 +36,13 @@
       "type": "EXACT_VIDEO_PLAYBACK_FAILED",
       "observed_at": "2026-12-20T01:29:00Z",
       "detail": "Raycast OlB1Eu1BvTc (signed 239s) and OpenAI gTyzGrtjL8Y (signed 103s) each remained at 0:00 after Play and wait. Account menu was visible; signed-out status unproved. Captions were not credited as playback."
+    },
+    {
+      "type": "MINUTE_22_CONTINUATION_SAVED",
+      "observed_at": "2026-12-20T01:38:45Z",
+      "detail": "Saved deterministic continuation with exact ranking proof, 30 search outcomes, eight complete reads, signed video durations, playback failures, live bytes, blocker, constraints and next actions."
     }
   ],
-  "current_stage": "EDITORIAL_DISCOVERY_PARTIAL_NO_SELECTION",
-  "next_action": "At minute 22 persist exact continuation; release lease and dispatch the existing Recovery Guard by minute 25. Recovery must qualify protected signed-out advancing playback before any selection or image handoff."
+  "current_stage": "HANDOFF_PENDING_LEASE_RELEASE",
+  "next_action": "Update checkpoint with continuation blob, release production lease using the observed blob, then request the existing recovery owner immediately and exit without waiting."
 }
