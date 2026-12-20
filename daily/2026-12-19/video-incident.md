@@ -63,3 +63,9 @@ I tested the exact video links from the public edition in the connected Edge bro
 | Models & Agents for Beginners 259 | 0.008080 to 6.036168 | 512.655011 s | 1920 px |
 
 Both advanced without player errors. All six diagrams opened at 1200 × 630 and returned focus to the enlargement control on dismissal. The recurring process incident remains open. The immediate video blocker is resolved.
+
+## Publication confirmed • 2026-12-20T03:31:51.487Z
+
+[Production release](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/50574919377) succeeded. Public receipt and index returned RELEASED_VERIFIED for December 20. Final sequence 12, revision 484103d8ada5c4e2df468e66fd58407b4daaddc3, matched all 31 listed SHA-256 values. All six direct PNGs, twelve story placements, 24 desktop and mobile image views, and 14 route screenshots checked. [Review record](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/609).
+
+**Recurring P0 remains open.** Three protected pool checks included one failed player and two full passes. No archive conflicts. The original probe was late and the research state was missing. Track the first protected check, reason for each failure, substitutions, elapsed time and any manual intervention on every edition. Retain the site's public playback checks. Require three consecutive unassisted editions before closing. The owner had to intervene this cycle. No service outage observed.
