@@ -1540,7 +1540,7 @@
     "report_status": "partial",
     "handoff_status": "RECEIVED_SNAPSHOT_BOUND",
     "search_status": "INVALID",
-    "source_commit": "e8de7d7333a2f94d5d79caa362a7ff2c3000509e",
+    "source_commit": "16ff2fdeb415a8ee82e2ee04db49fdc73bc99a5c",
     "report_sha256": "e214d673fd5555ae1c3655466ee6e92d95277f839af3b7e938867a09cf51e57e"
   },
   "edition_improvement_evidence": {
@@ -1816,7 +1816,7 @@
       "edition_date": "2026-12-19",
       "cycle_date": "2026-12-18",
       "recorded_at": "2026-12-19T02:28:56Z",
-      "result": "RECOVERY_CHECKPOINT_SAVED_EDITORIAL_AND_MEDIA_GATES_OPEN",
+      "result": "FINAL_SITES_VERIFIED_REPORTING_OPEN",
       "protected_main_commit": "78d9f45d683a179acca2929aee748b3dbc344ed7",
       "production_recovery_incidents": [
         {
@@ -2129,6 +2129,80 @@
               "next_action": "Observe the accepted inline native image dispatch. Verify six approved hashes, seven grant objects and final live revision before archive/notice. No repeat dispatch while owner has effective handoff."
             }
           ]
+        },
+        {
+          "observed_at": "2026-12-19 06:31:39 UTC",
+          "stage": "FINAL_SITES_AND_PRIVATE_ARCHIVE_VERIFIED",
+          "history": "c8f52a3a5dcbdc31cd11042f789e2a30877cebd7",
+          "selector_commit": "6ac7e6614bfc73810956ef4e88f656cc9fa61d8c",
+          "sequence": 10,
+          "release_run": 50451266270,
+          "release_job": 155669719679,
+          "release_source": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c8f52a3a5dcbdc31cd11042f789e2a30877cebd7/site/image-jobs/2026-12-19/release.json",
+          "public_byte_checks": {
+            "pass": 31,
+            "expected": 31
+          },
+          "actual_release_at": "2026-12-19T06:01:29Z",
+          "images": {
+            "approved": 6,
+            "visual": 24,
+            "route_captures": 14,
+            "objects_rehashed": 7,
+            "worker": "PUBLISHED_COMPLETE RELEASED",
+            "production_lease_released": true
+          },
+          "archive": {
+            "private_owner_only": true,
+            "verified_history": "c8f52a3a5dcbdc31cd11042f789e2a30877cebd7",
+            "verified_packs": 37,
+            "reused_packs": 35,
+            "new_packs": 2,
+            "new_pack_bytes": 50696828,
+            "stored_pack_bytes": 1094177413,
+            "paths": 4225,
+            "objects": 3633,
+            "external_aliases": 598,
+            "missing_final_versions": 0,
+            "predecessor_verified": true,
+            "intermediate_selector_sequence": 9,
+            "verified_final_sequence": 10,
+            "readback": "New packs and snapshot exact SHA-256 after Drive download; prior packs downloaded and hashed; marker saved and read back; 4,225 paths passed offline verify-only twice; vault lease released.",
+            "provider_free_capacity": null,
+            "monthly_offline_full_restore": "Not a new monthly extraction; preserve scheduled restore."
+          },
+          "storage_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c10feea7e9520fb29ef8e3fc36353fa4f5b6506d/daily/2026-12-18/storage-sites.json",
+          "feature_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/9183447c9e4623c42b0c74b49b43f8d5ce961b38/daily/2026-12-19/sites-verification.json",
+          "feature_totals": {
+            "pass": 8,
+            "partial": 21,
+            "fail": 0,
+            "blocked": 0,
+            "unverified": 16,
+            "total": 45
+          },
+          "comparison": {
+            "private_current_report_readback": true,
+            "partial": true,
+            "current_originals_read": 6,
+            "confirmed_rights": 0,
+            "unresolved_alternatives": 6,
+            "not_source_pool_shortfall": true,
+            "no_completion_receipt": true
+          },
+          "trial": {
+            "phase": "TRIAL",
+            "latest_due_results": [
+              "FAIL",
+              "FAIL",
+              "FAIL"
+            ],
+            "streak": 0,
+            "retirement_authorized": false,
+            "current_assessment_due": "2026-12-19T15:00:00-06:00",
+            "guard_fallback_and_owner_assisted": true
+          },
+          "next_action": "No duplicate dispatch or production retry. Preserve live final; pursue remaining direct feature checks and report regeneration repair. Need provider capacity evidence, Dec16 historical active interaction correction and comparison alternatives."
         }
       ]
     },
