@@ -1,0 +1,14 @@
+# December 20 image review
+
+Owner-assisted recovery in Work Mode. Billing and usage percentage unknown. Six native calls, six first-pass accepts, no redraws, no margin or mobile defects and no export corrections. Seven exact R2 readbacks. Five observed layouts, at most two of each, with three changed combinations versus December 19.
+
+The switch sends a diagonal rail under a fold. The other fork is a balanced paper chute over an open ledger. A strand gathers at a stopwatch, a prism splits a lesson into two formats, a hanging key separates a folder from its tray, and a large clock faces a stack of calendar controls. The rails read as a fork and the clock as a side-by-side comparison in the saved thumbnails. These silhouettes remain distinct in grayscale.
+
+- dec20-oversight-recall covers Top 10 rank 3. At 320 px I can point to the gold ticket partly covered by the lower fold, which shows one decision can stay hidden.
+- dec20-model-fallback covers Top 10 rank 1. At 320 px I can point to the orange token in the right ledger well, which shows a fallback needs its own record.
+- dec20-assignment-boundary covers Top 10 rank null. At 320 px I can point to the red strands gathering at the stopwatch, which shows the work extends beyond drafting.
+- dec20-notebook-recall covers Top 10 rank null. At 320 px I can point to the violet triangle above the wave and in the last frame, which shows the same detail can be traced across both formats.
+- dec20-saved-access covers Top 10 rank null. At 320 px I can point to the brass key hanging above the empty tray, which shows access can outlast the project.
+- dec20-morning-brief-skill covers Top 10 rank null. At 320 px I can point to the pink bar across the sealed envelope, which shows delivery stops when the meeting has started.
+
+[Recurring video incident](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/daily/2026-12-19/video-incident.md) remains open pending three consecutive unassisted editions. [Top 10 impact](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-20/trending-topics/). Live review follows activation.
