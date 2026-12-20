@@ -20,3 +20,17 @@ No protected PASS inferred. The player measurements establish viable routes and 
 ### Corrective action
 
 Primary owns the protected probe. Top 10, Primary, Guard, Immediate Recovery and Monitor now reference [the standing response](../../recovery/video-policy.md). All five prompts were read back with schedules unchanged. Track the first failing route, time to first protected pass, failed and total probes, substitutions, effect on publication and both live checks every day. Monitor must reconcile final results in the combined AAR. Close only after three consecutive editions without manual rescue. This observation period does not block release.
+
+### Protected verification • 2026-12-20T02:09:40.777Z
+
+[First probe](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/50568386067) failed one of three. LangChain required login and the anonymous embed remained at zero. Kept both passing programs. Replaced only LangChain with Nerra 259. The accessible desktop-agent chapter begins at 2:47 within a mixed episode.
+
+[Replacement probe](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/50568695418) passed three of three. The archive cleared 94 editions. Request SHA-256 `f9ba8cc55073797a6b87d6ee278da1aad0eb87f0cc600d1ac2e7bf71e237eb89` matched the signed request bytes. Playback advanced in separate clean browser contexts.
+
+| Program | Runtime (s) | Start (s) | End (s) |
+| --- | ---: | ---: | ---: |
+| Ep 259: Google Lyria 4 Adds Text Editing for User Recordings | 512.655011 | 7.007553 | 9.660598 |
+| Anthropic's $100M Bet: When AI Agents Hit the Real-World Bottleneck | 302.76 | 7.008485 | 9.6219 |
+| OpenAI's Skydive wows users: Watch the YF demo | 198.28 | 0.034172 | 2.663341 |
+
+Protected playback recovered with manual intervention. One failed probe out of two, one substitution. This proves the staged pool only. Editorial eligibility, independent non-news reserves, live checks and recurrence monitoring remain separate. Never retry this unchanged request.
