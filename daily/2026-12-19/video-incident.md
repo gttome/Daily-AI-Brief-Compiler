@@ -34,3 +34,5 @@ Primary owns the protected probe. Top 10, Primary, Guard, Immediate Recovery and
 | OpenAI's Skydive wows users: Watch the YF demo | 198.28 | 0.034172 | 2.663341 |
 
 Protected playback recovered with manual intervention. One failed probe out of two, one substitution. This proves the staged pool only. Editorial eligibility, independent non-news reserves, live checks and recurrence monitoring remain separate. Never retry this unchanged request.
+
+[Candidate evidence for the production writer](video-incident-evidence.json) includes two tested podcast players, original chapters, video copy, topic comparisons and the separate 21-source pilot. Media quality and pairwise checks passed against draft data. Reconcile with current editorial decisions before using it. No lock, activation or live claim.
