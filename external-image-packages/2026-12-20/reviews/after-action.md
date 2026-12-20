@@ -11,4 +11,9 @@ The switch sends a diagonal rail under a fold. The other fork is a balanced pape
 - dec20-saved-access covers Top 10 rank null. At 320 px I can point to the brass key hanging above the empty tray, which shows access can outlast the project.
 - dec20-morning-brief-skill covers Top 10 rank null. At 320 px I can point to the pink bar across the sealed envelope, which shows delivery stops when the meeting has started.
 
-[Recurring video incident](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/daily/2026-12-19/video-incident.md) remains open pending three consecutive unassisted editions. [Top 10 impact](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-20/trending-topics/). Live review follows activation.
+[Recurring video incident](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/daily/2026-12-19/video-incident.md) remains open pending three consecutive unassisted editions. [Top 10 impact](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-20/trending-topics/). Live review completed 2026-12-20T03:28:59.508Z.
+
+
+## Publication verified
+
+[Release checks](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/50574919377) passed. Six image hashes, twelve article pairings, 24 desktop and mobile placements, 14 route captures and 17 historical controls verified. Both published videos advanced in Edge. All six enlargements returned focus on dismissal. The recurring video issue remains open for three autonomous cycles.
