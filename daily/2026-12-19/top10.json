@@ -309,27 +309,27 @@
     "definition": "Deduplicated explicitly ledgered item sample only; indexes43 and tracker1 are separate; complete captions are not full AV. Other fleeting/truncated search results excluded."
   },
   "ranking_basis": "Current event-matched community counters, original-source substance and uncertainty; no tracker totals or source-coverage ranking points.",
-  "source_commit": "16ff2fdeb415a8ee82e2ee04db49fdc73bc99a5c",
+  "source_commit": "25e0663f922465a64d3aa7265654cefb8c680105",
   "source_blob_sha": "54642940a18eda830425bf5a40f6bac976a7e687",
   "report_sha256": "2d4836a9e65d11a53d6c9fd39b18fb416f286783ec2bc1f0c09f612e3b7f7ab0",
   "consumed_source_commit": "cde2b25d2b0ed9dadac67f6f4f5db730d3942af0",
   "consumed_commit_independently_verified": true,
   "handoff_status": "RECEIVED_SNAPSHOT_BOUND",
-  "search_status": "INVALID",
+  "search_status": "RECEIPTS_OBSERVED",
   "search_counts": {
     "article": {
-      "recorded": 0,
-      "attempted": 0,
+      "recorded": 10,
+      "attempted": 10,
       "not_attempted": 0
     },
     "video": {
-      "recorded": 0,
-      "attempted": 0,
+      "recorded": 10,
+      "attempted": 10,
       "not_attempted": 0
     },
     "podcast": {
-      "recorded": 0,
-      "attempted": 0,
+      "recorded": 10,
+      "attempted": 10,
       "not_attempted": 0
     }
   },
@@ -337,15 +337,32 @@
     "raw_search_rows": 30,
     "raw_distinct_topic_format_pairs": 30,
     "noncanonical_outcomes": [],
-    "raw_selected_mapping_rows": 0,
+    "raw_selected_mapping_rows": 2,
     "noncanonical_mapping_rows": 0,
     "interpretation": "Unverified producer rows are retained for diagnosis only; they do not count as schema-valid searches or bundle-verified selections."
   },
   "search_identity_policy": "EXACT_CONSUMED_TOPIC_AND_FORMAT_QUERY",
-  "selection_mapping_status": "NONE_RECORDED",
-  "selection_mappings_reported": 0,
+  "selection_mapping_status": "MATCHES_EDITION_BUNDLE",
+  "selection_mappings_reported": 2,
   "same_event_observations": [],
-  "selected_mappings": [],
+  "selected_mappings": [
+    {
+      "item_id": "dec20-oversight-recall",
+      "format": "article",
+      "url": "https://openai.com/index/human-oversight-of-ai-research/",
+      "topic_id": "openai-human-oversight",
+      "candidate_id": "dec20-oversight-recall",
+      "reason": "The dated article search surfaced the original report used for Can reviewers identify the choices an agent made?"
+    },
+    {
+      "item_id": "dec20-model-fallback",
+      "format": "article",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "topic_id": "claude-ai-research-safeguards",
+      "candidate_id": "dec20-model-fallback",
+      "reason": "The dated article search surfaced the original report used for Record which model actually completed the run"
+    }
+  ],
   "end_to_end_ready": false,
   "started_at": "2026-12-19T22:58:28Z",
   "finished_at": "2026-12-19T23:13:07.752460+00:00",
@@ -414,9 +431,7 @@
       "status": "PENDING_COMPILER: no inferred impact"
     }
   ],
-  "defects": [
-    "Per-topic article/video/podcast search coverage is incomplete, invalid or bound to a different input."
-  ],
+  "defects": [],
   "limitations": [
     "The report labels its research partial.",
     "All ten ranks provisional; source universe not comprehensively inspected.",
@@ -432,72 +447,112 @@
     {
       "topic_id": "claude-ai-research-safeguards",
       "name": "Claude will restrict pretraining research with visible fallback",
-      "searched_formats": [],
-      "verified_selected_count": null,
-      "status": "NOT_EVIDENCED"
+      "searched_formats": [
+        "article",
+        "video",
+        "podcast"
+      ],
+      "verified_selected_count": 1,
+      "status": "SELECTED"
     },
     {
       "topic_id": "muse-glimmer-1-5",
       "name": "Muse Glimmer 1.5 brings agent workloads to local hardware",
-      "searched_formats": [],
-      "verified_selected_count": null,
-      "status": "NOT_EVIDENCED"
+      "searched_formats": [
+        "article",
+        "video",
+        "podcast"
+      ],
+      "verified_selected_count": 0,
+      "status": "SEARCHED_NOT_SELECTED"
     },
     {
       "topic_id": "openai-human-oversight",
       "name": "OpenAI measures gaps in researchers’ agent oversight",
-      "searched_formats": [],
-      "verified_selected_count": null,
-      "status": "NOT_EVIDENCED"
+      "searched_formats": [
+        "article",
+        "video",
+        "podcast"
+      ],
+      "verified_selected_count": 1,
+      "status": "SELECTED"
     },
     {
       "topic_id": "vending-bench-3",
       "name": "Vending-Bench 3 tests coordination and business judgment",
-      "searched_formats": [],
-      "verified_selected_count": null,
-      "status": "NOT_EVIDENCED"
+      "searched_formats": [
+        "article",
+        "video",
+        "podcast"
+      ],
+      "verified_selected_count": 0,
+      "status": "SEARCHED_NOT_SELECTED"
     },
     {
       "topic_id": "gemini-helium",
       "name": "Gemini Helium’s cost story depends on task efficiency",
-      "searched_formats": [],
-      "verified_selected_count": null,
-      "status": "NOT_EVIDENCED"
+      "searched_formats": [
+        "article",
+        "video",
+        "podcast"
+      ],
+      "verified_selected_count": 0,
+      "status": "SEARCHED_NOT_SELECTED"
     },
     {
       "topic_id": "rattle-parser-specification-bugs",
       "name": "Rattle’s verified parser exposes the limits of specifications",
-      "searched_formats": [],
-      "verified_selected_count": null,
-      "status": "NOT_EVIDENCED"
+      "searched_formats": [
+        "article",
+        "video",
+        "podcast"
+      ],
+      "verified_selected_count": 0,
+      "status": "SEARCHED_NOT_SELECTED"
     },
     {
       "topic_id": "mistral-5-preview",
       "name": "Mistral 5 previews emphasize smaller open-weight deployment",
-      "searched_formats": [],
-      "verified_selected_count": null,
-      "status": "NOT_EVIDENCED"
+      "searched_formats": [
+        "article",
+        "video",
+        "podcast"
+      ],
+      "verified_selected_count": 0,
+      "status": "SEARCHED_NOT_SELECTED"
     },
     {
       "topic_id": "gpt-live-1-2",
       "name": "GPT-Live 1.2 combines seeing, hearing and speaking",
-      "searched_formats": [],
-      "verified_selected_count": null,
-      "status": "NOT_EVIDENCED"
+      "searched_formats": [
+        "article",
+        "video",
+        "podcast"
+      ],
+      "verified_selected_count": 0,
+      "status": "SEARCHED_NOT_SELECTED"
     },
     {
       "topic_id": "raycast-agents",
       "name": "Raycast Agents puts longer tasks in a separate Mac app",
-      "searched_formats": [],
-      "verified_selected_count": null,
-      "status": "NOT_EVIDENCED"
+      "searched_formats": [
+        "article",
+        "video",
+        "podcast"
+      ],
+      "verified_selected_count": 0,
+      "status": "SEARCHED_NOT_SELECTED"
     },
     {
       "topic_id": "perplexity-engineering",
       "name": "Perplexity’s coding agent separates context from model choice",
-      "searched_formats": [],
-      "verified_selected_count": null,
-      "status": "NOT_EVIDENCED"
+      "searched_formats": [
+        "article",
+        "video",
+        "podcast"
+      ],
+      "verified_selected_count": 0,
+      "status": "SEARCHED_NOT_SELECTED"
     }
   ],
   "ranking_status": "unranked_within_evidence_bands",
@@ -545,7 +600,7 @@
     },
     "previous_cycle": "2026-12-18",
     "previous_report_sha256": "e214d673fd5555ae1c3655466ee6e92d95277f839af3b7e938867a09cf51e57e",
-    "previous_aar_sha256": "2e080c4fef82325fed7bb3e2b7ce41363fe52f6f776b903a3d672415fb71c915",
+    "previous_aar_sha256": "5d1bdbdcb51d86f861c3b9e8f829d9ab4ad896de085d72cc33b349d1fa3af8bd",
     "input_delta_from_previous": {
       "topic_count": 0,
       "validation_resource_count": null,
@@ -562,28 +617,28 @@
       "added": [],
       "removed": []
     },
-    "outcome_metrics_status": "PENDING_OR_INCOMPLETE",
+    "outcome_metrics_status": "OBSERVED",
     "outcome_metrics": {
       "expected_topic_format_pairs": 30,
-      "attempted_topic_format_pairs": null,
-      "explicitly_unattempted_pairs": null,
-      "discovered_candidate_count": null,
-      "searched_source_host_count": null,
-      "selected_article_count": null,
-      "selected_video_count": null,
-      "selected_podcast_count": null
+      "attempted_topic_format_pairs": 30,
+      "explicitly_unattempted_pairs": 0,
+      "discovered_candidate_count": 6,
+      "searched_source_host_count": 23,
+      "selected_article_count": 2,
+      "selected_video_count": 0,
+      "selected_podcast_count": 0
     },
     "outcome_baseline_status": "FROZEN_AFTER_VERIFIED_PUBLICATION",
     "outcome_baseline_sha256": "c17bf2b7b954838b40b9a8ea71ac49ebd1c7a87a802ba5909c2d5ae4b2cdc4bc",
     "outcome_delta_from_baseline": {
       "expected_topic_format_pairs": 0,
-      "attempted_topic_format_pairs": null,
-      "explicitly_unattempted_pairs": null,
-      "discovered_candidate_count": null,
-      "searched_source_host_count": null,
-      "selected_article_count": null,
-      "selected_video_count": null,
-      "selected_podcast_count": null
+      "attempted_topic_format_pairs": 0,
+      "explicitly_unattempted_pairs": 0,
+      "discovered_candidate_count": -34,
+      "searched_source_host_count": 7,
+      "selected_article_count": -1,
+      "selected_video_count": 0,
+      "selected_podcast_count": -1
     },
     "outcome_delta_from_previous": {
       "expected_topic_format_pairs": null,

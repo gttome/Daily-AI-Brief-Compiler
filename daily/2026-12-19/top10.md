@@ -10,8 +10,8 @@
 | Report status / topics | partial / 10 |
 | Freshness | FRESH\_AT\_CONSUMPTION |
 | Compiler handoff | RECEIVED\_SNAPSHOT\_BOUND |
-| Search coverage | INVALID |
-| Selection mapping verification | NONE\_RECORDED |
+| Search coverage | RECEIPTS\_OBSERVED |
+| Selection mapping verification | MATCHES\_EDITION\_BUNDLE |
 | Observed start / finish | 2026-12-19T22:58:28Z / 2026-12-19T23:13:07.752460+00:00 |
 | Elapsed minutes | 14.66 |
 | Usage percent | Not reported |
@@ -39,34 +39,34 @@
 
 | Search format | Receipt rows | Attempts recorded | Explicitly not attempted |
 |---|---:|---:|---:|
-| article | 0 | 0 | 0 |
-| video | 0 | 0 | 0 |
-| podcast | 0 | 0 | 0 |
+| article | 10 | 10 | 0 |
+| video | 10 | 10 | 0 |
+| podcast | 10 | 10 | 0 |
 
 **Selected Brief items linked to trends:**
 
 | Top 10 topic | Compiler disposition | Verified search formats |
 |---|---|---|
-| Claude will restrict pretraining research with visible fallback | NOT EVIDENCED | Not evidenced |
-| Muse Glimmer 1.5 brings agent workloads to local hardware | NOT EVIDENCED | Not evidenced |
-| OpenAI measures gaps in researchers’ agent oversight | NOT EVIDENCED | Not evidenced |
-| Vending-Bench 3 tests coordination and business judgment | NOT EVIDENCED | Not evidenced |
-| Gemini Helium’s cost story depends on task efficiency | NOT EVIDENCED | Not evidenced |
-| Rattle’s verified parser exposes the limits of specifications | NOT EVIDENCED | Not evidenced |
-| Mistral 5 previews emphasize smaller open-weight deployment | NOT EVIDENCED | Not evidenced |
-| GPT-Live 1.2 combines seeing, hearing and speaking | NOT EVIDENCED | Not evidenced |
-| Raycast Agents puts longer tasks in a separate Mac app | NOT EVIDENCED | Not evidenced |
-| Perplexity’s coding agent separates context from model choice | NOT EVIDENCED | Not evidenced |
+| Claude will restrict pretraining research with visible fallback | SELECTED | article, video, podcast |
+| Muse Glimmer 1.5 brings agent workloads to local hardware | SEARCHED NOT SELECTED | article, video, podcast |
+| OpenAI measures gaps in researchers’ agent oversight | SELECTED | article, video, podcast |
+| Vending-Bench 3 tests coordination and business judgment | SEARCHED NOT SELECTED | article, video, podcast |
+| Gemini Helium’s cost story depends on task efficiency | SEARCHED NOT SELECTED | article, video, podcast |
+| Rattle’s verified parser exposes the limits of specifications | SEARCHED NOT SELECTED | article, video, podcast |
+| Mistral 5 previews emphasize smaller open-weight deployment | SEARCHED NOT SELECTED | article, video, podcast |
+| GPT-Live 1.2 combines seeing, hearing and speaking | SEARCHED NOT SELECTED | article, video, podcast |
+| Raycast Agents puts longer tasks in a separate Mac app | SEARCHED NOT SELECTED | article, video, podcast |
+| Perplexity’s coding agent separates context from model choice | SEARCHED NOT SELECTED | article, video, podcast |
 
 A search receipt and a verified selection are separate evidence. No causal influence is inferred.
 
-No validated selection-to-topic mapping was recorded.
-
-**Raw, unverified Top 10 receipt observations:** 30 search rows across 30 topic/format pairs; 0 claimed mapping rows (0 with noncanonical fields). Noncanonical outcomes: none. These counts are NOT validated search attempts or verified selections.
+| Topic | Format | Selected item | Reason |
+|---|---|---|---|
+| openai-human-oversight | article | dec20-oversight-recall · [Source](https://openai.com/index/human-oversight-of-ai-research/) | The dated article search surfaced the original report used for Can reviewers identify the choices an agent made? |
+| claude-ai-research-safeguards | article | dec20-model-fallback · [Source](https://www.anthropic.com/news/expanding-safeguards-ai-research) | The dated article search surfaced the original report used for Record which model actually completed the run |
 
 **Gaps and limitations:**
 
-- Per-topic article/video/podcast search coverage is incomplete, invalid or bound to a different input.
 - The report labels its research partial.
 - All ten ranks provisional; source universe not comprehensively inspected.
 - Screening,20+ full articles,40–80 full AV and15–25 complete transcripts goals missed.
@@ -116,18 +116,18 @@ No validated selection-to-topic mapping was recorded.
 | broader evidence band topics | 0 | 3 | -3 | 0 |
 | limited evidence band topics | 10 | 7 | 3 | 0 |
 
-**Observed downstream measurements:** PENDING\_OR\_INCOMPLETE.
+**Observed downstream measurements:** OBSERVED.
 
 | Outcome measure | Current | Change from frozen outcome | Change from prior cycle |
 |---|---:|---:|---:|
 | expected topic format pairs | 30 | 0 | Not reported |
-| attempted topic format pairs | Not reported | Not reported | Not reported |
-| explicitly unattempted pairs | Not reported | Not reported | Not reported |
-| discovered candidate count | Not reported | Not reported | Not reported |
-| searched source host count | Not reported | Not reported | Not reported |
-| selected article count | Not reported | Not reported | Not reported |
-| selected video count | Not reported | Not reported | Not reported |
-| selected podcast count | Not reported | Not reported | Not reported |
+| attempted topic format pairs | 30 | 0 | Not reported |
+| explicitly unattempted pairs | 0 | 0 | Not reported |
+| discovered candidate count | 6 | -34 | Not reported |
+| searched source host count | 23 | 7 | Not reported |
+| selected article count | 2 | -1 | Not reported |
+| selected video count | 0 | 0 | Not reported |
+| selected podcast count | 0 | -1 | Not reported |
 
 **Source changes:** {"added":\[\],"removed":\[\]}.
 
@@ -146,7 +146,7 @@ The frozen November 3 baseline has no candidate-level review ledger; no retrospe
 
 **Method/resource review:** {"baseline\_id":"nov03-2026-v1","previous\_report\_date":"2026-12-18","previous\_method\_version":"2026-12-18-original-depth-source-pilot-v1","changes":\[{"change":"Prioritize new policy, oversight and specification-counterexample originals","reason":"Prior depth targets and single-family attention remained incomplete","expected\_effect":"Bound claims more tightly; final selection effect remains pending"}\],"resource\_candidates":\[{"url":"https://modulovalue.com/blog/bugs-in-a-verified-parser/","role":"original independent technical audit","access":"complete article and addendum read","decision":"accepted","contribution\_rank":6,"reason":"Concrete specification-versus-intent distinction with direct event-matched HN discussion; consulting disclosure retained."},{"url":"https://linen.ai/evals/muse-glimmer-1-5","role":"independent evaluator","access":"title shell only","decision":"deferred","reason":"No complete underlying results read; no independent test credit"}\],"observed\_effects":\["Two current complete exposed caption sets read, zero AV.","Seven selected primary articles plus one rejected vendor article fully read; no read inferred from GET."\],"next\_improvement":"One same-run post-base recovery of weak primary depth and independent treatment; preserve this immutable snapshot.","limitations":\["Source sample and methods differ from prior day; implementation does not prove improved production outcomes."\]}.
 
-**Current reconciled conclusion:** PENDING\_OR\_INCOMPLETE; outcome baseline FROZEN\_AFTER\_VERIFIED\_PUBLICATION; candidate review ledger NOT\_RECORDED.
+**Current reconciled conclusion:** OBSERVED; outcome baseline FROZEN\_AFTER\_VERIFIED\_PUBLICATION; candidate review ledger NOT\_RECORDED.
 
 **Historical producer observations (not current status):** The following snapshot preserves what the producer reported at the time. Its pending statuses and candidate-quality claims are not independently reconciled conclusions. Use the current tables above for publication-bound measurements; an absent candidate review ledger remains unknown.
 
