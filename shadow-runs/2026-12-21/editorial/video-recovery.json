@@ -1,0 +1,82 @@
+{
+  "schema_version": "daily-compiler-video-recovery-v1",
+  "edition_date": "2026-12-21",
+  "reviewed_at": "2026-12-21T01:26:00Z",
+  "policy_path": "recovery/video-policy.md",
+  "p0_status": "OPEN",
+  "history_review": {
+    "dates": [
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-19",
+      "2026-12-20"
+    ],
+    "apple_family_published_dates": [
+      "2026-12-16"
+    ],
+    "news_family_observed_within_prior_four": true,
+    "current_requirement": "both final slots must be verified non-news",
+    "exact_111471_published_match": false
+  },
+  "retired_routes": [
+    {
+      "route": "youtube.com/watch",
+      "failure": "zero",
+      "exact_program": "https://www.youtube.com/watch?v=H6ugqc5uy0k",
+      "measured_duration_seconds": 685,
+      "action": "Do not try more IDs on this route absent changed evidence."
+    }
+  ],
+  "candidate_leads": [
+    {
+      "program_url": "https://developer.apple.com/videos/play/tech-talks/111471/",
+      "player_url": "https://devstreaming-cdn.apple.com/videos/tech-talks/111471/1/544156c4-17cd-4411-b3cf-e880b7b7b50a/downloads/tech-talks-111471_hd.mp4?dl=1",
+      "title": "Prototype with intention | Agentic coding practice (Episode 2)",
+      "publisher_family": "apple-developer",
+      "original_date": "2026-12-17",
+      "measured_duration_seconds": 1078.62,
+      "slot": "agent",
+      "native": true,
+      "non_news": true,
+      "status": "REVIEW_REQUIRED_NOT_A_PASS",
+      "evidence": "Apple lists a 17:59 runtime; prior recovery measured 4.830346→13.477356, but full review and new protected signed-out PASS are outstanding.",
+      "rotation_note": "Apple appeared on Dec 16; prefer equally qualified underrepresented alternatives and document any final exception."
+    },
+    {
+      "program_url": "https://magai.co/academy/explainer-video/",
+      "player_url": "https://player.vimeo.com/video/1255930559?autoplay=1&dnt=1&title=0&byline=0&portrait=0",
+      "title": "Build explainer videos with code and layout images with Flux",
+      "publisher_family": "magai",
+      "original_date": "2026-12-16",
+      "measured_duration_seconds": 3111.633333,
+      "slot": "agent",
+      "native": true,
+      "non_news": true,
+      "status": "REJECT_DURATION_PENDING_OTHER_REVIEW",
+      "evidence": "51:52 exceeds the 20-minute fallback maximum; promotional and transcript/full-AV review gaps also remain."
+    },
+    {
+      "program_url": "https://media.ccc.de/v/kik-v01-23-resisting-surveillance-ai-causing-chaos-via-community-engagement",
+      "player_url": "publisher MP4 links on media.ccc.de page",
+      "title": "Resisting Surveillance AI: Causing Chaos via Community Engagement",
+      "publisher_family": "ccc",
+      "original_date": "2026-11-29",
+      "measured_duration_seconds": 900,
+      "slot": "general",
+      "native": true,
+      "non_news": true,
+      "status": "REJECT_OLDER_THAN_SEVEN_DAYS",
+      "evidence": "Native 15-minute publisher program with downloadable MP4, but violates the seven-day maximum."
+    }
+  ],
+  "unresolved": [
+    "Fewer than three eligible distinct-publisher programs",
+    "No protected signed-out PASS",
+    "No second independent non-news reserve",
+    "General slot unresolved"
+  ],
+  "next_action": "Search underrepresented publisher-native sources within seven days and 3–20 minutes; fully review the exact programs, then submit the existing three-publisher protected request from an initialized RESEARCH state."
+}
