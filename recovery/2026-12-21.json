@@ -2,15 +2,15 @@
   "schema_version": "daily-brief-recovery-v1",
   "edition_date": "2026-12-21",
   "cycle_date": "2026-12-20",
-  "observed_at": "2026-12-21T06:24:00Z",
-  "status": "VERIFIED_COMPLETE_WITH_INTERVENTION",
+  "observed_at": "2026-12-21T06:45:43Z",
+  "status": "PUBLICATION_VERIFIED_FOLLOWUP_OPEN",
   "stage": "FINAL",
   "source_branch": "shadow/2026-12-21",
   "source_head": "1a7c56c87df5af82cb477418f53dc30572b58f31",
   "live_reader": {
-    "edition_date": "2026-12-20",
-    "revision": "484103d8ada5c4e2df468e66fd58407b4daaddc3",
-    "status": "VERIFIED_UNCHANGED",
+    "edition_date": "2026-12-21",
+    "revision": "a6d70dd12bb70a1343126b63a467b636d4816be9",
+    "status": "FINAL_BYTES_VERIFIED",
     "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-21/",
     "selector_commit": "82ce200dcb28656b88f99a28384c03a0f82fcacf",
     "history": "a6d70dd12bb70a1343126b63a467b636d4816be9",
@@ -69,16 +69,30 @@
   },
   "pending_actions": [
     "Assess the Dec 21 transition trial result after 15:00 CT; do not retire tasks before then.",
-    "Continue monthly offline restore verification. Provider storage capacity remains unknown; no paid overflow."
+    "Continue monthly offline restore verification. Provider storage capacity remains unknown; no paid overflow.",
+    "Verify both public players and Watchlist interactions, close discovery evidence gaps and prove archive restore. Reuse the existing release.",
+    "Complete outstanding feature, archive capacity and private comparison checks without replaying production."
   ],
   "aar_requirements": {
     "0": "Record the applied recurring video policy and both preflight runs.",
     "1": "Record the archive-repeat rejection, failed and retired routes, protected pool count, reserve gaps, Watchlist drought and expansion outcome.",
-    "final_status": "SATISFIED",
+    "final_status": "PARTIAL",
     "combined_report": "daily/2026-12-20/combined.json",
     "verification_report": "daily/2026-12-20/dec21-verification.json",
-    "storage_report": "daily/2026-12-20/storage-sites.json",
-    "readback": "PASS"
+    "storage_report": "daily/2026-12-21/storage-sites.json",
+    "readback": "PASS",
+    "corrected_readback": {
+      "status": "PASS",
+      "path": "daily/2026-12-20/combined.json",
+      "blob": "ec626b3b539ef6838ab9fd3ac7a2e301c667bd65",
+      "commit": "98f8a0c6436dc3d2a23e1a389859ddae724a7925",
+      "history": "a6d70dd12bb70a1343126b63a467b636d4816be9",
+      "sections": [
+        "Video and Watchlist verification",
+        "dec21_closeout",
+        "ranked_improvements"
+      ]
+    }
   },
   "owner_prompt_required": true,
   "costs": {
@@ -99,7 +113,9 @@
     "verified_packs": 41,
     "snapshot_sha256": "24bf427f64b471be3201fc34a2019d846f7c6d65bc1dc458d9e0f9d3bbcc8fed",
     "readback": "ALL_HASHES_PASS",
-    "gaps": 0
+    "gaps": null,
+    "restore_verified": false,
+    "missing_referenced_packs": 0
   },
   "monitor_interventions": [
     {
@@ -210,6 +226,25 @@
       "selector_commit": "82ce200dcb28656b88f99a28384c03a0f82fcacf",
       "history": "a6d70dd12bb70a1343126b63a467b636d4816be9",
       "release_run": 50738433388
+    },
+    {
+      "observed_at": "2026-12-21T06:45:43Z",
+      "action": "CORRECT_PREVIOUS_FINAL_VERIFICATION",
+      "outcome": "PARTIAL",
+      "evidence": {
+        "status": "PASS",
+        "path": "daily/2026-12-20/combined.json",
+        "blob": "ec626b3b539ef6838ab9fd3ac7a2e301c667bd65",
+        "commit": "98f8a0c6436dc3d2a23e1a389859ddae724a7925",
+        "history": "a6d70dd12bb70a1343126b63a467b636d4816be9",
+        "sections": [
+          "Video and Watchlist verification",
+          "dec21_closeout",
+          "ranked_improvements"
+        ]
+      },
+      "details": "31 final selector hashes, 6 images and 12 companion decodes with correct 206 midpoint bytes. Playback proof was loopback only. Verify-only restore exited 137 after all 41 pack hashes were checked. Previous storage baseline restored. No production retries or Drive writes.",
+      "next": "Verify both public players and Watchlist interactions, close discovery evidence gaps and prove archive restore. Reuse the existing release."
     }
   ],
   "guard_interventions": [
