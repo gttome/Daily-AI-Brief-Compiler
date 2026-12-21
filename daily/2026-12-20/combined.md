@@ -10,8 +10,6 @@
 
 **🕒 Production stage durations:** **Top 10 40m 41s** · **Compiler final seal window 25m 30s** · **Premium Images 22m 14s** (evidence-bounded elapsed times; the start/end events differ).
 
-> **CLOSEOUT WARNING:** The exact image worker has not released its lease and recorded PUBLISHED_COMPLETE with the six accepted hashes.
-
 ## Evidence reconciliation
 
 Compiler final seal window: 25m 30s. Compiler state start to public verification: 244m 48s. Initial execution start not established; final seal window is not total runtime.
@@ -136,7 +134,7 @@ One edition at a time. Missing evidence is not zero. Trend claims require compar
 | Accepted premium PNGs | **6 / 6** | Exact package and public release hashes |
 | Native image generation attempts | **7** | Image worker AAR; no estimation |
 | Rejected candidates | **1** | Image worker AAR |
-| Final worker checkpoint reconciliation | **MISMATCH** | Oct25+ verifies exact generation count, per-story attempts, six accepted story/image/hash bindings and final release |
+| Final worker checkpoint reconciliation | **PASS** | Oct25+ verifies exact generation count, per-story attempts, six accepted story/image/hash bindings and final release |
 | Saved visual contexts | **24 / 24 PASS** | Dated/permanent desktop/mobile review |
 | Public SHA-256 checks | **45** | Image release receipt |
 | October 8 immutable history | **17 / 17** | Independent content-preservation checks |
@@ -458,6 +456,7 @@ No current-edition postpublication incident register was available; this is **NO
 | Reference inspection chronology | The December 6 rejected examples were inspected after the first native call; December 4 rejected pixels were inspected after call four. | Preserved genuine chronology and accepted bytes. Prior negative examples were applied before calls five and six; no retrospective pre-call claim is made. |
 | Metadata checkpoint and hydration | A provisional manifest contained a shell read error because the read used the scratch directory. The first clean hydrate correctly rejected its JSON. | Regenerated metadata from unchanged six candidates and sheet, added JSON parsing before commits, and hydrated seven exact SHA-256 objects successfully. |
 | Native saved-pixel review | The first sales drawing omitted the distinction between a confirmed next step and a tentative suggestion. | Revised the source-bound plan, passed its geometry preflight, then made one native correction with specific Confirmed, Tentative and Record labels. |
+| Terminal worker reporting reconciliation | First reporting merge carried the native in-progress hash object shape and omitted terminal job_sha256 / actual_generation_count, causing worker_closeout_verified false despite successful live review. | Reconciled terminal metadata to the existing checkpoint contract: exact immutable job SHA, actual count seven, six flat hashes and six separate story/hash rows. Accepted PNGs and the manifest are unchanged. |
 
 > **OPERATIONAL NOTE**
 > This report distinguishes a published and verified production outcome from scheduler metadata exposed to another conversation. Lack of a live host heartbeat in a separate normal chat is not a Compiler production failure.
@@ -554,8 +553,8 @@ No current-edition postpublication incident register was available; this is **NO
 | Independent Sites final byte verification and reporting recovery | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/recovery/2026-12-21.json) |
 | Observed editorial index retries | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-21/shadow-runs/2026-12-21/editorial/source-item-retries.json) |
 | Published player playback receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-21/shadow-runs/2026-12-21/compiler/postpublish-video-playback.json) |
-| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/336f744585828be3a4a35aa2b333495681876e1a/signals/ai-topic-top10/2026-12-20.json) |
-| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/336f744585828be3a4a35aa2b333495681876e1a/signals/ai-topic-top10/2026-12-20.aar.json) |
+| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/0a7603c8c09f0a97a8b90c22c4633742bd7f6ebd/signals/ai-topic-top10/2026-12-20.json) |
+| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/0a7603c8c09f0a97a8b90c22c4633742bd7f6ebd/signals/ai-topic-top10/2026-12-20.aar.json) |
 | Compiler Top 10 input snapshot | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-21/shadow-runs/2026-12-21/editorial/trend-input.json) |
 | Top 10 article/video/podcast search coverage | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-21/shadow-runs/2026-12-21/editorial/trend-search-coverage.json) |
 
