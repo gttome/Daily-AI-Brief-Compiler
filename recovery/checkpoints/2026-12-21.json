@@ -5,7 +5,7 @@
   "execution_id": "monitor:2026-12-21T04:52:21Z",
   "shadow_branch": "shadow/2026-12-21",
   "shadow_sha": "53292de922bb9002d3303f78a4360d4c82fd8e7e",
-  "heartbeat_utc": "2026-12-21T04:53:45Z",
+  "heartbeat_utc": "2026-12-21T04:55:12Z",
   "completed": [
     {
       "path": "shadow-runs/2026-12-21/editorial/trend-input.json",
@@ -221,9 +221,9 @@
       "commit_sha": "53292de922bb9002d3303f78a4360d4c82fd8e7e"
     }
   ],
-  "pending_stage": "PROTECTED_SIGNAL",
-  "next_action": "Observe protected signal, then exact compiler run. Check staged identity before image dispatch. Do not signal again.",
-  "workflow_id": 50731218494,
+  "pending_stage": "COMPILER_DISPATCHED",
+  "next_action": "Follow protected compiler 50731365000 attempt 1, confirm source digest and READER_STAGED job against the six IDs before dispatching the existing native image worker. No second signal.",
+  "workflow_id": 50731365000,
   "workflow_attempt": 1,
   "ownership": {
     "lease_path": "recovery/leases/2026-12-21-production.json",
@@ -314,5 +314,6 @@
     "request_sha256": "be77769a07f3a8ff73788ea282f07b64a80cee78921cda2a321ce95f6d571b4b",
     "scope": "protected pool only"
   },
-  "attempt": 1
+  "attempt": 1,
+  "signal_run": 50731218494
 }
