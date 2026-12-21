@@ -2,7 +2,7 @@
   "schema_version": "external-image-after-action-v1",
   "edition_date": "2026-12-21",
   "owner_token": "img-dec21-90d63b13952c-0523",
-  "observed_at": "2026-12-21T05:46:39.783025Z",
+  "observed_at": "2026-12-21T06:08:20.076154Z",
   "job_sha256": "5f7de75d17b89fc2b55de0e893d41f73d37cdbcf81b1f1dfd5ad742f985732b0",
   "original_source_commit_sha": "17fbe0df7565330bc1972d53dd226fef228c9964",
   "original_bundle_sha256": "ef7b8b78221b4d52f3f20761ac108a74708d399aa64c4dc4798e87d7a48b0f2d",
@@ -26,32 +26,50 @@
     {
       "story_id": "dec21-kernel-ceiling",
       "sha256": "b722ce77fc32a877102eab36c9d4f84f646881fa6075c417bf9676b0d6700b6d",
-      "generation_attempts": 1
+      "generation_attempts": 1,
+      "live_sha256": "b722ce77fc32a877102eab36c9d4f84f646881fa6075c417bf9676b0d6700b6d",
+      "live_contexts_reviewed": 4,
+      "live_result": "PASS"
     },
     {
       "story_id": "dec21-memory-window",
       "sha256": "ac807cb7427c4e2eddcc0d5280d8800f6fbe227d615e5fbc83cb5932f180ee01",
-      "generation_attempts": 1
+      "generation_attempts": 1,
+      "live_sha256": "ac807cb7427c4e2eddcc0d5280d8800f6fbe227d615e5fbc83cb5932f180ee01",
+      "live_contexts_reviewed": 4,
+      "live_result": "PASS"
     },
     {
       "story_id": "dec21-proposal-scope",
       "sha256": "c22389d6d823e06acc97a759bb6a9761624053da1c7fa07126c8a5fecf4b7b48",
-      "generation_attempts": 1
+      "generation_attempts": 1,
+      "live_sha256": "c22389d6d823e06acc97a759bb6a9761624053da1c7fa07126c8a5fecf4b7b48",
+      "live_contexts_reviewed": 4,
+      "live_result": "PASS"
     },
     {
       "story_id": "dec21-citation-evidence",
       "sha256": "2693fb6e124d8d5f5919a32502f869bf66e39e1c62380b5f02ee99315f94e6cd",
-      "generation_attempts": 1
+      "generation_attempts": 1,
+      "live_sha256": "2693fb6e124d8d5f5919a32502f869bf66e39e1c62380b5f02ee99315f94e6cd",
+      "live_contexts_reviewed": 4,
+      "live_result": "PASS"
     },
     {
       "story_id": "dec21-seller-approval",
       "sha256": "8512a6badd26cb7b201cf32d3ae57fce848437e8aae8f34cf428bd60dbf3c48f",
-      "generation_attempts": 2
+      "generation_attempts": 2,
+      "live_sha256": "8512a6badd26cb7b201cf32d3ae57fce848437e8aae8f34cf428bd60dbf3c48f",
+      "live_contexts_reviewed": 4,
+      "live_result": "PASS"
     },
     {
       "story_id": "dec21-attribution-skill",
       "sha256": "24b98cc87b00af643585491800812c03084ffe89d3c1e6ccca15ca8a1f8743ad",
-      "generation_attempts": 1
+      "generation_attempts": 1,
+      "live_sha256": "24b98cc87b00af643585491800812c03084ffe89d3c1e6ccca15ca8a1f8743ad",
+      "live_contexts_reviewed": 4,
+      "live_result": "PASS"
     }
   ],
   "errors": [
@@ -244,13 +262,10 @@
   },
   "billing": "UNKNOWN; no new paid service or API invoked",
   "owner_personal_artwork_review_claimed": false,
-  "live_qa": "PENDING_PROTECTED_RELEASE",
-  "release_result": "PACKAGE_READY_NOT_PUBLISHED",
+  "live_qa": "PASS: 6 exact live hashes; 12 pairings; 24 individually reviewed dated/permanent desktop/mobile contexts; 14 route captures; 17 Oct 8 controls.",
+  "release_result": "RELEASED_VERIFIED",
   "remaining": [
-    "Protected exact-head PR and merge",
-    "Final Sites selector and byte verification",
-    "24 actual live image contexts and 14 route captures",
-    "Monitor private Drive backup"
+    "Monitor-owned private Drive archive and full daily unified AAR; no outstanding image work."
   ],
   "editorial_quality_review": {
     "schema_version": "image-editorial-quality-review-v1",
@@ -544,6 +559,131 @@
       "evidence_refs": [
         "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/image-package/2026-12-21-native-primary/external-image-packages/2026-12-21/reviews/after-action.json"
       ]
+    }
+  ],
+  "semantic_review_completed_at": "2026-12-21T06:08:20.076154Z",
+  "semantic_review_path": "external-image-packages/2026-12-21/reviews/live/semantic-pixel-review.json",
+  "release_evidence": {
+    "protected_package_pr": 611,
+    "package_head": "f8551f713df2b05d74ceda58c8c6cb4ccede25af",
+    "protected_merge_sha": "d8c08604bc6cd90f4f2598e6ac5b0f931864897d",
+    "workflow_run_id": 50738433388,
+    "workflow_result": "success",
+    "workflow_verified_at": "2026-12-21T05:58:42.568Z",
+    "independently_verified_at": "2026-12-21T06:07:19.277650+00:00",
+    "final_live_selector": {
+      "schema": "brief-live-v1",
+      "edition": "2026-12-21",
+      "sequence": 14,
+      "stage": "final",
+      "history": "a6d70dd12bb70a1343126b63a467b636d4816be9",
+      "media": "ea6738f85def29920339caf4c683d27a5045ff6900321c80aab75a35b5f6ce53"
+    },
+    "receipt_path": "external-image-packages/2026-12-21/reviews/live/independent-live-readback.json"
+  },
+  "notification_handoff": {
+    "owner": "Existing end-to-end production Monitor",
+    "active_run_started_at": "2026-12-21T05:47:17.780184Z",
+    "first_full_completion_notice": "Monitor-owned; image worker avoids duplicate completion alert",
+    "private_drive": "Monitor-only; no image worker Drive write or archive claim"
+  },
+  "reporting_timing": {
+    "semantic_pixels_completed_at": "2026-12-21T06:08:20.076154Z",
+    "metadata_commit_and_merge": "Use the exact protected reporting commit and PR merge event timestamps; do not infer them from generation or release clocks.",
+    "review_record_commit_sha": "9f3a273c9b3ee08b3bf21c0b9aea9734d7a98b81",
+    "review_record_commit_at": "2026-12-21T06:08:51Z",
+    "review_record_sha256": "05f11404d3bd5c013b88c6a1dbe80e06b4beeae2a5f93c0376d776da390d9e0f",
+    "review_record_bytes": 48140,
+    "review_record_exact_remote_readback": true,
+    "protected_closeout_pr": 612,
+    "protected_closeout_pr_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/pull/612",
+    "protected_closeout_merge_at": null,
+    "merge_timing_source": "Actual protected PR merge event; independently derived by the existing operations reporting workflow after merge."
+  },
+  "top10_image_mapping": [
+    {
+      "story_id": "dec21-kernel-ceiling",
+      "exact_top10_rank": 9,
+      "impact_basis": "Exact sealed story mapping only; no inferred adoption or causal traffic claim"
+    },
+    {
+      "story_id": "dec21-memory-window",
+      "exact_top10_rank": 6,
+      "impact_basis": "Exact sealed story mapping only; no inferred adoption or causal traffic claim"
+    },
+    {
+      "story_id": "dec21-proposal-scope",
+      "exact_top10_rank": 3,
+      "impact_basis": "Exact sealed story mapping only; no inferred adoption or causal traffic claim"
+    },
+    {
+      "story_id": "dec21-citation-evidence",
+      "exact_top10_rank": null,
+      "impact_basis": "Exact sealed story mapping only; no inferred adoption or causal traffic claim"
+    },
+    {
+      "story_id": "dec21-seller-approval",
+      "exact_top10_rank": null,
+      "impact_basis": "Exact sealed story mapping only; no inferred adoption or causal traffic claim"
+    },
+    {
+      "story_id": "dec21-attribution-skill",
+      "exact_top10_rank": null,
+      "impact_basis": "Exact sealed story mapping only; no inferred adoption or causal traffic claim"
+    }
+  ],
+  "top10_impact_table_url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-21/trending-topics/",
+  "verification_harness_note": "Initial independent verifier wrongly required diagram question text in latest.html. It failed before a PASS was recorded. Corrected to check question and explanation on the seven dated/permanent pages where the feature is rendered, while still checking exact raw hashes and alt bindings on all eleven routes. No product bytes changed.",
+  "ranked_improvement_priorities": [
+    {
+      "rank": 1,
+      "action": "Open both rejected-reference sets before the first native call and persist their hash-bound review chronology.",
+      "status": "proposed_process_followup_not_a_production_change"
+    },
+    {
+      "rank": 2,
+      "action": "Check exporter-safe geometry before native rendering; five first exports still failed the 40px floor.",
+      "status": "proposed_process_followup_not_a_production_change"
+    },
+    {
+      "rank": 3,
+      "action": "Keep source-specific Confirmed/Tentative distinctions in the first sales prompt.",
+      "status": "proposed_process_followup_not_a_production_change"
+    },
+    {
+      "rank": 4,
+      "action": "Validate every provisional JSON checkpoint before exact-head metadata commit.",
+      "status": "proposed_process_followup_not_a_production_change"
+    },
+    {
+      "rank": 5,
+      "action": "Distinguish running upload sessions from completed successful upload evidence.",
+      "status": "proposed_process_followup_not_a_production_change"
+    },
+    {
+      "rank": 6,
+      "action": "Retain native-design accepts separately from first-export margin accepts.",
+      "status": "proposed_process_followup_not_a_production_change"
+    },
+    {
+      "rank": 7,
+      "action": "Reuse exact R2 capture bytes for review and preserve their SHA bindings.",
+      "status": "proposed_process_followup_not_a_production_change"
+    },
+    {
+      "rank": 8,
+      "action": "Keep homepage source verification separate from dated/permanent diagram interaction tests.",
+      "status": "proposed_process_followup_not_a_production_change"
+    },
+    {
+      "rank": 9,
+      "action": "Preserve distinct silhouette families and source-supported explanatory detail in the next unlocked set.",
+      "status": "proposed_process_followup_not_a_production_change"
+    },
+    {
+      "rank": 10,
+      "action": "Evaluate sustained production outcomes across eligible editions; artistic owner acceptance and usage remain unknown.",
+      "status": "proposed_process_followup_not_a_production_change"
     }
   ]
 }
