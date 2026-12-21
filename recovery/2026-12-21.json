@@ -2,7 +2,7 @@
   "schema_version": "daily-brief-recovery-v1",
   "edition_date": "2026-12-21",
   "cycle_date": "2026-12-20",
-  "observed_at": "2026-12-21T06:45:43Z",
+  "observed_at": "2026-12-21T06:51:11Z",
   "status": "PUBLICATION_VERIFIED_FOLLOWUP_OPEN",
   "stage": "FINAL",
   "source_branch": "shadow/2026-12-21",
@@ -70,7 +70,7 @@
   "pending_actions": [
     "Assess the Dec 21 transition trial result after 15:00 CT; do not retire tasks before then.",
     "Continue monthly offline restore verification. Provider storage capacity remains unknown; no paid overflow.",
-    "Verify both public players and Watchlist interactions, close discovery evidence gaps and prove archive restore. Reuse the existing release.",
+    "Verify both public players, Watchlist interactions, discovery evidence and remaining feature checks. Reuse existing release and verified packs.",
     "Complete outstanding feature, archive capacity and private comparison checks without replaying production."
   ],
   "aar_requirements": {
@@ -84,8 +84,8 @@
     "corrected_readback": {
       "status": "PASS",
       "path": "daily/2026-12-20/combined.json",
-      "blob": "ec626b3b539ef6838ab9fd3ac7a2e301c667bd65",
-      "commit": "98f8a0c6436dc3d2a23e1a389859ddae724a7925",
+      "blob": "fc79f54df263c3b158d36736998d22165a955ad9",
+      "commit": "29b3e53f5bebaea9f38f2154967c76659fd1b975",
       "history": "a6d70dd12bb70a1343126b63a467b636d4816be9",
       "sections": [
         "Video and Watchlist verification",
@@ -113,9 +113,10 @@
     "verified_packs": 41,
     "snapshot_sha256": "24bf427f64b471be3201fc34a2019d846f7c6d65bc1dc458d9e0f9d3bbcc8fed",
     "readback": "ALL_HASHES_PASS",
-    "gaps": null,
-    "restore_verified": false,
-    "missing_referenced_packs": 0
+    "gaps": 0,
+    "restore_verified": true,
+    "missing_referenced_packs": 0,
+    "verification_scope": "verify-only across 4588 paths, no new uploads during follow-up"
   },
   "monitor_interventions": [
     {
@@ -245,6 +246,25 @@
       },
       "details": "31 final selector hashes, 6 images and 12 companion decodes with correct 206 midpoint bytes. Playback proof was loopback only. Verify-only restore exited 137 after all 41 pack hashes were checked. Previous storage baseline restored. No production retries or Drive writes.",
       "next": "Verify both public players and Watchlist interactions, close discovery evidence gaps and prove archive restore. Reuse the existing release."
+    },
+    {
+      "observed_at": "2026-12-21T06:51:11Z",
+      "action": "OFFLINE_VERIFICATION_RECOVERED",
+      "outcome": "PASS_VERIFY_ONLY",
+      "evidence": {
+        "status": "PASS",
+        "path": "daily/2026-12-20/combined.json",
+        "blob": "fc79f54df263c3b158d36736998d22165a955ad9",
+        "commit": "29b3e53f5bebaea9f38f2154967c76659fd1b975",
+        "history": "a6d70dd12bb70a1343126b63a467b636d4816be9",
+        "sections": [
+          "Video and Watchlist verification",
+          "dec21_closeout",
+          "ranked_improvements"
+        ]
+      },
+      "details": "All 41 existing packs and 4588 paths verified in 11 groups after earlier exit 137. No replacement marker. Public playback follow-up remains open.",
+      "next": "Verify both public players, Watchlist interactions, discovery evidence and remaining feature checks. Reuse existing release and verified packs."
     }
   ],
   "guard_interventions": [
