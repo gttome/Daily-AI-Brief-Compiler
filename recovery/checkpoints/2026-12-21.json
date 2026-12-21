@@ -2,10 +2,10 @@
   "schema_version": "daily-compiler-checkpoint-v1",
   "cycle_date": "2026-12-20",
   "edition_date": "2026-12-21",
-  "execution_id": "daily-brief-monitor:2026-12-21T02:15:02Z",
+  "execution_id": "daily-brief-recovery-guard:2026-12-21T02:55:52Z",
   "shadow_branch": "shadow/2026-12-21",
   "shadow_sha": "38e5e9054bef4f16a47ff357cb00f4671e39fe5b",
-  "heartbeat_utc": "2026-12-21T02:35:05.000Z",
+  "heartbeat_utc": "2026-12-21T03:06:10.000Z",
   "completed": [
     {
       "path": "shadow-runs/2026-12-21/editorial/trend-input.json",
@@ -46,17 +46,27 @@
         "readback": true
       },
       "qualification": "LEADS_ONLY; 0/3 current protected passes"
+    },
+    {
+      "stage": "guard_native_route_recheck",
+      "observed_at": "2026-12-21T03:00:52.000Z",
+      "evidence": {
+        "ref": "daily/2026-12-20/dec21-verification.json",
+        "blob": "adcc1514e16b1e253c79c81787567756bcef1e2e",
+        "readback": false
+      },
+      "result": "Exact preflight start/review exit 0; OpenAI PerfectTed Vimeo route advanced to 19.0727s at readyState 4, 1920x1080, unmuted; still discovery-only and 0/3 protected"
     }
   ],
   "pending_stage": "RECOVERY_BLOCKED_VIDEO_POOL",
-  "next_action": "Resume actual current media review from the two unused D20 reserve leads (Nerra Ep261 and TheCircle classifiers) plus PerfectTed, IEEE and other independent original candidates. Reconcile original dates, full substantive review, current archive aliases/rotation and news status; prior pass does not transfer. Widen to third distinct publisher, six substantive checks and non-news reserve. Retire YouTube; no blind retry of inaccessible Hightower. Verify Arena proposed material Watchlist update. Submit existing protected request only when eligible; no seal/image dispatch until gates. Resume next eligible check under lease. Merge final combined AAR, live checks and readback after actual publication.",
+  "next_action": "Complete fresh full substantive review and archive/rotation checks for a third distinct publisher, both general/agent slots and two independent non-news reserves. Submit the existing protected three-publisher request only after six substantive checks. Retire YouTube; no seal or image dispatch before gates.",
   "workflow_id": null,
   "workflow_attempt": null,
   "ownership": {
     "lease_path": "recovery/leases/2026-12-21-production.json",
-    "owner_role": "monitor",
-    "until": "2026-12-21T02:46:39.000Z",
-    "status": "HELD_PENDING_DURABLE_HANDOFF"
+    "owner_role": "legacy_guard",
+    "until": "2026-12-21T03:15:30Z",
+    "status": "HELD_FOR_DURABLE_HANDOFF"
   },
   "blockers": [
     {
@@ -105,11 +115,24 @@
     "result": "candidate_rejected",
     "evidence_ref": "shadow-runs/2026-12-21/editorial/video-recovery.json"
   },
-  "previous_execution_id": "daily-brief-recovery-guard:2026-12-21T01:36:42Z",
+  "previous_execution_id": "daily-brief-monitor:2026-12-21T02:15:02Z",
   "monitor_continuation": {
     "observed_at": "2026-12-21T02:27:58.000Z",
     "ref": "shadow-runs/2026-12-21/editorial/monitor-media-recovery.json",
     "blob": "97751f37bf24363eeb198472feb58ef71e263046",
     "next_review": "Resume from durable media evidence under same existing lease protocol; no recursive invocation."
+  },
+  "guard_continuation": {
+    "observed_at": "2026-12-21T03:00:52.000Z",
+    "result": "PARTIAL_OPEN",
+    "preflight": {
+      "start": "EXIT_0",
+      "review": "EXIT_0",
+      "policy_blob": "17a753c6ad67a084a7f6b0067afacad11faefaee",
+      "script_blob": "54ceeb288c0277115fdd86918873797379e690cf"
+    },
+    "candidate": "OpenAI PerfectTed",
+    "disposition": "HOLD_DISCOVERY_ONLY",
+    "protected_passes": 0
   }
 }
