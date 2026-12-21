@@ -12,6 +12,8 @@
 
 ## Video and Watchlist verification
 
+**December 21, 1:30–1:33 p.m. Central.** The web tool could not access any of the 16 sampled URLs. The browser was unavailable. Sites reported an active project, but this check could not confirm the served revision, signed-out video playback or Watchlist controls. The earlier successful HTTP checks remain historical evidence. I applied the video policy and ran the preflight twice in hosted JavaScript with pinned inputs in memory. Both the previous edition and the reviewed input produced the expected results. The review still flags native player coverage and non-news reserves. The final selector, six approved image hashes in the release records, private predecessor receipt and snapshot checksum agreed. No new intervention or publication change. Repeat the public checks when access returns.
+
 **December 21, 2026, 1:44 a.m. Central.** [Final selector](https://github.com/gttome/Daily-AI-Brief-Compiler/commit/82ce200dcb28656b88f99a28384c03a0f82fcacf) sequence 14 went live at 12:00:42 a.m. Central. The [image job](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/50738433388) supplied six approved images. A fresh check found the expected revision and SHA-256 on all 14 sampled routes, including the six images. The [detailed record](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/43d6be070b725cdad717173cca9cbc93d071711e/daily/2026-12-20/combined.json) contains 45 feature outcomes, 8 passed, 20 partial and 17 unverified.
 
 | Check | Outcome | Evidence and remaining work |
