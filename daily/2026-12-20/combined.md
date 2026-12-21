@@ -12,6 +12,12 @@
 
 ## Video and Watchlist verification
 
+**December 21, 5:15 p.m. Central inspection · Audio revision check**
+
+All 24 Short and Full companion references matched the December 21 media map. All 16 sampled live responses matched the expected revision and SHA-256, including the six images. The current video policy and both Node preflights were checked again. The playback evidence remains valid on unchanged routes. Independent video reserves and Watchlist corroboration remain incomplete. The private archive reconciled. Available provider capacity remains unknown. No further publication intervention was needed.
+
+The December 22 discovery preflight identified an 18-day gap and selected education and public services. The existing Top 10 owner was working at inspection. The [December 16 AAR](../2026-12-15/combined.json) tracks a separate historical audio revision defect.
+
 **December 21, 4:28–4:35 p.m. Central · 15 passed, 23 partial and 7 unverified out of 45**
 
 [Live edition](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-21/) · [Final selector](https://github.com/gttome/Daily-AI-Brief-Compiler/commit/82ce200dcb28656b88f99a28384c03a0f82fcacf) · [Itemized checks](combined.json)
