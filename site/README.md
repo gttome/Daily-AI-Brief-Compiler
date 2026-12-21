@@ -2,7 +2,7 @@
 
 ## Archive
 
-- [December 20, 2026](briefs/2026-12-20.md)
+- [December 21, 2026](briefs/2026-12-21.md)
 - [October 6, 2026](briefs/2026-10-06.md)
 - [October 5, 2026](briefs/2026-10-05.md)
 - [October 4, 2026](briefs/2026-10-04.md)
