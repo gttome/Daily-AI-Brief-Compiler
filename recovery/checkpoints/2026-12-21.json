@@ -2,10 +2,10 @@
   "schema_version": "daily-compiler-checkpoint-v1",
   "cycle_date": "2026-12-20",
   "edition_date": "2026-12-21",
-  "execution_id": "monitor:2026-12-21T04:15:24Z",
+  "execution_id": "monitor:2026-12-21T04:52:21Z",
   "shadow_branch": "shadow/2026-12-21",
-  "shadow_sha": "8d4ff3fb5cf86768f3ae89bfd9d942e81d7518a0",
-  "heartbeat_utc": "2026-12-21T04:39:54.000Z",
+  "shadow_sha": "53292de922bb9002d3303f78a4360d4c82fd8e7e",
+  "heartbeat_utc": "2026-12-21T04:53:45Z",
   "completed": [
     {
       "path": "shadow-runs/2026-12-21/editorial/trend-input.json",
@@ -199,17 +199,36 @@
       "path": "shadow-runs/2026-12-21/editorial/dec21-date-qualified-searches.json",
       "blob_sha": "3c4fab3299e871d55a1f6aaaf34683082369d5e9",
       "commit_sha": "8d4ff3fb5cf86768f3ae89bfd9d942e81d7518a0"
+    },
+    {
+      "path": "shadow-runs/2026-12-21/edition-bundle.json",
+      "blob_sha": "3cda5fb5572ee29cfa701d98e4fe9582d9f51942",
+      "commit_sha": "53292de922bb9002d3303f78a4360d4c82fd8e7e"
+    },
+    {
+      "path": "shadow-runs/2026-12-21/compiler-state.json",
+      "blob_sha": "060614ab002d81806f63b9f03704253faa2580bf",
+      "commit_sha": "53292de922bb9002d3303f78a4360d4c82fd8e7e"
+    },
+    {
+      "path": "shadow-runs/2026-12-21/editorial/in-practice.json",
+      "blob_sha": "35db1b4ee3430cce01435fc3d2f739df44662f0b",
+      "commit_sha": "53292de922bb9002d3303f78a4360d4c82fd8e7e"
+    },
+    {
+      "path": "shadow-runs/2026-12-21/editorial/podcasts.json",
+      "blob_sha": "6b5561b83eac5177708f886dcb96787fc5d27155",
+      "commit_sha": "53292de922bb9002d3303f78a4360d4c82fd8e7e"
     }
   ],
-  "pending_stage": "EDITORIAL_REVIEW",
-  "next_action": "Resume from editorial/dec21-bundle-draft.json and dec21-companions-draft.json (podcasts/practice). Check final archive uniqueness, reserve coverage and producer readiness before single atomic ready tuple and editorial/podcasts.json + editorial/in-practice.json. No signal yet. Staged reader required before image dispatch.",
-  "workflow_id": 50724203156,
+  "pending_stage": "PROTECTED_SIGNAL",
+  "next_action": "Observe protected signal, then exact compiler run. Check staged identity before image dispatch. Do not signal again.",
+  "workflow_id": 50731218494,
   "workflow_attempt": 1,
   "ownership": {
     "lease_path": "recovery/leases/2026-12-21-production.json",
     "owner_role": "monitor",
-    "until": "2026-12-21T04:51:57.000Z",
-    "status": "IN_PROGRESS"
+    "status": "HANDOFF_TO_WORKFLOW"
   },
   "blockers": [
     {
@@ -258,7 +277,7 @@
     "result": "candidate_rejected",
     "evidence_ref": "shadow-runs/2026-12-21/editorial/video-recovery.json"
   },
-  "previous_execution_id": "daily-compiler-primary:owner-resume:2026-12-21T03:43:40Z",
+  "previous_execution_id": "monitor:2026-12-21T04:15:24Z",
   "monitor_continuation": {
     "observed_at": "2026-12-21T02:27:58.000Z",
     "ref": "shadow-runs/2026-12-21/editorial/monitor-media-recovery.json",
@@ -294,5 +313,6 @@
     "result": "PASS",
     "request_sha256": "be77769a07f3a8ff73788ea282f07b64a80cee78921cda2a321ce95f6d571b4b",
     "scope": "protected pool only"
-  }
+  },
+  "attempt": 1
 }
