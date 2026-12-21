@@ -12,6 +12,24 @@
 
 ## Video and Watchlist verification
 
+**December 21, 3:15 p.m. Central inspection · Trial failed · Streak 0/3**
+
+[Live Brief](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-21/) · [Final selector](https://github.com/gttome/Daily-AI-Brief-Compiler/commit/82ce200dcb28656b88f99a28384c03a0f82fcacf) · [45 itemized outcomes](combined.json) · [Transition assessment](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/consolidation/v1/2026-12-21/result.json)
+
+All 25 public responses matched the final revision and hashes, including the six approved images, six stories, Top 10, both video pages and both podcast pages. The previous signed-out playback checks still apply to the same four video paths. This check added desktop audio and archive tests. **12 passed, 23 partial, 10 unverified out of 45.** Earlier summaries below describe their original inspection times.
+
+| Test | Live result |
+|---|---|
+| Pause and Continue | One audio element paused at 6.560 s and resumed to 8.532 s on the same file. |
+| Speed and chapters | All five speeds worked. Jumps to Agent Skills, the Top 10 and Full article one selected distinct tracks. |
+| Archive | The date filter returned ten items. Searching for fidelity returned the correct article. Complete editions opened December 21. |
+| Ranking | Short playback progressed automatically from rank 1 to 10. Rank 5 fell between samples. Full continuity remains open. |
+| Other controls | End edition stopped playback. Escape restored focus after Help. Read along toggled. Voice, permission denial and synchronized highlighting remain open. |
+
+The video policy and both Node preflights were applied again. Playback and Watchlist rendering passed. Early video reserves and Watchlist research remain partial. There were **0 new, 2 updated, 62 carried and 0 dropped**. The 18-day gap continues. The private archive matched the predecessor and final snapshot, with all 41 packs present. Provider headroom remains unknown.
+
+Both backup tasks intervened, George directed recovery and the private comparison remains incomplete. All three inspection windows were documented. All eight tasks stay enabled. No further production change or redeployment was needed.
+
 **December 21, 2:15–2:25 p.m. Central follow-up** · [Final reader](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-21/) · [Itemized evidence](combined.json)
 
 All 16 public requests returned HTTP 200 and matched the final revision, including six approved images. The earlier access gap cleared. Desktop Chrome showed both public players advancing from both entry points. The updated 45 checks comprise **9 passed, 20 partial and 16 unverified**. Earlier figures below describe their original inspection times.
@@ -562,7 +580,7 @@ No current-edition postpublication incident register was available; this is **NO
 
 ### Watchlist and recovery
 
-- Sealed Watchlist: 0 new / 2 updated / 8 carried / 0 dropped. No restoration study in this review reproduced the earlier repeated editing results. The reviewed model announcements did not test joint concept and token prediction. No follow-up in the reviewed material tested compact planning memory against the earlier method. The embodied data lead did not demonstrate recursive scene construction. A change to model context size does not establish a new result for selective attention precision. Keeping a conversation open during a task differs from retaining work across sessions. Seller time savings do not measure adoption of individual features. The video assistant warning lacks a comparable measured rate of false completion.
+- The rotation reviewed eight carried topics. Across the full Watchlist, 0 were new, 2 updated, 62 carried and 0 dropped. No restoration study in this review reproduced the earlier repeated editing results. The reviewed model announcements did not test joint concept and token prediction. No follow-up in the reviewed material tested compact planning memory against the earlier method. The embodied data lead did not demonstrate recursive scene construction. A change to model context size does not establish a new result for selective attention precision. Keeping a conversation open during a task differs from retaining work across sessions. Seller time savings do not measure adoption of individual features. The video assistant warning lacks a comparable measured rate of false completion.
 - Existing recovery receipt: recorded; inspect the edition-scoped recovery JSON for actual runner and outcome.
 
 ## Next-edition operating handoff
