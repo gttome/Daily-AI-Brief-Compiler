@@ -2,19 +2,19 @@
   "schema_version": "daily-brief-recovery-v1",
   "edition_date": "2026-12-21",
   "cycle_date": "2026-12-20",
-  "observed_at": "2026-12-21T03:07:22.000Z",
+  "observed_at": "2026-12-21T03:29:27Z",
   "status": "BLOCKED_PRESEAL",
   "stage": "PRESEAL_VIDEO",
   "source_branch": "shadow/2026-12-21",
-  "source_head": "38e5e9054bef4f16a47ff357cb00f4671e39fe5b",
+  "source_head": "9bf9942ee926eced7a1449711d1aa3c759030889",
   "live_reader": {
     "edition_date": "2026-12-20",
     "revision": "484103d8ada5c4e2df468e66fd58407b4daaddc3",
     "status": "VERIFIED_UNCHANGED"
   },
   "ownership": {
-    "writer": "legacy_guard",
-    "production_lease": "claimed after monitor completion and expiry; held through durable handoff; release pending"
+    "writer": "monitor",
+    "production_lease": "claimed after prior guard release; protected checkpoint and handoff in progress"
   },
   "diagnostics": {
     "video_policy": {
@@ -28,9 +28,9 @@
       "start": "PASS_DIAGNOSTIC",
       "review": "PASS_DIAGNOSTIC_WITH_ACTIONS",
       "watchlist_drought_days": 17,
-      "watchlist_leads": 9,
-      "watchlist_families": 9,
-      "outside_cluster_leads": 7,
+      "watchlist_leads": 14,
+      "watchlist_families": 14,
+      "outside_cluster_leads": 9,
       "retired_routes": [
         "youtube.com/watch"
       ],
@@ -39,7 +39,7 @@
         "Find independent native routes for both slots",
         "Replenish non-news reserves"
       ],
-      "monitor_review": "PASS_DIAGNOSTIC_WITH_ACTIONS"
+      "monitor_review": "EXPANDED_REVIEW_EXIT_0_WITH_ACTIONS"
     }
   },
   "blocker": {
@@ -58,7 +58,8 @@
   "pending_actions": [
     "Complete fresh full substantive review and archive/rotation checks for a third distinct publisher, both general and agent slots, and two independent non-news reserves.",
     "Submit the existing protected three-publisher request only after six substantive checks; do not retry retired YouTube, seal, or dispatch images before gates.",
-    "Verify Arena proposed material Watchlist update; current actual novelty remains unverified. Merge final combined AAR after publication."
+    "Verify Arena proposed material Watchlist update; current actual novelty remains unverified. Merge final combined AAR after publication.",
+    "Retain 14-lead current review and proposed full-duplex material update; establish actual sealed ID/rubric and rendered counts after qualification. Keep D21 verification sidecar open until final live playback, image, AAR and Drive readbacks."
   ],
   "aar_requirements": [
     "Record the applied recurring video policy and both preflight runs.",
@@ -88,6 +89,19 @@
       },
       "qualification": "NOT_YET_QUALIFIED",
       "owner_intervention": "Prior supplement owner-requested; no owner personal repair observed"
+    },
+    {
+      "observed_at": "2026-12-21T03:29:27Z",
+      "type": "MONITOR_EXPANDED_RECOVERY",
+      "result": "PARTIAL_OPEN",
+      "ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/9bf9942ee926eced7a1449711d1aa3c759030889/shadow-runs/2026-12-21/editorial/monitor-media-recovery.json",
+      "blob": "c180251c3d95145b2d0b14decadf9b433cbb99e7",
+      "readback": true,
+      "repair": "Read exact policy and executed exact Node preflight at start (exit 0), review (wrong edition initially, exit 1; corrected input exit 0), expanded review (exit 0). 14 leads across 14 families incl 9 outside clusters. Rechecked two unused outside families USGS and NBER, found dated evidence and deferred on limits. Three independent fresh full-duplex primary announcements support a proposed material existing-topic update (not a sealed new/updated count). Investigated further native alternatives and archived route/rotation; none cleared full gates, protected count 0/3. No eligible immutable image job; worker waiting.",
+      "owner_action": "Prior supplementary discovery explicitly requested by owner; scheduled monitor and legacy Guard interventions documented. No additional owner action requested in this invocation; autonomy not verified.",
+      "no_dispatch_reason": "No eligible preseal protected pool, staged history or immutable job; not a delayed eligible handoff.",
+      "capacity": "Prior verified D20 unchanged: actual R2 provider capacity and total usage not exposed, no paid expansion.",
+      "drive_writes": false
     }
   ],
   "guard_interventions": [
