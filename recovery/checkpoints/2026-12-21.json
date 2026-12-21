@@ -4,8 +4,8 @@
   "edition_date": "2026-12-21",
   "execution_id": "daily-compiler-primary:6ac9868490b88191ac91f84d5f555994:2026-12-21T01:14:00Z",
   "shadow_branch": "shadow/2026-12-21",
-  "shadow_sha": "ce0a2c89fc15c7a4e6bd56ad7ce25d6a7e24c718",
-  "heartbeat_utc": "2026-12-21T01:19:30Z",
+  "shadow_sha": "5cd61cc241e7166eb635f5973391786a523915d9",
+  "heartbeat_utc": "2026-12-21T01:23:03Z",
   "completed": [
     {
       "path": "shadow-runs/2026-12-21/editorial/trend-input.json",
@@ -16,10 +16,23 @@
     {
       "path": "shadow-runs/2026-12-21/editorial/dec21-preflight-start.json",
       "blob_sha": "e9d10d3453154281cb15aa6de84420f9e64014f0"
+    },
+    {
+      "path": "shadow-runs/2026-12-21/editorial/dec21-preflight-review.json",
+      "commit_sha": "fea6cefad858638057eefc4c7b3353648bb78e1b"
+    },
+    {
+      "path": "shadow-runs/2026-12-21/editorial/trend-search-coverage.json",
+      "commit_sha": "2f170bd42512d539c738f11855c04b11d932f36e",
+      "rows": 30
+    },
+    {
+      "path": "shadow-runs/2026-12-21/editorial/video-recovery.json",
+      "commit_sha": "5cd61cc241e7166eb635f5973391786a523915d9"
     }
   ],
-  "pending_stage": "EDITORIAL_RESEARCH",
-  "next_action": "Use the supplied media/Watchlist review to build review.json, run preflight again before selection, retire the failed YouTube route, and either qualify two native slots plus two non-news reserves or save an exact continuation.",
+  "pending_stage": "VIDEO_AND_WATCHLIST_RECOVERY",
+  "next_action": "Continue underrepresented publisher-native discovery within seven days and 3–20 minutes; keep youtube.com/watch retired, fully review six exact candidates, qualify three publishers plus a distinct reserve, run protected probe, and continue expanded Watchlist evidence before selection.",
   "workflow_id": null,
   "workflow_attempt": null,
   "ownership": {
@@ -27,7 +40,14 @@
     "owner": "daily-compiler-primary:6ac9868490b88191ac91f84d5f555994:2026-12-21T01:14:00Z",
     "until": "2026-12-21T01:31:54Z"
   },
-  "blockers": [],
+  "blockers": [
+    {
+      "code": "VIDEO_POOL_INCOMPLETE",
+      "first_actionable_error": "No protected signed-out PASS and fewer than three eligible distinct-publisher programs.",
+      "reader_impact": "None; 2026-12-20 remains live.",
+      "attempted_repair": "Retired zero YouTube route, compared The Circle and Vimeo native routes, rejected over-duration/stale leads, preserved fresh Apple direct-player candidate for full review."
+    }
+  ],
   "live_at_entry": {
     "edition": "2026-12-20",
     "sequence": 12,
