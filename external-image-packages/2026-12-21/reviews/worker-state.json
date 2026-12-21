@@ -12,7 +12,7 @@
   "bundle_sha256": "ef7b8b78221b4d52f3f20761ac108a74708d399aa64c4dc4798e87d7a48b0f2d",
   "job_blob_sha": "7895d8bf7d490d318471bf86fb8f1a05abe29622",
   "staged_history_sha": "70e7eb9ddf9d22ae39c7f2c5de89144f7e12f576",
-  "next_action": "Observe existing upload process to completion; do not duplicate transfers. Hydrate only after success.",
+  "next_action": "Hydrate exact granted objects in the clean metadata checkout.",
   "host_execution_observed_at": "2026-12-21T05:22:40Z",
   "host_execution_observed_at_provenance": "executor_observed_in_same_invocation",
   "generation_started_at": "2026-12-21T05:29:20Z",
@@ -289,5 +289,10 @@
   ],
   "r2_grant_sha256": "bdcea2e24b861694176caf55e4acc66058dd9a45bc9fa1243cc2b926b9b1867f",
   "r2_grant_path": "grants/bdcea2e24b861694176caf55e4acc66058dd9a45bc9fa1243cc2b926b9b1867f.json",
-  "r2_upload_status": "IN_PROGRESS_NOT_YET_CONFIRMED"
+  "r2_upload_status": "COMMAND_EXIT_0_ALL_INTERNAL_SHA256_READBACKS_PASSED",
+  "metadata_checkpoint_repair": {
+    "issue": "First provisional manifest read used the scratch root and returned a shell error, so the checkpoint was invalid JSON.",
+    "correction": "Regenerated the provisional manifest from six saved candidates and contact sheet; enforce JSON parse before every metadata commit.",
+    "reader_impact": "None; no PR or publication dispatched."
+  }
 }
