@@ -1,0 +1,164 @@
+{
+  "podcasts": {
+    "edition_date": "2026-12-21",
+    "articles": {
+      "dab-story-compiler-2026-12-21-dec21-kernel-ceiling": {
+        "title": "Check output fidelity before celebrating a faster chip",
+        "url": "https://openai.com/index/faster-inference-with-etched/",
+        "dialogue": [
+          "H|Suppose your team gets a message saying the new chip is almost as fast as it can possibly be. What would you ask before passing that along?",
+          "M|Which part? My first thought is that somebody has timed an entire request, from the moment I hit send until I see an answer. But a chip can be extremely busy for a very small part of that wait.",
+          "H|Exactly. OpenAI and Etched describe an attention kernel. Think of a particular computation that the model calls repeatedly. The team estimated how quickly that operation could run on this architecture. The comparison gives an engineer a sense of how much room is left to improve that operation.",
+          "M|And the interesting bit for me is what the models had to work with. OpenAI says the architecture was absent from their training. They got documentation. In twenty eight hours they produced a kernel for Kimi K three close to that estimated ceiling.",
+          "H|So the news is that a model could use unfamiliar documentation to tune something quite specialized. Does that tell us anything about the speed somebody sees?",
+          "M|There was a separate prompt processing test. The baseline there had already been tuned by engineers and agents. That makes it interesting. People sometimes compare a brand new implementation with a draft nobody has tried to improve. Here we have a more serious comparison.",
+          "H|I still worry about whether you get the right answer sooner. If I change the calculation just a little to make it faster, what counts as close enough?",
+          "M|The partners report a cosine similarity above point nine nine nine. Imagine two arrows pointing almost exactly the same way. That tells you something useful about the vectors. It leaves a question about what a particular application does when two possible answers are very close.",
+          "H|Give me an example where that tiny difference could matter.",
+          "M|Imagine a fictional sorting tool with two nearly tied labels for a service request. One sends the request to billing and the other sends it to returns. A small difference could reverse their order. The cost is a person waiting in the wrong queue. We have no evidence that happened in this experiment.",
+          "H|Then I want a sample of those awkward cases alongside ordinary messages. If the test contains only obvious examples, agreement could look excellent while telling us very little about the boundary.",
+          "M|I would run the existing version twice as well. If it disagrees with itself on those cases, you need that information before blaming the new chip. Save the configuration and use the same output limit on every run.",
+          "H|And what should go in the update for the person deciding whether to invest in the change?",
+          "M|Two lines. First, how long people waited for a useful response under a realistic load. Second, how often a change in the result would have sent the work somewhere else. Put the size of the sample beside each line.",
+          "H|That would let us make a smaller decision, too. Perhaps the new implementation belongs in a trial with suggestions that people check, while requests that move money keep their existing path.",
+          "M|Right. An impressive engineering result earns a precise next test. The decision to use it depends on the cost of being wrong and the part of the wait that actually changed."
+        ]
+      },
+      "dab-story-compiler-2026-12-21-dec21-memory-window": {
+        "title": "Measure the memory you reserve for a prompt",
+        "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+        "dialogue": [
+          "H|I have a puzzle for you. I send the exact same document to the exact same model twice. My second run takes up a lot less memory. What did I change?",
+          "M|I would start with the settings. There is the amount of text you handed the model, and there is the amount of text you asked the software to be ready for. A long conversation might grow into that extra space later.",
+          "H|That distinction is at the heart of Sebastian Raschka’s notes on Mistral five. He ran Nano on a D G X Spark and held the prompt at thirty thousand seven hundred and twenty tokens. A token is one of the small pieces the software processes.",
+          "M|And he changed the size of the context window. At the million token setting he observed seventy seven point five gibibytes of memory use. At the smaller setting he saw fifty six point eight. Same prompt. That is a difference of twenty point seven gibibytes.",
+          "H|I can hear somebody asking why we would ever choose the bigger setting. If the system spends memory preparing for a conversation we may never have, why leave it on?",
+          "M|Consider a research assistant. Your first question is short. Then it calls a search tool, gets several documents back, compares them and produces a report. You may need room for the entire exchange, even if it started with a sentence.",
+          "H|So I should measure the biggest exchange my users really have. I also want to know where the extra memory went. Was it all in the cache?",
+          "M|Raschka points to both the cache and working buffers. The cache lets the model reuse intermediate information about earlier text. The buffers give the computation space to work. A simple estimate based on the size of the model files will miss both.",
+          "H|What would you say to the person looking at a different computer and hoping for exactly the same savings?",
+          "M|Measure again. This was one build on one machine. Different software can reserve memory at different times. Some setups allocate more as the conversation grows. Others set aside a substantial amount at the beginning. Even the number of requests running together matters.",
+          "H|I once saw a demonstration that worked beautifully until a second person tried it. Both people thought they had the whole machine to themselves. How do we avoid buying around that mistake?",
+          "M|Start with a single request so you can tell what changed. Then try two overlapping requests with the same output allowance. Watch the highest memory reading during the run. Also check the last line of the answer. A fast response that ends halfway through a table can be surprisingly hard to notice.",
+          "H|And we should keep an example that genuinely needs the longer setting. Otherwise the test will always favor the smaller window.",
+          "M|That is a good safeguard. A team could have a modest default for ordinary letters and a separate route for the occasional large report. Measure how often that second route is needed before deciding what equipment to reserve.",
+          "H|So the practical question for purchasing is how much room a completed task requires at a busy moment.",
+          "M|Exactly. Bring a record of real task sizes, the measured peak and the cases that did not finish. That gives the buyer a way to challenge an expensive guess."
+        ]
+      },
+      "dab-story-compiler-2026-12-21-dec21-proposal-scope": {
+        "title": "Require a source line for every vendor commitment",
+        "url": "https://workspaceupdates.googleblog.com/2026/12/introducing-gemini-helium-in-google-workspace.html",
+        "dialogue": [
+          "H|Two suppliers have agreed to Friday. I think we can close the comparison and send our recommendation to the buyer. Are you comfortable with that?",
+          "M|Read me the two sentences first. I want to hear the verbs that come before Friday. I have learned to be suspicious of a neat table when the offers started out looking very different.",
+          "H|The first supplier says installation begins on Friday. The second says the equipment will be ready for use by Friday. Ah. I see what you mean. Those could be a week apart.",
+          "M|They could. And we still need to ask whether ready for use includes the safety inspection. This is a teaching example, but it captures a real difficulty in the proposal comparison Google describes for Gemini Helium in Workspace.",
+          "H|Google suggests comparing scope, dates and compliance. That sounds like a useful job for an assistant. Where would you start if the buyer gave you two hundred pages and an afternoon?",
+          "M|I would ask the buyer which commitments would actually change the decision. Imagine we need to reopen a training room on Monday. The chairs can arrive later. The projector and the accessibility equipment have to work when participants walk in.",
+          "H|So the first row of my comparison should describe a working room. I could ask the assistant to find every mention of the projector, including the appendix where the supplier lists exclusions.",
+          "M|Exactly. Give every finding a short quotation and a location. Then separate what the supplier promised from what you think the promise means. If the appendix contradicts the main offer, keep both passages visible for the buyer.",
+          "H|What do we do about a blank? People really dislike blanks when a director is going to read the comparison. There is a temptation to write that a supplier probably includes the missing service.",
+          "M|A blank can be the most useful finding in the whole review. Turn it into a question with an owner. Ask whether the supplier will test the accessibility equipment before handover and whether that test is included in the quoted price.",
+          "H|How would I know the assistant found the right language? A quotation can be accurate while leaving out the next sentence, particularly if the next sentence starts with an exception.",
+          "M|Open the cited page and read the paragraph around it. Take the highest consequence rows first. Look for words like estimated, subject to approval, or provided by the customer. Those phrases often move the obligation from one person to another.",
+          "H|Does Google tell us how often the tool catches a qualification like that?",
+          "M|This announcement gives examples of work people can try. It offers no measured accuracy for our purchasing exercise. Access also varies with the account and the feature. I would test the method on invented offers before using any approved business documents.",
+          "H|Then my recommendation can say we have one firm date, one proposed start, and two questions about testing. No winner yet.",
+          "M|And that is progress. The buyer now has a short list of uncertainties that can be settled in writing. If both suppliers answer, the comparison can change for a reason everyone can trace back to a specific promise."
+        ]
+      },
+      "dab-story-compiler-2026-12-21-dec21-citation-evidence": {
+        "title": "Separate an AI citation from a customer visit",
+        "url": "https://clarity.microsoft.com/blog/clarity-turns-six-agentic-web-one-year-later/",
+        "dialogue": [
+          "H|An assistant cited our help page a hundred times. Should I move next month’s writing budget toward more pages like that one?",
+          "M|Can we look at one of those answers first? I want to know what the assistant said about the page. It might have been recommending your service. It might have been telling a customer how to cancel it.",
+          "H|That would be a rather important detail to leave out of a presentation. The count came from a dashboard. I assumed the number meant our content was bringing people to the site.",
+          "M|Microsoft Clarity revisited five predictions about the web. One useful distinction in that retrospective is between a system retrieving a page, an answer citing it, and a person following a link. Each event leaves a different kind of evidence.",
+          "H|Walk me through a single example. Suppose I publish instructions for returning a pair of shoes. A crawler requests the page early in the morning. What have I learned?",
+          "M|If your records identify the request reliably, you know the page was fetched. It could be part of a routine update. You still have no idea whether an answer shown to a shopper contained a link to those instructions.",
+          "H|Later I see a screenshot of an answer that names our store and links to the page. That seems stronger. At least somebody saw our name.",
+          "M|You have evidence for that particular answer. Save the question along with it. Imagine one shopper asks which store offers easy returns and another asks why a refund takes so long. The same link could appear in both answers for completely different reasons.",
+          "H|Then a visit shows up in my analytics. The referring address points back to an assistant. Can I give the assistant credit for a sale if the person buys shoes on that visit?",
+          "M|You can describe the sequence you observed, subject to your measurement limits. The shopper may already have decided to buy after seeing a recommendation from a friend. A referral cannot tell us what that person would have done without the link.",
+          "H|That makes the budget question harder. Is there a useful decision we can make while those gaps remain?",
+          "M|Take a sample of answers and classify what the link helped somebody do. If instructions are inaccurate, fix the source page and check the answer again later. If customers find the right answer without visiting, fewer clicks might actually be helpful.",
+          "H|Especially if my job is to reduce calls to the support desk. I would want to see whether people still ask the same question after reading the instructions.",
+          "M|Yes. Set the goal before you choose the count. For a support page you might examine repeat contacts. For a comparison page you might look at qualified inquiries. Keep the measurement window consistent and note any other changes you made.",
+          "H|So my presentation gets three headings and a question. What systems retrieved, what answers cited, what visitors did, and what decision that evidence supports.",
+          "M|I would add one small line about what remains unknown. It gives the director a reason to fund a better measurement or a targeted correction instead of commissioning a pile of new pages on the strength of a single number."
+        ]
+      }
+    }
+  },
+  "practice": {
+    "edition_date": "2026-12-21",
+    "articles": {
+      "dab-story-compiler-2026-12-21-dec21-kernel-ceiling": {
+        "title": "Check output fidelity before celebrating a faster chip",
+        "url": "https://openai.com/index/faster-inference-with-etched/",
+        "publisher": "OpenAI",
+        "invitation": "The original article is available from OpenAI. Would you like to hear In Practice?",
+        "description": "Build a two-column acceptance test for latency and fidelity.",
+        "paragraphs": [
+          "Take a blank page and draw a line down the middle. On the left write time to first usable answer. On the right write decision returned. You are going to review a fictional change to a support desk. You can do this entirely on paper.",
+          "Invent three requests. A customer wants a receipt. A second customer asks for a replacement. A third customer wants to reverse a charge for a replacement that never arrived. Give each request a row and leave space for two versions of the same tool.",
+          "Here are invented results for the first version. The receipt took four seconds and went to billing. The replacement took six seconds and went to returns. The disputed charge took eight seconds and went to a human reviewer. Record those results in pencil.",
+          "Now enter the trial version. The times are two, three and four seconds. The first two destinations match. The disputed charge goes straight to returns. Circle the changed decision. Ask what rule the support desk uses for disputed charges. For this exercise, every disputed charge requires a person to review it.",
+          "Your next step is to draft a decision that fits this evidence. Write that the trial saved time on three examples and missed the review requirement on one. Add the question you would ask before extending the trial. Could both systems handle an ambiguous request consistently if you repeated it?",
+          "Make the test harder. Imagine a request waits twenty seconds in a shared queue before either version gets it. Add that wait to every entry. The trial still saves the same number of seconds. Now consider whether another improvement, like clearing the queue, deserves attention first.",
+          "Finish with a rule that a colleague could actually apply. Continue the trial with synthetic messages only. Keep the disputed charge route unchanged until every required review is preserved. Save your table and the rule together. That pair gives the next engineer a performance target and an example of a result that would stop the rollout."
+        ]
+      },
+      "dab-story-compiler-2026-12-21-dec21-memory-window": {
+        "title": "Measure the memory you reserve for a prompt",
+        "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+        "publisher": "Sebastian Raschka",
+        "invitation": "The original article is available from Sebastian Raschka. Would you like to hear In Practice?",
+        "description": "Separate reserved space from the document the user actually sent.",
+        "paragraphs": [
+          "Picture a team preparing summaries of meeting notes. Draw a long rectangle for the space available in one conversation. Divide it into sixteen equal squares. Each square stands for a thousand tokens. These are practice numbers for planning, independent of the hardware measurements in the article.",
+          "Shade two squares for standing instructions and six for the meeting notes. Reserve another three squares for a draft reply. You should have five empty squares. Put a small mark at the end of the reply so you remember that the answer needs room too.",
+          "Now imagine the assistant checks a project list. The search brings back four squares of material. Shade those squares in a different color. Count the empty space again. Only one square remains. The request still fits, but the next question could change that.",
+          "Your colleague now asks for a comparison with the last meeting. That adds three squares. Draw them beyond the end of your rectangle. Two squares are outside the original limit. A larger window could help. First check whether all four squares from the project list were needed.",
+          "Suppose only one project belongs to this meeting. A narrower lookup returns one square instead of four. Erase the three unnecessary squares and try fitting the comparison again. Check that the relevant project name, owner and due date are still present. Losing any of those fields defeats the exercise.",
+          "Write a short test plan underneath the sketch. Use the same notes and reply allowance twice. Change only the window setting. Record peak memory and whether the answer includes every promised field. Next, repeat the test with the narrower lookup. Keep that change separate so you can explain the result.",
+          "Finish by naming the exception. A meeting that covers several projects might need the original lookup and a larger window. Give it a separate route. Your finished sketch should show what fits, what was removed, and the condition that sends a larger job for review. A colleague should be able to reproduce your arithmetic without opening a model."
+        ]
+      },
+      "dab-story-compiler-2026-12-21-dec21-proposal-scope": {
+        "title": "Require a source line for every vendor commitment",
+        "url": "https://workspaceupdates.googleblog.com/2026/12/introducing-gemini-helium-in-google-workspace.html",
+        "publisher": "Google Workspace",
+        "invitation": "The original article is available from Google Workspace. Would you like to hear In Practice?",
+        "description": "Find the difference between a start date and a delivery date.",
+        "paragraphs": [
+          "You are choosing a supplier for an imaginary training room. Your first class starts Monday morning. Write three requirements on separate lines. The display must work by Friday afternoon. Someone must test the hearing system. The agreed price must cover both jobs.",
+          "Create two short offers. North says installation starts Friday and the price includes a display and cables. The customer arranges final testing. South promises a working display by Friday afternoon and offers a hearing system test for an additional charge. Keep these sentences visible.",
+          "Draw a table with a column for each supplier. Beside each requirement, copy only the words that support a conclusion. If you cannot find the words, leave the cell empty. Use a small question mark to distinguish missing information from a promise that explicitly excludes something.",
+          "Look at North first. Starting on Friday leaves the finish uncertain. Customer testing means your team has work to do. Underline the phrase that puts that responsibility on you. Check whether anyone on your team is available to perform the test.",
+          "Now examine South. The display commitment is clearer, but the test costs extra. Write a question asking for the total price including the test and a deadline for providing its result. Ask North for a completion time and the name of the person who will confirm readiness.",
+          "Before drafting a recommendation, change one sentence. South now promises a working display by Friday provided the room is empty on Wednesday. Add the condition to the table. Imagine the room is booked all day Wednesday. Notice how a single qualification changes your confidence in the date.",
+          "Finish with a short note to the buyer. State which Friday promise is conditional, which price is incomplete and who must answer each question. Do not rank the suppliers until those answers arrive. You can use this same table to evaluate an assistant later. Compare every cell with your handwritten version and count the assumptions you had to remove. Keep the marked offers with the note so a second reviewer can check your work."
+        ]
+      },
+      "dab-story-compiler-2026-12-21-dec21-citation-evidence": {
+        "title": "Separate an AI citation from a customer visit",
+        "url": "https://clarity.microsoft.com/blog/clarity-turns-six-agentic-web-one-year-later/",
+        "publisher": "Microsoft Clarity",
+        "invitation": "The original article is available from Microsoft Clarity. Would you like to hear In Practice?",
+        "description": "Audit an assistant citation without assuming it drove the purchase.",
+        "paragraphs": [
+          "Start a small evidence ledger for an imaginary bicycle shop. Its website explains how to choose a helmet size. Your assignment is to decide whether the shop should spend a week writing more sizing guides. Draw four columns called observation, evidence, possible explanation and unanswered question.",
+          "For the first row, imagine a server record showing that an automated system fetched the guide on Tuesday morning. Enter the request in the evidence column. A routine refresh is one possible explanation. Can you tell whether a shopper ever saw the guide? Write that question down.",
+          "For the second row, imagine a screenshot taken on Wednesday. An assistant cites the guide while warning that changing brands can change the fit. Record the question and the warning beside the link. Decide whether you would describe this as a recommendation for the shop. Explain your choice in one sentence.",
+          "For the third row, a visit arrives on Thursday from an assistant. The visitor opens a helmet page and leaves. A colleague suggests linking all three events into one customer journey. Draw a dotted line between them and list the evidence you would need to connect them. The dates alone cannot establish that connection.",
+          "Now change your objective. Suppose the shop wants fewer exchanges caused by incorrect sizing. Which of your three rows tells you how many helmets came back? Add a fourth row for the missing measure. Specify the sale period, the return window and the reason recorded for each exchange.",
+          "Choose a modest next action. You could ask a colleague to follow the guide with a tape measure and flag any confusing instruction. Write the exact sentence you would check first. Leave the larger writing budget undecided until the team has evidence that addresses its goal.",
+          "Read your ledger from bottom to top. Cross out any sentence claiming that a citation caused a sale. Replace it with the smallest statement you can defend. The finished page should tell a manager what was observed, which inference failed, and what information would make the next decision easier."
+        ]
+      }
+    }
+  }
+}
