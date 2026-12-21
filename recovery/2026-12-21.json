@@ -2,7 +2,7 @@
   "schema_version": "daily-brief-recovery-v1",
   "edition_date": "2026-12-21",
   "cycle_date": "2026-12-20",
-  "observed_at": "2026-12-21T06:51:11Z",
+  "observed_at": "2026-12-21T07:45:41Z",
   "status": "PUBLICATION_VERIFIED_FOLLOWUP_OPEN",
   "stage": "FINAL",
   "source_branch": "shadow/2026-12-21",
@@ -84,14 +84,17 @@
     "corrected_readback": {
       "status": "PASS",
       "path": "daily/2026-12-20/combined.json",
-      "blob": "fc79f54df263c3b158d36736998d22165a955ad9",
-      "commit": "29b3e53f5bebaea9f38f2154967c76659fd1b975",
+      "blob": "66f37af917f6cb775ea08451ebc316a03e779af6",
+      "commit": "43d6be070b725cdad717173cca9cbc93d071711e",
       "history": "a6d70dd12bb70a1343126b63a467b636d4816be9",
       "sections": [
         "Video and Watchlist verification",
         "dec21_closeout",
         "ranked_improvements"
-      ]
+      ],
+      "markdown_commit": "f74843983f6a88abed669810cd022a55235a6a4d",
+      "markdown_blob": "65dc4cf24a34a00972228e86d78bc6811500c083",
+      "observed_at": "2026-12-21T07:45:41Z"
     }
   },
   "owner_prompt_required": true,
@@ -265,6 +268,28 @@
       },
       "details": "All 41 existing packs and 4588 paths verified in 11 groups after earlier exit 137. No replacement marker. Public playback follow-up remains open.",
       "next": "Verify both public players, Watchlist interactions, discovery evidence and remaining feature checks. Reuse existing release and verified packs."
+    },
+    {
+      "observed_at": "2026-12-21T07:45:41Z",
+      "action": "UNIFIED_REPORT_RECONCILIATION",
+      "outcome": "REPORT_CORRECTED_INTERACTIVE_TESTS_PENDING",
+      "evidence": {
+        "status": "PASS",
+        "path": "daily/2026-12-20/combined.json",
+        "blob": "66f37af917f6cb775ea08451ebc316a03e779af6",
+        "commit": "43d6be070b725cdad717173cca9cbc93d071711e",
+        "history": "a6d70dd12bb70a1343126b63a467b636d4816be9",
+        "sections": [
+          "Video and Watchlist verification",
+          "dec21_closeout",
+          "ranked_improvements"
+        ],
+        "markdown_commit": "f74843983f6a88abed669810cd022a55235a6a4d",
+        "markdown_blob": "65dc4cf24a34a00972228e86d78bc6811500c083",
+        "observed_at": "2026-12-21T07:45:41Z"
+      },
+      "details": "Markdown reported the dated edition unverified and a loopback playback receipt as published. Matched sequence 14 and public routes, corrected both reports, tied the expanded Watchlist pass to the saved pre-lock input. No production writes or retries.",
+      "next": "Verify signed-out public video advancement, Watchlist controls and other pending interactive checks when browser access returns. Do not replay publication."
     }
   ],
   "guard_interventions": [
