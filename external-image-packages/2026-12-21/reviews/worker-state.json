@@ -4,15 +4,15 @@
   "cycle_date": "2026-12-20",
   "owner_token": "img-dec21-90d63b13952c-0523",
   "claimed_at": "2026-12-21T05:23:08Z",
-  "lease_expires_at": "2026-12-21T05:55:43.000Z",
+  "lease_expires_at": "2026-12-21T05:59:16.000Z",
   "phase": "GENERATING",
-  "generation_count": 4,
+  "generation_count": 5,
   "accepted_hashes": [],
   "source_commit_sha": "17fbe0df7565330bc1972d53dd226fef228c9964",
   "bundle_sha256": "ef7b8b78221b4d52f3f20761ac108a74708d399aa64c4dc4798e87d7a48b0f2d",
   "job_blob_sha": "7895d8bf7d490d318471bf86fb8f1a05abe29622",
   "staged_history_sha": "70e7eb9ddf9d22ae39c7f2c5de89144f7e12f576",
-  "next_action": "Render seller-approval with confirmed gate before write; all existing candidates preserved.",
+  "next_action": "Correct only seller-approval after revised geometry preflight.",
   "host_execution_observed_at": "2026-12-21T05:22:40Z",
   "host_execution_observed_at_provenance": "executor_observed_in_same_invocation",
   "generation_started_at": "2026-12-21T05:29:20Z",
@@ -173,6 +173,27 @@
       "explanation": "The route has gaps. Retrieving a page does not prove it was cited, and a citation does not prove a customer visited.",
       "visualCue": "Visible coral gaps between the scoop, citation aperture and doorway",
       "observed_at": "2026-12-21T05:35:43Z"
+    }
+  ],
+  "rejected_candidates": [
+    {
+      "story_id": "dec21-seller-approval",
+      "attempt": 1,
+      "sha256": "2aa8202d2530a4981ba804bfb58a55261ea1306805480313374a21f51235ae17",
+      "native_path": "/workspace/scratch/90d63b13952c/generated_images/exec-01caf415-ccae-4b14-a2f9-14678a92d80c.png",
+      "first_export_insets_px": {
+        "left": 62,
+        "top": 34,
+        "right": 24,
+        "bottom": 32
+      },
+      "defect_codes": [
+        "LAYOUT",
+        "OTHER"
+      ],
+      "issue": "Generic meeting-note bundle omitted the confirmed versus tentative evidence distinction; first-export margins also failed.",
+      "correction": "Add source-bound Confirmed, Tentative and Record labels; show stopped tentative card and confirmation before any write.",
+      "reviewed_at": "2026-12-21T05:39:16Z"
     }
   ]
 }

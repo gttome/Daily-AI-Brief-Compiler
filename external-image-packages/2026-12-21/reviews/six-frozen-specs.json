@@ -1224,7 +1224,10 @@
       "Meeting notes",
       "Proposed update",
       "Confirm write",
-      "Hold"
+      "Hold",
+      "Confirmed",
+      "Tentative",
+      "Record"
     ],
     "source_claim_map": [
       {
@@ -1289,23 +1292,25 @@
       "annotation": "leader-callouts"
     },
     "quality_review_plan": {
-      "explanatory_components": 12,
+      "explanatory_components": 14,
       "major_regions": 4,
       "dominant_internal_substages": 2,
       "secondary_supported_links": 2,
       "component_roles": [
-        "meeting note bundle",
-        "confirmed next-step tab",
-        "tentative note tab",
+        "meeting note collection",
+        "confirmed next-step card",
+        "tentative suggestion card",
+        "distinct card tags",
+        "proposal fold",
         "proposal slip",
-        "fork stem",
-        "approval boundary",
-        "open confirmed gate",
+        "review fork",
+        "human-confirmation gate",
+        "stopped tentative card",
+        "closed hold slot",
         "record drawer",
         "retained account card",
-        "closed hold slot",
-        "unconfirmed slip stopped short",
-        "nondirectional audit trail"
+        "open write passage",
+        "audit relationship"
       ]
     },
     "editorial_semantic_review": {
@@ -1344,10 +1349,10 @@
           "region": "Meeting notes — An agent can propose a customer-record update, while a human must confirm a write.",
           "minimum_font_px": 40,
           "bounding_box_px": {
-            "x": 410,
-            "y": 75,
-            "width": 420,
-            "height": 45
+            "x": 400,
+            "y": 70,
+            "width": 470,
+            "height": 50
           }
         },
         {
@@ -1368,9 +1373,9 @@
           "region": "Confirm write — An agent can propose a customer-record update, while a human must confirm a write.",
           "minimum_font_px": 32,
           "bounding_box_px": {
-            "x": 725,
-            "y": 260,
-            "width": 390,
+            "x": 715,
+            "y": 265,
+            "width": 400,
             "height": 45
           }
         },
@@ -1384,6 +1389,42 @@
             "y": 480,
             "width": 260,
             "height": 45
+          }
+        },
+        {
+          "label": "Confirmed",
+          "region_id": "region-1",
+          "region": "Confirmed — specific teaching-example evidence and proposed record",
+          "minimum_font_px": 32,
+          "bounding_box_px": {
+            "x": 100,
+            "y": 165,
+            "width": 300,
+            "height": 40
+          }
+        },
+        {
+          "label": "Tentative",
+          "region_id": "region-1",
+          "region": "Tentative — specific teaching-example evidence and proposed record",
+          "minimum_font_px": 32,
+          "bounding_box_px": {
+            "x": 750,
+            "y": 165,
+            "width": 300,
+            "height": 40
+          }
+        },
+        {
+          "label": "Record",
+          "region_id": "region-3",
+          "region": "Record — specific teaching-example evidence and proposed record",
+          "minimum_font_px": 32,
+          "bounding_box_px": {
+            "x": 940,
+            "y": 420,
+            "width": 180,
+            "height": 40
           }
         }
       ],
@@ -1472,10 +1513,10 @@
             "id": "region-1",
             "description": "Meeting notes — An agent can propose a customer-record update, while a human must confirm a write.",
             "bounding_box_px": {
-              "x": 370,
+              "x": 70,
               "y": 60,
-              "width": 500,
-              "height": 155
+              "width": 1060,
+              "height": 180
             }
           },
           {
@@ -1493,9 +1534,9 @@
             "description": "Confirm write — An agent can propose a customer-record update, while a human must confirm a write.",
             "bounding_box_px": {
               "x": 690,
-              "y": 215,
+              "y": 250,
               "width": 440,
-              "height": 230
+              "height": 220
             }
           },
           {
@@ -1519,8 +1560,8 @@
             "from_region_id": "region-1",
             "to_region_id": "region-2",
             "origin_px": {
-              "x": 600,
-              "y": 195
+              "x": 500,
+              "y": 225
             },
             "target_px": {
               "x": 460,
@@ -1564,15 +1605,15 @@
         ],
         "prompt_geometry_review": {
           "result": "PASS",
-          "reviewer": "December 21 source and geometry review",
+          "reviewer": "December 21 corrected source-specific geometry review",
           "regions_match_composition": true,
           "labels_match_regions": true,
           "connectors_match_source": true,
-          "geometry_sha256": "e0c6d071e516dbfe966bab17222714751a5413a5407a4f2c63abe6e08e5cad7f"
+          "geometry_sha256": "ed8960df26cf46e7f6b0d9c8e0dc517f8e2fd6c9ad87bb66f1c7ef3aec862443"
         }
       }
     },
-    "native_generation_prompt": "Create one sophisticated static magazine editorial illustration, 1200 by 630 landscape, pure white background and wide blank 72-pixel foreground insets. This is a conceptual factual illustration, not a dimensionally measured technical drawing or chart. Crisp cobalt technical linework with restrained vermilion stopped paths. Orthographic branching mechanism with exposed decision boundary. Meeting-note cards converge from upper center into a broad proposal slip. From that slip a single fork leads right through an open abstract confirmation gate into a record drawer, and lower left to a visibly closed hold slot. The gate represents human confirmation without a person, hand, face or shield. The fork is a teaching example of review, not evidence that the source classified these exact mock notes. The human confirmation condition must visibly precede the record drawer. A tentative note remains behind a closed hold slot. No unchecked update crosses into the drawer. Show ordinary physical branches without arrowheads, no padlocks or invented access badges, and all unused paper faces blank. Source context: Sellers lose time piecing together scattered account notes. Salesforce reports an average saving of 3.2 hours a week for sellers using Salesforce in Claude. Its account of the rollout describes how an agent can gather notes and propose a change while the seller retains responsibility for the record. Caveat: Salesforce compared similar employees by tenure, role and segment. Its internal comparison cannot isolate the effect of the agent from training and other changes. Show these meaningful parts as one coherent composition: meeting note bundle; confirmed next-step tab; tentative note tab; proposal slip; fork stem; approval boundary; open confirmed gate; record drawer; retained account card; closed hold slot; unconfirmed slip stopped short; nondirectional audit trail. Exact visible text, once each: \"Meeting notes\", \"Proposed update\", \"Confirm write\", \"Hold\". No other printed characters, numbers, logos, people, photorealism, badges, fake writing, decorative controls, panels or collages. Clear source-specific detail, main words at least 40 pixels high and others 32 pixels at final export. Preserve large plain white gaps around text. The following block is placement guidance only; never print its contents.\n[FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"region-1\",\"description\":\"Meeting notes — An agent can propose a customer-record update, while a human must confirm a write.\",\"bounding_box_px\":{\"x\":370,\"y\":60,\"width\":500,\"height\":155}},{\"id\":\"region-2\",\"description\":\"Proposed update — An agent can propose a customer-record update, while a human must confirm a write.\",\"bounding_box_px\":{\"x\":60,\"y\":220,\"width\":470,\"height\":175}},{\"id\":\"region-3\",\"description\":\"Confirm write — An agent can propose a customer-record update, while a human must confirm a write.\",\"bounding_box_px\":{\"x\":690,\"y\":215,\"width\":440,\"height\":230}},{\"id\":\"region-4\",\"description\":\"Hold — An agent can propose a customer-record update, while a human must confirm a write.\",\"bounding_box_px\":{\"x\":90,\"y\":430,\"width\":460,\"height\":125}}],\"labels\":[{\"label\":\"Meeting notes\",\"region_id\":\"region-1\",\"region\":\"Meeting notes — An agent can propose a customer-record update, while a human must confirm a write.\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":410,\"y\":75,\"width\":420,\"height\":45}},{\"label\":\"Proposed update\",\"region_id\":\"region-2\",\"region\":\"Proposed update — An agent can propose a customer-record update, while a human must confirm a write.\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":75,\"y\":265,\"width\":420,\"height\":45}},{\"label\":\"Confirm write\",\"region_id\":\"region-3\",\"region\":\"Confirm write — An agent can propose a customer-record update, while a human must confirm a write.\",\"minimum_font_px\":32,\"bounding_box_px\":{\"x\":725,\"y\":260,\"width\":390,\"height\":45}},{\"label\":\"Hold\",\"region_id\":\"region-4\",\"region\":\"Hold — An agent can propose a customer-record update, while a human must confirm a write.\",\"minimum_font_px\":32,\"bounding_box_px\":{\"x\":165,\"y\":480,\"width\":260,\"height\":45}}],\"connector_anchors\":[{\"from\":\"Meeting notes\",\"to\":\"Proposed update\",\"direction\":\"conditional\",\"support_claim_id\":\"claim-3\",\"relation_supported_by_semantic_review\":true,\"from_region_id\":\"region-1\",\"to_region_id\":\"region-2\",\"origin_px\":{\"x\":600,\"y\":195},\"target_px\":{\"x\":460,\"y\":340}},{\"from\":\"Proposed update\",\"to\":\"Confirm write\",\"direction\":\"conditional\",\"support_claim_id\":\"claim-3\",\"relation_supported_by_semantic_review\":true,\"from_region_id\":\"region-2\",\"to_region_id\":\"region-3\",\"origin_px\":{\"x\":505,\"y\":355},\"target_px\":{\"x\":750,\"y\":365}},{\"from\":\"Proposed update\",\"to\":\"Hold\",\"direction\":\"conditional\",\"support_claim_id\":\"claim-3\",\"relation_supported_by_semantic_review\":true,\"from_region_id\":\"region-2\",\"to_region_id\":\"region-4\",\"origin_px\":{\"x\":410,\"y\":385},\"target_px\":{\"x\":310,\"y\":450}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
+    "native_generation_prompt": "Revise this static editorial illustration while preserving crisp cobalt linework on pure white, landscape 1200 by 630, planned 72-pixel foreground insets. Make the source-specific evidence distinction visible. At top, two meeting-note cards have exact labels Confirmed and Tentative, with Meeting notes above both. They gather toward a Proposed update paper slip at lower left. The confirmed proposal follows a cobalt branch through an abstract gate labeled Confirm write BEFORE reaching a drawer explicitly labeled Record at right. The tentative suggestion follows a separate vermilion branch to a closed horizontal stop slot labeled Hold at lower left; its card must remain visibly in front of the closed stop. No bypass from Proposed update to Record. Use clear physical routing and no arrowheads. Draw the meeting-card distinction as a TEACHING EXAMPLE, not as a measured vendor result. The publisher states humans confirm any write, while the article proposes checking confirmed next steps versus suggestions. Account permissions and audit controls remain outside this small illustration. Exact visible text, once each: Meeting notes, Proposed update, Confirm write, Hold, Confirmed, Tentative, Record. No extra wording, figures, writing strokes, empty generic process pills, people, hands, faces, logos, checkmarks, shields or decorative controls. Avoid a generic box flowchart: the paper folds, two distinct tagged notes, stopped tentative card and closed stop slot must carry the explanation. The gate and two drawers are concrete boundary objects, not UI screenshots. Keep labels large and clear of every connecting path. The block is placement guidance only; do not print it.\n[FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"region-1\",\"description\":\"Meeting notes — An agent can propose a customer-record update, while a human must confirm a write.\",\"bounding_box_px\":{\"x\":70,\"y\":60,\"width\":1060,\"height\":180}},{\"id\":\"region-2\",\"description\":\"Proposed update — An agent can propose a customer-record update, while a human must confirm a write.\",\"bounding_box_px\":{\"x\":60,\"y\":220,\"width\":470,\"height\":175}},{\"id\":\"region-3\",\"description\":\"Confirm write — An agent can propose a customer-record update, while a human must confirm a write.\",\"bounding_box_px\":{\"x\":690,\"y\":250,\"width\":440,\"height\":220}},{\"id\":\"region-4\",\"description\":\"Hold — An agent can propose a customer-record update, while a human must confirm a write.\",\"bounding_box_px\":{\"x\":90,\"y\":430,\"width\":460,\"height\":125}}],\"labels\":[{\"label\":\"Meeting notes\",\"region_id\":\"region-1\",\"region\":\"Meeting notes — An agent can propose a customer-record update, while a human must confirm a write.\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":400,\"y\":70,\"width\":470,\"height\":50}},{\"label\":\"Proposed update\",\"region_id\":\"region-2\",\"region\":\"Proposed update — An agent can propose a customer-record update, while a human must confirm a write.\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":75,\"y\":265,\"width\":420,\"height\":45}},{\"label\":\"Confirm write\",\"region_id\":\"region-3\",\"region\":\"Confirm write — An agent can propose a customer-record update, while a human must confirm a write.\",\"minimum_font_px\":32,\"bounding_box_px\":{\"x\":715,\"y\":265,\"width\":400,\"height\":45}},{\"label\":\"Hold\",\"region_id\":\"region-4\",\"region\":\"Hold — An agent can propose a customer-record update, while a human must confirm a write.\",\"minimum_font_px\":32,\"bounding_box_px\":{\"x\":165,\"y\":480,\"width\":260,\"height\":45}},{\"label\":\"Confirmed\",\"region_id\":\"region-1\",\"region\":\"Confirmed — specific teaching-example evidence and proposed record\",\"minimum_font_px\":32,\"bounding_box_px\":{\"x\":100,\"y\":165,\"width\":300,\"height\":40}},{\"label\":\"Tentative\",\"region_id\":\"region-1\",\"region\":\"Tentative — specific teaching-example evidence and proposed record\",\"minimum_font_px\":32,\"bounding_box_px\":{\"x\":750,\"y\":165,\"width\":300,\"height\":40}},{\"label\":\"Record\",\"region_id\":\"region-3\",\"region\":\"Record — specific teaching-example evidence and proposed record\",\"minimum_font_px\":32,\"bounding_box_px\":{\"x\":940,\"y\":420,\"width\":180,\"height\":40}}],\"connector_anchors\":[{\"from\":\"Meeting notes\",\"to\":\"Proposed update\",\"direction\":\"conditional\",\"support_claim_id\":\"claim-3\",\"relation_supported_by_semantic_review\":true,\"from_region_id\":\"region-1\",\"to_region_id\":\"region-2\",\"origin_px\":{\"x\":500,\"y\":225},\"target_px\":{\"x\":460,\"y\":340}},{\"from\":\"Proposed update\",\"to\":\"Confirm write\",\"direction\":\"conditional\",\"support_claim_id\":\"claim-3\",\"relation_supported_by_semantic_review\":true,\"from_region_id\":\"region-2\",\"to_region_id\":\"region-3\",\"origin_px\":{\"x\":505,\"y\":355},\"target_px\":{\"x\":750,\"y\":365}},{\"from\":\"Proposed update\",\"to\":\"Hold\",\"direction\":\"conditional\",\"support_claim_id\":\"claim-3\",\"relation_supported_by_semantic_review\":true,\"from_region_id\":\"region-2\",\"to_region_id\":\"region-4\",\"origin_px\":{\"x\":410,\"y\":385},\"target_px\":{\"x\":310,\"y\":450}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
   },
   {
     "schema_version": "external-image-firstpass-freeze-v1",
