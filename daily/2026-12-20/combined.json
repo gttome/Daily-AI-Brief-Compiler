@@ -12698,10 +12698,10 @@
       "pack_readback": "PASS",
       "snapshot_readback": "PASS",
       "marker_readback": "PASS",
-      "gaps": null,
+      "gaps": 0,
       "capacity": "UNKNOWN",
       "monthly_offline_restore": "RETAINED",
-      "status": "PARTIAL",
+      "status": "PASS_VERIFY_ONLY",
       "missing_referenced_packs": 0,
       "referenced_bytes": 1196678024,
       "new_pack_bytes": 51446901,
@@ -12710,7 +12710,21 @@
       "objects": 3964,
       "aliases": 851,
       "folder_bytes": 1272526157,
-      "restore": "Exit 137 during verify-only. Temporary cache lost on runtime reset. Existing marker preceded independent restore validation. Reuse existing packs, verify offline in bounded memory and confirm path coverage before certifying.",
+      "restore": {
+        "status": "PASS_VERIFY_ONLY",
+        "observed_at": "2026-12-21T06:50:47Z",
+        "original_failure": "Exit 137 on whole-set verification, temporary files lost during environment reset. Earlier marker preceded successful path verification.",
+        "repair": "Read back the same snapshot and packs from private storage. Split verification into eleven disjoint groups with the multi-part object kept together. Ran the protected restore function in verify-only mode on each isolated subset. Reconciled the union exactly to the original checksum-verified manifest. No uploads or duplicate markers.",
+        "restore_blob": "8c9dbaa98172ad12b606b3cc1fb4772b0c8bde76",
+        "groups": 11,
+        "pack_digests_verified": 41,
+        "paths_verified": 4588,
+        "unique_referenced_objects": 3813,
+        "catalog_objects": 3964,
+        "alias_targets": 851,
+        "full_extraction": false,
+        "monthly_rehearsal": "Dec 16 retained. Continue monthly."
+      },
       "drive_writes_this_check": 0
     },
     "rights": {
@@ -12733,7 +12747,8 @@
         "compiler checkpoint resume",
         "delayed image handoff resume",
         "image checkpoint reuse",
-        "AAR reconciliation"
+        "AAR reconciliation",
+        "Restored Dec 20 storage baseline and verified Dec 21 offline in 11 groups after exit 137."
       ],
       "duplicate_work": false,
       "added_costs": 0,
@@ -12755,11 +12770,10 @@
       "Provider R2 and Drive available capacity are not exposed by current read-only evidence.",
       "Dec 21 transition result is not due until after 15:00 CT.",
       "Rights comparison is a truthful partial checkpoint; no six-of-six rights-only slate is established.",
-      "Signed-out public videos, controls, Watchlist interactions and full discovery sequence unverified.",
-      "Offline restore terminated with exit 137. Marker alone is insufficient."
+      "Signed-out public videos, controls, Watchlist interactions and full discovery sequence unverified."
     ],
     "aar_readback": "See daily/2026-12-20/dec21-verification.json for the exact combined blob readback.",
-    "corrected_at": "2026-12-21T06:45:25Z",
+    "corrected_at": "2026-12-21T06:50:47Z",
     "scope": "Final public bytes and six images verified. This correction supersedes any earlier completion or postactivation playback inference, including nested historical summaries. Raw shadow health remains staged. Independent final selector governs publication.",
     "environment": "ChatGPT Work Mode, Codex. Public HTTP revision and SHA-256 inspection around 06:31–32 UTC, FFmpeg PCM at 8kHz and 512-byte midpoint requests after 06:42 UTC. No current connected browser or real device tests.",
     "story_evidence": [
@@ -13115,7 +13129,10 @@
         "decoded": 190.979,
         "clean": true,
         "range_status": "206",
-        "midpoint": true
+        "midpoint": true,
+        "media_map_hash_match": true,
+        "immutable_hash_route_206": true,
+        "immutable_scope": "The immutable field above concerns only the dated alias."
       },
       {
         "story_id": "dab-story-compiler-2026-12-21-dec21-attribution-skill",
@@ -13128,7 +13145,10 @@
         "decoded": 198.851,
         "clean": true,
         "range_status": "206",
-        "midpoint": true
+        "midpoint": true,
+        "media_map_hash_match": true,
+        "immutable_hash_route_206": true,
+        "immutable_scope": "The immutable field above concerns only the dated alias."
       },
       {
         "story_id": "dab-story-compiler-2026-12-21-dec21-proposal-scope",
@@ -13141,7 +13161,10 @@
         "decoded": 192.253,
         "clean": true,
         "range_status": "206",
-        "midpoint": true
+        "midpoint": true,
+        "media_map_hash_match": true,
+        "immutable_hash_route_206": true,
+        "immutable_scope": "The immutable field above concerns only the dated alias."
       },
       {
         "story_id": "dab-story-compiler-2026-12-21-dec21-citation-evidence",
@@ -13154,7 +13177,10 @@
         "decoded": 188.701,
         "clean": true,
         "range_status": "206",
-        "midpoint": true
+        "midpoint": true,
+        "media_map_hash_match": true,
+        "immutable_hash_route_206": true,
+        "immutable_scope": "The immutable field above concerns only the dated alias."
       },
       {
         "story_id": "dab-story-compiler-2026-12-21-dec21-kernel-ceiling",
@@ -13167,7 +13193,10 @@
         "decoded": 198.787,
         "clean": true,
         "range_status": "206",
-        "midpoint": true
+        "midpoint": true,
+        "media_map_hash_match": true,
+        "immutable_hash_route_206": true,
+        "immutable_scope": "The immutable field above concerns only the dated alias."
       },
       {
         "story_id": "dab-story-compiler-2026-12-21-dec21-memory-window",
@@ -13180,7 +13209,10 @@
         "decoded": 193.948,
         "clean": true,
         "range_status": "206",
-        "midpoint": true
+        "midpoint": true,
+        "media_map_hash_match": true,
+        "immutable_hash_route_206": true,
+        "immutable_scope": "The immutable field above concerns only the dated alias."
       },
       {
         "story_id": "dab-story-compiler-2026-12-21-dec21-seller-approval",
@@ -13194,7 +13226,10 @@
         "decoded": 120.341,
         "clean": true,
         "range_status": "206",
-        "midpoint": true
+        "midpoint": true,
+        "media_map_hash_match": true,
+        "immutable_hash_route_206": true,
+        "immutable_scope": "The immutable field above concerns only the dated alias."
       },
       {
         "story_id": "dab-story-compiler-2026-12-21-dec21-attribution-skill",
@@ -13208,7 +13243,10 @@
         "decoded": 127.232,
         "clean": true,
         "range_status": "206",
-        "midpoint": true
+        "midpoint": true,
+        "media_map_hash_match": true,
+        "immutable_hash_route_206": true,
+        "immutable_scope": "The immutable field above concerns only the dated alias."
       },
       {
         "story_id": "dab-story-compiler-2026-12-21-dec21-proposal-scope",
@@ -13222,7 +13260,10 @@
         "decoded": 129.451,
         "clean": true,
         "range_status": "206",
-        "midpoint": true
+        "midpoint": true,
+        "media_map_hash_match": true,
+        "immutable_hash_route_206": true,
+        "immutable_scope": "The immutable field above concerns only the dated alias."
       },
       {
         "story_id": "dab-story-compiler-2026-12-21-dec21-citation-evidence",
@@ -13236,7 +13277,10 @@
         "decoded": 127.637,
         "clean": true,
         "range_status": "206",
-        "midpoint": true
+        "midpoint": true,
+        "media_map_hash_match": true,
+        "immutable_hash_route_206": true,
+        "immutable_scope": "The immutable field above concerns only the dated alias."
       },
       {
         "story_id": "dab-story-compiler-2026-12-21-dec21-kernel-ceiling",
@@ -13250,7 +13294,10 @@
         "decoded": 123.883,
         "clean": true,
         "range_status": "206",
-        "midpoint": true
+        "midpoint": true,
+        "media_map_hash_match": true,
+        "immutable_hash_route_206": true,
+        "immutable_scope": "The immutable field above concerns only the dated alias."
       },
       {
         "story_id": "dab-story-compiler-2026-12-21-dec21-memory-window",
@@ -13264,7 +13311,10 @@
         "decoded": 124.331,
         "clean": true,
         "range_status": "206",
-        "midpoint": true
+        "midpoint": true,
+        "media_map_hash_match": true,
+        "immutable_hash_route_206": true,
+        "immutable_scope": "The immutable field above concerns only the dated alias."
       }
     ],
     "features": [
@@ -13497,7 +13547,7 @@
         "name": "Streaming and seeking",
         "status": "PARTIAL",
         "test": "Verify 206, Content-Range and actual mid-track seek, immutable caching and complete downloads.",
-        "observed": "12 complete decodes and 12 correct 206 midpoint slices. No immutable directive observed on tested routes. Interactive seeking untested.",
+        "observed": "All 12 tracks match the SHA-256 media map, decode at declared durations and serve correct midpoint bytes. Dated aliases revalidate. All 12 hash URLs returned 206, correct Content-Range and immutable cache headers. Interactive seek remains unverified.",
         "next": "Complete outstanding acceptance check on this revision with approved access. Use isolation for faults."
       },
       {
@@ -13535,10 +13585,10 @@
       {
         "id": 34,
         "name": "Feeds",
-        "status": "PARTIAL",
+        "status": "PASS",
         "test": "Parse RSS, Atom and JSON, checking dates, links and unique IDs.",
-        "observed": "Three feed routes matched. Cross-feed identity audit pending.",
-        "next": "Complete outstanding acceptance check on this revision with approved access. Use isolation for faults."
+        "observed": "Parsed Atom and JSON with 1140 unique IDs each and identical ID/URL pairs. All ten December 21 item dates represent matching instants. RSS has 124 unique edition GUIDs and matching link prefixes including December 21. 1130 historical JSON items omit date_published. RSS uses dated links without a pubDate for this edition.",
+        "next": "Retain current release evidence and assess optional historical feed date coverage separately."
       },
       {
         "id": 35,
@@ -13625,13 +13675,13 @@
         "name": "Automation and rollback",
         "status": "PARTIAL",
         "test": "Verify actual writer, trigger, CI, selector, recovery, archive receipt and no new Git binaries, Releases or Pages.",
-        "observed": "Final sequence 14, release 50738433388 and reporting recovery verified. Archive restore incomplete.",
+        "observed": "Sequence 14, release 50738433388 and reporting recovery verified. All 4588 archive paths passed verify-only checks. Marker ordering defect retained. No destructive rollback simulation on production.",
         "next": "Complete outstanding acceptance check on this revision with approved access. Use isolation for faults."
       }
     ],
     "feature_totals": {
-      "pass": 7,
-      "partial": 21,
+      "pass": 8,
+      "partial": 20,
       "unverified": 17,
       "blocked": 0,
       "fail": 0,
@@ -13639,7 +13689,14 @@
     },
     "visual_evidence": "https://github.com/gttome/Daily-AI-Brief-Compiler/tree/7bdf37b7c07b0abe214e97bc23651d11896255c2/external-image-packages/2026-12-21/reviews/live",
     "staged_playback_evidence": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/17fbe0df7565330bc1972d53dd226fef228c9964/shadow-runs/2026-12-21/compiler/postpublish-video-playback.json",
-    "worker_timing": "UTC primary 01:13:48–01:37:09. Guard fallback 01:42:16. Chicago image check waiting 21:11. Worker failed 23:21:39–23:51:44, exact cause unknown. Reused approved package 23:53:27–23:56:02. Lease released."
+    "worker_timing": "UTC primary 01:13:48–01:37:09. Guard fallback 01:42:16. Chicago image check waiting 21:11. Worker failed 23:21:39–23:51:44, exact cause unknown. Reused approved package 23:53:27–23:56:02. Lease released.",
+    "final_http_recheck": {
+      "at": "2026-12-21T06:50:47Z",
+      "history": "a6d70dd12bb70a1343126b63a467b636d4816be9",
+      "selector": "82ce200dcb28656b88f99a28384c03a0f82fcacf",
+      "dated_status": 200,
+      "unchanged": true
+    }
   },
   "ranked_improvements": [
     {
