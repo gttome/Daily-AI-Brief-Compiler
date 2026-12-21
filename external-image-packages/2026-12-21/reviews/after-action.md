@@ -22,3 +22,16 @@ Reference chronology gap: December 6 rejected pixels were opened after the first
 Video and Watchlist procedure read; the prior-final preflight reports a 17-day new-topic drought. The sealed editorial selection was preserved. Compiler/Monitor own its qualification evidence and live verification.
 
 Pending: protected PR, final Sites delivery, 24 live image contexts, 14 route captures and Monitor private recovery verification. Reporting does not delay eligible publication.
+
+
+## Verified image release and closeout
+
+Six accepted PNGs are live at the final Sites revision `a6d70dd12bb70a1343126b63a467b636d4816be9`; the seven production R2 objects matched their saved SHA-256 readbacks. Protected package PR #611 merged with all checks; release run 50738433388 completed successfully. Independent verification checked eleven source pages, six PNGs and seventeen historical controls. Actual saved screenshots were individually inspected: 24/24 image contexts and 14/14 route views pass. Diagram questions and explanations match the frozen manifest on the dated and six permanent pages. The accepted PNGs and manifest are preserved.
+
+Generation outcome: 5/6 first-native designs accepted, 7 native calls, one rejected sales draft and one native redraw. Five first exports failed margins and needed spacing-only re-exports. Six distinct layout families have a maximum repeat of one; five combinations changed versus December 20. These measurements do not establish sustained improvement, owner artistic acceptance or adoption. Usage and billing remain unknown.
+
+Semantic pixel review completed 2026-12-21T06:08:20.076154Z. The exact reporting commit and protected PR merge events supply their own actual timestamps; generation clocks are not substitutes. The protected-main worker state closes PUBLISHED_COMPLETE / RELEASED with six accepted hashes. The earlier canonical-branch REVIEWING checkpoint is historical.
+
+The existing Monitor was running from 05:47:17Z. It retains private Drive, the unified daily AAR and the first full completion notice. No image-worker archive or complete-edition claim is made. Top 10 mapping: kernel rank 9, memory rank 6, proposal rank 3; the other three have no exact Top 10 mapping. [Final Top 10 impact table](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-21/trending-topics/).
+
+The JSON companion preserves original failure history, first-export measurements, mobile findings, all six hashes, exact live evidence and ten ranked process followups. These are reporting records, not a further image release.
