@@ -1,0 +1,101 @@
+{
+  "edition_date": "2026-12-21",
+  "articles": {
+    "dab-story-compiler-2026-12-21-dec21-kernel-ceiling": {
+      "title": "Check output fidelity before celebrating a faster chip",
+      "url": "https://openai.com/index/faster-inference-with-etched/",
+      "publisher": "OpenAI",
+      "invitation": "The original article is available from OpenAI. Would you like to hear In Practice?",
+      "description": "Build a two-column acceptance test for latency and fidelity.",
+      "paragraphs": [
+        "Take a blank page and draw a line down the middle. On the left write time to first usable answer. On the right write decision returned. You are going to review a fictional change to a support desk. You can do this entirely on paper.",
+        "Invent three requests. A customer wants a receipt. A second customer asks for a replacement. A third customer wants to reverse a charge for a replacement that never arrived. Give each request a row and leave space for two versions of the same tool.",
+        "Here are invented results for the first version. The receipt took four seconds and went to billing. The replacement took six seconds and went to returns. The disputed charge took eight seconds and went to a human reviewer. Record those results in pencil.",
+        "Now enter the trial version. The times are two, three and four seconds. The first two destinations match. The disputed charge goes straight to returns. Circle the changed decision. Ask what rule the support desk uses for disputed charges. For this exercise, every disputed charge requires a person to review it.",
+        "Your next step is to draft a decision that fits this evidence. Write that the trial saved time on three examples and missed the review requirement on one. Add the question you would ask before extending the trial. Could both systems handle an ambiguous request consistently if you repeated it?",
+        "Make the test harder. Imagine a request waits twenty seconds in a shared queue before either version gets it. Add that wait to every entry. The trial still saves the same number of seconds. Now consider whether another improvement, like clearing the queue, deserves attention first.",
+        "Finish with a rule that a colleague could actually apply. Continue the trial with synthetic messages only. Keep the disputed charge route unchanged until every required review is preserved. Save your table and the rule together. That pair gives the next engineer a performance target and an example of a result that would stop the rollout."
+      ]
+    },
+    "dab-story-compiler-2026-12-21-dec21-memory-window": {
+      "title": "Measure the memory you reserve for a prompt",
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "publisher": "Sebastian Raschka",
+      "invitation": "The original article is available from Sebastian Raschka. Would you like to hear In Practice?",
+      "description": "Separate reserved space from the document the user actually sent.",
+      "paragraphs": [
+        "Picture a team preparing summaries of meeting notes. Draw a long rectangle for the space available in one conversation. Divide it into sixteen equal squares. Each square stands for a thousand tokens. These are practice numbers for planning, independent of the hardware measurements in the article.",
+        "Shade two squares for standing instructions and six for the meeting notes. Reserve another three squares for a draft reply. You should have five empty squares. Put a small mark at the end of the reply so you remember that the answer needs room too.",
+        "Now imagine the assistant checks a project list. The search brings back four squares of material. Shade those squares in a different color. Count the empty space again. Only one square remains. The request still fits, but the next question could change that.",
+        "Your colleague now asks for a comparison with the last meeting. That adds three squares. Draw them beyond the end of your rectangle. Two squares are outside the original limit. A larger window could help. First check whether all four squares from the project list were needed.",
+        "Suppose only one project belongs to this meeting. A narrower lookup returns one square instead of four. Erase the three unnecessary squares and try fitting the comparison again. Check that the relevant project name, owner and due date are still present. Losing any of those fields defeats the exercise.",
+        "Write a short test plan underneath the sketch. Use the same notes and reply allowance twice. Change only the window setting. Record peak memory and whether the answer includes every promised field. Next, repeat the test with the narrower lookup. Keep that change separate so you can explain the result.",
+        "Finish by naming the exception. A meeting that covers several projects might need the original lookup and a larger window. Give it a separate route. Your finished sketch should show what fits, what was removed, and the condition that sends a larger job for review. A colleague should be able to reproduce your arithmetic without opening a model."
+      ]
+    },
+    "dab-story-compiler-2026-12-21-dec21-proposal-scope": {
+      "title": "Require a source line for every vendor commitment",
+      "url": "https://workspaceupdates.googleblog.com/2026/12/introducing-gemini-helium-in-google-workspace.html",
+      "publisher": "Google Workspace",
+      "invitation": "The original article is available from Google Workspace. Would you like to hear In Practice?",
+      "description": "Find the difference between a start date and a delivery date.",
+      "paragraphs": [
+        "You are choosing a supplier for an imaginary training room. Your first class starts Monday morning. Write three requirements on separate lines. The display must work by Friday afternoon. Someone must test the hearing system. The agreed price must cover both jobs.",
+        "Create two short offers. North says installation starts Friday and the price includes a display and cables. The customer arranges final testing. South promises a working display by Friday afternoon and offers a hearing system test for an additional charge. Keep these sentences visible.",
+        "Draw a table with a column for each supplier. Beside each requirement, copy only the words that support a conclusion. If you cannot find the words, leave the cell empty. Use a small question mark to distinguish missing information from a promise that explicitly excludes something.",
+        "Look at North first. Starting on Friday leaves the finish uncertain. Customer testing means your team has work to do. Underline the phrase that puts that responsibility on you. Check whether anyone on your team is available to perform the test.",
+        "Now examine South. The display commitment is clearer, but the test costs extra. Write a question asking for the total price including the test and a deadline for providing its result. Ask North for a completion time and the name of the person who will confirm readiness.",
+        "Before drafting a recommendation, change one sentence. South now promises a working display by Friday provided the room is empty on Wednesday. Add the condition to the table. Imagine the room is booked all day Wednesday. Notice how a single qualification changes your confidence in the date.",
+        "Finish with a short note to the buyer. State which Friday promise is conditional, which price is incomplete and who must answer each question. Do not rank the suppliers until those answers arrive. You can use this same table to evaluate an assistant later. Compare every cell with your handwritten version and count the assumptions you had to remove. Keep the marked offers with the note so a second reviewer can check your work."
+      ]
+    },
+    "dab-story-compiler-2026-12-21-dec21-citation-evidence": {
+      "title": "Separate an AI citation from a customer visit",
+      "url": "https://clarity.microsoft.com/blog/clarity-turns-six-agentic-web-one-year-later/",
+      "publisher": "Microsoft Clarity",
+      "invitation": "The original article is available from Microsoft Clarity. Would you like to hear In Practice?",
+      "description": "Audit an assistant citation without assuming it drove the purchase.",
+      "paragraphs": [
+        "Start a small evidence ledger for an imaginary bicycle shop. Its website explains how to choose a helmet size. Your assignment is to decide whether the shop should spend a week writing more sizing guides. Draw four columns called observation, evidence, possible explanation and unanswered question.",
+        "For the first row, imagine a server record showing that an automated system fetched the guide on Tuesday morning. Enter the request in the evidence column. A routine refresh is one possible explanation. Can you tell whether a shopper ever saw the guide? Write that question down.",
+        "For the second row, imagine a screenshot taken on Wednesday. An assistant cites the guide while warning that changing brands can change the fit. Record the question and the warning beside the link. Decide whether you would describe this as a recommendation for the shop. Explain your choice in one sentence.",
+        "For the third row, a visit arrives on Thursday from an assistant. The visitor opens a helmet page and leaves. A colleague suggests linking all three events into one customer journey. Draw a dotted line between them and list the evidence you would need to connect them. The dates alone cannot establish that connection.",
+        "Now change your objective. Suppose the shop wants fewer exchanges caused by incorrect sizing. Which of your three rows tells you how many helmets came back? Add a fourth row for the missing measure. Specify the sale period, the return window and the reason recorded for each exchange.",
+        "Choose a modest next action. You could ask a colleague to follow the guide with a tape measure and flag any confusing instruction. Write the exact sentence you would check first. Leave the larger writing budget undecided until the team has evidence that addresses its goal.",
+        "Read your ledger from bottom to top. Cross out any sentence claiming that a citation caused a sale. Replace it with the smallest statement you can defend. The finished page should tell a manager what was observed, which inference failed, and what information would make the next decision easier."
+      ]
+    },
+    "dab-story-compiler-2026-12-21-dec21-seller-approval": {
+      "title": "Time the work after the sales meeting",
+      "url": "https://www.salesforce.com/blog/aiforce-customer-zero-lessons/",
+      "publisher": "Salesforce",
+      "invitation": "The original article is available from Salesforce. Would you like to hear In Practice?",
+      "description": "Separate a confirmed promise from a suggested next step in two mock notes.",
+      "paragraphs": [
+        "Take two blank cards and invent a customer named River Street. On the first card write that the customer agreed to receive a sample on Tuesday. On the second write that a manager thinks the customer might place an order in April. These are fictional meeting notes.",
+        "Draw three boxes on another sheet. Label them confirmed, proposed and needs clarification. Place the sample in the first box. Put the April order in the second. In the third, write a question about who would authorize an order and when they expect to decide.",
+        "Imagine an assistant returns this draft. River Street has confirmed an April order, and the sample ships Tuesday. Compare each phrase with the cards. There are two changes to catch. An idea became a commitment. A date for receiving a sample became a date for shipping it.",
+        "Rewrite the update in your own words. Keep the receiving date. Leave the order unconfirmed. Ask the shipping team which dispatch date would meet the promise. Underline any word that commits someone to work. Put the card that supports it beside the sentence.",
+        "Now add a third card. The buyer has emailed to say the office will be closed on Tuesday. Stop the update. Write down which earlier promise needs to be checked and who should contact the buyer. Avoid filling in a new date on the buyer’s behalf.",
+        "For the next round, ask a colleague to prepare a draft from the same three notes. Use a clock to record how long it takes you to find the source, review the draft and correct it. Count unsupported statements separately from spelling changes. They create different kinds of work.",
+        "Finish by writing a short approval rule. A suggested next step can appear as a question. A confirmed promise needs a named source and a date that still holds. Keep the corrected sample, the approval rule and the time log together. They give a sales manager a small, repeatable way to check whether preparation gets faster without leaving more cleanup for somebody else."
+      ]
+    },
+    "dab-story-compiler-2026-12-21-dec21-attribution-skill": {
+      "title": "Build a skill that catches double-counted sales",
+      "url": "https://viberrr.com/guides/claude-skills-for-marketers",
+      "publisher": "viberrr",
+      "invitation": "The original article is available from viberrr. Would you like to hear In Practice?",
+      "description": "Run the skill twice, first with matching dates and then with a missing month.",
+      "paragraphs": [
+        "Write a reusable instruction for a marketing assistant on a single index card. Start with the words check campaign claims. Underneath, list the inputs. You need the reporting dates, the definition of a conversion, each channel’s count and the number of completed orders for the same period.",
+        "For the first test, invent a small store. Email claims forty sales, search claims thirty and a partner claims twenty. The shop recorded seventy completed orders. Assume for now that everyone excludes refunds and uses the same dates. Add the claims. You should get ninety. Subtract seventy. The difference is twenty.",
+        "Ask the assistant to show the arithmetic and write one sentence about what it means. A good sentence says that claims exceed completed orders by twenty. Cross out any sentence saying exactly twenty customers were counted twice. You have no customer records to support that conclusion.",
+        "Now change the example. The partner report ends a week earlier than the others. Add a rule to your card. When dates differ, stop the comparison and request a matching report from the analyst. Write the question you would send. Keep the original partner count visible so the analyst can identify the report.",
+        "Try one more test. Search and email each claim one order. The shop has two orders. Both teams claimed the same first order and neither team saw the second. Write down why a zero difference cannot guarantee that the count is clean.",
+        "At the bottom of the card, specify the output. Ask for a table of inputs, a date check, the arithmetic when appropriate and any unresolved questions. Leave budget changes to the manager. If a discrepancy remains, name the analyst who can inspect the underlying records through the approved process.",
+        "Hand the card to a colleague with the three invented examples. Watch for the point where the assistant should stop. If your colleague reaches a different conclusion, revise the wording and try again. Keep the final card and the expected answers as a small test set for next month."
+      ]
+    }
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "edition_date": "2026-12-21",
+  "articles": {
+    "dab-story-compiler-2026-12-21-dec21-kernel-ceiling": {
+      "title": "Check output fidelity before celebrating a faster chip",
+      "url": "https://openai.com/index/faster-inference-with-etched/",
+      "dialogue": [
+        "H|Suppose your team gets a message saying the new chip is almost as fast as it can possibly be. What would you ask before passing that along?",
+        "M|Which part? My first thought is that somebody has timed an entire request, from the moment I hit send until I see an answer. But a chip can be extremely busy for a very small part of that wait.",
+        "H|Exactly. OpenAI and Etched describe an attention kernel. Think of a particular computation that the model calls repeatedly. The team estimated how quickly that operation could run on this architecture. The comparison gives an engineer a sense of how much room is left to improve that operation.",
+        "M|And the interesting bit for me is what the models had to work with. OpenAI says the architecture was absent from their training. They got documentation. In twenty eight hours they produced a kernel for Kimi K three close to that estimated ceiling.",
+        "H|So the news is that a model could use unfamiliar documentation to tune something quite specialized. Does that tell us anything about the speed somebody sees?",
+        "M|There was a separate prompt processing test. The baseline there had already been tuned by engineers and agents. That makes it interesting. People sometimes compare a brand new implementation with a draft nobody has tried to improve. Here we have a more serious comparison.",
+        "H|I still worry about whether you get the right answer sooner. If I change the calculation just a little to make it faster, what counts as close enough?",
+        "M|The partners report a cosine similarity above point nine nine nine. Imagine two arrows pointing almost exactly the same way. That tells you something useful about the vectors. It leaves a question about what a particular application does when two possible answers are very close.",
+        "H|Give me an example where that tiny difference could matter.",
+        "M|Imagine a fictional sorting tool with two nearly tied labels for a service request. One sends the request to billing and the other sends it to returns. A small difference could reverse their order. The cost is a person waiting in the wrong queue. We have no evidence that happened in this experiment.",
+        "H|Then I want a sample of those awkward cases alongside ordinary messages. If the test contains only obvious examples, agreement could look excellent while telling us very little about the boundary.",
+        "M|I would run the existing version twice as well. If it disagrees with itself on those cases, you need that information before blaming the new chip. Save the configuration and use the same output limit on every run.",
+        "H|And what should go in the update for the person deciding whether to invest in the change?",
+        "M|Two lines. First, how long people waited for a useful response under a realistic load. Second, how often a change in the result would have sent the work somewhere else. Put the size of the sample beside each line.",
+        "H|That would let us make a smaller decision, too. Perhaps the new implementation belongs in a trial with suggestions that people check, while requests that move money keep their existing path.",
+        "M|Right. An impressive engineering result earns a precise next test. The decision to use it depends on the cost of being wrong and the part of the wait that actually changed."
+      ]
+    },
+    "dab-story-compiler-2026-12-21-dec21-memory-window": {
+      "title": "Measure the memory you reserve for a prompt",
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "dialogue": [
+        "H|I have a puzzle for you. I send the exact same document to the exact same model twice. My second run takes up a lot less memory. What did I change?",
+        "M|I would start with the settings. There is the amount of text you handed the model, and there is the amount of text you asked the software to be ready for. A long conversation might grow into that extra space later.",
+        "H|That distinction is at the heart of Sebastian Raschka’s notes on Mistral five. He ran Nano on a D G X Spark and held the prompt at thirty thousand seven hundred and twenty tokens. A token is one of the small pieces the software processes.",
+        "M|And he changed the size of the context window. At the million token setting he observed seventy seven point five gibibytes of memory use. At the smaller setting he saw fifty six point eight. Same prompt. That is a difference of twenty point seven gibibytes.",
+        "H|I can hear somebody asking why we would ever choose the bigger setting. If the system spends memory preparing for a conversation we may never have, why leave it on?",
+        "M|Consider a research assistant. Your first question is short. Then it calls a search tool, gets several documents back, compares them and produces a report. You may need room for the entire exchange, even if it started with a sentence.",
+        "H|So I should measure the biggest exchange my users really have. I also want to know where the extra memory went. Was it all in the cache?",
+        "M|Raschka points to both the cache and working buffers. The cache lets the model reuse intermediate information about earlier text. The buffers give the computation space to work. A simple estimate based on the size of the model files will miss both.",
+        "H|What would you say to the person looking at a different computer and hoping for exactly the same savings?",
+        "M|Measure again. This was one build on one machine. Different software can reserve memory at different times. Some setups allocate more as the conversation grows. Others set aside a substantial amount at the beginning. Even the number of requests running together matters.",
+        "H|I once saw a demonstration that worked beautifully until a second person tried it. Both people thought they had the whole machine to themselves. How do we avoid buying around that mistake?",
+        "M|Start with a single request so you can tell what changed. Then try two overlapping requests with the same output allowance. Watch the highest memory reading during the run. Also check the last line of the answer. A fast response that ends halfway through a table can be surprisingly hard to notice.",
+        "H|And we should keep an example that genuinely needs the longer setting. Otherwise the test will always favor the smaller window.",
+        "M|That is a good safeguard. A team could have a modest default for ordinary letters and a separate route for the occasional large report. Measure how often that second route is needed before deciding what equipment to reserve.",
+        "H|So the practical question for purchasing is how much room a completed task requires at a busy moment.",
+        "M|Exactly. Bring a record of real task sizes, the measured peak and the cases that did not finish. That gives the buyer a way to challenge an expensive guess."
+      ]
+    },
+    "dab-story-compiler-2026-12-21-dec21-proposal-scope": {
+      "title": "Require a source line for every vendor commitment",
+      "url": "https://workspaceupdates.googleblog.com/2026/12/introducing-gemini-helium-in-google-workspace.html",
+      "dialogue": [
+        "H|Two suppliers have agreed to Friday. I think we can close the comparison and send our recommendation to the buyer. Are you comfortable with that?",
+        "M|Read me the two sentences first. I want to hear the verbs that come before Friday. I have learned to be suspicious of a neat table when the offers started out looking very different.",
+        "H|The first supplier says installation begins on Friday. The second says the equipment will be ready for use by Friday. Ah. I see what you mean. Those could be a week apart.",
+        "M|They could. And we still need to ask whether ready for use includes the safety inspection. This is a teaching example, but it captures a real difficulty in the proposal comparison Google describes for Gemini Helium in Workspace.",
+        "H|Google suggests comparing scope, dates and compliance. That sounds like a useful job for an assistant. Where would you start if the buyer gave you two hundred pages and an afternoon?",
+        "M|I would ask the buyer which commitments would actually change the decision. Imagine we need to reopen a training room on Monday. The chairs can arrive later. The projector and the accessibility equipment have to work when participants walk in.",
+        "H|So the first row of my comparison should describe a working room. I could ask the assistant to find every mention of the projector, including the appendix where the supplier lists exclusions.",
+        "M|Exactly. Give every finding a short quotation and a location. Then separate what the supplier promised from what you think the promise means. If the appendix contradicts the main offer, keep both passages visible for the buyer.",
+        "H|What do we do about a blank? People really dislike blanks when a director is going to read the comparison. There is a temptation to write that a supplier probably includes the missing service.",
+        "M|A blank can be the most useful finding in the whole review. Turn it into a question with an owner. Ask whether the supplier will test the accessibility equipment before handover and whether that test is included in the quoted price.",
+        "H|How would I know the assistant found the right language? A quotation can be accurate while leaving out the next sentence, particularly if the next sentence starts with an exception.",
+        "M|Open the cited page and read the paragraph around it. Take the highest consequence rows first. Look for words like estimated, subject to approval, or provided by the customer. Those phrases often move the obligation from one person to another.",
+        "H|Does Google tell us how often the tool catches a qualification like that?",
+        "M|This announcement gives examples of work people can try. It offers no measured accuracy for our purchasing exercise. Access also varies with the account and the feature. I would test the method on invented offers before using any approved business documents.",
+        "H|Then my recommendation can say we have one firm date, one proposed start, and two questions about testing. No winner yet.",
+        "M|And that is progress. The buyer now has a short list of uncertainties that can be settled in writing. If both suppliers answer, the comparison can change for a reason everyone can trace back to a specific promise."
+      ]
+    },
+    "dab-story-compiler-2026-12-21-dec21-citation-evidence": {
+      "title": "Separate an AI citation from a customer visit",
+      "url": "https://clarity.microsoft.com/blog/clarity-turns-six-agentic-web-one-year-later/",
+      "dialogue": [
+        "H|An assistant cited our help page a hundred times. Should I move next month’s writing budget toward more pages like that one?",
+        "M|Can we look at one of those answers first? I want to know what the assistant said about the page. It might have been recommending your service. It might have been telling a customer how to cancel it.",
+        "H|That would be a rather important detail to leave out of a presentation. The count came from a dashboard. I assumed the number meant our content was bringing people to the site.",
+        "M|Microsoft Clarity revisited five predictions about the web. One useful distinction in that retrospective is between a system retrieving a page, an answer citing it, and a person following a link. Each event leaves a different kind of evidence.",
+        "H|Walk me through a single example. Suppose I publish instructions for returning a pair of shoes. A crawler requests the page early in the morning. What have I learned?",
+        "M|If your records identify the request reliably, you know the page was fetched. It could be part of a routine update. You still have no idea whether an answer shown to a shopper contained a link to those instructions.",
+        "H|Later I see a screenshot of an answer that names our store and links to the page. That seems stronger. At least somebody saw our name.",
+        "M|You have evidence for that particular answer. Save the question along with it. Imagine one shopper asks which store offers easy returns and another asks why a refund takes so long. The same link could appear in both answers for completely different reasons.",
+        "H|Then a visit shows up in my analytics. The referring address points back to an assistant. Can I give the assistant credit for a sale if the person buys shoes on that visit?",
+        "M|You can describe the sequence you observed, subject to your measurement limits. The shopper may already have decided to buy after seeing a recommendation from a friend. A referral cannot tell us what that person would have done without the link.",
+        "H|That makes the budget question harder. Is there a useful decision we can make while those gaps remain?",
+        "M|Take a sample of answers and classify what the link helped somebody do. If instructions are inaccurate, fix the source page and check the answer again later. If customers find the right answer without visiting, fewer clicks might actually be helpful.",
+        "H|Especially if my job is to reduce calls to the support desk. I would want to see whether people still ask the same question after reading the instructions.",
+        "M|Yes. Set the goal before you choose the count. For a support page you might examine repeat contacts. For a comparison page you might look at qualified inquiries. Keep the measurement window consistent and note any other changes you made.",
+        "H|So my presentation gets three headings and a question. What systems retrieved, what answers cited, what visitors did, and what decision that evidence supports.",
+        "M|I would add one small line about what remains unknown. It gives the director a reason to fund a better measurement or a targeted correction instead of commissioning a pile of new pages on the strength of a single number."
+      ]
+    },
+    "dab-story-compiler-2026-12-21-dec21-seller-approval": {
+      "title": "Time the work after the sales meeting",
+      "url": "https://www.salesforce.com/blog/aiforce-customer-zero-lessons/",
+      "dialogue": [
+        "H|I have a sales meeting in five minutes. There are notes in three places and two versions of what the buyer wants. Which part of that job would you hand to an assistant?",
+        "M|Gather the notes. Show me where they came from. Leave the decision about what the buyer promised with me. I would happily give up the hunt through old messages, but the record has consequences for other people.",
+        "H|Salesforce describes using its own tools inside the company. Sellers using Salesforce in Claude reported an average saving of three point two hours a week. What would you want to know before including that figure in a staffing plan?",
+        "M|I would want to know what changed for those sellers alongside the software. Did they get extra training? Were they already better at keeping records? Did their managers also simplify the way they prepared for meetings?",
+        "H|The company compared employees with similar roles, time in the job and customer segments. That helps us understand the comparison. It still leaves room for differences between people who chose to use the tool and people who did not.",
+        "M|And a reported hour can mean several things. It might mean somebody went home earlier. It might mean they used the same afternoon to call two more customers. Or they spent it checking the notes that somebody else used to write.",
+        "H|Let’s try a teaching example. A customer says that a pilot in March would be interesting. Later a colleague writes that the customer wants to start in March. What goes in the account record?",
+        "M|Interest in a possible pilot. I would put the customer’s own wording beside it. A start date stays empty. If I mark March as confirmed, a delivery team might reserve staff before anyone approves the work.",
+        "H|What about a follow up task? We could have the assistant suggest asking for a date at the next meeting.",
+        "M|I like that. A question is a useful result. The seller can approve the question, change it, or leave it for another conversation. We can even measure how many suggested questions helped settle something important.",
+        "H|So if you were leading a small trial, how would you compare that with the old way of working?",
+        "M|Use a handful of fictional accounts and give different people the same mix of easy and ambiguous notes. Time the preparation, the review and the corrections separately. Ask another person to check the finished records against the notes without knowing how each record was prepared.",
+        "H|I suspect the fastest person might leave the most cleanup for the delivery team.",
+        "M|Which is why I would count unsupported promises as their own category. One wrong date could cost a lot more than the few minutes saved. And I would ask the delivery team what they had to clarify afterward.",
+        "H|What would persuade you to widen the trial?",
+        "M|Fewer minutes spent hunting for context, a manageable review, and no increase in unsupported commitments. If those conditions hold, try a slightly broader set of accounts with the same checks. If a tentative comment keeps turning into a promise, narrow what the helper is allowed to propose.",
+        "H|That gives the manager a much better question for the next review. Which minutes disappeared, and who took responsibility for the words that stayed?"
+      ]
+    },
+    "dab-story-compiler-2026-12-21-dec21-attribution-skill": {
+      "title": "Build a skill that catches double-counted sales",
+      "url": "https://viberrr.com/guides/claude-skills-for-marketers",
+      "dialogue": [
+        "H|Three campaign dashboards all show a wonderful month. Then the shop owner opens the order ledger. There are thousands fewer orders than the teams seem to have delivered. Where do you start?",
+        "M|I start by asking each team what it counted. A person can read an email on Monday, click a search result on Tuesday and buy on Wednesday. Both teams might have a perfectly good reason to remember that person.",
+        "H|That is the problem behind Attribution Check, a reusable skill in a guide from viberrr. The publisher tried it on a fictional company. The channels claimed nine thousand four hundred and twenty two conversions. The shop had five thousand nine hundred and sixty nine actual orders.",
+        "M|That leaves three thousand four hundred and fifty three extra claims. It sounds dramatic. Can we say that many customers were counted twice?",
+        "H|We cannot. Some orders could have three claims. Other orders might have none. One channel could even be counting sign ups while the shop counts paid orders. The subtraction tells us that the numbers need a closer look.",
+        "M|So what makes this a useful skill for an agent instead of a little arithmetic I can do on a calculator?",
+        "H|You can save the instructions for what to ask before doing the arithmetic, what to show afterward and when to stop. Next month a different person can supply fresh totals and get the same set of questions. The checking routine is the part worth keeping.",
+        "M|Let me try. Take the channel reports and the completed order count. Show the start and end dates for each one. Ask whether returns are included. Add the channel claims and subtract completed orders. Keep the original numbers visible.",
+        "H|Good. Now tell the helper what to do if the search team uses a different closing date. Otherwise it may give you an impressively precise number for a period nobody intended to compare.",
+        "M|Pause and ask the analyst for a corrected report. Leave the spending recommendation blank. I would also ask for the definition of a conversion from each channel before treating the columns as comparable.",
+        "H|Here is a harder case. All the dates match. All the teams count completed orders. The totals agree exactly. Can the marketing manager now say every order was counted once?",
+        "M|I almost said yes. But imagine two customers. The first customer appears in both channel reports and the second customer comes straight to the shop. Two claims, two orders and still a duplicate.",
+        "H|That is a useful test to keep beside the saved instructions. A balanced total can still conceal overlap. A person with appropriate access would need to examine the underlying records before drawing conclusions about individual orders.",
+        "M|And even a perfect list of who clicked what would leave us with a different question. Would people have bought anyway?",
+        "H|Exactly. Deciding how much additional business a campaign created requires stronger evidence. The publisher’s fictional trial illustrates a check on the accounting. It gives us no measured return on a real advertising budget.",
+        "M|Then the output I want each month is a small table, a plain explanation of any gap and the name of the person who can resolve it. I can carry that into a budget meeting without pretending we know which campaign deserves the money."
+      ]
+    }
+  }
+}
