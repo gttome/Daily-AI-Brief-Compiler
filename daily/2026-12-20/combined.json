@@ -1503,7 +1503,7 @@
   "oct28_source_readiness": null,
   "cycle_date": "2026-12-20",
   "edition_date": "2026-12-21",
-  "result": "PARTIAL",
+  "result": "COMPLETE_WITH_INTERVENTION",
   "top10": {
     "schema_version": "daily-ai-topic-top10-aar-v1",
     "lane": "top10",
@@ -2111,7 +2111,7 @@
   "owner_intervention_incident_id": null,
   "owner_assisted_correction_pr": null,
   "protected_publication_failure_count": 0,
-  "latest_publication_health": "READER_STAGED",
+  "latest_publication_health": "READER_VERIFIED",
   "provenance_warnings": [],
   "image_aar_warning": null,
   "worker_closeout_verified": true,
@@ -2135,8 +2135,8 @@
   "postpublication_video_playback_status": "TWO_PUBLISHED_VIDEOS_PLAYBACK_PASS",
   "image_route_preflight_recorded": true,
   "ci_incomplete_staging_failures_audited": false,
-  "publication_and_visual_complete": false,
-  "compiler_verified": false,
+  "publication_and_visual_complete": true,
+  "compiler_verified": true,
   "images_released": true,
   "visual_24_pass": true,
   "image_count": 6,
@@ -2213,7 +2213,20 @@
       "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-21/shadow-runs/2026-12-21/editorial/trend-search-coverage.json"
     }
   ],
-  "sites_final_byte_verification": null,
+  "sites_final_byte_verification": {
+    "status": "PASS",
+    "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-21/",
+    "selector_commit": "82ce200dcb28656b88f99a28384c03a0f82fcacf",
+    "selector_sequence": 14,
+    "final_history": "a6d70dd12bb70a1343126b63a467b636d4816be9",
+    "readiness_commit": "d8c08604bc6cd90f4f2598e6ac5b0f931864897d",
+    "actual_final_commit_verified": true,
+    "independent_public_http_sha256_checks": 45,
+    "real_browser_pages": 7,
+    "image_area_captures": 24,
+    "release_run": 50738433388,
+    "checked_at": "2026-12-21T05:58:42.568Z"
+  },
   "charts": {
     "schema_version": "daily-ai-brief-aar-charts-v1",
     "edition_date": "2026-12-21",
@@ -3159,10 +3172,10 @@
     }
   },
   "status_dimensions": {
-    "publication": "NOT_VERIFIED",
-    "images": "RELEASED_AND_24_CONTEXTS_VERIFIED",
+    "publication": "VERIFIED",
+    "images": "SIX_RELEASED_AND_24_CONTEXTS_VERIFIED",
     "top10": "RECEIPTS_OBSERVED",
-    "system": "PARTIAL",
+    "system": "VERIFIED_COMPLETE_WITH_INTERVENTION",
     "autonomy": "FAIL_OWNER_RECOVERY",
     "runtime_policy": "DECLARED_AUTHORIZED_EDITORIAL_RUNTIME",
     "usage": "UNKNOWN"
@@ -12559,5 +12572,191 @@
       "manual_intervention": true,
       "published_verified": false
     }
-  }
+  },
+  "dec21_closeout": {
+    "edition": "2026-12-21",
+    "verified_at": "2026-12-21T06:24:00Z",
+    "live_url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-21/",
+    "compiler": {
+      "run": 50731365000,
+      "source_commit": "17fbe0df7565330bc1972d53dd226fef228c9964",
+      "bundle_sha256": "ef7b8b78221b4d52f3f20761ac108a74708d399aa64c4dc4798e87d7a48b0f2d"
+    },
+    "video_policy": {
+      "path": "recovery/video-policy.md",
+      "blob": "17a753c6ad67a084a7f6b0067afacad11faefaee",
+      "applied": true
+    },
+    "preflight": {
+      "path": "recovery/dec21-preflight.mjs",
+      "blob": "54ceeb288c0277115fdd86918873797379e690cf",
+      "runs": [
+        {
+          "phase": "start",
+          "exit": 0
+        },
+        {
+          "phase": "review",
+          "exit": 0
+        }
+      ]
+    },
+    "verification_contract": {
+      "path": "recovery/dec21-verification.md",
+      "applied_through_live_checks_and_aar_readback": true
+    },
+    "videos": {
+      "status": "TWO_PUBLISHED_VIDEOS_PLAYBACK_PASS",
+      "signed_out_advancing": true,
+      "measured_seconds": [
+        285.26,
+        201.76
+      ],
+      "repair": "PerfectTed Vimeo route rotated to muted autoplay after initialization failure"
+    },
+    "watchlist": {
+      "new": 0,
+      "updated": 2,
+      "carried": 62,
+      "dropped": 0,
+      "active": 64,
+      "reviewed_leads": 14,
+      "independent_families": 14,
+      "outside_cluster": 9,
+      "thin_result_expansion_applied": true
+    },
+    "images": {
+      "accepted": 6,
+      "rejected_and_corrected": 1,
+      "r2_objects": 7,
+      "r2_readback": "PASS",
+      "released": true,
+      "visual_checks": 24,
+      "public_sha256_checks": 45
+    },
+    "storage": {
+      "history": "a6d70dd12bb70a1343126b63a467b636d4816be9",
+      "published_object_bytes": 368409279,
+      "distinct_objects": 851,
+      "published_routes": 1040,
+      "daily_growth_bytes": 51541584,
+      "deduplicated_bytes": 15845217,
+      "authorized_unreferenced_bytes": 78052536,
+      "missing_grants": 0,
+      "provider_capacity": "UNKNOWN",
+      "paid_overflow": false
+    },
+    "drive_archive": {
+      "private_owner_only": true,
+      "predecessor_verified": true,
+      "verified_packs": 41,
+      "new_packs": 2,
+      "snapshot_sha256": "24bf427f64b471be3201fc34a2019d846f7c6d65bc1dc458d9e0f9d3bbcc8fed",
+      "pack_readback": "PASS",
+      "snapshot_readback": "PASS",
+      "marker_readback": "PASS",
+      "gaps": 0,
+      "capacity": "UNKNOWN",
+      "monthly_offline_restore": "RETAINED"
+    },
+    "rights": {
+      "report_version": 19,
+      "entry": "PARTIAL",
+      "six_rows": true,
+      "prospective_strict": "0/6",
+      "reconstructed_strict": "0/6",
+      "saved_readback": true
+    },
+    "reporting_failure": {
+      "alert_run": 50738433310,
+      "cause": "non-fast-forward operations-reports push",
+      "publication_impact": "none",
+      "recovery_run": 50740125940,
+      "recovery_result": "success"
+    },
+    "intervention": {
+      "owner_hands_on": false,
+      "owner_directed_continuation": true,
+      "autonomy_contract_result": "FAIL_OWNER_RECOVERY",
+      "repairs": [
+        "video route rotation",
+        "Watchlist evidence expansion",
+        "compiler checkpoint resume",
+        "delayed image handoff resume",
+        "image checkpoint reuse",
+        "AAR reconciliation"
+      ],
+      "duplicate_work": false,
+      "added_costs": 0
+    },
+    "first_three_streak": {
+      "state": "TRIAL",
+      "prior_results": [
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ],
+      "current_streak": 0,
+      "dec21_assessment_due_after": "2026-12-21T15:00:00-06:00",
+      "tasks_retired": false
+    },
+    "open_limits": [
+      "Provider R2 and Drive available capacity are not exposed by current read-only evidence.",
+      "Dec 21 transition result is not due until after 15:00 CT.",
+      "Rights comparison is a truthful partial checkpoint; no six-of-six rights-only slate is established."
+    ],
+    "aar_readback": "PENDING_FINAL_WRITE"
+  },
+  "ranked_improvements": [
+    {
+      "rank": 1,
+      "priority": "P0",
+      "improvement": "Make muted-autoplay/native-route initialization a mandatory preseal test for embedded third-party video."
+    },
+    {
+      "rank": 2,
+      "priority": "P0",
+      "improvement": "Maintain two independent non-news video reserves per slot and retire a failing route before final review."
+    },
+    {
+      "rank": 3,
+      "priority": "P0",
+      "improvement": "Run the Dec21 preflight at start and review, automatically expanding Watchlist search after thin or repeated-zero results."
+    },
+    {
+      "rank": 4,
+      "priority": "P1",
+      "improvement": "Persist complete Watchlist candidate outcomes and new/updated/carried/dropped counts before seal."
+    },
+    {
+      "rank": 5,
+      "priority": "P1",
+      "improvement": "Give the reporting-only workflow one safe version-aware rebase on operations-reports non-fast-forward without triggering publication."
+    },
+    {
+      "rank": 6,
+      "priority": "P1",
+      "improvement": "Save image-worker metadata before runtime timeout so six completed hashes cannot be mistaken for failed image production."
+    },
+    {
+      "rank": 7,
+      "priority": "P1",
+      "improvement": "Keep the immutable six-image hash checkpoint and resume package-only work exactly; this recovery path worked."
+    },
+    {
+      "rank": 8,
+      "priority": "P1",
+      "improvement": "Emit the final publication-health event immediately after the selector reaches final to prevent stale READER_STAGED AARs."
+    },
+    {
+      "rank": 9,
+      "priority": "P2",
+      "improvement": "Expose read-only provider capacity and actual bucket bytes while retaining the no-paid-overflow rule."
+    },
+    {
+      "rank": 10,
+      "priority": "P2",
+      "improvement": "Precompute and verify the vault delta earlier, but upload the snapshot only after the final selector is proven."
+    }
+  ]
 }
