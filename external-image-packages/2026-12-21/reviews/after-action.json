@@ -101,6 +101,12 @@
         ],
         "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/9b4829164dcea9351580662c60f66f251c5c3090/external-image-packages/2026-12-21/reviews/seller-approval-attempt1-rejection.json"
       }
+    },
+    {
+      "phase": "Terminal worker reporting reconciliation",
+      "issue": "First reporting merge carried the native in-progress hash object shape and omitted terminal job_sha256 / actual_generation_count, causing worker_closeout_verified false despite successful live review.",
+      "correction": "Reconciled terminal metadata to the existing checkpoint contract: exact immutable job SHA, actual count seven, six flat hashes and six separate story/hash rows. Accepted PNGs and the manifest are unchanged.",
+      "observed_at": "2026-12-21T06:14:48.160260Z"
     }
   ],
   "first_export_observations": [
@@ -597,8 +603,10 @@
     "review_record_exact_remote_readback": true,
     "protected_closeout_pr": 612,
     "protected_closeout_pr_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/pull/612",
-    "protected_closeout_merge_at": null,
-    "merge_timing_source": "Actual protected PR merge event; independently derived by the existing operations reporting workflow after merge."
+    "protected_closeout_merge_at": "2026-12-21T06:12:37Z",
+    "merge_timing_source": "Actual protected PR merge event; independently derived by the existing operations reporting workflow after merge.",
+    "protected_closeout_merge_sha": "884d2126788bcc7f66465131e7772ca6f0f396bc",
+    "image_checkpoint_reconciliation": "CORRECTED_EXACT_JOB_CHECKPOINT_PASS"
   },
   "top10_image_mapping": [
     {
