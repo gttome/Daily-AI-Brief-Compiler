@@ -12832,7 +12832,7 @@
     "aar_readback": "See daily/2026-12-20/dec21-verification.json for the exact combined blob readback.",
     "corrected_at": "2026-12-21T07:44:33Z",
     "scope": "Final public bytes and six images verified. This correction supersedes any earlier completion or postactivation playback inference, including nested historical summaries. Raw shadow health remains staged. Independent final selector governs publication.",
-    "environment": "ChatGPT Work Mode, Codex. Public HTTP revision and SHA-256 inspection around 06:31–32 UTC, FFmpeg PCM at 8kHz and 512-byte midpoint requests after 06:42 UTC. No current connected browser or real device tests. Follow-up on December 21 at 14:17–14:21 CT added cloud Chrome desktop checks as specified under Video and Watchlist verification. The subsequent trial assessment records the desktop reader and archive tests.",
+    "environment": "ChatGPT Work Mode, Codex. Public HTTP revision and SHA-256 inspection around 06:31–32 UTC, FFmpeg PCM at 8kHz and 512-byte midpoint requests after 06:42 UTC. No current connected browser or real device tests. Follow-up on December 21 at 14:17–14:21 CT added cloud Chrome desktop checks as specified under Video and Watchlist verification. The subsequent trial assessment records the desktop reader and archive tests. Desktop cloud Chrome on the public homepage at 16:31–16:35 CT covered sharing, calendar downloads, seeking and resume.",
     "story_evidence": [
       {
         "id": "dec21-kernel-ceiling",
@@ -13602,18 +13602,18 @@
       {
         "id": 29,
         "name": "Streaming and seeking",
-        "status": "PARTIAL",
+        "status": "PASS",
         "test": "Verify 206, Content-Range and actual mid-track seek, immutable caching and complete downloads.",
-        "observed": "All 12 tracks match the SHA-256 media map, decode at declared durations and serve correct midpoint bytes. Dated aliases revalidate. All 12 hash URLs returned 206, correct Content-Range and immutable cache headers. Interactive seek remains unverified.",
-        "next": "Complete outstanding acceptance check on this revision with approved access. Use isolation for faults."
+        "observed": "All 12 tracks match the SHA-256 media map, decode at declared durations and serve correct midpoint bytes. Dated aliases revalidate. All 12 hash URLs returned 206, correct Content-Range and immutable cache headers. Cloud Chrome, native ArrowRight while paused. Short Agent Skills advanced from 13.002559 to 13.284626 of 28.202667 seconds, then played to 13.493842. Full vendor commitments advanced from 14.052629 to 14.436386 of 38.378667 seconds and continued to 16.279120. One audio element.",
+        "next": "Retest both lengths when the player changes."
       },
       {
         "id": 30,
         "name": "Resume and preferences",
-        "status": "UNVERIFIED",
+        "status": "PARTIAL",
         "test": "Reload and restore position, rate and chapter.",
-        "observed": "No current live interaction evidence. Browser or authorized service test required.",
-        "next": "Complete outstanding acceptance check on this revision with approved access. Use isolation for faults."
+        "observed": "Short chapter 2 resumed after reload at 1.25×. A second immediate click after reload left the reader idle past the 2.5 s observation window. Keyboard Resume then restored the same file at 13.002559 s exactly. Full chapter 3 resumed at 2× from 16.279120 s to 16.588878 s on the same file. One audio element in each test.",
+        "next": "Repeat early pointer activation on an isolated copy with delayed readiness. No confirmed cause or production change."
       },
       {
         "id": 31,
@@ -13650,18 +13650,18 @@
       {
         "id": 35,
         "name": "Social sharing",
-        "status": "UNVERIFIED",
+        "status": "PASS",
         "test": "Check encoded URLs and actual targets.",
-        "observed": "No current live interaction evidence. Browser or authorized service test required.",
-        "next": "Complete outstanding acceptance check on this revision with approved access. Use isolation for faults."
+        "observed": "Opened and cancelled all six homepage article share menus. All 30 links contained their matching encoded permanent story URL. Email used mailto and the four web targets on each story used a new tab with noopener noreferrer. No share was sent.",
+        "next": "Retest if templates change. Third-party delivery was outside this check."
       },
       {
         "id": 36,
         "name": "Calendar",
-        "status": "UNVERIFIED",
+        "status": "PASS",
         "test": "Check ICS validity, time zone and event identity.",
-        "observed": "No current live interaction evidence. Browser or authorized service test required.",
-        "next": "Complete outstanding acceptance check on this revision with approved access. Use isolation for faults."
+        "observed": "Google template used America/Chicago. Apple and Outlook generated one matching event each, floating local 09:00 for five minutes daily, 30 occurrences from December 22 through January 20 inclusive. Both files had identical event identity and content except DTSTAMP. Verified the Brief URL, line folding, display alarm and repeat rule. No calendar import or notification test.",
+        "next": "Retest after calendar changes. Device delivery remains untested."
       },
       {
         "id": 37,
@@ -13737,9 +13737,9 @@
       }
     ],
     "feature_totals": {
-      "pass": 12,
+      "pass": 15,
       "partial": 23,
-      "unverified": 10,
+      "unverified": 7,
       "blocked": 0,
       "fail": 0,
       "total": 45
@@ -13754,7 +13754,7 @@
       "dated_status": 200,
       "unchanged": true
     },
-    "report_reconciliation": "The original Markdown export did not distinguish the staged compiler record from final publication. Stage receipt 05:18 UTC. Sequence 14 committed 06:00:42 UTC. The sealed-to-staged interval was 25m 30s. Final selector followed the seal by 67m 25s. No public player advancement is established."
+    "report_reconciliation": "The original Markdown export did not distinguish the staged compiler record from final publication. Stage receipt 05:18 UTC. Sequence 14 committed 06:00:42 UTC. The sealed-to-staged interval was 25m 30s. Final selector followed the seal by 67m 25s. The initial staging receipt did not prove public playback. The subsequent signed-out retest established advancement on all four live paths. See Video and Watchlist verification, followup.access_retest."
   },
   "ranked_improvements": [
     {
@@ -14898,6 +14898,117 @@
         "storage": "Media map digest and grant branch unchanged. 1040 routes, 851 distinct objects. Prior grant union of 946 keys reused with zero missing. Provider headroom unknown.",
         "intervention": "Guard rejection and legacy rights checkpoint confirmed. Owner directed recovery. No new production intervention. Worker failure superseded by approved package reuse. Failed report reconciliation superseded by successful reconciliation. No repeat dispatch.",
         "trial": "Dec19–21 FAIL, FAIL, FAIL. Streak 0. Guard and rights fallback, owner-directed recovery, partial comparison and missing acceptance checks preclude retirement."
+      },
+      "public_controls_20261221_1628CT": {
+        "start_utc": "2026-12-21T22:27:58Z",
+        "history": "a6d70dd12bb70a1343126b63a467b636d4816be9",
+        "selector": "82ce200dcb28656b88f99a28384c03a0f82fcacf",
+        "sequence": 14,
+        "base": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/",
+        "environment": "ChatGPT Work Mode, Codex, public HTTP and cloud Chrome desktop",
+        "verification": "4cfd703f9cd06d1ba256df249bc214e86337477d",
+        "preflight": {
+          "script": "54ceeb288c0277115fdd86918873797379e690cf",
+          "policy": "17a753c6ad67a084a7f6b0067afacad11faefaee",
+          "prior": "4f47acb74b6f943b65aec58fd24ece9d802f28bf",
+          "review": "672d96f169bbc6e0f2020537ac58af6adc0e4b41",
+          "exit_codes": [
+            0,
+            0
+          ],
+          "review_result": {
+            "day": "2026-12-21",
+            "active": 64,
+            "last": "2026-12-03",
+            "drought": 17,
+            "review": [
+              "Language models that also predict concepts",
+              "Restoring images after repeated AI edits",
+              "Smaller model memory through selective precision",
+              "Building 3D worlds through recursive code",
+              "Turning agent memory into compact plans",
+              "Agents that overclaim task completion",
+              "AI adoption measured at the feature level",
+              "Agents that persist across sessions"
+            ],
+            "lanes": [
+              "translation and accessibility",
+              "energy and infrastructure"
+            ],
+            "actions": [
+              "Expand to two unused source families if no qualified new topic",
+              "Find independent native routes for both slots",
+              "Replenish non-news reserves"
+            ],
+            "retire": [
+              "youtube.com/watch"
+            ],
+            "scope": "Discovery only. Never a release receipt."
+          }
+        },
+        "live_sha256_and_revision_matched": [
+          "briefs-archive/index.html",
+          "briefs/2026-12-21/index.html",
+          "index.html",
+          "latest.html",
+          "sources/index.html",
+          "videos/2026-12-21/agent-skills/index.html",
+          "videos/2026-12-21/general/index.html",
+          "data/media.json",
+          "briefs/images/2026-12-21/dab-edition-2026-12-21-m01.png",
+          "briefs/images/2026-12-21/dab-edition-2026-12-21-m02.png",
+          "briefs/images/2026-12-21/dab-edition-2026-12-21-m10.png",
+          "briefs/images/2026-12-21/dab-edition-2026-12-21-m11.png",
+          "briefs/images/2026-12-21/dab-edition-2026-12-21-m12.png",
+          "briefs/images/2026-12-21/dab-edition-2026-12-21-m14.png",
+          "data/watchlist.json",
+          "briefs/2026-12-16/index.html"
+        ],
+        "video": "Unchanged bytes. Reused four verified public paths. No fresh signed-out player timing claim. Reserve requirements remain partial.",
+        "watchlist": "64 active. 0 new, 2 updated, 62 carried, 0 dropped. 18 days without an addition. Corroboration remains partial.",
+        "archive": "Verified predecessor, selector, active snapshot SHA-256, 41 pack references with unique names and matching sizes, 4588 paths and 851 aliases. Prior pack verification reused. No Drive write.",
+        "storage": "1040 routes, 851 media entries, 368409279 bytes. No missing marker identified. Provider headroom unknown.",
+        "intervention": "Reporting only this inspection. Prior owner-directed recovery and both backup interventions stand.",
+        "social": {
+          "stories": [
+            "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/stories/2026-12-21/dec21-seller-approval/",
+            "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/stories/2026-12-21/dec21-attribution-skill/",
+            "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/stories/2026-12-21/dec21-proposal-scope/",
+            "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/stories/2026-12-21/dec21-citation-evidence/",
+            "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/stories/2026-12-21/dec21-kernel-ceiling/",
+            "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/stories/2026-12-21/dec21-memory-window/"
+          ],
+          "targets": [
+            "mailto:",
+            "https://wa.me/",
+            "https://www.linkedin.com/sharing/share-offsite/",
+            "https://www.facebook.com/sharer/sharer.php",
+            "https://twitter.com/intent/tweet"
+          ],
+          "encoded_targets_matched": 30
+        },
+        "calendar": {
+          "apple_sha256": "855946905841900812e45da6d327688b46f7ae001f8d1fdad9f66760f0e6b956",
+          "outlook_sha256": "140863e7f7225ff34355aa8795bb1880c1b407ff7bf21a5ca72ad8f3465ff6e8",
+          "bytes_each": 862,
+          "max_line_octets": 75,
+          "google_zone": "America/Chicago",
+          "start_local": "20261222T090000",
+          "end_date": "2027-01-20",
+          "count": 30
+        },
+        "resume_files": [
+          "393af3325b423f0076096978.mp3",
+          "ca54956a0fc156f3027e27d7.mp3"
+        ],
+        "feature_totals": {
+          "pass": 15,
+          "partial": 23,
+          "unverified": 7,
+          "blocked": 0,
+          "fail": 0,
+          "total": 45
+        }
       }
     }
   }

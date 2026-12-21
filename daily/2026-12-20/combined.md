@@ -12,6 +12,21 @@
 
 ## Video and Watchlist verification
 
+**December 21, 4:28–4:35 p.m. Central · 15 passed, 23 partial and 7 unverified out of 45**
+
+[Live edition](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-21/) · [Final selector](https://github.com/gttome/Daily-AI-Brief-Compiler/commit/82ce200dcb28656b88f99a28384c03a0f82fcacf) · [Itemized checks](combined.json)
+
+Both Node preflights exited successfully under the current video policy. All 16 sampled public routes matched the release revision and expected hashes, including six images. The four prior live playback checks still apply. Reserve coverage and independent Watchlist corroboration remain partial. The Watchlist has 0 new topics, 2 updates, 62 carried and 0 dropped. Earlier owner direction and backup interventions still count. This inspection required no production repair.
+
+| Live desktop check | Result |
+|---|---|
+| Seeking | Native keyboard seeks moved Short from 13.003 to 13.285 seconds and Full from 14.053 to 14.436 seconds. Both continued playing. |
+| Resume | Both modes restored chapter, file, speed and position after reload. One early pointer activation left the player idle. Keyboard activation succeeded. Retest early activation in isolation. |
+| Sharing | All 30 links across six story menus encoded the correct permanent URL. No message was sent. |
+| Calendar | Apple and Outlook downloads agreed on event identity and 30 daily reminders at 9 a.m. local time. Google specified Chicago. No import or device alert was tested. |
+
+The private predecessor, snapshot and 41 existing pack references reconciled. No missing revision was identified. Available provider capacity remains unknown. Earlier results below reflect their respective inspection times.
+
 **December 21, 3:15 p.m. Central inspection · Trial failed · Streak 0/3**
 
 [Live Brief](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-21/) · [Final selector](https://github.com/gttome/Daily-AI-Brief-Compiler/commit/82ce200dcb28656b88f99a28384c03a0f82fcacf) · [45 itemized outcomes](combined.json) · [Transition assessment](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/consolidation/v1/2026-12-21/result.json)
