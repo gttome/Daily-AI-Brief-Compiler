@@ -1385,7 +1385,43 @@
         "publication_verified": false
       },
       "next": "Observe the existing image worker. Verify six approvals, R2 grants and readback, final selector, both live videos, Watchlist rendering, 45 Sites checks, private archive and AAR readback."
+    },
+    {
+      "observed_at": "2026-12-21T05:52:53.911Z",
+      "observed_at_central": "2026-12-20T23:52:53.911-06:00",
+      "stage": "IMAGE_POST_R2_FAILURE_RESUMED",
+      "status": "PARTIAL_OPEN",
+      "image_process": {
+        "native_calls": 7,
+        "generated_story_images": 6,
+        "accepted_images": 6,
+        "rejected_candidates": 1,
+        "export_only_corrections": 5,
+        "r2_objects": 7,
+        "r2_readback": "SEVEN_CLEAN_HYDRATED_SHA256_MATCHES",
+        "checkpoint_head": "f8551f713df2b05d74ceda58c8c6cb4ccede25af"
+      },
+      "failure": {
+        "run_id": "bd336c5f-b2ac-8330-bb50-86c694b56cdf",
+        "recorded_status": "failed",
+        "stage": "metadata package before protected PR",
+        "exact_cause": "not yet available from task result",
+        "reader_impact": "none; Dec20 remains live"
+      },
+      "repair": {
+        "existing_worker_resume_requested": true,
+        "regeneration": false,
+        "reupload": false,
+        "reuse_locked_hashes": 6,
+        "duplicate_dispatch": false
+      },
+      "intervention": {
+        "owner_hands_on": false,
+        "scheduled_automatic_recovery": true,
+        "monitor_action": "detected failed worker, verified six saved hashes and resumed existing task under production lease"
+      },
+      "next": "Verify resume claims saved worker progress, completes package and activates only after protected checks."
     }
   ],
-  "next_action": "Observe the existing image worker for the exact staged revision. No duplicate dispatch. After six approved images verify final selector and complete live, Drive, storage, rights, trial and AAR readback."
+  "next_action": "Follow resumed image worker from six accepted R2 hashes through protected package, final selector, live verification, private archive and AAR readback."
 }
