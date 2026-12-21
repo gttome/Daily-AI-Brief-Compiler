@@ -1,0 +1,52 @@
+{
+  "schema_version": "daily-image-worker-recovery-v1",
+  "edition_date": "2026-12-21",
+  "cycle_date": "2026-12-20",
+  "status": "WAITING_FOR_READER",
+  "observed_at": "2026-12-21T03:12:49Z",
+  "role": "existing_native_image_worker",
+  "protected_main": "8a0b4034dd876d828bd47b7768a659a87099451e",
+  "staged_history_sha": "f3eabd52ae2624f7665bb7a164ded5a020605d33",
+  "job": {
+    "path": "site/image-jobs/2026-12-21/job.json",
+    "result": "ABSENT_404",
+    "index_latest_edition": "2026-12-20",
+    "index_latest_status": "RELEASED_VERIFIED"
+  },
+  "ownership": {
+    "canonical_package_branch": "image-package/2026-12-21-native-primary",
+    "branch_search_result": "ABSENT",
+    "native_worker_lease": "NOT_CLAIMED_NO_IMMUTABLE_JOB",
+    "production_state_modified": false
+  },
+  "workflow_observation": {
+    "matching_active_runs": 0,
+    "unrelated_queued_run": 47899669745,
+    "waiting": 0,
+    "pending": 0,
+    "in_progress": 0
+  },
+  "upstream": {
+    "checkpoint": "recovery/checkpoints/2026-12-21.json",
+    "checkpoint_blob": "8c41ab61cf0988c89b4891daaa34bc9ec8e13c0e",
+    "pending_stage": "RECOVERY_BLOCKED_VIDEO_POOL",
+    "protected_video_passes": 0,
+    "next_action": "Existing editorial recovery owner completes video qualification and sealed READER_STAGED handoff; image worker resumes only the exact immutable six-story job."
+  },
+  "live_readback": {
+    "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/",
+    "http_status": 200,
+    "edition": "2026-12-20",
+    "revision": "484103d8ada5c4e2df468e66fd58407b4daaddc3",
+    "source_header": 1,
+    "bytes": 79481,
+    "sha256": "ac29b94959aa479094c4a6021272165cfd80d9e9b9df02755e2029fef3b57b8c",
+    "matches_selector_home_sha256": true
+  },
+  "action": "Saved delayed-image handoff under DEC17; no generation, upload, dispatch or old-job retry.",
+  "resume": "Monitor/recovery independently verifies READER_STAGED, exact job/index/seal bindings and absence of active image owner, then requests the existing image task once per staged revision. Image task acquires native worker lease and resumes saved accepted assets.",
+  "native_calls": 0,
+  "r2_uploads": 0,
+  "usage": "UNKNOWN",
+  "scheduler_origin": "UNKNOWN"
+}
