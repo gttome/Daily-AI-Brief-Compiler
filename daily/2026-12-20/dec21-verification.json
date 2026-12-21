@@ -3,7 +3,7 @@
   "edition_date": "2026-12-21",
   "cycle_date": "2026-12-20",
   "section": "Video and Watchlist verification",
-  "status": "IN_PROGRESS",
+  "status": "VERIFIED_COMPLETE_WITH_INTERVENTION",
   "observations": [
     {
       "observed_at": "2026-12-20T23:17:22Z",
@@ -1421,7 +1421,133 @@
         "monitor_action": "detected failed worker, verified six saved hashes and resumed existing task under production lease"
       },
       "next": "Verify resume claims saved worker progress, completes package and activates only after protected checks."
+    },
+    {
+      "observed_at": "2026-12-21T06:24:00Z",
+      "observed_at_central": "2026-12-21T00:24:00-06:00",
+      "stage": "FINAL",
+      "status": "VERIFIED_COMPLETE_WITH_INTERVENTION",
+      "final_selector": {
+        "commit": "82ce200dcb28656b88f99a28384c03a0f82fcacf",
+        "sequence": 14,
+        "history": "a6d70dd12bb70a1343126b63a467b636d4816be9",
+        "entries": 31,
+        "image_entries": 6,
+        "readiness_commit": "d8c08604bc6cd90f4f2598e6ac5b0f931864897d",
+        "actual_final_commit_verified": true
+      },
+      "publication": {
+        "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-21/",
+        "protected_release_run": 50738433388,
+        "result": "success",
+        "independent_public_http_sha256_checks": 45,
+        "real_browser_pages": 7,
+        "image_area_captures": 24,
+        "reader": "VERIFIED",
+        "media": "VERIFIED",
+        "images": "SIX_RELEASED_VERIFIED"
+      },
+      "videos": {
+        "policy_blob": "17a753c6ad67a084a7f6b0067afacad11faefaee",
+        "preflight_blob": "54ceeb288c0277115fdd86918873797379e690cf",
+        "preflight_exit": [
+          0,
+          0
+        ],
+        "live_result": "TWO_PUBLISHED_VIDEOS_PLAYBACK_PASS",
+        "signed_out_advancing": true,
+        "measured_seconds": [
+          285.26,
+          201.76
+        ],
+        "repair": "PerfectTed Vimeo route rotated to muted autoplay after protected initialization failure"
+      },
+      "watchlist": {
+        "new": 0,
+        "updated": 2,
+        "carried": 62,
+        "dropped": 0,
+        "active": 64,
+        "reviewed_leads": 14,
+        "independent_families": 14,
+        "outside_cluster": 9
+      },
+      "images": {
+        "accepted": 6,
+        "rejected_and_corrected": 1,
+        "r2_objects": 7,
+        "r2_sha256_readback": "PASS",
+        "release_main": "d8c08604bc6cd90f4f2598e6ac5b0f931864897d",
+        "visual_checks": 24
+      },
+      "storage": {
+        "record": "daily/2026-12-20/storage-sites.json",
+        "objects": 851,
+        "routes": 1040,
+        "published_object_bytes": 368409279,
+        "daily_growth_bytes": 51541584,
+        "missing_grants": 0,
+        "provider_capacity": "UNKNOWN"
+      },
+      "archive": {
+        "predecessor_verified": true,
+        "new_packs": 2,
+        "verified_packs": 41,
+        "snapshot_sha256": "24bf427f64b471be3201fc34a2019d846f7c6d65bc1dc458d9e0f9d3bbcc8fed",
+        "pack_readback_sha256": "PASS",
+        "snapshot_readback_sha256": "PASS",
+        "marker_readback_sha256": "PASS",
+        "gaps": 0,
+        "capacity": "UNKNOWN"
+      },
+      "rights_preflight": {
+        "report_version": 19,
+        "edition_entry": "PARTIAL",
+        "six_rows": true,
+        "prospective_strict": "0/6",
+        "reconstructed_strict": "0/6",
+        "readback": true
+      },
+      "reporting_incident": {
+        "alerted_run": 50738433310,
+        "scope": "daily operations report only",
+        "cause": "non-fast-forward operations-reports push after concurrent monitor update",
+        "publication_impact": "none",
+        "recovered_by_run": 50740125940,
+        "recovered_conclusion": "success"
+      },
+      "intervention": {
+        "owner_hands_on": false,
+        "owner_directed_continuation": true,
+        "monitor_repairs": [
+          "video route rotation",
+          "Watchlist search expansion",
+          "compiler checkpoint resume",
+          "delayed image handoff resume",
+          "existing image worker checkpoint reuse",
+          "reporting reconciliation"
+        ],
+        "duplicate_runs": false,
+        "paid_services": false
+      },
+      "first_three_streak": {
+        "control_state": "TRIAL",
+        "prior_dates": [
+          "2026-12-18",
+          "2026-12-19",
+          "2026-12-20"
+        ],
+        "prior_results": [
+          "FAIL",
+          "FAIL",
+          "FAIL"
+        ],
+        "current_streak": 0,
+        "dec21_assessment_due_after": "2026-12-21T15:00:00-06:00",
+        "tasks_retired": false
+      },
+      "aar_readback": "PENDING_THIS_COMMIT"
     }
   ],
-  "next_action": "Follow resumed image worker from six accepted R2 hashes through protected package, final selector, live verification, private archive and AAR readback."
+  "next_action": "Read back final AAR and verification files. Continue normal monitoring; assess Dec 21 trial result only after 15:00 CT."
 }
