@@ -1,0 +1,71 @@
+{
+  "schema_version": "daily-brief-recovery-v1",
+  "edition_date": "2026-12-21",
+  "cycle_date": "2026-12-20",
+  "observed_at": "2026-12-21T01:42:32Z",
+  "status": "BLOCKED_PRESEAL",
+  "stage": "PRESEAL_VIDEO",
+  "source_branch": "shadow/2026-12-21",
+  "source_head": "589d3e9c2bc446d7dcdaaa51409c7e774f3127b8",
+  "live_reader": {
+    "edition_date": "2026-12-20",
+    "revision": "484103d8ada5c4e2df468e66fd58407b4daaddc3",
+    "status": "VERIFIED_UNCHANGED"
+  },
+  "ownership": {
+    "writer": "legacy_guard",
+    "production_lease": "claimed_after_primary_release"
+  },
+  "diagnostics": {
+    "video_policy": {
+      "path": "recovery/video-policy.md",
+      "blob_sha": "17a753c6ad67a084a7f6b0067afacad11faefaee",
+      "status": "APPLIED"
+    },
+    "preflight": {
+      "path": "recovery/dec21-preflight.mjs",
+      "blob_sha": "54ceeb288c0277115fdd86918873797379e690cf",
+      "start": "PASS_DIAGNOSTIC",
+      "review": "PASS_DIAGNOSTIC_WITH_ACTIONS",
+      "watchlist_drought_days": 17,
+      "watchlist_leads": 8,
+      "watchlist_families": 8,
+      "outside_cluster_leads": 6,
+      "retired_routes": [
+        "youtube.com/watch"
+      ],
+      "actions": [
+        "Expand to two unused source families if no qualified new topic",
+        "Find independent native routes for both slots",
+        "Replenish non-news reserves"
+      ]
+    }
+  },
+  "blocker": {
+    "code": "VIDEO_POOL_INCOMPLETE",
+    "first_actionable_error": "No protected signed-out PASS and fewer than three eligible distinct-publisher non-news programs.",
+    "reader_impact": "none"
+  },
+  "intervention": {
+    "type": "ARCHIVE_IDENTITY_CORRECTION",
+    "candidate": "Apple Developer Tech Talk 111471",
+    "result": "REJECTED",
+    "reason": "Exact program was already published on the permitted live Sites archive for the December 11 edition; original date December 9 and duration 17:59 also fail current freshness.",
+    "evidence_url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/videos/2026-12-11/general/",
+    "shadow_evidence": "shadow-runs/2026-12-21/editorial/video-recovery.json"
+  },
+  "pending_actions": [
+    "Search new underrepresented publisher-native programs within seven days and 3–20 minutes.",
+    "Do not retry the retired YouTube route or the archived Apple program.",
+    "Complete six substantive reviews and submit the existing three-publisher protected request only when eligible.",
+    "Preserve genuine Watchlist zero while continuing the required expanded evidence pass.",
+    "Do not lock selection or activate the public reader before all protected gates and six approved images."
+  ],
+  "aar_requirements": [
+    "Record the applied recurring video policy and both preflight runs.",
+    "Record the archive-repeat rejection, failed and retired routes, protected pool count, reserve gaps, Watchlist drought and expansion outcome."
+  ],
+  "owner_prompt_required": false,
+  "costs": "UNKNOWN",
+  "drive_writes": false
+}
