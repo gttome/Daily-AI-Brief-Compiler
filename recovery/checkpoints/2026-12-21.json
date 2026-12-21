@@ -2,10 +2,10 @@
   "schema_version": "daily-compiler-checkpoint-v1",
   "cycle_date": "2026-12-20",
   "edition_date": "2026-12-21",
-  "execution_id": "daily-compiler-primary:6ac9868490b88191ac91f84d5f555994:2026-12-21T01:14:00Z",
+  "execution_id": "daily-brief-recovery-guard:2026-12-21T01:36:42Z",
   "shadow_branch": "shadow/2026-12-21",
-  "shadow_sha": "411cd92f70736cf8fc6ab0f170d02922ffb8757e",
-  "heartbeat_utc": "2026-12-21T01:36:15Z",
+  "shadow_sha": "589d3e9c2bc446d7dcdaaa51409c7e774f3127b8",
+  "heartbeat_utc": "2026-12-21T01:42:48Z",
   "completed": [
     {
       "path": "shadow-runs/2026-12-21/editorial/trend-input.json",
@@ -28,24 +28,25 @@
     },
     {
       "path": "shadow-runs/2026-12-21/editorial/video-recovery.json",
-      "commit_sha": "3585630d95405eb7c13f3555da9006a26b5cc56f"
+      "commit_sha": "589d3e9c2bc446d7dcdaaa51409c7e774f3127b8",
+      "result": "Apple 111471 rejected as exact Dec 11 archive repeat and stale original"
     }
   ],
-  "pending_stage": "HANDOFF_DISPATCHED",
-  "next_action": "Guard must verify lease release and live state, claim ownership if eligible, resume exact continuation without replaying retired YouTube routes, and carry protected gates through publication or a precise external blocker.",
+  "pending_stage": "RECOVERY_BLOCKED_VIDEO_POOL",
+  "next_action": "Search new underrepresented publisher-native programs within seven days and 3–20 minutes; do not retry the retired YouTube route or archived Apple 111471. Complete six reviews, then submit the existing three-publisher protected request only when eligible.",
   "workflow_id": null,
   "workflow_attempt": null,
   "ownership": {
     "lease_path": "recovery/leases/2026-12-21-production.json",
-    "owner": "daily-compiler-primary:6ac9868490b88191ac91f84d5f555994:2026-12-21T01:14:00Z",
-    "until": "2026-12-21T01:39:00Z"
+    "owner": "legacy_guard",
+    "until": "2026-12-21T01:55:37Z"
   },
   "blockers": [
     {
       "code": "VIDEO_POOL_INCOMPLETE",
-      "first_actionable_error": "No protected signed-out PASS and fewer than three eligible distinct-publisher programs.",
+      "first_actionable_error": "No protected signed-out PASS and fewer than three eligible distinct-publisher non-news programs; Apple 111471 is additionally an exact December 11 archive repeat with a December 9 original date.",
       "reader_impact": "None; 2026-12-20 remains live.",
-      "attempted_repair": "Retired zero YouTube route; tested Apple Episode 2 signed out and observed native advancement with signed 17:58 duration (discovery only); rejected over-duration/stale/native-news leads and the fresh GitHub program because it remained on the retired YouTube route."
+      "attempted_repair": "Retired zero YouTube route; verified Apple 111471 against the live Sites archive and rejected it as an exact archive repeat and stale original. Preserved all other evidence; no selection lock or protected probe was fabricated."
     }
   ],
   "live_at_entry": {
@@ -74,5 +75,11 @@
     "request_status": "accepted_async",
     "schedule_unchanged": true,
     "waited_for_ci": false
+  },
+  "fallback_intervention": {
+    "observed_at": "2026-12-21T01:42:48Z",
+    "type": "bounded_preseal_video_archive_validation",
+    "result": "candidate_rejected",
+    "evidence_ref": "shadow-runs/2026-12-21/editorial/video-recovery.json"
   }
 }
