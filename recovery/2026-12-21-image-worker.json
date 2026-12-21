@@ -2,22 +2,24 @@
   "schema_version": "daily-image-worker-recovery-v1",
   "edition_date": "2026-12-21",
   "cycle_date": "2026-12-20",
-  "status": "WAITING_FOR_READER",
-  "observed_at": "2026-12-21T03:12:49Z",
+  "status": "DISPATCHED_FOR_STAGED_REVISION",
+  "observed_at": "2026-12-21T05:21:31.849Z",
   "role": "existing_native_image_worker",
   "protected_main": "8a0b4034dd876d828bd47b7768a659a87099451e",
-  "staged_history_sha": "f3eabd52ae2624f7665bb7a164ded5a020605d33",
+  "staged_history_sha": "70e7eb9ddf9d22ae39c7f2c5de89144f7e12f576",
   "job": {
     "path": "site/image-jobs/2026-12-21/job.json",
-    "result": "ABSENT_404",
-    "index_latest_edition": "2026-12-20",
-    "index_latest_status": "RELEASED_VERIFIED"
+    "blob_sha": "7895d8bf7d490d318471bf86fb8f1a05abe29622",
+    "source_commit_sha": "17fbe0df7565330bc1972d53dd226fef228c9964",
+    "bundle_sha256": "ef7b8b78221b4d52f3f20761ac108a74708d399aa64c4dc4798e87d7a48b0f2d",
+    "index_status": "PUBLISHED_PENDING",
+    "accepted_images": 0
   },
   "ownership": {
     "canonical_package_branch": "image-package/2026-12-21-native-primary",
-    "branch_search_result": "ABSENT",
-    "native_worker_lease": "NOT_CLAIMED_NO_IMMUTABLE_JOB",
-    "production_state_modified": false
+    "native_worker_lease": "WORKER_MUST_CLAIM",
+    "production_state_modified": false,
+    "monitor_dispatch_lease_owner": "private invocation token"
   },
   "workflow_observation": {
     "matching_active_runs": 0,
@@ -43,10 +45,18 @@
     "sha256": "ac29b94959aa479094c4a6021272165cfd80d9e9b9df02755e2029fef3b57b8c",
     "matches_selector_home_sha256": true
   },
-  "action": "Saved delayed-image handoff under DEC17; no generation, upload, dispatch or old-job retry.",
-  "resume": "Monitor/recovery independently verifies READER_STAGED, exact job/index/seal bindings and absence of active image owner, then requests the existing image task once per staged revision. Image task acquires native worker lease and resumes saved accepted assets.",
+  "action": "Existing image task requested once for exact staged revision after lease, job, index, live selector and inactive-owner readback.",
+  "resume": "Worker claims native lease, reuses accepted work, creates only missing approved images, writes R2 grants and readback evidence, then activates final selector.",
   "native_calls": 0,
   "r2_uploads": 0,
   "usage": "UNKNOWN",
-  "scheduler_origin": "UNKNOWN"
+  "scheduler_origin": "UNKNOWN",
+  "dispatch": {
+    "requested_at": "2026-12-21T05:21:31.849Z",
+    "requested_at_central": "2026-12-20T23:21:31.849-06:00",
+    "automation": "existing native image worker",
+    "schedule_unchanged": true,
+    "source_commit_sha": "17fbe0df7565330bc1972d53dd226fef228c9964",
+    "duplicate_dispatch": false
+  }
 }
