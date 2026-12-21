@@ -2,10 +2,10 @@
   "schema_version": "daily-compiler-checkpoint-v1",
   "cycle_date": "2026-12-20",
   "edition_date": "2026-12-21",
-  "execution_id": "daily-brief-recovery-guard:2026-12-21T02:55:52Z",
+  "execution_id": "daily-brief-monitor:2026-12-21T03:15:56.000Z",
   "shadow_branch": "shadow/2026-12-21",
   "shadow_sha": "38e5e9054bef4f16a47ff357cb00f4671e39fe5b",
-  "heartbeat_utc": "2026-12-21T03:02:42.000Z",
+  "heartbeat_utc": "2026-12-21T03:22:00Z",
   "completed": [
     {
       "path": "shadow-runs/2026-12-21/editorial/trend-input.json",
@@ -56,17 +56,29 @@
         "readback": true
       },
       "result": "Exact preflight start/review exit 0; OpenAI PerfectTed Vimeo route advanced to 19.0727s at readyState 4, 1920x1080, unmuted; still discovery-only and 0/3 protected"
+    },
+    {
+      "stage": "monitor_policy_and_watchlist_expansion",
+      "observed_at": "2026-12-21T03:22:00Z",
+      "result": "Exact Node script initial start exit 0; first review input wrong day (exit 1), corrected current edition review exit 0. Searched USGS satellite operations and university education research, found two dated fresh leads. Final selection not changed; full archive alias and independent review pending. Confirmed image worker WAITING_FOR_READER and no job; protected passes remain 0/3.",
+      "policy_blob": "17a753c6ad67a084a7f6b0067afacad11faefaee",
+      "preflight_blob": "54ceeb288c0277115fdd86918873797379e690cf",
+      "source_refs": [
+        "https://www.usgs.gov/landsat-missions/news/usgs-aims-advance-satellite-flight-operations-industry-partners",
+        "https://www.nber.org/papers/w36146",
+        "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7829961"
+      ]
     }
   ],
   "pending_stage": "RECOVERY_BLOCKED_VIDEO_POOL",
-  "next_action": "Complete fresh full substantive review and archive/rotation checks for a third distinct publisher, both general/agent slots and two independent non-news reserves. Submit the existing protected three-publisher request only after six substantive checks. Retire YouTube; no seal or image dispatch before gates.",
+  "next_action": "Complete source evidence expansion, record current candidate and reserve dispositions and live storage readback. Continue independent native video pool; no protected request until documented six checks. Resume from current checkpoint.",
   "workflow_id": null,
   "workflow_attempt": null,
   "ownership": {
     "lease_path": "recovery/leases/2026-12-21-production.json",
-    "owner_role": "legacy_guard",
-    "until": "2026-12-21T03:15:30Z",
-    "status": "DURABLE_HANDOFF_COMPLETE_RELEASE_PENDING"
+    "owner_role": "monitor",
+    "until": "2026-12-21T03:35:01.000Z",
+    "status": "ACTIVE_BOUNDED_RECOVERY"
   },
   "blockers": [
     {
@@ -115,7 +127,7 @@
     "result": "candidate_rejected",
     "evidence_ref": "shadow-runs/2026-12-21/editorial/video-recovery.json"
   },
-  "previous_execution_id": "daily-brief-monitor:2026-12-21T02:15:02Z",
+  "previous_execution_id": "daily-brief-recovery-guard:2026-12-21T02:55:52Z",
   "monitor_continuation": {
     "observed_at": "2026-12-21T02:27:58.000Z",
     "ref": "shadow-runs/2026-12-21/editorial/monitor-media-recovery.json",
