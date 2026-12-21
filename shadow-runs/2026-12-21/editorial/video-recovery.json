@@ -1,7 +1,7 @@
 {
   "schema_version": "daily-compiler-video-recovery-v1",
   "edition_date": "2026-12-21",
-  "reviewed_at": "2026-12-21T01:31:00Z",
+  "reviewed_at": "2026-12-21T01:41:49Z",
   "policy_path": "recovery/video-policy.md",
   "p0_status": "OPEN",
   "history_review": {
@@ -19,7 +19,7 @@
     ],
     "news_family_observed_within_prior_four": true,
     "current_requirement": "both final slots must be verified non-news",
-    "exact_111471_published_match": false
+    "exact_111471_published_match": true
   },
   "retired_routes": [
     {
@@ -36,14 +36,14 @@
       "player_url": "https://devstreaming-cdn.apple.com/videos/tech-talks/111471/1/544156c4-17cd-4411-b3cf-e880b7b7b50a/downloads/tech-talks-111471_hd.mp4?dl=1",
       "title": "Prototype with intention | Agentic coding practice (Episode 2)",
       "publisher_family": "apple-developer",
-      "original_date": "2026-12-17",
+      "original_date": "2026-12-09",
       "measured_duration_seconds": 1078,
       "slot": "agent",
       "native": true,
       "non_news": true,
-      "status": "SIGNED_OUT_ADVANCEMENT_CONFIRMED_DISCOVERY_ONLY",
-      "evidence": "Unsigned Apple Developer page exposed 17:58 duration. Cloud signed-out browser advanced from 0:03 through a visibly changed frame after an 8-second playback interval. This is discovery evidence only; full review and the protected signed-out PASS remain outstanding.",
-      "rotation_note": "Apple appeared on Dec 16; prefer equally qualified underrepresented alternatives and document any final exception."
+      "status": "REJECT_ARCHIVE_REPEAT_AND_STALE",
+      "evidence": "Live Sites archive at /Daily-AI-Brief-Compiler/videos/2026-12-11/general/ confirms this exact Apple Tech Talk 111471 was published as the December 11 general video, with original date December 9 and duration 17:59. It is an exact archive repeat and older than the seven-day fallback maximum; the prior discovery-only advancement cannot qualify it.",
+      "rotation_note": "Rejected before protected request; exact archive identity and stale original independently verified on the permitted live Sites domain."
     },
     {
       "program_url": "https://magai.co/academy/explainer-video/",
@@ -101,7 +101,17 @@
     "No protected signed-out PASS",
     "No second independent non-news reserve",
     "General slot unresolved",
-    "Apple full-program text and AV review outstanding"
+    "Apple 111471 removed as an exact December 11 archive repeat with December 9 original date"
   ],
-  "next_action": "Search underrepresented publisher-native sources within seven days and 3–20 minutes; fully review the exact programs, then submit the existing three-publisher protected request from an initialized RESEARCH state."
+  "next_action": "Search underrepresented publisher-native sources within seven days and 3–20 minutes; do not submit Apple 111471 or any retired YouTube route. Fully review exact programs, then submit the existing three-publisher protected request from an initialized RESEARCH state.",
+  "corrections": [
+    {
+      "observed_at": "2026-12-21T01:41:49Z",
+      "field": "history_review.exact_111471_published_match",
+      "from": false,
+      "to": true,
+      "evidence_url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/videos/2026-12-11/general/",
+      "reason": "Exact program, source URL, original date and duration match the live archive."
+    }
+  ]
 }
