@@ -2,8 +2,8 @@
   "schema_version": "daily-image-worker-recovery-v1",
   "edition_date": "2026-12-21",
   "cycle_date": "2026-12-20",
-  "status": "DISPATCHED_FOR_STAGED_REVISION",
-  "observed_at": "2026-12-21T05:21:31.849Z",
+  "status": "RESUME_DISPATCHED_AFTER_POST_IMAGE_FAILURE",
+  "observed_at": "2026-12-21T05:52:42.500Z",
   "role": "existing_native_image_worker",
   "protected_main": "8a0b4034dd876d828bd47b7768a659a87099451e",
   "staged_history_sha": "70e7eb9ddf9d22ae39c7f2c5de89144f7e12f576",
@@ -45,8 +45,8 @@
     "sha256": "ac29b94959aa479094c4a6021272165cfd80d9e9b9df02755e2029fef3b57b8c",
     "matches_selector_home_sha256": true
   },
-  "action": "Existing image task requested once for exact staged revision after lease, job, index, live selector and inactive-owner readback.",
-  "resume": "Worker claims native lease, reuses accepted work, creates only missing approved images, writes R2 grants and readback evidence, then activates final selector.",
+  "action": "Existing image task resumed from six locked R2 images after failed run. No regeneration or duplicate upload authorized.",
+  "resume": "Complete metadata package, protected validation, merge, final Sites activation and live checks using saved hashes.",
   "native_calls": 0,
   "r2_uploads": 0,
   "usage": "UNKNOWN",
@@ -58,5 +58,22 @@
     "schedule_unchanged": true,
     "source_commit_sha": "17fbe0df7565330bc1972d53dd226fef228c9964",
     "duplicate_dispatch": false
+  },
+  "failure": {
+    "run_id": "bd336c5f-b2ac-8330-bb50-86c694b56cdf",
+    "completed_at": "2026-12-21T05:51:44.021524Z",
+    "recorded_status": "failed",
+    "checkpoint_head": "f8551f713df2b05d74ceda58c8c6cb4ccede25af",
+    "accepted_images": 6,
+    "r2_status": "SEVEN_CLEAN_HYDRATED_SHA256_MATCHES",
+    "stage": "metadata package before protected PR",
+    "reader_impact": "none; previous selector retained"
+  },
+  "resume_dispatch": {
+    "requested_at": "2026-12-21T05:52:42.500Z",
+    "accepted_hashes_reused": 6,
+    "generation_required": 0,
+    "schedule_unchanged": true,
+    "duplicate_work": false
   }
 }
