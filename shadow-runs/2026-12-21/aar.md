@@ -42,3 +42,7 @@ Protected passing pool: 0/3. Substitutions: none locked. Reader impact: none; De
 ## Signed-out publisher discovery
 
 At 2026-12-21T01:27Z the Apple Developer Episode 2 page exposed a signed 17:58 duration. In a signed-out cloud browser the native player reached 0:03 and, after a further eight-second play interval, displayed an advanced frame. This is discovery evidence only: it does not satisfy the protected signed-out probe, full-program AV review, transcript completeness, archive, or final selection gates. Apple remains a rotation exception candidate because the family appeared on 2026-12-16.
+
+## Bounded route rotation after failure
+
+The immediate replacement pass did not replay the failed YouTube route. The fresh official GitHub Copilot Memory and Dreaming program (2026-12-18, 10:27) was rejected because its exact player remained on the retired `youtube.com/watch` route. A native NYSE Live energy-infrastructure interview dated 2026-12-17 was rejected because prior-four history requires both current slots to be non-news and its exact duration was not verified. The Apple collection confirmed Episode 2 as 17:59; the other unpublished agentic-coding episodes exceed the 20-minute fallback, while Episode 4 was already published on 2026-12-16. The protected passing pool remains 0/3 and selection remains unlocked.
