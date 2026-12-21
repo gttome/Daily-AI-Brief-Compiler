@@ -2,10 +2,10 @@
   "schema_version": "daily-compiler-checkpoint-v1",
   "cycle_date": "2026-12-20",
   "edition_date": "2026-12-21",
-  "execution_id": "daily-brief-recovery-guard:2026-12-21T01:36:42Z",
+  "execution_id": "daily-brief-monitor:2026-12-21T02:15:02Z",
   "shadow_branch": "shadow/2026-12-21",
-  "shadow_sha": "589d3e9c2bc446d7dcdaaa51409c7e774f3127b8",
-  "heartbeat_utc": "2026-12-21T01:44:10Z",
+  "shadow_sha": "bb20e0701dd1b3dc9e724d94e9f4c0e578e86ba9",
+  "heartbeat_utc": "2026-12-21T02:27:58.000Z",
   "completed": [
     {
       "path": "shadow-runs/2026-12-21/editorial/trend-input.json",
@@ -30,17 +30,23 @@
       "path": "shadow-runs/2026-12-21/editorial/video-recovery.json",
       "commit_sha": "589d3e9c2bc446d7dcdaaa51409c7e774f3127b8",
       "result": "Apple 111471 rejected as exact Dec 11 archive repeat and stale original"
+    },
+    {
+      "path": "shadow-runs/2026-12-21/editorial/monitor-media-recovery.json",
+      "commit_sha": "bb20e0701dd1b3dc9e724d94e9f4c0e578e86ba9",
+      "blob_sha": "97751f37bf24363eeb198472feb58ef71e263046",
+      "result": "New bounded discovery and verified preflight; no protected pass; Watchlist candidate update proposed"
     }
   ],
   "pending_stage": "RECOVERY_BLOCKED_VIDEO_POOL",
-  "next_action": "Search new underrepresented publisher-native programs within seven days and 3–20 minutes; do not retry the retired YouTube route or archived Apple 111471. Complete six reviews, then submit the existing three-publisher protected request only when eligible.",
+  "next_action": "Retain candidate work; seek genuinely fresh non-news independent programs, especially underrepresented publisher-native general/accessible agent slots; fully review each exact program and reserve incl archive aliases and actual original date; do not retry retired YouTube or inaccessible Hightower path absent changed evidence. Verify Arena material update against Watchlist rubric. Submit existing protected three-publisher request only after six substantive checks and reserve. Resume at next eligible check under lease. No selection lock; no image job or dispatch yet.",
   "workflow_id": null,
   "workflow_attempt": null,
   "ownership": {
     "lease_path": "recovery/leases/2026-12-21-production.json",
-    "owner": "legacy_guard",
-    "until": "2026-12-21T01:43:04Z",
-    "status": "RELEASED"
+    "owner_role": "monitor",
+    "until": "2026-12-21T02:42:11.000Z",
+    "status": "HELD_PENDING_DURABLE_HANDOFF"
   },
   "blockers": [
     {
@@ -48,6 +54,12 @@
       "first_actionable_error": "No protected signed-out PASS and fewer than three eligible distinct-publisher non-news programs; Apple 111471 is additionally an exact December 11 archive repeat with a December 9 original date.",
       "reader_impact": "None; 2026-12-20 remains live.",
       "attempted_repair": "Retired zero YouTube route; verified Apple 111471 against the live Sites archive and rejected it as an exact archive repeat and stale original. Preserved all other evidence; no selection lock or protected probe was fabricated."
+    },
+    {
+      "code": "VIDEO_POOL_INCOMPLETE",
+      "first_actionable_error": "0/3 protected PASS; six substantive reviews and independent reserves not yet established.",
+      "reader_impact": "Dec20 stays live; Dec21 not yet published.",
+      "attempted_repair": "Exact Microsoft archive repeat rejected; OpenAI PerfectTed natural advancing visible playback sample captured, full transcript/AV and exact archive eligibility incomplete. Additional IEEE/OpenAI/Hightower discovery retained; no blind retry or protected bypass."
     }
   ],
   "live_at_entry": {
@@ -82,5 +94,12 @@
     "type": "bounded_preseal_video_archive_validation",
     "result": "candidate_rejected",
     "evidence_ref": "shadow-runs/2026-12-21/editorial/video-recovery.json"
+  },
+  "previous_execution_id": "daily-brief-recovery-guard:2026-12-21T01:36:42Z",
+  "monitor_continuation": {
+    "observed_at": "2026-12-21T02:27:58.000Z",
+    "ref": "shadow-runs/2026-12-21/editorial/monitor-media-recovery.json",
+    "blob": "97751f37bf24363eeb198472feb58ef71e263046",
+    "next_review": "Resume from durable media evidence under same existing lease protocol; no recursive invocation."
   }
 }
