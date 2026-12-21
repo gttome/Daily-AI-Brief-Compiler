@@ -2,11 +2,11 @@
   "schema_version": "daily-brief-recovery-v1",
   "edition_date": "2026-12-21",
   "cycle_date": "2026-12-20",
-  "observed_at": "2026-12-21T03:34:16Z",
-  "status": "BLOCKED_PRESEAL",
-  "stage": "PRESEAL_VIDEO",
+  "observed_at": "2026-12-21T04:19:46.000Z",
+  "status": "IN_PROGRESS",
+  "stage": "EDITORIAL_REVIEW",
   "source_branch": "shadow/2026-12-21",
-  "source_head": "e91d0de3c653300021a8bf298f0e578c7156fa29",
+  "source_head": "1a7c56c87df5af82cb477418f53dc30572b58f31",
   "live_reader": {
     "edition_date": "2026-12-20",
     "revision": "484103d8ada5c4e2df468e66fd58407b4daaddc3",
@@ -42,11 +42,7 @@
       "monitor_review": "EXPANDED_REVIEW_EXIT_0_WITH_ACTIONS"
     }
   },
-  "blocker": {
-    "code": "VIDEO_POOL_INCOMPLETE",
-    "first_actionable_error": "No protected signed-out PASS and fewer than three eligible distinct-publisher non-news programs.",
-    "reader_impact": "Dec20 remains verified live; Dec21 not yet published; not an outage; delivery due 08:00 CT"
-  },
+  "blocker": "Continue six source reads, two podcast qualifications and independent video reserve review. Preserve protected pool, confirm Watchlist and selection before seal.",
   "intervention": {
     "type": "ARCHIVE_IDENTITY_CORRECTION",
     "candidate": "Apple Developer Tech Talk 111471",
@@ -132,6 +128,27 @@
       "attempt": 1,
       "status": "PROBE_REQUESTED",
       "live": "Dec20 at entry. No public activation by this step."
+    },
+    {
+      "observed_at": "2026-12-21T04:19:46.000Z",
+      "inspection_started_ct": "2026-12-20T22:15:24-06:00",
+      "owner_intervention": true,
+      "video_policy": "17a753c6ad67a084a7f6b0067afacad11faefaee",
+      "preflight": "54ceeb288c0277115fdd86918873797379e690cf",
+      "preflight_exits": [
+        0,
+        0
+      ],
+      "watchlist": "D20 64 active, 17 day drought. 14 leads under review. D21 rendered result unknown.",
+      "video": "First run 1/3 failed. Second 3/3 protected PASS after PerfectTed muted start. Matching SHA256. Public finals untested.",
+      "protected_run": 50724203156,
+      "reader": "December 20 sequence 12. Dec21 404. No staged job.",
+      "backup": "D20 private marker and snapshot inventory match active revision. No D21 activation.",
+      "shadow": "1a7c56c87df5af82cb477418f53dc30572b58f31",
+      "searches": 30,
+      "pilot": 21,
+      "index_screen": "504 registry attempts, 481 editorial including 424 readable index screens. Not full reads.",
+      "next": "Continue six source reads, two podcast qualifications and independent video reserve review. Preserve protected pool, confirm Watchlist and selection before seal."
     }
   ],
   "guard_interventions": [
