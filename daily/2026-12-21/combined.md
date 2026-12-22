@@ -4,7 +4,7 @@
 
 2026-12-22T06:37:39.645Z · Chicago cycle December 21 · [Final commit](https://github.com/gttome/Daily-AI-Brief-Compiler/commit/d9be048653a2bbbc1ff9c85d231ee7b6d8f2cd17) · [Detailed evidence](combined.json)
 
-**9 passed, 24 partial and 12 unverified out of 45.** The release evidence below supersedes the earlier readiness status. The compiler record describes staging.
+**11 passed, 24 partial and 10 unverified out of 45.** The release evidence below supersedes the earlier readiness status. The compiler record describes staging.
 
 ## What changed
 
@@ -119,10 +119,10 @@ Times in seconds show the measured file duration. The [JSON report](combined.jso
 | 30 | Resume and preferences | unverified | No cross-reload persistence test on this revision. |
 | 31 | Help and setup | partial | Help and microphone controls visible. Denied permission and setup paths untested. |
 | 32 | Permanent URLs | partial | Six new Sites story routes and two historical dates checked. Prior-origin coverage incomplete. |
-| 33 | Archive search | partial | Public archive and index matched. Search interactions untested. |
-| 34 | Feeds | partial | RSS, Atom and JSON parsed. IDs unique and links HTTPS. Some publication dates absent. |
-| 35 | Social sharing | unverified | Share target encoding untested. |
-| 36 | Calendar | unverified | Calendar identity, timezone and parsing not verified. |
+| 33 | Archive search | pass | 09:28:42–09:29:55 UTC Dec 22, live Chrome desktop. Search for Check what a second assistant can do gave one article and zero when limited to Videos. Reset restored 1,150 items. Dec 22 alone returned 6 articles, 2 videos and 2 podcasts. Accessible agents for knowledge work narrowed this to 4 articles and 1 podcast. Enter opened the correct delegated-scope story. Back restored the date with 10 results. Complete editions showed 125 total, 7 for Dec 16–22 and 1 for Dec 22. Opened that reader and verified date and 6/2/2 counts. |
+| 34 | Feeds | partial | 09:30 UTC Dec 22. Parsed 125 RSS editions, 1,150 Atom entries and 1,150 JSON items from the live responses. IDs unique within each feed. All URLs use the HTTPS Sites host. Atom and JSON URL sets match. All 1,150 Atom updates parsed. All 10 dated JSON entries were for Dec 22 and agreed with Atom instants. The remaining 1,140 JSON items lacked publication dates and no RSS item had pubDate. No timestamps inferred. |
+| 35 | Social sharing | pass | 09:25:36–09:26:48 UTC, December 22. Desktop Chrome on the final dated reader. Opened and cancelled ten dialogs by keyboard. All 50 Email, WhatsApp, LinkedIn, Facebook and X links matched the expected platform and percent-encoded Sites target. Six stories and two podcasts used permalinks. The two videos used unique #story-7 and #story-8 headings with matching permanent video links in their respective sections. No outbound sharing or provider login tested. |
+| 36 | Calendar | partial | 09:28:36–09:28:56 UTC Dec 22, live Chrome desktop. The home calendar preview and Google template agreed on Read the Daily AI Brief at 09:00 Chicago, daily for 30 days, Dec 22–Jan 20. The template points to the current Sites home and ends at 09:05. Apple and Outlook offered daily-ai-brief-reminder.ics. File contents, UID and time zone rules unverified. Restored Google selection. No event added. |
 | 37 | Ratings and comments | unverified | No designated persistence probe used. No public comments posted. |
 | 38 | Subscription | unverified | No authorized end-to-end signup. |
 | 39 | Watchlist feedback | partial | Topic IDs stable. Vote persistence untested. |
