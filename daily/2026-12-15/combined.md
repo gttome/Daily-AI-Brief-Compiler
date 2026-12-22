@@ -5,6 +5,10 @@
 **Edition:** December 16, 2026 · **Production evening:** 2026-12-15 · **Timezone:** America/Chicago
 **Primary public reader:** [Open 2026-12-16 Brief](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/) · **Repository:** [Daily-AI-Brief-Compiler](https://github.com/gttome/Daily-AI-Brief-Compiler)
 
+### December 22 playback check · 1:26 a.m. Central
+
+**13 of 24** companion endings have now been verified without seeking. Eleven remain untested. The n8n Short podcast finished and the reader remembered it after reload. After In Practice finished, the reader waited for **Next**, just as it did in Full. Pressing Next started the transition. The [merged fix](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/603) is absent from the December 16 script. The publisher blocks activating an older edition over the current one. A protected correction to the dated reader and a live retest in both modes remain open. [Track timings and evidence](combined.json)
+
 ### December 21 follow-up on the December 16 Sources directory
 
 In [Sources](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/sources/) all **22 of 22** new publishers now have a verified desktop new-tab test. The final 15 kept all 68 entries open. Seven previously inaccessible destinations loaded in Chrome. The [combined evidence](combined.json) preserves prior HTTP errors and individual destinations. The December 15 scan remains unchanged. Mobile verification, remaining companion tests and historical corrections are still open.
