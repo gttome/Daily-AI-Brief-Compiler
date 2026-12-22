@@ -50,3 +50,11 @@ A same-day TheCircle.ai direct MP4 for the EIM1 event exposed an exact signed du
 ## Continuous-improvement check
 
 The prior edition's recurring miss was native video qualification after retiring a zero-advancement YouTube route. This recovery applied the prescribed smallest correction: no retired-route replay, immediate publisher-native rotation, signed duration preservation, and expanded Watchlist source families. The change improved discovery from zero to one advancing native candidate, but did not improve the protected outcome: passing pool remains 0/3 and reserves remain 0/2. Result is `not_met` for this cycle; keep the correction and broaden underrepresented publisher-native discovery next cycle without weakening gates.
+
+### Independent research-video probe
+
+Transluce AI's December 15 independent report exposed a direct publisher MP4 at `https://transluce.org/figures/barriers/diagrams/Evaluation.mp4`. Signed-out playback loaded at 1920×1084, readyState 4, unmuted, and advanced to 2.5397 seconds. Its exact signed duration is preserved as 70.166667 seconds. It is an illustrative research diagram, not a 3–20 minute program, so it was rejected below the 180-second protected minimum. This raises advancing native discovery to two candidates but leaves protected passes at 0, primary slots at 0 and reserves at 0.
+
+## Final recovery handoff
+
+A private automation lookup returned no accessible Production Monitor or Recovery Guard record, so no continuing worker identity or in-progress run could be verified and no duplicate run was started. The current lease owner is this inline recovery. The exact recovery state is saved in the continuation and operations checkpoint; the lease is released at handoff. The live Sites reader was rechecked in the supported browser and still presents the December 21 edition. No selection lock, image dispatch or public activation occurred.
