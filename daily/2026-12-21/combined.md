@@ -62,6 +62,16 @@ The monitor applied recovery/video-policy.md and ran recovery/dec21-preflight.mj
 
 ## Reader checks
 
+### December 22 · 3:15 p.m. Central inspection
+
+**The [December 22 transition trial](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/84d20db0c2e26d6732aec46d4aa4a5bae51e4318/consolidation/v1/2026-12-22/result.json) failed.** The December 20–22 streak is 0/3. The approved validator returned HOLD after saved readback. All three monitor windows have dated observations. Production required earlier owner assistance and both backups intervened. Comparison, publisher playback and report acceptance remain incomplete. All eight tasks stay enabled.
+
+**The final release is unchanged.** All 49 HTTP checks matched the served revision and expected SHA-256 hashes, including the six December 22 images. No new repair, image generation, activation or manual intervention occurred. The 45 feature results remain 11 passed, 28 partial and 6 unverified. Earlier playback evidence applies to unchanged files. This inspection added no playback claims.
+
+**Video and Watchlist verification.** Applied [recovery/video-policy.md](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/e14d5925aa5b23b8c91f0dc72c039cc1b237f08d/recovery/video-policy.md) and ran [recovery/dec21-preflight.mjs](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/e14d5925aa5b23b8c91f0dc72c039cc1b237f08d/recovery/dec21-preflight.mjs) five times across the two editions. All runs finished. December 22 has one proven reserve against a target of two. Both public duration labels agree with measured lengths within one second. All 64 active topics carried forward. No topics were added, updated or dropped. The eight refreshed timestamps belong to the prior rotation. Review the eight missed assignments alongside the next unlocked rotation and qualify a second non-news reserve before lock. The [December 21 verification record](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/0e93cc05b5c3b9388750d184329fdd98e6d94707/daily/2026-12-20/dec21-verification.json) includes the earlier expansion, recovery and saved AAR readback.
+
+**Storage and recovery.** All 34 grants reconciled with 977 distinct published objects totaling 421,779,324 bytes. A further 78,052,536 authorized bytes have no current reference and their storage is unconfirmed. The private archive contained nine linked receipts. The final snapshot hash, 43 retained pack sizes and 1,205 media paths matched. No new version required upload. Actual provider headroom remains unknown.
+
 ### December 22 · 2:20 p.m. Central
 
 **Both end commands passed 40 isolated cases.** I tested “End brief” and “End edition” in Short and Full across ten playback states. Both stopped the simulated player, dismissed prompts and cleared timers. A second command had no effect. The test used the public reader’s command handlers with simulated inputs. Microphone recognition and live voice cleanup remain unverified.
