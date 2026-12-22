@@ -2893,8 +2893,8 @@
         "report_path": "daily/2026-12-21/combined.json",
         "feature_totals": {
           "pass": 11,
-          "partial": 24,
-          "unverified": 10,
+          "partial": 27,
+          "unverified": 7,
           "blocked": 0,
           "fail": 0,
           "total": 45
@@ -2940,7 +2940,7 @@
             "n": 7,
             "feature": "Zoom and previews",
             "status": "partial",
-            "observed": "Six original links and preview metadata present. Both-layout focus and dismissal need a complete retest."
+            "observed": "10:23:31–50 UTC Dec 22, live desktop Chrome. All six diagrams opened by Enter. PNGs 3–6 initially reported zero width before decode. After waiting for decode all six measured 1200 × 630 and matched the original link, preview source and approved digest in reading order (c4259a67, 7769f610, ce549173, 73e3cdab, bfe560cb, 19934287). Escape dismissed each dialog and returned focus to its own trigger. Mobile focus and return still untested."
           },
           {
             "n": 8,
@@ -2964,13 +2964,13 @@
             "n": 11,
             "feature": "Emerging Watchlist",
             "status": "pass",
-            "observed": "Prior and current 82 topic IDs match. Evidence refreshed, 64 active unchanged. Discovery quality remains partial."
+            "observed": "All 82 IDs retained. Live Chrome at 10:26:35 UTC confirmed 0 new, 2 updated and 62 carried on Dec 21 and 0 new, 0 updated and 64 carried on Dec 22. No dropped active IDs. Discovery remains partial."
           },
           {
             "n": 12,
             "feature": "Continue Learning",
             "status": "partial",
-            "observed": "Six exercises and Leanpub links. Destination access and exact chapter scope require review."
+            "observed": "Dec 22 by 10:29:47 UTC. Six distinct exercises with outputs. All six disclosed chapter access requires the book. Four distinct Leanpub destinations opened by keyboard in new tabs. H1 and George Tome attribution matched Reliable Generative AI (1, 5), Learning Ecosystem (2), Prompt Engineering Guide (3) and Context Engineering (4, 6). Chapter scope unverified."
           },
           {
             "n": 13,
@@ -2982,7 +2982,7 @@
             "n": 14,
             "feature": "Takeaways and navigation",
             "status": "partial",
-            "observed": "Ten keyboard jumps resolved. Duplicate general anchor before the correct heading. Verify return focus after protected template repair."
+            "observed": "10:21:42–10:22:43 UTC Dec 22. All ten fragment URLs reached in earlier checks. The source duplicates general. After rendering there were no duplicate IDs. The video index targets #general and sharing targets #story-7. A wait for the share fragment from the index timed out. Initial keyboard jumps while scrolling left targets off screen. Enter from the stationary index reached the correct video heading at y=178.625 in a 936px viewport. Return focus and moving-page behavior remain open."
           },
           {
             "n": 15,
@@ -3018,13 +3018,13 @@
             "n": 20,
             "feature": "In Practice",
             "status": "partial",
-            "observed": "Six measured tracks in both manifests. Short delegation exercise advanced. Remaining journeys outstanding."
+            "observed": "Six measured tracks in both manifests. Short delegation exercise advanced. Funding In Practice measured 150.763 seconds against 2:31. It ended naturally at 10:33:28.717 UTC on Dec 22 after a reload and Resume, without seeking. Other journeys remain open."
           },
           {
             "n": 21,
             "feature": "Choice menus",
-            "status": "unverified",
-            "observed": "Natural final-choice behavior needs end-to-end observation."
+            "status": "partial",
+            "observed": "At 10:33:28.717 UTC after the funding exercise only Podcast (3:44) and Next remained available. Read article disabled, Grant Thornton link present. The 3.936122 s prompt finished. Automatic advance after exhausting all choices untested."
           },
           {
             "n": 22,
@@ -3036,13 +3036,13 @@
             "n": 23,
             "feature": "Stop and Continue",
             "status": "partial",
-            "observed": "Keyboard Pause and Continue succeeded. Acoustic overlap and exact offset unmeasured."
+            "observed": "Dec 22 10:32 UTC desktop Chrome, funding decision exercise, Short. Keyboard Pause held at 7.048340 s from 10:32:02.919 to 10:32:06.428. Continue advanced to 7.153042 then 12.808848. One player sampled. Acoustic overlap untested."
           },
           {
             "n": 24,
             "feature": "Next and transitions",
-            "status": "unverified",
-            "observed": "Next and automatic transitions need uninterrupted browser observation."
+            "status": "partial",
+            "observed": "At 10:33:32–37 UTC Next at 1× announced the deadline story. Short 78796ef57bc8eb79f4d7998f.mp3 reached 2.083494 of 25.770667 s. End edition stopped playback at zero and restored the idle first chapter. Automatic transitions remain open."
           },
           {
             "n": 25,
@@ -3060,31 +3060,31 @@
             "n": 27,
             "feature": "Speed and chapter menu",
             "status": "partial",
-            "observed": "Observed chapter and five speed choices. Only 1× sampled."
+            "observed": "Dec 22 live Short reader at 10:31:55–10:32:33 UTC. Funding story selected. At 1.5× the timer showed 1:40 remaining at 1.992 of 150.763 seconds, then 0:56 at 40.130 seconds at 2×. 1×, 1.5× and 2× sampled. 0.85×, 1.25× and all chapter jumps remain untested as a set."
           },
           {
             "n": 28,
             "feature": "Read Along",
             "status": "partial",
-            "observed": "Read along control present. Highlight and auto-scroll unverified."
+            "observed": "Funding In Practice in Short, 10:33 UTC. Read along countdown fell from 0:29 to 0:05 at 2×. The progress bar was labeled Source article playback progress while the choice region correctly identified In Practice. Review this generic label during the protected accessibility correction. Highlighting and auto-scroll unverified."
           },
           {
             "n": 29,
             "feature": "Streaming and seeking",
             "status": "partial",
-            "observed": "Final worker verified 119 MP3 and range checks. Interactive seek and cache behavior unverified."
+            "observed": "Dec 22 10:27:40–51 UTC. Midpoint byte ranges for six podcasts and six In Practice files returned HTTP 206, exactly 1,024 bytes, matching Content-Range and grant size. All twelve had public, max-age=31536000, immutable. No restricted narration requested. Interactive seeking untested. Earlier worker verified 119 MP3s."
           },
           {
             "n": 30,
             "feature": "Resume and preferences",
-            "status": "unverified",
-            "observed": "No cross-reload persistence test on this revision."
+            "status": "partial",
+            "observed": "Dec 22 10:32:10–23 UTC. Reload at 12.808848 s on In Practice for the funding story retained 1.5× and offered Resume. The first chapter file appeared at zero immediately on Resume. Within 4.1 s the correct b6922520e7598b8fb3ff7757.mp3 was at 18.582304 s and advanced to 25.689395 s. Consistent with position recovery. No exact first audible sample or cross-device claim."
           },
           {
             "n": 31,
             "feature": "Help and setup",
             "status": "partial",
-            "observed": "Help and microphone controls visible. Denied permission and setup paths untested."
+            "observed": "Dec 22 10:26:42–51 UTC cloud Chrome desktop. Keyboard opened Reader help and Microphone setup. Guidance covered model download, local recognition, fallback, meter and input selection, both end commands. Close restored trigger focus. No microphone permission or voice tests."
           },
           {
             "n": 32,
@@ -3150,7 +3150,7 @@
             "n": 42,
             "feature": "Accessibility",
             "status": "partial",
-            "observed": "Keyboard navigation passed. Duplicate anchor ID needs correction. Full contrast and focus audit pending."
+            "observed": "Dec 22 10:22–10:27 UTC. Live IDs unique after script execution despite repeated general ID in source. All six image dialogs and help restored focus. Keyboard scroll timing, phone, contrast and screen reader audit remain open."
           },
           {
             "n": 43,
@@ -3198,7 +3198,7 @@
           },
           {
             "rank": 7,
-            "action": "Remove the duplicate general anchor through a protected template change. Retain all ten keyboard destinations."
+            "action": "Give the source heading a unique ID while retaining the working index and sharing fragments. Retest all ten keyboard destinations after scrolling settles."
           },
           {
             "rank": 8,
@@ -3222,11 +3222,11 @@
           "P0 video recovery": "The first probe began at 04:22:53. Run 50971476522 recorded a blocked pool despite a successful workflow. One passed, agent memory returned 403 and the game development player stayed at zero. The revised request preserved the passing slot and changed two entries. Run 50972500252 passed 3/3 at 04:31:21, 8m 28s after initial dispatch. One of two pools failed, with two failed checks out of six. The archive excluded no entries across 96 editions and 192 programs. NVIDIA at 220.053 s was the only reserve. The original missing pair delayed selection. Manual recovery remains a process failure. Unassisted streak 0/3.",
           "Signed-out playback": "TheCircle.ai and OpenAI are dated December 21. On the permanent routes, Chrome showed TheCircle advancing from 2.660 to 7.272 s at 06:34:03–08 UTC and muted OpenAI from 4.263 to 11.788 s at 06:34:17–25 UTC. Both decoded at 1920 px wide with no player error. The approved durations of 290.071 and 252.252 s matched 4:50 and 4:12 on home, latest, dated and permanent pages. The two podcast labels were 10:16 and 5:22.",
           "Watchlist": "Nine leads from nine families included seven outside the current set. The education study lacked precise timing and corroboration. The UK local-government evaluation was pending. All 82 topic IDs persisted, with only evidence fields changing. Of 64 active topics, 0 were new, 0 updated, 64 carried and 0 dropped. December 3 was the last addition, 18 days before the prior final and 19 days before this edition. Evidence remains insufficient to claim the discovery problem is solved.",
-          "Reader checks": "Chrome keyboard navigation reached all ten fragments after waiting for each URL. Three immediate reads had returned early. Two general IDs point to the same video area. Remove the redundant anchor in the protected template and retest. For delegated scope, Short In Practice resumed after Pause and Continue and decreased from 2:21 to 2:16 remaining. Full podcast decreased from 3:28 to 3:24. End edition returned the idle control. No physical microphone, screen reader or phone claim. Each of 12 public companion files in the offline restore matched the final media digest and both versions. FFprobe durations agree within one second. No restricted audio sampled.",
+          "Reader checks": "Chrome keyboard navigation reached all ten fragments after waiting for each URL. Three immediate reads had returned early. The source repeats the general ID. The live reader assigns a separate heading ID. Both anchors address the same video area. See check 14. For delegated scope, Short In Practice resumed after Pause and Continue and decreased from 2:21 to 2:16 remaining. Full podcast decreased from 3:28 to 3:24. End edition returned the idle control. No physical microphone, screen reader or phone claim. Each of 12 public companion files in the offline restore matched the final media digest and both versions. FFprobe durations agree within one second. No restricted audio sampled.",
           "Image review": "Six accepted first exports. Seven R2 checks including the sheet matched in a clean checkout. Rechecked 24 capture hashes and paired views at emulated 320 and 1440 widths. Final worker evidence includes 14 route captures, 119 audio and range checks and 17 preserved October 8 objects. Track and illustration references appear in the companion evidence below.",
           "Storage and private recovery": "34 grants checked. The map contains 1,205 routes for 977 distinct objects using 421,779,324 bytes, up 53,370,045 bytes. Deduplication saved 19,594,712 bytes. Authorized unreferenced assets total 78,052,536 bytes. No deletion. At this increment another 90 days would add 4,803,304,050 bytes. GitHub reported 1,723,410 KiB with zero unexpected Git files. Actual bucket usage and remaining Drive and R2 capacity are unknown. No free-tier runway claim.",
           "Offline restore": "Under the exclusive vault lease the monitor verified the predecessor, downloaded and hashed 41 reused packs and two new packs, then read back the 571,855-byte snapshot. The new packs added 53,264,662 bytes. All 43 packs total 1,249,942,686 bytes. A full offline restore verified 4,770 paths, 4,129 objects and 977 external aliases. The private marker was read back and matched. Owner-only inventory contains nine verified markers and 68 files. External publishers and live services are outside this restore.",
-          "Reporting repairs and open work": "Recovered 11 December 16 observations and three December 21 sections lost in regeneration. Both combined reports and the December 21 verification log were read back. December 16 has 12/24 natural endings verified. Historical Go metadata, n8n transition, small controls and mobile checks remain open. Private comparison remains partial. December 19–21 did not qualify for retirement. December 22 remains ineligible pending formal assessment after 15:00 Central. No tasks changed. Editorial minutes and Work utilization are unknown."
+          "Reporting repairs and open work": "Recovered 11 December 16 observations and three December 21 sections lost in regeneration. Both combined reports and the December 21 verification log were read back. The [December 16 review](../2026-12-15/combined.md) tracks subsequent natural endings beyond the original 12/24. Historical Go metadata, n8n transition, small controls and mobile checks remain open. The [rights fallback](../../consolidation/v1/2026-12-22/fallback-rights.json) intervened at 03:44 Central after an incomplete comparison. No complete permission evidence emerged. This separate comparison intervention did not change publication. The monitor verified the saved report and avoided duplicate work. December 19–21 did not qualify for retirement. December 22 remains ineligible pending formal assessment after 15:00 Central. No tasks changed. Editorial minutes and Work utilization are unknown."
         },
         "story_evidence": [
           {
@@ -3536,7 +3536,7 @@
           "Run 50979083049": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/50979083049",
           "Run 50985540919": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/50985540919"
         },
-        "intervention": "Earlier Guard and owner rescue. This run restored missing report evidence and completed the offline archive. No production replay.",
+        "intervention": "Earlier Guard and owner rescue. This run restored missing report evidence and completed the offline archive. No production replay. The comparison fallback intervened separately at 03:44 Central. No additional production intervention.",
         "first_three_streak": 0,
         "trial": "TRIAL",
         "usage_percent": null,
