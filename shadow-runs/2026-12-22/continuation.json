@@ -2,13 +2,13 @@
   "schema_version": "daily-compiler-continuation-v2",
   "edition_date": "2026-12-22",
   "cycle_date": "2026-12-21",
-  "saved_at_utc": "2026-12-22T01:55:00Z",
-  "elapsed_minute": 13,
-  "reason": "Inline recovery exhausted the available free publisher-native route set before lock; exact blocker and verified live state handed off without waiting for CI.",
+  "saved_at_utc": "2026-12-22T02:05:22.963Z",
+  "elapsed_minute": 18,
+  "reason": "Monitor resumed the released handoff. All registered video directories attempted. One new native program advanced, but two distinct qualified publishers and the two non-news reserves are still missing.",
   "protected_main": "7bdf37b7c07b0abe214e97bc23651d11896255c2",
   "shadow_branch": "shadow/2026-12-22",
-  "shadow_sha_before_continuation": "a1bbbe52b15591028ba42a60af401243c7f6bb24",
-  "owner": "daily-compiler-recovery:inline:2026-12-22T01:42:00Z",
+  "shadow_sha_before_continuation": "6470d48e133f8da610a34b8b5e48f9eca213b960",
+  "owner": "monitor-resume-2026-12-22T01:56:02.110Z-ghfqlmgbe2",
   "lease_path": "recovery/leases/2026-12-22-production.json",
   "live_entry": {
     "edition": "2026-12-21",
@@ -41,7 +41,10 @@
     "review_preflight_required_before_lock": true,
     "review_path": "shadow-runs/2026-12-22/editorial/dec21-preflight-review.json",
     "review_exit_code": 0,
-    "review_completed_before_lock": true
+    "review_completed_before_lock": true,
+    "monitor_review_utc": "2026-12-22T02:04:08Z",
+    "monitor_review_exit_code": 0,
+    "final_review_pending": true
   },
   "selection": {
     "locked": false,
@@ -49,9 +52,10 @@
   },
   "pending_actions": [
     "Resume only after acquiring the production lease; re-check live reader and current protected main.",
-    "Continue free publisher-native discovery without retrying retired YouTube routes.",
+    "Inspect genuinely new independent native alternatives. Check the original date and playback for the Salesforce setup agent talk, or qualify another publisher. Do not replay failed watch/embed URLs or 14 excluded clips. No preseal until six real reviews, three independent publishers and a separate reserve are supported.",
     "Qualify two publisher-diverse 3–20 minute primary programs plus two distinct non-news reserves with exact dates, preserved signed durations and full signed-out AV PASS.",
     "Run the review preflight again against the final review immediately before any selection lock.",
+    "Finish outstanding article, podcast, Watchlist ID comparison and editorial evidence. Preserve the 30 exact ranking-bound searches. Complete dispositions and validate the saved sweep with the actual selection lock.",
     "Only after every protected editorial gate passes, validate and dispatch the immutable six-story image job.",
     "Do not activate publicly before six approved images; verify Sites revision and actual live bytes after publication."
   ],
@@ -59,9 +63,10 @@
     {
       "code": "VIDEO_POOL_INCOMPLETE",
       "first_actionable_error": "No two publisher-diverse 3–20 minute programs and no two non-news reserves have full signed-out AV PASS. The 305.322-second native fallback lacks full-program AV inspection and repeats a prior-edition AI-voiced secondary publisher; the independent Transluce MP4 is only 70.166667 seconds.",
-      "attempted_repairs": "Retired YouTube routes immediately; tested independent native Vimeo/direct MP4 routes; preserved exact signed durations; expanded Watchlist source families; recorded all 30 format searches.",
+      "attempted_repairs": "Retired YouTube routes immediately; tested independent native Vimeo/direct MP4 routes; preserved exact signed durations; expanded Watchlist source families; recorded all 30 format searches. Verified 30 exact queries, recorded 91 source attempts, 14 native duration exclusions and signed-out 290.071 s program sample after transcript review.",
       "reader_impact": "None; the live Sites reader still presents the verified December 21 edition.",
-      "lock_allowed": false
+      "lock_allowed": false,
+      "remaining": "Three advancing discovery samples across two families. One is only 70.166667 s. Both longer samples are from TheCircle.ai, which ran the previous day. Neither supplies an independent second publisher or two non-news reserves. No protected approval."
     }
   ],
   "workflow_id": null,
@@ -78,28 +83,37 @@
       "result": "30 of 30 exact ranking-bound searches recorded"
     },
     {
+      "path": "shadow-runs/2026-12-22/editorial/video-source-sweep.json",
+      "commit_sha": "3df8babb48cd4c61f384c6076d05cbc7892e3ace",
+      "result": "91 unique attempts, 48 access limits. Validate against actual selection timestamp before seal."
+    },
+    {
       "path": "shadow-runs/2026-12-22/editorial/video-route-recovery.json",
-      "commit_sha": "22fd8fe81a3dd26bf5ee557f6d653c5120dd9aa9",
-      "result": "2 advancing native probes; 0 protected PASS; signed durations 305.322s and 70.166667s preserved"
+      "commit_sha": "b9bb4e8b24b5aaed8c71ec4cacf691e99c70bf76",
+      "result": "Three advancing discovery samples. Two from same publisher and one underlength. No approvals."
     },
     {
       "path": "shadow-runs/2026-12-22/aar.md",
-      "commit_sha": "a1bbbe52b15591028ba42a60af401243c7f6bb24",
-      "result": "policy, both preflights, Watchlist expansion, 30 searches, route rotations and blocker logged"
+      "commit_sha": "6470d48e133f8da610a34b8b5e48f9eca213b960",
+      "result": "Policy, preflights, original fallback and monitor repair recorded."
     }
   ],
   "automation_handoff": {
     "lookup_at_utc": "2026-12-22T01:54:03Z",
-    "production_monitor": "unavailable_in_current_context",
+    "production_monitor": "resumed_existing_checkpoint",
     "recovery_guard": "unavailable_in_current_context",
     "continuing_worker_verified": false,
     "duplicate_run_started": false,
-    "waited_for_ci": false
+    "waited_for_ci": false,
+    "monitor_resume_utc": "2026-12-22T01:56:09.575Z",
+    "recursive_dispatch": false
   },
   "live_recheck": {
-    "at_utc": "2026-12-22T01:53:50Z",
+    "at_utc": "2026-12-22T02:05:05Z",
     "edition": "2026-12-21",
-    "method": "supported signed-out browser",
-    "result": "reader rendered current protected edition"
+    "method": "Signed-out Sites source GET",
+    "result": "FINAL_UNCHANGED",
+    "revision": "a6d70dd12bb70a1343126b63a467b636d4816be9",
+    "sha256": "fac7a3c57d38dd0ed6ace5902cb9fb8716442f3883f4fe09922b6e099fd6190f"
   }
 }
