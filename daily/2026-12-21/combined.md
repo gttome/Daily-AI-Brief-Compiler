@@ -62,6 +62,14 @@ The monitor applied recovery/video-policy.md and ran recovery/dec21-preflight.mj
 
 ## Reader checks
 
+### December 22 · 2:20 p.m. Central
+
+**Both end commands passed 40 isolated cases.** I tested “End brief” and “End edition” in Short and Full across ten playback states. Both stopped the simulated player, dismissed prompts and cleared timers. A second command had no effect. The test used the public reader’s command handlers with simulated inputs. Microphone recognition and live voice cleanup remain unverified.
+
+**Video and Watchlist.** Applied `recovery/video-policy.md` and ran `recovery/dec21-preflight.mjs` five times against dated inputs. All exited zero. [December 21 verification and AAR readback](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/90a3e3cafc2fc5c5118556f8fee69e96e088090f/daily/2026-12-20/dec21-verification.json). The December 22 pool still needs a second independent reserve. No new or updated topics, 64 carried and zero dropped. Recover eight missed reviews in the next unlocked cycle.
+
+**Delivery.** All 49 responses matched the final revision and expected hashes. The snapshot hash, nine archive receipts, eight predecessor links and 34 grants matched. No new intervention, replay or upload. Free capacity remains unknown.
+
 ### December 22 · 1:15 p.m. Central inspection
 
 **The diagram buttons are too short on the delegated scope story.** Enlarge measured 40.89 CSS pixels high and Close measured 35. The minimum is 44. The correct 1200 × 630 image opened with Enter and Escape restored focus. All six December 16 permanent stories reproduced both size failures. [PR #619](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/619) sets the minimum for all four viewer controls on future renders. The monitor made this source repair without new owner intervention. [PR validation](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51148439502) and [merged main validation](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51148787656) passed the isolated Chrome test at 320, 390, 768 and 1440 CSS pixels, including keyboard focus and scrolling space. At 2026-12-22T19:27:38.775Z all seven live page hashes still matched the original release. Retest the public controls after an authorized Sites render. The protected publisher rejects stale editions and the historical Pages workflow is retired.
