@@ -106,3 +106,9 @@ Storage and grants unchanged. 1,040 published routes, 851 objects, 368,409,279 b
 8. Compare Watchlist aliases and corroboration across the expanded source families.
 9. Check temporary disk headroom before downloading evidence and keep provider capacity separate.
 10. Reconcile scheduler start and checkpoint times with original execution evidence before assessing autonomy.
+## 20:55 CT Guard bounded video action
+
+The Guard re-read and applied `recovery/video-policy.md` blob `17a753c6ad67a084a7f6b0067afacad11faefaee` and reran the start logic from `recovery/dec21-preflight.mjs` blob `54ceeb288c0277115fdd86918873797379e690cf` against the final December 21 Watchlist blob `6b8780dd91e976d31401411253fa6ef573ad0d19`. The result remained 64 active topics, last new identity December 3, an 18-day drought, and the education plus public-services lanes with the required two-unused-family expansion. Existing expanded Watchlist evidence remains truthful at zero qualified new and zero materially updated items; no item was forced.
+
+With Primary and Monitor finished and the production lease expired, the Guard claimed the production lease and performed one bounded qualification of the saved Salesforce+ Setup Agent lead. The public publisher page exposed the exact program title, speakers and description but opened a “Start watching on Salesforce+” account dialog before playback. The page did not expose an exact original publication date. No media was played and the prior listing duration was not credited. The Salesforce+ route is retired for this cycle as `login` plus unresolved date. No retry, sign-in, protected request, selection lock, image dispatch or public activation occurred. Protected passes remain 0/3 and non-news reserves 0/2. The next eligible owner must use a different independent non-news publisher-native program and rerun the review preflight before any selection lock.
+
