@@ -5,6 +5,12 @@
 **Edition:** December 16, 2026 · **Production evening:** 2026-12-15 · **Timezone:** America/Chicago
 **Primary public reader:** [Open 2026-12-16 Brief](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/) · **Repository:** [Daily-AI-Brief-Compiler](https://github.com/gttome/Daily-AI-Brief-Compiler)
 
+### December 22 playback check · 5:28 a.m. Central
+
+**21 of 24** companion endings verified without seeking. The openpilot podcast measured 602.20 seconds against a 10:02 preview. Both lengths remembered completion after reload and played the correct Lyria narration on Next. Both stopped at zero. The Go podcasts and browser-agent Full podcast remain.
+
+All 22 publisher searches matched the expanded Top 10 list on desktop. Status and role counts matched. UCL, CGIAR and OSWorld opened successfully in Chrome after earlier HTTP limitations. Phone verification remains open. The historical reader still waits after both choices because it calls the menu even when there are no choices left. The current reader has a different handler. A protected Sites correction for December 16 is still needed. [Detailed timings and remaining checks](combined.json)
+
 ### December 22 playback check · 4:31 a.m. Central
 
 **19 of 24** companion endings verified without seeking. Five podcast tests remain. Lyria measured 560.848 seconds against the 9:21 preview in both modes. Resume restored In Practice and Next at 2× after reload. Next at 1× played Go in the selected mode. End edition stopped both tests. The separate n8n, Go metadata and target size issues remain open. [Detailed timings and remaining checks](combined.json)
