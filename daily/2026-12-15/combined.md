@@ -5,6 +5,10 @@
 **Edition:** December 16, 2026 · **Production evening:** 2026-12-15 · **Timezone:** America/Chicago
 **Primary public reader:** [Open 2026-12-16 Brief](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/) · **Repository:** [Daily-AI-Brief-Compiler](https://github.com/gttome/Daily-AI-Brief-Compiler)
 
+### December 22 · 2:20 p.m. Central
+
+**Both end commands passed 40 isolated cases.** I tested “End brief” and “End edition” in Short and Full across ten playback states. Both stopped the simulated player, dismissed prompts and cleared timers. A second command had no effect. The test used the public reader’s command handlers with simulated inputs. Microphone recognition and live voice cleanup remain unverified.
+
 ### December 22 · 1:22 p.m. Central
 
 **All six permanent story diagrams opened at 1200 × 630.** The inline and enlarged images used the same approved keys. Enter moved focus to the scrollable image and Escape restored it on all six pages in desktop Chrome.
