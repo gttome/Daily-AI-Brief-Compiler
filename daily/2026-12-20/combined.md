@@ -1,102 +1,18 @@
-**🟦 PUBLISHED · VERIFICATION PARTIAL**
-**TOP 10 PARTIAL** · **🟦 COMPILER STAGED · FINAL BYTES VERIFIED** · **🟦 IMAGES 6/6 RELEASED** · **🟪 VISUAL QA 24/24 PASS**
+**🟨 RELEASE PARTIAL**
+**TOP 10 PARTIAL** · **🟨 COMPILER UNVERIFIED** · **🟦 IMAGES 6/6 RELEASED** · **🟪 VISUAL QA 24/24 PASS**
 
 # Daily AI Brief — Unified Production After-Action Report
 **Edition:** December 21, 2026 · **Production evening:** 2026-12-20 · **Timezone:** America/Chicago
 **Primary public reader:** [Open 2026-12-21 Brief](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-21/) · **Repository:** [Daily-AI-Brief-Compiler](https://github.com/gttome/Daily-AI-Brief-Compiler)
 
 > **IMPORTANT — VERIFIED PRODUCTION RESULT**
-> **Publication verified. Reader testing remains partial.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **RECEIPTS_OBSERVED**. The compiler staged the reader. The final selector and public bytes have been verified. Image release: **RELEASED_VERIFIED**. Direct 24-context visual quality: **24/24 PASS**. Autonomous completion: **FAIL_OWNER_RECOVERY**. Missing evidence must not be promoted to a success claim.
+> **Executive release result: PARTIAL.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **RECEIPTS_OBSERVED**. Compiler public status: **NOT VERIFIED**. Image release: **RELEASED_VERIFIED**. Direct 24-context visual quality: **24/24 PASS**. Autonomous completion: **FAIL_OWNER_RECOVERY**. Missing evidence must not be promoted to a success claim.
 
-**🕒 Production stage durations:** **Top 10 40m 41s** · **Seal to staging 25m 30s** · **Premium Images 22m 14s** (evidence-bounded elapsed times; the start/end events differ).
-
-## Video and Watchlist verification
-
-**December 21, 6:47 p.m. Central follow-up**
-
-The final [December 21 reader](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-21/) matched all 16 sampled routes and six image hashes. Both video labels matched the protected durations. The four earlier live playback checks apply to unchanged files. Watchlist changes remain zero new, two updated and 62 carried. All 851 published objects had grants. The private snapshot matched its predecessor and all 41 existing packs were present. Available capacity remains unknown. No new intervention was required. Earlier owner-directed recovery and Guard assistance remain on record.
-
-I applied the [video policy](../../recovery/video-policy.md) and ran the [preflight](../../recovery/dec21-preflight.mjs) with and without review data for both dates. The [December 22 handoff](../../signals/ai-topic-top10/2026-12-21.aar.json) has ten provisional ranks and nine Watchlist leads. The prior seven final requests contain 16 distinct video URLs. Fourteen already appeared in the reader and the other two cannot fill non-news reserves. The compiler still needs independent native programs and fresh protected playback checks.
-
-**December 21, 5:15 p.m. Central inspection · Audio revision check**
-
-All 24 Short and Full companion references matched the December 21 media map. All 16 sampled live responses matched the expected revision and SHA-256, including the six images. The current video policy and both Node preflights were checked again. The playback evidence remains valid on unchanged routes. Independent video reserves and Watchlist corroboration remain incomplete. The private archive reconciled. Available provider capacity remains unknown. No further publication intervention was needed.
-
-The December 22 discovery preflight identified an 18-day gap and selected education and public services. The existing Top 10 owner was working at inspection. The [December 16 AAR](../2026-12-15/combined.json) tracks a separate historical audio revision defect.
-
-**December 21, 4:28–4:35 p.m. Central · 15 passed, 23 partial and 7 unverified out of 45**
-
-[Live edition](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-21/) · [Final selector](https://github.com/gttome/Daily-AI-Brief-Compiler/commit/82ce200dcb28656b88f99a28384c03a0f82fcacf) · [Itemized checks](combined.json)
-
-Both Node preflights exited successfully under the current video policy. All 16 sampled public routes matched the release revision and expected hashes, including six images. The four prior live playback checks still apply. Reserve coverage and independent Watchlist corroboration remain partial. The Watchlist has 0 new topics, 2 updates, 62 carried and 0 dropped. Earlier owner direction and backup interventions still count. This inspection required no production repair.
-
-| Live desktop check | Result |
-|---|---|
-| Seeking | Native keyboard seeks moved Short from 13.003 to 13.285 seconds and Full from 14.053 to 14.436 seconds. Both continued playing. |
-| Resume | Both modes restored chapter, file, speed and position after reload. One early pointer activation left the player idle. Keyboard activation succeeded. Retest early activation in isolation. |
-| Sharing | All 30 links across six story menus encoded the correct permanent URL. No message was sent. |
-| Calendar | Apple and Outlook downloads agreed on event identity and 30 daily reminders at 9 a.m. local time. Google specified Chicago. No import or device alert was tested. |
-
-The private predecessor, snapshot and 41 existing pack references reconciled. No missing revision was identified. Available provider capacity remains unknown. Earlier results below reflect their respective inspection times.
-
-**December 21, 3:15 p.m. Central inspection · Trial failed · Streak 0/3**
-
-[Live Brief](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-21/) · [Final selector](https://github.com/gttome/Daily-AI-Brief-Compiler/commit/82ce200dcb28656b88f99a28384c03a0f82fcacf) · [45 itemized outcomes](combined.json) · [Transition assessment](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/consolidation/v1/2026-12-21/result.json)
-
-All 25 public responses matched the final revision and hashes, including the six approved images, six stories, Top 10, both video pages and both podcast pages. The previous signed-out playback checks still apply to the same four video paths. This check added desktop audio and archive tests. **12 passed, 23 partial, 10 unverified out of 45.** Earlier summaries below describe their original inspection times.
-
-| Test | Live result |
-|---|---|
-| Pause and Continue | One audio element paused at 6.560 s and resumed to 8.532 s on the same file. |
-| Speed and chapters | All five speeds worked. Jumps to Agent Skills, the Top 10 and Full article one selected distinct tracks. |
-| Archive | The date filter returned ten items. Searching for fidelity returned the correct article. Complete editions opened December 21. |
-| Ranking | Short playback progressed automatically from rank 1 to 10. Rank 5 fell between samples. Full continuity remains open. |
-| Other controls | End edition stopped playback. Escape restored focus after Help. Read along toggled. Voice, permission denial and synchronized highlighting remain open. |
-
-The video policy and both Node preflights were applied again. Playback and Watchlist rendering passed. Early video reserves and Watchlist research remain partial. There were **0 new, 2 updated, 62 carried and 0 dropped**. The 18-day gap continues. The private archive matched the predecessor and final snapshot, with all 41 packs present. Provider headroom remains unknown.
-
-Both backup tasks intervened, George directed recovery and the private comparison remains incomplete. All three inspection windows were documented. All eight tasks stay enabled. No further production change or redeployment was needed.
-
-**December 21, 2:15–2:25 p.m. Central follow-up** · [Final reader](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-21/) · [Itemized evidence](combined.json)
-
-All 16 public requests returned HTTP 200 and matched the final revision, including six approved images. The earlier access gap cleared. Desktop Chrome showed both public players advancing from both entry points. The updated 45 checks comprise **9 passed, 20 partial and 16 unverified**. Earlier figures below describe their original inspection times.
-
-I applied the [video policy](../../recovery/video-policy.md) and [verification procedure](../../recovery/dec21-verification.md) and ran the [preflight](../../recovery/dec21-preflight.mjs) twice in Node. Both runs exited successfully. The 17-day gap entering the cycle reached 18 days. The expansion produced 14 leads across 14 families, nine outside the usual cluster. Independent evidence remains incomplete. The Guard intervened and George requested recovery. No further production changes were needed during this retest.
-
-The predecessor and active snapshot matched. All 41 referenced packs were present with matching sizes. Prior pack verification was reused. Current provider headroom remains unknown.
-
-**December 21, 1:30–1:33 p.m. Central.** The web tool could not access any of the 16 sampled URLs. The browser was unavailable. Sites reported an active project, but this check could not confirm the served revision, signed-out video playback or Watchlist controls. The earlier successful HTTP checks remain historical evidence. I applied the video policy and ran the preflight twice in hosted JavaScript with pinned inputs in memory. Both the previous edition and the reviewed input produced the expected results. The review still flags native player coverage and non-news reserves. The final selector, six approved image hashes in the release records, private predecessor receipt and snapshot checksum agreed. No new intervention or publication change. Repeat the public checks when access returns.
-
-**December 21, 2026, 1:44 a.m. Central.** [Final selector](https://github.com/gttome/Daily-AI-Brief-Compiler/commit/82ce200dcb28656b88f99a28384c03a0f82fcacf) sequence 14 went live at 12:00:42 a.m. Central. The [image job](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/50738433388) supplied six approved images. A fresh check found the expected revision and SHA-256 on all 14 sampled routes, including the six images. The [detailed record](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/43d6be070b725cdad717173cca9cbc93d071711e/daily/2026-12-20/combined.json) contains 45 feature outcomes, 8 passed, 20 partial and 17 unverified.
-
-| Check | Outcome | Evidence and remaining work |
-|---|---|---|
-| Video process | Partial | The Guard rejected an archived Apple program. The review retired the stalled YouTube route. PerfectTed stalled on Vimeo in the [first probe](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/50723803154). Muted autoplay preserved the film and the [second probe](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/50724203156) passed 3/3 after 165.4 seconds. One of six slot probes failed. Two independent non-news reserves remain unproven. Unused fallback remains untested. |
-| Live playback | Pass | Visible public playback at 1× without sign-in or seeking. TheCircle.ai (285.26 s, 4:45) advanced 6.284 → 11.036 s from the dated reader and 4.635 → 10.108 s from its permanent page. OpenAI PerfectTed (201.76 s, 3:22) advanced 4.427 → 10.620 s and 2.654 → 8.591 s respectively. The metadata matched on all four surfaces per video. |
-| Watchlist discovery | Partial | The [dated handoff](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/f4748a7532da24be3f3e6afed77277500f2268fa/signals/ai-topic-top10/2026-12-20-media-review.md) and [compiler review](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/fea6cefad858638057eefc4c7b3353648bb78e1b/shadow-runs/2026-12-21/editorial/dec21-preflight-review.json) document the DOE and Imperial expansion. The [14-lead review](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/e7e026d99fa138f45184542f162219dad61aa638/shadow-runs/2026-12-21/editorial/dec21-watchlist-review.json) added USGS and NBER before lock. Fourteen families and nine outside-cluster leads exceed the 5 and 4 targets. Independent replication remains limited. |
-| Watchlist changes | Passed | 64 active, 0 new, 2 updated, 62 carried and 0 dropped. No new topic in 18 days. Full-duplex interaction rose from 64 to 68. Professional-task benchmarks stayed at 65 with new Arena evidence. Four new source links and ten repeated references were counted separately. Translation still lacks listener validation and grid projects lack measured field outcomes. |
-| Public presentation | Pass | The Watchlist rendered 0 new, 2 updated, 62 carried and 0 dropped. Both links reached the right cards. Five views rendered. Vote persistence remains untested. |
-
-The monitor applied the [video policy](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/recovery/video-policy.md) and ran the [preflight](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/recovery/dec21-preflight.mjs) with the previous final and again with the dated review. Both exited successfully. Their discovery warnings remain in the detailed record.
-
-**Intervention.** George directed continued recovery and the Guard intervened. No direct owner edit was established. The publication did not qualify as unattended. This follow-up corrected reporting without another deployment. The existing private snapshot and all 41 required packs match the verified inventory. The earlier offline check covered 4,588 paths. Provider capacity remains unknown.
-
-### Ten ranked improvements for the next edition
-
-1. Test initialization of both native and embedded players before sealing.
-2. Keep two independent non-news alternatives and retire stalled routes promptly.
-3. Record the expanded Watchlist search before selection locks.
-4. Save candidate dispositions and changes by topic ID, excluding repeated source references.
-5. Reconcile concurrent report changes before retrying a reporting write.
-6. Save image review progress before the worker approaches timeout.
-7. Reuse the six approved hashes when only packaging remains.
-8. Record final selector verification separately from compiler staging and test public playback after activation.
-9. Track actual remaining storage with read-only provider evidence.
-10. Prepare the archive delta early and verify every required path before recording completion.
+**🕒 Production stage durations:** **Top 10 40m 41s** · **Compiler final seal window 25m 30s** · **Premium Images 22m 14s** (evidence-bounded elapsed times; the start/end events differ).
 
 ## Evidence reconciliation
 
-The compiler ran for 244m 48s from state start to staging. The final selector followed the seal by 67m 25s.
+Compiler final seal window: 25m 30s. Compiler state start to public verification: 244m 48s. Initial execution start not established; final seal window is not total runtime.
 Image capability route preflight: RECORDED; scheduler origin remains UNPROVEN.
 Image efficiency: 5/6 first-pass accepts; 7 total attempts. Approved prospective efficiency target: at least 4/6 first-pass and no more than 8 total attempts, strictly advisory, with unchanged quality floor.
 Image review completed: 2026-12-21T06:08:20.076154Z; review-record commit: 2026-12-21T06:08:51.000Z; protected review merge: 2026-12-21T06:12:36.000Z.
@@ -188,7 +104,7 @@ One edition at a time. Missing evidence is not zero. Trend claims require compar
 | Top 10 received by Compiler | **RECEIVED_SNAPSHOT_BOUND** | Exact report snapshot bytes; consumed commit separately corroborated: YES |
 | Top 10 guided article/video/podcast searches | **RECEIPTS_OBSERVED** | Actual source-search receipts and selected/rejected topic outcomes |
 | Top 10 stage duration | **40m 41s** | Same-cycle run receipt only; no runtime or usage estimate |
-| Editorial publication | **VERIFIED** | Final selector sequence 14 and live bytes |
+| Editorial publication | **NOT VERIFIED** | State and public reader integrity receipt |
 | **Unattended autonomy (separate from publication)** | **FAIL_OWNER_RECOVERY** | Owner incident receipt takes precedence over unverified producer self-attestation |
 | Recorded protected publishing gate failures | **0** | Actual same-edition GitHub failure sidecar only; earlier unrecorded failures remain unknown |
 | Articles | **6** | Exactly 2 technical / 2 knowledge-worker / 2 agents required |
@@ -199,8 +115,8 @@ One edition at a time. Missing evidence is not zero. Trend claims require compar
 | Distinct selected video publishers | **2** | One channel is one publisher even across multiple videos |
 | Cross-media topic diversity | **FOUR_DISTINCT_EVENTS_REVIEW_RECORDED** | Four video/podcast events and six pairwise original-source comparisons; editorial claims remain producer-attested |
 | Video discovery source attempts | **91 / 91** | Attempt evidence across enabled and qualification-only leads; REPORTED_ALL_ATTEMPTED. Not a claim of full content review or player verification | 
-| Duplicate active Watchlist display titles | **0** | Published canonical Watchlist only; historical evidence retained |
-| Signed-out video playback | **PUBLIC PASS** | Both players advanced on both paths. See the afternoon follow-up above. |
+| Duplicate active Watchlist display titles | **Not recorded** | Published canonical Watchlist only; historical evidence retained |
+| Original-release video playback (historical) | **TWO_PUBLISHED_VIDEOS_PLAYBACK_PASS** | Later reader corrections may replace these originally verified videos; see incident register | 
 | Postpublication reader incidents | **NOT_RECORDED** | Edition-specific owner reports and corrective PRs, not inferred absence | 
 | Verified postpublication video corrections | **NOT_RECORDED** | Incident register tracks correction PR, actual playback evidence and reader preservation |
 | Editorial index second-pass attempts | **12** | Bounded public GET retries only; never proof of original article reading |
@@ -208,7 +124,7 @@ One edition at a time. Missing evidence is not zero. Trend claims require compar
 | Recorded scheduler capability route | **UNPROVEN** | Same-invocation route receipt only; GitHub is not scheduler authentication |
 | Avoidable incomplete-staging CI failures | **Not independently audited** | Existing image-package push CI is disabled; exact-head protected PR CI remains required. A failure count requires actual workflow evidence |
 | Media | **2 videos + 2 podcasts** | Sealed bundle |
-| **Seal to staging** | **25m 30s (25.5 min)** | Sealed selection to staged reader |
+| **Compiler final seal window** | **25m 30s (25.5 min)** | Final sealed-state timestamp → verified public reader; initial execution is separate |
 | **Image processing stage duration** | **22m 14s** | First accepted PNG Git checkpoint to committed review record |
 | First accepted PNG to visual review completion | **21m 43s** | Uses the pixel review completion timestamp |
 | In Practice companion recordings | **6/6 within 120–180 seconds** | [Dated reader manifest](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-21/audio/readiness.json) |
@@ -445,14 +361,14 @@ Live image hashes verified: 6 / 6. Contexts: 24 passed, 0 issue(s), 0 gap(s) out
 
 ## Track 1 — Compiler
 
-**State:** `SHADOW_VERIFIED` · **Bundle:** `BUNDLE_READY` · **Seal to staging:** 25m 30s (25.5 min).
+**State:** `SHADOW_VERIFIED` · **Bundle:** `BUNDLE_READY` · **Compiler final seal window:** 25m 30s (25.5 min).
 
 | Publication gate | Result |
 |---|:---:|
 | Canonical reader build | ✅ |
 | Reader parity | ✅ |
-| Public verification of dated edition | HTTP 200 with matching revision and SHA-256 |
-| Final selector byte verification | 31/31 matched in the final check. 14/14 matched in this follow-up. |
+| Public verification of dated edition | Not yet evidenced |
+| Final selector byte verification | NOT VERIFIED |
 | Scope | Byte-level delivery evidence only; full live feature checks, source-directory interactions and private archive verification remain independently reported by the monitor. |
 | Previous editions preserved | ✅ |
 | Permanent story routes and feeds | ✅ |
@@ -607,7 +523,7 @@ No current-edition postpublication incident register was available; this is **NO
 
 ### Watchlist and recovery
 
-- The rotation reviewed eight carried topics. Across the full Watchlist, 0 were new, 2 updated, 62 carried and 0 dropped. No restoration study in this review reproduced the earlier repeated editing results. The reviewed model announcements did not test joint concept and token prediction. No follow-up in the reviewed material tested compact planning memory against the earlier method. The embodied data lead did not demonstrate recursive scene construction. A change to model context size does not establish a new result for selective attention precision. Keeping a conversation open during a task differs from retaining work across sessions. Seller time savings do not measure adoption of individual features. The video assistant warning lacks a comparable measured rate of false completion.
+- Sealed Watchlist: 0 new / 2 updated / 8 carried / 0 dropped. No restoration study in this review reproduced the earlier repeated editing results. The reviewed model announcements did not test joint concept and token prediction. No follow-up in the reviewed material tested compact planning memory against the earlier method. The embodied data lead did not demonstrate recursive scene construction. A change to model context size does not establish a new result for selective attention precision. Keeping a conversation open during a task differs from retaining work across sessions. Seller time savings do not measure adoption of individual features. The video assistant warning lacks a comparable measured rate of false completion.
 - Existing recovery receipt: recorded; inspect the edition-scoped recovery JSON for actual runner and outcome.
 
 ## Next-edition operating handoff
@@ -637,8 +553,8 @@ No current-edition postpublication incident register was available; this is **NO
 | Independent Sites final byte verification and reporting recovery | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/recovery/2026-12-21.json) |
 | Observed editorial index retries | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-21/shadow-runs/2026-12-21/editorial/source-item-retries.json) |
 | Published player playback receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-21/shadow-runs/2026-12-21/compiler/postpublish-video-playback.json) |
-| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/23ecb89ba2e4d57022f93dd269a54e5624f85a3b/signals/ai-topic-top10/2026-12-20.json) |
-| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/23ecb89ba2e4d57022f93dd269a54e5624f85a3b/signals/ai-topic-top10/2026-12-20.aar.json) |
+| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/52b27dc6636504f7e213c03750579038a1170e25/signals/ai-topic-top10/2026-12-20.json) |
+| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/52b27dc6636504f7e213c03750579038a1170e25/signals/ai-topic-top10/2026-12-20.aar.json) |
 | Compiler Top 10 input snapshot | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-21/shadow-runs/2026-12-21/editorial/trend-input.json) |
 | Top 10 article/video/podcast search coverage | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-21/shadow-runs/2026-12-21/editorial/trend-search-coverage.json) |
 

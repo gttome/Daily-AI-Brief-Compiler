@@ -1599,7 +1599,7 @@
     "report_status": "partial",
     "handoff_status": "RECEIVED_SNAPSHOT_BOUND",
     "search_status": "RECEIPTS_OBSERVED",
-    "source_commit": "23ecb89ba2e4d57022f93dd269a54e5624f85a3b",
+    "source_commit": "52b27dc6636504f7e213c03750579038a1170e25",
     "report_sha256": "752f44e15662379bcc372bf81dbed0d5c261cc65c3b6a92e388517b756ca1e4b"
   },
   "edition_improvement_evidence": {
@@ -1875,15 +1875,19 @@
       "schema_version": "daily-brief-recovery-v1",
       "edition_date": "2026-12-21",
       "cycle_date": "2026-12-20",
-      "observed_at": "2026-12-21T04:19:46.000Z",
-      "status": "IN_PROGRESS",
-      "stage": "EDITORIAL_REVIEW",
+      "observed_at": "2026-12-21T07:45:41Z",
+      "status": "PUBLICATION_VERIFIED_FOLLOWUP_OPEN",
+      "stage": "FINAL",
       "source_branch": "shadow/2026-12-21",
       "source_head": "1a7c56c87df5af82cb477418f53dc30572b58f31",
       "live_reader": {
-        "edition_date": "2026-12-20",
-        "revision": "484103d8ada5c4e2df468e66fd58407b4daaddc3",
-        "status": "VERIFIED_UNCHANGED"
+        "edition_date": "2026-12-21",
+        "revision": "a6d70dd12bb70a1343126b63a467b636d4816be9",
+        "status": "FINAL_BYTES_VERIFIED",
+        "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-21/",
+        "selector_commit": "82ce200dcb28656b88f99a28384c03a0f82fcacf",
+        "history": "a6d70dd12bb70a1343126b63a467b636d4816be9",
+        "verified": true
       },
       "ownership": {
         "writer": "monitor",
@@ -1915,29 +1919,81 @@
           "monitor_review": "EXPANDED_REVIEW_EXIT_0_WITH_ACTIONS"
         }
       },
-      "blocker": "Continue six source reads, two podcast qualifications and independent video reserve review. Preserve protected pool, confirm Watchlist and selection before seal.",
+      "blocker": null,
       "intervention": {
-        "type": "ARCHIVE_IDENTITY_CORRECTION",
-        "candidate": "Apple Developer Tech Talk 111471",
-        "result": "REJECTED",
-        "reason": "Exact program was already published on the permitted live Sites archive for the December 11 edition; original date December 9 and duration 17:59 also fail current freshness.",
-        "evidence_url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/videos/2026-12-11/general/",
-        "shadow_evidence": "shadow-runs/2026-12-21/editorial/video-recovery.json"
+        "type": "MULTI_CHECKPOINT_RECOVERY",
+        "result": "PUBLISHED_AND_LIVE_VERIFIED",
+        "repairs": [
+          "rotated failed PerfectTed video initialization to verified muted autoplay",
+          "expanded thin Watchlist search to 14 leads across 14 families",
+          "resumed the existing compiler checkpoint",
+          "resumed the existing image worker from six locked hashes without regeneration or reupload",
+          "reconciled reporting after non-fast-forward branch collision"
+        ],
+        "original_alert": {
+          "workflow_run": 50738433310,
+          "scope": "reporting only",
+          "publication_impact": "none",
+          "superseded_by_success": 50740125940
+        },
+        "owner_hands_on": false,
+        "owner_directed_continuation": true,
+        "duplicate_runs": false
       },
       "pending_actions": [
-        "Complete fresh full substantive review and archive/rotation checks for a third distinct publisher, both general and agent slots, and two independent non-news reserves.",
-        "Submit the existing protected three-publisher request only after six substantive checks; do not retry retired YouTube, seal, or dispatch images before gates.",
-        "Verify Arena proposed material Watchlist update; current actual novelty remains unverified. Merge final combined AAR after publication.",
-        "Retain 14-lead current review and proposed full-duplex material update; establish actual sealed ID/rubric and rendered counts after qualification. Keep D21 verification sidecar open until final live playback, image, AAR and Drive readbacks.",
-        "Address missing RESEARCH initializer with the actual preseal request, preserving the existing Primary invocation identity from continuation.json; never create another execution or wake-up commit."
+        "December 21 trial failed. Retain all eight tasks and assess the next due edition under the existing protocol.",
+        "Continue monthly offline restore verification. Provider storage capacity remains unknown; no paid overflow.",
+        "Both public players and Watchlist rendering passed the live retest. Keep independent reserves, discovery corroboration, isolated feedback and remaining feature checks open. Reuse the verified release and packs.",
+        "Complete outstanding feature, archive capacity and private comparison checks without replaying production."
       ],
-      "aar_requirements": [
-        "Record the applied recurring video policy and both preflight runs.",
-        "Record the archive-repeat rejection, failed and retired routes, protected pool count, reserve gaps, Watchlist drought and expansion outcome."
-      ],
+      "aar_requirements": {
+        "0": "Record the applied recurring video policy and both preflight runs.",
+        "1": "Record the archive-repeat rejection, failed and retired routes, protected pool count, reserve gaps, Watchlist drought and expansion outcome.",
+        "final_status": "PARTIAL",
+        "combined_report": "daily/2026-12-20/combined.json",
+        "verification_report": "daily/2026-12-20/dec21-verification.json",
+        "storage_report": "daily/2026-12-21/storage-sites.json",
+        "readback": "PASS",
+        "corrected_readback": {
+          "status": "PASS",
+          "path": "daily/2026-12-20/combined.json",
+          "blob": "66f37af917f6cb775ea08451ebc316a03e779af6",
+          "commit": "43d6be070b725cdad717173cca9cbc93d071711e",
+          "history": "a6d70dd12bb70a1343126b63a467b636d4816be9",
+          "sections": [
+            "Video and Watchlist verification",
+            "dec21_closeout",
+            "ranked_improvements"
+          ],
+          "markdown_commit": "f74843983f6a88abed669810cd022a55235a6a4d",
+          "markdown_blob": "65dc4cf24a34a00972228e86d78bc6811500c083",
+          "observed_at": "2026-12-21T07:45:41Z"
+        }
+      },
       "owner_prompt_required": true,
-      "costs": "UNKNOWN",
-      "drive_writes": false,
+      "costs": {
+        "0": "U",
+        "1": "N",
+        "2": "K",
+        "3": "N",
+        "4": "O",
+        "5": "W",
+        "6": "N",
+        "added_costs": 0,
+        "paid_overflow": false
+      },
+      "drive_writes": {
+        "lease": "EXCLUSIVE",
+        "predecessor_verified": true,
+        "new_packs": 2,
+        "verified_packs": 41,
+        "snapshot_sha256": "24bf427f64b471be3201fc34a2019d846f7c6d65bc1dc458d9e0f9d3bbcc8fed",
+        "readback": "ALL_HASHES_PASS",
+        "gaps": 0,
+        "restore_verified": true,
+        "missing_referenced_packs": 0,
+        "verification_scope": "verify-only across 4588 paths, no new uploads during follow-up"
+      },
       "monitor_interventions": [
         {
           "observed_at": "2026-12-21T02:27:55.000Z",
@@ -2039,6 +2095,74 @@
           "attempt": 1,
           "action": "Resumed unlocked drafts and verified seal. Protected history, capacity forecast, handoffs, compatibility and signed-out playback passed. Compiler dispatched once. Public playback, images, final selector, archive and combined AAR remain open.",
           "next": "Follow protected compiler 50731365000 attempt 1, confirm source digest and READER_STAGED job against the six IDs before dispatching the existing native image worker. No second signal."
+        },
+        {
+          "observed_at": "2026-12-21T06:24:00Z",
+          "action": "FINAL_VERIFICATION_AND_ARCHIVE",
+          "outcome": "PASS",
+          "selector_commit": "82ce200dcb28656b88f99a28384c03a0f82fcacf",
+          "history": "a6d70dd12bb70a1343126b63a467b636d4816be9",
+          "release_run": 50738433388
+        },
+        {
+          "observed_at": "2026-12-21T06:45:43Z",
+          "action": "CORRECT_PREVIOUS_FINAL_VERIFICATION",
+          "outcome": "PARTIAL",
+          "evidence": {
+            "status": "PASS",
+            "path": "daily/2026-12-20/combined.json",
+            "blob": "ec626b3b539ef6838ab9fd3ac7a2e301c667bd65",
+            "commit": "98f8a0c6436dc3d2a23e1a389859ddae724a7925",
+            "history": "a6d70dd12bb70a1343126b63a467b636d4816be9",
+            "sections": [
+              "Video and Watchlist verification",
+              "dec21_closeout",
+              "ranked_improvements"
+            ]
+          },
+          "details": "31 final selector hashes, 6 images and 12 companion decodes with correct 206 midpoint bytes. Playback proof was loopback only. Verify-only restore exited 137 after all 41 pack hashes were checked. Previous storage baseline restored. No production retries or Drive writes.",
+          "next": "Verify both public players and Watchlist interactions, close discovery evidence gaps and prove archive restore. Reuse the existing release."
+        },
+        {
+          "observed_at": "2026-12-21T06:51:11Z",
+          "action": "OFFLINE_VERIFICATION_RECOVERED",
+          "outcome": "PASS_VERIFY_ONLY",
+          "evidence": {
+            "status": "PASS",
+            "path": "daily/2026-12-20/combined.json",
+            "blob": "fc79f54df263c3b158d36736998d22165a955ad9",
+            "commit": "29b3e53f5bebaea9f38f2154967c76659fd1b975",
+            "history": "a6d70dd12bb70a1343126b63a467b636d4816be9",
+            "sections": [
+              "Video and Watchlist verification",
+              "dec21_closeout",
+              "ranked_improvements"
+            ]
+          },
+          "details": "All 41 existing packs and 4588 paths verified in 11 groups after earlier exit 137. No replacement marker. Public playback follow-up remains open.",
+          "next": "Verify both public players, Watchlist interactions, discovery evidence and remaining feature checks. Reuse existing release and verified packs."
+        },
+        {
+          "observed_at": "2026-12-21T07:45:41Z",
+          "action": "UNIFIED_REPORT_RECONCILIATION",
+          "outcome": "REPORT_CORRECTED_INTERACTIVE_TESTS_PENDING",
+          "evidence": {
+            "status": "PASS",
+            "path": "daily/2026-12-20/combined.json",
+            "blob": "66f37af917f6cb775ea08451ebc316a03e779af6",
+            "commit": "43d6be070b725cdad717173cca9cbc93d071711e",
+            "history": "a6d70dd12bb70a1343126b63a467b636d4816be9",
+            "sections": [
+              "Video and Watchlist verification",
+              "dec21_closeout",
+              "ranked_improvements"
+            ],
+            "markdown_commit": "f74843983f6a88abed669810cd022a55235a6a4d",
+            "markdown_blob": "65dc4cf24a34a00972228e86d78bc6811500c083",
+            "observed_at": "2026-12-21T07:45:41Z"
+          },
+          "details": "Markdown reported the dated edition unverified and a loopback playback receipt as published. Matched sequence 14 and public routes, corrected both reports, tied the expanded Watchlist pass to the saved pre-lock input. No production writes or retries.",
+          "next": "Verify signed-out public video advancement, Watchlist controls and other pending interactive checks when browser access returns. Do not replay publication."
         }
       ],
       "guard_interventions": [

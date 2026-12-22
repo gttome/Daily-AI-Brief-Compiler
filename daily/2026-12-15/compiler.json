@@ -1624,7 +1624,7 @@
     "report_status": "partial",
     "handoff_status": "RECEIVED_SNAPSHOT_BOUND",
     "search_status": "NOT_OBSERVED",
-    "source_commit": "23ecb89ba2e4d57022f93dd269a54e5624f85a3b",
+    "source_commit": "52b27dc6636504f7e213c03750579038a1170e25",
     "report_sha256": "d5af00d15685ddf16f887c79db14465ac33e5f474f3f0a45aa070d518faacade"
   },
   "edition_improvement_evidence": {
@@ -8590,6 +8590,82 @@
         },
         "aar": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/e6247b88fa185619d896ebddb876a978e02ef3e0/daily/2026-12-15/combined.json",
         "next": "New protected main available before D19 compiler. Historical D16 live unchanged; coordinate existing authorized Sites-only historical correction and recheck final commit. No extra workflow or host switch. Keep duty open."
+      },
+      "sites_audio_revision_monitor": {
+        "status": "BLOCKED_HISTORICAL_SITES_CORRECTION",
+        "observed_at": "2026-12-21T23:24:15.205Z",
+        "edition_date": "2026-12-16",
+        "cycle_date": "2026-12-15",
+        "history": "a6d70dd12bb70a1343126b63a467b636d4816be9",
+        "selector": "82ce200dcb28656b88f99a28384c03a0f82fcacf",
+        "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/",
+        "actual_catalog": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/edition-47fd72226a523791.js",
+        "catalog_sha256": "47fd72226a523791ba4e91ec9586b707dabbe19523ee74d49727de9a884261e3",
+        "media_map": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/data/media.json",
+        "media_sha256": "ea6738f85def29920339caf4c683d27a5045ff6900321c80aab75a35b5f6ce53",
+        "prior_correction": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/43ba44f33462be392d103622e91f2a0dadfb74bd/correction-receipts/2026-12-16-go-video.json",
+        "issue": "The corrected Go files are present and match the live media map. The Short and Full catalogs retain earlier audioRevision values for both companions. This supersedes earlier revision assurances. File duration and availability are separate checks.",
+        "expected": "Each companion audioRevision equals the SHA-256 of its published audio file.",
+        "actual": {
+          "matched_mode_rows": 20,
+          "failed_mode_rows": 4,
+          "mode_rows": 24,
+          "distinct_files_matched": 10,
+          "distinct_files": 12,
+          "blocked": 0,
+          "untested": 0,
+          "mismatches": [
+            {
+              "mode": "short",
+              "story": "dab-story-compiler-2026-12-16-dec16-go-review-ai-changes",
+              "track": "deepDive",
+              "file": "/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/71111db262ba125c0d9294d3.mp3",
+              "label_revision": "f0d636873a0766aa1c45a90b46979109cd7a1598d8f202b7d1aa3c05baae53e4",
+              "media_sha256": "71111db262ba125c0d9294d3b78d68c17c35f8a9d1795bfb505a98e1f2d43453",
+              "duration_seconds": 136.948,
+              "match": false
+            },
+            {
+              "mode": "short",
+              "story": "dab-story-compiler-2026-12-16-dec16-go-review-ai-changes",
+              "track": "podcast",
+              "file": "/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/podcasts/ade552ddc437fef0cf6b3244.mp3",
+              "label_revision": "3aa6ed1c7740ccd60919e493573f7288695b670cc97e975c8d4bf8dadb6b3580",
+              "media_sha256": "ade552ddc437fef0cf6b3244d4a1afa67f046663f2d4906f0074b1fb74f53e65",
+              "duration_seconds": 583.330375,
+              "match": false
+            },
+            {
+              "mode": "full",
+              "story": "dab-story-compiler-2026-12-16-dec16-go-review-ai-changes",
+              "track": "deepDive",
+              "file": "/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/71111db262ba125c0d9294d3.mp3",
+              "label_revision": "f0d636873a0766aa1c45a90b46979109cd7a1598d8f202b7d1aa3c05baae53e4",
+              "media_sha256": "71111db262ba125c0d9294d3b78d68c17c35f8a9d1795bfb505a98e1f2d43453",
+              "duration_seconds": 136.948,
+              "match": false
+            },
+            {
+              "mode": "full",
+              "story": "dab-story-compiler-2026-12-16-dec16-go-review-ai-changes",
+              "track": "podcast",
+              "file": "/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/podcasts/ade552ddc437fef0cf6b3244.mp3",
+              "label_revision": "3aa6ed1c7740ccd60919e493573f7288695b670cc97e975c8d4bf8dadb6b3580",
+              "media_sha256": "ade552ddc437fef0cf6b3244d4a1afa67f046663f2d4906f0074b1fb74f53e65",
+              "duration_seconds": 583.330375,
+              "match": false
+            }
+          ]
+        },
+        "file_retest": "Public GETs returned HTTP 200 and the final revision for both files. FFmpeg decoded both to completion without error. SHA-256 matched the media map and disagreed with both catalogs. FFprobe durations 137.016000 s and 583.366531 s are within one second of 2:17 and 9:43.",
+        "isolated_repair": "Changed only the four audioRevision values on an in-memory copy using freshly hashed bytes. The regenerated metadata matched 24 of 24 rows. Candidate SHA-256 c4bae70a322a7c13693154a6f45f7b0bf3a44c2857260b81e20750b2ccd61a3e. No deployment, audio regeneration or selector change.",
+        "blockers": [
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/7bdf37b7c07b0abe214e97bc23651d11896255c2/continuity/publish_reader.py",
+          "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/7bdf37b7c07b0abe214e97bc23651d11896255c2/.github/workflows/reading-copy-correction.yml"
+        ],
+        "next": "Use a protected Sites historical correction that preserves the current edition. Regenerate the December 16 catalog, update its fingerprint and dependent references and verify affected date, story and archive URLs, 24 hash bindings and both modes after final activation. Reconcile the new verified selector and archive. The current publisher prevents stale dates. The old Pages workflow is disabled.",
+        "owner": "Existing protected correction owner",
+        "intervention": "Monitor found and isolated the fault. No new owner intervention or production change."
       }
     },
     "compiler_timing": {
