@@ -50,6 +50,16 @@ TheCircle.ai and OpenAI are dated December 21. On the permanent routes, Chrome s
 
 Nine leads from nine families included seven outside the current set. The education study lacked precise timing and corroboration. The UK local-government evaluation was pending. All 82 topic IDs persisted, with only evidence fields changing. Of 64 active topics, 0 were new, 0 updated, 64 carried and 0 dropped. December 3 was the last addition, 18 days before the prior final and 19 days before this edition. Evidence remains insufficient to claim the discovery problem is solved.
 
+### December 22 rotation check · 06:24 Central
+
+**Discovery remains partial.** The [preflight](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/f81a352f043e8261996ef1da8fd583bf7634cebf/shadow-runs/2026-12-22/editorial/dec21-preflight-review.json) selected eight topics. The [sealed bundle](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/f81a352f043e8261996ef1da8fd583bf7634cebf/shadow-runs/2026-12-22/edition-bundle.json) carried eight from the December 21 rotation. None of the assigned eight appears there. Across the two final catalogs only eight checked_at dates changed. All evidence URLs, ratings, topic IDs and update dates stayed the same. This does not establish a fresh review of the assigned topics. The [expanded search](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/f81a352f043e8261996ef1da8fd583bf7634cebf/shadow-runs/2026-12-22/editorial/watchlist-recovery.json) documents two lanes separately. No reason to reopen the sealed reader.
+
+The next unlocked compiler review should record a dated disposition and primary evidence for each missed topic and for its own rotation. Compare assigned IDs with the review before sealing. Exclude repeated dates from measures of independent support.
+
+Missed topics include Model lifecycle governance for AI products • Trusted enterprise context becomes machine-readable for agents • Collaborative vibe coding • Repairable AI-generated 3D designs • Sovereign open AI becomes an organized infrastructure layer • Open agent hardware moves from demos to kits • Decision models emerge as a separate AI systems layer • Source-aware verification for tool-using agents.
+
+The monitor applied recovery/video-policy.md and ran recovery/dec21-preflight.mjs in Node 24 with and without reviews for both editions. [The December 21 readback](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/a98a1666522b817bd49428e5881b2cb6c995185a/daily/2026-12-20/dec21-verification.json) records the results. One December 22 reserve remains. All 49 live checks matched, including the 31 selector entries. The snapshot digest, predecessor, 43 required pack names and sizes, 34 grant hashes and 977 aliases matched. GitHub measured 1,723,745 KiB, up 335 KiB from the receipt. R2 and Drive free capacity remain unknown. No additional intervention, deployment or paid overflow.
+
 ## Reader checks
 
 Chrome keyboard navigation reached all ten fragments after waiting for each URL. Three immediate reads had returned early. The source repeats the general ID. The live reader assigns a separate heading ID. Both anchors address the same video area. See check 14. For delegated scope, Short In Practice resumed after Pause and Continue and decreased from 2:21 to 2:16 remaining. Full podcast decreased from 3:28 to 3:24. End edition returned the idle control. No physical microphone, screen reader or phone claim. Each of 12 public companion files in the offline restore matched the final media digest and both versions. FFprobe durations agree within one second. No restricted audio sampled.
@@ -157,7 +167,7 @@ Times in seconds show the measured file duration. The [JSON report](combined.jso
 
 8. Recheck historical Go audio metadata, n8n choices and undersized controls through protected historical correction.
 
-9. Require dated follow-up for the education and local government leads. Keep unsupported Watchlist changes out.
+9. Compare each assigned Watchlist ID with its dated review before sealing. Recover the eight missed reviews alongside the education and local government follow-up.
 
 10. Measure actual free storage before each expansion. Alert below 90 days and preserve free-tier limits.
 
