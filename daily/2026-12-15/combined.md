@@ -5,6 +5,12 @@
 **Edition:** December 16, 2026 · **Production evening:** 2026-12-15 · **Timezone:** America/Chicago
 **Primary public reader:** [Open 2026-12-16 Brief](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/) · **Repository:** [Daily-AI-Brief-Compiler](https://github.com/gttome/Daily-AI-Brief-Compiler)
 
+### December 22 · 4:15 p.m. Central inspection
+
+**Recording failure messages.** In Short and Full, the chapter player could overwrite a load error with “Select Continue to resume.” The published code passed 8 of 12 isolated cases. The proposed handler passed all 12. [PR #620](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/620) preserves the error and directs readers to Commands → Read selected page. [Protected validation](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51185204919) passed. The [merged source](https://github.com/gttome/Daily-AI-Brief-Compiler/commit/fe0505ca9d366093996c3f968331fe59954108f0) matched the tested code. The live pages still use the earlier scripts. No owner intervention or redeployment occurred.
+
+**Recovery tests.** Twelve additional isolated checks passed across the two versions. Failed seeks offered a way to continue, cancelled requests left the next message intact and both companion types offered a retry without recording completion. These Node tests used simulated inputs. Actual offline browser recovery and a live retest of the correction remain open. [Detailed results](combined.json)
+
 ### December 22 · 2:20 p.m. Central
 
 **Both end commands passed 40 isolated cases.** I tested “End brief” and “End edition” in Short and Full across ten playback states. Both stopped the simulated player, dismissed prompts and cleared timers. A second command had no effect. The test used the public reader’s command handlers with simulated inputs. Microphone recognition and live voice cleanup remain unverified.
