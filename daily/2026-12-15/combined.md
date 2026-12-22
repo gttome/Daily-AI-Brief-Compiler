@@ -5,9 +5,9 @@
 **Edition:** December 16, 2026 · **Production evening:** 2026-12-15 · **Timezone:** America/Chicago
 **Primary public reader:** [Open 2026-12-16 Brief](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/) · **Repository:** [Daily-AI-Brief-Compiler](https://github.com/gttome/Daily-AI-Brief-Compiler)
 
-### December 22 playback check · 2:25 a.m. Central
+### December 22 playback check · 2:27 a.m. Central
 
-**14 of 24** companion endings verified without seeking. Ten remain untested. The sixth story’s Short podcast measured 597.208 seconds against a 9:57 preview. After reload, Resume kept the completed podcast out of the menu. Next played the correct video chapter and End edition stopped it. All six Podcast buttons measured 128 × 44 CSS pixels in desktop Chrome. [Detailed timings and open issues](combined.json)
+**15 of 24** companion endings verified without seeking. Nine podcast tests remain. The Flow Short practice exercise measured 135.263 seconds against 2:15. After reload the reader offered Podcast and Next, preserving completion. The sixth story’s Short podcast measured 597.208 seconds against a 9:57 preview. After reload, Resume kept the completed podcast out of the menu. Next played the correct video chapter and End edition stopped it. All six Podcast and six In Practice buttons measured 128 × 44 CSS pixels in desktop Chrome. [Detailed timings and open issues](combined.json)
 
 ### December 22 playback check · 1:26 a.m. Central
 
