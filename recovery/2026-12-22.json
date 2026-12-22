@@ -2,11 +2,11 @@
   "schema_version": "daily-brief-recovery-v1",
   "edition_date": "2026-12-22",
   "cycle_date": "2026-12-21",
-  "observed_at": "2026-12-22T02:32:32.763Z",
+  "observed_at": "2026-12-22T03:06:00Z",
   "status": "OPEN",
   "stage": "VIDEO_POOL_INCOMPLETE",
   "source_branch": "shadow/2026-12-22",
-  "source_head": "22f6ff3fcbf769f0b0f6878252a24b742af25fdb",
+  "source_head": "e8e8f5da46d581a1dbdd9439ce3da0a359fc8b78",
   "live_reader": {
     "edition_date": "2026-12-21",
     "revision": "a6d70dd12bb70a1343126b63a467b636d4816be9",
@@ -14,7 +14,7 @@
     "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-21/"
   },
   "ownership": {
-    "writer": "monitor",
+    "writer": "legacy_guard_released_after_handoff",
     "production_lease": "recovery/leases/2026-12-22-production.json"
   },
   "diagnostics": {
@@ -44,11 +44,11 @@
   },
   "blocker": {
     "code": "VIDEO_POOL_INCOMPLETE",
-    "first_actionable_error": "No two publisher-diverse 3–20 minute programs and no two non-news reserves have full signed-out AV PASS. The 305.322-second native fallback lacks full-program AV inspection and repeats a prior-edition AI-voiced secondary publisher; the independent Transluce MP4 is only 70.166667 seconds.",
-    "attempted_repairs": "Retired YouTube routes immediately; tested independent native Vimeo/direct MP4 routes; preserved exact signed durations; expanded Watchlist source families; recorded all 30 format searches. Verified 30 exact queries, recorded 91 source attempts, 14 native duration exclusions and signed-out 290.071 s program sample after transcript review. Repaired canonical trend input and 30 search evidence rows. Reviewed 21 public pages, verified the CBS program advanced after pre-roll. News rotation, complete reviews and protected pool still outstanding.",
+    "first_actionable_error": "The saved Salesforce+ publisher-native Setup Agent candidate required account access before playback and exposed no exact original publication date. Protected video qualification remains incomplete.",
+    "attempted_repairs": "Retired YouTube routes immediately; tested independent native Vimeo/direct MP4 routes; preserved exact signed durations; expanded Watchlist source families; recorded all 30 format searches. Verified 30 exact queries, recorded 91 source attempts, 14 native duration exclusions and signed-out 290.071 s program sample after transcript review. Repaired canonical trend input and 30 search evidence rows. Reviewed 21 public pages, verified the CBS program advanced after pre-roll. News rotation, complete reviews and protected pool still outstanding. Guard reran the start preflight, inspected the saved Salesforce+ episode signed out, credited no playback or listing duration, and retired the route immediately after the login wall and unresolved date.",
     "reader_impact": "None; the live Sites reader still presents the verified December 21 edition.",
     "lock_allowed": false,
-    "remaining": "Four advancing samples. CBS is a new 397.564s news lead with muted sample only. Two eligible-length TheCircle samples share a previous-day publisher. Transluce is too short. Protected passes 0/3, non-news reserves 0/2. Full content and player reviews outstanding."
+    "remaining": "Protected passes 0/3 and non-news reserves 0/2. Use different independent non-news publisher-native programs; complete six substantive reviews across three publishers and rerun the final review preflight before lock."
   },
   "intervention": {
     "type": "PRELOCK_RECOVERY",
@@ -66,7 +66,7 @@
     "duplicate_runs": false
   },
   "pending_actions": [
-    "Resume only after acquiring the production lease; re-check live reader and current protected main.",
+    "Acquire the production lease and re-check current head before any further write.",
     "Resume the existing shadow after checking workers and lease. Prioritize non-news native programs from independent publishers, including an accessible agent demonstration. Check the December 18 PBS placement against the rolling news cap. Do not substitute muted CBS sampling for complete review or count it as a reserve. Keep retired transports closed. Submit the protected request only after six substantive reviews with dated original, archive and player evidence and three independent publishers. Retain two non-news reserves.",
     "Qualify two publisher-diverse 3–20 minute primary programs plus two distinct non-news reserves with exact dates, preserved signed durations and full signed-out AV PASS.",
     "Run the review preflight again against the final review immediately before any selection lock.",
@@ -112,6 +112,13 @@
       "evidence": "consolidation/v1/2026-12-22/fallback-guard.json",
       "action": "PRELOCK_ROUTE_ROTATION",
       "outcome": "FALLBACK_RECORDED"
+    },
+    {
+      "observed_at": "2026-12-22T03:01:00Z",
+      "evidence": "shadow-runs/2026-12-22/editorial/video-route-recovery.json",
+      "action": "SALESFORCE_NATIVE_ROUTE_QUALIFICATION",
+      "outcome": "REJECTED_LOGIN_AND_DATE",
+      "details": "Signed-out publisher page exposed title, speakers and description, then required an account before playback; exact original date was unavailable. No duration or playback pass credited; route retired."
     }
   ]
 }
