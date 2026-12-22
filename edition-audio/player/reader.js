@@ -558,8 +558,9 @@ async function go(i,play=true,pos=0,alreadyPlaying=false,pageAccepted=false){
  audio.onloadedmetadata=()=>{if(serial===id&&pos>0)seekRecording(pos,!audio.paused&&!countdownHeld)};
  audio.onended=()=>{if(id!==serial||yielded||countdownHeld)return;const current=editions[version].chapters[i],next=editions[version].chapters[i+1];if(current.trend && next?.trend===current.trend+1){go(i+1,true,0,false,true);return}if(sourceAt(i)?.url)ask();else boundary(i)};
  audio.ontimeupdate=()=>{passage();if(state==='brief'&&!audio.ended)persist()};
- audio.onerror=()=>{if(id===serial)$('lab-note').textContent='The recording could not load. Check your connection and press Listen again.'};
- passage();if(align||editions[version].chapters[i].article)alignItem(i,id);if(play&&!alreadyPlaying)try{await audio.play()}catch{if(id===serial)$('lab-note').textContent='Select Continue to resume.'}
+ const loadFailure='The recording could not load. Check your connection. To retry, open Commands and choose Read selected page.';
+ audio.onerror=()=>{if(id===serial)$('lab-note').textContent=loadFailure};
+ passage();if(align||editions[version].chapters[i].article)alignItem(i,id);if(play&&!alreadyPlaying)try{await audio.play()}catch{if(id===serial)$('lab-note').textContent=audio.error?loadFailure:'Select Continue to resume.'}
 }
 function advance(){
  if(yielded||state==='done')return;
