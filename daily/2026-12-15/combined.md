@@ -5,6 +5,12 @@
 **Edition:** December 16, 2026 · **Production evening:** 2026-12-15 · **Timezone:** America/Chicago
 **Primary public reader:** [Open 2026-12-16 Brief](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/) · **Repository:** [Daily-AI-Brief-Compiler](https://github.com/gttome/Daily-AI-Brief-Compiler)
 
+### December 22 · 1:22 p.m. Central
+
+**All six permanent story diagrams opened at 1200 × 630.** The inline and enlarged images used the same approved keys. Enter moved focus to the scrollable image and Escape restored it on all six pages in desktop Chrome.
+
+**All 12 measured button heights fell short of 44 CSS pixels.** Enlarge measured 40.89 and Close measured 35. [PR #619](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/619) sets the minimum for all four viewer controls on future renders. The monitor made this source repair without new owner intervention. [PR validation](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51148439502) and [merged main validation](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51148787656) passed the isolated Chrome test at 320, 390, 768 and 1440 CSS pixels, including keyboard focus and scrolling space. At 2026-12-22T19:27:38.775Z all seven live page hashes still matched the original release. Retest the public controls after an authorized Sites render. The protected publisher rejects stale editions and the historical Pages workflow is retired. Phone widths, 200% zoom and physical device tests remain open. The combined JSON records per-story page hashes, image keys, times and results.
+
 ### December 22 · 12:21 p.m. Central
 
 The Flow summary played at both 0.85× and 1.25× in desktop Chrome. The opening used the documented 1× default. A rate change during the opening carried into the summary. End edition stopped at zero.
