@@ -5,6 +5,10 @@
 **Edition:** December 16, 2026 · **Production evening:** 2026-12-15 · **Timezone:** America/Chicago
 **Primary public reader:** [Open 2026-12-16 Brief](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/) · **Repository:** [Daily-AI-Brief-Compiler](https://github.com/gttome/Daily-AI-Brief-Compiler)
 
+### December 22 playback check · 6:32 a.m. Central
+
+**23 of 24** companion endings verified without seeking. Both Go podcast modes measured 583.33 seconds against 9:43. Each restored In Practice and Next after reload, advanced to the correct browser-agent narration and stopped at zero on End edition. The browser-agent Full podcast still needs a natural ending. The separate n8n transition, Go metadata, progress label, touch targets and device checks remain open. [Itemized results](combined.json)
+
 ### December 22 playback check · 5:28 a.m. Central
 
 **21 of 24** companion endings verified without seeking. The openpilot podcast measured 602.20 seconds against a 10:02 preview. Both lengths remembered completion after reload and played the correct Lyria narration on Next. Both stopped at zero. The Go podcasts and browser-agent Full podcast remain.
