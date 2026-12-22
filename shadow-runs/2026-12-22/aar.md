@@ -182,3 +182,4 @@ Full publisher transcripts reviewed for TheCircle’s banking analysis and Nerra
 - Podcast rotation rejected two otherwise playable shows from Dec 21. Models & Agents (technical edition) and AI Morning Brief transcripts reviewed. MP3 files decoded in real time through six seconds and measured separately. Local prior week media check clear.
 - Reran recovery preflight after substitutions. Nine leads across nine families including seven outside, expansion recorded earlier. No new confirmed material development. Watchlist continuity passed. Preserve open long-running discovery concern.
 - Production submitted for protected validation. Reader, artwork, delivery and final verification still required.
+- Protected compiler 50978027148 passed playback and history. First exercise measured 114.0 s. Added six case variations for audio duration margin, preserving all sealed story, video and review bindings. Retry via changed In Practice handoff.
