@@ -2,10 +2,10 @@
   "schema_version": "daily-compiler-checkpoint-v1",
   "cycle_date": "2026-12-21",
   "edition_date": "2026-12-22",
-  "execution_id": "monitor-production-2026-12-22T02:21:53.890Z-0vgtzry69er",
+  "execution_id": "legacy-guard-production-2026-12-22T03:02:50Z",
   "shadow_branch": "shadow/2026-12-22",
-  "shadow_sha": "22f6ff3fcbf769f0b0f6878252a24b742af25fdb",
-  "heartbeat_utc": "2026-12-22T02:32:47.118Z",
+  "shadow_sha": "e8e8f5da46d581a1dbdd9439ce3da0a359fc8b78",
+  "heartbeat_utc": "2026-12-22T03:06:00Z",
   "completed": [
     {
       "path": "shadow-runs/2026-12-22/editorial/trend-input.json",
@@ -59,26 +59,42 @@
       "path": "shadow-runs/2026-12-22/editorial/monitor-source-review.json",
       "commit_sha": "c979780c066b266a58322db5056a7d397c7e3605",
       "blob_sha": "589c940740b3cc5bde08d569bf4d62d046018fda"
+    },
+    {
+      "path": "shadow-runs/2026-12-22/editorial/video-route-recovery.json",
+      "commit_sha": "a69de9aabd5956404c550faf7ee2d233ddae1bf7",
+      "blob_sha": "f64ff0e6b59bff35968aa031df7a4cc78db0089b",
+      "guard_action": "Salesforce+ route rejected for login wall and unresolved date"
+    },
+    {
+      "path": "shadow-runs/2026-12-22/aar.md",
+      "commit_sha": "cf39dd1853896e2d7b510c311d5a2fa955d202f1",
+      "blob_sha": "d1402929e84a48eeb8d64f6b9e56555b75cfdf06"
+    },
+    {
+      "path": "shadow-runs/2026-12-22/continuation.json",
+      "commit_sha": "e8e8f5da46d581a1dbdd9439ce3da0a359fc8b78",
+      "blob_sha": "317e7b56153208bfdb3a448ad4db87544889d4ad"
     }
   ],
   "pending_stage": "VIDEO_POOL_INCOMPLETE_HANDOFF",
-  "next_action": "Resume the existing shadow after checking workers and lease. Prioritize non-news native programs from independent publishers, including an accessible agent demonstration. Check the December 18 PBS placement against the rolling news cap. Do not substitute muted CBS sampling for complete review or count it as a reserve. Keep retired transports closed. Submit the protected request only after six substantive reviews with dated original, archive and player evidence and three independent publishers. Retain two non-news reserves.",
+  "next_action": "Use a different independent non-news publisher-native program. Keep all retired routes closed. Qualify the general and accessible-agent primaries plus two independent non-news reserves, complete six substantive reviews across three publishers, then rerun dec21-preflight.mjs with final review before any lock.",
   "workflow_id": null,
   "workflow_attempt": null,
   "ownership": {
     "lease_path": "recovery/leases/2026-12-22-production.json",
-    "owner": "monitor-production-2026-12-22T02:21:53.890Z-0vgtzry69er",
-    "until": "2026-12-22T02:44:16.956Z",
-    "release_basis": "Read authoritative production lease for current expiry or release."
+    "owner": "legacy-guard-production-2026-12-22T03:02:50Z",
+    "until": "2026-12-22T03:17:50Z",
+    "release_basis": "Guard will release after durable handoff."
   },
   "blockers": [
     {
       "code": "VIDEO_POOL_INCOMPLETE",
-      "first_actionable_error": "Two native MP4s advanced, but the independent Transluce asset is 70.166667s (below minimum), while the 305.322s fallback lacks full-program AV PASS and repeats a prior-edition AI-voiced secondary publisher. No independent second eligible publisher or two non-news reserves qualified.",
-      "reader_impact": "None; signed-out live reader rechecked at 2026-12-22T01:53:50Z and still presents 2026-12-21.",
-      "attempted_repair": "Retired both failed YouTube routes without replay; tested Vimeo and direct publisher MP4 routes; preserved signed durations; ran expanded Watchlist recovery and all 30 ranking-bound format searches. Monitor verified all 30 exact format searches, inspected seven prior pools and recorded 91 source attempts. No protected qualification from listing evidence. Monitor read a full transcript and verified a third advancing sample (290.071 s) from the same prior-day publisher. Excluded 14 additional native clips under 180 s. See video-route-recovery.json. Verified live December 21 final again and saved the detailed AAR, recovery record and next actions. No staged reader or eligible image job. Recovered canonical trend input. Verified original Git bytes and initialized coverage. Previous 30 searches had no format-specific checked URL mapping. Preserved prior evidence. Recovered 30 source-bound search rows, validated timestamps and URLs. Pending editorial outcomes and selections. Observed public CBS footage after advertisement. Four advancing samples. CBS is a new 397.564s news lead with muted sample only. Two eligible-length TheCircle samples share a previous-day publisher. Transluce is too short. Protected passes 0/3, non-news reserves 0/2. Full content and player reviews outstanding. Added 21 direct page checks including a full incident report and two podcast text reviews. Previous seven playback blobs match. PBS News Hour on December 18 is material to the news cap. Saved AAR and confirmed 20:30 CT guard observation. No protected request or image trigger pending execution. Preserve the 30 observations and 21 direct checks.",
-      "outcome": "Protected gate remains closed; no lock, image dispatch, or public activation.",
-      "remaining": "Four advancing samples. CBS is a new 397.564s news lead with muted sample only. Two eligible-length TheCircle samples share a previous-day publisher. Transluce is too short. Protected passes 0/3, non-news reserves 0/2. Full content and player reviews outstanding."
+      "first_actionable_error": "Salesforce+ publisher-native candidate required an account before playback and exposed no exact original publication date.",
+      "reader_impact": "None; verified December 21 remains live.",
+      "attempted_repair": "Reran start preflight, opened the saved Salesforce Setup Agent program signed out, observed the account wall, credited no playback or listing duration, retired the route and preserved the unlocked edition.",
+      "outcome": "Protected passes remain 0/3; non-news reserves 0/2. No lock, image dispatch or activation.",
+      "remaining": "Different independent non-news publisher-native programs with exact date, 3–20 minute signed duration and full signed-out AV evidence."
     }
   ],
   "live_at_entry": {
