@@ -2,11 +2,11 @@
   "schema_version": "daily-brief-recovery-v1",
   "edition_date": "2026-12-22",
   "cycle_date": "2026-12-21",
-  "observed_at": "2026-12-22T03:06:00Z",
+  "observed_at": "2026-12-22T03:32:16.602Z",
   "status": "OPEN",
   "stage": "VIDEO_POOL_INCOMPLETE",
   "source_branch": "shadow/2026-12-22",
-  "source_head": "e8e8f5da46d581a1dbdd9439ce3da0a359fc8b78",
+  "source_head": "405dfd7dd6e94da8e5dbe0c42e56972e1b016aa9",
   "live_reader": {
     "edition_date": "2026-12-21",
     "revision": "a6d70dd12bb70a1343126b63a467b636d4816be9",
@@ -16,11 +16,11 @@
     "home_source_sha256": "fac7a3c57d38dd0ed6ace5902cb9fb8716442f3883f4fe09922b6e099fd6190f",
     "dated_source_bytes": 75190,
     "dated_source_sha256": "cd97980094a49c25b7310ae0bff90722a3d7b70fb6dc2951c8ccfd3a90fa803a",
-    "verified_at": "2026-12-22T03:06:30Z",
+    "verified_at": "2026-12-22T03:23:00Z",
     "revision_header": "a6d70dd12bb70a1343126b63a467b636d4816be9"
   },
   "ownership": {
-    "writer": "legacy_guard_released_after_handoff",
+    "writer": "monitor_handoff",
     "production_lease": "recovery/leases/2026-12-22-production.json"
   },
   "diagnostics": {
@@ -40,18 +40,25 @@
       "outside_cluster_leads": 7,
       "retired_routes": [
         "youtube.com/watch",
-        "youtube-nocookie.com/embed"
+        "youtube-nocookie.com/embed",
+        "salesforce.com/plus episode player"
       ],
       "actions": [
         "Verify two independent native primaries and two non-news reserves.",
         "Rerun review with final candidates before selection."
       ]
+    },
+    "image_handoff": {
+      "status": "WAITING_FOR_READER",
+      "at": "2026-12-22T03:16:33Z",
+      "source_blob": "bb49b1b2dc9499d316d0c27089c8486bb3f0759b",
+      "dispatched": false
     }
   },
   "blocker": {
     "code": "VIDEO_POOL_INCOMPLETE",
     "first_actionable_error": "The saved Salesforce+ publisher-native Setup Agent candidate required account access before playback and exposed no exact original publication date. Protected video qualification remains incomplete.",
-    "attempted_repairs": "Retired YouTube routes immediately; tested independent native Vimeo/direct MP4 routes; preserved exact signed durations; expanded Watchlist source families; recorded all 30 format searches. Verified 30 exact queries, recorded 91 source attempts, 14 native duration exclusions and signed-out 290.071 s program sample after transcript review. Repaired canonical trend input and 30 search evidence rows. Reviewed 21 public pages, verified the CBS program advanced after pre-roll. News rotation, complete reviews and protected pool still outstanding. Guard reran the start preflight, inspected the saved Salesforce+ episode signed out, credited no playback or listing duration, and retired the route immediately after the login wall and unresolved date.",
+    "attempted_repairs": "Retired YouTube routes immediately; tested independent native Vimeo/direct MP4 routes; preserved exact signed durations; expanded Watchlist source families; recorded all 30 format searches. Verified 30 exact queries, recorded 91 source attempts, 14 native duration exclusions and signed-out 290.071 s program sample after transcript review. Repaired canonical trend input and 30 search evidence rows. Reviewed 21 public pages, verified the CBS program advanced after pre-roll. News rotation, complete reviews and protected pool still outstanding. Guard reran the start preflight, inspected the saved Salesforce+ episode signed out, credited no playback or listing duration, and retired the route immediately after the login wall and unresolved date. 21:15 CT monitor identified a 252.252s advancing OpenAI Vimeo sample after duration and freshness exclusions. Partial review only.",
     "reader_impact": "None; the live Sites reader still presents the verified December 21 edition.",
     "lock_allowed": false,
     "remaining": "Protected passes 0/3 and non-news reserves 0/2. Use different independent non-news publisher-native programs; complete six substantive reviews across three publishers and rerun the final review preflight before lock."
@@ -73,7 +80,7 @@
   },
   "pending_actions": [
     "Acquire the production lease and re-check current head before any further write.",
-    "Resume the existing shadow after checking workers and lease. Prioritize non-news native programs from independent publishers, including an accessible agent demonstration. Check the December 18 PBS placement against the rolling news cap. Do not substitute muted CBS sampling for complete review or count it as a reserve. Keep retired transports closed. Submit the protected request only after six substantive reviews with dated original, archive and player evidence and three independent publishers. Retain two non-news reserves.",
+    "Complete the OpenAI 252.252s source and caption review, check technical player title and immediate publisher repeat. Find an independent accessible agent program and two independent non-news reserves. Exclude CBS under the Dec 18 PBS rolling limit. Retain three retired routes. Six substantive reviews across at least three publishers before the protected request. Recheck delayed images only on matching staged evidence.",
     "Qualify two publisher-diverse 3–20 minute primary programs plus two distinct non-news reserves with exact dates, preserved signed durations and full signed-out AV PASS.",
     "Run the review preflight again against the final review immediately before any selection lock.",
     "Finish original source and podcast checks, Watchlist changes and editorial evidence. Keep the canonical receipt for 30 format searches. Complete ten editorial outcomes and selected mappings with final items. Run coverage and source sweep validators at lock.",
@@ -110,6 +117,15 @@
       "details": "Repaired canonical trend input and 30 search evidence rows. Reviewed 21 public pages, verified the CBS program advanced after pre-roll. News rotation, complete reviews and protected pool still outstanding.",
       "aar": "e187c41ecfc3545a83e2f994743a102bad801f3a",
       "next": "Resume the existing shadow after checking workers and lease. Prioritize non-news native programs from independent publishers, including an accessible agent demonstration. Check the December 18 PBS placement against the rolling news cap. Do not substitute muted CBS sampling for complete review or count it as a reserve. Keep retired transports closed. Submit the protected request only after six substantive reviews with dated original, archive and player evidence and three independent publishers. Retain two non-news reserves."
+    },
+    {
+      "observed_at": "2026-12-22T03:32:13.620Z",
+      "action": "NATIVE_PROGRAM_SCREENING_AND_DELAYED_IMAGE_CHECK",
+      "outcome": "PARTIAL",
+      "evidence": "405dfd7dd6e94da8e5dbe0c42e56972e1b016aa9",
+      "details": "Reconciled 7 request digests, 21 URL pairs and publication rotation. One new OpenAI native advancing sample, no protected pass. WAITING_FOR_READER. No active producer or staged handoff.",
+      "aar": "c5370de9e3b99c6abbe58c263bd2a57b338a773c",
+      "next": "Complete the OpenAI 252.252s source and caption review, check technical player title and immediate publisher repeat. Find an independent accessible agent program and two independent non-news reserves. Exclude CBS under the Dec 18 PBS rolling limit. Retain three retired routes. Six substantive reviews across at least three publishers before the protected request. Recheck delayed images only on matching staged evidence."
     }
   ],
   "guard_interventions": [
