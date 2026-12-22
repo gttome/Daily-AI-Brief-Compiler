@@ -42,3 +42,11 @@ Retired `youtube.com/watch` and `youtube-nocookie.com/embed` were not retried. R
 ## Current blocker
 
 `VIDEO_POOL_INCOMPLETE`: no two publisher-diverse 3–20 minute programs have exact original dates, signed-out advancing publisher-native playback, full AV coverage and preserved signed durations, and the two required non-news reserves are also absent. December 21 remains live; reader impact is none. No public activation or image dispatch occurred.
+
+### Native fallback follow-through
+
+A same-day TheCircle.ai direct MP4 for the EIM1 event exposed an exact signed duration of 305.322 seconds and advanced signed-out from 0 to 2.413387 seconds at 1920×1080, readyState 4 and unmuted. The page also exposed a 670-word transcript. This is discovery evidence only: full-program AV coverage was not completed, the publisher appeared in the prior edition, the program uses AI voices and secondary reporting, and it cannot satisfy the publisher-diverse pair or two-reserve requirement. It remains a single fallback lead, not a protected PASS.
+
+## Continuous-improvement check
+
+The prior edition's recurring miss was native video qualification after retiring a zero-advancement YouTube route. This recovery applied the prescribed smallest correction: no retired-route replay, immediate publisher-native rotation, signed duration preservation, and expanded Watchlist source families. The change improved discovery from zero to one advancing native candidate, but did not improve the protected outcome: passing pool remains 0/3 and reserves remain 0/2. Result is `not_met` for this cycle; keep the correction and broaden underrepresented publisher-native discovery next cycle without weakening gates.
