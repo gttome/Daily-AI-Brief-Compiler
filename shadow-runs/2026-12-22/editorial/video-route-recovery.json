@@ -5,7 +5,8 @@
   "policy_blob": "17a753c6ad67a084a7f6b0067afacad11faefaee",
   "retired_routes": [
     "youtube.com/watch",
-    "youtube-nocookie.com/embed"
+    "youtube-nocookie.com/embed",
+    "salesforce.com/plus episode player"
   ],
   "candidates": [
     {
@@ -118,6 +119,20 @@
       "displayed": "06:38",
       "result": "Public cloud Chrome with no account interaction or login prompt. Muted autoplay. Discarded 30.037333-second advertisement, then observed actual 1x program at 0.983845, 11.252639, 15.266276 and 21.488629 seconds. Decoded up to 960×540. Initial screenshot timeout recovered. Visible CBS footage and AI guardrails lower third verified. No media error. Signed-out discovery only. No audio review.",
       "disposition": "Independent news lead. Verify full program, announcement vs observed events, news rotation across all publishers, identity and archive before counting. Not a non-news reserve."
+    },
+    {
+      "id": "salesforce-plus-setup-agent-journey",
+      "title": "From Skeptic to Superfan: A Customer's Setup Agent Journey",
+      "publisher": "Salesforce",
+      "source_url": "https://www.salesforce.com/plus/experience/dreamforce_2026/series/salesforce_platform_at_dreamforce_2026/episode/episode-s1e9",
+      "published": null,
+      "displayed_duration": "19:12 (prior listing evidence only)",
+      "route": "Salesforce+ publisher-native page",
+      "review_method": "signed-out page inspection",
+      "observed_at_utc": "2026-12-22T03:01:00Z",
+      "failure": "login",
+      "result": "The public episode page exposed the exact title, speakers and description, but opened a Start watching on Salesforce+ account dialog before playback. The rendered page did not expose an exact original publication date. No media was played and no duration was credited from listing evidence.",
+      "disposition": "reject for this cycle: login wall before playback and unresolved original date; retire this route absent changed evidence"
     }
   ],
   "immediate_rotation_performed": true,
@@ -130,7 +145,7 @@
   },
   "lock_allowed": false,
   "discovery_advancing_candidates": 4,
-  "last_updated_utc": "2026-12-22T02:27:19.279Z",
+  "last_updated_utc": "2026-12-22T03:03:30Z",
   "monitor_followup": {
     "observed_utc": "2026-12-22T02:03:47.861Z",
     "registry_blob": "0b6f16057e0c65fe4112f77608c792076e5f2b30",
@@ -338,5 +353,15 @@
     ],
     "archive": "Most recent visible CBS summary in archive dated Nov 21. Not a cross-publisher rotation check.",
     "retired": "No replay of retired routes. Protected request withheld for insufficient full reviews."
+  },
+  "guard_2055_CT": {
+    "observed_at": "2026-12-21T21:01:00-06:00",
+    "action": "bounded Salesforce+ native-route qualification",
+    "outcome": "REJECTED_LOGIN_AND_DATE",
+    "route_retired": true,
+    "protected_passes": 0,
+    "eligible_primary_slots": 0,
+    "eligible_non_news_reserves": 0,
+    "next": "Continue with a different independent non-news publisher-native program; do not retry Salesforce+ or the previously retired YouTube routes without changed evidence."
   }
 }
