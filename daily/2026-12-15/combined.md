@@ -5,6 +5,10 @@
 **Edition:** December 16, 2026 · **Production evening:** 2026-12-15 · **Timezone:** America/Chicago
 **Primary public reader:** [Open 2026-12-16 Brief](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/) · **Repository:** [Daily-AI-Brief-Compiler](https://github.com/gttome/Daily-AI-Brief-Compiler)
 
+### December 21 follow-up on the December 16 Sources directory
+
+In [Sources](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/sources/) all **22 of 22** new publishers now have a verified desktop new-tab test. The final 15 kept all 68 entries open. Seven previously inaccessible destinations loaded in Chrome. The [combined evidence](combined.json) preserves prior HTTP errors and individual destinations. The December 15 scan remains unchanged. Mobile verification, remaining companion tests and historical corrections are still open.
+
 > **IMPORTANT — VERIFIED PRODUCTION RESULT**
 > **Executive release result: PARTIAL.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **NOT_OBSERVED**. Compiler public status: **VERIFIED**. Image release: **RELEASED_VERIFIED**. Direct 24-context visual quality: **24/24 PASS**. Autonomous completion: **UNPROVEN**. Missing evidence must not be promoted to a success claim.
 

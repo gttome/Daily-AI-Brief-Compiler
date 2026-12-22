@@ -12,6 +12,12 @@
 
 ## Video and Watchlist verification
 
+**December 21, 6:47 p.m. Central follow-up**
+
+The final [December 21 reader](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-21/) matched all 16 sampled routes and six image hashes. Both video labels matched the protected durations. The four earlier live playback checks apply to unchanged files. Watchlist changes remain zero new, two updated and 62 carried. All 851 published objects had grants. The private snapshot matched its predecessor and all 41 existing packs were present. Available capacity remains unknown. No new intervention was required. Earlier owner-directed recovery and Guard assistance remain on record.
+
+I applied the [video policy](../../recovery/video-policy.md) and ran the [preflight](../../recovery/dec21-preflight.mjs) with and without review data for both dates. The [December 22 handoff](../../signals/ai-topic-top10/2026-12-21.aar.json) has ten provisional ranks and nine Watchlist leads. The prior seven final requests contain 16 distinct video URLs. Fourteen already appeared in the reader and the other two cannot fill non-news reserves. The compiler still needs independent native programs and fresh protected playback checks.
+
 **December 21, 5:15 p.m. Central inspection · Audio revision check**
 
 All 24 Short and Full companion references matched the December 21 media map. All 16 sampled live responses matched the expected revision and SHA-256, including the six images. The current video policy and both Node preflights were checked again. The playback evidence remains valid on unchanged routes. Independent video reserves and Watchlist corroboration remain incomplete. The private archive reconciled. Available provider capacity remains unknown. No further publication intervention was needed.
