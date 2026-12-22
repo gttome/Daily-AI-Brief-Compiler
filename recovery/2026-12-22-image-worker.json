@@ -2,8 +2,8 @@
   "schema_version": "daily-brief-image-worker-recovery-v1",
   "edition_date": "2026-12-22",
   "cycle_date": "2026-12-21",
-  "observed_at": "2026-12-22T03:16:33Z",
-  "status": "WAITING_FOR_READER",
+  "observed_at": "2026-12-22T05:45:47.685Z",
+  "status": "DISPATCHED_INLINE",
   "role": "image_only_staged",
   "task_id": "6ad6310597b0819096a8d0f1b46bffc9",
   "protected_main_sha": "7bdf37b7c07b0abe214e97bc23651d11896255c2",
@@ -29,7 +29,7 @@
     "private_drive_writes": 0
   },
   "blocker": "No immutable December 22 image job or index entry exists. Compiler recovery remains prelock at video qualification; source bundle is not sealed.",
-  "next_action": "Existing Monitor or recovery owner verifies READER_STAGED, six IDs, immutable job/index/seal and absence of active image owner, then requests this existing image task once per staged revision. Image worker resumes saved work under native fenced lease.",
+  "next_action": "Resume staged image worker inline at verified immutable job. No duplicate dispatch.",
   "instruction_evidence": [
     "docs/automation/DEC17.md",
     "docs/automation/DELIVERY_CUTOVER.md",
@@ -44,5 +44,7 @@
     "image_wait_reason": "Upstream immutable reader handoff absent",
     "live_pixel_review": "NOT_PERFORMED_NO_NEW_IMAGES"
   },
-  "scope_note": "Only delayed-image recovery record created. No compiler, selector, sealed content, image package or existing release changed."
+  "scope_note": "Only delayed-image recovery record created. No compiler, selector, sealed content, image package or existing release changed.",
+  "staged_history_sha": "28201ed71d5b3a1c1a78cef6f0a62cb8d69ba364",
+  "job_sha256": "11e25bb70fa09d6254bed63b21bc4b4359c259e4d339ef33ce7db77558de0b22"
 }
