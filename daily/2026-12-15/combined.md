@@ -5,6 +5,10 @@
 **Edition:** December 16, 2026 · **Production evening:** 2026-12-15 · **Timezone:** America/Chicago
 **Primary public reader:** [Open 2026-12-16 Brief](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/) · **Repository:** [Daily-AI-Brief-Compiler](https://github.com/gttome/Daily-AI-Brief-Compiler)
 
+### December 22 playback check · 2:25 a.m. Central
+
+**14 of 24** companion endings verified without seeking. Ten remain untested. The sixth story’s Short podcast measured 597.208 seconds against a 9:57 preview. After reload, Resume kept the completed podcast out of the menu. Next played the correct video chapter and End edition stopped it. All six Podcast buttons measured 128 × 44 CSS pixels in desktop Chrome. [Detailed timings and open issues](combined.json)
+
 ### December 22 playback check · 1:26 a.m. Central
 
 **13 of 24** companion endings have now been verified without seeking. Eleven remain untested. The n8n Short podcast finished and the reader remembered it after reload. After In Practice finished, the reader waited for **Next**, just as it did in Full. Pressing Next started the transition. The [merged fix](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/603) is absent from the December 16 script. The publisher blocks activating an older edition over the current one. A protected correction to the dated reader and a live retest in both modes remain open. [Track timings and evidence](combined.json)
