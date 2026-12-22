@@ -5,6 +5,12 @@
 **Edition:** December 16, 2026 · **Production evening:** 2026-12-15 · **Timezone:** America/Chicago
 **Primary public reader:** [Open 2026-12-16 Brief](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/) · **Repository:** [Daily-AI-Brief-Compiler](https://github.com/gttome/Daily-AI-Brief-Compiler)
 
+### December 22 download check · 11:25 a.m. Central
+
+**Both public MP3s matched their hashes and catalog lengths.** Short decoded to 513.301 seconds and Full to 949.909 seconds. All four midpoint requests returned the correct bytes. The Flow and n8n summaries matched the four previously heard chapters at their listed positions. The Go and n8n exercise recording matched once per download at 430.165 and 690.859 seconds. This test detects repeated audio and cannot rule out a reworded exercise.
+
+**Two Go preview revisions remain wrong in both versions.** Ten of twelve companion references per version matched the media map. The two exceptions are the same podcast and In Practice files in each version. The sealed edition remains unchanged pending a protected historical correction. [File and timing evidence](combined.json)
+
 ### December 22 listening check · 9:26 a.m. Central
 
 **Both agent summaries matched the transcripts in Short and Full.** The Flow chapters ran 33.835 and 48.811 seconds. The n8n chapters ran 27.307 and 42.688 seconds. All four explained the business problem, measure and limitations. Only Full added the visible “Why it matters” section. Neither version read the collapsed explanation.
