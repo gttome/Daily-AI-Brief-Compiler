@@ -1,0 +1,48 @@
+{
+  "schema_version": "daily-brief-image-worker-recovery-v1",
+  "edition_date": "2026-12-22",
+  "cycle_date": "2026-12-21",
+  "observed_at": "2026-12-22T03:16:33Z",
+  "status": "WAITING_FOR_READER",
+  "role": "image_only_staged",
+  "task_id": "6ad6310597b0819096a8d0f1b46bffc9",
+  "protected_main_sha": "7bdf37b7c07b0abe214e97bc23651d11896255c2",
+  "history_sha": "91fa6760f06ea5e8d7aeb55f90ad623ac63dc016",
+  "image_index_blob_sha": "23afb1232cfbf6c71c2dfcc2ef6f003fb5c0ef47",
+  "observations": {
+    "latest_eligible_date": null,
+    "target_index_entry": null,
+    "target_job": "404_NOT_FOUND",
+    "latest_index_edition": "2026-12-21",
+    "latest_index_status": "RELEASED_VERIFIED",
+    "recovery_record_blob_sha": "e13e94691a8cc0f04aaf2078c9434c0a9ba8f452",
+    "upstream_stage": "VIDEO_POOL_INCOMPLETE",
+    "active_actions": [],
+    "unrelated_queued_run": 47899669745
+  },
+  "actions": {
+    "native_worker_lease_claimed": false,
+    "native_calls": 0,
+    "r2_uploads": 0,
+    "production_dispatches": 0,
+    "accepted_assets_changed": false,
+    "private_drive_writes": 0
+  },
+  "blocker": "No immutable December 22 image job or index entry exists. Compiler recovery remains prelock at video qualification; source bundle is not sealed.",
+  "next_action": "Existing Monitor or recovery owner verifies READER_STAGED, six IDs, immutable job/index/seal and absence of active image owner, then requests this existing image task once per staged revision. Image worker resumes saved work under native fenced lease.",
+  "instruction_evidence": [
+    "docs/automation/DEC17.md",
+    "docs/automation/DELIVERY_CUTOVER.md",
+    "docs/automation/current/COMMON.md",
+    "docs/automation/current/IMAGES.md",
+    "continuity/objects.py"
+  ],
+  "aar_handoff": {
+    "outcome": "WAITING_FOR_READER",
+    "usage": null,
+    "usage_status": "UNKNOWN",
+    "image_wait_reason": "Upstream immutable reader handoff absent",
+    "live_pixel_review": "NOT_PERFORMED_NO_NEW_IMAGES"
+  },
+  "scope_note": "Only delayed-image recovery record created. No compiler, selector, sealed content, image package or existing release changed."
+}
