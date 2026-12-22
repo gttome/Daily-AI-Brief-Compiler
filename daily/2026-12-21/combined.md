@@ -4,7 +4,7 @@
 
 2026-12-22T06:37:39.645Z · Chicago cycle December 21 · [Final commit](https://github.com/gttome/Daily-AI-Brief-Compiler/commit/d9be048653a2bbbc1ff9c85d231ee7b6d8f2cd17) · [Detailed evidence](combined.json)
 
-**11 passed, 24 partial and 10 unverified out of 45.** The release evidence below supersedes the earlier readiness status. The compiler record describes staging.
+**11 passed, 27 partial and 7 unverified out of 45.** The release evidence below supersedes the earlier readiness status. The compiler record describes staging.
 
 ## What changed
 
@@ -52,7 +52,7 @@ Nine leads from nine families included seven outside the current set. The educat
 
 ## Reader checks
 
-Chrome keyboard navigation reached all ten fragments after waiting for each URL. Three immediate reads had returned early. Two general IDs point to the same video area. Remove the redundant anchor in the protected template and retest. For delegated scope, Short In Practice resumed after Pause and Continue and decreased from 2:21 to 2:16 remaining. Full podcast decreased from 3:28 to 3:24. End edition returned the idle control. No physical microphone, screen reader or phone claim. Each of 12 public companion files in the offline restore matched the final media digest and both versions. FFprobe durations agree within one second. No restricted audio sampled.
+Chrome keyboard navigation reached all ten fragments after waiting for each URL. Three immediate reads had returned early. The source repeats the general ID. The live reader assigns a separate heading ID. Both anchors address the same video area. See check 14. For delegated scope, Short In Practice resumed after Pause and Continue and decreased from 2:21 to 2:16 remaining. Full podcast decreased from 3:28 to 3:24. End edition returned the idle control. No physical microphone, screen reader or phone claim. Each of 12 public companion files in the offline restore matched the final media digest and both versions. FFprobe durations agree within one second. No restricted audio sampled.
 
 ## Image review
 
@@ -68,7 +68,7 @@ Under the exclusive vault lease the monitor verified the predecessor, downloaded
 
 ## Reporting repairs and open work
 
-Recovered 11 December 16 observations and three December 21 sections lost in regeneration. Both combined reports and the December 21 verification log were read back. December 16 has 12/24 natural endings verified. Historical Go metadata, n8n transition, small controls and mobile checks remain open. Private comparison remains partial. December 19–21 did not qualify for retirement. December 22 remains ineligible pending formal assessment after 15:00 Central. No tasks changed. Editorial minutes and Work utilization are unknown.
+Recovered 11 December 16 observations and three December 21 sections lost in regeneration. Both combined reports and the December 21 verification log were read back. The [December 16 review](../2026-12-15/combined.md) tracks subsequent natural endings beyond the original 12/24. Historical Go metadata, n8n transition, small controls and mobile checks remain open. The [rights fallback](../../consolidation/v1/2026-12-22/fallback-rights.json) intervened at 03:44 Central after an incomplete comparison. No complete permission evidence emerged. This separate comparison intervention did not change publication. The monitor verified the saved report and avoided duplicate work. December 19–21 did not qualify for retirement. December 22 remains ineligible pending formal assessment after 15:00 Central. No tasks changed. Editorial minutes and Work utilization are unknown.
 
 ## Six stories and twelve companions
 
@@ -93,31 +93,31 @@ Times in seconds show the measured file duration. The [JSON report](combined.jso
 | 4 | Agents for nontechnical readers | pass | Delegation and triage each distinguish the teaching example from the reported capability. |
 | 5 | Agent Skills | pass | Only routing teaches a reusable intake skill with rules and escalation. |
 | 6 | Premium illustrations | pass | Six unique PNG hashes at 1200×630. Accepted worker detail review and 24 paired desktop/mobile captures checked. |
-| 7 | Zoom and previews | partial | Six original links and preview metadata present. Both-layout focus and dismissal need a complete retest. |
+| 7 | Zoom and previews | partial | 10:23:31–50 UTC Dec 22, live desktop Chrome. All six diagrams opened by Enter. PNGs 3–6 initially reported zero width before decode. After waiting for decode all six measured 1200 × 630 and matched the original link, preview source and approved digest in reading order (c4259a67, 7769f610, ce549173, 73e3cdab, bfe560cb, 19934287). Escape dismissed each dialog and returned focus to its own trigger. Mobile focus and return still untested. |
 | 8 | Top 10 | partial | Ten provisional ranks. Thirty searches, no direct picks, independent overlap at rank 2. Continuous playback unverified. |
 | 9 | Videos | pass | Both approved URLs advanced in signed-out Chrome. Labels match the protected dates and durations on four surfaces. |
 | 10 | Podcast recommendations | partial | Two permanent pages, shows and original links checked. Full publisher playback unverified. |
-| 11 | Emerging Watchlist | pass | Prior and current 82 topic IDs match. Evidence refreshed, 64 active unchanged. Discovery quality remains partial. |
-| 12 | Continue Learning | partial | Six exercises and Leanpub links. Destination access and exact chapter scope require review. |
+| 11 | Emerging Watchlist | pass | All 82 IDs retained. Live Chrome at 10:26:35 UTC confirmed 0 new, 2 updated and 62 carried on Dec 21 and 0 new, 0 updated and 64 carried on Dec 22. No dropped active IDs. Discovery remains partial. |
+| 12 | Continue Learning | partial | Dec 22 by 10:29:47 UTC. Six distinct exercises with outputs. All six disclosed chapter access requires the book. Four distinct Leanpub destinations opened by keyboard in new tabs. H1 and George Tome attribution matched Reliable Generative AI (1, 5), Learning Ecosystem (2), Prompt Engineering Guide (3) and Context Engineering (4, 6). Chapter scope unverified. |
 | 13 | Sources | partial | Live directory checked. Retain earlier 22 desktop tests. Recheck mobile and pilot destination coverage after asset change. |
-| 14 | Takeaways and navigation | partial | Ten keyboard jumps resolved. Duplicate general anchor before the correct heading. Verify return focus after protected template repair. |
+| 14 | Takeaways and navigation | partial | 10:21:42–10:22:43 UTC Dec 22. All ten fragment URLs reached in earlier checks. The source duplicates general. After rendering there were no duplicate IDs. The video index targets #general and sharing targets #story-7. A wait for the share fragment from the index timed out. Initial keyboard jumps while scrolling left targets off screen. Enter from the stationary index reached the correct video heading at y=178.625 in a 936px viewport. Return focus and moving-page behavior remain open. |
 | 15 | Home and latest | pass | Three reader surfaces match selected hashes and all six approved images. |
 | 16 | Full and short narration | partial | Short and Full each contain 28 chapters. Sampled companion playback only. |
 | 17 | Read the Article | partial | Six no-approved-text states and publisher links. No eligible full original for a positive test. |
 | 18 | Encrypted audio | unverified | No authorized full-text recording to test. No restricted audio fetched. |
 | 19 | Article podcasts | partial | Six verified files and both manifests. Full delegation podcast advanced. Other interactive journeys outstanding. |
-| 20 | In Practice | partial | Six measured tracks in both manifests. Short delegation exercise advanced. Remaining journeys outstanding. |
-| 21 | Choice menus | unverified | Natural final-choice behavior needs end-to-end observation. |
+| 20 | In Practice | partial | Six measured tracks in both manifests. Short delegation exercise advanced. Funding In Practice measured 150.763 seconds against 2:31. It ended naturally at 10:33:28.717 UTC on Dec 22 after a reload and Resume, without seeking. Other journeys remain open. |
+| 21 | Choice menus | partial | At 10:33:28.717 UTC after the funding exercise only Podcast (3:44) and Next remained available. Read article disabled, Grant Thornton link present. The 3.936122 s prompt finished. Automatic advance after exhausting all choices untested. |
 | 22 | Voice answers | unverified | No physical microphone test or independent recognition result. |
-| 23 | Stop and Continue | partial | Keyboard Pause and Continue succeeded. Acoustic overlap and exact offset unmeasured. |
-| 24 | Next and transitions | unverified | Next and automatic transitions need uninterrupted browser observation. |
+| 23 | Stop and Continue | partial | Dec 22 10:32 UTC desktop Chrome, funding decision exercise, Short. Keyboard Pause held at 7.048340 s from 10:32:02.919 to 10:32:06.428. Continue advanced to 7.153042 then 12.808848. One player sampled. Acoustic overlap untested. |
+| 24 | Next and transitions | partial | At 10:33:32–37 UTC Next at 1× announced the deadline story. Short 78796ef57bc8eb79f4d7998f.mp3 reached 2.083494 of 25.770667 s. End edition stopped playback at zero and restored the idle first chapter. Automatic transitions remain open. |
 | 25 | Article and Page | unverified | Valid and invalid navigation commands remain untested. |
 | 26 | End Brief and End edition | partial | End edition returned to idle. Spoken End brief and timer cleanup unverified. |
-| 27 | Speed and chapter menu | partial | Observed chapter and five speed choices. Only 1× sampled. |
-| 28 | Read Along | partial | Read along control present. Highlight and auto-scroll unverified. |
-| 29 | Streaming and seeking | partial | Final worker verified 119 MP3 and range checks. Interactive seek and cache behavior unverified. |
-| 30 | Resume and preferences | unverified | No cross-reload persistence test on this revision. |
-| 31 | Help and setup | partial | Help and microphone controls visible. Denied permission and setup paths untested. |
+| 27 | Speed and chapter menu | partial | Dec 22 live Short reader at 10:31:55–10:32:33 UTC. Funding story selected. At 1.5× the timer showed 1:40 remaining at 1.992 of 150.763 seconds, then 0:56 at 40.130 seconds at 2×. 1×, 1.5× and 2× sampled. 0.85×, 1.25× and all chapter jumps remain untested as a set. |
+| 28 | Read Along | partial | Funding In Practice in Short, 10:33 UTC. Read along countdown fell from 0:29 to 0:05 at 2×. The progress bar was labeled Source article playback progress while the choice region correctly identified In Practice. Review this generic label during the protected accessibility correction. Highlighting and auto-scroll unverified. |
+| 29 | Streaming and seeking | partial | Dec 22 10:27:40–51 UTC. Midpoint byte ranges for six podcasts and six In Practice files returned HTTP 206, exactly 1,024 bytes, matching Content-Range and grant size. All twelve had public, max-age=31536000, immutable. No restricted narration requested. Interactive seeking untested. Earlier worker verified 119 MP3s. |
+| 30 | Resume and preferences | partial | Dec 22 10:32:10–23 UTC. Reload at 12.808848 s on In Practice for the funding story retained 1.5× and offered Resume. The first chapter file appeared at zero immediately on Resume. Within 4.1 s the correct b6922520e7598b8fb3ff7757.mp3 was at 18.582304 s and advanced to 25.689395 s. Consistent with position recovery. No exact first audible sample or cross-device claim. |
+| 31 | Help and setup | partial | Dec 22 10:26:42–51 UTC cloud Chrome desktop. Keyboard opened Reader help and Microphone setup. Guidance covered model download, local recognition, fallback, meter and input selection, both end commands. Close restored trigger focus. No microphone permission or voice tests. |
 | 32 | Permanent URLs | partial | Six new Sites story routes and two historical dates checked. Prior-origin coverage incomplete. |
 | 33 | Archive search | pass | 09:28:42–09:29:55 UTC Dec 22, live Chrome desktop. Search for Check what a second assistant can do gave one article and zero when limited to Videos. Reset restored 1,150 items. Dec 22 alone returned 6 articles, 2 videos and 2 podcasts. Accessible agents for knowledge work narrowed this to 4 articles and 1 podcast. Enter opened the correct delegated-scope story. Back restored the date with 10 results. Complete editions showed 125 total, 7 for Dec 16–22 and 1 for Dec 22. Opened that reader and verified date and 6/2/2 counts. |
 | 34 | Feeds | partial | 09:30 UTC Dec 22. Parsed 125 RSS editions, 1,150 Atom entries and 1,150 JSON items from the live responses. IDs unique within each feed. All URLs use the HTTPS Sites host. Atom and JSON URL sets match. All 1,150 Atom updates parsed. All 10 dated JSON entries were for Dec 22 and agreed with Atom instants. The remaining 1,140 JSON items lacked publication dates and no RSS item had pubDate. No timestamps inferred. |
@@ -128,7 +128,7 @@ Times in seconds show the measured file duration. The [JSON report](combined.jso
 | 39 | Watchlist feedback | partial | Topic IDs stable. Vote persistence untested. |
 | 40 | Analytics | unverified | No audience events tested. |
 | 41 | Responsive layouts | partial | 320 and 1440 captures reviewed. Intermediate widths and physical devices unverified. |
-| 42 | Accessibility | partial | Keyboard navigation passed. Duplicate anchor ID needs correction. Full contrast and focus audit pending. |
+| 42 | Accessibility | partial | Dec 22 10:22–10:27 UTC. Live IDs unique after script execution despite repeated general ID in source. All six image dialogs and help restored focus. Keyboard scroll timing, phone, contrast and screen reader audit remain open. |
 | 43 | Browser recovery | unverified | No destructive or offline fault injection on production. |
 | 44 | Historical readers | partial | December 16 and 21 dated bytes retained. October 8 preservation from release worker. Historical controls still open. |
 | 45 | Automation and rollback | partial | Writer, build, selector, grants, recovery and offline restore verified. Owner and Guard intervened. No production rollback exercised. |
@@ -147,7 +147,7 @@ Times in seconds show the measured file duration. The [JSON report](combined.jso
 
 6. Exercise the staged-reader handoff to the waiting image worker without owner rescue. Count duplicate signals by revision.
 
-7. Remove the duplicate general anchor through a protected template change. Retain all ten keyboard destinations.
+7. Give the source heading a unique ID while retaining the working index and sharing fragments. Retest all ten keyboard destinations after scrolling settles.
 
 8. Recheck historical Go audio metadata, n8n choices and undersized controls through protected historical correction.
 
