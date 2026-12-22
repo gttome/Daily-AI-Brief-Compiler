@@ -4,8 +4,8 @@
   "edition_date": "2026-12-22",
   "execution_id": "daily-compiler-recovery:inline:2026-12-22T01:42:00Z",
   "shadow_branch": "shadow/2026-12-22",
-  "shadow_sha": "b7c46b43958b6e3513d60270b37dd07f51e29a41",
-  "heartbeat_utc": "2026-12-22T01:47:00Z",
+  "shadow_sha": "db9faa06fcf80d86be4b6935d59f21474461959d",
+  "heartbeat_utc": "2026-12-22T01:56:00Z",
   "completed": [
     {
       "path": "shadow-runs/2026-12-22/editorial/trend-input.json",
@@ -19,36 +19,45 @@
     },
     {
       "path": "shadow-runs/2026-12-22/aar.md",
-      "commit_sha": "22660a403f9c3658d54496ab684b3937d6bab6de"
+      "commit_sha": "a1bbbe52b15591028ba42a60af401243c7f6bb24"
     },
     {
       "path": "shadow-runs/2026-12-22/continuation.json",
-      "commit_sha": "4e38c015d8b80d246650efc60cae0bfd3208c266"
+      "commit_sha": "db9faa06fcf80d86be4b6935d59f21474461959d"
     },
     {
       "path": "shadow-runs/2026-12-22/editorial/dec21-preflight-review.json",
       "commit_sha": "b2b37885e82ce969e546d6732edb9fcf23b2106a"
     },
     {
-      "path": "shadow-runs/2026-12-22/aar.md",
-      "commit_sha": "b7c46b43958b6e3513d60270b37dd07f51e29a41"
+      "path": "shadow-runs/2026-12-22/editorial/watchlist-recovery.json",
+      "commit_sha": "4291ffdeb47ad712241e3625a4b1fa8e7aef12c1"
+    },
+    {
+      "path": "shadow-runs/2026-12-22/editorial/top10-format-searches.json",
+      "commit_sha": "93baebb0eb27b1ba975a066ae5d6929a14ae7faf"
+    },
+    {
+      "path": "shadow-runs/2026-12-22/editorial/video-route-recovery.json",
+      "commit_sha": "22fd8fe81a3dd26bf5ee557f6d653c5120dd9aa9"
     }
   ],
-  "pending_stage": "RECOVERY_DISCOVERY",
-  "next_action": "Expand Watchlist across unused primary-source families and rotate failed video routes to publisher-native players; preserve all gates and do not lock without protected PASS.",
+  "pending_stage": "VIDEO_POOL_INCOMPLETE_HANDOFF",
+  "next_action": "Acquire lease, reverify live/protected main, continue free publisher-native discovery for two eligible primaries and two non-news reserves; rerun review preflight immediately before any lock.",
   "workflow_id": null,
   "workflow_attempt": null,
   "ownership": {
     "lease_path": "recovery/leases/2026-12-22-production.json",
     "owner": "daily-compiler-recovery:inline:2026-12-22T01:42:00Z",
-    "until": "2026-12-22T02:02:00Z"
+    "until": "2026-12-22T01:56:00Z"
   },
   "blockers": [
     {
       "code": "VIDEO_POOL_INCOMPLETE",
-      "first_actionable_error": "Same-date media review has no eligible two-video pair and no two non-news reserves after both YouTube routes retired.",
-      "reader_impact": "None; 2026-12-21 remains live.",
-      "attempted_repair": "Ran required review preflight and rotated discovery to independent publisher-native routes without retrying retired routes."
+      "first_actionable_error": "Two native MP4s advanced, but the independent Transluce asset is 70.166667s (below minimum), while the 305.322s fallback lacks full-program AV PASS and repeats a prior-edition AI-voiced secondary publisher. No independent second eligible publisher or two non-news reserves qualified.",
+      "reader_impact": "None; signed-out live reader rechecked at 2026-12-22T01:53:50Z and still presents 2026-12-21.",
+      "attempted_repair": "Retired both failed YouTube routes without replay; tested Vimeo and direct publisher MP4 routes; preserved signed durations; ran expanded Watchlist recovery and all 30 ranking-bound format searches.",
+      "outcome": "Protected gate remains closed; no lock, image dispatch, or public activation."
     }
   ],
   "live_at_entry": {
@@ -63,9 +72,13 @@
     "preferred_target": "Daily AI Brief — End-to-End Production Monitor",
     "preferred_status": "unavailable_in_current_context",
     "fallback_target": "Daily Brief Recovery Guard",
-    "requested_at_utc": "2026-12-22T01:39:30Z",
-    "request_status": "accepted_async",
+    "fallback_status": "unavailable_in_current_context",
+    "lookup_at_utc": "2026-12-22T01:54:03Z",
+    "continuing_worker_verified": false,
+    "duplicate_run_started": false,
     "schedule_unchanged": true,
-    "waited_for_ci": false
+    "waited_for_ci": false,
+    "continuation_path": "shadow-runs/2026-12-22/continuation.json",
+    "continuation_commit": "db9faa06fcf80d86be4b6935d59f21474461959d"
   }
 }
