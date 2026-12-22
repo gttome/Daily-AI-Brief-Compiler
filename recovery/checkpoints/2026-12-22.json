@@ -2,10 +2,10 @@
   "schema_version": "daily-compiler-checkpoint-v1",
   "cycle_date": "2026-12-21",
   "edition_date": "2026-12-22",
-  "execution_id": "daily-compiler-primary:6ac9868490b88191ac91f84d5f555994:2026-12-22T01:35:46Z",
+  "execution_id": "daily-compiler-recovery:inline:2026-12-22T01:42:00Z",
   "shadow_branch": "shadow/2026-12-22",
-  "shadow_sha": "4e38c015d8b80d246650efc60cae0bfd3208c266",
-  "heartbeat_utc": "2026-12-22T01:39:35Z",
+  "shadow_sha": "b7c46b43958b6e3513d60270b37dd07f51e29a41",
+  "heartbeat_utc": "2026-12-22T01:47:00Z",
   "completed": [
     {
       "path": "shadow-runs/2026-12-22/editorial/trend-input.json",
@@ -24,23 +24,31 @@
     {
       "path": "shadow-runs/2026-12-22/continuation.json",
       "commit_sha": "4e38c015d8b80d246650efc60cae0bfd3208c266"
+    },
+    {
+      "path": "shadow-runs/2026-12-22/editorial/dec21-preflight-review.json",
+      "commit_sha": "b2b37885e82ce969e546d6732edb9fcf23b2106a"
+    },
+    {
+      "path": "shadow-runs/2026-12-22/aar.md",
+      "commit_sha": "b7c46b43958b6e3513d60270b37dd07f51e29a41"
     }
   ],
-  "pending_stage": "HANDOFF_DISPATCHED",
-  "next_action": "Recovery Guard verifies lease release, claims ownership if eligible, resumes exact continuation without redoing completed work, and follows all protected gates through publication or a precise blocker.",
+  "pending_stage": "RECOVERY_DISCOVERY",
+  "next_action": "Expand Watchlist across unused primary-source families and rotate failed video routes to publisher-native players; preserve all gates and do not lock without protected PASS.",
   "workflow_id": null,
   "workflow_attempt": null,
   "ownership": {
     "lease_path": "recovery/leases/2026-12-22-production.json",
-    "owner": "daily-compiler-primary:6ac9868490b88191ac91f84d5f555994:2026-12-22T01:35:46Z",
-    "until": "2026-12-22T01:50:46Z"
+    "owner": "daily-compiler-recovery:inline:2026-12-22T01:42:00Z",
+    "until": "2026-12-22T02:02:00Z"
   },
   "blockers": [
     {
-      "code": "TIMEBOX_HANDOFF",
-      "first_actionable_error": "Editorial discovery and protected video qualification incomplete at minute 22.",
+      "code": "VIDEO_POOL_INCOMPLETE",
+      "first_actionable_error": "Same-date media review has no eligible two-video pair and no two non-news reserves after both YouTube routes retired.",
       "reader_impact": "None; 2026-12-21 remains live.",
-      "attempted_repair": "Persisted exact ranking input and ran the required start preflight; no selection or failed-route retry was fabricated."
+      "attempted_repair": "Ran required review preflight and rotated discovery to independent publisher-native routes without retrying retired routes."
     }
   ],
   "live_at_entry": {
