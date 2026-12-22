@@ -607,6 +607,20 @@ function showArticleText(text,deepDive=false){
   field.readOnly=true;field.rows=4;field.style.width='100%';field.value=text;
   details.append(label,field);stage.append(details);articleInput=details;
 }
+function bindRecordedStatus(podcast,deepDive,signal){
+ const label=podcast?'Podcast':deepDive?'In Practice':'Source article';
+ const playing=podcast?'Playing the full two-host podcast.':deepDive?'Playing the Brief’s original analysis in Kokoro Heart.':'Reading the source article in Kokoro Heart.';
+ $('article-progress').setAttribute('aria-label',label+' playback progress');
+ msg.textContent='Loading '+label+'…';
+ // The current recording owns these announcements until cleanup aborts its controller.
+ audio.addEventListener('playing',()=>{
+  if(!audio.paused&&!audio.ended&&!audio.error)msg.textContent=playing;
+ },{signal});
+ audio.addEventListener('pause',()=>{
+  if(audio.paused&&!audio.ended&&!audio.error)msg.textContent=label+' paused.';
+ },{signal});
+ return label;
+}
 async function sourceArticle(i,pos=0,part=0,original=false,kind='practice'){
  if(hasChoices(i)&&original&&!sourceAt(i).file)return listeningMenu(i,'unavailable');
  if(original)kind='article';
@@ -623,15 +637,13 @@ async function sourceArticle(i,pos=0,part=0,original=false,kind='practice'){
  $('lab-passage').textContent='';$('answer-yes').hidden=true;$('voice-retry').hidden=true;
  $('answer-no').textContent=hasChoices(i)?'Listening choices':'Return to the Brief';setSourceLink(i);
  document.querySelectorAll('.lab-story').forEach(b=>b.toggleAttribute('data-current',Number(b.dataset.labStart)===i));
- msg.textContent=deepDive?'Loading the Brief’s recorded analysis…':'Loading article narration…';
+ const trackLabel=bindRecordedStatus(podcast,deepDive,controller.signal);
  audio.src=recording.file;
  audio.onloadedmetadata=()=>{if(serial===id && pos>0)seekRecording(pos,!audio.paused&&!countdownHeld)};audio.playbackRate=Number(rate.value);
  $('article-clock').hidden=false;$('hear-time').hidden=false;updateArticleClock();
  audio.onended=()=>{if(serial!==id||countdownHeld||yielded)return;if(hasChoices(i)){heardChoices.add(kind);if(optionsFor(i).some(option=>!heardChoices.has(option)))listeningMenu(i);else announceNext(i)}else if(i+1<editions[version].chapters.length)ask(true);else advance()};
  audio.onerror=()=>{if(serial===id && hasChoices(i)){listeningMenu(i);msg.textContent='Playback failed. Choose an option to retry.';return}if(serial===id)showUnavailable(i,'The audio file for this article could not be played. You can read the original at the publisher.');};
- const play=audio.play();
- play.then(()=>{if(serial===id)msg.textContent=podcast?'Playing the full two-host podcast.':deepDive?'Playing the Brief’s original analysis in Kokoro Heart.':'Reading the source article in Kokoro Heart.'})
-     .catch(()=>{if(serial===id && !audio.error)msg.textContent=deepDive?'Select Continue to hear In Practice.':'Select Continue to hear the source article.'});
+ audio.play().catch(()=>{if(serial===id && !audio.error && audio.paused)msg.textContent='Select Continue to hear '+trackLabel+'.'});
  {
   const captions=recording.captions;
   $('more-tools').append($('source-tools'));showArticleText(captions.map(cue=>cue.text).join('\n'),!!deepDive);if(podcast){articleInput.querySelector('summary').textContent='Read podcast transcript';articleInput.querySelector('textarea').setAttribute('aria-label','Podcast transcript')}
