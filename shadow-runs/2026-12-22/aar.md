@@ -17,8 +17,12 @@ Read and applied `recovery/video-policy.md` blob `17a753c6ad67a084a7f6b0067afaca
 
 The start preflight ran locally with exit code 0 against the final 2026-12-21 Watchlist pinned by reader-live. It found 64 active topics, last new identity 2026-12-03, an 18-day drought, and rotating lanes education/learning outcomes plus public services/local government. It requires an additional two-unused-family pass if no qualified new topic appears.
 
-The review preflight remains required before any selection lock. No candidate review or video route was locked in this invocation.
+The review preflight ran at 2026-12-22T01:43:15Z with exit code 0 before any selection lock. It retained the 18-day Watchlist drought and rotating lanes, added the required two-unused-family expansion, required independent native routes for both video slots and replenishment of non-news reserves, and explicitly retired `youtube.com/watch` plus `youtube-nocookie.com/embed`. Output is preserved at `editorial/dec21-preflight-review.json`. No selection was locked.
 
 ## Handoff reason
 
 The invocation reached DEC17 minute 22 after protected contract retrieval, exact ranking persistence and the start preflight. Remaining work is video/Watchlist review, all thirty searches, full editorial selection, protected video receipt, bundle validation, staging and image handoff. No public activation occurred.
+
+## Recovery continuation
+
+Recovery claimed the expired production lease at 2026-12-22T01:42:08Z after confirming no competing writer. The same-date supplement and media review were bound to the persisted ranking input. Media evidence showed both retired YouTube routes failed advancement and no eligible two-video pair or two non-news reserves; no failed route was retried. The recovery lane moved to independent publisher-native discovery and the required Watchlist expansion.
