@@ -155,3 +155,13 @@ html:has(#lab-panel:not([hidden])){scroll-behavior:auto}
   align-items:center;
   box-sizing:border-box;
 }
+
+/* Give each edition jump its own target, separate from the reading estimate. */
+.reader-release .edition-overview li > a[href^="#"]:not([hidden]) {
+  display:flex;
+  align-items:center;
+  box-sizing:border-box;
+  min-height:44px;
+  min-width:44px;
+  overflow-wrap:anywhere;
+}
