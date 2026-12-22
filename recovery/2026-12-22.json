@@ -1,0 +1,108 @@
+{
+  "schema_version": "daily-brief-recovery-v1",
+  "edition_date": "2026-12-22",
+  "cycle_date": "2026-12-21",
+  "observed_at": "2026-12-22T02:05:41.030Z",
+  "status": "OPEN",
+  "stage": "VIDEO_POOL_INCOMPLETE",
+  "source_branch": "shadow/2026-12-22",
+  "source_head": "c82dc98ff777cda43c666e772185869f2e74238e",
+  "live_reader": {
+    "edition_date": "2026-12-21",
+    "revision": "a6d70dd12bb70a1343126b63a467b636d4816be9",
+    "status": "FINAL_BYTES_VERIFIED",
+    "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-21/"
+  },
+  "ownership": {
+    "writer": "monitor",
+    "production_lease": "recovery/leases/2026-12-22-production.json"
+  },
+  "diagnostics": {
+    "video_policy": {
+      "path": "recovery/video-policy.md",
+      "blob_sha": "17a753c6ad67a084a7f6b0067afacad11faefaee",
+      "status": "APPLIED"
+    },
+    "preflight": {
+      "path": "recovery/dec21-preflight.mjs",
+      "blob_sha": "54ceeb288c0277115fdd86918873797379e690cf",
+      "start": "PASS_DIAGNOSTIC",
+      "review": "PASS_DIAGNOSTIC_WITH_ACTIONS",
+      "watchlist_drought_days": 18,
+      "watchlist_leads": 9,
+      "watchlist_families": 9,
+      "outside_cluster_leads": 7,
+      "retired_routes": [
+        "youtube.com/watch",
+        "youtube-nocookie.com/embed"
+      ],
+      "actions": [
+        "Verify two independent native primaries and two non-news reserves.",
+        "Rerun review with final candidates before selection."
+      ]
+    }
+  },
+  "blocker": {
+    "code": "VIDEO_POOL_INCOMPLETE",
+    "first_actionable_error": "No two publisher-diverse 3–20 minute programs and no two non-news reserves have full signed-out AV PASS. The 305.322-second native fallback lacks full-program AV inspection and repeats a prior-edition AI-voiced secondary publisher; the independent Transluce MP4 is only 70.166667 seconds.",
+    "attempted_repairs": "Retired YouTube routes immediately; tested independent native Vimeo/direct MP4 routes; preserved exact signed durations; expanded Watchlist source families; recorded all 30 format searches. Verified 30 exact queries, recorded 91 source attempts, 14 native duration exclusions and signed-out 290.071 s program sample after transcript review.",
+    "reader_impact": "None; the live Sites reader still presents the verified December 21 edition.",
+    "lock_allowed": false,
+    "remaining": "Three advancing discovery samples across two families. One is only 70.166667 s. Both longer samples are from TheCircle.ai, which ran the previous day. Neither supplies an independent second publisher or two non-news reserves. No protected approval."
+  },
+  "intervention": {
+    "type": "PRELOCK_RECOVERY",
+    "result": "PARTIAL",
+    "repairs": [
+      "0 qualified new; 0 materially updated after expanded lanes",
+      "30 of 30 exact ranking-bound searches recorded",
+      "91 unique attempts, 48 access limits. Validate against actual selection timestamp before seal.",
+      "Three advancing discovery samples. Two from same publisher and one underlength. No approvals.",
+      "Policy, preflights, original fallback and monitor repair recorded."
+    ],
+    "original_alert": "Primary continuation followed by recorded Guard intervention and monitor resume.",
+    "owner_hands_on": null,
+    "owner_directed_continuation": null,
+    "duplicate_runs": false
+  },
+  "pending_actions": [
+    "Resume only after acquiring the production lease; re-check live reader and current protected main.",
+    "Inspect genuinely new independent native alternatives. Check the original date and playback for the Salesforce setup agent talk, or qualify another publisher. Do not replay failed watch/embed URLs or 14 excluded clips. No preseal until six real reviews, three independent publishers and a separate reserve are supported.",
+    "Qualify two publisher-diverse 3–20 minute primary programs plus two distinct non-news reserves with exact dates, preserved signed durations and full signed-out AV PASS.",
+    "Run the review preflight again against the final review immediately before any selection lock.",
+    "Finish outstanding article, podcast, Watchlist ID comparison and editorial evidence. Preserve the 30 exact ranking-bound searches. Complete dispositions and validate the saved sweep with the actual selection lock.",
+    "Only after every protected editorial gate passes, validate and dispatch the immutable six-story image job.",
+    "Do not activate publicly before six approved images; verify Sites revision and actual live bytes after publication."
+  ],
+  "aar_requirements": {
+    "compiler": "shadow-runs/2026-12-22/aar.md",
+    "verification_pending": true
+  },
+  "owner_prompt_required": false,
+  "costs": {
+    "added_costs": 0,
+    "paid_overflow": false
+  },
+  "drive_writes": {
+    "new_packs": 0,
+    "verification_scope": "No final December 22 selector. December 21 unchanged."
+  },
+  "monitor_interventions": [
+    {
+      "observed_at": "2026-12-22T02:05:41.035Z",
+      "action": "NATIVE_VIDEO_DISCOVERY",
+      "outcome": "PARTIAL",
+      "evidence": "b9bb4e8b24b5aaed8c71ec4cacf691e99c70bf76",
+      "details": "Three advancing discovery samples across two families. One is only 70.166667 s. Both longer samples are from TheCircle.ai, which ran the previous day. Neither supplies an independent second publisher or two non-news reserves. No protected approval.",
+      "next": "Inspect genuinely new independent native alternatives. Check the original date and playback for the Salesforce setup agent talk, or qualify another publisher. Do not replay failed watch/embed URLs or 14 excluded clips. No preseal until six real reviews, three independent publishers and a separate reserve are supported."
+    }
+  ],
+  "guard_interventions": [
+    {
+      "observed_at": "2026-12-22T01:44:47Z",
+      "evidence": "consolidation/v1/2026-12-22/fallback-guard.json",
+      "action": "PRELOCK_ROUTE_ROTATION",
+      "outcome": "FALLBACK_RECORDED"
+    }
+  ]
+}
