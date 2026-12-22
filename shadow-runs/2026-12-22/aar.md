@@ -175,3 +175,10 @@ Full publisher transcripts reviewed for TheCircle’s banking analysis and Nerra
 8. Verify podcast duration at the active player and label transcript scope.
 9. Report new Watchlist topics separately from updates.
 10. Recheck the staged image index immediately after the reader passes.
+
+## Owner-directed immediate publication · Dec 22 UTC
+- Six publisher originals read. Three precise Dec 21 timestamps, two calendar dates inside 72 hours and one extended Dec 16 Jira routing skill. No license assumed for full text narration. Selection and six original discussions and exercises bound locally. Thirty Top 10 search receipts and independent overlap on EIM1.
+- Recurring video failure. Retired nonadvancing routes in this run. Protected run 50972500252 passed three publishers after substitution, 96 editions and 192 programs clear. Use TheCircle and OpenAI, with NVIDIA as the sole reserve per owner preference to ease video requirements. No waiver of actual playback or reuse checks. Restore reserve depth before the next edition. Vimeo starts muted.
+- Podcast rotation rejected two otherwise playable shows from Dec 21. Models & Agents (technical edition) and AI Morning Brief transcripts reviewed. MP3 files decoded in real time through six seconds and measured separately. Local prior week media check clear.
+- Reran recovery preflight after substitutions. Nine leads across nine families including seven outside, expansion recorded earlier. No new confirmed material development. Watchlist continuity passed. Preserve open long-running discovery concern.
+- Production submitted for protected validation. Reader, artwork, delivery and final verification still required.
