@@ -2,13 +2,13 @@
   "schema_version": "daily-compiler-continuation-v2",
   "edition_date": "2026-12-22",
   "cycle_date": "2026-12-21",
-  "saved_at_utc": "2026-12-22T02:32:29.677Z",
+  "saved_at_utc": "2026-12-22T03:05:00Z",
   "elapsed_minute": 17,
-  "reason": "Repaired canonical trend input and 30 search evidence rows. Reviewed 21 public pages, verified the CBS program advanced after pre-roll. News rotation, complete reviews and protected pool still outstanding.",
+  "reason": "20:55 CT Guard bounded route qualification completed; edition remains unsealed.",
   "protected_main": "7bdf37b7c07b0abe214e97bc23651d11896255c2",
   "shadow_branch": "shadow/2026-12-22",
-  "shadow_sha_before_continuation": "e187c41ecfc3545a83e2f994743a102bad801f3a",
-  "owner": "monitor-production-2026-12-22T02:21:53.890Z-0vgtzry69er",
+  "shadow_sha_before_continuation": "cf39dd1853896e2d7b510c311d5a2fa955d202f1",
+  "owner": "legacy-guard-production-2026-12-22T03:02:50Z",
   "lease_path": "recovery/leases/2026-12-22-production.json",
   "live_entry": {
     "edition": "2026-12-21",
@@ -47,29 +47,29 @@
     "review_completed_before_lock": true,
     "monitor_review_utc": "2026-12-22T02:04:08Z",
     "monitor_review_exit_code": 0,
-    "final_review_pending": true
+    "final_review_pending": true,
+    "guard_start_rerun_at_utc": "2026-12-22T03:03:00Z",
+    "guard_start_exit_code": 0,
+    "watchlist_drought_days": 18
   },
   "selection": {
     "locked": false,
     "reason": "Protected video pool incomplete"
   },
   "pending_actions": [
-    "Resume only after acquiring the production lease; re-check live reader and current protected main.",
-    "Resume the existing shadow after checking workers and lease. Prioritize non-news native programs from independent publishers, including an accessible agent demonstration. Check the December 18 PBS placement against the rolling news cap. Do not substitute muted CBS sampling for complete review or count it as a reserve. Keep retired transports closed. Submit the protected request only after six substantive reviews with dated original, archive and player evidence and three independent publishers. Retain two non-news reserves.",
-    "Qualify two publisher-diverse 3–20 minute primary programs plus two distinct non-news reserves with exact dates, preserved signed durations and full signed-out AV PASS.",
-    "Run the review preflight again against the final review immediately before any selection lock.",
-    "Finish original source and podcast checks, Watchlist changes and editorial evidence. Keep the canonical receipt for 30 format searches. Complete ten editorial outcomes and selected mappings with final items. Run coverage and source sweep validators at lock.",
-    "Only after every protected editorial gate passes, validate and dispatch the immutable six-story image job.",
-    "Do not activate publicly before six approved images; verify Sites revision and actual live bytes after publication."
+    "Acquire the production lease and recheck current head before writing.",
+    "Do not retry youtube.com/watch, youtube-nocookie.com/embed, or the Salesforce+ episode player without changed evidence.",
+    "Qualify a different independent non-news publisher-native 3–20 minute general program, an accessible agent program, and two distinct non-news reserves with exact dates, signed durations and full signed-out AV evidence.",
+    "Complete six substantive content/player reviews across three publishers before submitting the protected request.",
+    "Rerun the review preflight against final candidates immediately before any selection lock.",
+    "Preserve the expanded Watchlist zero result and 30/30 search evidence; never force a topic.",
+    "Only after all protected editorial gates pass, stage the reader and dispatch the immutable six-story image job. Do not activate before six approved images."
   ],
   "blockers": [
     {
       "code": "VIDEO_POOL_INCOMPLETE",
-      "first_actionable_error": "No two publisher-diverse 3–20 minute programs and no two non-news reserves have full signed-out AV PASS. The 305.322-second native fallback lacks full-program AV inspection and repeats a prior-edition AI-voiced secondary publisher; the independent Transluce MP4 is only 70.166667 seconds.",
-      "attempted_repairs": "Retired YouTube routes immediately; tested independent native Vimeo/direct MP4 routes; preserved exact signed durations; expanded Watchlist source families; recorded all 30 format searches. Verified 30 exact queries, recorded 91 source attempts, 14 native duration exclusions and signed-out 290.071 s program sample after transcript review. Repaired canonical trend input and 30 search evidence rows. Reviewed 21 public pages, verified the CBS program advanced after pre-roll. News rotation, complete reviews and protected pool still outstanding.",
-      "reader_impact": "None; the live Sites reader still presents the verified December 21 edition.",
-      "lock_allowed": false,
-      "remaining": "Four advancing samples. CBS is a new 397.564s news lead with muted sample only. Two eligible-length TheCircle samples share a previous-day publisher. Transluce is too short. Protected passes 0/3, non-news reserves 0/2. Full content and player reviews outstanding."
+      "first_actionable_error": "Salesforce+ required an account before playback and exposed no exact original publication date. Protected pool remains 0/3 and non-news reserves 0/2.",
+      "reader_impact": "None; December 21 remains live."
     }
   ],
   "workflow_id": null,
@@ -144,5 +144,11 @@
     "result": "FINAL_UNCHANGED",
     "revision": "a6d70dd12bb70a1343126b63a467b636d4816be9",
     "sha256": "fac7a3c57d38dd0ed6ace5902cb9fb8716442f3883f4fe09922b6e099fd6190f"
+  },
+  "guard_bounded_action": {
+    "observed_at_utc": "2026-12-22T03:01:00Z",
+    "route": "Salesforce+ publisher-native page",
+    "result": "REJECTED_LOGIN_AND_DATE",
+    "evidence_path": "shadow-runs/2026-12-22/editorial/video-route-recovery.json"
   }
 }
