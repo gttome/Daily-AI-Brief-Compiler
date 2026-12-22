@@ -5,6 +5,10 @@
 **Edition:** December 16, 2026 · **Production evening:** 2026-12-15 · **Timezone:** America/Chicago
 **Primary public reader:** [Open 2026-12-16 Brief](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/) · **Repository:** [Daily-AI-Brief-Compiler](https://github.com/gttome/Daily-AI-Brief-Compiler)
 
+### December 22 playback check · 8:23 a.m. Central
+
+**Short and Full played all ten Top 10 ranks in order.** Desktop Chrome advanced through all 18 between-rank transitions without requiring an answer. All 20 file identities and measured lengths matched the published audio catalog. The player offered the editorial takeaway after rank ten. End edition returned to zero. The [per-rank evidence](combined.json) resolves the earlier separate rank-three sample. Mobile, voice and historical reader corrections remain open.
+
 ### December 22 playback check · 7:25 a.m. Central
 
 **All 24 companion tracks and reading-length combinations reached their natural endings.** The final Full browser-agent podcast measured 597.208 seconds against a 9:57 preview. After reload, Resume restored the correct story and offered In Practice and Next. Next played the first video chapter and End edition reset playback to zero. These tests cover endings. The separate n8n automatic transition still fails.
