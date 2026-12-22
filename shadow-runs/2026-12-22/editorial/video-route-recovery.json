@@ -1,0 +1,81 @@
+{
+  "schema_version": "video-route-recovery-v1",
+  "edition_date": "2026-12-22",
+  "run_at_utc": "2026-12-22T01:47:00Z",
+  "policy_blob": "17a753c6ad67a084a7f6b0067afacad11faefaee",
+  "retired_routes": [
+    "youtube.com/watch",
+    "youtube-nocookie.com/embed"
+  ],
+  "candidates": [
+    {
+      "id": "bu_S9DR5cjs",
+      "title": "ChatGPT plugins: Build, publish, and measure",
+      "publisher": "OpenAI",
+      "published": "2026-12-17",
+      "signed_duration_seconds": 317,
+      "route": "youtube.com/watch",
+      "result": "Exact current program and duration identified from publisher metadata; retired route, not replayed.",
+      "disposition": "ineligible until changed playback evidence"
+    },
+    {
+      "id": "atlanta-ai-day-opening",
+      "title": "Opening Welcome and Community Partners",
+      "publisher": "TechSeries.ai",
+      "published": "2026-12-10",
+      "signed_duration_seconds": 477,
+      "route": "youtube.com/watch",
+      "result": "Publisher page supplies exact duration; outside fresh window and retired route.",
+      "disposition": "reject"
+    },
+    {
+      "id": "1163227713",
+      "title": "Similarweb AI Studio Walkthrough: Becoming a Digital Intelligence Expert With AI",
+      "publisher": "Similarweb",
+      "published": null,
+      "signed_duration_seconds": null,
+      "route": "vimeo.com native",
+      "result": "Signed-out native page presented a human-verification challenge before player state; no exact original date or duration was available from publisher metadata.",
+      "disposition": "reject; no protected playback PASS"
+    },
+    {
+      "id": "1114893786",
+      "title": "Leap.new — Full-Stack AI Developer Agent — Explained in 10 minutes",
+      "publisher": "Leap.new",
+      "published": null,
+      "signed_duration_seconds": null,
+      "route": "vimeo.com native",
+      "result": "Timestamps imply about ten minutes, but exact signed duration and original date were unavailable; publisher copy is promotional.",
+      "disposition": "reject without playback/date qualification"
+    },
+    {
+      "id": "20261202-1500-t272524",
+      "title": "Beyond Deployment: Rethinking On-Device AI in a Changing World",
+      "publisher": "University of Cambridge",
+      "published": "2026-12-02",
+      "signed_duration_seconds": 3050,
+      "route": "direct publisher MP4",
+      "result": "Publisher supplies exact duration and direct MP4.",
+      "disposition": "reject: exceeds 20-minute gate and outside freshness window"
+    },
+    {
+      "id": "aha-grace-liu-2026-12-17",
+      "title": "The Impact of AI Offloading on Performance, Persistence, and Self-belief",
+      "publisher": "MIT Media Lab",
+      "published": "2026-12-17",
+      "signed_duration_seconds": 3600,
+      "route": "publisher event page; recording announced on YouTube",
+      "result": "Exact program identity and event duration; route and length both ineligible.",
+      "disposition": "reject"
+    }
+  ],
+  "immediate_rotation_performed": true,
+  "protected_passes": 0,
+  "eligible_primary_slots": 0,
+  "eligible_non_news_reserves": 0,
+  "blocker": {
+    "code": "VIDEO_POOL_INCOMPLETE",
+    "detail": "No two publisher-diverse 3–20 minute programs with exact date, signed-out advancing native playback, full AV coverage, and preserved duration; no two non-news reserves."
+  },
+  "lock_allowed": false
+}
