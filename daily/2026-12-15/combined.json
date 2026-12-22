@@ -9920,422 +9920,21 @@
           "prior_correction": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/43ba44f33462be392d103622e91f2a0dadfb74bd/correction-receipts/2026-12-16-go-video.json",
           "issue": "The corrected Go files are present and match the live media map. The Short and Full catalogs retain earlier audioRevision values for both companions. This supersedes earlier revision assurances. File duration and availability are separate checks.",
           "expected": "Each companion audioRevision equals the SHA-256 of its published audio file.",
-          "actual": {
-            "matched_mode_rows": 20,
-            "failed_mode_rows": 4,
-            "mode_rows": 24,
-            "distinct_files_matched": 10,
-            "distinct_files": 12,
-            "blocked": 0,
-            "untested": 0,
-            "mismatches": [
-              {
-                "mode": "short",
-                "story": "dab-story-compiler-2026-12-16-dec16-go-review-ai-changes",
-                "track": "deepDive",
-                "file": "/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/71111db262ba125c0d9294d3.mp3",
-                "label_revision": "f0d636873a0766aa1c45a90b46979109cd7a1598d8f202b7d1aa3c05baae53e4",
-                "media_sha256": "71111db262ba125c0d9294d3b78d68c17c35f8a9d1795bfb505a98e1f2d43453",
-                "duration_seconds": 136.948,
-                "match": false
-              },
-              {
-                "mode": "short",
-                "story": "dab-story-compiler-2026-12-16-dec16-go-review-ai-changes",
-                "track": "podcast",
-                "file": "/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/podcasts/ade552ddc437fef0cf6b3244.mp3",
-                "label_revision": "3aa6ed1c7740ccd60919e493573f7288695b670cc97e975c8d4bf8dadb6b3580",
-                "media_sha256": "ade552ddc437fef0cf6b3244d4a1afa67f046663f2d4906f0074b1fb74f53e65",
-                "duration_seconds": 583.330375,
-                "match": false
-              },
-              {
-                "mode": "full",
-                "story": "dab-story-compiler-2026-12-16-dec16-go-review-ai-changes",
-                "track": "deepDive",
-                "file": "/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/71111db262ba125c0d9294d3.mp3",
-                "label_revision": "f0d636873a0766aa1c45a90b46979109cd7a1598d8f202b7d1aa3c05baae53e4",
-                "media_sha256": "71111db262ba125c0d9294d3b78d68c17c35f8a9d1795bfb505a98e1f2d43453",
-                "duration_seconds": 136.948,
-                "match": false
-              },
-              {
-                "mode": "full",
-                "story": "dab-story-compiler-2026-12-16-dec16-go-review-ai-changes",
-                "track": "podcast",
-                "file": "/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/podcasts/ade552ddc437fef0cf6b3244.mp3",
-                "label_revision": "3aa6ed1c7740ccd60919e493573f7288695b670cc97e975c8d4bf8dadb6b3580",
-                "media_sha256": "ade552ddc437fef0cf6b3244d4a1afa67f046663f2d4906f0074b1fb74f53e65",
-                "duration_seconds": 583.330375,
-                "match": false
-              }
-            ]
-          },
+          "actual": {"matched_mode_rows":20,"failed_mode_rows":4,"mode_rows":24,"distinct_files_matched":10,"distinct_files":12,"blocked":0,"untested":0,"mismatches":[{"mode":"short","story":"dab-story-compiler-2026-12-16-dec16-go-review-ai-changes","track":"deepDive","file":"/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/71111db262ba125c0d9294d3.mp3","label_revision":"f0d636873a0766aa1c45a90b46979109cd7a1598d8f202b7d1aa3c05baae53e4","media_sha256":"71111db262ba125c0d9294d3b78d68c17c35f8a9d1795bfb505a98e1f2d43453","duration_seconds":136.948,"match":false},{"mode":"short","story":"dab-story-compiler-2026-12-16-dec16-go-review-ai-changes","track":"podcast","file":"/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/podcasts/ade552ddc437fef0cf6b3244.mp3","label_revision":"3aa6ed1c7740ccd60919e493573f7288695b670cc97e975c8d4bf8dadb6b3580","media_sha256":"ade552ddc437fef0cf6b3244d4a1afa67f046663f2d4906f0074b1fb74f53e65","duration_seconds":583.330375,"match":false},{"mode":"full","story":"dab-story-compiler-2026-12-16-dec16-go-review-ai-changes","track":"deepDive","file":"/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/71111db262ba125c0d9294d3.mp3","label_revision":"f0d636873a0766aa1c45a90b46979109cd7a1598d8f202b7d1aa3c05baae53e4","media_sha256":"71111db262ba125c0d9294d3b78d68c17c35f8a9d1795bfb505a98e1f2d43453","duration_seconds":136.948,"match":false},{"mode":"full","story":"dab-story-compiler-2026-12-16-dec16-go-review-ai-changes","track":"podcast","file":"/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/podcasts/ade552ddc437fef0cf6b3244.mp3","label_revision":"3aa6ed1c7740ccd60919e493573f7288695b670cc97e975c8d4bf8dadb6b3580","media_sha256":"ade552ddc437fef0cf6b3244d4a1afa67f046663f2d4906f0074b1fb74f53e65","duration_seconds":583.330375,"match":false}]},
           "file_retest": "Public GETs returned HTTP 200 and the final revision for both files. FFmpeg decoded both to completion without error. SHA-256 matched the media map and disagreed with both catalogs. FFprobe durations 137.016000 s and 583.366531 s are within one second of 2:17 and 9:43.",
           "isolated_repair": "Changed only the four audioRevision values on an in-memory copy using freshly hashed bytes. The regenerated metadata matched 24 of 24 rows. Candidate SHA-256 c4bae70a322a7c13693154a6f45f7b0bf3a44c2857260b81e20750b2ccd61a3e. No deployment, audio regeneration or selector change.",
-          "blockers": [
-            "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/7bdf37b7c07b0abe214e97bc23651d11896255c2/continuity/publish_reader.py",
-            "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/7bdf37b7c07b0abe214e97bc23651d11896255c2/.github/workflows/reading-copy-correction.yml"
-          ],
+          "blockers": ["https://github.com/gttome/Daily-AI-Brief-Compiler/blob/7bdf37b7c07b0abe214e97bc23651d11896255c2/continuity/publish_reader.py","https://github.com/gttome/Daily-AI-Brief-Compiler/blob/7bdf37b7c07b0abe214e97bc23651d11896255c2/.github/workflows/reading-copy-correction.yml"],
           "next": "Use a protected Sites historical correction that preserves the current edition. Regenerate the December 16 catalog, update its fingerprint and dependent references and verify affected date, story and archive URLs, 24 hash bindings and both modes after final activation. Reconcile the new verified selector and archive. The current publisher prevents stale dates. The old Pages workflow is disabled.",
           "owner": "Existing protected correction owner",
           "intervention": "Monitor found and isolated the fault. No new owner intervention or production change.",
           "inspection_utc": "2026-12-21T23:19:33Z to 23:21:00Z for UI, followed by file and catalog checks",
           "environment": "ChatGPT Work Mode, Codex, cloud Chrome desktop, signed out. Public HTTP, FFmpeg and FFprobe. No phone, zoom, acoustic or voice test this pass.",
           "dated_sha256": "939e9265d8c02889ba211b5a6466ac23bc1511c74f3b5a77b51a23dcd87de1c7",
-          "catalog_rows": [
-            {
-              "mode": "short",
-              "story": "dab-story-compiler-2026-12-16-dec16-flow-agent-preview",
-              "track": "deepDive",
-              "file": "/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/d3d21d2aed329594c1477f36.mp3",
-              "label_revision": "cab39692f803b0befaecb673b49e5e9a67d8853155e7996717f4571776dc1400",
-              "media_sha256": "cab39692f803b0befaecb673b49e5e9a67d8853155e7996717f4571776dc1400",
-              "duration_seconds": 135.262625,
-              "match": true
-            },
-            {
-              "mode": "short",
-              "story": "dab-story-compiler-2026-12-16-dec16-flow-agent-preview",
-              "track": "podcast",
-              "file": "/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/podcasts/a5fd159255bfd5f6e1c3.mp3",
-              "label_revision": "83afefa1126a1a35f36757d121ba44adfe4ec7a05a584c9ddd366a3f3661aa6d",
-              "media_sha256": "83afefa1126a1a35f36757d121ba44adfe4ec7a05a584c9ddd366a3f3661aa6d",
-              "duration_seconds": 545.044375,
-              "match": true
-            },
-            {
-              "mode": "short",
-              "story": "dab-story-compiler-2026-12-16-dec16-agent-iteration-ledger",
-              "track": "deepDive",
-              "file": "/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/07efcaacc16b8282da430592.mp3",
-              "label_revision": "f5cbf1de23f4dc7eae3905f6062ff9eacac343a60d8a3572dfd8c875ea7dc263",
-              "media_sha256": "f5cbf1de23f4dc7eae3905f6062ff9eacac343a60d8a3572dfd8c875ea7dc263",
-              "duration_seconds": 135.626,
-              "match": true
-            },
-            {
-              "mode": "short",
-              "story": "dab-story-compiler-2026-12-16-dec16-agent-iteration-ledger",
-              "track": "podcast",
-              "file": "/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/podcasts/82629b1372f09afa28c3.mp3",
-              "label_revision": "9c54393702c779699e9100a158216220202a48e37ec776cf99e2110e9c009b8a",
-              "media_sha256": "9c54393702c779699e9100a158216220202a48e37ec776cf99e2110e9c009b8a",
-              "duration_seconds": 553.698375,
-              "match": true
-            },
-            {
-              "mode": "short",
-              "story": "dab-story-compiler-2026-12-16-dec16-openpilot-model-card",
-              "track": "deepDive",
-              "file": "/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/10b7c918069f7d024f3b06a3.mp3",
-              "label_revision": "6c5fb12d24837fe72607271a62a176d876fdbbf48288924be16fccfa2fa71b4e",
-              "media_sha256": "6c5fb12d24837fe72607271a62a176d876fdbbf48288924be16fccfa2fa71b4e",
-              "duration_seconds": 139.529375,
-              "match": true
-            },
-            {
-              "mode": "short",
-              "story": "dab-story-compiler-2026-12-16-dec16-openpilot-model-card",
-              "track": "podcast",
-              "file": "/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/podcasts/3c3a2147ddee0344bfba.mp3",
-              "label_revision": "63151a6f510975751bfd32f99a9f648ca4577e28cbd048454d8d0da48beb543d",
-              "media_sha256": "63151a6f510975751bfd32f99a9f648ca4577e28cbd048454d8d0da48beb543d",
-              "duration_seconds": 602.2,
-              "match": true
-            },
-            {
-              "mode": "short",
-              "story": "dab-story-compiler-2026-12-16-dec16-lyria4-editing-boundaries",
-              "track": "deepDive",
-              "file": "/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/29ad9451df5307242d97dacc.mp3",
-              "label_revision": "5497036f96c1304c2109a7d2eef48019176d7907247e9fa7a1ef9a8e2fa9c8aa",
-              "media_sha256": "5497036f96c1304c2109a7d2eef48019176d7907247e9fa7a1ef9a8e2fa9c8aa",
-              "duration_seconds": 136.586,
-              "match": true
-            },
-            {
-              "mode": "short",
-              "story": "dab-story-compiler-2026-12-16-dec16-lyria4-editing-boundaries",
-              "track": "podcast",
-              "file": "/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/podcasts/0272acb7fc3281a313b9.mp3",
-              "label_revision": "e5b69fd288c3a43ea14f50f5c7d3065afcc0135671dbf89ad411a412f0e0a2bc",
-              "media_sha256": "e5b69fd288c3a43ea14f50f5c7d3065afcc0135671dbf89ad411a412f0e0a2bc",
-              "duration_seconds": 560.848,
-              "match": true
-            },
-            {
-              "mode": "short",
-              "story": "dab-story-compiler-2026-12-16-dec16-go-review-ai-changes",
-              "track": "deepDive",
-              "file": "/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/71111db262ba125c0d9294d3.mp3",
-              "label_revision": "f0d636873a0766aa1c45a90b46979109cd7a1598d8f202b7d1aa3c05baae53e4",
-              "media_sha256": "71111db262ba125c0d9294d3b78d68c17c35f8a9d1795bfb505a98e1f2d43453",
-              "duration_seconds": 136.948,
-              "match": false
-            },
-            {
-              "mode": "short",
-              "story": "dab-story-compiler-2026-12-16-dec16-go-review-ai-changes",
-              "track": "podcast",
-              "file": "/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/podcasts/ade552ddc437fef0cf6b3244.mp3",
-              "label_revision": "3aa6ed1c7740ccd60919e493573f7288695b670cc97e975c8d4bf8dadb6b3580",
-              "media_sha256": "ade552ddc437fef0cf6b3244d4a1afa67f046663f2d4906f0074b1fb74f53e65",
-              "duration_seconds": 583.330375,
-              "match": false
-            },
-            {
-              "mode": "short",
-              "story": "dab-story-compiler-2026-12-16-dec16-browser-agent-eval",
-              "track": "deepDive",
-              "file": "/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/11597d35d8ac8d8e310064c5.mp3",
-              "label_revision": "edd980569937a9e8bcfc3f27ece73edd591e9096764f3a9ba08def0a5d382932",
-              "media_sha256": "edd980569937a9e8bcfc3f27ece73edd591e9096764f3a9ba08def0a5d382932",
-              "duration_seconds": 139.294625,
-              "match": true
-            },
-            {
-              "mode": "short",
-              "story": "dab-story-compiler-2026-12-16-dec16-browser-agent-eval",
-              "track": "podcast",
-              "file": "/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/podcasts/58f1b8db21db31ed4319.mp3",
-              "label_revision": "2e06e986323bdf2c6c5dd758322b591b938a3e606f78ebf8c8d45f30f8d5006f",
-              "media_sha256": "2e06e986323bdf2c6c5dd758322b591b938a3e606f78ebf8c8d45f30f8d5006f",
-              "duration_seconds": 597.207625,
-              "match": true
-            },
-            {
-              "mode": "full",
-              "story": "dab-story-compiler-2026-12-16-dec16-flow-agent-preview",
-              "track": "deepDive",
-              "file": "/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/d3d21d2aed329594c1477f36.mp3",
-              "label_revision": "cab39692f803b0befaecb673b49e5e9a67d8853155e7996717f4571776dc1400",
-              "media_sha256": "cab39692f803b0befaecb673b49e5e9a67d8853155e7996717f4571776dc1400",
-              "duration_seconds": 135.262625,
-              "match": true
-            },
-            {
-              "mode": "full",
-              "story": "dab-story-compiler-2026-12-16-dec16-flow-agent-preview",
-              "track": "podcast",
-              "file": "/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/podcasts/a5fd159255bfd5f6e1c3.mp3",
-              "label_revision": "83afefa1126a1a35f36757d121ba44adfe4ec7a05a584c9ddd366a3f3661aa6d",
-              "media_sha256": "83afefa1126a1a35f36757d121ba44adfe4ec7a05a584c9ddd366a3f3661aa6d",
-              "duration_seconds": 545.044375,
-              "match": true
-            },
-            {
-              "mode": "full",
-              "story": "dab-story-compiler-2026-12-16-dec16-agent-iteration-ledger",
-              "track": "deepDive",
-              "file": "/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/07efcaacc16b8282da430592.mp3",
-              "label_revision": "f5cbf1de23f4dc7eae3905f6062ff9eacac343a60d8a3572dfd8c875ea7dc263",
-              "media_sha256": "f5cbf1de23f4dc7eae3905f6062ff9eacac343a60d8a3572dfd8c875ea7dc263",
-              "duration_seconds": 135.626,
-              "match": true
-            },
-            {
-              "mode": "full",
-              "story": "dab-story-compiler-2026-12-16-dec16-agent-iteration-ledger",
-              "track": "podcast",
-              "file": "/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/podcasts/82629b1372f09afa28c3.mp3",
-              "label_revision": "9c54393702c779699e9100a158216220202a48e37ec776cf99e2110e9c009b8a",
-              "media_sha256": "9c54393702c779699e9100a158216220202a48e37ec776cf99e2110e9c009b8a",
-              "duration_seconds": 553.698375,
-              "match": true
-            },
-            {
-              "mode": "full",
-              "story": "dab-story-compiler-2026-12-16-dec16-openpilot-model-card",
-              "track": "deepDive",
-              "file": "/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/10b7c918069f7d024f3b06a3.mp3",
-              "label_revision": "6c5fb12d24837fe72607271a62a176d876fdbbf48288924be16fccfa2fa71b4e",
-              "media_sha256": "6c5fb12d24837fe72607271a62a176d876fdbbf48288924be16fccfa2fa71b4e",
-              "duration_seconds": 139.529375,
-              "match": true
-            },
-            {
-              "mode": "full",
-              "story": "dab-story-compiler-2026-12-16-dec16-openpilot-model-card",
-              "track": "podcast",
-              "file": "/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/podcasts/3c3a2147ddee0344bfba.mp3",
-              "label_revision": "63151a6f510975751bfd32f99a9f648ca4577e28cbd048454d8d0da48beb543d",
-              "media_sha256": "63151a6f510975751bfd32f99a9f648ca4577e28cbd048454d8d0da48beb543d",
-              "duration_seconds": 602.2,
-              "match": true
-            },
-            {
-              "mode": "full",
-              "story": "dab-story-compiler-2026-12-16-dec16-lyria4-editing-boundaries",
-              "track": "deepDive",
-              "file": "/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/29ad9451df5307242d97dacc.mp3",
-              "label_revision": "5497036f96c1304c2109a7d2eef48019176d7907247e9fa7a1ef9a8e2fa9c8aa",
-              "media_sha256": "5497036f96c1304c2109a7d2eef48019176d7907247e9fa7a1ef9a8e2fa9c8aa",
-              "duration_seconds": 136.586,
-              "match": true
-            },
-            {
-              "mode": "full",
-              "story": "dab-story-compiler-2026-12-16-dec16-lyria4-editing-boundaries",
-              "track": "podcast",
-              "file": "/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/podcasts/0272acb7fc3281a313b9.mp3",
-              "label_revision": "e5b69fd288c3a43ea14f50f5c7d3065afcc0135671dbf89ad411a412f0e0a2bc",
-              "media_sha256": "e5b69fd288c3a43ea14f50f5c7d3065afcc0135671dbf89ad411a412f0e0a2bc",
-              "duration_seconds": 560.848,
-              "match": true
-            },
-            {
-              "mode": "full",
-              "story": "dab-story-compiler-2026-12-16-dec16-go-review-ai-changes",
-              "track": "deepDive",
-              "file": "/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/71111db262ba125c0d9294d3.mp3",
-              "label_revision": "f0d636873a0766aa1c45a90b46979109cd7a1598d8f202b7d1aa3c05baae53e4",
-              "media_sha256": "71111db262ba125c0d9294d3b78d68c17c35f8a9d1795bfb505a98e1f2d43453",
-              "duration_seconds": 136.948,
-              "match": false
-            },
-            {
-              "mode": "full",
-              "story": "dab-story-compiler-2026-12-16-dec16-go-review-ai-changes",
-              "track": "podcast",
-              "file": "/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/podcasts/ade552ddc437fef0cf6b3244.mp3",
-              "label_revision": "3aa6ed1c7740ccd60919e493573f7288695b670cc97e975c8d4bf8dadb6b3580",
-              "media_sha256": "ade552ddc437fef0cf6b3244d4a1afa67f046663f2d4906f0074b1fb74f53e65",
-              "duration_seconds": 583.330375,
-              "match": false
-            },
-            {
-              "mode": "full",
-              "story": "dab-story-compiler-2026-12-16-dec16-browser-agent-eval",
-              "track": "deepDive",
-              "file": "/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/11597d35d8ac8d8e310064c5.mp3",
-              "label_revision": "edd980569937a9e8bcfc3f27ece73edd591e9096764f3a9ba08def0a5d382932",
-              "media_sha256": "edd980569937a9e8bcfc3f27ece73edd591e9096764f3a9ba08def0a5d382932",
-              "duration_seconds": 139.294625,
-              "match": true
-            },
-            {
-              "mode": "full",
-              "story": "dab-story-compiler-2026-12-16-dec16-browser-agent-eval",
-              "track": "podcast",
-              "file": "/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/podcasts/58f1b8db21db31ed4319.mp3",
-              "label_revision": "2e06e986323bdf2c6c5dd758322b591b938a3e606f78ebf8c8d45f30f8d5006f",
-              "media_sha256": "2e06e986323bdf2c6c5dd758322b591b938a3e606f78ebf8c8d45f30f8d5006f",
-              "duration_seconds": 597.207625,
-              "match": true
-            }
-          ],
-          "companion": {
-            "title": "Make authors explain every AI-assisted code change",
-            "story": "dec16-go-review-ai-changes",
-            "permanent": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/stories/2026-12-16/dec16-go-review-ai-changes/",
-            "track": "In Practice",
-            "mode": "Short",
-            "original": "https://go.dev/blog/llm-era",
-            "label_seconds": 137,
-            "duration_seconds": 136.948,
-            "expected": "Natural finish removes In Practice from the menu. Resume keeps that state. Next goes to story six.",
-            "sample_seconds": [
-              6.37996,
-              18.029747,
-              31.415577,
-              50.349054,
-              74.421126,
-              99.879121,
-              111.235133,
-              119.64837,
-              127.510901
-            ],
-            "observed": "Played at 2× without seeking. Enter opened the 44px transcript control and showed the corrected Go text. At 23:20:44.118Z only Podcast and Next remained enabled. Read article stayed disabled. The 3.951791 s prompt ended. Reload and keyboard Resume restored that menu and rate. Next advanced to the browser-agent story at 3.357409 s. End edition stopped at zero. Speed restored to 1×. One audio element observed. No restricted recording requested.",
-            "natural_completion": "PASS",
-            "revision_match": "FAIL",
-            "natural_end_totals": {
-              "passed": 6,
-              "failed": 0,
-              "blocked": 0,
-              "untested": 18,
-              "total": 24
-            },
-            "other_open": "The prior n8n last-choice defect remains open. Earlier tests and limits retained."
-          },
-          "directory": {
-            "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/sources/",
-            "sha256": "4e0eb66fe8d3fa7abac9ce3c99cafbfc088ca790d9a598c544770f0ee936616c",
-            "checks": [
-              {
-                "name": "Lil’Log — Lilian Weng",
-                "expected": "https://lilianweng.github.io/",
-                "observed": "https://lilianweng.github.io/",
-                "opened_new_tab": true,
-                "retained_directory": true,
-                "title": "Lil'Log",
-                "limit": "Destination and publisher identity only."
-              },
-              {
-                "name": "Chip Huyen — AI engineering",
-                "expected": "https://huyenchip.com/blog/",
-                "observed": "https://huyenchip.com/blog/",
-                "opened_new_tab": true,
-                "retained_directory": true,
-                "title": "Blog",
-                "limit": "Destination and publisher identity only."
-              },
-              {
-                "name": "Allen Institute for AI — Ai2 news",
-                "expected": "https://allenai.org/news",
-                "observed": "https://allenai.org/news",
-                "opened_new_tab": true,
-                "retained_directory": true,
-                "title": "News | Ai2",
-                "limit": "Destination and publisher identity only."
-              },
-              {
-                "name": "OECD.AI Policy Observatory — AI publications",
-                "expected": "https://oecd.ai/en/ai-publications",
-                "observed": "https://oecd.ai/en/ai-publications",
-                "opened_new_tab": true,
-                "retained_directory": true,
-                "title": "Papers & Publications - OECD.AI",
-                "limit": "Destination and publisher identity only."
-              },
-              {
-                "name": "Partnership on AI — Resource Library",
-                "expected": "https://partnershiponai.org/resources/",
-                "observed": "https://partnershiponai.org/resources/",
-                "opened_new_tab": true,
-                "retained_directory": true,
-                "title": "Resource Library - Partnership on AI",
-                "limit": "Cookie notice visible. No acceptance."
-              },
-              {
-                "name": "The Decoder",
-                "expected": "https://the-decoder.com/",
-                "observed": "https://the-decoder.com/",
-                "opened_new_tab": true,
-                "retained_directory": true,
-                "title": "Artificial Intelligence: News, Business, Science | THE DECODER",
-                "limit": "Consent dialog visible. Title and destination checked without consenting."
-              }
-            ],
-            "expected": "Matching new tab without replacing the expanded 68-entry list.",
-            "observed": "Six new journeys matched. Desktop width and scroll width were 1348 CSS pixels. Earlier Apple journey retained.",
-            "journeys": {
-              "passed": 7,
-              "failed": 0,
-              "blocked": 0,
-              "untested": 15,
-              "total": 22
-            },
-            "prior_scan_and_totals": "See followup_public_browser_20261221_1417CT. No new historical scan credit."
-          },
+          "catalog_rows": [{"mode":"short","story":"dab-story-compiler-2026-12-16-dec16-flow-agent-preview","track":"deepDive","file":"/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/d3d21d2aed329594c1477f36.mp3","label_revision":"cab39692f803b0befaecb673b49e5e9a67d8853155e7996717f4571776dc1400","media_sha256":"cab39692f803b0befaecb673b49e5e9a67d8853155e7996717f4571776dc1400","duration_seconds":135.262625,"match":true},{"mode":"short","story":"dab-story-compiler-2026-12-16-dec16-flow-agent-preview","track":"podcast","file":"/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/podcasts/a5fd159255bfd5f6e1c3.mp3","label_revision":"83afefa1126a1a35f36757d121ba44adfe4ec7a05a584c9ddd366a3f3661aa6d","media_sha256":"83afefa1126a1a35f36757d121ba44adfe4ec7a05a584c9ddd366a3f3661aa6d","duration_seconds":545.044375,"match":true},{"mode":"short","story":"dab-story-compiler-2026-12-16-dec16-agent-iteration-ledger","track":"deepDive","file":"/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/07efcaacc16b8282da430592.mp3","label_revision":"f5cbf1de23f4dc7eae3905f6062ff9eacac343a60d8a3572dfd8c875ea7dc263","media_sha256":"f5cbf1de23f4dc7eae3905f6062ff9eacac343a60d8a3572dfd8c875ea7dc263","duration_seconds":135.626,"match":true},{"mode":"short","story":"dab-story-compiler-2026-12-16-dec16-agent-iteration-ledger","track":"podcast","file":"/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/podcasts/82629b1372f09afa28c3.mp3","label_revision":"9c54393702c779699e9100a158216220202a48e37ec776cf99e2110e9c009b8a","media_sha256":"9c54393702c779699e9100a158216220202a48e37ec776cf99e2110e9c009b8a","duration_seconds":553.698375,"match":true},{"mode":"short","story":"dab-story-compiler-2026-12-16-dec16-openpilot-model-card","track":"deepDive","file":"/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/10b7c918069f7d024f3b06a3.mp3","label_revision":"6c5fb12d24837fe72607271a62a176d876fdbbf48288924be16fccfa2fa71b4e","media_sha256":"6c5fb12d24837fe72607271a62a176d876fdbbf48288924be16fccfa2fa71b4e","duration_seconds":139.529375,"match":true},{"mode":"short","story":"dab-story-compiler-2026-12-16-dec16-openpilot-model-card","track":"podcast","file":"/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/podcasts/3c3a2147ddee0344bfba.mp3","label_revision":"63151a6f510975751bfd32f99a9f648ca4577e28cbd048454d8d0da48beb543d","media_sha256":"63151a6f510975751bfd32f99a9f648ca4577e28cbd048454d8d0da48beb543d","duration_seconds":602.2,"match":true},{"mode":"short","story":"dab-story-compiler-2026-12-16-dec16-lyria4-editing-boundaries","track":"deepDive","file":"/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/29ad9451df5307242d97dacc.mp3","label_revision":"5497036f96c1304c2109a7d2eef48019176d7907247e9fa7a1ef9a8e2fa9c8aa","media_sha256":"5497036f96c1304c2109a7d2eef48019176d7907247e9fa7a1ef9a8e2fa9c8aa","duration_seconds":136.586,"match":true},{"mode":"short","story":"dab-story-compiler-2026-12-16-dec16-lyria4-editing-boundaries","track":"podcast","file":"/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/podcasts/0272acb7fc3281a313b9.mp3","label_revision":"e5b69fd288c3a43ea14f50f5c7d3065afcc0135671dbf89ad411a412f0e0a2bc","media_sha256":"e5b69fd288c3a43ea14f50f5c7d3065afcc0135671dbf89ad411a412f0e0a2bc","duration_seconds":560.848,"match":true},{"mode":"short","story":"dab-story-compiler-2026-12-16-dec16-go-review-ai-changes","track":"deepDive","file":"/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/71111db262ba125c0d9294d3.mp3","label_revision":"f0d636873a0766aa1c45a90b46979109cd7a1598d8f202b7d1aa3c05baae53e4","media_sha256":"71111db262ba125c0d9294d3b78d68c17c35f8a9d1795bfb505a98e1f2d43453","duration_seconds":136.948,"match":false},{"mode":"short","story":"dab-story-compiler-2026-12-16-dec16-go-review-ai-changes","track":"podcast","file":"/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/podcasts/ade552ddc437fef0cf6b3244.mp3","label_revision":"3aa6ed1c7740ccd60919e493573f7288695b670cc97e975c8d4bf8dadb6b3580","media_sha256":"ade552ddc437fef0cf6b3244d4a1afa67f046663f2d4906f0074b1fb74f53e65","duration_seconds":583.330375,"match":false},{"mode":"short","story":"dab-story-compiler-2026-12-16-dec16-browser-agent-eval","track":"deepDive","file":"/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/11597d35d8ac8d8e310064c5.mp3","label_revision":"edd980569937a9e8bcfc3f27ece73edd591e9096764f3a9ba08def0a5d382932","media_sha256":"edd980569937a9e8bcfc3f27ece73edd591e9096764f3a9ba08def0a5d382932","duration_seconds":139.294625,"match":true},{"mode":"short","story":"dab-story-compiler-2026-12-16-dec16-browser-agent-eval","track":"podcast","file":"/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/podcasts/58f1b8db21db31ed4319.mp3","label_revision":"2e06e986323bdf2c6c5dd758322b591b938a3e606f78ebf8c8d45f30f8d5006f","media_sha256":"2e06e986323bdf2c6c5dd758322b591b938a3e606f78ebf8c8d45f30f8d5006f","duration_seconds":597.207625,"match":true},{"mode":"full","story":"dab-story-compiler-2026-12-16-dec16-flow-agent-preview","track":"deepDive","file":"/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/d3d21d2aed329594c1477f36.mp3","label_revision":"cab39692f803b0befaecb673b49e5e9a67d8853155e7996717f4571776dc1400","media_sha256":"cab39692f803b0befaecb673b49e5e9a67d8853155e7996717f4571776dc1400","duration_seconds":135.262625,"match":true},{"mode":"full","story":"dab-story-compiler-2026-12-16-dec16-flow-agent-preview","track":"podcast","file":"/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/podcasts/a5fd159255bfd5f6e1c3.mp3","label_revision":"83afefa1126a1a35f36757d121ba44adfe4ec7a05a584c9ddd366a3f3661aa6d","media_sha256":"83afefa1126a1a35f36757d121ba44adfe4ec7a05a584c9ddd366a3f3661aa6d","duration_seconds":545.044375,"match":true},{"mode":"full","story":"dab-story-compiler-2026-12-16-dec16-agent-iteration-ledger","track":"deepDive","file":"/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/07efcaacc16b8282da430592.mp3","label_revision":"f5cbf1de23f4dc7eae3905f6062ff9eacac343a60d8a3572dfd8c875ea7dc263","media_sha256":"f5cbf1de23f4dc7eae3905f6062ff9eacac343a60d8a3572dfd8c875ea7dc263","duration_seconds":135.626,"match":true},{"mode":"full","story":"dab-story-compiler-2026-12-16-dec16-agent-iteration-ledger","track":"podcast","file":"/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/podcasts/82629b1372f09afa28c3.mp3","label_revision":"9c54393702c779699e9100a158216220202a48e37ec776cf99e2110e9c009b8a","media_sha256":"9c54393702c779699e9100a158216220202a48e37ec776cf99e2110e9c009b8a","duration_seconds":553.698375,"match":true},{"mode":"full","story":"dab-story-compiler-2026-12-16-dec16-openpilot-model-card","track":"deepDive","file":"/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/10b7c918069f7d024f3b06a3.mp3","label_revision":"6c5fb12d24837fe72607271a62a176d876fdbbf48288924be16fccfa2fa71b4e","media_sha256":"6c5fb12d24837fe72607271a62a176d876fdbbf48288924be16fccfa2fa71b4e","duration_seconds":139.529375,"match":true},{"mode":"full","story":"dab-story-compiler-2026-12-16-dec16-openpilot-model-card","track":"podcast","file":"/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/podcasts/3c3a2147ddee0344bfba.mp3","label_revision":"63151a6f510975751bfd32f99a9f648ca4577e28cbd048454d8d0da48beb543d","media_sha256":"63151a6f510975751bfd32f99a9f648ca4577e28cbd048454d8d0da48beb543d","duration_seconds":602.2,"match":true},{"mode":"full","story":"dab-story-compiler-2026-12-16-dec16-lyria4-editing-boundaries","track":"deepDive","file":"/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/29ad9451df5307242d97dacc.mp3","label_revision":"5497036f96c1304c2109a7d2eef48019176d7907247e9fa7a1ef9a8e2fa9c8aa","media_sha256":"5497036f96c1304c2109a7d2eef48019176d7907247e9fa7a1ef9a8e2fa9c8aa","duration_seconds":136.586,"match":true},{"mode":"full","story":"dab-story-compiler-2026-12-16-dec16-lyria4-editing-boundaries","track":"podcast","file":"/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/podcasts/0272acb7fc3281a313b9.mp3","label_revision":"e5b69fd288c3a43ea14f50f5c7d3065afcc0135671dbf89ad411a412f0e0a2bc","media_sha256":"e5b69fd288c3a43ea14f50f5c7d3065afcc0135671dbf89ad411a412f0e0a2bc","duration_seconds":560.848,"match":true},{"mode":"full","story":"dab-story-compiler-2026-12-16-dec16-go-review-ai-changes","track":"deepDive","file":"/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/71111db262ba125c0d9294d3.mp3","label_revision":"f0d636873a0766aa1c45a90b46979109cd7a1598d8f202b7d1aa3c05baae53e4","media_sha256":"71111db262ba125c0d9294d3b78d68c17c35f8a9d1795bfb505a98e1f2d43453","duration_seconds":136.948,"match":false},{"mode":"full","story":"dab-story-compiler-2026-12-16-dec16-go-review-ai-changes","track":"podcast","file":"/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/podcasts/ade552ddc437fef0cf6b3244.mp3","label_revision":"3aa6ed1c7740ccd60919e493573f7288695b670cc97e975c8d4bf8dadb6b3580","media_sha256":"ade552ddc437fef0cf6b3244d4a1afa67f046663f2d4906f0074b1fb74f53e65","duration_seconds":583.330375,"match":false},{"mode":"full","story":"dab-story-compiler-2026-12-16-dec16-browser-agent-eval","track":"deepDive","file":"/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/11597d35d8ac8d8e310064c5.mp3","label_revision":"edd980569937a9e8bcfc3f27ece73edd591e9096764f3a9ba08def0a5d382932","media_sha256":"edd980569937a9e8bcfc3f27ece73edd591e9096764f3a9ba08def0a5d382932","duration_seconds":139.294625,"match":true},{"mode":"full","story":"dab-story-compiler-2026-12-16-dec16-browser-agent-eval","track":"podcast","file":"/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/podcasts/58f1b8db21db31ed4319.mp3","label_revision":"2e06e986323bdf2c6c5dd758322b591b938a3e606f78ebf8c8d45f30f8d5006f","media_sha256":"2e06e986323bdf2c6c5dd758322b591b938a3e606f78ebf8c8d45f30f8d5006f","duration_seconds":597.207625,"match":true}],
+          "companion": {"title":"Make authors explain every AI-assisted code change","story":"dec16-go-review-ai-changes","permanent":"https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/stories/2026-12-16/dec16-go-review-ai-changes/","track":"In Practice","mode":"Short","original":"https://go.dev/blog/llm-era","label_seconds":137,"duration_seconds":136.948,"expected":"Natural finish removes In Practice from the menu. Resume keeps that state. Next goes to story six.","sample_seconds":[6.37996,18.029747,31.415577,50.349054,74.421126,99.879121,111.235133,119.64837,127.510901],"observed":"Played at 2× without seeking. Enter opened the 44px transcript control and showed the corrected Go text. At 23:20:44.118Z only Podcast and Next remained enabled. Read article stayed disabled. The 3.951791 s prompt ended. Reload and keyboard Resume restored that menu and rate. Next advanced to the browser-agent story at 3.357409 s. End edition stopped at zero. Speed restored to 1×. One audio element observed. No restricted recording requested.","natural_completion":"PASS","revision_match":"FAIL","natural_end_totals":{"passed":6,"failed":0,"blocked":0,"untested":18,"total":24},"other_open":"The prior n8n last-choice defect remains open. Earlier tests and limits retained."},
+          "directory": {"url":"https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/sources/","sha256":"4e0eb66fe8d3fa7abac9ce3c99cafbfc088ca790d9a598c544770f0ee936616c","checks":[{"name":"Lil’Log — Lilian Weng","expected":"https://lilianweng.github.io/","observed":"https://lilianweng.github.io/","opened_new_tab":true,"retained_directory":true,"title":"Lil'Log","limit":"Destination and publisher identity only."},{"name":"Chip Huyen — AI engineering","expected":"https://huyenchip.com/blog/","observed":"https://huyenchip.com/blog/","opened_new_tab":true,"retained_directory":true,"title":"Blog","limit":"Destination and publisher identity only."},{"name":"Allen Institute for AI — Ai2 news","expected":"https://allenai.org/news","observed":"https://allenai.org/news","opened_new_tab":true,"retained_directory":true,"title":"News | Ai2","limit":"Destination and publisher identity only."},{"name":"OECD.AI Policy Observatory — AI publications","expected":"https://oecd.ai/en/ai-publications","observed":"https://oecd.ai/en/ai-publications","opened_new_tab":true,"retained_directory":true,"title":"Papers & Publications - OECD.AI","limit":"Destination and publisher identity only."},{"name":"Partnership on AI — Resource Library","expected":"https://partnershiponai.org/resources/","observed":"https://partnershiponai.org/resources/","opened_new_tab":true,"retained_directory":true,"title":"Resource Library - Partnership on AI","limit":"Cookie notice visible. No acceptance."},{"name":"The Decoder","expected":"https://the-decoder.com/","observed":"https://the-decoder.com/","opened_new_tab":true,"retained_directory":true,"title":"Artificial Intelligence: News, Business, Science | THE DECODER","limit":"Consent dialog visible. Title and destination checked without consenting."}],"expected":"Matching new tab without replacing the expanded 68-entry list.","observed":"Six new journeys matched. Desktop width and scroll width were 1348 CSS pixels. Earlier Apple journey retained.","journeys":{"passed":7,"failed":0,"blocked":0,"untested":15,"total":22},"prior_scan_and_totals":"See followup_public_browser_20261221_1417CT. No new historical scan credit."},
           "added_editorial_minutes": null,
-          "feature_totals": {
-            "partial": 22,
-            "pass": 13,
-            "fail": 4,
-            "blocked": 1,
-            "unverified": 5
-          }
+          "feature_totals": {"partial":22,"pass":13,"fail":4,"blocked":1,"unverified":5}
         },
         "followup_directory_20261221_1844CT": {
           "inspection_utc": "2026-12-22 00:43–00:44:46",
@@ -10963,6 +10562,94 @@
           "dated_sha256": "939e9265d8c02889ba211b5a6466ac23bc1511c74f3b5a77b51a23dcd87de1c7",
           "sources_sha256": "cf360fdda1b057485bb408e4f4ffae83825366a61a140e4954a3129b444c5fd0",
           "result": "The December 22 release retained the December 16 page byte for byte. The directory changed asset versions and the current Top 10 link. Eleven dated observations recovered after report regeneration include 12 of 24 natural audio endings verified, 12 untested. The n8n transition, Go metadata, ten undersized controls and mobile checks remain open. No historical activation or repeat notice."
+        },
+        "followup_short_n8n_20261222_0126CT": {
+          "status": "PARTIAL_OPEN",
+          "inspection_utc": [
+            "2026-12-22T07:20:03.672Z",
+            "2026-12-22T07:26:28.072Z"
+          ],
+          "environment": "Work Mode / Codex, desktop Chrome on public Sites. Keyboard, no seeking. Observation times below UTC on December 22.",
+          "selector": "b1a83805784aee76bf40efcdb4c1315106f131fa",
+          "revision": "d9be048653a2bbbc1ff9c85d231ee7b6d8f2cd17",
+          "public_url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/",
+          "reader_sha256": "939e9265d8c02889ba211b5a6466ac23bc1511c74f3b5a77b51a23dcd87de1c7",
+          "story": "dec16-agent-iteration-ledger",
+          "title": "Make an agent’s last side effect recoverable",
+          "permanent_page": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/stories/2026-12-16/dec16-agent-iteration-ledger/",
+          "publisher": "https://community.n8n.io/t/your-ai-agent-hit-its-iteration-limit-but-did-it-actually-stop/335692",
+          "mode": "Short",
+          "expected": "Both choices have distinct descriptions and match their decoded durations within one second at 1×. Remember the finished choice on reload. After both finish, announce the next article and advance without a further prompt.",
+          "tracks": [
+            {
+              "track": "Podcast",
+              "file": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/podcasts/82629b1372f09afa28c3.mp3",
+              "description_summary": "The step limit can occur after external success.",
+              "displayed_seconds": 554,
+              "decoded_seconds": 553.698299,
+              "delta_seconds": 0.301701,
+              "samples_seconds": [
+                3.089165,
+                3.258086,
+                12.933632,
+                136.189748,
+                216.426363,
+                216.632894,
+                216.632894,
+                216.768934,
+                353.975813,
+                473.724014,
+                513.009302,
+                551.666748
+              ],
+              "observed": "Enter at 07:20:03.672. Advanced at 1× then switched to 2× at 07:20:08.136. Pause held from 07:21:54.878 to 07:21:59.624. Resumed. Keyboard opened 7,947-character transcript with n8n and iteration. Natural end by 07:24:51.864. Only In Practice and Next offered. Same choices after reload and Resume at 07:25:05.261, still at 2×. Article narration disabled, publisher link present.",
+              "natural_completion": "PASS"
+            },
+            {
+              "track": "In Practice",
+              "file": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/07efcaacc16b8282da430592.mp3",
+              "description_summary": "Record an operation ID and decide when to pause, check or retry.",
+              "displayed_seconds": 136,
+              "decoded_seconds": 135.625958,
+              "delta_seconds": 0.374042,
+              "samples_seconds": [
+                4.538423,
+                88.424212,
+                127.447379
+              ],
+              "observed": "Remaining choice at 07:25:09.600, 2× to natural end by 07:26:21.008. One audio element at samples, no player error. Previously counted on December 18. Repeated to check the last choice only.",
+              "natural_completion": "PASS"
+            }
+          ],
+          "natural_end_totals": {
+            "passed": 13,
+            "failed": 0,
+            "blocked": 0,
+            "untested": 11,
+            "total": 24
+          },
+          "last_choice": {
+            "outcome": "FAIL",
+            "observed": "Correct next title, Read the model card before trusting a driving upgrade. offer-2.mp3 advanced from 4.766146 to 10.858667 of 10.858667 s and paused awaiting Next, Repeat or End at 07:26:27.926. Keyboard Next started move-article.mp3 at 07:26:28.072. No credit here for later playback.",
+            "n8n_auto_advance": {
+              "passed": 0,
+              "failed": 2,
+              "blocked": 0,
+              "untested": 0,
+              "total": 2
+            },
+            "prior_full": "followup_full_n8n_final_choice_keyboard_20261218_1831CT.last_choice",
+            "live_script": [
+              "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/reader-assets/bb8b8783943351c1/reader.js",
+              "9043c4e186a14f4325dd43ce6f65ef9b5065b79c"
+            ],
+            "fix": "https://github.com/gttome/Daily-AI-Brief-Compiler/pull/603",
+            "corrected_blob_on_main_and_dec22": "29204dfc7337853e15c40ffef179b874112badc0",
+            "release_guard": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/93b8cf6e9ab82bc33c527aada05df6ffd6fb2816/continuity/publish_reader.py#L121",
+            "intervention": "Reproduced in Short. Merged fix absent from dated script. No old release replay or duplicate patch. A protected historical correction must retain the current edition and update the dated asset references. Then retest natural endings, advancement and controls in both modes, check image hashes and verify the archive."
+          },
+          "limits": "No acoustic, microphone, mobile, zoom or physical device credit. Go metadata, ten small controls, other tracks and mobile checks remain open.",
+          "added_editorial_minutes": null
         }
       },
       "private_drive_recovery": {
