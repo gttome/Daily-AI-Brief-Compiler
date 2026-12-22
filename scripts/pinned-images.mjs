@@ -34,6 +34,17 @@ export function attachZoom(html,images){
  assert.ok(html.includes('</body>')&&html.includes('</head>')&&!html.includes('data-pinned-viewer'));
  if(!html.includes('/assets/css/premium-image-zoom.css'))
   html=html.replace('</head>','<link rel="stylesheet" href="/Daily-AI-Brief-Compiler/assets/css/premium-image-zoom.css"></head>');
+ // Size the viewer on both permanent stories and dated readers. The former
+ // omit reader.css. Keep the shared historical stylesheet unchanged.
+ html=html.replace('</head>',`<style data-pinned-controls>
+.premium-image-enlarge-controls > button, .premium-image-enlarge-controls > a,
+.premium-image-viewer-toolbar > button, .premium-image-viewer-toolbar > a {
+ box-sizing:border-box; min-height:44px; min-width:44px;
+ display:inline-flex; align-items:center; justify-content:center; overflow-wrap:anywhere;
+}
+dialog.premium-image-viewer[open] { display:flex; flex-direction:column; overflow:auto; }
+.premium-image-viewer-viewport { min-height:80px; flex-shrink:1; }
+</style></head>`);
  return html.replace('</body>',()=>'<script data-pinned-viewer>'+script+'</script>\n</body>');
 }
 export function rewritePage(html,images,one){
