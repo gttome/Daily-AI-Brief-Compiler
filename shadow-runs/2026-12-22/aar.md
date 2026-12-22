@@ -26,3 +26,19 @@ The invocation reached DEC17 minute 22 after protected contract retrieval, exact
 ## Recovery continuation
 
 Recovery claimed the expired production lease at 2026-12-22T01:42:08Z after confirming no competing writer. The same-date supplement and media review were bound to the persisted ranking input. Media evidence showed both retired YouTube routes failed advancement and no eligible two-video pair or two non-news reserves; no failed route was retried. The recovery lane moved to independent publisher-native discovery and the required Watchlist expansion.
+
+## Expanded Watchlist recovery
+
+Because the preflight found an 18-day new-identity drought, recovery inspected six primary or original source families across the required education and local-government lanes. The strongest new evidence shape was an 8,647-student, 315-class randomized AI-CAL study, but the publisher exposed only a month-level date and the pass found no independent same-event corroboration inside the current freshness window. OECD and Montgomery County items were policy/inventory documents, Stanford's causal review was stale for this cycle, the Barrie case was vendor-authored and older than the window, and the UK partnership had not begun evaluation. Outcome: 0 qualified new and 0 materially updated items after expansion; no topic or score was forced. Full attempted URLs, scopes and dispositions are in `editorial/watchlist-recovery.json`.
+
+## Thirty topic-format searches
+
+Executed all 30 exact ranking-bound searches (10 ranks × article/video/podcast) from the persisted report before any selection. The receipt at `editorial/top10-format-searches.json` preserves every query, observed candidate URLs, counts and null selected-source IDs. No selection was locked.
+
+## Video route rotation
+
+Retired `youtube.com/watch` and `youtube-nocookie.com/embed` were not retried. Recovery checked current exact programs and independent native routes. The OpenAI 4:37 plugin walkthrough and a 7:57 TechSeries program resolve to the retired YouTube route; the Similarweb Vimeo native page stopped at human verification before player state and exposed no exact original date/duration; Leap's Vimeo page lacked an exact date and signed duration and was promotional; Cambridge's direct MP4 was 50:50; MIT's program was 60:00 and announced on YouTube. Signed durations are preserved where publisher metadata supplied them. Result: 0 protected passes, 0 eligible primary slots and 0 eligible non-news reserves. The protected lock remains closed. Full route evidence is in `editorial/video-route-recovery.json`.
+
+## Current blocker
+
+`VIDEO_POOL_INCOMPLETE`: no two publisher-diverse 3–20 minute programs have exact original dates, signed-out advancing publisher-native playback, full AV coverage and preserved signed durations, and the two required non-news reserves are also absent. December 21 remains live; reader impact is none. No public activation or image dispatch occurred.
