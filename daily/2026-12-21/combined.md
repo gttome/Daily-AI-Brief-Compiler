@@ -62,6 +62,14 @@ The monitor applied recovery/video-policy.md and ran recovery/dec21-preflight.mj
 
 ## Reader checks
 
+### December 22 · 1:15 p.m. Central inspection
+
+**The diagram buttons are too short on the delegated scope story.** Enlarge measured 40.89 CSS pixels high and Close measured 35. The minimum is 44. The correct 1200 × 630 image opened with Enter and Escape restored focus. All six December 16 permanent stories reproduced both size failures. [PR #619](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/619) sets the minimum for all four viewer controls on future renders. The monitor made this source repair without new owner intervention. [PR validation](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51148439502) and [merged main validation](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51148787656) passed the isolated Chrome test at 320, 390, 768 and 1440 CSS pixels, including keyboard focus and scrolling space. At 2026-12-22T19:27:38.775Z all seven live page hashes still matched the original release. Retest the public controls after an authorized Sites render. The protected publisher rejects stale editions and the historical Pages workflow is retired.
+
+**Video and Watchlist.** Applied `recovery/video-policy.md` and ran `recovery/dec21-preflight.mjs` in five configurations. All exited zero. [December 21 verification and AAR readback](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/26f6a17f1caaa93a860f0b5f0a418f8eeb3b1643/daily/2026-12-20/dec21-verification.json). Only the check dates changed for the previous eight topics. All eight assigned reviews remain open for the next unlocked cycle. No new topics or updates, 64 carried and zero dropped. One proven video reserve.
+
+**Release and recovery.** The 49 live checks matched their expected hashes. All 34 grants, nine archive receipts, eight predecessor links and the current snapshot matched. Free capacity remains unknown. No new activation, publication intervention, media generation or backup upload.
+
 ### December 22 · 12:21 p.m. Central
 
 **The first story link measured 22 CSS pixels high.** The other five sampled player controls met the 44-pixel target. [PR #618](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/618) enlarged the overview links in the reader stylesheet. [Chrome validation](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51135463117) checked 24 controls at each of 320, 390, 768 and 1440 pixels. The estimates remained separate and no horizontal overflow occurred. [Merged code validation](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51135876531) also passed. The public December 16 and 22 stylesheets still lack the change. Retest the next eligible build and each authorized historical correction. No new deployment or publication rescue.
