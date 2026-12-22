@@ -5,6 +5,12 @@
 **Edition:** December 16, 2026 · **Production evening:** 2026-12-15 · **Timezone:** America/Chicago
 **Primary public reader:** [Open 2026-12-16 Brief](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/) · **Repository:** [Daily-AI-Brief-Compiler](https://github.com/gttome/Daily-AI-Brief-Compiler)
 
+### December 22 · 12:21 p.m. Central
+
+The Flow summary played at both 0.85× and 1.25× in desktop Chrome. The opening used the documented 1× default. A rate change during the opening carried into the summary. End edition stopped at zero.
+
+**All six sampled targets fell below 44 CSS pixels.** Listen, Read along and Help were 36 pixels high. Chapter and Speed were 34. The first story jump was 22. The December 22 reader already has 44-pixel controls for the first five. [PR #618](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/618) adds the minimum to the overview links. [Protected tests](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51135463117) passed at four widths. The historical page and stylesheet still lack the update. Keep the correction open for a protected render and live check. [Measurements and scope](combined.json)
+
 ### December 22 download check · 11:25 a.m. Central
 
 **Both public MP3s matched their hashes and catalog lengths.** Short decoded to 513.301 seconds and Full to 949.909 seconds. All four midpoint requests returned the correct bytes. The Flow and n8n summaries matched the four previously heard chapters at their listed positions. The Go and n8n exercise recording matched once per download at 430.165 and 690.859 seconds. This test detects repeated audio and cannot rule out a reworded exercise.
