@@ -160,3 +160,18 @@ Request SHA-256 35077e6a4727c8b4d153b827ee470e2bc74742bad4dd21a6fc3fbd953dbe63eb
 - **Engineering • Require a second reviewer when access changes.** [OpenAI's December 20 preliminary incident report](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) distinguishes a human configuration decision from independent model escape. The monitor recognized elevated access and skipped escalation because the operator requested it. OpenAI reports no evidence of outside impact. In a test environment, replay a mock approval request under the original operator's name. Record whether an independent reviewer receives the request before permissions change. Do not pair with another account of this incident.
 - **Agents for Everyone • Build an intake skill that knows when to ask.** [Atlassian's December 16 description](https://www.atlassian.com/blog/jira/introducing-jira-triage-agent) covers team routing rules, recommendations and review settings. It gives examples without a measured accuracy rate. Teaching example for a project coordinator. Supply a mock request, the team directory and the priority rules. Have the agent extract the affected service, cite the matching rule and draft an owner and priority. If two teams match or user impact is missing, stop and ask one question. Leave the ticket unchanged until a person approves. Compare five drafts with a coordinator's decisions and count unsupported assignments. Output one proposed routing slip per request with evidence and approval status. Jira Cloud requires Rovo enabled and an administrator for space settings.
 - **Video pairing to review.** TheCircle's synthetic hosts explain the difference between eligible ad audiences and measured buyer response. Test a campaign brief by separating reported clicks from confirmed orders. For the OpenAI film, ask who determines that an expression or a quest works. The publisher's companion page describes Codex building editable controls and a mission from a map. The team still plays the result and revises it. Clearly label publisher claims, limited model access and the muted start. Do not attribute page-only examples to spoken dialogue. Assess the back-to-back publisher exception against the other candidates before selecting.
+
+### Podcast review and provisional improvement priorities
+
+Full publisher transcripts reviewed for TheCircle’s banking analysis and Nerra 264. See editorial/monitor-source-review.json for direct sources, runtime limits and outstanding questions. No audio approval inferred. Homepage still December 21 at 22:34 CT.
+
+1. Start protected video tests as soon as the sixth review is ready.
+2. Preserve exact successful Vimeo muted start settings with the original publisher link.
+3. Distinguish HTTP 403 in production from local playability.
+4. Record the actual Actions run ID when a commit query returns an empty list.
+5. Maintain independent non-news alternates, with agent suitability checked first.
+6. Check the archive before investing in transcript review.
+7. Distinguish dated reporting from older announcements and asset storage paths.
+8. Verify podcast duration at the active player and label transcript scope.
+9. Report new Watchlist topics separately from updates.
+10. Recheck the staged image index immediately after the reader passes.
