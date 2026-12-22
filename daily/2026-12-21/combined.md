@@ -14,6 +14,10 @@ The December 22 reader is live. The compiler staged a candidate and the image wo
 
 The monitor began at 06:15:02 UTC on December 22 in ChatGPT Work Mode. Public Sites responses matched all 31 selected entries on sequence 16. The home and dated source sizes were 79,290 and 74,464 bytes. Six approved PNGs matched all four surfaces. The history synchronization after activation retained the release receipt. Sequence 15 was intermediate. No missed final between 14 and 16.
 
+### December 22 follow-up at 07:23 UTC
+
+Applied recovery/video-policy.md and ran recovery/dec21-preflight.mjs on Node 24 at start and with review for both editions using the same versions recorded in the combined evidence. The December 22 pair remains sealed with only one reserve. No new playback credit or intervention. Across December 21 and 22, 25 direct checks matched, including 12 image digests. Sequence 16 remains active. The vault check matched the predecessor, the snapshot hash and all 43 referenced packs by inventory. Three older packs remain outside this snapshot and were preserved. All 34 grants reconciled against 977 live objects. Provider capacity remains unknown. The December 16 reader still waits after both n8n choices in Short and Full. See [December 16 playback evidence](../2026-12-15/combined.json). No change to current release or previous intervention findings.
+
 ## Timeline in UTC
 
 Primary ran 01:41:30–01:55:45, 854.78 seconds. It saved a checkpoint with no eligible pair. A 305.322 s candidate lacked full review and diversity. Another at 70.167 s was too short. The image worker recorded a wait at 03:15. The compiler rejected a 114 s wearable exercise at 05:11. All six exercise scripts were revised. Run 50979083049 staged at 05:45:03. Owner recovery resumed the existing worker at 05:46:12. The final history was recorded at 06:03:38. Release run 50985540919 succeeded at 06:08:56 and visual review finished at 06:10:35. Main shows completion and lease release. The older package branch is superseded.
