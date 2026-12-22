@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import {attachZoom} from '../scripts/pinned-images.mjs';
 import {chromium} from 'playwright-core';
 
 const css=fs.readFileSync(new URL('../edition-audio/player/reader.css',import.meta.url),'utf8');
@@ -55,6 +56,44 @@ test('compact reader has 44 CSS-pixel controls without horizontal overflow at re
     assert.equal(result.unoffered,0,`${width}: suppressed publisher link exposed`);
     console.log('isolated touch-target fixture',width,result.tested,'controls');
    }finally{await page.close()}
+  }
+ }finally{await browser.close()}
+});
+
+test('standalone pinned story viewer keeps all four targets usable without reader CSS',
+ {skip:!chrome?'Chrome unavailable':false},async()=>{
+ const base=fs.readFileSync(new URL('../assets/premium-image-zoom.css',import.meta.url),'utf8');
+ const url='https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/'+'a'.repeat(64)+'.png';
+ const html=attachZoom(`<!doctype html><head><style>${base}</style></head><body>
+  <main id="content"><p><img style="max-width:100%" alt="Diagram" src="${url}"></p></main></body>`,[{delivery_url:url}]);
+ assert.match(html,/data-pinned-controls/);
+ const browser=await chromium.launch({executablePath:chrome});
+ try {
+  const page=await browser.newPage({serviceWorkers:'block'});
+  await page.route('**/*',route=>route.fulfill({contentType:'image/svg+xml',body:'<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630"/>'}));
+  for(const [width,height] of [[320,568],[390,844],[768,1024],[1440,900]]){
+   await page.setViewportSize({width,height});
+   await page.setContent(html);
+   const opener=page.getByRole('button',{name:'Enlarge full-size explanatory diagram'});
+   await opener.press('Enter',{timeout:3000});
+   const viewer=page.getByRole('dialog');
+   await viewer.waitFor({state:'visible',timeout:3000});
+   const check=await page.evaluate(()=>{
+    const controls=[...document.querySelectorAll('button,a')];
+    const viewport=document.querySelector('.premium-image-viewer-viewport');
+    return {
+     sizes:controls.map(el=>[el.getBoundingClientRect().width,el.getBoundingClientRect().height]),
+     focus:document.activeElement===viewport,clip:document.documentElement.scrollWidth-innerWidth,
+     pan:viewport.clientHeight>=78 && viewport.scrollWidth>=1200 && viewport.scrollHeight>=630
+    };
+   });
+   assert.equal(check.sizes.length,4);
+   assert.ok(check.sizes.every(([w,h])=>w>=44&&h>=44),JSON.stringify(check));
+   assert.ok(check.focus && check.pan && check.clip<=1,JSON.stringify(check));
+   await page.keyboard.press('Escape');
+   await viewer.waitFor({state:'hidden',timeout:3000});
+   assert.ok(await opener.evaluate(el=>el===document.activeElement));
+   console.log('pinned story controls',width,check.sizes);
   }
  }finally{await browser.close()}
 });
