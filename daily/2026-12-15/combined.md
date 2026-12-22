@@ -5,6 +5,12 @@
 **Edition:** December 16, 2026 · **Production evening:** 2026-12-15 · **Timezone:** America/Chicago
 **Primary public reader:** [Open 2026-12-16 Brief](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/) · **Repository:** [Daily-AI-Brief-Compiler](https://github.com/gttome/Daily-AI-Brief-Compiler)
 
+### December 22 playback check · 7:25 a.m. Central
+
+**All 24 companion tracks and reading-length combinations reached their natural endings.** The final Full browser-agent podcast measured 597.208 seconds against a 9:57 preview. After reload, Resume restored the correct story and offered In Practice and Next. Next played the first video chapter and End edition reset playback to zero. These tests cover endings. The separate n8n automatic transition still fails.
+
+Pause held the audio at 97.426 seconds while the status said it was playing. The progress bar called the podcast a source article. Both errors reproduced on December 22. [PR #617](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/617) passed [validation](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51069306991) and merged. Both public pages still require a protected update and retest. The two external episode durations, Go metadata, touch targets, phone layout, zoom and voice checks remain open. [Itemized evidence](combined.json)
+
 ### December 22 playback check · 6:32 a.m. Central
 
 **23 of 24** companion endings verified without seeking. Both Go podcast modes measured 583.33 seconds against 9:43. Each restored In Practice and Next after reload, advanced to the correct browser-agent narration and stopped at zero on End edition. The browser-agent Full podcast still needs a natural ending. The separate n8n transition, Go metadata, progress label, touch targets and device checks remain open. [Itemized results](combined.json)
