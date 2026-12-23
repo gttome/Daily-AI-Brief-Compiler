@@ -1,0 +1,183 @@
+{
+  "schema_version": "dec21-preflight-run-v1",
+  "edition_date": "2026-12-23",
+  "phase": "review-before-lock",
+  "run_at": "2026-12-23T01:22:00Z",
+  "command": "node recovery/dec21-preflight.mjs 2026-12-23 prior.json review.json",
+  "policy": {
+    "path": "recovery/video-policy.md",
+    "blob_sha": "17a753c6ad67a084a7f6b0067afacad11faefaee"
+  },
+  "script": {
+    "path": "recovery/dec21-preflight.mjs",
+    "blob_sha": "54ceeb288c0277115fdd86918873797379e690cf"
+  },
+  "review_input": {
+    "day": "2026-12-23",
+    "leads": [
+      {
+        "id": "iac-mirror-alignment",
+        "url": "https://iac.es/en/outreach/news/iac-develops-machine-learning-technique-align-mirrors-future-large-telescopes",
+        "date": "2026-12-21",
+        "family": "IAC",
+        "closest": "Autonomous wet-lab agent control",
+        "delta": "ML segmented-telescope mirror alignment in high-fidelity simulation; field validation absent",
+        "disposition": "investigate",
+        "outside": true
+      },
+      {
+        "id": "pnnl-linchpin",
+        "url": "https://www.pnnl.gov/news-media/linchpin-how-pnnl-researchers-connected-autonomous-agents-exquisitely-complex-scientific",
+        "date": "2026-12-21",
+        "family": "PNNL",
+        "closest": "Autonomous wet-lab agents require physical safety controls",
+        "delta": "Autonomous-agent coordination with SEM and atom-probe instruments",
+        "disposition": "possible update; independent outcome evidence needed",
+        "outside": false
+      },
+      {
+        "id": "kaist-altermagnets",
+        "url": "https://news.kaist.ac.kr/newsen/html/news/?GotoPage=1&mng_no=71690&mode=V",
+        "date": "2026-12-21",
+        "family": "KAIST",
+        "closest": "AI-ready public science artifacts",
+        "delta": "AI-assisted search reports eight computational altermagnet candidates; synthesis pending",
+        "disposition": "investigate",
+        "outside": true
+      },
+      {
+        "id": "asylon-inspection",
+        "url": "https://www.prnewswire.com/news-releases/asylon-robotics-completes-first-fully-automated-air-and-ground-inspection-of-a-us-air-force-c-130-secures-over-30-million-in-funding-302972249.html",
+        "date": "2026-12-21",
+        "family": "Asylon",
+        "closest": "Governed physical autonomous systems",
+        "delta": "Vendor reports combined aerial and ground inspection; Dec 2 demonstration and human decisions remain",
+        "disposition": "hold for independent validation",
+        "outside": true
+      },
+      {
+        "id": "avita-public-building",
+        "url": "https://avita.co.jp/news/VX68Tyk_",
+        "date": "2026-12-18",
+        "family": "AVITA",
+        "closest": "Governed public-service agents",
+        "delta": "Tokyo government building physical robot guide pilot selection; no implementation outcome",
+        "disposition": "hold",
+        "outside": false
+      },
+      {
+        "id": "iris-cvd-data",
+        "url": "https://www.nature.com/articles/s41597-026-07778-z",
+        "date": "2026-12-22",
+        "family": "Nature Scientific Data retinal authors",
+        "closest": "Supervised healthcare AI",
+        "delta": "New retinal imaging dataset for cardiovascular-risk research; no clinical validation claim",
+        "disposition": "investigate",
+        "outside": true
+      },
+      {
+        "id": "clinical-caris",
+        "url": "https://www.nature.com/articles/s41598-026-84877-2",
+        "date": "2026-12-21",
+        "family": "Nature Scientific Reports clinical authors",
+        "closest": "Curriculum-grounded professional assistants",
+        "delta": "MCP-based clinical data interface; not a deployment or efficacy study",
+        "disposition": "investigate overlap",
+        "outside": false
+      },
+      {
+        "id": "argonne-genesis-keynote",
+        "url": "https://www.anl.gov/mcs/article/building-trust-in-sidriven-science-keynote-examines-the-genesis-mission",
+        "date": "2026-12-22",
+        "family": "Argonne",
+        "closest": "Audited long-form business reasoning",
+        "delta": "Trust in science-driven AI keynote metadata only; no independent result",
+        "disposition": "hold",
+        "outside": false
+      }
+    ],
+    "players": [
+      {
+        "route": "antigravity.google/native-html-video",
+        "family": "Google Antigravity",
+        "slot": "general",
+        "eligible": false,
+        "native": true,
+        "reserve": false,
+        "nonNews": true,
+        "failure": "zero"
+      },
+      {
+        "route": "events.langchain.com/goldcast",
+        "family": "LangChain",
+        "slot": "agent",
+        "eligible": false,
+        "native": true,
+        "reserve": false,
+        "nonNews": true,
+        "failure": null
+      },
+      {
+        "route": "youtube.com/watch-pi-roam",
+        "family": "Pi",
+        "slot": "agent",
+        "eligible": false,
+        "native": false,
+        "reserve": false,
+        "nonNews": true,
+        "failure": "zero"
+      },
+      {
+        "route": "podcasts.beehiiv.com/native-mp3",
+        "family": "Latent Space",
+        "slot": "general",
+        "eligible": false,
+        "native": true,
+        "reserve": true,
+        "nonNews": true,
+        "failure": null
+      }
+    ]
+  },
+  "exit_code": 0,
+  "output": {
+    "day": "2026-12-23",
+    "active": 64,
+    "last": "2026-12-03",
+    "drought": 19,
+    "review": [
+      "Cross-language agent tool contracts",
+      "Provider-aware AI failover",
+      "Advisory AI pull-request security scanning",
+      "Audited long-form business reasoning",
+      "Code scanning agent repair loops",
+      "Curriculum-grounded professional assistants",
+      "Autonomous wet-lab agent control",
+      "Autonomous wet-lab agents require physical safety controls"
+    ],
+    "lanes": [
+      "industrial inspection and robotics",
+      "scientific instruments"
+    ],
+    "actions": [
+      "Expand to two unused source families if no qualified new topic",
+      "Find independent native routes for both slots",
+      "Replenish non-news reserves"
+    ],
+    "retire": [
+      "antigravity.google/native-html-video",
+      "youtube.com/watch-pi-roam"
+    ],
+    "scope": "Discovery only. Never a release receipt."
+  },
+  "unresolved": [
+    "No independent native route qualifies either final slot.",
+    "Two non-news reserves from distinct families are missing.",
+    "Watchlist requires two-unused-family expansion before any zero-new conclusion."
+  ],
+  "retired_routes": [
+    "antigravity.google/native-html-video",
+    "youtube.com/watch-pi-roam"
+  ],
+  "lock_status": "not locked"
+}
