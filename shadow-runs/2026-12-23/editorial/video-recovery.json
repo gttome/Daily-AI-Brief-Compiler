@@ -1,0 +1,107 @@
+{
+  "schema_version": "video-recovery-research-v1",
+  "edition_date": "2026-12-23",
+  "checked_at": "2026-12-23T01:25:33Z",
+  "policy": {
+    "path": "recovery/video-policy.md",
+    "blob_sha": "17a753c6ad67a084a7f6b0067afacad11faefaee"
+  },
+  "prior_outcome": {
+    "edition_date": "2026-12-22",
+    "finals": [
+      {
+        "family": "TheCircle.ai",
+        "signed_duration_seconds": 290.071
+      },
+      {
+        "family": "OpenAI",
+        "signed_duration_seconds": 252.252
+      }
+    ],
+    "reserve": {
+      "family": "NVIDIA",
+      "signed_duration_seconds": 220.053
+    }
+  },
+  "retired_routes": [
+    {
+      "route": "antigravity.google/native-html-video",
+      "failure": "zero",
+      "source": "Top 10 media review",
+      "action": "retired for this cycle"
+    },
+    {
+      "route": "youtube.com/watch-pi-roam",
+      "failure": "zero",
+      "source": "interactive renderer never reached title/player",
+      "action": "retired for this cycle; no caption or playback inference"
+    }
+  ],
+  "native_route_attempts": [
+    {
+      "route": "nvidia.com/gtc/sessions/agents",
+      "family": "NVIDIA On-Demand",
+      "candidate_programs": [
+        {
+          "title": "Own Your Intelligence: From Open Models to Agents",
+          "publisher_displayed_duration": "38:49",
+          "signed_duration_seconds": null
+        },
+        {
+          "title": "Open Models, Earned Trust: From Safety Testing to Real-World Impact",
+          "publisher_displayed_duration": "41:58",
+          "signed_duration_seconds": null
+        },
+        {
+          "title": "Advancing Safety and Security in the Age of Agents",
+          "publisher_displayed_duration": "27:52",
+          "signed_duration_seconds": null
+        }
+      ],
+      "result": "inconclusive",
+      "failure_class": "browser environment",
+      "detail": "public index exposed program identities and displayed runtimes; cloud browser target crashed before player state, audio, visual advance or natural timestamps could be inspected",
+      "route_retired": false
+    },
+    {
+      "route": "events.langchain.com/goldcast",
+      "family": "LangChain",
+      "candidate_programs": [
+        {
+          "title": "Agent Harnesses & Deep Agents 101",
+          "publisher_displayed_duration": "46:48",
+          "signed_duration_seconds": null
+        }
+      ],
+      "result": "discovery only",
+      "failure_class": "eligibility",
+      "detail": "visible movement 00:04 to 00:08 from Top 10 pass, but October 21 original date is stale and audio/full AV were not inspected",
+      "route_retired": false
+    },
+    {
+      "route": "podcasts.beehiiv.com/native-mp3",
+      "family": "Latent Space",
+      "candidate_programs": [
+        {
+          "title": "Dark factories are total bullshit",
+          "publisher_displayed_duration": "55:43",
+          "signed_duration_seconds": null
+        }
+      ],
+      "result": "not a video qualification route",
+      "failure_class": "media type",
+      "detail": "complete publisher transcript and native audio link exist; no video AV or protected signed-out playback",
+      "route_retired": false
+    }
+  ],
+  "requirements": {
+    "general_final": "missing",
+    "agent_final": "missing",
+    "distinct_publishers": 0,
+    "qualified_non_news_reserves": 0,
+    "protected_request_submitted": false,
+    "protected_receipt": "missing"
+  },
+  "intervention": "Rotated away from the two failed routes immediately; searched publisher-native/on-demand families. No discovery duration was copied into a signed field.",
+  "reader_impact": "none; selection remains unlocked and current reader unchanged"
+}
