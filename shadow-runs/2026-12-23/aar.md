@@ -53,3 +53,12 @@
 - Signed duration fields remain null for every discovery candidate. The previous Dec. 22 signed durations (290.071s, 252.252s, reserve 220.053s) are preserved as history and were not overwritten.
 - Current protected pool: 0 qualifying finals, 0 qualifying independent non-news reserves, 0 protected request, 0 protected receipts. Selection remains unlocked and public activation remains blocked.
 - Exact receipt: `editorial/video-recovery.json`.
+
+## Minute-22 continuation preparation
+
+- Trend-format coverage reached 22/30 genuine searches: all 10 article rows, all 10 video rows and two podcast rows. Eight podcast searches remain; no row was backfilled without a real search and no selected mapping was fabricated.
+- The Dec. 21 policy was read from protected operations-report blob `17a753c6…`. The actual preflight script blob `54ceeb…` ran at start and again with review before any lock. Start found a 19-day Watchlist drought; review required wider source families and independent native video routes. Receipts: `editorial/dec21-preflight-start.json` and `editorial/dec21-preflight-review.json`.
+- Watchlist search expanded across microscopy methods, cryo-EM datasets, mass-spectrometry methods, NASA/JPL and SETI. The strongest supported material update remains `dab-topic-ai-ready-public-science-artifacts`, provisionally 67/100 with momentum unknown; selection remains unlocked.
+- Video-route failures were rotated immediately. `antigravity.google/native-html-video` and `youtube.com/watch-pi-roam` remain retired. Native NVIDIA, LangChain/Goldcast and publisher-audio routes did not establish full signed-out AV; 0 finals and 0 independent reserves qualify.
+- The execution environment went offline during the handoff window. Repository connector writes remained available. This is recorded as an execution-environment failure, not a candidate playback failure.
+- Continuation target: `shadow-runs/2026-12-23/continuation.json`. Current reader impact is none: Dec. 22 remains the verified live edition.
