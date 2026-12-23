@@ -2,11 +2,11 @@
   "schema_version": "daily-brief-recovery-v1",
   "edition_date": "2026-12-23",
   "cycle_date": "2026-12-22",
-  "observed_at": "2026-12-23T03:33:00.665Z",
+  "observed_at": "2026-12-23T04:39:10.452Z",
   "status": "OPEN",
   "stage": "EDITORIAL_COMPLETION",
   "source_branch": "shadow/2026-12-23",
-  "source_head": "4a49b8eb03c0d9e53c87e323447cef17dec81630",
+  "source_head": "17e055d7df1811e4a69df92143cb5d9c1c11a86d",
   "live_reader": {
     "edition_date": "2026-12-22",
     "sequence": 16,
@@ -62,11 +62,10 @@
   },
   "intervention": "Monitor resumed after primary handoff. Retained ranking, all 30 searches and Watchlist evidence. Added ten dated article lead checks with METR source distinction. No duplicate dispatch or new owner intervention observed. Recovery Guard claimed the expired idle lease, performed one bounded publisher-native archive validation, saved the AAR and continuation, and did not dispatch, retry an old job, or activate.",
   "pending_actions": [
-    "Complete editorial selection, two podcasts, Watchlist and reader scripts",
-    "Validate and seal within four hours of receipt, stage reader and image job",
-    "Verify six images, activate and verify live edition"
+    "Start with draft-bundle.json and the 12 checked companion scripts. Reconcile Watchlist against Dec 22 and attach the approved changes. Complete publisher URL, 30-day event, original rights and source-sweep checks, media host and timing checks, trend dispositions and preseal validation on the actual draft. Preserve the verified request, check lock before 07:18:15.657Z or refresh evidence. Bind the final index and seal only after checks. Dispatch the existing image worker only after staging.",
+    "Verify staging and image approval before activation, then recheck live media, storage, archive and reports."
   ],
-  "next_action": "Use operations-reports recovery/2026-12-23-media-review.json for the proposed two videos and podcasts. Verify host details and timeline rules. Keep backups in editorial/monitor-podcast-review.json. Use editorial/index-review.json and check Workato and Box originals, final novelty, Watchlist, story and companion scripts before validation. Preserve the exact request, validate against bundle and refresh evidence if lock would exceed 07:18:15.657Z. Dispatch images only after staging.",
+  "next_action": "Start with draft-bundle.json and the 12 checked companion scripts. Reconcile Watchlist against Dec 22 and attach the approved changes. Complete publisher URL, 30-day event, original rights and source-sweep checks, media host and timing checks, trend dispositions and preseal validation on the actual draft. Preserve the verified request, check lock before 07:18:15.657Z or refresh evidence. Bind the final index and seal only after checks. Dispatch the existing image worker only after staging.",
   "aar_requirements": {
     "compiler": "shadow-runs/2026-12-23/aar.md",
     "verification_pending": true
@@ -173,5 +172,20 @@
     "aar_commit": "ba334386e60b6af8e11ddb747695d1bc2d9f9343",
     "live_edition": "2026-12-22",
     "limitation": "Reconnected. Ten source response digests and timestamps recovered. Index check and 11 receipt assertions repeated successfully. Browser unavailable."
+  },
+  "monitor_2215": {
+    "at": "2026-12-23T04:39:10.452Z",
+    "observed_start": "2026-12-23T04:15:02Z",
+    "aar_commit": "bdac2e9e74a0d9e6464174ed6e42a07f43bca54f",
+    "draft_scripts_commit": "cd58d4795bdfbc98590cc88ba300e3c7299ec908",
+    "phase_one": "six draft bindings, figures pending images",
+    "checks": "check-practice-handoff, verifyClaims, 42-article novelty and index partition passed. Draft only. Source, rights, Watchlist, full editorial validation, recordings and public checks remain open.",
+    "preflight": {
+      "policy": "bcb5191f2916a9607c271ec3ea9dd706cc39dfc7",
+      "script": "feaf0c930d3147c2969e2334c2c9701ab2653d57",
+      "assertions": 11,
+      "action": "CONTINUE_EDITORIAL"
+    },
+    "image_status": "WAITING_FOR_READER"
   }
 }
