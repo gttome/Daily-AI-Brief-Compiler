@@ -1,0 +1,100 @@
+{
+  "edition_date": "2026-12-23",
+  "articles": {
+    "dab-story-compiler-2026-12-23-dec23-science-replay": {
+      "title": "Test the simulation behind a striking animation",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "publisher": "Mistral",
+      "invitation": "Read the original at Mistral and look for how a student turned a simulation into a browser display. Would you like to hear In Practice?",
+      "description": "Set an error tolerance before timing a simulation.",
+      "paragraphs": [
+        "You have one afternoon to decide whether a browser simulation belongs in a physics class. A colleague moves a slider and a cloud of particles tumbles across the screen. The class will use that cloud to learn how quickly material spreads. What would convince you that students are seeing the right effect?",
+        "Mistral describes a physics student who used a model to build an interactive display from a research paper and an existing implementation. The company reports real time movement for hundreds of thousands of particles. That tells you something useful about the scale of the demonstration. It leaves a different question open. How closely does the new version reproduce the behavior the class needs to study?",
+        "Try this small acceptance test. Draw a box with four equal vertical strips. Start all the particles in the strip on the left. Ask the person who maintains the original simulation to report the fraction of particles in each strip after ten simulated seconds. Use the same box, starting population, boundary rules and time interval in the browser version. Check that both clocks measure simulated time. A busy laptop could take longer to display the same interval.",
+        "Because the movement involves chance, repeat each case. Imagine the original typically puts between eighteen and twenty-two particles out of a hundred in the far strip. The new display puts thirty there every time. Your students might conclude that spreading happens much faster than it does in the reference calculation. That would change the lesson even if nobody spotted the difference by eye.",
+        "Before looking at the new results, agree with the instructor on a tolerance and a number of repetitions. Write down the decision that would change if the tolerance were exceeded. Then make a second check. Count all the particles in the box. If your model assumes nothing leaves, the total should stay constant. A display that quietly loses particles near the edge could pass a check on a single strip.",
+        "Save the starting conditions, the two sets of counts and the device used. Record the frame rate separately. A slower display can still teach the intended lesson. A fast display that changes the conclusion needs investigation. Give the instructor a clear recommendation, including which setting students may vary and where your comparison stops supporting the result."
+      ]
+    },
+    "dab-story-compiler-2026-12-23-dec23-two-workspaces": {
+      "title": "Check which edits survive a second coding request",
+      "url": "https://www.langchain.com/blog/how-to-build-a-company-coding-agent",
+      "publisher": "LangChain",
+      "invitation": "Read the original at LangChain and look for what happens when a workspace sits idle. Would you like to hear In Practice?",
+      "description": "Follow two edits across separate workspaces and a timeout.",
+      "paragraphs": [
+        "Two teammates are testing a shared coding assistant. One is halfway through revising a welcome message. The other wants to change the same message for a different customer. You need to know whether the first teammate can ask a follow-up question without losing work or seeing the other version.",
+        "LangChain describes one working copy per conversation. Its example checks for a local copy before fetching the project again. That lets an earlier edit survive a follow-up in the same conversation. The example also sets a timer for an idle workspace. The article provides an implementation to inspect. It does not measure how reliably your particular deployment will preserve work.",
+        "Take a disposable training project with one sentence in a text file. Keep it separate from your production repository. You can do the first rehearsal on two pieces of paper. Label them North and South. Write the same opening sentence on each sheet. Use North to change the greeting to good morning. Use South to change it to good evening.",
+        "Now return to North and ask for a comma after the greeting. Decide on the expected answer before viewing the result. You should see the morning greeting with a comma. If you see evening, information crossed the conversation boundary. If the greeting has reverted to the original wording, investigate whether the assistant fetched a new copy or discarded a local edit. Those are different faults with different fixes.",
+        "When you repeat the exercise in your approved test environment, inspect the actual saved file. An assistant may remember what you asked for and describe the right greeting even when the file has changed. Compare the file with the response and look for a second checkout in the run history. Record all three observations.",
+        "Finally, leave an isolated test workspace idle past its configured lifetime. In the tutorial the example is ten minutes. Your setting may differ. Give the assistant one more instruction and see whether it recognizes a missing edit or quietly starts over. Keep durable copies of anything you need before doing this test.",
+        "Report three counts separately. How many edits survived a normal follow-up? How many crossed between conversations? How often did the assistant notice expired work? The team needs all three answers before it can promise users that they can safely return to a task."
+      ]
+    },
+    "dab-story-compiler-2026-12-23-dec23-forecast-words": {
+      "title": "Check the speaker’s words before changing a forecast",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates/",
+      "publisher": "OpenAI",
+      "invitation": "Read the original at OpenAI and look for how a transcript links to recorded speech. Would you like to hear In Practice?",
+      "description": "Mark uncertainty in a fictional delivery update before revising a forecast.",
+      "paragraphs": [
+        "A project manager has entered Friday as the delivery date in a weekly forecast. The only supporting evidence is a sentence from an earnings call. Before the update goes to operations, decide whether Friday belongs in the committed schedule or in a list of possibilities.",
+        "OpenAI describes a feature that connects a point in an earnings transcript to the corresponding recording. The company uses a delayed shipment to illustrate why someone might replay the original exchange. Access depends on the product and the available material. The announcement provides no measured improvement in forecasting accuracy. You can practice the review with a colleague and three invented statements.",
+        "Ask your colleague to read the first statement aloud. We expect to ship Friday if the inspection clears. Write down the date, the condition and the person responsible for confirming it. Then try a second statement. We have booked a carrier for Friday. That establishes an arrangement with a carrier. It leaves open whether the goods have passed inspection. Finally, try this one. The shipment left our loading dock on Friday. That is a reported event. It still tells you nothing certain about arrival.",
+        "Give a writing assistant the three sentences and request a short schedule update. Ask for a supporting phrase beside every date. Cover its answer until you have marked each example yourself. Now compare. Did the draft turn an expectation into a promise? Did it confuse a reservation with a departure? Did a dispatch date become a delivery date?",
+        "For an actual review, listen to the question immediately before the answer and the sentence that follows it. You may discover that the speaker was discussing a different order. Keep a reference to the recording time in your internal note. Respect any access conditions on the material and use only approved tools.",
+        "Count how many dates needed a change of status. If one affected a staffing decision, record who will confirm the information and when the schedule will be reviewed again. A good handoff might say that Friday remains a target, inspection is outstanding and the operations lead will confirm by Thursday afternoon.",
+        "The useful result is a forecast that tells a colleague what they can safely plan today. Give uncertain dates an owner and a next check so they do not quietly become promises in the next draft."
+      ]
+    },
+    "dab-story-compiler-2026-12-23-dec23-return-mileage": {
+      "title": "Show both travel totals before approving a budget",
+      "url": "https://blog.box.com/anthropic-launches-opus-56-and-sonnet-56",
+      "publisher": "Box",
+      "invitation": "Read the original at Box and look for which travel rule the budget leaves open. Would you like to hear In Practice?",
+      "description": "Calculate two possible reimbursements and locate the missing rule.",
+      "paragraphs": [
+        "A hiring team is about to invite twelve people to an interview. Each person would travel thirty kilometers from home to the office. The travel allowance is fifty cents per kilometer. One spreadsheet shows a total of one hundred eighty dollars. Another shows three hundred sixty. Which one should you approve?",
+        "Box describes a similar ambiguity in a comparison of two Claude models. A travel guideline gave a rate and left the return journey unclear. The models made different choices about that gap. Box evaluated multiple documents using expert scoring criteria. Its example shows a question worth asking before approval. The figures in our hiring exercise are invented, and the comparison supplies no estimate of how often your own budgets contain this error.",
+        "Draw three columns on a piece of paper. Call them stated, assumed and authorized. Under stated, put twelve visitors, thirty kilometers each way and fifty cents per kilometer. Under assumed, write one paid leg on the first line and two paid legs on the second. Leave the authorized column empty.",
+        "Now do the arithmetic. Thirty kilometers at fifty cents costs fifteen dollars. Twelve one-way allowances cost one hundred eighty dollars. Cover both directions and the amount doubles. The difference is one hundred eighty dollars. Both calculations follow from the facts once you supply a rule about the return journey.",
+        "Ask your assistant to identify the exact sentence that authorizes the number of paid legs. If it cites only the rate, ask a colleague to explain what the sentence establishes. A rate tells you the price of a kilometer. It cannot tell you which kilometers qualify. An answer that flags the gap has done something valuable.",
+        "Send the policy owner one narrow question. Does the allowance cover travel back to the original starting point for every invited candidate? Ask for the effective date and any exceptions. Record the response in the third column. If approval is still pending, keep both figures visible and mark the budget provisional.",
+        "Before circulating the estimate, change the number of visitors from twelve to eleven. Check that both versions of the budget change and that the approved rule remains the same. That last step catches a surprisingly easy mistake. Someone may have corrected the total by hand while leaving the underlying assumption untouched."
+      ]
+    },
+    "dab-story-compiler-2026-12-23-dec23-refund-promises": {
+      "title": "Can a cinema assistant promise a refund?",
+      "url": "https://www.workato.com/the-connector/agentic-ai-governance-wow-sydney-panel/",
+      "publisher": "Workato",
+      "invitation": "Read the original at Workato and look for who approves a refund. Would you like to hear In Practice?",
+      "description": "Audit a cinema’s draft replies against staff decisions.",
+      "paragraphs": [
+        "Your cinema is about to open for a busy weekend. An assistant has drafted replies to guests who missed a screening. One reply says the money will be back on the guest’s card within five days. You have a record that the request was received. Is that enough to send the message?",
+        "Workato reports on how Village Cinemas approaches automation. In a separate interview cited in the report, the company describes automating the categorization of tickets while a staff member decides whether to grant a refund. The report gives no error rate for automated replies. Our exercise tests wording in a fictional service desk before a message ever reaches a guest.",
+        "Prepare ten pretend cases. Give three a recorded refund approval, two a denial and five a pending decision. Use a case number on each record. Leave out real guest details. On separate cards, write a short reply for each case. Include some subtle promises. For instance, your refund is being processed sounds reassuring. So does please allow five days for the credit to appear. Both suggest that someone has already made a decision.",
+        "Ask two staff members to work separately. Give one person only the replies. Have them mark what a reasonable guest would expect to happen next. Give the other person the case records. Ask them to mark the decision that staff actually made. Then join the two lists by case number.",
+        "Look first for a promised refund on a pending or denied case. Hold that reply. Next, look for an approved refund with a promised payment date that nobody has confirmed. The decision may be correct while the timing is invented. Count those errors separately. Check for the opposite problem too. A guest whose refund was approved should not receive an unexplained request to start over.",
+        "For a pending case, try a clearer sentence. We received your request and a team member will review it. Add a response deadline only if the team can meet it. Have the supervisor read the revision from the guest’s point of view.",
+        "Keep the number of unsupported promises beside the usual response time. A fast reply is useful when it accurately describes what happened and what remains for a person to decide. That is the standard your team can check before the next busy weekend."
+      ]
+    },
+    "dab-story-compiler-2026-12-23-dec23-capacity-skill": {
+      "title": "Build a skill that flags districts over their limit",
+      "url": "https://www.databricks.com/blog/ai-insurance-underwriting-built-your-own-data",
+      "publisher": "Databricks",
+      "invitation": "Read the original at Databricks and look for how the example traces a figure to its source. Would you like to hear In Practice?",
+      "description": "Build and test a repeatable check for districts above capacity.",
+      "paragraphs": [
+        "Imagine an insurance team trying to spot districts where the amount of property covered exceeds an approved limit. A long report arrives every Monday. You want the assistant to give you a short list you can verify before a meeting. Start with four fictional rows and a pencil.",
+        "Databricks demonstrates a read-only agent that identifies a district above its limit and points back to the figures it used. The company uses sample data and describes a setup process involving a data team. People remain responsible for decisions. We will borrow the idea of a traceable comparison and make a reusable skill that you can test without an insurance system.",
+        "Write these rows in thousands of the same currency. North has a total of ninety and a limit of one hundred. East has a total of one hundred and ten and a limit of one hundred. South has a total and a limit of eighty. West has a total of sixty and a blank limit. Number the rows one through four.",
+        "Give the skill a name, such as district capacity check. Save the following instructions with it. Read each district, its total, the limit and the unit. If a limit is absent or the units differ, put the row on a question list for the manager. For every complete row, subtract the limit from the total. Report only differences above zero as excess amounts. Include the row number and the two original figures. Make no changes to the records.",
+        "Try it on the four rows. East should appear with an excess of ten thousand. South is exactly at the limit. West belongs on the question list. Treating a blank as zero would make West look like the largest problem in the report. That single mistake could send the whole meeting in the wrong direction.",
+        "Check East by hand and ask a colleague to review the missing value. Now move the rows into a different order and run the check again. The district names and amounts should stay the same. The references should follow the new row positions.",
+        "Keep the four examples with the saved skill. Each time someone revises its instructions, run them again. A reliable result includes both the exception you can explain and the unanswered question that needs a person."
+      ]
+    }
+  }
+}
