@@ -1,17 +1,19 @@
 {
   "schema_version": "daily-ai-brief-continuation-v1",
   "edition_date": "2026-12-23",
-  "role": "Recovery Guard",
-  "saved_at": "2026-12-23T03:03:48Z",
-  "elapsed_minute": 22,
+  "role": "Monitor",
+  "saved_at": "2026-12-23T03:31:28.705Z",
+  "elapsed_minute": 16,
   "protected_main": "9493486ed10f0c7e5b44a8afeac0eed1520af05c",
   "shadow_branch": "shadow/2026-12-23",
-  "shadow_head_before_continuation": "5c8beb3828f4f07c19bf0b8353c6983b14c1ee18",
+  "shadow_head_before_continuation": "bc86df35624403b0384fc9c17cc454ecbafbb33b",
   "ownership": {
     "lease_owner": "daily-compiler-primary:6ac9868490b88191ac91f84d5f555994:2026-12-23T01:15:00Z",
     "status": "handoff_pending",
     "other_active_writer_observed": false,
-    "monitor_last_run_completed_at": "2026-12-23T01:26:51.854946Z"
+    "monitor_last_run_completed_at": "2026-12-23T01:26:51.854946Z",
+    "current_lease_source": "recovery/leases/2026-12-23-production.json",
+    "note": "Original primary identity is historical. Read the live lease and checkpoint before resuming."
   },
   "live_baseline": {
     "edition_date": "2026-12-22",
@@ -40,14 +42,14 @@
   },
   "trend_search_coverage": {
     "total": 30,
-    "attempted": 22,
+    "attempted": 30,
     "article": 10,
     "video": 10,
-    "podcast": 2,
-    "remaining": 8,
+    "podcast": 10,
+    "remaining": 0,
     "selected_mappings": 0,
     "path": "shadow-runs/2026-12-23/editorial/trend-search-coverage.json",
-    "last_commit": "88ecef93759c7fd93dc9c55d7e2334bce9d8d5ef"
+    "last_commit": "ecb2f2404568d68d490b375e28e2e5e61c1c7754"
   },
   "watchlist": {
     "prior_final": {
@@ -68,34 +70,36 @@
       "antigravity.google/native-html-video",
       "youtube.com/watch-pi-roam"
     ],
-    "qualified_finals": 0,
-    "qualified_independent_reserves": 0,
-    "protected_receipt": "missing",
+    "qualified_finals": 2,
+    "qualified_independent_reserves": 1,
+    "protected_receipt": "PASS",
     "signed_duration_mutations": 0,
     "preserved_prior_signed_durations_seconds": [
       290.071,
       252.252,
       220.053
     ],
-    "receipt": "shadow-runs/2026-12-23/editorial/video-recovery.json"
+    "receipt": "shadow-runs/2026-12-23/editorial/preseal-video-receipt.json",
+    "qualified_non_news_reserves": 0,
+    "reserve": "Bloomberg via Yahoo Finance. News rotation check required before substitution.",
+    "request_sha256": "823e4d2bd19b71e9086261067d223043ad4df572b87e1d75761e11c0320d4dea",
+    "checked_at": "2026-12-23T03:18:15.657Z",
+    "lock_deadline_utc": "2026-12-23T07:18:15.657Z",
+    "archive_review": "CLEAR",
+    "seconds_by_request_slot": [
+      312.902,
+      433.8,
+      323.86199999999957
+    ],
+    "recovery_action": "CONTINUE_EDITORIAL"
   },
   "blockers": [
-    "No two qualified independent publisher-native video finals",
-    "No two qualified non-news reserves from distinct publisher families",
-    "No protected signed-out playback receipt bound to a saved request",
-    "Eight genuine podcast-format searches remain",
-    "Six-story 2/2/2 bundle with exactly one Agent Skill is not selected or sealed",
-    "No six-approved-image handoff; public activation is prohibited",
-    "Executor went offline during handoff; repository connector remained available"
+    "No sealed editorial bundle",
+    "No staged six-image handoff"
   ],
   "next_actions": [
-    "Read this continuation and current lease/checkpoint before any write",
-    "Run the Dec21 preflight with current review immediately before lock",
-    "Complete eight remaining genuine podcast searches and reconcile all 30 rows",
-    "Continue independent publisher-native full-player video qualification; never infer playback or duration",
-    "Select and validate the six-story bundle only after exact ranking and receipts remain bound",
-    "Dispatch only through the protected route after video PASS and six approved images; never retry an old job",
-    "Verify live selector revision and actual bytes after activation"
+    "Use operations-reports recovery/2026-12-23-media-review.json for the proposed two videos and podcasts. Verify host details and timeline rules. Keep backups in editorial/monitor-podcast-review.json. Use editorial/index-review.json and check Workato and Box originals, final novelty, Watchlist, story and companion scripts before validation. Preserve the exact request, validate against bundle and refresh evidence if lock would exceed 07:18:15.657Z. Dispatch images only after staging.",
+    "Recheck current ownership and any later work first. Use the existing protected intake, never an unchanged readiness signal."
   ],
   "dispatch": {
     "performed": false,
@@ -184,5 +188,84 @@
     "public_activation": false,
     "reader_impact": "none; December 22 remains active",
     "next_action": "A future idle lease owner must use a new independent publisher-native route; do not repeat the retired routes or the rejected NVIDIA archive item."
+  },
+  "previous_primary_summary": {
+    "saved_at": "2026-12-23T03:03:48Z",
+    "role": "Recovery Guard",
+    "elapsed_minute": 22,
+    "shadow_head_before_continuation": "5c8beb3828f4f07c19bf0b8353c6983b14c1ee18",
+    "video": {
+      "retired_routes": [
+        "antigravity.google/native-html-video",
+        "youtube.com/watch-pi-roam"
+      ],
+      "qualified_finals": 0,
+      "qualified_independent_reserves": 0,
+      "protected_receipt": "missing",
+      "signed_duration_mutations": 0,
+      "preserved_prior_signed_durations_seconds": [
+        290.071,
+        252.252,
+        220.053
+      ],
+      "receipt": "shadow-runs/2026-12-23/editorial/video-recovery.json"
+    },
+    "trend_search_coverage": {
+      "total": 30,
+      "attempted": 22,
+      "article": 10,
+      "video": 10,
+      "podcast": 2,
+      "remaining": 8,
+      "selected_mappings": 0,
+      "path": "shadow-runs/2026-12-23/editorial/trend-search-coverage.json",
+      "last_commit": "88ecef93759c7fd93dc9c55d7e2334bce9d8d5ef"
+    },
+    "blockers": [
+      "No two qualified independent publisher-native video finals",
+      "No two qualified non-news reserves from distinct publisher families",
+      "No protected signed-out playback receipt bound to a saved request",
+      "Eight genuine podcast-format searches remain",
+      "Six-story 2/2/2 bundle with exactly one Agent Skill is not selected or sealed",
+      "No six-approved-image handoff; public activation is prohibited",
+      "Executor went offline during handoff; repository connector remained available"
+    ],
+    "next_actions": [
+      "Read this continuation and current lease/checkpoint before any write",
+      "Run the Dec21 preflight with current review immediately before lock",
+      "Complete eight remaining genuine podcast searches and reconcile all 30 rows",
+      "Continue independent publisher-native full-player video qualification; never infer playback or duration",
+      "Select and validate the six-story bundle only after exact ranking and receipts remain bound",
+      "Dispatch only through the protected route after video PASS and six approved images; never retry an old job",
+      "Verify live selector revision and actual bytes after activation"
+    ],
+    "dec21": {
+      "policy_blob": "17a753c6",
+      "preflight_script_blob": "54ceeb",
+      "start_receipt": "shadow-runs/2026-12-23/editorial/dec21-preflight-start.json",
+      "review_receipt": "shadow-runs/2026-12-23/editorial/dec21-preflight-review.json",
+      "preflight_start_ran": true,
+      "preflight_review_ran_before_lock": true,
+      "lock_status": "unlocked"
+    }
+  },
+  "monitor_2115": {
+    "at": "2026-12-23T03:31:28.705Z",
+    "observed_start": "2026-12-23T03:15:03Z",
+    "preflight": {
+      "policy": "bcb5191f2916a9607c271ec3ea9dd706cc39dfc7",
+      "script": "feaf0c930d3147c2969e2334c2c9701ab2653d57",
+      "assertions": 11,
+      "action": "CONTINUE_EDITORIAL",
+      "queue_length": 0
+    },
+    "guard_fallback": true,
+    "owner_directed_recovery": true,
+    "editorial": "Use Workato and Box reviews, evaluate Dec 22 LangChain original next. Preserve exact search wrapper and queries. Resolve remaining source, overlap, rights and fallback evidence before lock.",
+    "index": "25 bounded / 5 access gaps / 451 unreviewed. Run the index validator and bind the merged ledger before lock.",
+    "media": "The two proposed shows cover enterprise data quality and dependency provenance. Both reserve MP3s decoded. Review host credits, event overlap and news rotation before sealing.",
+    "image_status": "WAITING_FOR_READER",
+    "aar_commit": "bc86df35624403b0384fc9c17cc454ecbafbb33b",
+    "executor": "Disconnected after current checks. Repository available. No workflow dispatched."
   }
 }
