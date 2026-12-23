@@ -302,7 +302,7 @@
     "cycle": "2026-12-22",
     "edition": "2026-12-23",
     "execution_id": "recovery_1798000770746",
-    "heartbeat": "2026-12-23T05:35:44.228Z",
+    "heartbeat": "2026-12-23T05:37:49.418Z",
     "shadow_sha": "24a2a28b4cd3ecce2ed874ba80af3172849e6c92",
     "workflow_id": 51254562085,
     "attempt": 1,
@@ -315,8 +315,8 @@
       "briefs/2026-12-23/index.html": "201ef3c276c3ce12bc3509464a50852b1ab9702b079f719e4e3f4088aa9e08da"
     },
     "verified": "86 public routes, 119 MP3s and ranges, 6 images, 24 placements, 14 route captures, private archive readback and all 4986 paths",
-    "pending_stage": "REPORT_RECONCILIATION",
-    "next_action": "Reconcile the combined JSON and Markdown with the final worker evidence and check both saved versions.",
+    "pending_stage": "FOLLOW_UP_ONLY",
+    "next_action": "Never replay the verified release. On the next eligible check verify rollup retention and remaining live playback, access and capacity gaps.",
     "incident": {
       "edition": "2026-12-23",
       "workflow": "daily-operations-report",
@@ -330,6 +330,22 @@
       "cause": "Report generation finished. Git rejected the operations-reports push as non-fast-forward (fetch first). The monitor committed the December 21 verification log and lease changes while this job held an older checkout.",
       "action": "Reconcile the December 23 AAR and recovery record against current blobs. Preserve the December 16 and 21 restorations. Leave the historical job failed. No dispatch, force push, media replacement or release retry.",
       "remaining": "Other generated cycle deltas from the rejected push are unverified. A durable fix needs merge-safe reporting and preservation of the supplemental evidence on regeneration."
+    },
+    "report_recovery": {
+      "status": "DATED_AAR_RECONCILED_READBACK_VERIFIED",
+      "unresolved": "Rejected multi-cycle report push was not replayed. Future rebuilds may still discard supplemental evidence.",
+      "json": "05f1d7c93ddb3bb68c5259163fa09aa883676953",
+      "markdown": "d0632f16da4082bfe4687875c06be010564f566a",
+      "recovery": "e8a6516ab57fc4d2c610bbcce5ff7d9dfaaaeb9b",
+      "storage": "54916feae5e4317f9477be086fc9773504ec65e7",
+      "json_blob": "eed8a21d059ee58842154ab3806ca5a866fe6002",
+      "markdown_blob": "529eac3c96b27e8e11840ea18b892dc3a06b6099",
+      "dec21_readback": true,
+      "dec16_followups_retained": true,
+      "passed": 15,
+      "partial": 24,
+      "unverified": 5,
+      "inapplicable": 1
     }
   }
 }
