@@ -7,8 +7,8 @@
   "claimed_at": "2026-12-23T05:02:42.494Z",
   "phase": "GENERATING",
   "lease_status": "ACTIVE",
-  "generation_count": 2,
-  "actual_generation_count": 2,
+  "generation_count": 4,
+  "actual_generation_count": 4,
   "accepted_hashes": [],
   "accepted_images": [],
   "source_commit_sha": "24a2a28b4cd3ecce2ed874ba80af3172849e6c92",
@@ -68,11 +68,20 @@
       "attempts": 1
     }
   ],
-  "rejected_candidates": [],
-  "updated_at": "2026-12-23T05:04:16.332Z",
-  "lease_expires_at": "2026-12-23T05:24:16.332Z",
+  "rejected_candidates": [
+    {
+      "story_id": "dec23-two-workspaces",
+      "attempts": [
+        1,
+        2
+      ],
+      "reason": "Two zero-byte host exports, no usable saved image. Capture the native payload directly on retry."
+    }
+  ],
+  "updated_at": "2026-12-23T05:05:31.204Z",
+  "lease_expires_at": "2026-12-23T05:25:31.204Z",
   "current_story": "dec23-two-workspaces",
-  "current_attempt_started_at": "2026-12-23T05:04:15.749Z",
+  "current_attempt_started_at": "2026-12-23T05:05:30.576Z",
   "generation_started_at": "2026-12-23T05:03:11.904Z",
   "generation_start_source": "executor_observed_before_first_native_call"
 }
