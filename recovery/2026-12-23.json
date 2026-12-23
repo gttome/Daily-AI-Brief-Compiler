@@ -2,11 +2,11 @@
   "schema_version": "daily-brief-recovery-v1",
   "edition_date": "2026-12-23",
   "cycle_date": "2026-12-22",
-  "observed_at": "2026-12-23T03:03:48Z",
+  "observed_at": "2026-12-23T03:08:31.712Z",
   "status": "OPEN",
   "stage": "PRESEAL_VIDEO_POOL",
   "source_branch": "shadow/2026-12-23",
-  "source_head": "bb020f62fbec6ae94448af1f5a35c9b87171bf7c",
+  "source_head": "37414935ae67b62de8fcc4cf0182c68253d96f67",
   "live_reader": {
     "edition_date": "2026-12-22",
     "sequence": 16,
@@ -67,7 +67,17 @@
     "action": "bounded publisher-native archive/freshness validation",
     "outcome": "CANDIDATE_REJECTED_ARCHIVE_REPEAT",
     "evidence": "shadow-runs/2026-12-23/editorial/video-recovery.json",
-    "preflight": "saved start/review PASS; Guard manual equivalent after executor offline",
-    "reader_impact": "none"
+    "preflight": "Pinned script executed after executor recovery: start and current-review runs both exit 0 for video and Watchlist; lock remains open.",
+    "reader_impact": "none",
+    "live_verification": {
+      "selector_blob": "39582eed2f0d629880fc3930e5661bf29b86b864",
+      "edition": "2026-12-22",
+      "sequence": 16,
+      "history": "d9be048653a2bbbc1ff9c85d231ee7b6d8f2cd17",
+      "index_bytes": 79290,
+      "media_bytes": 160789,
+      "brief_bytes": 74464,
+      "all_sha256_match": true
+    }
   }
 }
