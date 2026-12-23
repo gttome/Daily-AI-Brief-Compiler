@@ -698,5 +698,26 @@
         "matches": 0
       }
     ]
+  },
+  "guard_validation": {
+    "observed_at": "2026-12-23T03:03:48Z",
+    "lease_owner": "legacy_guard",
+    "action": "bounded publisher-native archive/freshness validation",
+    "candidate": {
+      "title": "Zero to Alpamayo",
+      "publisher": "NVIDIA",
+      "page": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+      "player_url": "https://blogs.nvidia.com/wp-content/uploads/2026/10/zero-to-alpamayo-under-10MB.mp4"
+    },
+    "evidence": "The official publisher page currently labels the article December 17, but the same official page, section and direct media URL were publicly indexed on November 19. Treat December 17 as an update, not the program's original publication date.",
+    "result": "CANDIDATE_REJECTED_ARCHIVE_REPEAT",
+    "reason": "Original program predates the seven-day eligibility window; no fresh-event or novelty clearance.",
+    "browser": "connected publication browser unavailable; no playback credit inferred",
+    "signed_duration_seconds": null,
+    "signed_duration_mutations": 0,
+    "qualified_finals_after": 0,
+    "qualified_reserves_after": 0,
+    "protected_receipt": "missing",
+    "reader_impact": "none; selection remains unlocked"
   }
 }
