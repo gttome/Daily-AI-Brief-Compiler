@@ -4,6 +4,14 @@
 
 [Read the edition](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-23/) · [Top 10](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-23/trending-topics/) · [Release receipt](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/image-jobs/2026-12-23/release.json) · [Release workflow](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51254562085) · [Image and production AAR](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/78408c12f9b42e059fd0471617a51e31e893e1e9/external-image-packages/2026-12-23/reviews/after-action.md) · [Independent evidence](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/e8a6516ab57fc4d2c610bbcce5ff7d9dfaaaeb9b/recovery/2026-12-23.json)
 
+## December 23 follow-up at 12:19 a.m. Central
+
+53/53 hash and revision matches including all 31 final selector entries, plus the December 22 reader. Home, latest, dated and permanent links match the two publishers, titles and measured labels. Release job 51254562085 successful. No reactivation or new generation.
+
+Both linked videos returned HTTP 206. The opening 11 seconds decoded with sound and changing pictures. The measured durations round to 7:14 and 5:13. The first clip added a chatbot memory caption and the second changed its subtitle to semiconductor memory prices. Browser playback on all four public entry points remains open. No additional feature pass.
+
+Startup and extended review executed. Seven prior requests, fourteen published programs, CONTINUE_EDITORIAL, 11/11 receipt-routing assertions passed. Dec 21 expanded review also executed. Final lock unchanged. 38 grant files unchanged by blob. 1,385 mapped routes, 1,104 unique objects, 476,380,871 mapped bytes plus 78,052,536 authorized outside the map. Matched current and predecessor markers, current snapshot digest, 45 pack sizes, private inventory and 4,986 paths to prior verified receipt. No intervening final revision. Remaining provider capacity unknown. Confirmed backup involvement in both lanes. No change to the assisted outcome or zero streak. No new recovery dispatch.
+
 ## Final release and intervention
 
 The selector advanced from the earlier image stage to [sequence 18](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/a91210bf5fb4e814e5bacd53673619d1b11d9c2b/active.json). The public revision is `294d3756eb79879f730e26af38a755a734fe07c1`. The recorded history commit is `71c0a9771feff34aabe8a4020e386f6a49a6efeb`. All 31 selector entries matched. The expanded check found 86 of 86 HTTP 200 responses with the expected hashes and final revision. Initial propagation produced a temporary 404. The image stage served a different job index. Both cleared on the final revision.
