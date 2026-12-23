@@ -90,3 +90,24 @@ The [video evidence](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/bbd9
 8. Reconcile the earlier staged status with the final selector in generated reports.
 9. Test open reader interactions on real devices and preserve the distinction between direct playback and offline decoding.
 10. Confirm free storage headroom before forecasting capacity. Keep published bytes separate from unused grants.
+
+## Monitor selection review • 2026-12-23T02:29:25.790Z
+
+Work Mode / Codex began at 02:15:03 UTC on Dec 23 (20:15 Chicago, Dec 22). Resumed the existing production checkpoint with the ranking digest intact and 30 of 30 format searches preserved. No new owner intervention. Primary elapsed execution and additional editorial minutes remain unknown.
+
+### P0 video and Watchlist
+
+Read [recovery/video-policy.md](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/709a3724349412049650ab6a05548178731cdb62/recovery/video-policy.md) (blob 17a753c6ad67a084a7f6b0067afacad11faefaee). Ran [recovery/dec21-preflight.mjs](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/709a3724349412049650ab6a05548178731cdb62/recovery/dec21-preflight.mjs) (blob 54ceeb288c0277115fdd86918873797379e690cf) with Node 24.24.0 at start and against the expanded review. Discovery only. The December 23 preflight shows 64 active topics, 19 days since the last addition at the cycle date and eight identities for closer review. The expanded set includes 13 leads from 13 families, nine outside. The proposed science-artifact update remains provisional. Explore industrial inspection and robotics plus scientific instruments if no new identity qualifies. Preserve the prior topic ID unless the mechanism changes.
+
+- [Video roster](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/397272f3b64cfd91086bb1fe3a6187f96b4cc784/shadow-runs/2026-12-23/editorial/video-source-sweep.json) covered all 91 sources. Thirteen returned 45 leads, 41 did not qualify, 19 showed no qualifying new item and 18 were inaccessible. No playback credit from listing pages. The two zero-advance routes for Antigravity and Pi Roam remain retired.
+- [Program evidence](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/397272f3b64cfd91086bb1fe3a6187f96b4cc784/shadow-runs/2026-12-23/editorial/video-recovery.json) includes four transcript reviews and four 14-second direct HTTPS samples at normal rate. All showed moving frames and audio. Browser unavailable. No complete audiovisual check, signed timing or protected probe this run. Protected failure rate is undefined with zero attempts. No substitution or qualified pool yet. Two final slots and two independent non-news reserves remain open. The Amazon episode's weekday and date disagree. Hold it pending reconciliation. Verify the original NVIDIA release date before reuse.
+- No exact normalized archive title match for the 45 cards or three TheCircle.ai programs across 194 listings (176 unique normalized labels). Original URL and event checks remain outstanding.
+- [Ten original article leads](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/397272f3b64cfd91086bb1fe3a6187f96b4cc784/shadow-runs/2026-12-23/editorial/monitor-source-review.json) received a bounded review. For rank 9, the October proposal only describes methods. The December 22 alignment assessment is available as HTML. The separate control and monitoring report answers a different question. No selection was sealed.
+
+### Live baseline and intervention
+
+The final selector still serves the December 22 edition, sequence 16, revision `d9be048653a2bbbc1ff9c85d231ee7b6d8f2cd17`. All 49 sampled public GETs matched expected hashes and revision. No image job is eligible for the December 23 edition. No activation, CI, paid service or replacement producer started here.
+
+The [December 21 follow-up](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/ebcfc1315812586c89e7bf8c2f3d2f387c7a2095/daily/2026-12-20/dec21-verification.json) retains earlier playback results and intervention history. Both pairs of video labels and links matched. Discovery remains partial. December 16 interactive closeout remains unverified. The latest three assessed trial dates remain failed with no cutover.
+
+Storage review found 1,205 paths and 977 distinct objects totaling 421,779,324 bytes, with 78,052,536 additional authorized bytes unconfirmed. Reviewed 34 grants. Drive under exclusive vault lease showed 68 private files totaling 1,326,363,853 bytes. Nine receipts, eight predecessor links and 43 required pack size matches. Latest snapshot digest checked. No new revision or pack upload. Provider quota headroom remains unknown. No permission or host changes.
