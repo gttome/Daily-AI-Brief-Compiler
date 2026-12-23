@@ -144,3 +144,7 @@ Start output confirmed 64 active topics, last new detection 2026-12-03, 19 droug
 
 Review output retained the two retired routes and required both independent native final routes plus two independent non-news reserves. Selection remains unlocked.
 
+### Direct Sites source-mode readback
+
+The sole public endpoint returned HTTP 200 and `X-Brief-Revision: d9be048653a2bbbc1ff9c85d231ee7b6d8f2cd17`. With the required `X-Brief-Source: 1` header, the live homepage, media map and dated Brief were respectively 79,290, 160,789 and 74,464 bytes, and their SHA-256 values exactly matched the active selector. Normal rendered HTML carried the Sites wrapper and was 1,114 bytes larger; source-mode bytes matched exactly.
+
