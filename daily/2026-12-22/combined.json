@@ -2626,7 +2626,7 @@
         "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-23/"
       },
       "blocker": null,
-      "next_action": "Restore only the two existing paused production tasks with their preserved settings through authorized task management, then confirm all eight enabled. Do not retire either backup. No task settings changed by this inspection. Keep the verified edition. Recheck remaining controls and provider capacity when available.",
+      "next_action": "Watch for task drift and verify the next eligible handoff. Preserve the verified edition. Recheck remaining controls and capacity.",
       "image_automation": {
         "observed_at": "2026-12-23T05:31:17.250Z",
         "edition_job": "RELEASED_VERIFIED",
@@ -2793,7 +2793,7 @@
           "grants": 38,
           "authorized_bytes": 554433407
         },
-        "trial": "0/3 qualifying adjacent editions through Dec 22. Dec 23 assisted and ineligible. The separate three-edition unattended verification streak is also zero. Six of eight tasks enabled at the latest readback. Both transition backups remain active.",
+        "trial": "0/3 qualifying adjacent editions through December 22. December 23 assisted and ineligible. The unattended verification streak is also zero. All eight existing tasks now show active. The image worker and Immediate Failure Recovery are enabled again. Their next executions remain untested. This monitor changed no task settings. The earlier pause and manual restoration remain recorded. No cutover.",
         "regeneration": "Restored and verified December 16 and 21 follow-ups after two automated rebuilds. Dec 21 log commit 16110c29c3ad8e7c85e570ace9b36031e9d0309e.",
         "stories": [
           {
@@ -3465,7 +3465,7 @@
             "sha256": "38280cdd1f80cf837fc2b95ac3cf8cdabc2ab4e056c9aba1af19095f6078a44b"
           }
         ],
-        "feature_basis": "Worker evidence and live checks including the December 23 Chrome retest of feature 9. Continuous ranked playback remains open on feature 8. Desktop pause and reload retests on both lengths are recorded under followup_1115.",
+        "feature_basis": "Worker evidence and live checks including the December 23 Chrome retest of feature 9. Continuous ranked playback remains open on feature 8. Desktop pause and reload retests on both lengths are recorded under followup_1115. See followup_1215 for updated tests of features 26, 27 and 36.",
         "features": [
           {
             "id": 1,
@@ -3621,13 +3621,13 @@
             "id": 26,
             "name": "End Brief and End edition",
             "status": "PARTIAL",
-            "observed": "End edition emptied the active controls and returned to the initial player. No spoken End brief test."
+            "observed": "End edition stopped Short and Full at zero. No restart after 3.3 and 5.1 seconds respectively. Spoken commands remain untested."
           },
           {
             "id": 27,
             "name": "Speed and chapter menu",
-            "status": "PARTIAL",
-            "observed": "Five displayed rates and ranked chapter selection checked. Speech timing at each rate unverified."
+            "status": "PASS",
+            "observed": "Five rates tested in Short and Full. Both lengths jumped to Top 10 rank 1 and back to the district capacity story with the correct title and advancing audio."
           },
           {
             "id": 28,
@@ -3680,8 +3680,8 @@
           {
             "id": 36,
             "name": "Calendar",
-            "status": "UNVERIFIED",
-            "observed": "No calendar download or import test."
+            "status": "PASS",
+            "observed": "Apple Calendar and Outlook downloads matched one event identity, local 09:00 start, daily count 30, five-minute duration and the latest Brief URL. No import or alert delivery tested."
           },
           {
             "id": 37,
@@ -3739,10 +3739,10 @@
           }
         ],
         "feature_totals": {
-          "PASS": 18,
-          "PARTIAL": 22,
+          "PASS": 20,
+          "PARTIAL": 21,
           "N/A": 1,
-          "UNVERIFIED": 4
+          "UNVERIFIED": 3
         },
         "ranked_improvements": [
           "Preserve dated monitor evidence on every report rebuild. Test regeneration against the December 16 and 21 records.",
@@ -3919,6 +3919,126 @@
             "risk": "The next image handoff and event-driven recovery are at risk. The current release is unaffected. No missed publication or duplicate repair established.",
             "next_action": "Restore only the two existing paused production tasks with their preserved settings through authorized task management, then confirm all eight enabled. Do not retire either backup. No task settings changed by this inspection."
           }
+        },
+        "followup_1215": {
+          "observed_at": "2026-12-23T18:24:10.080Z",
+          "coverage": {
+            "evidence": "All eight existing tasks now show active. The image worker and Immediate Failure Recovery are enabled again. Their next executions remain untested. This monitor changed no task settings. The earlier pause and manual restoration remain recorded. No cutover.",
+            "enabled": 8,
+            "required": 8,
+            "guard_record": "consolidation/v1/2026-12-23/fallback-guard.json",
+            "guard_blob": "6fef3d40268b46373e42798e618a6aec6d90c1e8",
+            "restoration_reported_at": "2026-12-23T17:43:21Z"
+          },
+          "live": "50/50 live checks returned HTTP 200 and matched the final revision and expected SHA-256, including all six approved images. Sequence 18 unchanged. The snapshot hash, current and predecessor receipts, 45 pack sizes and 38 grants reconciled. No new backup or activation was needed. Provider capacity remains unknown.",
+          "preflight": "Work Mode Codex. Applied recovery/dec21-verification.md and recovery/video-policy.md bcb5191f2916a9607c271ec3ea9dd706cc39dfc7. Ran recovery/dec21-preflight.mjs feaf0c930d3147c2969e2334c2c9701ab2653d57 on December 23 startup, extended review and December 21 expanded review. Seven prior requests, fourteen published programs. REFRESH_EVIDENCE at inspection. The protected receipt from run 51236161343 passed 3/3 at 03:18:15.657 UTC. Selection locked at 04:41:09.304 UTC before the 07:18:15.657 UTC deadline. Both request and receipt matched the final shadow blobs. 11/11 receipt-routing assertions passed. The review still calls for wider discovery and reserve replenishment. No change to locked selections.",
+          "prior_totals": {
+            "PASS": 18,
+            "PARTIAL": 22,
+            "N/A": 1,
+            "UNVERIFIED": 4
+          },
+          "prior_rows": [
+            {
+              "id": 26,
+              "name": "End Brief and End edition",
+              "status": "PARTIAL",
+              "observed": "End edition emptied the active controls and returned to the initial player. No spoken End brief test."
+            },
+            {
+              "id": 27,
+              "name": "Speed and chapter menu",
+              "status": "PARTIAL",
+              "observed": "Five displayed rates and ranked chapter selection checked. Speech timing at each rate unverified."
+            },
+            {
+              "id": 36,
+              "name": "Calendar",
+              "status": "UNVERIFIED",
+              "observed": "No calendar download or import test."
+            }
+          ],
+          "player": "Desktop Chrome at 1363 × 936, 12:20–12:21 p.m. CST. All ten speed samples advanced within 0.28 seconds of the expected media time. The Full player moved to Mistral at 3.24 seconds, then to the district capacity story at 3.01 seconds. Short reached 4.80 and 3.57 seconds on those chapters. Both End edition button tests reset playback to zero. Spoken commands and uninterrupted playback across all ranks remain open.",
+          "measurements": {
+            "rates": [
+              0.85,
+              1,
+              1.25,
+              1.5,
+              2
+            ],
+            "unit": "Seconds. Each sample lists UTC start, wall interval, player start and player finish. Short 1× sampled on Mistral, all others on the cinema segment.",
+            "Short": [
+              [
+                "18:20:31.647",
+                3.774,
+                1.610723,
+                4.798651
+              ],
+              [
+                "18:21:51.095",
+                2.451,
+                2.354879,
+                4.800184
+              ],
+              [
+                "18:20:35.464",
+                3.671,
+                4.8339,
+                9.449254
+              ],
+              [
+                "18:20:39.234",
+                3.986,
+                9.543585,
+                15.488337
+              ],
+              [
+                "18:20:43.256",
+                3.899,
+                15.548152,
+                23.307906
+              ]
+            ],
+            "Full": [
+              [
+                "18:21:25.442",
+                4.375,
+                21.313676,
+                25.068139
+              ],
+              [
+                "18:21:10.602",
+                3.731,
+                0.042667,
+                3.505898
+              ],
+              [
+                "18:21:22.208",
+                3.188,
+                17.22421,
+                21.24926
+              ],
+              [
+                "18:21:18.791",
+                3.362,
+                12.136614,
+                17.169103
+              ],
+              [
+                "18:21:14.379",
+                4.355,
+                3.559434,
+                12.062406
+              ]
+            ]
+          },
+          "calendar": "Both downloaded calendars had one matching event identifier, a display alarm and a floating 9 a.m. local start. The recurrence expanded to 30 dates from December 24 through January 22. The five-minute events link to the latest Brief. The separate shared calendar matched the snapshot and repeats daily without that limit. No event was imported and no notification delivery was tested.",
+          "calendar_sha256": {
+            "apple": "187c064c9a6f74faf220a8b8cd858db60e3ddb220e2fb9a84d5079352bbe49aa",
+            "outlook": "eded3c79663014de14e2b61523590773b72c7e507b05ecf79f6d9c8afd845745"
+          },
+          "calendar_checks": "iCalendar 2.0. Checked CRLF, folding at 75 bytes or less, event and alarm boundaries, one shared UID, DTSTAMP, DTSTART, RRULE expansion, URL, duration and local time. No client import."
         }
       }
     },
