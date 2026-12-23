@@ -1,0 +1,84 @@
+{
+  "schema_version": "watchlist-candidate-review-v1",
+  "edition_date": "2026-12-23",
+  "reviewed_at": "2026-12-23T01:28:00Z",
+  "prior_topic_id": "dab-topic-ai-ready-public-science-artifacts",
+  "prior_name": "AI-ready public science artifacts",
+  "classification": "Updated",
+  "identity_decision": "preserve stable existing identity; the new evidence is a material development in the same dataset/model/metadata/provenance mechanism, not a new topic",
+  "proposed": {
+    "topic_id": "dab-topic-ai-ready-public-science-artifacts",
+    "name": "AI-ready public science artifacts",
+    "summary": "AI-ready public science artifacts combine reusable datasets, detailed acquisition metadata, validation baselines and inspectable models so research teams can reproduce results and test new data-driven methods.",
+    "why_now": "Two independent research groups published substantial Dec. 22 artifacts: cryoPANDA adds 37 million annotated cryo-EM particles, while Cellpose4 releases retrainable segmentation models with out-of-distribution evaluations.",
+    "practical_value": "Research teams can benchmark one workflow against these public resources, verify dataset lineage and failure boundaries, and estimate whether adaptation is practical before collecting expensive new annotations.",
+    "first_detected": "2026-11-02",
+    "updated_at": "2026-12-23T01:28:00Z",
+    "status": "gaining_evidence",
+    "confidence": "moderate",
+    "audience": "Professionals using generative AI",
+    "evidence_additions": [
+      {
+        "kind": "primary",
+        "url": "https://www.nature.com/articles/s41597-026-08846-0",
+        "title": "A 37-million-particle dataset from over 250 experiments to accelerate data-driven cryo-EM analysis",
+        "publisher": "Scientific Data",
+        "publication_date": "2026-12-22",
+        "review_depth": "Abstract, data design, prior-dataset comparison, annotations and validation method inspected.",
+        "checked_at": "2026-12-23"
+      },
+      {
+        "kind": "primary",
+        "url": "https://www.nature.com/articles/s41592-026-03283-8",
+        "title": "Cellpose4: improved generalization for biological segmentation",
+        "publisher": "Nature Methods",
+        "publication_date": "2026-12-22",
+        "review_depth": "Training composition, core and out-of-distribution results, runtime, robustness and methods inspected.",
+        "checked_at": "2026-12-23"
+      }
+    ],
+    "limitations": "Both developments are author-reported research artifacts. cryoPANDA draws 247 of 252 experiments from EMPIAR, and Cellpose4's core relabeled test set contains 67 images; neither establishes broad independent adoption or measured production outcomes.",
+    "rubric": {
+      "novelty": {
+        "score": 4,
+        "reason": "The Dec. 22 artifacts add large annotated instrument data and retrainable segmentation models, materially extending the prior provenance-only challenge evidence."
+      },
+      "evidence": {
+        "score": 4,
+        "reason": "Both primary papers expose methods, datasets, validation procedures and bounded results, although downstream production outcomes remain unmeasured."
+      },
+      "independence": {
+        "score": 3,
+        "reason": "Two distinct author groups, instruments and datasets support the mechanism, but both findings still rely on creator-led evaluations rather than external replications."
+      },
+      "momentum": {
+        "score": null,
+        "reason": "No comparable artifact-quality metric has two dated numeric observations with the same denominator and collection method."
+      },
+      "relevance": {
+        "score": 4,
+        "reason": "Reusable data, lineage and evaluation baselines directly affect whether professional teams can audit and adapt scientific AI workflows."
+      },
+      "durability": {
+        "score": 5,
+        "reason": "Public datasets, acquisition metadata, code and validation baselines should remain useful beyond the publication cycle and individual model releases."
+      }
+    },
+    "momentum": {
+      "classification": "unknown",
+      "score": null,
+      "reason": "No comparable artifact-quality metric has two dated numeric observations with the same denominator and collection method.",
+      "metric": null,
+      "observations": []
+    },
+    "next_action": "Seek independent reuse reports or replication results before increasing independence or momentum."
+  },
+  "provisional_weighted_score": 67,
+  "score_note": "Diagnostic arithmetic only; the reader must derive the public score from the six rubric entries.",
+  "lock_status": "unlocked",
+  "unresolved": [
+    "full active and archived alias review must be repeated against final bytes",
+    "independent reuse evidence remains absent",
+    "final compiler integration not yet performed"
+  ]
+}
