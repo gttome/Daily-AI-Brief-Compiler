@@ -30,5 +30,26 @@
 
 ## Current outcome
 - Editorial selection not yet locked.
+- Watchlist expansion produced two candidates for exact rubric review, but no item is selected or sealed.
 - No video route has been credited as passing; only protected signed-out advancing playback can qualify.
 - Public activation remains prohibited until six approved images and every protected gate pass.
+
+
+## Watchlist recovery
+- Review-phase preflight ran before lock using eight distinct leads from eight source families, four outside the prior clusters.
+- It ordered an additional two-family pass because the prior final reader showed 0 New / 0 Updated and the latest first-detection date was 19 days old.
+- Additional families searched: peer-reviewed microscopy methods, mass-spectrometry methods, cryo-EM datasets, NASA/JPL instrument operations, and SETI radio instrumentation.
+- Strongest new candidate: **Cellpose4**, a Dec. 22 Nature Methods paper. The exposed methods/results were read across training composition, 67-image test-set evaluation, out-of-distribution PlantSeg/BlastoSPIM tests, runtime and robustness. Reported error rates were 0.168 and 0.164 versus 0.257 for a second annotator. Limits: author-derived hypothetical bound, modest core test set, overlap among several training datasets, and no independent adoption outcome yet.
+- Second qualified evidence shape: **cryoPANDA**, a Dec. 22 Scientific Data corpus with more than 37 million annotated particles from 252 experiments and transfer tests. Limits: 247 experiments originate from EMPIAR and the dataset creators performed the transfer demonstrations.
+- Provisional lead: **FLARE** metabolite annotation. Full abstract/method framing was available, but a second direct-open route failed and independent replication plus complete limitations remain gaps.
+- Two additional fresh instrument families (NASA/JPL Roman coronagraph and SETI ALPACA) were inspected and rejected because no new AI mechanism or measured AI outcome was established.
+- Research qualification and 85+ outcome remain separate: two candidates qualify for exact rubric work; no 85+ claim has been made; no matched momentum pair exists.
+- Exact receipt: `editorial/watchlist-recovery.json`.
+
+## P0 recurring video qualification
+- First cycle failures carried from the matching Top 10 media review: `antigravity.google/native-html-video` stuck at zero; the Pi YouTube watch route failed before title/player inspection. Both were retired immediately for this cycle; no caption or playback inference was made.
+- Rotated to NVIDIA On-Demand, LangChain Goldcast and Latent Space publisher-native routes. NVIDIA exposed three exact program identities and displayed runtimes (38:49, 41:58, 27:52), but the cloud browser target crashed before audio/visual advance could be inspected. This is a browser-environment failure, not a candidate playback failure.
+- LangChain showed prior discovery movement only and is stale (Oct. 21); Latent Space has a complete publisher transcript/native audio but no verified video AV.
+- Signed duration fields remain null for every discovery candidate. The previous Dec. 22 signed durations (290.071s, 252.252s, reserve 220.053s) are preserved as history and were not overwritten.
+- Current protected pool: 0 qualifying finals, 0 qualifying independent non-news reserves, 0 protected request, 0 protected receipts. Selection remains unlocked and public activation remains blocked.
+- Exact receipt: `editorial/video-recovery.json`.
