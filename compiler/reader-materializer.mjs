@@ -321,6 +321,11 @@ export async function materializeReaderSource({bundle,repoRoot='.',outDir,enviro
   if(!outDir)throw new Error('outDir required');
   fs.rmSync(outDir,{recursive:true,force:true});
   fs.cpSync(snapshotRoot,outDir,{recursive:true});
+  if(bundle.edition_date>='2026-12-23'){
+    // Reuse the tagline ink on the cream masthead. Only style the generated copy.
+    const header=path.join(outDir,'assets/css/header.css');
+    fs.appendFileSync(header,'\n.research-ledger-header .ledger-kicker,\n.research-ledger-header .ledger-edition span { color: #626860; }\n','utf8');
+  }
   if(bundle.edition_date>='2026-10-28')patchPodcastNavigationTargets(outDir);
   if(bundle.edition_date>='2026-10-28'){
     // Expose the already published website concept page in every future build.
