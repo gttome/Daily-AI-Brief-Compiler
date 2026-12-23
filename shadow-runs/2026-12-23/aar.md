@@ -148,3 +148,7 @@ Review output retained the two retired routes and required both independent nati
 
 The sole public endpoint returned HTTP 200 and `X-Brief-Revision: d9be048653a2bbbc1ff9c85d231ee7b6d8f2cd17`. With the required `X-Brief-Source: 1` header, the live homepage, media map and dated Brief were respectively 79,290, 160,789 and 74,464 bytes, and their SHA-256 values exactly matched the active selector. Normal rendered HTML carried the Sites wrapper and was 1,114 bytes larger; source-mode bytes matched exactly.
 
+### Image automation state
+
+At 2026-12-22 21:11 CT, the single existing Daily Brief Images — Fresh Work automation was enabled with active schedule status. Its latest recorded run completed for December 22; the December 23 edition still has no sealed bundle or six-image handoff, so no image dispatch or activation was eligible.
+
