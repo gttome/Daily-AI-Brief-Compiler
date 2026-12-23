@@ -111,3 +111,16 @@ The final selector still serves the December 22 edition, sequence 16, revision `
 The [December 21 follow-up](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/ebcfc1315812586c89e7bf8c2f3d2f387c7a2095/daily/2026-12-20/dec21-verification.json) retains earlier playback results and intervention history. Both pairs of video labels and links matched. Discovery remains partial. December 16 interactive closeout remains unverified. The latest three assessed trial dates remain failed with no cutover.
 
 Storage review found 1,205 paths and 977 distinct objects totaling 421,779,324 bytes, with 78,052,536 additional authorized bytes unconfirmed. Reviewed 34 grants. Drive under exclusive vault lease showed 68 private files totaling 1,326,363,853 bytes. Nine receipts, eight predecessor links and 43 required pack size matches. Latest snapshot digest checked. No new revision or pack upload. Provider quota headroom remains unknown. No permission or host changes.
+
+## Recovery Guard fallback — 2026-12-22 21:00 CT
+
+The Guard found the production lease expired and no active writer, claimed a bounded recovery lease, and recorded a genuine transition fallback. The edition remains unlocked.
+
+- Policy: `operations-reports:recovery/video-policy.md` at blob `17a753c6ad67a084a7f6b0067afacad11faefaee` remained controlling.
+- Preflight: `operations-reports:recovery/dec21-preflight.mjs` at blob `54ceeb288c0277115fdd86918873797379e690cf`. The saved start and review runs already passed for both video and Watchlist. When the Guard attempted its own local run, the executor went offline; the script-authorized manual equivalent preserved the same output: 64 active topics, 19-day drought, industrial inspection/robotics and scientific instruments lanes, expand outside families, find both native final routes, and replenish two independent non-news reserves.
+- Watchlist: the expanded pass remains 13 leads across at least five families with at least four outside identities; the provisional existing-topic update remains unlocked and momentum remains unknown. No forced new item.
+- Failed video routes: `antigravity.google/native-html-video` and `youtube.com/watch-pi-roam` remain retired. They were not retried.
+- Bounded intervention: validated NVIDIA's “Zero to Alpamayo” publisher-native route. Although the current page is labeled December 17, the same official page, section and direct MP4 were already publicly indexed on November 19. The candidate was rejected as an archive repeat and outside the seven-day original-publication window.
+- Playback: the connected publication browser was unavailable. No signed-out playback, complete AV, duration, final-slot, reserve or protected-receipt credit was inferred from the existing full-file decode or samples.
+- Outcome: 0 qualified finals, 0 qualified independent reserves, no protected receipt, no sealed bundle, no six-image handoff and no activation. Current December 22 live reader remains unchanged.
+
