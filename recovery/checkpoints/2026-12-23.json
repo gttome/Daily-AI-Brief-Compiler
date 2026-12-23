@@ -1,16 +1,16 @@
 {
   "schema_version": "production-checkpoint-v1",
   "edition_date": "2026-12-23",
-  "role": "Monitor",
-  "saved_at": "2026-12-23T02:29:42.946Z",
-  "stage": "selection review saved, preseal video qualification open",
+  "role": "Recovery Guard",
+  "saved_at": "2026-12-23T03:03:48Z",
+  "stage": "preseal video qualification open; NVIDIA archive candidate rejected",
   "protected_main": "9493486ed10f0c7e5b44a8afeac0eed1520af05c",
   "shadow_branch": "shadow/2026-12-23",
-  "shadow_head_observed": "8737e0b3cf648bf7aecea03ac4b78eb2f34ae86b",
+  "shadow_head_observed": "bb020f62fbec6ae94448af1f5a35c9b87171bf7c",
   "continuation": {
     "path": "shadow-runs/2026-12-23/continuation.json",
-    "commit": "8737e0b3cf648bf7aecea03ac4b78eb2f34ae86b",
-    "saved_at": "2026-12-23T02:29:40.137Z"
+    "commit": "bb020f62fbec6ae94448af1f5a35c9b87171bf7c",
+    "saved_at": "2026-12-23T03:03:48Z"
   },
   "live": {
     "edition_date": "2026-12-22",
@@ -85,6 +85,14 @@
         "INACCESSIBLE": 18
       },
       "signed_out_playback_credit": 0
+    },
+    "guard_fallback": {
+      "action": "bounded publisher-native archive/freshness validation",
+      "candidate": "NVIDIA Zero to Alpamayo",
+      "outcome": "CANDIDATE_REJECTED_ARCHIVE_REPEAT",
+      "original_publication": "2026-11-19 or earlier on the same official publisher page",
+      "browser": "unavailable",
+      "signed_out_playback_credit": 0
     }
   },
   "trend_search_coverage": {
@@ -110,9 +118,9 @@
   },
   "cycle": "2026-12-22",
   "edition": "2026-12-23",
-  "execution_id": "monitor-20261223T021503Z",
-  "heartbeat": "2026-12-23T02:29:42.946Z",
-  "shadow_sha": "8737e0b3cf648bf7aecea03ac4b78eb2f34ae86b",
+  "execution_id": "guard-20261223T030025Z",
+  "heartbeat": "2026-12-23T03:03:48Z",
+  "shadow_sha": "bb020f62fbec6ae94448af1f5a35c9b87171bf7c",
   "completed": {
     "aar.md": {
       "blob": "0557208b8c0bbab19745879ff8c5040fb7ecdfc5",
@@ -164,8 +172,15 @@
     }
   },
   "pending_stage": "preseal editorial research and independent video qualification",
-  "next_action": "Use new independent publisher players, obtain complete content and advancing playback evidence for six reviews, three protected request candidates and an additional non-news reserve. Do not repeat the roster or failed player routes.",
+  "next_action": "Use a new independent publisher-native player; do not repeat the two retired routes or the rejected NVIDIA archive item. Preserve the expanded Watchlist work and rerun review before any future lock.",
   "workflow_id": null,
   "attempt": null,
-  "ownership_status": "Resume only after checking lease, active workers and exact head."
+  "ownership_status": "Guard released after one bounded action; next owner must recheck lease and exact head.",
+  "guard_evidence": {
+    "video_recovery_blob": "3b7a95b3610bca9ebb23561207b1f0f11299c05d",
+    "aar_blob": "7ae0be1c8b3121965227dff835cb759669be283b",
+    "continuation_blob": "55db0cd0d9647a9dd2037be7d50392b0355f73b9",
+    "preflight": "saved start/review PASS; Guard manual equivalent after executor went offline",
+    "fallback_record": "consolidation/v1/2026-12-23/fallback-guard.json"
+  }
 }
