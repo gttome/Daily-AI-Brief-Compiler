@@ -37,5 +37,99 @@ if(review){
  if(count(options.map(x=>x.route))<2||!['general','agent'].every(s=>options.some(p=>!p.reserve&&p.slot===s)))plan.actions.push('Find independent native routes for both slots');
  if(count(options.filter(p=>p.reserve&&p.nonNews&&!options.some(q=>!q.reserve&&q.family===p.family)).map(p=>p.family))<2)plan.actions.push('Replenish non-news reserves');
 }
+
+// Dec 23. Untrusted discovery data only. No network requests to parsed links.
+function parseFeed(xml,family){
+ const result=[];
+ for(const part of xml.split(/<item(?:\s[^>]*)?>/i).slice(1,31)){
+  const body=part.split('</item>')[0];
+  const tag=k=>(body.split('<'+k+'>')[1]||'').split('</'+k+'>')[0].replace(/^<!\[CDATA\[|\]\]>$/g,'').trim();
+  const ts=Date.parse(tag('pubDate'));
+  if(!Number.isFinite(ts))continue;
+  const source_url=tag('link'),title=tag('title').slice(0,250);
+  const urls=[...body.matchAll(/https:\/\/[^\s"'<>\\?#]+\.mp4(?=["'<\s?])/gi)].map(m=>m[0]);
+  if(family==='NVIDIA' && /\/uploads\/\d{4}\/\d{2}\//.test(body)){
+   // Old uploads on updated articles require independent original dating.
+   for(let i=urls.length-1;i>=0;i--)if(urls[i].includes('/uploads/')&&!urls[i].includes('/uploads/'+new Date(ts).toISOString().slice(0,7).replace('-','/')+'/'))urls.splice(i,1);
+  }
+  if(!urls.length&&['OpenAI','Nerra Network'].includes(family))urls.push(source_url);
+  for(const url of new Set(urls))result.push({family,title,url,source_url,original_date:new Date(ts).toISOString().slice(0,10),basis:'feed date only'});
+ }
+ return result;
+}
+function rotate(day,rows,excluded=[]){
+ const seen=new Set(excluded),groups=new Map();
+ const safe=s=>typeof s==='string'&&/^https:\/\/[a-z0-9.-]+\/[^\s<>]*$/i.test(s);
+ const leads=[];
+ for(const r of rows){
+  const age=(Date.parse(day)-Date.parse(r.original_date))/86400000;
+  if(!(age>=0&&age<=7)||!r.family||!safe(r.url)||!safe(r.source_url)||!r.title)continue;
+  if(r.minutes!=null&&!(r.minutes>=3&&r.minutes<=20))continue;
+  if(/\/previews\/|short\d*\.mp4/i.test(r.url))continue;
+  leads.push({...r,age});
+ }
+ for(const r of leads.sort((a,b)=>a.age-b.age)){
+  if(seen.has(r.url)||seen.has(r.source_url))continue;
+  seen.add(r.url);
+  const host=r.url.split('/')[2].toLowerCase();
+  const key=host==='thecircle.ai'?'thecircle.ai':host.endsWith('.nerranetwork.com')||host==='nerranetwork.com'?'nerra network':r.family.trim().toLowerCase();
+  if(!groups.has(key))groups.set(key,[]);
+  groups.get(key).push(r);
+ }
+ const queue=[];
+ for(let i=0;i<6;i++)for(const group of groups.values())if(group[i])queue.push(group[i]);
+ return {families:groups.size,queue,scope:'Unverified leads. No review or receipt credit. Resolve embedded players and original dates.'};
+}
+async function discoverVideo(day,input,get){
+ const feeds=[
+  ['TheCircle.ai','https://thecircle.ai/podcast/technology/feed.xml'],
+  ['TheCircle.ai','https://thecircle.ai/podcast/ai-marketing/feed.xml'],
+  ['NVIDIA','https://blogs.nvidia.com/feed/'],
+  ['Microsoft Mechanics','https://microsoftmechanics.libsyn.com/rss'],
+  ['OpenAI','https://openai.com/news/rss.xml'],
+  ['Nerra Network','https://nerranetwork.com/models_agents_beginners_podcast.rss']
+ ];
+ const results=await Promise.allSettled(feeds.map(async ([family,u])=>parseFeed(await get(u),family)));
+ const previous=(input.requests||[]).flatMap(j=>(j.video_prequalification?.candidates||[]).map(c=>({
+  family:c.publisher,title:c.title,url:c.url,source_url:c.source_url,original_date:c.original_date,minutes:c.duration_minutes,basis:'prior request, recheck all evidence'
+ })));
+ const rows=results.flatMap(r=>r.status==='fulfilled'?r.value:[]);
+ const output=rotate(day,[...previous,...rows],input.exclude||[]);
+ output.feeds=results.map((r,i)=>({url:feeds[i][1],parsed:r.status==='fulfilled'?r.value.length:null}));
+ output.priorRequests=(input.requests||[]).length;
+ output.next=output.priorRequests<7?'Load missing prior requests, exclude archive and failed URLs, then check one player per family first':'Check one per family first. Complete six substantive reviews and submit eligible three promptly.';
+ return output;
+}
+try{
+ const {execFile}=await import('node:child_process');
+ const {promisify}=await import('node:util');
+ const fetchText=async url=>(await promisify(execFile)('curl',['-q','--proto','=https','--max-time','12','--max-filesize','5000000','-fsS',url],{maxBuffer:5100000})).stdout;
+ const input=fs.existsSync('video-input-'+day+'.json')?read('video-input-'+day+'.json'):{};
+ if(!review){
+  if(!input.requests?.length){
+   const past=Array.from({length:7},(_,i)=>iso(n-1-i));
+   const attempts=await Promise.allSettled(past.map(async date=>{
+    const u='https://raw.githubusercontent.com/gttome/Daily-AI-Brief-Compiler/shadow/'+date+'/shadow-runs/'+date+'/editorial/preseal-video-request.json';
+    const j=JSON.parse(await fetchText(u));
+    if(j.edition_date!==date)throw Error('Wrong date');
+    return j;
+   }));
+   input.requests=attempts.filter(x=>x.status==='fulfilled').map(x=>x.value);
+  }
+  if(!input.published){
+   const bundles=await Promise.allSettled(Array.from({length:7},async(_,i)=>{
+    const date=iso(n-1-i);
+    const j=JSON.parse(await fetchText('https://raw.githubusercontent.com/gttome/Daily-AI-Brief-Compiler/shadow/'+date+'/shadow-runs/'+date+'/edition-bundle.json'));
+    if(j.edition_date!==date||j.videos.length!==2)throw Error('Check edition');
+    return j.videos.map(v=>v.url);
+   }));
+   input.published=bundles.flatMap(b=>b.status==='fulfilled'?b.value:[]);
+  }
+  input.exclude=[...new Set([...(input.exclude||[]),...input.published,'https://blogs.nvidia.com/wp-content/uploads/2026/10/zero-to-alpamayo-under-10MB.mp4'])];
+  plan.videoDiscovery=await discoverVideo(day,input,fetchText);
+  plan.videoDiscovery.recentPublished=input.published.length;
+  if(input.published.length<14||plan.videoDiscovery.priorRequests<7)plan.actions.push('Fill history gaps with GitHub connector. Verify archive independently.');
+ }
+}catch(e){plan.actions.push('Video discovery unavailable. Use GitHub connector and publisher links immediately. '+e.name)}
 plan.scope='Discovery only. Never a release receipt.';
 console.log(JSON.stringify(plan,null,2));
