@@ -84,6 +84,28 @@ function rotate(day,rows,excluded=[]){
  for(let i=0;i<6;i++)for(const group of groups.values())if(group[i])queue.push(group[i]);
  return {families:groups.size,queue,scope:'Unverified leads. No review or receipt credit. Resolve embedded players and original dates.'};
 }
+
+async function receiptAction(day,requestBytes,receipt,now){
+ const {createHash}=await import('node:crypto');
+ const hash=createHash('sha256').update(requestBytes).digest('hex');
+ const request=JSON.parse(requestBytes);
+ if(request.edition_date!==day||!Array.isArray(request.urls)||new Set(request.urls).size!==3||request.urls.length!==3)throw Error('invalid request');
+ if(receipt.edition_date!==day||receipt.request_sha256!==hash)return {action:'RECONCILE',reason:'Receipt is not for this exact request. Inspect active workflow; no duplicate push.'};
+ const checks=receipt.checks||[],keep=[],replace=[];
+ for(const [i,url] of request.urls.entries()){
+  const c=checks[i];
+  if(!c||c.url!==url||c.index!==i+1)return {action:'RECONCILE',reason:'Missing or reordered player checks'};
+  if(c.result==='SIGNED_OUT_FULL_EPISODE_PLAYBACK_PASS'&&c.signed_out===true&&c.playback_verified===true&&c.playback_end_seconds-c.playback_start_seconds>1.2&&Number.isFinite(c.observed_duration_seconds))keep.push({slot:i+1,url,seconds:c.observed_duration_seconds});
+  else replace.push({slot:i+1,url,reason:c.error||c.result});
+ }
+ const age=now-Date.parse(receipt.checked_at);
+ if(!Number.isFinite(age)||age<0||age>14400000)return {action:'REFRESH_EVIDENCE',reason:'Outside receipt window. Recheck original clock and protected evidence.'};
+ if(receipt.archive_review?.result!=='CLEAR')return {action:'REVIEW_ARCHIVE',matches:receipt.archive_review?.programs?.filter(x=>x.matches?.length).map(x=>x.url)||[]};
+ if(replace.length)return {action:'REPLACE_FAILED_ONLY',keep,replace,reason:'Use a reviewed distinct family immediately. Validate changed request and submit under lease.'};
+ if(receipt.result!=='PASS'||checks.length!==3)return {action:'RECONCILE',reason:'Conflicting result'};
+ return {action:'CONTINUE_EDITORIAL',keep,lockDeadlineUTC:new Date(Date.parse(receipt.checked_at)+14400000).toISOString(),reason:'No further discovery for these slots. Run authoritative verifyPresealReceipt with the final bundle.'};
+}
+
 async function discoverVideo(day,input,get){
  const feeds=[
   ['TheCircle.ai','https://thecircle.ai/podcast/technology/feed.xml'],
@@ -110,6 +132,11 @@ try{
  const fetchText=async url=>(await promisify(execFile)('curl',['-q','--proto','=https','--max-time','12','--max-filesize','5000000','-fsS',url],{maxBuffer:5100000})).stdout;
  const input=fs.existsSync('video-input-'+day+'.json')?read('video-input-'+day+'.json'):{};
  if(!review){
+  const root='https://raw.githubusercontent.com/gttome/Daily-AI-Brief-Compiler/shadow/'+day+'/shadow-runs/'+day+'/editorial/';
+  const receiptCheck=Promise.allSettled(['request','receipt'].map(k=>fetchText(root+'preseal-video-'+k+'.json'))).then(async ([req,rec])=>{
+   if(req.status!=='fulfilled'||rec.status!=='fulfilled')return {action:'CHECK_BRANCH',reason:'Request or receipt unavailable. Check exact branch and workflow with GitHub before deciding whether to submit.'};
+   return receiptAction(day,req.value,JSON.parse(rec.value),Date.now());
+  }).catch(()=>({action:'RECONCILE',reason:'Check GitHub originals directly.'}));
   if(!input.requests?.length){
    const past=Array.from({length:7},(_,i)=>iso(n-1-i));
    const attempts=await Promise.allSettled(past.map(async date=>{
@@ -131,6 +158,8 @@ try{
   }
   input.exclude=[...new Set([...(input.exclude||[]),...input.published,'https://blogs.nvidia.com/wp-content/uploads/2026/10/zero-to-alpamayo-under-10MB.mp4'])];
   plan.videoDiscovery=await discoverVideo(day,input,fetchText);
+  plan.videoRecovery=await receiptCheck;
+  if(plan.videoRecovery.action==='CONTINUE_EDITORIAL')plan.videoDiscovery.queue=[];
   plan.videoDiscovery.recentPublished=input.published.length;
   if(input.published.length<14||plan.videoDiscovery.priorRequests<7)plan.actions.push('Fill history gaps with GitHub connector. Verify archive independently.');
  }
