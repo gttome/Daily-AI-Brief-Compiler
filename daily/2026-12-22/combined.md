@@ -53,7 +53,7 @@ Owner-only. 43 previous packs reused, 2 new packs and snapshot downloaded and SH
 
 [Run 51257118835, attempt 1](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51257118835/job/158330132985) failed at 11:33 p.m. Central on December 22. Report generation finished. Git rejected the operations-reports push as non-fast-forward (fetch first). The monitor committed the December 21 verification log and lease changes while this job held an older checkout. Reconcile the December 23 AAR and recovery record against current blobs. Preserve the December 16 and 21 restorations. Leave the historical job failed. No dispatch, force push, media replacement or release retry. Other generated cycle deltas from the rejected push are unverified. A durable fix needs merge-safe reporting and preservation of the supplemental evidence on regeneration. Restored and verified December 16 and 21 follow-ups after two automated rebuilds. Dec 21 log commit 16110c29c3ad8e7c85e570ace9b36031e9d0309e.
 
-0/3 qualifying adjacent editions through Dec 22. Dec 23 assisted and ineligible. The separate three-edition unattended verification streak is also zero. Eight roles retained.
+0/3 qualifying adjacent editions through Dec 22. Dec 23 assisted and ineligible. The separate three-edition unattended verification streak is also zero. Six of eight tasks enabled at the latest readback. Both transition backups remain active.
 
 ## Ten improvements in priority order
 
@@ -62,7 +62,7 @@ Owner-only. 43 previous packs reused, 2 new packs and snapshot downloaded and SH
 3. Check protected playback receipts per video and reserve, including HTTP 403 responses in otherwise successful jobs.
 4. Rotate source families at the first failed route and keep accepted slots while replacing only the failed candidate.
 5. Prove unattended handoff from staged reader to image worker across three consecutive editions.
-6. Record final signed-out video time advancement from the reader and both permanent pages.
+6. Retain final signed-out timing evidence on the reader and both permanent pages. All four routes verified on December 23.
 7. Test continuous Top 10, voice, resume and end behavior across both lengths using a microphone-equipped device.
 8. Publish separate measurements for discovery diversity and Watchlist novelty. Expand independent sources after repeated zeroes.
 9. Measure provider headroom against 90-day demand before adding storage. Keep paid overflow disabled.
@@ -70,7 +70,7 @@ Owner-only. 43 previous packs reused, 2 new packs and snapshot downloaded and SH
 
 ## 45 feature outcomes
 
-**16 pass, 23 partial, 5 unverified and 1 inapplicable.** The initial check recorded 15 passes and 24 partial results. The December 23 desktop Chrome retest verified four live starts for feature 9. Continuous Top 10 playback remains open.
+**18 pass, 22 partial, 4 unverified and 1 inapplicable.** The initial check recorded 15 passes and 24 partial results. The December 23 desktop Chrome retest verified four live starts for feature 9. Continuous Top 10 playback remains open.
 
 | # | Feature | Result | Evidence and remaining work |
 |---:|---|---|---|
@@ -96,14 +96,14 @@ Owner-only. 43 previous packs reused, 2 new packs and snapshot downloaded and SH
 | 20 | In Practice | PASS | Six unique exercises matched source IDs and production durations fell within 120 to 180 seconds. |
 | 21 | Choice menus | PARTIAL | Six article choice groups present. Remaining choices after every playback sequence unverified. |
 | 22 | Voice answers | UNVERIFIED | No microphone recognition test. Button interactions do not establish recognition. |
-| 23 | Stop and Continue | PARTIAL | Pause changed to Continue and back during Full playback. Exact speech offset and single-voice behavior not instrumented. |
+| 23 | Stop and Continue | PASS | Desktop Chrome tested story 4 at 1×. Short held at 4.101699 s and continued to 4.181333 then 4.436832 s. Full held at 4.604630 s and continued to 4.799514 then 5.138238 s. The same single audio source advanced in each sample. No second active audio element observed. |
 | 24 | Next and transitions | PARTIAL | Player advanced from introduction into the cinema chapter. Prompt and duplicate-voice edge cases unverified. |
 | 25 | Article and Page | PARTIAL | Selected a named Top 10 chapter. Invalid spoken destinations untested. |
 | 26 | End Brief and End edition | PARTIAL | End edition emptied the active controls and returned to the initial player. No spoken End brief test. |
 | 27 | Speed and chapter menu | PARTIAL | Five displayed rates and ranked chapter selection checked. Speech timing at each rate unverified. |
-| 28 | Read Along | PARTIAL | Read along changed to pressed. Automatic highlight and scrolling across the complete edition unverified. |
+| 28 | Read Along | PARTIAL | The visible Read Along disclosure opened by keyboard. Text changed from the choices to the story 3 title and then its summary. Automatic highlighting and scrolling across the full edition remain unverified. |
 | 29 | Streaming and seeking | PARTIAL | All 119 audio files matched SHA-256, decoded and returned byte-identical 206 mid-file ranges. Reader aliases returned no-cache. No independent scrub test. Direct R2 media endpoints returned immutable caching and byte-identical ranges for 119 of 119 objects. |
-| 30 | Resume and preferences | UNVERIFIED | Persistent resume after closing the browser not tested. |
+| 30 | Resume and preferences | PASS | Reload and Resume restored Short story 3 at 1.25× from 9.280342 to 9.280342 s and Full story 4 at 1.5× from 8.184988 to 8.215051 s. Same chapter, recording and rate in both tests. Browser restart not tested. |
 | 31 | Help and setup | PARTIAL | Reader Help opened with the close button focused. Microphone guidance and keyboard alternatives visible. No real permission denial. |
 | 32 | Permanent URLs | PARTIAL | New article pages verified and 17 protected historical controls passed. No exhaustive dual-origin replay. |
 | 33 | Archive search | PARTIAL | Archive and data hashes matched. Complete filter combinations untested. |
@@ -1433,3 +1433,9 @@ Check the recovery log for delays before the first probe. Confirm both live play
 The dated reader and both permanent pages opened the original videos without a login. The clocks advanced naturally on all four routes. These were playback samples. The Watchlist showed one update to AI-ready public science artifacts, 63 carried topics, no new topics and no drops.
 
 Startup, 13-lead review and December 21 review ran. Seven historical requests and 14 published videos. 11/11 routing tests passed. REFRESH_EVIDENCE reflects the later inspection. Three protected passes at 03:18:15 UTC preceded the 04:41:09 lock within the four-hour limit. Discovery and independent reserves remain partial. All 31 selector entries and 10 historical routes matched the verified snapshot. 38 grants, 1,385 routes, 1,104 objects and 476,380,871 published bytes. Archive marker, predecessor, 45 pack sizes and snapshot digest reconciled. Capacity unknown. Browser retest only. Owner and Guard assistance still count. No replay or new repair. The [combined evidence](combined.json) records the policy and preflight versions, exact times and prior finding under `monitor_final.followup_0915`.
+
+## December 23 coverage and player follow-up
+
+At 11:18 CST six of eight required tasks were enabled. Daily Brief Images — Fresh Work and Daily AI Brief — Immediate Failure Recovery both showed paused. The monitor is active again. Guard and rights remain enabled. The change source is unknown. Restore the existing paused tasks with preserved settings and verify all eight before considering any transition. No schedule was changed by this check.
+
+The desktop tests through 09:29 CST now appear in rows 23, 28 and 30. The two playback lengths retained chapter, speed and offset across reload. The earlier video results remain valid. 50/50 HTTP 200 with exact snapshot digests and revision. All six approved images matched. Verified predecessor and current private receipts, 45 packs inventoried, snapshot hash and 38 unchanged grants reconciled. Provider headroom unknown. The [combined record](combined.json) includes the video policy, preflight and raw offsets in `monitor_final.followup_1115`.
