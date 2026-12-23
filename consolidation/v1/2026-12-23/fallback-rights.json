@@ -1,14 +1,43 @@
 {
-  "version": 1,
+  "version": 2,
   "edition": "2026-12-23",
   "observed_at": "2026-12-23T05:44:12Z",
   "checkpointed_at": "2026-12-23T05:44:12Z",
+  "review_completed_at": "2026-12-23T05:45:43Z",
   "intervention": "rights_fallback_checkpointed",
   "reason": "The primary monitor saved a durable PARTIAL six-row checkpoint for the live edition but completed without a dated rights completion receipt.",
   "live_revision": "294d3756eb79879f730e26af38a755a734fe07c1",
   "scope": "Resume only unresolved same-cutoff rights evidence for the December 23 gap; preserve the six completed production rows and avoid duplicate research.",
-  "report_version": 24,
-  "readback_verified": true,
+  "report_version_before": 24,
+  "report_version_after": 24,
+  "report_readback_verified": true,
+  "sealed_evidence": [
+    {
+      "path": "shadow-runs/2026-12-23/edition-bundle.json",
+      "blob_sha": "0453468d32875c856bbf093bc6193a2e87f11e9e",
+      "finding": "The sealed bundle states that no public full-narration permission was established for the six originals."
+    },
+    {
+      "path": "shadow-runs/2026-12-23/editorial/monitor-source-review.json",
+      "blob_sha": "4916612fa5b57de1b86b74b0fbfe84c4da41125b",
+      "finding": "The bounded source review expressly makes no rights determination."
+    },
+    {
+      "path": "shadow-runs/2026-12-23/editorial/source-item-census.json",
+      "blob_sha": "82b2be6d651199cc7f22aa944be248882e9fada2",
+      "finding": "No article-specific license or narration-rights signal was retained."
+    },
+    {
+      "path": "shadow-runs/2026-12-23/editorial/trend-input.json",
+      "blob_sha": "7c5b192d34722268f4aaa62d575a13e886c4e6be",
+      "finding": "The only reuse signal concerns CC0 project trace data, not a qualifying article text; third-party-rights limits remain."
+    },
+    {
+      "path": "shadow-runs/2026-12-23/editorial/trend-search-coverage.json",
+      "blob_sha": "08113c2e566595c6826c3f035b12a4cb6690388c",
+      "finding": "Search receipts establish discovery coverage but no article-specific full-text narration grant."
+    }
+  ],
   "remaining": "Six rights-only slots remain evidence-limited; no article-specific narration grant is established.",
-  "outcome": "Fallback started; bounded sealed same-cutoff evidence review in progress."
+  "outcome": "Bounded fallback review completed. No same-cutoff candidate met the exact-text permission gate, so the existing six-row PARTIAL report was preserved without a no-op rewrite. This is insufficient evidence, not a confirmed source-pool shortfall."
 }
