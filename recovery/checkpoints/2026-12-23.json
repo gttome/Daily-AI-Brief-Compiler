@@ -2,11 +2,11 @@
   "schema_version": "production-checkpoint-v1",
   "edition_date": "2026-12-23",
   "role": "Owner-directed recovery",
-  "saved_at": "2026-12-23T04:42:06.764Z",
-  "stage": "December 23 sealed and signaled",
+  "saved_at": "2026-12-23T05:02:33.264Z",
+  "stage": "Reader staged and existing native worker dispatched inline",
   "protected_main": "9493486ed10f0c7e5b44a8afeac0eed1520af05c",
   "shadow_branch": "shadow/2026-12-23",
-  "shadow_head_observed": "7d76cfbfd3e15d2e44a9d0fefc9d686c594f0a36",
+  "shadow_head_observed": "24a2a28b4cd3ecce2ed874ba80af3172849e6c92",
   "continuation": {
     "path": "shadow-runs/2026-12-23/continuation.json",
     "commit": "17e055d7df1811e4a69df92143cb5d9c1c11a86d",
@@ -68,7 +68,7 @@
   },
   "blockers": [],
   "next_actions": [
-    "Observe existing signal and protected compiler. Check dated reader staging before immediate image dispatch. Owner-directed recovery is following through."
+    "Native worker executing inline. No duplicate dispatch."
   ],
   "reader_impact": "none; current Dec. 22 live edition remains intact",
   "watchlist": {
@@ -134,10 +134,10 @@
     "selected_mappings": 0
   },
   "dispatch": {
-    "performed": false,
-    "old_job_retried": false,
-    "ci_waited": false,
-    "public_activation": false
+    "history": "38d49c4bc8beba510ec37602fba72aeca7cfaa75",
+    "time": "2026-12-23T05:02:27.924Z",
+    "inline": true,
+    "task": "6ad6310597b0819096a8d0f1b46bffc9"
   },
   "primary_handoff": {
     "checkpoint_ref": "406e5ca3f956f3cc95ac6a40dc3152f71a1271ae",
@@ -148,7 +148,7 @@
   "cycle": "2026-12-22",
   "edition": "2026-12-23",
   "execution_id": "recovery_1798000770746",
-  "heartbeat": "2026-12-23T04:42:06.764Z",
+  "heartbeat": "2026-12-23T05:02:33.264Z",
   "shadow_sha": "17e055d7df1811e4a69df92143cb5d9c1c11a86d",
   "completed": {
     "aar.md": {
@@ -287,7 +287,7 @@
   },
   "player_review": "recovery/2026-12-23-player-review.json",
   "preseal_request_commit": "6a401c55b3ebd978c79f6813a23ba825e131b06b",
-  "workflow_id": 51249281625,
+  "workflow_id": 51249475766,
   "seal": "7d76cfbfd3e15d2e44a9d0fefc9d686c594f0a36",
   "bundle_sha256": "544114fb7dfa3825e01ee57d9280aa38f7a726cd5bbb67faa06ca126429f2e20",
   "measured_practice_seconds": [
