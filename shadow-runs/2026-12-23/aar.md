@@ -124,3 +124,15 @@ The Guard found the production lease expired and no active writer, claimed a bou
 - Playback: the connected publication browser was unavailable. No signed-out playback, complete AV, duration, final-slot, reserve or protected-receipt credit was inferred from the existing full-file decode or samples.
 - Outcome: 0 qualified finals, 0 qualified independent reserves, no protected receipt, no sealed bundle, no six-image handoff and no activation. Current December 22 live reader remains unchanged.
 
+### Closeout selector and pinned-byte verification
+
+At closeout, `reader-live:active.json` blob `39582eed2f0d629880fc3930e5661bf29b86b864` still selected edition 2026-12-22, sequence 16, stage `final`, history revision `d9be048653a2bbbc1ff9c85d231ee7b6d8f2cd17`.
+
+The exact pinned history bytes were read and SHA-256 recomputed:
+
+- `site/index.html`: 79,290 bytes; `6509881ae648bd661da8f7ccf6bdb5ac8ea76eda31d1ae365d2c39d70079f5c0`; selector match.
+- `site/data/media.json`: 160,789 bytes; `437897d5b15b2df639cb0db89dacfcd8cb5dd45d2e457d172ba36d67a4613c8e`; selector match.
+- `site/briefs/2026-12-22/index.html`: 74,464 bytes; `9b5459b801fa912b4b2bb4db4996ed9a7e42248c954cd36ac551b8e5ce6b2dcf`; selector match.
+
+No December 23 activation occurred.
+
