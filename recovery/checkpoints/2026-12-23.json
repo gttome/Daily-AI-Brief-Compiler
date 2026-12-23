@@ -1,13 +1,12 @@
 {
   "schema_version": "production-checkpoint-v1",
   "edition_date": "2026-12-23",
-  "role": "Primary",
-  "owner": "daily-compiler-primary:6ac9868490b88191ac91f84d5f555994:2026-12-23T01:15:00Z",
-  "saved_at": "2026-12-23T01:37:02Z",
-  "stage": "minute-22-continuation-saved-handoff-pending",
+  "role": "Monitor",
+  "saved_at": "2026-12-23T01:43:45.815Z",
+  "stage": "30 search rows verified, selection open",
   "protected_main": "9493486ed10f0c7e5b44a8afeac0eed1520af05c",
   "shadow_branch": "shadow/2026-12-23",
-  "shadow_head_observed": "a0de6ab89406d83a58959e82f427532739e7d40a",
+  "shadow_head_observed": "ea98836e6990c4976a846369b5932e8b249608fd",
   "continuation": {
     "path": "shadow-runs/2026-12-23/continuation.json",
     "commit": "a0de6ab89406d83a58959e82f427532739e7d40a",
@@ -40,17 +39,13 @@
     "No independent native video route qualifies either final slot",
     "Two qualified non-news reserves from distinct families are missing",
     "No protected playback receipt",
-    "Eight podcast-format searches remain",
     "No sealed editorial bundle",
     "No six-image handoff; activation prohibited"
   ],
   "next_actions": [
-    "resume from continuation without competing writes",
-    "rerun preflight with current review before lock",
-    "complete 8 real podcast searches",
-    "qualify independent native video finals and reserves",
-    "seal only after all protected gates",
-    "verify live revision and bytes after activation"
+    "Inspect publisher-native program originals and full AV. Replace retired routes and check the two slots plus two non-news reserves. Preserve all 30 searches.",
+    "Verify dates, novelty, sources, Watchlist identity, rights and four distinct media events before lock",
+    "Obtain protected receipts before seal. Activate only with six approved images."
   ],
   "reader_impact": "none; current Dec. 22 live edition remains intact",
   "watchlist": {
@@ -78,11 +73,11 @@
   },
   "trend_search_coverage": {
     "total": 30,
-    "attempted": 22,
+    "attempted": 30,
     "article": 10,
     "video": 10,
-    "podcast": 2,
-    "remaining": 8,
+    "podcast": 10,
+    "remaining": 0,
     "selected_mappings": 0
   },
   "dispatch": {
@@ -90,5 +85,62 @@
     "old_job_retried": false,
     "ci_waited": false,
     "public_activation": false
-  }
+  },
+  "primary_handoff": {
+    "checkpoint_ref": "406e5ca3f956f3cc95ac6a40dc3152f71a1271ae",
+    "stage": "minute-22-continuation-saved-handoff-pending",
+    "saved_at": "2026-12-23T01:37:02Z",
+    "shadow": "a0de6ab89406d83a58959e82f427532739e7d40a"
+  },
+  "cycle": "2026-12-22",
+  "edition": "2026-12-23",
+  "execution_id": "monitor-20261223T013825Z",
+  "heartbeat": "2026-12-23T01:43:45.815Z",
+  "shadow_sha": "ea98836e6990c4976a846369b5932e8b249608fd",
+  "completed": {
+    "aar.md": {
+      "blob": "3586be09b5a47b13229f605ce4fb1388ebbdac16",
+      "sha256": "baed1014ff5f7a78face8ab2d5c7fa84127691f1b2be3bc4ec24d06e39b57c6c"
+    },
+    "continuation.json": {
+      "blob": "b76f9232e603f6f199b5e82e8adb887e347cc93f",
+      "sha256": "fbda0f5b696b7159e5fd981d956d6a6b51ff16273fa68e0b044217cccecd00e7"
+    },
+    "editorial/dec21-preflight-review.json": {
+      "blob": "70684a43c8e2d4d72973d773b19721b659030ae4",
+      "sha256": "06b04b41fe07112efcd5477ddada13bd52efd212b583d3499e81d7e85ed6105a"
+    },
+    "editorial/dec21-preflight-start.json": {
+      "blob": "6fdff3baf89265ebe9edd5d5f4c5230cf0ec429c",
+      "sha256": "bacfb7ee81c8b55fb7cdd49c9cd817e5e3cc0d6627a591bc7bbddfb338ee4355"
+    },
+    "editorial/trend-input-receipt.json": {
+      "blob": "eb1b0e4768ff7ee5c2e10f75578d006eca456659",
+      "sha256": "e36094457b23324cb79a75cfcc7e1c019fb8042964c32fbdbf1a402db9682861"
+    },
+    "editorial/trend-input.json": {
+      "blob": "a0baf38f5af81ac87a7c6f07c4147b58b2625235",
+      "sha256": "03c6e2c6f195d9334de4e41f07c0dd71cd0ab8c2684e28dc0b5b669bcdfdc40f"
+    },
+    "editorial/trend-search-coverage.json": {
+      "blob": "139822795f7cf0cbe022d5ea906e9db8ad2cb852",
+      "sha256": "43d12c3d640fc69e7090399e045b35c8c855a2efc6a079c0cf57f0a042a92920"
+    },
+    "editorial/video-recovery.json": {
+      "blob": "7dd2dca26af43bc26c367ae29a2759786deac589",
+      "sha256": "302feafdce3de9ea8fb8192352f82621fdcdad58a994d8abcee4c8a8347bce04"
+    },
+    "editorial/watchlist-recovery.json": {
+      "blob": "de05e4e7653d0f905c204e4f877eb77c05bd4f68",
+      "sha256": "1266591ed3292f935dc50df3f59f0c1665fe183b2f0b50e71cc2b1d400644ea8"
+    },
+    "editorial/watchlist-update-candidate.json": {
+      "blob": "a411dd902ed819934304c948be2c0f5ba667e98d",
+      "sha256": "379e935ae531507be80df22be29e9692b07cf6855b6e33109939a7e06b51350f"
+    }
+  },
+  "pending_stage": "preseal editorial research and independent video qualification",
+  "next_action": "Inspect publisher-native program originals and full AV. Replace retired routes and check the two slots plus two non-news reserves. Preserve all 30 searches.",
+  "workflow_id": null,
+  "attempt": null
 }
