@@ -1,0 +1,125 @@
+{
+  "schema_version": "watchlist-recovery-research-v1",
+  "edition_date": "2026-12-23",
+  "run_at": "2026-12-23T01:24:00Z",
+  "trigger": {
+    "prior_final": {
+      "new": 0,
+      "updated": 0,
+      "carried": 64
+    },
+    "drought_days": 19,
+    "preflight_action": "Expand to two unused source families if no qualified new topic"
+  },
+  "starting_pass": {
+    "lead_count": 8,
+    "family_count": 8,
+    "outside_count": 4,
+    "source": "Top 10 supplement ca5833c013961e6a2d5ca4ae5043d0dedb552897"
+  },
+  "additional_pass": {
+    "search_families": [
+      "peer-reviewed microscopy methods",
+      "peer-reviewed mass-spectrometry methods",
+      "peer-reviewed cryo-EM datasets",
+      "NASA/JPL instrument operations",
+      "SETI radio instrumentation"
+    ],
+    "queries": [
+      "site:gov OR site:edu December 22 2026 AI industrial inspection robotics field trial original",
+      "site:edu December 22 2026 AI scientific instrument dataset original research",
+      "site:arxiv.org December 22 2026 robotics inspection field trial AI",
+      "site:nature.com December 22 2026 machine learning scientific instrument dataset"
+    ],
+    "leads": [
+      {
+        "id": "cellpose4",
+        "url": "https://www.nature.com/articles/s41592-026-03283-8",
+        "date": "2026-12-22",
+        "family": "Nature Methods / Cellpose authors",
+        "closest": "AI-ready public science artifacts",
+        "delta": "New method combines Cellpose with retrained SAM/DINO backbones; 22,826 training images and 3,341,254 ROIs; out-of-distribution tests on PlantSeg and BlastoSPIM; error rates 0.168/0.164 versus second-annotator 0.257.",
+        "scope": "Full exposed methods/results inspected, including training set, OOD testing, runtime and robustness sections.",
+        "limitations": "Authors derive a hypothetical half-inter-annotator error bound; test set is 67 images and several datasets overlap training; broad laboratory impact not independently measured.",
+        "disposition": "strongest genuinely new Watchlist candidate; score only under exact rubric before lock",
+        "outside": true,
+        "momentum_pair": false
+      },
+      {
+        "id": "cryopanda",
+        "url": "https://www.nature.com/articles/s41597-026-08846-0",
+        "date": "2026-12-22",
+        "family": "Scientific Data / cryoPANDA authors",
+        "closest": "AI-ready public science artifacts",
+        "delta": "New 15-TB public cryo-EM corpus with more than 37 million particles from 252 experiments, rich annotations, reconstruction validation and DINOv2 transfer tests.",
+        "scope": "Complete abstract, data design, prior-dataset comparison and annotation/method sections inspected.",
+        "limitations": "247/252 experiments originate from EMPIAR; transfer demonstrations are by the dataset creators and do not establish broad downstream adoption.",
+        "disposition": "qualified new evidence shape; likely distinct dataset mechanism, rubric and duplicate check pending",
+        "outside": true,
+        "momentum_pair": false
+      },
+      {
+        "id": "flare-metabolite-annotation",
+        "url": "https://www.nature.com/articles/s42256-026-01366-x",
+        "date": "2026-12-22",
+        "family": "Nature Machine Intelligence / FLARE authors",
+        "closest": "Single-cell models predict drug-response signal",
+        "delta": "Fine-grained peak-to-atom contrastive alignment reports MassSpecGym rank@1 22.66%, 20.28%, and 43.15% under three candidate constraints and a xenograft case study.",
+        "scope": "Complete abstract and exposed method framing inspected; direct full open failed after search extraction.",
+        "limitations": "Benchmark and xenograft results are author-reported; full limitations/corrections not accessible in the second route; no independent replication or matched momentum pair.",
+        "disposition": "provisional candidate; needs full original limitations and contrary evidence before selection",
+        "outside": true,
+        "momentum_pair": false
+      },
+      {
+        "id": "nasa-roman-coronagraph",
+        "url": "https://science.nasa.gov/blogs/roman/2026/12/22/nasas-roman-coronagraph-achieves-key-goal/",
+        "date": "2026-12-22",
+        "family": "NASA/JPL",
+        "closest": "AI-ready public science artifacts",
+        "delta": "Fresh instrument milestone using specialized iterative software and angular differential imaging.",
+        "scope": "Complete official article inspected.",
+        "limitations": "No generative-AI or new machine-learning mechanism established; scientific instrument milestone alone is outside Watchlist scope.",
+        "disposition": "reject as non-AI",
+        "outside": true,
+        "momentum_pair": false
+      },
+      {
+        "id": "seti-alpaca",
+        "url": "https://www.seti.org/news/new-radio-instrument-at-hcro-expands-the-search-for-brief-signals-from-space/",
+        "date": "2026-12-22",
+        "family": "SETI Institute",
+        "closest": "AI-ready public science artifacts",
+        "delta": "Fresh all-sky L-band radio instrument first observations.",
+        "scope": "Complete official release inspected.",
+        "limitations": "No new AI method, deployment outcome or dataset mechanism established.",
+        "disposition": "reject as non-AI",
+        "outside": true,
+        "momentum_pair": false
+      }
+    ]
+  },
+  "research_qualification": {
+    "strongest_candidate": "cellpose4",
+    "qualified_candidates": [
+      "cellpose4",
+      "cryopanda"
+    ],
+    "provisional": [
+      "flare-metabolite-annotation"
+    ],
+    "rejected": [
+      "nasa-roman-coronagraph",
+      "seti-alpaca"
+    ],
+    "actual_85_plus_outcome": "not scored yet; 85 is not a threshold",
+    "comparable_snapshot_pairs": 0,
+    "evidence_gaps": [
+      "independent replication or outcome evidence",
+      "two comparable dated observations for momentum",
+      "exact rubric arithmetic",
+      "alias and archived identity review before any new ID"
+    ]
+  },
+  "lock_status": "not locked"
+}
