@@ -70,7 +70,7 @@ Owner-only. 43 previous packs reused, 2 new packs and snapshot downloaded and SH
 
 ## 45 feature outcomes
 
-**15 pass, 24 partial, 5 unverified and 1 inapplicable.** Worker report and live recheck. Rows 8 and 9 rated conservatively for incomplete final playback evidence. Work Mode Codex. Direct public HTTP, file digests, FFprobe, reviewed rendered captures, protected workflow logs and saved worker interaction evidence. Connected interactive browser unavailable in this check. The findings below incorporate the worker's saved browser observations. Measurements recorded through 2026-12-23T05:36:27.235Z.
+**16 pass, 23 partial, 5 unverified and 1 inapplicable.** The initial check recorded 15 passes and 24 partial results. The December 23 desktop Chrome retest verified four live starts for feature 9. Continuous Top 10 playback remains open.
 
 | # | Feature | Result | Evidence and remaining work |
 |---:|---|---|---|
@@ -82,7 +82,7 @@ Owner-only. 43 previous packs reused, 2 new packs and snapshot downloaded and SH
 | 6 | Premium illustrations | PASS | Six unique native PNGs, 1200 × 630, with a verified sheet and 24 placements. See the image evidence below. |
 | 7 | Zoom and previews | PARTIAL | Six enlarge controls, six original links and six article social images with JSON-LD. Opened and closed an enlarged diagram and verified focus returned. No separate mobile tap test. |
 | 8 | Top 10 | PARTIAL | Ten ranks, all external ranking links open separately, one matching article at rank one. Thirty query receipts, no missing searches. Verified links and metric guide. Both lengths playing continuously through ten ranks on the final public revision still need confirmation. |
-| 9 | Videos | PARTIAL | Two original links open separately. Protected signed-out playback advanced and the published labels matched observed durations on home, latest, dated and both permanent pages. Advancing playback proof was staged. Public links and labels were checked independently. Four final live starts with advancing clocks remain unverified. |
+| 9 | Videos | PASS | Both December 22 originals matched attribution, date, URL and duration. Signed-out video advanced on 4/4 public routes. Nerra (7:14) advanced from 10.515 to 14.524 s on the dated link and 0.005 to 5.269 s via the permanent page. TheCircle.ai (5:13) advanced from 8.103 to 10.650 s and 7.196 to 8.881 s respectively. Visible frames sampled without seeking. |
 | 10 | Podcast recommendations | PASS | Using AI at Work and DX Today. Both publisher links, show identities and runtime labels checked. Original programs sampled, not listened to end to end. |
 | 11 | Emerging Watchlist | PASS | Compared all 82 prior identities. One material update, 63 carried forward, zero new or dropped and 18 previously archived. No comparable measurement for a momentum claim. |
 | 12 | Continue Learning | PASS | Six book and exercise pairings, a linked series and a joint decision exercise comparing a delayed order with travel eligibility. |
@@ -1427,3 +1427,9 @@ Protected probes recorded 2. All three players passed in 1. Playback failures 1.
 Daily Compiler Primary owns the repair. Test a publisher-native player early. If a player stalls or requires login, retain passing candidates, replace the failed slot and verify a new protected receipt.
 Check the recovery log for delays before the first probe. Confirm both live players after release. Track three consecutive editions without manual rescue before closing this issue.
 <!-- continuous-improvement:end -->
+
+## December 23 live follow-up at 09:22 CST
+
+The dated reader and both permanent pages opened the original videos without a login. The clocks advanced naturally on all four routes. These were playback samples. The Watchlist showed one update to AI-ready public science artifacts, 63 carried topics, no new topics and no drops.
+
+Startup, 13-lead review and December 21 review ran. Seven historical requests and 14 published videos. 11/11 routing tests passed. REFRESH_EVIDENCE reflects the later inspection. Three protected passes at 03:18:15 UTC preceded the 04:41:09 lock within the four-hour limit. Discovery and independent reserves remain partial. All 31 selector entries and 10 historical routes matched the verified snapshot. 38 grants, 1,385 routes, 1,104 objects and 476,380,871 published bytes. Archive marker, predecessor, 45 pack sizes and snapshot digest reconciled. Capacity unknown. Browser retest only. Owner and Guard assistance still count. No replay or new repair. The [combined evidence](combined.json) records the policy and preflight versions, exact times and prior finding under `monitor_final.followup_0915`.
