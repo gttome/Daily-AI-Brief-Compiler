@@ -1,3 +1,123 @@
+# Daily AI Brief · December 23, 2026
+
+**Published and verified on Sites. Owner and Guard intervention required.** The reporting workflow failed after publication when another write advanced the reports branch. The monitor reconciled the final evidence separately. Editorial research and interaction checks remain partial.
+
+[Read the edition](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-23/) · [Top 10](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-23/trending-topics/) · [Release receipt](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/image-jobs/2026-12-23/release.json) · [Release workflow](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51254562085) · [Image and production AAR](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/78408c12f9b42e059fd0471617a51e31e893e1e9/external-image-packages/2026-12-23/reviews/after-action.md) · [Independent evidence](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/e8a6516ab57fc4d2c610bbcce5ff7d9dfaaaeb9b/recovery/2026-12-23.json)
+
+## Final release and intervention
+
+The selector advanced from the earlier image stage to [sequence 18](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/a91210bf5fb4e814e5bacd53673619d1b11d9c2b/active.json). The public revision is `294d3756eb79879f730e26af38a755a734fe07c1`. The recorded history commit is `71c0a9771feff34aabe8a4020e386f6a49a6efeb`. All 31 selector entries matched. The expanded check found 86 of 86 HTTP 200 responses with the expected hashes and final revision. Initial propagation produced a temporary 404. The image stage served a different job index. Both cleared on the final revision.
+
+Owner-directed recovery with Guard assistance. Monitor resumed draft work and verified the final edition, archive and reporting. Primary lasted about 23m40s, reached 22 of 30 searches and handed off incomplete. Fourteen targeted reruns supported final 30/30. Image worker waited for reader, staged 05:01:25 UTC, claimed 05:02:42. No duplicate dispatch by monitor. Usage and added editorial minutes unknown.
+
+PUBLISHED_COMPLETE, RELEASED on protected main. Older package branch PACKAGE_READY superseded. The worker's signed review and the monitor's independent capture inspection agree. 24/24 approved diagrams paired with the matching dated and permanent story at 1440 and 320. 14/14 page captures inspected at 1440 and 390. Contact sheet and six R2 PNGs matched. No missing cue or stale pair. [Image placements](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/78408c12f9b42e059fd0471617a51e31e893e1e9/external-image-packages/2026-12-23/reviews/live/semantic-pixel-review.json) · [Reader layouts](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/78408c12f9b42e059fd0471617a51e31e893e1e9/external-image-packages/2026-12-23/reviews/live/route-pixel-review.json) · [Audio and public objects](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/78408c12f9b42e059fd0471617a51e31e893e1e9/external-image-packages/2026-12-23/reviews/live/independent-live-readback.json)
+
+### Video and Watchlist verification
+
+Applied [video-policy.md](../../recovery/video-policy.md) at `bcb5191f2916a9607c271ec3ea9dd706cc39dfc7` and ran [dec21-preflight.mjs](../../recovery/dec21-preflight.mjs) at `feaf0c930d3147c2969e2334c2c9701ab2653d57`. Startup and extended review executed. Repeated during report recovery. 7 prior requests and 14 published programs. CONTINUE_EDITORIAL. 11 regression assertions passed. Initial reserve returned 403 in 51235498311. Changed reserve checked in 51236161343, 3/3 qualified. No new selection lock.
+
+Nerra 433.800s (7:14) and TheCircle.ai 312.902s (5:13). Protected playback advanced 7.440 to 10.047 and 7.387 to 9.993 respectively. Both links, labels, publishers and titles matched on home, latest, dated and permanent pages. Podcast runtimes 54:26 and 12:28.
+
+64 active, 18 previously archived. 0 new, 1 updated, 63 carried, 0 dropped. Only AI-ready public science artifacts gained new links, two Nature papers on cryoPANDA and Cellpose4. Eight evidence array changes added no new URLs. No novelty credit. Drought 20 days since Dec 3. Search breadth remains partial.
+
+Partial research. Ten ranks, 30 searches. Mistral rank 1 was the single direct match. Ten reader jumps resolve. 119 of 119 files matched SHA-256, duration probe, immutable direct caching and byte-identical 206 ranges. All 12 companion durations within one second. Six no-approved-text states, no restricted narration fetched. Forecast wording and return mileage combine into a travel decision. Separate uncertainty resolved by replay from policy approval.
+
+## Story and media evidence
+
+The linked JSON records the story IDs, exact file digests, measured seconds, actions, exercise outputs, sources, book links, alt text and visible clues. Companion times below are measured seconds at normal speed.
+
+| Story and source | Discussion | In Practice | Illustration and explanation |
+|---|---:|---:|---|
+| [Test the simulation behind a striking animation](https://mistral.ai/news/mistral-discovery/) · [Exercise book](https://leanpub.com/reliablegenerativeai) | 222.067 | 140.832 | Look closely Why is the magnifier separate from the particle display? Show explanation The screen shows that the simulation runs. Compare its particle distribution with the reference under matching conditions before trusting its accuracy. |
+| [Check which edits survive a second coding request](https://www.langchain.com/blog/how-to-build-a-company-coding-agent) · [Exercise book](https://leanpub.com/reliable-context-engineering) | 221.336 | 143.760 | Look closely Why does the orange corner appear in both trays? Show explanation Reusing the working copy lets a later edit keep an earlier change. Check that the workspace still exists before relying on that behavior. |
+| [Check the speaker’s words before changing a forecast](https://openai.com/index/chatgpt-financial-services-updates/) · [Exercise book](https://leanpub.com/genaipromptingguide) | 216.973 | 143.400 | Look closely Why is the shipping calendar blank? Show explanation A forecast can depend on whether the speaker confirmed the date or offered an estimate. Replay the original words before entering a date. |
+| [Show both travel totals before approving a budget](https://blog.box.com/anthropic-launches-opus-56-and-sonnet-56) · [Exercise book](https://leanpub.com/reliable-context-engineering) | 208.327 | 145.176 | Look closely Why is the lower road dashed? Show explanation The travel rate alone leaves the return payment unclear. Calculate both totals and ask the policy owner which legs qualify. |
+| [Can a cinema assistant promise a refund?](https://www.workato.com/the-connector/agentic-ai-governance-wow-sydney-panel/) · [Exercise book](https://leanpub.com/reliablegenerativeai) | 208.405 | 137.088 | Look closely Why is the purse closed even though the ticket entered the sorter? Show explanation Automation can categorize the request. Staff still decide whether a refund is appropriate, so a draft reply should avoid promising payment. |
+| [Build a skill that flags districts over their limit](https://www.databricks.com/blog/ai-insurance-underwriting-built-your-own-data) · [Exercise book](https://leanpub.com/GenAILearn) | 212.062 | 132.216 | Look closely Which part of the district crosses the limit? Show explanation The cap above the plum plane represents exposure beyond the approved limit. Verify the total and matching limit in the source row before taking action. |
+
+## Storage and independent recovery
+
+[Storage report](../2026-12-23/storage-sites.json) reconciled with 38 grants. The public map has 1,385 routes to 1,104 objects totaling 476,380,871 bytes, saving 23,763,728 bytes from deduplication. Another 78,052,536 authorized bytes are outside that map. Actual bucket usage and remaining provider capacity are unknown. GitHub measured 1,722,106 KiB, down 8,849 KiB, with zero unexpected Git bytes reported. At the latest daily increase of 54,601,547 bytes, the additional 90, 365 and 1,095 day estimates are 4,914,139,230, 19,929,564,655 and 59,788,693,965 bytes. No paid expansion.
+
+Owner-only. 43 previous packs reused, 2 new packs and snapshot downloaded and SHA-256 verified. Verified marker read back. Offline verification of 4986 paths, no missing final revision through sequence 18. Provider headroom unknown. The folder inventory totals 1,381,490,524 bytes. The two added packs occupy 54,525,867 bytes and the snapshot 599,560 bytes. This was an offline integrity check. The separate monthly portable restoration remains on its existing schedule.
+
+## Reporting failure and recovery
+
+[Run 51257118835, attempt 1](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51257118835/job/158330132985) failed at 11:33 p.m. Central on December 22. Report generation finished. Git rejected the operations-reports push as non-fast-forward (fetch first). The monitor committed the December 21 verification log and lease changes while this job held an older checkout. Reconcile the December 23 AAR and recovery record against current blobs. Preserve the December 16 and 21 restorations. Leave the historical job failed. No dispatch, force push, media replacement or release retry. Other generated cycle deltas from the rejected push are unverified. A durable fix needs merge-safe reporting and preservation of the supplemental evidence on regeneration. Restored and verified December 16 and 21 follow-ups after two automated rebuilds. Dec 21 log commit 16110c29c3ad8e7c85e570ace9b36031e9d0309e.
+
+0/3 qualifying adjacent editions through Dec 22. Dec 23 assisted and ineligible. The separate three-edition unattended verification streak is also zero. Eight roles retained.
+
+## Ten improvements in priority order
+
+1. Preserve dated monitor evidence on every report rebuild. Test regeneration against the December 16 and 21 records.
+2. Refresh the reports branch before pushing. Recompute against new input and reject overlapping edits safely.
+3. Check protected playback receipts per video and reserve, including HTTP 403 responses in otherwise successful jobs.
+4. Rotate source families at the first failed route and keep accepted slots while replacing only the failed candidate.
+5. Prove unattended handoff from staged reader to image worker across three consecutive editions.
+6. Record final signed-out video time advancement from the reader and both permanent pages.
+7. Test continuous Top 10, voice, resume and end behavior across both lengths using a microphone-equipped device.
+8. Publish separate measurements for discovery diversity and Watchlist novelty. Expand independent sources after repeated zeroes.
+9. Measure provider headroom against 90-day demand before adding storage. Keep paid overflow disabled.
+10. Bind final worker state, capture hashes and selector to the same report revision to prevent stale warnings.
+
+## 45 feature outcomes
+
+**15 pass, 24 partial, 5 unverified and 1 inapplicable.** Worker report and live recheck. Rows 8 and 9 rated conservatively for incomplete final playback evidence. Work Mode Codex. Direct public HTTP, file digests, FFprobe, reviewed rendered captures, protected workflow logs and saved worker interaction evidence. Connected interactive browser unavailable in this check. The findings below incorporate the worker's saved browser observations. Measurements recorded through 2026-12-23T05:36:27.235Z.
+
+| # | Feature | Result | Evidence and remaining work |
+|---:|---|---|---|
+| 1 | Six articles | PASS | All six IDs, permanent summaries, headlines, source URLs and illustration hashes match the approved edition. |
+| 2 | Technical AI Engineering | PASS | Mistral and LangChain cover numerical reproducibility and preservation of workspace edits. |
+| 3 | Applied AI | PASS | OpenAI and Box cover forecast wording and a missing travel rule. |
+| 4 | Agents for nontechnical readers | PASS | The cinema and district examples explain an office decision and name the human reviewer. |
+| 5 | Agent Skills | PASS | One Agent Skill. The capacity check specifies inputs, positive differences, manual verification and escalation. |
+| 6 | Premium illustrations | PASS | Six unique native PNGs, 1200 × 630, with a verified sheet and 24 placements. See the image evidence below. |
+| 7 | Zoom and previews | PARTIAL | Six enlarge controls, six original links and six article social images with JSON-LD. Opened and closed an enlarged diagram and verified focus returned. No separate mobile tap test. |
+| 8 | Top 10 | PARTIAL | Ten ranks, all external ranking links open separately, one matching article at rank one. Thirty query receipts, no missing searches. Verified links and metric guide. Both lengths playing continuously through ten ranks on the final public revision still need confirmation. |
+| 9 | Videos | PARTIAL | Two original links open separately. Protected signed-out playback advanced and the published labels matched observed durations on home, latest, dated and both permanent pages. Advancing playback proof was staged. Public links and labels were checked independently. Four final live starts with advancing clocks remain unverified. |
+| 10 | Podcast recommendations | PASS | Using AI at Work and DX Today. Both publisher links, show identities and runtime labels checked. Original programs sampled, not listened to end to end. |
+| 11 | Emerging Watchlist | PASS | Compared all 82 prior identities. One material update, 63 carried forward, zero new or dropped and 18 previously archived. No comparable measurement for a momentum claim. |
+| 12 | Continue Learning | PASS | Six book and exercise pairings, a linked series and a joint decision exercise comparing a delayed order with travel eligibility. |
+| 13 | Sources | PARTIAL | All 21 pilot names and URLs present in Sources. Registry contains 515 entries with 504 enabled. Exhaustive testing of third-party destinations excluded. |
+| 14 | Takeaways and navigation | PARTIAL | Ten of ten index jumps resolved to elements. Closing takeaway present. No complete keyboard round trip across all topics. |
+| 15 | Home and latest | PASS | All six expected image hashes appear on home, latest, dated and corresponding permanent pages. |
+| 16 | Full and short narration | PARTIAL | Short and Full selected in a live browser. Distinct download targets, 28 chapters and real MP3 decoding checked. Continuous listening through every transition unverified. |
+| 17 | Read the Article | PASS | All six publisher links present. Read article disabled for all six because no approved full text was recorded. |
+| 18 | Encrypted audio | N/A | No private recordings in this edition. No private file or key requested. |
+| 19 | Article podcasts | PASS | Six different article discussions matched to six selected sources. All audio objects decoded. |
+| 20 | In Practice | PASS | Six unique exercises matched source IDs and production durations fell within 120 to 180 seconds. |
+| 21 | Choice menus | PARTIAL | Six article choice groups present. Remaining choices after every playback sequence unverified. |
+| 22 | Voice answers | UNVERIFIED | No microphone recognition test. Button interactions do not establish recognition. |
+| 23 | Stop and Continue | PARTIAL | Pause changed to Continue and back during Full playback. Exact speech offset and single-voice behavior not instrumented. |
+| 24 | Next and transitions | PARTIAL | Player advanced from introduction into the cinema chapter. Prompt and duplicate-voice edge cases unverified. |
+| 25 | Article and Page | PARTIAL | Selected a named Top 10 chapter. Invalid spoken destinations untested. |
+| 26 | End Brief and End edition | PARTIAL | End edition emptied the active controls and returned to the initial player. No spoken End brief test. |
+| 27 | Speed and chapter menu | PARTIAL | Five displayed rates and ranked chapter selection checked. Speech timing at each rate unverified. |
+| 28 | Read Along | PARTIAL | Read along changed to pressed. Automatic highlight and scrolling across the complete edition unverified. |
+| 29 | Streaming and seeking | PARTIAL | All 119 audio files matched SHA-256, decoded and returned byte-identical 206 mid-file ranges. Reader aliases returned no-cache. No independent scrub test. Direct R2 media endpoints returned immutable caching and byte-identical ranges for 119 of 119 objects. |
+| 30 | Resume and preferences | UNVERIFIED | Persistent resume after closing the browser not tested. |
+| 31 | Help and setup | PARTIAL | Reader Help opened with the close button focused. Microphone guidance and keyboard alternatives visible. No real permission denial. |
+| 32 | Permanent URLs | PARTIAL | New article pages verified and 17 protected historical controls passed. No exhaustive dual-origin replay. |
+| 33 | Archive search | PARTIAL | Archive and data hashes matched. Complete filter combinations untested. |
+| 34 | Feeds | PASS | RSS, Atom and JSON parsed. Checked current edition references and unique item identifiers. |
+| 35 | Social sharing | PARTIAL | Share controls present. No external social posts made. |
+| 36 | Calendar | UNVERIFIED | No calendar download or import test. |
+| 37 | Ratings and comments | PARTIAL | Rating and comment controls present. No production feedback written. |
+| 38 | Subscription | UNVERIFIED | No signup or email delivery test performed. |
+| 39 | Watchlist feedback | PARTIAL | Watchlist link and stable record identity checked. No persistent vote submitted. |
+| 40 | Analytics | UNVERIFIED | No internal audience counts claimed. |
+| 41 | Responsive layouts | PASS | Inspected desktop and mobile placements and page captures. All six illustrations visible on both page types. |
+| 42 | Accessibility | PARTIAL | Skip link, labels, headings, alt text and zoom focus return checked. No full assistive technology audit. |
+| 43 | Browser recovery | PARTIAL | The dated page recovered after initial propagation delay and a browser reload. Offline mode untested. |
+| 44 | Historical readers | PARTIAL | Previous release passed 31 hash checks. Earlier player and diagram interactions not independently retested. |
+| 45 | Automation and rollback | PARTIAL | Owner-directed rescue. Protected checks passed. Recovery preserved the old revision until activation. No rollback drill or unattended success claim. |
+
+---
+
+## Earlier automated report before reconciliation
+
+The following historical output predates the confirmed worker closeout and private archive. Its provisional warnings about publication, the worker and visual review are superseded by the evidence above.
+
 **🟨 RELEASE PARTIAL**
 **TOP 10 PARTIAL** · **🟨 COMPILER UNVERIFIED** · **🟦 IMAGES 6/6 RELEASED** · **🟨 VISUAL QA NOT YET VERIFIED**
 
