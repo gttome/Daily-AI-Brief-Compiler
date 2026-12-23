@@ -5459,7 +5459,8 @@
             "issue": "Feed timing and tracking-link verification gap",
             "status": "OPEN",
             "actual": "10/10 current Atom/JSON targets exact revision; first tracked RSS URL shell denied HTTP403/1010; RSS date appears in titles but no pubDate; current feed instant is 18:00Z, not actual early publication; 1080 older date comparisons absent.",
-            "next": "Check real reader tracking-link route and distinguish edition clock from publication clock. Use approved protected Sites correction only on confirmed defect."
+            "next": "Retain selector and receipt timestamps for actual delivery. Feature 34 remains partial for clock accuracy. Do not rewrite historical times or republish to change this measurement.",
+            "retest": "followup_feeds_sources_20261223_1415CT"
           },
           {
             "issue": "Two recommended podcast linked-player duration mismatches",
@@ -6042,7 +6043,7 @@
             "feature": 34,
             "name": "Feeds",
             "outcome": "partial",
-            "observed": "Feed paths included in revision-bound byte check; semantic RSS/Atom/JSON unique IDs outstanding. Follow-up: Actual parsed 119 unique RSS GUIDs and 1090 unique Atom/JSON IDs, 10/10 current date/link instants matching, all 10 permanent targets live HTTP200 revision. 1080 historical date comparisons missing; RSS no explicit pubDate; current timestamp 18:00Z later than actual release; query-tracked RSS link blocked by shell 403/1010 (canonical URL verified); actual tracking link browser usability remains unknown.",
+            "observed": "Feed paths included in revision-bound byte check; semantic RSS/Atom/JSON unique IDs outstanding. Follow-up: Actual parsed 119 unique RSS GUIDs and 1090 unique Atom/JSON IDs, 10/10 current date/link instants matching, all 10 permanent targets live HTTP200 revision. 1080 historical date comparisons missing; RSS no explicit pubDate; current timestamp 18:00Z later than actual release; query-tracked RSS link blocked by shell 403/1010 (canonical URL verified); actual tracking link browser usability remains unknown. December 23 retest verified all 1080 earlier edition days and destinations and the tracked RSS link in Chrome. See followup_feeds_sources_20261223_1415CT for timestamp semantics.",
             "next_action": "Resume only missing evidence; no duplicate publication.",
             "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
             "inspection_window_utc": "2026-12-16T07:15:02Z–07:20:15Z",
@@ -13525,6 +13526,201 @@
             ]
           },
           "limits": "No change to earlier device, historical player, duration, narration, completion or layout findings. Retest unresolved destinations when accessible and protected historical corrections after authorized delivery. No new deployment or intervention."
+        },
+        "followup_feeds_sources_20261223_1415CT": {
+          "inspection_start": "2026-12-23T20:15:23.293Z",
+          "evidence_through": "2026-12-23T20:23:52.487Z",
+          "environment": "Work Mode Codex, live HTTPS, XML and JSON parsing, desktop cloud Chrome 1363 × 936 and separate public web retrieval. No phone, zoom, voice or physical-device credit.",
+          "selector": "a91210bf5fb4e814e5bacd53673619d1b11d9c2b",
+          "revision": "294d3756eb79879f730e26af38a755a734fe07c1",
+          "sequence": 18,
+          "launch_revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
+          "status": "PARTIAL_OPEN",
+          "editorial_minutes": null,
+          "policy": "bcb5191f2916a9607c271ec3ea9dd706cc39dfc7",
+          "preflight": "feaf0c930d3147c2969e2334c2c9701ab2653d57",
+          "feeds": {
+            "expected": "Retain all December 16 and earlier item identities, dated destinations and calendar days. Open the tracked December 16 RSS link in a real reader.",
+            "original_blobs": {
+              "site/daily-feed.xml": "6e42e7aa812ffff3973844a9ab183b4be1a14bed",
+              "site/feed.json": "869fd4cd4cb9b5c9d34ab9d082710f1ebfb2f8d9",
+              "site/feed.xml": "15b43ae21532e18d75a28f2c511a031cad98694a",
+              "site/data/archive-index.json": "38017ccabb15561a79c2fa90da306b093c83a39c"
+            },
+            "live_digest_sha256": {
+              "daily-feed.xml": "0be4d432996b99ee6bbc98ef37217e1484bc96b90919df34c39f7998b7413e73",
+              "data/archive-index.json": "d30c2f6d92b9a49764f4bff39eefdce513d8ec671c96e6cdadbb09061e520f72",
+              "feed.json": "5ab0d8b1c3c6260b3d2b7c896ea6a8ca18e07eca9f1338855e2717d2792e67cf",
+              "feed.xml": "2b33ca3cab78badfa33fd51e2f1aba53a75c01850a2196e0a8d9a43c60ef67b4"
+            },
+            "evidence": [
+              "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/daily-feed.xml",
+              "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/data/archive-index.json",
+              "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/feed.json",
+              "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/feed.xml",
+              "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/78408c12f9b42e059fd0471617a51e31e893e1e9/scripts/rebuild-history-discovery.mjs#L90-L146",
+              "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/78408c12f9b42e059fd0471617a51e31e893e1e9/vendor/production-reader/snapshot/_generator/lib/reader.mjs#L266-L301"
+            ],
+            "totals": "119/119 original RSS GUIDs and tracked links retained, 126/126 live unique. Atom, JSON Feed and archive agree for 1090/1090 original and 1160/1160 live unique IDs, edition days and exact links. 1080/1080 earlier entries across 118 dates unchanged, zero failed, blocked or untested for calendar day and URL. Historical exact publication instants unknown for 1080/1080.",
+            "tracked_link": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/?dab_source=rss",
+            "tracked_result": "PASS 1/1. The prior shell 403 did not recur in desktop Chrome. Same tracked URL, visible December 16, 2026 and 6/6 distinct permanent article links for that edition. No credit for other reader applications.",
+            "items": [
+              {
+                "id": "dab-podcast-2026-12-16-1",
+                "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/podcasts/2026-12-16/ai-coding-agents-vs-your-ai-career/",
+                "date_published": "2026-12-16T13:00:00-05:00",
+                "edition_date_and_link": "PASS",
+                "current_atom_updated": "2026-12-16T00:00:00Z",
+                "current_json_published": null
+              },
+              {
+                "id": "dab-podcast-2026-12-16-2",
+                "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/podcasts/2026-12-16/comma-launches-openpilot-1-0-with-an-end-to-end-model/",
+                "date_published": "2026-12-16T13:00:00-05:00",
+                "edition_date_and_link": "PASS",
+                "current_atom_updated": "2026-12-16T00:00:00Z",
+                "current_json_published": null
+              },
+              {
+                "id": "dab-story-2026-12-16-m01",
+                "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/stories/2026-12-16/dec16-go-review-ai-changes/",
+                "date_published": "2026-12-16T13:00:00-05:00",
+                "edition_date_and_link": "PASS",
+                "current_atom_updated": "2026-12-16T00:00:00Z",
+                "current_json_published": null
+              },
+              {
+                "id": "dab-story-2026-12-16-m02",
+                "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/stories/2026-12-16/dec16-browser-agent-eval/",
+                "date_published": "2026-12-16T13:00:00-05:00",
+                "edition_date_and_link": "PASS",
+                "current_atom_updated": "2026-12-16T00:00:00Z",
+                "current_json_published": null
+              },
+              {
+                "id": "dab-story-2026-12-16-m10",
+                "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/stories/2026-12-16/dec16-openpilot-model-card/",
+                "date_published": "2026-12-16T13:00:00-05:00",
+                "edition_date_and_link": "PASS",
+                "current_atom_updated": "2026-12-16T00:00:00Z",
+                "current_json_published": null
+              },
+              {
+                "id": "dab-story-2026-12-16-m11",
+                "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/stories/2026-12-16/dec16-lyria4-editing-boundaries/",
+                "date_published": "2026-12-16T13:00:00-05:00",
+                "edition_date_and_link": "PASS",
+                "current_atom_updated": "2026-12-16T00:00:00Z",
+                "current_json_published": null
+              },
+              {
+                "id": "dab-story-2026-12-16-m12",
+                "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/stories/2026-12-16/dec16-flow-agent-preview/",
+                "date_published": "2026-12-16T13:00:00-05:00",
+                "edition_date_and_link": "PASS",
+                "current_atom_updated": "2026-12-16T00:00:00Z",
+                "current_json_published": null
+              },
+              {
+                "id": "dab-story-2026-12-16-m14",
+                "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/stories/2026-12-16/dec16-agent-iteration-ledger/",
+                "date_published": "2026-12-16T13:00:00-05:00",
+                "edition_date_and_link": "PASS",
+                "current_atom_updated": "2026-12-16T00:00:00Z",
+                "current_json_published": null
+              },
+              {
+                "id": "dab-video-2026-12-16-agent-skills",
+                "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/videos/2026-12-16/agent-skills/",
+                "date_published": "2026-12-16T13:00:00-05:00",
+                "edition_date_and_link": "PASS",
+                "current_atom_updated": "2026-12-16T00:00:00Z",
+                "current_json_published": null
+              },
+              {
+                "id": "dab-video-2026-12-16-general",
+                "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/videos/2026-12-16/general/",
+                "date_published": "2026-12-16T13:00:00-05:00",
+                "edition_date_and_link": "PASS",
+                "current_atom_updated": "2026-12-16T00:00:00Z",
+                "current_json_published": null
+              }
+            ],
+            "clock": "The initial generator hardcodes 18:00 UTC in Atom and 13:00 -05:00 in JSON for all ten. The history builder intentionally omits unproven JSON times and supplies midnight UTC in Atom when rebuilding an entry from a preserved page. RSS carries the date in title and URL without pubDate. These are edition dates. No actual activation time inferred. Current December 23 has the same fixed clock for 10/10 items and 1150/1150 older records use the historical convention.",
+            "next": "Retain selector and receipt timestamps for actual delivery. Feature 34 remains partial for clock accuracy. Do not rewrite historical times or republish to change this measurement."
+          },
+          "sources": {
+            "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/sources/",
+            "method": "Retested only the five blocked URLs from the rendered directory. Separate public web retrieval returned the expected publisher at each exact URL. Direct HTTPS still returned four 403 challenges and one 503. Keep access and publisher identity separate.",
+            "results": [
+              {
+                "name": "The Alan Turing Institute — News",
+                "url": "https://www.turing.ac.uk/news",
+                "expected": "The Alan Turing Institute — News",
+                "web_observed": "Institute news page",
+                "identity": "PASS",
+                "direct_http": "403",
+                "direct_access": "BLOCKED",
+                "dated_disposition": "no_new_item"
+              },
+              {
+                "name": "QuantumBlack, AI by McKinsey — Insights",
+                "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights",
+                "expected": "QuantumBlack, AI by McKinsey — Insights",
+                "web_observed": "AI insights by QuantumBlack",
+                "identity": "PASS",
+                "direct_http": "503",
+                "direct_access": "BLOCKED",
+                "dated_disposition": "rejected"
+              },
+              {
+                "name": "Machine Learning Mastery",
+                "url": "https://machinelearningmastery.com/blog/",
+                "expected": "Machine Learning Mastery",
+                "web_observed": "Machine Learning Mastery blog",
+                "identity": "PASS",
+                "direct_http": "403",
+                "direct_access": "BLOCKED",
+                "dated_disposition": "no_new_item"
+              },
+              {
+                "name": "MarkTechPost",
+                "url": "https://www.marktechpost.com/",
+                "expected": "MarkTechPost",
+                "web_observed": "MarkTechPost news hub",
+                "identity": "PASS",
+                "direct_http": "403",
+                "direct_access": "BLOCKED",
+                "dated_disposition": "no_new_item"
+              },
+              {
+                "name": "Axios AI+",
+                "url": "https://www.axios.com/newsletters/axios-ai-plus",
+                "expected": "Axios AI+",
+                "web_observed": "Axios AI+ newsletter for December 23",
+                "identity": "PASS",
+                "direct_http": "403",
+                "direct_access": "BLOCKED",
+                "dated_disposition": "duplicate"
+              }
+            ],
+            "identity": {
+              "pass": 22,
+              "fail": 0,
+              "blocked": 0,
+              "untested": 0,
+              "total": 22
+            },
+            "direct_access": {
+              "pass": 17,
+              "fail": 0,
+              "blocked": 5,
+              "untested": 0,
+              "total": 22
+            },
+            "prior": "17 unchanged direct passes carried forward from followup_live_20261223_0922. No changes to the December 15 scan, counts or usage."
+          },
+          "intervention": "Evidence only. No production repair, dispatch or new owner action. Existing issues and earlier results retained."
         }
       },
       "private_drive_recovery": {
