@@ -2,11 +2,11 @@
   "schema_version": "production-checkpoint-v1",
   "edition_date": "2026-12-23",
   "role": "Recovery Guard",
-  "saved_at": "2026-12-23T03:03:48Z",
+  "saved_at": "2026-12-23T03:08:31.712Z",
   "stage": "preseal video qualification open; NVIDIA archive candidate rejected",
   "protected_main": "9493486ed10f0c7e5b44a8afeac0eed1520af05c",
   "shadow_branch": "shadow/2026-12-23",
-  "shadow_head_observed": "bb020f62fbec6ae94448af1f5a35c9b87171bf7c",
+  "shadow_head_observed": "37414935ae67b62de8fcc4cf0182c68253d96f67",
   "continuation": {
     "path": "shadow-runs/2026-12-23/continuation.json",
     "commit": "bb020f62fbec6ae94448af1f5a35c9b87171bf7c",
@@ -32,7 +32,32 @@
     "review": "PASS with required actions",
     "ran_for_video_and_watchlist": true,
     "drought_days": 19,
-    "lock_status": "unlocked"
+    "lock_status": "unlocked",
+    "guard_start": {
+      "run_at": "2026-12-23T03:08:31.712Z",
+      "exit_code": 0,
+      "script_blob": "54ceeb288c0277115fdd86918873797379e690cf",
+      "active": 64,
+      "drought_days": 19,
+      "lanes": [
+        "industrial inspection and robotics",
+        "scientific instruments"
+      ]
+    },
+    "guard_review": {
+      "run_at": "2026-12-23T03:08:31.712Z",
+      "exit_code": 0,
+      "actions": [
+        "Expand to two unused source families if no qualified new topic",
+        "Find independent native routes for both slots",
+        "Replenish non-news reserves"
+      ],
+      "retire": [
+        "antigravity.google/native-html-video",
+        "youtube.com/watch-pi-roam"
+      ],
+      "lock_status": "unlocked"
+    }
   },
   "blockers": [
     "No independent native video route qualifies either final slot",
@@ -119,8 +144,8 @@
   "cycle": "2026-12-22",
   "edition": "2026-12-23",
   "execution_id": "guard-20261223T030025Z",
-  "heartbeat": "2026-12-23T03:03:48Z",
-  "shadow_sha": "bb020f62fbec6ae94448af1f5a35c9b87171bf7c",
+  "heartbeat": "2026-12-23T03:08:31.712Z",
+  "shadow_sha": "37414935ae67b62de8fcc4cf0182c68253d96f67",
   "completed": {
     "aar.md": {
       "blob": "0557208b8c0bbab19745879ff8c5040fb7ecdfc5",
@@ -178,9 +203,16 @@
   "ownership_status": "Guard released after one bounded action; next owner must recheck lease and exact head.",
   "guard_evidence": {
     "video_recovery_blob": "3b7a95b3610bca9ebb23561207b1f0f11299c05d",
-    "aar_blob": "7ae0be1c8b3121965227dff835cb759669be283b",
+    "aar_blob": "e4b0e639dee727f27fa5ef8e19ec6d4a5b4518c1",
     "continuation_blob": "55db0cd0d9647a9dd2037be7d50392b0355f73b9",
     "preflight": "saved start/review PASS; Guard manual equivalent after executor went offline",
-    "fallback_record": "consolidation/v1/2026-12-23/fallback-guard.json"
+    "fallback_record": "consolidation/v1/2026-12-23/fallback-guard.json",
+    "live_selector": {
+      "blob": "39582eed2f0d629880fc3930e5661bf29b86b864",
+      "edition": "2026-12-22",
+      "sequence": 16,
+      "history": "d9be048653a2bbbc1ff9c85d231ee7b6d8f2cd17",
+      "byte_hashes_match": true
+    }
   }
 }
