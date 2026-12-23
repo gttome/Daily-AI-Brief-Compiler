@@ -5,6 +5,92 @@
 **Edition:** December 16, 2026 · **Production evening:** 2026-12-15 · **Timezone:** America/Chicago
 **Primary public reader:** [Open 2026-12-16 Brief](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/) · **Repository:** [Daily-AI-Brief-Compiler](https://github.com/gttome/Daily-AI-Brief-Compiler)
 
+### December 22 · 11:31 p.m. Central
+
+At 23:31 CST on December 22, the December 16 reader, its six stories and Sources matched the expected public hashes under selector 18. The linked header.css?v=1 returned HTTP 200 and matched the revised #626860 rule (SHA-256 3d96d509959db741fde3789c2116b70cac3b22359a8ee39f648cb6aa740b7e83). Live computed contrast, keyboard and device retests remain open. Two automated rebuilds removed supplemental evidence. The monitor restored it without changing the reader.
+
+### December 22 · 6:15 p.m. Central inspection
+
+**Masthead contrast.** Cloud Chrome at 1363 × 936 on December 22 at 6:20 p.m. Central showed the same three failures on the [December 16 reader](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/), [December 22 reader](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-22/) and [Sources](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/sources/). All three used revision `d9be048653a2bbbc1ff9c85d231ee7b6d8f2cd17`. The two small edition labels on each page measured 3.9544 to 1 and the heading above the title measured 4.4864 to 1. All nine fell below 4.5 to 1 before rounding. Of 862 text elements assessed, 853 met the contrast threshold. The scan excluded 483 more from this calculation. The detailed record lists each page, labels, sizes, colors and method.
+
+[PR #621](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/621) passed [protected validation](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51207522070). The [merged generator](https://github.com/gttome/Daily-AI-Brief-Compiler/commit/9493486ed10f0c7e5b44a8afeac0eed1520af05c) matched the tested file. It reuses the existing tagline color for a calculated 5.0268 to 1. Four isolated date tests passed. The change applies to the generated shared stylesheet starting with the December 23 build. Remeasure all nine labels after the next approved Sites activation. No direct deployment or owner intervention. Broader accessibility remains partial. No new credit for zoom, devices, voice or screen readers.
+
+### December 22 · 4:15 p.m. Central inspection
+
+**Recording failure messages.** In Short and Full, the chapter player could overwrite a load error with “Select Continue to resume.” The published code passed 8 of 12 isolated cases. The proposed handler passed all 12. [PR #620](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/620) preserves the error and directs readers to Commands → Read selected page. [Protected validation](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51185204919) passed. The [merged source](https://github.com/gttome/Daily-AI-Brief-Compiler/commit/fe0505ca9d366093996c3f968331fe59954108f0) matched the tested code. The live pages still use the earlier scripts. No owner intervention or redeployment occurred.
+
+**Recovery tests.** Twelve additional isolated checks passed across the two versions. Failed seeks offered a way to continue, cancelled requests left the next message intact and both companion types offered a retry without recording completion. These Node tests used simulated inputs. Actual offline browser recovery and a live retest of the correction remain open. [Detailed results](combined.json)
+
+### December 22 · 2:20 p.m. Central
+
+**Both end commands passed 40 isolated cases.** I tested “End brief” and “End edition” in Short and Full across ten playback states. Both stopped the simulated player, dismissed prompts and cleared timers. A second command had no effect. The test used the public reader’s command handlers with simulated inputs. Microphone recognition and live voice cleanup remain unverified.
+
+### December 22 · 1:22 p.m. Central
+
+**All six permanent story diagrams opened at 1200 × 630.** The inline and enlarged images used the same approved keys. Enter moved focus to the scrollable image and Escape restored it on all six pages in desktop Chrome.
+
+**All 12 measured button heights fell short of 44 CSS pixels.** Enlarge measured 40.89 and Close measured 35. [PR #619](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/619) sets the minimum for all four viewer controls on future renders. The monitor made this source repair without new owner intervention. [PR validation](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51148439502) and [merged main validation](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51148787656) passed the isolated Chrome test at 320, 390, 768 and 1440 CSS pixels, including keyboard focus and scrolling space. At 2026-12-22T19:27:38.775Z all seven live page hashes still matched the original release. Retest the public controls after an authorized Sites render. The protected publisher rejects stale editions and the historical Pages workflow is retired. Phone widths, 200% zoom and physical device tests remain open. The combined JSON records per-story page hashes, image keys, times and results.
+
+### December 22 · 12:21 p.m. Central
+
+The Flow summary played at both 0.85× and 1.25× in desktop Chrome. The opening used the documented 1× default. A rate change during the opening carried into the summary. End edition stopped at zero.
+
+**All six sampled targets fell below 44 CSS pixels.** Listen, Read along and Help were 36 pixels high. Chapter and Speed were 34. The first story jump was 22. The December 22 reader already has 44-pixel controls for the first five. [PR #618](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/618) adds the minimum to the overview links. [Protected tests](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51135463117) passed at four widths. The historical page and stylesheet still lack the update. Keep the correction open for a protected render and live check. [Measurements and scope](combined.json)
+
+### December 22 download check · 11:25 a.m. Central
+
+**Both public MP3s matched their hashes and catalog lengths.** Short decoded to 513.301 seconds and Full to 949.909 seconds. All four midpoint requests returned the correct bytes. The Flow and n8n summaries matched the four previously heard chapters at their listed positions. The Go and n8n exercise recording matched once per download at 430.165 and 690.859 seconds. This test detects repeated audio and cannot rule out a reworded exercise.
+
+**Two Go preview revisions remain wrong in both versions.** Ten of twelve companion references per version matched the media map. The two exceptions are the same podcast and In Practice files in each version. The sealed edition remains unchanged pending a protected historical correction. [File and timing evidence](combined.json)
+
+### December 22 listening check · 9:26 a.m. Central
+
+**Both agent summaries matched the transcripts in Short and Full.** The Flow chapters ran 33.835 and 48.811 seconds. The n8n chapters ran 27.307 and 42.688 seconds. All four explained the business problem, measure and limitations. Only Full added the visible “Why it matters” section. Neither version read the collapsed explanation.
+
+**The exercise was spoken once in each version.** Short ran 20.800 seconds and Full ran 28.629 seconds. Both paired the Go review story with the n8n ledger. The heading repeats before the book invitation. All six public file hashes matched, with decoded times within 0.001 seconds of the catalog. [File and listening evidence](combined.json) covers these six checks. The historical presentation, playback and accessibility issues remain open.
+
+### December 22 playback check · 8:23 a.m. Central
+
+**Short and Full played all ten Top 10 ranks in order.** Desktop Chrome advanced through all 18 between-rank transitions without requiring an answer. All 20 file identities and measured lengths matched the published audio catalog. The player offered the editorial takeaway after rank ten. End edition returned to zero. The [per-rank evidence](combined.json) resolves the earlier separate rank-three sample. Mobile, voice and historical reader corrections remain open.
+
+### December 22 playback check · 7:25 a.m. Central
+
+**All 24 companion tracks and reading-length combinations reached their natural endings.** The final Full browser-agent podcast measured 597.208 seconds against a 9:57 preview. After reload, Resume restored the correct story and offered In Practice and Next. Next played the first video chapter and End edition reset playback to zero. These tests cover endings. The separate n8n automatic transition still fails.
+
+Pause held the audio at 97.426 seconds while the status said it was playing. The progress bar called the podcast a source article. Both errors reproduced on December 22. [PR #617](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/617) passed [validation](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51069306991) and merged. Both public pages still require a protected update and retest. The two external episode durations, Go metadata, touch targets, phone layout, zoom and voice checks remain open. [Itemized evidence](combined.json)
+
+### December 22 playback check · 6:32 a.m. Central
+
+**23 of 24** companion endings verified without seeking. Both Go podcast modes measured 583.33 seconds against 9:43. Each restored In Practice and Next after reload, advanced to the correct browser-agent narration and stopped at zero on End edition. The browser-agent Full podcast still needs a natural ending. The separate n8n transition, Go metadata, progress label, touch targets and device checks remain open. [Itemized results](combined.json)
+
+### December 22 playback check · 5:28 a.m. Central
+
+**21 of 24** companion endings verified without seeking. The openpilot podcast measured 602.20 seconds against a 10:02 preview. Both lengths remembered completion after reload and played the correct Lyria narration on Next. Both stopped at zero. The Go podcasts and browser-agent Full podcast remain.
+
+All 22 publisher searches matched the expanded Top 10 list on desktop. Status and role counts matched. UCL, CGIAR and OSWorld opened successfully in Chrome after earlier HTTP limitations. Phone verification remains open. The historical reader still waits after both choices because it calls the menu even when there are no choices left. The current reader has a different handler. A protected Sites correction for December 16 is still needed. [Detailed timings and remaining checks](combined.json)
+
+### December 22 playback check · 4:31 a.m. Central
+
+**19 of 24** companion endings verified without seeking. Five podcast tests remain. Lyria measured 560.848 seconds against the 9:21 preview in both modes. Resume restored In Practice and Next at 2× after reload. Next at 1× played Go in the selected mode. End edition stopped both tests. The separate n8n, Go metadata and target size issues remain open. [Detailed timings and remaining checks](combined.json)
+
+### December 22 playback check · 3:32 a.m. Central
+
+**17 of 24** companion endings verified without seeking. Seven podcast tests remain. Flow measured 545.044 seconds against a 9:05 preview in Short and Full. Keyboard Resume after reload restored In Practice and Next at 2×. Next played the correct n8n narration in each mode. End edition stopped both tests. This checks entry into n8n. Its separate automatic advance issue after both companions remains open. [Detailed timings and remaining checks](combined.json)
+
+### December 22 playback check · 2:27 a.m. Central
+
+**15 of 24** companion endings verified without seeking. Nine podcast tests remain. The Flow Short practice exercise measured 135.263 seconds against 2:15. After reload the reader offered Podcast and Next, preserving completion. The sixth story’s Short podcast measured 597.208 seconds against a 9:57 preview. After reload, Resume kept the completed podcast out of the menu. Next played the correct video chapter and End edition stopped it. All six Podcast and six In Practice buttons measured 128 × 44 CSS pixels in desktop Chrome. [Detailed timings and open issues](combined.json)
+
+### December 22 playback check · 1:26 a.m. Central
+
+**13 of 24** companion endings have now been verified without seeking. Eleven remain untested. The n8n Short podcast finished and the reader remembered it after reload. After In Practice finished, the reader waited for **Next**, just as it did in Full. Pressing Next started the transition. The [merged fix](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/603) is absent from the December 16 script. The publisher blocks activating an older edition over the current one. A protected correction to the dated reader and a live retest in both modes remain open. [Track timings and evidence](combined.json)
+
+### December 21 follow-up on the December 16 Sources directory
+
+In [Sources](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/sources/) all **22 of 22** new publishers now have a verified desktop new-tab test. The final 15 kept all 68 entries open. Seven previously inaccessible destinations loaded in Chrome. The [combined evidence](combined.json) preserves prior HTTP errors and individual destinations. The December 15 scan remains unchanged. Mobile verification, remaining companion tests and historical corrections are still open.
+
+The December 22 release retained the December 16 page byte for byte. The directory changed asset versions and the current Top 10 link. Eleven dated observations recovered after report regeneration include 12 of 24 natural audio endings verified, 12 untested. The n8n transition, Go metadata, ten undersized controls and mobile checks remain open. No historical activation or repeat notice.
+
 > **IMPORTANT — VERIFIED PRODUCTION RESULT**
 > **Executive release result: PARTIAL.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **NOT_OBSERVED**. Compiler public status: **VERIFIED**. Image release: **RELEASED_VERIFIED**. Direct 24-context visual quality: **24/24 PASS**. Autonomous completion: **UNPROVEN**. Missing evidence must not be promoted to a success claim.
 
