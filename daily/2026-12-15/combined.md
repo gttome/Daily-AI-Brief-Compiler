@@ -1447,3 +1447,23 @@ December 15 records show 22 attempts, 5 blocked, 12 without new items, 4 rejecte
 | [Matthew Berman — YouTube](https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA) | Videos | background, attention when explicitly measured | 200 |
 
 17 destinations returned the expected pages. Four returned 403 and one returned 503. These are access limits. The 1363 × 936 session did not establish phone, zoom, assistive technology or real-device coverage. Historical player and media issues remain open. Added editorial time is unknown.
+
+## December 23 follow-up on feeds and source links
+
+Checked from 14:15 CST through 20:23:52 UTC on Sites revision `294d3756eb79879f730e26af38a755a734fe07c1`, sequence 18. Original history was `c16efd90bb2736e1d611d46812f4b7d460ed3865`.
+
+[The RSS destination](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/?dab_source=rss) opened December 16 with six distinct permanent story links in desktop Chrome at 1363 × 936. The earlier shell denial remains recorded. All 119 original RSS links survived. The live RSS has 126 unique editions. [Atom](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/feed.xml), [JSON Feed](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/feed.json) and the [archive index](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/data/archive-index.json) agree on all 1,160 IDs, dates and destinations, including all 1,080 earlier entries across 118 dates and ten December 16 items.
+
+The [reader generator](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/78408c12f9b42e059fd0471617a51e31e893e1e9/vendor/production-reader/snapshot/_generator/lib/reader.mjs#L266-L301) sets a fixed 18:00 UTC item time. The [history builder](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/78408c12f9b42e059fd0471617a51e31e893e1e9/scripts/rebuild-history-discovery.mjs#L90-L146) uses midnight UTC in Atom and omits JSON publication time when reconstructing entries. All ten December 16 items now follow that convention. Use activation receipts for release times. Feature 34 remains partial for clock accuracy.
+
+### Five [Sources](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/sources/) destinations rechecked
+
+| Publisher | Public web result | Direct HTTP |
+|---|---|---:|
+| [The Alan Turing Institute — News](https://www.turing.ac.uk/news) | Institute news page | 403 |
+| [QuantumBlack, AI by McKinsey — Insights](https://www.mckinsey.com/capabilities/quantumblack/our-insights) | AI insights by QuantumBlack | 503 |
+| [Machine Learning Mastery](https://machinelearningmastery.com/blog/) | Machine Learning Mastery blog | 403 |
+| [MarkTechPost](https://www.marktechpost.com/) | MarkTechPost news hub | 403 |
+| [Axios AI+](https://www.axios.com/newsletters/axios-ai-plus) | Axios AI+ newsletter for December 23 | 403 |
+
+Publisher identity is confirmed for 22/22 using the 17 prior direct successes and these five separate web checks. Direct access remains 17 passed, 5 blocked, 0 failed, 0 untested. The December 15 scan and topic contributions are unchanged. No production changes, new intervention or device coverage. Editorial minutes remain unknown. The December 16 closeout remains open.
