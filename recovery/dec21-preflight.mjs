@@ -44,16 +44,20 @@ function parseFeed(xml,family){
  for(const part of xml.split(/<item(?:\s[^>]*)?>/i).slice(1,31)){
   const body=part.split('</item>')[0];
   const tag=k=>(body.split('<'+k+'>')[1]||'').split('</'+k+'>')[0].replace(/^<!\[CDATA\[|\]\]>$/g,'').trim();
-  const ts=Date.parse(tag('pubDate'));
+  const ts=Date.parse(tag('pubDate').replace(/<!\[CDATA\[|\]\]>/g,''));
   if(!Number.isFinite(ts))continue;
-  const source_url=tag('link'),title=tag('title').slice(0,250);
+  const source_url=tag('link'),title=tag('title').replaceAll('&apos;',"'").replaceAll('&amp;','&').slice(0,250);
   const urls=[...body.matchAll(/https:\/\/[^\s"'<>\\?#]+\.mp4(?=["'<\s?])/gi)].map(m=>m[0]);
   if(family==='NVIDIA' && /\/uploads\/\d{4}\/\d{2}\//.test(body)){
    // Old uploads on updated articles require independent original dating.
    for(let i=urls.length-1;i>=0;i--)if(urls[i].includes('/uploads/')&&!urls[i].includes('/uploads/'+new Date(ts).toISOString().slice(0,7).replace('-','/')+'/'))urls.splice(i,1);
   }
+  if(family==='Nerra Network'){
+   const episode=body.match(/\/models_agents_beginners\/(MAB_Ep\d+_\d{8})\.mp3/);
+   if(episode)urls.push('https://audio.nerranetwork.com/video/models_agents_beginners/'+episode[1]+'.mp4');
+  }
   if(!urls.length&&['OpenAI','Nerra Network'].includes(family))urls.push(source_url);
-  for(const url of new Set(urls))result.push({family,title,url,source_url,original_date:new Date(ts).toISOString().slice(0,10),basis:'feed date only'});
+  for(const url of new Set(urls))result.push({family,title,url,source_url,original_date:new Date(ts).toISOString().slice(0,10),basis:family==='Nerra Network'?'Episode ID inferred from audio. Verify public video, transcript and date.':'feed date only'});
  }
  return result;
 }
