@@ -1,3 +1,74 @@
+## December 17 final release and outstanding checks
+
+[Live edition](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-17/) · [Final selector](https://github.com/gttome/Daily-AI-Brief-Compiler/commit/e0d5b9a127e83c8d15079ffab8dd3e1fd0b8ca57) · [Detailed checks](combined.json) · [Original evidence](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/064505ab77df250dea23726ad178db538e133a35/daily/2026-12-16/combined.json)
+
+The final selector points to `ec555cef6e34b0171f7beaaf17ccd18d3c8c9201`. The December 23 reporting repair restores the historical results omitted during regeneration. The release was verified. Some reader checks remain open. The earlier stage labels in the generated report below describe the automated checks available at collection time.
+
+### Feature outcomes
+
+| # | Feature | Result |
+|---|---|---|
+| 1 | Six articles | pass |
+| 2 | Technical AI Engineering | pass |
+| 3 | Applied AI | pass |
+| 4 | Agents for nontechnical users | pass |
+| 5 | Agent Skills | pass |
+| 6 | Premium illustrations | pass |
+| 7 | Zoom and previews | partial |
+| 8 | Top 10 | pass |
+| 9 | Videos | pass |
+| 10 | Podcast recommendations | pass |
+| 11 | Emerging Watchlist | pass |
+| 12 | Continue Learning | partial |
+| 13 | Sources | partial |
+| 14 | Takeaways and navigation | partial |
+| 15 | Home and latest | pass |
+| 16 | Full and short narration | pass |
+| 17 | Read the Article | partial |
+| 18 | Encrypted audio | blocked |
+| 19 | Article podcasts | pass |
+| 20 | In Practice | pass |
+| 21 | Choice menus | pass |
+| 22 | Voice answers | blocked |
+| 23 | Stop and Continue | pass |
+| 24 | Next and transitions | pass |
+| 25 | Article and Page | partial |
+| 26 | End Brief and End edition | partial |
+| 27 | Speed and chapter menu | pass |
+| 28 | Read Along | partial |
+| 29 | Streaming and seeking | pass |
+| 30 | Resume and preferences | pass |
+| 31 | Help and setup | partial |
+| 32 | Permanent URLs | partial |
+| 33 | Archive search | pass |
+| 34 | Feeds | partial |
+| 35 | Social sharing | partial |
+| 36 | Calendar | pass |
+| 37 | Ratings and comments | unverified |
+| 38 | Subscription | unverified |
+| 39 | Watchlist feedback | unverified |
+| 40 | Analytics | unverified |
+| 41 | Responsive layouts | partial |
+| 42 | Accessibility | partial |
+| 43 | Browser recovery | unverified |
+| 44 | Historical readers | partial |
+| 45 | Automation and rollback | partial |
+
+### Ten ranked improvements
+
+1. Make compiler checkpoint resume deterministic
+2. Persist exact staged image handoff immediately
+3. Require public selector convergence
+4. Make combined AAR regeneration revision-aware Preserve actual feed publication receipt times separately from editorial dates; do not rebuild timestamps from defaults.
+5. Finish private archive before healthy exit
+6. Improve zero-cost browser availability
+7. Reconcile actual R2 quota
+8. Verify all voice/reader interactions
+9. Improve dated research precision
+10. Record usage and autonomous trial coverage accurately Clearly distinguish share-menu initiations from completed shares and exclude internal verification traffic.
+
+---
+
 **🟨 RELEASE PARTIAL**
 **TOP 10 PARTIAL** · **🟨 COMPILER UNVERIFIED** · **🟦 IMAGES 6/6 RELEASED** · **🟪 VISUAL QA 24/24 PASS**
 
