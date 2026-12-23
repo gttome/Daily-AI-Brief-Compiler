@@ -2,9 +2,9 @@
   "schema_version": "production-checkpoint-v1",
   "edition_date": "2026-12-23",
   "role": "Owner-directed recovery",
-  "saved_at": "2026-12-23T05:02:33.264Z",
-  "stage": "Reader staged and existing native worker dispatched inline",
-  "protected_main": "9493486ed10f0c7e5b44a8afeac0eed1520af05c",
+  "saved_at": "2026-12-23T05:31:21.104Z",
+  "stage": "PUBLISHED_COMPLETE",
+  "protected_main": "48fe4a3b267687cb7d4787316a02346c88b361ee",
   "shadow_branch": "shadow/2026-12-23",
   "shadow_head_observed": "24a2a28b4cd3ecce2ed874ba80af3172849e6c92",
   "continuation": {
@@ -13,11 +13,13 @@
     "saved_at": "2026-12-23T04:39:10.452Z"
   },
   "live": {
-    "edition_date": "2026-12-22",
-    "sequence": 16,
-    "revision": "d9be048653a2bbbc1ff9c85d231ee7b6d8f2cd17",
-    "index_sha256": "6509881ae648bd661da8f7ccf6bdb5ac8ea76eda31d1ae365d2c39d70079f5c0",
-    "media_digest": "437897d5b15b2df639cb0db89dacfcd8cb5dd45d2e457d172ba36d67a4613c8e"
+    "edition_date": "2026-12-23",
+    "sequence": 18,
+    "revision": "294d3756eb79879f730e26af38a755a734fe07c1",
+    "index_sha256": "e08d3d76f2e786ace0591208c8a811053d12a84ac8a00570dc9596a03b481c47",
+    "media_digest": "5bb75c3e65459398bd17bac80310d7cfc92eaed83bfdbfaf378060dc074b1d8d",
+    "status": "FINAL_BYTES_VERIFIED",
+    "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-23/"
   },
   "ranking": {
     "source_blob": "a0baf38f5af81ac87a7c6f07c4147b58b2625235",
@@ -68,9 +70,9 @@
   },
   "blockers": [],
   "next_actions": [
-    "Native worker executing inline. No duplicate dispatch."
+    "Monitor private archive separately. Public release complete. Do not redispatch."
   ],
-  "reader_impact": "none; current Dec. 22 live edition remains intact",
+  "reader_impact": "December 23 published and verified",
   "watchlist": {
     "prior_final": {
       "new": 0,
@@ -148,8 +150,8 @@
   "cycle": "2026-12-22",
   "edition": "2026-12-23",
   "execution_id": "recovery_1798000770746",
-  "heartbeat": "2026-12-23T05:02:33.264Z",
-  "shadow_sha": "17e055d7df1811e4a69df92143cb5d9c1c11a86d",
+  "heartbeat": "2026-12-23T05:31:21.104Z",
+  "shadow_sha": "24a2a28b4cd3ecce2ed874ba80af3172849e6c92",
   "completed": {
     "aar.md": {
       "blob": "a45098c3f8b6aa4233049af8cc8b05d77ee94bfa",
@@ -236,8 +238,8 @@
       "sha256": "e61263f63d5b150d153284dc4005a9bc8f3eab427f3140367639fbb8b63fe43c"
     }
   },
-  "pending_stage": "EDITORIAL_COMPLETION",
-  "next_action": "Start with draft-bundle.json and the 12 checked companion scripts. Reconcile Watchlist against Dec 22 and attach the approved changes. Complete publisher URL, 30-day event, original rights and source-sweep checks, media host and timing checks, trend dispositions and preseal validation on the actual draft. Preserve the verified request, check lock before 07:18:15.657Z or refresh evidence. Bind the final index and seal only after checks. Dispatch the existing image worker only after staging.",
+  "pending_stage": null,
+  "next_action": "Monitor private archive separately. Public release complete. Do not redispatch.",
   "attempt": 1,
   "ownership_status": "Read current production lease and active workers before resuming.",
   "guard_evidence": {
@@ -274,20 +276,16 @@
     }
   },
   "image_automation": {
-    "observed_at": "2026-12-23T03:11:25.689Z",
-    "is_enabled": true,
-    "schedule_status": "active",
-    "last_run": {
-      "status": "completed",
-      "completed_at": "2026-12-22T14:45:35.459128Z"
-    },
-    "edition_job": "absent; no sealed bundle or six-image handoff",
-    "repair_performed": false,
-    "status": "WAITING_FOR_READER"
+    "observed_at": "2026-12-23T05:31:17.250Z",
+    "edition_job": "RELEASED_VERIFIED",
+    "status": "RELEASED_VERIFIED",
+    "latest_worker_state": "PUBLISHED_COMPLETE",
+    "workflow_id": 51254562085,
+    "release": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/image-jobs/2026-12-23/release.json"
   },
   "player_review": "recovery/2026-12-23-player-review.json",
   "preseal_request_commit": "6a401c55b3ebd978c79f6813a23ba825e131b06b",
-  "workflow_id": 51249475766,
+  "workflow_id": 51254562085,
   "seal": "7d76cfbfd3e15d2e44a9d0fefc9d686c594f0a36",
   "bundle_sha256": "544114fb7dfa3825e01ee57d9280aa38f7a726cd5bbb67faa06ca126429f2e20",
   "measured_practice_seconds": [
@@ -297,5 +295,7 @@
     145.109,
     137.024,
     132.16
-  ]
+  ],
+  "status": "RELEASED_VERIFIED",
+  "final_aar": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/dcbca6237be574e357fed3ef07549089152fd219/external-image-packages/2026-12-23/reviews/after-action.md"
 }
