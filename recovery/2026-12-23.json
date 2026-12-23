@@ -2,11 +2,11 @@
   "schema_version": "daily-brief-recovery-v1",
   "edition_date": "2026-12-23",
   "cycle_date": "2026-12-22",
-  "observed_at": "2026-12-23T02:29:58.823Z",
+  "observed_at": "2026-12-23T03:03:48Z",
   "status": "OPEN",
   "stage": "PRESEAL_VIDEO_POOL",
   "source_branch": "shadow/2026-12-23",
-  "source_head": "8737e0b3cf648bf7aecea03ac4b78eb2f34ae86b",
+  "source_head": "bb020f62fbec6ae94448af1f5a35c9b87171bf7c",
   "live_reader": {
     "edition_date": "2026-12-22",
     "sequence": 16,
@@ -19,7 +19,7 @@
   "blocker": {
     "code": "PRESEAL_VIDEO_POOL",
     "first_actionable_error": "Two zero-advance routes retired. Neither final slot nor two independent non-news reserves qualified. No protected request yet.",
-    "attempted_repairs": "Resumed existing checkpoint. Inspected 91 sources and 45 listings. Reviewed four transcripts and direct playback samples. No full browser verification. Do not carry over a prior signature.",
+    "attempted_repairs": "Resumed existing checkpoint. Inspected 91 sources and 45 listings. Reviewed four transcripts and direct playback samples. No full browser verification. Do not carry over a prior signature. Guard validated the saved NVIDIA Zero to Alpamayo route and rejected it because the same official page, section and direct MP4 were already public on November 19; no archive/freshness qualification. The connected browser was unavailable, so no playback credit was inferred.",
     "workflow_id": null,
     "attempt": null
   },
@@ -48,7 +48,7 @@
       "signed_out_playback_credit": 0
     }
   },
-  "intervention": "Monitor resumed after primary handoff. Retained ranking, all 30 searches and Watchlist evidence. Added ten dated article lead checks with METR source distinction. No duplicate dispatch or new owner intervention observed.",
+  "intervention": "Monitor resumed after primary handoff. Retained ranking, all 30 searches and Watchlist evidence. Added ten dated article lead checks with METR source distinction. No duplicate dispatch or new owner intervention observed. Recovery Guard claimed the expired idle lease, performed one bounded publisher-native archive validation, saved the AAR and continuation, and did not dispatch, retry an old job, or activate.",
   "pending_actions": [
     "No independent native video route qualifies either final slot",
     "Two qualified non-news reserves from distinct families are missing",
@@ -56,10 +56,18 @@
     "No sealed editorial bundle",
     "No six-image handoff; activation prohibited"
   ],
-  "next_action": "Use new independent publisher players, obtain complete content and advancing playback evidence for six reviews, three protected request candidates and an additional non-news reserve. Do not repeat the roster or failed player routes.",
+  "next_action": "Use a new independent publisher-native player; do not repeat the two retired routes or the rejected NVIDIA archive item. Obtain complete AV and protected signed-out playback before any selection.",
   "aar_requirements": {
     "compiler": "shadow-runs/2026-12-23/aar.md",
     "verification_pending": true
   },
-  "owner_prompt_required": false
+  "owner_prompt_required": false,
+  "guard_fallback": {
+    "at": "2026-12-23T03:03:48Z",
+    "action": "bounded publisher-native archive/freshness validation",
+    "outcome": "CANDIDATE_REJECTED_ARCHIVE_REPEAT",
+    "evidence": "shadow-runs/2026-12-23/editorial/video-recovery.json",
+    "preflight": "saved start/review PASS; Guard manual equivalent after executor offline",
+    "reader_impact": "none"
+  }
 }
