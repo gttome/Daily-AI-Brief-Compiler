@@ -2,54 +2,8 @@
   "schema_version": "daily-brief-image-worker-recovery-v1",
   "edition_date": "2026-12-23",
   "cycle_date": "2026-12-22",
-  "status": "WAITING_FOR_READER",
-  "stage": "IMMUTABLE_IMAGE_HANDOFF_ABSENT",
-  "observed_at": "2026-12-23T03:19:32Z",
   "role": "image_only_staged",
   "task_id": "6ad6310597b0819096a8d0f1b46bffc9",
-  "protected_main_sha": "9493486ed10f0c7e5b44a8afeac0eed1520af05c",
-  "history_sha": "db0589e4423b78b03efd7232d407d0f836b8d558",
-  "image_index_blob_sha": "8d9c2ef5ab016a302ca2092e8cdda8cd1e81f9c8",
-  "observations": {
-    "target_index_entry": null,
-    "target_job": "404_NOT_FOUND",
-    "latest_index_edition": "2026-12-22",
-    "latest_index_status": "RELEASED_VERIFIED",
-    "shadow_head_observed": "d47dff45305d7b0e7f967de630cc241478371fb1",
-    "production_owner": "video_repair_1797995552262",
-    "production_lease_until": "2026-12-23T03:34:17.189Z",
-    "production_lease_blob": "578fd1bedb239f6b3018b3b9306a217b05cb9849",
-    "writer_progress": "Shadow head advanced and production lease renewed during inspection; do not compete.",
-    "latest_workflows": [
-      {
-        "id": 51236161343,
-        "name": "bundle-ready-signal",
-        "status": "completed",
-        "conclusion": "success",
-        "updated_at": "2026-12-23T03:18:20Z"
-      }
-    ]
-  },
-  "live_reader": {
-    "edition_date": "2026-12-22",
-    "revision": "d9be048653a2bbbc1ff9c85d231ee7b6d8f2cd17",
-    "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-22/",
-    "index_sha256": "6509881ae648bd661da8f7ccf6bdb5ac8ea76eda31d1ae365d2c39d70079f5c0",
-    "media_sha256": "437897d5b15b2df639cb0db89dacfcd8cb5dd45d2e457d172ba36d67a4613c8e",
-    "dated_sha256": "9b5459b801fa912b4b2bb4db4996ed9a7e42248c954cd36ac551b8e5ce6b2dcf",
-    "http_status": 200,
-    "selector_and_actual_bytes_match": true
-  },
-  "actions": {
-    "native_worker_lease_claimed": false,
-    "native_calls": 0,
-    "r2_uploads": 0,
-    "production_dispatches": 0,
-    "accepted_assets_changed": false,
-    "private_drive_writes": 0
-  },
-  "blocker": "No immutable December 23 six-story image job or index entry at pinned staged history. Upstream production writer is active.",
-  "next_action": "At the existing Monitor/recovery checkpoint, independently verify READER_STAGED, history, exact job/index and sealed six IDs. When eligible with no active image owner, dispatch the existing image task once per staged revision under the production lease. Image worker resumes saved progress under its native fenced lease; use seven exact reviewed PNGs through grant/upload/hydrate and SHA-256 readback only.",
   "owner_prompt_required": false,
   "instruction_evidence": [
     "docs/automation/DEC17.md",
@@ -58,12 +12,102 @@
     "docs/automation/current/IMAGES.md",
     "continuity/objects.py"
   ],
-  "aar_handoff": {
-    "outcome": "WAITING_FOR_READER",
-    "usage": null,
-    "usage_status": "UNKNOWN",
-    "image_wait_reason": "Upstream immutable reader handoff absent; another active production writer",
-    "live_pixel_review": "NOT_PERFORMED_NO_NEW_IMAGES"
+  "observed_at": "2026-12-23T05:31:17.250Z",
+  "status": "RELEASED_VERIFIED",
+  "stage": "PUBLISHED_COMPLETE",
+  "source_head": "24a2a28b4cd3ecce2ed874ba80af3172849e6c92",
+  "live_reader": {
+    "edition_date": "2026-12-23",
+    "sequence": 18,
+    "revision": "294d3756eb79879f730e26af38a755a734fe07c1",
+    "index_sha256": "e08d3d76f2e786ace0591208c8a811053d12a84ac8a00570dc9596a03b481c47",
+    "media_digest": "5bb75c3e65459398bd17bac80310d7cfc92eaed83bfdbfaf378060dc074b1d8d",
+    "status": "FINAL_BYTES_VERIFIED",
+    "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-23/"
   },
-  "scope_note": "Delayed-image recovery record only. No compiler, selector, sealed content, image package or existing release changed."
+  "blocker": null,
+  "next_action": "Monitor private archive separately. Public release complete. Do not redispatch.",
+  "image_automation": {
+    "observed_at": "2026-12-23T05:31:17.250Z",
+    "edition_job": "RELEASED_VERIFIED",
+    "status": "RELEASED_VERIFIED",
+    "latest_worker_state": "PUBLISHED_COMPLETE",
+    "workflow_id": 51254562085,
+    "release": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/image-jobs/2026-12-23/release.json"
+  },
+  "final_aar": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/dcbca6237be574e357fed3ef07549089152fd219/external-image-packages/2026-12-23/reviews/after-action.md",
+  "previous_observation": {
+    "observations": {
+      "target_index_entry": null,
+      "target_job": "404_NOT_FOUND",
+      "latest_index_edition": "2026-12-22",
+      "latest_index_status": "RELEASED_VERIFIED",
+      "shadow_head_observed": "d47dff45305d7b0e7f967de630cc241478371fb1",
+      "production_owner": "video_repair_1797995552262",
+      "production_lease_until": "2026-12-23T03:34:17.189Z",
+      "production_lease_blob": "578fd1bedb239f6b3018b3b9306a217b05cb9849",
+      "writer_progress": "Shadow head advanced and production lease renewed during inspection; do not compete.",
+      "latest_workflows": [
+        {
+          "id": 51236161343,
+          "name": "bundle-ready-signal",
+          "status": "completed",
+          "conclusion": "success",
+          "updated_at": "2026-12-23T03:18:20Z"
+        }
+      ]
+    },
+    "actions": {
+      "native_worker_lease_claimed": false,
+      "native_calls": 0,
+      "r2_uploads": 0,
+      "production_dispatches": 0,
+      "accepted_assets_changed": false,
+      "private_drive_writes": 0
+    },
+    "aar_handoff": {
+      "outcome": "WAITING_FOR_READER",
+      "usage": null,
+      "usage_status": "UNKNOWN",
+      "image_wait_reason": "Upstream immutable reader handoff absent; another active production writer",
+      "live_pixel_review": "NOT_PERFORMED_NO_NEW_IMAGES"
+    },
+    "scope_note": "Delayed-image recovery record only. No compiler, selector, sealed content, image package or existing release changed.",
+    "image_index_blob_sha": "8d9c2ef5ab016a302ca2092e8cdda8cd1e81f9c8",
+    "protected_main_sha": "9493486ed10f0c7e5b44a8afeac0eed1520af05c",
+    "history_sha": "db0589e4423b78b03efd7232d407d0f836b8d558",
+    "status": "WAITING_FOR_READER",
+    "stage": "IMMUTABLE_IMAGE_HANDOFF_ABSENT",
+    "observed_at": "2026-12-23T03:19:32Z",
+    "live_reader": {
+      "edition_date": "2026-12-22",
+      "revision": "d9be048653a2bbbc1ff9c85d231ee7b6d8f2cd17",
+      "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-22/",
+      "index_sha256": "6509881ae648bd661da8f7ccf6bdb5ac8ea76eda31d1ae365d2c39d70079f5c0",
+      "media_sha256": "437897d5b15b2df639cb0db89dacfcd8cb5dd45d2e457d172ba36d67a4613c8e",
+      "dated_sha256": "9b5459b801fa912b4b2bb4db4996ed9a7e42248c954cd36ac551b8e5ce6b2dcf",
+      "http_status": 200,
+      "selector_and_actual_bytes_match": true
+    },
+    "blocker": "No immutable December 23 six-story image job or index entry at pinned staged history. Upstream production writer is active.",
+    "next_action": "At the existing Monitor/recovery checkpoint, independently verify READER_STAGED, history, exact job/index and sealed six IDs. When eligible with no active image owner, dispatch the existing image task once per staged revision under the production lease. Image worker resumes saved progress under its native fenced lease; use seven exact reviewed PNGs through grant/upload/hydrate and SHA-256 readback only."
+  },
+  "history_sha": "294d3756eb79879f730e26af38a755a734fe07c1",
+  "protected_main_sha": "48fe4a3b267687cb7d4787316a02346c88b361ee",
+  "actions": {
+    "native_calls": 9,
+    "accepted_images": 6,
+    "private_drive_writes": 0
+  },
+  "aar_handoff": {
+    "outcome": "RELEASED_VERIFIED",
+    "live_pixel_review": "PASS",
+    "usage_status": "UNKNOWN"
+  },
+  "observations": {
+    "target_job": "RELEASED_VERIFIED",
+    "latest_index_edition": "2026-12-23",
+    "latest_index_status": "RELEASED_VERIFIED"
+  },
+  "scope_note": "Owner-directed inline recovery after scheduled wait. Original observation preserved."
 }
