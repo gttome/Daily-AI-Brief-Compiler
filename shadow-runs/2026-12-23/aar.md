@@ -136,3 +136,11 @@ The exact pinned history bytes were read and SHA-256 recomputed:
 
 No December 23 activation occurred.
 
+### Guard preflight execution addendum
+
+The executor recovered before closeout. The Guard then ran the pinned `dec21-preflight.mjs` source at blob `54ceeb288c0277115fdd86918873797379e690cf` twice against the live December 22 Watchlist: start mode and current-review mode. Both exited 0 at 2026-12-22 21:08 CT.
+
+Start output confirmed 64 active topics, last new detection 2026-12-03, 19 drought days, the industrial inspection/robotics and scientific-instruments lanes, and the required outside-family expansion. It also emitted an unverified six-family discovery queue; no lead received review or playback credit.
+
+Review output retained the two retired routes and required both independent native final routes plus two independent non-news reserves. Selection remains unlocked.
+
