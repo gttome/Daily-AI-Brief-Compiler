@@ -1,12 +1,12 @@
 {
   "schema_version": "production-checkpoint-v1",
   "edition_date": "2026-12-23",
-  "role": "Recovery Guard",
-  "saved_at": "2026-12-23T03:19:44.554Z",
-  "stage": "Protected PASS 3/3 and exact Top 10 research 30/30. Editorial production remains open.",
+  "role": "Monitor",
+  "saved_at": "2026-12-23T03:24:28.414Z",
+  "stage": "verified protected receipt and 25 index reviews",
   "protected_main": "9493486ed10f0c7e5b44a8afeac0eed1520af05c",
   "shadow_branch": "shadow/2026-12-23",
-  "shadow_head_observed": "ecb2f2404568d68d490b375e28e2e5e61c1c7754",
+  "shadow_head_observed": "ff906f1ec4a59394eeab358f6d640dc033eb9133",
   "continuation": {
     "path": "shadow-runs/2026-12-23/continuation.json",
     "commit": "bb020f62fbec6ae94448af1f5a35c9b87171bf7c",
@@ -57,19 +57,21 @@
         "youtube.com/watch-pi-roam"
       ],
       "lock_status": "unlocked"
+    },
+    "monitor": {
+      "policy": "bcb5191f2916a9607c271ec3ea9dd706cc39dfc7",
+      "script": "feaf0c930d3147c2969e2334c2c9701ab2653d57",
+      "assertions": 11,
+      "action": "CONTINUE_EDITORIAL",
+      "queue_length": 0
     }
   },
   "blockers": [
-    "No independent native video route qualifies either final slot",
-    "Two qualified non-news reserves from distinct families are missing",
-    "No protected playback receipt",
     "No sealed editorial bundle",
-    "No six-image handoff; activation prohibited"
+    "No staged six-image handoff"
   ],
   "next_actions": [
-    "Use new independent publisher players, obtain complete content and advancing playback evidence for six reviews, three protected request candidates and an additional non-news reserve. Do not repeat the roster or failed player routes.",
-    "Verify dates, novelty, sources, Watchlist identity, rights and four distinct media events before lock",
-    "Obtain protected receipts before seal. Activate only with six approved images."
+    "Complete source qualification and novelty review, two podcast transcript and audio checks, six stories, Watchlist and companion handoffs. Use exact protected video request and verify against final bundle before lock by 07:18:15.657Z, refresh if expired. Dispatch only on verified staged job."
   ],
   "reader_impact": "none; current Dec. 22 live edition remains intact",
   "watchlist": {
@@ -92,9 +94,9 @@
       "antigravity.google/native-html-video",
       "youtube.com/watch-pi-roam"
     ],
-    "qualified_finals": 0,
-    "qualified_reserves": 0,
-    "protected_receipt": "missing",
+    "qualified_finals": 2,
+    "qualified_reserves": 1,
+    "protected_receipt": "PASS",
     "signed_duration_mutations": 0,
     "full_file_decodes": 4,
     "decoded_publisher_families": 2,
@@ -118,7 +120,12 @@
       "original_publication": "2026-11-19 or earlier on the same official publisher page",
       "browser": "unavailable",
       "signed_out_playback_credit": 0
-    }
+    },
+    "archive": "CLEAR",
+    "checked_at": "2026-12-23T03:18:15.657Z",
+    "deadline_utc": "2026-12-23T07:18:15.657Z",
+    "receipt_commit": "d47dff45305d7b0e7f967de630cc241478371fb1",
+    "reserve_type": "news, check rotation before any substitution"
   },
   "trend_search_coverage": {
     "total": 30,
@@ -143,41 +150,45 @@
   },
   "cycle": "2026-12-22",
   "edition": "2026-12-23",
-  "execution_id": "video_repair_1797995552262",
-  "heartbeat": "2026-12-23T03:11:25.689Z",
-  "shadow_sha": "05ce27ed62f310bfa4bea48b57907186e96dae93",
+  "execution_id": "monitor-20261223T031503Z",
+  "heartbeat": "2026-12-23T03:24:28.414Z",
+  "shadow_sha": "ff906f1ec4a59394eeab358f6d640dc033eb9133",
   "completed": {
-    "aar.md": {
-      "blob": "0557208b8c0bbab19745879ff8c5040fb7ecdfc5",
-      "sha256": "748c6ec15ad04435461ad1970df81906bed707161fcf55b34dc5d6517270d589"
+    "editorial/dec21-preflight-start.json": {
+      "blob": "6fdff3baf89265ebe9edd5d5f4c5230cf0ec429c",
+      "sha256": "bacfb7ee81c8b55fb7cdd49c9cd817e5e3cc0d6627a591bc7bbddfb338ee4355"
     },
     "continuation.json": {
-      "blob": "e6023da0790b989eda1907cdf8b5bdd92201c8df",
-      "sha256": "d8a65d1ac3abaae83890a59b0bcdba99a4198a18c36cd25cedf0b67adc933dde"
+      "blob": "55db0cd0d9647a9dd2037be7d50392b0355f73b9",
+      "sha256": "df100b5495901f52d038e57b5aa32a1d71b9b3033e355a5e98d1446fe0e17041"
     },
     "editorial/dec21-preflight-review.json": {
       "blob": "522bcd3b1b4845ba4c3fb2b0a61fd380391da21b",
       "sha256": "6eb3cda88feed96c3b24fbc8ec542be30ef09ae4154fd9fc8bc8247317c4f66c"
     },
-    "editorial/dec21-preflight-start.json": {
-      "blob": "6fdff3baf89265ebe9edd5d5f4c5230cf0ec429c",
-      "sha256": "bacfb7ee81c8b55fb7cdd49c9cd817e5e3cc0d6627a591bc7bbddfb338ee4355"
+    "aar.md": {
+      "blob": "46a584fe91b9787fa8cff1acafeb4b8e588fff17",
+      "sha256": "54aef46b790360dc3a1feabd47d75c74d02cf6689c1b78d6c2d6f68a7a451837"
     },
     "editorial/trend-input-receipt.json": {
       "blob": "eb1b0e4768ff7ee5c2e10f75578d006eca456659",
       "sha256": "e36094457b23324cb79a75cfcc7e1c019fb8042964c32fbdbf1a402db9682861"
     },
-    "editorial/trend-input.json": {
-      "blob": "a0baf38f5af81ac87a7c6f07c4147b58b2625235",
-      "sha256": "03c6e2c6f195d9334de4e41f07c0dd71cd0ab8c2684e28dc0b5b669bcdfdc40f"
+    "editorial/video-recovery.json": {
+      "blob": "3b7a95b3610bca9ebb23561207b1f0f11299c05d",
+      "sha256": "4339864b1cf58b3039cecb7b5ab5a1e4ed1169f9707fe89d9cd9a6f7a554dc8a"
     },
     "editorial/trend-search-coverage.json": {
-      "blob": "139822795f7cf0cbe022d5ea906e9db8ad2cb852",
-      "sha256": "43d12c3d640fc69e7090399e045b35c8c855a2efc6a079c0cf57f0a042a92920"
+      "blob": "3259c8a877e4f2c2370f00aae367e8104edf794f",
+      "sha256": "74a812b3f49c9d8878f614ca0cbf4167b76d7a29428073c307201c694dc506a2"
     },
-    "editorial/video-recovery.json": {
-      "blob": "c596a16aa06079172e7b20863bbf833a12cf8f41",
-      "sha256": "c79cba08777ac757232884d034b677fee7aa77e542d53fad0bedb84d0b35ce21"
+    "editorial/trend-input.json": {
+      "blob": "7c5b192d34722268f4aaa62d575a13e886c4e6be",
+      "sha256": "f9395e14e0394a822b51a9f3b978176530f162172169caf104922d4413f34d31"
+    },
+    "editorial/monitor-source-review.json": {
+      "blob": "63e47028a263e51057ffb5f5896976d44991094e",
+      "sha256": "f630b67ef5ea3f2191fc6bf198e80bb72f943e535b14654527fd54297ad92529"
     },
     "editorial/watchlist-recovery.json": {
       "blob": "de05e4e7653d0f905c204e4f877eb77c05bd4f68",
@@ -191,15 +202,27 @@
       "blob": "e9c4ad8de8099c811e9be32a52a0a5218044e9a5",
       "sha256": "fe41ddfe4ee8914582249f7626c5bc8e2643109832cf2a3109045bf2447a747b"
     },
-    "editorial/monitor-source-review.json": {
-      "blob": "63e47028a263e51057ffb5f5896976d44991094e",
-      "sha256": "f630b67ef5ea3f2191fc6bf198e80bb72f943e535b14654527fd54297ad92529"
+    "editorial/preseal-video-receipt.json": {
+      "blob": "0e88f06045b3efadcaaa58c525e70a573d013432",
+      "sha256": "81dc738c2c6669e82111fca1f2fb5f4f2bbd1d4fa38dbae2eec6cba7566dbe96"
+    },
+    "compiler-state.json": {
+      "blob": "1bdcc62b31cbaa4d6dade6d90860f750487158eb",
+      "sha256": "54471df329970e4909beb881ab85e1c17ddbd702f8ed984610677bfe402bd8e5"
+    },
+    "editorial/index-review.json": {
+      "blob": "dc0ceefc88abbf849738a88fff9c0f8d5ab999f2",
+      "sha256": "f4e88e7a7750858b48b0069e8cab4dae1f052470257cec837ad514fd215c5559"
+    },
+    "editorial/preseal-video-request.json": {
+      "blob": "630a38d0f2abe3d715d4a4f4f0586675390217b1",
+      "sha256": "823e4d2bd19b71e9086261067d223043ad4df572b87e1d75761e11c0320d4dea"
     }
   },
-  "pending_stage": "Protected PASS 3/3 and exact Top 10 research 30/30. Editorial production remains open.",
-  "next_action": "Use unchanged preseal request 6a401c55 and matching result d47dff45. Complete selection, podcasts, Watchlist, handoffs, validation, images and publication. Original request is time limited to four hours before lock.",
+  "pending_stage": "EDITORIAL_COMPLETION",
+  "next_action": "Complete source qualification and novelty review, two podcast transcript and audio checks, six stories, Watchlist and companion handoffs. Use exact protected video request and verify against final bundle before lock by 07:18:15.657Z, refresh if expired. Dispatch only on verified staged job.",
   "attempt": 1,
-  "ownership_status": "Check live production lease, worker status and branch before writes. Resume verified work only.",
+  "ownership_status": "Read current production lease and active workers before resuming.",
   "guard_evidence": {
     "video_recovery_blob": "3b7a95b3610bca9ebb23561207b1f0f11299c05d",
     "aar_blob": "02ac86cb066debef06308581693e9d8138aaa939",
@@ -242,7 +265,8 @@
       "completed_at": "2026-12-22T14:45:35.459128Z"
     },
     "edition_job": "absent; no sealed bundle or six-image handoff",
-    "repair_performed": false
+    "repair_performed": false,
+    "status": "WAITING_FOR_READER"
   },
   "player_review": "recovery/2026-12-23-player-review.json",
   "preseal_request_commit": "6a401c55b3ebd978c79f6813a23ba825e131b06b",
