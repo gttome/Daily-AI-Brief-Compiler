@@ -2,11 +2,11 @@
   "schema_version": "daily-brief-recovery-v1",
   "edition_date": "2026-12-23",
   "cycle_date": "2026-12-22",
-  "observed_at": "2026-12-23T03:20:26.755Z",
+  "observed_at": "2026-12-23T03:31:46.398Z",
   "status": "OPEN",
   "stage": "EDITORIAL_COMPLETION",
   "source_branch": "shadow/2026-12-23",
-  "source_head": "ecb2f2404568d68d490b375e28e2e5e61c1c7754",
+  "source_head": "c0407587d1fea9a7c7698a9ad915ae6f84d117f8",
   "live_reader": {
     "edition_date": "2026-12-22",
     "sequence": 16,
@@ -25,9 +25,9 @@
       "antigravity.google/native-html-video",
       "youtube.com/watch-pi-roam"
     ],
-    "qualified_finals": 0,
-    "qualified_reserves": 0,
-    "protected_receipt": "missing",
+    "qualified_finals": 2,
+    "qualified_reserves": 1,
+    "protected_receipt": "PASS",
     "signed_duration_mutations": 0,
     "full_file_decodes": 4,
     "decoded_publisher_families": 2,
@@ -43,7 +43,22 @@
         "INACCESSIBLE": 18
       },
       "signed_out_playback_credit": 0
-    }
+    },
+    "guard_fallback": {
+      "action": "bounded publisher-native archive/freshness validation",
+      "candidate": "NVIDIA Zero to Alpamayo",
+      "outcome": "CANDIDATE_REJECTED_ARCHIVE_REPEAT",
+      "original_publication": "2026-11-19 or earlier on the same official publisher page",
+      "browser": "unavailable",
+      "signed_out_playback_credit": 0
+    },
+    "archive": "CLEAR",
+    "checked_at": "2026-12-23T03:18:15.657Z",
+    "deadline_utc": "2026-12-23T07:18:15.657Z",
+    "receipt_commit": "d47dff45305d7b0e7f967de630cc241478371fb1",
+    "reserve_type": "news, check rotation before any substitution",
+    "qualified_non_news_reserves": 0,
+    "request_sha256": "823e4d2bd19b71e9086261067d223043ad4df572b87e1d75761e11c0320d4dea"
   },
   "intervention": "Monitor resumed after primary handoff. Retained ranking, all 30 searches and Watchlist evidence. Added ten dated article lead checks with METR source distinction. No duplicate dispatch or new owner intervention observed. Recovery Guard claimed the expired idle lease, performed one bounded publisher-native archive validation, saved the AAR and continuation, and did not dispatch, retry an old job, or activate.",
   "pending_actions": [
@@ -51,12 +66,12 @@
     "Validate and seal within four hours of receipt, stage reader and image job",
     "Verify six images, activate and verify live edition"
   ],
-  "next_action": "Resume editorial completion from current checkpoint. Use exact request bytes and video choices Samsung agent control and Nerra 265 memory import. Top 10 search validator passed 30/30. Recheck eligibility at lock.",
+  "next_action": "Use operations-reports recovery/2026-12-23-media-review.json for the proposed two videos and podcasts. Verify host details and timeline rules. Keep backups in editorial/monitor-podcast-review.json. Use editorial/index-review.json and check Workato and Box originals, final novelty, Watchlist, story and companion scripts before validation. Preserve the exact request, validate against bundle and refresh evidence if lock would exceed 07:18:15.657Z. Dispatch images only after staging.",
   "aar_requirements": {
     "compiler": "shadow-runs/2026-12-23/aar.md",
     "verification_pending": true
   },
-  "owner_prompt_required": false,
+  "owner_prompt_required": true,
   "guard_fallback": {
     "at": "2026-12-23T03:03:48Z",
     "action": "bounded publisher-native archive/freshness validation",
@@ -93,7 +108,9 @@
       "completed_at": "2026-12-22T14:45:35.459128Z"
     },
     "edition_job": "absent; no sealed bundle or six-image handoff",
-    "repair_performed": false
+    "repair_performed": false,
+    "latest_worker_state": "WAITING_FOR_READER",
+    "worker_observed_at": "2026-12-23T03:19:32Z"
   },
   "previous_video_blocker": {
     "code": "PRESEAL_VIDEO_POOL",
@@ -114,5 +131,47 @@
       433.8,
       323.862
     ]
+  },
+  "pre_monitor_diagnostics": {
+    "retired_routes": [
+      "antigravity.google/native-html-video",
+      "youtube.com/watch-pi-roam"
+    ],
+    "qualified_finals": 0,
+    "qualified_reserves": 0,
+    "protected_receipt": "missing",
+    "signed_duration_mutations": 0,
+    "full_file_decodes": 4,
+    "decoded_publisher_families": 2,
+    "reviewed_browser_passes_this_resume": 0,
+    "protected_probes_this_resume": 0,
+    "discovery": {
+      "attempts": 91,
+      "listing_leads": 45,
+      "outcomes": {
+        "CANDIDATES_FOUND": 13,
+        "REVIEWED_UNQUALIFIED": 41,
+        "NO_NEW_ITEMS": 19,
+        "INACCESSIBLE": 18
+      },
+      "signed_out_playback_credit": 0
+    }
+  },
+  "monitor_followthrough": {
+    "at": "2026-12-23T03:31:46.398Z",
+    "phase": "EDITORIAL_COMPLETION",
+    "protected_result": "PASS",
+    "regression_assertions": 11,
+    "prior_failed_slot": 3,
+    "failed_checks": 1,
+    "attempted_checks": 6,
+    "exact_searches": 30,
+    "reviewed_indices": 25,
+    "independent_audio_files_decoded": 2,
+    "manual_recovery": "Owner-directed recovery confirmed in shadow AAR. Preserve the separate Guard fallback.",
+    "new_automation": false,
+    "aar_commit": "bc86df35624403b0384fc9c17cc454ecbafbb33b",
+    "live_edition": "2026-12-22",
+    "limitation": "Executor disconnected after podcast checks. Browser unavailable. No staged reader or image job yet."
   }
 }
