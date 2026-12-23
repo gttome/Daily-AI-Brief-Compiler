@@ -1,22 +1,208 @@
 {
-  "edition": "2026-12-23",
-  "role": "owner-directed inline native worker",
-  "generated": 9,
-  "local_candidates": 6,
-  "art_rejections": 1,
-  "empty_exports": 2,
-  "invalid_tool_parameter_before_generation": 1,
-  "spacing_adjusted": 4,
-  "local_sha256": [
-    "c902021173e05650e09a1a463c1ca4d6e68ce8d694b4d7080aa6d91ea0213ca5",
-    "ba8250b6d452df6937e58cfe56e439c077a3895fbe97b3aabd18cf8a032faa8c",
-    "946ed21554f4683a18516764b350ed7fae9ea52ab3d303c9a7a03f66b8633caf",
-    "209754d13daf36c10f6e96774167bb93970652d3e12d9e35931bb775cbf791df",
-    "99eaaf5a5248c97088088741e722bf63a4fbf445b68c3faae97199286249944a",
-    "38280cdd1f80cf837fc2b95ac3cf8cdabc2ab4e056c9aba1af19095f6078a44b"
+  "schema_version": "external-image-after-action-v1",
+  "edition_date": "2026-12-23",
+  "owner_token": "dec23-native-1798002162494",
+  "observed_at": "2026-12-23T05:29:17.421Z",
+  "job_sha256": "ed5ea0a6036ac987623b8c46dadf1dd1b4d5343fa1cf99c52066925349a889e9",
+  "original_source_commit_sha": "24a2a28b4cd3ecce2ed874ba80af3172849e6c92",
+  "original_bundle_sha256": "544114fb7dfa3825e01ee57d9280aa38f7a726cd5bbb67faa06ca126429f2e20",
+  "human_readable_path": "external-image-packages/2026-12-23/reviews/after-action.md",
+  "slot": "Evening recovery from staged reader",
+  "scheduler_origin": "OWNER_DIRECTED",
+  "runtime": "Work Mode with native image creation and Codex",
+  "production": {
+    "actual_generation_count": 9,
+    "accepted_count": 6,
+    "rejected_count": 3,
+    "accepted_art_regenerated_after_lock": 0,
+    "github_binary_stage_commit": "a9962f078ced12fedad36d7aa2e7af66aff56c20",
+    "binary_stage_basis": "R2 grant metadata only. No binaries stored in Git.",
+    "host_execution_observed_at": "2026-12-23T05:02:27.924Z",
+    "host_execution_observation_source": "executor_observed_in_same_invocation",
+    "generation_started_at": "2026-12-23T05:03:11.904Z",
+    "generation_start_source": "executor_observed_before_first_native_call"
+  },
+  "images": [
+    {
+      "story_id": "dec23-science-replay",
+      "sha256": "c902021173e05650e09a1a463c1ca4d6e68ce8d694b4d7080aa6d91ea0213ca5",
+      "generation_attempts": 1,
+      "live_sha256": "c902021173e05650e09a1a463c1ca4d6e68ce8d694b4d7080aa6d91ea0213ca5",
+      "live_contexts_reviewed": 4,
+      "live_result": "PASS"
+    },
+    {
+      "story_id": "dec23-two-workspaces",
+      "sha256": "ba8250b6d452df6937e58cfe56e439c077a3895fbe97b3aabd18cf8a032faa8c",
+      "generation_attempts": 3,
+      "live_sha256": "ba8250b6d452df6937e58cfe56e439c077a3895fbe97b3aabd18cf8a032faa8c",
+      "live_contexts_reviewed": 4,
+      "live_result": "PASS"
+    },
+    {
+      "story_id": "dec23-forecast-words",
+      "sha256": "946ed21554f4683a18516764b350ed7fae9ea52ab3d303c9a7a03f66b8633caf",
+      "generation_attempts": 2,
+      "live_sha256": "946ed21554f4683a18516764b350ed7fae9ea52ab3d303c9a7a03f66b8633caf",
+      "live_contexts_reviewed": 4,
+      "live_result": "PASS"
+    },
+    {
+      "story_id": "dec23-return-mileage",
+      "sha256": "209754d13daf36c10f6e96774167bb93970652d3e12d9e35931bb775cbf791df",
+      "generation_attempts": 1,
+      "live_sha256": "209754d13daf36c10f6e96774167bb93970652d3e12d9e35931bb775cbf791df",
+      "live_contexts_reviewed": 4,
+      "live_result": "PASS"
+    },
+    {
+      "story_id": "dec23-refund-promises",
+      "sha256": "99eaaf5a5248c97088088741e722bf63a4fbf445b68c3faae97199286249944a",
+      "generation_attempts": 1,
+      "live_sha256": "99eaaf5a5248c97088088741e722bf63a4fbf445b68c3faae97199286249944a",
+      "live_contexts_reviewed": 4,
+      "live_result": "PASS"
+    },
+    {
+      "story_id": "dec23-capacity-skill",
+      "sha256": "38280cdd1f80cf837fc2b95ac3cf8cdabc2ab4e056c9aba1af19095f6078a44b",
+      "generation_attempts": 1,
+      "live_sha256": "38280cdd1f80cf837fc2b95ac3cf8cdabc2ab4e056c9aba1af19095f6078a44b",
+      "live_contexts_reviewed": 4,
+      "live_result": "PASS"
+    }
   ],
-  "readback": "VERIFIED",
-  "started_at": "2026-12-23T05:03:11.904Z",
-  "grant": "c67e858da7b0e06591478384a1bb918feb9f4178dd6970d1383712952dbb0e40",
-  "live_status": "Pending protected activation"
+  "errors": [
+    {
+      "story_id": "dec23-two-workspaces",
+      "attempts": [
+        1,
+        2
+      ],
+      "reason": "Two zero-byte host exports, no usable saved image. Capture the native payload directly on retry."
+    },
+    {
+      "story_id": "dec23-forecast-words",
+      "attempt": 1,
+      "reason": "Human eyes on a strip under the cassette.",
+      "sha256": "56afbcceb75781a4bc53652656d189666bea0fad8b89bb7daa63029e0b3abd64",
+      "correction": " STRICT CORRECTION. Objects only. Pure graphic hand-printed flat illustration. No eyes, faces, photographs, skin, anatomical features or people anywhere. Lower center completely empty white. Four labels only. Use only yellow, black and white. Keep ample white space."
+    }
+  ],
+  "first_export_observations": [
+    {
+      "sha256": "c902021173e05650e09a1a463c1ca4d6e68ce8d694b4d7080aa6d91ea0213ca5",
+      "insets": {
+        "left": 42,
+        "top": 49,
+        "right": 49,
+        "bottom": 43
+      },
+      "marked_pixels": 130107,
+      "threshold": 225,
+      "screen": "NO_DARK_MARKS_WITHIN_40PX"
+    },
+    {
+      "sha256": "707b0fc95004c9add5392048ad2d0b366afbbea3011c326cf9c53aa59bceaf15",
+      "insets": {
+        "left": 35,
+        "top": 19,
+        "right": 35,
+        "bottom": 19
+      },
+      "marked_pixels": 408108,
+      "threshold": 225,
+      "screen": "CLOSE_EDGE_REVIEW_REQUIRED"
+    },
+    {
+      "sha256": "2a98561b07d27baabe9e3005aed5fa4159596e213a71d657da85d5963508e1fc",
+      "insets": {
+        "left": 18,
+        "top": 40,
+        "right": 19,
+        "bottom": 61
+      },
+      "marked_pixels": 154946,
+      "threshold": 225,
+      "screen": "CLOSE_EDGE_REVIEW_REQUIRED"
+    },
+    {
+      "sha256": "209754d13daf36c10f6e96774167bb93970652d3e12d9e35931bb775cbf791df",
+      "insets": {
+        "left": 54,
+        "top": 73,
+        "right": 55,
+        "bottom": 64
+      },
+      "marked_pixels": 193311,
+      "threshold": 225,
+      "screen": "NO_DARK_MARKS_WITHIN_40PX"
+    },
+    {
+      "sha256": "9dd25d4b38abd6f56a8e33a13bac52d56c47312240163aebe88f4594ce9312c1",
+      "insets": {
+        "left": 39,
+        "top": 51,
+        "right": 33,
+        "bottom": 24
+      },
+      "marked_pixels": 432687,
+      "threshold": 225,
+      "screen": "CLOSE_EDGE_REVIEW_REQUIRED"
+    },
+    {
+      "sha256": "40e2d9b445365e7f889816a6af20218004d47239635848906b31b60996689f01",
+      "insets": {
+        "left": 89,
+        "top": 53,
+        "right": 65,
+        "bottom": 35
+      },
+      "marked_pixels": 271907,
+      "threshold": 225,
+      "screen": "CLOSE_EDGE_REVIEW_REQUIRED"
+    }
+  ],
+  "first_native_accepts": 4,
+  "native_calls": 9,
+  "native_redraws": 1,
+  "export_only_corrections": 4,
+  "margin_failures": 4,
+  "mobile_issues": 0,
+  "accepted_image_regenerations": 0,
+  "layout_family_counts": {
+    "asymmetric-inset": 1,
+    "side-by-side": 1,
+    "horizontal-strip": 1,
+    "continuous-scene": 1,
+    "central-cutaway": 1,
+    "diagonal-depth": 1
+  },
+  "largest_repeated_layout_count": 1,
+  "r2_readback": "VERIFIED",
+  "usage": "UNKNOWN",
+  "billing": "UNKNOWN",
+  "owner_personal_artwork_review_claimed": false,
+  "live_qa": {
+    "result": "PASS",
+    "live_images": 6,
+    "story_pairings": 12,
+    "semantic_contexts": 24,
+    "route_captures": 14,
+    "protected_oct8_objects": 17,
+    "mp3_and_ranges": 119
+  },
+  "release_result": "RELEASED_VERIFIED",
+  "remaining": "Private monitor verification tracked separately.",
+  "semantic_review_completed_at": "2026-12-23T05:29:17.421Z",
+  "semantic_review_path": "external-image-packages/2026-12-23/reviews/live/semantic-pixel-review.json",
+  "release_evidence": {
+    "history": "294d3756eb79879f730e26af38a755a734fe07c1",
+    "sequence": 18,
+    "run_id": 51254562085,
+    "verified_at": "2026-12-23T05:23:19.237Z"
+  },
+  "reporting_timing": {
+    "semantic_review_completed_at": "2026-12-23T05:29:17.421Z"
+  }
 }
