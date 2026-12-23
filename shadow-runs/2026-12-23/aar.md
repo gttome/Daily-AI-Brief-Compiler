@@ -152,3 +152,20 @@ The sole public endpoint returned HTTP 200 and `X-Brief-Revision: d9be048653a2bb
 
 At 2026-12-22 21:11 CT, the single existing Daily Brief Images — Fresh Work automation was enabled with active schedule status. Its latest recorded run completed for December 22; the December 23 edition still has no sealed bundle or six-image handoff, so no image dispatch or activation was eligible.
 
+
+## December 23 owner-directed recovery • 21:19 CT
+
+**Playback cleared before selection. Publication still pending.** This was a manual rescue. It does not count toward unattended reliability.
+
+The earlier preflight produced instructions when the pool was thin. It did not fetch alternatives or start a probe. The monitor had 45 listing rows but three of four samples were TheCircle and the fourth was an older NVIDIA recording on an updated page. The Guard confirmed the earlier release. The local Chromium launcher lacked its executable. The connected Edge browser did work. No research state and no request had been submitted. A second failure was specific to the publication environment. Substack played in Edge but returned HTTP 403 to the protected runner.
+
+The existing operations-reports preflight now fetches six feeds, reuses the previous seven requests as leads, removes 14 previously published URLs and rotates across publisher families. Live test found 26 leads across six families. Nerra 265 and 264 were verified from complete public files and advancing Edge samples. The public player evidence is in operations-reports recovery/2026-12-23-player-review.json. Complete file decoding is distinct from continuous human review. Updated standing procedure in recovery/video-policy.md.
+
+| Protected run | Actual outcome |
+| --- | --- |
+| [51235498311](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51235498311) | Samsung and Nerra passed. Hightower returned HTTP 403. Workflow success recorded a blocked receipt. |
+| [51236161343](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51236161343) | Preserved both passes and substituted Bloomberg via Yahoo after full transcript and advancing sample. All three passed. Archive clear across 97 editions and 194 programs. |
+
+Proposed durations from the receipt are 5:13 (312.902s), 7:14 (433.800s) and 5:24 (323.862s reserve). Preserve original request bytes. One failed run of two, one failed check of six. Verification time 2026-12-23T03:18:15.657Z. Further independent non-news reserve depth remains desirable. The older NVIDIA clip, Amazon date conflict and failed Substack player are excluded. No paid tools or extra schedules. Final live results pending.
+
+The first ranking input was the bare report. Fourteen later query strings differed from the exact saved suggestions. Preserved the original Git history, wrapped the same 114,138 report bytes with source identity, repeated only those 14 searches and reran check-trend-search-coverage. Result 30/30, zero defects before selection. New work must use the exact input wrapper from the start and validate immediately. Editorial selection, audio, image handoff and activation remain separate.
