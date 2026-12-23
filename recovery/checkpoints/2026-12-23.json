@@ -297,5 +297,39 @@
     132.16
   ],
   "status": "RELEASED_VERIFIED",
-  "final_aar": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/dcbca6237be574e357fed3ef07549089152fd219/external-image-packages/2026-12-23/reviews/after-action.md"
+  "final_aar": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/dcbca6237be574e357fed3ef07549089152fd219/external-image-packages/2026-12-23/reviews/after-action.md",
+  "monitor_final": {
+    "cycle": "2026-12-22",
+    "edition": "2026-12-23",
+    "execution_id": "recovery_1798000770746",
+    "heartbeat": "2026-12-23T05:35:44.228Z",
+    "shadow_sha": "24a2a28b4cd3ecce2ed874ba80af3172849e6c92",
+    "workflow_id": 51254562085,
+    "attempt": 1,
+    "selector": "a91210bf5fb4e814e5bacd53673619d1b11d9c2b",
+    "history": "294d3756eb79879f730e26af38a755a734fe07c1",
+    "completed": {
+      "data/media.json": "5bb75c3e65459398bd17bac80310d7cfc92eaed83bfdbfaf378060dc074b1d8d",
+      "image-jobs/2026-12-23/release.json": "a25faec9529e10afc3a9863ecce99134e95bf7fc3caba95f7a912c4ac3f38c19",
+      "index.html": "e08d3d76f2e786ace0591208c8a811053d12a84ac8a00570dc9596a03b481c47",
+      "briefs/2026-12-23/index.html": "201ef3c276c3ce12bc3509464a50852b1ab9702b079f719e4e3f4088aa9e08da"
+    },
+    "verified": "86 public routes, 119 MP3s and ranges, 6 images, 24 placements, 14 route captures, private archive readback and all 4986 paths",
+    "pending_stage": "REPORT_RECONCILIATION",
+    "next_action": "Reconcile the combined JSON and Markdown with the final worker evidence and check both saved versions.",
+    "incident": {
+      "edition": "2026-12-23",
+      "workflow": "daily-operations-report",
+      "run": 51257118835,
+      "attempt": 1,
+      "commit": "78408c12f9b42e059fd0471617a51e31e893e1e9",
+      "job": 158330132985,
+      "step": "Reconcile previous 14 cycles without publication triggers",
+      "evidence": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51257118835/job/158330132985",
+      "at": "2026-12-23T05:33:21.892Z",
+      "cause": "Report generation finished. Git rejected the operations-reports push as non-fast-forward (fetch first). The monitor committed the December 21 verification log and lease changes while this job held an older checkout.",
+      "action": "Reconcile the December 23 AAR and recovery record against current blobs. Preserve the December 16 and 21 restorations. Leave the historical job failed. No dispatch, force push, media replacement or release retry.",
+      "remaining": "Other generated cycle deltas from the rejected push are unverified. A durable fix needs merge-safe reporting and preservation of the supplemental evidence on regeneration."
+    }
+  }
 }
