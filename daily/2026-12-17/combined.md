@@ -1,3 +1,74 @@
+## December 18 final release and outstanding checks
+
+[Live edition](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-18/) · [Final selector](https://github.com/gttome/Daily-AI-Brief-Compiler/commit/5d67cb76e6885c2c8aded4c82089da0613cfa9d0) · [Detailed checks](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/7d9e33d58bd45d3d22a2f7648045d460a29b91c5/daily/2026-12-18/sites-verification.json) · [Original evidence](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c57831e952e7b2c6fec697e1ca4cc7a582a5653f/daily/2026-12-17/combined.json)
+
+The final selector points to `a6351c2e75eec571c99ce350f06052611a637a50`. The December 23 reporting repair restores the historical results omitted during regeneration. The release was verified. Some reader checks remain open. The earlier stage labels in the generated report below describe the automated checks available at collection time.
+
+### Feature outcomes
+
+| # | Feature | Result |
+|---|---|---|
+| 1 | Six articles | pass |
+| 2 | Technical AI Engineering | pass |
+| 3 | Applied AI | pass |
+| 4 | Agents for nontechnical readers | pass |
+| 5 | Agent Skills | pass |
+| 6 | Premium illustrations | pass |
+| 7 | Zoom and previews | partial |
+| 8 | Top 10 | partial |
+| 9 | Videos | partial |
+| 10 | Podcast recommendations | partial |
+| 11 | Emerging Watchlist | partial |
+| 12 | Continue Learning | pass |
+| 13 | Sources | partial |
+| 14 | Takeaways and navigation | partial |
+| 15 | Home and latest | pass |
+| 16 | Full and short narration | partial |
+| 17 | Read the Article | partial |
+| 18 | Encrypted audio | unverified |
+| 19 | Article podcasts | partial |
+| 20 | In Practice | partial |
+| 21 | Choice menus | unverified |
+| 22 | Voice answers | unverified |
+| 23 | Stop and Continue | unverified |
+| 24 | Next and transitions | unverified |
+| 25 | Article and Page | unverified |
+| 26 | End Brief and End edition | unverified |
+| 27 | Speed and chapter menu | partial |
+| 28 | Read Along | unverified |
+| 29 | Streaming and seeking | partial |
+| 30 | Resume and preferences | unverified |
+| 31 | Help and setup | unverified |
+| 32 | Permanent URLs | partial |
+| 33 | Archive search | unverified |
+| 34 | Feeds | pass |
+| 35 | Social sharing | partial |
+| 36 | Calendar | unverified |
+| 37 | Ratings and comments | unverified |
+| 38 | Subscription | unverified |
+| 39 | Watchlist feedback | unverified |
+| 40 | Analytics | unverified |
+| 41 | Responsive layouts | pass |
+| 42 | Accessibility | partial |
+| 43 | Browser recovery | unverified |
+| 44 | Historical readers | partial |
+| 45 | Automation and rollback | partial |
+
+### Ten ranked improvements
+
+1. Initialize compiler state before any media request
+2. Check the reserve at the same time as both selections
+3. Keep common publication checkpoints current
+4. Alert on stale selector responses after two minutes
+5. Track local and public media verification separately
+6. Audit changes in watchlist evidence dates
+7. Check narration length before sealing scripts
+8. Exercise voice and single-stream resume on a device
+9. Recheck zoom focus and keyboard navigation
+10. Verify the private restore and remaining capacity
+
+---
+
 **🟨 RELEASE PARTIAL**
 **TOP 10 PARTIAL** · **🟨 COMPILER UNVERIFIED** · **🟦 IMAGES 6/6 RELEASED** · **🟪 VISUAL QA 24/24 PASS**
 
