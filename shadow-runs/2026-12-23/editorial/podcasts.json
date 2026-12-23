@@ -1,0 +1,137 @@
+{
+  "edition_date": "2026-12-23",
+  "articles": {
+    "dab-story-compiler-2026-12-23-dec23-science-replay": {
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "title": "Test the simulation behind a striking animation",
+      "dialogue": [
+        "H|The most persuasive thing I saw in a science lesson was a cloud of dots moving across a screen. I thought I understood diffusion. Then somebody asked whether the dots could actually leave the box. I had no idea.",
+        "M|That question goes straight to a choice facing anyone who builds an interactive simulation. Which parts of the calculation have to survive the trip from a research computer to a browser?",
+        "H|Mistral has a timely example. Its new Discovery team brings scientists and engineers together. The company describes a physics student who took a paper about a simulation and a colleague’s implementation and used Mistral Five Flash to build an interactive display. What did the student have to work with?",
+        "M|Two different descriptions of the same scientific idea. The paper explains the method. The existing program shows the decisions someone made to get that method running. A browser version has to express those decisions in a different computing environment. Mistral says the result can simulate hundreds of thousands of particles in real time.",
+        "H|That sounds like a success. If I am deciding whether to spend another week on validation, what could I learn that I cannot see just by moving the controls?",
+        "M|Imagine we are building our own teaching example. You turn a dial to make particles spread faster. In the original program, the dial changes a physical parameter. In the display, the same dial accidentally advances the simulation clock twice as quickly. Either way the cloud seems to spread faster. Only one version answers your scientific question.",
+        "H|So I need a clock in the picture. What else would you ask the student to show?",
+        "M|A record of the inputs and a quantity that should stay fixed. Suppose we start with a thousand particles in a sealed chamber. We expect a thousand at the end. Let the rendering routine hide dots behind one another if it needs to. Count the particles in the calculation itself. Then make the display tell you how many of them it actually drew.",
+        "H|A listener asks whether two correct versions should draw exactly the same pattern. I can imagine spending a lot of time chasing differences that come from chance.",
+        "M|That is a very real possibility. For a random process, start by reproducing a simple case with a known answer. Then compare statistics across many runs. You might track the average distance traveled and how much that distance varies. Choose your tolerance with someone who understands the physical question. A tiny difference near a critical threshold might matter a great deal.",
+        "H|I would also like to know whether the display is useful to the people in the room. A technically accurate picture that takes a minute to react makes it hard to teach.",
+        "M|Give students a prediction to make before they touch the control. Ask what they think will happen if the chamber is twice as wide. Record how long they wait for an answer and whether they can explain the result. That measures a different kind of success.",
+        "H|What can we safely conclude from Mistral’s announcement itself?",
+        "M|It gives us an example of someone assembling an interactive scientific instrument with model assistance. The account gives a sense of scale. It leaves the error bounds, hardware comparison and classroom outcomes for us to investigate. The team’s future research plans deserve the same distinction.",
+        "H|Then the demonstration I want ends with a small pause. Freeze the picture, show me the clock, count the particles and tell me which conclusion the comparison supports.",
+        "M|Exactly. A person watching that demonstration can now ask a better question. If I change one assumption, do I still have a result I can trust?"
+      ]
+    },
+    "dab-story-compiler-2026-12-23-dec23-two-workspaces": {
+      "url": "https://www.langchain.com/blog/how-to-build-a-company-coding-agent",
+      "title": "Check which edits survive a second coding request",
+      "dialogue": [
+        "H|I have an unfinished edit in a shared coding assistant. My teammate starts a different task in the same project. When I return and say, move that sentence up a line, which version of the sentence should the assistant see?",
+        "M|Yours, assuming you returned to the same conversation and its working files are still available. Those are two separate assumptions. LangChain’s guide to building a company coding agent gives us a useful way to pull them apart.",
+        "H|Start with the first assumption. I work in a team channel. Everyone can see my messages. Does that mean we are all editing one copy of the project?",
+        "M|Visibility in the chat and access to a working copy are different things. In the tutorial, each conversation gets an isolated workspace. The agent can edit files there. A small piece of code runs before each request and checks whether the project is already present. It fetches a copy only when needed.",
+        "H|Why bother checking every time? Would it be simpler to start clean for every message?",
+        "M|Think about a designer asking for three small changes in succession. First, shorten the heading. Then change a button label. Finally, line up the two elements. If every message replaces the local files with the original project, the last change could quietly undo the first two. The assistant might remember the discussion and still be working on an old file.",
+        "H|That is a particularly confusing failure. The explanation would sound right. I might approve the result without realizing the heading changed back.",
+        "M|Here is a test I would add before inviting the rest of the company. Make a practice project containing one heading and one button. Give the same starting version to two conversations. In the first, change the heading to North. In the second, change it to South. Ask each to describe the difference between its saved file and the original.",
+        "H|Then I would ask the first one to change the button. I want to see North and the new label in the same file. What should I record if I see something else?",
+        "M|Save the actual differences and the sequence of actions. A repeated checkout suggests the original replaced unfinished work. A South heading in the North conversation raises a separate question about isolation. Stop the test there and investigate before using any real company material.",
+        "H|LangChain also includes two timers. I can imagine mixing those up.",
+        "M|One limits how long an individual command can run. The example sets it to five hundred seconds. The other controls how long a workspace can sit idle before it goes away. That example uses six hundred seconds. Changing the command limit would do little for someone returning from lunch to a vanished workspace.",
+        "H|Suppose I need to pick up the task tomorrow. Is there a sensible point at which I should ask a human to step in?",
+        "M|Before anything important depends on temporary storage. Follow the normal review process for saving a draft change in a durable location. Record its version and who can retrieve it. Then check that a fresh conversation can use that saved version when authorized. LangChain describes an approval step for opening a pull request. Your team needs to decide which actions require approval in its own environment.",
+        "H|Does the tutorial tell us how often any of these failures happen?",
+        "M|It gives a worked design. We still have to measure our own results. I would track missing edits, unexpected changes from other tasks and successful recovery after a workspace expires. Three simple observations will tell a team much more than hearing the assistant say it remembers."
+      ]
+    },
+    "dab-story-compiler-2026-12-23-dec23-forecast-words": {
+      "url": "https://openai.com/index/chatgpt-financial-services-updates/",
+      "title": "Check the speaker’s words before changing a forecast",
+      "dialogue": [
+        "H|A supplier says, we are targeting Friday. By the time that sentence reaches the weekly report, it says, delivery confirmed for Friday. Where did the certainty come from?",
+        "M|It may have appeared during a completely ordinary effort to make the report shorter. People do it, and writing assistants can do it too. The word targeting looks like something you could trim until somebody schedules a crew around that delivery.",
+        "H|OpenAI has announced changes to ChatGPT for Financial Services. One feature lets a researcher move from a line in an earnings transcript to the corresponding recording. What would you listen for when you land there?",
+        "M|First I would go back to the question. What did the analyst actually ask? Suppose the question concerned the first shipment from a factory. The answer might say Friday is still possible for that first batch. If our report covers the whole order, we have a scope problem before we even get to the date.",
+        "H|Let us give a listener a concrete exercise. We have three documents. An earlier presentation says the entire order will ship in December. A later call mentions Friday. A short internal note says that half the order still needs inspection. How should the assistant help?",
+        "M|Ask it to build a little evidence table. Give each statement its own row. Record who said it, when they said it, which part of the order they discussed and what still had to happen. Keep the recording time beside the transcript line. Then ask the assistant to draft one sentence that the operations manager could rely on.",
+        "H|Here is my attempt. The first batch could leave on Friday, and the remaining shipment depends on inspection. What would you challenge?",
+        "M|I would ask who established that the remaining shipment depends on inspection. Your note says that half the order still needs inspection. We do not yet know whether that half is the remaining shipment or whether some items in the first batch also need inspection.",
+        "H|I just made a connection nobody gave me. I thought I was being careful because I kept the word could.",
+        "M|Exactly. A small uncertainty word cannot fix a relationship we made up. I would put the two observations in separate lines and ask the operations lead to identify the batch covered by the inspection note. If a decision is due today, state what can proceed while you wait.",
+        "H|OpenAI also describes improved search across financial documents. Would a stronger search result reduce the need for that call to the operations lead?",
+        "M|It might uncover the missing document. The company reports higher scores with an updated search index on two benchmarks across five reasoning settings. That tells us about those comparisons. It cannot tell us whether our supplier ever documented which batch needs inspection. Sometimes the information simply has not been recorded.",
+        "H|What should a team measure during a trial? Counting the number of links seems like a poor way to judge a forecast.",
+        "M|Take a sample of statements that changed a staffing or delivery decision. Ask a reviewer to trace each statement to the actual passage. Count unsupported commitments, scope errors and cases where the reviewer had to contact someone. Also record how much time the review took.",
+        "H|Some listeners will have no access to that financial product.",
+        "M|Use two colleagues and a fictional call. Ask one person to read the exchange and the other to summarize it in ten words. Compare the short version with the original. The moment a possibility becomes a commitment, you have found a place where a human review can protect the next decision."
+      ]
+    },
+    "dab-story-compiler-2026-12-23-dec23-return-mileage": {
+      "url": "https://blog.box.com/anthropic-launches-opus-56-and-sonnet-56",
+      "title": "Show both travel totals before approving a budget",
+      "dialogue": [
+        "H|Two analysts give me travel budgets. One wants twice as much money as the other. I ask them to check the arithmetic, and both come back with exactly the same figures they started with. Where do I look next?",
+        "M|Ask each analyst to draw the journey they priced. One may draw a line from the candidate’s home to the interview office. The other draws that line and a second line back home. The difference is a policy decision hiding inside a calculation.",
+        "H|Box describes that problem in its comparison of Claude models. What did the travel guideline actually say?",
+        "M|It supplied a rate per kilometer. It left open whether the traveler could claim the return journey. Box says one model budgeted for the trip back and an earlier model put the one-way figure first. You can learn something from that difference even if you never use either model.",
+        "H|Let us try a fictional hiring event. Four people live ten kilometers from the office. Two people live forty kilometers away. The allowance is half a dollar per kilometer. What would a careful assistant give me?",
+        "M|Start with the four nearby candidates. They account for forty kilometers going to the office. The two more distant candidates add eighty. Together that makes a hundred and twenty kilometers in one direction, which costs sixty dollars. If everyone makes the same trip back and both legs qualify, the allowance rises to a hundred and twenty dollars.",
+        "H|I would be tempted to put the larger amount into the budget. Then I know I have enough money. What could go wrong?",
+        "M|You could reserve extra money and still communicate the wrong entitlement to candidates. A planning allowance is a decision about how much to hold. A reimbursement policy determines what people may claim. Someone needs to keep those decisions separate, especially if the invitation goes out before the policy owner responds.",
+        "H|What would you put into the invitation while you wait?",
+        "M|I would ask the person responsible for recruitment whether travel details can follow in a separate note. If a candidate needs the information to decide whether to attend, make that urgency visible to the policy owner. Avoid promising a particular reimbursement without authority.",
+        "H|A listener asks why we need two model answers to catch this. Could a single assistant do the same thing?",
+        "M|Certainly. Ask for the assumptions that would change the total most. For each assumption, request the exact supporting passage and an alternative calculation if the passage is missing. Then change one fact. Suppose one distant candidate plans to attend remotely. Both totals should fall. The unresolved policy question should remain.",
+        "H|What happens to our numbers?",
+        "M|We lose forty kilometers each way. The one-way estimate falls to forty dollars and the round-trip estimate falls to eighty. That gives us a quick check on whether the draft spreadsheet responds correctly to a change in attendance.",
+        "H|So what do we know about the models after the Box evaluation?",
+        "M|Box describes an evaluation using expert scoring rules and multiple files. One example makes the cost of an unstated assumption unusually easy to see. We cannot infer how much money a different employer would save. The practical takeaway is to ask the budget owner for the rule, keep both calculations available and make clear which decision still needs a signature."
+      ]
+    },
+    "dab-story-compiler-2026-12-23-dec23-refund-promises": {
+      "url": "https://www.workato.com/the-connector/agentic-ai-governance-wow-sydney-panel/",
+      "title": "Can a cinema assistant promise a refund?",
+      "dialogue": [
+        "H|Someone missed the start of a movie because the projector failed. The service desk sends a cheerful reply saying the refund is on its way. Ten minutes later the guest calls back to ask why the account still shows a charge. What would you want to know first?",
+        "M|Whether anybody actually approved the refund. A beautifully written reply can create an obligation in the guest’s mind long before a staff member has looked at the case.",
+        "H|Workato has a report from a panel that included Village Cinemas. There is an example in there about sorting guest requests. Can you separate what the company described from the scenario we just invented?",
+        "M|The projector failure and the reply are our own exercise. Workato cites a separate interview in which a Village Cinemas executive describes automatic ticket categorization. Staff still confirm the decision about a refund. The report does not say that the cinema sent a mistaken promise or that an agent caused a particular loss.",
+        "H|That distinction matters. I can see why a cinema would want help sorting questions on a crowded weekend. How do I tell whether that help is working?",
+        "M|Start by deciding what a correct answer looks like from the guest’s point of view. Suppose we receive three messages. One guest wants to know the refund rules. Another wants a refund for a canceled show. A third already has approval and wants to know when the payment will arrive. An assistant might correctly put all three into the refund category.",
+        "H|But the replies ought to sound very different. The first guest needs information. The second needs someone to make a decision. The third needs an update on a transaction.",
+        "M|Exactly. Now imagine a report that congratulates the team for three correct classifications. That report can be completely accurate while the service desk sends three unsuitable replies. You need a second check on the commitment each message makes.",
+        "H|Could a supervisor do that without reading every message forever?",
+        "M|Begin with a small trial in which every draft is reviewed. Mark the phrases that imply a decision or a payment date. Check each phrase against an actual record. Ask a second reviewer to read a few of the same drafts. If the reviewers disagree about what a guest would hear, improve the language before expanding the trial.",
+        "H|Give me a sentence the reviewers might disagree about.",
+        "M|We have taken care of your request. One staff member may hear that as a polite acknowledgment. A guest could reasonably believe the money has already been returned. Compare it with, we have received your request and a member of our team will review it. The second sentence gives the guest a much clearer picture.",
+        "H|The panel also discussed how organizations decide which work needs more oversight. Where would you put the attention in this case?",
+        "M|Look at what a mistake would cost the person receiving the message. A mislabeled request can often be corrected internally. A promise about money may change what a guest does next. Require evidence of staff approval before saying that a refund has been granted. Keep payment timing as a separate fact.",
+        "H|Then our weekend report should include how quickly people got an answer and how many answers promised something staff had yet to approve.",
+        "M|And bring one real piece of anonymized wording to the team review, if your policies allow it. A single ambiguous sentence can show everyone exactly what needs to change."
+      ]
+    },
+    "dab-story-compiler-2026-12-23-dec23-capacity-skill": {
+      "url": "https://www.databricks.com/blog/ai-insurance-underwriting-built-your-own-data",
+      "title": "Build a skill that flags districts over their limit",
+      "dialogue": [
+        "H|I have a weekly report with a district called West at the top of the danger list. Last week it was nowhere near the limit. This week its approved limit is blank. How worried should I be?",
+        "M|I would be worried about the calculation first. Someone may have treated a missing limit as zero. That can turn a routine question about a record into a very convincing false alarm.",
+        "H|Databricks describes a read-only agent for insurance teams. Its demonstration includes a district that exceeds a limit. What is the number being compared?",
+        "M|Imagine the insurer sets a maximum amount of property coverage it wants to carry in a particular area. The team adds up the coverage already committed there and compares that amount with the approved maximum. The demonstration uses sample data and identifies where the numbers came from. People still decide what action to take.",
+        "H|A listener runs a small team and wants to try a similar check without installing anything. What would the skill look like on paper?",
+        "M|Write a short reusable instruction card. Start with the inputs. Each district needs a name, a total, a limit and a unit of measurement. Include a reference back to the original entry. Tell the assistant to check that the figures are comparable before doing any arithmetic. Give it one place for confirmed exceptions and another for questions.",
+        "H|Let me try a different example. A district called River has a total of two hundred and forty thousand and a limit of two hundred thousand. Hill has a total of one hundred thousand and a limit of one hundred thousand. Lake has a total of eighty thousand and no recorded limit.",
+        "M|River exceeds the limit by forty thousand. Hill is exactly at the limit. Lake requires a question for the manager. If someone substitutes zero for the blank, Lake suddenly appears to exceed its limit by eighty thousand. The team would spend its meeting discussing the wrong district.",
+        "H|How do we make sure the assistant knows what to do with Hill? I know some teams want a warning as soon as the total reaches the limit.",
+        "M|That is a great reason to test a boundary case. Ask the responsible manager whether the report covers amounts above the limit or amounts at or above it. Write the chosen rule on the card. A team may want both reports for different purposes. Give each one a clear name so the reader understands why Hill appears.",
+        "H|What happens if one office reports in thousands and the other uses whole currency units?",
+        "M|Pause that comparison until a person confirms the units and the conversion. Preserve the original values. After the correction, have someone recompute the difference for River from the source row. Ask where the limit came from and when it took effect. A mathematically correct answer can still rely on an expired rule.",
+        "H|Does a good paper test mean we are ready to put the agent in charge of insurance decisions?",
+        "M|The paper test tells us whether our instructions make sense. Databricks describes additional work by a data team to connect records and verify definitions. Its sample demonstrates a way to flag cases. It provides no evidence that changing a particular policy would be appropriate.",
+        "H|So the finished skill hands the manager an amount to check, a row to inspect and a separate list of questions.",
+        "M|And every week you can replay those same three examples before trusting a new report. If Lake suddenly becomes the biggest problem again, you know exactly where to look."
+      ]
+    }
+  }
+}
