@@ -2,7 +2,7 @@
 
 **Published and verified on Sites. Owner and Guard intervention required.** The reporting workflow failed after publication when another write advanced the reports branch. The monitor reconciled the final evidence separately. Editorial research and interaction checks remain partial.
 
-[Read the edition](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-23/) · [Top 10](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-23/trending-topics/) · [Release receipt](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/image-jobs/2026-12-23/release.json) · [Release workflow](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51254562085) · [Image and production AAR](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/78408c12f9b42e059fd0471617a51e31e893e1e9/external-image-packages/2026-12-23/reviews/after-action.md) · [Independent evidence](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/a09791e0ec6031f1bc59c9878d5eaf32cd7ee630/recovery/2026-12-23.json)
+[Read the edition](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-23/) · [Top 10](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-23/trending-topics/) · [Release receipt](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/image-jobs/2026-12-23/release.json) · [Release workflow](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51254562085) · [Image and production AAR](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/78408c12f9b42e059fd0471617a51e31e893e1e9/external-image-packages/2026-12-23/reviews/after-action.md) · [Independent evidence](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c69c618c1ab9b9b656597aadfd2de0e5b7b34ce8/recovery/2026-12-23.json)
 
 ## December 23 follow-up at 12:19 a.m. Central
 
@@ -70,7 +70,7 @@ Owner-only. 43 previous packs reused, 2 new packs and snapshot downloaded and SH
 
 ## 45 feature outcomes
 
-**20 pass, 21 partial, 3 unverified and 1 inapplicable.** The initial check recorded 15 passes and 24 partial results. The December 23 desktop Chrome retest verified four live starts for feature 9. Continuous Top 10 playback remains open.
+**23 pass, 18 partial, 3 unverified and 1 inapplicable.** The initial check recorded 15 passes and 24 partial results. The December 23 desktop Chrome retest verified four live starts for feature 9. Continuous Top 10 playback remains open.
 
 | # | Feature | Result | Evidence and remaining work |
 |---:|---|---|---|
@@ -87,7 +87,7 @@ Owner-only. 43 previous packs reused, 2 new packs and snapshot downloaded and SH
 | 11 | Emerging Watchlist | PASS | Compared all 82 prior identities. One material update, 63 carried forward, zero new or dropped and 18 previously archived. No comparable measurement for a momentum claim. |
 | 12 | Continue Learning | PASS | Six book and exercise pairings, a linked series and a joint decision exercise comparing a delayed order with travel eligibility. |
 | 13 | Sources | PARTIAL | All 21 pilot names and URLs present in Sources. Registry contains 515 entries with 504 enabled. Exhaustive testing of third-party destinations excluded. |
-| 14 | Takeaways and navigation | PARTIAL | Ten of ten index jumps resolved to elements. Closing takeaway present. No complete keyboard round trip across all topics. |
+| 14 | Takeaways and navigation | PASS | Enter reached 10/10 index fragments. The simulation article was visible before and after visiting the closing takeaway. |
 | 15 | Home and latest | PASS | All six expected image hashes appear on home, latest, dated and corresponding permanent pages. |
 | 16 | Full and short narration | PARTIAL | Short and Full selected in a live browser. Distinct download targets, 28 chapters and real MP3 decoding checked. Continuous listening through every transition unverified. |
 | 17 | Read the Article | PASS | All six publisher links present. Read article disabled for all six because no approved full text was recorded. |
@@ -106,14 +106,14 @@ Owner-only. 43 previous packs reused, 2 new packs and snapshot downloaded and SH
 | 30 | Resume and preferences | PASS | Reload and Resume restored Short story 3 at 1.25× from 9.280342 to 9.280342 s and Full story 4 at 1.5× from 8.184988 to 8.215051 s. Same chapter, recording and rate in both tests. Browser restart not tested. |
 | 31 | Help and setup | PARTIAL | Reader Help opened with the close button focused. Microphone guidance and keyboard alternatives visible. No real permission denial. |
 | 32 | Permanent URLs | PARTIAL | New article pages verified and 17 protected historical controls passed. No exhaustive dual-origin replay. |
-| 33 | Archive search | PARTIAL | Archive and data hashes matched. Complete filter combinations untested. |
+| 33 | Archive search | PASS | Initial 503 on the index left chronological browsing available. One reload restored search. Date, Mistral topic, article type, focus and complete edition filters returned the expected results and both links opened. |
 | 34 | Feeds | PASS | RSS, Atom and JSON parsed. Checked current edition references and unique item identifiers. |
-| 35 | Social sharing | PARTIAL | Share controls present. No external social posts made. |
+| 35 | Social sharing | PASS | All 50 encoded targets matched their items. Eight permanent links and two dated video anchors resolved correctly. Opening the ten menus recorded ten test initiations. No posts or messages sent. |
 | 36 | Calendar | PASS | Apple Calendar and Outlook downloads matched one event identity, local 09:00 start, daily count 30, five-minute duration and the latest Brief URL. No import or alert delivery tested. |
 | 37 | Ratings and comments | PARTIAL | Rating and comment controls present. No production feedback written. |
 | 38 | Subscription | UNVERIFIED | No signup or email delivery test performed. |
 | 39 | Watchlist feedback | PARTIAL | Watchlist link and stable record identity checked. No persistent vote submitted. |
-| 40 | Analytics | UNVERIFIED | No internal audience counts claimed. |
+| 40 | Analytics | UNVERIFIED | Exclude one internal share initiation per item on December 23. No evidence that the audience pipeline excludes test traffic automatically. No audience claim. |
 | 41 | Responsive layouts | PASS | Inspected desktop and mobile placements and page captures. All six illustrations visible on both page types. |
 | 42 | Accessibility | PARTIAL | Skip link, labels, headings, alt text and zoom focus return checked. No full assistive technology audit. |
 | 43 | Browser recovery | PARTIAL | The dated page recovered after initial propagation delay and a browser reload. Offline mode untested. |
@@ -1451,3 +1451,15 @@ Both downloaded calendars had one matching event identifier, a display alarm and
 50/50 live checks returned HTTP 200 and matched the final revision and expected SHA-256, including all six approved images. Sequence 18 unchanged. The snapshot hash, current and predecessor receipts, 45 pack sizes and 38 grants reconciled. No new backup or activation was needed. Provider capacity remains unknown.
 
 I applied the [video policy](../../recovery/video-policy.md) and ran the [preflight](../../recovery/dec21-preflight.mjs) at startup and against both reviews. All 11 routing tests passed. The later request to refresh evidence was reconciled against the original lock time and three passing probes. No sealed choice changed. The [combined evidence](combined.json) includes the measured offsets, download hashes and earlier results under `monitor_final.followup_1215`.
+
+## December 23 archive, navigation and sharing retest
+
+Desktop Chrome at 1363 × 936, 1:18–1:21 p.m. CST. The [archive](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs-archive/) returned HTTP 200. On first open, [its search index](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/data/archive-index.json) returned HTTP 503. The chronological list stayed available. One browser reload restored all 1,160 items. A separate normal GET and the raw source check both matched the final index SHA-256. The cause of the transient 503 is unknown. No deployment or owner action was needed. Track recurrence separately.
+
+Setting both dates to December 23 returned six articles, two videos and two podcasts. Searching for Mistral with Articles and Technical AI Engineering selected returned only [the simulation article](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/stories/2026-12-23/dec23-science-replay/). Enter opened the expected title. Back preserved the filters. Complete editions returned only December 23 and Enter opened that edition. All ten index links matched their fragments on Enter. The simulation story returned to the same position, 165 pixels from the top, after the editorial takeaway about comparing particle distributions under identical starting conditions.
+
+All ten menus exposed the expected email, WhatsApp, LinkedIn, Facebook and X links. The 50 encoded URLs pointed to six permanent stories, two permanent podcasts and two dated video sections. Both decoded video links opened at the correct headings for Gemini import and Samsung agents. Escape returned focus to the initiating buttons. No external channel, copy action or message was activated.
+
+**Measurement correction.** Exclude ten internal share initiations from December 23 reader engagement, one per item. All ten displayed counters went from zero to one. Read-only counter responses confirmed one for each item. The live script increments on menu open even when canceled. These are test events. No public totals were edited. Reuse this result for unchanged code and test future menu interactions on an isolated copy with analytics disabled.
+
+All 50 public checks matched final revision 294d3756eb79879f730e26af38a755a734fe07c1, including the six images. The prior and current private markers, snapshot digest, 45 pack sizes and 38 grants reconciled. Remaining capacity is unknown. All eight tasks are active. No change to prior intervention or trial eligibility. I applied the [video policy](../../recovery/video-policy.md) and ran the [preflight](../../recovery/dec21-preflight.mjs). All 11 regression checks passed. The [combined record](combined.json) preserves the previous outcomes and receipt timing in `monitor_final.followup_1315`.
