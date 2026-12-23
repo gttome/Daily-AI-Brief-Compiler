@@ -1410,3 +1410,40 @@ Overall status: **RECORDED**. Band changes are documented editorial assessments;
 - Recorded recovery mode is not first-party scheduler attestation.
 - Keep/revise/retire reviews do not automatically change production controls.
 <!-- continuous-improvement:end -->
+
+## December 23 desktop retest of December 16 and Sources
+
+[December 16 reader](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/) · [Sources](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/sources/) · [Full test records](combined.json) · [Contrast correction](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/621)
+
+At 09:22 CST the final revision was `294d3756eb79879f730e26af38a755a734fe07c1`. Desktop Chrome confirmed 9/9 corrected masthead labels at 5.03:1. Both agent disclosures and all six illustration explanations opened with Enter and closed with Space. All eight targets met 44 × 44 CSS pixels. The previous findings remain in the record.
+
+The live filters showed 515 records, 504 enabled and 11 pending. Enabled roles counted 287 articles, 103 podcasts, 91 videos, 91 research and 64 Watchlist. The expanded Top 10 list contained 68 distinct destinations. The December 10 table describes an earlier review. Search matched each of the 22 additions once, and both directories agreed on all 22 destinations. Show more increased the visible results from 24 to 48. Apple opened in a new tab without losing the search.
+
+December 15 records show 22 attempts, 5 blocked, 12 without new items, 4 rejected leads, 1 duplicate. No new ranking lead. Axios corroborated rank 1. Current HTTP access does not alter dated usage.
+
+| Source | Editorial roles | Top 10 evidence | Destination HTTP |
+|---|---|---|---:|
+| [Apple Machine Learning Research](https://machinelearning.apple.com/) | Articles, Research | claim, background | 200 |
+| [Carnegie Mellon University — School of Computer Science news](https://www.cs.cmu.edu/news) | Articles | claim, background | 200 |
+| [MIT Technology Review — Artificial intelligence and The Algorithm](https://www.technologyreview.com/topic/artificial-intelligence/) | Articles | claim, background | 200 |
+| [Allen Institute for AI — Ai2 news](https://allenai.org/news) | Articles | claim, background | 200 |
+| [Partnership on AI — Resource Library](https://partnershiponai.org/resources/) | Articles | claim, background | 200 |
+| [The Alan Turing Institute — News](https://www.turing.ac.uk/news) | Articles | claim, background | 403 |
+| [OECD.AI Policy Observatory — AI publications](https://oecd.ai/en/ai-publications) | Articles, Research, Watchlist | claim, background | 200 |
+| [QuantumBlack, AI by McKinsey — Insights](https://www.mckinsey.com/capabilities/quantumblack/our-insights) | Articles | claim, background | 503 |
+| [Lil’Log — Lilian Weng](https://lilianweng.github.io/) | Articles | background | 200 |
+| [Ahead of AI — Sebastian Raschka](https://magazine.sebastianraschka.com/archive) | Articles | background | 200 |
+| [Chip Huyen — AI engineering](https://huyenchip.com/blog/) | Articles | background | 200 |
+| [Machine Learning Mastery](https://machinelearningmastery.com/blog/) | Articles | background | 403 |
+| [MarkTechPost](https://www.marktechpost.com/) | Articles | background | 403 |
+| [KDnuggets](https://www.kdnuggets.com/) | Articles | background | 200 |
+| [The Decoder](https://the-decoder.com/) | Articles | claim, background | 200 |
+| [Axios AI+](https://www.axios.com/newsletters/axios-ai-plus) | Articles | claim, background | 403 |
+| [Azeem Azhar’s Exponential View](https://podcasts.apple.com/us/podcast/azeem-azhars-exponential-view/id1172218725) | Podcasts | background | 200 |
+| [Big Technology Podcast](https://podcasts.apple.com/us/podcast/big-technology-podcast/id1522960417) | Podcasts | background | 200 |
+| [Lex Fridman — YouTube](https://www.youtube.com/channel/UCSHZKyawb77ixDdsGog4iWA) | Videos | background, attention when explicitly measured | 200 |
+| [Andrej Karpathy — YouTube](https://www.youtube.com/channel/UCXUPKJO5MZQN11PqgIvyuvQ) | Videos | background, attention when explicitly measured | 200 |
+| [AI Explained — YouTube](https://www.youtube.com/channel/UCNJ1Ymd5yFuUPtn21xtRbbw) | Videos | background, attention when explicitly measured | 200 |
+| [Matthew Berman — YouTube](https://www.youtube.com/channel/UCawZsQWqfGSbCI5yjkdVkTA) | Videos | background, attention when explicitly measured | 200 |
+
+17 destinations returned the expected pages. Four returned 403 and one returned 503. These are access limits. The 1363 × 936 session did not establish phone, zoom, assistive technology or real-device coverage. Historical player and media issues remain open. Added editorial time is unknown.
