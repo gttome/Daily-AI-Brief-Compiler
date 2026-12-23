@@ -19,3 +19,15 @@ The December 21 preflight identified gaps but did not fetch replacements. On Dec
 5. Measure time to first request, distinct families per first six, failed and total protected probes, archive rejects, backup availability and manual interventions. Require three consecutive unattended final editions to close this incident. This tracking never blocks publication.
 
 For December 23 read recovery/2026-12-23-player-review.json and the actual shadow request and receipt. Exclude the NVIDIA Alpamayo repeat and Amazon date conflict. The OpenAI island tour shares the December 22 game-development event. Current evidence overrides earlier leads.
+
+### Check the receipt before returning to discovery
+
+The initial run of dec21-preflight.mjs now reads the exact shadow request and protected receipt. Inspect videoRecovery.action before using the discovery queue. CONTINUE_EDITORIAL suppresses new leads for a passing set. Confirm against the current GitHub head, check the lock deadline and use the authoritative bundle validator. REPLACE_FAILED_ONLY preserves the successful slots. Use the next distinct reviewed publisher and submit only a genuinely changed request. REVIEW_ARCHIVE, REFRESH_EVIDENCE, CHECK_BRANCH and RECONCILE require checking the indicated evidence. No advisory output grants permission to publish. Never let an older pending marker supersede a verified result.
+
+December 23 regression procedure uses unchanged request bytes from commits f6c83cf56048b8c635bf83b23d5e73387e025dfd and 6a401c55b3ebd978c79f6813a23ba825e131b06b at shadow-runs/2026-12-23/editorial/preseal-video-request.json. From the same editorial directory on the final shadow branch retrieve preseal-video-attempts/51235498311.json and preseal-video-attempts/51236161343.json. Run the following command with those four downloaded files in chronological pairs.
+
+```sh
+node video-receipt-test.mjs dec21-preflight.mjs first-request.json 51235498311.json second-request.json 51236161343.json
+```
+
+All 11 assertions passed on December 23. The live preflight also returned CONTINUE_EDITORIAL and suppressed the discovery queue. The first protected run had one HTTP 403 despite a successful Actions job. The second passed all three, with 97 editions and 194 archived programs checked. A separate ranking issue required the original report wrapper and 14 exact query reruns. Validate the canonical input and all 30 rows immediately on the first run. Claims of autonomous recovery require observed end-to-end results.
