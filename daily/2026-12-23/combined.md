@@ -1,6 +1,6 @@
 **December 24 · Published and verified · 6/6 premium images · 24/24 visual checks · Owner-assisted**
 
-[Latest follow-up and ten ranked improvements](#monitor-follow-up) · [Detailed checks for all 45 features](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/b4550087ce033217ccdba0cc776c86ed77fbecd0/daily/2026-12-23/combined.json)
+[Latest follow-up and ten ranked improvements](#monitor-follow-up) · [Detailed checks for all 45 features](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/6b9e17ba68e60ef7a0692b4b8d6db3ade40204f8/daily/2026-12-23/combined.json)
 
 The reader audit remains open. The original generation-time status below is preserved for comparison.
 
@@ -1407,7 +1407,39 @@ Applied [editorial progress](https://github.com/gttome/Daily-AI-Brief-Compiler/b
 
 **Release and continuity.** Final sequence 20, history `e6e2e4adbd10d7b784bd93c1fa0f8b2c9db8b2a3`, still matches the release job. Six approved PNGs and 12 references passed verify_six.py again. The earlier 24 visual checks still apply. Eleven selected public paths and the audio catalog matched the expected revision and digests. All 42 grants reconcile to 1,550 routes, 1,231 objects and 533,598,511 published bytes. Under the vault lease, the predecessor, current marker, rehashed snapshot, 31 entries and 47 pack sizes matched. No missed final, new upload or paid expansion. Free capacity remains unknown. No pending compiler or image job. No intervention this check. December 24 remains owner-assisted. December 25–26 are not due. Premium publication stands at 1/3 and unattended publication at 0/3. No fully verified streak. The December 21–23 trial checker returned HOLD and all eight tasks remain enabled.
 
-**Latest feature totals** · 16 pass, 22 partial, 2 fail and 5 unverified out of 45. The rank 4 overlap, paused Continue and video counter corrections remain open.
+**3:15 AM feature totals** · 16 pass, 22 partial, 2 fail and 5 unverified out of 45. The rank 4 overlap, paused Continue and video counter corrections remain open.
+
+### Video and Watchlist verification · December 24, 4:15 AM Central check
+
+**Reader evidence updated.** The [December 24 edition](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-24/) is unchanged. All 19 selected live paths, including six articles, two podcasts and two videos, returned HTTP 200 with the expected SHA-256 and final revision `e6e2e4adbd10d7b784bd93c1fa0f8b2c9db8b2a3`. The [selector](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/826e45ee40c5c4c5ade5254b9154acb4327892b0/active.json) remains at sequence 20. The release job completed on the accepted image package. No active handoff, new recovery, owner intervention or deployment was needed.
+
+**Podcast recommendations PASS for the linked versions.** Both episode titles, shows, URLs, new-tab targets and labels match home, latest, dated and respective permanent pages. Both external destinations returned HTTP 200. The [dated measurements and player observation](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/67f8f942fb2aca0dcedd436737564e0a89a49586/shadow-runs/2026-12-24/editorial/monitor-podcast-review.json) resolve the earlier missing timing evidence. No fresh full episode play is claimed.
+
+| Program | Current publisher evidence | Saved measurement and reader label |
+|---|---|---|
+| [Exponential View](https://podcasts.apple.com/us/podcast/ai-predictions-for-2027-and-what-2026-taught-us/id1172218725?i=1000809133554), December 23 | Apple lists 3,037 seconds and displays 51 minutes | 48,600,294 samples at 16 kHz give 3,037.518 seconds, matching 50:38 after rounding |
+| [The Cognitive Revolution](https://www.cognitiverevolution.ai/from-cage-to-kradle-multi-agent-real-time-evals-raising-independent-ais-w-kemal-el-moujahid/), December 22 | Current page retains the same Megaphone player. [Feed](https://feeds.megaphone.fm/RINTP3108857801) lists 7,180 seconds | 113,686,988 samples at 16 kHz give 7,105.437 seconds. The signed-out player advanced from zero to two seconds and showed 1:58:25 at the end on December 23 at 8:36 PM Central. The reader matches. |
+
+The feed exceeds the measured second recording by 74.563 seconds. Cause unknown. Preserve the measured duration and recheck if the publisher changes the file or player.
+
+**Continue Learning PASS.** Six exercises, outputs, book titles and chapter-access disclosures matched all six permanent pages. The exercises are usable without purchasing anything. All four title pages returned the expected headings. The [series page](https://leanpub.com/u/george-tome) identified George Tome. The page discloses purchase support.
+
+| Story | Book and practical connection |
+|---|---|
+| dec24-helper-sharing | [Reliable Generative AI](https://leanpub.com/reliablegenerativeai) — explain a permissions problem safely |
+| dec24-evidence-skill | [Generative AI Prompt Engineering Learning Ecosystem](https://leanpub.com/GenAILearn) — set a review date for evidence |
+| dec24-chat-profiles | [Reliable Generative AI Context Engineering](https://leanpub.com/reliable-context-engineering) — disclose an uncertain provider change |
+| dec24-form-exceptions | [Generative AI Professional Prompt Engineering Guide](https://leanpub.com/genaipromptingguide) — test ambiguous currency instructions |
+| dec24-batch-decisions | [Reliable Generative AI Context Engineering](https://leanpub.com/reliable-context-engineering) — construct an answer key for classification |
+| dec24-expert-memory | [Reliable Generative AI](https://leanpub.com/reliablegenerativeai) — qualify the limits of a performance chart |
+
+The self-review skill and chatbot profile exercise asks who may handle a fictional sample and what it can substantiate. It occurred once in each transcript and once in each public recording. Both retrieved files matched the media map. Short decoded to 22.272 seconds and Full to 30.101 seconds. Both repeated the section heading before introducing the books. The exercise itself did not repeat. Full included the purchase disclosure. [December 16 readback](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/ad15725e2cd369eb533444ce57eecd4b07a831bf/daily/2026-12-15/combined.json) also confirms six permanent page matches on the current revision. Other Phase One issues remain open.
+
+Applied [video policy](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/e7c81a4759b15f4114866efa0e880243aaefc93d/recovery/video-policy.md), [editorial progress](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/e7c81a4759b15f4114866efa0e880243aaefc93d/recovery/editorial-progress.md) and [December 24–26 audit](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/e7c81a4759b15f4114866efa0e880243aaefc93d/recovery/dec24-26.md). Ran [dec21-preflight.mjs](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/e7c81a4759b15f4114866efa0e880243aaefc93d/recovery/dec21-preflight.mjs) for December 24 using December 23 final Watchlist data and the retained player review. Exit 0 reproduced eight rotation items and the reserve recommendation. No new discovery credit. **Video process PARTIAL, playback PASS** on unchanged signed-out evidence. MP4 links and 7:26 and 5:24 labels matched all applicable pages. **Watchlist discovery and novelty PARTIAL, public summary PASS.** One new supervised ultrasound topic, zero updated, 64 carried, zero dropped. Independent corroboration remains open.
+
+**Continuity.** Six approved image hashes and 12 paired references passed verify_six.py. The prior 24 placement reviews still apply. All 42 grants matched 1,550 routes and 1,231 objects totaling 533,598,511 published bytes. Under the exclusive vault lease, the predecessor and current receipts matched the snapshot chain. The snapshot digest, 31 entries and all 47 pack sizes matched. No intervening final or new upload. Free capacity remains unknown. The latest three due trial results returned HOLD. All eight roles remain enabled. December 24 was assisted, with 1/3 premium editions and 0/3 unattended in this audit. December 25 and 26 are not due.
+
+**Latest feature totals** · 18 pass, 20 partial, 2 fail and 5 unverified out of 45. The rank 4 cross-reference and paused Continue failures remain open, as do video counter corrections. Neither a full feature streak nor unattended closure has been demonstrated.
 
 ### Ranked improvements
 
@@ -1423,4 +1455,4 @@ Applied [editorial progress](https://github.com/gttome/Daily-AI-Brief-Compiler/b
 10. Archive owner — measure free storage against 90 days of growth and retain verified packs without enabling overflow.
 
 
-[Detailed evidence and route digests](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/b4550087ce033217ccdba0cc776c86ed77fbecd0/daily/2026-12-23/combined.json)
+[Detailed evidence and route digests](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/6b9e17ba68e60ef7a0692b4b8d6db3ade40204f8/daily/2026-12-23/combined.json)
