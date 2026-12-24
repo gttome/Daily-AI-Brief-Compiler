@@ -6,7 +6,7 @@
   "role": "Monitor",
   "owner": "monitor-1798089600630",
   "execution_id": "video_repair_1798076750040",
-  "heartbeat": "2026-12-24T05:33:52.560Z",
+  "heartbeat": "2026-12-24T05:36:47.652Z",
   "shadow_sha": "67f8f942fb2aca0dcedd436737564e0a89a49586",
   "protected_main": "dcc13dab7f2eb5828a758145386fafdf908e5172",
   "completed": {
@@ -99,8 +99,8 @@
       "blob": "e4a3e60ebb9d5136e615d7d25c2485885a0f1701"
     }
   },
-  "pending_stage": "VAULT_AND_REPORT",
-  "next_action": "Finish in-progress private snapshot and verify incremental pack readback, then update storage and AAR. Do not signal the compiler.",
+  "pending_stage": "ARCHIVE_BUILD_AND_READBACK",
+  "next_action": "First new pack rehashed after upload. Finish building remaining objects and verify all packs offline. Preserve the 31 final checks. Read back combined AAR and verify no report regeneration. No publication replay.",
   "runtime_observed": "ChatGPT Work Mode Codex with local Node v24.24.0",
   "billing": "unknown; no paid route initiated",
   "scheduler": "scheduled invocation supplied by runtime; infrastructure origin not independently verified",
@@ -153,7 +153,7 @@
     "sealed_new": 1,
     "sealed_updated": 0
   },
-  "saved_at": "2026-12-24T05:33:52.560Z",
+  "saved_at": "2026-12-24T05:36:47.652Z",
   "shadow_head_observed": "5f05f917f6cdc1989f17a8cad32f05432c5d56f5",
   "shadow_branch": "shadow/2026-12-24",
   "stage": "FINAL_READER_VERIFIED",
