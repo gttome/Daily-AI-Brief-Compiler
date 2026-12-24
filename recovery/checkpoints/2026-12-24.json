@@ -6,8 +6,8 @@
   "role": "Monitor",
   "owner": "monitor-a45cccdb734b4fb491d71664160863c8",
   "execution_id": "video_repair_1798076750040",
-  "heartbeat": "2026-12-24T01:46:05.820Z",
-  "shadow_sha": "ba289785f55430cd5b8ea4a56d85b544c08c3695",
+  "heartbeat": "2026-12-24T01:49:48.047Z",
+  "shadow_sha": "7cc65f9c96942703a9dc6b78464b3b3173643ac0",
   "protected_main": "78408c12f9b42e059fd0471617a51e31e893e1e9",
   "completed": {
     "editorial/trend-input.json": {
@@ -39,7 +39,7 @@
       "blob": "2bcb864920eaaf5afe3e66e3ca5c1d61e38448d1"
     },
     "aar.md": {
-      "blob": "c4f412122d83e4102b032eaa5c1c4a21ece47f38"
+      "blob": "79a1d499fb8b3adc64259005dc85d8c1efa39e2b"
     },
     "continuation.json": {
       "blob": "f0b50ecce1d1d703e6734da609f328c7c64ab416"
@@ -50,10 +50,19 @@
     "editorial/preseal-video-request.json": {
       "blob": "566a92561b2e69743057c04a4887fa6767783ad3",
       "sha256": "f336a455bfd104b6ac66e54afedeac0480d4371a5e63cfa429e10e511ddfecb1"
+    },
+    "editorial/monitor-recovery.json": {
+      "blob": "7049230f33cd9a761f1af857d273d569a2623e96"
+    },
+    "editorial/preseal-video-receipt.json": {
+      "blob": "bbb491f4ab2002a2c5c39969e5ff300240707911"
+    },
+    "editorial/preseal-video-attempts/51485341406.json": {
+      "blob": "bbb491f4ab2002a2c5c39969e5ff300240707911"
     }
   },
-  "pending_stage": "VERIFY_PROTECTED_VIDEO_RECEIPT_AND_COMPLETE_EDITORIAL",
-  "next_action": "Read the exact protected receipt and archive result. Preserve passes and replace only failed slots. Finish source, article, podcast and Watchlist reviews before lock. Coverage remains 27 of 30.",
+  "pending_stage": "EDITORIAL_COMPLETION_BEFORE_LOCK",
+  "next_action": "Preserve all three protected passes. Check the exact four-hour deadline before lock. Review new podcasts, source coverage, article novelty and Watchlist. Keep 27/30 actual searches visible.",
   "runtime_observed": "ChatGPT Work Mode Codex with local Node v24.24.0",
   "billing": "unknown; no paid route initiated",
   "scheduler": "scheduled invocation supplied by runtime; infrastructure origin not independently verified",
@@ -74,7 +83,7 @@
   },
   "video": {
     "discovery_samples_advancing": 2,
-    "protected_passes": 0,
+    "protected_passes": 3,
     "negative_routes": [
       "watch zero",
       "publisher embed zero",
@@ -87,8 +96,12 @@
       "REVIEWED_UNQUALIFIED": 45
     },
     "protected_request": "submitted",
-    "protected_receipt": "pending",
-    "reviewed_candidates": 6
+    "protected_receipt": "PASS",
+    "reviewed_candidates": 6,
+    "archive": "CLEAR",
+    "verified_at": "2026-12-24T01:47:02.525Z",
+    "lock_deadline_utc": "2026-12-24T05:47:02.525Z",
+    "receipt_commit": "d4d1923aaa824251a19b22248e745cd561ebc330"
   },
   "watchlist": {
     "review_preflight": "exit 0",
@@ -108,16 +121,11 @@
     "saved_at": "2026-12-24T01:37:01Z"
   },
   "next_actions": [
-    "Resume the exact unlocked draft at the recorded head, checking the production lease, staged history and current workflow state before any write.",
-    "Keep the two independently hosted advancing samples (TheCircle.ai GM episode and Nerra episode 266) without upgrading their result. Screen a new non-news conference or direct player outside both families; first concrete documented fallback is Bloomberg on Yahoo, an original December 21 reserve with a full transcript and prior exact PASS, but the current browser did not unambiguously play its program and the alternate original/affiliate routes failed. Never reuse the old signed proof.",
-    "Review the registry and official conference routes. The Cloudflare Connect Runway talk's original event was Oct 19–21, so reject as stale. Recent December coverage of Adobe CX Enterprise refers to original June/November product events; do not qualify it as new without a materially distinct program. Respect the blocked YouTube watch and embed routes and prior news caps.",
-    "After six genuine reviews and three distinct eligible publisher programs, write the existing preseal request and initialize RESEARCH state in the same commit if still absent. Preserve exact requested runtimes and validate receipt digest and protected PASS before sealing.",
-    "Independently finish verifying the six-story 2/2/2 draft and one Agent Skill, two publisher-native podcast candidates, twelve audio companion paths, source/novelty evidence and Watchlist result. Glean release 578 is a publisher-distinct alternative for the general agent lane. Provisional ranking is advisory, and out-of-scope topic slots should remain uncredited.",
-    "Rerun review preflight against the actual final proposed selections before locking. Use the existing staged history and image handoff. Do not activate before six approved images; verify actual live bytes and revision after publication."
+    "Inspect two independent timecoded podcast alternatives and compare events with the two intended videos.",
+    "Complete articles, source evidence, Watchlist, companion scripts and full validators. Do not count three unattempted searches or seal against stale proof."
   ],
   "blockers": [
-    "No admissible third publisher program for the protected request; two current browser samples advanced but neither is a protected PASS.",
-    "Two independent non-news reserves not qualified, no complete six-story bundle or two qualified podcasts, no protected preseal receipt or six-image handoff."
+    "Incomplete editorial and media qualification, source coverage and reader handoff. Three searches unattempted. No additional independent non-news reserves yet."
   ],
   "live": {
     "edition": "2026-12-23",
