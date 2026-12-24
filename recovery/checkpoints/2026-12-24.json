@@ -3,11 +3,11 @@
   "cycle": "2026-12-23",
   "edition": "2026-12-24",
   "edition_date": "2026-12-24",
-  "role": "Primary",
-  "owner": "primary-dec24-20261224011904-6ac9868490b8",
-  "execution_id": "primary-dec24-20261224011904-6ac9868490b8",
-  "heartbeat": "2026-12-24T01:37:01Z",
-  "shadow_sha": "b20e942859d54c87d8fb437ebf7225fe8e1a840a",
+  "role": "Monitor",
+  "owner": "monitor-a45cccdb734b4fb491d71664160863c8",
+  "execution_id": "video_repair_1798076750040",
+  "heartbeat": "2026-12-24T01:46:05.820Z",
+  "shadow_sha": "ba289785f55430cd5b8ea4a56d85b544c08c3695",
   "protected_main": "78408c12f9b42e059fd0471617a51e31e893e1e9",
   "completed": {
     "editorial/trend-input.json": {
@@ -39,14 +39,21 @@
       "blob": "2bcb864920eaaf5afe3e66e3ca5c1d61e38448d1"
     },
     "aar.md": {
-      "blob": "fb9c7b888656c64ddbe704cc4ce22bf38631cfed"
+      "blob": "c4f412122d83e4102b032eaa5c1c4a21ece47f38"
     },
     "continuation.json": {
       "blob": "f0b50ecce1d1d703e6734da609f328c7c64ab416"
+    },
+    "compiler-state.json": {
+      "blob": "f4ce61d17015ef4ff136253bf8030233dccb40f4"
+    },
+    "editorial/preseal-video-request.json": {
+      "blob": "566a92561b2e69743057c04a4887fa6767783ad3",
+      "sha256": "f336a455bfd104b6ac66e54afedeac0480d4371a5e63cfa429e10e511ddfecb1"
     }
   },
-  "pending_stage": "VIDEO_CANDIDATE_POOL_AND_EDITORIAL_COMPLETION",
-  "next_action": "Resume the exact unlocked draft at the recorded head, checking the production lease, staged history and current workflow state before any write.",
+  "pending_stage": "VERIFY_PROTECTED_VIDEO_RECEIPT_AND_COMPLETE_EDITORIAL",
+  "next_action": "Read the exact protected receipt and archive result. Preserve passes and replace only failed slots. Finish source, article, podcast and Watchlist reviews before lock. Coverage remains 27 of 30.",
   "runtime_observed": "ChatGPT Work Mode Codex with local Node v24.24.0",
   "billing": "unknown; no paid route initiated",
   "scheduler": "scheduled invocation supplied by runtime; infrastructure origin not independently verified",
@@ -57,8 +64,8 @@
     "matched": 4,
     "dec24_http": 404
   },
-  "workflow_id": null,
-  "attempt": null,
+  "workflow_id": 51485341406,
+  "attempt": 1,
   "trend_search_coverage": {
     "attempted": 27,
     "total": 30,
@@ -78,7 +85,10 @@
     "registry_observations": {
       "INACCESSIBLE": 46,
       "REVIEWED_UNQUALIFIED": 45
-    }
+    },
+    "protected_request": "submitted",
+    "protected_receipt": "pending",
+    "reviewed_candidates": 6
   },
   "watchlist": {
     "review_preflight": "exit 0",
@@ -117,5 +127,8 @@
     "index_sha256": "e08d3d76f2e786ace0591208c8a811053d12a84ac8a00570dc9596a03b481c47",
     "status": "PRECEDING_FINAL_INDEPENDENTLY_VERIFIED_4_EXACT_LIVE_HASHES",
     "next_edition_public": false
+  },
+  "dispatch": {
+    "protected_workflow": true
   }
 }
