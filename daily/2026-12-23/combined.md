@@ -1314,6 +1314,26 @@ I applied the [video policy](https://github.com/gttome/Daily-AI-Brief-Compiler/b
 
 [verify_six.py](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/679d9baa27a06ea83536d5f422eb34ffce92639f/recovery/verify_six.py) matched six distinct approved PNGs and twelve references. All 13 sampled final routes matched SHA-256 and the served revision. No new release or missed final version. The leased archive check matched the predecessor, current marker, snapshot digest and 47 pack sizes. Remaining provider space is unknown. No new owner action or production retry. I replaced stale instructions to wait for staging in the recovery checkpoint. Prior owner intervention still counts. December 24–26 remains **1/3 live with premium images, 0/3 unattended**, with December 25 and 26 not yet due.
 
-**Open report.** 10 pass, 24 partial, 1 fail and 10 unverified out of 45. Rank 4 still lacks its independent article link. A protected Sites correction must keep discovery attribution separate. No enabled same-edition correction was found for an existing ranking page. Preserve the approved edition until the corrected page can be verified.
+**Interim report before reader retest.** 10 pass, 24 partial, 1 fail and 10 unverified out of 45. Rank 4 still lacks its independent article link. A protected Sites correction must keep discovery attribution separate. No enabled same-edition correction was found for an existing ranking page. Preserve the approved edition until the corrected page can be verified.
 
 [Detailed feature evidence and ten ranked improvements](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/74b263cf1ebf402a546852df8dfdfd1b0567acb0/daily/2026-12-23/combined.json)
+
+### Reader interactions and isolated Top 10 retest · December 24 Central
+
+**Final reader, desktop Chrome.** The first Glean story had a 26.176-second summary segment. At 1× a keyboard pause held 6.377516 seconds. Continue resumed at 6.448129 and reached 13.057073 with one audio element. A second pause saved 13.621294. Reload retained the chapter, 1.25× and Resume. The same segment progressed to 18.30581 then 20.089533 seconds after Resume. The exact first audible sample was not measured. No microphone or restricted recording was used.
+
+The choice menu offered Podcast (4:40), In Practice (2:18), Next and the original Glean link. Read article was disabled. At 2× the 138.176-second In Practice track ended naturally. Only Podcast and Next remained available as listening choices. I chose Podcast by keyboard. It reached 197.191 and 253.993 of 280.411338 seconds and ended naturally. The self-review skill story then reached 16.163 of 21.611 seconds without a Next command. From that story’s menu I pressed Next and the chatbot story reached 3.386 of 27.477 seconds. One audio element was present at each sample. No microphone or acoustic overlap test was performed.
+
+All 24 desktop story playback buttons measured at least 44 × 44, including six disabled full-text buttons. The player controls sampled while listening also met the height target. These observations do not establish physical-phone performance.
+
+The [December 23 Exponential View episode](https://podcasts.apple.com/us/podcast/ai-predictions-for-2027-and-what-2026-taught-us/id1172218725?i=1000809133554) showed 51 minutes on Apple, consistent with 50:38. [The December 22 Cognitive Revolution episode](https://www.cognitiverevolution.ai/from-cage-to-kradle-multi-agent-real-time-evals-raising-independent-ais-w-kemal-el-moujahid/) showed the correct guest and a final chapter at 1:57:37. Both permanent pages linked their corresponding external programs. Exact external durations still require player confirmation.
+
+The [Sources retest](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/482ec9584c315b52af425715c18dbd86b00b34d5/daily/2026-12-15/combined.json) matched all nine totals and the same 22 names, destinations and evidence roles as the original expansion. Each search returned one record. The 21 pilot sources remain separate.
+
+**Top 10 audio PASS for one continuous run.** The chapter selector contained 28 entries. I jumped to Kimi, started at 1× and changed to 2× during rank 1. All ten selected in order without another command. Rank 4 played normally despite the missing cross-reference. The expected Next, Repeat or End choice appeared after Cloudflare for the Editorial takeaway. I restored 1× and pressed End edition. Time returned to zero and the player was idle. All five available speed settings changed the actual playback rate.
+
+**Top 10 remains FAIL on the live site.** A local copy of the published renderer returned ranks 1 and 7. A proposed rule also required the sealed rank and topic, matching same-event record and identical GitHub repository and Markdown file across the pinned and main versions. It added the correct rank 4 story. Ten negative cases preserved the two original links and a mismatched report digest was rejected. Discovery credit stayed at zero. The old Baseten note says rank 8, but the sealed ranking and story both say 7. No locked input, workflow, public page or selector was changed.
+
+**Current totals after reader retest** · 14 pass, 23 partial, 1 fail and 7 unverified out of 45. The audit remains open.
+
+[Updated results and ten ranked improvements](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/294423d3508102af3bc135c5930bf80e499312ed/daily/2026-12-23/combined.json)
