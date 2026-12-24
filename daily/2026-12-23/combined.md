@@ -1,6 +1,6 @@
 **December 24 · Published and verified · 6/6 premium images · 24/24 visual checks · Owner-assisted**
 
-[Latest follow-up and ten ranked improvements](#monitor-follow-up) · [Detailed checks for all 45 features](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/328d9c1b312b775efccfd49e6616f7d0cdeef035/daily/2026-12-23/combined.json)
+[Latest follow-up and ten ranked improvements](#monitor-follow-up) · [Detailed checks for all 45 features](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/6e8773f140a2efd3ae0af150e09e0b07b0535dee/daily/2026-12-23/combined.json)
 
 The reader audit remains open. The original generation-time status below is preserved for comparison.
 
@@ -1493,6 +1493,16 @@ The image catch-up confirmed the prior release. All 19 live routes matched seque
 
 **Controls and storage.** Applied video-policy.md, editorial-progress.md and dec24-26.md. `node dec21-preflight.mjs 2026-12-24 prior.json review24c.json` exited 0 with unchanged exclusions and reserve advice. The 42 grants were unchanged. The private predecessor and current receipt matched. The snapshot hash, 31 selector entries and all 47 required pack sizes matched. Three additional packs from December 16 remain separate from the current catalog. No final revision was missed. Provider capacity remains unknown.
 
+### December 24 · 10:15 AM Central follow-up
+
+**Watchlist evidence remains partial.** The [December 22 study](https://www.nature.com/articles/s41551-026-01856-8) is still the sole evidence for the specific language-agent workflow. [Healthcare IT News](https://www.healthcareitnews.com/news/could-dual-llm-system-make-autonomous-sonography-trustworthy) described the same 301 participants. The [earlier pilot](https://pubmed.ncbi.nlm.nih.gov/42401697/) and [FARUSS evaluation](https://www.nature.com/articles/s41746-026-03260-7_reference.pdf#page=2) cover related robotic scanning. Neither establishes independent replication of that workflow. The FARUSS report analyzed 262 of 275 participants. Its 13 exclusions cannot be counted as failed robotic scans. The original study page was unavailable for direct rereading.
+
+This follow-up adds context after publication. The Watchlist stays at one new topic, zero updates, 64 carried and zero dropped. The next review should look for independent results that count all attempts and human takeovers across devices.
+
+**Release and recovery.** The nine core routes matched the final revision, including all six image references on home, latest and the dated page. The archive predecessor, snapshot digest, 31 selector entries and all 47 required pack sizes matched. Provider headroom remains unknown. No new dispatch or correction was due.
+
+Applied video-policy.md, editorial-progress.md and dec24-26.md. `node dec21-preflight.mjs 2026-12-24 prior.json review24c.json` exited 0 with unchanged route exclusions and reserve guidance. Earlier owner assistance remains recorded.
+
 ### Ranked improvements
 
 1. Compiler — distinguish independently matched topics from direct selection. Verify links to the pinned Inferrax benchmark and both other overlaps.
@@ -1507,4 +1517,4 @@ The image catch-up confirmed the prior release. All 19 live routes matched seque
 10. Archive owner — measure free storage against 90 days of growth and retain verified packs without enabling overflow.
 
 
-[Detailed evidence and route digests](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/328d9c1b312b775efccfd49e6616f7d0cdeef035/daily/2026-12-23/combined.json)
+[Detailed evidence and route digests](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/6e8773f140a2efd3ae0af150e09e0b07b0535dee/daily/2026-12-23/combined.json)
