@@ -389,5 +389,21 @@
     "cause": "The player captures stoppedSourceTime at pause and restores it on Continue. A completed native seek updates the clock without updating that offset.",
     "action": "Reader maintainer to correct stale paused companion offset on the protected path. Retest native seek then Continue, reload and controlled jumps without replacing approved media.",
     "scope": "Reader follow-up. No publishing failure or repeated deployment. No owner rescue this run."
+  },
+  "followup_20261224_0515CT": {
+    "observed_by": "2026-12-24T11:22:36.828Z",
+    "selector": "826e45ee40c5c4c5ade5254b9154acb4327892b0",
+    "history": "e6e2e4adbd10d7b784bd93c1fa0f8b2c9db8b2a3",
+    "feature": 25,
+    "scope": "New defect confirmed in simulated command routing, both lengths on December 16 and 24. 10/142 navigation cases failed per edition. Full title works. 142/142 passed per isolated retest. No release attempt or production change.",
+    "finding": "The first Top 10 chapter appends rank 1 and its headline. The exact page matcher therefore omits the alias key and rejects direct navigation. This affects command routing. It does not prevent direct reading or continuous playback.",
+    "reproduction": "During simulated playback, submit Page Top ten, Page Top 10, Page trending, Page trending topics and Page Top 10 Trending AI Topics. All ignored in Short and Full. Page followed by the complete first rank title reaches zero-based chapter 11.",
+    "source": "edition-audio/player/commands/reader-commands.js",
+    "source_blob": "06250dd3033afb120a1bcb5c2c2c51f9570a0400",
+    "baseline": "...(aliases[normalize(t)]||[]).map(normalize)",
+    "isolated_candidate": "...(/^top 10 trending ai topics: 1\\. /i.test(t)?['top 10 trending ai topics',...aliases['top 10 trending ai topics']]:aliases[normalize(t)]||[]).map(normalize)",
+    "status": "ISOLATED_ONLY",
+    "owner": "Protected reader maintainer",
+    "next": "Apply anchored alias mapping under protected reader review, check Short and Full with actual current rank, invalid input and echo defenses, then verify Sites after authorized deployment. No approved same-edition Sites command correction job found. The Pages copy job is disabled. Do not replay final image delivery."
   }
 }
