@@ -1,6 +1,6 @@
 **December 24 · Published and verified · 6/6 premium images · 24/24 visual checks · Owner-assisted**
 
-[Latest follow-up and ten ranked improvements](#monitor-follow-up) · [Detailed checks for all 45 features](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/3f0037a5ffbdde71d09a8d249955761a22e04a27/daily/2026-12-23/combined.json)
+[Latest follow-up and ten ranked improvements](#monitor-follow-up) · [Detailed checks for all 45 features](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/6279431eae893d15774af90e2651570237018216/daily/2026-12-23/combined.json)
 
 The reader audit remains open. The original generation-time status below is preserved for comparison.
 
@@ -1509,6 +1509,14 @@ All 24 [companion previews](https://brief-continuity.gtome.chatgpt.site/Daily-AI
 
 Applied `video-policy.md`, `editorial-progress.md` and `dec24-26.md`. The discovery check `node dec21-preflight.mjs 2026-12-24 prior.json review24c.json` exited 0. It still recommends two unused source families and more non-news reserves. No pending compiler or image handoff was found. The [December 16 audit](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/daily/2026-12-15/combined.json) distinguishes 24 recorded endings from the two failed n8n transitions and four mismatched Go preview references.
 
+#### December 24 at 12:15 p.m. Central — Continue after a paused seek
+
+[PR #626](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/626) corrected the saved pause position. [PR validation](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51643161148) and [merged commit validation](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51643456820) passed. In isolated Chromium tests using all 12 companion MP3s, the prior reader returned to the old position in 13 of 13 cases. The corrected callbacks kept the selected position in 13 of 13. For the two reported In Practice failures, Continue advanced from 80.02 to 80.11 seconds and from 116.71 to 116.80 seconds.
+
+**Feature 23 remains failed live.** Home, latest and the dated edition still reference the previous player. Use the audio player’s Play button after seeking while paused. Retest Stop, native seek, Continue, persisted offset and normal chapter advancement in Short and Full after authorized delivery. Retain the current selector, six approved images and original recordings.
+
+All nine public routes and the six predecessor article headlines matched. The vault confirmed the final snapshot and all 47 required pack sizes. Free capacity remains unknown. Applied video-policy.md, editorial-progress.md and dec24-26.md. The post-lock review with `node dec21-preflight.mjs 2026-12-24 prior.json review24c.json` exited 0 with unchanged discovery guidance. No new image work or owner rescue occurred. December 24 remains assisted.
+
 ### Ranked improvements
 
 1. Compiler — distinguish independently matched topics from direct selection. Verify links to the pinned Inferrax benchmark and both other overlaps.
@@ -1523,4 +1531,4 @@ Applied `video-policy.md`, `editorial-progress.md` and `dec24-26.md`. The discov
 10. Archive owner — measure free storage against 90 days of growth and retain verified packs without enabling overflow.
 
 
-[Detailed evidence and route digests](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/3f0037a5ffbdde71d09a8d249955761a22e04a27/daily/2026-12-23/combined.json)
+[Detailed evidence and route digests](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/6279431eae893d15774af90e2651570237018216/daily/2026-12-23/combined.json)
