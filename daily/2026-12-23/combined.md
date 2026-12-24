@@ -1,6 +1,6 @@
 **December 24 · Published and verified · 6/6 premium images · 24/24 visual checks · Owner-assisted**
 
-[Latest follow-up and ten ranked improvements](#monitor-follow-up) · [Detailed checks for all 45 features](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/6e8773f140a2efd3ae0af150e09e0b07b0535dee/daily/2026-12-23/combined.json)
+[Latest follow-up and ten ranked improvements](#monitor-follow-up) · [Detailed checks for all 45 features](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/3f0037a5ffbdde71d09a8d249955761a22e04a27/daily/2026-12-23/combined.json)
 
 The reader audit remains open. The original generation-time status below is preserved for comparison.
 
@@ -1503,6 +1503,12 @@ This follow-up adds context after publication. The Watchlist stays at one new to
 
 Applied video-policy.md, editorial-progress.md and dec24-26.md. `node dec21-preflight.mjs 2026-12-24 prior.json review24c.json` exited 0 with unchanged route exclusions and reserve guidance. Earlier owner assistance remains recorded.
 
+#### December 24 at 11:15 a.m. Central
+
+All 24 [companion previews](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-24/audio/edition-3255099308e3ee8a.js) across 12 files in Short and Full matched the final [media map](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/data/media.json). This checks file revisions only. All nine public routes matched the final revision. The vault snapshot, 31 entries and 47 required pack sizes matched. Free capacity remains unknown.
+
+Applied `video-policy.md`, `editorial-progress.md` and `dec24-26.md`. The discovery check `node dec21-preflight.mjs 2026-12-24 prior.json review24c.json` exited 0. It still recommends two unused source families and more non-news reserves. No pending compiler or image handoff was found. The [December 16 audit](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/daily/2026-12-15/combined.json) distinguishes 24 recorded endings from the two failed n8n transitions and four mismatched Go preview references.
+
 ### Ranked improvements
 
 1. Compiler — distinguish independently matched topics from direct selection. Verify links to the pinned Inferrax benchmark and both other overlaps.
@@ -1517,4 +1523,4 @@ Applied video-policy.md, editorial-progress.md and dec24-26.md. `node dec21-pref
 10. Archive owner — measure free storage against 90 days of growth and retain verified packs without enabling overflow.
 
 
-[Detailed evidence and route digests](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/6e8773f140a2efd3ae0af150e09e0b07b0535dee/daily/2026-12-23/combined.json)
+[Detailed evidence and route digests](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/3f0037a5ffbdde71d09a8d249955761a22e04a27/daily/2026-12-23/combined.json)
