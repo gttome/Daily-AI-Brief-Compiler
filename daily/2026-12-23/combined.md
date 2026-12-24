@@ -1,6 +1,6 @@
 **December 24 · Published and verified · 6/6 premium images · 24/24 visual checks · Owner-assisted**
 
-[Latest follow-up and ten ranked improvements](#monitor-follow-up) · [Detailed checks for all 45 features](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/5fa4de99cf5595f35a6c45ce4b8f16aacf95b677/daily/2026-12-23/combined.json)
+[Latest follow-up and ten ranked improvements](#monitor-follow-up) · [Detailed checks for all 45 features](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/a8173975dbb85ef7ce0b2e7530e8d3bef9359fe9/daily/2026-12-23/combined.json)
 
 The reader audit remains open. The original generation-time status below is preserved for comparison.
 
@@ -1525,6 +1525,14 @@ All nine public routes and the six predecessor article headlines matched. The va
 
 The nine core routes matched. All 47 required pack sizes and the vault snapshot matched. Free capacity remains unknown. Applied video-policy.md, editorial-progress.md and dec24-26.md. The post-lock check `node dec21-preflight.mjs 2026-12-24 prior.json review24c.json` exited 0 with unchanged guidance. No pending handoff or new rescue. December 24 remains assisted.
 
+#### December 24 at 2:15 p.m. Central — Independent Top 10 overlap
+
+**Feature 8 still fails live.** The [Top 10 page](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-24/trending-topics/) links ranks 1 and 7 in both the summary and the list. All three story destinations passed the final revision check. The omitted [rank 4 article](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/stories/2026-12-24/dec24-expert-memory/) cites a pinned version of the benchmark that appears on the main branch in the dated claim evidence.
+
+[PR #628](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/628) passed [review checks](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51660767806) and [merged commit validation](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51661039179). In a local replay, the summary and rank rows linked 1, 4 and 7. All three regression tests passed, including 14 negative cases. The correction requires an exact independent observation, topic, rank and file match. Direct selection credit remained zero. The monitor will recheck on authorized Sites delivery. No sealed inputs, media or public selection changed.
+
+Applied video-policy.md, editorial-progress.md and dec24-26.md. The post-lock review with `node dec21-preflight.mjs 2026-12-24 prior.json review24c.json` exited 0. Reserve depth remains open. All three signed probes passed. The nine core routes, predecessor receipt, snapshot, 31 selector entries and 47 pack sizes matched. Free capacity remains unknown. December 24 remains assisted. December 25 and 26 are pending.
+
 ### Ranked improvements
 
 1. Compiler — distinguish independently matched topics from direct selection. Verify links to the pinned Inferrax benchmark and both other overlaps.
@@ -1539,4 +1547,4 @@ The nine core routes matched. All 47 required pack sizes and the vault snapshot 
 10. Archive owner — measure free storage against 90 days of growth and retain verified packs without enabling overflow.
 
 
-[Detailed evidence and route digests](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/5fa4de99cf5595f35a6c45ce4b8f16aacf95b677/daily/2026-12-23/combined.json)
+[Detailed evidence and route digests](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/a8173975dbb85ef7ce0b2e7530e8d3bef9359fe9/daily/2026-12-23/combined.json)
