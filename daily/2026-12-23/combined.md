@@ -1,6 +1,6 @@
 **December 24 · Published and verified · 6/6 premium images · 24/24 visual checks · Owner-assisted**
 
-[Latest follow-up and ten ranked improvements](#monitor-follow-up) · [Detailed checks for all 45 features](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/9361b1a5f82537ad07c67ffca684dcb6767ac3e5/daily/2026-12-23/combined.json)
+[Latest follow-up and ten ranked improvements](#monitor-follow-up) · [Detailed checks for all 45 features](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/b4550087ce033217ccdba0cc776c86ed77fbecd0/daily/2026-12-23/combined.json)
 
 The reader audit remains open. The original generation-time status below is preserved for comparison.
 
@@ -1377,7 +1377,37 @@ Applied the [video policy](https://github.com/gttome/Daily-AI-Brief-Compiler/blo
 
 **Continuity.** All 15 selected HTTP checks matched expected hashes and revision. The supplemental image check matched all six approved PNGs and 12 page references. The prior 24 placement inspections remain valid. Under the exclusive vault lease, the owner-only archive matched both markers, the rehashed snapshot, 31 selector entries and 47 pack sizes. No missed final or duplicate upload. All 42 grant hashes reconciled to 1,550 public routes and 1,231 distinct objects totaling 533,598,511 bytes. Provider headroom remains unknown. No paid expansion.
 
-**Latest feature totals** · 16 pass, 23 partial, 1 fail and 5 unverified out of 45. The rank 4 link and video counter corrections remain open.
+**2:16 AM feature totals** · 16 pass, 23 partial, 1 fail and 5 unverified out of 45. The rank 4 link and video counter corrections remain open.
+
+### Video and Watchlist verification · December 24, 3:15 AM Central check
+
+**Playback defect reproduced twice.** On the [dated brief](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-24/?qa=1), article 5, “Measure how much work a batch of decisions saves,” use In Practice at 1×. Pause, move the native seek bar, then select Continue. The timer reflected the new position, but Continue restored the offset saved at pause. One player was active, with no media error. The earlier plain pause test remains valid. Row 23 now fails.
+
+| Paused at (s) | Requested (s) | Continued at (s) | Result |
+|---:|---:|---:|---|
+| 15.562 | 80.021 | 15.605 | FAIL |
+| 73.613 | 116.713 | 73.747 | FAIL |
+
+**Workaround verified.** Use the triangular Play control inside the audio bar after seeking. It resumed at 92.252 seconds and advanced to 95.561. Seeking during playback also worked. End edition returned to idle with playback paused.
+
+**Cause and retest.** The [live player](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/reader-assets/a75060b4aeeaec2d/reader.js) matches the [protected reader](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/dcc13dab7f2eb5828a758145386fafdf908e5172/edition-audio/player/reader.js#L951-L966). Pause saves stoppedSourceTime. Native seek completion updates the clock but leaves that value in place for Continue and persistence. In an isolated test with the protected resume function and simulated media, clearing the stale offset and persisting the completed seek passed six before/after cases. Six exclusions preserved pending seeks, article playback, yielded ownership, other modes, ended tracks and invalid times. Local Chromium was unavailable, so the live tests used desktop cloud Chrome at 1363 × 936. The reader maintainer should apply the guard through protected review and retest both lengths, paused jumps, reload and article transitions. The enabled publisher has no approved same-edition player replacement for this follow-up. No live fix or redeployment.
+
+**Streaming and seeking PASS for row 29.** All 12 public companions downloaded completely and matched their hashes. Each served an exact 1,024-byte midpoint range with HTTP 206 and Content-Range. All full responses advertised one year of immutable caching. FFmpeg decoded all files within 0.001 seconds of catalog time. All 24 Short and Full bindings matched the article, track, revision and file, with 12 distinct descriptions. Comparing resampled 16 kHz extracts was inconclusive for ten tracks. At their native rates all 12 center samples of one second matched sequential decoding byte for byte. Live playback moved from 19.126 to 70.372 and advanced to 73.551 seconds. No restricted narration was retrieved. Complete listening and all remaining interactions stay open.
+
+| Story | In Practice, label / decoded (s) | Podcast, label / decoded (s) |
+|---|---:|---:|
+| helper-sharing | 138.176 / 138.17600 | 280.411375 / 280.41138 |
+| evidence-skill | 137.066625 / 137.06669 | 283.806875 / 283.80687 |
+| chat-profiles | 139.413375 / 139.41338 | 281.92175 / 281.92175 |
+| form-exceptions | 139.968 / 139.96800 | 283.804 / 283.80400 |
+| batch-decisions | 142.421375 / 142.42138 | 303.4725 / 303.47250 |
+| expert-memory | 142.378625 / 142.37869 | 292.778 / 292.77800 |
+
+Applied [editorial progress](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/49366821c817127475a7086d7cf8ca8b7a6267e0/recovery/editorial-progress.md), [three-day audit](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/49366821c817127475a7086d7cf8ca8b7a6267e0/recovery/dec24-26.md) and [video policy](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/49366821c817127475a7086d7cf8ca8b7a6267e0/recovery/video-policy.md). Ran [dec21-preflight.mjs](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/49366821c817127475a7086d7cf8ca8b7a6267e0/recovery/dec21-preflight.mjs) in retained review mode for December 24 against the previous final Watchlist. Exit 0 reproduced the eight-topic rotation and reserve recommendation. No new discovery credit. **Video process PARTIAL, playback PASS** on retained signed-out evidence. The live MP4 links and labels 7:26 and 5:24 matched home, latest, dated and both permanent views. **Watchlist discovery and novelty PARTIAL, public summary PASS.** One new supervised robotic ultrasound topic, zero updates, 64 carried and zero dropped. Corroboration remains open.
+
+**Release and continuity.** Final sequence 20, history `e6e2e4adbd10d7b784bd93c1fa0f8b2c9db8b2a3`, still matches the release job. Six approved PNGs and 12 references passed verify_six.py again. The earlier 24 visual checks still apply. Eleven selected public paths and the audio catalog matched the expected revision and digests. All 42 grants reconcile to 1,550 routes, 1,231 objects and 533,598,511 published bytes. Under the vault lease, the predecessor, current marker, rehashed snapshot, 31 entries and 47 pack sizes matched. No missed final, new upload or paid expansion. Free capacity remains unknown. No pending compiler or image job. No intervention this check. December 24 remains owner-assisted. December 25–26 are not due. Premium publication stands at 1/3 and unattended publication at 0/3. No fully verified streak. The December 21–23 trial checker returned HOLD and all eight tasks remain enabled.
+
+**Latest feature totals** · 16 pass, 22 partial, 2 fail and 5 unverified out of 45. The rank 4 overlap, paused Continue and video counter corrections remain open.
 
 ### Ranked improvements
 
@@ -1393,4 +1423,4 @@ Applied the [video policy](https://github.com/gttome/Daily-AI-Brief-Compiler/blo
 10. Archive owner — measure free storage against 90 days of growth and retain verified packs without enabling overflow.
 
 
-[Detailed evidence and route digests](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/9361b1a5f82537ad07c67ffca684dcb6767ac3e5/daily/2026-12-23/combined.json)
+[Detailed evidence and route digests](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/b4550087ce033217ccdba0cc776c86ed77fbecd0/daily/2026-12-23/combined.json)
