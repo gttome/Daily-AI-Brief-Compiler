@@ -1,0 +1,101 @@
+{
+  "edition_date": "2026-12-24",
+  "articles": {
+    "dab-story-compiler-2026-12-24-dec24-batch-decisions": {
+      "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+      "publisher": "Baseten",
+      "title": "Sketch a shipping decision",
+      "description": "Draw the dependencies behind a Friday delivery promise and test what changes after the shipping cutoff.",
+      "invitation": "Open the original from Baseten and look for how the model handles several questions about one passage. Would you like to hear In Practice?",
+      "paragraphs": [
+        "Imagine your support team wants to know whether it can promise delivery of a textbook by Friday. You have the product listing and a shipping policy. A colleague suggests sending one large request to get every answer at once. Before changing the software, try this pencil and paper exercise.",
+        "Draw four boxes. Label them available today, destination served, delivery option, and Friday promise. Copy the exact phrase from your fictional listing that answers each question. An item can be in stock and still have no reliable delivery date. Leave that last box empty until you know what would settle it.",
+        "Now draw an arrow wherever one answer depends on another. Suppose express shipping is offered only to certain postal codes. Until you have a postal code, you can report that express shipping exists, but you cannot say whether this customer can use it. Add a fifth box for the missing input and show who supplies it.",
+        "Baseten describes a way to process several choices against common material in one request. That can save repeated work on the long part of the input. It cannot supply missing facts. The engineering article gives a reason to test grouping the first two decisions. Its performance targets tell you little about the time a customer spends waiting for a complete answer.",
+        "Try a small change to your example. Give the customer a valid postal code and move the order time from just before the daily cutoff to just after it. Circle the boxes whose answers could change. The inventory statement might stay the same. The Friday promise could change completely. If your diagram shows no path from the order time to that promise, you have uncovered an assumption.",
+        "Take the diagram to the person who handles delivery complaints. Ask them to describe one circumstance that would make your answer unsafe. Add that circumstance and agree on what the customer should see when the evidence is incomplete. A short message asking for a postal code may be more useful than a guess with a confidence score.",
+        "Finish with two lists. One contains the questions you can answer together from the saved page. The other gives each remaining decision, the fact it needs and the person or system responsible for providing it. That boundary is what you want the team to test before it promises a faster checkout."
+      ]
+    },
+    "dab-story-compiler-2026-12-24-dec24-expert-memory": {
+      "url": "https://github.com/erfanzar/inferrax/blob/1d607efb75a10c2f79d31a4859f3db6b36f7d7c0/BENCHMARKS.md",
+      "publisher": "inferrax maintainers",
+      "title": "Rehearse a workstation purchase",
+      "description": "Design a borrowed workstation trial around interruptions and the time it takes to accept an answer.",
+      "invitation": "Open the original from inferrax maintainers and look for the warm decoding range beside the peak memory figures. Would you like to hear In Practice?",
+      "paragraphs": [
+        "You have a borrowed workstation for an afternoon. Decide what evidence would justify returning it without placing an order. Write the most important failure condition first. For example, your team might reject any configuration that regularly makes a person wait longer for a suggestion than it would take to type the line.",
+        "Find a short, harmless editing task with an answer you already know. Use a second task that requires a longer explanation. Then prepare an unrelated third question to break up the sequence. Work with material you are allowed to use and keep the same version of the model throughout.",
+        "The inferrax maintainers compared two different amounts of memory reserved for model components called experts. The larger allowance was associated with faster generation after warmup and a larger measured memory footprint. Their test used a machine with sixty four gibibytes of shared memory. You need a way to tell whether your own work would benefit under less comfortable conditions.",
+        "Make a paper timeline for each task. Mark the instant you send it, the first sign of a useful answer, and the moment the answer is good enough to accept. Leave room for a fourth mark if you had to make a correction. A stream of words can start quickly and still leave a long gap before the result becomes usable.",
+        "Run a quiet round first. Then open the ordinary set of applications you use during a meeting and repeat the work. Keep the files and settings the same. Reverse the order of the questions on another round so the long answer does not always get the benefit of going second. Note when you restarted the model and when you simply asked another question.",
+        "If you see one very slow result, keep it. Check what else happened at the same time. Did the system start moving data out of memory? Did you switch tasks? Did a background application suddenly become busy? Write down what you observed and label any explanation as a hypothesis until you can repeat it.",
+        "Your result is a short purchasing note. Name the exact machine tested, the task most affected by ordinary background work, the extra waiting time, and any change in answer quality. If you never had access to the proposed machine, say so and request a trial. The most valuable line in that note may be the one that prevents a guess from turning into a purchase."
+      ]
+    },
+    "dab-story-compiler-2026-12-24-dec24-chat-profiles": {
+      "url": "https://restofworld.org/2026/workers-cooperatives-ai-alternatives/",
+      "publisher": "Rest of World",
+      "title": "Prepare a substitute for a change of profile",
+      "description": "Rehearse a change of profile with a fictional garden club agenda and a substitute meeting secretary.",
+      "invitation": "Open the original from Rest of World and look for the three different ways to use Iaraa. Would you like to hear In Practice?",
+      "paragraphs": [
+        "You’re writing instructions for the colleague who covers your meetings when you’re away. They have access to the same assistant you do. Think about what they would need to know if the familiar tool suddenly offered a new profile the morning of a meeting.",
+        "Start with a fictional agenda. A garden club has approved a seed order, postponed a vote on new tools and discussed a volunteer’s personal circumstances. Write the two sentences you would be comfortable posting on a public notice board. Put a line through the detail that should stay out of any request to prepare that notice.",
+        "In Rest of World, Kenzo Soares Seto describes a Brazilian project in which two profiles use Claude and another uses open models. That example gives your substitute a reason to check which option is active. It gives them no assurance about where your own service processes information or how long it keeps it.",
+        "Now try a short rehearsal. Hand your colleague two cards. The first describes the familiar profile and links to an imaginary approval for public agendas. The second has a friendlier name and promises faster summaries, but gives no processing details. Ask which one they would choose and what information they would type. Let them explain the decision without coaching.",
+        "There are two ways to miss the point. Someone can choose the approved profile and still send the complete notes, including the personal detail. Or they can remove the sensitive material and assume that any new profile is authorized. Give each mistake its own correction. Show how to prepare a clean input, then show how to confirm the approved destination.",
+        "Switch roles. Ask your colleague to interrupt you with a realistic complication. Perhaps the familiar option has disappeared. Demonstrate what you would do next. For this job you could simply write the two public sentences by hand and ask the meeting chair to check the vote. You don’t need to resolve every question about a new service to finish the minutes.",
+        "Leave a small instruction card behind. Name the approved task, the information to exclude, where to verify the active profile, and who can answer a question if the screen changes. Add a manual alternative that still gets the job done. Judge the card by whether someone else can complete the exercise safely while you’re away."
+      ]
+    },
+    "dab-story-compiler-2026-12-24-dec24-form-exceptions": {
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "publisher": "Moonshot AI",
+      "title": "Resolve a disputed refund",
+      "description": "Compare three fictional refunds and decide when a handwritten change requires approval.",
+      "invitation": "Open the original from Moonshot AI and look for the warning about exploring files outside an assigned task. Would you like to hear In Practice?",
+      "paragraphs": [
+        "A refund request arrives with two amounts on it. Someone has crossed out forty dollars and written fourteen in the margin. There are no initials beside the change. Should the assistant copy fourteen, copy forty, or send the form to a person? Before testing a new model, find out whether your reviewers agree.",
+        "Draw that form on scrap paper using invented details. Make a second copy showing an authorized correction and a third with the amount left blank. Ask two colleagues to mark the value they would enter, the evidence they used and whether someone else needs to approve it. Give them the forms separately.",
+        "When the answers come back, look for disagreement first. If one colleague accepts a handwritten correction and the other requires initials, take the question to whoever owns the refund policy. A model score will mean very little until the people doing the work know which decision is expected.",
+        "Moonshot says its Kimi Flash model accepts images and can sometimes give a longer explanation than requested. The publisher also describes cases where the model explores material outside the assigned scope. For a trial, make only your fictional samples available in an approved test space. Keep real customer records out of reach.",
+        "Ask the assistant for the amount as written, the location of the evidence and a separate review flag. Tell it to leave an absent amount empty. If there are two conflicting amounts, have it record the conflict for a person. Keep the output away from any system that could issue an actual refund.",
+        "Now give the reviewer just the flagged cases. After that pass, show them the remaining forms as well. Count how many questionable entries would have slipped through if they had trusted the flags alone. Check especially for a zero where the original amount was missing. Zero and unknown can lead to very different actions.",
+        "Write a short rule for the next trial. You might allow a suggestion when there is one clear amount, require a reviewer whenever a correction appears, and return incomplete forms for clarification. Record how long the review took and which cases consumed that time. If a second reviewer can apply the same rule to a fresh example, you have a useful starting point for the next comparison. Leave final payment approval with the authorized person."
+      ]
+    },
+    "dab-story-compiler-2026-12-24-dec24-helper-sharing": {
+      "url": "https://docs.glean.com/release-notes/releases/2026-12-22-december-release",
+      "publisher": "Glean",
+      "title": "Decide which training demonstration is safe",
+      "description": "Rehearse an agent demonstration that must return a date and withhold an address.",
+      "invitation": "Open the original from Glean and look for the difference between the hourly update and a deliberate ownership change. Would you like to hear In Practice?",
+      "paragraphs": [
+        "You have ten minutes before a training session. Your team can open the new service assistant, but one of the examples depends on a helper owned by another department. Decide whether to demonstrate that example today or leave it out.",
+        "Take a blank page and divide it into three columns. Write what the trainer will ask, which helper must answer, and who can confirm the audience. Put a simple policy question in the first row and a question about a specific delivery in the second. Use a made up delivery number in a practice system. Keep customer records out of the rehearsal.",
+        "In its December release notes, Glean explains that an hourly update preserves the separate sharing settings of a helper when the two agents have different owners. That means a successful invitation to the main assistant gives you limited evidence. It tells you who can get through the first door. You still need to check the part of the demonstration that goes further.",
+        "Ask the delivery owner to describe the smallest acceptable answer. Perhaps trainees may see an estimated arrival day but should never see the customer’s address. Write those two expectations on separate lines. Ask an authorized trainee to try the sample under their own account. Do not borrow their password or use a manager’s broader access as a substitute.",
+        "Read the reply together. Did the day appear? Was the address withheld? If the day is missing, mark the exercise unavailable. If the address appears, stop that demonstration and report the unexpected disclosure through your normal process. If the system gives a vague answer, leave the result unresolved until the delivery owner can explain it.",
+        "Now rehearse the fallback. Show the policy question and explain how a trainee should ask the delivery team for help. You can still teach the useful part of the workflow without changing anyone’s access. Tell the audience exactly which part of the demonstration remains unverified.",
+        "Keep the rehearsal sheet. Add the date, the role that tried the question and the owner responsible for the next check. After any approved change, repeat both expectations with the same fictional example. A working answer and a protected address together give you a much better reason to put the demonstration back on the agenda."
+      ]
+    },
+    "dab-story-compiler-2026-12-24-dec24-evidence-skill": {
+      "url": "https://adventofagents.com/2026/12/23.md",
+      "publisher": "Google Cloud Advent of Agents",
+      "title": "Check the word entire in a training claim",
+      "description": "Use a plan, an attendance sheet and a colleague’s note to challenge a claim about training the whole team.",
+      "invitation": "Open the original from Google Cloud Advent of Agents and look for the authorship check before the tracker is created. Would you like to hear In Practice?",
+      "paragraphs": [
+        "Open a blank document and write one sentence you would like to put in a performance review. Try this fictional example. I trained the entire support team on the new returns process. Now see what happens when the evidence is a little less impressive than the sentence.",
+        "Make three short records. The first is a training plan you wrote in March. The second is an attendance list from April showing eight names. The third is a note from a teammate who taught the second session. Give each record a heading and a date. You can do this exercise on paper without connecting an assistant to any personal files.",
+        "Pedro Melendez shows how a Gemini companion can connect review claims to work the person authored. A tracker makes those links easier to inspect. It still takes judgment to decide what each record proves. A training plan can establish who designed the lesson. By itself it cannot tell you who took the class.",
+        "Try the following check on your draft. Underline the verb trained. Circle the words entire support team. For each marked phrase, point to the record that proves it. Eight names give you a count of attendees. You still need to know how many people were on the team, whether those were eight different people and who actually delivered each session.",
+        "Rewrite the sentence using the narrowest claim you can support. You might say that you designed the returns lesson and worked with a teammate on delivery. If the records only show that you prepared the plan, stick with that contribution. Give the teammate credit for the part they taught and ask them to confirm your description before it goes any further.",
+        "Now save a rule for future reviews. Whenever a draft contains a word like all, every, or entire, request the group definition and the count that supports it. Whenever the work was shared, ask for the other contributor’s role. Leave a question for the project owner if either answer is missing.",
+        "End with a small private record containing the original sentence, the revised sentence, the evidence you used and one unresolved question. Repeat the exercise next month. Count how many ambitious claims you catch before someone else has to challenge them. That count tells you something useful about your review process even if the assistant saves no time at all."
+      ]
+    }
+  }
+}
