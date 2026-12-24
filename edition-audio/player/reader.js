@@ -948,6 +948,15 @@ function articleHeading(marker){
  }
  return marker;
 }
+// Native scrubbing changes the media position without going through seekRecording.
+// Drop the Stop bookmark so persistence and Continue follow the new position.
+function rememberCompanionSeek(){
+ if(state!=='external'||yielded||articleRun||pendingSeek||stoppedSourceTime===null)return;
+ if(audio.ended||audio.error||!Number.isFinite(audio.currentTime))return;
+ stoppedSourceTime=null;
+ persist();
+}
+audio.addEventListener('seeked',rememberCompanionSeek);
 function resumePlayback(){
  if(state==='boundary'&&questionFinished){announceNext(index);return}
  if(state==='listening-menu'&&questionFinished){listeningMenu(index);return}
@@ -958,6 +967,7 @@ function resumePlayback(){
  if(state==='waiting'||(state==='notice'&&(audio.ended||audio.error))){advance();return}
  if(state==='idle'||state==='done'){rate.value='1';go(0);return}
  countdownHeld=false;
+ if(audio.seeking)rememberCompanionSeek();
  if(state==='external'&&stoppedSourceTime!==null){
   const target=stoppedSourceTime;stoppedSourceTime=null;
   if(Math.abs(audio.currentTime-target)>.02){seekRecording(target,true);return}
