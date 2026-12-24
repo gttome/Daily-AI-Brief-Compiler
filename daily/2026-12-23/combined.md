@@ -1,6 +1,6 @@
 **December 24 · Published and verified · 6/6 premium images · 24/24 visual checks · Owner-assisted**
 
-[Latest follow-up and ten ranked improvements](#monitor-follow-up) · [Detailed checks for all 45 features](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/a8173975dbb85ef7ce0b2e7530e8d3bef9359fe9/daily/2026-12-23/combined.json)
+[Latest follow-up and ten ranked improvements](#monitor-follow-up) · [Detailed checks for all 45 features](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/4fb6ae03b4bd5487225201ea1e35d3df1b24ecb2/daily/2026-12-23/combined.json)
 
 The reader audit remains open. The original generation-time status below is preserved for comparison.
 
@@ -1533,6 +1533,14 @@ The nine core routes matched. All 47 required pack sizes and the vault snapshot 
 
 Applied video-policy.md, editorial-progress.md and dec24-26.md. The post-lock review with `node dec21-preflight.mjs 2026-12-24 prior.json review24c.json` exited 0. Reserve depth remains open. All three signed probes passed. The nine core routes, predecessor receipt, snapshot, 31 selector entries and 47 pack sizes matched. Free capacity remains unknown. December 24 remains assisted. December 25 and 26 are pending.
 
+#### December 24 at 3:15 p.m. Central — Trial assessment
+
+**The [December 24 assessment](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/b8a47b1209fe1c543e7cdff1bf3d4256d7b8747b/consolidation/v1/2026-12-24/result.json) failed.** All three monitoring windows matched actual runs. Owner assistance and both fallback interventions ruled out an unattended pass. The comparison and reader audit remain open. The approved validator returned HOLD for December 22–24. The streak is zero. All eight roles remain enabled.
+
+The image receipt preceded final verification. On December 23 Central the receipt was recorded at 11:21:21 p.m., the [final selector](https://github.com/gttome/Daily-AI-Brief-Compiler/commit/826e45ee40c5c4c5ade5254b9154acb4327892b0) committed at 11:23:37 p.m., and the [independent public status check](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51515925898/job/159208119011) finished at 11:26:31 p.m. The actual first serving instant is unknown. All 24 signed visual checks matched the six approved images. The current revision, storage records, predecessor, snapshot and all 47 required pack sizes agree. Provider capacity remains unknown.
+
+Applied video-policy.md, editorial-progress.md and dec24-26.md. The post-lock review with `node dec21-preflight.mjs 2026-12-24 prior.json review24c.json` exited 0. The reserve gap remains open. All three signed probes passed. Prior outcomes remain unchanged across 45 features. Recheck the rank 4 link, paused seek and Top 10 shortcuts on authorized Sites delivery. No publication replay. December 25 and 26 are pending.
+
 ### Ranked improvements
 
 1. Compiler — distinguish independently matched topics from direct selection. Verify links to the pinned Inferrax benchmark and both other overlaps.
@@ -1547,4 +1555,4 @@ Applied video-policy.md, editorial-progress.md and dec24-26.md. The post-lock re
 10. Archive owner — measure free storage against 90 days of growth and retain verified packs without enabling overflow.
 
 
-[Detailed evidence and route digests](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/a8173975dbb85ef7ce0b2e7530e8d3bef9359fe9/daily/2026-12-23/combined.json)
+[Detailed evidence and route digests](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/4fb6ae03b4bd5487225201ea1e35d3df1b24ecb2/daily/2026-12-23/combined.json)
