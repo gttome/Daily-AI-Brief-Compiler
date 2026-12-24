@@ -35,9 +35,9 @@
           "has_comparison": true
         }
       },
-      "summary": "A model can fit into memory yet respond too slowly for an interactive task. The inferrax maintainers tested the same coding prompt on an Apple M5 Max with 64 GiB of memory. With a 16 GiB allowance for cached experts, the model components selected for each token, they report 52.8 tokens per second after warmup. Raising the allowance to 19 GiB lifted that result to 91.1 tokens per second. Peak physical memory rose from 20.32 GiB to 23.19 GiB.",
+      "summary": "A model can fit into memory yet respond too slowly for an interactive task. The inferrax maintainers tested the same coding prompt on an Apple M5 Max with 64 GiB of memory. With a 16 GiB allowance for cached experts, the model components selected for each token, they report 52.8 tokens per second after warmup. At a 19 GiB allowance, the reported warm decoding range was 89.6–91.1 tokens per second. Peak physical memory rose from 20.32 GiB to 23.19 GiB.",
       "why_it_matters": "Before sizing a machine, replay several representative prompts with the same model and output limit. Record time to first token on a cold start, sustained speed after warmup, peak memory, swapping and answer quality. Choose the smallest budget that still meets your response target.",
-      "limitations": "One short coding workload on one larger machine. A projected fit on a smaller machine still needs a direct test.",
+      "limitations": "A publisher benchmark on one short coding workload and one 64 GiB machine. The higher figure is the top of a reported range, not sustained performance on a smaller Mac. Test representative prompts on the equipment you plan to use.",
       "difference": "December 5 covered active parameter counts. Here a controlled cache-budget change shows the speed and memory tradeoff for one model. Compare fresher eligible evidence before using a fallback.",
       "top10_rank": 4,
       "focus": "Technical AI Engineering",
@@ -285,5 +285,76 @@
   "follow_up": [
     "Verify primary reading depth and dates. The two Dec 22 technical and applied originals and the Glean release are fallback candidates, not final approvals. Do not use a commit time as proof of public availability.",
     "Resolve the Kradle current player duration. Reconcile video receipt before lock and maintain six approved image gate. Complete the 30-day event check and all final source mappings separately."
-  ]
+  ],
+  "guard_source_recheck": {
+    "observed_at": "2026-12-24T02:56:03.000Z",
+    "prior_proposals_blob": "26d5b99ed4b46fa13f192a94d256f19707a69ec4",
+    "scope": "Bounded review of original dates, accessibility and the claim against the pinned table. Provisional draft only; no new complete-read, media playback, final selection or publication credit.",
+    "changes": [
+      "Inferrax warm throughput expressed as the range in the pinned table; the smaller-machine claim remains a projection."
+    ],
+    "cutoff": "Recompute against actual lock timestamp. 2/6 exact original timestamps verified inside 24 hours at this check; 4/6 day-only. Never infer midnight publication; treat day precision conservatively as fallback unless exact qualifying evidence is established.",
+    "source_receipts": [
+      {
+        "source": "Baseten",
+        "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+        "original_published_at": "2026-12-23T17:06:31Z",
+        "sha256": "4f1b49fb2c66a9b17f4dd11db90c57596bf2a8b3c198d16014b997dccc179421",
+        "scope": "Original published metadata; publisher's single-request example supports the proposal. Do not claim cross-request cache reuse or guaranteed latency."
+      },
+      {
+        "source": "inferrax",
+        "url": "https://github.com/erfanzar/inferrax/blob/1d607efb75a10c2f79d31a4859f3db6b36f7d7c0/BENCHMARKS.md",
+        "raw_url": "https://raw.githubusercontent.com/erfanzar/inferrax/1d607efb75a10c2f79d31a4859f3db6b36f7d7c0/BENCHMARKS.md",
+        "original_date": "2026-12-22",
+        "sha256": "7b8c7749250540bed70fa9ff9bba09bfd70bad321a226067d1accd4d7c54e307",
+        "scope": "Pinned hardware, Mistral 5 coding workload and both cache-cap rows reviewed. Exact original published timestamp unavailable; first commit and repository creation are not equivalent to release time."
+      },
+      {
+        "source": "Rest of World",
+        "url": "https://restofworld.org/2026/workers-cooperatives-ai-alternatives/",
+        "original_published_at": "2026-12-23T11:00:00Z",
+        "sha256": "251bf2f6c6bfe5c1b49fb438219b4b9a3d6bcd9b504db8ab02a97ca4b1292088",
+        "scope": "Original datePublished and Ideas piece; not a new product launch or independent measurement. Do not use dateModified as first publication."
+      },
+      {
+        "source": "Kimi",
+        "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+        "original_date": "2026-12-22",
+        "scope": "Direct 403; indexed original restored the launch, availability and limitations sections. No fresh direct checksum or complete-access credit. Limits include scope overreach; API and open weights were announced as future."
+      },
+      {
+        "source": "Glean",
+        "url": "https://docs.glean.com/release-notes/releases/2026-12-22-december-release",
+        "original_date": "2026-12-22",
+        "sha256": "440d7a64ec1d20619a0916ca688afd9272fb3054fb374eaa8f50ec571cf96613",
+        "scope": "Release 578 states hourly sync preserves grants when owners differ; explicit admin reassignment remains. No hour in source metadata."
+      },
+      {
+        "source": "Advent of Agents",
+        "url": "https://adventofagents.com/2026/12/23.md",
+        "original_date": "2026-12-23",
+        "sha256": "4ba3de7c509965af1f1e48e40fb1b41801ede3788162ce0eebf45cce586a0cb1",
+        "scope": "Dated publisher Markdown and chapter index. Source-backed authored evidence and tracker verified; no video playback or measured savings claimed."
+      }
+    ],
+    "comparison": [
+      {
+        "lane": "technical",
+        "attempt": "Fresher local inference memory and latency benchmarks",
+        "outcome": "Secondary inferrax digest repeats same benchmark; does not establish an independent primary test or newer qualifying source. Keep the published single-workload caveat. Existing DoubleAI 12/22 alternative measures a different narrow grid-task intervention."
+      },
+      {
+        "lane": "applied",
+        "attempt": "Newer official document extraction release with human review",
+        "outcome": "No newer scoped original established in returned results. Preserve the Kimi date-only uncertainty and 403/source-index distinction. Existing structured-outputs changelog is December 21, not a fresher replacement."
+      },
+      {
+        "lane": "agent",
+        "attempt": "Newer exact subagent-owner grant-sync release",
+        "outcome": "Glean permissions and Auto mode are same-publisher background with no newer dated equivalent change established. Preserve the 578 release date, separate the explicit ownership-transfer workflow."
+      }
+    ],
+    "remaining": "Complete source-specific fallback/search evidence in final validator contract, source depth/reading estimates, podcast/media destination bindings, final Top 10 mappings, Watchlist classifications and original reader companion handoffs before sealing."
+  }
 }
