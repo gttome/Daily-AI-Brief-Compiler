@@ -1,0 +1,57 @@
+{
+  "native_image_generation": {
+    "available": true,
+    "authorized": true,
+    "evidence_ref": "docs/automation/DELIVERY_CUTOVER.md; same-invocation tool and script inspection",
+    "method": "Callable native image_gen__imagegen; output must still be exported and reviewed"
+  },
+  "saved_pixel_inspection": {
+    "available": true,
+    "authorized": true,
+    "evidence_ref": "docs/automation/DELIVERY_CUTOVER.md; same-invocation tool and script inspection",
+    "method": "Callable view_image loads saved PNG pixels"
+  },
+  "exact_1200x630_png_export": {
+    "available": true,
+    "authorized": true,
+    "evidence_ref": "docs/automation/DELIVERY_CUTOVER.md; same-invocation tool and script inspection",
+    "method": "ImageMagick convert, sRGB PNG24, checked by complete-image-export.mjs"
+  },
+  "r2_grant_upload": {
+    "available": true,
+    "authorized": true,
+    "evidence_ref": "docs/automation/DELIVERY_CUTOVER.md; same-invocation tool and script inspection",
+    "method": "Prescribed continuity/objects.py grant/upload plus connected GitHub media-intake writes"
+  },
+  "r2_sha256_readback": {
+    "available": true,
+    "authorized": true,
+    "evidence_ref": "docs/automation/DELIVERY_CUTOVER.md; same-invocation tool and script inspection",
+    "method": "Prescribed continuity/objects.py hydrate with SHA-256 check; prior objects retrieved in this invocation"
+  },
+  "protected_pr_merge_and_ci": {
+    "available": true,
+    "authorized": true,
+    "evidence_ref": "docs/automation/DELIVERY_CUTOVER.md; same-invocation tool and script inspection",
+    "method": "Connected GitHub protected PR and merge tools; required exact-head checks stay enforced"
+  },
+  "desktop_image_region_capture": {
+    "available": true,
+    "authorized": true,
+    "evidence_ref": "docs/automation/DELIVERY_CUTOVER.md; same-invocation tool and script inspection",
+    "method": "Existing external-image-only-replacement workflow captures 1440-pixel desktop targets; review actual returned files"
+  },
+  "mobile_image_region_capture": {
+    "available": true,
+    "authorized": true,
+    "evidence_ref": "docs/automation/DELIVERY_CUTOVER.md; same-invocation tool and script inspection",
+    "method": "Existing external-image-only-replacement workflow captures 320-pixel mobile targets; review actual returned files"
+  },
+  "protected_main_package_merge_auto_release": {
+    "available": true,
+    "authorized": true,
+    "method": "protected_merged_package_manifest",
+    "workflow_path": ".github/workflows/external-image-only-replacement.yml",
+    "evidence_ref": "9493486ed10f0c7e5b44a8afeac0eed1520af05c:.github/workflows/external-image-only-replacement.yml lines 4 to 9, inspected"
+  }
+}
