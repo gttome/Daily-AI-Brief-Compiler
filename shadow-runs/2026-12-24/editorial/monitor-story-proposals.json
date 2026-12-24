@@ -1,0 +1,289 @@
+{
+  "edition_date": "2026-12-24",
+  "status": "UNLOCKED_REVIEW_ONLY",
+  "observed_at": "2026-12-24T02:32:35.899Z",
+  "basis": "Selection worksheet for the existing compiler. Each scope describes actual review depth. No full-read, licensing, seal or production claim. Verify fallback and cutoff at selection.",
+  "stories": [
+    {
+      "headline": "Measure how much work a batch of decisions saves",
+      "source": {
+        "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+        "title": "Inference engineering for decision models",
+        "publisher": "Baseten",
+        "published_at": "2026-12-23T17:06:31Z",
+        "scope": "Architecture, bookstore example, state reuse and serving targets. Primary recorded full main text. Monitor rechecked selected passages."
+      },
+      "summary": "Suppose a shop needs the price, stock status and shipping destinations from one product page. A service that sends the page three times may spend most of its time processing identical text. Baseten describes decision models that read the shared page once and answer several fixed-choice questions in one request. The questions still consume input space. The saving comes from sharing the page inside that request.",
+      "why_it_matters": "Compare a single batch with three separate requests on the same saved pages. Keep answer choices fixed and measure total input tokens, median latency, slowest responses and accuracy per question. Repeat with a changed page to see where reuse ends. Keep dependent questions separate when an earlier answer changes what to ask next.",
+      "limitations": "Baseten describes its own designs. Its latency targets are engineering goals. Measure the full round trip on your workload.",
+      "difference": "December 17 covered interpreting Gemini Decision scores. This exercise isolates input processing cost using a request-level experiment.",
+      "top10_rank": 8,
+      "focus": "Technical AI Engineering",
+      "agent_skills": false
+    },
+    {
+      "headline": "Check the memory tradeoff behind a local model speed claim",
+      "source": {
+        "url": "https://github.com/erfanzar/inferrax/blob/1d607efb75a10c2f79d31a4859f3db6b36f7d7c0/BENCHMARKS.md",
+        "title": "inferrax Benchmarks",
+        "publisher": "inferrax maintainers",
+        "published_at": "2026-12-22",
+        "scope": "Earliest version includes both reported rows. Commit at 23:07:03 UTC and public repository creation record at 23:17:36 UTC on Dec 22. Exact release time unverified. Use day precision and conservative fallback. Monitor checked the original table and updated hardware, method and cache notes.",
+        "version_check": {
+          "sha": "3d01c6c258b5e545a484c54069eccc92f875eaa5",
+          "date": "2026-12-22T23:07:03Z",
+          "has_comparison": true
+        }
+      },
+      "summary": "A model can fit into memory yet respond too slowly for an interactive task. The inferrax maintainers tested the same coding prompt on an Apple M5 Max with 64 GiB of memory. With a 16 GiB allowance for cached experts, the model components selected for each token, they report 52.8 tokens per second after warmup. Raising the allowance to 19 GiB lifted that result to 91.1 tokens per second. Peak physical memory rose from 20.32 GiB to 23.19 GiB.",
+      "why_it_matters": "Before sizing a machine, replay several representative prompts with the same model and output limit. Record time to first token on a cold start, sustained speed after warmup, peak memory, swapping and answer quality. Choose the smallest budget that still meets your response target.",
+      "limitations": "One short coding workload on one larger machine. A projected fit on a smaller machine still needs a direct test.",
+      "difference": "December 5 covered active parameter counts. Here a controlled cache-budget change shows the speed and memory tradeoff for one model. Compare fresher eligible evidence before using a fallback.",
+      "top10_rank": 4,
+      "focus": "Technical AI Engineering",
+      "agent_skills": false
+    },
+    {
+      "headline": "Find out who runs the chatbot before sharing a file",
+      "source": {
+        "url": "https://restofworld.org/2026/workers-cooperatives-ai-alternatives/",
+        "title": "How grassroots workers are taking back AI power",
+        "publisher": "Rest of World",
+        "published_at": "2026-12-23T11:00:00Z",
+        "scope": "Complete published Ideas essay by Kenzo Soares Seto read, including sourcing examples, economic constraints and public policy. Opinion and reported examples.",
+        "sha256": "251bf2f6c6bfe5c1b49fb438219b4b9a3d6bcd9b504db8ab02a97ca4b1292088"
+      },
+      "summary": "A familiar chatbot can send different kinds of work to different providers. In a Rest of World essay, Kenzo Soares Seto describes Iaraa, a project built with Brazilian workers’ movements. Two of its three profiles use Claude. Another uses open models. He also describes an Argentine cooperative running small models on its own equipment to keep client information local.",
+      "why_it_matters": "Pick one routine task, such as summarizing meeting notes, and map each available assistant profile to its operator, model provider, processing location and approved data types. Ask the person responsible for data handling to verify the map. Use a fictional example until each missing answer is resolved.",
+      "limitations": "The essay describes governance choices. A model name alone cannot establish where files travel, who retains them or how well a privacy control works.",
+      "difference": "A current independent perspective on procurement and profile-level routing. Better evidence of a business choice than Camunda’s event invitation. Keeps the Voyager preview out of repeated coverage.",
+      "top10_rank": null,
+      "focus": "Applied Generative AI for Knowledge Workers",
+      "agent_skills": false
+    },
+    {
+      "headline": "Test a faster assistant on the exceptions in your forms",
+      "source": {
+        "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+        "title": "Meet Kimi K3.2 Flash, Our First Flash Model for Everyday Work",
+        "publisher": "Moonshot AI",
+        "published_at": "2026-12-22",
+        "scope": "Dated publisher launch text, availability, input types and scope warnings. Day precision. Primary recorded complete exposed text."
+      },
+      "summary": "A faster assistant can still leave reviewers hunting for fields it added or skipped. Moonshot AI describes Kimi K3.2 Flash as a smaller model for everyday work with image and video inputs. The company also warns that the model may explain too much or look beyond the files assigned to it. Those limits matter when a team wants only the information visible on a form.",
+      "why_it_matters": "Make a small test set of fictional forms with blank fields, crossed-out amounts and handwritten corrections. Have a reviewer record the expected entries first. Give the assistant only the test files and compare omissions, invented entries and correction time. Escalate any ambiguous field to a person before using the result.",
+      "limitations": "This is a proposed acceptance test. The launch does not establish performance on your forms. The company described API access and open weights as future plans.",
+      "difference": "December 21 covered a chip optimization for another Kimi model. This concerns reviewing extracted fields and limiting access. Compare same-day applied leads first.",
+      "top10_rank": 1,
+      "focus": "Applied Generative AI for Knowledge Workers",
+      "agent_skills": false
+    },
+    {
+      "headline": "Check who can still use a helper after you share an agent",
+      "source": {
+        "url": "https://docs.glean.com/release-notes/releases/2026-12-22-december-release",
+        "title": "December 22, 2026",
+        "publisher": "Glean",
+        "published_at": "2026-12-22",
+        "scope": "Release 578, agent sharing permissions section including the separate administrator action. Day precision."
+      },
+      "summary": "A team shares a service agent, but some colleagues still cannot use its helper. Count how many helpers have the right viewers before promising access. Glean says its hourly sharing update leaves a helper’s settings alone when its owners differ from those of the main agent. An administrator can still change ownership explicitly.",
+      "why_it_matters": "Teaching example. List two helpers, their owners and intended viewers. Ask each owner to confirm who can use their helper. Count the mismatches, record who will resolve each one and check again before rollout. Leave unrelated permissions alone.",
+      "how_it_works": "The main agent asks another assistant to handle part of a request. Glean checks ownership and whether the person making a change has permission to replace the helper’s sharing settings.",
+      "limitations": "This is a vendor description of access behavior. No measured reduction in access failures was reported.",
+      "difference": "The December 22 travel example addressed purchase authority and December 20 addressed revocation. This addresses ownership across a sharing update. Distinct publisher from the skill.",
+      "top10_rank": null,
+      "focus": "Agents for Everyone",
+      "agent_skills": false
+    },
+    {
+      "headline": "Build a self-review skill that shows where each claim came from",
+      "source": {
+        "url": "https://adventofagents.com/2026/12/23.md",
+        "title": "Build a Self-Review Companion in Gemini",
+        "publisher": "Google Cloud Advent of Agents",
+        "published_at": "2026-12-23",
+        "scope": "Dated companion text and chapter index, including the authorship rule, tracker, dashboard and calendar step. No video playback credit."
+      },
+      "summary": "An annual review is hard to defend when a result has no supporting document. Count how many draft claims you can verify by opening their sources. In a Google Cloud demonstration, Pedro Melendez uses an agent to organize work against goals and link each claim to a file the person authored.",
+      "why_it_matters": "Teaching example. Save a reusable Agent Skill that takes your goals, a review period and a folder of approved work samples as inputs. Ask for a table of goals, contributions, dates and source links. Omit claims without evidence. Open two links and check the figures. If the numbers disagree or credit is shared, stop and ask the project owner. Keep the review private until approved.",
+      "how_it_works": "The agent matches documents to goals and builds a tracker. It can suggest a draft contribution from a linked record. A human decides what belongs in the review.",
+      "limitations": "The demonstration supplies an example workflow. The time saved and the accuracy of the resulting claims have not been independently measured.",
+      "difference": "Earlier skills handled routing, sales totals and cutoffs. This skill tests attribution and requires the original work to support each claim.",
+      "agent_skills": true,
+      "top10_rank": null,
+      "focus": "Agents for Everyone"
+    }
+  ],
+  "checks": {
+    "refs": {
+      "2026-12-23": {
+        "revision": "24a2a28b4cd3ecce2ed874ba80af3172849e6c92",
+        "bundle_blob": "0453468d32875c856bbf093bc6193a2e87f11e9e"
+      },
+      "2026-12-22": {
+        "revision": "f81a352f043e8261996ef1da8fd583bf7634cebf",
+        "bundle_blob": "69f28751ed398455b913a87209136d7bd0f1f035"
+      },
+      "2026-12-21": {
+        "revision": "17fbe0df7565330bc1972d53dd226fef228c9964",
+        "bundle_blob": "3cda5fb5572ee29cfa701d98e4fe9582d9f51942"
+      },
+      "2026-12-20": {
+        "revision": "425765a3c74103eccbe28efdda3c88cfc6da2363",
+        "bundle_blob": "232149cb38456767978ad23b439a279eaedf5171"
+      },
+      "2026-12-19": {
+        "revision": "0105d61839550d8a4605ba533363dfb1c228f9ca",
+        "bundle_blob": "1a9830b1c10445d71c28a3e6ee0d98ffb105e86a"
+      },
+      "2026-12-18": {
+        "revision": "df6510761aa69a4f9c1c2308dc2c121fdf801435",
+        "bundle_blob": "f1d1708611f889b1beaa4e8dd4a5893cdd023338"
+      },
+      "2026-12-17": {
+        "revision": "9f299dbe7d2e8a868f64e79650b13b3df364b159",
+        "bundle_blob": "6b2bfee9dca0e2567fa225753716b09c66b6de15"
+      }
+    },
+    "coverage": {
+      "mistral.ai": 1,
+      "langchain.com": 3,
+      "openai": 4,
+      "box.com": 1,
+      "workato.com": 1,
+      "databricks.com": 1,
+      "salesforce.com": 4,
+      "grantthornton.com": 1,
+      "newswire.com": 1,
+      "globenewswire.com": 1,
+      "atlassian.com": 1,
+      "sebastianraschka.com": 1,
+      "google": 5,
+      "microsoft": 1,
+      "viberrr.com": 1,
+      "anthropic": 3,
+      "every.to": 1,
+      "hamel.dev": 1,
+      "claude.com": 3,
+      "thinkingmachines.ai": 1,
+      "pi.website": 1,
+      "datacamp.com": 1,
+      "gemini.google": 1,
+      "n8n.io": 1,
+      "plotly.com": 1,
+      "cancer.gov": 1
+    },
+    "source_diversity": {
+      "result": "PASS",
+      "date": "2026-12-24",
+      "article_count": 6,
+      "distinct_publishers": 6,
+      "publisher_counts": {
+        "adventofagents.com": 1,
+        "baseten.co": 1,
+        "github": 1,
+        "glean.com": 1,
+        "kimi.ai": 1,
+        "restofworld.org": 1
+      }
+    },
+    "novelty": {
+      "result": "PASS",
+      "reviewed_selection_count": 6,
+      "compared_published_edition_dates": [
+        "2026-12-23",
+        "2026-12-22",
+        "2026-12-21",
+        "2026-12-20",
+        "2026-12-19",
+        "2026-12-18",
+        "2026-12-17"
+      ],
+      "previous_articles_compared": 42,
+      "reviewer_note": "Machine flags do not replace a real editor comparing distinct reader takeaways.",
+      "violations": [],
+      "review_candidates": [
+        {
+          "story_index": 1,
+          "story_title": "Measure how much work a batch of decisions saves",
+          "closest_prior": [],
+          "skill_procedure_review": null
+        },
+        {
+          "story_index": 2,
+          "story_title": "Check the memory tradeoff behind a local model speed claim",
+          "closest_prior": [],
+          "skill_procedure_review": null
+        },
+        {
+          "story_index": 3,
+          "story_title": "Find out who runs the chatbot before sharing a file",
+          "closest_prior": [],
+          "skill_procedure_review": null
+        },
+        {
+          "story_index": 4,
+          "story_title": "Test a faster assistant on the exceptions in your forms",
+          "closest_prior": [],
+          "skill_procedure_review": null
+        },
+        {
+          "story_index": 5,
+          "story_title": "Check who can still use a helper after you share an agent",
+          "closest_prior": [
+            {
+              "prior_date": "2026-12-20",
+              "prior_title": "Check what an agent can still do after a project ends",
+              "prior_page": "/stories/2026-12-20/dec20-saved-access/",
+              "similarity": 0.229
+            }
+          ],
+          "skill_procedure_review": null
+        },
+        {
+          "story_index": 6,
+          "story_title": "Build a self-review skill that shows where each claim came from",
+          "closest_prior": [],
+          "skill_procedure_review": null
+        }
+      ]
+    },
+    "exact_url_matches": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "media_exact_matches": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "conditions": "Unmodified modules from protected main imported separately following a duplicate local DATE binding in the first test harness. Inputs were the six proposed texts and canonical archive, plus the seven production bundles. Scope is narrower than final release checks. The December 20 flags concern end-of-project access withdrawal, distinct from ownership across sharing changes. Program alias and final player tests still apply.",
+    "publication_families": "Treat Advent of Agents as Google Cloud even though its domain is separately keyed. GitHub hosts the maintainers’ benchmark. Group Claude with Anthropic when reviewing recent exposure and Gemini with Google. Six distinct editorial sources in this proposal. Five without a corresponding family among the previous 42 article URLs."
+  },
+  "other_census_reviews": [
+    {
+      "url": "https://camunda.com/blog/2026/12/the-power-of-collective-knowledge-accelerating-your-success/",
+      "status": "200",
+      "observed_at": "2026-12-24T02:29:57.909920+00:00",
+      "sha256": "bb1e5fdaa550b4c35430572e2db7253418394541330525b9baf1f631a11293ca",
+      "assessment": "December 22 event and workshop promotion. Session descriptions alone do not establish a demonstrated agent workflow."
+    },
+    {
+      "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+      "status": "200",
+      "observed_at": "2026-12-24T02:29:58.299067+00:00",
+      "sha256": "ca9941d4282535a2a918df7921cfc00b1b53d150eb3c842b10bf9c7f42db9bf0",
+      "assessment": "December 22 engineering research uses reinforcement learning to manage electrolyzer operation. No generative workflow for the applied lane established."
+    }
+  ],
+  "follow_up": [
+    "Verify primary reading depth and dates. The two Dec 22 technical and applied originals and the Glean release are fallback candidates, not final approvals. Do not use a commit time as proof of public availability.",
+    "Resolve the Kradle current player duration. Reconcile video receipt before lock and maintain six approved image gate. Complete the 30-day event check and all final source mappings separately."
+  ]
+}
