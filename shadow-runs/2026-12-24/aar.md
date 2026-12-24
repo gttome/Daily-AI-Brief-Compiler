@@ -39,3 +39,14 @@ The connected browser was unavailable. On signed-out cloud Chrome, the Yahoo Fin
 Lock must follow the check within four hours. Revalidate before selection. The reserve overlaps a previous podcast topic. Do not promote without review. The video recovery incident remains under observation. No publication, live duration or autonomy claim.
 
 Rechecked Kimi's publisher date, the Glean release and the Vals study limits. The Latent Space MP3 decoded fully, but transcript samples leave AI share unresolved. The AI Daily Brief's show notes lack timecodes and overlap a December 20 item. See editorial/monitor-recovery.json for evidence. Independent editorial work remains open.
+
+### Podcast alternatives • 2026-12-24T01:55:42.525Z
+
+Both enabled sources supplied timecoded agendas and public MP3s. Both recordings decoded to completion. Protected checkPodcast passed for both agendas. These estimates describe the chapter lists. No full listening, locked selection or reader playback claim.
+
+| Candidate | Decoded | Publisher | AI share of editorial time | Decision |
+| --- | --- | --- | --- | --- |
+| [Exponential View](https://podcasts.apple.com/us/podcast/ai-predictions-for-2027-and-what-2026-taught-us/id1172218725?i=1000809133554) | 50:38 | 50:37 | 2,454 of 3,037 seconds (80.8%) | Forecasts. Check infrastructure overlap with Watchlist. |
+| [The Cognitive Revolution](https://www.cognitiverevolution.ai/from-cage-to-kradle-multi-agent-real-time-evals-raising-independent-ais-w-kemal-el-moujahid/) | 1:58:25 | 1:59:40 | 6,445 of 6,979 seconds (92.35%) | Simulation interview. Resolve the 74.56-second difference at the final player. |
+
+The Kradle title, embedded episode and feed enclosure agree. The cause of the timing difference is unknown. The publisher agenda marks a 78-second sponsor, which is insufficient evidence of the cause. Details, hashes, segment decisions and preliminary archive comparison are in [the review](editorial/monitor-podcast-review.json). Complete source inspections, novelty and freshness, topic scoring, reader and image handoff remain open. The prior signed video receipt must be current at lock. No second request sent.
