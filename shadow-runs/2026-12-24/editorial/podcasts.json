@@ -12,7 +12,7 @@
         "H|What makes this different from putting three questions in a chat message and hoping the reply is a neat little table?",
         "M|You define the choices upfront. Baseten describes the work involved in serving a model designed around those choices. It processes the common material for the group. The questions themselves still take up space. A long list of elaborate choices can eat into the advantage.",
         "H|Could I get some of the same benefit by sending separate requests and counting on a cache?",
-        "M|That’s a fair comparison. A cache can reuse computations for an identical beginning of a request. If your application puts a different question at the front each time, even identical material later in the request might miss that opportunity. Try a version with the common text first and report whether reuse actually occurred.",
+        "M|With a conventional language model, you might reuse the computations for an identical beginning. Baseten explains why that shortcut fails here. Parts of its decision model look both ways within a block of text. Later words can change the representation of earlier words. Keep the shared page inside one request and let separate questions use that work.",
         "H|I’m picturing somebody multiplying the length of the book page by three and calling the difference their savings.",
         "M|That would ignore the rest of the input and what the service actually does. A useful report separates text sent over the network, input that required fresh computation and money charged under your particular arrangement. Sometimes you can measure only one. Label that one.",
         "H|Here’s a listener question. If three calls run side by side, could they still finish first?",
