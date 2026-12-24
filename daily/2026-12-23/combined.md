@@ -1,6 +1,6 @@
 **December 24 · Published and verified · 6/6 premium images · 24/24 visual checks · Owner-assisted**
 
-[Latest follow-up and ten ranked improvements](#monitor-follow-up) · [Detailed checks for all 45 features](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/6b9e17ba68e60ef7a0692b4b8d6db3ade40204f8/daily/2026-12-23/combined.json)
+[Latest follow-up and ten ranked improvements](#monitor-follow-up) · [Detailed checks for all 45 features](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/8a4225d8dba0ae51d1dae5356e108952e3554342/daily/2026-12-23/combined.json)
 
 The reader audit remains open. The original generation-time status below is preserved for comparison.
 
@@ -1439,7 +1439,21 @@ Applied [video policy](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/e7
 
 **Continuity.** Six approved image hashes and 12 paired references passed verify_six.py. The prior 24 placement reviews still apply. All 42 grants matched 1,550 routes and 1,231 objects totaling 533,598,511 published bytes. Under the exclusive vault lease, the predecessor and current receipts matched the snapshot chain. The snapshot digest, 31 entries and all 47 pack sizes matched. No intervening final or new upload. Free capacity remains unknown. The latest three due trial results returned HOLD. All eight roles remain enabled. December 24 was assisted, with 1/3 premium editions and 0/3 unattended in this audit. December 25 and 26 are not due.
 
-**Latest feature totals** · 18 pass, 20 partial, 2 fail and 5 unverified out of 45. The rank 4 cross-reference and paused Continue failures remain open, as do video counter corrections. Neither a full feature streak nor unattended closure has been demonstrated.
+**4:15 AM feature totals** · 18 pass, 20 partial, 2 fail and 5 unverified out of 45. The rank 4 cross-reference and paused Continue failures remain open, as do video counter corrections. Neither a full feature streak nor unattended closure has been demonstrated.
+
+### 5:15 AM Central · December 24 readiness and reader retest
+
+**Latest feature totals** · 18 pass, 22 partial, 3 fail and 2 unverified out of 45. The three failures involve the rank 4 cross-reference, Continue after a paused seek and direct voice shortcuts to the Top 10. Encrypted playback and ratings persistence remain unverified. Video counter attribution still needs correction.
+
+The final [release job](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51515925898/job/159208119011) and [active selector](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/826e45ee40c5c4c5ade5254b9154acb4327892b0/active.json) agree on the delivered edition. Sequence 20 still serves revision `e6e2e4adbd10d7b784bd93c1fa0f8b2c9db8b2a3`. All 19 checked routes matched. The six retrieved PNGs matched approvals and all twelve page placements matched. The prior 24 visual reviews remain applicable. Both video labels and destinations matched. No producer retry, reactivation or new image work was warranted.
+
+The monitor applied video-policy.md, editorial-progress.md and dec24-26.md. The command `node dec21-preflight.mjs 2026-12-24 prior.json review24c.json` exited 0 and repeated the eight rotation candidates and reserve guidance. This is a discovery check. The separate verify_six.py check exited 0. The 42 grants reconcile with 1,550 routes and 1,231 objects. The private predecessor and snapshot matched, with 31 entries and 47 reused pack sizes checked. No final revision was missing between sequences 18 and 20. Free space remains unknown.
+
+**Reader tests on isolated copies.** In each of the December 16 and 24 readers, 148 of 158 injected command cases passed. All six article numbers, all 28 complete page titles per length, invalid input safeguards, answer timing and both end commands worked within the test harness. Ten direct Top 10 cases failed per edition because the rank 1 headline prevented an exact alias match. The full first-ranked title worked. A reader-only change recognizing that prefix passed all 158 cases on each isolated copy. It has not been deployed. The reader maintainer needs to verify the change under protected review and retest both lengths after Sites delivery. The old Pages correction workflow is disabled.
+
+On December 24 all 12 simulated load errors showed the retry guidance and the same chapter recovered without a stale error. Real microphone recognition, offline browser reload and long end timers remain open. No live fault or public submission was introduced.
+
+December 24 remains owner-assisted. The three-day audit has one verified premium edition and zero verified unattended editions. December 25 and 26 are pending. Trial results for December 21–23 remain failed with no qualifying streak. No schedule change.
 
 ### Ranked improvements
 
@@ -1455,4 +1469,4 @@ Applied [video policy](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/e7
 10. Archive owner — measure free storage against 90 days of growth and retain verified packs without enabling overflow.
 
 
-[Detailed evidence and route digests](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/6b9e17ba68e60ef7a0692b4b8d6db3ade40204f8/daily/2026-12-23/combined.json)
+[Detailed evidence and route digests](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/8a4225d8dba0ae51d1dae5356e108952e3554342/daily/2026-12-23/combined.json)
