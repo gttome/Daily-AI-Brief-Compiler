@@ -2104,7 +2104,7 @@
   "latest_publication_health": "READER_STAGED",
   "provenance_warnings": [],
   "image_aar_warning": "image_aar:missing_or_inconsistent_source_bound_facts",
-  "worker_closeout_verified": false,
+  "worker_closeout_verified": true,
   "worker_checkpoint_consistency": {
     "result": "MISMATCH",
     "reason": "generation_count_or_rejected_count_disagrees_with_aar"
@@ -2122,10 +2122,10 @@
   "postpublication_video_playback_status": "TWO_PUBLISHED_VIDEOS_PLAYBACK_PASS",
   "image_route_preflight_recorded": true,
   "ci_incomplete_staging_failures_audited": false,
-  "publication_and_visual_complete": false,
-  "compiler_verified": false,
+  "publication_and_visual_complete": true,
+  "compiler_verified": true,
   "images_released": true,
-  "visual_24_pass": false,
+  "visual_24_pass": true,
   "image_count": 6,
   "work_usage_percent": null,
   "work_usage_source": null,
@@ -2200,7 +2200,18 @@
       "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-24/shadow-runs/2026-12-24/editorial/trend-search-coverage.json"
     }
   ],
-  "sites_final_byte_verification": null,
+  "sites_final_byte_verification": {
+    "history": "e6e2e4adbd10d7b784bd93c1fa0f8b2c9db8b2a3",
+    "selector_commit": "826e45ee40c5c4c5ade5254b9154acb4327892b0",
+    "sequence": 20,
+    "stage": "final",
+    "checked_at": "2026-12-24T05:28:14.496Z",
+    "passed": 31,
+    "expected": 31,
+    "proof_scope": "FINAL_SELECTOR_BYTES_ONLY",
+    "release_run": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51515925898",
+    "dated_url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-24/"
+  },
   "charts": {
     "schema_version": "daily-ai-brief-aar-charts-v1",
     "edition_date": "2026-12-24",
@@ -2520,19 +2531,19 @@
         "interim_commit": "f86783201a5f6b143689b02a1f74516f98b18346",
         "verification_pending": true
       },
-      "owner_prompt_required": false,
-      "observed_at": "2026-12-24T04:35:24.627Z",
-      "status": "IN_PROGRESS",
-      "stage": "PROTECTED_COMPILE",
+      "owner_prompt_required": true,
+      "observed_at": "2026-12-24T05:33:40.212Z",
+      "status": "PUBLICATION_VERIFIED_FOLLOWUP_OPEN",
+      "stage": "FINAL_READER_VERIFIED",
       "live_reader": {
-        "edition": "2026-12-23",
-        "history": "294d3756eb79879f730e26af38a755a734fe07c1",
-        "sequence": 18,
-        "selector": "a91210bf5fb4e814e5bacd53673619d1b11d9c2b",
-        "sampled_hashes_matched": 29
+        "edition": "2026-12-24",
+        "history": "e6e2e4adbd10d7b784bd93c1fa0f8b2c9db8b2a3",
+        "sequence": 20,
+        "selector": "826e45ee40c5c4c5ade5254b9154acb4327892b0",
+        "sampled_hashes_matched": 31
       },
       "blocker": null,
-      "next_action": "Observe protected compiler attempt 1 without re-signaling. On READER_STAGED confirm immutable index, job, hashes, six IDs, live selector and native ownership before dispatch.",
+      "next_action": "Finish private verification and maintain cycle AAR. Correct the missing rank 4 independent cross-link through a protected Sites revision. No replay of publication.",
       "guard_fallback": {
         "receipt": "consolidation/v1/2026-12-24/fallback-guard.json",
         "observed_at": "2026-12-24T02:56:03.000Z",
@@ -2562,13 +2573,545 @@
         "result": "CONTINUE_EDITORIAL on startup. Review retained both route retirements. Verified sealed receipt and all twelve companion scripts. Live video and Watchlist results pending."
       },
       "image_automation": {
-        "state": "WAITING_FOR_READER",
-        "history": "71c0a9771feff34aabe8a4020e386f6a49a6efeb",
-        "receipt": "recovery/2026-12-24-image-worker.json",
+        "state": "RELEASED_VERIFIED",
+        "history": "ba296daf3ab1a5073016fa85522d1ae6cfb0965c",
+        "accepted": 6,
+        "receipt": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/image-jobs/2026-12-24/release.json",
+        "visual_checks": 24,
+        "route_reviews": 14,
+        "lease": "RELEASED",
+        "run": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51515925898",
         "dispatch_by_monitor": false,
-        "accepted": 0
+        "dispatch_note": "Existing job dispatched after PR 624 squash text inherited CI skip instructions. No duplicate this check."
       },
-      "final_aar": "PENDING"
+      "final_aar": "PARTIAL",
+      "before_final_monitor": {
+        "observed_at": "2026-12-24T04:35:24.627Z",
+        "status": "IN_PROGRESS",
+        "stage": "PROTECTED_COMPILE",
+        "live_reader": {
+          "edition": "2026-12-23",
+          "history": "294d3756eb79879f730e26af38a755a734fe07c1",
+          "sequence": 18,
+          "selector": "a91210bf5fb4e814e5bacd53673619d1b11d9c2b",
+          "sampled_hashes_matched": 29
+        },
+        "next_action": "Observe protected compiler attempt 1 without re-signaling. On READER_STAGED confirm immutable index, job, hashes, six IDs, live selector and native ownership before dispatch.",
+        "image_automation": {
+          "state": "WAITING_FOR_READER",
+          "history": "71c0a9771feff34aabe8a4020e386f6a49a6efeb",
+          "receipt": "recovery/2026-12-24-image-worker.json",
+          "dispatch_by_monitor": false,
+          "accepted": 0
+        }
+      },
+      "monitor_final": {
+        "history": "e6e2e4adbd10d7b784bd93c1fa0f8b2c9db8b2a3",
+        "selector_commit": "826e45ee40c5c4c5ade5254b9154acb4327892b0",
+        "sequence": 20,
+        "stage": "final",
+        "checked_at": "2026-12-24T05:28:14.496Z",
+        "passed": 31,
+        "expected": 31,
+        "proof_scope": "FINAL_SELECTOR_BYTES_ONLY",
+        "release_run": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51515925898",
+        "dated_url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-24/",
+        "automation": "Work Mode Codex",
+        "trigger": "workflow_dispatch",
+        "image_evidence": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/dcc13dab7f2eb5828a758145386fafdf908e5172/external-image-packages/2026-12-24/reviews/live/semantic-pixel-review.json",
+        "policy": "bcb5191f2916a9607c271ec3ea9dd706cc39dfc7",
+        "preflight": "feaf0c930d3147c2969e2334c2c9701ab2653d57",
+        "preflight_outcome": "Automatic approval review rejected the external Nerra request because outgoing data could not be verified. Network-free review completed. No retry of blocked request.",
+        "issue": "Top 10 independent coverage missing rank 4. Three matches in seal, two listed. Published URLs differ between the repository home and its pinned benchmark. No change to locked ranking.",
+        "live_video": "Original URLs, titles and runtime labels match. Final independent advancing playback unverified.",
+        "backup": "Predecessor verified, current vault build underway."
+      },
+      "dec24_monitor": {
+        "history": "e6e2e4adbd10d7b784bd93c1fa0f8b2c9db8b2a3",
+        "selector_commit": "826e45ee40c5c4c5ade5254b9154acb4327892b0",
+        "sequence": 20,
+        "stage": "final",
+        "checked_at": "2026-12-24T05:28:14.496Z",
+        "passed": 31,
+        "expected": 31,
+        "proof_scope": "FINAL_SELECTOR_BYTES_ONLY",
+        "release_run": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51515925898",
+        "dated_url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-24/",
+        "links": {
+          "edition": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-24/",
+          "top": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-24/trending-topics/",
+          "receipt": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/image-jobs/2026-12-24/release.json",
+          "seal": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/67f8f942fb2aca0dcedd436737564e0a89a49586/shadow-runs/2026-12-24/edition-bundle.json",
+          "review": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/dcc13dab7f2eb5828a758145386fafdf908e5172/external-image-packages/2026-12-24/reviews/after-action.md",
+          "contexts": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/dcc13dab7f2eb5828a758145386fafdf908e5172/external-image-packages/2026-12-24/reviews/live/semantic-pixel-review.json",
+          "route": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/dcc13dab7f2eb5828a758145386fafdf908e5172/external-image-packages/2026-12-24/reviews/live/route-pixel-review.json",
+          "storage": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/daily/2026-12-24/storage-sites.json",
+          "selector": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/826e45ee40c5c4c5ade5254b9154acb4327892b0/active.json",
+          "recovery": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/recovery/2026-12-24.json",
+          "checks": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/dcc13dab7f2eb5828a758145386fafdf908e5172/external-image-packages/2026-12-24/reviews/live/independent-live-readback.json",
+          "coverage": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/dcc13dab7f2eb5828a758145386fafdf908e5172/compiler/trending-topics.mjs",
+          "trend": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/67f8f942fb2aca0dcedd436737564e0a89a49586/shadow-runs/2026-12-24/editorial/trend-search-coverage.json",
+          "playback": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/67f8f942fb2aca0dcedd436737564e0a89a49586/shadow-runs/2026-12-24/compiler/postpublish-video-playback.json"
+        },
+        "verification": "## December 24 final reader and premium image verification\n\n[Read the edition](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-24/) · [Final selector](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/826e45ee40c5c4c5ade5254b9154acb4327892b0/active.json) · [Public receipt](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/image-jobs/2026-12-24/release.json) · [Image AAR](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/dcc13dab7f2eb5828a758145386fafdf908e5172/external-image-packages/2026-12-24/reviews/after-action.md) · [Storage](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/daily/2026-12-24/storage-sites.json)\n\n**Published before the 8 AM Central target.** The December 23 evening cycle produced the December 24 reader. Owner-directed recovery and Guard fallback disqualify unattended credit. Through this check, one of three editions is verified live with premium images, zero of three have demonstrated unattended completion, and December 25 and 26 are not due. The first-three Sites streak remains unproven. The separate consolidation validator returned HOLD on December 21–23, all three already assessed as failed. The December 24 late observation was saved at 11:30:05 PM Central. No task was paused.\n\n### Final commit and intervention\n\n- The [compiler](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51508832893) ran 10:25:07–10:53:10 PM. The reader staged at 10:52:53, 97 minutes 53 seconds after the first image target. The native worker claimed the job at 10:53:53. The earlier retry performed no generation. No second worker was dispatched this check.\n- Eight generations, four first-draft approvals and two redraws yielded six locked diagrams. One profile graphic named a model, and an evidence label was misplaced. The worker corrected both. An invalid optional argument produced no image. The [package](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/624) passed exact-head validation, then inherited CI suppression text at merge. Recovery dispatched [the existing release](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51515925898) once after checking for another run. It ran 11:14:43–11:26:35 PM. This manual dispatch resolved the skipped trigger. The new clean-message rule has yet to demonstrate prevention.\n- The 11:21:21 PM receipt preceded final activation. Sequence 19 served the images. Sequence 20 was committed at 11:23:37 PM. During propagation I observed the old revision and a receipt 404. No rollback or replay was necessary. At 11:28:14 PM I verified HTTP 200, SHA-256 and revision headers for **31/31** entries including the receipt, index and media map. The site tree at history ba296daf3ab1a5073016fa85522d1ae6cfb0965c matches final revision e6e2e4adbd10d7b784bd93c1fa0f8b2c9db8b2a3. [PR 625](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/625) added post-release evidence. Protected main now records a released worker lease.\n- [24 diagram inspections](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/dcc13dab7f2eb5828a758145386fafdf908e5172/external-image-packages/2026-12-24/reviews/live/semantic-pixel-review.json) and [14 page captures](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/dcc13dab7f2eb5828a758145386fafdf908e5172/external-image-packages/2026-12-24/reviews/live/route-pixel-review.json) passed. Each story has two surfaces at two widths. No clipping or placeholders were recorded. I verified all six live originals, the seven-object grant and the contact sheet. The desktop Chrome check at the illustration stage loaded all six at 1200×630 and opened and dismissed all six viewers. The final pages and images retain those exact bytes. Desktop and phone-layout captures are distinct from physical phone testing.\n- [Playback and media evidence](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/dcc13dab7f2eb5828a758145386fafdf908e5172/external-image-packages/2026-12-24/reviews/live/independent-live-readback.json) includes 119 range checks. I matched all twelve companion files by digest. The public readiness record lists no approved full-text recordings. In cloud Chrome one player advanced from 3.88 to 8.98 seconds in an 11.80-second segment and continued into a 26.176-second segment. Changing 1× to 1.25× took effect. End edition stopped and reset time. The read-along button was unavailable during the prompt. Remaining interactions are detailed below.\n\n### Video and Watchlist verification\n\nThe [video policy](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/d9dd646217903248e83163ef341bb3303f6e75a7/recovery/video-policy.md) and [preflight](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/d9dd646217903248e83163ef341bb3303f6e75a7/recovery/dec21-preflight.mjs) were checked again in Work Mode Codex at the 11:15 PM invocation. Automatic approval review rejected the external Nerra feed request because outgoing data could not be verified. The network-free review ran. No retry of the blocked request. The original startup and protected receipts above remain distinct.\n\n**Video process PARTIAL. Independent final playback UNVERIFIED.** The [compiler check](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/67f8f942fb2aca0dcedd436737564e0a89a49586/shadow-runs/2026-12-24/compiler/postpublish-video-playback.json) advanced 7.464101→10.069643 and 7.515911→10.121593 seconds signed out on a local reader. Both original URLs and titles matched live permanent pages. Home, latest, dated and permanent labels match 446.466667 and 324.231 seconds rounded to 7:26 and 5:24. The staged test cannot establish advancing video frames from the final reader. Retest both without sign-in using the approved player path.\n\n**Discovery PARTIAL. Novelty PARTIAL. Public summary PASS.** Eleven leads from eleven families, six external to the current set, eight rotating reviews and a 20-day drought yielded one new identity, supervised robotic ultrasound. No material update, 64 carried, zero dropped and 18 previously archived. New active total 65. Public rendering matches. The single study and missing independent corroboration limit confidence. The second search pass and fresh review of every retained topic are not established.\n\n**Top 10 overlap FAIL.** [The live page](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-24/trending-topics/) displays 2/10, Kimi and Baseten. The [sealed stories](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/67f8f942fb2aca0dcedd436737564e0a89a49586/shadow-runs/2026-12-24/edition-bundle.json) independently match ranks 1, 4 and 7. The [renderer](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/dcc13dab7f2eb5828a758145386fafdf908e5172/compiler/trending-topics.mjs) compares exact URLs or explicit [selection mappings](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/67f8f942fb2aca0dcedd436737564e0a89a49586/shadow-runs/2026-12-24/editorial/trend-search-coverage.json). Rank 4 cites the Inferrax repository while the article cites a pinned benchmark in it. Selection mappings are empty. The resulting 2/10 omits [the benchmark](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/stories/2026-12-24/dec24-expert-memory/). Preserve the research record and zero direct attribution. The late-ranking job excludes existing pages, and the former copy route is retired. Correction requires a protected Sites change limited to verified independent matches. Retest the three deep links without resealing or replacing assets.\n\n### Storage and archive\n\nThe exclusive monitor lease verified the predecessor and retrieved all previous packs, including the 45 required by the December 23 catalog. One new pack was downloaded and matched after upload. The remainder of the build and restore are pending. No new verified marker claimed. The 42 digest-checked grants cover 1,231 distinct mapped objects and 1,550 routes. Published object bytes total 533,598,511 with 27,468,212 bytes avoided through deduplication. Growth of 57,217,640 bytes projects 5,149,587,600 additional bytes in 90 days. Another 78,052,536 bytes are authorized but unreferenced. Actual provider headroom and billing are unknown. No paid overflow. No new Git reader binaries were flagged.\n\n### Six story checks\n\n**[Measure how much work a batch of decisions saves](https://www.baseten.co/blog/inference-engineering-for-decision-models/)** · dec24-batch-decisions\n\nThree thick blue branches share the book. The hourglass sits beyond the last branch. Compare one batch with separate requests on the same saved pages. Keep choices fixed and measure input tokens, typical and worst response times, and accuracy per question. Separate any question whose answer depends on an earlier decision. Reliable Generative AI Context Engineering — A short answer key and one ambiguous phrase to rewrite.\n\nImage SHA-256 `bd898e0fa6283b91580bbedb8129c5be13cf2deb33fcbf02601624aa64b3eba7`. in_practice 142.421 s, podcasts 303.473 s. Durations are published values.\n\n**[Check the memory tradeoff behind a local model speed claim](https://github.com/erfanzar/inferrax/blob/1d607efb75a10c2f79d31a4859f3db6b36f7d7c0/BENCHMARKS.md)** · dec24-expert-memory\n\nTwin green trays frame the apricot expansion card, with each result below its own budget. Before sizing a machine, replay several representative prompts with the same model and output limit. Record time to first token on a cold start, sustained speed after warmup, peak memory, swapping and answer quality. Choose the smallest budget that still meets your response target. Reliable Generative AI — A revised chart caption and a list of claims the chart cannot support.\n\nImage SHA-256 `4301e54cfd72cee162abe77059b98183427ca85929e76a927b457e8c66b11c57`. in_practice 142.379 s, podcasts 292.778 s. Durations are published values.\n\n**[Find out who runs the chatbot before sharing a file](https://restofworld.org/2026/workers-cooperatives-ai-alternatives/)** · dec24-chat-profiles\n\nThe two upper curves merge before reaching the top socket. The coral route stays separate. Map each assistant profile to its operator, model provider, processing location and approved data types. Ask your data steward to check the map. Use fictional meeting notes until you know which service can handle the real ones. Reliable Generative AI Context Engineering — A two-sentence notice and one unanswered question for the service owner.\n\nImage SHA-256 `5e6ec7b3324e2c284bfc075f1480a79ff7458324ee4c1503b07a84a52ffbd64b`. in_practice 139.413 s, podcasts 281.922 s. Durations are published values.\n\n**[Test a faster assistant on the exceptions in your forms](https://www.kimi.ai/blog/kimi-k3-2-flash)** · dec24-form-exceptions\n\nA torn horizontal strip joins the source and copy. The red empty box exposes a missing field. Use fictional forms with blank fields and crossed-out amounts. Have a reviewer record expected entries first. Limit access to the examples and compare omissions, invented entries and correction time. Send ambiguous fields to a person. Generative AI Professional Prompt Engineering Guide — A currency instruction and a sample response showing how uncertainty appears.\n\nImage SHA-256 `fcd2df4080861ab5ce7f2aa5e545f46cec831fba1fa30f3f45b7709448dff9d7`. in_practice 139.968 s, podcasts 283.804 s. Durations are published values.\n\n**[Check who can still use a helper after you share an agent](https://docs.glean.com/release-notes/releases/2026-12-22-december-release)** · dec24-helper-sharing\n\nThe gold path crosses an engraved building and stops at the closed door beneath the Owners sign. Teaching example. List two helpers, their owners and intended viewers. Ask each owner to confirm who can use their helper. Count the mismatches, record who will resolve each one and check again before rollout. Leave unrelated permissions alone. Reliable Generative AI — A safe error message and an approved contact route.\n\nImage SHA-256 `fb900e1975949127b530b6e7c8d16498e74df0d433a36175451740daf0c8584b`. in_practice 138.176 s, podcasts 280.411 s. Durations are published values.\n\n**[Build a self-review skill that shows where each claim came from](https://adventofagents.com/2026/12/23.md)** · dec24-evidence-skill\n\nA tilted pinboard has three tags but only two attached records. The bottom cord ends in white space. Teaching example. Give your reusable Agent Skill goals, dates and approved work samples. Request a table of contributions with dates and links. Omit unsupported claims. Check two figures against the originals. Stop and consult the project owner about discrepancies or shared credit. Generative AI Prompt Engineering Learning Ecosystem — A reminder with a review date and a rule for retiring stale evidence.\n\nImage SHA-256 `5861c6c58ea05da59606baaa248fcdbce16fc49544687fe91f5e5ea6ea70841b`. in_practice 137.067 s, podcasts 283.807 s. Durations are published values.\n\n### Reader outcomes\n\n9 pass, 25 partial, 1 fail and 10 unverified out of 45. The overall audit remains open.\n\n| # | Feature | Status | Observation |\n|---|---|---|---|\n| 1 | Six articles | PASS | Six titles and direct URLs matched the dated HTML and all six permanent sources. Summaries retained the approved revision. |\n| 2 | Technical AI Engineering | PASS | Batch-token measurement and memory-speed tradeoffs. Both include a test and a limitation. |\n| 3 | Applied AI | PASS | Compare chatbot data processors and test a model against corrected or incomplete forms. |\n| 4 | Agents for nontechnical readers | PASS | Separate helper access and claim verification examples with two How it works disclosures. |\n| 5 | Agent Skills | PASS | One reusable evidence-checking skill tagged in the seal. Unsupported claims stay in draft. |\n| 6 | Premium illustrations | PASS | Six locked PNGs and contact sheet rehashed. 24/24 signed-off visual records reference the intended bytes, alt and full diagram with no clipping or placeholder. |\n| 7 | Zoom and previews | PARTIAL | All six desktop dialogs opened and dismissed, including Escape. Edge review corroborates return. Social image and JSON-LD present on six permanent pages. Phone zoom and social fetching unverified. |\n| 8 | Top 10 | FAIL | Ten ranks present and Cloudflare at ten. Public overlap says 2/10, missing the rank 4 Inferrax benchmark. Three sealed overlaps, no selections credited to the rerun. Continuous audio not timed. |\n| 9 | Videos | PARTIAL | Live permanent titles, URLs and labels match. Two signed-out advances recorded in compiler rehearsal. Independent final playback unverified. |\n| 10 | Podcast recommendations | PARTIAL | Two recommendations and permanent pages, displayed 50:38 and 1:58:25. Both written reading times fixed. External listening untested. |\n| 11 | Emerging Watchlist | PARTIAL | 83 identities reconciled and new topic appears publicly. Independent corroboration and research breadth remain partial. |\n| 12 | Continue Learning | PARTIAL | Six book references, exercise outputs and a combined decision linking chatbot profiles to evidence. External destinations not all opened. |\n| 13 | Sources | PARTIAL | Sources matched the final digest. Pilot destinations and directory interactions not fully retested. |\n| 14 | Takeaways and navigation | PARTIAL | Ten internal jumps resolve and takeaway visible. Return position not exhaustively tested. |\n| 15 | Home and latest | PASS | Home, latest and dated routes each matched revision and six approved images. Latest uses condensed copy. |\n| 16 | Full and short narration | PARTIAL | Short and Full in readiness, 28 chapters. A single Chrome player advanced across segments. Both lengths not played to completion. |\n| 17 | Read the Article | PARTIAL | Six no-approved-text entries and disabled controls sampled. Original URLs matched. No positive authorization case. |\n| 18 | Encrypted audio | UNVERIFIED | No authorized decryption test. No restricted narration fetched. |\n| 19 | Article podcasts | PARTIAL | Six distinct podcast digests matched public range proofs. Complete content listening outstanding. |\n| 20 | In Practice | PARTIAL | Six practical tracks matched by story, file, published duration and range proof. Both-length interaction outstanding. |\n| 21 | Choice menus | UNVERIFIED | Remaining choices and last-choice advance not exercised this run. |\n| 22 | Voice answers | UNVERIFIED | Neither physical microphone nor injected command suite tested here. |\n| 23 | Stop and Continue | UNVERIFIED | Stop and Continue offset not checked. |\n| 24 | Next and transitions | PARTIAL | Single player crossed segments. Dedicated Next prompt path untested. |\n| 25 | Article and Page | UNVERIFIED | Valid and invalid article and page commands untested. |\n| 26 | End Brief and End edition | PARTIAL | End edition stopped the player and reset time to zero. End Brief and long timer checks remain open. |\n| 27 | Speed and chapter menu | PARTIAL | 1× to 1.25× observed on active audio. Speed options and ten ranked chapters visible. Other transitions untested. |\n| 28 | Read Along | PARTIAL | Read along available at rest. Control was unavailable during the active prompt. Timed highlight unverified. |\n| 29 | Streaming and seeking | PARTIAL | 119 public MP3 range proofs including all 12 companions. Long seek and cache lifecycle unverified. |\n| 30 | Resume and preferences | UNVERIFIED | No reload persistence test on this date. |\n| 31 | Help and setup | PARTIAL | Help opened in the release review. Permission denial and setup untested. |\n| 32 | Permanent URLs | PARTIAL | All six permanent articles and four program routes matched. Earlier origin matrix outstanding. |\n| 33 | Archive search | PARTIAL | Archive page and index returned verified bytes. Interactive filtering remains open. |\n| 34 | Feeds | PASS | Feed files parsed, December 24 present and unique identifiers in each document. 1,171 Atom identifiers including feed, 127 daily identifiers and 1,170 JSON items. |\n| 35 | Social sharing | PARTIAL | Share buttons present. No external share sent. |\n| 36 | Calendar | UNVERIFIED | Calendar identity and timezone untested. |\n| 37 | Ratings and comments | UNVERIFIED | No designated persistence probe or public comment. |\n| 38 | Subscription | PARTIAL | Subscribe route matched. No enrollment or delivery test. |\n| 39 | Watchlist feedback | PARTIAL | Watchlist voting link present. No feedback write or retrieval. |\n| 40 | Analytics | UNVERIFIED | No independent audience measurement. |\n| 41 | Responsive layouts | PASS | Fourteen verified desktop and phone-layout route records and 24 diagram regions. Cloud Chrome desktop rendered six full-size sources. Physical phones untested. |\n| 42 | Accessibility | PARTIAL | Skip link, alternative text, disabled controls, keyboard Escape and zoom focus evidence. Screen reader and target-size matrix open. |\n| 43 | Browser recovery | UNVERIFIED | No induced failure on the production site. No isolated offline simulation this cycle. |\n| 44 | Historical readers | PARTIAL | Seventeen protected October 8 controls passed in the release job. Historical interaction coverage incomplete. |\n| 45 | Automation and rollback | PARTIAL | Protected compile and manual release dispatch verified. Selector and site tree match. No forced rollback. Separate private archive status below. |\n\n### Ranked improvements\n\n1. Compiler — distinguish independently matched topics from direct selection. Verify links to the pinned Inferrax benchmark and both other overlaps.\n2. Image worker — check squash title and body for CI suppression, then confirm a single exact-head release starts.\n3. Compiler — validate both written reading estimates before the advisory trend review and preserve measured media times.\n4. Monitor — read back the final receipt and selector from the public site before sending the one-time notice.\n5. Reporting owner — retain monitor evidence across regeneration and check both December 16 and the current daily report.\n6. Media owner — keep a signed reserve and two independent non-news alternates. Record actual final signed-out frames, not just rehearsal.\n7. Top 10 owner — screen eligibility before pinning and repeat all affected searches after substitutions.\n8. Watchlist owner — seek independent corroboration for ultrasound and document the next alias review and search expansion.\n9. Monitor — test Short and Full choice completion, continuous ranks, read-along and 44-pixel controls on a phone.\n10. Archive owner — measure free storage against 90 days of growth and retain verified packs without enabling overflow.\n",
+        "feature_totals": {
+          "pass": 9,
+          "partial": 25,
+          "fail": 1,
+          "unverified": 10,
+          "total": 45
+        },
+        "features": [
+          {
+            "number": 1,
+            "feature": "Six articles",
+            "result": "PASS",
+            "evidence": "Six titles and direct URLs matched the dated HTML and all six permanent sources. Summaries retained the approved revision."
+          },
+          {
+            "number": 2,
+            "feature": "Technical AI Engineering",
+            "result": "PASS",
+            "evidence": "Batch-token measurement and memory-speed tradeoffs. Both include a test and a limitation."
+          },
+          {
+            "number": 3,
+            "feature": "Applied AI",
+            "result": "PASS",
+            "evidence": "Compare chatbot data processors and test a model against corrected or incomplete forms."
+          },
+          {
+            "number": 4,
+            "feature": "Agents for nontechnical readers",
+            "result": "PASS",
+            "evidence": "Separate helper access and claim verification examples with two How it works disclosures."
+          },
+          {
+            "number": 5,
+            "feature": "Agent Skills",
+            "result": "PASS",
+            "evidence": "One reusable evidence-checking skill tagged in the seal. Unsupported claims stay in draft."
+          },
+          {
+            "number": 6,
+            "feature": "Premium illustrations",
+            "result": "PASS",
+            "evidence": "Six locked PNGs and contact sheet rehashed. 24/24 signed-off visual records reference the intended bytes, alt and full diagram with no clipping or placeholder."
+          },
+          {
+            "number": 7,
+            "feature": "Zoom and previews",
+            "result": "PARTIAL",
+            "evidence": "All six desktop dialogs opened and dismissed, including Escape. Edge review corroborates return. Social image and JSON-LD present on six permanent pages. Phone zoom and social fetching unverified."
+          },
+          {
+            "number": 8,
+            "feature": "Top 10",
+            "result": "FAIL",
+            "evidence": "Ten ranks present and Cloudflare at ten. Public overlap says 2/10, missing the rank 4 Inferrax benchmark. Three sealed overlaps, no selections credited to the rerun. Continuous audio not timed."
+          },
+          {
+            "number": 9,
+            "feature": "Videos",
+            "result": "PARTIAL",
+            "evidence": "Live permanent titles, URLs and labels match. Two signed-out advances recorded in compiler rehearsal. Independent final playback unverified."
+          },
+          {
+            "number": 10,
+            "feature": "Podcast recommendations",
+            "result": "PARTIAL",
+            "evidence": "Two recommendations and permanent pages, displayed 50:38 and 1:58:25. Both written reading times fixed. External listening untested."
+          },
+          {
+            "number": 11,
+            "feature": "Emerging Watchlist",
+            "result": "PARTIAL",
+            "evidence": "83 identities reconciled and new topic appears publicly. Independent corroboration and research breadth remain partial."
+          },
+          {
+            "number": 12,
+            "feature": "Continue Learning",
+            "result": "PARTIAL",
+            "evidence": "Six book references, exercise outputs and a combined decision linking chatbot profiles to evidence. External destinations not all opened."
+          },
+          {
+            "number": 13,
+            "feature": "Sources",
+            "result": "PARTIAL",
+            "evidence": "Sources matched the final digest. Pilot destinations and directory interactions not fully retested."
+          },
+          {
+            "number": 14,
+            "feature": "Takeaways and navigation",
+            "result": "PARTIAL",
+            "evidence": "Ten internal jumps resolve and takeaway visible. Return position not exhaustively tested."
+          },
+          {
+            "number": 15,
+            "feature": "Home and latest",
+            "result": "PASS",
+            "evidence": "Home, latest and dated routes each matched revision and six approved images. Latest uses condensed copy."
+          },
+          {
+            "number": 16,
+            "feature": "Full and short narration",
+            "result": "PARTIAL",
+            "evidence": "Short and Full in readiness, 28 chapters. A single Chrome player advanced across segments. Both lengths not played to completion."
+          },
+          {
+            "number": 17,
+            "feature": "Read the Article",
+            "result": "PARTIAL",
+            "evidence": "Six no-approved-text entries and disabled controls sampled. Original URLs matched. No positive authorization case."
+          },
+          {
+            "number": 18,
+            "feature": "Encrypted audio",
+            "result": "UNVERIFIED",
+            "evidence": "No authorized decryption test. No restricted narration fetched."
+          },
+          {
+            "number": 19,
+            "feature": "Article podcasts",
+            "result": "PARTIAL",
+            "evidence": "Six distinct podcast digests matched public range proofs. Complete content listening outstanding."
+          },
+          {
+            "number": 20,
+            "feature": "In Practice",
+            "result": "PARTIAL",
+            "evidence": "Six practical tracks matched by story, file, published duration and range proof. Both-length interaction outstanding."
+          },
+          {
+            "number": 21,
+            "feature": "Choice menus",
+            "result": "UNVERIFIED",
+            "evidence": "Remaining choices and last-choice advance not exercised this run."
+          },
+          {
+            "number": 22,
+            "feature": "Voice answers",
+            "result": "UNVERIFIED",
+            "evidence": "Neither physical microphone nor injected command suite tested here."
+          },
+          {
+            "number": 23,
+            "feature": "Stop and Continue",
+            "result": "UNVERIFIED",
+            "evidence": "Stop and Continue offset not checked."
+          },
+          {
+            "number": 24,
+            "feature": "Next and transitions",
+            "result": "PARTIAL",
+            "evidence": "Single player crossed segments. Dedicated Next prompt path untested."
+          },
+          {
+            "number": 25,
+            "feature": "Article and Page",
+            "result": "UNVERIFIED",
+            "evidence": "Valid and invalid article and page commands untested."
+          },
+          {
+            "number": 26,
+            "feature": "End Brief and End edition",
+            "result": "PARTIAL",
+            "evidence": "End edition stopped the player and reset time to zero. End Brief and long timer checks remain open."
+          },
+          {
+            "number": 27,
+            "feature": "Speed and chapter menu",
+            "result": "PARTIAL",
+            "evidence": "1× to 1.25× observed on active audio. Speed options and ten ranked chapters visible. Other transitions untested."
+          },
+          {
+            "number": 28,
+            "feature": "Read Along",
+            "result": "PARTIAL",
+            "evidence": "Read along available at rest. Control was unavailable during the active prompt. Timed highlight unverified."
+          },
+          {
+            "number": 29,
+            "feature": "Streaming and seeking",
+            "result": "PARTIAL",
+            "evidence": "119 public MP3 range proofs including all 12 companions. Long seek and cache lifecycle unverified."
+          },
+          {
+            "number": 30,
+            "feature": "Resume and preferences",
+            "result": "UNVERIFIED",
+            "evidence": "No reload persistence test on this date."
+          },
+          {
+            "number": 31,
+            "feature": "Help and setup",
+            "result": "PARTIAL",
+            "evidence": "Help opened in the release review. Permission denial and setup untested."
+          },
+          {
+            "number": 32,
+            "feature": "Permanent URLs",
+            "result": "PARTIAL",
+            "evidence": "All six permanent articles and four program routes matched. Earlier origin matrix outstanding."
+          },
+          {
+            "number": 33,
+            "feature": "Archive search",
+            "result": "PARTIAL",
+            "evidence": "Archive page and index returned verified bytes. Interactive filtering remains open."
+          },
+          {
+            "number": 34,
+            "feature": "Feeds",
+            "result": "PASS",
+            "evidence": "Feed files parsed, December 24 present and unique identifiers in each document. 1,171 Atom identifiers including feed, 127 daily identifiers and 1,170 JSON items."
+          },
+          {
+            "number": 35,
+            "feature": "Social sharing",
+            "result": "PARTIAL",
+            "evidence": "Share buttons present. No external share sent."
+          },
+          {
+            "number": 36,
+            "feature": "Calendar",
+            "result": "UNVERIFIED",
+            "evidence": "Calendar identity and timezone untested."
+          },
+          {
+            "number": 37,
+            "feature": "Ratings and comments",
+            "result": "UNVERIFIED",
+            "evidence": "No designated persistence probe or public comment."
+          },
+          {
+            "number": 38,
+            "feature": "Subscription",
+            "result": "PARTIAL",
+            "evidence": "Subscribe route matched. No enrollment or delivery test."
+          },
+          {
+            "number": 39,
+            "feature": "Watchlist feedback",
+            "result": "PARTIAL",
+            "evidence": "Watchlist voting link present. No feedback write or retrieval."
+          },
+          {
+            "number": 40,
+            "feature": "Analytics",
+            "result": "UNVERIFIED",
+            "evidence": "No independent audience measurement."
+          },
+          {
+            "number": 41,
+            "feature": "Responsive layouts",
+            "result": "PASS",
+            "evidence": "Fourteen verified desktop and phone-layout route records and 24 diagram regions. Cloud Chrome desktop rendered six full-size sources. Physical phones untested."
+          },
+          {
+            "number": 42,
+            "feature": "Accessibility",
+            "result": "PARTIAL",
+            "evidence": "Skip link, alternative text, disabled controls, keyboard Escape and zoom focus evidence. Screen reader and target-size matrix open."
+          },
+          {
+            "number": 43,
+            "feature": "Browser recovery",
+            "result": "UNVERIFIED",
+            "evidence": "No induced failure on the production site. No isolated offline simulation this cycle."
+          },
+          {
+            "number": 44,
+            "feature": "Historical readers",
+            "result": "PARTIAL",
+            "evidence": "Seventeen protected October 8 controls passed in the release job. Historical interaction coverage incomplete."
+          },
+          {
+            "number": 45,
+            "feature": "Automation and rollback",
+            "result": "PARTIAL",
+            "evidence": "Protected compile and manual release dispatch verified. Selector and site tree match. No forced rollback. Separate private archive status below."
+          }
+        ],
+        "stories": [
+          {
+            "id": "dec24-batch-decisions",
+            "decision": "Measure how much work a batch of decisions saves",
+            "source": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+            "action": "Compare one batch with separate requests on the same saved pages. Keep choices fixed and measure input tokens, typical and worst response times, and accuracy per question. Separate any question whose answer depends on an earlier decision.",
+            "book": "Reliable Generative AI Context Engineering",
+            "output": "A short answer key and one ambiguous phrase to rewrite.",
+            "sha256": "bd898e0fa6283b91580bbedb8129c5be13cf2deb33fcbf02601624aa64b3eba7",
+            "alt": "A boot catalog branches to a tag, box and truck. A separate hourglass waits below.",
+            "observed": "Three thick blue branches share the book. The hourglass sits beyond the last branch.",
+            "tracks": [
+              {
+                "type": "in_practice",
+                "duration": 142.421,
+                "sha256": "476d4865ad5f6bae9f36f4643306ba471fb78880fde9c99f448cece5674137b1",
+                "range_verified": true
+              },
+              {
+                "type": "podcasts",
+                "duration": 303.473,
+                "sha256": "c904e3bc1cfd607f4018f94ca01b417ac202cd83aa091b5d10eab52f69ca96f3",
+                "range_verified": true
+              }
+            ]
+          },
+          {
+            "id": "dec24-expert-memory",
+            "decision": "Check the memory tradeoff behind a local model speed claim",
+            "source": "https://github.com/erfanzar/inferrax/blob/1d607efb75a10c2f79d31a4859f3db6b36f7d7c0/BENCHMARKS.md",
+            "action": "Before sizing a machine, replay several representative prompts with the same model and output limit. Record time to first token on a cold start, sustained speed after warmup, peak memory, swapping and answer quality. Choose the smallest budget that still meets your response target.",
+            "book": "Reliable Generative AI",
+            "output": "A revised chart caption and a list of claims the chart cannot support.",
+            "sha256": "4301e54cfd72cee162abe77059b98183427ca85929e76a927b457e8c66b11c57",
+            "alt": "Two memory trays pair 16 GiB with 52.8 tokens per second and 19 GiB with 89.6–91.1.",
+            "observed": "Twin green trays frame the apricot expansion card, with each result below its own budget.",
+            "tracks": [
+              {
+                "type": "in_practice",
+                "duration": 142.379,
+                "sha256": "3627ccc4e1503d98ac58644af2f28612a9b832d2a46d1f29d4b44e9166f4c089",
+                "range_verified": true
+              },
+              {
+                "type": "podcasts",
+                "duration": 292.778,
+                "sha256": "94fb01bb468b2f801ae02e498226ff0f7f17ad48845e33b2cc3496d672ab2d2d",
+                "range_verified": true
+              }
+            ]
+          },
+          {
+            "id": "dec24-chat-profiles",
+            "decision": "Find out who runs the chatbot before sharing a file",
+            "source": "https://restofworld.org/2026/workers-cooperatives-ai-alternatives/",
+            "action": "Map each assistant profile to its operator, model provider, processing location and approved data types. Ask your data steward to check the map. Use fictional meeting notes until you know which service can handle the real ones.",
+            "book": "Reliable Generative AI Context Engineering",
+            "output": "A two-sentence notice and one unanswered question for the service owner.",
+            "sha256": "5e6ec7b3324e2c284bfc075f1480a79ff7458324ee4c1503b07a84a52ffbd64b",
+            "alt": "Two teal profile lines meet at a shared model. A third runs separately to open models.",
+            "observed": "The two upper curves merge before reaching the top socket. The coral route stays separate.",
+            "tracks": [
+              {
+                "type": "in_practice",
+                "duration": 139.413,
+                "sha256": "67637a7c5dcc742f58911fb2e2d99c0c49eb8f3a5483d0db5df66d7a4e6fbe77",
+                "range_verified": true
+              },
+              {
+                "type": "podcasts",
+                "duration": 281.922,
+                "sha256": "2710825df3eac582dd5b9318dc34ee812158789e108ff3781ce628ddaa91512b",
+                "range_verified": true
+              }
+            ]
+          },
+          {
+            "id": "dec24-form-exceptions",
+            "decision": "Test a faster assistant on the exceptions in your forms",
+            "source": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+            "action": "Use fictional forms with blank fields and crossed-out amounts. Have a reviewer record expected entries first. Limit access to the examples and compare omissions, invented entries and correction time. Send ambiguous fields to a person.",
+            "book": "Generative AI Professional Prompt Engineering Guide",
+            "output": "A currency instruction and a sample response showing how uncertainty appears.",
+            "sha256": "fcd2df4080861ab5ce7f2aa5e545f46cec831fba1fa30f3f45b7709448dff9d7",
+            "alt": "A crossed-out triangle and a yellow circle appear on a form. The copy has an empty red cell.",
+            "observed": "A torn horizontal strip joins the source and copy. The red empty box exposes a missing field.",
+            "tracks": [
+              {
+                "type": "in_practice",
+                "duration": 139.968,
+                "sha256": "fa6d8a56d0aa273cc26b0d91a18a91d272157d8b3fd1decfa62b0765eff07673",
+                "range_verified": true
+              },
+              {
+                "type": "podcasts",
+                "duration": 283.804,
+                "sha256": "5b85dfca21363442af2dae4d9f5ea091cf211e01a8081717936348e946e0ce6c",
+                "range_verified": true
+              }
+            ]
+          },
+          {
+            "id": "dec24-helper-sharing",
+            "decision": "Check who can still use a helper after you share an agent",
+            "source": "https://docs.glean.com/release-notes/releases/2026-12-22-december-release",
+            "action": "Teaching example. List two helpers, their owners and intended viewers. Ask each owner to confirm who can use their helper. Count the mismatches, record who will resolve each one and check again before rollout. Leave unrelated permissions alone.",
+            "book": "Reliable Generative AI",
+            "output": "A safe error message and an approved contact route.",
+            "sha256": "fb900e1975949127b530b6e7c8d16498e74df0d433a36175451740daf0c8584b",
+            "alt": "An open Agent doorway leads along a gold path to a closed Helper doorway.",
+            "observed": "The gold path crosses an engraved building and stops at the closed door beneath the Owners sign.",
+            "tracks": [
+              {
+                "type": "in_practice",
+                "duration": 138.176,
+                "sha256": "06f398b1dcf8f30d3d8f8a7e8b5ff684bcad6b043db49149a62ca63d0b1f46b1",
+                "range_verified": true
+              },
+              {
+                "type": "podcasts",
+                "duration": 280.411,
+                "sha256": "c1a1ec296c6ac983dabbf41995003c1abe3c2cba67910a8ea8e2c1d5ede3e787",
+                "range_verified": true
+              }
+            ]
+          },
+          {
+            "id": "dec24-evidence-skill",
+            "decision": "Build a self-review skill that shows where each claim came from",
+            "source": "https://adventofagents.com/2026/12/23.md",
+            "action": "Teaching example. Give your reusable Agent Skill goals, dates and approved work samples. Request a table of contributions with dates and links. Omit unsupported claims. Check two figures against the originals. Stop and consult the project owner about discrepancies or shared credit.",
+            "book": "Generative AI Prompt Engineering Learning Ecosystem",
+            "output": "A reminder with a review date and a rule for retiring stale evidence.",
+            "sha256": "5861c6c58ea05da59606baaa248fcdbce16fc49544687fe91f5e5ea6ea70841b",
+            "alt": "Two threads reach evidence cards while the draft thread stops short of a magnifier.",
+            "observed": "A tilted pinboard has three tags but only two attached records. The bottom cord ends in white space.",
+            "tracks": [
+              {
+                "type": "in_practice",
+                "duration": 137.067,
+                "sha256": "0bc52bc78d1b315bdac2558355ac52a3f4c7e4426fad0f972d62f1e470b7bb35",
+                "range_verified": true
+              },
+              {
+                "type": "podcasts",
+                "duration": 283.807,
+                "sha256": "08c6aacad3cfc60c6561be55054f9c29806afdc54e1df91439b2d69502cb037f",
+                "range_verified": true
+              }
+            ]
+          }
+        ],
+        "ranked_improvements": [
+          "Compiler — distinguish independently matched topics from direct selection. Verify links to the pinned Inferrax benchmark and both other overlaps.",
+          "Image worker — check squash title and body for CI suppression, then confirm a single exact-head release starts.",
+          "Compiler — validate both written reading estimates before the advisory trend review and preserve measured media times.",
+          "Monitor — read back the final receipt and selector from the public site before sending the one-time notice.",
+          "Reporting owner — retain monitor evidence across regeneration and check both December 16 and the current daily report.",
+          "Media owner — keep a signed reserve and two independent non-news alternates. Record actual final signed-out frames, not just rehearsal.",
+          "Top 10 owner — screen eligibility before pinning and repeat all affected searches after substitutions.",
+          "Watchlist owner — seek independent corroboration for ultrasound and document the next alias review and search expansion.",
+          "Monitor — test Short and Full choice completion, continuous ranks, read-along and 44-pixel controls on a phone.",
+          "Archive owner — measure free storage against 90 days of growth and retain verified packs without enabling overflow."
+        ],
+        "archive": "The exclusive monitor lease verified the predecessor and retrieved all previous packs, including the 45 required by the December 23 catalog. One new pack was downloaded and matched after upload. The remainder of the build and restore are pending. No new verified marker claimed.",
+        "owner_assisted": true,
+        "unattended": false,
+        "live_premium_verified": true,
+        "closure": "PARTIAL_OPEN",
+        "original_dimensions": {
+          "publication": "NOT_VERIFIED",
+          "images": "INCOMPLETE",
+          "top10": "RECEIPTS_OBSERVED",
+          "system": "PARTIAL",
+          "autonomy": "FAIL_OWNER_RECOVERY",
+          "runtime_policy": "DECLARED_AUTHORIZED_EDITORIAL_RUNTIME",
+          "usage": "UNKNOWN"
+        }
+      }
     },
     "compiler_timing": {
       "start_central": "Dec 23, 2026, 7:45:50 PM CST",
@@ -2939,8 +3482,8 @@
     }
   },
   "status_dimensions": {
-    "publication": "NOT_VERIFIED",
-    "images": "INCOMPLETE",
+    "publication": "VERIFIED",
+    "images": "RELEASED_AND_24_CONTEXTS_VERIFIED",
     "top10": "RECEIPTS_OBSERVED",
     "system": "PARTIAL",
     "autonomy": "FAIL_OWNER_RECOVERY",
