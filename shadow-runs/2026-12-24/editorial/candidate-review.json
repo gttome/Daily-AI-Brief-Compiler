@@ -1,0 +1,84 @@
+{
+  "edition_date": "2026-12-24",
+  "observed_at": "2026-12-24T01:29:43Z",
+  "scope": "draft research only; not selected",
+  "candidates": [
+    {
+      "lane": "technical",
+      "title": "When to ask a model several fixed-choice questions at once",
+      "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+      "original_publication": "2026-12-23T17:06:31Z",
+      "scope": "Full main original, architecture through serving; provider-authored and implementation-specific",
+      "decision": "Benchmark one batched and several serial calls with the same state, option sets and accuracy criteria; track median and tail latency separately.",
+      "limitation": "Shared state is reused within the call, not a cross-request prefix cache; quoted latency goals are not independent workload measurements."
+    },
+    {
+      "lane": "technical",
+      "title": "Compare agent-built models on a held-out task",
+      "url": "https://vals-ai.com/research/hand-built-language-model",
+      "original_publication": "2026-12-21",
+      "scope": "Publisher full text retrieved; excerpt/method opening reviewed, independent evaluation not established",
+      "decision": "Design a fixed test that operators cannot tune against and distinguish compression, arithmetic and ordinary language ability.",
+      "limitation": "Agent development used aggregate evaluation feedback and pre-existing knowledge. 72h fallback candidate only; compare fresher Inferrax and doubleAI before lock."
+    },
+    {
+      "lane": "applied",
+      "title": "Decide which routine document checks a smaller model can handle",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "original_publication": null,
+      "scope": "Complete exposed launch text, including limitations. Original timestamp still needs primary binding separate from rank date.",
+      "decision": "Use a small sample of labelled forms, compare omissions and invented fields, and send marginal or unusual examples for human review.",
+      "limitation": "Launch examples are vendor claims; Flash can over-explain and overstep scope; API and weights were promised later, not available at launch."
+    },
+    {
+      "lane": "applied",
+      "title": "Ask for the editable scene, not just the rendered clip",
+      "url": "https://openai.com/index/animating-worlds/",
+      "original_publication": "2026-12-23",
+      "scope": "Publisher page and feed dated preview; clips individually inspected through metadata, not full-video review",
+      "decision": "Require a handoff showing separable camera, lighting, motion and geometry; ask a second editor to revise one without touching the others.",
+      "limitation": "Vendor creative preview and curated examples, not open deployment or an independently measured productivity benefit."
+    },
+    {
+      "lane": "agent",
+      "title": "Build a self-review skill that only accepts evidence you can open",
+      "url": "https://adventofagents.com/2026/12/23.md",
+      "original_publication": "2026-12-23",
+      "scope": "Complete publisher companion text with dated episode and chapter index; separate video route stalled",
+      "skill": true,
+      "decision": "Inputs: one allowed folder and three project goals. Gather title, date and link for claims the user authored, tie each to a goal, and omit unlinked claims. Manually open two links. Escalate shared-credit or conflicting dates to the owner. Do not email or book anything without review.",
+      "limitation": "Teaching example; the provider’s demonstration is not measured workplace performance. Novelty check against prior book-report/self-review skills pending."
+    },
+    {
+      "lane": "agent",
+      "title": "Review the agent’s invoice evidence before any numbers leave the team",
+      "url": "https://adventofagents.com/2026/12/22.md",
+      "original_publication": "2026-12-22",
+      "scope": "Complete publisher companion text; explicitly fictional month-end close",
+      "decision": "With a provided practice invoice and receipt, ask for a side-by-side evidence table and block sending. Let a staff reviewer settle mismatches and prepare the outbound summary.",
+      "limitation": "Do not treat demo amounts or a single refusal as field results. Same publisher as skills lead: compare other publishers; not a final selection."
+    }
+  ],
+  "featured_podcasts": [
+    {
+      "name": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+      "url": "https://latent.space/p/yc-ai/",
+      "original_publisher": "Latent Space",
+      "published_at": "2026-12-21T16:00:00Z",
+      "scope": "Native all-post RSS exact episode record and opening notes verified. Complete transcript, duration and archive identity still open."
+    },
+    {
+      "name": "Why Anthropic Won't Let You Use Its Most Powerful Claude",
+      "url": "https://aidailybrief.ai/",
+      "original_publisher": "The AI Daily Brief",
+      "published_at": "2026-12-21",
+      "scope": "Publisher front page identifies the exact dated title. Must recover permalink/full program, dated feed duration/transcript and compare event overlap before any qualification."
+    }
+  ],
+  "covered_policy": {
+    "video_policy": "bcb5191f2916a9607c271ec3ea9dd706cc39dfc7",
+    "preflight": "feaf0c930d3147c2969e2334c2c9701ab2653d57",
+    "media_supplement": "50ba33afd11fb41e3e44702a9e9ecc95f888b527",
+    "watchlist_supplement": "580f96a26ef46ed10f695bb102d68fcc06c4f985"
+  }
+}
