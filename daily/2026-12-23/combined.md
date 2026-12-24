@@ -1,6 +1,6 @@
 **December 24 · Published and verified · 6/6 premium images · 24/24 visual checks · Owner-assisted**
 
-[Latest follow-up and ten ranked improvements](#monitor-follow-up) · [Detailed checks for all 45 features](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/8a4225d8dba0ae51d1dae5356e108952e3554342/daily/2026-12-23/combined.json)
+[Latest follow-up and ten ranked improvements](#monitor-follow-up) · [Detailed checks for all 45 features](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/d9837db26d5435faaae612084c3468c7da115976/daily/2026-12-23/combined.json)
 
 The reader audit remains open. The original generation-time status below is preserved for comparison.
 
@@ -1455,6 +1455,16 @@ On December 24 all 12 simulated load errors showed the retry guidance and the sa
 
 December 24 remains owner-assisted. The three-day audit has one verified premium edition and zero verified unattended editions. December 25 and 26 are pending. Trial results for December 21–23 remain failed with no qualifying streak. No schedule change.
 
+### 6:15 AM Central · December 24 permanent article checks
+
+All 18 live articles across December 16, 23 and 24 matched their archive headlines, canonical links and approved image digests. Open Graph and structured metadata agreed on each title, URL, description and image. Each page declared a large-image preview card. This covers the delivered HTML. Mobile zoom, external preview rendering and historical checks on the frozen origin remain open.
+
+The final [image job](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51515925898/job/159208119011) succeeded. All 19 current routes still matched sequence 20. The six original PNGs and all 12 placements passed verify_six.py. The earlier 24 visual reviews remain applicable. No release or recovery job needed another dispatch.
+
+The monitor applied video-policy.md, editorial-progress.md and dec24-26.md. The command `node dec21-preflight.mjs 2026-12-24 prior.json review24c.json` exited 0 with unchanged rotation and reserve guidance. Existing Watchlist discovery gaps remain. The delivered counts remain one new, zero updated, 64 carried and zero dropped. No sealed choices changed.
+
+The live media map and 42 grant records were unchanged. Both private receipts and the snapshot matched their prior readbacks. All 31 selector entries and all 47 required pack sizes reconciled. Sequence 19 was an image stage between final revisions 18 and 20. No new archive was due. Provider free capacity remains unknown. The reader audit stays at 18 pass, 22 partial, 3 fail and 2 unverified. December 24 remains assisted, with December 25 and 26 pending.
+
 ### Ranked improvements
 
 1. Compiler — distinguish independently matched topics from direct selection. Verify links to the pinned Inferrax benchmark and both other overlaps.
@@ -1469,4 +1479,4 @@ December 24 remains owner-assisted. The three-day audit has one verified premium
 10. Archive owner — measure free storage against 90 days of growth and retain verified packs without enabling overflow.
 
 
-[Detailed evidence and route digests](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/8a4225d8dba0ae51d1dae5356e108952e3554342/daily/2026-12-23/combined.json)
+[Detailed evidence and route digests](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/d9837db26d5435faaae612084c3468c7da115976/daily/2026-12-23/combined.json)
