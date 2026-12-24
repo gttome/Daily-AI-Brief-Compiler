@@ -1,0 +1,172 @@
+{
+  "schema_version": "watchlist-candidate-review-v1",
+  "edition_date": "2026-12-24",
+  "reviewed_at": "2026-12-24T02:24:27.660Z",
+  "prior_topic_id": null,
+  "classification": "New",
+  "identity_decision": "Compared 82 active and archived records covering 64 active identities. Supervised computer use in healthcare concerns administrative records. Robotic scan acquisition is a distinct physical workflow. Neither an ultrasound alias nor this paper appeared in the baseline.",
+  "proposed": {
+    "topic_id": "dab-topic-supervised-robotic-ultrasound",
+    "name": "Supervised robotic ultrasound with language agents",
+    "audience": "AI evaluation and operations teams",
+    "status": "early_signal",
+    "confidence": "limited",
+    "first_detected": "2026-12-24T02:24:27.660Z",
+    "updated_at": "2026-12-24T02:24:27.660Z",
+    "summary": "A robot moves an ultrasound probe while language agents coordinate the examination, interpret images and prepare a draft report under clinical supervision.",
+    "why_now": "A December 22 study reported 276 successful thyroid examinations and 25 failed attempts across two centers. The authors evaluated scan completion separately from diagnostic performance.",
+    "practical_value": "When evaluating an automated workflow, count every attempted case. Track how often a person must take over before judging the quality of completed work.",
+    "limitations": "One system and two centers. Results varied with neck length. A completed scan alone does not establish diagnostic accuracy or improved outcomes.",
+    "next_action": "Look for independent testing across devices, with failed scans and human takeovers included in the results.",
+    "evidence": [
+      {
+        "kind": "primary",
+        "url": "https://www.nature.com/articles/s41551-026-01856-8",
+        "title": "Large-scale clinical validation of a large language model-driven embodied intelligence system for autonomous robotic ultrasound",
+        "publisher": "Nature Biomedical Engineering",
+        "publication_date": "2026-12-22",
+        "checked_at": "2026-12-24T02:24:27.660Z",
+        "development_id": "is-man-thyroid-2026-12-22",
+        "review_depth": "Publisher PDF title and abstract, study design, Extended Data Fig. 8, failure analysis, discussion and limitations sampled. Full article not reviewed."
+      }
+    ],
+    "momentum": {
+      "classification": "baseline",
+      "score": null,
+      "observations": [],
+      "reason": "Initial observation of this system. The two centers belong to the same study and provide no time series."
+    },
+    "rubric": {
+      "novelty": {
+        "score": 4,
+        "reason": "The language agents coordinate physical acquisition and interpretation. The existing supervised healthcare topic covers administrative software."
+      },
+      "evidence": {
+        "score": 4,
+        "reason": "The prospective crossover study reports all 301 attempts and failure analysis, but tests only one robotic platform."
+      },
+      "independence": {
+        "score": 1,
+        "reason": "Two centers participated in one protocol. Replication by an independent group remains unverified."
+      },
+      "momentum": {
+        "score": null,
+        "reason": "No comparable second dated result establishes a change in examination success over time."
+      },
+      "relevance": {
+        "score": 3,
+        "reason": "Teams can apply the distinction between task completion and output quality to supervised automation outside imaging."
+      },
+      "durability": {
+        "score": 3,
+        "reason": "Evaluating the handoff between physical control and reasoning will matter across devices, although the present hardware may change."
+      }
+    }
+  },
+  "alternatives": [
+    {
+      "name": "Data-center load and grid capacity commitments",
+      "decision": "Defer. Data-center demand is only one contributor. The evidence does not isolate AI workloads. A reserve shortfall is not a count of outages.",
+      "momentum": {
+        "metric": "PJM auction shortfall against the reliability requirement in MW of unforced capacity for the named forward delivery year",
+        "observations": [
+          {
+            "observed_at": "2026-07-14",
+            "value": 6831,
+            "source_url": "https://insidelines.pjm.com/pjm-capacity-auction-procures-138318-mw-of-generation-resources-as-work-continues-to-address-growing-electricity-demand/",
+            "delivery_year": "2028/29"
+          },
+          {
+            "observed_at": "2026-12-22",
+            "value": 16313,
+            "source_url": "https://insidelines.pjm.com/pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply/",
+            "delivery_year": "2029/30"
+          }
+        ]
+      },
+      "rubric": {
+        "novelty": {
+          "score": 4,
+          "reason": "No matching PJM capacity series appeared among the 82 prior active and archived topic records."
+        },
+        "evidence": {
+          "score": 4,
+          "reason": "Both dated PJM originals report unforced capacity against the reliability requirement for successive delivery years."
+        },
+        "independence": {
+          "score": 2,
+          "reason": "Monitoring Analytics challenges the forecast assumptions independently but does not measure AI demand or repeat the auction."
+        },
+        "momentum": {
+          "score": 3,
+          "reason": "The same operator reported a 9,482 MW larger shortfall between successive auctions. The delivery years, capacity offers and forecasts differ."
+        },
+        "relevance": {
+          "score": 2,
+          "reason": "Useful to compute planners, but data centers also serve many workloads unrelated to AI."
+        },
+        "durability": {
+          "score": 4,
+          "reason": "Recurring auctions support future comparisons even as rules and resource accreditation change."
+        }
+      },
+      "contrary": {
+        "url": "https://www.pranavaraparla.com/ferc-large-load-proceedings/reading/rec-20261217-5498/text.html",
+        "date": "2026-12-17",
+        "scope": "Mirrored filing, EL27-21-000. The independent market monitor recommended removing projected data-center load before auction finalization. This concerns the assumptions, not independent proof of the final result."
+      },
+      "provisional_weighted_score": 65
+    },
+    {
+      "name": "Editable scene programs",
+      "url": "https://openai.com/index/animating-worlds/",
+      "closest": "dab-topic-recursive-scene-programs",
+      "decision": "Review as a potential update. The current record already describes executable scenes. More specific than pre-fabrication mesh repair or image restoration. Avoid double counting the same preview."
+    },
+    {
+      "url": "https://www.create.ac.uk/working-papers/2026/12/04/new-working-paper-are-we-culturally-ai-ready-towards-responsible-ai-governance-for-the-cultural-sector/",
+      "name": "Culture-sector AI governance",
+      "date": "2026-12-04",
+      "decision": "CREATe working paper summary on heritage governance. Too old to present as this cycle’s new evidence."
+    }
+  ],
+  "lock_status": "UNLOCKED",
+  "unresolved": "Verify eligibility in the final bundle and reconcile all classifications. Do not treat one proposed addition as a final rendered change.",
+  "provisional_weighted_score": 54,
+  "score_note": "Calculated with the pinned reader weights, with unknown momentum receiving no points. No automatic admission threshold.",
+  "monitor_check": {
+    "candidate": 54,
+    "grid": 65,
+    "issues": [],
+    "simulation": {
+      "new_today": 1,
+      "updated_today": 0,
+      "carried_forward": 64
+    },
+    "scope": "Isolated candidate-only test. No change to live data. Does not settle remaining topic decisions."
+  },
+  "primary_pdf": "https://www.nature.com/articles/s41551-026-01856-8.pdf",
+  "access": "Publisher landing page redirected to identity service. Used indexed publisher PDF passages including Figure 8, scan failures and limitations. No independent replication verified. Separate PJM July and December reports opened successfully. Independent filing reviewed through a mirror. Additional commentary returned 403.",
+  "supplemental_leads": [
+    {
+      "id": "supervised-robotic-ultrasound",
+      "url": "https://www.nature.com/articles/s41551-026-01856-8",
+      "date": "2026-12-22",
+      "family": "IS-MAN thyroid study authors",
+      "closest": "Supervised computer-use agents in healthcare",
+      "delta": "Physical robotic acquisition with multi-agent coordination rather than administrative screen interaction. 276 successful and 25 failed attempts.",
+      "disposition": "Propose a separate early signal. Replication and generalization remain open.",
+      "outside": true
+    },
+    {
+      "id": "cultural-governance",
+      "url": "https://www.create.ac.uk/working-papers/2026/12/04/new-working-paper-are-we-culturally-ai-ready-towards-responsible-ai-governance-for-the-cultural-sector/",
+      "date": "2026-12-04",
+      "family": "CREATe",
+      "closest": "No direct prior culture-sector governance topic",
+      "delta": "Examines heritage, IP and language coverage in AI readiness assessments.",
+      "disposition": "Rejected for recency.",
+      "outside": true
+    }
+  ]
+}
