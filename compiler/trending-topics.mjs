@@ -22,7 +22,22 @@ function sourceUrl(value) {
   return null;
 }
 
-function editionCoverage(home, topics, input, bundle, coverage) {
+// A pinned benchmark can verify the same event as the moving citation.
+// Require an independent observation. This never creates a selection mapping.
+function observedArticle(item, topic, observations) {
+  if (item.format !== 'Article' || !item.topicId || item.topicId !== topic.topic_id ||
+      !Number.isInteger(item.rank) || item.rank !== topic.rank ||
+      !Array.isArray(observations) || !observations.some(m =>
+        m?.relationship === 'discovery_unknown' && m.topic_id === item.topicId &&
+        m.item_id === item.id && m.url === item.source)) return false;
+  const pinned = /^(https:\/\/github\.com\/[\w.-]+\/[\w.-]+\/blob\/)[0-9a-f]{40}(\/[\w./-]+\.md)$/.exec(item.source);
+  if (!pinned || pinned[2].split('/').some(part => part === '..' || part === '.')) return false;
+  const citation = pinned[1] + 'main' + pinned[2];
+  return (topic.evidence || []).some(e =>
+    e.role === 'claim_verification' && (e.url ?? e.source_url) === citation);
+}
+
+function editionCoverage(home, topics, input, bundle, coverage, allowObserved) {
   const date = input.edition_date;
   if (bundle.edition_date !== date) throw Error('Coverage bundle edition mismatch');
   if (coverage && (coverage.edition_date !== date || coverage.cycle_date !== input.cycle_date ||
@@ -43,7 +58,8 @@ function editionCoverage(home, topics, input, bundle, coverage) {
       const source = item.source?.url ?? item.url;
       const href = (sources.get(source) || []).map(id => pages.get(id))
         .find(url => url?.startsWith(base + section + '/' + date + '/'));
-      if (href) items.push({format, source, href, title:item.headline || item.title, id:item.id || source});
+      if (href) items.push({format, source, href, title:item.headline || item.title,
+        id:item.id || source, topicId:item.topic_id, rank:item.top10_rank});
     }
   }
   const byTopic = new Map();
@@ -52,7 +68,8 @@ function editionCoverage(home, topics, input, bundle, coverage) {
       .map(e => e.url ?? e.source_url));
     const selected = (coverage?.selected_mappings || []).filter(m => m.topic_id === topic.topic_id);
     const links = items.filter(item => evidence.has(item.source) || selected.some(m =>
-      m.url === item.source && m.format === item.format.toLowerCase() && m.item_id === item.id));
+      m.url === item.source && m.format === item.format.toLowerCase() && m.item_id === item.id) ||
+      (allowObserved && observedArticle(item, topic, coverage?.same_event_observations)));
     byTopic.set(topic.topic_id,links);
   }
   return byTopic;
@@ -221,7 +238,7 @@ export function stageTrendingTopics(root, date, input, bundle, coverage = null, 
   const coverageTotals = [['screened_source_items','source items screened'],['unique_videos','distinct videos'],['distinct_screened_channels','channels']]
     .filter(([key]) => Number.isInteger(scope[key])).map(([key,label]) => scope[key] + ' ' + label);
   const provisional = /partial|provisional/i.test(report.status + ' ' + report.ranking_status);
-  const byTopic = editionCoverage(home, topics, input, bundle, coverage);
+  const byTopic = editionCoverage(home, topics, input, bundle, coverage, !archive && !late && !exactSourcesOnly);
   const record = 'https://github.com/gttome/Daily-AI-Brief-Compiler/blob/' + input.source_commit + '/' + input.source_path;
   files.set(route + 'index.html', `<!doctype html>
 <html lang="en-US"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
