@@ -38,7 +38,16 @@ const ReaderCommands = (() => {
  function pages(input,titles,exactOnly=false){
   const wanted=normalize(input).replace(/\bten\b/g,'10');
   if(!wanted)return [];
-  const entries=titles.map((t,i)=>[normalize(t),...(aliases[normalize(t)]||[]).map(normalize)]);
+  const entries=titles.map(title=>{
+   const name=normalize(title);
+   // The Top 10 begins with the first ranked headline, not a separate menu page.
+   // Keep full-title navigation and bind shortcuts to rank one only.
+   if(/^top 10 trending ai topics:\s+1\.\s+\S/i.test(title)){
+    const section='top 10 trending ai topics';
+    return [name,section,'top 10 trending a i topics',...aliases[section]];
+   }
+   return [name,...(aliases[name]||[]).map(normalize)];
+  });
   const hits=exact=>entries.flatMap((entry,i)=>entry.some(value=>exact?value===wanted:(' '+value+' ').includes(' '+wanted+' '))?[i]:[]);
   const exact=hits(true);return exactOnly||exact.length?exact:hits(false);
  }
