@@ -1,6 +1,6 @@
 **December 24 · Published and verified · 6/6 premium images · 24/24 visual checks · Owner-assisted**
 
-[Latest follow-up and ten ranked improvements](#monitor-follow-up) · [Detailed checks for all 45 features](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/6279431eae893d15774af90e2651570237018216/daily/2026-12-23/combined.json)
+[Latest follow-up and ten ranked improvements](#monitor-follow-up) · [Detailed checks for all 45 features](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/5fa4de99cf5595f35a6c45ce4b8f16aacf95b677/daily/2026-12-23/combined.json)
 
 The reader audit remains open. The original generation-time status below is preserved for comparison.
 
@@ -1517,6 +1517,14 @@ Applied `video-policy.md`, `editorial-progress.md` and `dec24-26.md`. The discov
 
 All nine public routes and the six predecessor article headlines matched. The vault confirmed the final snapshot and all 47 required pack sizes. Free capacity remains unknown. Applied video-policy.md, editorial-progress.md and dec24-26.md. The post-lock review with `node dec21-preflight.mjs 2026-12-24 prior.json review24c.json` exited 0 with unchanged discovery guidance. No new image work or owner rescue occurred. December 24 remains assisted.
 
+#### December 24 at 1:15 p.m. Central — Top 10 page shortcuts
+
+[PR #627](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/627) restored the shortcuts in the reader source. [Review checks](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51651702197) and [merged commit checks](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51652056591) passed. The December 16 and 24 chapter lists both include the first headline in the Top 10 title. The command matcher therefore missed the shorter section name. Five shortcuts failed in each reading length. Navigation improved from 132/142 to 142/142 for each edition in isolated tests. All 44 additional checks passed on each edition. No microphone recognition was tested.
+
+**Feature 25 remains failed live.** The public readers still serve the previous command code. Select the first Top 10 entry in the chapter menu. Verify direct and prompted shortcuts in Short and Full on Sites after authorized delivery. Retest rank-one startup, echo rejection and uninterrupted ranks. Do not replay the final image job.
+
+The nine core routes matched. All 47 required pack sizes and the vault snapshot matched. Free capacity remains unknown. Applied video-policy.md, editorial-progress.md and dec24-26.md. The post-lock check `node dec21-preflight.mjs 2026-12-24 prior.json review24c.json` exited 0 with unchanged guidance. No pending handoff or new rescue. December 24 remains assisted.
+
 ### Ranked improvements
 
 1. Compiler — distinguish independently matched topics from direct selection. Verify links to the pinned Inferrax benchmark and both other overlaps.
@@ -1531,4 +1539,4 @@ All nine public routes and the six predecessor article headlines matched. The va
 10. Archive owner — measure free storage against 90 days of growth and retain verified packs without enabling overflow.
 
 
-[Detailed evidence and route digests](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/6279431eae893d15774af90e2651570237018216/daily/2026-12-23/combined.json)
+[Detailed evidence and route digests](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/5fa4de99cf5595f35a6c45ce4b8f16aacf95b677/daily/2026-12-23/combined.json)
