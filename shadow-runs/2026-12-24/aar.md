@@ -25,3 +25,17 @@
 The compiler released its lease after saving the draft. All 11 checkpoint blobs matched. The earlier monitor count of 30 searches conflated configured rows with completed work. Actual coverage is 27 searched and three unattempted. No lock or waiver. Work Mode Codex reapplied recovery/video-policy.md (bcb5191f2916a9607c271ec3ea9dd706cc39dfc7) and ran recovery/dec21-preflight.mjs (feaf0c930d3147c2969e2334c2c9701ab2653d57) locally with the actual seven player reviews, nine leads and previous final Watchlist. Both stalled routes remain retired. The 11 receipt tests passed. Primary's seven requests and 14 published programs remain the discovery baseline.
 
 The connected browser was unavailable. On signed-out cloud Chrome, the Yahoo Finance page progressed past its initial controls. Bloomberg's dated 5:23 interview displayed at 0:08, 0:13, 0:21 and 0:28 with different program frames at the last two observations. The earlier ambiguous local result is preserved. No prior receipt was transferred. Six programs across three publisher families passed local presealCandidates. New selection for the probe uses Nerra 266 for the general audience, TheCircle.ai on agent oversight for accessible agents and Bloomberg as the independent reserve. The game in 266 is Mollick’s Times Table, distinct from Voyager. Monitor checked the public archive index for these titles and identifiers. Protected archive and playback results are pending. No continuous audiovisual credit. No independent additional non-news reserve verified yet. The request preserves exact measured seconds. No human action observed during this recovery. No activation or image dispatch.
+
+### Protected result • 19:47 CST, December 23
+
+[First protected request](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51485341406) passed all three independent players on attempt 1. [Receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/d4d1923aaa824251a19b22248e745cd561ebc330/shadow-runs/2026-12-24/editorial/preseal-video-receipt.json) matched the immutable attempt, exact request SHA-256 and source head. Across 98 editions and 196 video programs, zero archive matches. Zero protected failures in three checks. Earlier discovery failures remain in the record. First passing pool at 19:47:02 CST, 32 minutes after the planned compiler start. The recorded scheduler start and earlier artifact times disagree, so actual primary elapsed time is unknown. No owner intervention observed in this handoff. No full viewing or live edition credit.
+
+| Proposed role | Requested seconds | Protected seconds | Visible runtime due | Signed-out advance in seconds |
+| --- | ---: | ---: | ---: | --- |
+| General • Nerra | 446.466667 | 446.466667 | 7:26 | 7.079303 to 9.703783 |
+| Agents • TheCircle.ai | 324.231 | 324.231 | 5:24 | 7.103447 to 9.747518 |
+| Reserve • Bloomberg | 323 | 323.862 | 5:24 | 0.08249 to 2.704929 |
+
+Lock must follow the check within four hours. Revalidate before selection. The reserve overlaps a previous podcast topic. Do not promote without review. The video recovery incident remains under observation. No publication, live duration or autonomy claim.
+
+Rechecked Kimi's publisher date, the Glean release and the Vals study limits. The Latent Space MP3 decoded fully, but transcript samples leave AI share unresolved. The AI Daily Brief's show notes lack timecodes and overlap a December 20 item. See editorial/monitor-recovery.json for evidence. Independent editorial work remains open.
