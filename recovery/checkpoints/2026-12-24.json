@@ -6,7 +6,7 @@
   "role": "Guard",
   "owner": "guard-topic-1798086037285",
   "execution_id": "video_repair_1798076750040",
-  "heartbeat": "2026-12-24T04:23:58.825Z",
+  "heartbeat": "2026-12-24T04:28:32.977Z",
   "shadow_sha": "5f05f917f6cdc1989f17a8cad32f05432c5d56f5",
   "protected_main": "78408c12f9b42e059fd0471617a51e31e893e1e9",
   "completed": {
@@ -100,7 +100,7 @@
     }
   },
   "pending_stage": "PROTECTED_COMPILE",
-  "next_action": "Verify protected run and staged reader then dispatch image worker once for matching job.",
+  "next_action": "Observe protected compiler attempt 1 without re-signaling. On READER_STAGED confirm immutable index, job, hashes, six IDs, live selector and native ownership before dispatch.",
   "runtime_observed": "ChatGPT Work Mode Codex with local Node v24.24.0",
   "billing": "unknown; no paid route initiated",
   "scheduler": "scheduled invocation supplied by runtime; infrastructure origin not independently verified",
@@ -111,7 +111,7 @@
     "matched": 4,
     "dec24_http": 404
   },
-  "workflow_id": 51508619686,
+  "workflow_id": 51508832893,
   "attempt": 1,
   "trend_search_coverage": {
     "attempted": 30,
@@ -146,12 +146,14 @@
     "drought_days": 20,
     "leads": 11,
     "provisional_pairs": 1,
-    "locked": false,
+    "locked": true,
     "families": 11,
     "outside": 6,
-    "proposed_new": 1
+    "proposed_new": 1,
+    "sealed_new": 1,
+    "sealed_updated": 0
   },
-  "saved_at": "2026-12-24T04:23:58.825Z",
+  "saved_at": "2026-12-24T04:28:32.977Z",
   "shadow_head_observed": "5f05f917f6cdc1989f17a8cad32f05432c5d56f5",
   "shadow_branch": "shadow/2026-12-24",
   "stage": "BUNDLE_READY",
@@ -162,7 +164,7 @@
     "saved_at": "2026-12-24T01:37:01Z"
   },
   "next_actions": [
-    "Do not repeat discovery. Verify protected compilation and dispatch delayed image job only when staged."
+    "Observe protected compiler attempt 1 without re-signaling. On READER_STAGED confirm immutable index, job, hashes, six IDs, live selector and native ownership before dispatch."
   ],
   "blockers": [],
   "live": {
@@ -175,7 +177,12 @@
     "next_edition_public": false
   },
   "dispatch": {
-    "protected_workflow": true
+    "protected_workflow": true,
+    "signal_run": 51508619686,
+    "signal_attempt": 1,
+    "signal_result": "success",
+    "compiler_run": 51508832893,
+    "compiler_attempt": 1
   },
   "guard_source_recovery": {
     "checked_at": "2026-12-24T02:57:11.000Z",
@@ -191,5 +198,19 @@
     "fallback_verified": true,
     "remaining": "Existing production owner resumes final source/recency and media-destination checks, actual selection, final Top 10 and Watchlist reconciliations, reader companion inputs and protected compile. Rerun review on the final draft before lock. No delayed image handoff until exact staged job exists."
   },
-  "owner_intervention": true
+  "owner_intervention": true,
+  "monitor_seal_readback": {
+    "at": "2026-12-24T04:28:32.977Z",
+    "signal_sha": "5f05f917f6cdc1989f17a8cad32f05432c5d56f5",
+    "sha256": "5b0b45a2e4aaa751959dbf8d17ab56b4dbbb109b6cd83a75bf3935d4b2af1a6a",
+    "trend_search_attempted": 30,
+    "strict_defects": 0,
+    "video_preseal": "PASS",
+    "semantic": "PASS",
+    "archive": "PASS",
+    "script_bindings": 12,
+    "aar_commit": "f86783201a5f6b143689b02a1f74516f98b18346",
+    "aar_blob": "db3a207283f4c8983f96294e6b82573b92d002ad",
+    "owner_assisted": true
+  }
 }
