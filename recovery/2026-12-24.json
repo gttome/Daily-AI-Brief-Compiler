@@ -10,19 +10,19 @@
     "interim_commit": "f86783201a5f6b143689b02a1f74516f98b18346",
     "verification_pending": true
   },
-  "owner_prompt_required": false,
-  "observed_at": "2026-12-24T04:35:24.627Z",
-  "status": "IN_PROGRESS",
-  "stage": "PROTECTED_COMPILE",
+  "owner_prompt_required": true,
+  "observed_at": "2026-12-24T05:33:40.212Z",
+  "status": "PUBLICATION_VERIFIED_FOLLOWUP_OPEN",
+  "stage": "FINAL_READER_VERIFIED",
   "live_reader": {
-    "edition": "2026-12-23",
-    "history": "294d3756eb79879f730e26af38a755a734fe07c1",
-    "sequence": 18,
-    "selector": "a91210bf5fb4e814e5bacd53673619d1b11d9c2b",
-    "sampled_hashes_matched": 29
+    "edition": "2026-12-24",
+    "history": "e6e2e4adbd10d7b784bd93c1fa0f8b2c9db8b2a3",
+    "sequence": 20,
+    "selector": "826e45ee40c5c4c5ade5254b9154acb4327892b0",
+    "sampled_hashes_matched": 31
   },
   "blocker": null,
-  "next_action": "Observe protected compiler attempt 1 without re-signaling. On READER_STAGED confirm immutable index, job, hashes, six IDs, live selector and native ownership before dispatch.",
+  "next_action": "Finish private verification and maintain cycle AAR. Correct the missing rank 4 independent cross-link through a protected Sites revision. No replay of publication.",
   "guard_fallback": {
     "receipt": "consolidation/v1/2026-12-24/fallback-guard.json",
     "observed_at": "2026-12-24T02:56:03.000Z",
@@ -52,11 +52,57 @@
     "result": "CONTINUE_EDITORIAL on startup. Review retained both route retirements. Verified sealed receipt and all twelve companion scripts. Live video and Watchlist results pending."
   },
   "image_automation": {
-    "state": "WAITING_FOR_READER",
-    "history": "71c0a9771feff34aabe8a4020e386f6a49a6efeb",
-    "receipt": "recovery/2026-12-24-image-worker.json",
+    "state": "RELEASED_VERIFIED",
+    "history": "ba296daf3ab1a5073016fa85522d1ae6cfb0965c",
+    "accepted": 6,
+    "receipt": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/image-jobs/2026-12-24/release.json",
+    "visual_checks": 24,
+    "route_reviews": 14,
+    "lease": "RELEASED",
+    "run": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51515925898",
     "dispatch_by_monitor": false,
-    "accepted": 0
+    "dispatch_note": "Existing job dispatched after PR 624 squash text inherited CI skip instructions. No duplicate this check."
   },
-  "final_aar": "PENDING"
+  "final_aar": "PARTIAL",
+  "before_final_monitor": {
+    "observed_at": "2026-12-24T04:35:24.627Z",
+    "status": "IN_PROGRESS",
+    "stage": "PROTECTED_COMPILE",
+    "live_reader": {
+      "edition": "2026-12-23",
+      "history": "294d3756eb79879f730e26af38a755a734fe07c1",
+      "sequence": 18,
+      "selector": "a91210bf5fb4e814e5bacd53673619d1b11d9c2b",
+      "sampled_hashes_matched": 29
+    },
+    "next_action": "Observe protected compiler attempt 1 without re-signaling. On READER_STAGED confirm immutable index, job, hashes, six IDs, live selector and native ownership before dispatch.",
+    "image_automation": {
+      "state": "WAITING_FOR_READER",
+      "history": "71c0a9771feff34aabe8a4020e386f6a49a6efeb",
+      "receipt": "recovery/2026-12-24-image-worker.json",
+      "dispatch_by_monitor": false,
+      "accepted": 0
+    }
+  },
+  "monitor_final": {
+    "history": "e6e2e4adbd10d7b784bd93c1fa0f8b2c9db8b2a3",
+    "selector_commit": "826e45ee40c5c4c5ade5254b9154acb4327892b0",
+    "sequence": 20,
+    "stage": "final",
+    "checked_at": "2026-12-24T05:28:14.496Z",
+    "passed": 31,
+    "expected": 31,
+    "proof_scope": "FINAL_SELECTOR_BYTES_ONLY",
+    "release_run": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51515925898",
+    "dated_url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-24/",
+    "automation": "Work Mode Codex",
+    "trigger": "workflow_dispatch",
+    "image_evidence": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/dcc13dab7f2eb5828a758145386fafdf908e5172/external-image-packages/2026-12-24/reviews/live/semantic-pixel-review.json",
+    "policy": "bcb5191f2916a9607c271ec3ea9dd706cc39dfc7",
+    "preflight": "feaf0c930d3147c2969e2334c2c9701ab2653d57",
+    "preflight_outcome": "Automatic approval review rejected the external Nerra request because outgoing data could not be verified. Network-free review completed. No retry of blocked request.",
+    "issue": "Top 10 independent coverage missing rank 4. Three matches in seal, two listed. Published URLs differ between the repository home and its pinned benchmark. No change to locked ranking.",
+    "live_video": "Original URLs, titles and runtime labels match. Final independent advancing playback unverified.",
+    "backup": "Predecessor verified, current vault build underway."
+  }
 }
