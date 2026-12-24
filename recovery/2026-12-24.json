@@ -359,5 +359,35 @@
       }
     ],
     "checked_at": "2026-12-24T07:27:31.378Z"
+  },
+  "followup_20261224_0315CT": {
+    "observed_by": "2026-12-24T09:25:00.536Z",
+    "history": "e6e2e4adbd10d7b784bd93c1fa0f8b2c9db8b2a3",
+    "selector": "826e45ee40c5c4c5ade5254b9154acb4327892b0",
+    "issue": "Paused companion native seek discarded on Continue",
+    "story": "dec24-batch-decisions",
+    "track": "In Practice",
+    "reader_blob": "4f531589d5bb6ae879737c257a846b4849a764d7",
+    "tests": [
+      [
+        15.56201,
+        80.021477,
+        15.604677
+      ],
+      [
+        73.613115,
+        116.713075,
+        73.746586
+      ]
+    ],
+    "columns": [
+      "pause_s",
+      "requested_s",
+      "continued_s"
+    ],
+    "workaround": "Native Play advanced from 92.252 to 95.561 seconds. Seeking during playback also worked.",
+    "cause": "The player captures stoppedSourceTime at pause and restores it on Continue. A completed native seek updates the clock without updating that offset.",
+    "action": "Reader maintainer to correct stale paused companion offset on the protected path. Retest native seek then Continue, reload and controlled jumps without replacing approved media.",
+    "scope": "Reader follow-up. No publishing failure or repeated deployment. No owner rescue this run."
   }
 }
