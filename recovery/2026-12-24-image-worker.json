@@ -5,7 +5,7 @@
   "role": "image_only_staged",
   "task_id": "6ad6310597b0819096a8d0f1b46bffc9",
   "owner_prompt_required": false,
-  "observed_at": "2026-12-24T03:12:07Z",
+  "observed_at": "2026-12-24T04:14:35Z",
   "status": "WAITING_FOR_READER",
   "stage": "IMMUTABLE_IMAGE_HANDOFF_ABSENT",
   "protected_main_sha": "78408c12f9b42e059fd0471617a51e31e893e1e9",
@@ -28,14 +28,16 @@
     "production_lease": {
       "edition": "2026-12-24",
       "lane": "production",
-      "owner": "guard-dec24-1798080865000-9kh91gisohg",
-      "until": "2026-12-24T02:57:21.000Z"
+      "owner": "monitor-a4083b4a-e1c1-4cf4-9c79-43e6ad7a1231",
+      "until": "2026-12-24T03:37:55.865Z",
+      "status": "EXPIRED_AT_OBSERVATION; image role did not claim production lease"
     },
     "production_checkpoint": {
-      "heartbeat": "2026-12-24T02:57:11.000Z",
-      "shadow_sha": "4a3f8bff96b0a3256bfa25cf670659a4a35aee12",
+      "heartbeat": "2026-12-24T03:37:52.629Z",
+      "shadow_sha": "853904c26f50816703576057f4151d995dc4619a",
+      "blob_sha": "fe46c5d46479b4a76db001f9fd65a120dab6bf63",
       "pending_stage": "EDITORIAL_COMPLETION_BEFORE_LOCK",
-      "next_action": "Existing production owner finishes final source/media checks, selection, Top 10/Watchlist reconciliations, companion inputs and protected compile."
+      "next_action": "Existing production owner resumes saved verified draft-bundle, final source inspections, research/producer evidence, archive, semantic checks and topic bindings; protected compile stages exact reader and image job."
     }
   },
   "live_selector": {
@@ -56,7 +58,7 @@
     "private_drive_writes": 0
   },
   "aar_handoff": {
-    "readiness_checked_at": "2026-12-24T03:12:07Z",
+    "readiness_checked_at": "2026-12-24T04:14:35Z",
     "reader_ready_at": null,
     "generation_started_at": null,
     "verification_completed_at": null,
@@ -65,7 +67,23 @@
     "outcome": "WAITING_FOR_READER",
     "usage": null,
     "usage_status": "UNKNOWN",
-    "live_pixel_review": "NOT_PERFORMED_NO_NEW_IMAGES"
+    "live_pixel_review": "NOT_PERFORMED_NO_NEW_IMAGES",
+    "retry_observations": [
+      {
+        "observed_at": "2026-12-24T03:12:07Z",
+        "status": "WAITING_FOR_READER",
+        "history_sha": "71c0a9771feff34aabe8a4020e386f6a49a6efeb"
+      },
+      {
+        "observed_at": "2026-12-24T04:14:35Z",
+        "status": "WAITING_FOR_READER",
+        "native_calls": 0,
+        "reader_ready_at": null,
+        "generation_started_at": null,
+        "verification_completed_at": null,
+        "owner_intervention": false
+      }
+    ]
   },
-  "scope_note": "Delayed image recovery checkpoint only. Prior release and production writer state preserved. No waiting loop per current owner delayed-reader instruction. No private Drive changes: Monitor owns private backup."
+  "scope_note": "Delayed image recovery checkpoint only. December 24 job absent at pinned history, index has no December 24 entry and latest December 23 is RELEASED_VERIFIED; canonical December 24 native branch absent. Exit per owner delayed-reader instruction, preserve prior release and all production state. No generation, dispatch, uploads or private Drive writes. Monitor owns private backup. Upstream incomplete editorial/staging is a resumable dependency, not a permanent capability block."
 }
