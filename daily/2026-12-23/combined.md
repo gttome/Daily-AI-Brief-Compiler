@@ -1,3 +1,9 @@
+**December 24 · Published and verified · 6/6 premium images · 24/24 visual checks · Owner-assisted**
+
+[Latest follow-up and ten ranked improvements](#monitor-follow-up) · [Detailed checks for all 45 features](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/96361a11069eb1017b45f6058e5ee505085f8a10/daily/2026-12-23/combined.json)
+
+The reader audit remains open. The original generation-time status below is preserved for comparison.
+
 **🟨 RELEASE PARTIAL**
 **TOP 10 PARTIAL** · **🟨 COMPILER UNVERIFIED** · **🟦 IMAGES 6/6 RELEASED** · **🟨 VISUAL QA NOT YET VERIFIED**
 
@@ -1334,6 +1340,45 @@ The [Sources retest](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/482e
 
 **Top 10 remains FAIL on the live site.** A local copy of the published renderer returned ranks 1 and 7. A proposed rule also required the sealed rank and topic, matching same-event record and identical GitHub repository and Markdown file across the pinned and main versions. It added the correct rank 4 story. Ten negative cases preserved the two original links and a mismatched report digest was rejected. Discovery credit stayed at zero. The old Baseten note says rank 8, but the sealed ranking and story both say 7. No locked input, workflow, public page or selector was changed.
 
-**Current totals after reader retest** · 14 pass, 23 partial, 1 fail and 7 unverified out of 45. The audit remains open.
+**12:15 AM run totals after reader retest** · 14 pass, 23 partial, 1 fail and 7 unverified out of 45. The audit remains open.
 
 [Updated results and ten ranked improvements](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/294423d3508102af3bc135c5930bf80e499312ed/daily/2026-12-23/combined.json)
+
+## Monitor follow-up
+
+### Video and Watchlist verification · December 24, 1:15–1:26 AM Central
+
+**The [December 24 edition](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-24/) remains live with all six approved images.** The December 23 cycle met the 8 AM target with owner assistance. No further intervention, image generation, dispatch or deployment occurred in this check. The December 24–26 audit stands at 1/3 verified with premium images and 0/3 verified unattended. The next two editions are not due. The first three successful Sites cycles have yet to be demonstrated.
+
+**Final release.** The [compiler job](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51508832893/job/159185057732) staged the reader. The [release job](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51515925898/job/159208119011), [final selector](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/826e45ee40c5c4c5ade5254b9154acb4327892b0/active.json) at sequence 20 and [public receipt](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/image-jobs/2026-12-24/release.json) identify the active release. History is `e6e2e4adbd10d7b784bd93c1fa0f8b2c9db8b2a3`. All 16 requests in this follow-up returned HTTP 200, the expected SHA-256 and that revision. The [supplemental verifier](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/208da066e929948bf8fd2d3d78ecaf56f935fa3e/recovery/verify_six.py) again matched 6/6 distinct approved PNGs and 12/12 dated and permanent references. The earlier 24/24 visual inspections still apply to these bytes.
+
+**Controls exercised.** At 1:15:13 AM the monitor began the [three-day audit](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/208da066e929948bf8fd2d3d78ecaf56f935fa3e/recovery/dec24-26.md) and checked the [editorial handoff](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/208da066e929948bf8fd2d3d78ecaf56f935fa3e/recovery/editorial-progress.md). No unfinished compiler checkpoint or delayed image job remained. Applied [video policy](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/208da066e929948bf8fd2d3d78ecaf56f935fa3e/recovery/video-policy.md) and ran [dec21-preflight.mjs](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/208da066e929948bf8fd2d3d78ecaf56f935fa3e/recovery/dec21-preflight.mjs) for December 24 with the prior Watchlist and retained review. Exit 0 in offline review mode. This added no new discovery, signature or fallback credit. Eight rotating reviews followed a 20-day gap. Keep both blocked YouTube routes retired and replenish independent non-news reserves.
+
+**Video process PARTIAL · signed-out playback PASS.** Both live permanent video pages still point to the tested files. The retained advancement checks measured 446.467 and 324.231 seconds, consistent with 7:26 and 5:24. **Watchlist discovery PARTIAL · novelty PARTIAL · public summary PASS.** Supervised robotic ultrasound was the one new topic. There were zero material updates, 64 carried and zero dropped, for 65 active. Independent corroboration remains open.
+
+**Reader checks in cloud Chrome and isolated copies.** No physical device or calendar import was used.
+
+- **35 · Sharing PARTIAL.** All ten Share controls were present and 44 px tall. Five encoded destinations per item round-tripped offline, 50/50. Six article and two podcast keys matched permanent identities. The numbered headings give the [General](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/videos/2026-12-24/general/) and [Agents for Everyone](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/videos/2026-12-24/agent-skills/) videos valid edition fragments `#story-7` and `#story-8` but assign story counters. Both permanent pages instead use video counters. No shares were initiated. Counts can be split. The size of any historical discrepancy is unknown.
+- **36 · Calendar PASS for the requested file, clock and identity checks.** The [live preview](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/calendar/) and Google link agreed with the isolated generator. A series of 30 five-minute events run daily at 9 AM local time from December 24 through January 22 in Chicago. The personal and shared files have distinct stable identifiers. Both had CRLF and balanced components. Recurrences parsed. Both daylight-saving transitions retained 9 AM and the after-time case rolled forward. The static shared calendar recurs indefinitely and has two lines above the recommended fold length (103 and 99 bytes). Recheck folding at the next build.
+- **40 · Analytics PARTIAL.** The audience script labels the QA query. The separate legacy view path has no evident equivalent check, so two QA video visits may have generated view events. Backend persistence is unknown. Both MP4 anchors carry generic source events. Neither matches the YouTube-only dedicated video counter. No source clicks or counter writes were deliberately triggered.
+- **Isolated retest.** Requiring a matching dated video identity, same section, correct permanent route and corresponding source matched both videos among 20 links. Ten wrong-date, type, action, slot or route cases were rejected. The reader maintainer should use those identities for shares and dedicated video events, exclude QA from legacy counts and retest the two pairs through the protected reader path. This test changed no live code. The [Top 10](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-24/trending-topics/) still links two of three independent matches. The rank 4 Inferrax correction remains isolated.
+
+**Continuity.** Under the vault lease the predecessor and current final markers matched, snapshot rehashed, 31/31 selector entries and 47/47 recorded pack sizes matched. Retained earlier full restore. No missed final detected or new upload. 42 grants reconciled against the media map and ledger. 1,550 routes, 1,231 distinct, 533,598,511 bytes. Unreferenced 78,052,536 bytes retained. Free provider capacity unknown. The December 16 page digest is unchanged and its outstanding checks remain open. Trial results for December 21–23 still require HOLD. No task changes.
+
+**Latest feature totals** · 15 pass, 24 partial, 1 fail and 5 unverified out of 45. Publication and image checks are verified. The overall audit remains open.
+
+### Ranked improvements
+
+1. Compiler — distinguish independently matched topics from direct selection. Verify links to the pinned Inferrax benchmark and both other overlaps.
+2. Image worker — check squash title and body for CI suppression, then confirm a single exact-head release starts.
+3. Compiler — validate both written reading estimates before the advisory trend review and preserve measured media times.
+4. Monitor — read back the final receipt and selector from the public site before sending the one-time notice.
+5. Reporting owner — retain monitor evidence across regeneration and check both December 16 and the current daily report.
+6. Media owner — keep a signed reserve and two independent non-news alternates. Record actual final signed-out frames, not just rehearsal.
+7. Top 10 owner — screen eligibility before pinning and repeat all affected searches after substitutions.
+8. Watchlist owner — seek independent corroboration for ultrasound and document the next alias review and search expansion.
+9. Reader maintainer and monitor — align video IDs and QA exclusions across counters, then retest both formats, choice completion, read-along and 44 px controls on a phone.
+10. Archive owner — measure free storage against 90 days of growth and retain verified packs without enabling overflow.
+
+
+[Detailed evidence and route digests](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/96361a11069eb1017b45f6058e5ee505085f8a10/daily/2026-12-23/combined.json)
