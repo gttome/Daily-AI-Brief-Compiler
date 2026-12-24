@@ -424,5 +424,24 @@
     "action": "Drop the old bookmark after native seek and persist the new offset. Continue also honors a seek already underway. Preserve protected and controlled media paths.",
     "outcome": "Protected review and main checks passed. Isolated cases went from 0/13 to 13/13. The live revision still contains the old reader.",
     "next_action": "Retest Stop, native seek, Continue, persisted offset and normal chapter advancement in Short and Full after authorized delivery. Retain the current selector, six approved images and original recordings."
+  },
+  "followup_20261224_1315CT": {
+    "observed_at": "2026-12-24T19:23:51.790Z",
+    "feature": 25,
+    "stage": "MERGED_LIVE_RETEST_PENDING",
+    "pr": "https://github.com/gttome/Daily-AI-Brief-Compiler/pull/627",
+    "head": "c81d55588498addb78c500d062b7077ad942f0c7",
+    "merge": "3b96f41a96fb1fe885ab5f16566e33e5c884df40",
+    "checks": [
+      51651702197,
+      51652056591
+    ],
+    "live_revision": "e6e2e4adbd10d7b784bd93c1fa0f8b2c9db8b2a3",
+    "live_command_blob": "06250dd3033afb120a1bcb5c2c2c51f9570a0400",
+    "corrected_blob": "4889e36d50853cbf268e5655854a7f989dae19e7",
+    "issue": "Exact navigation used the entire Top 10 chapter title, which appends rank one and its headline. The section aliases were therefore missing.",
+    "action": "Bind exact shortcuts to the opening rank, retaining full titles, other ranks, ambiguity and echo controls.",
+    "outcome": "Protected review and main checks passed. Navigation cases went from 132/142 to 142/142 for each edition in isolation. Both public readers still use the previous command code.",
+    "next_action": "Verify direct and prompted shortcuts in Short and Full on Sites after authorized delivery. Retest rank-one startup, echo rejection and uninterrupted ranks. Do not replay the final image job."
   }
 }
