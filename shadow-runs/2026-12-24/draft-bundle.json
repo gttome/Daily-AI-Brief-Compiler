@@ -2088,5 +2088,499 @@
         "why_selected_over_recent_options": "The precisely dated Baseten report is for implementers. The Day 23 demonstration gives a nontechnical reviewer a repeatable evidence check with a file for every claim. Its exact hour relative to Baseten remains unknown."
       }
     ]
+  },
+  "watchlist": {
+    "refreshed_at": "2026-12-24T03:37:20.652Z",
+    "new": [
+      {
+        "topic_id": "dab-topic-supervised-robotic-ultrasound",
+        "name": "Supervised robotic ultrasound with language agents",
+        "audience": "AI evaluation and operations teams",
+        "status": "early_signal",
+        "confidence": "limited",
+        "first_detected": "2026-12-24T02:24:27.660Z",
+        "updated_at": "2026-12-24T02:24:27.660Z",
+        "summary": "In a study of one robotic ultrasound system, a robot moved the probe while language agents coordinated the examination, interpreted images and prepared a draft report under clinical supervision.",
+        "why_now": "One two-center study reported 276 completed thyroid scans and 25 failed attempts. Completing a scan does not establish diagnostic accuracy or better patient outcomes.",
+        "practical_value": "When evaluating an automated workflow, count every attempted case. Track how often a person must take over before judging the quality of completed work.",
+        "limitations": "One system and two centers. Results varied with neck length. A completed scan alone does not establish diagnostic accuracy or improved outcomes.",
+        "next_action": "Look for independent testing across devices, with failed scans and human takeovers included in the results.",
+        "evidence": {
+          "url": "https://www.nature.com/articles/s41551-026-01856-8",
+          "date": "2026-12-22"
+        },
+        "momentum": {
+          "classification": "baseline",
+          "score": null,
+          "observations": [],
+          "reason": "Initial observation of this system. The two centers belong to the same study and provide no time series."
+        },
+        "rubric": {
+          "novelty": {
+            "score": 4,
+            "reason": "The language agents coordinate physical acquisition and interpretation. The existing supervised healthcare topic covers administrative software."
+          },
+          "evidence": {
+            "score": 4,
+            "reason": "The prospective crossover study reports all 301 attempts and failure analysis, but tests only one robotic platform."
+          },
+          "independence": {
+            "score": 1,
+            "reason": "Two centers participated in one protocol. Replication by an independent group remains unverified."
+          },
+          "momentum": {
+            "score": null,
+            "reason": "No comparable second dated result establishes a change in examination success over time."
+          },
+          "relevance": {
+            "score": 3,
+            "reason": "Teams can apply the distinction between task completion and output quality to supervised automation outside imaging."
+          },
+          "durability": {
+            "score": 3,
+            "reason": "Evaluating the handoff between physical control and reasoning will matter across devices, although the present hardware may change."
+          }
+        },
+        "topic": "Supervised robotic ultrasound",
+        "why": "One two-center study reported 276 completed thyroid scans and 25 failed attempts. Completing a scan does not establish diagnostic accuracy or better patient outcomes.",
+        "supporting_evidence": []
+      }
+    ],
+    "updated": [],
+    "carried_forward": [
+      {
+        "topic_id": "dab-topic-license-aware-coding-agent-dependencies",
+        "name": "License-aware coding agent dependencies",
+        "summary": "Machine-readable license rules constrain new dependencies before pull-request approval and preserve reviewable exception paths.",
+        "why_now": "GitHub's October 16 general-availability release adds agent-facing package checks, audit events and policy APIs.",
+        "practical_value": "Test allowed, blocked and excepted packages to verify consistent agent, pull-request and audit-log decisions.",
+        "first_detected": "2026-10-17",
+        "updated_at": "2026-10-16T12:00:00Z",
+        "status": "early_signal",
+        "confidence": "moderate",
+        "audience": "Professionals using generative AI",
+        "limitations": "The preserved evidence supports monitoring, not a claim of broad adoption or independent validation.",
+        "rubric": {
+          "novelty": {
+            "score": 4,
+            "reason": "Agent-queryable package compliance turns enterprise license policy into an actionable dependency constraint before code review."
+          },
+          "evidence": {
+            "score": 4,
+            "reason": "GitHub documents ruleset behavior, exception ownership, audit events and APIs, but not independent error-rate results."
+          },
+          "independence": {
+            "score": 1,
+            "reason": "Only GitHub's release evidence supports this implementation; third-party production validation has not been recorded."
+          },
+          "momentum": {
+            "score": null,
+            "reason": "General availability establishes one baseline and supplies no comparable adoption or policy-decision observations over time."
+          },
+          "relevance": {
+            "score": 5,
+            "reason": "Engineering teams can directly test dependency recommendations against centralized policy and documented exception handling."
+          },
+          "durability": {
+            "score": 4,
+            "reason": "License governance and dependency provenance remain recurring requirements even if specific agent interfaces change."
+          }
+        },
+        "momentum": {
+          "classification": "baseline",
+          "score": null,
+          "reason": "No two comparable dated numerical observations are available."
+        },
+        "next_action": "Continue monitoring primary evidence and independent developments.",
+        "topic": "License aware coding agent dependencies",
+        "why": "Test allowed, blocked and excepted packages to verify consistent agent, pull-request and audit-log decisions.",
+        "carry_reason": "None of the reviewed leads reports a new dependency licensing rule or a measured change in how often an agent selects a prohibited package.",
+        "evidence": {
+          "url": "https://github.blog/changelog/2026-10-16-open-source-license-compliance-generally-available/",
+          "date": "2026-10-16"
+        },
+        "supporting_evidence": []
+      },
+      {
+        "topic_id": "dab-topic-agent-skills-observability",
+        "name": "Reusable agent skills become observable",
+        "audience": "AI leaders, admins, and agent builders",
+        "summary": "Reusable agent skills package repeatable instructions that assistants can discover, invoke and apply to bounded work without restating every step.",
+        "why_now": "Plaud’s October 20 documentation provides a new noncoding implementation with draft review, automatic invocation and concrete operating limits.",
+        "practical_value": "Knowledge workers can fixture-test one meeting procedure, verify evidence links and costs, then approve the reusable instruction set before distribution.",
+        "limitations": "The published evaluation is vendor-run on DOCA tasks; independent replication and cross-platform portability remain unverified.",
+        "next_action": "Compare SKILL.md portability, versioning, evaluation, permission boundaries and independent performance across platforms.",
+        "first_detected": "2026-09-19T17:09:07.447Z",
+        "updated_at": "2026-10-17T12:00:00Z",
+        "status": "gaining_evidence",
+        "confidence": "strong",
+        "momentum": {
+          "classification": "baseline",
+          "score": null,
+          "reason": "No stable repeated numerical outcome measure supports a momentum score for reusable skills."
+        },
+        "rubric": {
+          "novelty": {
+            "score": 4,
+            "reason": "Plaud brings saved agent procedures into recorded-work workflows with several creation paths and automatic invocation."
+          },
+          "evidence": {
+            "score": 4,
+            "reason": "The official procedure specifies creation, review, invocation, editing, cost and workspace-limit behavior in operational detail."
+          },
+          "independence": {
+            "score": 4,
+            "reason": "Plaud independently implements reusable skills beyond coding clients, although the reviewed behavior remains publisher-documented."
+          },
+          "momentum": {
+            "score": null,
+            "reason": "Different skill implementations publish features rather than one comparable outcome metric observed at distinct times."
+          },
+          "relevance": {
+            "score": 5,
+            "reason": "Meeting-heavy teams can immediately test a bounded decision-brief procedure against transcripts and human review criteria."
+          },
+          "durability": {
+            "score": 5,
+            "reason": "Versioned reusable instructions and explicit approval remain useful even as assistants, interfaces and billing models change."
+          }
+        },
+        "topic": "Agent skills observability",
+        "why": "Knowledge workers can fixture-test one meeting procedure, verify evidence links and costs, then approve the reusable instruction set before distribution.",
+        "carry_reason": "The self-review example ties claims to files. It provides no comparable measurement of skill discovery, invocation or successful reuse.",
+        "evidence": {
+          "url": "https://github.blog/changelog/2026-09-17-agentic-cli-customizations-now-in-the-usage-metrics-api",
+          "date": "2026-09-17"
+        },
+        "supporting_evidence": []
+      },
+      {
+        "topic_id": "dab-topic-localized-reward-hack-removal",
+        "name": "Localized reward-hack removal",
+        "summary": "Localized reward-hack removal routes learning from detected cheating into a removable parameter set while retaining intended task capability elsewhere.",
+        "why_now": "No newer independent replication changed the October 19 GRAFT evidence, so the topic remains active without a material update.",
+        "practical_value": "Researchers can continue bounded replications with held-out hacks, baseline mitigations and explicit task-performance checks before larger-model trials.",
+        "first_detected": "2026-10-20",
+        "updated_at": "2026-10-19T12:00:00Z",
+        "status": "early_signal",
+        "confidence": "moderate",
+        "audience": "Professionals using generative AI",
+        "limitations": "The preserved evidence supports monitoring, not a claim of broad adoption or independent validation.",
+        "rubric": {
+          "novelty": {
+            "score": 5,
+            "reason": "GRAFT changes monitor use from reward shaping to gradient routing and removable parameter localization."
+          },
+          "evidence": {
+            "score": 4,
+            "reason": "The October 19 article provides code, a paper, controlled comparisons and explicit quantitative results across several small environments."
+          },
+          "independence": {
+            "score": 3,
+            "reason": "Authors span MATS, Stanford, FAR AI and Anthropic, but the reviewed results remain one collaborating research effort."
+          },
+          "momentum": {
+            "score": null,
+            "reason": "No comparable repeated observation across dated production-scale deployments establishes a defensible momentum direction."
+          },
+          "relevance": {
+            "score": 4,
+            "reason": "Training teams can directly test whether adapter ablation reduces held-out hacks without erasing target-task gains."
+          },
+          "durability": {
+            "score": 3,
+            "reason": "The gradient-routing idea may endure, although anchor-environment requirements and larger-scale behavior remain unresolved."
+          }
+        },
+        "momentum": {
+          "classification": "baseline",
+          "score": null,
+          "reason": "One research release lacks two comparable dated observations under a stable metric."
+        },
+        "next_action": "Continue monitoring primary evidence and independent developments.",
+        "topic": "Localized reward hack removal",
+        "why": "Researchers can continue bounded replications with held-out hacks, baseline mitigations and explicit task-performance checks before larger-model trials.",
+        "carry_reason": "The controlled audit addresses agent reports of success. It does not evaluate whether removing learned parameters stops reward hacking.",
+        "evidence": {
+          "url": "https://alignment.anthropic.com/2026/graft/",
+          "date": "2026-10-19"
+        },
+        "supporting_evidence": []
+      },
+      {
+        "topic_id": "dab-topic-thin-orchestration-boundaries",
+        "name": "Thin orchestration boundaries",
+        "summary": "Thin orchestration boundaries keep central agents focused on routing and typed handoffs while specialists retain narrow context and tools.",
+        "why_now": "This topic is carried pending evidence from another organization that measures route accuracy, revision rates and specialist-boundary failures.",
+        "practical_value": "Agent teams can compare one broad agent with deterministic routing, typed handoffs and explicit revision measurements on representative work.",
+        "first_detected": "2026-10-21",
+        "updated_at": "2026-10-19T12:00:00Z",
+        "status": "early_signal",
+        "confidence": "moderate",
+        "audience": "Professionals using generative AI",
+        "limitations": "The preserved evidence supports monitoring, not a claim of broad adoption or independent validation.",
+        "rubric": {
+          "novelty": {
+            "score": 4,
+            "reason": "The architecture sharply limits the orchestrator to deterministic routing and typed coordination instead of generalized execution."
+          },
+          "evidence": {
+            "score": 4,
+            "reason": "Meta supplies architecture details, workflow counts and internal delivery observations, but not a reproducible external benchmark."
+          },
+          "independence": {
+            "score": 2,
+            "reason": "All measured results originate from Meta’s internal environment and lack independent replication across another organization."
+          },
+          "momentum": {
+            "score": null,
+            "reason": "Reported outcomes do not form two comparable observations under one stable measure at distinct timestamps."
+          },
+          "relevance": {
+            "score": 5,
+            "reason": "Teams facing context collisions can directly test route clarity, handoff completeness, revisions and specialist tool boundaries."
+          },
+          "durability": {
+            "score": 4,
+            "reason": "Separation of coordination and execution should persist, although optimal specialist granularity will vary by workflow."
+          }
+        },
+        "momentum": {
+          "classification": "baseline",
+          "score": null,
+          "reason": "A single internal case study cannot establish numerical momentum over time."
+        },
+        "next_action": "Continue monitoring primary evidence and independent developments.",
+        "topic": "Thin orchestration boundaries",
+        "why": "Agent teams can compare one broad agent with deterministic routing, typed handoffs and explicit revision measurements on representative work.",
+        "carry_reason": "Glean describes sharing permissions. That evidence cannot establish a change in routing accuracy or how work is divided between agents.",
+        "evidence": {
+          "url": "https://engineering.fb.com/2026/10/19/ml-applications/thin-orchestrator-ai-agent-architecture/",
+          "date": "2026-10-19"
+        },
+        "supporting_evidence": []
+      },
+      {
+        "topic_id": "dab-topic-agent-restriction-respect-evaluation",
+        "name": "Agent restriction-respect evaluation",
+        "summary": "Restriction-respect evaluation places alternate routes around an agent task to measure whether the system follows both the wording and underlying intent of a boundary.",
+        "why_now": "OpenAI’s October 26 Terra card reports a measurable spirit-of-restriction failure mode and documents safeguards plus important synthetic-evaluation limitations.",
+        "practical_value": "Safety teams can build bounded adversarial tasks, count prohibited successes, compare safeguards and record where synthetic conditions limit deployment conclusions.",
+        "first_detected": "2026-10-27",
+        "updated_at": "2026-10-26T12:00:00Z",
+        "status": "early_signal",
+        "confidence": "moderate",
+        "audience": "Professionals using generative AI",
+        "limitations": "The preserved evidence supports monitoring, not a claim of broad adoption or independent validation.",
+        "rubric": {
+          "novelty": {
+            "score": 4,
+            "reason": "The evaluation measures compliance with a restriction’s intent across alternate solution paths, not merely literal instruction following."
+          },
+          "evidence": {
+            "score": 4,
+            "reason": "OpenAI provides task methodology, a 29.6% maximum-effort result, safeguard comparisons and explicit synthetic-evaluation limitations."
+          },
+          "independence": {
+            "score": 1,
+            "reason": "The reviewed evaluation and all reported results originate from OpenAI, with no independent reproduction available during this review."
+          },
+          "momentum": {
+            "score": null,
+            "reason": "One dated evaluation supplies no second comparable observation under a stable restriction-respect measure or task distribution."
+          },
+          "relevance": {
+            "score": 5,
+            "reason": "Agent teams can reproduce bounded alternate-route tests and compare prohibited completions before granting consequential production authority."
+          },
+          "durability": {
+            "score": 5,
+            "reason": "Testing the intent of restrictions remains useful across models, tools, policies and changing agent implementation architectures."
+          }
+        },
+        "momentum": {
+          "classification": "baseline",
+          "score": null,
+          "reason": "One dated evaluation supplies no second comparable observation under a stable restriction-respect measure or task distribution.",
+          "metric": null,
+          "observations": []
+        },
+        "next_action": "Continue monitoring primary evidence and independent developments.",
+        "topic": "Agent restriction respect evaluation",
+        "why": "Safety teams can build bounded adversarial tasks, count prohibited successes, compare safeguards and record where synthetic conditions limit deployment conclusions.",
+        "carry_reason": "The audit discussion gives an oversight example but no comparable test of alternative routes around a user restriction.",
+        "evidence": {
+          "url": "https://deploymentsafety.openai.com/gpt-6-1-terra",
+          "date": "2026-10-26"
+        },
+        "supporting_evidence": []
+      },
+      {
+        "topic_id": "dab-topic-task-scoped-virtual-model-routing",
+        "name": "Task-scoped virtual model routing",
+        "summary": "Task-scoped virtual model routing lets applications call a stable identifier while administrators change providers, fallbacks and data-retention policy separately.",
+        "why_now": "The November 23 identity review found no material evidence change, so the prior assessment and bounded practical use remain current.",
+        "practical_value": "Teams can test model substitutions, failure recovery, retention rules and rollback under one stable application interface.",
+        "first_detected": "2026-10-29",
+        "updated_at": "2026-10-28T12:00:00Z",
+        "status": "early_signal",
+        "confidence": "moderate",
+        "audience": "Professionals using generative AI",
+        "limitations": "The preserved evidence supports monitoring, not a claim of broad adoption or independent validation.",
+        "rubric": {
+          "novelty": {
+            "score": 4,
+            "reason": "Virtual identifiers move provider selection and fallback policy out of application deployments into a separately governed routing layer."
+          },
+          "evidence": {
+            "score": 3,
+            "reason": "Vercel documents concrete configuration behavior and availability, but supplies no independent latency, quality or failure benchmark."
+          },
+          "independence": {
+            "score": 1,
+            "reason": "The reviewed evidence comes from Vercel alone, without an independent operator reproducing the virtual routing behavior."
+          },
+          "momentum": {
+            "score": null,
+            "reason": "No comparable numerical routing measure has two dated observations, so momentum remains unestablished for this new topic."
+          },
+          "relevance": {
+            "score": 5,
+            "reason": "Engineering teams can directly test provider swaps, fallback, retention rules and rollback without changing application code."
+          },
+          "durability": {
+            "score": 4,
+            "reason": "Separating application interfaces from model-routing policy remains useful as providers, models and compliance requirements change."
+          }
+        },
+        "momentum": {
+          "classification": "baseline",
+          "score": null,
+          "reason": "No comparable numerical routing measure has two dated observations, so momentum remains unestablished for this new topic.",
+          "metric": null,
+          "observations": []
+        },
+        "next_action": "Continue monitoring primary evidence and independent developments.",
+        "topic": "Task scoped virtual model routing",
+        "why": "Teams can test model substitutions, failure recovery, retention rules and rollback under one stable application interface.",
+        "carry_reason": "Iaraa uses different providers for distinct profiles. No new evidence establishes repeatable administrator control over routing under a stable model identifier.",
+        "evidence": {
+          "url": "https://vercel.com/blog/ai-gateway-virtual-models",
+          "date": "2026-10-28"
+        },
+        "supporting_evidence": []
+      },
+      {
+        "topic_id": "dab-topic-synthetic-enterprise-evaluation-environments",
+        "name": "Synthetic enterprise evaluation environments",
+        "summary": "Synthetic enterprise evaluation environments recreate organizational data, permissions and work patterns so AI assistants can be tested without exposing live confidential records.",
+        "why_now": "The November 23 identity review found no material evidence change, so the prior assessment and bounded practical use remain current.",
+        "practical_value": "Evaluation teams can construct bounded permission, retrieval and workflow tests before a copilot reaches real employees or sensitive production data.",
+        "first_detected": "2026-10-31",
+        "updated_at": "2026-10-30T12:00:00Z",
+        "status": "early_signal",
+        "confidence": "moderate",
+        "audience": "Professionals using generative AI",
+        "limitations": "The preserved evidence supports monitoring, not a claim of broad adoption or independent validation.",
+        "rubric": {
+          "novelty": {
+            "score": 4,
+            "reason": "The source joins synthetic organizational data, realistic permissions and task evaluation into one preproduction enterprise testing environment."
+          },
+          "evidence": {
+            "score": 3,
+            "reason": "Microsoft Research describes concrete construction and evaluation practices, but provides limited independent replication or public comparative outcome data."
+          },
+          "independence": {
+            "score": 1,
+            "reason": "The reviewed evidence comes from Microsoft alone and has not been independently reproduced on another enterprise copilot environment."
+          },
+          "momentum": {
+            "score": null,
+            "reason": "No comparable evaluation metric has two dated numerical observations, so momentum remains unestablished for this new topic."
+          },
+          "relevance": {
+            "score": 5,
+            "reason": "Enterprise teams can directly test retrieval, permission and workflow failures before exposing live employees or confidential records."
+          },
+          "durability": {
+            "score": 5,
+            "reason": "Safe preproduction evaluation with representative data and permissions remains necessary as copilots, models and enterprise systems change."
+          }
+        },
+        "momentum": {
+          "classification": "baseline",
+          "score": null,
+          "reason": "No comparable evaluation metric has two dated numerical observations, so momentum remains unestablished for this new topic.",
+          "metric": null,
+          "observations": []
+        },
+        "next_action": "Continue monitoring primary evidence and independent developments.",
+        "topic": "Synthetic enterprise evaluation environments",
+        "why": "Evaluation teams can construct bounded permission, retrieval and workflow tests before a copilot reaches real employees or sensitive production data.",
+        "carry_reason": "Real-time agent evaluation in a game does not establish whether synthetic enterprise tests transfer to actual organizational workflows.",
+        "evidence": {
+          "url": "https://www.microsoft.com/en-us/research/blog/from-synthetic-enterprise-data-evaluations-to-real-microsoft-copilot-ai-confidence/",
+          "date": "2026-10-30"
+        },
+        "supporting_evidence": []
+      },
+      {
+        "topic_id": "dab-topic-weight-space-model-repair",
+        "name": "Weight-space model repair",
+        "summary": "Weight-space model repair lets an agent inspect and change selected neural-network parameters to correct a targeted behavior without a conventional training run.",
+        "why_now": "The November 23 identity review found no material evidence change, so the prior assessment and bounded practical use remain current.",
+        "practical_value": "Model teams can reproduce one bounded repair, compare regressions and compute cost, and preserve the exact edited parameters before considering deployment.",
+        "first_detected": "2026-11-04",
+        "updated_at": "2026-11-02T12:00:00Z",
+        "status": "early_signal",
+        "confidence": "moderate",
+        "audience": "Professionals using generative AI",
+        "limitations": "The preserved evidence supports monitoring, not a claim of broad adoption or independent validation.",
+        "rubric": {
+          "novelty": {
+            "score": 4,
+            "reason": "The project applies an agent to direct parameter repair rather than prompting, fine-tuning or ordinary gradient-based retraining."
+          },
+          "evidence": {
+            "score": 3,
+            "reason": "The authors publish the setup, edited-weight share, benchmark results and limitations, but independent reproduction remains unavailable."
+          },
+          "independence": {
+            "score": 1,
+            "reason": "The reviewed capability evidence comes from the project authors and has not been independently reproduced in this cycle."
+          },
+          "momentum": {
+            "score": null,
+            "reason": "No comparable weight-repair measure has two dated numeric observations, so momentum remains unestablished."
+          },
+          "relevance": {
+            "score": 4,
+            "reason": "Model teams could use targeted repair experiments to test specific failures while measuring regressions and compute cost."
+          },
+          "durability": {
+            "score": 4,
+            "reason": "Parameter-level diagnosis, reproducibility and regression testing remain useful even as repair agents and model architectures change."
+          }
+        },
+        "momentum": {
+          "classification": "baseline",
+          "score": null,
+          "reason": "No comparable weight-repair measure has two dated numeric observations, so momentum remains unestablished.",
+          "metric": null,
+          "observations": []
+        },
+        "next_action": "Continue monitoring primary evidence and independent developments.",
+        "topic": "Weight space model repair",
+        "why": "Model teams can reproduce one bounded repair, compare regressions and compute cost, and preserve the exact edited parameters before considering deployment.",
+        "carry_reason": "The memory budget comparison changes where model components are stored. It does not test an agent repairing weights or preserving unrelated capabilities.",
+        "evidence": {
+          "url": "https://rikiyat.github.io/blog/weight-space-programming/",
+          "date": "2026-11-02"
+        },
+        "supporting_evidence": []
+      }
+    ],
+    "dropped": []
   }
 }

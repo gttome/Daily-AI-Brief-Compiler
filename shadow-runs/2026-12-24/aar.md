@@ -105,3 +105,24 @@ Corrected Baseten’s dialogue and companion description to distinguish sharing 
 Applied the video policy above. Repeated the review preflight on the previous final Watchlist with nine original leads and the current two primaries, replacing stale discovery-only slot labels in local input. Both native routes recognized. Keep both retired routes excluded and seek independent non-news reserves. [Protected playback](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51485341406) advanced on both choices and the news alternate. Videos measured 7:26 and 5:24. Recheck the signed receipt before lock and before 05:47:02 UTC. Podcast durations rounded to 50:38 and 1:58:25. Exponential View audio decoded, interactive Apple playback unverified. No continuous audiovisual review claimed. No program matches or podcast show repeats against 28 programs across seven pinned bundles. TheCircle appeared six times and Nerra four including aliases. Both appeared yesterday. Prefer the specific new simulation and oversight lessons over promotional material. Full archive and rolling policy gates remain.
 
 The 20-day new-topic gap stands until publication. The editable animation preview overlapped repairable design. Prior expansion covered two additional sources. Check [robotic ultrasound](editorial/watchlist-update-candidate.json) against the final set before assigning any live outcome. Validate every changed binding, complete research and Watchlist evidence and rerun all protected gates before stage. No duplicate image work.
+
+### 2026-12-24T03:37:43.444Z · Watchlist and protected receipt retest
+
+Reran recovery/dec21-preflight.mjs with the nine initial leads plus both supplemental leads from the [evidence review](editorial/watchlist-update-candidate.json). Eleven leads in total. Rejected the older cultural governance paper for recency. PJM’s auction comparison does not isolate AI demand. Keep the non-news reserve gap visible. No further route retries. Protected verifyPresealReceipt matched the original request bytes, all three advances and both draft selections at 03:37:21 UTC, using a local diagnostic cutoff. Revalidate at actual lock. The [signed receipt](editorial/preseal-video-receipt.json) covered 98 archived editions and 196 videos. The companion handoff passed again.
+
+The canonical Watchlist validator accepted 83 records against the previous final 82. Predicted active count 65 with one new, zero updated, 64 carried and zero dropped. Eighteen archived records remain. Reviewed eight rotating identities individually. Other carryovers inherit the prior baseline without a fresh full-text review. No prior identity, rubric, score, momentum or update date changed. The proposed supervised robotic ultrasound signal separates completion from accuracy and gives no trend score from one study. Recheck independence and all four rendered groups before claiming a change to the drought.
+
+No owner action seen during this window. Prior Guard intervention stands. All eight original tasks remain enabled. No new schedule, publish, image generation, archive upload or paid service. Final feature, runtime, storage and image evidence remains due after staging and activation. Next owner should resume the [checkpoint](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/recovery/checkpoints/2026-12-24.json) and use the actual final deployment revision.
+
+### Ranked improvements under review
+
+1. Check receipt age at each editorial handoff. Require a valid signed match at lock.
+2. Preserve the 28 verified checkpoint paths when adding remaining research evidence. Compare every blob before resuming.
+3. Keep the image worker tied to the first immutable job. Measure the interval between staging and claim.
+4. Build two independent non-news alternates during discovery. Track prior family exposure under all aliases.
+5. Compare public video runtime labels with the advancing player on every reader surface.
+6. Record workload, memory budget and the full measured range together before script approval.
+7. Expand human index review beyond the six bounded checks. Keep automated census counts separate.
+8. Compare each proposed topic with archived aliases and require independent evidence before scoring momentum.
+9. Compare the six story IDs with both rendered tracks, transcripts and decoded durations after synthesis.
+10. Record actual provider usage alongside authorized and published bytes when accessible. Preserve the no-overflow setting.
