@@ -405,5 +405,24 @@
     "status": "ISOLATED_ONLY",
     "owner": "Protected reader maintainer",
     "next": "Apply anchored alias mapping under protected reader review, check Short and Full with actual current rank, invalid input and echo defenses, then verify Sites after authorized deployment. No approved same-edition Sites command correction job found. The Pages copy job is disabled. Do not replay final image delivery."
+  },
+  "followup_20261224_1215CT": {
+    "observed_at": "2026-12-24T18:27:01.533Z",
+    "feature": 23,
+    "stage": "MERGED_LIVE_RETEST_PENDING",
+    "pr": "https://github.com/gttome/Daily-AI-Brief-Compiler/pull/626",
+    "head": "f1be0fa7cae20ee82e04e95dbd65e62d517777b6",
+    "merge": "a100f6521bfefad56938876b6b6a2dc9a58bfe5f",
+    "checks": [
+      51643161148,
+      51643456820
+    ],
+    "live_revision": "e6e2e4adbd10d7b784bd93c1fa0f8b2c9db8b2a3",
+    "live_reader_blob": "4f531589d5bb6ae879737c257a846b4849a764d7",
+    "corrected_blob": "ada8ed41381f34076ae48ddc13ba7bae50a6f48a",
+    "issue": "Continue restored the old Stop bookmark over a new native seek. It also saved that old position for resume.",
+    "action": "Drop the old bookmark after native seek and persist the new offset. Continue also honors a seek already underway. Preserve protected and controlled media paths.",
+    "outcome": "Protected review and main checks passed. Isolated cases went from 0/13 to 13/13. The live revision still contains the old reader.",
+    "next_action": "Retest Stop, native seek, Continue, persisted offset and normal chapter advancement in Short and Full after authorized delivery. Retain the current selector, six approved images and original recordings."
   }
 }
