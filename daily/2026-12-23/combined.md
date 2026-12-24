@@ -1,6 +1,6 @@
 **December 24 · Published and verified · 6/6 premium images · 24/24 visual checks · Owner-assisted**
 
-[Latest follow-up and ten ranked improvements](#monitor-follow-up) · [Detailed checks for all 45 features](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/299158a9aa76a448305b2c514f1addcc5e7db621/daily/2026-12-23/combined.json)
+[Latest follow-up and ten ranked improvements](#monitor-follow-up) · [Detailed checks for all 45 features](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/468284a1abc55d7688e8ff4b895fc27336251a9e/daily/2026-12-23/combined.json)
 
 The reader audit remains open. The original generation-time status below is preserved for comparison.
 
@@ -1475,6 +1475,16 @@ The [morning observation](https://github.com/gttome/Daily-AI-Brief-Compiler/blob
 
 December 24 remains assisted. The trial has all three observations and both fallback interventions. Formal assessment is due at 3 PM Central. No change to the 18 passed, 22 partial, 3 failed and 2 unverified reader features. December 25 and 26 remain pending.
 
+### December 24 · 8 AM Central publication check
+
+The 8:15 AM inspection confirmed the [final image job](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51515925898/job/159208119011) finished at 11:26:35 PM Central on December 23, 8 h 33 min 25 s before target. That is the job completion time. The selector still points to sequence 20, revision `e6e2e4adbd10d7b784bd93c1fa0f8b2c9db8b2a3`. All 19 sampled routes returned HTTP 200 and matched the revision. The monitor verified six distinct approved public image hashes and all 12 edition and story references with verify_six.py. The unchanged assets retain their 24 visual checks. No dispatch or repair was needed.
+
+**Read along on desktop.** The self-review summary advanced to the correct choice prompt. Pause and Continue preserved the position at 18.794 seconds without a manual seek. Podcast and In Practice showed different descriptions and times of 4:44 and 2:17. Original narration was disabled. The December 16 browser agent summary also advanced from title to text. Both tests ended paused. Word-level timing, body highlighting and phone behavior remain open. December 24 remains at 18 passed, 22 partial, 3 failed and 2 unverified out of 45.
+
+**Recovery and backup.** Applied video-policy.md, editorial-progress.md and dec24-26.md. `node dec21-preflight.mjs 2026-12-24 prior.json review24c.json` exited 0. Both excluded routes and the reserve recommendation were unchanged. The monitor verified the media map and unchanged grant tree, private archive predecessor and current markers, snapshot digest, 31 entries and sizes of 47 verified packs. Sequence 19 was image-only. No missing final surfaced. Provider headroom remains unknown.
+
+**Audit remains open.** December 24 met the deadline with earlier owner assistance. December 25 and 26 are pending. The three-day audit has one verified premium edition and zero unattended editions. Both fallback interventions are recorded for December 24. The transition remains on hold pending the separate 3 PM Central assessment.
+
 ### Ranked improvements
 
 1. Compiler — distinguish independently matched topics from direct selection. Verify links to the pinned Inferrax benchmark and both other overlaps.
@@ -1489,4 +1499,4 @@ December 24 remains assisted. The trial has all three observations and both fall
 10. Archive owner — measure free storage against 90 days of growth and retain verified packs without enabling overflow.
 
 
-[Detailed evidence and route digests](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/299158a9aa76a448305b2c514f1addcc5e7db621/daily/2026-12-23/combined.json)
+[Detailed evidence and route digests](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/468284a1abc55d7688e8ff4b895fc27336251a9e/daily/2026-12-23/combined.json)
