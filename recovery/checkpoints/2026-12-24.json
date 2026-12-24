@@ -4,21 +4,20 @@
   "edition": "2026-12-24",
   "edition_date": "2026-12-24",
   "role": "Guard",
-  "owner": "guard-aar-1798085863000",
+  "owner": "guard-topic-1798086037285",
   "execution_id": "video_repair_1798076750040",
-  "heartbeat": "2026-12-24T04:19:53.577Z",
-  "shadow_sha": "2fecc14b2d69fb0a4652eea2b7ab4edbc2d302cc",
+  "heartbeat": "2026-12-24T04:23:58.825Z",
+  "shadow_sha": "5f05f917f6cdc1989f17a8cad32f05432c5d56f5",
   "protected_main": "78408c12f9b42e059fd0471617a51e31e893e1e9",
   "completed": {
     "editorial/trend-input.json": {
-      "blob": "09d5f91eeca24470fc5e7bf4403d4486fa3a9c76"
+      "blob": "443d6cf19cec4518df259c1175bffb34d1247793"
     },
     "editorial/trend-input-raw.json": {
-      "blob": "374085784581b7804193b171c2d97bd26d40f871",
-      "sha256": "42070b1287c4d8b09aeb9e744a076df837ec62c4138d9383dbcd70301a34d654"
+      "blob": "afdd9511e6ab5e546cff647f04797ce5b54a79a6"
     },
     "editorial/trend-search-coverage.json": {
-      "blob": "270e009829afcd4d4223a248d621d4e259db87e3"
+      "blob": "36ba665cef9acb1a9212bea460011dd9fcd9005f"
     },
     "editorial/dec21-preflight-start.json": {
       "blob": "bb1be72f7ce39f581eed656607a693854eca081f"
@@ -39,13 +38,13 @@
       "blob": "2bcb864920eaaf5afe3e66e3ca5c1d61e38448d1"
     },
     "aar.md": {
-      "blob": "7173fa96f82d98e8f921f1d6d2fcf460234ae8e0"
+      "blob": "95015b78cc63955efeec6c1fea8bed566c5f96f2"
     },
     "continuation.json": {
       "blob": "f0b50ecce1d1d703e6734da609f328c7c64ab416"
     },
     "compiler-state.json": {
-      "blob": "f4ce61d17015ef4ff136253bf8030233dccb40f4"
+      "blob": "ffbeba7ca6766624cd876121974ab1045848e6a6"
     },
     "editorial/preseal-video-request.json": {
       "blob": "566a92561b2e69743057c04a4887fa6767783ad3",
@@ -94,11 +93,14 @@
       "blob": "660db9646528f06c0299723e21c03eb149d1f768"
     },
     "draft-bundle.json": {
-      "blob": "df5c85480006aa3d82f54b59152746f2d87a0d05"
+      "blob": "b46923f00e9b8ce0f75363d26416c509b8044ac3"
+    },
+    "edition-bundle.json": {
+      "blob": "e4a3e60ebb9d5136e615d7d25c2485885a0f1701"
     }
   },
-  "pending_stage": "EDITORIAL_COMPLETION_BEFORE_LOCK",
-  "next_action": "Finalize verified bindings, producer evidence and real seal, repeat protected gates and submit once. Check staged job before dispatch.",
+  "pending_stage": "PROTECTED_COMPILE",
+  "next_action": "Verify protected run and staged reader then dispatch image worker once for matching job.",
   "runtime_observed": "ChatGPT Work Mode Codex with local Node v24.24.0",
   "billing": "unknown; no paid route initiated",
   "scheduler": "scheduled invocation supplied by runtime; infrastructure origin not independently verified",
@@ -109,12 +111,12 @@
     "matched": 4,
     "dec24_http": 404
   },
-  "workflow_id": 51485341406,
+  "workflow_id": 51508619686,
   "attempt": 1,
   "trend_search_coverage": {
-    "attempted": 27,
+    "attempted": 30,
     "total": 30,
-    "not_pursued": 3,
+    "not_pursued": 0,
     "selected_mappings": 0
   },
   "video": {
@@ -149,10 +151,10 @@
     "outside": 6,
     "proposed_new": 1
   },
-  "saved_at": "2026-12-24T04:19:53.577Z",
-  "shadow_head_observed": "2fecc14b2d69fb0a4652eea2b7ab4edbc2d302cc",
+  "saved_at": "2026-12-24T04:23:58.825Z",
+  "shadow_head_observed": "5f05f917f6cdc1989f17a8cad32f05432c5d56f5",
   "shadow_branch": "shadow/2026-12-24",
-  "stage": "CONTINUATION_SAVED_GUARD_HANDOFF",
+  "stage": "BUNDLE_READY",
   "continuation": {
     "path": "shadow-runs/2026-12-24/continuation.json",
     "commit": "b20e942859d54c87d8fb437ebf7225fe8e1a840a",
@@ -160,11 +162,9 @@
     "saved_at": "2026-12-24T01:37:01Z"
   },
   "next_actions": [
-    "Finalize verified bindings, producer evidence and real seal, repeat protected gates and submit once. Check staged job before dispatch."
+    "Do not repeat discovery. Verify protected compilation and dispatch delayed image job only when staged."
   ],
-  "blockers": [
-    "27/30 strict trend attempts advisory per current compiler. Three not attempted. Guard and owner involvement. No staged reader yet."
-  ],
+  "blockers": [],
   "live": {
     "edition": "2026-12-23",
     "history": "294d3756eb79879f730e26af38a755a734fe07c1",
@@ -190,5 +190,6 @@
     "public_target": "404; not staged or published",
     "fallback_verified": true,
     "remaining": "Existing production owner resumes final source/recency and media-destination checks, actual selection, final Top 10 and Watchlist reconciliations, reader companion inputs and protected compile. Rerun review on the final draft before lock. No delayed image handoff until exact staged job exists."
-  }
+  },
+  "owner_intervention": true
 }
