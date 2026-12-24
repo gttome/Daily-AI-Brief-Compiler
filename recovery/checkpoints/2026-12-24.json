@@ -3,12 +3,12 @@
   "cycle": "2026-12-23",
   "edition": "2026-12-24",
   "edition_date": "2026-12-24",
-  "role": "Guard",
-  "owner": "guard-topic-1798086037285",
+  "role": "Monitor",
+  "owner": "monitor-1798089600630",
   "execution_id": "video_repair_1798076750040",
-  "heartbeat": "2026-12-24T04:35:28.201Z",
-  "shadow_sha": "5f05f917f6cdc1989f17a8cad32f05432c5d56f5",
-  "protected_main": "78408c12f9b42e059fd0471617a51e31e893e1e9",
+  "heartbeat": "2026-12-24T05:33:52.560Z",
+  "shadow_sha": "67f8f942fb2aca0dcedd436737564e0a89a49586",
+  "protected_main": "dcc13dab7f2eb5828a758145386fafdf908e5172",
   "completed": {
     "editorial/trend-input.json": {
       "blob": "443d6cf19cec4518df259c1175bffb34d1247793"
@@ -99,8 +99,8 @@
       "blob": "e4a3e60ebb9d5136e615d7d25c2485885a0f1701"
     }
   },
-  "pending_stage": "PROTECTED_COMPILE",
-  "next_action": "Observe protected compiler attempt 1 without re-signaling. On READER_STAGED confirm immutable index, job, hashes, six IDs, live selector and native ownership before dispatch.",
+  "pending_stage": "VAULT_AND_REPORT",
+  "next_action": "Finish in-progress private snapshot and verify incremental pack readback, then update storage and AAR. Do not signal the compiler.",
   "runtime_observed": "ChatGPT Work Mode Codex with local Node v24.24.0",
   "billing": "unknown; no paid route initiated",
   "scheduler": "scheduled invocation supplied by runtime; infrastructure origin not independently verified",
@@ -111,7 +111,7 @@
     "matched": 4,
     "dec24_http": 404
   },
-  "workflow_id": 51508832893,
+  "workflow_id": 51515925898,
   "attempt": 1,
   "trend_search_coverage": {
     "attempted": 30,
@@ -153,10 +153,10 @@
     "sealed_new": 1,
     "sealed_updated": 0
   },
-  "saved_at": "2026-12-24T04:35:28.201Z",
+  "saved_at": "2026-12-24T05:33:52.560Z",
   "shadow_head_observed": "5f05f917f6cdc1989f17a8cad32f05432c5d56f5",
   "shadow_branch": "shadow/2026-12-24",
-  "stage": "BUNDLE_READY",
+  "stage": "FINAL_READER_VERIFIED",
   "continuation": {
     "path": "shadow-runs/2026-12-24/continuation.json",
     "commit": "b20e942859d54c87d8fb437ebf7225fe8e1a840a",
@@ -222,5 +222,40 @@
     "recovery_commit": "a4c7021417af40a11ae3f1c2cfe30da84cb26e4a",
     "recovery_blob": "725f86fd16d8459448c3f023cc8ddc49be5b3f5e",
     "signal_replayed": false
+  },
+  "before_verified_monitor": {
+    "stage": "BUNDLE_READY",
+    "pending_stage": "PROTECTED_COMPILE",
+    "workflow_id": 51508832893,
+    "attempt": 1,
+    "heartbeat": "2026-12-24T04:35:28.201Z",
+    "shadow_sha": "5f05f917f6cdc1989f17a8cad32f05432c5d56f5",
+    "role": "Guard",
+    "next_action": "Observe protected compiler attempt 1 without re-signaling. On READER_STAGED confirm immutable index, job, hashes, six IDs, live selector and native ownership before dispatch."
+  },
+  "monitor_final": {
+    "history": "e6e2e4adbd10d7b784bd93c1fa0f8b2c9db8b2a3",
+    "selector_commit": "826e45ee40c5c4c5ade5254b9154acb4327892b0",
+    "sequence": 20,
+    "stage": "final",
+    "checked_at": "2026-12-24T05:28:14.496Z",
+    "passed": 31,
+    "expected": 31,
+    "proof_scope": "FINAL_SELECTOR_BYTES_ONLY",
+    "release_run": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51515925898",
+    "dated_url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-24/",
+    "job": 159208119011,
+    "route_checks": 14,
+    "visual_checks": 24,
+    "approved_hashes": [
+      "bd898e0fa6283b91580bbedb8129c5be13cf2deb33fcbf02601624aa64b3eba7",
+      "4301e54cfd72cee162abe77059b98183427ca85929e76a927b457e8c66b11c57",
+      "5e6ec7b3324e2c284bfc075f1480a79ff7458324ee4c1503b07a84a52ffbd64b",
+      "fcd2df4080861ab5ce7f2aa5e545f46cec831fba1fa30f3f45b7709448dff9d7",
+      "fb900e1975949127b530b6e7c8d16498e74df0d433a36175451740daf0c8584b",
+      "5861c6c58ea05da59606baaa248fcdbce16fc49544687fe91f5e5ea6ea70841b"
+    ],
+    "media_digest": "8968989e53fad3891fc98205a1f68ae38383dd04f113da831fe155369d77a6da",
+    "recovery_blob": "814cabe3387e1d72f5ab4858b5e72b12ab63acc4"
   }
 }
