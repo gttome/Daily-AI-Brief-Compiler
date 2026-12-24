@@ -3807,6 +3807,81 @@
         ]
       },
       "sites_final_monitor_closeout": {
+        "followup_keyboard_directory_20261224_1721CT": {
+          "observed_at": "2026-12-24T17:21-06:00",
+          "precision": "minute",
+          "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/sources/",
+          "history": "e6e2e4adbd10d7b784bd93c1fa0f8b2c9db8b2a3",
+          "source_sha256": "955db2b9fed9164037185846de9635f4eca7fb4ccba588418c86ec1310045f08",
+          "selector_commit": "826e45ee40c5c4c5ade5254b9154acb4327892b0",
+          "environment": "Work Mode, cloud Chrome desktop. Live Sources DOM and keyboard. Local browser unavailable.",
+          "scope": "Current Sources page for December 16 follow-through. Prior dated source evidence and all 45 overall classifications retained.",
+          "checks": [
+            {
+              "expected": "No horizontal overflow",
+              "observed": "1348 CSS px client and scroll width",
+              "result": "PASS"
+            },
+            {
+              "expected": "Each control at least 44 by 44 CSS pixels",
+              "observed_css_px": {
+                "src-search": [
+                  410.59375,
+                  66.15625
+                ],
+                "src-role": [
+                  193.90625,
+                  44
+                ],
+                "src-state": [
+                  193.90625,
+                  44
+                ],
+                "src-show-more": [
+                  205.828125,
+                  44
+                ]
+              },
+              "result": "PASS",
+              "passed": 4,
+              "total": 4
+            },
+            {
+              "expected": "Tab from search reaches role, then qualification, then an actionable link",
+              "observed": [
+                "src-role",
+                "src-state",
+                "Inspect the source registry in GitHu…"
+              ],
+              "result": "PASS"
+            },
+            {
+              "expected": "Enter on Show 24 more sources adds 24 and retains focus",
+              "observed": "24 of 504 to 48 of 504. Active element src-show-more.",
+              "result": "PASS"
+            },
+            {
+              "expected": "Browser zoom 200%",
+              "observed": "Control+= left client width at 1348. Could not establish zoom.",
+              "result": "BLOCKED"
+            }
+          ],
+          "totals_by_check_group": {
+            "pass": 4,
+            "fail": 0,
+            "blocked": 1,
+            "untested": 4,
+            "total": 9
+          },
+          "untested_widths_css_px": [
+            320,
+            390,
+            768,
+            1440
+          ],
+          "limits": "No supported viewport resizing. No physical device, voice or screen reader results from this test. Recheck requested widths and zoom on a capable browser. No deployment or correction. Source access limits and dated attribution unchanged.",
+          "added_editorial_minutes": null
+        },
         "status": "PARTIAL_OPEN",
         "observed_at": "2026-12-16 06:45:34 UTC",
         "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
