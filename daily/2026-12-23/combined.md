@@ -1,6 +1,6 @@
 **December 24 · Published and verified · 6/6 premium images · 24/24 visual checks · Owner-assisted**
 
-[Latest follow-up and ten ranked improvements](#monitor-follow-up) · [Detailed checks for all 45 features](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/468284a1abc55d7688e8ff4b895fc27336251a9e/daily/2026-12-23/combined.json)
+[Latest follow-up and ten ranked improvements](#monitor-follow-up) · [Detailed checks for all 45 features](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/328d9c1b312b775efccfd49e6616f7d0cdeef035/daily/2026-12-23/combined.json)
 
 The reader audit remains open. The original generation-time status below is preserved for comparison.
 
@@ -1485,6 +1485,14 @@ The 8:15 AM inspection confirmed the [final image job](https://github.com/gttome
 
 **Audit remains open.** December 24 met the deadline with earlier owner assistance. December 25 and 26 are pending. The three-day audit has one verified premium edition and zero unattended editions. Both fallback interventions are recorded for December 24. The transition remains on hold pending the separate 3 PM Central assessment.
 
+### December 24 · 9:15 AM Central follow-up
+
+The image catch-up confirmed the prior release. All 19 live routes matched sequence 20. The supplemental check matched six approved PNGs and 12 placements. No retry was required. December 24 remains owner-assisted. December 25 and 26 are pending.
+
+**Public summary playback.** The self-review skill summary decoded to 21.626 seconds against 21.611 seconds in Chrome. The December 16 browser agent summary decoded to 27.674 seconds against 27.669 seconds. Both matched their SHA-256 entries in the live media map. These samples leave word-level synchronization and phone testing open.
+
+**Controls and storage.** Applied video-policy.md, editorial-progress.md and dec24-26.md. `node dec21-preflight.mjs 2026-12-24 prior.json review24c.json` exited 0 with unchanged exclusions and reserve advice. The 42 grants were unchanged. The private predecessor and current receipt matched. The snapshot hash, 31 selector entries and all 47 required pack sizes matched. Three additional packs from December 16 remain separate from the current catalog. No final revision was missed. Provider capacity remains unknown.
+
 ### Ranked improvements
 
 1. Compiler — distinguish independently matched topics from direct selection. Verify links to the pinned Inferrax benchmark and both other overlaps.
@@ -1499,4 +1507,4 @@ The 8:15 AM inspection confirmed the [final image job](https://github.com/gttome
 10. Archive owner — measure free storage against 90 days of growth and retain verified packs without enabling overflow.
 
 
-[Detailed evidence and route digests](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/468284a1abc55d7688e8ff4b895fc27336251a9e/daily/2026-12-23/combined.json)
+[Detailed evidence and route digests](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/328d9c1b312b775efccfd49e6616f7d0cdeef035/daily/2026-12-23/combined.json)
