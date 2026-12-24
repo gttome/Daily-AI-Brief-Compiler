@@ -1,6 +1,6 @@
 **December 24 · Published and verified · 6/6 premium images · 24/24 visual checks · Owner-assisted**
 
-[Latest follow-up and ten ranked improvements](#monitor-follow-up) · [Detailed checks for all 45 features](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/d9837db26d5435faaae612084c3468c7da115976/daily/2026-12-23/combined.json)
+[Latest follow-up and ten ranked improvements](#monitor-follow-up) · [Detailed checks for all 45 features](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/299158a9aa76a448305b2c514f1addcc5e7db621/daily/2026-12-23/combined.json)
 
 The reader audit remains open. The original generation-time status below is preserved for comparison.
 
@@ -1465,6 +1465,16 @@ The monitor applied video-policy.md, editorial-progress.md and dec24-26.md. The 
 
 The live media map and 42 grant records were unchanged. Both private receipts and the snapshot matched their prior readbacks. All 31 selector entries and all 47 required pack sizes reconciled. Sequence 19 was an image stage between final revisions 18 and 20. No new archive was due. Provider free capacity remains unknown. The reader audit stays at 18 pass, 22 partial, 3 fail and 2 unverified. December 24 remains assisted, with December 25 and 26 pending.
 
+### 7:15 AM Central · December 24 final hour
+
+The [morning observation](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/b3eab1a8e349ff8c682c4ae809657b74920625f0/consolidation/v1/2026-12-24/morning.json) records the final verified reader. The [compiler](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51508832893/job/159185057732) and [image release](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51515925898/job/159208119011) both succeeded on their first attempts. Sequence 20 served the expected revision on all 19 checked routes. All six approved PNG files and 12 article placements matched. The earlier 24 visual inspections still apply. Both video runtimes matched on the home, latest, dated and permanent pages. The Watchlist displayed one new topic, zero updates, 64 carried forward and zero dropped. No stalled handoff or replay.
+
+**Sources.** The [live directory](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/sources/) matched all nine standing totals. All 21 separate pilot entries matched their names, destinations, section labels and new-tab settings. The [renderer](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/dcc13dab7f2eb5828a758145386fafdf908e5172/compiler/source-transparency.mjs) intentionally labels four Top 10 forums as Community discussion. Seventeen destinations responded with matching pages. UCL, CGIAR, The Data Engineering Podcast and Teaching in Higher Ed returned HTTP 403 to this check. Their availability remains unverified. These 21 pilot sources are separate from the 22 standing additions.
+
+**Controls and recovery.** The monitor applied video-policy.md, editorial-progress.md and dec24-26.md. The command `node dec21-preflight.mjs 2026-12-24 prior.json review24c.json` exited 0 with the same two route exclusions and reserve recommendation. verify_six.py passed. The grant tree and live media map matched prior verification. The backup predecessor, snapshot, 31 entries and 47 pack sizes reconciled. No new final or archive gap surfaced. Provider capacity remains unknown.
+
+December 24 remains assisted. The trial has all three observations and both fallback interventions. Formal assessment is due at 3 PM Central. No change to the 18 passed, 22 partial, 3 failed and 2 unverified reader features. December 25 and 26 remain pending.
+
 ### Ranked improvements
 
 1. Compiler — distinguish independently matched topics from direct selection. Verify links to the pinned Inferrax benchmark and both other overlaps.
@@ -1479,4 +1489,4 @@ The live media map and 42 grant records were unchanged. Both private receipts an
 10. Archive owner — measure free storage against 90 days of growth and retain verified packs without enabling overflow.
 
 
-[Detailed evidence and route digests](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/d9837db26d5435faaae612084c3468c7da115976/daily/2026-12-23/combined.json)
+[Detailed evidence and route digests](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/299158a9aa76a448305b2c514f1addcc5e7db621/daily/2026-12-23/combined.json)
