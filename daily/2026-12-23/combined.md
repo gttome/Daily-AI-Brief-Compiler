@@ -1,6 +1,6 @@
 **December 24 · Published and verified · 6/6 premium images · 24/24 visual checks · Owner-assisted**
 
-[Latest follow-up and ten ranked improvements](#monitor-follow-up) · [Detailed checks for all 45 features](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/96361a11069eb1017b45f6058e5ee505085f8a10/daily/2026-12-23/combined.json)
+[Latest follow-up and ten ranked improvements](#monitor-follow-up) · [Detailed checks for all 45 features](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/9361b1a5f82537ad07c67ffca684dcb6767ac3e5/daily/2026-12-23/combined.json)
 
 The reader audit remains open. The original generation-time status below is preserved for comparison.
 
@@ -1365,7 +1365,19 @@ The [Sources retest](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/482e
 
 **Continuity.** Under the vault lease the predecessor and current final markers matched, snapshot rehashed, 31/31 selector entries and 47/47 recorded pack sizes matched. Retained earlier full restore. No missed final detected or new upload. 42 grants reconciled against the media map and ledger. 1,550 routes, 1,231 distinct, 533,598,511 bytes. Unreferenced 78,052,536 bytes retained. Free provider capacity unknown. The December 16 page digest is unchanged and its outstanding checks remain open. Trial results for December 21–23 still require HOLD. No task changes.
 
-**Latest feature totals** · 15 pass, 24 partial, 1 fail and 5 unverified out of 45. Publication and image checks are verified. The overall audit remains open.
+**1:15 AM check totals** · 15 pass, 24 partial, 1 fail and 5 unverified out of 45. Publication and image checks are verified. The overall audit remains open.
+
+### Video and Watchlist verification · December 24, 2:16–2:24 AM Central
+
+**The 2 AM recovery check found no stalled work.** The [final selector](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/826e45ee40c5c4c5ade5254b9154acb4327892b0/active.json) remains at sequence 20, history `e6e2e4adbd10d7b784bd93c1fa0f8b2c9db8b2a3`. The [release](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51515925898/job/159208119011) succeeded on the approved package. The released worker and final receipt supersede the earlier staged reader and package lease. No compiler retry, image dispatch, owner action or deployment was needed. December 24 remains owner-assisted. The audit stands at 1/3 premium editions verified and 0/3 unattended. December 25 and 26 are not due. The separate transition remains on hold.
+
+Applied the [video policy](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/6eb2fd1184502678413a50dcf31d15ddee164dc2/recovery/video-policy.md), editorial progress and three-day audit procedures. The December 21 preflight script ran for December 24 against the December 23 final Watchlist and retained player review, exit 0. Offline review reproduced eight rotating topics and the request for more independent non-news reserves. No new discovery or playback credit was claimed. **Video process PARTIAL, playback PASS** on the retained signed-out evidence. Both MP4 destinations and the 7:26 and 5:24 labels matched home, latest, dated and corresponding video pages again. **Watchlist discovery and novelty PARTIAL, public summary PASS.** One new ultrasound topic, zero material updates and 64 carried. Independent corroboration remains open.
+
+**Live archive search PASS.** In desktop cloud Chrome at 1363 × 936 the [archive](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs-archive/) returned six articles, two videos and two podcasts for December 24. Each type filter matched. Searching “batch of decisions” returned the [correct article](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/stories/2026-12-24/dec24-batch-decisions/) and its permanent heading matched. An unmatched suffix returned zero. The December 16–24 range returned nine editions. Both endpoint results opened with the correct publication date and six permanent story links. One quick pointer switch did not register. Enter and subsequent separate pointer switches worked. Reset restored 1,170 items matching the live index. [December 16 retest](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/8746113ee8afaa2e0d8f75011bc558ab1378a610/daily/2026-12-15/combined.json) retains the four known Go revision mismatches. Reader help and microphone instructions opened with Enter, and Escape restored focus. Permission denial and real microphone behavior remain untested.
+
+**Continuity.** All 15 selected HTTP checks matched expected hashes and revision. The supplemental image check matched all six approved PNGs and 12 page references. The prior 24 placement inspections remain valid. Under the exclusive vault lease, the owner-only archive matched both markers, the rehashed snapshot, 31 selector entries and 47 pack sizes. No missed final or duplicate upload. All 42 grant hashes reconciled to 1,550 public routes and 1,231 distinct objects totaling 533,598,511 bytes. Provider headroom remains unknown. No paid expansion.
+
+**Latest feature totals** · 16 pass, 23 partial, 1 fail and 5 unverified out of 45. The rank 4 link and video counter corrections remain open.
 
 ### Ranked improvements
 
@@ -1381,4 +1393,4 @@ The [Sources retest](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/482e
 10. Archive owner — measure free storage against 90 days of growth and retain verified packs without enabling overflow.
 
 
-[Detailed evidence and route digests](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/96361a11069eb1017b45f6058e5ee505085f8a10/daily/2026-12-23/combined.json)
+[Detailed evidence and route digests](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/9361b1a5f82537ad07c67ffca684dcb6767ac3e5/daily/2026-12-23/combined.json)
