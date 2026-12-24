@@ -5,12 +5,12 @@
 | Dimension | Observed evidence |
 |---|---|
 | Execution | START_OBSERVED |
-| Result | PARTIAL |
+| Result | SUCCESS |
 | Publication | VERIFIED |
 | Scheduled runtime | UNPROVEN |
 | GitHub capability | UNPROVEN |
 | Started | UNKNOWN |
-| Finished | UNKNOWN |
+| Finished | 2026-12-23T05:32:17.000Z |
 | Duration (min) | UNKNOWN |
 | Autonomy independent of publication | UNPROVEN |
 | Owner intervention required | UNKNOWN |
@@ -25,7 +25,7 @@
 
 ## Evidence and limitations
 
-- 24 semantic desktop/mobile context reviews not independently evidenced in this report input
+- No defect recorded in available edition-scoped evidence; this does not establish zero defects
 
 ## Operational result
 

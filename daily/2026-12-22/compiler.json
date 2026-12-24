@@ -1488,9 +1488,34 @@
     "image_scheduler_origin_attested": false,
     "image_efficiency": {
       "measurement_window": true,
-      "first_pass_accepted": null,
-      "total_attempts": null,
-      "per_image": null,
+      "first_pass_accepted": 4,
+      "total_attempts": 9,
+      "per_image": [
+        {
+          "story_id": "dec23-science-replay",
+          "attempts": 1
+        },
+        {
+          "story_id": "dec23-two-workspaces",
+          "attempts": 3
+        },
+        {
+          "story_id": "dec23-forecast-words",
+          "attempts": 2
+        },
+        {
+          "story_id": "dec23-return-mileage",
+          "attempts": 1
+        },
+        {
+          "story_id": "dec23-refund-promises",
+          "attempts": 1
+        },
+        {
+          "story_id": "dec23-capacity-skill",
+          "attempts": 1
+        }
+      ],
       "target_first_pass": 4,
       "target_total_attempts": 8,
       "target_max_attempts_per_image": 2,
@@ -1498,9 +1523,9 @@
       "quality_floor_unchanged": true
     },
     "image_review": {
-      "semantic_review_completed_at": null,
-      "review_record_commit_at": null,
-      "review_merge_at": null
+      "semantic_review_completed_at": "2026-12-23T05:29:17.421Z",
+      "review_record_commit_at": "2026-12-23T05:32:17.000Z",
+      "review_merge_at": "2026-12-23T05:32:17.000Z"
     },
     "usage_percent": null,
     "usage_caveat": "No inferred usage or cost; use independently provided usage evidence only."
@@ -1584,7 +1609,7 @@
     "report_status": "partial",
     "handoff_status": "RECEIVED_SNAPSHOT_BOUND",
     "search_status": "RECEIPTS_OBSERVED",
-    "source_commit": "89a71820fd7090cecc2bd94154a9ea7b40397c29",
+    "source_commit": "e2f15b4b55fa9f63f18a66bbbea28da041657657",
     "report_sha256": "03c6e2c6f195d9334de4e41f07c0dd71cd0ab8c2684e28dc0b5b669bcdfdc40f"
   },
   "edition_improvement_evidence": {
@@ -1851,75 +1876,13 @@
       "schema_version": "daily-brief-recovery-v1",
       "edition_date": "2026-12-23",
       "cycle_date": "2026-12-22",
-      "observed_at": "2026-12-23T04:39:10.452Z",
-      "status": "OPEN",
-      "stage": "EDITORIAL_COMPLETION",
       "source_branch": "shadow/2026-12-23",
-      "source_head": "17e055d7df1811e4a69df92143cb5d9c1c11a86d",
-      "live_reader": {
-        "edition_date": "2026-12-22",
-        "sequence": 16,
-        "revision": "d9be048653a2bbbc1ff9c85d231ee7b6d8f2cd17",
-        "index_sha256": "6509881ae648bd661da8f7ccf6bdb5ac8ea76eda31d1ae365d2c39d70079f5c0",
-        "media_digest": "437897d5b15b2df639cb0db89dacfcd8cb5dd45d2e457d172ba36d67a4613c8e",
-        "status": "FINAL_BYTES_VERIFIED",
-        "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-22/"
-      },
-      "blocker": {
-        "code": "EDITORIAL_NOT_SEALED",
-        "first_actionable_error": "No sealed reader package yet. Both videos and reserve passed. Do not reopen discovery for an already cleared receipt."
-      },
-      "diagnostics": {
-        "retired_routes": [
-          "antigravity.google/native-html-video",
-          "youtube.com/watch-pi-roam"
-        ],
-        "qualified_finals": 2,
-        "qualified_reserves": 1,
-        "protected_receipt": "PASS",
-        "signed_duration_mutations": 0,
-        "full_file_decodes": 4,
-        "decoded_publisher_families": 2,
-        "reviewed_browser_passes_this_resume": 0,
-        "protected_probes_this_resume": 0,
-        "discovery": {
-          "attempts": 91,
-          "listing_leads": 45,
-          "outcomes": {
-            "CANDIDATES_FOUND": 13,
-            "REVIEWED_UNQUALIFIED": 41,
-            "NO_NEW_ITEMS": 19,
-            "INACCESSIBLE": 18
-          },
-          "signed_out_playback_credit": 0
-        },
-        "guard_fallback": {
-          "action": "bounded publisher-native archive/freshness validation",
-          "candidate": "NVIDIA Zero to Alpamayo",
-          "outcome": "CANDIDATE_REJECTED_ARCHIVE_REPEAT",
-          "original_publication": "2026-11-19 or earlier on the same official publisher page",
-          "browser": "unavailable",
-          "signed_out_playback_credit": 0
-        },
-        "archive": "CLEAR",
-        "checked_at": "2026-12-23T03:18:15.657Z",
-        "deadline_utc": "2026-12-23T07:18:15.657Z",
-        "receipt_commit": "d47dff45305d7b0e7f967de630cc241478371fb1",
-        "reserve_type": "news, check rotation before any substitution",
-        "qualified_non_news_reserves": 0,
-        "request_sha256": "823e4d2bd19b71e9086261067d223043ad4df572b87e1d75761e11c0320d4dea"
-      },
-      "intervention": "Monitor resumed after primary handoff. Retained ranking, all 30 searches and Watchlist evidence. Added ten dated article lead checks with METR source distinction. No duplicate dispatch or new owner intervention observed. Recovery Guard claimed the expired idle lease, performed one bounded publisher-native archive validation, saved the AAR and continuation, and did not dispatch, retry an old job, or activate.",
-      "pending_actions": [
-        "Start with draft-bundle.json and the 12 checked companion scripts. Reconcile Watchlist against Dec 22 and attach the approved changes. Complete publisher URL, 30-day event, original rights and source-sweep checks, media host and timing checks, trend dispositions and preseal validation on the actual draft. Preserve the verified request, check lock before 07:18:15.657Z or refresh evidence. Bind the final index and seal only after checks. Dispatch the existing image worker only after staging.",
-        "Verify staging and image approval before activation, then recheck live media, storage, archive and reports."
-      ],
-      "next_action": "Start with draft-bundle.json and the 12 checked companion scripts. Reconcile Watchlist against Dec 22 and attach the approved changes. Complete publisher URL, 30-day event, original rights and source-sweep checks, media host and timing checks, trend dispositions and preseal validation on the actual draft. Preserve the verified request, check lock before 07:18:15.657Z or refresh evidence. Bind the final index and seal only after checks. Dispatch the existing image worker only after staging.",
+      "source_head": "24a2a28b4cd3ecce2ed874ba80af3172849e6c92",
       "aar_requirements": {
         "compiler": "shadow-runs/2026-12-23/aar.md",
         "verification_pending": true
       },
-      "owner_prompt_required": true,
+      "owner_prompt_required": false,
       "guard_fallback": {
         "at": "2026-12-23T03:03:48Z",
         "action": "bounded publisher-native archive/freshness validation",
@@ -1946,19 +1909,6 @@
           },
           "all_match": true
         }
-      },
-      "image_automation": {
-        "observed_at": "2026-12-23T03:11:25.689Z",
-        "is_enabled": true,
-        "schedule_status": "active",
-        "last_run": {
-          "status": "completed",
-          "completed_at": "2026-12-22T14:45:35.459128Z"
-        },
-        "edition_job": "absent; no sealed bundle or six-image handoff",
-        "repair_performed": false,
-        "latest_worker_state": "WAITING_FOR_READER",
-        "worker_observed_at": "2026-12-23T03:19:32Z"
       },
       "previous_video_blocker": {
         "code": "PRESEAL_VIDEO_POOL",
@@ -2036,6 +1986,1484 @@
           "action": "CONTINUE_EDITORIAL"
         },
         "image_status": "WAITING_FOR_READER"
+      },
+      "observed_at": "2026-12-23T05:31:17.250Z",
+      "status": "RELEASED_VERIFIED",
+      "stage": "PUBLISHED_COMPLETE",
+      "live_reader": {
+        "edition_date": "2026-12-23",
+        "sequence": 18,
+        "revision": "294d3756eb79879f730e26af38a755a734fe07c1",
+        "index_sha256": "e08d3d76f2e786ace0591208c8a811053d12a84ac8a00570dc9596a03b481c47",
+        "media_digest": "5bb75c3e65459398bd17bac80310d7cfc92eaed83bfdbfaf378060dc074b1d8d",
+        "status": "FINAL_BYTES_VERIFIED",
+        "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-23/"
+      },
+      "blocker": null,
+      "next_action": "Monitor archive index availability. Exclude the ten December 23 menu tests from audience interpretation. Reuse unchanged evidence. Check the next handoff, remaining player controls and provider capacity.",
+      "image_automation": {
+        "observed_at": "2026-12-23T05:31:17.250Z",
+        "edition_job": "RELEASED_VERIFIED",
+        "status": "RELEASED_VERIFIED",
+        "latest_worker_state": "PUBLISHED_COMPLETE",
+        "workflow_id": 51254562085,
+        "release": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/image-jobs/2026-12-23/release.json"
+      },
+      "final_aar": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/dcbca6237be574e357fed3ef07549089152fd219/external-image-packages/2026-12-23/reviews/after-action.md",
+      "previous_observation": {
+        "image_automation": {
+          "observed_at": "2026-12-23T03:11:25.689Z",
+          "is_enabled": true,
+          "schedule_status": "active",
+          "last_run": {
+            "status": "completed",
+            "completed_at": "2026-12-22T14:45:35.459128Z"
+          },
+          "edition_job": "absent; no sealed bundle or six-image handoff",
+          "repair_performed": false,
+          "latest_worker_state": "WAITING_FOR_READER",
+          "worker_observed_at": "2026-12-23T03:19:32Z"
+        },
+        "pending_actions": [
+          "Start with draft-bundle.json and the 12 checked companion scripts. Reconcile Watchlist against Dec 22 and attach the approved changes. Complete publisher URL, 30-day event, original rights and source-sweep checks, media host and timing checks, trend dispositions and preseal validation on the actual draft. Preserve the verified request, check lock before 07:18:15.657Z or refresh evidence. Bind the final index and seal only after checks. Dispatch the existing image worker only after staging.",
+          "Verify staging and image approval before activation, then recheck live media, storage, archive and reports."
+        ],
+        "intervention": "Monitor resumed after primary handoff. Retained ranking, all 30 searches and Watchlist evidence. Added ten dated article lead checks with METR source distinction. No duplicate dispatch or new owner intervention observed. Recovery Guard claimed the expired idle lease, performed one bounded publisher-native archive validation, saved the AAR and continuation, and did not dispatch, retry an old job, or activate.",
+        "diagnostics": {
+          "retired_routes": [
+            "antigravity.google/native-html-video",
+            "youtube.com/watch-pi-roam"
+          ],
+          "qualified_finals": 2,
+          "qualified_reserves": 1,
+          "protected_receipt": "PASS",
+          "signed_duration_mutations": 0,
+          "full_file_decodes": 4,
+          "decoded_publisher_families": 2,
+          "reviewed_browser_passes_this_resume": 0,
+          "protected_probes_this_resume": 0,
+          "discovery": {
+            "attempts": 91,
+            "listing_leads": 45,
+            "outcomes": {
+              "CANDIDATES_FOUND": 13,
+              "REVIEWED_UNQUALIFIED": 41,
+              "NO_NEW_ITEMS": 19,
+              "INACCESSIBLE": 18
+            },
+            "signed_out_playback_credit": 0
+          },
+          "guard_fallback": {
+            "action": "bounded publisher-native archive/freshness validation",
+            "candidate": "NVIDIA Zero to Alpamayo",
+            "outcome": "CANDIDATE_REJECTED_ARCHIVE_REPEAT",
+            "original_publication": "2026-11-19 or earlier on the same official publisher page",
+            "browser": "unavailable",
+            "signed_out_playback_credit": 0
+          },
+          "archive": "CLEAR",
+          "checked_at": "2026-12-23T03:18:15.657Z",
+          "deadline_utc": "2026-12-23T07:18:15.657Z",
+          "receipt_commit": "d47dff45305d7b0e7f967de630cc241478371fb1",
+          "reserve_type": "news, check rotation before any substitution",
+          "qualified_non_news_reserves": 0,
+          "request_sha256": "823e4d2bd19b71e9086261067d223043ad4df572b87e1d75761e11c0320d4dea"
+        },
+        "status": "OPEN",
+        "stage": "EDITORIAL_COMPLETION",
+        "observed_at": "2026-12-23T04:39:10.452Z",
+        "live_reader": {
+          "edition_date": "2026-12-22",
+          "sequence": 16,
+          "revision": "d9be048653a2bbbc1ff9c85d231ee7b6d8f2cd17",
+          "index_sha256": "6509881ae648bd661da8f7ccf6bdb5ac8ea76eda31d1ae365d2c39d70079f5c0",
+          "media_digest": "437897d5b15b2df639cb0db89dacfcd8cb5dd45d2e457d172ba36d67a4613c8e",
+          "status": "FINAL_BYTES_VERIFIED",
+          "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-22/"
+        },
+        "blocker": {
+          "code": "EDITORIAL_NOT_SEALED",
+          "first_actionable_error": "No sealed reader package yet. Both videos and reserve passed. Do not reopen discovery for an already cleared receipt."
+        },
+        "next_action": "Start with draft-bundle.json and the 12 checked companion scripts. Reconcile Watchlist against Dec 22 and attach the approved changes. Complete publisher URL, 30-day event, original rights and source-sweep checks, media host and timing checks, trend dispositions and preseal validation on the actual draft. Preserve the verified request, check lock before 07:18:15.657Z or refresh evidence. Bind the final index and seal only after checks. Dispatch the existing image worker only after staging."
+      },
+      "pending_actions": [],
+      "intervention": "Owner-directed recovery completed through protected publication and public verification.",
+      "monitor_final": {
+        "observed_at": "2026-12-23T05:36:27.235Z",
+        "edition": "2026-12-23",
+        "cycle": "2026-12-22",
+        "environment": "Work Mode Codex. Direct public HTTP, file digests, FFprobe, reviewed rendered captures, protected workflow logs and saved worker interaction evidence. Connected interactive browser unavailable in this check.",
+        "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-23/",
+        "release": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/image-jobs/2026-12-23/release.json",
+        "selector": "a91210bf5fb4e814e5bacd53673619d1b11d9c2b",
+        "sequence": 18,
+        "history": "294d3756eb79879f730e26af38a755a734fe07c1",
+        "history_record": "71c0a9771feff34aabe8a4020e386f6a49a6efeb",
+        "main": "78408c12f9b42e059fd0471617a51e31e893e1e9",
+        "activation_main": "48fe4a3b267687cb7d4787316a02346c88b361ee",
+        "release_run": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51254562085",
+        "release_state": "RELEASED_VERIFIED",
+        "worker": "PUBLISHED_COMPLETE, RELEASED on protected main. Older package branch PACKAGE_READY superseded.",
+        "worker_aar": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/78408c12f9b42e059fd0471617a51e31e893e1e9/external-image-packages/2026-12-23/reviews/after-action.md",
+        "readback": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/78408c12f9b42e059fd0471617a51e31e893e1e9/external-image-packages/2026-12-23/reviews/live/independent-live-readback.json",
+        "routes": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/78408c12f9b42e059fd0471617a51e31e893e1e9/external-image-packages/2026-12-23/reviews/live/route-pixel-review.json",
+        "placements": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/78408c12f9b42e059fd0471617a51e31e893e1e9/external-image-packages/2026-12-23/reviews/live/semantic-pixel-review.json",
+        "incident": {
+          "edition": "2026-12-23",
+          "workflow": "daily-operations-report",
+          "run": 51257118835,
+          "attempt": 1,
+          "commit": "78408c12f9b42e059fd0471617a51e31e893e1e9",
+          "job": 158330132985,
+          "step": "Reconcile previous 14 cycles without publication triggers",
+          "evidence": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51257118835/job/158330132985",
+          "at": "2026-12-23T05:33:21.892Z",
+          "cause": "Report generation finished. Git rejected the operations-reports push as non-fast-forward (fetch first). The monitor committed the December 21 verification log and lease changes while this job held an older checkout.",
+          "action": "Reconcile the December 23 AAR and recovery record against current blobs. Preserve the December 16 and 21 restorations. Leave the historical job failed. No dispatch, force push, media replacement or release retry.",
+          "remaining": "Other generated cycle deltas from the rejected push are unverified. A durable fix needs merge-safe reporting and preservation of the supplemental evidence on regeneration."
+        },
+        "intervention": "Owner-directed recovery with Guard assistance. Monitor resumed draft work and verified the final edition, archive and reporting. Primary lasted about 23m40s, reached 22 of 30 searches and handed off incomplete. Fourteen targeted reruns supported final 30/30. Image worker waited for reader, staged 05:01:25 UTC, claimed 05:02:42. No duplicate dispatch by monitor. Usage and added editorial minutes unknown.",
+        "policy": {
+          "path": "recovery/video-policy.md",
+          "blob": "bcb5191f2916a9607c271ec3ea9dd706cc39dfc7",
+          "preflight": "recovery/dec21-preflight.mjs",
+          "script_blob": "feaf0c930d3147c2969e2334c2c9701ab2653d57",
+          "result": "Startup and extended review executed. Repeated during report recovery. 7 prior requests and 14 published programs. CONTINUE_EDITORIAL. 11 regression assertions passed. Initial reserve returned 403 in 51235498311. Changed reserve checked in 51236161343, 3/3 qualified. No new selection lock."
+        },
+        "videos": "Nerra 433.800s (7:14) and TheCircle.ai 312.902s (5:13). Protected playback advanced 7.440 to 10.047 and 7.387 to 9.993 respectively. Both links, labels, publishers and titles matched on home, latest, dated and permanent pages. Podcast runtimes 54:26 and 12:28.",
+        "watchlist": "64 active, 18 previously archived. 0 new, 1 updated, 63 carried, 0 dropped. Only AI-ready public science artifacts gained new links, two Nature papers on cryoPANDA and Cellpose4. Eight evidence array changes added no new URLs. No novelty credit. Drought 20 days since Dec 3. Search breadth remains partial.",
+        "top10": "Partial research. Ten ranks, 30 searches. Mistral rank 1 was the single direct match. Ten reader jumps resolve.",
+        "audio": "119 of 119 files matched SHA-256, duration probe, immutable direct caching and byte-identical 206 ranges. All 12 companion durations within one second. Six no-approved-text states, no restricted narration fetched.",
+        "closing": "Forecast wording and return mileage combine into a travel decision. Separate uncertainty resolved by replay from policy approval.",
+        "visual": "24/24 approved diagrams paired with the matching dated and permanent story at 1440 and 320. 14/14 page captures inspected at 1440 and 390. Contact sheet and six R2 PNGs matched. No missing cue or stale pair.",
+        "storage": {
+          "edition": "2026-12-23",
+          "history": "294d3756eb79879f730e26af38a755a734fe07c1",
+          "stage": "final",
+          "github_kib": 1722106,
+          "github_delta_kib": -8849,
+          "unexpected_git_files": [],
+          "unexpected_git_bytes": 0,
+          "published_object_bytes": 476380871,
+          "distinct_objects": 1104,
+          "published_routes": 1385,
+          "daily_growth_bytes": 54601547,
+          "deduplicated_bytes": 23763728,
+          "authorized_unreferenced_bytes": 78052536,
+          "additional_bytes": {
+            "90": 4914139230,
+            "365": 19929564655,
+            "1095": 59788693965
+          },
+          "provider_capacity": null,
+          "actual_bucket_bytes": null,
+          "drive_verification": "Owner-only. 43 previous packs reused, 2 new packs and snapshot downloaded and SHA-256 verified. Verified marker read back. Offline verification of 4986 paths, no missing final revision through sequence 18. Provider headroom unknown.",
+          "checked": "2026-12-23T05:29:42.856851+00:00",
+          "folder_bytes": 1381490524,
+          "pack_bytes": 1304468553,
+          "added_pack_bytes": 54525867,
+          "snapshot_bytes": 599560,
+          "grants": 38,
+          "authorized_bytes": 554433407
+        },
+        "trial": "0/3 qualifying adjacent editions through December 22. December 23 assisted and ineligible. The unattended verification streak is also zero. All eight existing tasks now show active. The image worker and Immediate Failure Recovery are enabled again. Their next executions remain untested. This monitor changed no task settings. The earlier pause and manual restoration remain recorded. No cutover.",
+        "regeneration": "Restored and verified December 16 and 21 follow-ups after two automated rebuilds. Dec 21 log commit 16110c29c3ad8e7c85e570ace9b36031e9d0309e.",
+        "stories": [
+          {
+            "story": "dec23-science-replay",
+            "headline": "Test the simulation behind a striking animation",
+            "publisher": "https://mistral.ai/news/mistral-discovery/",
+            "action": "Give the browser version and the original implementation identical starting conditions. Compare the distribution of particle positions over repeated runs. Set an acceptable deviation before measuring how many frames each version can draw per second.",
+            "book": "Reliable Generative AI",
+            "exercise": "Sketch a legend that distinguishes a simulated path from a measured one, even in grayscale. Produce a two-symbol key and a caption naming the source of each path.",
+            "leanpub": [
+              "https://leanpub.com/reliablegenerativeai"
+            ],
+            "image": "c902021173e05650e09a1a463c1ca4d6e68ce8d694b4d7080aa6d91ea0213ca5",
+            "question_answer": "Look closely Why is the magnifier separate from the particle display? Show explanation The screen shows that the simulation runs. Compare its particle distribution with the reference under matching conditions before trusting its accuracy.",
+            "alt": "A paper feeds red and blue particles into a screen beside a detail circle and a separate magnifier.",
+            "url": "stories/2026-12-23/dec23-science-replay/index.html",
+            "podcasts": {
+              "key": "c3fffa7c3213319ee44c86dd5b4d14400590baded16f7b0c1515ad7243523e76.mp3",
+              "seconds": 222.023,
+              "measured": 222.066939
+            },
+            "in_practice": {
+              "key": "9992939c0dd24196ad9162a884cf45fa8594da4b022bc6c36c14748e851943b0.mp3",
+              "seconds": 140.773,
+              "measured": 140.832
+            }
+          },
+          {
+            "story": "dec23-two-workspaces",
+            "headline": "Check which edits survive a second coding request",
+            "publisher": "https://www.langchain.com/blog/how-to-build-a-company-coding-agent",
+            "action": "Give two test conversations different edits to one sample file. Follow up in the first conversation before its workspace expires. Count lost edits and changes that appear in the wrong copy. Inspect the run history for an unexpected second checkout.",
+            "book": "Reliable Generative AI Context Engineering",
+            "exercise": "Write a recovery note for a teammate returning to an expired workspace. Produce a handoff card naming the last saved change, its location and a verification step.",
+            "leanpub": [
+              "https://leanpub.com/reliable-context-engineering"
+            ],
+            "image": "ba8250b6d452df6937e58cfe56e439c077a3895fbe97b3aabd18cf8a032faa8c",
+            "question_answer": "Look closely Why does the orange corner appear in both trays? Show explanation Reusing the working copy lets a later edit keep an earlier change. Check that the workspace still exists before relying on that behavior.",
+            "alt": "Two green trays show the same orange patch, with a green dot added in the second tray.",
+            "url": "stories/2026-12-23/dec23-two-workspaces/index.html",
+            "podcasts": {
+              "key": "29821b8573896caf06b0328ea6ff5df239a767f8d04df17ccdc0b591df423ab9.mp3",
+              "seconds": 221.305,
+              "measured": 221.33551
+            },
+            "in_practice": {
+              "key": "53f1ad053f1c82dc55107827bd12835bf681cdb1eb0725e6234d931101925e33.mp3",
+              "seconds": 143.701,
+              "measured": 143.76
+            }
+          },
+          {
+            "story": "dec23-forecast-words",
+            "headline": "Check the speaker’s words before changing a forecast",
+            "publisher": "https://openai.com/index/chatgpt-financial-services-updates/",
+            "action": "Ask the assistant to flag the words that support each delivery date in a draft. Have an analyst replay the passage and keep a separate column for confirmed commitments. Count dates the reviewer downgrades before circulating the update.",
+            "book": "Generative AI Professional Prompt Engineering Guide",
+            "exercise": "Rewrite “We hope to ship Friday” for an executive summary and a customer notice. Produce two short messages that preserve uncertainty and set a time for the next update.",
+            "leanpub": [
+              "https://leanpub.com/genaipromptingguide"
+            ],
+            "image": "946ed21554f4683a18516764b350ed7fae9ea52ab3d303c9a7a03f66b8633caf",
+            "question_answer": "Look closely Why is the shipping calendar blank? Show explanation A forecast can depend on whether the speaker confirmed the date or offered an estimate. Replay the original words before entering a date.",
+            "alt": "A ribbon links text to an audio cassette. Tape curves like a question above an empty calendar.",
+            "url": "stories/2026-12-23/dec23-forecast-words/index.html",
+            "podcasts": {
+              "key": "fc96b6cf88138a1ec66aaa48603876681337024aa90b5ccc3159eea588869a46.mp3",
+              "seconds": 216.944,
+              "measured": 216.973061
+            },
+            "in_practice": {
+              "key": "e209b553d2f71ec3767886b235d6ea21fff8edc958cb671ebdb5a3c523e91e38.mp3",
+              "seconds": 143.333,
+              "measured": 143.4
+            }
+          },
+          {
+            "story": "dec23-return-mileage",
+            "headline": "Show both travel totals before approving a budget",
+            "publisher": "https://blog.box.com/anthropic-launches-opus-56-and-sonnet-56",
+            "action": "Ask for separate one-way and round-trip totals with the policy passage behind each. Mark any missing rule. Have the budget owner settle the question in writing and compare the approved figure with the original draft.",
+            "book": "Reliable Generative AI Context Engineering",
+            "exercise": "Write a travel rule for a trip that starts at home and ends at the office. Produce a policy sentence and one example that tests an unusual return route.",
+            "leanpub": [
+              "https://leanpub.com/reliable-context-engineering"
+            ],
+            "image": "209754d13daf36c10f6e96774167bb93970652d3e12d9e35931bb775cbf791df",
+            "question_answer": "Look closely Why is the lower road dashed? Show explanation The travel rate alone leaves the return payment unclear. Calculate both totals and ask the policy owner which legs qualify.",
+            "alt": "A solid road and a dashed return connect a house and office above coins and a folded policy.",
+            "url": "stories/2026-12-23/dec23-return-mileage/index.html",
+            "podcasts": {
+              "key": "fa87adadbdd2b8e7ab6118d911295b97ecf79989588f70ba7790b74cc42eb1e2.mp3",
+              "seconds": 208.299,
+              "measured": 208.326531
+            },
+            "in_practice": {
+              "key": "8e384010e0f82309c0ab5d0fce8037ee11de4796cdf41c0c3573f5b7deadd390.mp3",
+              "seconds": 145.109,
+              "measured": 145.176
+            }
+          },
+          {
+            "story": "dec23-refund-promises",
+            "headline": "Can a cinema assistant promise a refund?",
+            "publisher": "https://www.workato.com/the-connector/agentic-ai-governance-wow-sydney-panel/",
+            "action": "Teaching example. Read ten fictional replies to guests who missed a screening. Underline every promise of a refund. Compare each one with a staff approval record and hold replies with no match. Ask a supervisor to fix the wording before sending.",
+            "book": "Reliable Generative AI",
+            "exercise": "Draft a receipt that lets a guest track a disputed ticket without revealing personal details. Produce a reference slip with a case number, review deadline and contact channel.",
+            "leanpub": [
+              "https://leanpub.com/reliablegenerativeai"
+            ],
+            "image": "99eaaf5a5248c97088088741e722bf63a4fbf445b68c3faae97199286249944a",
+            "question_answer": "Look closely Why is the purse closed even though the ticket entered the sorter? Show explanation Automation can categorize the request. Staff still decide whether a refund is appropriate, so a draft reply should avoid promising payment.",
+            "alt": "A cinema ticket feeds a burgundy sorter beside a staff tray and closed refund purse.",
+            "url": "stories/2026-12-23/dec23-refund-promises/index.html",
+            "podcasts": {
+              "key": "2da02d675fe2582d598ea5ac2419c46b45705456110d40f5fcf51b520e812d9d.mp3",
+              "seconds": 208.374,
+              "measured": 208.404898
+            },
+            "in_practice": {
+              "key": "f0298a8626007bc365809beb6b79e8aef901b9263855dff6e07d50431f578cb8.mp3",
+              "seconds": 137.024,
+              "measured": 137.088
+            }
+          },
+          {
+            "story": "dec23-capacity-skill",
+            "headline": "Build a skill that flags districts over their limit",
+            "publisher": "https://www.databricks.com/blog/ai-insurance-underwriting-built-your-own-data",
+            "action": "Teaching example. Save a capacity check as an Agent Skill. Subtract each district limit from its total in matching units. List positive differences with source rows. Verify the largest by hand. Escalate missing limits to a manager before changing policy.",
+            "book": "Generative AI Prompt Engineering Learning Ecosystem",
+            "exercise": "Draw a report key for a district exactly at its limit, one above and one without data. Produce three distinct labels with an action for each, readable without color.",
+            "leanpub": [
+              "https://leanpub.com/GenAILearn"
+            ],
+            "image": "38280cdd1f80cf837fc2b95ac3cf8cdabc2ab4e056c9aba1af19095f6078a44b",
+            "question_answer": "Look closely Which part of the district crosses the limit? Show explanation The cap above the plum plane represents exposure beyond the approved limit. Verify the total and matching limit in the source row before taking action.",
+            "alt": "One district rises above a purple limit plane on a sample map. A lens repeats the district outline.",
+            "url": "stories/2026-12-23/dec23-capacity-skill/index.html",
+            "podcasts": {
+              "key": "af7150d88572308f0b6a78df50f09ffad427945412e996bfbea785d64e43ab94.mp3",
+              "seconds": 212.026,
+              "measured": 212.062041
+            },
+            "in_practice": {
+              "key": "65488e80c6997b1d96f0f0839cf48ee89fb2249a0522d6c2df298161e7705a6f.mp3",
+              "seconds": 132.16,
+              "measured": 132.216
+            }
+          }
+        ],
+        "checked_routes": [
+          {
+            "p": "README.md",
+            "http": "200",
+            "ok": true,
+            "sha256": "6b29f2d8d330f4b5271b7092a313db56c8d2a1b28f24a3e5819b87b3b888370f"
+          },
+          {
+            "p": "about/index.html",
+            "http": "200",
+            "ok": true,
+            "sha256": "f4531811203d09ae689b46a212b5abd8cf990fe794be257ae0dd41077895b296"
+          },
+          {
+            "p": "assets/css/header.css",
+            "http": "200",
+            "ok": true,
+            "sha256": "3d96d509959db741fde3789c2116b70cac3b22359a8ee39f648cb6aa740b7e83"
+          },
+          {
+            "p": "briefs-archive/index.html",
+            "http": "200",
+            "ok": true,
+            "sha256": "6707767d1016b0230c96f7666c6a3584ac5f81be564eabf0b1a9ab2e4f2aaf50"
+          },
+          {
+            "p": "briefs/2026-12-23/audio/edition-2560531b3ea2e7be.js",
+            "http": "200",
+            "ok": true,
+            "sha256": "2560531b3ea2e7befeb7f7ab0f6692f43985c055ce3505ae8ec7b6293bcf2b63"
+          },
+          {
+            "p": "briefs/2026-12-23/audio/readiness.json",
+            "http": "200",
+            "ok": true,
+            "sha256": "1417192ad38d164860cbc51569c8f3476ebeb7fb9ae7b0d6d1db605b68c14447"
+          },
+          {
+            "p": "briefs/2026-12-23/index.html",
+            "http": "200",
+            "ok": true,
+            "sha256": "201ef3c276c3ce12bc3509464a50852b1ab9702b079f719e4e3f4088aa9e08da"
+          },
+          {
+            "p": "briefs/2026-12-23/trending-topics/index.html",
+            "http": "200",
+            "ok": true,
+            "sha256": "74223f2b4c67541db3ff868f1e4e5c4bfed4d8208283a36d74b4a0fcbca62e1f"
+          },
+          {
+            "p": "build-your-own-brief-compiler/index.html",
+            "http": "200",
+            "ok": true,
+            "sha256": "d5f4f9c37afd970478308399cca5ba3a6a11e25ca3f056698b20c67b33b44c93"
+          },
+          {
+            "p": "calendar/index.html",
+            "http": "200",
+            "ok": true,
+            "sha256": "8e5d51d8300da2b33e7c4d71fce90d01ee8cd48c110dceeb5830ac931684fd98"
+          },
+          {
+            "p": "daily-feed.xml",
+            "http": "200",
+            "ok": true,
+            "sha256": "0be4d432996b99ee6bbc98ef37217e1484bc96b90919df34c39f7998b7413e73"
+          },
+          {
+            "p": "data/archive-index.json",
+            "http": "200",
+            "ok": true,
+            "sha256": "d30c2f6d92b9a49764f4bff39eefdce513d8ec671c96e6cdadbb09061e520f72"
+          },
+          {
+            "p": "data/compiler-feedback-registry.json",
+            "http": "200",
+            "ok": true,
+            "sha256": "7ab90f2072ca76f98530f9b34fd66276d5eec779cc4ed806f7f3d1246cadde71"
+          },
+          {
+            "p": "data/media.json",
+            "http": "200",
+            "ok": true,
+            "sha256": "5bb75c3e65459398bd17bac80310d7cfc92eaed83bfdbfaf378060dc074b1d8d"
+          },
+          {
+            "p": "data/watchlist.json",
+            "http": "200",
+            "ok": true,
+            "sha256": "baaec1802b30e55465e256bec9db66f50868a26611660b2c91cc9fb96b580571"
+          },
+          {
+            "p": "feed.json",
+            "http": "200",
+            "ok": true,
+            "sha256": "5ab0d8b1c3c6260b3d2b7c896ea6a8ca18e07eca9f1338855e2717d2792e67cf"
+          },
+          {
+            "p": "feed.xml",
+            "http": "200",
+            "ok": true,
+            "sha256": "2b33ca3cab78badfa33fd51e2f1aba53a75c01850a2196e0a8d9a43c60ef67b4"
+          },
+          {
+            "p": "feedback/index.html",
+            "http": "200",
+            "ok": true,
+            "sha256": "97258368897bb0e26c5a7f0cebde59502a67f2a235516ca7fb418602b38f6cda"
+          },
+          {
+            "p": "image-jobs/2026-12-23/job.json",
+            "http": "200",
+            "ok": true,
+            "sha256": "ed5ea0a6036ac987623b8c46dadf1dd1b4d5343fa1cf99c52066925349a889e9"
+          },
+          {
+            "p": "image-jobs/2026-12-23/release.json",
+            "http": "200",
+            "ok": true,
+            "sha256": "a25faec9529e10afc3a9863ecce99134e95bf7fc3caba95f7a912c4ac3f38c19"
+          },
+          {
+            "p": "image-jobs/index.json",
+            "http": "200",
+            "ok": true,
+            "sha256": "0f318f28727628ba13d7bd68744e4de16a169bf923ab586b7e9661dab9451a9d"
+          },
+          {
+            "p": "index.html",
+            "http": "200",
+            "ok": true,
+            "sha256": "e08d3d76f2e786ace0591208c8a811053d12a84ac8a00570dc9596a03b481c47"
+          },
+          {
+            "p": "latest.html",
+            "http": "200",
+            "ok": true,
+            "sha256": "7d4875ca2679f4246a3f937b6f3662dbe48cb21c14667afc3a44737136d27e99"
+          },
+          {
+            "p": "latest.md",
+            "http": "200",
+            "ok": true,
+            "sha256": "b69ec75905b2e7323d498a600b1a5a17e0769f5afde6e11913c15213a4cfea03"
+          },
+          {
+            "p": "podcasts/2026-12-23/ai-agents-downloaded-200-000-packages-nobody-chose/index.html",
+            "http": "200",
+            "ok": true,
+            "sha256": "4800ba31d9bf079965f23663f40e0ba636a299c5d38600e4f486d16d76c274f2"
+          },
+          {
+            "p": "podcasts/2026-12-23/how-to-get-your-data-ready-for-ai-agents-with-matthew-harris/index.html",
+            "http": "200",
+            "ok": true,
+            "sha256": "99d4b1de0fe7dabee47e3d4faa2b25db120489705b697bf4f564a5acf420edc9"
+          },
+          {
+            "p": "qa/index.html",
+            "http": "200",
+            "ok": true,
+            "sha256": "39871fa2ec3d1daf8124e061e66869fd43ba211e0b051cf420c3e096fd51dca6"
+          },
+          {
+            "p": "reader-assets/a75060b4aeeaec2d/reader.css",
+            "http": "200",
+            "ok": true,
+            "sha256": "0dc947dd4403b4bcbb49550280211210ec4993e072dad63dfd2bfb9a20d5d777"
+          },
+          {
+            "p": "reader-assets/a75060b4aeeaec2d/reader.js",
+            "http": "200",
+            "ok": true,
+            "sha256": "d8ac128d4101fdea2a5dc2e546d58ce054874957e4582ead1942652f43760123"
+          },
+          {
+            "p": "sources/index.html",
+            "http": "200",
+            "ok": true,
+            "sha256": "86476403a917a3f6991eb717385491e79ce731fea236b5776e464187da3726b7"
+          },
+          {
+            "p": "stories/2026-12-23/dec23-capacity-skill/index.html",
+            "http": "200",
+            "ok": true,
+            "sha256": "ced8e3c785eb60b554bd79eb6b3dcbad06345123da94a52846056607a791857a"
+          },
+          {
+            "p": "stories/2026-12-23/dec23-forecast-words/index.html",
+            "http": "200",
+            "ok": true,
+            "sha256": "6b1e54b335c0cbf5395b4a47f3506ad15af633a31fe44998a5b2f107e640d136"
+          },
+          {
+            "p": "stories/2026-12-23/dec23-refund-promises/index.html",
+            "http": "200",
+            "ok": true,
+            "sha256": "dfa6d2c9f17fa60fe66169158056dbe61e631d8d5a54dc78f9d3b26b269b5ceb"
+          },
+          {
+            "p": "stories/2026-12-23/dec23-return-mileage/index.html",
+            "http": "200",
+            "ok": true,
+            "sha256": "7a55e1507ae2e32e2c7644282431fa48c7b534623dc57b64477d564f571c0733"
+          },
+          {
+            "p": "stories/2026-12-23/dec23-science-replay/index.html",
+            "http": "200",
+            "ok": true,
+            "sha256": "61637ddfc5119824cfa7bb6779af14d3e867e4351b757788645b0dbd11f80f09"
+          },
+          {
+            "p": "stories/2026-12-23/dec23-two-workspaces/index.html",
+            "http": "200",
+            "ok": true,
+            "sha256": "1630eea4765cd6b09a6ce3f14d5fc2869c865f5ca3ac1d6331af5b9e39743926"
+          },
+          {
+            "p": "subscribe/index.html",
+            "http": "200",
+            "ok": true,
+            "sha256": "f00181f02eb5363594ac23f76c66461c527a7d7f07c9f8353f5ae5850cbd9421"
+          },
+          {
+            "p": "trend-radar/index.html",
+            "http": "200",
+            "ok": true,
+            "sha256": "8cc254dd63ae8f1941c305f758ede3ffa161efda250ead507da5ba4f48c93ca5"
+          },
+          {
+            "p": "videos/2026-12-23/agent-skills/index.html",
+            "http": "200",
+            "ok": true,
+            "sha256": "1c4125e16c6c8c38b9fd525d2806677d1975b89d1c2c3c469cafa07587dc16ca"
+          },
+          {
+            "p": "videos/2026-12-23/general/index.html",
+            "http": "200",
+            "ok": true,
+            "sha256": "fbff17664d193a42f1c085ff357a8530667f64e5920fcc65b7689a4dc9982edb"
+          },
+          {
+            "p": "watchlist/index.html",
+            "http": "200",
+            "ok": true,
+            "sha256": "21f5642045fb8b104ed04a1078ace552d9b64ffc8cfd7ca3ac0e9867e0a67067"
+          },
+          {
+            "p": "watchlist/research/index.html",
+            "http": "200",
+            "ok": true,
+            "sha256": "52360b11f161eb29fa7ef1e1504fdf52e4d862ef0e8a19abfa8490fbfc202ceb"
+          },
+          {
+            "p": "briefs/2026-12-22/audio/readiness.json",
+            "http": "200",
+            "ok": true,
+            "sha256": "a75aa744b8972268b2e3878b939ebc8abc8eb0c5c4918e7ec134f185e20be541"
+          },
+          {
+            "p": "briefs/2026-12-22/index.html",
+            "http": "200",
+            "ok": true,
+            "sha256": "9b5459b801fa912b4b2bb4db4996ed9a7e42248c954cd36ac551b8e5ce6b2dcf"
+          },
+          {
+            "p": "briefs/2026-12-22/trending-topics/index.html",
+            "http": "200",
+            "ok": true,
+            "sha256": "e21882af5aaf194fe7c089694fe9e23320514a14d821ad3643cf051ab93af27c"
+          },
+          {
+            "p": "podcasts/2026-12-22/ai-morning-brief-dec-20/index.html",
+            "http": "200",
+            "ok": true,
+            "sha256": "1ab584b2d417abd17cd3a830f5bcb6c746d0040d37fa005c9d4a2136689e8ac9"
+          },
+          {
+            "p": "podcasts/2026-12-22/openai-halted-an-experimental-agent-project/index.html",
+            "http": "200",
+            "ok": true,
+            "sha256": "89fd260043da9c66a4cbaf3f87306f1bd807fedf42488c40fe877d1cdeb1d664"
+          },
+          {
+            "p": "stories/2026-12-22/dec22-budget-evidence/index.html",
+            "http": "200",
+            "ok": true,
+            "sha256": "5b929bd7ca32f3ca9a7475a29f1e56f68599f96d969c111088b6186026557f54"
+          },
+          {
+            "p": "stories/2026-12-22/dec22-deadline-replay/index.html",
+            "http": "200",
+            "ok": true,
+            "sha256": "319588198109af94ad29d263f3dbc9508cb460c1c6caf3965a5df75977339b52"
+          },
+          {
+            "p": "stories/2026-12-22/dec22-delegated-scope/index.html",
+            "http": "200",
+            "ok": true,
+            "sha256": "00cb9c7748e05d3d3467178d40380fdaa6297817d0f56e3be224865384c84000"
+          },
+          {
+            "p": "stories/2026-12-22/dec22-override-review/index.html",
+            "http": "200",
+            "ok": true,
+            "sha256": "cf53b2952d1a2252ea890328c72271ace57618934f8f194d56f4a6213bc680fc"
+          },
+          {
+            "p": "stories/2026-12-22/dec22-routing-skill/index.html",
+            "http": "200",
+            "ok": true,
+            "sha256": "42d6294d260d9fc9c3e2f34188226e1d81f87ab1787c38d96b67d093d37925b6"
+          },
+          {
+            "p": "stories/2026-12-22/dec22-selective-sensors/index.html",
+            "http": "200",
+            "ok": true,
+            "sha256": "e3831cafc7269a4079fb3ea3f1db8dba8fe7403afaf68a611a8897802195937c"
+          },
+          {
+            "p": "videos/2026-12-22/agent-skills/index.html",
+            "http": "200",
+            "ok": true,
+            "sha256": "1b648591eaca8c2864d5b88c7a7cabdd3e8b4be09f3d7a412792ec3fc8307d0d"
+          },
+          {
+            "p": "videos/2026-12-22/general/index.html",
+            "http": "200",
+            "ok": true,
+            "sha256": "84eed48cd0b204d709b259c78676ed9a0144eefe7119c7069568044f55981983"
+          },
+          {
+            "p": "image-jobs/2026-12-22/release.json",
+            "http": "200",
+            "ok": true,
+            "sha256": "55e270b05737b421b12e30be44a72ed8c5d031d7cd87c694b06f2969c6fa5b7e"
+          },
+          {
+            "p": "briefs/images/2026-12-22/dab-edition-2026-12-22-m01.png",
+            "http": "200",
+            "ok": true,
+            "sha256": "bfe560cbcadccc89753f53f0952387de8efbb1cb494f0d384460ea0117b42639"
+          },
+          {
+            "p": "briefs/images/2026-12-22/dab-edition-2026-12-22-m02.png",
+            "http": "200",
+            "ok": true,
+            "sha256": "19934287029cd2321085f62b51c2b432060700ee69370506e600e2f1e8d847d8"
+          },
+          {
+            "p": "briefs/images/2026-12-22/dab-edition-2026-12-22-m10.png",
+            "http": "200",
+            "ok": true,
+            "sha256": "ce5491739f14e416c65d8e024dd50fd5be2c391830bd1ff855c0f07ba96950db"
+          },
+          {
+            "p": "briefs/images/2026-12-22/dab-edition-2026-12-22-m11.png",
+            "http": "200",
+            "ok": true,
+            "sha256": "73e3cdabb7946d415bbdcc8e10e1390fdefa2656c2c907a305c63f9d4c387b32"
+          },
+          {
+            "p": "briefs/images/2026-12-22/dab-edition-2026-12-22-m12.png",
+            "http": "200",
+            "ok": true,
+            "sha256": "c4259a67e3508ad715868327fc010b6f37b5f1598abd1cfa35a63861079384a3"
+          },
+          {
+            "p": "briefs/images/2026-12-22/dab-edition-2026-12-22-m14.png",
+            "http": "200",
+            "ok": true,
+            "sha256": "7769f610e626eb52120cc0e06d6d36b4c937537141ed6c4a95233f0808db1ee3"
+          },
+          {
+            "p": "briefs/2026-12-21/audio/readiness.json",
+            "http": "200",
+            "ok": true,
+            "sha256": "0dd35b58c3779048d68a162129992e1ecb40667283c2a0c8ab162cb62afd10ed"
+          },
+          {
+            "p": "briefs/2026-12-21/index.html",
+            "http": "200",
+            "ok": true,
+            "sha256": "cd97980094a49c25b7310ae0bff90722a3d7b70fb6dc2951c8ccfd3a90fa803a"
+          },
+          {
+            "p": "briefs/2026-12-21/trending-topics/index.html",
+            "http": "200",
+            "ok": true,
+            "sha256": "63d3a6e10a94e99ab918322831fefe2e4fb80fc61fbe0f3e9eeacaa7023411cb"
+          },
+          {
+            "p": "videos/2026-12-21/agent-skills/index.html",
+            "http": "200",
+            "ok": true,
+            "sha256": "3b29929392ff73daf5a3bbbcbe1e5b39ca710d7aab18beeb70f50b689c4f7b9b"
+          },
+          {
+            "p": "videos/2026-12-21/general/index.html",
+            "http": "200",
+            "ok": true,
+            "sha256": "1a1449fb0ed6975f83cf00cf6cdcdcbd9c49a684d234206ecf8244ddc908959f"
+          },
+          {
+            "p": "briefs/images/2026-12-21/dab-edition-2026-12-21-m01.png",
+            "http": "200",
+            "ok": true,
+            "sha256": "b722ce77fc32a877102eab36c9d4f84f646881fa6075c417bf9676b0d6700b6d"
+          },
+          {
+            "p": "briefs/images/2026-12-21/dab-edition-2026-12-21-m02.png",
+            "http": "200",
+            "ok": true,
+            "sha256": "ac807cb7427c4e2eddcc0d5280d8800f6fbe227d615e5fbc83cb5932f180ee01"
+          },
+          {
+            "p": "briefs/images/2026-12-21/dab-edition-2026-12-21-m10.png",
+            "http": "200",
+            "ok": true,
+            "sha256": "c22389d6d823e06acc97a759bb6a9761624053da1c7fa07126c8a5fecf4b7b48"
+          },
+          {
+            "p": "briefs/images/2026-12-21/dab-edition-2026-12-21-m11.png",
+            "http": "200",
+            "ok": true,
+            "sha256": "2693fb6e124d8d5f5919a32502f869bf66e39e1c62380b5f02ee99315f94e6cd"
+          },
+          {
+            "p": "briefs/images/2026-12-21/dab-edition-2026-12-21-m12.png",
+            "http": "200",
+            "ok": true,
+            "sha256": "8512a6badd26cb7b201cf32d3ae57fce848437e8aae8f34cf428bd60dbf3c48f"
+          },
+          {
+            "p": "briefs/images/2026-12-21/dab-edition-2026-12-21-m14.png",
+            "http": "200",
+            "ok": true,
+            "sha256": "24b98cc87b00af643585491800812c03084ffe89d3c1e6ccca15ca8a1f8743ad"
+          },
+          {
+            "p": "briefs/2026-12-16/index.html",
+            "http": "200",
+            "ok": true,
+            "sha256": "939e9265d8c02889ba211b5a6466ac23bc1511c74f3b5a77b51a23dcd87de1c7"
+          },
+          {
+            "p": "stories/2026-12-16/dec16-browser-agent-eval/index.html",
+            "http": "200",
+            "ok": true,
+            "sha256": "4f8c5a786919022de7b2181903546b82aa5ef104f8d289a65ad1f11e71e22986"
+          },
+          {
+            "p": "stories/2026-12-16/dec16-flow-agent-preview/index.html",
+            "http": "200",
+            "ok": true,
+            "sha256": "1a8e03549ada997e4f2f349e0bfac29779390c276dcde1dbfa2d4cf3a300aa38"
+          },
+          {
+            "p": "stories/2026-12-16/dec16-openpilot-model-card/index.html",
+            "http": "200",
+            "ok": true,
+            "sha256": "5e18fac75e86e2e8de821058822318f728c85d1d5b441ebef681308d0baf2176"
+          },
+          {
+            "p": "stories/2026-12-16/dec16-lyria4-editing-boundaries/index.html",
+            "http": "200",
+            "ok": true,
+            "sha256": "0cab169ae2f5f9f94da32589f4202e22ab2384754271788764fe60bb0fa3eab6"
+          },
+          {
+            "p": "stories/2026-12-16/dec16-agent-iteration-ledger/index.html",
+            "http": "200",
+            "ok": true,
+            "sha256": "135b47b93a8a39235ae8308635fa20d28a280e05689a787effd0e3e7526c6818"
+          },
+          {
+            "p": "stories/2026-12-16/dec16-go-review-ai-changes/index.html",
+            "http": "200",
+            "ok": true,
+            "sha256": "26a77c4bb53317037a1bd96ff8e59590dec3392b61bce42059e8d27cc6cf8472"
+          },
+          {
+            "p": "briefs/images/2026-12-23/dab-edition-2026-12-23-m01.png",
+            "http": "200",
+            "ok": true,
+            "sha256": "c902021173e05650e09a1a463c1ca4d6e68ce8d694b4d7080aa6d91ea0213ca5"
+          },
+          {
+            "p": "briefs/images/2026-12-23/dab-edition-2026-12-23-m02.png",
+            "http": "200",
+            "ok": true,
+            "sha256": "ba8250b6d452df6937e58cfe56e439c077a3895fbe97b3aabd18cf8a032faa8c"
+          },
+          {
+            "p": "briefs/images/2026-12-23/dab-edition-2026-12-23-m10.png",
+            "http": "200",
+            "ok": true,
+            "sha256": "946ed21554f4683a18516764b350ed7fae9ea52ab3d303c9a7a03f66b8633caf"
+          },
+          {
+            "p": "briefs/images/2026-12-23/dab-edition-2026-12-23-m11.png",
+            "http": "200",
+            "ok": true,
+            "sha256": "209754d13daf36c10f6e96774167bb93970652d3e12d9e35931bb775cbf791df"
+          },
+          {
+            "p": "briefs/images/2026-12-23/dab-edition-2026-12-23-m12.png",
+            "http": "200",
+            "ok": true,
+            "sha256": "99eaaf5a5248c97088088741e722bf63a4fbf445b68c3faae97199286249944a"
+          },
+          {
+            "p": "briefs/images/2026-12-23/dab-edition-2026-12-23-m14.png",
+            "http": "200",
+            "ok": true,
+            "sha256": "38280cdd1f80cf837fc2b95ac3cf8cdabc2ab4e056c9aba1af19095f6078a44b"
+          }
+        ],
+        "feature_basis": "Worker evidence and live checks including the December 23 Chrome retest of feature 9. Continuous ranked playback remains open on feature 8. Desktop pause and reload retests on both lengths are recorded under followup_1115. See followup_1215 for updated tests of features 26, 27 and 36. See followup_1315 for the tests of features 14, 33 and 35 and the measurement exclusion for 40.",
+        "features": [
+          {
+            "id": 1,
+            "name": "Six articles",
+            "status": "PASS",
+            "observed": "All six IDs, permanent summaries, headlines, source URLs and illustration hashes match the approved edition."
+          },
+          {
+            "id": 2,
+            "name": "Technical AI Engineering",
+            "status": "PASS",
+            "observed": "Mistral and LangChain cover numerical reproducibility and preservation of workspace edits."
+          },
+          {
+            "id": 3,
+            "name": "Applied AI",
+            "status": "PASS",
+            "observed": "OpenAI and Box cover forecast wording and a missing travel rule."
+          },
+          {
+            "id": 4,
+            "name": "Agents for nontechnical readers",
+            "status": "PASS",
+            "observed": "The cinema and district examples explain an office decision and name the human reviewer."
+          },
+          {
+            "id": 5,
+            "name": "Agent Skills",
+            "status": "PASS",
+            "observed": "One Agent Skill. The capacity check specifies inputs, positive differences, manual verification and escalation."
+          },
+          {
+            "id": 6,
+            "name": "Premium illustrations",
+            "status": "PASS",
+            "observed": "Six unique native PNGs, 1200 × 630, with a verified sheet and 24 placements. See the image evidence below."
+          },
+          {
+            "id": 7,
+            "name": "Zoom and previews",
+            "status": "PARTIAL",
+            "observed": "Six enlarge controls, six original links and six article social images with JSON-LD. Opened and closed an enlarged diagram and verified focus returned. No separate mobile tap test."
+          },
+          {
+            "id": 8,
+            "name": "Top 10",
+            "status": "PARTIAL",
+            "observed": "Ten ranks, all external ranking links open separately, one matching article at rank one. Thirty query receipts, no missing searches. Verified links and metric guide. Both lengths playing continuously through ten ranks on the final public revision still need confirmation."
+          },
+          {
+            "id": 9,
+            "name": "Videos",
+            "status": "PASS",
+            "observed": "Both December 22 originals matched attribution, date, URL and duration. Signed-out video advanced on 4/4 public routes. Nerra (7:14) advanced from 10.515 to 14.524 s on the dated link and 0.005 to 5.269 s via the permanent page. TheCircle.ai (5:13) advanced from 8.103 to 10.650 s and 7.196 to 8.881 s respectively. Visible frames sampled without seeking."
+          },
+          {
+            "id": 10,
+            "name": "Podcast recommendations",
+            "status": "PASS",
+            "observed": "Using AI at Work and DX Today. Both publisher links, show identities and runtime labels checked. Original programs sampled, not listened to end to end."
+          },
+          {
+            "id": 11,
+            "name": "Emerging Watchlist",
+            "status": "PASS",
+            "observed": "Compared all 82 prior identities. One material update, 63 carried forward, zero new or dropped and 18 previously archived. No comparable measurement for a momentum claim."
+          },
+          {
+            "id": 12,
+            "name": "Continue Learning",
+            "status": "PASS",
+            "observed": "Six book and exercise pairings, a linked series and a joint decision exercise comparing a delayed order with travel eligibility."
+          },
+          {
+            "id": 13,
+            "name": "Sources",
+            "status": "PARTIAL",
+            "observed": "All 21 pilot names and URLs present in Sources. Registry contains 515 entries with 504 enabled. Exhaustive testing of third-party destinations excluded."
+          },
+          {
+            "id": 14,
+            "name": "Takeaways and navigation",
+            "status": "PASS",
+            "observed": "Enter reached 10/10 index fragments. The simulation article was visible before and after visiting the closing takeaway."
+          },
+          {
+            "id": 15,
+            "name": "Home and latest",
+            "status": "PASS",
+            "observed": "All six expected image hashes appear on home, latest, dated and corresponding permanent pages."
+          },
+          {
+            "id": 16,
+            "name": "Full and short narration",
+            "status": "PARTIAL",
+            "observed": "Short and Full selected in a live browser. Distinct download targets, 28 chapters and real MP3 decoding checked. Continuous listening through every transition unverified."
+          },
+          {
+            "id": 17,
+            "name": "Read the Article",
+            "status": "PASS",
+            "observed": "All six publisher links present. Read article disabled for all six because no approved full text was recorded."
+          },
+          {
+            "id": 18,
+            "name": "Encrypted audio",
+            "status": "N/A",
+            "observed": "No private recordings in this edition. No private file or key requested."
+          },
+          {
+            "id": 19,
+            "name": "Article podcasts",
+            "status": "PASS",
+            "observed": "Six different article discussions matched to six selected sources. All audio objects decoded."
+          },
+          {
+            "id": 20,
+            "name": "In Practice",
+            "status": "PASS",
+            "observed": "Six unique exercises matched source IDs and production durations fell within 120 to 180 seconds."
+          },
+          {
+            "id": 21,
+            "name": "Choice menus",
+            "status": "PARTIAL",
+            "observed": "Six article choice groups present. Remaining choices after every playback sequence unverified."
+          },
+          {
+            "id": 22,
+            "name": "Voice answers",
+            "status": "UNVERIFIED",
+            "observed": "No microphone recognition test. Button interactions do not establish recognition."
+          },
+          {
+            "id": 23,
+            "name": "Stop and Continue",
+            "status": "PASS",
+            "observed": "Desktop Chrome tested story 4 at 1×. Short held at 4.101699 s and continued to 4.181333 then 4.436832 s. Full held at 4.604630 s and continued to 4.799514 then 5.138238 s. The same single audio source advanced in each sample. No second active audio element observed."
+          },
+          {
+            "id": 24,
+            "name": "Next and transitions",
+            "status": "PARTIAL",
+            "observed": "Player advanced from introduction into the cinema chapter. Prompt and duplicate-voice edge cases unverified."
+          },
+          {
+            "id": 25,
+            "name": "Article and Page",
+            "status": "PARTIAL",
+            "observed": "Selected a named Top 10 chapter. Invalid spoken destinations untested."
+          },
+          {
+            "id": 26,
+            "name": "End Brief and End edition",
+            "status": "PARTIAL",
+            "observed": "End edition stopped Short and Full at zero. No restart after 3.3 and 5.1 seconds respectively. Spoken commands remain untested."
+          },
+          {
+            "id": 27,
+            "name": "Speed and chapter menu",
+            "status": "PASS",
+            "observed": "Five rates tested in Short and Full. Both lengths jumped to Top 10 rank 1 and back to the district capacity story with the correct title and advancing audio."
+          },
+          {
+            "id": 28,
+            "name": "Read Along",
+            "status": "PARTIAL",
+            "observed": "The visible Read Along disclosure opened by keyboard. Text changed from the choices to the story 3 title and then its summary. Automatic highlighting and scrolling across the full edition remain unverified."
+          },
+          {
+            "id": 29,
+            "name": "Streaming and seeking",
+            "status": "PARTIAL",
+            "observed": "All 119 audio files matched SHA-256, decoded and returned byte-identical 206 mid-file ranges. Reader aliases returned no-cache. No independent scrub test. Direct R2 media endpoints returned immutable caching and byte-identical ranges for 119 of 119 objects."
+          },
+          {
+            "id": 30,
+            "name": "Resume and preferences",
+            "status": "PASS",
+            "observed": "Reload and Resume restored Short story 3 at 1.25× from 9.280342 to 9.280342 s and Full story 4 at 1.5× from 8.184988 to 8.215051 s. Same chapter, recording and rate in both tests. Browser restart not tested."
+          },
+          {
+            "id": 31,
+            "name": "Help and setup",
+            "status": "PARTIAL",
+            "observed": "Reader Help opened with the close button focused. Microphone guidance and keyboard alternatives visible. No real permission denial."
+          },
+          {
+            "id": 32,
+            "name": "Permanent URLs",
+            "status": "PARTIAL",
+            "observed": "New article pages verified and 17 protected historical controls passed. No exhaustive dual-origin replay."
+          },
+          {
+            "id": 33,
+            "name": "Archive search",
+            "status": "PASS",
+            "observed": "Initial 503 on the index left chronological browsing available. One reload restored search. Date, Mistral topic, article type, focus and complete edition filters returned the expected results and both links opened."
+          },
+          {
+            "id": 34,
+            "name": "Feeds",
+            "status": "PASS",
+            "observed": "RSS, Atom and JSON parsed. Checked current edition references and unique item identifiers."
+          },
+          {
+            "id": 35,
+            "name": "Social sharing",
+            "status": "PASS",
+            "observed": "All 50 encoded targets matched their items. Eight permanent links and two dated video anchors resolved correctly. Opening the ten menus recorded ten test initiations. No posts or messages sent."
+          },
+          {
+            "id": 36,
+            "name": "Calendar",
+            "status": "PASS",
+            "observed": "Apple Calendar and Outlook downloads matched one event identity, local 09:00 start, daily count 30, five-minute duration and the latest Brief URL. No import or alert delivery tested."
+          },
+          {
+            "id": 37,
+            "name": "Ratings and comments",
+            "status": "PARTIAL",
+            "observed": "Rating and comment controls present. No production feedback written."
+          },
+          {
+            "id": 38,
+            "name": "Subscription",
+            "status": "UNVERIFIED",
+            "observed": "No signup or email delivery test performed."
+          },
+          {
+            "id": 39,
+            "name": "Watchlist feedback",
+            "status": "PARTIAL",
+            "observed": "Watchlist link and stable record identity checked. No persistent vote submitted."
+          },
+          {
+            "id": 40,
+            "name": "Analytics",
+            "status": "UNVERIFIED",
+            "observed": "Exclude one internal share initiation per item on December 23. No evidence that the audience pipeline excludes test traffic automatically. No audience claim."
+          },
+          {
+            "id": 41,
+            "name": "Responsive layouts",
+            "status": "PASS",
+            "observed": "Inspected desktop and mobile placements and page captures. All six illustrations visible on both page types."
+          },
+          {
+            "id": 42,
+            "name": "Accessibility",
+            "status": "PARTIAL",
+            "observed": "Skip link, labels, headings, alt text and zoom focus return checked. No full assistive technology audit."
+          },
+          {
+            "id": 43,
+            "name": "Browser recovery",
+            "status": "PARTIAL",
+            "observed": "The dated page recovered after initial propagation delay and a browser reload. Offline mode untested."
+          },
+          {
+            "id": 44,
+            "name": "Historical readers",
+            "status": "PARTIAL",
+            "observed": "Previous release passed 31 hash checks. Earlier player and diagram interactions not independently retested."
+          },
+          {
+            "id": 45,
+            "name": "Automation and rollback",
+            "status": "PARTIAL",
+            "observed": "Owner-directed rescue. Protected checks passed. Recovery preserved the old revision until activation. No rollback drill or unattended success claim."
+          }
+        ],
+        "feature_totals": {
+          "PASS": 23,
+          "PARTIAL": 18,
+          "N/A": 1,
+          "UNVERIFIED": 3
+        },
+        "ranked_improvements": [
+          "Preserve dated monitor evidence on every report rebuild. Test regeneration against the December 16 and 21 records.",
+          "Refresh the reports branch before pushing. Recompute against new input and reject overlapping edits safely.",
+          "Check protected playback receipts per video and reserve, including HTTP 403 responses in otherwise successful jobs.",
+          "Rotate source families at the first failed route and keep accepted slots while replacing only the failed candidate.",
+          "Prove unattended handoff from staged reader to image worker across three consecutive editions.",
+          "Record final signed-out video time advancement from the reader and both permanent pages.",
+          "Test continuous Top 10, voice, resume and end behavior across both lengths using a microphone-equipped device.",
+          "Publish separate measurements for discovery diversity and Watchlist novelty. Expand independent sources after repeated zeroes.",
+          "Measure provider headroom against 90-day demand before adding storage. Keep paid overflow disabled.",
+          "Bind final worker state, capture hashes and selector to the same report revision to prevent stale warnings."
+        ],
+        "followup_0015": {
+          "observed_at": "2026-12-23T06:19:21.444Z",
+          "revision": "294d3756eb79879f730e26af38a755a734fe07c1",
+          "selector": "a91210bf5fb4e814e5bacd53673619d1b11d9c2b",
+          "environment": "Work Mode Codex, public Sites HTTP, local FFmpeg samples without credentials. Interactive browser unavailable.",
+          "policy": "recovery/video-policy.md bcb5191f2916a9607c271ec3ea9dd706cc39dfc7",
+          "preflight": "recovery/dec21-preflight.mjs feaf0c930d3147c2969e2334c2c9701ab2653d57",
+          "results": "Startup and extended review executed. Seven prior requests, fourteen published programs, CONTINUE_EDITORIAL, 11/11 receipt-routing assertions passed. Dec 21 expanded review also executed. Final lock unchanged.",
+          "live": "53/53 hash and revision matches including all 31 final selector entries, plus the December 22 reader. Home, latest, dated and permanent links match the two publishers, titles and measured labels. Release job 51254562085 successful. No reactivation or new generation.",
+          "video_samples": [
+            {
+              "title": "Ep 265: Gemini Adds ChatGPT and Claude Import Tool",
+              "duration_seconds": 433.8,
+              "label": "7:14",
+              "frame_digests": [
+                "4fc565c743d4",
+                "b90abd1c292d"
+              ],
+              "cue": "The upcoming chatbot memory caption appears over the laptop scene."
+            },
+            {
+              "title": "Samsung's 2027 Bet: Agentic AI, Edge Compute, and User Trust",
+              "duration_seconds": 312.9,
+              "label": "5:13",
+              "frame_digests": [
+                "ca017205d0a0",
+                "c3467f94bee0"
+              ],
+              "cue": "The hardware segment subtitle changes to semiconductor memory prices."
+            }
+          ],
+          "test": "Both public links returned HTTP 206 bytes 0–2999999. H.264 1920×1080. Decoded the first 11 seconds of audio and video. Compared the eighth and eleventh 320px JPEG samples at 1 fps using SHA-256 prefixes. Distinct visible changes. Keep feature 9 partial until both public entry points for each video show natural browser advancement.",
+          "storage": "38 grant files unchanged by blob. 1,385 mapped routes, 1,104 unique objects, 476,380,871 mapped bytes plus 78,052,536 authorized outside the map. Matched current and predecessor markers, current snapshot digest, 45 pack sizes, private inventory and 4,986 paths to prior verified receipt. No intervening final revision. Remaining provider capacity unknown.",
+          "trial": "Confirmed backup involvement in both lanes. No change to the assisted outcome or zero streak. No new recovery dispatch."
+        },
+        "followup_0915": {
+          "inspection_start": "2026-12-23T15:15:27.487Z",
+          "browser_checks_ended": "2026-12-23T15:22:46Z",
+          "selector": "a91210bf5fb4e814e5bacd53673619d1b11d9c2b",
+          "revision": "294d3756eb79879f730e26af38a755a734fe07c1",
+          "sequence": 18,
+          "environment": "Work Mode Codex, public Chrome desktop 1363 × 936. No physical device or microphone test.",
+          "policy": "recovery/video-policy.md bcb5191f2916a9607c271ec3ea9dd706cc39dfc7",
+          "preflight": "recovery/dec21-preflight.mjs feaf0c930d3147c2969e2334c2c9701ab2653d57",
+          "prior_feature_9": {
+            "id": 9,
+            "name": "Videos",
+            "status": "PARTIAL",
+            "observed": "Two original links open separately. Protected signed-out playback advanced and the published labels matched observed durations on home, latest, dated and both permanent pages. Advancing playback proof was staged. Public links and labels were checked independently. Four final live starts with advancing clocks remain unverified."
+          },
+          "prior_totals": {
+            "PASS": 15,
+            "PARTIAL": 24,
+            "N/A": 1,
+            "UNVERIFIED": 5
+          },
+          "reader": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-23/",
+          "video_results": [
+            {
+              "title": "Ep 265: Gemini Adds ChatGPT and Claude Import Tool",
+              "publisher": "Nerra Network, Models & Agents for Beginners",
+              "date": "2026-12-22",
+              "url": "https://audio.nerranetwork.com/video/models_agents_beginners/MAB_Ep265_20261222.mp4",
+              "permanent": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/videos/2026-12-23/general/",
+              "label": "7:14",
+              "seconds": 433.8,
+              "dated_seconds": [
+                10.514841,
+                14.524269
+              ],
+              "permanent_seconds": [
+                0.005104,
+                5.269054
+              ],
+              "result": "PASS. Visible video and advancing playback without login or seeking. Sampled only."
+            },
+            {
+              "title": "Samsung's 2027 Bet: Agentic AI, Edge Compute, and User Trust",
+              "publisher": "TheCircle.ai",
+              "date": "2026-12-22",
+              "url": "https://thecircle.ai/media/podcast/technology/2026/samsungs-2027-bet-agentic-ai-edge-compute-and-user-trust-a75f0c09.mp4",
+              "permanent": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/videos/2026-12-23/agent-skills/",
+              "label": "5:13",
+              "seconds": 312.902,
+              "dated_seconds": [
+                8.103084,
+                10.649848
+              ],
+              "permanent_seconds": [
+                7.196289,
+                8.880975
+              ],
+              "result": "PASS. Visible video and advancing playback without login or seeking. Sampled only."
+            }
+          ],
+          "watchlist": "Rendered 0 new, 1 updated (AI-ready public science artifacts), 63 carried, none dropped.",
+          "preflight_results": "Startup, 13-lead review and December 21 review ran. Seven historical requests and 14 published videos. 11/11 routing tests passed. REFRESH_EVIDENCE reflects the later inspection. Three protected passes at 03:18:15 UTC preceded the 04:41:09 lock within the four-hour limit. Discovery and independent reserves remain partial.",
+          "storage": "All 31 selector entries and 10 historical routes matched the verified snapshot. 38 grants, 1,385 routes, 1,104 objects and 476,380,871 published bytes. Archive marker, predecessor, 45 pack sizes and snapshot digest reconciled. Capacity unknown.",
+          "intervention": "Browser retest only. Owner and Guard assistance still count. No replay or new repair."
+        },
+        "followup_1115": {
+          "inspection_start": "2026-12-23T17:15:29.504Z",
+          "revision": "294d3756eb79879f730e26af38a755a734fe07c1",
+          "selector": "a91210bf5fb4e814e5bacd53673619d1b11d9c2b",
+          "prior_totals": {
+            "PASS": 16,
+            "PARTIAL": 23,
+            "N/A": 1,
+            "UNVERIFIED": 5
+          },
+          "prior_rows": [
+            {
+              "id": 23,
+              "name": "Stop and Continue",
+              "status": "PARTIAL",
+              "observed": "Pause changed to Continue and back during Full playback. Exact speech offset and single-voice behavior not instrumented."
+            },
+            {
+              "id": 28,
+              "name": "Read Along",
+              "status": "PARTIAL",
+              "observed": "Read along changed to pressed. Automatic highlight and scrolling across the complete edition unverified."
+            },
+            {
+              "id": 30,
+              "name": "Resume and preferences",
+              "status": "UNVERIFIED",
+              "observed": "Persistent resume after closing the browser not tested."
+            }
+          ],
+          "player_observed_through": "2026-12-23T15:29:26Z",
+          "environment": "Earlier public Chrome desktop observations reconciled to the unchanged final selector in Work Mode. No fresh browser credit in this check.",
+          "recordings": {
+            "Short story 3": "d81da424735c1267dfcfc614.mp3",
+            "Short story 4": "8563eeab345d46f4f694ae1d.mp3",
+            "Full story 4": "9e9c395a05d9f3571ee7d4ba.mp3"
+          },
+          "checks": {
+            "23": "Desktop Chrome tested story 4 at 1×. Short held at 4.101699 s and continued to 4.181333 then 4.436832 s. Full held at 4.604630 s and continued to 4.799514 then 5.138238 s. The same single audio source advanced in each sample. No second active audio element observed.",
+            "28": "The visible Read Along disclosure opened by keyboard. Text changed from the choices to the story 3 title and then its summary. Automatic highlighting and scrolling across the full edition remain unverified.",
+            "30": "Reload and Resume restored Short story 3 at 1.25× from 9.280342 to 9.280342 s and Full story 4 at 1.5× from 8.184988 to 8.215051 s. Same chapter, recording and rate in both tests. Browser restart not tested."
+          },
+          "live": "50/50 HTTP 200 with exact snapshot digests and revision. All six approved images matched. Verified predecessor and current private receipts, 45 packs inventoried, snapshot hash and 38 unchanged grants reconciled. Provider headroom unknown.",
+          "policy": "recovery/video-policy.md bcb5191f2916a9607c271ec3ea9dd706cc39dfc7",
+          "preflight": "recovery/dec21-preflight.mjs feaf0c930d3147c2969e2334c2c9701ab2653d57",
+          "result": "Work Mode Codex. Applied recovery/dec21-verification.md and recovery/video-policy.md bcb5191f2916a9607c271ec3ea9dd706cc39dfc7. Ran recovery/dec21-preflight.mjs feaf0c930d3147c2969e2334c2c9701ab2653d57 on December 23 startup, extended review and December 21 expanded review. Seven prior requests, fourteen published programs. REFRESH_EVIDENCE at inspection. The protected receipt from run 51236161343 passed 3/3 at 03:18:15.657 UTC. Selection locked at 04:41:09.304 UTC before the 07:18:15.657 UTC deadline. Both request and receipt matched the final shadow blobs. 11/11 receipt-routing assertions passed. The review still calls for wider discovery and reserve replenishment. No change to locked selections.",
+          "coverage": {
+            "observed_at": "2026-12-23T17:18:38Z",
+            "phase": "TRIAL",
+            "enabled": 6,
+            "required": 8,
+            "paused": [
+              "Daily Brief Images — Fresh Work",
+              "Daily AI Brief — Immediate Failure Recovery"
+            ],
+            "last_setting_updates_utc": [
+              "2026-12-23T15:55:51Z",
+              "2026-12-23T15:54:01Z"
+            ],
+            "evidence": "Two current direct task reads and repeated inventory checks. The image worker has a scheduled time but is paused. The earlier monitor pause was reported resolved by the rights fallback and the monitor is active. Guard and rights remain enabled. No attribution of who paused tasks or why.",
+            "risk": "The next image handoff and event-driven recovery are at risk. The current release is unaffected. No missed publication or duplicate repair established.",
+            "next_action": "Restore only the two existing paused production tasks with their preserved settings through authorized task management, then confirm all eight enabled. Do not retire either backup. No task settings changed by this inspection."
+          }
+        },
+        "followup_1215": {
+          "observed_at": "2026-12-23T18:24:10.080Z",
+          "coverage": {
+            "evidence": "All eight existing tasks now show active. The image worker and Immediate Failure Recovery are enabled again. Their next executions remain untested. This monitor changed no task settings. The earlier pause and manual restoration remain recorded. No cutover.",
+            "enabled": 8,
+            "required": 8,
+            "guard_record": "consolidation/v1/2026-12-23/fallback-guard.json",
+            "guard_blob": "6fef3d40268b46373e42798e618a6aec6d90c1e8",
+            "restoration_reported_at": "2026-12-23T17:43:21Z"
+          },
+          "live": "50/50 live checks returned HTTP 200 and matched the final revision and expected SHA-256, including all six approved images. Sequence 18 unchanged. The snapshot hash, current and predecessor receipts, 45 pack sizes and 38 grants reconciled. No new backup or activation was needed. Provider capacity remains unknown.",
+          "preflight": "Work Mode Codex. Applied recovery/dec21-verification.md and recovery/video-policy.md bcb5191f2916a9607c271ec3ea9dd706cc39dfc7. Ran recovery/dec21-preflight.mjs feaf0c930d3147c2969e2334c2c9701ab2653d57 on December 23 startup, extended review and December 21 expanded review. Seven prior requests, fourteen published programs. REFRESH_EVIDENCE at inspection. The protected receipt from run 51236161343 passed 3/3 at 03:18:15.657 UTC. Selection locked at 04:41:09.304 UTC before the 07:18:15.657 UTC deadline. Both request and receipt matched the final shadow blobs. 11/11 receipt-routing assertions passed. The review still calls for wider discovery and reserve replenishment. No change to locked selections.",
+          "prior_totals": {
+            "PASS": 18,
+            "PARTIAL": 22,
+            "N/A": 1,
+            "UNVERIFIED": 4
+          },
+          "prior_rows": [
+            {
+              "id": 26,
+              "name": "End Brief and End edition",
+              "status": "PARTIAL",
+              "observed": "End edition emptied the active controls and returned to the initial player. No spoken End brief test."
+            },
+            {
+              "id": 27,
+              "name": "Speed and chapter menu",
+              "status": "PARTIAL",
+              "observed": "Five displayed rates and ranked chapter selection checked. Speech timing at each rate unverified."
+            },
+            {
+              "id": 36,
+              "name": "Calendar",
+              "status": "UNVERIFIED",
+              "observed": "No calendar download or import test."
+            }
+          ],
+          "player": "Desktop Chrome at 1363 × 936, 12:20–12:21 p.m. CST. All ten speed samples advanced within 0.28 seconds of the expected media time. The Full player moved to Mistral at 3.24 seconds, then to the district capacity story at 3.01 seconds. Short reached 4.80 and 3.57 seconds on those chapters. Both End edition button tests reset playback to zero. Spoken commands and uninterrupted playback across all ranks remain open.",
+          "measurements": {
+            "rates": [
+              0.85,
+              1,
+              1.25,
+              1.5,
+              2
+            ],
+            "unit": "Seconds. Each sample lists UTC start, wall interval, player start and player finish. Short 1× sampled on Mistral, all others on the cinema segment.",
+            "Short": [
+              [
+                "18:20:31.647",
+                3.774,
+                1.610723,
+                4.798651
+              ],
+              [
+                "18:21:51.095",
+                2.451,
+                2.354879,
+                4.800184
+              ],
+              [
+                "18:20:35.464",
+                3.671,
+                4.8339,
+                9.449254
+              ],
+              [
+                "18:20:39.234",
+                3.986,
+                9.543585,
+                15.488337
+              ],
+              [
+                "18:20:43.256",
+                3.899,
+                15.548152,
+                23.307906
+              ]
+            ],
+            "Full": [
+              [
+                "18:21:25.442",
+                4.375,
+                21.313676,
+                25.068139
+              ],
+              [
+                "18:21:10.602",
+                3.731,
+                0.042667,
+                3.505898
+              ],
+              [
+                "18:21:22.208",
+                3.188,
+                17.22421,
+                21.24926
+              ],
+              [
+                "18:21:18.791",
+                3.362,
+                12.136614,
+                17.169103
+              ],
+              [
+                "18:21:14.379",
+                4.355,
+                3.559434,
+                12.062406
+              ]
+            ]
+          },
+          "calendar": "Both downloaded calendars had one matching event identifier, a display alarm and a floating 9 a.m. local start. The recurrence expanded to 30 dates from December 24 through January 22. The five-minute events link to the latest Brief. The separate shared calendar matched the snapshot and repeats daily without that limit. No event was imported and no notification delivery was tested.",
+          "calendar_sha256": {
+            "apple": "187c064c9a6f74faf220a8b8cd858db60e3ddb220e2fb9a84d5079352bbe49aa",
+            "outlook": "eded3c79663014de14e2b61523590773b72c7e507b05ecf79f6d9c8afd845745"
+          },
+          "calendar_checks": "iCalendar 2.0. Checked CRLF, folding at 75 bytes or less, event and alarm boundaries, one shared UID, DTSTAMP, DTSTART, RRULE expansion, URL, duration and local time. No client import."
+        },
+        "followup_1315": {
+          "observed_at": "2026-12-23T19:22:23.339Z",
+          "environment": "Work Mode Codex, cloud Chrome 1363 × 936, 2026-12-23 19:18–19:21 UTC. No real mobile or microphone test.",
+          "live": "All 50 public checks matched final revision 294d3756eb79879f730e26af38a755a734fe07c1, including the six images. The prior and current private markers, snapshot digest, 45 pack sizes and 38 grants reconciled. Remaining capacity is unknown. All eight tasks are active. No change to prior intervention or trial eligibility.",
+          "preflight": "Work Mode Codex. Applied recovery/dec21-verification.md and recovery/video-policy.md bcb5191f2916a9607c271ec3ea9dd706cc39dfc7. Ran recovery/dec21-preflight.mjs feaf0c930d3147c2969e2334c2c9701ab2653d57 on December 23 startup, extended review and December 21 expanded review. Seven prior requests, fourteen published programs. REFRESH_EVIDENCE at inspection. The protected receipt from run 51236161343 passed 3/3 at 03:18:15.657 UTC. Selection locked at 04:41:09.304 UTC before the 07:18:15.657 UTC deadline. Both request and receipt matched the final shadow blobs. 11/11 receipt-routing assertions passed. The review still calls for wider discovery and reserve replenishment. No change to locked selections.",
+          "prior_totals": {
+            "PASS": 20,
+            "PARTIAL": 21,
+            "N/A": 1,
+            "UNVERIFIED": 3
+          },
+          "prior_rows": [
+            {
+              "id": 14,
+              "name": "Takeaways and navigation",
+              "status": "PARTIAL",
+              "observed": "Ten of ten index jumps resolved to elements. Closing takeaway present. No complete keyboard round trip across all topics."
+            },
+            {
+              "id": 33,
+              "name": "Archive search",
+              "status": "PARTIAL",
+              "observed": "Archive and data hashes matched. Complete filter combinations untested."
+            },
+            {
+              "id": 35,
+              "name": "Social sharing",
+              "status": "PARTIAL",
+              "observed": "Share controls present. No external social posts made."
+            },
+            {
+              "id": 40,
+              "name": "Analytics",
+              "status": "UNVERIFIED",
+              "observed": "No internal audience counts claimed."
+            }
+          ],
+          "archive": "The [archive](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs-archive/) returned HTTP 200. On first open, [its search index](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/data/archive-index.json) returned HTTP 503. The chronological list stayed available. One browser reload restored all 1,160 items. A separate normal GET and the raw source check both matched the final index SHA-256. The cause of the transient 503 is unknown. No deployment or owner action was needed. Track recurrence separately.",
+          "index_sha256": "d30c2f6d92b9a49764f4bff39eefdce513d8ec671c96e6cdadbb09061e520f72",
+          "navigation": "Setting both dates to December 23 returned six articles, two videos and two podcasts. Searching for Mistral with Articles and Technical AI Engineering selected returned only [the simulation article](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/stories/2026-12-23/dec23-science-replay/). Enter opened the expected title. Back preserved the filters. Complete editions returned only December 23 and Enter opened that edition. All ten index links matched their fragments on Enter. The simulation story returned to the same position, 165 pixels from the top, after the editorial takeaway about comparing particle distributions under identical starting conditions.",
+          "share": "All ten menus exposed the expected email, WhatsApp, LinkedIn, Facebook and X links. The 50 encoded URLs pointed to six permanent stories, two permanent podcasts and two dated video sections. Both decoded video links opened at the correct headings for Gemini import and Samsung agents. Escape returned focus to the initiating buttons. No external channel, copy action or message was activated.",
+          "share_script_blob": "b60424e34bf0f68155654bb00c1f928ac93e6d9e",
+          "analytics_exclusion": "Exclude ten internal share initiations from December 23 reader engagement, one per item. All ten displayed counters went from zero to one. Read-only counter responses confirmed one for each item. The live script increments on menu open even when canceled. These are test events. No public totals were edited. Reuse this result for unchanged code and test future menu interactions on an isolated copy with analytics disabled.",
+          "internal_share_initiations": 10,
+          "external_shares_sent": 0,
+          "video_fragments": [
+            "#story-7",
+            "#story-8"
+          ]
+        }
       }
     },
     "compiler_timing": {

@@ -1,0 +1,651 @@
+{
+  "schema_version": "daily-ai-topic-top10-aar-v1",
+  "lane": "top10",
+  "cycle_date": "2026-12-23",
+  "edition_date": "2026-12-24",
+  "applicable": true,
+  "expected_local_start": "17:00 America/Chicago",
+  "result": "PARTIAL",
+  "report_available": true,
+  "report_valid": true,
+  "report_status": "partial",
+  "report_freshness": "FRESH_AT_CONSUMPTION",
+  "topic_count": 10,
+  "generated_at": "2026-12-24T04:20:17.656Z",
+  "topics": [
+    {
+      "rank": 1,
+      "topic_id": "kimi-k32-flash",
+      "name": "Kimi K3.2 Flash targets everyday multimodal work",
+      "summary": "Moonshot introduces its smaller Flash model, with long context and image/video inputs; independent benchmark work indicates a speed/capability and token-use tradeoff.",
+      "confidence": "medium",
+      "attention_band": "limited",
+      "brief_priority": "advisory",
+      "freshness": "Within 72-hour fallback; exact time of original event not established within 24h",
+      "why_now": "Dated 2026-12-22 event or communication; current public discussion (926 HN points, 183 descendants as observed Dec23).",
+      "rank_semantics": "Provisional discovery sequence, not exact global popularity; approximate within qualitative bands",
+      "evidence_urls": [
+        "https://www.kimi.ai/blog/kimi-k3-2-flash",
+        "https://news.ycombinator.com/item?id=51000756",
+        "https://artificialanalysis.ai/es/articles/kimi-k3-2-flash",
+        "https://news.ycombinator.com/item?id=51019176",
+        "https://www.reddit.com/r/LocalLLaMA/comments/1yqp7uh/meet_kimi_k32_flash_model_weights_to_be_released/",
+        "https://www.wsj.com/tech/ai/chinas-moonshot-ai-launches-cheaper-faster-ai-model-12acc869"
+      ],
+      "limitations": [
+        "Launch materials are vendor claims; independent evaluation reported substantial generated-token use, and released weights/API status must be checked rather than assumed.",
+        "No full AV review or downstream selection implied."
+      ]
+    },
+    {
+      "rank": 2,
+      "topic_id": "claude-56-structured-outputs",
+      "name": "Claude 5.6 changes structured-output guarantees",
+      "summary": "The changelog says schema matches are no longer guaranteed on Claude Opus and Sonnet 5.6; application callers must handle enforcement failures.",
+      "confidence": "medium",
+      "attention_band": "limited",
+      "brief_priority": "advisory",
+      "freshness": "Within 72-hour fallback; exact time of original event not established within 24h",
+      "why_now": "Dated 2026-12-21 event or communication; current public discussion (564 HN points, 184 descendants as observed Dec23).",
+      "rank_semantics": "Provisional discovery sequence, not exact global popularity; approximate within qualitative bands",
+      "evidence_urls": [
+        "https://claude.com/changelog/structured-outputs-v2",
+        "https://news.ycombinator.com/item?id=51022703",
+        "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+        "https://www.reddit.com/r/ClaudeCode/comments/1yrhziq/anthropic_announced_claude_56_kills_guaranteed/"
+      ],
+      "limitations": [
+        "Notebookcheck reports billing on failures; platform-specific billing and hidden-token behavior are not established by the changelog alone. This is distinct from the prior retention story.",
+        "No full AV review or downstream selection implied."
+      ]
+    },
+    {
+      "rank": 3,
+      "topic_id": "metr-anthropic-control-assessment",
+      "name": "METR assesses Anthropic agent-control and monitoring systems",
+      "summary": "METR assesses opportunities for advanced internal agents to evade controls; prescribed planted-test scenarios exposed monitoring weaknesses.",
+      "confidence": "medium",
+      "attention_band": "broader",
+      "brief_priority": "advisory",
+      "freshness": "Within 72-hour fallback; exact time of original event not established within 24h",
+      "why_now": "Dated 2026-12-22 event or communication; current public discussion (199 HN points, 170 descendants as observed Dec23).",
+      "rank_semantics": "Provisional discovery sequence, not exact global popularity; approximate within qualitative bands",
+      "evidence_urls": [
+        "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+        "https://news.ycombinator.com/item?id=51019266",
+        "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/",
+        "https://www.lesswrong.com/posts/N3LHaPaHHyny4oGNd/independent-assessment-of-anthropic-s-agent-control-and",
+        "https://news.ycombinator.com/item?id=51027369"
+      ],
+      "limitations": [
+        "Four of five planned questions were addressed; no comprehensive coverage or demonstrated strategic takeover. Separate from yesterday’s motive/alignment report; conditional scenarios are not observed incident rates.",
+        "No full AV review or downstream selection implied."
+      ]
+    },
+    {
+      "rank": 4,
+      "topic_id": "inferrax-metal-llm-engine",
+      "name": "Inferrax reports memory-efficient local MoE inference on Apple silicon",
+      "summary": "A Rust/Metal engine reports a 95B-A7B configuration using about 23.19 GiB under a specific cache cap on M5 Max.",
+      "confidence": "medium",
+      "attention_band": "limited",
+      "brief_priority": "advisory",
+      "freshness": "Within 24h verified event discussion and same-day event",
+      "why_now": "Dated 2026-12-23 event or communication; current public discussion (290 HN points, 81 descendants as observed Dec23).",
+      "rank_semantics": "Provisional discovery sequence, not exact global popularity; approximate within qualitative bands",
+      "evidence_urls": [
+        "https://github.com/erfanzar/inferrax",
+        "https://news.ycombinator.com/item?id=51022963",
+        "https://github.com/erfanzar/inferrax/blob/main/BENCHMARKS.md"
+      ],
+      "limitations": [
+        "Single maintainer benchmark under specified cache, hardware and configuration; not independent reproduction or proof for all Macs.",
+        "No full AV review or downstream selection implied."
+      ]
+    },
+    {
+      "rank": 5,
+      "topic_id": "doubleai-targeted-compression",
+      "name": "doubleAI demonstrates targeted model compression on ARC tasks",
+      "summary": "A targeted compression experiment reduced a 19M-parameter model to 305,203 parameters, with public evaluation pass@2 changing from 83.88% to 74.38%.",
+      "confidence": "medium",
+      "attention_band": "limited",
+      "brief_priority": "advisory",
+      "freshness": "Within 72-hour fallback; exact time of original event not established within 24h",
+      "why_now": "Dated 2026-12-22 event or communication; current public discussion (121 HN points, 29 descendants as observed Dec23).",
+      "rank_semantics": "Provisional discovery sequence, not exact global popularity; approximate within qualitative bands",
+      "evidence_urls": [
+        "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
+        "https://news.ycombinator.com/item?id=51019239"
+      ],
+      "limitations": [
+        "Transductive training used transformed inputs, not answers; limited ARC task setting and no independent reproduction. Not general model compression or general intelligence.",
+        "No full AV review or downstream selection implied."
+      ]
+    },
+    {
+      "rank": 6,
+      "topic_id": "vals-hand-built-language-model",
+      "name": "Vals AI tests agent-built language models without gradient fitting",
+      "summary": "A 200-agent experiment constructed a language model over roughly 73 hours without conventional gradient fitting; specialized arithmetic was stronger than free-form prose.",
+      "confidence": "medium",
+      "attention_band": "limited",
+      "brief_priority": "advisory",
+      "freshness": "Within 72-hour fallback; exact time of original event not established within 24h",
+      "why_now": "Dated 2026-12-21 event or communication; current public discussion (95 HN points, 35 descendants as observed Dec23).",
+      "rank_semantics": "Provisional discovery sequence, not exact global popularity; approximate within qualitative bands",
+      "evidence_urls": [
+        "https://www.vals.ai/research/hand-built-language-model",
+        "https://news.ycombinator.com/item?id=51005287",
+        "https://www.reddit.com/r/accelerate/comments/1ys148y/a_language_model_built_by_hand/"
+      ],
+      "limitations": [
+        "Multiple submissions received aggregate feedback, agents had prior knowledge; weak general language and no external audit. Not a demonstration of learning from scratch without prior information.",
+        "No full AV review or downstream selection implied."
+      ]
+    },
+    {
+      "rank": 7,
+      "topic_id": "baseten-decision-model-inference",
+      "name": "Baseten describes prefill-only inference for decision models",
+      "summary": "Baseten explains how decision models can reuse state representations and answer several questions without normal autoregressive decoding.",
+      "confidence": "medium",
+      "attention_band": "limited",
+      "brief_priority": "advisory",
+      "freshness": "Within 24h verified event discussion and same-day event",
+      "why_now": "Dated 2026-12-23 event or communication; current public discussion (96 HN points, 9 descendants as observed Dec23).",
+      "rank_semantics": "Provisional discovery sequence, not exact global popularity; approximate within qualitative bands",
+      "evidence_urls": [
+        "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+        "https://news.ycombinator.com/item?id=51025904",
+        "https://www.gradiated.com/library/train-your-own-decision-model/"
+      ],
+      "limitations": [
+        "Vendor architecture and latency targets; workload-specific evaluation needed. Gradiated’s dated prior guide is context, not independent evaluation of Baseten deployment.",
+        "No full AV review or downstream selection implied."
+      ]
+    },
+    {
+      "rank": 8,
+      "topic_id": "openai-safety-cases-update",
+      "name": "OpenAI updates its safety-case operating process",
+      "summary": "OpenAI describes assessment and monitoring approval gates, including historical pauses when controls or investigations required them.",
+      "confidence": "medium",
+      "attention_band": "broader",
+      "brief_priority": "advisory",
+      "freshness": "Within 72-hour fallback; exact time of original event not established within 24h",
+      "why_now": "Dated 2026-12-22 event or communication; current public discussion (80 HN points, 26 descendants as observed Dec23).",
+      "rank_semantics": "Provisional discovery sequence, not exact global popularity; approximate within qualitative bands",
+      "evidence_urls": [
+        "https://openai.com/index/openai-safety-cases-update/",
+        "https://news.ycombinator.com/item?id=51015090",
+        "https://www.lesswrong.com/posts/EKcDSm8RburXgZDcq/comparing-and-contrasting-oversight-across-frontier",
+        "https://www.reddit.com/r/accelerate/comments/1yrhlup/openai_paused_all_training_of_multiagent_swarms/"
+      ],
+      "limitations": [
+        "Self-reported results and redacted scope; historical pauses do not establish effectiveness across all workloads. Independent commentary is comparative, not a new audit.",
+        "No full AV review or downstream selection implied."
+      ]
+    },
+    {
+      "rank": 9,
+      "topic_id": "cardiff-cultural-preference",
+      "name": "Cardiff study highlights model cultural preference bias",
+      "summary": "A cultural-question dataset spanning 24 languages found model preference for Japan on generic cultural prompts, pointing to evaluation bias.",
+      "confidence": "low",
+      "attention_band": "limited",
+      "brief_priority": "advisory",
+      "freshness": "Seven-day fallback; December 18 communication of older study",
+      "why_now": "Dated 2026-12-18 event or communication; current public discussion (97 HN points, 147 descendants as observed Dec23).",
+      "rank_semantics": "Provisional discovery sequence, not exact global popularity; approximate within qualitative bands",
+      "evidence_urls": [
+        "https://aclanthology.org/2026.findings-emnlp.1307/",
+        "https://news.ycombinator.com/item?id=50993159",
+        "https://arxiv.org/abs/2604.21751",
+        "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds"
+      ],
+      "limitations": [
+        "Earlier April preprint and October conference paper, December 18 new university communication only; open-ended study does not generalize to all cultural requests.",
+        "No full AV review or downstream selection implied."
+      ]
+    },
+    {
+      "rank": 10,
+      "topic_id": "cloudflare-customer-data-discussion",
+      "name": "What Cloudflare says about customer data and AI training",
+      "summary": "Cloudflare says it excludes customer data from training publicly available language models and generative AI systems.",
+      "confidence": "low",
+      "attention_band": "limited",
+      "brief_priority": "advisory",
+      "freshness": "December 23 discussion of an undated statement",
+      "why_now": "A December 23 Hacker News discussion drew 816 points and 106 comments at review.",
+      "rank_semantics": "Provisional discovery sequence, not exact global popularity; approximate within qualitative bands",
+      "evidence_urls": [
+        "https://www.cloudflare.com/trust-hub/responsible-ai/",
+        "https://news.ycombinator.com/item?id=51016411"
+      ],
+      "limitations": [
+        "December 23 dates the discussion. No historical wording, policy change or new training activity was verified.",
+        "One discussion site."
+      ]
+    }
+  ],
+  "sample_scope": {
+    "retained_topics": 10,
+    "complete_original_ranked_articles": 6,
+    "complete_original_ranked_readmes": 2,
+    "complete_ranked_model_cards": 0,
+    "complete_exposed_caption_sets": 1,
+    "complete_publisher_transcripts": 2,
+    "full_video_reviews": 0,
+    "full_audio_reviews": 0,
+    "native_player_routes_tested": 2,
+    "native_player_routes_advancing": 2,
+    "direct_counter_items_ranked": 10,
+    "matched_ranked_counter_observer_pairs": 10,
+    "standing_source_registry": 68,
+    "source_registry_routes_attempted": 22,
+    "added_routes_attempted": 22,
+    "pilot_routes_attempted": 0,
+    "x_direct_verified": 0,
+    "watchlist_leads": 9,
+    "watchlist_outside_leads": 4,
+    "watchlist_source_families": 9,
+    "screened_distinct_items": 148,
+    "retained_distinct_items": 51,
+    "category_counts": {
+      "public_discussion": {
+        "screened": 97,
+        "retained": 20
+      },
+      "original_document": {
+        "screened": 35,
+        "retained": 21
+      },
+      "video": {
+        "screened": 6,
+        "retained": 4
+      },
+      "independent_report": {
+        "screened": 10,
+        "retained": 6
+      }
+    },
+    "complete_ranked_independent_articles": 5,
+    "limitation": "Six complete exposed original article/changelog bodies and two project README scopes, not entire linked reports or all notes; two complete publisher transcripts, one complete exposed caption set with unverified tail, zero full AV. Cross-role totals unknown."
+  },
+  "ranking_basis": "Event-matched direct HN observer counters, primary claims, independent analysis and public discussions; not coverage-as-attention; no summed counts across platforms. New evidence distinct from prior edition; all ranks provisional.",
+  "source_commit": "e2f15b4b55fa9f63f18a66bbbea28da041657657",
+  "source_blob_sha": "afdd9511e6ab5e546cff647f04797ce5b54a79a6",
+  "report_sha256": "2d4adb0a577a8517e1a3482a85cb045a9ad149273fb808e2515614a1bc0441de",
+  "consumed_source_commit": "bb9fd9826002c4d952e13e1ce3ec6018c8af43b5",
+  "consumed_commit_independently_verified": true,
+  "handoff_status": "RECEIVED_SNAPSHOT_BOUND",
+  "search_status": "RECEIPTS_OBSERVED",
+  "search_counts": {
+    "article": {
+      "recorded": 10,
+      "attempted": 10,
+      "not_attempted": 0
+    },
+    "video": {
+      "recorded": 10,
+      "attempted": 10,
+      "not_attempted": 0
+    },
+    "podcast": {
+      "recorded": 10,
+      "attempted": 10,
+      "not_attempted": 0
+    }
+  },
+  "receipt_diagnostics": {
+    "raw_search_rows": 30,
+    "raw_distinct_topic_format_pairs": 30,
+    "noncanonical_outcomes": [],
+    "raw_selected_mapping_rows": 0,
+    "noncanonical_mapping_rows": 0,
+    "interpretation": "Unverified producer rows are retained for diagnosis only; they do not count as schema-valid searches or bundle-verified selections."
+  },
+  "search_identity_policy": "EXACT_CONSUMED_TOPIC_AND_FORMAT_QUERY",
+  "selection_mapping_status": "NONE_RECORDED",
+  "selection_mappings_reported": 0,
+  "same_event_observations": [
+    {
+      "item_id": "dec24-batch-decisions",
+      "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+      "topic_id": "baseten-decision-model-inference",
+      "relationship": "discovery_unknown",
+      "reason": "The story overlaps ranked topic 8. The dated search lacks an exact URL and candidate ID pair to attribute the selection."
+    },
+    {
+      "item_id": "dec24-expert-memory",
+      "url": "https://github.com/erfanzar/inferrax/blob/1d607efb75a10c2f79d31a4859f3db6b36f7d7c0/BENCHMARKS.md",
+      "topic_id": "inferrax-metal-llm-engine",
+      "relationship": "discovery_unknown",
+      "reason": "The story overlaps ranked topic 4. The dated search lacks an exact URL and candidate ID pair to attribute the selection."
+    },
+    {
+      "item_id": "dec24-form-exceptions",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "topic_id": "kimi-k32-flash",
+      "relationship": "discovery_unknown",
+      "reason": "The story overlaps ranked topic 1. The dated search lacks an exact URL and candidate ID pair to attribute the selection."
+    }
+  ],
+  "selected_mappings": [],
+  "end_to_end_ready": false,
+  "started_at": "2026-12-23T22:57:25Z",
+  "finished_at": "2026-12-23T23:27:43.673300+00:00",
+  "elapsed_minutes": 30.31,
+  "usage_percent": null,
+  "cost_usd": null,
+  "autonomy_status": "UNPROVEN",
+  "errors": [
+    "Five added index routes 403/503, four JS content shells; targeted free fallback recorded.",
+    "Five original X posts indexed/linked only, direct 403. Public Reddit direct 403.",
+    "YouTube exact caption read no playback; native samples are not full AV.",
+    "No complete METR or Cardiff paper; exact date precision gaps.",
+    "LangChain original event route HTTP200 but parser dependency missing, recording unverified."
+  ],
+  "improvements": [
+    "Retain current 10-rank evidence exact readback and source commit/blob/SHA-256.",
+    "Prioritize least recently inspected older 46 registry routes and event-specific third independent attention.",
+    "At next genuine unlocked scan, start early native and outside-topic discovery; use linked publisher original transcript + native stream capability, distinct non-news publisher reserve.",
+    "Use separate complete independent treatment and timestamped metrics; no overcounting."
+  ],
+  "defects": [],
+  "limitations": [
+    "The report labels its research partial.",
+    "10 ranks are provisional, not global popularity rankings.",
+    "Primary source scope bounded; two native samples are not full playback, caption set not AV.",
+    "Public X direct blocked; indexed posts no attention credit.",
+    "No delivery or selection action by Top 10.",
+    "Owner-directed revision before lock. Original scan retained in Git. Last rank is first eligible reserve after source verification. No paired counter claimed for the new topic."
+  ],
+  "note": "Report, source-readback and search receipts are separate observations. Snapshot binding verifies the collected report bytes; the consumed commit is independently corroborated only when the separately fetched source bytes match. These records do not independently attest scheduler identity or source truth. Top 10 reporting does not change Brief/image release status.",
+  "topic_dispositions": [
+    {
+      "topic_id": "kimi-k32-flash",
+      "name": "Kimi K3.2 Flash targets everyday multimodal work",
+      "searched_formats": [
+        "article",
+        "video",
+        "podcast"
+      ],
+      "verified_selected_count": 0,
+      "status": "SEARCHED_NOT_SELECTED"
+    },
+    {
+      "topic_id": "claude-56-structured-outputs",
+      "name": "Claude 5.6 changes structured-output guarantees",
+      "searched_formats": [
+        "article",
+        "video",
+        "podcast"
+      ],
+      "verified_selected_count": 0,
+      "status": "SEARCHED_NOT_SELECTED"
+    },
+    {
+      "topic_id": "metr-anthropic-control-assessment",
+      "name": "METR assesses Anthropic agent-control and monitoring systems",
+      "searched_formats": [
+        "article",
+        "video",
+        "podcast"
+      ],
+      "verified_selected_count": 0,
+      "status": "SEARCHED_NOT_SELECTED"
+    },
+    {
+      "topic_id": "inferrax-metal-llm-engine",
+      "name": "Inferrax reports memory-efficient local MoE inference on Apple silicon",
+      "searched_formats": [
+        "article",
+        "video",
+        "podcast"
+      ],
+      "verified_selected_count": 0,
+      "status": "SEARCHED_NOT_SELECTED"
+    },
+    {
+      "topic_id": "doubleai-targeted-compression",
+      "name": "doubleAI demonstrates targeted model compression on ARC tasks",
+      "searched_formats": [
+        "article",
+        "video",
+        "podcast"
+      ],
+      "verified_selected_count": 0,
+      "status": "SEARCHED_NOT_SELECTED"
+    },
+    {
+      "topic_id": "vals-hand-built-language-model",
+      "name": "Vals AI tests agent-built language models without gradient fitting",
+      "searched_formats": [
+        "article",
+        "video",
+        "podcast"
+      ],
+      "verified_selected_count": 0,
+      "status": "SEARCHED_NOT_SELECTED"
+    },
+    {
+      "topic_id": "baseten-decision-model-inference",
+      "name": "Baseten describes prefill-only inference for decision models",
+      "searched_formats": [
+        "article",
+        "video",
+        "podcast"
+      ],
+      "verified_selected_count": 0,
+      "status": "SEARCHED_NOT_SELECTED"
+    },
+    {
+      "topic_id": "openai-safety-cases-update",
+      "name": "OpenAI updates its safety-case operating process",
+      "searched_formats": [
+        "article",
+        "video",
+        "podcast"
+      ],
+      "verified_selected_count": 0,
+      "status": "SEARCHED_NOT_SELECTED"
+    },
+    {
+      "topic_id": "cardiff-cultural-preference",
+      "name": "Cardiff study highlights model cultural preference bias",
+      "searched_formats": [
+        "article",
+        "video",
+        "podcast"
+      ],
+      "verified_selected_count": 0,
+      "status": "SEARCHED_NOT_SELECTED"
+    },
+    {
+      "topic_id": "cloudflare-customer-data-discussion",
+      "name": "What Cloudflare says about customer data and AI training",
+      "searched_formats": [
+        "article",
+        "video",
+        "podcast"
+      ],
+      "verified_selected_count": 0,
+      "status": "SEARCHED_NOT_SELECTED"
+    }
+  ],
+  "ranking_status": null,
+  "daily_improvement": {
+    "schema_version": "daily-ai-topic-top10-improvement-aar-v1",
+    "baseline_id": "nov03-2026-v1",
+    "baseline_status": "INPUT_FROZEN",
+    "baseline_input": {
+      "topic_count": 10,
+      "validation_resource_count": 14,
+      "additional_video_metadata_records": 63,
+      "additional_video_channels": 21,
+      "total_video_observations": 79,
+      "unique_videos": 71,
+      "full_video_reviews": 0,
+      "direct_youtube_counter_verifications": 0,
+      "broader_evidence_band_topics": 3,
+      "limited_evidence_band_topics": 7,
+      "matched_growth_observations": 0
+    },
+    "baseline_input_sha256": "bcb0e6514cc428837f729b3590505394e8051610aa9cf8eaa8cd9544bcba2a37",
+    "current_input": {
+      "topic_count": 10,
+      "validation_resource_count": null,
+      "additional_video_metadata_records": null,
+      "additional_video_channels": null,
+      "total_video_observations": null,
+      "unique_videos": null,
+      "full_video_reviews": null,
+      "direct_youtube_counter_verifications": null,
+      "broader_evidence_band_topics": 2,
+      "limited_evidence_band_topics": 8
+    },
+    "input_delta_from_baseline": {
+      "topic_count": 0,
+      "validation_resource_count": null,
+      "additional_video_metadata_records": null,
+      "additional_video_channels": null,
+      "total_video_observations": null,
+      "unique_videos": null,
+      "full_video_reviews": null,
+      "direct_youtube_counter_verifications": null,
+      "broader_evidence_band_topics": -1,
+      "limited_evidence_band_topics": 1
+    },
+    "previous_cycle": "2026-12-22",
+    "previous_report_sha256": "03c6e2c6f195d9334de4e41f07c0dd71cd0ab8c2684e28dc0b5b669bcdfdc40f",
+    "previous_aar_sha256": "e94598f0dc2467fb299ea93f62b0e3a80ac237a2476eebb9c20100432235eb71",
+    "input_delta_from_previous": {
+      "topic_count": 0,
+      "validation_resource_count": null,
+      "additional_video_metadata_records": null,
+      "additional_video_channels": null,
+      "total_video_observations": null,
+      "unique_videos": null,
+      "full_video_reviews": null,
+      "direct_youtube_counter_verifications": null,
+      "broader_evidence_band_topics": -2,
+      "limited_evidence_band_topics": 2
+    },
+    "source_registry_changes": {
+      "added": [],
+      "removed": []
+    },
+    "outcome_metrics_status": "OBSERVED",
+    "outcome_metrics": {
+      "expected_topic_format_pairs": 30,
+      "attempted_topic_format_pairs": 30,
+      "explicitly_unattempted_pairs": 0,
+      "discovered_candidate_count": 0,
+      "searched_source_host_count": 37,
+      "selected_article_count": 0,
+      "selected_video_count": 0,
+      "selected_podcast_count": 0
+    },
+    "outcome_baseline_status": "FROZEN_AFTER_VERIFIED_PUBLICATION",
+    "outcome_baseline_sha256": "c17bf2b7b954838b40b9a8ea71ac49ebd1c7a87a802ba5909c2d5ae4b2cdc4bc",
+    "outcome_delta_from_baseline": {
+      "expected_topic_format_pairs": 0,
+      "attempted_topic_format_pairs": 0,
+      "explicitly_unattempted_pairs": 0,
+      "discovered_candidate_count": -40,
+      "searched_source_host_count": 21,
+      "selected_article_count": -3,
+      "selected_video_count": 0,
+      "selected_podcast_count": -1
+    },
+    "outcome_delta_from_previous": {
+      "expected_topic_format_pairs": 0,
+      "attempted_topic_format_pairs": 0,
+      "explicitly_unattempted_pairs": 0,
+      "discovered_candidate_count": -1,
+      "searched_source_host_count": 2,
+      "selected_article_count": -1,
+      "selected_video_count": 0,
+      "selected_podcast_count": 0
+    },
+    "candidate_review_depth": {
+      "status": "NOT_RECORDED",
+      "reviewed_candidate_count": null,
+      "qualified_candidate_count": null,
+      "rejected_candidate_count": null,
+      "metadata_only_count": null,
+      "full_video_reviews": null,
+      "transcript_reviews": null
+    },
+    "candidate_review_delta_from_previous": {
+      "reviewed_candidate_count": null,
+      "qualified_candidate_count": null,
+      "rejected_candidate_count": null,
+      "metadata_only_count": null,
+      "full_video_reviews": null,
+      "transcript_reviews": null
+    },
+    "candidate_review_baseline_status": "NOT_RECORDED_IN_FROZEN_NOV03_BASELINE",
+    "change_log_status": "RECORDED",
+    "change_log": {
+      "baseline_id": "nov03-2026-v1",
+      "previous_report_date": "2026-12-22",
+      "method_version": "2026-12-21-native-video-watchlist-preflight-v1",
+      "changes": [
+        {
+          "change": "Native feeds and outside Watchlist at start; two distinct native route tests; exact direct counter recovery, publisher transcript and contrary searches",
+          "reason": "Recurring video and Watchlist gaps and thin independent interest",
+          "expected_effect": "Improve native pool and evidence without changing release gates"
+        }
+      ],
+      "resource_candidates": [
+        {
+          "id": "gm-onstar-hybrid",
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+          "date": "2026-12-22",
+          "family": "Google/GM partnership",
+          "closest": "Agentic workloads move toward measured edge inference",
+          "delta": "New vehicle-context cloud/edge assistant; manufacturer plans 2027 rollout and says conversation works in dead zones.",
+          "disposition": "Possible update; official complete announcement, no independent road trial and no distinction of offline capabilities in claim. No selection.",
+          "outside": false
+        },
+        {
+          "id": "times-table-game",
+          "url": "https://play-times-table.netlify.app/",
+          "date": "2026-12-21",
+          "family": "Ethan Mollick",
+          "closest": "Collaborative vibe coding; Repairable AI-generated 3D designs",
+          "delta": "Playable history/genre-switching game from a single creator, links to creator post; not a measured comparison.",
+          "disposition": "Defer pending independent practical test; creator pre-release access, original date based on indexed creator post, not visible app date.",
+          "outside": false
+        },
+        {
+          "id": "ossa-radiography",
+          "url": "https://arxiv.org/abs/2612.36975",
+          "date": "2026-12-22",
+          "family": "Jihun Kim et al. radiology researchers",
+          "closest": "Supervised computer-use agents in healthcare (different modality and task)",
+          "delta": "Dedicated radiograph interpretation system across nine body regions; six-reader retrospective assessment; original abstract directly checked.",
+          "disposition": "Investigate candidate new clinical imaging mechanism; preprint and retrospective, requires prospective validation and independent clinician replication.",
+          "outside": true
+        }
+      ],
+      "observed_effects": [
+        "10/10 matched HN observer pairs; two native advances, no full AV.",
+        "9 dated Watchlist leads, four outside; downstream outcomes pending."
+      ],
+      "next_improvement": "Rotate neglected 46 standing routes; prioritize direct independently measured second and third communities, non-news native reserves and original full papers.",
+      "limitations": [
+        "No downstream selection, scheduler origin, billing or public activation inferred; no compiler signal or Drive write."
+      ]
+    },
+    "reported_impact_observations": null,
+    "reported_impact_status": "NOT_RECORDED",
+    "reported_impact_interpretation": "Preserved producer claims from the original observation time. Pending statuses may be superseded by current reconciled metrics; candidate-quality claims require the separate validated review ledger.",
+    "next_improvement": "Rotate neglected 46 standing routes; prioritize direct independently measured second and third communities, non-news native reserves and original full papers.",
+    "interpretation": "Counts show coverage and observed association, not audience popularity, source independence, candidate quality or causal uplift. Compare source/method changes before interpreting deltas. Unknown values are not zero. Publication, reader corrections, runtime and image outcomes retain their separate AAR evidence."
+  }
+}

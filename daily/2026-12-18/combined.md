@@ -1,74 +1,3 @@
-## December 19 final release and outstanding checks
-
-[Live edition](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-19/) · [Final selector](https://github.com/gttome/Daily-AI-Brief-Compiler/commit/6ac7e6614bfc73810956ef4e88f656cc9fa61d8c) · [Detailed checks](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/7d9e33d58bd45d3d22a2f7648045d460a29b91c5/daily/2026-12-19/sites-verification.json) · [Original evidence](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/bd871d3ecc8fb184b4a009d4bc6a31b7fd8cf0b3/daily/2026-12-18/combined.json)
-
-The final selector points to `c8f52a3a5dcbdc31cd11042f789e2a30877cebd7`. The December 23 reporting repair restores the historical results omitted during regeneration. The release was verified. Some reader checks remain open. The earlier stage labels in the generated report below describe the automated checks available at collection time.
-
-### Feature outcomes
-
-| # | Feature | Result |
-|---|---|---|
-| 1 | Six articles | pass |
-| 2 | Technical AI Engineering | pass |
-| 3 | Applied AI | pass |
-| 4 | Agents for nontechnical readers | pass |
-| 5 | Agent Skills | pass |
-| 6 | Premium illustrations | pass |
-| 7 | Zoom and previews | partial |
-| 8 | Top 10 | partial |
-| 9 | Videos | pass |
-| 10 | Podcast recommendations | partial |
-| 11 | Emerging Watchlist | partial |
-| 12 | Continue Learning | partial |
-| 13 | Sources | partial |
-| 14 | Takeaways and navigation | partial |
-| 15 | Home and latest | pass |
-| 16 | Full and short narration | partial |
-| 17 | Read the Article | partial |
-| 18 | Encrypted audio | unverified |
-| 19 | Article podcasts | partial |
-| 20 | In Practice | partial |
-| 21 | Choice menus | partial |
-| 22 | Voice answers | unverified |
-| 23 | Stop and Continue | unverified |
-| 24 | Next and transitions | partial |
-| 25 | Article and Page | unverified |
-| 26 | End Brief and End edition | unverified |
-| 27 | Speed and chapter menu | unverified |
-| 28 | Read Along | unverified |
-| 29 | Streaming and seeking | partial |
-| 30 | Resume and preferences | unverified |
-| 31 | Help and setup | unverified |
-| 32 | Permanent URLs | partial |
-| 33 | Archive search | partial |
-| 34 | Feeds | partial |
-| 35 | Social sharing | unverified |
-| 36 | Calendar | unverified |
-| 37 | Ratings and comments | unverified |
-| 38 | Subscription | unverified |
-| 39 | Watchlist feedback | unverified |
-| 40 | Analytics | unverified |
-| 41 | Responsive layouts | partial |
-| 42 | Accessibility | partial |
-| 43 | Browser recovery | unverified |
-| 44 | Historical readers | partial |
-| 45 | Automation and rollback | partial |
-
-### Ten ranked improvements
-
-1. Make reporting regeneration preserve final verification
-2. Capture real per-track and per-version completion during final release
-3. Prevent compiler handoff and video blockers from requiring rescue
-4. Keep selector activation atomic and prove final (not images/readiness)
-5. Measure storage capacity and enforce no-cost headroom
-6. Pre-lock exact-text rights and realistic listening screening
-7. Close Sources interaction and 22-source evidence gaps
-8. Expand accessibility and real-device matrix
-9. Durable Top 10 influence provenance
-10. Continue independent recovery drill and version continuity
-
----
-
 **🟨 RELEASE PARTIAL**
 **TOP 10 PARTIAL** · **🟨 COMPILER UNVERIFIED** · **🟦 IMAGES 6/6 RELEASED** · **🟪 VISUAL QA 24/24 PASS**
 
@@ -618,8 +547,8 @@ No image-stage correction receipts were available for this cycle.
 | Independent Sites final byte verification and reporting recovery | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/recovery/2026-12-19.json) |
 | Observed editorial index retries | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-19/shadow-runs/2026-12-19/editorial/source-item-retries.json) |
 | Published player playback receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-19/shadow-runs/2026-12-19/compiler/postpublish-video-playback.json) |
-| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/89a71820fd7090cecc2bd94154a9ea7b40397c29/signals/ai-topic-top10/2026-12-18.json) |
-| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/89a71820fd7090cecc2bd94154a9ea7b40397c29/signals/ai-topic-top10/2026-12-18.aar.json) |
+| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/e2f15b4b55fa9f63f18a66bbbea28da041657657/signals/ai-topic-top10/2026-12-18.json) |
+| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/e2f15b4b55fa9f63f18a66bbbea28da041657657/signals/ai-topic-top10/2026-12-18.aar.json) |
 | Compiler Top 10 input snapshot | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-19/shadow-runs/2026-12-19/editorial/trend-input.json) |
 | Top 10 article/video/podcast search coverage | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-19/shadow-runs/2026-12-19/editorial/trend-search-coverage.json) |
 
