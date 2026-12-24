@@ -1,0 +1,71 @@
+{
+  "schema_version": "daily-brief-image-worker-recovery-v1",
+  "edition_date": "2026-12-24",
+  "cycle_date": "2026-12-23",
+  "role": "image_only_staged",
+  "task_id": "6ad6310597b0819096a8d0f1b46bffc9",
+  "owner_prompt_required": false,
+  "observed_at": "2026-12-24T03:12:07Z",
+  "status": "WAITING_FOR_READER",
+  "stage": "IMMUTABLE_IMAGE_HANDOFF_ABSENT",
+  "protected_main_sha": "78408c12f9b42e059fd0471617a51e31e893e1e9",
+  "history_sha": "71c0a9771feff34aabe8a4020e386f6a49a6efeb",
+  "image_index_blob_sha": "847ec29f1a71e301f834cfc848ef440099743d2d",
+  "instruction_evidence": [
+    "docs/automation/DEC17.md",
+    "docs/automation/DELIVERY_CUTOVER.md",
+    "docs/automation/current/COMMON.md",
+    "docs/automation/current/IMAGES.md",
+    "docs/automation/NOV20_APPROVED_AAR_IMPLEMENTATION.md",
+    "continuity/objects.py"
+  ],
+  "observations": {
+    "target_index_entry": null,
+    "target_job": "404_NOT_FOUND_AT_PINNED_HISTORY",
+    "native_worker_branch": "404_NO_COMMIT_FOR_REF",
+    "latest_index_edition": "2026-12-23",
+    "latest_index_status": "RELEASED_VERIFIED",
+    "production_lease": {
+      "edition": "2026-12-24",
+      "lane": "production",
+      "owner": "guard-dec24-1798080865000-9kh91gisohg",
+      "until": "2026-12-24T02:57:21.000Z"
+    },
+    "production_checkpoint": {
+      "heartbeat": "2026-12-24T02:57:11.000Z",
+      "shadow_sha": "4a3f8bff96b0a3256bfa25cf670659a4a35aee12",
+      "pending_stage": "EDITORIAL_COMPLETION_BEFORE_LOCK",
+      "next_action": "Existing production owner finishes final source/media checks, selection, Top 10/Watchlist reconciliations, companion inputs and protected compile."
+    }
+  },
+  "live_selector": {
+    "edition": "2026-12-23",
+    "sequence": 18,
+    "history": "294d3756eb79879f730e26af38a755a734fe07c1",
+    "stage": "final",
+    "verification": "SELECTOR_READ_ONLY; live bytes not independently checked in this image invocation"
+  },
+  "blocker": "December 24 immutable six-story image job/index entry absent; upstream editorial completion and staging pending.",
+  "next_action": "Existing recovery/Monitor verifies READER_STAGED, pinned history, exact job/index and sealed six story IDs. Existing image worker resumes under native expected-head fenced lease once eligible, preserving accepted assets; seven exact reviewed PNGs only via prescribed R2 grant/upload/hydrate and SHA-256 readback.",
+  "actions": {
+    "native_worker_lease_claimed": false,
+    "native_calls": 0,
+    "r2_uploads": 0,
+    "production_dispatches": 0,
+    "accepted_assets_changed": false,
+    "private_drive_writes": 0
+  },
+  "aar_handoff": {
+    "readiness_checked_at": "2026-12-24T03:12:07Z",
+    "reader_ready_at": null,
+    "generation_started_at": null,
+    "verification_completed_at": null,
+    "owner_intervention_this_invocation": false,
+    "manual_owner_intervention_required": false,
+    "outcome": "WAITING_FOR_READER",
+    "usage": null,
+    "usage_status": "UNKNOWN",
+    "live_pixel_review": "NOT_PERFORMED_NO_NEW_IMAGES"
+  },
+  "scope_note": "Delayed image recovery checkpoint only. Prior release and production writer state preserved. No waiting loop per current owner delayed-reader instruction. No private Drive changes: Monitor owns private backup."
+}
