@@ -24,12 +24,24 @@ function sourceUrl(value) {
 
 // A pinned benchmark can verify the same event as the moving citation.
 // Require an independent observation. This never creates a selection mapping.
-function observedArticle(item, topic, observations) {
+function observedArticle(item, topic, observations, searches) {
   if (item.format !== 'Article' || !item.topicId || item.topicId !== topic.topic_id ||
       !Number.isInteger(item.rank) || item.rank !== topic.rank ||
       !Array.isArray(observations) || !observations.some(m =>
         m?.relationship === 'discovery_unknown' && m.topic_id === item.topicId &&
         m.item_id === item.id && m.url === item.source)) return false;
+  // A verified primary text may differ from the ranked reporting. Require
+  // a verified source read, an explicit same-event reason and an exact
+  // claim citation in the dated article search. Never infer discovery.
+  const source = sourceUrl(item.source);
+  if (source?.protocol === 'https:' && source.hostname !== 'github.com' &&
+      item.reviewed && observations.some(m => m?.relationship === 'discovery_unknown' &&
+        m.topic_id === item.topicId && m.item_id === item.id && m.url === item.source &&
+        typeof m.reason === 'string' && m.reason.startsWith('Follow-up on same event. ')) &&
+      Array.isArray(searches) && searches.some(s => s?.topic_id === item.topicId &&
+        s.format === 'article' && s.outcome === 'searched' && Array.isArray(s.source_urls) &&
+        (topic.evidence || []).some(e => e.role === 'claim_verification' &&
+          sourceUrl(e.url ?? e.source_url) && s.source_urls.includes(e.url ?? e.source_url)))) return true;
   const pinned = /^(https:\/\/github\.com\/[\w.-]+\/[\w.-]+\/blob\/)[0-9a-f]{40}(\/[\w./-]+\.md)$/.exec(item.source);
   if (!pinned || pinned[2].split('/').some(part => part === '..' || part === '.')) return false;
   const citation = pinned[1] + 'main' + pinned[2];
@@ -59,7 +71,9 @@ function editionCoverage(home, topics, input, bundle, coverage, allowObserved) {
       const href = (sources.get(source) || []).map(id => pages.get(id))
         .find(url => url?.startsWith(base + section + '/' + date + '/'));
       if (href) items.push({format, source, href, title:item.headline || item.title,
-        id:item.id || source, topicId:item.topic_id, rank:item.top10_rank});
+        id:item.id || source, topicId:item.topic_id, rank:item.top10_rank,
+        reviewed:item.source?.full_source_read === true && item.source?.read_evidence?.status === 'verified' &&
+          item.source?.read_evidence?.full_source_read === true});
     }
   }
   const byTopic = new Map();
@@ -69,7 +83,7 @@ function editionCoverage(home, topics, input, bundle, coverage, allowObserved) {
     const selected = (coverage?.selected_mappings || []).filter(m => m.topic_id === topic.topic_id);
     const links = items.filter(item => evidence.has(item.source) || selected.some(m =>
       m.url === item.source && m.format === item.format.toLowerCase() && m.item_id === item.id) ||
-      (allowObserved && observedArticle(item, topic, coverage?.same_event_observations)));
+      (allowObserved && observedArticle(item, topic, coverage?.same_event_observations, coverage?.searches)));
     byTopic.set(topic.topic_id,links);
   }
   return byTopic;
