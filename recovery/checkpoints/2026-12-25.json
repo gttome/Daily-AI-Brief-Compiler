@@ -6,8 +6,8 @@
   "role": "Monitor",
   "owner": "monitor-1798162838366-3jsct036ie5",
   "execution_id": "monitor-1798162838366-3jsct036ie5",
-  "heartbeat": "2026-12-25T01:46:17.105Z",
-  "shadow_sha": "3af2649b83e3a8bfbac80d383b359984df6baa03",
+  "heartbeat": "2026-12-25T01:48:16.590Z",
+  "shadow_sha": "ba66faa5aa05b8ff116b8a0b0157410a46a22552",
   "protected_main": "78ee3d8582b2d5371b0883a1ea533cdd17a4f99b",
   "completed": {
     "trend_input": {
@@ -32,7 +32,8 @@
       "blob": "892bbe77e5a73d0c90b87f6aa180a15ef8074ea3",
       "current_protected_passes": 0,
       "native_independent_sampled_routes": 2,
-      "complete_written_transcripts": 3
+      "complete_written_transcripts": 3,
+      "prior_to_request": true
     },
     "video_registry_index_attempts": {
       "registry_blob": "0b6f16057e0c65fe4112f77608c792076e5f2b30",
@@ -52,10 +53,22 @@
         "Find independent native routes for both slots",
         "Replenish non-news reserves"
       ]
+    },
+    "video_verified": {
+      "current_protected_passes": 3,
+      "archive_checked": 198,
+      "archive_editions": 99,
+      "observed_seconds": [
+        395.366667,
+        283.322,
+        323.862
+      ],
+      "action": "CONTINUE_EDITORIAL",
+      "remaining_diagnostic": "Replenish non-news reserves"
     }
   },
-  "pending_stage": "PRESEAL_VIDEO_DISPATCHED",
-  "next_action": "Read signed receipt and exact run attempt, archive and all three player checks. Preserve passing slots. Never infer from job result.",
+  "pending_stage": "CONTINUE_EDITORIAL",
+  "next_action": "Preserve three protected passes. Complete original source and 2/2/2 article review, alternative second podcast and Watchlist, then validate actual complete bundle and all 10 final dispositions. Recompute reading minutes from final written summaries for both podcasts.",
   "live_baseline": {
     "edition": "2026-12-24",
     "history": "e6e2e4adbd10d7b784bd93c1fa0f8b2c9db8b2a3",
@@ -80,10 +93,9 @@
     }
   },
   "next_actions": [
-    "Read signed receipt and exact run attempt, archive and all three player checks. Preserve passing slots. Never infer from job result.",
-    "Keep completing actual original reads and 2/2/2 source age and archive checks. Compare against prior final Watchlist and refine United States/UK/European primary evidence; reconcile two distinct podcast episodes, calculate from final copy again and retain actual audio runtime separately.",
-    "When enough eligible programmes exist, use normal initializer and exact genuinely changed protected request, preserving all valid slots. Lock only exact PASS, genuine signed durations and final validated evidence. Rerun current preflight with final review and strict coverage with final draft; reconcile ten dispositions and no invented mapping. Stage immediately once protected gates pass.",
-    "After staging, prove exclusive image handoff against immutable job. Activate only with six approved distinct images and verify revision, actual public bytes and backup through existing routes."
+    "Preserve three protected passes. Complete original source and 2/2/2 article review, alternative second podcast and Watchlist, then validate actual complete bundle and all 10 final dispositions. Recompute reading minutes from final written summaries for both podcasts.",
+    "Run verifyPresealReceipt at actual lock by 05:46:57.469Z (23:46:57.469 CT December 24) or refresh per protected protocol. Do not backdate. No further discovery for passing slots.",
+    "Stage only a validated sealed reader. Hand off six verified story IDs to the sole image worker when eligible."
   ],
   "continuation": {
     "path": "shadow-runs/2026-12-25/continuation.json",
@@ -103,7 +115,8 @@
     "editorial/working-draft-evidence.json": "6a1fc7e5f9a001351e9b5f0d56898bdd90699f9b",
     "editorial/same-event-primary-recovery.json": "52f49f1557206b40fa28592e749baa8f37e706c5",
     "compiler-state.json": "cfed4a4668bb7027de72ba115bcfac601bf87c4c",
-    "editorial/preseal-video-request.json": "73fcafc7609b0df720c9a40ffa39259a01a129ec"
+    "editorial/preseal-video-request.json": "73fcafc7609b0df720c9a40ffa39259a01a129ec",
+    "editorial/preseal-video-receipt.json": "c901b0bc96402ee2df09f498678221467d2d542a"
   },
   "protected_workflow": {
     "id": 51704128969,
@@ -112,7 +125,12 @@
     "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51704128969",
     "request_sha256": "6e2740384b4b85a86c1562c42d37fc7949d548be1347f03fdc985f93f14e246b",
     "created_at": "2026-12-25T01:46:00Z",
-    "status_observed": "queued"
+    "status_observed": "completed",
+    "conclusion": "success",
+    "receipt_result": "PASS",
+    "checked_at": "2026-12-25T01:46:57.469Z",
+    "lock_deadline_utc": "2026-12-25T05:46:57.469Z",
+    "receipt_head": "ba66faa5aa05b8ff116b8a0b0157410a46a22552"
   },
   "release": {
     "reader_stage": "not staged",
@@ -145,6 +163,9 @@
     "url": "https://finance.yahoo.com/video/openai-halts-experimental-ai-agents-124056927.html",
     "date": "2026-12-21",
     "report": "Bloomberg Jordan Robertson. Signed-out cloud Chrome visible interview frames 00:02 and 00:11 of 05:23, muted with captions, ad excluded. Full transcript through 05:10 closing answer reviewed. Earlier automated HTTP 429 distinct from actual player. News backup only. Avoid same EIM event in proposed pair. No protected credit.",
-    "presealCandidates": "3 publisher keys from six reviewed candidates, zero exact repeats against preceding 14. Unlocked, no protected pass yet."
+    "verified_request": true,
+    "checks": 3,
+    "archive": "CLEAR",
+    "full_AV": false
   }
 }
