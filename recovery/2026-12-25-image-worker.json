@@ -2,9 +2,9 @@
   "schema_version": "image-worker-recovery-v1",
   "edition_date": "2026-12-25",
   "cycle_date": "2026-12-24",
-  "status": "PACKAGE_READY_PENDING_PROTECTED_CI",
+  "status": "RELEASE_IN_PROGRESS",
   "execution_id": "images-dec25-20261225041753-native-8vmq5bvg1d9",
-  "observed_at": "2026-12-25T04:42:08Z",
+  "observed_at": "2026-12-25T04:43:59Z",
   "runtime": "ChatGPT Work Mode Codex",
   "slot": "21:15 Chicago primary; invocation began before minute 15",
   "scheduler_origin": "not independently attested",
@@ -26,14 +26,14 @@
   "readiness_at": "2026-12-25T04:17:53Z",
   "generation_calls": 8,
   "verification_at": "2026-12-25T03:15:00Z",
-  "actual_image_launch_event": null,
-  "image_release_run_id": null,
+  "actual_image_launch_event": "push",
+  "image_release_run_id": 51726388032,
   "supplemental_test": {
     "message_title": "Message passed; exit 0",
     "message_body": "Message passed; exit 0",
     "post_release": "Pending release; exact approved manifest 2cfbf576dc8ee432933af659da5a168c9550d5545538e9ade0b29dc0a0086811"
   },
-  "next_action": "Observe exact-head protected CI 51726081275 for PR630. Existing native worker owns the package; do not dispatch a second producer. On pass squash with explicit clean title and body, inspect actual image release by event, then public hashes and all 24 pixel contexts.",
+  "next_action": "Observe the sole active image release 51726388032. Do not dispatch or retry. On success reconcile selector and exact public propagation, run supplemental Dec25 manifest check and inspect all 24 contexts.",
   "owner_intervention": "No new owner prompt observed in this invocation; overall autonomy unverified until closeout.",
   "usage": "unknown",
   "aar_path": "external-image-packages/2026-12-25/reviews/after-action.md",
@@ -67,5 +67,7 @@
   "package_pr": 630,
   "package_ci_run_id": 51726081275,
   "r2_grant_sha256": "24cc6371a066dd48f4e2cacfef70b50fd417a6eff78874479c88b3dddf460ffa",
-  "r2_objects_verified": 7
+  "r2_objects_verified": 7,
+  "protected_merge_sha": "ea0354d9f738f57c2034b19e84f1bd682586d461",
+  "package_head": "ac588a15a550d1691038b512a42158e8259ec679"
 }
