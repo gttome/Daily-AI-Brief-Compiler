@@ -1,0 +1,168 @@
+{
+  "schema_version": "compiler-open-working-notes-v1",
+  "edition_date": "2026-12-25",
+  "checked_at": "2026-12-25T01:33:42.036Z",
+  "lock": false,
+  "dispatch": false,
+  "editorial_articles": [
+    {
+      "id": "regional-weather-test",
+      "lane": "technical",
+      "title": "Check whether a finer forecast improves the decision you actually make",
+      "original_date": "2026-12-23",
+      "url": "https://arxiv.org/abs/2612.38912",
+      "review_scope": "Original arXiv PDF manually read core results, discussion and methods, not all supplements.",
+      "draft_summary": "Tongji researchers trained a regional model using finer inputs over East Asia and the western North Pacific, with separate training, validation and test years. Much of the reported improvement depends on the event and variable under test.",
+      "limitations": "The system remains deterministic, underestimates the strongest storm winds, and does not beat the numerical baseline on every variable. Different initializations restrict model-only attribution. No deployment implied.",
+      "reader_exercise": "Build a scorecard that separates track from intensity errors; preserve the event pool and time horizon when comparing baselines.",
+      "provisional_rank": null,
+      "disposition": "draft lead, not selected"
+    },
+    {
+      "id": "loop-budget-test",
+      "lane": "technical",
+      "title": "Choose an inference loop budget using cost per solved task",
+      "original_date": "2026-12-22",
+      "url": "https://research.nvidia.com/labs/nemotron/dory2.0/",
+      "review_scope": "Complete primary publisher web article, including architecture, training, measured runs and cache trade-offs; no complete paper review claimed.",
+      "draft_summary": "NVIDIA uses the same block multiple times per token so the same weights can trade compute for accuracy. In its harness the second loop delivered most of the average gain; shorter outputs offset part of the per-token cost.",
+      "limitations": "Vendor benchmark, not an observed production saving. The denominator includes failures; changes in hardware, task mix, latency budget or concurrency can reverse the result.",
+      "reader_exercise": "Hold prompts, hardware and scoring fixed; compare quality, median and tail latency, and cost per passing task before raising the default.",
+      "provisional_rank": 7,
+      "disposition": "draft lead, not selected"
+    },
+    {
+      "id": "two-stage-hiring-audit",
+      "lane": "applied",
+      "title": "Audit the scoring stage that decides which applications are seen",
+      "original_date": "2026-12-22",
+      "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-publishes-exit-report-its-first-ai-regulatory-sandbox-pilot-project_en",
+      "review_scope": "Complete original press summary and report overview; original report targeted sections pp. 31–34; not full 74-page report.",
+      "draft_summary": "The regulator and European Commission report on a nine-month supervised test of a shortlisting aid. Testing addressed one score, leaving initial semantic ranking outside that bias assessment.",
+      "limitations": "The exit report is neither certification nor general proof of fairness; no bias measurements reported. Third-party reporting does not replicate the results.",
+      "reader_exercise": "Draw every stage from intake to interview list and mark which stages can exclude someone, an audit owner, and escalation for missing measurements.",
+      "provisional_rank": null,
+      "disposition": "draft lead, not selected"
+    },
+    {
+      "id": "wearable-capture-policy",
+      "lane": "applied",
+      "title": "Decide when cameras should stay off in a workplace pilot",
+      "original_date": "2026-12-24T11:55:05Z",
+      "url": "https://apnews.com/article/18dbbeb3bfd5f4401945d70ae9c43b5f",
+      "review_scope": "Dated AP original reporting examined; court summary quoted by AP; primary court URL/precise scope still pending direct access.",
+      "draft_summary": "A Dutch court ordered a sales ban on Meta smart glasses in the Netherlands after privacy groups challenged the possibility of recording bystanders unnoticed. Meta disputed the findings and said it would appeal.",
+      "limitations": "Do not generalize to all wearables, settings or jurisdictions; verify actual judgment before further legal characterization.",
+      "reader_exercise": "List recording purposes, sensitive locations and bystander notice; designate when the device must be disabled and a human contact for concerns.",
+      "provisional_rank": 1,
+      "disposition": "draft lead, not selected"
+    },
+    {
+      "id": "task-inbox-confirmation",
+      "lane": "agents",
+      "title": "Start an AI task-inbox trial without opening your whole work list",
+      "original_date": "2026-12-22",
+      "url": "https://culturedcode.com/things/blog/2026/12/hi-there-mcp/",
+      "review_scope": "Complete original vendor blog; supporting docs checked for account/version/mode differences.",
+      "draft_summary": "Cultured Code released two opt-in connections in a public beta. The cloud connection is focused on creating and editing items already created in the conversation; the Mac connection can read and reorganize existing lists.",
+      "limitations": "Support depends on client and mode. The full local connection gives the chosen AI provider access to data sent to it; this is a capability distinction, not a security or efficacy test.",
+      "reader_exercise": "Teaching example: use a synthetic list. Have the assistant draft three non-sensitive reminders, preview title, due date and destination, then approve writing only the reviewed entries. This is the proposed reusable Agent Skill; stop on any unexpected read/write or new destination.",
+      "provisional_rank": 8,
+      "disposition": "draft lead, not selected"
+    },
+    {
+      "id": "phone-is-review-surface",
+      "lane": "agents",
+      "title": "Use a phone to unblock a coding task, not to rush a merge",
+      "original_date": "2026-12-22",
+      "url": "https://devin.ai/mobile",
+      "review_scope": "Publisher launch notice confirmed; app page direct review and archive determination pending; complete exact Agentic Pod script and secondary release reporting supplied corroboration.",
+      "draft_summary": "Devin mobile launch lets the phone steer a task running in the cloud and surface decisions separately from where code runs.",
+      "limitations": "Mobile merge convenience can make complex review harder; app availability and pricing vary. Do not infer a local runtime or measured speed gain.",
+      "reader_exercise": "Teaching example: ask for the proposed change and test results from a disposable task. Acknowledge simple questions on mobile, leave changes you cannot inspect for desktop review. Not a second Agent Skill.",
+      "provisional_rank": null,
+      "disposition": "draft lead, not selected"
+    }
+  ],
+  "podcasts": [
+    {
+      "id": "nopriors-huang-48a0b2ba",
+      "original": "https://podcasts.apple.com/us/podcast/a-conversation-with-jensen-huang-rebuilding/id1668002688?i=1000808847691",
+      "publisher_feed": "https://feeds.megaphone.fm/nopriors",
+      "enclosure": "https://traffic.megaphone.fm/PDP9010028082.mp3",
+      "publisher_seconds": 2356,
+      "original_date": "2026-12-22T11:00:00Z",
+      "original_id": "48a0b2ba-fd90-11f1-bf7a-432fe7120438",
+      "scope": "Original publisher RSS exact episode/enclosure; media HEAD followed to HTTP 200 audio/mpeg. Upstream 00:05–39:09 full caption read reported for video ID RW2ExRs1U3o, not Primary listening/AV; verify 90% coverage and AI editorial share across the actual whole episode, not the synopsis. Do not use host views as independent market facts.",
+      "written_copy": "Huang describes how renting compute rather than selling it outright could let Nvidia retain oversight while serving a long-lived market. This is one executive’s proposed business direction, not an announced revenue result. Ask which obligations and controls change when a supplier continues operating the infrastructure.",
+      "written_words": 45,
+      "written_reading_time_minutes": 1,
+      "reading_estimate_scope": "Draft copy only; conservative whole-minute ceiling at assumed 220 wpm, recompute on final accepted text; not measured episode length"
+    },
+    {
+      "id": "agenticpod-ep123",
+      "original": "https://www.agenticpod.net/episodes/ep123-devin-ios/",
+      "publisher_feed": "https://www.agenticpod.net/rss.xml",
+      "publisher_seconds": 286,
+      "original_date": "2026-12-23",
+      "original_id": "0OBowpZh6Jo",
+      "scope": "Complete original timestamp-bounded episode transcript: opening, launch, mobile control, review and caveats through closing. AI voices disclosed. Publisher page and public RSS identify item, but its RSS item has no enclosure and original exact public video is YouTube; separately find original public podcast audio and verify synthetic-roundup required independent sources. Do not promote if it duplicates the phone story.",
+      "written_copy": "Devin’s mobile interface lets a developer start or steer a cloud coding task without keeping a laptop open. The episode distinguishes acting on a notification from reviewing and merging the resulting change. Set a rule for what you can safely approve from a small screen and what needs a full diff review.",
+      "written_words": 52,
+      "written_reading_time_minutes": 1,
+      "reading_estimate_scope": "Draft copy only; conservative whole-minute ceiling at assumed 220 wpm, recompute on final accepted text; not measured episode length"
+    }
+  ],
+  "video_review_latest": [
+    {
+      "id": "openai-qodo-vimeo",
+      "exact_native_urls": [
+        "https://player.vimeo.com/video/1255998041?h=b8652bb1c0",
+        "https://player.vimeo.com/video/1252831237?h=9fecdce288"
+      ],
+      "source": "https://openai.com/business/customer-stories/qodo/",
+      "metadata_seconds": [
+        83,
+        146
+      ],
+      "disposition": "Both below 180 seconds; no playback credit or further retry."
+    },
+    {
+      "id": "cloudflare-connect-signal",
+      "source": "https://cloudflare.tv/videos/we-built-signal-to-not-know-things-agents-want-to-know-everything",
+      "original_date": "2026-10-23",
+      "disposition": "Current YouTube resurfacing does not restart age."
+    },
+    {
+      "id": "apple-agentic-practice",
+      "source": "https://developer.apple.com/news/?id=35iax50x",
+      "original_release_dates": [
+        "2026-12-07",
+        "2026-12-09",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-16"
+      ],
+      "disposition": "Publisher metadata on five actual program pages shows all stale; ignore December 17 roundup and preserve rotation."
+    },
+    {
+      "id": "ted-colamedici",
+      "source": "https://www.ted.com/talks/andrea_colamedici_i_invented_a_philosopher_with_ai_and_critics_loved_him",
+      "original_date": "2026-10",
+      "disposition": "Homepage resurfacing is not first publication; ineligible by age, no TED exception."
+    },
+    {
+      "id": "agenticpod-ep123",
+      "source": "https://www.agenticpod.net/episodes/ep123-devin-ios/",
+      "original_date": "2026-12-23",
+      "metadata_seconds": 286,
+      "disposition": "Distinct publisher with complete official speech transcript; publisher page uses the same unqualified YouTube route; not a native third choice."
+    }
+  ],
+  "outstanding": [
+    "Verify original reading estimates, article freshness in exact lane, eight-candidate/five-domain minimum, complete archive novelty and exact article/podcast final fields.",
+    "Qualify two publisher-distinct podcasts with verified full programme scope and appropriate written reading times; replace duplicated phone topic or show.",
+    "Six eligible video program reviews and three ready-to-probe publisher-distinct exact URLs; acquire protected receipt; two distinct non-news reserves.",
+    "Perform final strict rank mapping and preflight review on complete draft; no fabricated metrics or selections."
+  ]
+}
