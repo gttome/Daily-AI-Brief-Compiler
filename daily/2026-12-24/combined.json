@@ -3605,7 +3605,50 @@
           "Resolve the 61 census access errors before treating coverage as exhaustive.",
           "Exercise both playback lengths, keyboard, voice and resume on real devices.",
           "Measure Drive and R2 free capacity and compare against 90 days of growth."
-        ]
+        ],
+        "storage_reconciliation_dec25": {
+          "observed_at": "2026-12-25T06:30:54.446Z",
+          "runtime": "ChatGPT Work Mode, Codex",
+          "scope": "Post-release reporting repair. No change to sequence 22, edition bytes, image decisions or scheduled jobs.",
+          "trigger": {
+            "run": 51739091502,
+            "commit": "432c99a78f8f21c31e272e930cbe2a41b3d216a9",
+            "observed": "Daily report regenerated the storage inventory but reset the verified private archive summary to a placeholder. The prior verified selector, retained monitor summary and archive were unchanged."
+          },
+          "restored_storage_commit": "877af40c4bd9e03d55e168b6c16185b7287b8496",
+          "recovery": "Confirmed selector, history, map and exact matching archive summary under vault lease. Restored only the two public summary fields. Retained the newly collected metrics. No duplicate backup or marker.",
+          "repair": {
+            "pr": 635,
+            "pr_head": "55892c6bac80f48a3753db8d6ec1194eb47106b2",
+            "pr_validation": 51739622164,
+            "main": "ebc611ae5cc66d537f68d7f6f9696147bee5ad30",
+            "main_validation": 51739856310,
+            "change": "Keep the existing summary only for a matching final selector and corroborating monitor receipt. Refresh inventory independently.",
+            "test": "Isolated replay with original media map and archived object sizes retained 5,384 verified routes. All 1,730 mapped paths matched 1,358 distinct objects totaling 590,269,762 bytes. Daily growth 56,671,251 bytes. Negative tests rejected a changed commit, stage, history, media map or sequence, missing receipt, non-owner-only evidence, failed offline checks and gaps.",
+            "limits": "Replay used archived sizes, not a new provider inventory. Capacity and billable headroom unknown. Check the next normal report refresh for persistence. No workflow dispatch for testing.",
+            "main_validation_result": "success",
+            "checked_at": "2026-12-25T06:31:06.783Z"
+          },
+          "editorial_recheck": {
+            "policy": "recovery/video-policy.md",
+            "policy_blob": "bcb5191f2916a9607c271ec3ea9dd706cc39dfc7",
+            "preflight": "recovery/dec21-preflight.mjs",
+            "preflight_blob": "feaf0c930d3147c2969e2334c2c9701ab2653d57",
+            "watchlist": "65 active, no preceding zero streak, eight review candidates.",
+            "video": "Start mode flagged evidence outside the window after publication. Review mode advised independent native routes and non-news reserves. These are discovery warnings, not new release evidence. Maintain original signed playback and sealed choices. Requalify before any future reuse."
+          },
+          "ranked_improvement_4": {
+            "status": "IMPLEMENTED",
+            "pr": 634,
+            "main": "e94498c60a5122ab3ce46165edf5cea30b3844e7",
+            "official_readback": "919f280c38b0912b61319d680ab54b3b8d5477de",
+            "checks": "December 24 combined result COMPLETE, 31/31 final digests and 24/24 reviewed targets. Eight attempts, six accepted and two rejections. Owner assistance remains recorded."
+          },
+          "reader": "Top 10 still shows two of three cross-links. Five more source links measured 17px high. Retest after eligible delivery. Separate partial December 16 evidence preserved in its own report.",
+          "system": "PARTIAL",
+          "report_assembly": "COMPLETE",
+          "owner_independence": "UNPROVEN"
+        }
       }
     },
     "compiler_timing": {
