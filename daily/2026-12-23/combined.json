@@ -1423,9 +1423,34 @@
     "image_scheduler_origin_attested": false,
     "image_efficiency": {
       "measurement_window": true,
-      "first_pass_accepted": null,
-      "total_attempts": null,
-      "per_image": null,
+      "first_pass_accepted": 4,
+      "total_attempts": 8,
+      "per_image": [
+        {
+          "story_id": "dec24-batch-decisions",
+          "attempts": 1
+        },
+        {
+          "story_id": "dec24-expert-memory",
+          "attempts": 1
+        },
+        {
+          "story_id": "dec24-chat-profiles",
+          "attempts": 2
+        },
+        {
+          "story_id": "dec24-form-exceptions",
+          "attempts": 1
+        },
+        {
+          "story_id": "dec24-helper-sharing",
+          "attempts": 1
+        },
+        {
+          "story_id": "dec24-evidence-skill",
+          "attempts": 2
+        }
+      ],
       "target_first_pass": 4,
       "target_total_attempts": 8,
       "target_max_attempts_per_image": 2,
@@ -1434,8 +1459,8 @@
     },
     "image_review": {
       "semantic_review_completed_at": "2026-12-24T05:27:54.978Z",
-      "review_record_commit_at": null,
-      "review_merge_at": null
+      "review_record_commit_at": "2026-12-24T05:29:35.000Z",
+      "review_merge_at": "2026-12-24T05:29:35.000Z"
     },
     "usage_percent": null,
     "usage_caveat": "No inferred usage or cost; use independently provided usage evidence only."
@@ -1443,7 +1468,7 @@
   "oct28_source_readiness": null,
   "cycle_date": "2026-12-23",
   "edition_date": "2026-12-24",
-  "result": "PARTIAL",
+  "result": "COMPLETE",
   "top10": {
     "schema_version": "daily-ai-topic-top10-aar-v1",
     "lane": "top10",
@@ -1721,7 +1746,7 @@
       "limitation": "Six complete exposed original article/changelog bodies and two project README scopes, not entire linked reports or all notes; two complete publisher transcripts, one complete exposed caption set with unverified tail, zero full AV. Cross-role totals unknown."
     },
     "ranking_basis": "Event-matched direct HN observer counters, primary claims, independent analysis and public discussions; not coverage-as-attention; no summed counts across platforms. New evidence distinct from prior edition; all ranks provisional.",
-    "source_commit": "79fca0da9c4941852d0b8ca113c4660763f523b2",
+    "source_commit": "dc4054465b777570f05da6c394dd8338b5b0c89f",
     "source_blob_sha": "afdd9511e6ab5e546cff647f04797ce5b54a79a6",
     "report_sha256": "2d4adb0a577a8517e1a3482a85cb045a9ad149273fb808e2515614a1bc0441de",
     "consumed_source_commit": "bb9fd9826002c4d952e13e1ce3ec6018c8af43b5",
@@ -1967,7 +1992,7 @@
       },
       "previous_cycle": "2026-12-22",
       "previous_report_sha256": "03c6e2c6f195d9334de4e41f07c0dd71cd0ab8c2684e28dc0b5b669bcdfdc40f",
-      "previous_aar_sha256": "0d19711fd88199c49362fb601aab8df4b0aad93d257de05d80cc1dd75d3d619b",
+      "previous_aar_sha256": "2f47cba391a3058001f394d5075b9d0bc94d4f5e62441c9e340f3ff74e93af08",
       "input_delta_from_previous": {
         "topic_count": 0,
         "validation_resource_count": null,
@@ -2103,11 +2128,14 @@
   "protected_publication_failure_count": 0,
   "latest_publication_health": "READER_STAGED",
   "provenance_warnings": [],
-  "image_aar_warning": "image_aar:missing_or_inconsistent_source_bound_facts",
-  "worker_closeout_verified": false,
+  "image_aar_warning": null,
+  "worker_closeout_verified": true,
   "worker_checkpoint_consistency": {
-    "result": "MISMATCH",
-    "reason": "generation_count_or_rejected_count_disagrees_with_aar"
+    "result": "PASS",
+    "accepted_images": 6,
+    "actual_generations": 8,
+    "content_changed": false,
+    "first_party_scheduler_attested": false
   },
   "watchlist_title_collisions": null,
   "postpublication_incidents_recorded": null,
@@ -2122,14 +2150,14 @@
   "postpublication_video_playback_status": "TWO_PUBLISHED_VIDEOS_PLAYBACK_PASS",
   "image_route_preflight_recorded": true,
   "ci_incomplete_staging_failures_audited": false,
-  "publication_and_visual_complete": false,
-  "compiler_verified": false,
+  "publication_and_visual_complete": true,
+  "compiler_verified": true,
   "images_released": true,
-  "visual_24_pass": false,
+  "visual_24_pass": true,
   "image_count": 6,
   "work_usage_percent": null,
   "work_usage_source": null,
-  "generation_start_observed_at": null,
+  "generation_start_observed_at": "2026-12-24T04:54:11.542Z",
   "scheduler_start_attested": false,
   "scientific_paper_coverage": {
     "status": "NOT_RECORDED",
@@ -2165,7 +2193,7 @@
     },
     {
       "title": "Image review",
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-24/reviews/live/image-element24/semantic-reviews.json"
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-24/reviews/live/semantic-pixel-review.json"
     },
     {
       "title": "Original image AAR",
@@ -2185,11 +2213,11 @@
     },
     {
       "title": "Top 10 ranked topic report",
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/79fca0da9c4941852d0b8ca113c4660763f523b2/signals/ai-topic-top10/2026-12-23.json"
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/dc4054465b777570f05da6c394dd8338b5b0c89f/signals/ai-topic-top10/2026-12-23.json"
     },
     {
       "title": "Top 10 run after-action receipt",
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/79fca0da9c4941852d0b8ca113c4660763f523b2/signals/ai-topic-top10/2026-12-23.aar.json"
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/dc4054465b777570f05da6c394dd8338b5b0c89f/signals/ai-topic-top10/2026-12-23.aar.json"
     },
     {
       "title": "Compiler Top 10 input snapshot",
@@ -2200,7 +2228,18 @@
       "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-24/shadow-runs/2026-12-24/editorial/trend-search-coverage.json"
     }
   ],
-  "sites_final_byte_verification": null,
+  "sites_final_byte_verification": {
+    "history": "e6e2e4adbd10d7b784bd93c1fa0f8b2c9db8b2a3",
+    "selector_commit": "826e45ee40c5c4c5ade5254b9154acb4327892b0",
+    "sequence": 20,
+    "stage": "final",
+    "checked_at": "2026-12-24T05:28:14.496Z",
+    "passed": 31,
+    "expected": 31,
+    "proof_scope": "FINAL_SELECTOR_BYTES_ONLY",
+    "release_run": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51515925898",
+    "dated_url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-24/"
+  },
   "charts": {
     "schema_version": "daily-ai-brief-aar-charts-v1",
     "edition_date": "2026-12-24",
@@ -2228,16 +2267,78 @@
         "id": "image-rework",
         "title": "Image attempts and rework",
         "description": "Accepted and rejected candidates for each final image.",
-        "status": "NOT_RECORDED",
-        "rows": null,
+        "status": "OBSERVED",
+        "rows": [
+          {
+            "id": "dec24-batch-decisions",
+            "label": "Measure how much work a batch of decisions saves",
+            "accepted": 1,
+            "rejected": 0
+          },
+          {
+            "id": "dec24-expert-memory",
+            "label": "Check the memory tradeoff behind a local model speed claim",
+            "accepted": 1,
+            "rejected": 0
+          },
+          {
+            "id": "dec24-chat-profiles",
+            "label": "Find out who runs the chatbot before sharing a file",
+            "accepted": 1,
+            "rejected": 1
+          },
+          {
+            "id": "dec24-form-exceptions",
+            "label": "Test a faster assistant on the exceptions in your forms",
+            "accepted": 1,
+            "rejected": 0
+          },
+          {
+            "id": "dec24-helper-sharing",
+            "label": "Check who can still use a helper after you share an agent",
+            "accepted": 1,
+            "rejected": 0
+          },
+          {
+            "id": "dec24-evidence-skill",
+            "label": "Build a self-review skill that shows where each claim came from",
+            "accepted": 1,
+            "rejected": 1
+          }
+        ],
+        "total_attempts": 8,
+        "first_pass_accepted": 4,
+        "target": {
+          "first_pass": 4,
+          "max_total_attempts": 8,
+          "window": "ongoing from November 17"
+        },
         "note": "Generation attempts measure rework, not runtime or cost. Quality and publication checks remain separate."
       },
       {
         "id": "top10-selection",
         "title": "Top 10 links to published items",
         "description": "Unique published items by format, not the number of topic mappings.",
-        "status": "NOT_RECORDED",
-        "rows": null,
+        "status": "OBSERVED",
+        "rows": [
+          {
+            "label": "Articles",
+            "linked": 0,
+            "other": 6
+          },
+          {
+            "label": "Videos",
+            "linked": 0,
+            "other": 2
+          },
+          {
+            "label": "Podcasts",
+            "linked": 0,
+            "other": 2
+          }
+        ],
+        "linked_items": 0,
+        "total_items": 10,
         "note": "No selection quota. Topic linkage does not establish better quality, popularity or causal improvement."
       }
     ],
@@ -2972,6 +3073,70 @@
         "action": "Recognize an independent article only for the same observed item, pinned URL, topic and rank with matching main-branch claim evidence for the same GitHub Markdown path. Exclude late, archive and exact-only rendering.",
         "outcome": "PR and main validation passed. In isolation 3 of 3 supported cross-references appear. On Sites 2 of 3 appear. All three destinations passed. No redeployment.",
         "next_action": "Verify all three dated cross-references and their permanent links on Sites after an authorized correction. Check the next eligible edition against its own evidence. Preserve sealed selection and all approved images. No replay of sequence 20."
+      },
+      "sites_final_live_verification": {
+        "history": "e6e2e4adbd10d7b784bd93c1fa0f8b2c9db8b2a3",
+        "selector_commit": "826e45ee40c5c4c5ade5254b9154acb4327892b0",
+        "sequence": 20,
+        "stage": "final",
+        "checked_at": "2026-12-24T05:28:14.496Z",
+        "passed": 31,
+        "expected": 31,
+        "proof_scope": "FINAL_SELECTOR_BYTES_ONLY",
+        "release_run": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51515925898",
+        "dated_url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-24/",
+        "automation": "Work Mode Codex",
+        "trigger": "workflow_dispatch",
+        "image_evidence": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/dcc13dab7f2eb5828a758145386fafdf908e5172/external-image-packages/2026-12-24/reviews/live/semantic-pixel-review.json",
+        "policy": "bcb5191f2916a9607c271ec3ea9dd706cc39dfc7",
+        "preflight": "feaf0c930d3147c2969e2334c2c9701ab2653d57",
+        "preflight_outcome": "Automatic approval review rejected the external Nerra request because outgoing data could not be verified. Network-free review completed. No retry of blocked request.",
+        "issue": "Top 10 independent coverage missing rank 4. Three matches in seal, two listed. Published URLs differ between the repository home and its pinned benchmark. No change to locked ranking.",
+        "live_video": "PASS. Both original public videos signed out, frames visible, natural advances, matching durations. See followup_20261224_0015CT",
+        "backup": "Verified under exclusive lease in the private owner-only folder. The December 23 predecessor and receipt match. No intervening final release between sequences 18 and 20. Rehashed and reused 45 required packs. Two new packs totaling 56,973,069 bytes and the 627,232-byte snapshot were downloaded and matched. Offline restore verification passed 5,168 paths from 47 packs, covering 4,464 catalog objects. Verified one new receipt by readback. Inventory 1,439,092,010 bytes. This was a verification-only restore, not a new mounted preview.",
+        "entries": {
+          "briefs-archive/index.html": "a7d83831b9a9f791f62e87da8b679d0aeaf9118818a286955c47c948d3e29be0",
+          "briefs/2026-12-24/audio/readiness.json": "7e3307ef54073b1428191c67a28e5e5af7e50a8638e51c3d054b1ba4c244b42b",
+          "briefs/2026-12-24/index.html": "a2b0481d1fa26da4faaa5033a0f921724dd48e320d87acef253a1091a2e3bdd9",
+          "briefs/2026-12-24/trending-topics/index.html": "5a543b9e4e5699ede545f460014faababf89fbce9060353dbd99757c610302df",
+          "daily-feed.xml": "8f600b39f2c4e4887fb95803dfb210b4682470457ce280930d6aebfa200a09cd",
+          "data/archive-index.json": "362dc188dfb4c5b479c4f0cc85c483c1186ddd61943830f2fe515fb5eb1c9486",
+          "feed.json": "758fd24c1700d953ae9fd285cf0a06234709fefa1083cd22c0fedb3d9a4af729",
+          "feed.xml": "f348735bdb28e0fbad659121c95eefaa56edf5493fe706f370e713ca3da64882",
+          "index.html": "eef093bfd58d719c14582379d149acf574a3f71996d42bad9b0c564b540f144d",
+          "latest.html": "857123226b16299e97e6c430fa789a6a42bf3ef23cb72a762ec6cd2480ebe963",
+          "podcasts/2026-12-24/ai-predictions-for-2027-and-what-2026-taught-us/index.html": "1e7bed80a0ebc93fc36a8e60f385649cfe4eb0cb4c7095c39d2755b5cbd1b8a0",
+          "podcasts/2026-12-24/from-cage-to-kradle-multi-agent-real-time-evals-raising-independent-ais-w-kemal-el-moujahi/index.html": "3044313d0b41064166ae845212cd5c37b76809fb150b173b9cc3888de89b5356",
+          "sources/index.html": "955db2b9fed9164037185846de9635f4eca7fb4ccba588418c86ec1310045f08",
+          "stories/2026-12-24/dec24-batch-decisions/index.html": "9ffab128aab6af54775fcffd003f4d0334d2035b7d2673ce86e230472a0cd0e7",
+          "stories/2026-12-24/dec24-chat-profiles/index.html": "14fa7087cc397e49e40b596d409de048c218e4dc0b588e234823eb890d84fc43",
+          "stories/2026-12-24/dec24-evidence-skill/index.html": "964ffee8526193ef49ebaea119f01e556e6693cc46b9d653e290be2d8644d270",
+          "stories/2026-12-24/dec24-expert-memory/index.html": "dbf4aa5bd6e6894c2de1789a358bed015e78ebebe5945e1085f830cf10df3a4d",
+          "stories/2026-12-24/dec24-form-exceptions/index.html": "155af8f6bd4ae06753b5b460dcdeda4ceb83f56df9deb2892cbe15a8dc7325c6",
+          "stories/2026-12-24/dec24-helper-sharing/index.html": "cbacb4b6c6702afaa0c65aca843713cdf2eff74ac1ee70904fc71129398a404d",
+          "subscribe/index.html": "bb5142ea15e3c517383ee06d3c5226f8713b58390fce8c452f6b745bc45ccea6",
+          "videos/2026-12-24/agent-skills/index.html": "aeff13c6fa4169b78618dadda0a32bf18f11c7b30667f1a5f7edc0ca04f53ae9",
+          "videos/2026-12-24/general/index.html": "664d1cd63a36f9f0ab802c8af2f95a1520e27ad5052968e71538d65768a471f9",
+          "image-jobs/index.json": "8e76e1908f201c06ccd96d262f92607d398833a3ea232fc48c9c40577d549c32",
+          "image-jobs/2026-12-24/release.json": "2820abeb512725e2c35cdc0456749952cb251c80b917aacc47f334e1b5707445",
+          "data/media.json": "8968989e53fad3891fc98205a1f68ae38383dd04f113da831fe155369d77a6da",
+          "briefs/images/2026-12-24/dab-edition-2026-12-24-m01.png": "bd898e0fa6283b91580bbedb8129c5be13cf2deb33fcbf02601624aa64b3eba7",
+          "briefs/images/2026-12-24/dab-edition-2026-12-24-m02.png": "4301e54cfd72cee162abe77059b98183427ca85929e76a927b457e8c66b11c57",
+          "briefs/images/2026-12-24/dab-edition-2026-12-24-m10.png": "5e6ec7b3324e2c284bfc075f1480a79ff7458324ee4c1503b07a84a52ffbd64b",
+          "briefs/images/2026-12-24/dab-edition-2026-12-24-m11.png": "fcd2df4080861ab5ce7f2aa5e545f46cec831fba1fa30f3f45b7709448dff9d7",
+          "briefs/images/2026-12-24/dab-edition-2026-12-24-m12.png": "fb900e1975949127b530b6e7c8d16498e74df0d433a36175451740daf0c8584b",
+          "briefs/images/2026-12-24/dab-edition-2026-12-24-m14.png": "5861c6c58ea05da59606baaa248fcdbce16fc49544687fe91f5e5ea6ea70841b"
+        },
+        "entries_source": "673a5acbb81faebd4e98efc32d8b6de8457c97a2:external-image-packages/2026-12-24/reviews/live/independent-live-readback.json",
+        "scope_note": "Historical final live verification at sequence 20. Entries matched the original selector and archived snapshot. No later home page is credited to this edition."
+      },
+      "report_reconciliation_dec25": {
+        "checked_at": "2026-12-25T06:22:07.302Z",
+        "issue": "The combined report could not read the original image counts, target summaries or final selector entries.",
+        "evidence": "The original 31 entries agree with selector 20 and all 31 archived route digests. The report validators reproduced the previous rejection and accepted the normalized records. Negative tests rejected a missing home page, swapped image digest and visible placeholder.",
+        "scope": "Reporting only. No change to the prior owner intervention, trial status, release, artwork or unresolved reader findings.",
+        "proposed_review_commit": "2c5437180b27cd782601ca68e1dbf91fe4911da3",
+        "next": "Verify protected checks, then read back the regenerated combined report."
       }
     },
     "compiler_timing": {
@@ -2997,9 +3162,9 @@
   },
   "image_first_exports": {
     "edition_date": "2026-12-24",
-    "first_native_accepts": null,
-    "native_calls": null,
-    "rejected_native_candidates": null,
+    "first_native_accepts": 4,
+    "native_calls": 8,
+    "rejected_native_candidates": 2,
     "first_export_margins_measured": 0,
     "first_export_margin_failures": null,
     "export_only_reexports": null,
@@ -3063,153 +3228,153 @@
     "expected_targets": 24,
     "live_hashes_verified": 6,
     "unavailable_target_id_count": 0,
-    "pass_count": 0,
+    "pass_count": 24,
     "issue_count": 0,
-    "gap_count": 24,
+    "gap_count": 0,
     "targets": [
       {
         "target_id": "dec24-batch-decisions:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Three thick blue branches share the book. The hourglass sits beyond the last branch.",
+        "capture_sha256": "77dedaf1db25c45e6d233d44848c975344fd3636efad5a84f22ddf0fb883a035"
       },
       {
         "target_id": "dec24-batch-decisions:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The disconnected wait tile and three orange symbols stay distinct at phone width.",
+        "capture_sha256": "51caf57c80b21bfbd75698f58441678f375e548435f1fb63d84b4147e2663e54"
       },
       {
         "target_id": "dec24-batch-decisions:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Three thick blue branches share the book. The hourglass sits beyond the last branch.",
+        "capture_sha256": "de7a05ddf54d4dd6e5f605f8997433072cd565459dd11c850497fead51272020"
       },
       {
         "target_id": "dec24-batch-decisions:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The disconnected wait tile and three orange symbols stay distinct at phone width.",
+        "capture_sha256": "4b6eb54ea50dc488a2c6485d5102948ba4d770e0904ec2e85726b565c82ee65d"
       },
       {
         "target_id": "dec24-expert-memory:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Twin green trays frame the apricot expansion card, with each result below its own budget.",
+        "capture_sha256": "47fc4ba32cd7c67fa10df37d3bcc4bd2e653d82984f9e1dcf2f38c05d8a98125"
       },
       {
         "target_id": "dec24-expert-memory:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The range reads 89.6–91.1, including the lower bound, under the right tray.",
+        "capture_sha256": "d8e2d1e40fb734d73f77a0cff316523e2006dee0b07ddd5c94a2612921783f03"
       },
       {
         "target_id": "dec24-expert-memory:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Twin green trays frame the apricot expansion card, with each result below its own budget.",
+        "capture_sha256": "2c7fedbb843191428e149507bdd0c008ba6eed46674a3a7ca1467077339cf068"
       },
       {
         "target_id": "dec24-expert-memory:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The range reads 89.6–91.1, including the lower bound, under the right tray.",
+        "capture_sha256": "6e5d568bf7eae5fe26af6c9e0a6fa6e3187bf48ac795d1f2db0c1b4c77c8552f"
       },
       {
         "target_id": "dec24-chat-profiles:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The two upper curves merge before reaching the top socket. The coral route stays separate.",
+        "capture_sha256": "752c82af844a3ef9103ccc9f7eb3ab5f81c4382fae4c55c9f3b807f73a628318"
       },
       {
         "target_id": "dec24-chat-profiles:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The fork is visible even in gray. The lower route stays clear of both upper cables.",
+        "capture_sha256": "bd7ada38b2eb882063ca2032c6f1cc376752684caa0e1bf8d4fe0e8ffb5d3e8e"
       },
       {
         "target_id": "dec24-chat-profiles:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The two upper curves merge before reaching the top socket. The coral route stays separate.",
+        "capture_sha256": "7a307c904c890080d663e2815d57395bbe8eb22c2679e76af75e9895a774e61a"
       },
       {
         "target_id": "dec24-chat-profiles:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The fork is visible even in gray. The lower route stays clear of both upper cables.",
+        "capture_sha256": "c939e55fcc753265eb2d7932870656efa9328380d8c54b6f47d54d78b9c1a52c"
       },
       {
         "target_id": "dec24-form-exceptions:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "A torn horizontal strip joins the source and copy. The red empty box exposes a missing field.",
+        "capture_sha256": "52f121a894353efb31ec75827234327e3a0f3d4eea2702ae1d081aa6712ac2b0"
       },
       {
         "target_id": "dec24-form-exceptions:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The black triangle, yellow dot and empty cell remain distinct at 320 pixels.",
+        "capture_sha256": "c95a43afe60920c320da554c858cc126011e5ec39cb12e5fdfb56b114dfdb277"
       },
       {
         "target_id": "dec24-form-exceptions:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "A torn horizontal strip joins the source and copy. The red empty box exposes a missing field.",
+        "capture_sha256": "a0625700363db3560eb97a2cf4dbc828a7de63b821b1ecdddf41094c4f3d2ae6"
       },
       {
         "target_id": "dec24-form-exceptions:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The black triangle, yellow dot and empty cell remain distinct at 320 pixels.",
+        "capture_sha256": "02025bfa848dabafaf1b5d78bc0c3bdee60acb4e83e638b2a845083ab08ae989"
       },
       {
         "target_id": "dec24-helper-sharing:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The gold path crosses an engraved building and stops at the closed door beneath the Owners sign.",
+        "capture_sha256": "fddc0c8238b094f5dffd00d3e2a0162375f3775ee3a8fd76d4a4f0ef7b38b97a"
       },
       {
         "target_id": "dec24-helper-sharing:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The open hall and closed doors contrast even when the small owner plaque is reduced.",
+        "capture_sha256": "d2e70fa94fddf92a254d2fed0fc2231d283805b07f468c36b3b9263c8ce5ee16"
       },
       {
         "target_id": "dec24-helper-sharing:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The gold path crosses an engraved building and stops at the closed door beneath the Owners sign.",
+        "capture_sha256": "5c77c6f9e14030a304cb5f5b0e0bffe5828e1cc79d5d1ad6b9e8a50711e00ec9"
       },
       {
         "target_id": "dec24-helper-sharing:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The open hall and closed doors contrast even when the small owner plaque is reduced.",
+        "capture_sha256": "3ee1d6adf6b1dea355c6e41916b5a662927469a59ca9f1de1d0ac9f6bb597b89"
       },
       {
         "target_id": "dec24-evidence-skill:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "A tilted pinboard has three tags but only two attached records. The bottom cord ends in white space.",
+        "capture_sha256": "ad3429dae359670b71b9894d4785ca6f148fcc055642d8470f6c21ce8f11240d"
       },
       {
         "target_id": "dec24-evidence-skill:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The lower gap, loose cord and large lens remain separate in the thumbnail.",
+        "capture_sha256": "668000843a4af05b3af0ea302485c9626acb65c04a556ff8526026688143c274"
       },
       {
         "target_id": "dec24-evidence-skill:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "A tilted pinboard has three tags but only two attached records. The bottom cord ends in white space.",
+        "capture_sha256": "8b5f765e17e51604c2d79d32f4eaec7a0171240d61f2bfffef0fc67fae1fe0e3"
       },
       {
         "target_id": "dec24-evidence-skill:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The lower gap, loose cord and large lens remain separate in the thumbnail.",
+        "capture_sha256": "311b3543683209aed37e37075354b0698319918fdc4e74eb9c0782a204392f01"
       }
     ]
   },
@@ -3332,8 +3497,8 @@
     }
   },
   "status_dimensions": {
-    "publication": "NOT_VERIFIED",
-    "images": "INCOMPLETE",
+    "publication": "VERIFIED",
+    "images": "RELEASED_AND_24_CONTEXTS_VERIFIED",
     "top10": "RECEIPTS_OBSERVED",
     "system": "PARTIAL",
     "autonomy": "FAIL_OWNER_RECOVERY",
@@ -3415,9 +3580,9 @@
         "coverage_percent": 1,
         "coverage_numerator": 6,
         "coverage_denominator": 481,
-        "first_pass_accepted": null,
-        "image_attempts": null,
-        "top10_linked_items": null,
+        "first_pass_accepted": 4,
+        "image_attempts": 8,
+        "top10_linked_items": 0,
         "publication_failures": 0
       }
     ],
@@ -3427,16 +3592,16 @@
         "median": 5
       },
       "first_pass_accepted": {
-        "recorded_editions": 3,
-        "median": 6
+        "recorded_editions": 4,
+        "median": 5.5
       },
       "image_attempts": {
-        "recorded_editions": 3,
-        "median": 6
+        "recorded_editions": 4,
+        "median": 6.5
       },
       "top10_linked_items": {
-        "recorded_editions": 1,
-        "median": 2
+        "recorded_editions": 2,
+        "median": 1
       },
       "publication_failures": {
         "recorded_editions": 7,
@@ -4980,9 +5145,19 @@
       "mode": "DAILY_EVIDENCE_LED_TRIAGE",
       "next_cumulative_review": "2026-12-02",
       "cumulative_review_due_today": false,
-      "finding_count": 0,
+      "finding_count": 1,
       "open_production_blockers": 0,
-      "findings": [],
+      "findings": [
+        {
+          "id": "PREMIUM_IMAGE_REWORK",
+          "priority": "P1",
+          "owner": "Images",
+          "observation": "2 rejected image candidates preceded the verified six-image release.",
+          "action": "Inspect saved rejection evidence and apply source-specific geometry, causal-arrow and label corrections before the next native generation.",
+          "timing": "NEXT_GENUINE_CYCLE",
+          "kind": "EFFICIENCY_LESSON"
+        }
+      ],
       "limitations": [
         "This report records findings and next actions; it does not execute corrections.",
         "Existing owners must fix safe same-cycle faults immediately, without waiting for the cumulative review date.",
@@ -12242,9 +12417,9 @@
       }
     ],
     "image_defects": {
-      "recorded_editions": 3,
-      "total_rejected": 1,
-      "unclassified": 0,
+      "recorded_editions": 4,
+      "total_rejected": 3,
+      "unclassified": 2,
       "rows": [
         {
           "cause": "LAYOUT",
@@ -12268,15 +12443,15 @@
       "status": "INCOMPLETE",
       "window_first": "2026-12-18",
       "window_last": "2026-12-24",
-      "recorded_editions": 1,
+      "recorded_editions": 2,
       "required_editions": 7,
-      "selected_slots": 2,
+      "selected_slots": 4,
       "distinct_families": 2,
       "selected_family_counts": {
-        "publisher-host:audio.nerranetwork.com": 1,
-        "publisher-host:thecircle.ai": 1
+        "publisher-host:audio.nerranetwork.com": 2,
+        "publisher-host:thecircle.ai": 2
       },
-      "largest_family_selections": 1,
+      "largest_family_selections": 2,
       "largest_family_share": 0.5,
       "concentration_hhi": 0.5,
       "adjacent_edition_family_repeats": 0,
@@ -12388,7 +12563,8 @@
       "nearest_prior_comparisons": null,
       "owner_feedback": "UNKNOWN",
       "stories": [],
-      "artistic_success_not_inferred": true
+      "artistic_success_not_inferred": true,
+      "saved_pixel_findings": []
     },
     "image_editorial_history": [
       {
@@ -12648,7 +12824,7 @@
       "archive_blocks": 0,
       "unresolved_probes": 0,
       "manual_intervention": true,
-      "published_verified": false
+      "published_verified": true
     }
   }
 }

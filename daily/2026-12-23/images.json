@@ -9,12 +9,12 @@
   "scheduled_host_mode": "UNPROVEN",
   "same_invocation_connected_github": "UNPROVEN",
   "execution_id": "video_repair_1798076750040",
-  "started_at": null,
-  "finished_at": null,
-  "elapsed_minutes": null,
+  "started_at": "2026-12-24T05:09:46.000Z",
+  "finished_at": "2026-12-24T05:29:35.000Z",
+  "elapsed_minutes": 19.82,
   "scheduled_start_to_final_review_minutes": null,
   "timing_basis": "First persisted accepted image Git bytes to first recorded 24-context review; scheduled window is separate and not exact generator runtime.",
-  "executor_observed_generation_start_at": null,
+  "executor_observed_generation_start_at": "2026-12-24T04:54:11.542Z",
   "scheduler_actual_invocation_attested": false,
   "task_origin_observation": {
     "status": "UNPROVEN",
@@ -1450,9 +1450,34 @@
     "image_scheduler_origin_attested": false,
     "image_efficiency": {
       "measurement_window": true,
-      "first_pass_accepted": null,
-      "total_attempts": null,
-      "per_image": null,
+      "first_pass_accepted": 4,
+      "total_attempts": 8,
+      "per_image": [
+        {
+          "story_id": "dec24-batch-decisions",
+          "attempts": 1
+        },
+        {
+          "story_id": "dec24-expert-memory",
+          "attempts": 1
+        },
+        {
+          "story_id": "dec24-chat-profiles",
+          "attempts": 2
+        },
+        {
+          "story_id": "dec24-form-exceptions",
+          "attempts": 1
+        },
+        {
+          "story_id": "dec24-helper-sharing",
+          "attempts": 1
+        },
+        {
+          "story_id": "dec24-evidence-skill",
+          "attempts": 2
+        }
+      ],
       "target_first_pass": 4,
       "target_total_attempts": 8,
       "target_max_attempts_per_image": 2,
@@ -1461,14 +1486,14 @@
     },
     "image_review": {
       "semantic_review_completed_at": "2026-12-24T05:27:54.978Z",
-      "review_record_commit_at": null,
-      "review_merge_at": null
+      "review_record_commit_at": "2026-12-24T05:29:35.000Z",
+      "review_merge_at": "2026-12-24T05:29:35.000Z"
     },
     "usage_percent": null,
     "usage_caveat": "No inferred usage or cost; use independently provided usage evidence only."
   },
   "publication": "VERIFIED",
-  "result": "PARTIAL",
+  "result": "SUCCESS",
   "aar_status": "BACKFILLED",
   "immutable_job_sha256": "3fd04e7ca5faed13d2c7c67cfface954a65d6b7d478e0a650ffa01119f3bdcbb",
   "protected_source_commit_sha": "67f8f942fb2aca0dcedd436737564e0a89a49586",
@@ -1499,17 +1524,15 @@
       "sha256": "5861c6c58ea05da59606baaa248fcdbce16fc49544687fe91f5e5ea6ea70841b"
     }
   ],
-  "reviewed_24_contexts": null,
-  "reviewed_contexts_evidence_sha256": null,
+  "reviewed_24_contexts": 24,
+  "reviewed_contexts_evidence_sha256": "eb2d9e4597c77ecafb15be1b78493f6fc2f973e805b4f9e09d12f49d6d4f9de3",
   "source_job_status": "PUBLISHED_PENDING",
   "release_actions_run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51515925898",
   "accepted_image_regenerations": 0,
-  "generation_attempts": null,
+  "generation_attempts": 8,
   "weekly_work_usage_percent": null,
   "weekly_work_usage_source": null,
-  "defects": [
-    "24 semantic desktop/mobile context reviews not independently evidenced in this report input"
-  ],
+  "defects": [],
   "next_run": "UNKNOWN",
   "next_run_reason": "Next natural Work/Image Creation/GitHub availability and task enablement are not observable from repository records"
 }

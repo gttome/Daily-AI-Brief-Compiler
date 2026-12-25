@@ -5,8 +5,8 @@
 | Dimension | Observed evidence |
 |---|---|
 | Execution | START_OBSERVED |
-| Result | PARTIAL |
-| Publication | PARTIAL |
+| Result | SUCCESS |
+| Publication | VERIFIED |
 | Scheduled runtime | UNPROVEN |
 | GitHub capability | UNPROVEN |
 | Started | 2026-12-24T01:45:50.040Z |
@@ -35,7 +35,7 @@
 
 ## Evidence and limitations
 
-- Complete protected public Compiler verification evidence is missing
+- No defect recorded in available edition-scoped evidence; this does not establish zero defects
 
 ### Daily improvement evidence
 
