@@ -287,7 +287,19 @@ jobs:
             echo 'AAR reports already idempotently current; no commit'
           else
             git commit -m "Reconcile evidence-backed daily Compiler and image AARs"
-            git push origin HEAD:refs/heads/operations-reports
+            # Only retry a non-fast-forward caused by independent recovery progress.
+            for attempt in 1 2 3; do
+              if git push origin HEAD:refs/heads/operations-reports; then break; fi
+              git fetch -q origin refs/heads/operations-reports
+              remote="$(git rev-parse FETCH_HEAD)"
+              if git merge-base --is-ancestor HEAD "$remote"; then break; fi
+              base="$(git rev-parse HEAD^)"
+              git merge-base --is-ancestor "$base" "$remote"
+              if [ "$attempt" = 3 ] || [ "$base" = "$remote" ]; then exit 1; fi
+              # Never replay a stale report across changed report inputs or outputs.
+              git diff --quiet "$base" "$remote" -- . ':!recovery/leases/**' ':!recovery/checkpoints/**' ':!recovery/*-image-worker.json'
+              git rebase --onto "$remote" "$base"
+            done
           fi
           # From Dec 16 originals and captures are R2 objects, never Git binaries.
           # Historical offline artifacts remain untouched; the independent monitor
