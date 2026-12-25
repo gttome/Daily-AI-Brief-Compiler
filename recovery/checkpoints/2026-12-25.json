@@ -3,10 +3,10 @@
   "cycle": "2026-12-24",
   "edition": "2026-12-25",
   "edition_date": "2026-12-25",
-  "role": "Monitor",
-  "owner": "monitor-1798172201920-889uy2y9w9d",
-  "execution_id": "monitor-1798172201920-889uy2y9w9d",
-  "heartbeat": "2026-12-25T04:29:36.083Z",
+  "role": "Immediate Recovery",
+  "owner": "immediate-dec25-my2iiitr-hrxzxvda5h",
+  "execution_id": "immediate-dec25-my2iiitr-hrxzxvda5h",
+  "heartbeat": "2026-12-25T04:57:20.446Z",
   "shadow_sha": "87c3816609eac5bac0ce228ca02bfddba71c0045",
   "protected_main": "78ee3d8582b2d5371b0883a1ea533cdd17a4f99b",
   "completed": {
@@ -138,10 +138,25 @@
       "updated": 0,
       "carried": 65,
       "archived": 18
+    },
+    "immediate_recovery": {
+      "path": "recovery/2026-12-25.json",
+      "commit": "51d8065536967aeafc575b04ddbb66e291702af9",
+      "blob": "3e0988e4257309d7956b032f610f161e399a2fc3",
+      "reported_runs": [
+        51725994259,
+        51726388013
+      ],
+      "successor_runs": [
+        51726081275,
+        51727832171
+      ],
+      "repair_pr": 631,
+      "report_status": "PARTIAL"
     }
   },
-  "pending_stage": "READER_STAGED",
-  "next_action": "Follow existing native image worker for matched staged job. Check lease, work and successor before any recovery. Do not duplicate trigger. Require six approvals, verified final selector and live bytes, visual review, Drive and AAR readback.",
+  "pending_stage": "FINAL_READER_VERIFIED_FOLLOWUP_OPEN",
+  "next_action": "Preserve final reader. Verify the reporting fix after merge. Image owner and Monitor to reconcile visual, private archive and combined AAR evidence.",
   "live_baseline": {
     "edition": "2026-12-24",
     "history": "e6e2e4adbd10d7b784bd93c1fa0f8b2c9db8b2a3",
@@ -152,7 +167,7 @@
   "runtime": "Work Mode Codex; Node 24.24.0",
   "billing": "unknown; no metered route used",
   "owner_intervention": "none observed for December 25 so far",
-  "workflow_id": 51718046888,
+  "workflow_id": 51726388032,
   "attempt": 1,
   "monitor_last_run": {
     "id": "44e5aaee-0e50-8331-a852-732c1fc10c00",
@@ -166,7 +181,7 @@
     }
   },
   "next_actions": [
-    "Follow existing native image worker for matched staged job. Check lease, work and successor before any recovery. Do not duplicate trigger. Require six approvals, verified final selector and live bytes, visual review, Drive and AAR readback."
+    "Preserve final reader. Verify the reporting fix after merge. Image owner and Monitor to reconcile visual, private archive and combined AAR evidence."
   ],
   "continuation": {
     "path": "shadow-runs/2026-12-25/continuation.json",
@@ -213,9 +228,15 @@
     "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51718046888"
   },
   "release": {
-    "reader_stage": "READER_STAGED",
-    "image_job": "GENERATING",
-    "public_activation": "pending six approvals",
+    "reader_stage": "FINAL_READER_VERIFIED",
+    "image_job": "RELEASED_VERIFIED",
+    "public_activation": {
+      "edition": "2026-12-25",
+      "history": "58515014ed3586a57efbed7e58b51c7aacf218bf",
+      "sequence": 22,
+      "selector": "a92d575efe2409b0b28ff541f204a3637d505f70",
+      "sampled_hashes_matched": 31
+    },
     "dec24_live_baseline": {
       "edition": "2026-12-24",
       "stage": "final",
@@ -226,11 +247,11 @@
   "aar": {
     "path": "recovery/2026-12-25-editorial-aar.md",
     "branch": "operations-reports",
-    "blob": "854e92378d12a76ba8c5162fb6340665106f250c",
+    "blob": "b30cb2a728f044f275b5bd60518fddfa3b3eff64",
     "interim": true,
     "owner_intervention_observed_for_edition": false,
     "unattended_success_verified": false,
-    "commit": "72bebcb6fee50b7115ebd925be05e58fab83098c"
+    "commit": "deea5158fd2967bdd4d7bbe766c1d11c2d0dd9e9"
   },
   "primary_handoff": {
     "heartbeat": "2026-12-25T01:36:57.653Z",
