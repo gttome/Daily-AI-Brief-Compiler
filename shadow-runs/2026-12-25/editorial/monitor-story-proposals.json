@@ -16,8 +16,8 @@
         "Regional models"
       ],
       "permanent_route": "/stories/2026-12-25/dec25-weather-scorecard/",
-      "limitations": "The model gives a single forecast and underestimates peak winds in the strongest storms. Different starting conditions limit comparisons.",
-      "summary": "Tongji University researchers combined global weather patterns with detailed regional data to forecast conditions at six-hour intervals. Their model tracked how storms moved across the western North Pacific, but still underestimated the strongest typhoons. The team found that broad circulation patterns and local conditions affected different parts of a forecast.",
+      "limitations": "This author-run preprint tests two typhoon cases in one region. The models start from different inputs, and the regional model provides single forecasts rather than uncertainty estimates. A better track does not establish better intensity or warning performance.",
+      "summary": "Tongji University researchers combined global weather patterns with detailed regional data to forecast conditions at six-hour intervals. Their model had the lowest mean track error among the six tested models for two 2025 typhoons, Ragasa and Matmo. It still underestimated Ragasa’s maximum wind speed. The authors’ experiments suggest that broad circulation patterns and local conditions affect different parts of a forecast.",
       "why_it_matters": "Compare two forecasts for the same storms at the same lead time. Record track error and peak wind error separately. A better track can hide a dangerous underestimate of intensity. The model provides no uncertainty range.",
       "image_alt_intent": "A forecast analyst comparing a storm path with a separate wind chart",
       "coverage_labels": [
@@ -31,7 +31,7 @@
         "publisher": "Tongji University via arXiv",
         "published_at": "2026-12-23",
         "publication_precision": "day",
-        "scope": "Original arXiv PDF manually read core results, discussion and methods, not all supplements."
+        "scope": "Original arXiv v1 PDF. Earlier Monitor review covered main methods, results and discussion. Guard separately read supplementary text and figure captions pp. 17–28 and rechecked main pp. 4–5 and 10–11. No independent reproduction or visual re-analysis of every figure claimed."
       }
     },
     {
@@ -284,5 +284,37 @@
     "mime": "text/html; charset=utf-8",
     "size": 156602,
     "digest": "5033be61918e54580563eed002b98a2ce9dfd98682ddd1834282b8335a05280b"
+  },
+  "guard_weather_source_review": {
+    "observed_at": "2026-12-25T02:58:00.000Z",
+    "story_id": "dec25-weather-scorecard",
+    "prior_artifact_blob": "f630fa9566f975e13ad84378aa3b96cab13ffbd4",
+    "original": "https://arxiv.org/abs/2612.38912v1",
+    "pdf": "https://arxiv.org/pdf/2612.38912v1",
+    "pdf_sha256": "5b6ea60b8e41e5102741dfc4ab271a174ea6ee8505212942f0b9248ab224d0cf",
+    "submitted_at": "2026-12-23T11:47:44Z",
+    "date_note": "arXiv timestamp attests submission; exact first public posting time not established. Preserve day precision and actual fallback comparisons at lock.",
+    "scope": "Original arXiv v1 PDF. Earlier Monitor review covered main methods, results and discussion. Guard separately read supplementary text and figure captions pp. 17–28 and rechecked main pp. 4–5 and 10–11. No independent reproduction or visual re-analysis of every figure claimed.",
+    "findings": [
+      {
+        "pages": "4–5",
+        "observation": "Six-model retrospective comparison: mean track error 83.2 km for Ragasa and 64.9 km for Matmo against CMA best tracks. IFS-HRES retained the lowest overall 2 m temperature RMSE, so avoid across-the-board superiority."
+      },
+      {
+        "pages": "10–11",
+        "observation": "Authors report a remaining super-typhoon intensity bias and no uncertainty estimates. Training 2016–23, validation 2024, test 2025; baseline initialization differed by model."
+      },
+      {
+        "pages": "17–22",
+        "observation": "Track metric is great-circle distance; intensity metric is absolute error in maximum 10 m wind. At +108 h Ragasa, 33.7 m/s from RHRES versus CMA estimate 58 m/s; AIFS was 35.0 m/s on this snapshot."
+      },
+      {
+        "pages": "23–28",
+        "observation": "Reviewed supplementary heatwave, front, cold-vortex, ablation, architecture and training text; Meiyu and cold-vortex regional comparisons use downscaled reference fields rather than direct observations. No operational warning or geographic transfer claim."
+      }
+    ],
+    "contrary_check": "Searched for independent Tianxing-RHRES/Ragasa validation and fresher regional cyclone track/intensity research. Returned mirrors of the same preprint, not independent replication or a newer qualified replacement. No attention or validation credit.",
+    "rights": "Original publisher research draw only. No narration clearance inferred.",
+    "status": "REVIEWED_SOURCE_EVIDENCE_DRAFT_ONLY"
   }
 }
