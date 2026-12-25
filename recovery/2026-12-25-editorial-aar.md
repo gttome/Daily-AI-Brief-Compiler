@@ -68,3 +68,15 @@ Applied [video policy](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/06
 | Bloomberg on Yahoo, reserve | 0.044 → 2.660 | 323.862 | 5:24 |
 
 Typeform separates the survey workflow from the EIM incident. The Bloomberg reserve overlaps an earlier podcast event and is subject to re-review before substitution. The [unlocked proposal](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/dbde551767271fbf40207ffe5b0f10cecaa328ec/shadow-runs/2026-12-25/editorial/monitor-verified-video-draft.json) records editorial checks and access limits. Check remaining diversity and semantic requirements at actual lock. Receipt expires at 23:46:57 CT. December 24 remains live. No December 25 staging, image handoff, owner rescue, publication or live video pass observed to this point. Final timing, independence, image and release verdicts remain open.
+
+### December 24, 19:56 CT · Monitor continuation for December 25
+
+[Checkpoint after review](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/2d641f2e2be821a65290f8ea7708aba5c5dd1f84/recovery/checkpoints/2026-12-25.json) · [Podcast evidence](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/43e31eb94c14fc212a9f397e6639a0dbf17e3c83/shadow-runs/2026-12-25/editorial/monitor-podcast-review.json)
+
+On entry, 30 discovery rows and no protected video pass. Now three signed passes on the original attempt. No retry, duplicate dispatch or change to prior live assets. No Priors remains evidence for the scan only. Even crediting everything outside the 23:30–36:37 organizational chapters yields at most 1,569 of 2,356 seconds, below the required 75%. Agentic Pod 123 lacked an enclosure and overlaps a draft story.
+
+One replacement proposal reached full agenda review. The Dwarkesh interview has ten chapters. The estimate allocates 3,706 of 4,246 seconds to AI, with 540 seconds classified as other. Local checkPodcast passed at 87.28%. Sponsor boundaries are unknown. The Apple episode and embed both identify a 4,246-second audio offer. The direct MP3 range and feed returned HTTP 403 here. No listening, independent decoding or audio accessibility credit. A separate written estimate passed for 59 words at one minute. Recheck both final texts. Zero final podcast selections.
+
+Next eligible production owner should check the public player and qualify another episode, then complete archive, novelty, source and Watchlist evidence, the ten mappings, original article rights and both companion handoffs. Apply the signed receipt at actual lock. No sealed bundle, staged job, image dispatch, image verdict or December 25 publication yet. The 21:15 image inspection target is still ahead. No owner rescue observed on this handoff. The December 24 assisted edition, December 25 open edition and December 26 future edition give zero verified unattended completions out of three so far. Preserve the separate independence and trial verdicts.
+
+The December 24 selector remains at sequence 20. The vault recognized the snapshot after readback. No new pack upload or restore was needed. Provider quota remains unknown. No paid overflow.
