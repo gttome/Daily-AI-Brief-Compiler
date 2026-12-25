@@ -1,0 +1,27 @@
+{
+  "message_title": {
+    "command": "printf TITLE | python3 verify_six.py --message",
+    "exit_code": 0,
+    "outcome": "Message passed"
+  },
+  "message_body": {
+    "command": "printf BODY | python3 verify_six.py --message",
+    "exit_code": 0,
+    "outcome": "Message passed"
+  },
+  "post_release": {
+    "command": "python3 /tmp/verify_six.py 2026-12-25 external-image-packages/2026-12-25/manifest.json",
+    "exit_code": 0,
+    "approved_manifest_sha256": "2cfbf576dc8ee432933af659da5a168c9550d5545538e9ade0b29dc0a0086811",
+    "output": [
+      "dec25-weather-scorecard",
+      "dec25-loop-budget",
+      "dec25-shortlist-audit",
+      "dec25-recording-boundaries",
+      "dec25-inbox-skill",
+      "dec25-mobile-review"
+    ],
+    "result": "PASS"
+  },
+  "script_git_blob": "9b67aa1cf2c302613a005c0379f53ad91255142b"
+}

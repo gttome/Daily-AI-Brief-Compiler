@@ -4,7 +4,7 @@
   "original_source_commit_sha": "87c3816609eac5bac0ce228ca02bfddba71c0045",
   "original_bundle_sha256": "6657cc152bec8c4653082cc8d2690dd6dfacf61a0010c93b3c81665fd7df9ea7",
   "schema_version": "external-image-after-action-v1",
-  "status": "REVIEWED_PENDING_PROTECTED_RELEASE",
+  "status": "PUBLISHED_COMPLETE",
   "human_readable_path": "external-image-packages/2026-12-25/reviews/after-action.md",
   "production": {
     "actual_generation_count": 8,
@@ -21,7 +21,12 @@
     "native_correction_calls": 2,
     "prevalidated_native_correction_calls": 2,
     "export_only_corrections": 5,
-    "first_export_margin_failures": 6
+    "first_export_margin_failures": 6,
+    "github_binary_stage_commit": "ab694cb4df26088d173c5ca85e7eee037cca2ca4",
+    "github_binary_stage_commit_note": "Legacy field names the metadata package with seven prior exact R2 readbacks; no binaries entered Git.",
+    "unique_invocation_id": "images-dec25-20261225041753-native-8vmq5bvg1d9",
+    "native_completed_at": "2026-12-25T04:37:25Z",
+    "final_verification_observed_before": "2026-12-25T05:00:10Z"
   },
   "images": [
     {
@@ -61,9 +66,82 @@
     "source": "UNKNOWN"
   },
   "publication": {
-    "result": "PENDING",
-    "actual_launch_event": null,
-    "workflow_run_id": null
+    "result": "RELEASED_VERIFIED",
+    "actual_launch_event": "push",
+    "workflow_run_id": 51726388032,
+    "package_pr": 630,
+    "package_head": "ac588a15a550d1691038b512a42158e8259ec679",
+    "package_ci_run_id": 51726081275,
+    "protected_merge_sha": "ea0354d9f738f57c2034b19e84f1bd682586d461",
+    "local_preflight": "PRE_PR_PACKAGE_PASS",
+    "superseded_ci_run": 51725994259,
+    "release_workflow_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51726388032",
+    "duplicate_dispatches": 0,
+    "superseded_ci_failure": {
+      "run_id": 51725994259,
+      "job_id": 159903659970,
+      "step": "Protected PR image-package admission (Rev8, no incomplete-checkpoint push runs)",
+      "exit_code": 1,
+      "reason": "git merge-base --is-ancestor c46dcfcf9c0c1ea0f0db0f7a8150e4709d9ecacd HEAD",
+      "fingerprint": "fb0acbba2da4ef6a",
+      "job_log_verified": true
+    },
+    "pre_activation_public_check": {
+      "observed_at": "2026-12-25T04:44:16.053545+00:00",
+      "home_revision": "e6e2e4adbd10d7b784bd93c1fa0f8b2c9db8b2a3",
+      "previous_edition_http": 200,
+      "new_edition_http": 404,
+      "interpretation": "Expected prior verified reader before image activation; no retry triggered."
+    },
+    "propagation_observations": [
+      {
+        "observed_at": "2026-12-25T04:46:29Z",
+        "selector_sequence": 21,
+        "selector_edition": "2026-12-25",
+        "selector_history": "317f0bb1467dfa7588e90c49c5eb5d4d56ba97c3"
+      },
+      {
+        "observed_at": "2026-12-25T04:46:43.508100+00:00",
+        "public_home_revision": "e6e2e4adbd10d7b784bd93c1fa0f8b2c9db8b2a3",
+        "new_routes_http": 404
+      },
+      {
+        "observed_at": "2026-12-25T04:49:14Z",
+        "raw_selector_plain_and_cache_busted": "Both sequence 21; Cache-Control max-age=300",
+        "sites_worker_logs": "Active service returned 404 without recorded execution exception; does not establish cache root cause"
+      },
+      {
+        "observed_at": "2026-12-25T04:49:30Z",
+        "protected_activation_step": "success; subsequent audio and capture stages observed"
+      }
+    ],
+    "repeat_release_actions": 0,
+    "workflow_conclusion": "success",
+    "workflow_completed_at": "2026-12-25T04:54:45Z",
+    "final_history_sha": "58515014ed3586a57efbed7e58b51c7aacf218bf",
+    "final_selector_sequence": 22,
+    "final_stage": "final",
+    "approved_manifest_sha256": "2cfbf576dc8ee432933af659da5a168c9550d5545538e9ade0b29dc0a0086811",
+    "independent_verification": {
+      "observed_before": "2026-12-25T05:00:10Z",
+      "entry_hashes_matched": 31,
+      "capture_hashes_matched": 38,
+      "accepted_image_hashes": 6,
+      "image_story_pairings": 12,
+      "semantic_image_contexts": 24,
+      "general_route_views": 14,
+      "supplemental_exit_code": 0
+    },
+    "workflow_checks": {
+      "http_digest_checks": 45,
+      "historical_oct8_controls": 17,
+      "audio_validation": "PASS"
+    },
+    "release_artifact": {
+      "id": 17825668610,
+      "sha256": "e496a954298260130e14a93d385a46ea15543243a8e52a8604503ad5b2a8c1b3"
+    },
+    "owner_intervention": "No new owner intervention observed this invocation. Scheduler origin and end-to-end unattended operation remain unproven."
   },
   "owner_intervention": "No new owner prompt observed for this invocation. End-to-end unattended success remains unverified.",
   "r2": {
@@ -72,9 +150,31 @@
     "readback_at": "2026-12-25T04:38:48.336796+00:00"
   },
   "supplemental_test": {
-    "message_title": "PENDING",
-    "message_body": "PENDING",
-    "post_release": "PENDING exact Dec25 manifest"
+    "message_title": {
+      "command": "printf TITLE | python3 verify_six.py --message",
+      "exit_code": 0,
+      "outcome": "Message passed"
+    },
+    "message_body": {
+      "command": "printf BODY | python3 verify_six.py --message",
+      "exit_code": 0,
+      "outcome": "Message passed"
+    },
+    "post_release": {
+      "command": "python3 /tmp/verify_six.py 2026-12-25 external-image-packages/2026-12-25/manifest.json",
+      "exit_code": 0,
+      "approved_manifest_sha256": "2cfbf576dc8ee432933af659da5a168c9550d5545538e9ade0b29dc0a0086811",
+      "output": [
+        "dec25-weather-scorecard",
+        "dec25-loop-budget",
+        "dec25-shortlist-audit",
+        "dec25-recording-boundaries",
+        "dec25-inbox-skill",
+        "dec25-mobile-review"
+      ],
+      "result": "PASS"
+    },
+    "script_git_blob": "9b67aa1cf2c302613a005c0379f53ad91255142b"
   },
   "top10_image_mappings": [
     {
@@ -354,5 +454,35 @@
         }
       }
     ]
-  }
+  },
+  "errors": [
+    {
+      "phase": "First native weather export",
+      "issue": "Wind comparison lacked explicit observed and predicted state labels; unsafe first-export margins.",
+      "correction": "Revalidated the amended frozen plan, added the two state labels and corrected the same unlocked illustration."
+    },
+    {
+      "phase": "First native inbox export",
+      "issue": "Three decorative window-control dots appeared on the preview frame; margins also failed.",
+      "correction": "Revalidated a targeted plan and removed only the unsupported window dots; used a spacing-only export for final margins."
+    },
+    {
+      "phase": "Protected package preflight",
+      "issue": "Protected main advanced during generation, so the first candidate failed the required ancestry check.",
+      "correction": "Merged the exact current protected CSS-only main change on the same canonical branch and passed exact-head preflight and CI."
+    }
+  ],
+  "storage_budget": {
+    "legacy_materialized_tree_result": "OVER_BUDGET",
+    "bytes": 1017347751,
+    "legacy_limit_bytes": 1000000000,
+    "interpretation": "Legacy Pages diagnostic; current authorized deployment is Sites/R2. Workflow migration path completed. Not a measure of Sites provider capacity.",
+    "sites_provider_capacity": "UNKNOWN",
+    "actual_cost": "UNKNOWN",
+    "new_paid_service_or_job": false
+  },
+  "top10_url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-25/trending-topics/",
+  "private_drive_recovery": "Monitor-owned; not independently verified by image worker.",
+  "live_visual_review": "live/semantic-pixel-review.json",
+  "route_review": "live/route-pixel-review.json"
 }
