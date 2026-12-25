@@ -2,55 +2,70 @@
   "schema_version": "image-worker-recovery-v1",
   "edition_date": "2026-12-25",
   "cycle_date": "2026-12-24",
-  "status": "WAITING_FOR_READER",
-  "execution_id": "images-dec25-20261225031500-waiting-reader",
-  "observed_at": "2026-12-25T03:15:00Z",
+  "status": "PACKAGE_READY_PENDING_PROTECTED_CI",
+  "execution_id": "images-dec25-20261225041753-native-8vmq5bvg1d9",
+  "observed_at": "2026-12-25T04:42:08Z",
   "runtime": "ChatGPT Work Mode Codex",
   "slot": "21:15 Chicago primary; invocation began before minute 15",
   "scheduler_origin": "not independently attested",
-  "protected_main": "78ee3d8582b2d5371b0883a1ea533cdd17a4f99b",
-  "shadow_history_head": "ba296daf3ab1a5073016fa85522d1ae6cfb0965c",
+  "protected_main": "c46dcfcf9c0c1ea0f0db0f7a8150e4709d9ecacd",
+  "shadow_history_head": "956b5274e05ec48baaa9a34ba6e296eec6edfa5e",
   "shadow_head": "8b302299c727cb77a13870971ebc15f3731c5883",
   "evidence": {
-    "image_index_blob": "f3a059716318570cc944fa5b54ff4a35fc95e150",
-    "exact_edition_in_index": false,
-    "immutable_job": "404 at site/image-jobs/2026-12-25/job.json",
-    "canonical_image_branch": "absent",
-    "production_lease": {
-      "edition": "2026-12-25",
-      "lane": "production",
-      "owner": "guard-dec25-1798167398000-a22ksm7pl2",
-      "until": "2026-12-25T02:59:16.000Z"
-    },
-    "checkpoint_blob": "14c31b1f362aa4db7a1e343ab483240b31c213f5",
-    "editorial_pending_stage": "CONTINUE_EDITORIAL",
-    "live_selector_blob": "0fc55c96310472ccfd6b5289b4a2d3099c9bb34c",
-    "live_edition": "2026-12-24",
-    "live_history": "e6e2e4adbd10d7b784bd93c1fa0f8b2c9db8b2a3",
-    "recent_actions_checked": 30,
-    "active_runs_in_recent_window": 0,
-    "protected_video_run": {
-      "id": 51704128969,
-      "event": "push",
-      "status": "completed",
-      "conclusion": "success",
-      "purpose": "preseal video receipt; not reader stage or image release"
-    }
+    "job_sha256": "2d9cbead3d03d96547d183e1160f41d873d3526bd71c04840b0030af0f6632cc",
+    "bundle_sha256": "6657cc152bec8c4653082cc8d2690dd6dfacf61a0010c93b3c81665fd7df9ea7",
+    "local_preflight": "PRE_PR_PACKAGE_PASS on ac588a15a550d1691038b512a42158e8259ec679",
+    "public_activation": "not yet attempted"
   },
-  "image_lease": "not claimed; no eligible job",
-  "generation_started_at": null,
-  "readiness_at": null,
-  "generation_calls": 0,
+  "image_lease": {
+    "owner": "images-dec25-20261225041753-native-8vmq5bvg1d9",
+    "head": "ac588a15a550d1691038b512a42158e8259ec679",
+    "expires_at": "2026-12-25T04:59:19.000Z"
+  },
+  "generation_started_at": "2026-12-25T04:25:05Z",
+  "readiness_at": "2026-12-25T04:17:53Z",
+  "generation_calls": 8,
   "verification_at": "2026-12-25T03:15:00Z",
   "actual_image_launch_event": null,
   "image_release_run_id": null,
   "supplemental_test": {
-    "script_blob": "9b67aa1cf2c302613a005c0379f53ad91255142b",
-    "message_test": "not applicable: no proposed image PR or merge",
-    "post_release_test": "not runnable: no approved Dec25 manifest or release; do not use prior edition manifest"
+    "message_title": "Message passed; exit 0",
+    "message_body": "Message passed; exit 0",
+    "post_release": "Pending release; exact approved manifest 2cfbf576dc8ee432933af659da5a168c9550d5545538e9ade0b29dc0a0086811"
   },
-  "next_action": "Existing compiler/recovery owner completes editorial and READER_STAGED. Next existing image invocation verifies exact job/index/seal, acquires native image lease and resumes saved progress. Preserve all visual gates. No duplicate dispatch.",
-  "owner_intervention": "none observed for this check; unattended success not yet established",
+  "next_action": "Observe exact-head protected CI 51726081275 for PR630. Existing native worker owns the package; do not dispatch a second producer. On pass squash with explicit clean title and body, inspect actual image release by event, then public hashes and all 24 pixel contexts.",
+  "owner_intervention": "No new owner prompt observed in this invocation; overall autonomy unverified until closeout.",
   "usage": "unknown",
-  "aar_path": "recovery/2026-12-25-editorial-aar.md"
+  "aar_path": "external-image-packages/2026-12-25/reviews/after-action.md",
+  "previous_readiness_check": "images-dec25-20261225031500-waiting-reader",
+  "accepted_images": [
+    {
+      "story_id": "dec25-weather-scorecard",
+      "sha256": "8d5904449984daf8121917c5c5cb2d29fadf525c6640b50ac2f3705dc4fee9c0"
+    },
+    {
+      "story_id": "dec25-loop-budget",
+      "sha256": "d1d9e2a05899646e18dc384d24cc6b01bca7d867ef9b476a7dfd43766f475a47"
+    },
+    {
+      "story_id": "dec25-shortlist-audit",
+      "sha256": "bde6078ad41dbd705b826d3a4a27b4f4b7a29cbdaf01aabe0d207473b33fb8c2"
+    },
+    {
+      "story_id": "dec25-recording-boundaries",
+      "sha256": "22f33e8b3cf5c093f2f0a3a32acf578f0f74f186caf4318b05ef6da8e9da4570"
+    },
+    {
+      "story_id": "dec25-inbox-skill",
+      "sha256": "502d44f03ca8b46895f8847a93d7cd711101d7d9de97d9471ee32724c9fdfa46"
+    },
+    {
+      "story_id": "dec25-mobile-review",
+      "sha256": "f8fb9d5301e997ac7d45e3ebdbdf3c8ffae248d45fd38018e838094bdf36ba81"
+    }
+  ],
+  "package_pr": 630,
+  "package_ci_run_id": 51726081275,
+  "r2_grant_sha256": "24cc6371a066dd48f4e2cacfef70b50fd417a6eff78874479c88b3dddf460ffa",
+  "r2_objects_verified": 7
 }
