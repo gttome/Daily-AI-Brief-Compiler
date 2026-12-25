@@ -5,20 +5,39 @@
   "owner_token": "images-dec25-20261225041753-native-8vmq5bvg1d9",
   "owner": "images-dec25-20261225041753-native-8vmq5bvg1d9",
   "claimed_at": "2026-12-25T04:18:42Z",
-  "lease_until": "2026-12-25T04:45:05.000Z",
-  "lease_expires_at": "2026-12-25T04:45:05.000Z",
+  "lease_until": "2026-12-25T04:46:53.000Z",
+  "lease_expires_at": "2026-12-25T04:46:53.000Z",
   "lease_status": "ACTIVE",
-  "phase": "FROZEN_READY",
+  "phase": "GENERATING",
   "job_sha256": "2d9cbead3d03d96547d183e1160f41d873d3526bd71c04840b0030af0f6632cc",
   "original_bundle_sha256": "6657cc152bec8c4653082cc8d2690dd6dfacf61a0010c93b3c81665fd7df9ea7",
   "source_commit_sha": "87c3816609eac5bac0ce228ca02bfddba71c0045",
-  "generation_count": 0,
+  "generation_count": 1,
   "accepted_hashes": [],
   "host_execution_observed_at": "2026-12-25T04:17:53Z",
   "host_execution_observation_source": "executor_observed_in_same_invocation",
   "next_action": "First native weather illustration after exact frozen-spec readback",
   "claim_clock_correction": "Initial claim clock was entered incorrectly; corrected before generation using directly observed UTC. No generation has occurred.",
-  "updated_at": "2026-12-25T04:25:05.000Z",
+  "updated_at": "2026-12-25T04:26:53.000Z",
   "generation_started_at": "2026-12-25T04:25:05.000Z",
-  "generation_start_source": "executor_observed_before_first_native_call"
+  "generation_start_source": "executor_observed_before_first_native_call",
+  "actual_generation_count": 1,
+  "rejected_candidates": [
+    {
+      "story_id": "dec25-weather-scorecard",
+      "attempt": 1,
+      "defects": [
+        "margin_floor",
+        "unkeyed_peak_wind_comparison"
+      ],
+      "native_source": "generated_images/exec-1cc28f85-f3c3-4de8-a921-2adfebf563f1.png",
+      "first_export_insets_px": {
+        "left": 0,
+        "top": 0,
+        "right": 24,
+        "bottom": 15
+      },
+      "mobile": "Track is visible; peak-wind states lack a key."
+    }
+  ]
 }

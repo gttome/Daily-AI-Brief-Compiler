@@ -14,7 +14,9 @@
       "Global + local",
       "Track",
       "Peak wind",
-      "Two storms"
+      "Two storms",
+      "Observed",
+      "Predicted"
     ],
     "source_claim_map": [
       {
@@ -57,7 +59,7 @@
     "composition_signature": {
       "grammar": "global-regional-weather-cutaway",
       "metaphor": "A better storm track can coexist with underestimated peak wind.",
-      "layout": "One large partially cut-away blue globe at left shows broad circulation ribbons and a nested detailed regional storm. A thin source-supported arrow starts on the regional tile at x500 y260 and ends on a small route-map comparison at x680 y230. Upper right show two closely spaced curved tracks with a clear nondirectional comparison bracket, labeled Track. Lower right a visibly smaller amber spiral nests within the larger outlined spiral, labeled Peak wind: qualitative underprediction, not a numerical chart. Detached Two storms below globe. No plotted axes, numeric scales, location names, coast claims or invented measured data.",
+      "layout": "One large partially cut-away blue globe at left shows broad circulation ribbons and a nested detailed regional storm. A thin source-supported arrow starts on the regional tile at x500 y260 and ends on a small route-map comparison at x680 y230. Upper right show two closely spaced curved tracks with a clear nondirectional comparison bracket, labeled Track. Lower right a visibly smaller amber spiral nests within the larger outlined spiral, labeled Peak wind: qualitative underprediction, not a numerical chart. Detached Two storms below globe. No plotted axes, numeric scales, location names, coast claims or invented measured data. In the peak-wind detail, write Observed by the larger blue reference spiral and Predicted by the smaller amber spiral. The visual size contrast is conceptual, not a quantitative area ratio.",
       "palette": "Indigo and amber",
       "hierarchy": "A better storm track can coexist with underestimated peak wind.",
       "perspective": "Oblique globe with flat map enlargement",
@@ -159,6 +161,30 @@
             "y": 500,
             "width": 310,
             "height": 48
+          }
+        },
+        {
+          "label": "Observed",
+          "region_id": "region-3",
+          "region": "Outer blue reference spiral",
+          "minimum_font_px": 32,
+          "bounding_box_px": {
+            "x": 750,
+            "y": 410,
+            "width": 300,
+            "height": 40
+          }
+        },
+        {
+          "label": "Predicted",
+          "region_id": "region-3",
+          "region": "Smaller amber predicted core",
+          "minimum_font_px": 32,
+          "bounding_box_px": {
+            "x": 750,
+            "y": 500,
+            "width": 300,
+            "height": 40
           }
         }
       ],
@@ -267,11 +293,11 @@
           "regions_match_composition": true,
           "labels_match_regions": true,
           "connectors_match_source": true,
-          "geometry_sha256": "d2d64b9873e9321f25207470a337590fc617ace61ee0273aaf0f93c097a777ca"
+          "geometry_sha256": "c15c7b966d5a7774fac77a950af722ed61b0d084af1fbdc6f86f00bd19f0da81"
         }
       }
     },
-    "native_generation_prompt": "Create ONE finished static factual editorial illustration, landscape 1200x630, near-white background. This is conceptual explanatory art, not a measured engineering chart. Hand-painted scientific field plate with dry-brush blue air currents and restrained amber storm detail. Oblique globe with flat map enlargement. A better storm track can coexist with underestimated peak wind.\nSource-supported content: Tongji University researchers combined global weather patterns with regional data to forecast conditions at six-hour intervals. Their model had the lowest mean track error among the six tested models for two 2025 typhoons, Ragasa and Matmo. It still underestimated Ragasa’s maximum wind speed. Their experiments suggest that local conditions and broad circulation patterns affect different forecast errors.\nQualification: This author-run preprint tests two typhoon cases in one region. The models start from different inputs, and the regional model provides single forecasts rather than uncertainty estimates. A better track does not establish better intensity or warning performance.\nComposition: One large partially cut-away blue globe at left shows broad circulation ribbons and a nested detailed regional storm. A thin source-supported arrow starts on the regional tile at x500 y260 and ends on a small route-map comparison at x680 y230. Upper right show two closely spaced curved tracks with a clear nondirectional comparison bracket, labeled Track. Lower right a visibly smaller amber spiral nests within the larger outlined spiral, labeled Peak wind: qualitative underprediction, not a numerical chart. Detached Two storms below globe. No plotted axes, numeric scales, location names, coast claims or invented measured data.\nMandatory exact visible wording ONLY: [\"Global + local\",\"Track\",\"Peak wind\",\"Two storms\"]. Render the labels with large crisp typography; no other lettering. Two priority labels [\"Global + local\",\"Track\"] at least 40px equivalent; other labels 32px. All foreground at least 60px inside canvas. Show the meaningful internal objects and source-supported distinctions. Do not make a dashboard or repeat cards. No people, avatars, logos, photographs, fake text, decorative strokes, success badges or unlisted numbers. Do not imply measured scale, guaranteed warnings, uncertainty intervals or intensity accuracy; the selected result is two typhoon cases.\nKeep connector ends attached to physical objects, away from label boxes. Region coordinates describe intended placement, not engineering measurements.\n[FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"region-1\",\"description\":\"Global + local mechanism region\",\"bounding_box_px\":{\"x\":60,\"y\":65,\"width\":560,\"height\":500}},{\"id\":\"region-2\",\"description\":\"Track mechanism region\",\"bounding_box_px\":{\"x\":650,\"y\":65,\"width\":470,\"height\":230}},{\"id\":\"region-3\",\"description\":\"Peak wind mechanism region\",\"bounding_box_px\":{\"x\":650,\"y\":320,\"width\":470,\"height\":240}}],\"labels\":[{\"label\":\"Global + local\",\"region_id\":\"region-1\",\"region\":\"Global + local explanatory zone\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":75,\"y\":80,\"width\":330,\"height\":52}},{\"label\":\"Track\",\"region_id\":\"region-2\",\"region\":\"Track explanatory zone\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":740,\"y\":90,\"width\":260,\"height\":50}},{\"label\":\"Peak wind\",\"region_id\":\"region-3\",\"region\":\"Peak wind explanatory zone\",\"minimum_font_px\":32,\"bounding_box_px\":{\"x\":750,\"y\":345,\"width\":300,\"height\":50}},{\"label\":\"Two storms\",\"region_id\":\"region-1\",\"region\":\"Two storms explanatory zone\",\"minimum_font_px\":32,\"bounding_box_px\":{\"x\":80,\"y\":500,\"width\":310,\"height\":48}}],\"connector_anchors\":[{\"from\":\"Global + local\",\"to\":\"Track\",\"direction\":\"conditional\",\"support_claim_id\":\"claim-3\",\"relation_supported_by_semantic_review\":true,\"from_region_id\":\"region-1\",\"to_region_id\":\"region-2\",\"origin_px\":{\"x\":500,\"y\":260},\"target_px\":{\"x\":680,\"y\":230}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
+    "native_generation_prompt": "Create ONE finished static factual editorial illustration, landscape 1200x630, near-white background. This is conceptual explanatory art, not a measured engineering chart. Hand-painted scientific field plate with dry-brush blue air currents and restrained amber storm detail. Oblique globe with flat map enlargement. A better storm track can coexist with underestimated peak wind.\nSource-supported content: Tongji University researchers combined global weather patterns with regional data to forecast conditions at six-hour intervals. Their model had the lowest mean track error among the six tested models for two 2025 typhoons, Ragasa and Matmo. It still underestimated Ragasa’s maximum wind speed. Their experiments suggest that local conditions and broad circulation patterns affect different forecast errors.\nQualification: This author-run preprint tests two typhoon cases in one region. The models start from different inputs, and the regional model provides single forecasts rather than uncertainty estimates. A better track does not establish better intensity or warning performance.\nComposition: One large partially cut-away blue globe at left shows broad circulation ribbons and a nested detailed regional storm. A thin source-supported arrow starts on the regional tile at x500 y260 and ends on a small route-map comparison at x680 y230. Upper right show two closely spaced curved tracks with a clear nondirectional comparison bracket, labeled Track. Lower right a visibly smaller amber spiral nests within the larger outlined spiral, labeled Peak wind: qualitative underprediction, not a numerical chart. Detached Two storms below globe. No plotted axes, numeric scales, location names, coast claims or invented measured data.\nMandatory exact visible wording ONLY: [\"Global + local\",\"Track\",\"Peak wind\",\"Two storms\",\"Observed\",\"Predicted\"]. Render the labels with large crisp typography; no other lettering. Two priority labels [\"Global + local\",\"Track\"] at least 40px equivalent; other labels 32px. All foreground at least 60px inside canvas. Show the meaningful internal objects and source-supported distinctions. Do not make a dashboard or repeat cards. No people, avatars, logos, photographs, fake text, decorative strokes, success badges or unlisted numbers. Do not imply measured scale, guaranteed warnings, uncertainty intervals or intensity accuracy; the selected result is two typhoon cases.\nKeep connector ends attached to physical objects, away from label boxes. Region coordinates describe intended placement, not engineering measurements.\n\nCorrection: Keep this exact scientific field illustration; explicitly label the large blue reference spiral Observed and small amber core Predicted. The smaller core shows underprediction. Put all artwork and every glyph comfortably inside a 72px blank white border. No edge-cropped globe or wind ribbons. Preserve the source-supported track comparison. This is conceptual editorial geometry; no extra numbers.\n\nCorrection: Label the large blue reference spiral Observed and smaller amber predicted core Predicted. Keep all foreground 72 pixels inside white edges. Required wording ONLY: [\"Global + local\",\"Track\",\"Peak wind\",\"Two storms\",\"Observed\",\"Predicted\"]. Preserve field-plate treatment and source-supported comparison.\n[FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"region-1\",\"description\":\"Global + local mechanism region\",\"bounding_box_px\":{\"x\":60,\"y\":65,\"width\":560,\"height\":500}},{\"id\":\"region-2\",\"description\":\"Track mechanism region\",\"bounding_box_px\":{\"x\":650,\"y\":65,\"width\":470,\"height\":230}},{\"id\":\"region-3\",\"description\":\"Peak wind mechanism region\",\"bounding_box_px\":{\"x\":650,\"y\":320,\"width\":470,\"height\":240}}],\"labels\":[{\"label\":\"Global + local\",\"region_id\":\"region-1\",\"region\":\"Global + local explanatory zone\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":75,\"y\":80,\"width\":330,\"height\":52}},{\"label\":\"Track\",\"region_id\":\"region-2\",\"region\":\"Track explanatory zone\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":740,\"y\":90,\"width\":260,\"height\":50}},{\"label\":\"Peak wind\",\"region_id\":\"region-3\",\"region\":\"Peak wind explanatory zone\",\"minimum_font_px\":32,\"bounding_box_px\":{\"x\":750,\"y\":345,\"width\":300,\"height\":50}},{\"label\":\"Two storms\",\"region_id\":\"region-1\",\"region\":\"Two storms explanatory zone\",\"minimum_font_px\":32,\"bounding_box_px\":{\"x\":80,\"y\":500,\"width\":310,\"height\":48}},{\"label\":\"Observed\",\"region_id\":\"region-3\",\"region\":\"Outer blue reference spiral\",\"minimum_font_px\":32,\"bounding_box_px\":{\"x\":750,\"y\":410,\"width\":300,\"height\":40}},{\"label\":\"Predicted\",\"region_id\":\"region-3\",\"region\":\"Smaller amber predicted core\",\"minimum_font_px\":32,\"bounding_box_px\":{\"x\":750,\"y\":500,\"width\":300,\"height\":40}}],\"connector_anchors\":[{\"from\":\"Global + local\",\"to\":\"Track\",\"direction\":\"conditional\",\"support_claim_id\":\"claim-3\",\"relation_supported_by_semantic_review\":true,\"from_region_id\":\"region-1\",\"to_region_id\":\"region-2\",\"origin_px\":{\"x\":500,\"y\":260},\"target_px\":{\"x\":680,\"y\":230}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
   },
   {
     "schema_version": "external-image-firstpass-freeze-v1",
