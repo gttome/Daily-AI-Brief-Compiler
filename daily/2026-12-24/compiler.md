@@ -85,7 +85,7 @@
 ### Watchlist and recovery
 
 - Sealed Watchlist: 1 new / 0 updated / 8 carried / 0 dropped. Repeated application of a shared layer changes computation, without showing that alterations to stored weights corrected a targeted error. The reviewed forecasts test prediction accuracy, without evaluating an assistant’s ability to track changing variables across extended tasks. The Things connection adds tasks, but supplies no evidence that scheduled prompts delivered better recurring work. The retained incident retrospective does not provide a new comparison on a controlled benchmark of strategic deception. Approving one change on a phone does not establish a persistent permission rule for future operations. No lead compared saved notes before and after a correction made between sessions. The weather model evaluates forecast error, without isolating numerical mistakes caused by retrieving the wrong supporting record. The accessibility review examines user studies and contains no new benchmark of laboratory reasoning.
-- Existing recovery receipt: not recorded.
+- Existing recovery receipt: recorded; inspect the edition-scoped recovery JSON for actual runner and outcome.
 
 ## Operational result
 

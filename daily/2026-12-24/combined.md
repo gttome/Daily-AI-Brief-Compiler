@@ -513,7 +513,7 @@ No image-stage correction receipts were available for this cycle.
 ### Watchlist and recovery
 
 - Sealed Watchlist: 1 new / 0 updated / 8 carried / 0 dropped. Repeated application of a shared layer changes computation, without showing that alterations to stored weights corrected a targeted error. The reviewed forecasts test prediction accuracy, without evaluating an assistant’s ability to track changing variables across extended tasks. The Things connection adds tasks, but supplies no evidence that scheduled prompts delivered better recurring work. The retained incident retrospective does not provide a new comparison on a controlled benchmark of strategic deception. Approving one change on a phone does not establish a persistent permission rule for future operations. No lead compared saved notes before and after a correction made between sessions. The weather model evaluates forecast error, without isolating numerical mistakes caused by retrieving the wrong supporting record. The accessibility review examines user studies and contains no new benchmark of laboratory reasoning.
-- Existing recovery receipt: not recorded.
+- Existing recovery receipt: recorded; inspect the edition-scoped recovery JSON for actual runner and outcome.
 
 ## Next-edition operating handoff
 
@@ -542,8 +542,8 @@ No image-stage correction receipts were available for this cycle.
 | Independent Sites final byte verification and reporting recovery | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/recovery/2026-12-25.json) |
 | Observed editorial index retries | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-25/shadow-runs/2026-12-25/editorial/source-item-retries.json) |
 | Published player playback receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-25/shadow-runs/2026-12-25/compiler/postpublish-video-playback.json) |
-| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/bc9ea8842b2ea6e3ae4e5cc5c8373e65b7d28dc0/signals/ai-topic-top10/2026-12-24.json) |
-| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/bc9ea8842b2ea6e3ae4e5cc5c8373e65b7d28dc0/signals/ai-topic-top10/2026-12-24.aar.json) |
+| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/5d804c25c5b488500db8bc435c3aff0cba060249/signals/ai-topic-top10/2026-12-24.json) |
+| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/5d804c25c5b488500db8bc435c3aff0cba060249/signals/ai-topic-top10/2026-12-24.aar.json) |
 | Compiler Top 10 input snapshot | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-25/shadow-runs/2026-12-25/editorial/trend-input.json) |
 | Top 10 article/video/podcast search coverage | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-25/shadow-runs/2026-12-25/editorial/trend-search-coverage.json) |
 
