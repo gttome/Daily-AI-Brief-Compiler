@@ -4,10 +4,10 @@
   "edition": "2026-12-25",
   "edition_date": "2026-12-25",
   "role": "Monitor",
-  "owner": "monitor-1798168722477-s2wqeg15deh",
-  "execution_id": "monitor-1798168722477-s2wqeg15deh",
-  "heartbeat": "2026-12-25T03:34:14.999Z",
-  "shadow_sha": "78dc6ae2c22609ea7f273c4d832be22d186f123e",
+  "owner": "monitor-1798172201920-889uy2y9w9d",
+  "execution_id": "monitor-1798172201920-889uy2y9w9d",
+  "heartbeat": "2026-12-25T04:21:34.652Z",
+  "shadow_sha": "87c3816609eac5bac0ce228ca02bfddba71c0045",
   "protected_main": "78ee3d8582b2d5371b0883a1ea533cdd17a4f99b",
   "completed": {
     "trend_input": {
@@ -72,10 +72,59 @@
       "locked_at": "2026-12-25T03:33:04.652Z",
       "structural_companions": 12,
       "reader_staged": false
+    },
+    "staged_handoff": {
+      "signal": {
+        "id": 51717832408,
+        "attempt": 1,
+        "head": "78dc6ae2c22609ea7f273c4d832be22d186f123e",
+        "event": "push",
+        "observed_status": "success",
+        "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51717832408",
+        "job": 159877038128
+      },
+      "history": "956b5274e05ec48baaa9a34ba6e296eec6edfa5e",
+      "job_path": "site/image-jobs/2026-12-25/job.json",
+      "job_blob": "8534fc2c32447357c36183c363cc8c32a8e16dab",
+      "job_sha256": "2d9cbead3d03d96547d183e1160f41d873d3526bd71c04840b0030af0f6632cc",
+      "ordered_sealed_story_ids_matched": 6,
+      "worker_ref": "ebba64f05abcc5f08239f93037c1c6bb3ba2a6e6",
+      "worker_blob": "170eafedac6a526a1ad45a7c268106d3219b3535",
+      "claimed_at": "2026-12-25T04:18:42Z",
+      "monitor_dispatches_this_check": 0,
+      "reason": "Existing image worker claimed matching job",
+      "evidence": [
+        {
+          "path": "shadow-runs/2026-12-25/publication-health.json",
+          "blob": "4830520dabe731d2213d3676551a10899f250bdd"
+        },
+        {
+          "path": "shadow-runs/2026-12-25/compiler/continuity.json",
+          "blob": "631f07f27c2d41fe6464213f702fe3c1facf333a"
+        },
+        {
+          "path": "site/briefs/2026-12-25/index.html",
+          "blob": "992c20d5963475dd9c3ccfaf04df823d1e848d2f"
+        },
+        {
+          "path": "site/index.html",
+          "blob": "be53e59a813698c69925f1744f4f0e0c930ad99b"
+        },
+        {
+          "path": "site/videos/2026-12-25/agent-skills/index.html",
+          "blob": "e5c9c4eb6a14632fca068c1e99acc2e2a26edfa4"
+        },
+        {
+          "path": "site/videos/2026-12-25/general/index.html",
+          "blob": "199798b322fdf20ff04bae72434d079109f41beb"
+        }
+      ],
+      "duration_matches": 6,
+      "live_retest": "pending"
     }
   },
-  "pending_stage": "BUNDLE_READY_SIGNAL",
-  "next_action": "Inspect signal 51717832408 attempt 1 and successor protected shadow compile by run and job. Do not re-signal. On READER_STAGED reconcile seal, six IDs, history job and index and dispatch existing image task once if unowned. Inspect first failing step on failure.",
+  "pending_stage": "READER_STAGED",
+  "next_action": "Follow existing native image worker for matched staged job. Check lease, work and successor before any recovery. Do not duplicate trigger. Require six approvals, verified final selector and live bytes, visual review, Drive and AAR readback.",
   "live_baseline": {
     "edition": "2026-12-24",
     "history": "e6e2e4adbd10d7b784bd93c1fa0f8b2c9db8b2a3",
@@ -86,7 +135,7 @@
   "runtime": "Work Mode Codex; Node 24.24.0",
   "billing": "unknown; no metered route used",
   "owner_intervention": "none observed for December 25 so far",
-  "workflow_id": 51717832408,
+  "workflow_id": 51718046888,
   "attempt": 1,
   "monitor_last_run": {
     "id": "44e5aaee-0e50-8331-a852-732c1fc10c00",
@@ -100,7 +149,7 @@
     }
   },
   "next_actions": [
-    "Inspect signal 51717832408 attempt 1 and successor protected shadow compile by run and job. Do not re-signal. On READER_STAGED reconcile seal, six IDs, history job and index and dispatch existing image task once if unowned. Inspect first failing step on failure."
+    "Follow existing native image worker for matched staged job. Check lease, work and successor before any recovery. Do not duplicate trigger. Require six approvals, verified final selector and live bytes, visual review, Drive and AAR readback."
   ],
   "continuation": {
     "path": "shadow-runs/2026-12-25/continuation.json",
@@ -139,17 +188,17 @@
     "edition-bundle.json": "7f5684a783653dcb7ba6b7e2e62a1e865ab5575a"
   },
   "protected_workflow": {
-    "id": 51717832408,
+    "id": 51718046888,
     "attempt": 1,
-    "head": "78dc6ae2c22609ea7f273c4d832be22d186f123e",
-    "event": "push",
-    "observed_status": "queued",
-    "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51717832408"
+    "event": "repository_dispatch",
+    "job": 159877734549,
+    "observed_status": "success",
+    "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51718046888"
   },
   "release": {
-    "reader_stage": "not staged",
-    "image_job": "not found",
-    "public_activation": "not attempted",
+    "reader_stage": "READER_STAGED",
+    "image_job": "CLAIMED",
+    "public_activation": "pending six approvals",
     "dec24_live_baseline": {
       "edition": "2026-12-24",
       "stage": "final",
@@ -160,10 +209,11 @@
   "aar": {
     "path": "recovery/2026-12-25-editorial-aar.md",
     "branch": "operations-reports",
-    "blob": "f0b3d0c1ad5d46d4d9c2c947f1c5fb4ba0f15381",
+    "blob": "c5ae4f2c38a7de966cd435a116c150126a3eb289",
     "interim": true,
     "owner_intervention_observed_for_edition": false,
-    "unattended_success_verified": false
+    "unattended_success_verified": false,
+    "commit": "338b91be795b84d6d8c599bc91b7ddf89becd046"
   },
   "primary_handoff": {
     "heartbeat": "2026-12-25T01:36:57.653Z",
