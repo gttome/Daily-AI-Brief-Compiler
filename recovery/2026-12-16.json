@@ -17430,6 +17430,139 @@
       "result": "PARTIAL_OPEN",
       "evidence_restored_from": "933c455ac649c22a9832fa44f7f858f7ca6851a4",
       "action": "PR 629 merged. Live CSS remains unchanged. Retest rendered 44px targets and navigation at the first deployment containing the fix. No reader replay."
+    },
+    "followup_five_source_destinations_20261225_0024CT": {
+      "inspection_utc": [
+        "2026-12-25T06:24:02Z",
+        "2026-12-25T06:25:51Z"
+      ],
+      "environment": "Codex Work Mode. Cloud Chrome desktop, 1363 CSS pixels wide, document width 1348. Direct HTTP and rendered clicks measured separately.",
+      "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/sources/",
+      "revision": "58515014ed3586a57efbed7e58b51c7aacf218bf",
+      "selector": "a92d575efe2409b0b28ff541f204a3637d505f70",
+      "sequence": 22,
+      "directory_sha256": "a232dbe2696f6497ebe1acea4070129c252c6cd8fe367b0c6a3f03543a9bacdb",
+      "scope": "Five unresolved links from the December 23 direct response check. Only these five were repeated. Previous 17 remain historical evidence.",
+      "expected": "Locate each exact editorial name, open its intended publisher URL separately and render the destination. Link target at least 44 CSS pixels tall.",
+      "observations": [
+        {
+          "name": "The Alan Turing Institute — News",
+          "expected_destination": "https://www.turing.ac.uk/news",
+          "previous_direct_http": 403,
+          "direct_http_retest": 403,
+          "query": "Turing",
+          "exact_link_found": true,
+          "new_tab_opened": true,
+          "target": "_blank",
+          "actual_url": "https://www.turing.ac.uk/news",
+          "observed": "News | The Alan Turing Institute",
+          "destination": "PASS",
+          "target_height_css_px": 17,
+          "target_44px": "FAIL"
+        },
+        {
+          "name": "QuantumBlack, AI by McKinsey — Insights",
+          "expected_destination": "https://www.mckinsey.com/capabilities/quantumblack/our-insights",
+          "previous_direct_http": 503,
+          "direct_http_retest": 503,
+          "query": "McKinsey",
+          "exact_link_found": true,
+          "new_tab_opened": true,
+          "target": "_blank",
+          "actual_url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights",
+          "observed": "HTTP 403 Access Denied",
+          "destination": "BLOCKED",
+          "target_height_css_px": 17,
+          "target_44px": "FAIL"
+        },
+        {
+          "name": "Machine Learning Mastery",
+          "expected_destination": "https://machinelearningmastery.com/blog/",
+          "previous_direct_http": 403,
+          "direct_http_retest": 403,
+          "query": "Machine Learning Mastery",
+          "exact_link_found": true,
+          "new_tab_opened": true,
+          "target": "_blank",
+          "actual_url": "https://machinelearningmastery.com/blog/",
+          "observed": "Blog with MachineLearningMastery.com banner",
+          "destination": "PASS",
+          "target_height_css_px": 17,
+          "target_44px": "FAIL"
+        },
+        {
+          "name": "MarkTechPost",
+          "expected_destination": "https://www.marktechpost.com/",
+          "previous_direct_http": 403,
+          "direct_http_retest": 403,
+          "query": "MarkTechPost",
+          "exact_link_found": true,
+          "new_tab_opened": true,
+          "target": "_blank",
+          "actual_url": "https://www.marktechpost.com/",
+          "observed": "MarkTechPost AI research news",
+          "destination": "PASS",
+          "target_height_css_px": 17,
+          "target_44px": "FAIL"
+        },
+        {
+          "name": "Axios AI+",
+          "expected_destination": "https://www.axios.com/newsletters/axios-ai-plus",
+          "previous_direct_http": 403,
+          "direct_http_retest": 403,
+          "query": "Axios AI",
+          "exact_link_found": true,
+          "new_tab_opened": true,
+          "target": "_blank",
+          "actual_url": "https://www.axios.com/newsletters/axios-ai-plus",
+          "observed": "Axios newsletter with Axios home navigation",
+          "destination": "PASS",
+          "target_height_css_px": 17,
+          "target_44px": "FAIL"
+        }
+      ],
+      "totals": {
+        "exact_matches": {
+          "pass": 5,
+          "fail": 0,
+          "blocked": 0,
+          "untested": 0,
+          "total": 5
+        },
+        "new_tab": {
+          "pass": 5,
+          "fail": 0,
+          "blocked": 0,
+          "untested": 0,
+          "total": 5
+        },
+        "rendered_destination": {
+          "pass": 4,
+          "fail": 0,
+          "blocked": 1,
+          "untested": 0,
+          "total": 5
+        },
+        "direct_http": {
+          "pass": 0,
+          "fail": 0,
+          "blocked": 5,
+          "untested": 0,
+          "total": 5
+        },
+        "height_44px": {
+          "pass": 0,
+          "fail": 5,
+          "blocked": 0,
+          "untested": 0,
+          "total": 5
+        }
+      },
+      "reset": "Clearing Find a source restored 24 of 504 and the Show 24 more sources button.",
+      "status": "PARTIAL_OPEN",
+      "next_action": "Retest QuantumBlack when accessible. Recheck 44px heights, widths, zoom, keyboard and layout when the protected PR 629 stylesheet reaches Sites. Do not replay the edition.",
+      "historical_scope": "December 15 scan unchanged. 22 attempts, 5 blocked, 4 unique leads, 1 duplicate and 0 new ranked discoveries. Axios corroborated rank 1. Current page access cannot establish earlier discovery.",
+      "added_editorial_minutes": null
     }
   },
   "private_drive_recovery": {
