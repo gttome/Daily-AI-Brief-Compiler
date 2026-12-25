@@ -219,9 +219,20 @@ if(ownershipChannel)ownershipChannel.onmessage=e=>receiveClaim(e.data);
 window.addEventListener('storage',e=>{if(e.key===ownerKey)receiveClaim(e.newValue)});
 function persist(){if(yielded||['idle','done','notice'].includes(state))return;try{localStorage.setItem(key,JSON.stringify({version,chapterId:editions[version].chapters[index].id,pos:articleRun?(articleRun.active===articleRun.index?audio.currentTime:articleRun.offset):(pendingSeek?.target??stoppedSourceTime??audio.currentTime),mode:state,choiceTrack,heardChoices:[...heardChoices],originalTrack,articlePart:articleRun?.index,nextQuestion,rate:rate.value}))}catch{}}
 const stamp=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0');
+// Keep the ranked block last in the menu. Navigation and resume still use
+// the original recording indices, including for pages after the ranked block.
+function chapterOptions(chapters){
+ const regular=[],ranked=[];
+ chapters.forEach((c,i)=>{
+  const label=c.article&&c.source?.file?'Read article · '+c.title:c.title;
+  const group=c.trend?ranked:regular;
+  group.push(new Option(label,i));
+ });
+ return regular.concat(ranked);
+}
 function configure(){
  for(const select of versions)select.value=version;
- const ed=editions[version];chapter.replaceChildren(...ed.chapters.map((c,i)=>new Option(c.article&&c.source?.file?'Read article · '+c.title:c.title,i)));
+ const ed=editions[version];chapter.replaceChildren(...chapterOptions(ed.chapters));
  chapter.value=String(index);syncMediaSource();$('lab-download').href=ed.download;$('lab-download').download=editionName.replace(/[^a-zA-Z0-9]+/g,'_')+'_'+version+'.mp3';
 
 }
