@@ -1459,8 +1459,8 @@
     },
     "image_review": {
       "semantic_review_completed_at": null,
-      "review_record_commit_at": null,
-      "review_merge_at": null
+      "review_record_commit_at": "2026-12-25T05:05:09.000Z",
+      "review_merge_at": "2026-12-25T05:05:09.000Z"
     },
     "usage_percent": null,
     "usage_caveat": "No inferred usage or cost; use independently provided usage evidence only."
@@ -1783,7 +1783,7 @@
       "limitation": "Conservative explicit screen ledger; index metadata is not full read. Category counts by canonical ID, not source-index routes. 3 full exposed cue sets including one short, one more duration unresolved; 2 complete original publisher transcripts; 0 full AV. Cross-role counts unknown."
     },
     "ranking_basis": "Event-matched direct public HN counters, independent creator/community audiences where observed, and claim verification separate. Freshness, original substance, diversity, practical fit; no cross-platform addition, no exact global popularity.",
-    "source_commit": "5d804c25c5b488500db8bc435c3aff0cba060249",
+    "source_commit": "79fca0da9c4941852d0b8ca113c4660763f523b2",
     "source_blob_sha": "521ecd917c22bbfce330634e8df3602887a2ec59",
     "report_sha256": "e7b6baca8d0d5823ad5bade1b8b2320a32eecf5218b515ae569d9c32d38582ba",
     "consumed_source_commit": "386cf8f77f70076d89882462e09006231f4db745",
@@ -2026,7 +2026,7 @@
       },
       "previous_cycle": "2026-12-23",
       "previous_report_sha256": "2d4adb0a577a8517e1a3482a85cb045a9ad149273fb808e2515614a1bc0441de",
-      "previous_aar_sha256": "b25cbc83e5980b5c940c39072bb2190958a4c2cc6986a66c6bbd1bb43e99eb89",
+      "previous_aar_sha256": "a11a93d4a816bb942357fcd32338c7b451527d066792c73700a64bf61cb2a53c",
       "input_delta_from_previous": {
         "topic_count": 0,
         "validation_resource_count": null,
@@ -2264,11 +2264,14 @@
   "protected_publication_failure_count": 0,
   "latest_publication_health": "READER_STAGED",
   "provenance_warnings": [],
-  "image_aar_warning": "image_aar:missing_or_inconsistent_source_bound_facts",
-  "worker_closeout_verified": false,
+  "image_aar_warning": null,
+  "worker_closeout_verified": true,
   "worker_checkpoint_consistency": {
-    "result": "MISMATCH",
-    "reason": "worker_not_closed_for_exact_job"
+    "result": "PASS",
+    "accepted_images": 6,
+    "actual_generations": 8,
+    "content_changed": false,
+    "first_party_scheduler_attested": false
   },
   "watchlist_title_collisions": 0,
   "postpublication_incidents_recorded": null,
@@ -2286,11 +2289,11 @@
   "publication_and_visual_complete": false,
   "compiler_verified": false,
   "images_released": true,
-  "visual_24_pass": false,
+  "visual_24_pass": true,
   "image_count": 6,
   "work_usage_percent": null,
   "work_usage_source": null,
-  "generation_start_observed_at": null,
+  "generation_start_observed_at": "2026-12-25T04:25:05.000Z",
   "scheduler_start_attested": false,
   "scientific_paper_coverage": {
     "status": "NOT_RECORDED",
@@ -2326,7 +2329,7 @@
     },
     {
       "title": "Image review",
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-25/reviews/live/image-element24/semantic-reviews.json"
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-25/reviews/live/semantic-pixel-review.json"
     },
     {
       "title": "Original image AAR",
@@ -2346,11 +2349,11 @@
     },
     {
       "title": "Top 10 ranked topic report",
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/5d804c25c5b488500db8bc435c3aff0cba060249/signals/ai-topic-top10/2026-12-24.json"
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/79fca0da9c4941852d0b8ca113c4660763f523b2/signals/ai-topic-top10/2026-12-24.json"
     },
     {
       "title": "Top 10 run after-action receipt",
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/5d804c25c5b488500db8bc435c3aff0cba060249/signals/ai-topic-top10/2026-12-24.aar.json"
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/79fca0da9c4941852d0b8ca113c4660763f523b2/signals/ai-topic-top10/2026-12-24.aar.json"
     },
     {
       "title": "Compiler Top 10 input snapshot",
@@ -2389,8 +2392,52 @@
         "id": "image-rework",
         "title": "Image attempts and rework",
         "description": "Accepted and rejected candidates for each final image.",
-        "status": "NOT_RECORDED",
-        "rows": null,
+        "status": "OBSERVED",
+        "rows": [
+          {
+            "id": "dec25-weather-scorecard",
+            "label": "Score storm tracks and wind speeds separately",
+            "accepted": 1,
+            "rejected": 1
+          },
+          {
+            "id": "dec25-loop-budget",
+            "label": "Measure the cost of getting a correct answer",
+            "accepted": 1,
+            "rejected": 0
+          },
+          {
+            "id": "dec25-shortlist-audit",
+            "label": "Check which applicants reach the reviewer",
+            "accepted": 1,
+            "rejected": 0
+          },
+          {
+            "id": "dec25-recording-boundaries",
+            "label": "Decide where smart glasses must stay off",
+            "accepted": 1,
+            "rejected": 0
+          },
+          {
+            "id": "dec25-inbox-skill",
+            "label": "Try an inbox assistant with three fictional tasks",
+            "accepted": 1,
+            "rejected": 1
+          },
+          {
+            "id": "dec25-mobile-review",
+            "label": "Use a phone to check a fix before approving it",
+            "accepted": 1,
+            "rejected": 0
+          }
+        ],
+        "total_attempts": 8,
+        "first_pass_accepted": 4,
+        "target": {
+          "first_pass": 4,
+          "max_total_attempts": 8,
+          "window": "ongoing from November 17"
+        },
         "note": "Generation attempts measure rework, not runtime or cost. Quality and publication checks remain separate."
       },
       {
@@ -2841,9 +2888,9 @@
     "first_native_accepts": 4,
     "native_calls": 8,
     "rejected_native_candidates": 2,
-    "first_export_margins_measured": 0,
-    "first_export_margin_failures": null,
-    "export_only_reexports": null,
+    "first_export_margins_measured": 6,
+    "first_export_margin_failures": 6,
+    "export_only_reexports": 5,
     "advisory_targets": {
       "first_native_accepts_minimum": 4,
       "native_calls_maximum": 8
@@ -2852,51 +2899,81 @@
     "rows": [
       {
         "story_id": "dec25-weather-scorecard",
-        "first_export_sha256": null,
-        "insets_px": null,
-        "mobile_320": "UNKNOWN",
-        "export_only_reexports": null,
-        "evidence_path": null
+        "first_export_sha256": "f03a02785c97ef08d2d478f46e71b2008d192b6ee595be4d6ca86f049603d539",
+        "insets_px": {
+          "left": 2,
+          "top": 5,
+          "right": 25,
+          "bottom": 10
+        },
+        "mobile_320": "ISSUE",
+        "export_only_reexports": 0,
+        "evidence_path": "external-image-packages/2026-12-25/reviews/dec25-weather-scorecard-review.json"
       },
       {
         "story_id": "dec25-loop-budget",
-        "first_export_sha256": null,
-        "insets_px": null,
-        "mobile_320": "UNKNOWN",
-        "export_only_reexports": null,
-        "evidence_path": null
+        "first_export_sha256": "68aa535380202eaf72fd773393aee5427d16fad92cc6b5479ce507f5839a9480",
+        "insets_px": {
+          "left": 50,
+          "top": 68,
+          "right": 24,
+          "bottom": 46
+        },
+        "mobile_320": "PASS",
+        "export_only_reexports": 1,
+        "evidence_path": "external-image-packages/2026-12-25/reviews/dec25-loop-budget-review.json"
       },
       {
         "story_id": "dec25-shortlist-audit",
-        "first_export_sha256": null,
-        "insets_px": null,
-        "mobile_320": "UNKNOWN",
-        "export_only_reexports": null,
-        "evidence_path": null
+        "first_export_sha256": "888876f6d21ea8b16381c134a7ff0c889eeb685ab57370a14c6fbd335600397e",
+        "insets_px": {
+          "left": 17,
+          "top": 23,
+          "right": 40,
+          "bottom": 19
+        },
+        "mobile_320": "PASS",
+        "export_only_reexports": 1,
+        "evidence_path": "external-image-packages/2026-12-25/reviews/dec25-shortlist-audit-review.json"
       },
       {
         "story_id": "dec25-recording-boundaries",
-        "first_export_sha256": null,
-        "insets_px": null,
-        "mobile_320": "UNKNOWN",
-        "export_only_reexports": null,
-        "evidence_path": null
+        "first_export_sha256": "f477e8c39e60dd19b07b95b8105b4b2f4913a41be6291589d342196de4e7c79d",
+        "insets_px": {
+          "left": 0,
+          "top": 48,
+          "right": 17,
+          "bottom": 17
+        },
+        "mobile_320": "PASS",
+        "export_only_reexports": 1,
+        "evidence_path": "external-image-packages/2026-12-25/reviews/dec25-recording-boundaries-review.json"
       },
       {
         "story_id": "dec25-inbox-skill",
-        "first_export_sha256": null,
-        "insets_px": null,
-        "mobile_320": "UNKNOWN",
-        "export_only_reexports": null,
-        "evidence_path": null
+        "first_export_sha256": "d59c2c367fc28b3504cf4869d646c475af55ebd9a691cd78107f480d31e5e26d",
+        "insets_px": {
+          "left": 20,
+          "top": 45,
+          "right": 9,
+          "bottom": 25
+        },
+        "mobile_320": "ISSUE",
+        "export_only_reexports": 1,
+        "evidence_path": "external-image-packages/2026-12-25/reviews/dec25-inbox-skill-review.json"
       },
       {
         "story_id": "dec25-mobile-review",
-        "first_export_sha256": null,
-        "insets_px": null,
-        "mobile_320": "UNKNOWN",
-        "export_only_reexports": null,
-        "evidence_path": null
+        "first_export_sha256": "830f4b59111c0782bb69a103a188ba884333732280ef91adaf36a4eba02c253f",
+        "insets_px": {
+          "left": 29,
+          "top": 9,
+          "right": 139,
+          "bottom": 11
+        },
+        "mobile_320": "PASS",
+        "export_only_reexports": 1,
+        "evidence_path": "external-image-packages/2026-12-25/reviews/dec25-mobile-review-review.json"
       }
     ]
   },
@@ -2904,153 +2981,153 @@
     "expected_targets": 24,
     "live_hashes_verified": 6,
     "unavailable_target_id_count": 0,
-    "pass_count": 0,
+    "pass_count": 24,
     "issue_count": 0,
-    "gap_count": 24,
+    "gap_count": 0,
     "targets": [
       {
         "target_id": "dec25-weather-scorecard:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The globe combines broad circulation ribbons and a nested regional storm. At right the close solid/dashed tracks contrast with the small predicted amber core inside the observed blue wind spiral. This is a qualitative analogy, not a measured area ratio.",
+        "capture_sha256": "7484383ef866cd6baf0446459143a554e581293df6b548082763dc861d941fe1"
       },
       {
         "target_id": "dec25-weather-scorecard:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "At 320 px I can point to the two closely spaced tracks and smaller amber predicted wind core, which show that track agreement can coexist with underprediction. The small observed/predicted key benefits from enlargement.",
+        "capture_sha256": "e7dd5128bcd8030b3e552d6930f0ad10eac1e2061e447587a249f525afe46354"
       },
       {
         "target_id": "dec25-weather-scorecard:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The globe combines broad circulation ribbons and a nested regional storm. At right the close solid/dashed tracks contrast with the small predicted amber core inside the observed blue wind spiral. This is a qualitative analogy, not a measured area ratio.",
+        "capture_sha256": "057ca3fd2f034e2d1ce4ab21af7d7fef0b8bb21b342f142b297839bc2f46f288"
       },
       {
         "target_id": "dec25-weather-scorecard:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "At 320 px I can point to the two closely spaced tracks and smaller amber predicted wind core, which show that track agreement can coexist with underprediction. The small observed/predicted key benefits from enlargement.",
+        "capture_sha256": "3fde36ac287e1d65def141ff0470e8b6b3e051ff73beaa254589b8b8788ef24c"
       },
       {
         "target_id": "dec25-loop-budget:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "A copper return route re-enters the same exposed violet block. The solid answer ribbon ends before its dashed longer outline; the lower bracket includes both recurring computation and output length.",
+        "capture_sha256": "43da44a68dbdf296d2957fabdaeaccb3cd64723443611d546a1279d3ab63e86b"
       },
       {
         "target_id": "dec25-loop-budget:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "At 320 px I can point to the copper route returning to the same block and the shortened answer strip, which show the competing cost effects. All five labels remain identifiable.",
+        "capture_sha256": "05e75880ba701dc6fc932b5583631baef166f8825a4ba1216f29010e835b16db"
       },
       {
         "target_id": "dec25-loop-budget:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "A copper return route re-enters the same exposed violet block. The solid answer ribbon ends before its dashed longer outline; the lower bracket includes both recurring computation and output length.",
+        "capture_sha256": "eb2fbb98c4feb9fb811e81fa93dd46fa75ae4b92a9ba0d9038e6359f4f1a9d07"
       },
       {
         "target_id": "dec25-loop-budget:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "At 320 px I can point to the copper route returning to the same block and the shortened answer strip, which show the competing cost effects. All five labels remain identifiable.",
+        "capture_sha256": "9a317e5328b500622e398bef7398b24189a779a7977c358903f81800ab29d79b"
       },
       {
         "target_id": "dec25-shortlist-audit:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The upper ranking comb diverts a sheet into the Not assessed pocket before the downstream tray. A magnifier covers matched papers only in the Later score tray; the detached note denies fairness certification.",
+        "capture_sha256": "aa5e47abc4154832fd79184722f1ec5984333ecd43222d133c6887441ca228f8"
       },
       {
         "target_id": "dec25-shortlist-audit:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "At 320 px I can point to the upper Not assessed pocket and lower magnifier, which show that later testing does not cover the earlier ranking.",
+        "capture_sha256": "e7d614ade85be825aa2bd8803f6779ac9350c4613e9a320f0c7462f0a94e75a8"
       },
       {
         "target_id": "dec25-shortlist-audit:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The upper ranking comb diverts a sheet into the Not assessed pocket before the downstream tray. A magnifier covers matched papers only in the Later score tray; the detached note denies fairness certification.",
+        "capture_sha256": "96fafea014678e5c10bccd5083de8495c701a8e816f5a98118ac5fc04d83160d"
       },
       {
         "target_id": "dec25-shortlist-audit:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "At 320 px I can point to the upper Not assessed pocket and lower magnifier, which show that later testing does not cover the earlier ranking.",
+        "capture_sha256": "f7ae8fcf296b805bce9095d155397e89a7fcc1361ae77d21226796ce464525da"
       },
       {
         "target_id": "dec25-recording-boundaries:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The lens projects one teal field across three empty openings. The small indicator is separate from the camera lens. The detached Netherlands order identifies jurisdiction and interim status.",
+        "capture_sha256": "bc44f5f0144ea12a072f1eb400e30f3c33924b073782c1b6924d0250f38c1e09"
       },
       {
         "target_id": "dec25-recording-boundaries:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "At 320 px I can point to all three empty doorways inside the teal field, which show where someone could enter a recording area. Camera and indicator remain separate.",
+        "capture_sha256": "986ab38fd9588eae2ed8d55b5940e681d94a8b637463f94d9d780338d0d38918"
       },
       {
         "target_id": "dec25-recording-boundaries:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The lens projects one teal field across three empty openings. The small indicator is separate from the camera lens. The detached Netherlands order identifies jurisdiction and interim status.",
+        "capture_sha256": "7181c678abd4493367d154a252a5719fb80c21b1d5bac75f2b44beb65592159b"
       },
       {
         "target_id": "dec25-recording-boundaries:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "At 320 px I can point to all three empty doorways inside the teal field, which show where someone could enter a recording area. Camera and indicator remain separate.",
+        "capture_sha256": "cdf68d949d27e85ecd4c64c5859092e40a96263645fc4bf29fda279278a63404"
       },
       {
         "target_id": "dec25-inbox-skill:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Circle, triangle and diamond identify the same three new task slips in the preview and the conversation envelope. The closed existing-list folio is separated by an unbridged white gap. Three decorative window dots were removed.",
+        "capture_sha256": "e533c94f695fba282189ad35aa4312fe64fd86ea65f25feab1f622e2d6e9f765"
       },
       {
         "target_id": "dec25-inbox-skill:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "At 320 px I can point to the repeated three task symbols and the isolated folio, which show that new chat-created tasks differ from existing lists. The cloud restriction is legible.",
+        "capture_sha256": "6285a2d40ce1b5859892f1f0da6a9bff0d87a81443fd7779acd53644ee5e0c13"
       },
       {
         "target_id": "dec25-inbox-skill:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Circle, triangle and diamond identify the same three new task slips in the preview and the conversation envelope. The closed existing-list folio is separated by an unbridged white gap. Three decorative window dots were removed.",
+        "capture_sha256": "16763b846830d761fb42a7a4b8805faa3fc19361be03c06ddeb5f247ca493fb0"
       },
       {
         "target_id": "dec25-inbox-skill:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "At 320 px I can point to the repeated three task symbols and the isolated folio, which show that new chat-created tasks differ from existing lists. The cloud restriction is legible.",
+        "capture_sha256": "27a6d114d939e6271be775259032f781d29c55c3e64a49ffe739710e73bb345e"
       },
       {
         "target_id": "dec25-mobile-review:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The left phone exposes only the upper dashed outline of a payment button above the rising keyboard; the right Pay button sits visibly above its keyboard. Review first and Teaching example avoid a test-success claim.",
+        "capture_sha256": "aac323714c7fb00434e9c58f32dadf8944f4d92f31cbcdf91a6469ee4eadedb5"
       },
       {
         "target_id": "dec25-mobile-review:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "At 320 px I can point to the right Pay button above its keyboard and the left dashed hidden button, which show the concrete review test. Secondary callouts benefit from enlargement.",
+        "capture_sha256": "ce7a26b14b373ca0849d16f85bd3361bbd1b875b32257ea0a580b8a1d5a61579"
       },
       {
         "target_id": "dec25-mobile-review:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The left phone exposes only the upper dashed outline of a payment button above the rising keyboard; the right Pay button sits visibly above its keyboard. Review first and Teaching example avoid a test-success claim.",
+        "capture_sha256": "eeb965cce18409f4897fbad2971f65a6e91ebf57364b15c03eccadebbf3f0c4e"
       },
       {
         "target_id": "dec25-mobile-review:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "At 320 px I can point to the right Pay button above its keyboard and the left dashed hidden button, which show the concrete review test. Secondary callouts benefit from enlargement.",
+        "capture_sha256": "ccb2ae48c8525f968668637fe793315dae126f11fb8314ae77b05ae9c33ab8d1"
       }
     ]
   },
@@ -3186,7 +3263,7 @@
   },
   "status_dimensions": {
     "publication": "NOT_VERIFIED",
-    "images": "INCOMPLETE",
+    "images": "RELEASED_AND_24_CONTEXTS_VERIFIED",
     "top10": "RECEIPTS_OBSERVED",
     "system": "PARTIAL",
     "autonomy": "UNPROVEN",
@@ -3268,8 +3345,8 @@
         "coverage_percent": 1,
         "coverage_numerator": 6,
         "coverage_denominator": 481,
-        "first_pass_accepted": null,
-        "image_attempts": null,
+        "first_pass_accepted": 4,
+        "image_attempts": 8,
         "top10_linked_items": null,
         "publication_failures": 0
       }
@@ -3280,12 +3357,12 @@
         "median": 1
       },
       "first_pass_accepted": {
-        "recorded_editions": 3,
-        "median": 6
+        "recorded_editions": 4,
+        "median": 5.5
       },
       "image_attempts": {
-        "recorded_editions": 3,
-        "median": 6
+        "recorded_editions": 4,
+        "median": 6.5
       },
       "top10_linked_items": {
         "recorded_editions": 1,
@@ -4833,9 +4910,18 @@
       "mode": "DAILY_EVIDENCE_LED_TRIAGE",
       "next_cumulative_review": "2026-12-02",
       "cumulative_review_due_today": false,
-      "finding_count": 1,
+      "finding_count": 2,
       "open_production_blockers": 0,
       "findings": [
+        {
+          "id": "PREMIUM_IMAGE_REWORK",
+          "priority": "P1",
+          "owner": "Images",
+          "observation": "2 rejected image candidates preceded the verified six-image release.",
+          "action": "Inspect saved rejection evidence and apply source-specific geometry, causal-arrow and label corrections before the next native generation.",
+          "timing": "NEXT_GENUINE_CYCLE",
+          "kind": "EFFICIENCY_LESSON"
+        },
         {
           "id": "SCHEDULER_ORIGIN_UNPROVEN",
           "priority": "P2",
@@ -12105,9 +12191,9 @@
       }
     ],
     "image_defects": {
-      "recorded_editions": 3,
-      "total_rejected": 1,
-      "unclassified": 0,
+      "recorded_editions": 4,
+      "total_rejected": 3,
+      "unclassified": 2,
       "rows": [
         {
           "cause": "LAYOUT",
