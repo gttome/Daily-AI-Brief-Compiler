@@ -1,0 +1,139 @@
+{
+  "schema_version": "daily-brief-recovery-v1",
+  "edition_date": "2026-12-25",
+  "cycle_date": "2026-12-24",
+  "source_branch": "shadow/2026-12-25",
+  "source_head": "87c3816609eac5bac0ce228ca02bfddba71c0045",
+  "aar_requirements": {
+    "compiler": "shadow-runs/2026-12-25/aar.md",
+    "interim": "recovery/2026-12-25-editorial-aar.md",
+    "interim_commit": "deea5158fd2967bdd4d7bbe766c1d11c2d0dd9e9",
+    "verification_pending": true
+  },
+  "owner_prompt_required": null,
+  "observed_at": "2026-12-25T04:57:16.985Z",
+  "status": "PUBLICATION_VERIFIED_FOLLOWUP_OPEN",
+  "stage": "FINAL_READER_VERIFIED",
+  "live_reader": {
+    "edition": "2026-12-25",
+    "history": "58515014ed3586a57efbed7e58b51c7aacf218bf",
+    "sequence": 22,
+    "selector": "a92d575efe2409b0b28ff541f204a3637d505f70",
+    "sampled_hashes_matched": 31
+  },
+  "blocker": null,
+  "next_action": "Preserve final reader. Verify the reporting fix after merge. Image owner and Monitor to reconcile visual, private archive and combined AAR evidence.",
+  "immediate_recovery": {
+    "role": "Immediate Recovery",
+    "runtime": "ChatGPT Work Mode Codex",
+    "observed_at": "2026-12-25T04:42:10Z",
+    "report_event_observed_at": "2026-12-25T04:44:37.863Z",
+    "cycle_date": "2026-12-24",
+    "edition_date": "2026-12-25",
+    "owner_prompt_required": null,
+    "notifications": "Verified two distinct GitHub alerts against original runs and logs. No email sent.",
+    "incidents": [
+      {
+        "workflow": "compiler-validation",
+        "run": 51725994259,
+        "attempt": 1,
+        "head": "ab694cb4df26088d173c5ca85e7eee037cca2ca4",
+        "job": 159903659970,
+        "step": "Protected PR image-package admission",
+        "failed_at": "2026-12-25T04:41:13Z",
+        "cause": "Branch lacked the current protected main ancestor c46dcfcf9c0c1ea0f0db0f7a8150e4709d9ecacd.",
+        "resolution": "Existing image worker incorporated protected main. Superseded. No retry or generation by Immediate Recovery.",
+        "successor": 51726081275,
+        "successor_attempt": 1,
+        "job_passed": 159903930412,
+        "head_passed": "ac588a15a550d1691038b512a42158e8259ec679",
+        "merge": "ea0354d9f738f57c2034b19e84f1bd682586d461",
+        "pr": 630
+      },
+      {
+        "workflow": "daily-operations-report",
+        "run": 51726388013,
+        "attempt": 1,
+        "head": "ea0354d9f738f57c2034b19e84f1bd682586d461",
+        "job": 159904916984,
+        "step": "Reconcile previous 14 cycles without publication triggers",
+        "failed_at": "2026-12-25T04:44:09Z",
+        "cause": "Concurrent image progress commit bc9ea8842b2ea6e3ae4e5cc5c8373e65b7d28dc0 advanced operations-reports after checkout. Git rejected the non-fast-forward report push. Reader delivery was independent.",
+        "repair": "Bounded normal pushes only after a verified descendant tip containing unrelated lease, image worker or checkpoint changes. Preserve concurrent daily, recovery receipt and signal changes by stopping.",
+        "pr": 631,
+        "head_tested": "ea74dbdb03c867d255d2d7912c35ccecb79440b0",
+        "validation": 51726880901,
+        "isolated_git_tests_passed": 10,
+        "isolated_git_tests_total": 10,
+        "successor": 51727832171,
+        "successor_attempt": 1,
+        "successor_job": 159909576626,
+        "successor_commit": "4fc5178b40b6020a721cf385176773305f20a341",
+        "successor_result": "Automatic post-release reconciliation succeeded before the preventive PR merged. Combined report saved and read back. Content remains PARTIAL.",
+        "report_path": "daily/2026-12-24/combined.json"
+      }
+    ],
+    "video_watchlist": {
+      "policy": "bcb5191f2916a9607c271ec3ea9dd706cc39dfc7",
+      "preflight": "feaf0c930d3147c2969e2334c2c9701ab2653d57",
+      "start_exit": 0,
+      "review_exit": 0,
+      "retained_discovery_review": true,
+      "prior_requests": 7,
+      "previous_programs": 14,
+      "active": 65,
+      "drought": 0,
+      "reviewed_leads": 8,
+      "action": "CONTINUE_EDITORIAL",
+      "sealed_coverage": {
+        "result": "RECEIPTS_OBSERVED",
+        "attempted": 30,
+        "unattempted": 0,
+        "expected": 30,
+        "selection_mapping_status": "MATCHES_EDITION_BUNDLE",
+        "defects": []
+      },
+      "report_sha256": "e7b6baca8d0d5823ad5bade1b8b2320a32eecf5218b515ae569d9c32d38582ba",
+      "preseal_signed_seconds": [
+        395.366667,
+        283.322,
+        323.86199999999957
+      ],
+      "public_labels": [
+        "6:35",
+        "4:43"
+      ],
+      "new_topics": 1,
+      "updated": 0,
+      "carried": 65
+    },
+    "release": {
+      "workflow": "external-image-only-replacement",
+      "run": 51726388032,
+      "attempt": 1,
+      "job": 159904917133,
+      "job_sha256": "2d9cbead3d03d96547d183e1160f41d873d3526bd71c04840b0030af0f6632cc",
+      "manifest_blob": "c32be956dcaf176ee5d0ce2f07aede55d0aac83c",
+      "grant_sha256": "24cc6371a066dd48f4e2cacfef70b50fd417a6eff78874479c88b3dddf460ffa",
+      "exact_r2_readbacks": 7,
+      "story_hashes_matched": 6,
+      "initial_selector": "317f0bb1467dfa7588e90c49c5eb5d4d56ba97c3",
+      "initial_readback": "Public site served previous sequence 20 and dated 404 during propagation. Subsequently all 29 intermediate entries matched sequence 21. Twelve companion byte ranges returned 206. Two podcast destinations and both video links and times matched. Ten ranked items present. No activation replay.",
+      "result": "RELEASED_VERIFIED",
+      "selector": "a92d575efe2409b0b28ff541f204a3637d505f70",
+      "sequence": 22,
+      "revision": "58515014ed3586a57efbed7e58b51c7aacf218bf",
+      "verified_by_recovery_at": "2026-12-25T04:54:23Z",
+      "matched_entries": 31,
+      "expected_entries": 31,
+      "no_redirect_rechecks": [
+        "",
+        "latest.html",
+        "briefs/2026-12-25/",
+        "briefs/2026-12-25/trending-topics/"
+      ],
+      "observed": "Home, latest and dated pages each used all six approved hashes, and each permanent story used its assigned image. The dated page showed 1 new Watchlist topic and 65 carried. The ranked list had 10 entries. Both video URLs and labels and the two podcast links matched the original programs and permanent pages. Protected audio step passed. No new full-program or voice test.",
+      "limits": "Capture success alone does not attest semantic review. Independent archive belongs to Monitor. No private archive mutation or retry."
+    }
+  }
+}
