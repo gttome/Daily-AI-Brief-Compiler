@@ -1,0 +1,448 @@
+{
+  "edition_date": "2026-12-25",
+  "status": "UNLOCKED_SOURCE_RECONCILIATION",
+  "observed_at": "2026-12-25T02:29:41.387Z",
+  "stories": [
+    {
+      "id": "dec25-weather-scorecard",
+      "headline": "Score storm tracks and wind speeds separately",
+      "focus": "Technical AI Engineering",
+      "agent_skills": false,
+      "top10_rank": null,
+      "topic_id": "weather-scorecard",
+      "topics": [
+        "Storm tracks",
+        "Forecast uncertainty",
+        "Regional models"
+      ],
+      "permanent_route": "/stories/2026-12-25/dec25-weather-scorecard/",
+      "limitations": "This author-run preprint tests two typhoon cases in one region. The models start from different inputs, and the regional model provides single forecasts rather than uncertainty estimates. A better track does not establish better intensity or warning performance.",
+      "summary": "Tongji University researchers combined global weather patterns with regional data to forecast conditions at six-hour intervals. Their model had the lowest mean track error among the six tested models for two 2025 typhoons, Ragasa and Matmo. It still underestimated Ragasa’s maximum wind speed. Their experiments suggest that local conditions and broad circulation patterns affect different forecast errors.",
+      "why_it_matters": "Compare two forecasts for the same storms at the same lead time. Record track error and peak wind error separately. A better track can hide a dangerous underestimate of intensity. The model provides no uncertainty range.",
+      "image_alt_intent": "A forecast analyst comparing a storm path with a separate wind chart",
+      "coverage_labels": [
+        "Technical AI Engineering"
+      ],
+      "reading_time_minutes": 48,
+      "related_coverage": "The model gives a single forecast and underestimates peak winds in the strongest storms. Different starting conditions limit comparisons.",
+      "source": {
+        "url": "https://arxiv.org/abs/2612.38912",
+        "title": "Multiscale atmospheric information improves high-resolution AI prediction of regional high-impact weather",
+        "publisher": "Tongji University via arXiv",
+        "published_at": "2026-12-23",
+        "publication_precision": "day",
+        "scope": "Combined review of the original v1 paper including introduction, methods, findings, discussion, data access, disclosures and supplementary text. No independent reproduction, full bibliography audit or visual reanalysis.",
+        "retrieved_at": "2026-12-25T02:28:03.027710+00:00",
+        "full_source_read": true,
+        "read_evidence": {
+          "status": "verified",
+          "method": "publisher_main_text",
+          "read_at": "2026-12-25T03:23:33.756691+00:00",
+          "scope": "Combined review of the original v1 paper including introduction, methods, findings, discussion, data access, disclosures and supplementary text. No independent reproduction, full bibliography audit or visual reanalysis.",
+          "full_source_read": true
+        }
+      }
+    },
+    {
+      "id": "dec25-loop-budget",
+      "headline": "Measure the cost of getting a correct answer",
+      "focus": "Technical AI Engineering",
+      "agent_skills": false,
+      "top10_rank": 7,
+      "topic_id": "nvidia-dory20",
+      "topics": [
+        "Inference cost",
+        "Loop depth",
+        "Model evaluation"
+      ],
+      "permanent_route": "/stories/2026-12-25/dec25-loop-budget/",
+      "limitations": "Vendor benchmarks cannot establish savings for a different workload.",
+      "summary": "NVIDIA ran the same block of a language model repeatedly while generating each token. Across 13 benchmarks, the average score rose from 43.3 with one pass to 55.0 with two and 58.6 with four. Shorter answers offset some extra computation, but the gains varied by task.",
+      "why_it_matters": "Run the same questions on identical hardware at each setting. Divide the entire batch cost, including failed attempts, by the number of correct results. Check the slowest responses before paying for another pass.",
+      "image_alt_intent": "Engineer comparing three test runs with different processing times",
+      "coverage_labels": [
+        "Technical AI Engineering"
+      ],
+      "reading_time_minutes": 15,
+      "related_coverage": "Vendor benchmarks cannot establish savings for a different workload.",
+      "source": {
+        "url": "https://research.nvidia.com/labs/nemotron/dory2.0/",
+        "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
+        "publisher": "NVIDIA",
+        "published_at": "2026-12-22T00:00:00-08:00",
+        "publication_precision": "timestamp",
+        "scope": "Complete primary publisher web article, including architecture, training, measured runs and cache trade-offs; no complete paper review claimed.",
+        "retrieved_at": "2026-12-25T03:21:43.050659+00:00",
+        "full_source_read": true,
+        "read_evidence": {
+          "status": "verified",
+          "method": "publisher_main_text",
+          "read_at": "2026-12-25T03:23:33.756691+00:00",
+          "scope": "Complete primary publisher web article, including architecture, training, measured runs and cache trade-offs; no complete paper review claimed.",
+          "full_source_read": true
+        }
+      }
+    },
+    {
+      "id": "dec25-shortlist-audit",
+      "headline": "Check which applicants reach the reviewer",
+      "focus": "Applied Generative AI for Knowledge Workers",
+      "agent_skills": false,
+      "top10_rank": null,
+      "topic_id": "shortlist-audit",
+      "topics": [
+        "Hiring oversight",
+        "Semantic ranking",
+        "Bias testing"
+      ],
+      "permanent_route": "/stories/2026-12-25/dec25-shortlist-audit/",
+      "limitations": "The pilot did not certify the entire hiring process or measure bias at every stage.",
+      "summary": "A hiring team may check the final score and still miss who disappeared from view earlier. In a European Commission pilot reviewed by the European Data Protection Supervisor, testing addressed one score while an earlier ranking based on meaning fell outside that assessment. The review did not certify fairness.",
+      "why_it_matters": "Map every step from application to shortlist. Ask a person to compare sample applications that fell just above and below each cutoff. Record which decisions nobody has tested before accepting an automated recommendation.",
+      "image_alt_intent": "Recruiter checking sample files at two successive screening stages",
+      "coverage_labels": [
+        "Applied Generative AI for Knowledge Workers"
+      ],
+      "reading_time_minutes": 1,
+      "related_coverage": "The pilot did not certify the entire hiring process or measure bias at every stage.",
+      "source": {
+        "url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-publishes-exit-report-its-first-ai-regulatory-sandbox-pilot-project_en",
+        "title": "EDPS publishes Exit Report on its first AI regulatory sandbox pilot project",
+        "publisher": "European Data Protection Supervisor",
+        "published_at": "2026-12-22",
+        "publication_precision": "day",
+        "scope": "Complete original press summary and report overview; original report targeted sections pp. 31–34; not full 74-page report.",
+        "retrieved_at": "2026-12-25T02:28:03.974382+00:00",
+        "full_source_read": true,
+        "read_evidence": {
+          "status": "verified",
+          "method": "publisher_main_text",
+          "read_at": "2026-12-25T03:23:33.756691+00:00",
+          "scope": "Complete original press summary and report overview; original report targeted sections pp. 31–34; not full 74-page report.",
+          "full_source_read": true
+        }
+      }
+    },
+    {
+      "id": "dec25-recording-boundaries",
+      "headline": "Decide where smart glasses must stay off",
+      "focus": "Applied Generative AI for Knowledge Workers",
+      "agent_skills": false,
+      "top10_rank": 1,
+      "topic_id": "meta-glasses-netherlands",
+      "topics": [
+        "Smart glasses",
+        "Bystander privacy",
+        "AI training"
+      ],
+      "permanent_route": "/stories/2026-12-25/dec25-recording-boundaries/",
+      "limitations": "Interim Dutch decision about specific glasses. The claims against Luxottica were rejected.",
+      "summary": "A colleague walking through a demonstration may never notice a camera recording. An Amsterdam court issued an interim order barring Meta from offering its smart glasses in the Netherlands. The court questioned whether the indicator light adequately warned bystanders and also restricted Meta’s use of residents’ recordings for model training.",
+      "why_it_matters": "Walk through a proposed demonstration without recording. Mark where visitors might enter the frame and assign someone to stop the session. Count unmarked entry points before proceeding. The Dutch decision concerns specific products and parties.",
+      "image_alt_intent": "A team marking a camera boundary in a shared workspace",
+      "coverage_labels": [
+        "Applied Generative AI for Knowledge Workers"
+      ],
+      "reading_time_minutes": 5,
+      "related_coverage": "Interim Dutch decision about specific glasses. The claims against Luxottica were rejected.",
+      "source": {
+        "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden",
+        "title": "Verkoop Meta-bril in Nederland verboden",
+        "publisher": "Rechtbank Amsterdam",
+        "published_at": "2026-12-24T12:00:08+01:00",
+        "publication_precision": "timestamp",
+        "scope": "Full court press summary of two interim matters. No full judgment review.",
+        "retrieved_at": "2026-12-25T02:28:03.122380+00:00",
+        "full_source_read": true,
+        "read_evidence": {
+          "status": "verified",
+          "method": "publisher_main_text",
+          "read_at": "2026-12-25T03:23:33.756691+00:00",
+          "scope": "Full court press summary of two interim matters. No full judgment review.",
+          "full_source_read": true
+        }
+      }
+    },
+    {
+      "id": "dec25-inbox-skill",
+      "headline": "Try an inbox assistant with three fictional tasks",
+      "focus": "Agents for Everyone",
+      "agent_skills": true,
+      "top10_rank": 8,
+      "topic_id": "things3-mcp-beta",
+      "topics": [
+        "Agent Skills",
+        "Task entry",
+        "Access limits"
+      ],
+      "permanent_route": "/stories/2026-12-25/dec25-inbox-skill/",
+      "limitations": "The cloud connection does not read existing lists. Mac access is broader and should be reviewed separately.",
+      "summary": "A project coordinator wants to capture three follow-ups without exposing an existing task list. Check how many arrive with the right title and date. Cultured Code says its Things beta lets a cloud assistant revise items created in that conversation. Reading existing lists requires a different connection on the Mac.",
+      "why_it_matters": "Teaching example. Save this Agent Skill. Give the assistant three invented reminders and dates. Request a preview, approve the entries, then compare all three with your list. Stop and ask the owner if the assistant requests wider access.",
+      "image_alt_intent": "Coordinator comparing three sample reminders against three new inbox entries",
+      "coverage_labels": [
+        "Agents for Everyone"
+      ],
+      "reading_time_minutes": 4,
+      "related_coverage": "The cloud connection does not read existing lists. Mac access is broader and should be reviewed separately.",
+      "source": {
+        "url": "https://culturedcode.com/things/blog/2026/12/hi-there-mcp/",
+        "title": "Hi There MCP",
+        "publisher": "Cultured Code",
+        "published_at": "2026-12-22",
+        "publication_precision": "day",
+        "scope": "Complete original vendor blog; supporting docs checked for account/version/mode differences.",
+        "retrieved_at": "2026-12-25T03:21:43.246127+00:00",
+        "full_source_read": true,
+        "read_evidence": {
+          "status": "verified",
+          "method": "publisher_main_text",
+          "read_at": "2026-12-25T03:23:33.756691+00:00",
+          "scope": "Complete original vendor blog; supporting docs checked for account/version/mode differences.",
+          "full_source_read": true
+        }
+      },
+      "agent_skills_evidence": "The coordinator reuses a three-reminder entry procedure with an approval step, title and date verification and escalation if more access is requested.",
+      "audience_fit": {
+        "requires_programming": false,
+        "prerequisite_level": "general_office_tools",
+        "intended_user": "A project coordinator who records follow-ups after meetings.",
+        "practical_action": "Teaching example. Save this Agent Skill. Give the assistant three invented reminders and dates. Request a preview, approve the entries, then compare all three with your list. Stop and ask the owner if the assistant requests wider access.",
+        "review_action": "Compare all three names and dates with the source list.",
+        "usable_outcome": "A checked task list or a documented reason to stop."
+      }
+    },
+    {
+      "id": "dec25-mobile-review",
+      "headline": "Use a phone to check a fix before approving it",
+      "focus": "Agents for Everyone",
+      "agent_skills": false,
+      "top10_rank": null,
+      "topic_id": "mobile-review",
+      "topics": [
+        "Agent oversight",
+        "Mobile review",
+        "Checkout testing"
+      ],
+      "permanent_route": "/stories/2026-12-25/dec25-mobile-review/",
+      "limitations": "The test shown is a vendor illustration. A short recording cannot establish that every checkout works.",
+      "summary": "A shop manager needs to know whether customers can pay when the phone keyboard opens. Count successful checkouts with the keyboard visible. Digital Trends reports that a person can steer Devin from a phone while it works in the cloud. Cognition illustrates a checkout fix without reporting customer outcomes.",
+      "why_it_matters": "Teaching example. Ask the agent for a recording of a test purchase using fictional details. Watch the Pay button as the keyboard opens. If the recording skips that moment, leave approval with the reviewer until the test is repeated.",
+      "image_alt_intent": "Store manager checking whether a payment button stays above the keyboard",
+      "coverage_labels": [
+        "Agents for Everyone"
+      ],
+      "reading_time_minutes": 3,
+      "related_coverage": "The test shown is a vendor illustration. A short recording cannot establish that every checkout works.",
+      "source": {
+        "url": "https://www.digitaltrends.com/computing/devin-coding-app-is-now-on-your-iphone-and-ipad-letting-you-manage-ai-coding-projects-without-opening-your-laptop/",
+        "title": "Devin coding app on iPhone and iPad will make managing AI coding projects breezy without opening your laptop",
+        "publisher": "Digital Trends",
+        "published_at": "2026-12-22T23:14:14+00:00",
+        "publication_precision": "timestamp",
+        "scope": "Full December 22 Moinak Pal report, including announcement and developer review limits. Separate Cognition demonstration illustrates a hidden Pay button. No performance study or app trial.",
+        "retrieved_at": "2026-12-25T03:22:20.553375+00:00",
+        "full_source_read": true,
+        "read_evidence": {
+          "status": "verified",
+          "method": "publisher_main_text",
+          "read_at": "2026-12-25T03:23:33.756691+00:00",
+          "scope": "Full December 22 Moinak Pal report, including announcement and developer review limits. Separate Cognition demonstration illustrates a hidden Pay button. No performance study or app trial.",
+          "full_source_read": true
+        }
+      },
+      "audience_fit": {
+        "requires_programming": false,
+        "prerequisite_level": "general_office_tools",
+        "intended_user": "A store manager who checks a customer experience before approving a change.",
+        "practical_action": "Teaching example. Ask the agent for a recording of a test purchase using fictional details. Watch the Pay button as the keyboard opens. If the recording skips that moment, leave approval with the reviewer until the test is repeated.",
+        "review_action": "Inspect the recording at the moment when the keyboard appears.",
+        "usable_outcome": "An approval decision supported by a visible test or a request for another demonstration."
+      }
+    }
+  ],
+  "source_metadata": [
+    {
+      "story_id": "dec25-weather-scorecard",
+      "source_url": "https://arxiv.org/abs/2612.38912",
+      "evidence_url": "https://arxiv.org/abs/2612.38912",
+      "original_title": "Multiscale atmospheric information improves high-resolution AI prediction of regional high-impact weather",
+      "original_date": "2026-12-23",
+      "date_precision": "day",
+      "observed_at": "2026-12-25T03:23:33.756691+00:00"
+    },
+    {
+      "story_id": "dec25-loop-budget",
+      "source_url": "https://research.nvidia.com/labs/nemotron/dory2.0/",
+      "evidence_url": "https://research.nvidia.com/labs/nemotron/dory2.0/",
+      "original_title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
+      "original_date": "2026-12-22",
+      "date_precision": "timestamp",
+      "observed_at": "2026-12-25T03:23:33.756691+00:00",
+      "original_timestamp": "2026-12-22T00:00:00-08:00"
+    },
+    {
+      "story_id": "dec25-shortlist-audit",
+      "source_url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-publishes-exit-report-its-first-ai-regulatory-sandbox-pilot-project_en",
+      "evidence_url": "https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-publishes-exit-report-its-first-ai-regulatory-sandbox-pilot-project_en",
+      "original_title": "EDPS publishes Exit Report on its first AI regulatory sandbox pilot project",
+      "original_date": "2026-12-22",
+      "date_precision": "day",
+      "observed_at": "2026-12-25T03:23:33.756691+00:00"
+    },
+    {
+      "story_id": "dec25-recording-boundaries",
+      "source_url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden",
+      "evidence_url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden",
+      "original_title": "Verkoop Meta-bril in Nederland verboden",
+      "original_date": "2026-12-24",
+      "date_precision": "timestamp",
+      "observed_at": "2026-12-25T03:23:33.756691+00:00",
+      "original_timestamp": "2026-12-24T12:00:08+01:00"
+    },
+    {
+      "story_id": "dec25-inbox-skill",
+      "source_url": "https://culturedcode.com/things/blog/2026/12/hi-there-mcp/",
+      "evidence_url": "https://culturedcode.com/things/blog/2026/12/hi-there-mcp/",
+      "original_title": "Hi There MCP",
+      "original_date": "2026-12-22",
+      "date_precision": "day",
+      "observed_at": "2026-12-25T03:23:33.756691+00:00"
+    },
+    {
+      "story_id": "dec25-mobile-review",
+      "source_url": "https://www.digitaltrends.com/computing/devin-coding-app-is-now-on-your-iphone-and-ipad-letting-you-manage-ai-coding-projects-without-opening-your-laptop/",
+      "evidence_url": "https://www.digitaltrends.com/computing/devin-coding-app-is-now-on-your-iphone-and-ipad-letting-you-manage-ai-coding-projects-without-opening-your-laptop/",
+      "original_title": "Devin coding app on iPhone and iPad will make managing AI coding projects breezy without opening your laptop",
+      "original_date": "2026-12-22",
+      "date_precision": "timestamp",
+      "observed_at": "2026-12-25T03:23:33.756691+00:00",
+      "original_timestamp": "2026-12-22T23:14:14+00:00"
+    }
+  ],
+  "scope": "45–60 summary and 32–45 action words checked. Draft estimates at 200 words/min including references on paper and navigation on product pages. Recompute from final source body. Dutch judiciary summary replaces AP for the same rank. Keep AP as context. Check replacement binding. EDPS notice complete with targeted supporting report. No full paper read claimed. Complete verified full source evidence and timestamps, cadence, permissions, rank by reader value, novelty, fallback comparisons and source ledger before lock.",
+  "weather": {
+    "utc": "2026-12-25T02:28:03.027710+00:00",
+    "status": 200,
+    "mime": "application/pdf",
+    "size": 5732379,
+    "digest": "5b6ea60b8e41e5102741dfc4ab271a174ea6ee8505212942f0b9248ab224d0cf"
+  },
+  "court": {
+    "utc": "2026-12-25T02:28:03.122380+00:00",
+    "status": 200,
+    "mime": "text/html;charset=UTF-8",
+    "size": 186251,
+    "digest": "e2a0f9e128af20d01ccf1fb6d87e16dafd28f059ee6e6fa83e28e02754b375be"
+  },
+  "edps": {
+    "utc": "2026-12-25T02:28:03.974382+00:00",
+    "status": 200,
+    "mime": "text/html; charset=utf-8",
+    "size": 156602,
+    "digest": "5033be61918e54580563eed002b98a2ce9dfd98682ddd1834282b8335a05280b"
+  },
+  "guard_weather_source_review": {
+    "observed_at": "2026-12-25T02:58:00.000Z",
+    "story_id": "dec25-weather-scorecard",
+    "prior_artifact_blob": "f630fa9566f975e13ad84378aa3b96cab13ffbd4",
+    "original": "https://arxiv.org/abs/2612.38912v1",
+    "pdf": "https://arxiv.org/pdf/2612.38912v1",
+    "pdf_sha256": "5b6ea60b8e41e5102741dfc4ab271a174ea6ee8505212942f0b9248ab224d0cf",
+    "submitted_at": "2026-12-23T11:47:44Z",
+    "date_note": "arXiv timestamp attests submission; exact first public posting time not established. Preserve day precision and actual fallback comparisons at lock.",
+    "scope": "Original arXiv v1 PDF. Earlier Monitor review covered main methods, results and discussion. Guard separately read supplementary text and figure captions pp. 17–28 and rechecked main pp. 4–5 and 10–11. No independent reproduction or visual re-analysis of every figure claimed.",
+    "findings": [
+      {
+        "pages": "4–5",
+        "observation": "Six-model retrospective comparison: mean track error 83.2 km for Ragasa and 64.9 km for Matmo against CMA best tracks. IFS-HRES retained the lowest overall 2 m temperature RMSE, so avoid across-the-board superiority."
+      },
+      {
+        "pages": "10–11",
+        "observation": "Authors report a remaining super-typhoon intensity bias and no uncertainty estimates. Training 2016–23, validation 2024, test 2025; baseline initialization differed by model."
+      },
+      {
+        "pages": "17–22",
+        "observation": "Track metric is great-circle distance; intensity metric is absolute error in maximum 10 m wind. At +108 h Ragasa, 33.7 m/s from RHRES versus CMA estimate 58 m/s; AIFS was 35.0 m/s on this snapshot."
+      },
+      {
+        "pages": "23–28",
+        "observation": "Reviewed supplementary heatwave, front, cold-vortex, ablation, architecture and training text; Meiyu and cold-vortex regional comparisons use downscaled reference fields rather than direct observations. No operational warning or geographic transfer claim."
+      }
+    ],
+    "contrary_check": "Searched for independent Tianxing-RHRES/Ragasa validation and fresher regional cyclone track/intensity research. Returned mirrors of the same preprint, not independent replication or a newer qualified replacement. No attention or validation credit.",
+    "rights": "Original publisher research draw only. No narration clearance inferred.",
+    "status": "REVIEWED_SOURCE_EVIDENCE_DRAFT_ONLY"
+  },
+  "reviewed_at": "2026-12-25T03:23:33.756691+00:00",
+  "source_checks": [
+    {
+      "story": "dec25-weather-scorecard",
+      "digest": "5b6ea60b8e41e5102741dfc4ab271a174ea6ee8505212942f0b9248ab224d0cf",
+      "retrieved_at": "2026-12-25T02:28:03.027710+00:00",
+      "basis": "arXiv v1 submission day, also cross-listed in cs.AI. No inferred public posting hour."
+    },
+    {
+      "story": "dec25-loop-budget",
+      "digest": "d23e63b585b367ca0c302a0f7d21886c96ec88e50c36474efe5416c01998b262",
+      "retrieved_at": "2026-12-25T03:21:43.050659+00:00",
+      "basis": "NVIDIA article:published_time matches time tag. Composite scores are points."
+    },
+    {
+      "story": "dec25-shortlist-audit",
+      "digest": "5033be61918e54580563eed002b98a2ce9dfd98682ddd1834282b8335a05280b",
+      "retrieved_at": "2026-12-25T02:28:03.974382+00:00",
+      "basis": "EDPS dated news notice is the source. Separate exit report reviewed selectively."
+    },
+    {
+      "story": "dec25-recording-boundaries",
+      "digest": "e2a0f9e128af20d01ccf1fb6d87e16dafd28f059ee6e6fa83e28e02754b375be",
+      "retrieved_at": "2026-12-25T02:28:03.122380+00:00",
+      "basis": "Dutch court JSON-LD datePublished. Visible 15:25 label is last modification."
+    },
+    {
+      "story": "dec25-inbox-skill",
+      "digest": "482aee0ce208000bc8cdaf725b8dc5d8f1949f1926a47c2914d2f5c5c4a4fa27",
+      "retrieved_at": "2026-12-25T03:21:43.246127+00:00",
+      "basis": "December 22nd visible on publisher blog. Cloud data entry and Mac list reading are distinct."
+    },
+    {
+      "story": "dec25-mobile-review",
+      "digest": "7d7d5cbae7c5a7750403f03004bce3447753435bc81a96e279d4f435f7b2d6e5",
+      "retrieved_at": "2026-12-25T03:22:20.553375+00:00",
+      "basis": "Digital Trends article datePublished. Keep separate from the date of Apple distribution."
+    }
+  ],
+  "mobile_revision": {
+    "previous": {
+      "url": "https://devin.ai/mobile",
+      "title": "Devin Mobile",
+      "publisher": "Cognition",
+      "published_at": "2026-12-22",
+      "publication_precision": "day",
+      "scope": "Full public mobile product page including checkout demonstration, plus indexed launch notice. No account or product use."
+    },
+    "basis": "Vendor demonstration has no article date. Apple lookup lists the initial app release on Dec 21 and the current update on Dec 22. Digital Trends published dated reporting including the Dec 22 announcement. Bind the news item to its own date and keep the vendor example supplemental. No access to a paid account.",
+    "app_record": {
+      "checked": "https://itunes.apple.com/lookup?id=6803634474",
+      "actual": "https://itunes.apple.com/lookup?id=6803634474",
+      "status": 200,
+      "retrieved": "2026-12-25T03:22:19.702009+00:00",
+      "sha256": "7b7d4774c7ae72474a94cabf4d96319abe31047d153b7d55bc548199e3327ece"
+    },
+    "support": {
+      "checked": "https://devin.ai/mobile",
+      "actual": "https://devin.ai/mobile",
+      "status": 200,
+      "retrieved": "2026-12-25T03:21:39.922042+00:00",
+      "sha256": "c0c8a419c81b8a2159dba684e868722daa9b8c3622d3c8761b613fc61ea5270d"
+    },
+    "article": {
+      "checked": "https://www.digitaltrends.com/computing/devin-coding-app-is-now-on-your-iphone-and-ipad-letting-you-manage-ai-coding-projects-without-opening-your-laptop/",
+      "actual": "https://www.digitaltrends.com/computing/devin-coding-app-is-now-on-your-iphone-and-ipad-letting-you-manage-ai-coding-projects-without-opening-your-laptop/",
+      "status": 200,
+      "retrieved": "2026-12-25T03:22:20.553375+00:00",
+      "sha256": "7d7d5cbae7c5a7750403f03004bce3447753435bc81a96e279d4f435f7b2d6e5"
+    }
+  }
+}
