@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/svg+xml" href="/Daily-AI-Brief-Compiler/assets/favicon.svg">
+
+<!-- Begin Jekyll SEO tag v2.8.0 -->
+<title>Measure the cost of getting a correct answer | Daily Generative AI Brief</title>
+<meta name="generator" content="Jekyll v3.10.0" />
+<meta property="og:title" content="Measure the cost of getting a correct answer" />
+<meta property="og:locale" content="en_US" />
+<meta name="description" content="NVIDIA ran the same block of a language model repeatedly while generating each token. Across 13 benchmarks, the average score rose from 43.3 with one pass to 55.0 with two and 58.6 with four. Shorter answers offset some extra computation, but the gains varied by task." />
+<meta property="og:description" content="NVIDIA ran the same block of a language model repeatedly while generating each token. Across 13 benchmarks, the average score rose from 43.3 with one pass to 55.0 with two and 58.6 with four. Shorter answers offset some extra computation, but the gains varied by task." />
+<link rel="canonical" href="https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/stories/2026-12-25/dec25-loop-budget/" />
+<meta property="og:url" content="https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/stories/2026-12-25/dec25-loop-budget/" />
+<meta property="og:site_name" content="Daily Generative AI Brief" />
+<meta property="og:image" content="https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/d1d9e2a05899646e18dc384d24cc6b01bca7d867ef9b476a7dfd43766f475a47.png" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta property="twitter:image" content="https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/d1d9e2a05899646e18dc384d24cc6b01bca7d867ef9b476a7dfd43766f475a47.png" />
+<meta property="twitter:title" content="Measure the cost of getting a correct answer" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","description":"NVIDIA ran the same block of a language model repeatedly while generating each token. Across 13 benchmarks, the average score rose from 43.3 with one pass to 55.0 with two and 58.6 with four. Shorter answers offset some extra computation, but the gains varied by task.","headline":"Measure the cost of getting a correct answer","image":"https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/d1d9e2a05899646e18dc384d24cc6b01bca7d867ef9b476a7dfd43766f475a47.png","url":"https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/stories/2026-12-25/dec25-loop-budget/"}</script>
+<!-- End Jekyll SEO tag -->
+
+    <link rel="alternate" type="application/rss+xml" title="Daily AI Brief — Daily editions" href="https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/daily-feed.xml">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f3f0e8">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <link rel="stylesheet" href="/Daily-AI-Brief-Compiler/assets/css/style.css?v=78ee3d8582b2d5371b0883a1ea533cdd17a4f99b">
+    <link rel="stylesheet" href="/Daily-AI-Brief-Compiler/assets/css/share.css?v=78ee3d8582b2d5371b0883a1ea533cdd17a4f99b">
+    <link rel="stylesheet" href="/Daily-AI-Brief-Compiler/assets/css/archive.css?v=78ee3d8582b2d5371b0883a1ea533cdd17a4f99b">
+    <link rel="stylesheet" href="/Daily-AI-Brief-Compiler/assets/css/feedback.css?v=78ee3d8582b2d5371b0883a1ea533cdd17a4f99b">
+    <style>.reader-footer-links{display:flex;flex-wrap:wrap;gap:.6rem 1.2rem}.site-footer-owner{margin:0 0 .6rem}.reader-footer-links a:focus-visible{outline:3px solid #1260b0;outline-offset:4px}</style>
+    <link rel="stylesheet" href="/Daily-AI-Brief-Compiler/assets/css/watchlist.css?v=78ee3d8582b2d5371b0883a1ea533cdd17a4f99b">
+    <link rel="stylesheet" href="/Daily-AI-Brief-Compiler/assets/css/header.css?v=1">
+    <link rel="stylesheet" href="/Daily-AI-Brief-Compiler/assets/css/reader-release.css?v=78ee3d8582b2d5371b0883a1ea533cdd17a4f99b">
+    <link rel="stylesheet" href="/Daily-AI-Brief-Compiler/assets/css/premium-image-zoom.css?v=78ee3d8582b2d5371b0883a1ea533cdd17a4f99b">
+    <!-- start custom head snippets, customize with your own _includes/head-custom.html file -->
+
+<!-- Setup Google Analytics -->
+
+
+
+<!-- You can set your favicon here -->
+<!-- link rel="shortcut icon" type="image/x-icon" href="/Daily-AI-Brief-Compiler/favicon.ico" -->
+
+<!-- end custom head snippets -->
+
+  <link rel="stylesheet" href="/Daily-AI-Brief-Compiler/assets/css/subscription-guidance.css?v=78ee3d8582b2d5371b0883a1ea533cdd17a4f99b">
+
+    
+<style id="phase-one-style">
+.p1{font:1rem/1.55 system-ui;color:#123d38;background:#edf7f4;border-left:4px solid #137569;
+padding:.75rem 1rem;margin:1rem 0;overflow-wrap:anywhere}
+.p1 summary{cursor:pointer;font-weight:650;min-height:44px;display:list-item;line-height:1.6;padding-top:.5em}
+.p1 summary:focus-visible{outline:3px solid #a04713;outline-offset:3px}
+.p1 p{margin:.4rem 0}.p1 strong{color:#12594c}
+</style><style data-pinned-controls>
+.premium-image-enlarge-controls > button, .premium-image-enlarge-controls > a,
+.premium-image-viewer-toolbar > button, .premium-image-viewer-toolbar > a {
+ box-sizing:border-box; min-height:44px; min-width:44px;
+ display:inline-flex; align-items:center; justify-content:center; overflow-wrap:anywhere;
+}
+dialog.premium-image-viewer[open] { display:flex; flex-direction:column; overflow:auto; }
+.premium-image-viewer-viewport { min-height:80px; flex-shrink:1; }
+</style></head>
+  <body class="reader-release" data-brief-date="2026-12-25" data-story-id="dab-story-2026-12-25-m02" data-baseurl="/Daily-AI-Brief-Compiler">
+    <a id="skip-to-content" href="#content">Skip to the content.</a>
+
+    <header class="page-header research-ledger-header" role="banner">
+      <div class="ledger-navigation">
+        <a href="/Daily-AI-Brief-Compiler/" class="ledger-brand">The Daily Generative AI Brief</a>
+        <nav class="ledger-primary-nav" aria-label="Primary navigation">
+          <ul>
+            
+            <li><a href="/Daily-AI-Brief-Compiler/">Home</a></li>
+            
+            <li><a href="/Daily-AI-Brief-Compiler/briefs-archive/">Briefs Archive</a></li>
+            <li><a href="/Daily-AI-Brief-Compiler/#subscribe">Subscribe</a></li>
+            <li><a href="https://leanpub.com/u/george-tome" target="_blank" rel="noopener noreferrer">Generative AI Professional Series</a></li>
+            <li><a href="/Daily-AI-Brief-Compiler/watchlist/">Emerging AI Watchlist</a></li>
+            <li><a href="/Daily-AI-Brief-Compiler/sources/">Sources</a></li>
+            <li><a href="/Daily-AI-Brief-Compiler/build-your-own-brief-compiler/">Build Your Own Brief</a></li>
+            <li><a href="/Daily-AI-Brief-Compiler/about/">About This Brief</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="ledger-masthead">
+        <div class="ledger-title-block">
+          <p class="ledger-kicker">Independent curation · Primary-source evidence</p>
+          <h1 class="project-name">Measure the cost of getting a correct answer</h1>
+          <p class="project-tagline">NVIDIA ran the same block of a language model repeatedly while generating each token. Across 13 benchmarks, the average score rose from 43.3 with one pass to 55.0 with two and 58.6 with four. Shorter answers offset some extra computation, but the gains varied by task.</p>
+        </div>
+        <div class="ledger-edition" aria-label="Publication context">
+          
+          <span>Edition date</span>
+          <strong>December 25</strong>
+          <span>2026</span>
+          
+        </div>
+      </div>
+    </header>
+
+    <main id="content" class="main-content" role="main">
+      <p><a href="/Daily-AI-Brief-Compiler/briefs/2026-12-25/">← Daily Brief for December 25, 2026</a></p>
+<h1 id="measure-the-cost-of-getting-a-correct-answer">Measure the cost of getting a correct answer</h1>
+<!-- reader-release:start -->
+<aside class="reading-context" aria-label="Reading context"><div class="reading-meta"><span class="coverage-label">Recency fallback</span><span title="Reading time uses verified publisher metadata when available; otherwise it is estimated from the linked source’s main text at 200 words per minute. Navigation and unrelated promotional material are excluded. Unavailable means a reliable reading-time estimate has not been verified.">Source article · about 15 min read</span></div><p class="recency-disclosure"><strong>Originally published:</strong> 22 Dec 2026</p></aside>
+<!-- reader-release:end -->
+<p><span class="story-data" data-story-id="dab-story-2026-12-25-m02" hidden></span></p>
+<p><strong>Focus:</strong> Technical AI Engineering<br />
+<strong>Date:</strong> December 22, 2026<br />
+<strong>Topics:</strong> Inference cost, Loop depth, Model evaluation<br />
+<strong>Evidence:</strong> Publisher Authored<br />
+<strong>Availability:</strong> Available</p>
+<p><img data-brief-image="dab-edition-2026-12-25-m02.png" src="https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/d1d9e2a05899646e18dc384d24cc6b01bca7d867ef9b476a7dfd43766f475a47.png" alt="A copper loop returns to one violet shared processing block. A shortened answer ribbon and a lower cost bracket show why extra loops and output length must be counted together." /></p><!--p1-figure--><div class="p1" data-revision="d1d9e2a05899646e18dc384d24cc6b01bca7d867ef9b476a7dfd43766f475a47"><strong>Look closely</strong><p>Which route returns to the same block?</p><details><summary>Show explanation</summary><p>The copper loop returns to the shared block. Extra processing adds work, while the shorter output ribbon can offset part of that work. Count the entire cost per solved task.</p></details></div><!--/p1-figure-->
+<p><strong>Summary:</strong> NVIDIA ran the same block of a language model repeatedly while generating each token. Across 13 benchmarks, the average score rose from 43.3 with one pass to 55.0 with two and 58.6 with four. Shorter answers offset some extra computation, but the gains varied by task.</p>
+<p><strong>Why it matters:</strong> Run the same questions on identical hardware at each setting. Divide the entire batch cost, including failed attempts, by the number of correct results. Check the slowest responses before paying for another pass.</p>
+<!-- reader-release:start -->
+<aside class="book-bridge"><p class="book-kicker">READ DEEPER · GENERATIVE AI PROFESSIONAL SERIES</p><h3>Reliable Generative AI</h3><p class="chapter">Make up three requests with different deadlines. Choose which could afford extra computation and specify a maximum response time for each.</p><p><strong>Your output</strong> · A three-row table with a deadline and a stopping rule.</p><p><a class="book-cta" href="https://leanpub.com/reliablegenerativeai" target="_blank" rel="noopener noreferrer">Get the book and explore contents ↗</a></p><p class="small-note">The link opens the Leanpub.com book webpage; chapter access requires the book.</p></aside>
+<!-- reader-release:end -->
+<p><strong>Source:</strong> <a href="https://research.nvidia.com/labs/nemotron/dory2.0/" data-item-id="dab-story-2026-12-25-m02" data-edition-date="2026-12-25" data-action="source_clicks">Dory2.0 4B: A Looped Language Model That Teaches Itself</a></p>
+<div class="story-feedback story-feedback-compact star-feedback" data-feedback-scale="stars" data-feedback-brief-date="2026-12-25" data-feedback-story-id="dab-story-compiler-2026-12-25-dec25-loop-budget">
+  <span class="feedback-prompt">How useful was this?</span>
+  <div class="feedback-buttons" role="group" aria-label="Rate usefulness from 1 to 5 stars"><button type="button" data-feedback-rating="1" title="1 — Not useful" aria-label="1 star: Not useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="2" title="2 — Slightly useful" aria-label="2 stars: Slightly useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="3" title="3 — Useful" aria-label="3 stars: Useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="4" title="4 — Very useful" aria-label="4 stars: Very useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="5" title="5 — Extremely useful" aria-label="5 stars: Extremely useful" aria-pressed="false">☆</button></div>
+  <span class="feedback-privacy">Anonymous feedback. No name or email collected.</span>
+  <span class="feedback-status" aria-live="polite"></span>
+</div>
+<hr />
+<p><a href="/Daily-AI-Brief-Compiler/briefs/2026-12-25/">← Daily Brief for December 25, 2026</a></p>
+
+
+      <footer class="site-footer">
+        <p class="site-footer-owner">The Daily Generative AI Brief · Curated by George Tome</p>
+        
+        <nav aria-label="Publication footer" class="reader-footer-links">
+          <a href="/Daily-AI-Brief-Compiler/">Today’s Brief</a>
+          <a href="/Daily-AI-Brief-Compiler/briefs-archive/">Browse the Archive</a>
+          <a href="/Daily-AI-Brief-Compiler/sources/">Sources</a>
+          <a href="/Daily-AI-Brief-Compiler/build-your-own-brief-compiler/">Build Your Own Brief</a>
+          <a href="/Daily-AI-Brief-Compiler/about/">About This Brief</a>
+        </nav>
+        
+      </footer>
+    </main>
+    <script type="module" src="/Daily-AI-Brief-Compiler/assets/js/watchlist.js?v=78ee3d8582b2d5371b0883a1ea533cdd17a4f99b"></script>
+    <script defer src="/Daily-AI-Brief-Compiler/assets/js/audience.js?v=78ee3d8582b2d5371b0883a1ea533cdd17a4f99b"></script>
+    <script defer src="/Daily-AI-Brief-Compiler/assets/js/share.js?v=78ee3d8582b2d5371b0883a1ea533cdd17a4f99b"></script>
+    <script type="module" src="/Daily-AI-Brief-Compiler/assets/js/archive.js?v=78ee3d8582b2d5371b0883a1ea533cdd17a4f99b"></script>
+    <script defer src="/Daily-AI-Brief-Compiler/assets/js/analytics.js?v=78ee3d8582b2d5371b0883a1ea533cdd17a4f99b"></script>
+    <script defer src="/Daily-AI-Brief-Compiler/assets/js/feedback.js?v=78ee3d8582b2d5371b0883a1ea533cdd17a4f99b"></script>
+    <script defer src="/Daily-AI-Brief-Compiler/assets/js/comments.js?v=78ee3d8582b2d5371b0883a1ea533cdd17a4f99b"></script>
+    <script type="module" src="/Daily-AI-Brief-Compiler/assets/js/calendar-reminder.js?v=78ee3d8582b2d5371b0883a1ea533cdd17a4f99b"></script>
+    <script defer src="/Daily-AI-Brief-Compiler/assets/js/rss-help.js?v=78ee3d8582b2d5371b0883a1ea533cdd17a4f99b"></script>
+    <script defer src="/Daily-AI-Brief-Compiler/assets/js/subscriptions.js?v=78ee3d8582b2d5371b0883a1ea533cdd17a4f99b"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', function () {
+        document.querySelectorAll('#content p').forEach(function (paragraph) {
+          var firstStrong = paragraph.querySelector('strong:first-child');
+          if (!firstStrong || firstStrong.textContent.trim() !== 'Source:') return;
+
+          paragraph.querySelectorAll('a[href]').forEach(function (link) {
+            link.setAttribute('target', '_blank');
+            link.setAttribute('rel', 'noopener noreferrer');
+          });
+        });
+
+      });
+    </script>
+  <script defer src="/Daily-AI-Brief-Compiler/assets/js/subscription-guidance.js?v=78ee3d8582b2d5371b0883a1ea533cdd17a4f99b"></script>
+  <script defer src="/Daily-AI-Brief-Compiler/assets/js/premium-image-zoom.js?v=78ee3d8582b2d5371b0883a1ea533cdd17a4f99b"></script>
+    
+<script data-pinned-viewer>/* Source-faithful full-resolution explanatory diagram viewer.
+ * Adds accessible controls without changing accepted image URL, alt, bytes,
+ * underlying story copy or initial placeholder images.
+ */
+(()=>{
+  'use strict';
+  function install(){
+    const content=document.querySelector('main#content');
+    if(!content)return;
+    const images=[...content.querySelectorAll('img')].filter(img=>{
+      try{const u=new URL(img.currentSrc||img.src,document.baseURI);
+        if(["https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/d1d9e2a05899646e18dc384d24cc6b01bca7d867ef9b476a7dfd43766f475a47.png"].includes(u.href))return true;
+        return u.protocol==='https:' && u.hostname==='brief-continuity.gtome.chatgpt.site' &&
+          /^\/Daily-AI-Brief-Compiler\/briefs\/images\/20\d{2}-\d{2}-\d{2}\/dab-edition-20\d{2}-\d{2}-\d{2}-m(01|02|10|11|12|14)\.png$/.test(u.pathname);
+      }catch{return false;}
+    });
+    if(!images.length)return;
+    const dialog=document.createElement('dialog');
+    dialog.className='premium-image-viewer';
+    dialog.setAttribute('aria-label','Full-size explanatory diagram');
+    const toolbar=document.createElement('div');
+    toolbar.className='premium-image-viewer-toolbar';
+    const heading=document.createElement('strong');
+    heading.textContent='Full-size explanatory diagram';
+    const external=document.createElement('a');
+    external.textContent='Open original PNG';
+    external.target='_blank';
+    external.rel='noopener noreferrer';
+    const close=document.createElement('button');
+    close.type='button';close.textContent='Close';
+    close.addEventListener('click',()=>dialog.close());
+    toolbar.append(heading,external,close);
+    const help=document.createElement('p');
+    help.textContent='Pan horizontally and vertically to read the original labels at full size. The accepted image has not been altered.';
+    help.className='premium-image-viewer-help';
+    const viewport=document.createElement('div');
+    viewport.className='premium-image-viewer-viewport';
+    viewport.setAttribute('role','region');
+    viewport.setAttribute('aria-label','Scrollable full-resolution diagram');
+    viewport.tabIndex=0;
+    dialog.append(toolbar,help,viewport);
+    dialog.addEventListener('close',()=>{viewport.replaceChildren();});
+    document.body.append(dialog);
+    for(const img of images){
+      if(img.dataset.premiumImageViewer==='ready')continue;
+      img.dataset.premiumImageViewer='ready';
+      const controls=document.createElement('div');
+      controls.className='premium-image-enlarge-controls';
+      const btn=document.createElement('button');
+      btn.type='button';btn.className='premium-image-enlarge-button';
+      btn.textContent='Enlarge diagram to read labels';
+      btn.setAttribute('aria-label','Enlarge full-size explanatory diagram');
+      btn.addEventListener('click',()=>{
+        const url=img.currentSrc||img.src;
+        if(typeof dialog.showModal!=='function'){window.open(url,'_blank','noopener,noreferrer');return;}
+        const full=document.createElement('img');
+        full.src=url;full.alt=img.alt;full.width=1200;full.height=630;
+        full.decoding='async';
+        full.className='premium-image-full-resolution';
+        viewport.replaceChildren(full);
+        external.href=url;
+        dialog.showModal();
+        viewport.scrollTop=0;viewport.scrollLeft=0;
+        viewport.focus();
+      });
+      const link=document.createElement('a');
+      link.className='premium-image-open-original';
+      link.href=img.currentSrc||img.src;
+      link.textContent='Open original image in new tab';
+      link.target='_blank';link.rel='noopener noreferrer';
+      controls.append(btn,link);
+      // Keep original image markup, article HTML and story text untouched.
+      const figure=img.parentElement?.tagName==='P'?img.parentElement:img;
+      figure.insertAdjacentElement('afterend',controls);
+    }
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',install,{once:true});
+  else install();
+})();</script>
+</body>
+</html>
