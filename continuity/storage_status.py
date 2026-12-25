@@ -4,6 +4,37 @@ from pathlib import Path
 def run(*args):return subprocess.check_output(args,timeout=35,text=True).strip()
 def git(*args):return run('git',*args)
 def read(ref,path):return json.loads(git('show',ref+':'+path))
+def preserve_monitor_summary(dest, live, result):
+    """Retain only an existing summary corroborated by the same final selector."""
+    if live.get('stage') != 'final' or not dest.is_file():
+        return
+    prior = json.loads(dest.read_bytes())
+    archive = prior.get('drive_archive')
+    if not isinstance(archive, dict) or not archive:
+        return
+    receipt = Path('recovery', live['edition'] + '.json')
+    if not receipt.is_file():
+        return
+    record = json.loads(receipt.read_bytes())
+    proof = record.get('sites_final_live_verification') or {}
+    sequence = live.get('sequence')
+    media = live.get('media')
+    if (any(prior.get(k) != live[k] for k in ('edition', 'history', 'stage'))
+            or record.get('edition_date') != live['edition']
+            or archive != (record.get('monitor_final') or {}).get('archive')
+            or archive.get('result') != 'VERIFIED' or archive.get('owner_only') is not True
+            or archive.get('offline_verify_only') != 'PASS' or archive.get('missed_verified_versions') != 0
+            or archive.get('history') != live['history'] or proof.get('history') != live['history']
+            or proof.get('stage') != 'final' or type(sequence) is not int
+            or archive.get('selector_sequence') != sequence or proof.get('sequence') != sequence
+            or not re.fullmatch('[0-9a-f]{64}', media or '')
+            or (proof.get('entries') or {}).get('data/media.json') != media
+            or proof.get('selector_commit') != git('rev-parse', 'origin/reader-live')):
+        return
+    # No Drive access or new attestation. Never inherit capacity, grants or object totals.
+    result['drive_archive'] = archive
+    result['drive_verification'] = prior.get('drive_verification', result['drive_verification'])
+
 def report():
     git('fetch','--no-tags','origin','+refs/heads/reader-live:refs/remotes/origin/reader-live','+refs/heads/media-intake:refs/remotes/origin/media-intake')
     live=read('origin/reader-live','active.json')
@@ -33,6 +64,7 @@ def report():
         additional_bytes={str(n):round(n*rate) if rate!=None else None for n in (90,365,1095)},
         provider_capacity=None,actual_bucket_bytes=None,drive_verification='private monitor receipt required',
         checked=datetime.datetime.now(datetime.timezone.utc).isoformat())
+    preserve_monitor_summary(dest, live, result)
     dest.parent.mkdir(parents=True,exist_ok=True)
     payload=json.dumps(result,indent=2,allow_nan=False)+'\n'
     if json.loads(payload)!=result:
