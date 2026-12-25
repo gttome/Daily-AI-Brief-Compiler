@@ -2776,7 +2776,7 @@
         "sampled_hashes_matched": 31
       },
       "blocker": null,
-      "next_action": "Keep sequence 22 active. Verify PR 633 cross-references and PR 629 target sizes following authorized deployment. Continue unresolved interaction tests and December 24–26 audit.",
+      "next_action": "Keep sequence 22 active. Verify PR 636 chapter order, PR 633 cross-references and PR 629 target sizes after authorized deployment. Continue the December 24–26 audit.",
       "immediate_recovery": {
         "role": "Immediate Recovery",
         "runtime": "ChatGPT Work Mode Codex",
@@ -3305,14 +3305,14 @@
           {
             "n": 23,
             "feature": "Stop and Continue",
-            "result": "UNVERIFIED",
-            "evidence": "Test Stop and Continue at a saved offset and listen for overlap."
+            "result": "PARTIAL",
+            "evidence": "Short weather chapter paused at 6.913 s, held, then keyboard Continue resumed at 7.011 s and advanced to 17.171 s. No acoustic overlap assessment or voice test."
           },
           {
             "n": 24,
             "feature": "Next and transitions",
-            "result": "UNVERIFIED",
-            "evidence": "Test Next and both transitions with no extra prompts."
+            "result": "PARTIAL",
+            "evidence": "Keyboard Next at the weather choice played move-article.mp3 then the expected Dory recording. Remaining transitions and Full untested."
           },
           {
             "n": 25,
@@ -3323,14 +3323,14 @@
           {
             "n": 26,
             "feature": "End Brief and End edition",
-            "result": "UNVERIFIED",
-            "evidence": "Test both end commands for pending prompts and timers."
+            "result": "PARTIAL",
+            "evidence": "Keyboard End edition during rank 1 closed the controls and reset the player paused at 0. Spoken commands and timer cleanup remain unverified."
           },
           {
             "n": 27,
             "feature": "Speed and chapter menu",
-            "result": "UNVERIFIED",
-            "evidence": "Exercise all speeds and jumps through Top 10."
+            "result": "FAIL",
+            "evidence": "All five speed controls matched the audio rate. Weather and first ranked jump worked. Seven options followed rank 10 in the live Short menu. Both catalog versions have the same order. See PR 636 and pending live retest."
           },
           {
             "n": 28,
@@ -3347,14 +3347,14 @@
           {
             "n": 30,
             "feature": "Resume and preferences",
-            "result": "UNVERIFIED",
-            "evidence": "Verify position, chapter and rate after reload."
+            "result": "PARTIAL",
+            "evidence": "Reload after pausing at 18.033 s preserved 1.5×. Resume restored the weather chapter and the same file advanced to 20.268 s. Precise initial seek and Full remain untested."
           },
           {
             "n": 31,
             "feature": "Help and setup",
-            "result": "UNVERIFIED",
-            "evidence": "Check setup help and denied microphone access using keyboard."
+            "result": "PARTIAL",
+            "evidence": "Reader help focused Close, showed microphone setup and command guidance, and Escape restored help button focus. Microphone denial untested."
           },
           {
             "n": 32,
@@ -3648,6 +3648,66 @@
           "system": "PARTIAL",
           "report_assembly": "COMPLETE",
           "owner_independence": "UNPROVEN"
+        },
+        "chapter_menu_review": {
+          "prior": [
+            {
+              "n": 23,
+              "feature": "Stop and Continue",
+              "result": "UNVERIFIED",
+              "evidence": "Test Stop and Continue at a saved offset and listen for overlap."
+            },
+            {
+              "n": 24,
+              "feature": "Next and transitions",
+              "result": "UNVERIFIED",
+              "evidence": "Test Next and both transitions with no extra prompts."
+            },
+            {
+              "n": 26,
+              "feature": "End Brief and End edition",
+              "result": "UNVERIFIED",
+              "evidence": "Test both end commands for pending prompts and timers."
+            },
+            {
+              "n": 27,
+              "feature": "Speed and chapter menu",
+              "result": "UNVERIFIED",
+              "evidence": "Exercise all speeds and jumps through Top 10."
+            },
+            {
+              "n": 30,
+              "feature": "Resume and preferences",
+              "result": "UNVERIFIED",
+              "evidence": "Verify position, chapter and rate after reload."
+            },
+            {
+              "n": 31,
+              "feature": "Help and setup",
+              "result": "UNVERIFIED",
+              "evidence": "Check setup help and denied microphone access using keyboard."
+            }
+          ],
+          "environment": "Cloud Chrome, 1363 × 936, keyboard and pointer, microphone off. Local browser connector unavailable.",
+          "window_utc": [
+            "2026-12-25T09:20Z",
+            "2026-12-25T09:22Z"
+          ],
+          "recorded_at": "2026-12-25T09:25:32.588Z",
+          "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-25/",
+          "revision": "58515014ed3586a57efbed7e58b51c7aacf218bf",
+          "selector_commit": "a92d575efe2409b0b28ff541f204a3637d505f70",
+          "catalog_sha256": "19f1e45e39b9755e35279daf454abf0b146f3473f1f47a6a435222b2c39d67cd",
+          "access": "Initial browser 503 connection termination cleared on a single reload. Earlier direct checks returned HTTP 200 with matching hashes on ten routes.",
+          "observed": "Weather 8ea4c660118689fec290f146.mp3 at 0.85, 1, 1.25, 2 and 1.5 times normal rate. Read article disabled. Podcast 4m16s and In Practice 2m18s with distinct descriptions. Next advanced to b5c073bece7140eb3c21530b.mp3. Top 10 rank 1 reached 4.853 s at normal speed in 9c723df4470d1255a27a833a.mp3.",
+          "expected": "Ranked chapters last in the menu, jump and resume by recording identity.",
+          "failure": "Both 28-chapter catalogs put ranks in positions 12–21. The Short menu exposed the seven subsequent options, ending in About This Brief. Menu construction followed recording order.",
+          "repair": "https://github.com/gttome/Daily-AI-Brief-Compiler/pull/636",
+          "checks": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51762617327",
+          "source_status": "PR_OPEN",
+          "local_retest": "2/2 isolated tests passed. Each of Short and Full kept 28/28 distinct index and label mappings, ranks 1–10 last, unchanged catalog. No reader activation or media changes.",
+          "live_retest": "PENDING. Check both menus, page and story jumps, continuous ranking, rate and resume on next authorized Sites build. Preserve the approved release.",
+          "preflight": "Rechecked video-policy.md and ran dec21-preflight.mjs start and review against saved inputs. Both outputs unchanged from the prior check. See storage_reconciliation_dec25.editorial_recheck."
         }
       }
     },
