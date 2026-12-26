@@ -6142,7 +6142,7 @@
             "name": "Sources",
             "outcome": "partial",
             "observed": "Live counts all matched, 22/22 names/destinations in both applicable directories, pilot 21/21 links, filter/search/show-more/new-tab tested; some destination access and mobile tests limited.",
-            "next_action": "Resume only missing evidence; no duplicate publication.",
+            "next_action": "Repeated live keyboard expansion skipped the newly revealed group on forward Tab twice. PR 641 passed isolated tests and protected validation. The previous script is still live. Retest focus after Sites delivery.",
             "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
             "inspection_window_utc": "2026-12-16T06:25:50Z–06:39:00Z",
             "environment": "Live Sites / Microsoft Windows not presumed; cloud Chrome desktop and protected exact-revision evidence where noted",
@@ -6633,7 +6633,7 @@
             "name": "Accessibility",
             "outcome": "partial",
             "observed": "Actual skip link, headings, images alt and 12/12 corresponding keyboard explanation disclosures plus 4/4 dated/permanent How it works toggles. Full focus sequence, screen reader, touch targets and 200% zoom pending.",
-            "next_action": "Test remaining accessible interaction matrix.",
+            "next_action": "Repeated live keyboard expansion skipped the newly revealed group on forward Tab twice. PR 641 passed isolated tests and protected validation. The previous script is still live. Retest focus after Sites delivery.",
             "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
             "inspection_window_utc": "2026-12-16T06:25:50Z–06:43:21Z",
             "environment": "Live Sites / Microsoft Windows not presumed; cloud Chrome desktop and protected exact-revision evidence where noted",
@@ -22610,6 +22610,110 @@
               "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c16efd90bb2736e1d611d46812f4b7d460ed3865/site/image-jobs/2026-12-16/release.json"
             ]
           }
+        },
+        "followup_sources_keyboard_20261226_0715CT": {
+          "status": "PARTIAL_OPEN",
+          "feature_numbers": [
+            13,
+            42
+          ],
+          "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/sources/",
+          "selector": "c50168a56d9e56b3cb056f2b8163a71fc82d125a",
+          "history": "d76c69b39750c88221f1b463f2ef8d95662ea351",
+          "sequence": 24,
+          "inspection_window_utc": [
+            "2026-12-26T13:19:26Z",
+            "2026-12-26T13:20:22Z"
+          ],
+          "environment": "ChatGPT Work Mode, Codex. Live cloud Chrome desktop. CSS width 1348, height 936. Document width 1348. No mobile or physical device.",
+          "source_sha256": "520956cb814209c6fbc036a4afb5aec776073d7881f8830413948325afa841a8",
+          "script_sha256": "8ee89d7f10c7f656760cfe46602d24aa1f694333af9870b8614498c74ec07e1a",
+          "checks": [
+            {
+              "expected": "Enter shows 24 more enabled entries",
+              "actual": "24 to 48 of 504",
+              "result": "pass"
+            },
+            {
+              "expected": "Tab must reach newly shown links before leaving the directory",
+              "actual": "Focus stayed on Show more. Tab skipped AI for Humans and 23 other new items, reaching the Top 10 disclosure. Reverse tabbing reached the final link Anthropic Engineering.",
+              "result": "fail"
+            },
+            {
+              "expected": "Space shows the next 24",
+              "actual": "48 to 72 of 504",
+              "result": "pass"
+            },
+            {
+              "expected": "First new link stays keyboard-reachable in forward reading order",
+              "actual": "The focused button moved to y=2107.2, below the 936px viewport. Tab again skipped all 24 including Anthropic Financial Services Plugins. Reverse tabbing reached Augmented Ops podcast.",
+              "result": "fail"
+            },
+            {
+              "expected": "Enter expands the Top 10 list and Tab reaches the first entry",
+              "actual": "68 links. All 68 target new tabs. Focus reached Cheeky Pint original interview transcript. Reverse and Enter collapsed the disclosure.",
+              "result": "pass"
+            },
+            {
+              "expected": "44px minimum width and height",
+              "actual": "72/72 visible editorial links, 68/68 expanded ranking links and 4/4 directory controls met both dimensions. No horizontal overflow.",
+              "result": "pass"
+            },
+            {
+              "expected": "200% zoom",
+              "actual": "Browser zoom shortcut left width and pixel ratio unchanged at 1348 and 1. No 200% result.",
+              "result": "blocked"
+            },
+            {
+              "expected": "320, 390, 768 and 1440 CSS px",
+              "actual": "No selectable viewport sizes in this browser.",
+              "result": "untested"
+            }
+          ],
+          "counts": {
+            "scope": "Eight supplementary directory checks only",
+            "pass": 4,
+            "fail": 2,
+            "blocked": 1,
+            "untested": 1
+          },
+          "fix": {
+            "pr": "https://github.com/gttome/Daily-AI-Brief-Compiler/pull/641",
+            "head": "4e36f6ee0eb0e4abdffcdf93830d0b491a71b646",
+            "validation": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51953765478",
+            "change": "Focus the first revealed source link on expansion without moving focus on filter reset.",
+            "isolated_test": "Extended existing test failed before and passed after. Simulated DOM using 515 published records passed 88/88 expansions across status and role filters including final partial batches. The first two enabled targets were AI for Humans and Anthropic Financial Services Plugins.",
+            "candidate_sha256": "3111d027b90fa523e18e26189d1d4ba1903ecb58ed1a350f1d5ea8b67f7eee42",
+            "protected_main": "a79a468906d8b4aa7bfcf840a782125bddecde94",
+            "validation_result": "PASS",
+            "validation_job": 160631276770,
+            "post_merge_http_columns": [
+              "path",
+              "http",
+              "revision",
+              "sha256",
+              "utc"
+            ],
+            "post_merge_http": [
+              [
+                "sources/",
+                200,
+                "d76c69b39750c88221f1b463f2ef8d95662ea351",
+                "520956cb814209c6fbc036a4afb5aec776073d7881f8830413948325afa841a8",
+                "2026-12-26T13:24:13.202651+00:00"
+              ],
+              [
+                "assets/js/sources-transparency.js?v=1",
+                200,
+                "d76c69b39750c88221f1b463f2ef8d95662ea351",
+                "8ee89d7f10c7f656760cfe46602d24aa1f694333af9870b8614498c74ec07e1a",
+                "2026-12-26T13:24:12.889614+00:00"
+              ]
+            ],
+            "live_retest": "Old page and script hashes persisted after merge. Protected fix is not live. No equivalent standalone Sites workflow identified."
+          },
+          "next_action": "Verify protected script in the next authorized Sites delivery. Retest visible focus, forward and reverse Tab, filtered final batches, zoom and responsive widths. Do not count isolated results as live. Preserve earlier source scan, targets and Phase One timing limits.",
+          "added_editorial_minutes": "unknown"
         }
       },
       "private_drive_recovery": {
