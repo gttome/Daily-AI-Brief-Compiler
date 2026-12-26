@@ -4320,10 +4320,10 @@
           "published_bytes": 74081637
         },
         "feature_totals": {
-          "partial": 22,
-          "pass": 15,
+          "partial": 23,
+          "pass": 16,
           "fail": 2,
-          "unverified": 5,
+          "unverified": 3,
           "blocked": 1
         },
         "phase_one": {
@@ -6551,15 +6551,18 @@
           {
             "feature": 37,
             "name": "Ratings and comments",
-            "outcome": "unverified",
-            "observed": "No designated live ratings/comment persistence probe run; no public test comments.",
-            "next_action": "Resume only missing evidence; no duplicate publication.",
-            "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
-            "inspection_window_utc": "2026-12-16T06:25:50Z–06:39:00Z",
-            "environment": "Live Sites / Microsoft Windows not presumed; cloud Chrome desktop and protected exact-revision evidence where noted",
+            "outcome": "pass",
+            "observed": "Read-only checks returned three five-star test events and three exact verification comments on the designated item. None of the ten reader IDs is the test ID.",
+            "next_action": "Reuse the dated receipt and readback while unchanged.",
+            "revision": "d76c69b39750c88221f1b463f2ef8d95662ea351",
+            "inspection_window_utc": "2026-12-26T11:16:18.556333+00:00 to 2026-12-26T11:18:19.948695+00:00",
+            "environment": "Work Mode, read-only HTTPS using the current Sites origin. No new rating, comment or vote.",
             "evidence": [
               "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/",
-              "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c16efd90bb2736e1d611d46812f4b7d460ed3865/site/image-jobs/2026-12-16/release.json"
+              "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/58409f9cfac0819d81493d3cda630aaf25ca256d/shadow-runs/2026-12-16/compiler/live-verification.json",
+              "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/1adc8e97d48c3e1f5b15198c85fc7bca836a1be9/scripts/verify-live.mjs",
+              "https://dab-compiler-feedback.gtome.chatgpt.site/api/ratings?brief_date=2026-12-16&item_id=dab-story-compiler-2026-12-16-verification-probe",
+              "https://dab-compiler-feedback.gtome.chatgpt.site/api/comments?brief_date=2026-12-16&item_id=dab-story-compiler-2026-12-16-verification-probe"
             ]
           },
           {
@@ -6579,15 +6582,17 @@
           {
             "feature": 39,
             "name": "Watchlist feedback",
-            "outcome": "unverified",
-            "observed": "Watchlist feedback persistence not exercised.",
-            "next_action": "Resume only missing evidence; no duplicate publication.",
-            "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
-            "inspection_window_utc": "2026-12-16T06:25:50Z–06:39:00Z",
-            "environment": "Live Sites / Microsoft Windows not presumed; cloud Chrome desktop and protected exact-revision evidence where noted",
+            "outcome": "partial",
+            "observed": "The designated topic retained three revised choices. The complete December 16 topic directory was not rechecked in this measurement.",
+            "next_action": "Verify the historical topic mapping separately from the current catalog.",
+            "revision": "d76c69b39750c88221f1b463f2ef8d95662ea351",
+            "inspection_window_utc": "2026-12-26T11:16:18.556333+00:00 to 2026-12-26T11:18:19.948695+00:00",
+            "environment": "Work Mode, read-only HTTPS using the current Sites origin. No new rating, comment or vote.",
             "evidence": [
               "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/",
-              "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c16efd90bb2736e1d611d46812f4b7d460ed3865/site/image-jobs/2026-12-16/release.json"
+              "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/58409f9cfac0819d81493d3cda630aaf25ca256d/shadow-runs/2026-12-16/compiler/live-verification.json",
+              "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/1adc8e97d48c3e1f5b15198c85fc7bca836a1be9/scripts/verify-live.mjs",
+              "https://dab-compiler-feedback.gtome.chatgpt.site/api/watchlist"
             ]
           },
           {
@@ -22521,6 +22526,90 @@
               ]
             }
           ]
+        },
+        "followup_feedback_20261226_0515CT": {
+          "edition": "2026-12-16",
+          "history": "d76c69b39750c88221f1b463f2ef8d95662ea351",
+          "selector": "c50168a56d9e56b3cb056f2b8163a71fc82d125a",
+          "environment": "Work Mode, read-only HTTPS using the current Sites origin. No new rating, comment or vote.",
+          "reader": {
+            "edition": "2026-12-16",
+            "sha256": "939e9265d8c02889ba211b5a6466ac23bc1511c74f3b5a77b51a23dcd87de1c7",
+            "observed_utc": "2026-12-26T11:16:18.556333+00:00",
+            "unique_items": 10,
+            "date_matches": true,
+            "stars": 50,
+            "groups_correct": true,
+            "probe_item_absent": true,
+            "probe_topic_absent_from_current_catalog": true,
+            "feedback_scripts": true
+          },
+          "contract": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/1adc8e97d48c3e1f5b15198c85fc7bca836a1be9/scripts/verify-live.mjs",
+          "compiler_receipt": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/58409f9cfac0819d81493d3cda630aaf25ca256d/shadow-runs/2026-12-16/compiler/live-verification.json",
+          "compiler_scope": "The staged reader used loopback. Its feedback receipt alone does not establish live persistence.",
+          "compiler_writes": {
+            "ratings": true,
+            "comments": true,
+            "watchlist": true,
+            "public_comments": true
+          },
+          "live_api": "https://dab-compiler-feedback.gtome.chatgpt.site/api/",
+          "expected": "Retrieve the dated verification item with at least one five-star event and the exact compiler test message. Retrieve the designated test topic with the second choice, excluding real reader items.",
+          "ratings": {
+            "edition": "2026-12-16",
+            "endpoint": "ratings",
+            "http": 200,
+            "allowed_origin": true,
+            "utc": "2026-12-26T11:18:16.997898+00:00",
+            "five_star": 3
+          },
+          "comments": {
+            "edition": "2026-12-16",
+            "endpoint": "comments",
+            "http": 200,
+            "allowed_origin": true,
+            "utc": "2026-12-26T11:18:19.940665+00:00",
+            "probe_matches": 3
+          },
+          "watchlist": {
+            "utc": "2026-12-26T11:18:19.948695+00:00",
+            "http": 200,
+            "allowed_origin": true,
+            "very_interested": 0,
+            "somewhat_interested": 3,
+            "not_interested": 0
+          },
+          "interpretation": "The public service retained the designated records. Test counts are excluded from readership. This check does not establish individual voter identity or whether a new submission would succeed.",
+          "feature_37": "pass",
+          "feature_39": "partial",
+          "prior_37": {
+            "feature": 37,
+            "name": "Ratings and comments",
+            "outcome": "unverified",
+            "observed": "No designated live ratings/comment persistence probe run; no public test comments.",
+            "next_action": "Resume only missing evidence; no duplicate publication.",
+            "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
+            "inspection_window_utc": "2026-12-16T06:25:50Z–06:39:00Z",
+            "environment": "Live Sites / Microsoft Windows not presumed; cloud Chrome desktop and protected exact-revision evidence where noted",
+            "evidence": [
+              "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/",
+              "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c16efd90bb2736e1d611d46812f4b7d460ed3865/site/image-jobs/2026-12-16/release.json"
+            ]
+          },
+          "prior_39": {
+            "feature": 39,
+            "name": "Watchlist feedback",
+            "outcome": "unverified",
+            "observed": "Watchlist feedback persistence not exercised.",
+            "next_action": "Resume only missing evidence; no duplicate publication.",
+            "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
+            "inspection_window_utc": "2026-12-16T06:25:50Z–06:39:00Z",
+            "environment": "Live Sites / Microsoft Windows not presumed; cloud Chrome desktop and protected exact-revision evidence where noted",
+            "evidence": [
+              "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/",
+              "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c16efd90bb2736e1d611d46812f4b7d460ed3865/site/image-jobs/2026-12-16/release.json"
+            ]
+          }
         }
       },
       "private_drive_recovery": {
