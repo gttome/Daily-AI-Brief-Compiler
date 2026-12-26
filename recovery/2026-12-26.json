@@ -283,7 +283,7 @@
         "n": 29,
         "feature": "Streaming and seeking",
         "result": "partial",
-        "evidence": "12/12 mid-file range requests returned 206 and correct bytes 4096–8191. Complete files decoded. Native seek and immutable object caching unverified."
+        "evidence": "12/12 full companions previously decoded. All 12 midpoint samples matched the stored files. All 24 requests returned the exact range with HTTP 206. All 12 stored files advertised immutable caching. Native browser seeking remains untested."
       },
       {
         "n": 30,
@@ -7677,6 +7677,510 @@
         ],
         "method": "HTTPS GET of the public edition manifest referenced by the dated reader and the 22 public chapter files only. SHA-256 matched the snapshot and each MP3 matched its media map entry. FFmpeg decoded to mono 16 kHz PCM. Compared sample counts at 1× to the next chapter offset. Paragraph times increase within each chapter. The visible exercise occurs verbatim once per version in Continue Learning. No listening, voice, uninterrupted playback or restricted audio test inferred."
       }
+    },
+    "followup_20261226_1115CT": {
+      "observed_at": "2026-12-26T17:15:26.124Z",
+      "runtime": "ChatGPT Work Mode, Codex",
+      "history": "d76c69b39750c88221f1b463f2ef8d95662ea351",
+      "selector": "c50168a56d9e56b3cb056f2b8163a71fc82d125a",
+      "preflight": {
+        "policy_blob": "bcb5191f2916a9607c271ec3ea9dd706cc39dfc7",
+        "script_blob": "feaf0c930d3147c2969e2334c2c9701ab2653d57",
+        "output_sha256": "6a3faa61fc1842a8b3d606c2a05f420cc2c35ac4e3a46fa68b70838aaeab92f5",
+        "note": "Video policy reviewed. Reran dec21-preflight.mjs for December 26 on the prior final and locked review. Identical output, drought zero. Preserve verified playback and replenish non-news reserves on future discovery.",
+        "editorial_progress": "6e8d002411c2c490d9effe5e4d52b86b4c443b9d",
+        "audit_instructions": "087f4def5126c041d8b4f480be40ab75423ffef1"
+      },
+      "route_columns": [
+        "path",
+        "http",
+        "revision_matches",
+        "matches_verified_snapshot",
+        "sha256",
+        "utc",
+        "no_redirect",
+        "explanation_count_or_last_archive_date_or_watchlist_confidences",
+        "story_count_if_tested"
+      ],
+      "routes": [
+        [
+          "index.html",
+          200,
+          true,
+          true,
+          "029bec291b4f82bece1a2f41abcece031eff859658eb52ff4b96651a3515e07c",
+          "2026-12-26T17:16:27.617070+00:00",
+          true,
+          6,
+          6
+        ],
+        [
+          "latest.html",
+          200,
+          true,
+          true,
+          "807b20125190e132bc0ed433ebaedc4d88e9d410aa741b95b1e6b4766daa9890",
+          "2026-12-26T17:16:27.698934+00:00",
+          true,
+          0,
+          6
+        ],
+        [
+          "briefs-archive/index.html",
+          200,
+          true,
+          true,
+          "0b6fff1a74bfe2c6d8a8cb3bd8f231cdcaf6b5b2952d2b5c6667ccd70b52b381",
+          "2026-12-26T17:16:28.435482+00:00",
+          true,
+          "2026-12-26"
+        ],
+        [
+          "sources/index.html",
+          200,
+          true,
+          true,
+          "520956cb814209c6fbc036a4afb5aec776073d7881f8830413948325afa841a8",
+          "2026-12-26T17:16:27.994097+00:00",
+          true
+        ],
+        [
+          "data/media.json",
+          200,
+          true,
+          true,
+          "b515a10c325b2ddf021b6e4a03295237cfcacb71689bf2e67101a8460c94768b",
+          "2026-12-26T17:16:27.941473+00:00",
+          true
+        ],
+        [
+          "image-jobs/2026-12-26/release.json",
+          200,
+          true,
+          true,
+          "80985e899fe8ed19e8fc336160c39c04e5ca54879a648f0bd4ec4c6c26f59e7a",
+          "2026-12-26T17:16:34.616538+00:00",
+          true
+        ],
+        [
+          "briefs/2026-12-24/index.html",
+          200,
+          true,
+          true,
+          "a2b0481d1fa26da4faaa5033a0f921724dd48e320d87acef253a1091a2e3bdd9",
+          "2026-12-26T17:16:34.693595+00:00",
+          true
+        ],
+        [
+          "briefs/2026-12-25/index.html",
+          200,
+          true,
+          true,
+          "57b7ad9b589f3cc471d805e1743a57ae17d1594b2280d86bf7f2fbe9a0f8a93b",
+          "2026-12-26T17:16:34.614744+00:00",
+          true
+        ],
+        [
+          "briefs/2026-12-26/index.html",
+          200,
+          true,
+          true,
+          "f593990cf33da96ad4fe60ab54d323d0d3c515eeb04afc71ab93c68a4b263d69",
+          "2026-12-26T17:16:34.669399+00:00",
+          true,
+          6,
+          6
+        ],
+        [
+          "briefs/2026-12-16/index.html",
+          200,
+          true,
+          true,
+          "939e9265d8c02889ba211b5a6466ac23bc1511c74f3b5a77b51a23dcd87de1c7",
+          "2026-12-26T17:16:34.751747+00:00",
+          true
+        ],
+        [
+          "briefs/2026-12-26/trending-topics/index.html",
+          200,
+          true,
+          true,
+          "a0bd39b2629b998bd502bf413dabb64d13c5c4a24cdd1fc84b09a535fb22cab5",
+          "2026-12-26T17:16:39.978682+00:00",
+          true
+        ],
+        [
+          "data/watchlist.json",
+          200,
+          true,
+          true,
+          "263313b1f484685584c9ca670dac18ca590b35a38cb7b03b7c9f99749c20456f",
+          "2026-12-26T17:16:40.210972+00:00",
+          true,
+          [
+            "strong",
+            "moderate"
+          ]
+        ],
+        [
+          "assets/js/sources-transparency.js",
+          200,
+          true,
+          true,
+          "8ee89d7f10c7f656760cfe46602d24aa1f694333af9870b8614498c74ec07e1a",
+          "2026-12-26T17:16:40.246203+00:00",
+          true
+        ],
+        [
+          "watchlist/research/index.html",
+          200,
+          true,
+          true,
+          "4dff0880fd298020b5890f0fe8ecdd0851c28dcf50c28c8601d00a53ce99a528",
+          "2026-12-26T17:16:40.291396+00:00",
+          true
+        ]
+      ],
+      "route_note": "14 live routes matched the saved final bytes without redirects. Last archive date December 26. Latest still lacks six explanations. Both Watchlist confidence labels and the Sources script remain unchanged.",
+      "storage": "Checked 13 private markers, 84 unshared files, 1,554,723,067 bytes. Verified December 23–26 predecessor links, current snapshot digest, 51 pack sizes, 31 selector entries and media map. Reused prior pack readbacks. Four grants cover all 127 new keys and 57,641,392 bytes. No new activation. Provider headroom unknown.",
+      "feature": 29,
+      "expected": "Both public routes should return HTTP 206 with the requested 512 bytes starting at floor(file length / 2), the correct Content-Range and no redirect. Compare SHA-256 on the same segment. Check immutable caching on the content-addressed object.",
+      "base": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/",
+      "object_path": "media/{sha256}.mp3",
+      "columns": [
+        "story",
+        "track",
+        "alias",
+        "sha256",
+        "expected_content_range",
+        "object_response",
+        "alias_response",
+        "range_match"
+      ],
+      "response_columns": [
+        "http",
+        "content_range",
+        "bytes",
+        "cache_control",
+        "range_sha256",
+        "no_redirect",
+        "utc"
+      ],
+      "rows": [
+        [
+          "source-voice-skill",
+          "podcasts",
+          "briefs/2026-12-26/audio/podcasts/6d15dc7b34f09318ead0.mp3",
+          "938a2960c116ce3d3d19b9ad3d4a30988a9f9f61bd6703534dc526b0497cbb3f",
+          "bytes 973866-974377/1947732",
+          [
+            206,
+            "bytes 973866-974377/1947732",
+            512,
+            "public, max-age=31536000, immutable",
+            "07a3bff818eaef4535deeb5098d81e28e15eb673da8c2942a182c1d53fe40c88",
+            true,
+            "2026-12-26T17:18:03.452858+00:00"
+          ],
+          [
+            206,
+            "bytes 973866-974377/1947732",
+            512,
+            "no-cache",
+            "07a3bff818eaef4535deeb5098d81e28e15eb673da8c2942a182c1d53fe40c88",
+            true,
+            "2026-12-26T17:18:12.236211+00:00"
+          ],
+          true
+        ],
+        [
+          "seller-routing",
+          "podcasts",
+          "briefs/2026-12-26/audio/podcasts/093ace53a7cce85f38e0.mp3",
+          "d414f3b97503c592d690e028e0ed2ae7f9eb97d86e528b01dd6ed2a7cd22666b",
+          "bytes 959969-960480/1919938",
+          [
+            206,
+            "bytes 959969-960480/1919938",
+            512,
+            "public, max-age=31536000, immutable",
+            "24991e98ae032e3acea9b685af566c66ad901f31b6560eb8a2d300d824f944bf",
+            true,
+            "2026-12-26T17:18:03.332493+00:00"
+          ],
+          [
+            206,
+            "bytes 959969-960480/1919938",
+            512,
+            "no-cache",
+            "24991e98ae032e3acea9b685af566c66ad901f31b6560eb8a2d300d824f944bf",
+            true,
+            "2026-12-26T17:18:12.144253+00:00"
+          ],
+          true
+        ],
+        [
+          "chiller-reconciliation",
+          "podcasts",
+          "briefs/2026-12-26/audio/podcasts/9979fee0f2ff44922b6c.mp3",
+          "b8c9942743f248e061a0c045d254cea9b32a68452d3d66283bd1596f3a8502f2",
+          "bytes 966865-967376/1933731",
+          [
+            206,
+            "bytes 966865-967376/1933731",
+            512,
+            "public, max-age=31536000, immutable",
+            "f68c4838437b3e3e899bb07069052f902e92e34238b15fd3617b196273898405",
+            true,
+            "2026-12-26T17:18:03.327248+00:00"
+          ],
+          [
+            206,
+            "bytes 966865-967376/1933731",
+            512,
+            "no-cache",
+            "f68c4838437b3e3e899bb07069052f902e92e34238b15fd3617b196273898405",
+            true,
+            "2026-12-26T17:18:12.160875+00:00"
+          ],
+          true
+        ],
+        [
+          "translation-source",
+          "podcasts",
+          "briefs/2026-12-26/audio/podcasts/2ebec093c7a7f8c5e69b.mp3",
+          "acd90a111aa7a8deadf273674f107bc44705fbf9a2122b15c3cc4624afef4209",
+          "bytes 979195-979706/1958390",
+          [
+            206,
+            "bytes 979195-979706/1958390",
+            512,
+            "public, max-age=31536000, immutable",
+            "b0c6b71aaaf1873559c51a4cecd1c7e42e6fdd3ad86be0bc9c6db302e9f0b4b0",
+            true,
+            "2026-12-26T17:18:03.288596+00:00"
+          ],
+          [
+            206,
+            "bytes 979195-979706/1958390",
+            512,
+            "no-cache",
+            "b0c6b71aaaf1873559c51a4cecd1c7e42e6fdd3ad86be0bc9c6db302e9f0b4b0",
+            true,
+            "2026-12-26T17:18:12.148721+00:00"
+          ],
+          true
+        ],
+        [
+          "satellite-budget",
+          "podcasts",
+          "briefs/2026-12-26/audio/podcasts/6988cf55b9679d159402.mp3",
+          "f18ea4926720e1bf416841b787696b8d5edd60e8eecd766fcfa5f5b648ffe04e",
+          "bytes 983583-984094/1967167",
+          [
+            206,
+            "bytes 983583-984094/1967167",
+            512,
+            "public, max-age=31536000, immutable",
+            "0100d3e56500a06367a503079acf79978b8874d69de871285d6e3af7d23820cf",
+            true,
+            "2026-12-26T17:18:20.216515+00:00"
+          ],
+          [
+            206,
+            "bytes 983583-984094/1967167",
+            512,
+            "no-cache",
+            "0100d3e56500a06367a503079acf79978b8874d69de871285d6e3af7d23820cf",
+            true,
+            "2026-12-26T17:18:31.299388+00:00"
+          ],
+          true
+        ],
+        [
+          "local-memory",
+          "podcasts",
+          "briefs/2026-12-26/audio/podcasts/11f62b1a1cfb18088722.mp3",
+          "268771d7ced6ca2bccede5f68d4bfa5ba8484a72cc5f0668b369c212a485a597",
+          "bytes 981180-981691/1962361",
+          [
+            206,
+            "bytes 981180-981691/1962361",
+            512,
+            "public, max-age=31536000, immutable",
+            "2e5acec31f09df3bc4e4e3d227870b90b41cce404202884f9d34f790d387c852",
+            true,
+            "2026-12-26T17:18:20.196615+00:00"
+          ],
+          [
+            206,
+            "bytes 981180-981691/1962361",
+            512,
+            "no-cache",
+            "2e5acec31f09df3bc4e4e3d227870b90b41cce404202884f9d34f790d387c852",
+            true,
+            "2026-12-26T17:18:31.143725+00:00"
+          ],
+          true
+        ],
+        [
+          "source-voice-skill",
+          "in_practice",
+          "briefs/2026-12-26/audio/35e01514c67f2de8f1d9ac1c.mp3",
+          "609de423808adf783316f8c6b9ccaa407ad18167fada0cf1d1dfaa7b826a6a59",
+          "bytes 494710-495221/989420",
+          [
+            206,
+            "bytes 494710-495221/989420",
+            512,
+            "public, max-age=31536000, immutable",
+            "1be6f3c3a790c4052c277c0e2d27e7bd9a171836d02eb82f05086995858f43e3",
+            true,
+            "2026-12-26T17:18:20.236472+00:00"
+          ],
+          [
+            206,
+            "bytes 494710-495221/989420",
+            512,
+            "no-cache",
+            "1be6f3c3a790c4052c277c0e2d27e7bd9a171836d02eb82f05086995858f43e3",
+            true,
+            "2026-12-26T17:18:31.184500+00:00"
+          ],
+          true
+        ],
+        [
+          "seller-routing",
+          "in_practice",
+          "briefs/2026-12-26/audio/dce071b7c20d89eeea68b2a4.mp3",
+          "0fcdb157d1b02200c7a39d704b480038909fde645fb77583e807dc6c2111b4e9",
+          "bytes 507094-507605/1014188",
+          [
+            206,
+            "bytes 507094-507605/1014188",
+            512,
+            "public, max-age=31536000, immutable",
+            "067366e4034117292dd7387a5614b9985f2a6139b1df1e6ab1c15156418c2937",
+            true,
+            "2026-12-26T17:18:20.233936+00:00"
+          ],
+          [
+            206,
+            "bytes 507094-507605/1014188",
+            512,
+            "no-cache",
+            "067366e4034117292dd7387a5614b9985f2a6139b1df1e6ab1c15156418c2937",
+            true,
+            "2026-12-26T17:18:31.177840+00:00"
+          ],
+          true
+        ],
+        [
+          "chiller-reconciliation",
+          "in_practice",
+          "briefs/2026-12-26/audio/d85b7df2b0d8ef21d1d839f2.mp3",
+          "af229228c93da42b994760e30e9a6326fd219f8ce57bb9c2e021f84a69e5aec9",
+          "bytes 516790-517301/1033580",
+          [
+            206,
+            "bytes 516790-517301/1033580",
+            512,
+            "public, max-age=31536000, immutable",
+            "e7f5091c69e451dc4004b330b6f456b35acd4770d5c6d55fa97be2ed7a31a9b7",
+            true,
+            "2026-12-26T17:18:42.593956+00:00"
+          ],
+          [
+            206,
+            "bytes 516790-517301/1033580",
+            512,
+            "no-cache",
+            "e7f5091c69e451dc4004b330b6f456b35acd4770d5c6d55fa97be2ed7a31a9b7",
+            true,
+            "2026-12-26T17:18:52.391196+00:00"
+          ],
+          true
+        ],
+        [
+          "translation-source",
+          "in_practice",
+          "briefs/2026-12-26/audio/b498d40c88830117c383116d.mp3",
+          "d12df8a612f616d311891f7f46fe986f09867292f0f6cff6134bfd74ba6503f0",
+          "bytes 500854-501365/1001708",
+          [
+            206,
+            "bytes 500854-501365/1001708",
+            512,
+            "public, max-age=31536000, immutable",
+            "5fd5453773dd687d7babc98cafd717716e3f48024406d2ce1ad0223565007719",
+            true,
+            "2026-12-26T17:18:42.594711+00:00"
+          ],
+          [
+            206,
+            "bytes 500854-501365/1001708",
+            512,
+            "no-cache",
+            "5fd5453773dd687d7babc98cafd717716e3f48024406d2ce1ad0223565007719",
+            true,
+            "2026-12-26T17:18:52.339007+00:00"
+          ],
+          true
+        ],
+        [
+          "satellite-budget",
+          "in_practice",
+          "briefs/2026-12-26/audio/df6b3e47518c4a01567f671c.mp3",
+          "47d4dcd11844021de592d2144b74d071ccf7e86494bb9268cb5aade242fdd7bd",
+          "bytes 526870-527381/1053740",
+          [
+            206,
+            "bytes 526870-527381/1053740",
+            512,
+            "public, max-age=31536000, immutable",
+            "42880fff2457263e0e97b6fa9da33f397b6475361a564476f190140dcbd0bec5",
+            true,
+            "2026-12-26T17:18:42.558283+00:00"
+          ],
+          [
+            206,
+            "bytes 526870-527381/1053740",
+            512,
+            "no-cache",
+            "42880fff2457263e0e97b6fa9da33f397b6475361a564476f190140dcbd0bec5",
+            true,
+            "2026-12-26T17:18:52.311360+00:00"
+          ],
+          true
+        ],
+        [
+          "local-memory",
+          "in_practice",
+          "briefs/2026-12-26/audio/09edd287ee2cf3b62910a070.mp3",
+          "cc5f2a858d0d56726c615bcfc6fdd17a525e2db304d609d54c46bfcabee821b2",
+          "bytes 508246-508757/1016492",
+          [
+            206,
+            "bytes 508246-508757/1016492",
+            512,
+            "public, max-age=31536000, immutable",
+            "fc37c6e85b53db42dc328ab796a0f44008b6c4eacbf41a1d403d25187a8b1bc0",
+            true,
+            "2026-12-26T17:18:42.652784+00:00"
+          ],
+          [
+            206,
+            "bytes 508246-508757/1016492",
+            512,
+            "no-cache",
+            "fc37c6e85b53db42dc328ab796a0f44008b6c4eacbf41a1d403d25187a8b1bc0",
+            true,
+            "2026-12-26T17:18:52.350525+00:00"
+          ],
+          true
+        ]
+      ],
+      "observed": "12/12 pairs matched, 24/24 HTTP 206 with exact ranges. All 12 content-addressed files specify public, max-age=31536000, immutable. All 12 dated links require revalidation. No restricted requests. Browser seeking and cache reuse on a device remain untested."
     }
   }
 }
