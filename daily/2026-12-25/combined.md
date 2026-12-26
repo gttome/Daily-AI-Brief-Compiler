@@ -5,9 +5,9 @@
 # Daily AI Brief • December 26, 2026
 ## Production after-action review
 
-[Read the dated edition](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-26/) · [Combined record](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/ad49cae1b1d505badde994cbb95529397c117b8c/daily/2026-12-25/combined.json) · [Recovery evidence](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/11658e5bca18a1ec9eeed289d4df8668d343e1aa/recovery/2026-12-26.json)
+[Read the dated edition](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-26/) · [Combined record](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/d3f5b2951e1e233c069dfa01733a10decabebf41/daily/2026-12-25/combined.json) · [Recovery evidence](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/f77f0d2a77b58b7f5155043b17e653fe1dbdf423/recovery/2026-12-26.json)
 
-**Published December 25 at 10:10:32 p.m. Chicago time**, 9 hours 49 minutes ahead of the 8 a.m. target. All 31 selector entries matched the public bytes. Six approved illustrations appeared correctly in all 24 reviewed placements. This result covers delivery. **The feature review remains open** with 8 passes, 26 partial results, 1 failure, 2 blocked and 8 unverified out of 45. Owner assistance rules out an unattended pass.
+**Published December 25 at 10:10:32 p.m. Chicago time**, 9 hours 49 minutes ahead of the 8 a.m. target. All 31 selector entries matched the public bytes. Six approved illustrations appeared correctly in all 24 reviewed placements. This result covers delivery. **The feature review remains open** with 8 passes, 27 partial results, 1 failure, 2 blocked and 7 unverified out of 45. Owner assistance rules out an unattended pass.
 
 **Use the dated link for all six image lessons.** [Latest](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/latest.html) displays the correct images but lacks all six questions and explanations. Its template carried an empty edition date. [PR 639](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/639) passed [validation](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51896073685) and merged as [a3ed68efc7](https://github.com/gttome/Daily-AI-Brief-Compiler/commit/a3ed68efc7b965c435546e42a567385fbf4fa1b9). An isolated replay restored all six pairs, preserving other bytes except for the date binding. The public selector still serves the original Latest file. The existing publisher supports staging, approved image delivery and additive ranking updates. A protected correction to Latest and a live retest are outstanding. Preserve the released art, then verify and archive the correction separately.
 
@@ -220,9 +220,9 @@ Cloud Chrome desktop 1363×936 and external placement captures. Python byte chec
 | 31 | Help and setup | unverified | Real permission-denial and help path untested. |
 | 32 | Permanent URLs | partial | All ten current permanent routes matched selector. Legacy parity not repeated. |
 | 33 | Archive search | pass | Live date, content type, keyword and edition filters returned expected results. Opened the CubeSat story by keyboard and both December 16 and 26 editions. Back retained the query. Reset restored 1,190 items. |
-| 34 | Feeds | partial | Parsed Atom and JSON with 1190 unique IDs each and RSS with 129 unique IDs. Current date present. Full destination checks pending. |
+| 34 | Feeds | partial | All 1,190 feed titles, URLs and edition dates matched the archive. All 129 RSS GUIDs matched snapshot paths. December 16 and 26 tracked links rendered in Chrome. Client handling of publication times remains open. |
 | 35 | Social sharing | partial | All 50 encoded links targeted the matching item, including 10 links to two verified video anchors. No posting, native sharing or external composer test. |
-| 36 | Calendar | unverified | Calendar event identity and timezone untested. |
+| 36 | Calendar | partial | All three provider choices produced the expected link types. Four offline time and recurrence tests passed. Different starts can share a calendar UID. Client imports and alerts remain untested. |
 | 37 | Ratings and comments | unverified | No public comments or persistence probes sent. |
 | 38 | Subscription | unverified | Subscription route matched. No signup or email sent. |
 | 39 | Watchlist feedback | unverified | No write and retrieval probe for Watchlist feedback. |
@@ -248,6 +248,14 @@ The [late inspection](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c85
 [Archive search](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs-archive/) passed on desktop Chrome. Both dates returned six articles, two videos and two podcasts. Keyword and complete-edition results opened the correct story and dated readers.
 
 **Exclude 12 internal Share opens from engagement.** One open per article and podcast and two per video account for all 12 initiations seen at 12:22 a.m. Central. All dialogs were cancelled. No messages or posts were sent. The 50 encoded links identified the right items, including both dated video anchors. External composer behavior and audience filtering remain unverified. Use isolated copies for repeat counter tests.
+
+### December 26 follow-up at 1:15 a.m. Central
+
+Eleven public responses matched the archived revision. Home and the dated edition showed six image lessons each. Latest still showed none. The video policy and locked preflight produced the same result. Two independent non-news reserves still need replenishment. The archive chain through December 26 matched under the vault lease. Actual storage headroom remains unknown.
+
+Chrome opened the [December 16 RSS link](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/?dab_source=rss) and [December 26 RSS link](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-26/?dab_source=rss) with six permanent story links and six explanation controls each. The earlier December 16 access failure did not recur. The current ten Atom and JSON timestamps point to 18:00 UTC, although delivery was confirmed at 04:10:32 UTC. External reader behavior remains untested.
+
+The [reminder form](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/subscribe/) offered the expected Google link and Apple and Outlook downloads. The default 30 occurrences run from December 26 through January 24. Offline checks included midnight and the daylight saving change. Test repeated imports separately because two different start dates shared an event identifier. No calendar event was created.
 
 ## Ten improvements ranked by reader impact
 
