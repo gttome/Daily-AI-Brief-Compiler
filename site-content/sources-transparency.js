@@ -24,11 +24,19 @@
     total.textContent='Showing '+shown.length+' of '+eligible.length+' matching sources';
     more.hidden=shown.length>=eligible.length;
     empty.hidden=eligible.length!==0;
+    return shown;
   }
   function reset(){count=24;apply();}
   search.addEventListener('input',reset);
   role.addEventListener('change',reset);
   state.addEventListener('change',reset);
-  more.addEventListener('click',function(){count+=24;apply();});
+  more.addEventListener('click',function(){
+    var firstNew=count;
+    count+=24;
+    var card=apply()[firstNew];
+    // The new cards precede the button, which can itself disappear on the last batch.
+    var link=card&&card.querySelector('h3 a');
+    if(link)link.focus();
+  });
   apply();
 })();
