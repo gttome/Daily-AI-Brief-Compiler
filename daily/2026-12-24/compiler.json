@@ -1573,7 +1573,7 @@
     "report_status": "partial",
     "handoff_status": "RECEIVED_SNAPSHOT_BOUND",
     "search_status": "RECEIPTS_OBSERVED",
-    "source_commit": "dc4054465b777570f05da6c394dd8338b5b0c89f",
+    "source_commit": "3b582fd4809e26f4b65dc3599a9756e42222c94d",
     "report_sha256": "e7b6baca8d0d5823ad5bade1b8b2320a32eecf5218b515ae569d9c32d38582ba"
   },
   "edition_improvement_evidence": {
@@ -1872,7 +1872,7 @@
         "sampled_hashes_matched": 31
       },
       "blocker": null,
-      "next_action": "Keep sequence 22 active. Verify PR 633 cross-references and PR 629 target sizes following authorized deployment. Continue unresolved interaction tests and December 24–26 audit.",
+      "next_action": "Keep sequence 22 active. Verify PR 636 chapter order, PR 633 cross-references and PR 629 target sizes after authorized deployment. Continue the December 24–26 audit.",
       "immediate_recovery": {
         "role": "Immediate Recovery",
         "runtime": "ChatGPT Work Mode Codex",
@@ -2401,14 +2401,14 @@
           {
             "n": 23,
             "feature": "Stop and Continue",
-            "result": "UNVERIFIED",
-            "evidence": "Test Stop and Continue at a saved offset and listen for overlap."
+            "result": "PARTIAL",
+            "evidence": "Short weather chapter paused at 6.913 s, held, then keyboard Continue resumed at 7.011 s and advanced to 17.171 s. No acoustic overlap assessment or voice test."
           },
           {
             "n": 24,
             "feature": "Next and transitions",
-            "result": "UNVERIFIED",
-            "evidence": "Test Next and both transitions with no extra prompts."
+            "result": "PARTIAL",
+            "evidence": "Keyboard Next at the weather choice played move-article.mp3 then the expected Dory recording. Remaining transitions and Full untested."
           },
           {
             "n": 25,
@@ -2419,14 +2419,14 @@
           {
             "n": 26,
             "feature": "End Brief and End edition",
-            "result": "UNVERIFIED",
-            "evidence": "Test both end commands for pending prompts and timers."
+            "result": "PARTIAL",
+            "evidence": "Keyboard End edition during rank 1 closed the controls and reset the player paused at 0. Spoken commands and timer cleanup remain unverified."
           },
           {
             "n": 27,
             "feature": "Speed and chapter menu",
-            "result": "UNVERIFIED",
-            "evidence": "Exercise all speeds and jumps through Top 10."
+            "result": "FAIL",
+            "evidence": "All five speed controls matched the audio rate. Weather and first ranked jump worked. Seven options followed rank 10 in the live Short menu. Both catalog versions have the same order. See PR 636 and pending live retest."
           },
           {
             "n": 28,
@@ -2443,14 +2443,14 @@
           {
             "n": 30,
             "feature": "Resume and preferences",
-            "result": "UNVERIFIED",
-            "evidence": "Verify position, chapter and rate after reload."
+            "result": "PARTIAL",
+            "evidence": "Reload after pausing at 18.033 s preserved 1.5×. Resume restored the weather chapter and the same file advanced to 20.268 s. Precise initial seek and Full remain untested."
           },
           {
             "n": 31,
             "feature": "Help and setup",
-            "result": "UNVERIFIED",
-            "evidence": "Check setup help and denied microphone access using keyboard."
+            "result": "PARTIAL",
+            "evidence": "Reader help focused Close, showed microphone setup and command guidance, and Escape restored help button focus. Microphone denial untested."
           },
           {
             "n": 32,
@@ -2694,14 +2694,139 @@
           "Deploy the rank 1 correction through the protected Sites path and verify all three links.",
           "Verify 44px source targets after the first build with PR 629.",
           "Persist final selector proof automatically before report assembly.",
-          "Reconcile December 24 image evidence to the supported schema without changing artwork.",
+          "Keep the December 24 reporting fix under regression coverage. Verify the next six-image manifest against its generation and placement counts.",
           "Require handoff before the image window and preserve late dispatch evidence.",
           "Separate automatic recovery from owner rescue using trigger receipts.",
           "Maintain two signed non-news reserves and record route-specific failures.",
           "Resolve the 61 census access errors before treating coverage as exhaustive.",
-          "Exercise both playback lengths, keyboard, voice and resume on real devices.",
+          "Verify Top 10 last and all 28 jump targets after PR 636 reaches Sites. Exercise both playback lengths, keyboard, voice and resume on real devices.",
           "Measure Drive and R2 free capacity and compare against 90 days of growth."
-        ]
+        ],
+        "storage_reconciliation_dec25": {
+          "observed_at": "2026-12-25T06:30:54.446Z",
+          "runtime": "ChatGPT Work Mode, Codex",
+          "scope": "Post-release reporting repair. No change to sequence 22, edition bytes, image decisions or scheduled jobs.",
+          "trigger": {
+            "run": 51739091502,
+            "commit": "432c99a78f8f21c31e272e930cbe2a41b3d216a9",
+            "observed": "Daily report regenerated the storage inventory but reset the verified private archive summary to a placeholder. The prior verified selector, retained monitor summary and archive were unchanged."
+          },
+          "restored_storage_commit": "877af40c4bd9e03d55e168b6c16185b7287b8496",
+          "recovery": "Confirmed selector, history, map and exact matching archive summary under vault lease. Restored only the two public summary fields. Retained the newly collected metrics. No duplicate backup or marker.",
+          "repair": {
+            "pr": 635,
+            "pr_head": "55892c6bac80f48a3753db8d6ec1194eb47106b2",
+            "pr_validation": 51739622164,
+            "main": "ebc611ae5cc66d537f68d7f6f9696147bee5ad30",
+            "main_validation": 51739856310,
+            "change": "Keep the existing summary only for a matching final selector and corroborating monitor receipt. Refresh inventory independently.",
+            "test": "Isolated replay with original media map and archived object sizes retained 5,384 verified routes. All 1,730 mapped paths matched 1,358 distinct objects totaling 590,269,762 bytes. Daily growth 56,671,251 bytes. Negative tests rejected a changed commit, stage, history, media map or sequence, missing receipt, non-owner-only evidence, failed offline checks and gaps.",
+            "limits": "Replay used archived sizes, not a new provider inventory. Capacity and billable headroom unknown. Check the next normal report refresh for persistence. No workflow dispatch for testing.",
+            "main_validation_result": "success",
+            "checked_at": "2026-12-25T06:31:06.783Z"
+          },
+          "editorial_recheck": {
+            "policy": "recovery/video-policy.md",
+            "policy_blob": "bcb5191f2916a9607c271ec3ea9dd706cc39dfc7",
+            "preflight": "recovery/dec21-preflight.mjs",
+            "preflight_blob": "feaf0c930d3147c2969e2334c2c9701ab2653d57",
+            "watchlist": "65 active, no preceding zero streak, eight review candidates.",
+            "video": "Start mode flagged evidence outside the window after publication. Review mode advised independent native routes and non-news reserves. These are discovery warnings, not new release evidence. Maintain original signed playback and sealed choices. Requalify before any future reuse."
+          },
+          "ranked_improvement_4": {
+            "status": "IMPLEMENTED",
+            "pr": 634,
+            "main": "e94498c60a5122ab3ce46165edf5cea30b3844e7",
+            "official_readback": "919f280c38b0912b61319d680ab54b3b8d5477de",
+            "checks": "December 24 combined result COMPLETE, 31/31 final digests and 24/24 reviewed targets. Eight attempts, six accepted and two rejections. Owner assistance remains recorded."
+          },
+          "reader": "Top 10 still shows two of three cross-links. Five more source links measured 17px high. Retest after eligible delivery. Separate partial December 16 evidence preserved in its own report.",
+          "system": "PARTIAL",
+          "report_assembly": "COMPLETE",
+          "owner_independence": "UNPROVEN"
+        },
+        "chapter_menu_review": {
+          "prior": [
+            {
+              "n": 23,
+              "feature": "Stop and Continue",
+              "result": "UNVERIFIED",
+              "evidence": "Test Stop and Continue at a saved offset and listen for overlap."
+            },
+            {
+              "n": 24,
+              "feature": "Next and transitions",
+              "result": "UNVERIFIED",
+              "evidence": "Test Next and both transitions with no extra prompts."
+            },
+            {
+              "n": 26,
+              "feature": "End Brief and End edition",
+              "result": "UNVERIFIED",
+              "evidence": "Test both end commands for pending prompts and timers."
+            },
+            {
+              "n": 27,
+              "feature": "Speed and chapter menu",
+              "result": "UNVERIFIED",
+              "evidence": "Exercise all speeds and jumps through Top 10."
+            },
+            {
+              "n": 30,
+              "feature": "Resume and preferences",
+              "result": "UNVERIFIED",
+              "evidence": "Verify position, chapter and rate after reload."
+            },
+            {
+              "n": 31,
+              "feature": "Help and setup",
+              "result": "UNVERIFIED",
+              "evidence": "Check setup help and denied microphone access using keyboard."
+            }
+          ],
+          "environment": "Cloud Chrome, 1363 × 936, keyboard and pointer, microphone off. Local browser connector unavailable.",
+          "window_utc": [
+            "2026-12-25T09:20Z",
+            "2026-12-25T09:22Z"
+          ],
+          "recorded_at": "2026-12-25T09:28:19.440Z",
+          "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-25/",
+          "revision": "58515014ed3586a57efbed7e58b51c7aacf218bf",
+          "selector_commit": "a92d575efe2409b0b28ff541f204a3637d505f70",
+          "catalog_sha256": "19f1e45e39b9755e35279daf454abf0b146f3473f1f47a6a435222b2c39d67cd",
+          "access": "Initial browser 503 connection termination cleared on a single reload. Earlier direct checks returned HTTP 200 with matching hashes on ten routes.",
+          "observed": "Weather 8ea4c660118689fec290f146.mp3 at 0.85, 1, 1.25, 2 and 1.5 times normal rate. Read article disabled. Podcast 4m16s and In Practice 2m18s with distinct descriptions. Next advanced to b5c073bece7140eb3c21530b.mp3. Top 10 rank 1 reached 4.853 s at normal speed in 9c723df4470d1255a27a833a.mp3.",
+          "expected": "Ranked chapters last in the menu, jump and resume by recording identity.",
+          "failure": "Both 28-chapter catalogs put ranks in positions 12–21. The Short menu exposed the seven subsequent options, ending in About This Brief. Menu construction followed recording order.",
+          "repair": "https://github.com/gttome/Daily-AI-Brief-Compiler/pull/636",
+          "checks": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51762617327",
+          "source_status": "MERGED_PROTECTED_CHECKS_PASSED_LIVE_RETEST_PENDING",
+          "local_retest": "2/2 isolated tests passed. Each of Short and Full kept 28/28 distinct index and label mappings, ranks 1–10 last, unchanged catalog. No reader activation or media changes.",
+          "live_retest": "PENDING. Check both menus, page and story jumps, continuous ranking, rate and resume on next authorized Sites build. Preserve the approved release.",
+          "preflight": "Rechecked video-policy.md and ran dec21-preflight.mjs start and review against saved inputs. Both outputs unchanged from the prior check. See storage_reconciliation_dec25.editorial_recheck.",
+          "merge": "da6ea247021610ce84732825dae96af1bc6dd55d",
+          "post_merge_check": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51762857162",
+          "final_check": "Protected main contents matched both proposed blobs. Subsequent public HTTP 200 still returned sequence 22 history, and the raw HTML hash matched. The normal response added a script before the closing body tag. No release or history replay.",
+          "feature_totals": {
+            "PASS": 9,
+            "PARTIAL": 20,
+            "FAIL": 3,
+            "BLOCKED": 1,
+            "UNVERIFIED": 12
+          },
+          "original_ranked_improvements": [
+            "Deploy the rank 1 correction through the protected Sites path and verify all three links.",
+            "Verify 44px source targets after the first build with PR 629.",
+            "Persist final selector proof automatically before report assembly.",
+            "Reconcile December 24 image evidence to the supported schema without changing artwork.",
+            "Require handoff before the image window and preserve late dispatch evidence.",
+            "Separate automatic recovery from owner rescue using trigger receipts.",
+            "Maintain two signed non-news reserves and record route-specific failures.",
+            "Resolve the 61 census access errors before treating coverage as exhaustive.",
+            "Exercise both playback lengths, keyboard, voice and resume on real devices.",
+            "Measure Drive and R2 free capacity and compare against 90 days of growth."
+          ]
+        }
       }
     },
     "compiler_timing": {
