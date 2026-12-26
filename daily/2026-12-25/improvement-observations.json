@@ -6,14 +6,16 @@
     "compile-receipt.json": "c62eb0669011df1e8927e0fb7f8833ccfac712cb8eef39bf970d3d438e332616",
     "compiler-state.json": "b8652dfd5983736d781087d3bf1aaa510b458c32974331cb902417b3206be3c7",
     "edition-bundle.json": "f870f90ecc1eabde76477bde991f1621c5247d47975343d8a5fc83a54dc3a4aa",
-    "image-after-action.json": "cc5c6aa1d0ccff710bb6c937059bed9043d1ae93aa499d173f9a3e99574baaf4",
+    "image-after-action.json": "961bf5f242af565689277ad46cb4a5e097a27a56a1adb836630d02dcdde2d6f6",
+    "image-context-reviews.json": "cb6a419819440de9b1fb13fae087cea81f58f1f96a52a00ee57e20def62bdb28",
+    "image-context-verification.json": "a0c17bd0e2cacbbda7fbe3ca8c7ca3c24f144641eaa3471ecb8b70630d6243e4",
     "image-job.json": "62ae28d0759c6a333bfce6153df4d6a8cecca2b8948aba299c9870362e7218d4",
     "image-manifest.json": "9e7c67743e9eeb1e01fbe3de995939e7599efa305eccb995234007d9c0952f08",
     "image-recurring-assignment.json": "a4d70788440b12fd8efb0ae63218db39bfb3f379e68d71679056dd937c623994",
     "image-release.json": "80985e899fe8ed19e8fc336160c39c04e5ca54879a648f0bd4ec4c6c26f59e7a",
     "image-route-preflight.json": "f3006857f0fb7fb02c18bb17fc49ec5465265b9e4c5562e7abfedcbb8f431fcf",
-    "image-timing.json": "af9a958190b835ab599b25df4c6dddb3d27c34ec599f122f00bf53febb63c768",
-    "image-worker-state.json": "29dcd7ff8778d7da2761255ab1c41876326520ef0e449ad099b5483c4975df6b",
+    "image-timing.json": "abe597502da3dc217b313b7f9ce0e85f1dc455ac480b515dc58187e5a17064ad",
+    "image-worker-state.json": "3266b983405bdc2551a69b94f1862f2cd0525b56f7d83fd137e74308dd3ac0ce",
     "in-practice-playback.json": "819d749a61014a8b31e45d93a37aa048d3cef29fd5c6482ab641d5b10366f59e",
     "in-practice-status.json": "e6385d281d703cc825c0fa9d1eb71551034375d456559b354da05873ba6f795d",
     "pages-budget.json": "4a5a5b24e18acf8dd3b172ed1d854f12929104c123d3808d0fd13d1b23fae8f7",
@@ -29,12 +31,12 @@
     "top10-after-action.json": "839a19ffd3a1abc40a0b5c08483964aea741acc025a6dd982ba46dfc240ee097",
     "top10-baseline.json": "bcb0e6514cc428837f729b3590505394e8051610aa9cf8eaa8cd9544bcba2a37",
     "top10-outcome-baseline.json": "c17bf2b7b954838b40b9a8ea71ac49ebd1c7a87a802ba5909c2d5ae4b2cdc4bc",
-    "top10-previous-aar.json": "f92de4145461fcc7d48dee91994427dc232a053bb9b743e4982eb98da6aa00cc",
+    "top10-previous-aar.json": "9c16bc3f27bca059f8c04f7ed3a7babea0fe1689fe7e0eb33303f8fa09e0b857",
     "top10-previous-report.json": "e7b6baca8d0d5823ad5bade1b8b2320a32eecf5218b515ae569d9c32d38582ba",
-    "top10-report-source.json": "dda09f472b6eac59692d122f4732523be1dc05b67558f5cce863828e8ad80493",
+    "top10-report-source.json": "03dc5744bd5cc29ec8f0bd4c36adf1e814ed3df01ae3910d8ba73923d4ec2ee1",
     "top10-report.json": "dfaacfd80236146fc4df3fe2e3b7d79db702b2a32adbdd9c2124d2712e087695",
     "trend-consumed-report.json": "dfaacfd80236146fc4df3fe2e3b7d79db702b2a32adbdd9c2124d2712e087695",
-    "trend-consumed-source.json": "0a6adf11c9c5c67217cd914964bbf229752ca39e7ca52a62ab7d87c5bf16e310",
+    "trend-consumed-source.json": "3352b8852401ad2b584876c7c86ccb586e9c5782fa408f7f67123450e429a4ba",
     "trend-consumed-verification.json": "bd22699d0638ff26da3e5f84a9617352f03657eee911a05437f174a784f02a94",
     "trend-input.json": "9723555dacd34e6826bef601aecbd95ad5a934937cf20eeeab5d83dfbc5bd984",
     "trend-search-coverage.json": "f6bd7b664543b7efe7c9ac7eb06abd9e418fad5f9e4b06a0dbdd53c641f75804",
@@ -42,7 +44,7 @@
   },
   "production_state": {
     "compiler": "NOT_VERIFIED",
-    "premium_images": "NOT_RECORDED",
+    "premium_images": "RELEASE_AND_VISUAL_VERIFIED",
     "top10_search": "RECEIPTS_OBSERVED",
     "autonomy": "FAIL_OWNER_RECOVERY"
   },
@@ -868,15 +870,103 @@
   },
   "change_evaluations": [
     {
-      "change_id": "IMG19-04",
-      "reviewed_edition": "2026-12-26",
+      "change_id": "IMG19-01",
       "decision": "keep",
-      "outcome": "inconclusive",
-      "reason": "Frozen arrow planning was applied; two native drafts still required targeted saved-pixel correction. Keep the review gate; no claim of reduced future defects.",
       "evidence_refs": [
-        "external-image-packages/2026-12-26/reviews/dec26-seller-routing-attempt1-rejection.json",
-        "external-image-packages/2026-12-26/reviews/six-frozen-specs.json"
-      ]
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/877897ed6bb5680efbde0cfb5585702aec2fcaf1/external-image-packages/2026-12-26/reviews/live/semantic-pixel-review.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/7658229a8f22fd928fa0dc963a679b47abc9fa52/external-image-packages/2026-12-26/manifest.json"
+      ],
+      "reviewed_edition": "2026-12-26",
+      "result": "met",
+      "reason": "Six concrete source-supported mechanisms and six hash-bound 320px findings preserved."
+    },
+    {
+      "change_id": "IMG19-02",
+      "decision": "keep",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/877897ed6bb5680efbde0cfb5585702aec2fcaf1/external-image-packages/2026-12-26/reviews/live/semantic-pixel-review.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/7658229a8f22fd928fa0dc963a679b47abc9fa52/external-image-packages/2026-12-26/manifest.json"
+      ],
+      "reviewed_edition": "2026-12-26",
+      "result": "met",
+      "reason": "Six observed layout families, maximum repeated family one; six treatments, 15 actual color/grayscale pairs."
+    },
+    {
+      "change_id": "IMG19-03",
+      "decision": "keep",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/877897ed6bb5680efbde0cfb5585702aec2fcaf1/external-image-packages/2026-12-26/reviews/live/semantic-pixel-review.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/7658229a8f22fd928fa0dc963a679b47abc9fa52/external-image-packages/2026-12-26/manifest.json"
+      ],
+      "reviewed_edition": "2026-12-26",
+      "result": "met",
+      "reason": "Five layout-and-treatment combinations differ versus nearest December 25 matches; seven recent actual sets inspected. This is a reviewer observation, not owner artistic acceptance."
+    },
+    {
+      "change_id": "IMG19-04",
+      "decision": "keep",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/877897ed6bb5680efbde0cfb5585702aec2fcaf1/external-image-packages/2026-12-26/reviews/live/semantic-pixel-review.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/7658229a8f22fd928fa0dc963a679b47abc9fa52/external-image-packages/2026-12-26/manifest.json"
+      ],
+      "reviewed_edition": "2026-12-26",
+      "result": "inconclusive",
+      "reason": "4/6 first-native accepts and 8 calls meet advisory goals; identical yield/calls to December 25, no causal improvement established."
+    },
+    {
+      "change_id": "IMG19-05",
+      "decision": "revise",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/877897ed6bb5680efbde0cfb5585702aec2fcaf1/external-image-packages/2026-12-26/reviews/live/semantic-pixel-review.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/7658229a8f22fd928fa0dc963a679b47abc9fa52/external-image-packages/2026-12-26/manifest.json"
+      ],
+      "reviewed_edition": "2026-12-26",
+      "result": "not_met",
+      "reason": "Five first-native exports failed margins, five spacing-only exports repaired them. Final six meet the 40px floor; two native corrections repaired explanatory/pseudo-writing defects. Planned insets did not prevent first-export defects."
+    },
+    {
+      "change_id": "IMG19-06",
+      "decision": "keep",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/877897ed6bb5680efbde0cfb5585702aec2fcaf1/external-image-packages/2026-12-26/reviews/live/semantic-pixel-review.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/7658229a8f22fd928fa0dc963a679b47abc9fa52/external-image-packages/2026-12-26/manifest.json"
+      ],
+      "reviewed_edition": "2026-12-26",
+      "result": "inconclusive",
+      "reason": "Complete actual 24-context receipt staged and exact artifact digests checked; protected closeout and unified convergence must be verified after merge."
+    },
+    {
+      "change_id": "IMG19-07",
+      "decision": "keep",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/877897ed6bb5680efbde0cfb5585702aec2fcaf1/external-image-packages/2026-12-26/reviews/live/semantic-pixel-review.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/7658229a8f22fd928fa0dc963a679b47abc9fa52/external-image-packages/2026-12-26/manifest.json"
+      ],
+      "reviewed_edition": "2026-12-26",
+      "result": "inconclusive",
+      "reason": "Owner personal artistic acceptance and measured adoption/usage remain UNKNOWN."
+    },
+    {
+      "change_id": "IMG19-08",
+      "decision": "keep",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/877897ed6bb5680efbde0cfb5585702aec2fcaf1/external-image-packages/2026-12-26/reviews/live/semantic-pixel-review.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/7658229a8f22fd928fa0dc963a679b47abc9fa52/external-image-packages/2026-12-26/manifest.json"
+      ],
+      "reviewed_edition": "2026-12-26",
+      "result": "inconclusive",
+      "reason": "Rejected Dec4 and locked Dec6 actual references informed genuine work; one edition is not evidence of sustained reduction in recurring defects."
+    },
+    {
+      "change_id": "NOV28-IMG-05",
+      "decision": "keep",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/877897ed6bb5680efbde0cfb5585702aec2fcaf1/external-image-packages/2026-12-26/reviews/live/semantic-pixel-review.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/7658229a8f22fd928fa0dc963a679b47abc9fa52/external-image-packages/2026-12-26/manifest.json"
+      ],
+      "reviewed_edition": "2026-12-26",
+      "result": "met",
+      "reason": "24 individual saved live contexts have actual pixel observations; 14 route overviews separately inspected, not substituted for image-region QA."
     }
   ],
   "video_publisher_families": {
