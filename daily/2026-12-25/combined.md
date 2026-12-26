@@ -7,7 +7,7 @@
 
 [Read the dated edition](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-26/) · [Combined record](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/ad49cae1b1d505badde994cbb95529397c117b8c/daily/2026-12-25/combined.json) · [Recovery evidence](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/11658e5bca18a1ec9eeed289d4df8668d343e1aa/recovery/2026-12-26.json)
 
-**Published December 25 at 10:10:32 p.m. Chicago time**, 9 hours 49 minutes ahead of the 8 a.m. target. All 31 selector entries matched the public bytes. Six approved illustrations appeared correctly in all 24 reviewed placements. This result covers delivery. **The feature review remains open** with 7 passes, 24 partial results, 1 failure, 2 blocked and 11 unverified out of 45. Owner assistance rules out an unattended pass.
+**Published December 25 at 10:10:32 p.m. Chicago time**, 9 hours 49 minutes ahead of the 8 a.m. target. All 31 selector entries matched the public bytes. Six approved illustrations appeared correctly in all 24 reviewed placements. This result covers delivery. **The feature review remains open** with 8 passes, 26 partial results, 1 failure, 2 blocked and 8 unverified out of 45. Owner assistance rules out an unattended pass.
 
 **Use the dated link for all six image lessons.** [Latest](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/latest.html) displays the correct images but lacks all six questions and explanations. Its template carried an empty edition date. [PR 639](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/639) passed [validation](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51896073685) and merged as [a3ed68efc7](https://github.com/gttome/Daily-AI-Brief-Compiler/commit/a3ed68efc7b965c435546e42a567385fbf4fa1b9). An isolated replay restored all six pairs, preserving other bytes except for the date binding. The public selector still serves the original Latest file. The existing publisher supports staging, approved image delivery and additive ranking updates. A protected correction to Latest and a live retest are outstanding. Preserve the released art, then verify and archive the correction separately.
 
@@ -219,14 +219,14 @@ Cloud Chrome desktop 1363×936 and external placement captures. Python byte chec
 | 30 | Resume and preferences | unverified | Reload with rate, position and chapter restoration untested. |
 | 31 | Help and setup | unverified | Real permission-denial and help path untested. |
 | 32 | Permanent URLs | partial | All ten current permanent routes matched selector. Legacy parity not repeated. |
-| 33 | Archive search | unverified | Archive and index hashes match. Search interactions untested. |
+| 33 | Archive search | pass | Live date, content type, keyword and edition filters returned expected results. Opened the CubeSat story by keyboard and both December 16 and 26 editions. Back retained the query. Reset restored 1,190 items. |
 | 34 | Feeds | partial | Parsed Atom and JSON with 1190 unique IDs each and RSS with 129 unique IDs. Current date present. Full destination checks pending. |
-| 35 | Social sharing | unverified | Encoded sharing destinations untested. |
+| 35 | Social sharing | partial | All 50 encoded links targeted the matching item, including 10 links to two verified video anchors. No posting, native sharing or external composer test. |
 | 36 | Calendar | unverified | Calendar event identity and timezone untested. |
 | 37 | Ratings and comments | unverified | No public comments or persistence probes sent. |
 | 38 | Subscription | unverified | Subscription route matched. No signup or email sent. |
 | 39 | Watchlist feedback | unverified | No write and retrieval probe for Watchlist feedback. |
-| 40 | Analytics | unverified | Internal event exclusion unverified. |
+| 40 | Analytics | partial | Counter readback matched 12 internal Share dialog opens. All were cancelled. Exclude 12 from engagement. Actual reader counts and internal traffic filtering remain unverified. |
 | 41 | Responsive layouts | partial | 24 mobile and desktop placement captures inspected. Broader zoom and device matrix incomplete. |
 | 42 | Accessibility | partial | Six nonempty image descriptions, six keyboard explanations, two keyboard disclosures and directory targets confirmed. Full focus review open. Follow-up. All six active desktop controls measured at least 44 × 44 CSS px on the dated page. Other layouts and focus review remain open. |
 | 43 | Browser recovery | unverified | No destructive or offline browser fault injection on production. |
@@ -237,9 +237,17 @@ Cloud Chrome desktop 1363×936 and external placement captures. Python byte chec
 
 The final reader still serves sequence 24. All ten requested routes returned HTTP 200 with the correct revision. Home and the [December 26 reader](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-26/) each showed six explanation controls. Latest still showed zero. The protected renderer fix needs a live correction and retest. No images were replayed.
 
-All six permanent pages passed the canonical URL, title, description, image, large card and lesson checks. In desktop Chrome at 1,363 CSS pixels, the first agent story retained playback position in four paused speed changes across Short and Full. All six active controls met the 44-pixel minimum. The welcome transition, mobile behavior and third-party preview rendering remain open. The 45 feature ratings are unchanged.
+All six permanent pages passed the canonical URL, title, description, image, large card and lesson checks. In desktop Chrome at 1,363 CSS pixels, the first agent story retained playback position in four paused speed changes across Short and Full. All six active controls met the 44-pixel minimum. The welcome transition, mobile behavior and third-party preview rendering remain open. Ratings were unchanged at that check.
 
 The video policy and locked preflight review confirmed nine distinct leads across nine families, seven outside existing clusters and no drought. Two independent non-news reserves remain outstanding. The owner-only vault inventory matched the verified marker and all 51 pack sizes. The earlier offline hash verification remains the basis for pack integrity. Provider headroom remains unknown. See the dated follow-up in the combined JSON for byte hashes, rate changes, route times and measurement limits.
+
+### December 26, 12:15 a.m. Central check
+
+The [late inspection](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c8514716be007232d826ca08124442c6f6bede40/consolidation/v1/2026-12-26/late.json) confirmed six live image hashes and twelve page references. The video policy and locked preflight still call for two additional independent non-news reserves. Both private markers and all 51 required pack sizes matched. Latest still lacks the six explanations.
+
+[Archive search](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs-archive/) passed on desktop Chrome. Both dates returned six articles, two videos and two podcasts. Keyword and complete-edition results opened the correct story and dated readers.
+
+**Exclude 12 internal Share opens from engagement.** One open per article and podcast and two per video account for all 12 initiations seen at 12:22 a.m. Central. All dialogs were cancelled. No messages or posts were sent. The 50 encoded links identified the right items, including both dated video anchors. External composer behavior and audience filtering remain unverified. Use isolated copies for repeat counter tests.
 
 ## Ten improvements ranked by reader impact
 
