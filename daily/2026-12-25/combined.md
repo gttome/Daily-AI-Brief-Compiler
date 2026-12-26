@@ -5,7 +5,7 @@
 # Daily AI Brief • December 26, 2026
 ## Production after-action review
 
-[Read the dated edition](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-26/) · [Combined record](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/08578c95afa33df508e23f0a95a54f18e9442ed6/daily/2026-12-25/combined.json) · [Recovery evidence](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/3d7882e61e2467c78f533828a103a469bf794f76/recovery/2026-12-26.json)
+[Read the dated edition](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-26/) · [Combined record](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/3b85e80ab2baac9cb8c10c6dbeb8f18120f7ba28/daily/2026-12-25/combined.json) · [Recovery evidence](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/5f1c2536f6fb511ab8329d93893919b55b0a7c81/recovery/2026-12-26.json)
 
 **Published December 25 at 10:10:32 p.m. Chicago time**, 9 hours 49 minutes ahead of the 8 a.m. target. All 31 selector entries matched the public bytes. Six approved illustrations appeared correctly in all 24 reviewed placements. This result covers delivery. **The feature review remains open** with 10 passes, 29 partial results, 2 failures, 2 blocked and 2 unverified out of 45. Owner assistance rules out an unattended pass.
 
@@ -318,6 +318,28 @@ All 20 sampled public responses matched the final revision and snapshot. The two
 In desktop Chrome, Enter increased the list from 24 to 48 and Space increased it to 72. Both times Tab skipped the 24 newly visible links. After the second expansion the focused button was 2,107 CSS pixels below the viewport top, outside the visible 936 pixels. Shift+Tab could reach the new links in reverse. The 72 displayed source links, 68 Top 10 links and four controls all met the 44px minimum. The Top 10 disclosure worked by keyboard. The browser did not apply the zoom shortcut. Phone and 200% results remain unknown.
 
 The fix moves focus to the first newly displayed link. The regression failed before the change and passed afterward. A simulated directory using the 515 published records passed all 88 expansions tested. [Protected main](https://github.com/gttome/Daily-AI-Brief-Compiler/commit/a79a468906d8b4aa7bfcf840a782125bddecde94) contains the change. At 13:24 UTC the public script still had the previous digest. Retest after authorized Sites delivery. Sources and accessibility remain partial. The eight supplementary checks are separate from the 45 feature totals.
+
+### December 26 publication check at 8:15 a.m. Central
+
+All 21 sampled public routes matched the final revision and private snapshot. Latest still lacks six explanations, two Watchlist labels exceed the evidence and Sources still uses the earlier keyboard behavior. The video policy review and locked preflight again found no drought. Non-news reserves need replenishment. Four grants matched the 127 new objects. The December 24–26 archive markers and predecessor chain matched under the vault lease. Provider headroom remains unknown.
+
+**Public audio** · [Edition manifest](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-26/audio/edition-7b2bbf5064ad246d.js)
+
+The Short and Full transcripts each included the two-story exercise exactly once. All 22 public chapters below matched their archived SHA-256 digests and decoded at 1×. The largest difference between decoded time and chapter spacing was 0.023 seconds. This checks file integrity and timing. Continuous browser playback, spoken repetition and voice behavior remain open.
+
+| Chapter | Short expected (s) | Short decoded (s) | Full expected (s) | Full decoded (s) |
+|---|---:|---:|---:|---:|
+| Top 1 | 42.624 | 42.626 | 55.275 | 55.298 |
+| Top 2 | 17.771 | 17.786 | 29.909 | 29.93 |
+| Top 3 | 14.976 | 14.978 | 23.701 | 23.714 |
+| Top 4 | 15.787 | 15.794 | 27.669 | 27.674 |
+| Top 5 | 17.515 | 17.522 | 26.24 | 26.258 |
+| Top 6 | 15.552 | 15.554 | 24.277 | 24.29 |
+| Top 7 | 17.835 | 17.858 | 29.461 | 29.474 |
+| Top 8 | 19.371 | 19.394 | 31.424 | 31.442 |
+| Top 9 | 18.048 | 18.05 | 29.675 | 29.69 |
+| Top 10 | 16.853 | 16.874 | 31.68 | 31.682 |
+| Continue Learning | 21.035 | 21.05 | 28.864 | 28.874 |
 
 ## Ten improvements ranked by reader impact
 
