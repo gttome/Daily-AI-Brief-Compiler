@@ -1,0 +1,100 @@
+{
+  "edition": "2026-12-26",
+  "status": "UNLOCKED",
+  "original_draft": "66df8316e028bf7f4ef6bc3a2c238ad6be8349ea",
+  "observed_at": "2026-12-26T02:24:46.558Z",
+  "articles": [
+    {
+      "id": "dpu-evidence",
+      "lane": "Technical",
+      "date": "2026-12-24T08:30:35Z",
+      "headline": "What fits in the satellite’s contact window?",
+      "evidence": "Compare the time needed to process a tile with the time available to transmit it. Table 4 reports 5.18 ms for four transforms on a 256 by 256 patch on one 300 MHz core. The authors’ 0.33 s extrapolation for a larger window excludes entropy coding. Table 3 distinguishes measured, planned and simulated components.",
+      "practice": "Request the encoder cost and downlink rate before promising how many frames fit. No orbital validation or end-to-end claim.",
+      "scope": "Preprint and PDF, tables 3, 4 and 6, discussion. Abstract links to CC BY 4.0. Check attribution, third-party exclusions and exact eligible text before any audio handoff.",
+      "url": "https://arxiv.org/abs/2612.40572",
+      "retrieved_url": "https://arxiv.org/pdf/2612.40572",
+      "sha256": "c787a3574deb25579274d985cdadcb9752f70f80aa8028de25c04425e104b8df",
+      "bytes": 6080840,
+      "retrieved": "2026-12-26T02:16:54.960318+00:00"
+    },
+    {
+      "id": "local-memory",
+      "lane": "Technical",
+      "date": "2026-12-24T12:33:28Z",
+      "headline": "Size a local assistant for the conversation it must finish",
+      "evidence": "The model card’s 6.98 GB stored total differs from the 9.6 GB peak reported on a Mac during a short chat. The H200 number measures GPU memory, a different resource. Two matching prompts provide little assurance on long tasks.",
+      "practice": "Repeat identical prompts with the intended context length and measure peak memory and tool mistakes. Keep machine and runtime fixed.",
+      "scope": "Model card and model API revision 0a1513241ed08e53fcc3e6695f7bb0b69249c4a4. Timestamp is repository creation. Verify actual release before lock. Custom No Anthropic License with attribution and restrictions, no narration clearance inferred.",
+      "url": "https://huggingface.co/LoyalAI/Loyal-Puli-1.5-30B",
+      "retrieved_url": "https://huggingface.co/LoyalAI/Loyal-Puli-1.5-30B/raw/main/README.md",
+      "sha256": "e088b8c54e4e8213f84ea3dfb52c50555c29dd6f3fb65d3b90e22ef4ea6cdeec",
+      "bytes": 10849,
+      "retrieved": "2026-12-26T02:18:17.753179+00:00"
+    },
+    {
+      "id": "chiller-reconciliation",
+      "lane": "Applied",
+      "date": "2026-12-22",
+      "headline": "Find the delivery rows that vanished from a purchasing plan",
+      "evidence": "Google describes direct-to-site units dropped by a planning sync after bulk order allocation. The supply planner and program manager compared purchase orders, receipts, issue tickets and the planning snapshot. The team verified the flagged units before leadership changed the order.",
+      "practice": "Reconcile a single order by delivery site and snapshot, then count unexplained units. Keep procurement approval with a named person. No independent return estimate.",
+      "scope": "Original Google Developers account, chiller case, source precedence and limitations. Check the extended fallback and quote the original date.",
+      "url": "https://developers.googleblog.com/en/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "retrieved_url": "https://developers.googleblog.com/en/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "sha256": "a0d7e1a19372d846b93b9684e348362722ac58720bb69d242ba0cb27bbfe292a",
+      "bytes": 48569,
+      "retrieved": "2026-12-26T02:16:54.368321+00:00"
+    },
+    {
+      "id": "tribunal-source-review",
+      "lane": "Applied",
+      "date": "2026-12-21",
+      "headline": "Keep the original beside an AI translation",
+      "evidence": "In England and Wales Employment Tribunals guidance, a party using a document translated by AI must disclose that use and supply the original. A disputed translation can require certification. Do not generalize that rule across jurisdictions.",
+      "practice": "As a document-control exercise, pair a translated line with its source and flag missing qualifications for review. Count unresolved differences before use.",
+      "scope": "Official PDF executive summary, translations, witness evidence, effective date and checklist. Date also on judicial guidance landing page. Extended fallback requires named newer alternatives.",
+      "url": "https://www.judiciary.uk/wp-content/uploads/2026/12/Presidential-Guidance-The-Use-of-Artificial-Intelligence.pdf",
+      "retrieved_url": "https://www.judiciary.uk/wp-content/uploads/2026/12/Presidential-Guidance-The-Use-of-Artificial-Intelligence.pdf",
+      "sha256": "2a4e38716cf72157e3a318907d5ae0c822fbfec41d5db981a4e28e4882097286",
+      "bytes": 288905,
+      "retrieved": "2026-12-26T02:16:53.960324+00:00"
+    },
+    {
+      "id": "source-voice-skill",
+      "lane": "Agents",
+      "date": "2026-12-24T09:00:00Z",
+      "headline": "Teach an agent to keep the speaker attached to each request",
+      "evidence": "Douwe Maan explains how text from a tool can enter a conversation in a form that looks like an instruction. The source and its authority can be lost as information moves. No business performance result is reported.",
+      "practice": "Teaching example and sole proposed Agent Skill. Give the agent a policy and two conflicting customer notes. Return a table of statements, speakers, dates and missing context. Compare each line with its original after a handoff. Count lost attributions. Escalate contradictions to the case owner. Never act on the notes.",
+      "scope": "Original Pydantic article, authority and continuity sections. Differentiate from December 7 approvals by measuring attribution survival when context is summarized. Check against complete Skills history.",
+      "url": "https://pydantic.dev/articles/trustworthy-agent-primitives",
+      "retrieved_url": "https://pydantic.dev/articles/trustworthy-agent-primitives",
+      "sha256": "aa22f91e5986ea62d56da8194027080b8115f4b3804477c6fd80486cbbee1ce1",
+      "bytes": 164689,
+      "retrieved": "2026-12-26T02:16:54.336322+00:00"
+    },
+    {
+      "id": "agent-seller-routing",
+      "lane": "Agents",
+      "date": "2026-12-23",
+      "headline": "When a customer asks for a call, stop the automated follow-up",
+      "evidence": "Salesforce reports that Batteries Plus routed phone requests and technical questions to sellers with the conversation attached. The vendor reports 764 opportunities after full deployment. A meeting request need not lead to a meeting and pipeline is not sales.",
+      "practice": "Teaching example. Sort ten old, anonymized replies into call, booking, opt-out and uncertain. Have a seller check missed requests and unwanted follow-ups before using it. How it works: the agent checks eligibility, classifies intent and creates a task for the seller.",
+      "scope": "Full dated Salesforce customer account. Vendor evidence only. No controlled attribution. Check freshness at actual lock. Do not credit the planned prospecting agent as deployed.",
+      "url": "https://www.salesforce.com/customer-stories/batteries-plus/agentic-lead-conversion/",
+      "retrieved_url": "https://www.salesforce.com/customer-stories/batteries-plus/agentic-lead-conversion/",
+      "sha256": "83394f1a7fea4a5bb070ca43dab4bbe2c3592089d6431f569ce0e86ff4eb71e7",
+      "bytes": 253036,
+      "retrieved": "2026-12-26T02:23:52.977669+00:00"
+    }
+  ],
+  "rejected": [
+    {
+      "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
+      "reason": "The December 24 report documents synthetic ads, but the proposed lesson did not establish an agent performing a business task. Preserve as trend evidence only."
+    }
+  ],
+  "archive": "Initial 128-edition HTML and index screen. No matching slugs on first five or Batteries Plus name in index. Recheck canonical history and value overlap before seal.",
+  "limits": "Source notes, not full-read certification. Confirm exact original dates, remaining full reads, reuse, permissions, source eligibility, novelty and named fallback comparisons before selection. No article playback or permission is granted by this record."
+}
