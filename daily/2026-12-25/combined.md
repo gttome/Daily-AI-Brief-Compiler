@@ -5,9 +5,9 @@
 # Daily AI Brief • December 26, 2026
 ## Production after-action review
 
-[Read the dated edition](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-26/) · [Combined record](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/a211ab383eab6a32ada7c65172f407998e5f131d/daily/2026-12-25/combined.json) · [Recovery evidence](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/4d90fae39bf261e094f016fb1b977ea3250d7a4a/recovery/2026-12-26.json)
+[Read the dated edition](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-26/) · [Combined record](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/51775d9680e6f7d1ea97425ea8ace306fed5f4a1/daily/2026-12-25/combined.json) · [Recovery evidence](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c444481f5cacdac6e5ca7db5b26104a8d620ad1b/recovery/2026-12-26.json)
 
-**Published December 25 at 10:10:32 p.m. Chicago time**, 9 hours 49 minutes ahead of the 8 a.m. target. All 31 selector entries matched the public bytes. Six approved illustrations appeared correctly in all 24 reviewed placements. This result covers delivery. **The feature review remains open** with 10 passes, 30 partial results, 1 failure, 2 blocked and 2 unverified out of 45. Owner assistance rules out an unattended pass.
+**Published December 25 at 10:10:32 p.m. Chicago time**, 9 hours 49 minutes ahead of the 8 a.m. target. All 31 selector entries matched the public bytes. Six approved illustrations appeared correctly in all 24 reviewed placements. This result covers delivery. **The feature review remains open** with 10 passes, 29 partial results, 2 failures, 2 blocked and 2 unverified out of 45. Owner assistance rules out an unattended pass.
 
 **Use the dated link for all six image lessons.** [Latest](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/latest.html) displays the correct images but lacks all six questions and explanations. Its template carried an empty edition date. [PR 639](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/639) passed [validation](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51896073685) and merged as [a3ed68efc7](https://github.com/gttome/Daily-AI-Brief-Compiler/commit/a3ed68efc7b965c435546e42a567385fbf4fa1b9). An isolated replay restored all six pairs, preserving other bytes except for the date binding. The public selector still serves the original Latest file. The existing publisher supports staging, approved image delivery and additive ranking updates. A protected correction to Latest and a live retest are outstanding. Preserve the released art, then verify and archive the correction separately.
 
@@ -197,7 +197,7 @@ Cloud Chrome desktop 1363×936 and external placement captures. Python byte chec
 | 8 | Top 10 | partial | Ten provisional ranks and three direct matches. Short menu reached ranks nine and ten. Continuous audio and every outbound destination remain open. |
 | 9 | Videos | partial | Three signed-out advancing checks before release. Selected clips 360.760 and 299.602 seconds match 6:01 and 5:00 across all reader views. Fresh live third-party playback not repeated. |
 | 10 | Podcast recommendations | partial | Mistral Vibe and The Best Model Is Not on the Shelf have distinct permanent pages. Off-site playback remains untested. |
-| 11 | Emerging Watchlist | partial | Prior 84 records became 85 with one new ID and zero removals. 18 archived, 67 active. Display shows one new, one updated and 65 carried. The editorial selection names seven carried items. Full reason audit open. |
+| 11 | Emerging Watchlist | fail | The count reconciles to 85 topics. Both material reviews overstate confidence and lose their caveats on the public research page. PR #640 fixed compiler output in isolation. The live correction remains open. |
 | 12 | Continue Learning | partial | Six distinct outputs and book targets. Connect two stories pairs purchasing evidence and source attribution. Actual chapter access and spoken repetition remain open. |
 | 13 | Sources | partial | 515 registry links and 68 Top 10 links meet 44px after refresh. Verified 22 standing pairs. Pilot destination coverage unresolved. |
 | 14 | Takeaways and navigation | partial | Six lessons and two technical disclosures opened with Enter. Full navigation return test pending. |
@@ -292,9 +292,26 @@ The [designated test identifiers](https://github.com/gttome/Daily-AI-Brief-Compi
 
 Historical topic mapping remains partial. All 12 sampled public routes matched the archived bytes. Latest still lacks the six explanations. The video policy and locked December 21 preflight were rechecked with unchanged results. All 127 new media objects matched their grants. The owner-only vault receipts for December 24–26 matched the final selector and predecessor chain. Provider capacity remains unknown.
 
+### December 26 Watchlist accuracy check at 6:25 a.m. Central
+
+The [public Watchlist](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/watchlist/) had 67 active and 18 archived topics. All 84 prior IDs remained. One new topic brought the total to 85. One topic was updated, seven were reviewed and carried, 58 others carried forward unchanged outside that review and none dropped. The seven editorial reasons below explain why the new evidence did not change those assessments. All prior distinct source URLs remained, although three positional development IDs referred to different sources.
+
+Both material reviews overstated confidence. The [research cards](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/watchlist/research/) and [public data](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/data/watchlist.json) agreed on the wrong labels after the merge.
+
+| Topic | Sealed assessment | Live result | What readers should know |
+|---|---|---|---|
+| Writing skills after AI help | Limited | Moderate | Classes were not randomly assigned. Compare identical coaching with and without AI before attributing the outcome to AI. |
+| Harness engineering | Limited, early signal | Strong, gaining evidence | The developer describes a design. Independent tests are needed to measure attribution errors across handoffs. |
+
+The adapter supplied defaults for a new topic and retained the earlier assessment for an update. [PR #640](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/640) passed [validation](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51947132716). Both files matched [protected main](https://github.com/gttome/Daily-AI-Brief-Compiler/commit/17fc7408275162140b58f2a64b0d7043526d23d4). Local tests went from one of four passing to four of four. The original compiler reproduced the public data byte for byte. Isolated replay corrected eight values across two records, preserved the other 83 and left scores, source evidence and all other edition content unchanged. Only two evidence sections changed in the isolated research page.
+
+**Live correction remains open.** At 12:25:40 UTC, revision `d76c69b39750c88221f1b463f2ef8d95662ea351` still served both incorrect labels and the old Latest page. The legacy Watchlist workflow is disabled and the Sites ranking route excludes these changes. A protected Sites correction must update the public data, both research cards and Latest, then recheck the reader and archive the new revision. Preserve the accepted images. The correction must explicitly cover these two existing records because future carry-forward can preserve old assessments.
+
+All 13 sampled responses matched the active revision and archive, including the incorrect content. The December 21 video policy was reviewed and the locked preflight reproduced its prior hash. The private December 24–26 markers, snapshot hashes and media maps reconciled under lease. No missed final was found. Actual provider headroom remains unknown.
+
 ## Ten improvements ranked by reader impact
 
-1. Restore the six Latest questions and answers. Release owner should deploy the protected renderer through a reviewed Sites correction and compare all four views before reporting success.
+1. Correct both Watchlist assessments and the six missing Latest lessons. Release owner should compare the sealed assessments and all four reader views before and after a protected Sites correction.
 2. Handle transient reads without replaying accepted work. Release owner should retry only the failed object after a bounded delay and require its exact digest, including historical checks.
 3. Bind report generation to the final selector and monitor receipt. Reporting owner should replay the assembly offline with late evidence and compare saved publication, archive and image fields.
 4. Finish editorial checkpoints before handoff. Primary should surface missing fields every five minutes and demonstrate 30/30 without an owner rescue.
