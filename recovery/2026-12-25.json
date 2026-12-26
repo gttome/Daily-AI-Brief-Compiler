@@ -635,8 +635,8 @@
       {
         "n": 37,
         "feature": "Ratings and comments",
-        "result": "UNVERIFIED",
-        "evidence": "Check designated feedback persistence probes without public comments."
+        "result": "PASS",
+        "evidence": "One five-star rating and one exact compiler comment persisted on the designated December 25 item. All ten reader IDs were separate."
       },
       {
         "n": 38,
@@ -647,8 +647,8 @@
       {
         "n": 39,
         "feature": "Watchlist feedback",
-        "result": "UNVERIFIED",
-        "evidence": "Verify stored Watchlist vote against the correct topic."
+        "result": "PARTIAL",
+        "evidence": "One revised choice remained on the designated topic. The historical topic directory was not fully rechecked."
       },
       {
         "n": 40,
@@ -976,6 +976,83 @@
         "Exercise both playback lengths, keyboard, voice and resume on real devices.",
         "Measure Drive and R2 free capacity and compare against 90 days of growth."
       ]
+    },
+    "followup_feedback_20261226_0515CT": {
+      "edition": "2026-12-25",
+      "history": "d76c69b39750c88221f1b463f2ef8d95662ea351",
+      "selector": "c50168a56d9e56b3cb056f2b8163a71fc82d125a",
+      "environment": "Work Mode, read-only HTTPS using the current Sites origin. No new rating, comment or vote.",
+      "reader": {
+        "edition": "2026-12-25",
+        "sha256": "57b7ad9b589f3cc471d805e1743a57ae17d1594b2280d86bf7f2fbe9a0f8a93b",
+        "observed_utc": "2026-12-26T11:16:13.915056+00:00",
+        "unique_items": 10,
+        "date_matches": true,
+        "stars": 50,
+        "groups_correct": true,
+        "probe_item_absent": true,
+        "probe_topic_absent_from_current_catalog": true,
+        "feedback_scripts": true
+      },
+      "contract": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/1adc8e97d48c3e1f5b15198c85fc7bca836a1be9/scripts/verify-live.mjs",
+      "compiler_receipt": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/87c3816609eac5bac0ce228ca02bfddba71c0045/shadow-runs/2026-12-25/compiler/live-verification.json",
+      "compiler_scope": "The staged reader used loopback. Its feedback receipt alone does not establish live persistence.",
+      "compiler_writes": {
+        "ratings": true,
+        "comments": true,
+        "watchlist": true,
+        "public_comments": true
+      },
+      "live_api": "https://dab-compiler-feedback.gtome.chatgpt.site/api/",
+      "expected": "Retrieve the dated verification item with at least one five-star event and the exact compiler test message. Retrieve the designated test topic with the second choice, excluding real reader items.",
+      "ratings": {
+        "edition": "2026-12-25",
+        "endpoint": "ratings",
+        "http": 200,
+        "allowed_origin": true,
+        "utc": "2026-12-26T11:18:43.289656+00:00",
+        "five_star": 1
+      },
+      "comments": {
+        "edition": "2026-12-25",
+        "endpoint": "comments",
+        "http": 200,
+        "allowed_origin": true,
+        "utc": "2026-12-26T11:18:46.342554+00:00",
+        "probe_matches": 1
+      },
+      "watchlist": {
+        "utc": "2026-12-26T11:18:46.386714+00:00",
+        "http": 200,
+        "allowed_origin": true,
+        "very_interested": 0,
+        "somewhat_interested": 1,
+        "not_interested": 0
+      },
+      "interpretation": "The public service retained the designated records. Test counts are excluded from readership. This check does not establish individual voter identity or whether a new submission would succeed.",
+      "feature_37": "pass",
+      "feature_39": "partial",
+      "prior_rows": [
+        {
+          "n": 37,
+          "feature": "Ratings and comments",
+          "result": "UNVERIFIED",
+          "evidence": "Check designated feedback persistence probes without public comments."
+        },
+        {
+          "n": 39,
+          "feature": "Watchlist feedback",
+          "result": "UNVERIFIED",
+          "evidence": "Verify stored Watchlist vote against the correct topic."
+        }
+      ],
+      "feature_totals": {
+        "PASS": 10,
+        "PARTIAL": 21,
+        "FAIL": 3,
+        "BLOCKED": 1,
+        "UNVERIFIED": 10
+      }
     }
   }
 }
