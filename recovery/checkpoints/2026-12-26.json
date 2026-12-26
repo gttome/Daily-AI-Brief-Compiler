@@ -6,9 +6,9 @@
   "role": "Monitor",
   "owner": "monitor-9b0f4266-3955-4813-b67b-7574399c7d3d",
   "execution_id": "monitor-9b0f4266-3955-4813-b67b-7574399c7d3d",
-  "heartbeat": "2026-12-26T04:25:25.477Z",
+  "heartbeat": "2026-12-26T04:29:53.915Z",
   "shadow_sha": "ddaa21b18eea6d5c32c548ef30748f3aa7777ba8",
-  "protected_main": "a3ed68efc7b965c435546e42a567385fbf4fa1b9",
+  "protected_main": "1adc8e97d48c3e1f5b15198c85fc7bca836a1be9",
   "runtime": "ChatGPT Codex; observed runtime, scheduler origin of inline status unknown",
   "billing": null,
   "completed": {
@@ -163,15 +163,16 @@
         "briefs/images/2026-12-26/dab-edition-2026-12-26-m14.png": "346cdae2543429b1b319f43a3a1b32ba112590c12ca0621a1f3c167a15c5bc17"
       },
       "lesson_fix": "a3ed68efc7b965c435546e42a567385fbf4fa1b9"
-    }
+    },
+    "vault": "Verified 5600 paths offline, 51 packs, sequence 24"
   },
   "pending_stage": "LATEST_LESSONS_AND_AUDIT",
-  "next_action": "Finish private vault verification and AAR. Apply protected Sites-only correction to Latest once available, then retest. Do not replay images.",
+  "next_action": "Reconcile public evidence and archive summary into the combined AAR. Latest still requires a protected Sites-only correction and live retest. No new image dispatch.",
   "pending_request_sha256": "92428fe715435a3c8ca01d6074fca0cf692f5473605b0e746260b2b9db6ced1b",
   "aar_path": "recovery/2026-12-26-editorial-aar.md",
   "aar_blob": "d2d9e9c73e9cf80d4d63d59080fee7f01bbbfb30",
   "next_actions": [
-    "Monitor existing image worker claim, progress, grant, protected package approval and exact release run. Do not duplicate this dispatch. After actual final Sites activation independently verify public routes, six approved hashes and 24 placement reviews, archive under vault lease and finish the combined AAR."
+    "Reconcile public evidence and archive summary into the combined AAR. Latest still requires a protected Sites-only correction and live retest. No new image dispatch."
   ],
   "protected_workflow": {
     "event": "push",
@@ -196,8 +197,8 @@
     "path": "shadow-runs/2026-12-26/continuation.json",
     "sha": "9eea5a98b9d5fe8fad4c112cd7eb0688c5510252",
     "exact_head": "10367f4097baef2318cf9d3e66070d443299a6a6",
-    "stage": "SEALED_SIGNAL_QUEUED",
-    "pending": "Protected reader staging, image handoff, activation, live verification, AAR/Drive",
+    "stage": "FINAL_READER_VERIFIED",
+    "pending": "Reconcile public evidence and archive summary into the combined AAR. Latest still requires a protected Sites-only correction and live retest. No new image dispatch.",
     "resume_owner": "existing Monitor; track actual workflow lease"
   },
   "dispatch": {
@@ -216,8 +217,10 @@
     "attempt": 1
   },
   "live_selector": {
-    "edition": "2026-12-25",
-    "revision": "58515014ed3586a57efbed7e58b51c7aacf218bf"
+    "edition": "2026-12-26",
+    "revision": "d76c69b39750c88221f1b463f2ef8d95662ea351",
+    "commit": "c50168a56d9e56b3cb056f2b8163a71fc82d125a",
+    "sequence": 24
   },
   "primary_handoff": {
     "owner": "primary-dec26-516daac8-2948-832b-8000-a60d21dcc99a",
@@ -261,8 +264,8 @@
     "request_confirmed": true,
     "schedule_changed": false,
     "inline": false,
-    "worker_started_at": null,
-    "readback_status": "requested, start unconfirmed"
+    "worker_started_at": "2026-12-26T03:28:36Z",
+    "readback_status": "Verified public images and release"
   },
   "stage": "FINAL_READER_VERIFIED",
   "workflow_id": 51893577735,
