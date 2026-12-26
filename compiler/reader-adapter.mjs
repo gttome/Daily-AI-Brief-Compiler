@@ -243,6 +243,16 @@ function adaptWatchTopic(item,{date,kind,index,fallbackEvidence,topicId,prior}){
   const evidence=item.evidence||item.previous_evidence||fallbackEvidence||{};
   const evidenceDate=evidence.date||date;
   const archived=kind==='dropped';
+  // Only a material review can replace the previous reader assessment.
+  // Never copy the full producer record into public output.
+  const assessment={};
+  if(kind==='new'||kind==='updated'){
+    for(const key of ['audience','confidence','limitations','next_action','status']){
+      const value=meaningful(item[key]);
+      if(value)assessment[key]=value;
+    }
+    if(assessment.status==='archived')throw Error('Only dropped Watchlist topics may be archived');
+  }
   const current={
     topic_id:topicId,
     name:item.topic,
@@ -276,7 +286,8 @@ function adaptWatchTopic(item,{date,kind,index,fallbackEvidence,topicId,prior}){
     research_score:null, // populated from the rubric by publicWatchlist()
     rubric:topicRubric,
     momentum:adaptWatchMomentum(item,date),
-    next_action:'Continue monitoring primary evidence and independent developments.'
+    next_action:'Continue monitoring primary evidence and independent developments.',
+    ...assessment
   };
   if(!prior)return current;
   const evidenceByDevelopment=new Map();
@@ -297,7 +308,8 @@ function adaptWatchTopic(item,{date,kind,index,fallbackEvidence,topicId,prior}){
     rubric:topicRubric,
     ...((kind==='new'||kind==='updated')?{momentum:current.momentum}:{}),
     limitations:prior.limitations||current.limitations,
-    next_action:prior.next_action||current.next_action
+    next_action:prior.next_action||current.next_action,
+    ...assessment
   };
 }
 function adaptWatchlist(bundle,priorWatchlist=null){
