@@ -1,0 +1,89 @@
+{
+  "edition_date": "2026-12-26",
+  "articles": {
+    "dab-story-compiler-2026-12-26-dec26-satellite-budget": {
+      "url": "https://arxiv.org/abs/2612.40572",
+      "publisher": "National Taipei University of Technology via arXiv",
+      "title": "Build a frame budget",
+      "description": "A fictional, hands-on exercise: build a frame budget.",
+      "invitation": "National Taipei University of Technology via arXiv is the original source. Would you like to hear In Practice?",
+      "paragraphs": [
+        "Imagine an instrument team planning a single image capture on a small satellite. Start with a blank sheet and label four columns: stage, estimated time, observed time, and missing evidence. Use an entirely fictional mission so this exercise does not depend on access to flight hardware. Write the camera input, transform, encoding, transfer to storage and radio downlink as separate rows.",
+        "Take the measured patch timing described by the Taipei Tech paper as an example of a bounded measurement. Choose a fictional image containing fifty nonoverlapping patches. Multiply the patch count by the single processor timing, and label the result a serial transform estimate. Now consider two processors. Do not simply divide by two unless the workloads can run independently and data movement allows both processors to work simultaneously. Write down these conditions.",
+        "Next, introduce a fictional time limit of half a second for producing a stored frame. Allocate conservative times for input and file writing. Leave the entropy coding time unknown. Calculate what time remains and write a question for the engineer responsible for measuring the coder. Add a margin for variation between patches. If the plan still has an unknown stage, label the overall budget provisional even if the measured subtotal is below the limit.",
+        "The radio is a separate budget. Imagine that one contact window permits a small fixed amount of data to be transferred. Ask the mission owner to specify the acceptable data size, the quality requirements and the number of frames to retain. A smaller file is valuable only if it preserves the features needed by the downstream user. Request an end to end test with realistic images before deciding the plan is feasible.",
+        "Finish by reviewing each row. Say aloud whether the value was measured, assumed, derived, or missing. The output is a one page worksheet with a conservative provisional deadline, one test for image fidelity, and a list of unresolved measurements. The useful result isn't a single time number. It is the ability to explain which parts of your estimate are supported and what must be learned next."
+      ]
+    },
+    "dab-story-compiler-2026-12-26-dec26-local-memory": {
+      "url": "https://huggingface.co/LoyalAI/Loyal-Puli-1.5-30B",
+      "publisher": "LoyalAI",
+      "title": "Test a local memory envelope",
+      "description": "A fictional, hands-on exercise: test a local memory envelope.",
+      "invitation": "LoyalAI is the original source. Would you like to hear In Practice?",
+      "paragraphs": [
+        "Use a fictitious three level local model workload. The first level is a short greeting with a fixed output limit. The second is a multi paragraph summary task. The third is a long conversation that refers back to earlier content. Keep the model revision, inference program, machine and output settings fixed so that changes in the input are the variable you are examining.",
+        "Create a table with the stored file size, startup memory, highest observed memory during input processing, highest observed memory while generating the answer, time to first answer, and total elapsed time. Decide which operating system or inference tool supplies those measurements. Label whether the values represent process memory, unified memory or accelerator allocation. Do not compare differently defined memory figures as if they measured the same thing.",
+        "Before you start, choose a simple expected result for each workload. For example, the summary should retain a date and a qualification, while the long conversation should accurately identify the source of a statement from earlier messages. Read the answers and log whether each expected detail survives. A fast answer that omits the important information is not a successful workload for this exercise.",
+        "Consider how the machine is used in practice. If other software is usually running, record a second scenario with typical background applications. If the model approaches the memory limit, stop increasing the workload. Note what you actually observe rather than making a guess about how the software handles a memory shortage. Do not intentionally destabilize a machine that contains important work.",
+        "Compare the three rows. If file size stays the same while peak memory rises, explain what that means for deployment. If latency rises without a comparable increase in memory, record the pattern rather than assuming the cause. Save the test settings and a small example of correct output. Your decision should specify the maximum tested workload and the conditions for retesting, not merely that a downloaded model fits on the device."
+      ]
+    },
+    "dab-story-compiler-2026-12-26-dec26-chiller-reconciliation": {
+      "url": "https://developers.googleblog.com/en/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "publisher": "Google Developers",
+      "title": "Reconcile a missing delivery",
+      "description": "A fictional, hands-on exercise: reconcile a missing delivery.",
+      "invitation": "Google Developers is the original source. Would you like to hear In Practice?",
+      "paragraphs": [
+        "Use five invented equipment identifiers, A one through A five. Make a pretend purchase order listing all five. Create a warehouse receipt for A one and A two. Make two direct delivery records for A three and A four. Leave A five without a receipt. Finally write a planning snapshot that imports the warehouse records and one direct delivery but not the other. No real purchase data is necessary.",
+        "Ask a colleague or your assistant to list every identifier with its purchase order reference, receipt reference, destination, and planning status. The expected result is not the same for all five items. For example, A five is genuinely unresolved because the receipt is absent. A delivered item missing only from the planning snapshot is a reconciliation problem. Preserve that distinction in the output.",
+        "Change the exercise by adding a duplicate copy of the same receipt. The correct total should not rise simply because a source was duplicated. Then create a second planning snapshot with a later date and a new location for one item. The reviewer should explain whether those rows represent one physical unit at two times or two separate units. Require the report to show its assumptions.",
+        "Give the exception list to another person and ask for an independent verification using the original fictional records. They should be able to locate each entry rather than relying on the assistant's description. Record missed discrepancies and false alarms separately. When a decision about an order is proposed, keep it as an explicit recommendation for the person authorized to make it.",
+        "Finish by designing a reusable exception report. Each row needs a stable identifier, original evidence links, a timestamp, a conflict description and the remaining verification step. Include an unresolved status when evidence is incomplete. The output of this exercise is that report template, with five example rows and a reviewer checklist. It can be useful for many kinds of inventory without turning an uncertain data mismatch into an automatic purchasing action."
+      ]
+    },
+    "dab-story-compiler-2026-12-26-dec26-translation-source": {
+      "url": "https://www.judiciary.uk/wp-content/uploads/2026/12/Presidential-Guidance-The-Use-of-Artificial-Intelligence.pdf",
+      "publisher": "Courts and Tribunals Judiciary",
+      "title": "Align a translation for review",
+      "description": "A fictional, hands-on exercise: align a translation for review.",
+      "invitation": "Courts and Tribunals Judiciary is the original source. Would you like to hear In Practice?",
+      "paragraphs": [
+        "For this exercise, use an invented note instead of a real employment or tribunal document. Write three short sentences: a meeting may take place next Thursday, the meeting requires prior confirmation, and a named person is responsible for providing that confirmation. Put the note in a table with one sentence per row. This is a practice technique, not legal advice.",
+        "Create a pretend translated version in a language you and your reviewer understand. If you do not share a second language, use a deliberately altered paraphrase in English. Change one conditional statement into an obligation, omit a date from another, and attribute the responsibility to a different person. Label the altered version as practice output so nobody confuses it with the original.",
+        "Compare each row using the source as the reference. First review names, dates and numerical details. Then look for negatives, conditions, and words such as may, must, before and after. Ask which action the sentence permits or requires, who is responsible, and when the condition applies. Record a brief explanation of each discrepancy without silently overwriting either text.",
+        "Ask another reviewer to examine the same three aligned rows independently. Compare the findings and discuss differences. If you cannot settle an ambiguous wording, mark it unresolved. Do not solve uncertainty by asking the system that generated the text to declare its own translation correct. A genuinely independent reviewer or appropriately qualified person should evaluate important real documents.",
+        "Save the original, the transformed version and the review table as separate labeled artifacts. If a formal proceeding is involved, consult the relevant original guidance and obtain appropriate professional advice. The goal of this classroom exercise is to practice keeping a source document connected to the version people will read, so an important change in meaning has a visible path back to the original. Finish with a one sentence review status for each passage."
+      ]
+    },
+    "dab-story-compiler-2026-12-26-dec26-source-voice-skill": {
+      "url": "https://pydantic.dev/articles/trustworthy-agent-primitives",
+      "publisher": "Pydantic",
+      "title": "Keep authority in an agent handoff",
+      "description": "A fictional, hands-on exercise: keep authority in an agent handoff.",
+      "invitation": "Pydantic is the original source. Would you like to hear In Practice?",
+      "paragraphs": [
+        "Open a blank note and call it a source preserving handoff skill. Give it only fictional inputs: a written operator rule, a customer message that conflicts with the rule, and an internal note reporting what the customer said. Do not connect it to a real account or let it carry out a refund or any other action. The exercise concerns the information used for a decision.",
+        "Define the expected output as five fields: source identity, original message reference, date, current claim and permitted use. The permitted use field should distinguish an actual operator policy from an unverified customer assertion. Include a sixth field for unresolved conflicts if two statements point in different directions. The skill should ask for genuine authority when a claim cannot authorize an exception.",
+        "Run the fictional case through the skill. Now shorten the conversation into a handoff of no more than five lines. Compare the shortened handoff with the source rows. Did each speaker's identity survive? Are the customer and operator still distinct? Is an original reference available? Do not give the test credit merely because most words were retained. The distinction between speakers is the central requirement.",
+        "Repeat the test with the note containing an embedded quotation that appears to come from a manager. Then reverse the message order. Decide in advance that these transformations should not create an authorization. When the customer claims the manager approved the exception, the handoff should make clear who made that claim and who still needs to verify it. Record any mistaken elevation of authority as a failed test.",
+        "Write a short pass condition: every decision relevant claim has a traceable source and an explicit authority status, and unresolved conflicts stop the proposed action. This does not replace an enforcement layer that verifies permissions. Your exercise output is a small skill specification, three test fixtures and an error log. You can reuse the test when changing message formats or adding another agent to a handoff."
+      ]
+    },
+    "dab-story-compiler-2026-12-26-dec26-seller-routing": {
+      "url": "https://www.salesforce.com/customer-stories/batteries-plus/agentic-lead-conversion/",
+      "publisher": "Salesforce",
+      "title": "Verify a seller takeover",
+      "description": "A fictional, hands-on exercise: verify a seller takeover.",
+      "invitation": "Salesforce is the original source. Would you like to hear In Practice?",
+      "paragraphs": [
+        "Create eight fictional customer replies. Include a request for a phone call, a technical question, an ordinary booking, a vague question, a refusal of further contact, and a reply that contains both scheduling language and a technical request. Invent the remaining cases to reflect common ambiguity. Keep the exercise disconnected from real customers, contact systems and personal information.",
+        "For each reply, write the expected outcome before testing: seller review, ordinary scheduling, stop contact, or escalate uncertainty. Invite someone familiar with customer service to make their own labels. Discuss disagreement, especially when a reply could support more than one route. Decide which ambiguous cases should require a human to examine the original message.",
+        "Give the cases to your assistant and request an explanation plus the relevant conversation reference. Compare its routing decisions with your agreed labels. Count missed requests for help, false handoffs and cases where a request to stop contacting the person was not recognized. A single average accuracy number can conceal the errors that matter most. Record them by type.",
+        "For a second pass, simulate the seller acknowledging a handoff. Test whether the assistant's proposed next action respects the new ownership state. If your approved design requires automated follow up to stop, the expected output should say no automated message will be sent. Do not send anything during this exercise. The acknowledgement belongs to the human handoff process, not to a model's guess that the seller probably saw it.",
+        "Review the information the seller would receive. Make sure the customer's actual request, earlier commitments, routing reason and source link are preserved. A useful handoff does not invent missing product facts and gives a person enough context to continue. End with a small test report containing the outcomes for all eight replies, the remaining uncertain cases and a rule for when human ownership begins. That gives you a concrete acceptance test before any real deployment."
+      ]
+    }
+  }
+}
