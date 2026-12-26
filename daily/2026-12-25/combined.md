@@ -5,9 +5,9 @@
 # Daily AI Brief • December 26, 2026
 ## Production after-action review
 
-[Read the dated edition](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-26/) · [Combined record](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/f6f4d6deadc97906b61b5f3634fcc3e7f6134b6b/daily/2026-12-25/combined.json) · [Recovery evidence](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/69ced98988081c5ac8f78878dcb76243c1da8bd6/recovery/2026-12-26.json)
+[Read the dated edition](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-26/) · [Combined record](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/91b711b6faa193667dd328d50c121be5d29241a9/daily/2026-12-25/combined.json) · [Recovery evidence](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/e55383dee0fcd130e0c684f8d1c64ace86aba951/recovery/2026-12-26.json)
 
-**Published December 25 at 10:10:32 p.m. Chicago time**, 9 hours 49 minutes ahead of the 8 a.m. target. All 31 selector entries matched the public bytes. Six approved illustrations appeared correctly in all 24 reviewed placements. This result covers delivery. **The feature review remains open** with 8 passes, 30 partial results, 1 failure, 2 blocked and 4 unverified out of 45. Owner assistance rules out an unattended pass.
+**Published December 25 at 10:10:32 p.m. Chicago time**, 9 hours 49 minutes ahead of the 8 a.m. target. All 31 selector entries matched the public bytes. Six approved illustrations appeared correctly in all 24 reviewed placements. This result covers delivery. **The feature review remains open** with 8 passes, 31 partial results, 1 failure, 2 blocked and 3 unverified out of 45. Owner assistance rules out an unattended pass.
 
 **Use the dated link for all six image lessons.** [Latest](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/latest.html) displays the correct images but lacks all six questions and explanations. Its template carried an empty edition date. [PR 639](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/639) passed [validation](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51896073685) and merged as [a3ed68efc7](https://github.com/gttome/Daily-AI-Brief-Compiler/commit/a3ed68efc7b965c435546e42a567385fbf4fa1b9). An isolated replay restored all six pairs, preserving other bytes except for the date binding. The public selector still serves the original Latest file. The existing publisher supports staging, approved image delivery and additive ranking updates. A protected correction to Latest and a live retest are outstanding. Preserve the released art, then verify and archive the correction separately.
 
@@ -225,7 +225,7 @@ Cloud Chrome desktop 1363×936 and external placement captures. Python byte chec
 | 36 | Calendar | partial | All three provider choices produced the expected link types. Four offline time and recurrence tests passed. Different starts can share a calendar UID. Client imports and alerts remain untested. |
 | 37 | Ratings and comments | unverified | No public comments or persistence probes sent. |
 | 38 | Subscription | unverified | Subscription route matched. No signup or email sent. |
-| 39 | Watchlist feedback | unverified | No write and retrieval probe for Watchlist feedback. |
+| 39 | Watchlist feedback | partial | Live Chrome matched 85 topic IDs, 255 voting controls and 85 displayed totals. Saving a new vote and retrieving it from the server remain unverified. |
 | 40 | Analytics | partial | Counter readback matched 12 internal Share dialog opens. All were cancelled. Exclude 12 from engagement. Actual reader counts and internal traffic filtering remain unverified. |
 | 41 | Responsive layouts | partial | 24 mobile and desktop placement captures inspected. Broader zoom and device matrix incomplete. |
 | 42 | Accessibility | partial | Six nonempty image descriptions, six keyboard explanations, two keyboard disclosures and directory targets confirmed. Full focus review open. Follow-up. All six active desktop controls measured at least 44 × 44 CSS px on the dated page. Other layouts and focus review remain open. |
@@ -268,6 +268,14 @@ All eleven public responses matched the snapshot. The six lessons are still miss
 The December 26 reader handled all 174 simulated navigation cases correctly, including the seven shortcuts for the first Top 10 item in each reading length. Twelve answer tests and four repeated end-command tests also passed. These checks used the actual public files with simulated inputs. Microphone recognition and timer cancellation remain unverified.
 
 The [December 16 reader](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/) still uses the earlier parser. All 14 shortcut failures cleared in isolation with the [protected correction](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/627). Historical delivery remains open. Latest still lacks its six lessons. The locked video preflight matched the earlier result and the archive chain and media grants reconciled.
+
+### December 26 Watchlist check at 4:24 a.m. Central
+
+Cloud Chrome showed all 67 active and 18 archived topics across 12 [Watchlist pages](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/watchlist/). Each of the 255 voting buttons pointed to the right topic and choice. The 80 response summaries and five empty states agreed with the [public totals](https://dab-compiler-feedback.gtome.chatgpt.site/api/watchlist) by checksum. One rapid page change timed out. Keyboard navigation covered all pages and separate pointer clicks reached page three.
+
+No live vote was submitted. In an isolated test, a failed request left the vote pending. A retry reused the same payload, and changing the choice advanced the revision. The test used simulated storage and responses. Server persistence and offline browser recovery remain open.
+
+The monitor applied the video policy and reran the December 21 preflight against the locked review. Its output matched the previous digest. All 11 sampled public routes matched the snapshot, including Latest with zero explanations. The 127 new media objects matched their grants. The December 24–26 archive receipts and 51 required packs reconciled under the vault lease. Provider headroom remains unknown.
 
 ## Ten improvements ranked by reader impact
 
