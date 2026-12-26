@@ -5,9 +5,9 @@
 # Daily AI Brief • December 26, 2026
 ## Production after-action review
 
-[Read the dated edition](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-26/) · [Combined record](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/d3f5b2951e1e233c069dfa01733a10decabebf41/daily/2026-12-25/combined.json) · [Recovery evidence](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/f77f0d2a77b58b7f5155043b17e653fe1dbdf423/recovery/2026-12-26.json)
+[Read the dated edition](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-26/) · [Combined record](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/de6302c5e9f2e18ffadce7d952c46b699ea5eee1/daily/2026-12-25/combined.json) · [Recovery evidence](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c5901bb13bc9bfb5b7dbd672e3cf62c2fc49231f/recovery/2026-12-26.json)
 
-**Published December 25 at 10:10:32 p.m. Chicago time**, 9 hours 49 minutes ahead of the 8 a.m. target. All 31 selector entries matched the public bytes. Six approved illustrations appeared correctly in all 24 reviewed placements. This result covers delivery. **The feature review remains open** with 8 passes, 27 partial results, 1 failure, 2 blocked and 7 unverified out of 45. Owner assistance rules out an unattended pass.
+**Published December 25 at 10:10:32 p.m. Chicago time**, 9 hours 49 minutes ahead of the 8 a.m. target. All 31 selector entries matched the public bytes. Six approved illustrations appeared correctly in all 24 reviewed placements. This result covers delivery. **The feature review remains open** with 8 passes, 29 partial results, 1 failure, 2 blocked and 5 unverified out of 45. Owner assistance rules out an unattended pass.
 
 **Use the dated link for all six image lessons.** [Latest](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/latest.html) displays the correct images but lacks all six questions and explanations. Its template carried an empty edition date. [PR 639](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/639) passed [validation](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51896073685) and merged as [a3ed68efc7](https://github.com/gttome/Daily-AI-Brief-Compiler/commit/a3ed68efc7b965c435546e42a567385fbf4fa1b9). An isolated replay restored all six pairs, preserving other bytes except for the date binding. The public selector still serves the original Latest file. The existing publisher supports staging, approved image delivery and additive ranking updates. A protected correction to Latest and a live retest are outstanding. Preserve the released art, then verify and archive the correction separately.
 
@@ -216,8 +216,8 @@ Cloud Chrome desktop 1363×936 and external placement captures. Python byte chec
 | 27 | Speed and chapter menu | partial | Tested 1× and 1.25×. Other rates and jumps pending. Follow-up. Observed 0.85×, 1×, 1.25×, 1.5× and 2× on the source-voice story. Chapter jumps remain open. |
 | 28 | Read Along | partial | Read along displayed the Short choices. Full briefly displayed the welcome line after changing versions. Check synchronized text again before acceptance. Follow-up. Full showed Summary at 13.497 and 15.082 s and Why it matters at 23.877 s. Welcome alignment remains open. |
 | 29 | Streaming and seeking | partial | 12/12 mid-file range requests returned 206 and correct bytes 4096–8191. Complete files decoded. Native seek and immutable object caching unverified. |
-| 30 | Resume and preferences | unverified | Reload with rate, position and chapter restoration untested. |
-| 31 | Help and setup | unverified | Real permission-denial and help path untested. |
+| 30 | Resume and preferences | partial | The Short translation summary restored chapter four and 1.25× after reload. The same recording advanced from a saved 10.593 seconds to an observed 14.870 seconds. Exact first resumed frame unverified. |
+| 31 | Help and setup | partial | Keyboard Help opened, microphone guidance expanded and Close returned focus. Permission refusal and real microphone behavior untested. |
 | 32 | Permanent URLs | partial | All ten current permanent routes matched selector. Legacy parity not repeated. |
 | 33 | Archive search | pass | Live date, content type, keyword and edition filters returned expected results. Opened the CubeSat story by keyboard and both December 16 and 26 editions. Back retained the query. Reset restored 1,190 items. |
 | 34 | Feeds | partial | All 1,190 feed titles, URLs and edition dates matched the archive. All 129 RSS GUIDs matched snapshot paths. December 16 and 26 tracked links rendered in Chrome. Client handling of publication times remains open. |
@@ -256,6 +256,12 @@ Eleven public responses matched the archived revision. Home and the dated editio
 Chrome opened the [December 16 RSS link](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/?dab_source=rss) and [December 26 RSS link](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-26/?dab_source=rss) with six permanent story links and six explanation controls each. The earlier December 16 access failure did not recur. The current ten Atom and JSON timestamps point to 18:00 UTC, although delivery was confirmed at 04:10:32 UTC. External reader behavior remains untested.
 
 The [reminder form](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/subscribe/) offered the expected Google link and Apple and Outlook downloads. The default 30 occurrences run from December 26 through January 24. Offline checks included midnight and the daylight saving change. Test repeated imports separately because two different start dates shared an event identifier. No calendar event was created.
+
+### December 26 recovery check at 2:22 a.m. Central
+
+The December 26 translation summary and December 16 Go summary restored their chapters at 1.25× and 1.5× respectively. Immediately after Resume, Chrome briefly identified the first recording at zero seconds before the saved track advanced. Whether that transition was audible remains unknown. Both players returned to 1× and stopped. Keyboard access to Help worked from idle. Microphone permission denial remains untested.
+
+All eleven public responses matched the snapshot. The six lessons are still missing on Latest. The video policy and locked preflight were rechecked. All 127 new media objects matched the grants, and the December 24–26 archive chain matched under the vault lease. No new release or image work was needed.
 
 ## Ten improvements ranked by reader impact
 
