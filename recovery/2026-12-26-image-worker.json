@@ -3,8 +3,8 @@
   "edition": "2026-12-26",
   "cycle": "2026-12-25",
   "execution_id": "b8264075-6f30-8321-a247-9c016612a972",
-  "observed_at": "2026-12-26T03:56:57Z",
-  "status": "PACKAGE_CI_PENDING",
+  "observed_at": "2026-12-26T04:02:43Z",
+  "status": "RELEASE_RUNNING",
   "slot": "21:15 America/Chicago primary",
   "runtime": "ChatGPT Work/Codex",
   "protected_main": "da6ea247021610ce84732825dae96af1bc6dd55d",
@@ -15,11 +15,11 @@
   "generation_started_at": "2026-12-26T03:38:41Z",
   "native_calls": 8,
   "active_workflow": {
-    "id": 51893378332,
-    "name": "compiler-validation",
-    "event": "pull_request",
-    "head_sha": "7caa74b75ae913a47c62063bf00a69d0d0e17e28",
-    "job_id": 160439780241,
+    "id": 51893577735,
+    "name": "external-image-only-replacement",
+    "event": "push",
+    "head_sha": "7658229a8f22fd928fa0dc963a679b47abc9fa52",
+    "attempt": 3,
     "status": "in_progress"
   },
   "signal_workflow": {
@@ -43,13 +43,24 @@
     "frozen_specs": "exit 0: SIX_FROZEN_SPECS_READY_FOR_GENERATION; both correction prompts revalidated",
     "local_package": "exit 0: PRE_PR_PACKAGE_PASS exact head 7caa74b75ae913a47c62063bf00a69d0d0e17e28",
     "post_release_verify_six": "PENDING actual release; exact approved manifest SHA-256 9e7c67743e9eeb1e01fbe3de995939e7599efa305eccb995234007d9c0952f08",
-    "visual_checks": "6/6 fullsize and 320px saved pixel PASS; 15 same-set pairs; six layout families. Live 24 contexts and 14 route captures pending"
+    "visual_checks": "6/6 fullsize and 320px saved pixel PASS; 15 same-set pairs; six layout families. Live 24 contexts and 14 route captures pending",
+    "actual_commit_title": "exit 0: Message passed",
+    "actual_commit_body": "exit 0: Message passed"
   },
   "launch_event": {
-    "image_release": null,
-    "duplicate_dispatch": false
+    "image_release": "push",
+    "run_id": 51893577735,
+    "first_created_at": "2026-12-26T03:58:16Z",
+    "duplicate_dispatch": false,
+    "dispatch_issued_here": false,
+    "retry_attempts_observed": [
+      1,
+      2,
+      3
+    ],
+    "retry_origin": "Later attempts already active when observed; triggering invocation not established from shared gttome actor"
   },
-  "next_action": "Existing sole image worker is actively tracking PR637 exact-head CI. On passing protected checks merge with explicit clean title/body; verify actual external-image-only-replacement event/run ID, public propagation and full visual closeout. Do not duplicate dispatch or regenerate accepted PNGs.",
+  "next_action": "Follow the already active attempt 3 of the same run; do not dispatch or retry while active. Verify actual final public revision, exact manifest supplemental test and all live visual contexts. Preserve accepted image bytes.",
   "aar_path": "recovery/2026-12-26-image-aar.md",
   "prior_waiting_receipt": {
     "execution_id": "images-dec26-20261226T0318Z-07ae2c63596a",
@@ -77,5 +88,20 @@
     "exact_readbacks": 7,
     "hydrate_exit_code": 0,
     "returned_pngs_and_sheet_inspected": true
-  }
+  },
+  "package_merge_sha": "7658229a8f22fd928fa0dc963a679b47abc9fa52",
+  "release_failures": [
+    {
+      "attempt": 1,
+      "job_id": 160440428886,
+      "failed_at": "2026-12-26T03:59:52.665Z",
+      "reason": "HTTP 503 for protected Oct8 m01 image; exact 200/hash recovery independently verified at 04:01:38Z"
+    },
+    {
+      "attempt": 2,
+      "job_id": 160441074876,
+      "failed_at": "2026-12-26T04:01:33.063Z",
+      "reason": "HTTP 503 for commit-pinned staged brief readback; actual raw request availability being checked"
+    }
+  ]
 }
