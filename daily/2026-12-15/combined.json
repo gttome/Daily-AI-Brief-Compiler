@@ -6348,8 +6348,8 @@
             "feature": 25,
             "name": "Article and Page",
             "outcome": "partial",
-            "observed": "Valid/invalid Article and Page commands not exercised. Follow-up: Commands > Go to page successfully selected the third story and named Watchlist prompt; invalid spoken Article/Page inputs remain untested.",
-            "next_action": "Resume only missing evidence; no duplicate publication.",
+            "observed": "Valid/invalid Article and Page commands not exercised. Follow-up: Commands > Go to page successfully selected the third story and named Watchlist prompt; invalid spoken Article/Page inputs remain untested. December 26 recheck. The historical reader still uses the earlier parser. Isolated tests of the live files passed 28 of 42 cases and missed 14 Top 10 shortcuts across Short and Full. Substituting the current parser in isolation yielded 42 of 42. See followup_commands_20261226_0315CT. No microphone or historical deployment credit.",
+            "next_action": "Historical delivery still pending. Retest the December 16 page after an authorized correction that preserves its other assets. No replay or direct edit.",
             "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
             "inspection_window_utc": "2026-12-16T07:15:02Z–07:20:15Z",
             "environment": "Live Sites / Microsoft Windows not presumed; cloud Chrome desktop and protected exact-revision evidence where noted; follow-up: public HTTPS and live cloud Chrome desktop.",
@@ -21637,6 +21637,890 @@
           "scope": "One Short summary. No new companion, original article, physical device or microphone credit. File hashes are archived bindings, not a separate live media download.",
           "next": "On an isolated copy, measure loadedmetadata, seek and first audible frame. Retest any confirmed repair on the live dated page.",
           "added_editorial_minutes": null
+        },
+        "followup_commands_20261226_0315CT": {
+          "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/",
+          "inspection_utc": "2026-12-26T09:15:20.155Z",
+          "evidence_through": "2026-12-26T09:19:27.333Z",
+          "history": "d76c69b39750c88221f1b463f2ef8d95662ea351",
+          "selector": "c50168a56d9e56b3cb056f2b8163a71fc82d125a",
+          "environment": "Work Mode Codex. Public Sites HTTP source bytes matched the final snapshot and X-Brief-Revision. Isolated Node 24.24.0 test used the reviewed parser, acceptVoiceText, execute and destination from this edition and its Short and Full chapter titles. Simulated utterances. Stubbed prompts, audio, device, interface and terminal actions. Numeric destinations use zero-based chapter indexes. No credit for microphone recognition, playback or timer cancellation.",
+          "assets": [
+            {
+              "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/audio/edition-47fd72226a523791.js",
+              "sha256": "47fd72226a523791ba4e91ec9586b707dabbe19523ee74d49727de9a884261e3",
+              "http": 200,
+              "utc": "2026-12-26T09:17:43.239672+00:00"
+            },
+            {
+              "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/reader-assets/bb8b8783943351c1/reader.js",
+              "sha256": "5dd7b96e002938e17ec04cbf81e2c8c7cd2ead1527b8404e967de015e77a662b",
+              "http": 200,
+              "utc": "2026-12-26T09:17:43.126855+00:00"
+            },
+            {
+              "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/reader-assets/bb8b8783943351c1/commands/reader-commands.js",
+              "sha256": "828ea552e72632be08d1a6872652a8cb1e652006693a39f7918cfdd684cc5f15",
+              "http": 200,
+              "utc": "2026-12-26T09:17:42.900952+00:00"
+            }
+          ],
+          "totals": {
+            "25": {
+              "pass": 28,
+              "fail": 14,
+              "blocked": 0,
+              "untested": 0,
+              "total": 42
+            }
+          },
+          "observed": "The December 16 reader still ignores seven rank-one shortcuts in both modes. All 28 ordinal and invalid-input controls behaved as expected. Fourteen failed cases passed when only the parser was replaced in isolation by the protected version served on December 26. All 42 isolated cases then passed. Original failure retained.",
+          "protected_fix": "https://github.com/gttome/Daily-AI-Brief-Compiler/pull/627",
+          "protected_parser_blob": "4889e36d50853cbf268e5655854a7f989dae19e7",
+          "next": "Historical delivery still pending. Retest the December 16 page after an authorized correction that preserves its other assets. No replay or direct edit.",
+          "added_editorial_minutes": null,
+          "cases": [
+            {
+              "version": "short",
+              "area": "Top 10 alias",
+              "cmds": [
+                "Page Top ten"
+              ],
+              "expected": [
+                11
+              ],
+              "phase": "brief",
+              "finished": true,
+              "echo": "",
+              "observed": [
+                "ignored"
+              ],
+              "pass": false,
+              "isolated_retest": [
+                11
+              ]
+            },
+            {
+              "version": "short",
+              "area": "Top 10 alias",
+              "cmds": [
+                "Page Top 10"
+              ],
+              "expected": [
+                11
+              ],
+              "phase": "brief",
+              "finished": true,
+              "echo": "",
+              "observed": [
+                "ignored"
+              ],
+              "pass": false,
+              "isolated_retest": [
+                11
+              ]
+            },
+            {
+              "version": "short",
+              "area": "Top 10 alias",
+              "cmds": [
+                "Page trending"
+              ],
+              "expected": [
+                11
+              ],
+              "phase": "brief",
+              "finished": true,
+              "echo": "",
+              "observed": [
+                "ignored"
+              ],
+              "pass": false,
+              "isolated_retest": [
+                11
+              ]
+            },
+            {
+              "version": "short",
+              "area": "Top 10 alias",
+              "cmds": [
+                "Page trending topics"
+              ],
+              "expected": [
+                11
+              ],
+              "phase": "brief",
+              "finished": true,
+              "echo": "",
+              "observed": [
+                "ignored"
+              ],
+              "pass": false,
+              "isolated_retest": [
+                11
+              ]
+            },
+            {
+              "version": "short",
+              "area": "Top 10 alias",
+              "cmds": [
+                "Page Top 10 Trending AI Topics"
+              ],
+              "expected": [
+                11
+              ],
+              "phase": "brief",
+              "finished": true,
+              "echo": "",
+              "observed": [
+                "ignored"
+              ],
+              "pass": false,
+              "isolated_retest": [
+                11
+              ]
+            },
+            {
+              "version": "full",
+              "area": "Top 10 alias",
+              "cmds": [
+                "Page Top ten"
+              ],
+              "expected": [
+                11
+              ],
+              "phase": "brief",
+              "finished": true,
+              "echo": "",
+              "observed": [
+                "ignored"
+              ],
+              "pass": false,
+              "isolated_retest": [
+                11
+              ]
+            },
+            {
+              "version": "full",
+              "area": "Top 10 alias",
+              "cmds": [
+                "Page Top 10"
+              ],
+              "expected": [
+                11
+              ],
+              "phase": "brief",
+              "finished": true,
+              "echo": "",
+              "observed": [
+                "ignored"
+              ],
+              "pass": false,
+              "isolated_retest": [
+                11
+              ]
+            },
+            {
+              "version": "full",
+              "area": "Top 10 alias",
+              "cmds": [
+                "Page trending"
+              ],
+              "expected": [
+                11
+              ],
+              "phase": "brief",
+              "finished": true,
+              "echo": "",
+              "observed": [
+                "ignored"
+              ],
+              "pass": false,
+              "isolated_retest": [
+                11
+              ]
+            },
+            {
+              "version": "full",
+              "area": "Top 10 alias",
+              "cmds": [
+                "Page trending topics"
+              ],
+              "expected": [
+                11
+              ],
+              "phase": "brief",
+              "finished": true,
+              "echo": "",
+              "observed": [
+                "ignored"
+              ],
+              "pass": false,
+              "isolated_retest": [
+                11
+              ]
+            },
+            {
+              "version": "full",
+              "area": "Top 10 alias",
+              "cmds": [
+                "Page Top 10 Trending AI Topics"
+              ],
+              "expected": [
+                11
+              ],
+              "phase": "brief",
+              "finished": true,
+              "echo": "",
+              "observed": [
+                "ignored"
+              ],
+              "pass": false,
+              "isolated_retest": [
+                11
+              ]
+            },
+            {
+              "area": "spoken AI alias",
+              "version": "short",
+              "cmds": [
+                "Page Top ten trending A I topics"
+              ],
+              "expected": [
+                11
+              ],
+              "phase": "brief",
+              "finished": true,
+              "echo": "",
+              "observed": [
+                "ignored"
+              ],
+              "pass": false,
+              "isolated_retest": [
+                11
+              ]
+            },
+            {
+              "area": "spoken AI alias",
+              "version": "short",
+              "cmds": [
+                "Page Top 10 trending A I topics"
+              ],
+              "expected": [
+                11
+              ],
+              "phase": "brief",
+              "finished": true,
+              "echo": "",
+              "observed": [
+                "ignored"
+              ],
+              "pass": false,
+              "isolated_retest": [
+                11
+              ]
+            },
+            {
+              "area": "invalid",
+              "version": "short",
+              "cmds": [
+                "Article 99"
+              ],
+              "expected": [
+                "ignored"
+              ],
+              "phase": "brief",
+              "finished": true,
+              "echo": "",
+              "observed": [
+                "ignored"
+              ],
+              "pass": true,
+              "isolated_retest": [
+                "ignored"
+              ]
+            },
+            {
+              "area": "invalid",
+              "version": "short",
+              "cmds": [
+                "Article zero"
+              ],
+              "expected": [
+                "ignored"
+              ],
+              "phase": "brief",
+              "finished": true,
+              "echo": "",
+              "observed": [
+                "ignored"
+              ],
+              "pass": true,
+              "isolated_retest": [
+                "ignored"
+              ]
+            },
+            {
+              "area": "invalid",
+              "version": "short",
+              "cmds": [
+                "Article seven"
+              ],
+              "expected": [
+                "ignored"
+              ],
+              "phase": "brief",
+              "finished": true,
+              "echo": "",
+              "observed": [
+                "ignored"
+              ],
+              "pass": true,
+              "isolated_retest": [
+                "ignored"
+              ]
+            },
+            {
+              "area": "invalid",
+              "version": "short",
+              "cmds": [
+                "Page 0"
+              ],
+              "expected": [
+                "ignored"
+              ],
+              "phase": "brief",
+              "finished": true,
+              "echo": "",
+              "observed": [
+                "ignored"
+              ],
+              "pass": true,
+              "isolated_retest": [
+                "ignored"
+              ]
+            },
+            {
+              "area": "invalid",
+              "version": "short",
+              "cmds": [
+                "Page 7"
+              ],
+              "expected": [
+                "ignored"
+              ],
+              "phase": "brief",
+              "finished": true,
+              "echo": "",
+              "observed": [
+                "ignored"
+              ],
+              "pass": true,
+              "isolated_retest": [
+                "ignored"
+              ]
+            },
+            {
+              "area": "invalid",
+              "version": "short",
+              "cmds": [
+                "Page trending topic"
+              ],
+              "expected": [
+                "ignored"
+              ],
+              "phase": "brief",
+              "finished": true,
+              "echo": "",
+              "observed": [
+                "ignored"
+              ],
+              "pass": true,
+              "isolated_retest": [
+                "ignored"
+              ]
+            },
+            {
+              "area": "invalid",
+              "version": "short",
+              "cmds": [
+                "Page topics"
+              ],
+              "expected": [
+                "ignored"
+              ],
+              "phase": "brief",
+              "finished": true,
+              "echo": "",
+              "observed": [
+                "ignored"
+              ],
+              "pass": true,
+              "isolated_retest": [
+                "ignored"
+              ]
+            },
+            {
+              "area": "invalid",
+              "version": "short",
+              "cmds": [
+                "Page top ten today"
+              ],
+              "expected": [
+                "ignored"
+              ],
+              "phase": "brief",
+              "finished": true,
+              "echo": "",
+              "observed": [
+                "ignored"
+              ],
+              "pass": true,
+              "isolated_retest": [
+                "ignored"
+              ]
+            },
+            {
+              "area": "ordinal",
+              "version": "short",
+              "cmds": [
+                "Read the first article"
+              ],
+              "expected": [
+                0
+              ],
+              "phase": "brief",
+              "finished": true,
+              "echo": "",
+              "observed": [
+                0
+              ],
+              "pass": true,
+              "isolated_retest": [
+                0
+              ]
+            },
+            {
+              "area": "ordinal",
+              "version": "short",
+              "cmds": [
+                "Read the second article"
+              ],
+              "expected": [
+                1
+              ],
+              "phase": "brief",
+              "finished": true,
+              "echo": "",
+              "observed": [
+                1
+              ],
+              "pass": true,
+              "isolated_retest": [
+                1
+              ]
+            },
+            {
+              "area": "ordinal",
+              "version": "short",
+              "cmds": [
+                "Read the third article"
+              ],
+              "expected": [
+                2
+              ],
+              "phase": "brief",
+              "finished": true,
+              "echo": "",
+              "observed": [
+                2
+              ],
+              "pass": true,
+              "isolated_retest": [
+                2
+              ]
+            },
+            {
+              "area": "ordinal",
+              "version": "short",
+              "cmds": [
+                "Read the fourth article"
+              ],
+              "expected": [
+                3
+              ],
+              "phase": "brief",
+              "finished": true,
+              "echo": "",
+              "observed": [
+                3
+              ],
+              "pass": true,
+              "isolated_retest": [
+                3
+              ]
+            },
+            {
+              "area": "ordinal",
+              "version": "short",
+              "cmds": [
+                "Read the fifth article"
+              ],
+              "expected": [
+                4
+              ],
+              "phase": "brief",
+              "finished": true,
+              "echo": "",
+              "observed": [
+                4
+              ],
+              "pass": true,
+              "isolated_retest": [
+                4
+              ]
+            },
+            {
+              "area": "ordinal",
+              "version": "short",
+              "cmds": [
+                "Read the sixth article"
+              ],
+              "expected": [
+                5
+              ],
+              "phase": "brief",
+              "finished": true,
+              "echo": "",
+              "observed": [
+                5
+              ],
+              "pass": true,
+              "isolated_retest": [
+                5
+              ]
+            },
+            {
+              "area": "spoken AI alias",
+              "version": "full",
+              "cmds": [
+                "Page Top ten trending A I topics"
+              ],
+              "expected": [
+                11
+              ],
+              "phase": "brief",
+              "finished": true,
+              "echo": "",
+              "observed": [
+                "ignored"
+              ],
+              "pass": false,
+              "isolated_retest": [
+                11
+              ]
+            },
+            {
+              "area": "spoken AI alias",
+              "version": "full",
+              "cmds": [
+                "Page Top 10 trending A I topics"
+              ],
+              "expected": [
+                11
+              ],
+              "phase": "brief",
+              "finished": true,
+              "echo": "",
+              "observed": [
+                "ignored"
+              ],
+              "pass": false,
+              "isolated_retest": [
+                11
+              ]
+            },
+            {
+              "area": "invalid",
+              "version": "full",
+              "cmds": [
+                "Article 99"
+              ],
+              "expected": [
+                "ignored"
+              ],
+              "phase": "brief",
+              "finished": true,
+              "echo": "",
+              "observed": [
+                "ignored"
+              ],
+              "pass": true,
+              "isolated_retest": [
+                "ignored"
+              ]
+            },
+            {
+              "area": "invalid",
+              "version": "full",
+              "cmds": [
+                "Article zero"
+              ],
+              "expected": [
+                "ignored"
+              ],
+              "phase": "brief",
+              "finished": true,
+              "echo": "",
+              "observed": [
+                "ignored"
+              ],
+              "pass": true,
+              "isolated_retest": [
+                "ignored"
+              ]
+            },
+            {
+              "area": "invalid",
+              "version": "full",
+              "cmds": [
+                "Article seven"
+              ],
+              "expected": [
+                "ignored"
+              ],
+              "phase": "brief",
+              "finished": true,
+              "echo": "",
+              "observed": [
+                "ignored"
+              ],
+              "pass": true,
+              "isolated_retest": [
+                "ignored"
+              ]
+            },
+            {
+              "area": "invalid",
+              "version": "full",
+              "cmds": [
+                "Page 0"
+              ],
+              "expected": [
+                "ignored"
+              ],
+              "phase": "brief",
+              "finished": true,
+              "echo": "",
+              "observed": [
+                "ignored"
+              ],
+              "pass": true,
+              "isolated_retest": [
+                "ignored"
+              ]
+            },
+            {
+              "area": "invalid",
+              "version": "full",
+              "cmds": [
+                "Page 7"
+              ],
+              "expected": [
+                "ignored"
+              ],
+              "phase": "brief",
+              "finished": true,
+              "echo": "",
+              "observed": [
+                "ignored"
+              ],
+              "pass": true,
+              "isolated_retest": [
+                "ignored"
+              ]
+            },
+            {
+              "area": "invalid",
+              "version": "full",
+              "cmds": [
+                "Page trending topic"
+              ],
+              "expected": [
+                "ignored"
+              ],
+              "phase": "brief",
+              "finished": true,
+              "echo": "",
+              "observed": [
+                "ignored"
+              ],
+              "pass": true,
+              "isolated_retest": [
+                "ignored"
+              ]
+            },
+            {
+              "area": "invalid",
+              "version": "full",
+              "cmds": [
+                "Page topics"
+              ],
+              "expected": [
+                "ignored"
+              ],
+              "phase": "brief",
+              "finished": true,
+              "echo": "",
+              "observed": [
+                "ignored"
+              ],
+              "pass": true,
+              "isolated_retest": [
+                "ignored"
+              ]
+            },
+            {
+              "area": "invalid",
+              "version": "full",
+              "cmds": [
+                "Page top ten today"
+              ],
+              "expected": [
+                "ignored"
+              ],
+              "phase": "brief",
+              "finished": true,
+              "echo": "",
+              "observed": [
+                "ignored"
+              ],
+              "pass": true,
+              "isolated_retest": [
+                "ignored"
+              ]
+            },
+            {
+              "area": "ordinal",
+              "version": "full",
+              "cmds": [
+                "Read the first article"
+              ],
+              "expected": [
+                0
+              ],
+              "phase": "brief",
+              "finished": true,
+              "echo": "",
+              "observed": [
+                0
+              ],
+              "pass": true,
+              "isolated_retest": [
+                0
+              ]
+            },
+            {
+              "area": "ordinal",
+              "version": "full",
+              "cmds": [
+                "Read the second article"
+              ],
+              "expected": [
+                1
+              ],
+              "phase": "brief",
+              "finished": true,
+              "echo": "",
+              "observed": [
+                1
+              ],
+              "pass": true,
+              "isolated_retest": [
+                1
+              ]
+            },
+            {
+              "area": "ordinal",
+              "version": "full",
+              "cmds": [
+                "Read the third article"
+              ],
+              "expected": [
+                2
+              ],
+              "phase": "brief",
+              "finished": true,
+              "echo": "",
+              "observed": [
+                2
+              ],
+              "pass": true,
+              "isolated_retest": [
+                2
+              ]
+            },
+            {
+              "area": "ordinal",
+              "version": "full",
+              "cmds": [
+                "Read the fourth article"
+              ],
+              "expected": [
+                3
+              ],
+              "phase": "brief",
+              "finished": true,
+              "echo": "",
+              "observed": [
+                3
+              ],
+              "pass": true,
+              "isolated_retest": [
+                3
+              ]
+            },
+            {
+              "area": "ordinal",
+              "version": "full",
+              "cmds": [
+                "Read the fifth article"
+              ],
+              "expected": [
+                4
+              ],
+              "phase": "brief",
+              "finished": true,
+              "echo": "",
+              "observed": [
+                4
+              ],
+              "pass": true,
+              "isolated_retest": [
+                4
+              ]
+            },
+            {
+              "area": "ordinal",
+              "version": "full",
+              "cmds": [
+                "Read the sixth article"
+              ],
+              "expected": [
+                5
+              ],
+              "phase": "brief",
+              "finished": true,
+              "echo": "",
+              "observed": [
+                5
+              ],
+              "pass": true,
+              "isolated_retest": [
+                5
+              ]
+            }
+          ]
         }
       },
       "private_drive_recovery": {
