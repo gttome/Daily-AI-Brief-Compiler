@@ -154,3 +154,18 @@ Whole-edition release is owner-assisted; all 45 reader features and private Driv
 Usage, billing allocation, provider capacity and owner personal artistic acceptance remain UNKNOWN. No paid APIs, new tasks, accepted-image regeneration or new Git binaries.
 
 Owner personal artwork acceptance is not inferred. Preserve all accepted PNG bytes, prior receipts and existing recurrence. Unknown usage never blocks publication.
+
+
+## Observed improvement evaluations
+
+| Change | Result | Decision | Observed outcome |
+|---|---|---|---|
+| IMG19-01 | met | keep | Six concrete source-supported mechanisms and six hash-bound 320px findings preserved. |
+| IMG19-02 | met | keep | Six observed layout families, maximum repeated family one; six treatments, 15 actual color/grayscale pairs. |
+| IMG19-03 | met | keep | Five layout-and-treatment combinations differ versus nearest December 25 matches; seven recent actual sets inspected. This is a reviewer observation, not owner artistic acceptance. |
+| IMG19-04 | inconclusive | keep | 4/6 first-native accepts and 8 calls meet advisory goals; identical yield/calls to December 25, no causal improvement established. |
+| IMG19-05 | not_met | revise | Five first-native exports failed margins, five spacing-only exports repaired them. Final six meet the 40px floor; two native corrections repaired explanatory/pseudo-writing defects. Planned insets did not prevent first-export defects. |
+| IMG19-06 | inconclusive | keep | Complete actual 24-context receipt staged and exact artifact digests checked; protected closeout and unified convergence must be verified after merge. |
+| IMG19-07 | inconclusive | keep | Owner personal artistic acceptance and measured adoption/usage remain UNKNOWN. |
+| IMG19-08 | inconclusive | keep | Rejected Dec4 and locked Dec6 actual references informed genuine work; one edition is not evidence of sustained reduction in recurring defects. |
+| NOV28-IMG-05 | met | keep | 24 individual saved live contexts have actual pixel observations; 14 route overviews separately inspected, not substituted for image-region QA. |
