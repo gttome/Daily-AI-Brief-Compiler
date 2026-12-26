@@ -5,7 +5,7 @@
 # Daily AI Brief • December 26, 2026
 ## Production after-action review
 
-[Read the dated edition](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-26/) · [Combined record](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/3b85e80ab2baac9cb8c10c6dbeb8f18120f7ba28/daily/2026-12-25/combined.json) · [Recovery evidence](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/5f1c2536f6fb511ab8329d93893919b55b0a7c81/recovery/2026-12-26.json)
+[Read the dated edition](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-26/) · [Combined record](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/6ce987fda4c67837edbdda4b39e5098534f1a24c/daily/2026-12-25/combined.json) · [Recovery evidence](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/e8b25050e970b8c290d7b197c44fd03df5a0b1b7/recovery/2026-12-26.json)
 
 **Published December 25 at 10:10:32 p.m. Chicago time**, 9 hours 49 minutes ahead of the 8 a.m. target. All 31 selector entries matched the public bytes. Six approved illustrations appeared correctly in all 24 reviewed placements. This result covers delivery. **The feature review remains open** with 10 passes, 29 partial results, 2 failures, 2 blocked and 2 unverified out of 45. Owner assistance rules out an unattended pass.
 
@@ -340,6 +340,12 @@ The Short and Full transcripts each included the two-story exercise exactly once
 | Top 9 | 18.048 | 18.05 | 29.675 | 29.69 |
 | Top 10 | 16.853 | 16.874 | 31.68 | 31.682 |
 | Continue Learning | 21.035 | 21.05 | 28.864 | 28.874 |
+
+### December 26 companion streaming check at 11:15 a.m. Central
+
+I requested 512 bytes halfway through each of the six podcasts and six In Practice tracks, using both the reader link and the file named by its SHA-256 digest. All 24 responses returned HTTP 206, the exact requested range and no redirect. The bytes matched in all 12 pairs. The stored files advertised one year of immutable caching. The reader links require revalidation so corrections can reach listeners. The combined record includes per-track paths, timestamps, offsets, cache headers and segment hashes. Browser seeking and reuse of a cached file on a device remain untested.
+
+All 14 sampled reader routes matched the final revision. The Latest explanations, Watchlist confidence labels and Sources keyboard fix still await deployment. The video policy review and locked preflight reproduced the recorded reserve gap. The private archive and four grants reconciled. Provider headroom remains unknown.
 
 ## Ten improvements ranked by reader impact
 
