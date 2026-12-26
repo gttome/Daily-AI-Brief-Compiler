@@ -3,13 +3,13 @@
   "cycle": "2026-12-25",
   "edition": "2026-12-26",
   "edition_date": "2026-12-26",
-  "role": "Monitor",
-  "owner": "monitor-ed496615-9140-4f9b-81a8-22a38c7f0cf6",
-  "execution_id": "monitor-ed496615-9140-4f9b-81a8-22a38c7f0cf6",
-  "heartbeat": "2026-12-26T02:33:39.016Z",
-  "shadow_sha": "0887d50dc54ab936753a514d72a4507c71d09b3c",
+  "role": "Monitor inline status recovery",
+  "owner": "status-recovery-dec26-20261226023646338",
+  "execution_id": "status-recovery-dec26-20261226023646338",
+  "heartbeat": "2026-12-26T02:40:34.318Z",
+  "shadow_sha": "c89ed1d6bdf62fe2c6619b081dbfbcf752f31726",
   "protected_main": "da6ea247021610ce84732825dae96af1bc6dd55d",
-  "runtime": "ChatGPT Work Mode Codex; Node 24.24.0",
+  "runtime": "ChatGPT Codex; observed runtime, scheduler origin of inline status unknown",
   "billing": null,
   "completed": {
     "input": "dfaacfd80236146fc4df3fe2e3b7d79db702b2a32adbdd9c2124d2712e087695",
@@ -88,10 +88,19 @@
     "index": "4c0a0337993730321b7a6e51ab87bcf1de255683",
     "video_source_sweep": "48e0474b8fe661c17554c910ab3ce7a929d222db",
     "dispositions": "fb7e5d52ddab77dba394beb1a5be5d67a1b6de65",
-    "scope": "Optional automated census stopped by automatic approval review. No complete output, no inspection credit. Separate restricted GET video discovery 91 attempts. Index ledger validated 24/481, 50 inaccessible, 407 unreviewed."
+    "scope": "Optional automated census stopped by automatic approval review. No complete output, no inspection credit. Separate restricted GET video discovery 91 attempts. Index ledger validated 24/481, 50 inaccessible, 407 unreviewed.",
+    "status_recovery": {
+      "source_review_blob": "33aa08d10fe6e50bb4a62b3e58f4d4dbcce651fc",
+      "preflight_action": "CONTINUE_EDITORIAL",
+      "prior_verified_live_revision": "58515014ed3586a57efbed7e58b51c7aacf218bf",
+      "prior_six_image_hashes_match": true,
+      "completed_source_reads": 4,
+      "bounded_reads": 2,
+      "protected_video_receipt_preserved": true
+    }
   },
   "pending_stage": "RESEARCH_DRAFT_ASSEMBLY",
-  "next_action": "Start with monitor-article-review.json. Verify exact title/date and complete source scope, especially the CubeSat paper CC BY 4.0 text and full-use conditions. Keep tribunal scope narrow. Check December 7 overlap on the proposed skill.",
+  "next_action": "Finish outstanding paper and Pydantic original reads, verify date, fallback comparisons and novelty; assemble final draft from saved evidence and run validators.",
   "pending_request_sha256": "92428fe715435a3c8ca01d6074fca0cf692f5473605b0e746260b2b9db6ced1b",
   "aar_path": "recovery/2026-12-26-editorial-aar.md",
   "aar_blob": "721c4a3a2835064896ceaaa4d0dd3135141ec5de",
@@ -147,5 +156,10 @@
       "chat_ref": null
     },
     "shadow_sha": "ee790c593b7209eebc7ee3d7878e913e116e7dc7"
+  },
+  "owner_intervention": {
+    "status_question": true,
+    "content_or_approval_intervention": false,
+    "unattended_publication_verified": false
   }
 }
