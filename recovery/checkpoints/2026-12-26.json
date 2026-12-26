@@ -6,8 +6,8 @@
   "role": "Primary",
   "owner": "primary-dec26-516daac8-2948-832b-8000-a60d21dcc99a",
   "execution_id": "primary-dec26-516daac8-2948-832b-8000-a60d21dcc99a",
-  "heartbeat": "2026-12-26T01:21:39.727Z",
-  "shadow_sha": "d0970326c62f8586e520b7492d1d8d8c61a03717",
+  "heartbeat": "2026-12-26T01:29:12.328Z",
+  "shadow_sha": "6ac6225d4df1d1207838d3770afcd567ce18f49b",
   "protected_main": "da6ea247021610ce84732825dae96af1bc6dd55d",
   "runtime": "ChatGPT Work Mode Codex; Node 24.24.0",
   "scheduler": {
@@ -27,8 +27,61 @@
       "exit": 0
     },
     "last_live_revision": "58515014ed3586a57efbed7e58b51c7aacf218bf",
-    "six_public_image_hashes_matched": true
+    "six_public_image_hashes_matched": true,
+    "strict_coverage": {
+      "checked_at": "2026-12-26T01:23:46.794Z",
+      "intent": "Strict early check on identity-only draft; not the before-lock check",
+      "initial": {
+        "diagnostic": "{\"result\":\"INVALID\",\"attempted\":0,\"unattempted\":0,\"expected\":30,\"selection_mapping_status\":\"NONE_RECORDED\",\"defects\":[\"Per-topic article/video/podcast search coverage is incomplete, invalid or bound to a different input.\"]}\n",
+        "exploratory_receipt_commit": "67f07b41bbfdd42aac1027e24b0a066044f18000",
+        "disposition": "Reran all 30 exact canonical searches. Second check revealed URL extraction error; recovered actual results from the saved exact responses."
+      },
+      "exact": {
+        "exit_code": 0,
+        "result": {
+          "result": "RECEIPTS_OBSERVED",
+          "attempted": 30,
+          "unattempted": 0,
+          "expected": 30,
+          "selection_mapping_status": "NONE_RECORDED",
+          "defects": []
+        }
+      }
+    },
+    "early_video_request_validation": {
+      "result": "PASS",
+      "counts": {
+        "reviews": 6,
+        "probes": 3
+      },
+      "chosen": [
+        {
+          "url": "https://audio.nerranetwork.com/video/models_agents_beginners/MAB_Ep268_20261225.mp4",
+          "publisher": "Nerra Network",
+          "duration_seconds": 360.76
+        },
+        {
+          "url": "https://thecircle.ai/media/podcast/technology/2026/inside-chatgpt-search-ranking-memory-and-eu-rules-03fe9639.mp4",
+          "publisher": "TheCircle.ai",
+          "duration_seconds": 299.602
+        },
+        {
+          "url": "https://finance.yahoo.com/video/openai-halts-experimental-ai-agents-124056927.html",
+          "publisher": "Bloomberg",
+          "duration_seconds": 323
+        }
+      ]
+    },
+    "review_exit": 0
   },
-  "pending_stage": "Preseal exact video qualification, parallel editorial research",
-  "next_action": "Persist and validate the 30 current search receipts; test two independent native sources; learn actual third-family route; produce substantive dated original source notes."
+  "pending_stage": "PROTECTED_PRESEAL_REQUEST_ELIGIBLE",
+  "next_action": "Open exact protected preseal run/receipt and distinguish PASS, failed URLs and archive rejections. Reuse only the exact passing slots, preserve signed seconds as returned. If blocked, qualify next distinct native program and replace only the failed slot.",
+  "pending_request_sha256": "92428fe715435a3c8ca01d6074fca0cf692f5473605b0e746260b2b9db6ced1b",
+  "aar_path": "recovery/2026-12-26-editorial-aar.md",
+  "aar_blob": "ee5c357c05628d7de55638f57a356ee4c34d7dac",
+  "next_actions": [
+    "Open exact protected preseal run/receipt and distinguish PASS, failed URLs and archive rejections. Reuse only the exact passing slots, preserve signed seconds as returned. If blocked, qualify next distinct native program and replace only the failed slot.",
+    "Finish originals and six 2/2/2 decisions, the two exact external podcast episodes and their actual written reading time, evidence-first Watchlist and final Top 10 candidate mappings, second preflight and strict coverage at lock, registry/source inventory, original audio handoffs, semantic/rights validators. Draft evidence is not a selection.",
+    "Apply no premium generation until staged reader and exact immutable job expose all six story IDs; do not activate without six approved images and exact Sites revision/readback."
+  ]
 }
