@@ -70,8 +70,13 @@ test('asset script filters enabled sources and updates local display state',()=>
  const state={value:'true',addEventListener(name,fn){handlers['state:'+name]=fn;}};
  const more={hidden:true,addEventListener(name,fn){handlers['more:'+name]=fn;}};
  const total={textContent:''},empty={hidden:true};
+ const focused=[];
  const cards=Array.from({length:30},(_,i)=>({
    hidden:false,
+   querySelector(selector){
+     assert.equal(selector,'h3 a');
+     return {focus:()=>{assert.equal(this.hidden,false);focused.push(i);}};
+   },
    dataset:{search:'gardening agent '+i,roles:i<3?'article':'video',enabled:i<28?'true':'false'}
  }));
  const els={'#src-search':input,'#src-role':role,'#src-state':state,'#src-results':total,
@@ -83,6 +88,14 @@ test('asset script filters enabled sources and updates local display state',()=>
  assert.equal(more.hidden,false);
  handlers['more:click']();
  assert.equal(cards.filter(x=>!x.hidden).length,28);
+ assert.equal(more.hidden,true);
+ assert.deepEqual(focused,[24]);
+ role.value='video';handlers['role:change']();
+ assert.equal(total.textContent,'Showing 24 of 25 matching sources');
+ assert.deepEqual(focused,[24]);
+ handlers['more:click']();
+ assert.equal(total.textContent,'Showing 25 of 25 matching sources');
+ assert.deepEqual(focused,[24,27]);
  role.value='article';handlers['role:change']();
  assert.equal(cards.filter(x=>!x.hidden).length,3);
 });
