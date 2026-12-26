@@ -5,7 +5,7 @@
 # Daily AI Brief • December 26, 2026
 ## Production after-action review
 
-[Read the dated edition](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-26/) · [Combined record](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/51775d9680e6f7d1ea97425ea8ace306fed5f4a1/daily/2026-12-25/combined.json) · [Recovery evidence](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c444481f5cacdac6e5ca7db5b26104a8d620ad1b/recovery/2026-12-26.json)
+[Read the dated edition](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-26/) · [Combined record](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/08578c95afa33df508e23f0a95a54f18e9442ed6/daily/2026-12-25/combined.json) · [Recovery evidence](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/3d7882e61e2467c78f533828a103a469bf794f76/recovery/2026-12-26.json)
 
 **Published December 25 at 10:10:32 p.m. Chicago time**, 9 hours 49 minutes ahead of the 8 a.m. target. All 31 selector entries matched the public bytes. Six approved illustrations appeared correctly in all 24 reviewed placements. This result covers delivery. **The feature review remains open** with 10 passes, 29 partial results, 2 failures, 2 blocked and 2 unverified out of 45. Owner assistance rules out an unattended pass.
 
@@ -199,7 +199,7 @@ Cloud Chrome desktop 1363×936 and external placement captures. Python byte chec
 | 10 | Podcast recommendations | partial | Mistral Vibe and The Best Model Is Not on the Shelf have distinct permanent pages. Off-site playback remains untested. |
 | 11 | Emerging Watchlist | fail | The count reconciles to 85 topics. Both material reviews overstate confidence and lose their caveats on the public research page. PR #640 fixed compiler output in isolation. The live correction remains open. |
 | 12 | Continue Learning | partial | Six distinct outputs and book targets. Connect two stories pairs purchasing evidence and source attribution. Actual chapter access and spoken repetition remain open. |
-| 13 | Sources | partial | 515 registry links and 68 Top 10 links meet 44px after refresh. Verified 22 standing pairs. Pilot destination coverage unresolved. |
+| 13 | Sources | partial | 515 registry links and 68 Top 10 links meet 44px after refresh. Verified 22 standing pairs. Pilot destination coverage unresolved. Repeated live keyboard expansion skipped the newly revealed group on forward Tab twice. PR 641 passed isolated tests and protected validation. The previous script is still live. Retest focus after Sites delivery. |
 | 14 | Takeaways and navigation | partial | Six lessons and two technical disclosures opened with Enter. Full navigation return test pending. |
 | 15 | Home and latest | fail | Home, dated and six stories have all intended pairs. Latest has six images but zero of six pairs. PR 639 merged. Deployment and public retest open. |
 | 16 | Full and short narration | partial | Short advanced at 1× and 1.25×. Full advanced 0.188 to 3.338 seconds at 1×. Complete runs untested. |
@@ -228,7 +228,7 @@ Cloud Chrome desktop 1363×936 and external placement captures. Python byte chec
 | 39 | Watchlist feedback | pass | All 85 topic IDs and 255 choices matched in Chrome. The designated test topic retained only the revised choice in the live aggregate. No reader ballot was cast. |
 | 40 | Analytics | partial | Counter readback matched 12 internal Share dialog opens. All were cancelled. Exclude 12 from engagement. Actual reader counts and internal traffic filtering remain unverified. |
 | 41 | Responsive layouts | partial | 24 mobile and desktop placement captures inspected. Broader zoom and device matrix incomplete. |
-| 42 | Accessibility | partial | Six nonempty image descriptions, six keyboard explanations, two keyboard disclosures and directory targets confirmed. Full focus review open. Follow-up. All six active desktop controls measured at least 44 × 44 CSS px on the dated page. Other layouts and focus review remain open. |
+| 42 | Accessibility | partial | Six nonempty image descriptions, six keyboard explanations, two keyboard disclosures and directory targets confirmed. Full focus review open. Follow-up. All six active desktop controls measured at least 44 × 44 CSS px on the dated page. Other layouts and focus review remain open. Repeated live keyboard expansion skipped the newly revealed group on forward Tab twice. PR 641 passed isolated tests and protected validation. The previous script is still live. Retest focus after Sites delivery. |
 | 43 | Browser recovery | unverified | No destructive or offline browser fault injection on production. |
 | 44 | Historical readers | partial | December 16 page and Watchlist matched archived hashes. Historical reader playback and zoom incomplete. |
 | 45 | Automation and rollback | partial | Exact release job, staging, selector, zero new Git binaries and offline archive verified. No live rollback drill. Owner intervention prevents an unattended pass. |
@@ -309,6 +309,16 @@ The adapter supplied defaults for a new topic and retained the earlier assessmen
 
 All 13 sampled responses matched the active revision and archive, including the incorrect content. The December 21 video policy was reviewed and the locked preflight reproduced its prior hash. The private December 24–26 markers, snapshot hashes and media maps reconciled under lease. No missed final was found. Actual provider headroom remains unknown.
 
+### December 26 final-hour check at 7:15 a.m. Central
+
+All 20 sampled public responses matched the final revision and snapshot. The two Watchlist assessments and six missing Latest explanations remain open. The video policy and locked preflight reproduced the earlier result, including the need for additional non-news reserves. Four grants covered all 127 new objects at the recorded sizes. The three latest private markers matched their snapshots and predecessors. No additional backup was needed. Provider headroom is unknown.
+
+**Sources keyboard navigation** · [Live directory](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/sources/) · [PR #641](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/641) · [Validation](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51953765478)
+
+In desktop Chrome, Enter increased the list from 24 to 48 and Space increased it to 72. Both times Tab skipped the 24 newly visible links. After the second expansion the focused button was 2,107 CSS pixels below the viewport top, outside the visible 936 pixels. Shift+Tab could reach the new links in reverse. The 72 displayed source links, 68 Top 10 links and four controls all met the 44px minimum. The Top 10 disclosure worked by keyboard. The browser did not apply the zoom shortcut. Phone and 200% results remain unknown.
+
+The fix moves focus to the first newly displayed link. The regression failed before the change and passed afterward. A simulated directory using the 515 published records passed all 88 expansions tested. [Protected main](https://github.com/gttome/Daily-AI-Brief-Compiler/commit/a79a468906d8b4aa7bfcf840a782125bddecde94) contains the change. At 13:24 UTC the public script still had the previous digest. Retest after authorized Sites delivery. Sources and accessibility remain partial. The eight supplementary checks are separate from the 45 feature totals.
+
 ## Ten improvements ranked by reader impact
 
 1. Correct both Watchlist assessments and the six missing Latest lessons. Release owner should compare the sealed assessments and all four reader views before and after a protected Sites correction.
@@ -320,11 +330,11 @@ All 13 sampled responses matched the active revision and archive, including the 
 7. Separate attempted sources from inspected sources. Editorial should work down the 407 unreviewed entries and classify persistent access failures.
 8. Check playback after a speed or version change. Reader owner should reproduce the zero reading and stale welcome text, then verify the offset and highlight with one active voice.
 9. Verify storage headroom. Monitor should compare the actual free limits to 90-day growth and report missing capacity without activating overflow.
-10. Retest phone and keyboard accessibility. Reader owner should check both directories, zoom, disclosure focus and 44px targets on the next final revision.
+10. Verify keyboard focus after each directory expansion. Test the first, filtered and final batches in both directions, then check zoom, phone widths and the 44px targets on the deployed page.
 
 ## Separate December 16 follow-up
 
-[December 16 reader](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/) · [Combined report](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/555b610aabad96b35597fa5103a24f61baf5f9ec/daily/2026-12-15/combined.json) · [Current Sources](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/sources/)
+[December 16 reader](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/) · [Combined report](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/d3950040e5eeee3b56c236b2667564c1b1469834/daily/2026-12-15/combined.json) · [Current Sources](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/sources/)
 
 The current directory matched 515 registered, 504 enabled, 11 pending, 287 articles, 103 podcasts, 91 videos, 91 research, 64 Watchlist and 68 standing Top 10 entries. All 22 added names and URLs occurred once in each applicable list. Search, filtering, keyboard expansion and the 44-pixel desktop targets passed after reload. The historical December 10 table is separate. Phone, zoom, external access and remaining Phase One evidence stay open. No December 16 completion is claimed.
 
