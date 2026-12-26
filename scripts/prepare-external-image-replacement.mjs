@@ -202,7 +202,7 @@ export function prepareExternalImageReplacement({job,jobBytes,bundleBytes,state,
   for(const relative of allowed){
     if(!relative.endsWith('.html'))continue;
     const file=path.join(output,relative),before=fs.readFileSync(file,'utf8');
-    const after=refreshFigures(before,date,images,manifest.phaseOne);
+    const after=refreshFigures(before,date,images,manifest.phaseOne,relative);
     if(after!==before)fs.writeFileSync(file,after,'utf8');
     if(date>='2026-12-16'){
       const count=(after.match(/<!--p1-figure-->/g)||[]).length;
