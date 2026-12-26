@@ -1,6 +1,19 @@
 // Called only on routes already selected for replacement. Never add a deployment.
 const escape = text => text.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
-export function refreshFigures(page,date,images,review){
+export function refreshFigures(page,date,images,review,route){
+  // Latest may have an empty template date. Bind only the exact approved six.
+  if(route==='latest.html' && review?.date===date && !review.off?.includes?.('figures')
+      && /^20\d\d-\d\d-\d\d$/.test(date) && images.length===6
+      && new Set(images.map(x=>x.story_id)).size===6
+      && new Set(images.map(x=>x.sha256)).size===6
+      && images.every(x=>{
+        const id='dab-story-compiler-'+date+'-'+x.story_id;
+        return review.stories?.[id]?.imageRevision===x.sha256
+          && page.split('data-feedback-story-id="'+id+'"').length===2
+          && page.includes('src="'+x.url+'"');
+      })){
+    page=page.replace(/(<body\b[^>]*?\sdata-brief-date=")"/,(_,prefix)=>prefix+date+'"');
+  }
   if(!page.includes('data-brief-date="'+date+'"'))return page;
   const pieces=page.replace(/<!--p1-figure-->[\s\S]*?<!--\/p1-figure-->/g,'')
     .split(/(<div [^>]*data-feedback-story-id="[^"]+"[^>]*>)/);
