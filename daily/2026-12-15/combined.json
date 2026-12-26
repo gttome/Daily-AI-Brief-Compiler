@@ -6435,8 +6435,8 @@
             "feature": 30,
             "name": "Resume and preferences",
             "outcome": "partial",
-            "observed": "Paused n8n short summary at 22.798s. Reload showed Resume; clicked and correct n8n chapter/path restored, playback 23.579s at 1x. Other rates, tracks and saved preferences not retested.",
-            "next_action": "Remaining exact offset and completion-history combinations.",
+            "observed": "Paused n8n short summary at 22.798s. Reload showed Resume; clicked and correct n8n chapter/path restored, playback 23.579s at 1x. Other rates, tracks and saved preferences not retested. December 26 at 08:27 UTC, the Short Go summary resumed at 1.5× after a reload. Paused at 12.409 s, then observed the same recording advancing at 14.834 s. First source sample still showed chapter one at zero. See followup_resume_20261226_0227CT for evidence and limits.",
+            "next_action": "On an isolated copy, measure loadedmetadata, seek and first audible frame. Retest any confirmed repair on the live dated page.",
             "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
             "inspection_window_utc": "2026-12-16T06:25:50Z–06:43:21Z",
             "environment": "Live Sites / Microsoft Windows not presumed; cloud Chrome desktop and protected exact-revision evidence where noted",
@@ -21553,6 +21553,89 @@
           ],
           "timing": "December 16 now has ten midnight UTC Atom values. The ten current December 26 JSON and Atom timestamps agree at 18:00 UTC, later than confirmed delivery at 04:10:32 UTC. Edition dates cannot establish delivery time.",
           "outcome": "Partial. The previous December 16 tracked request returned 403/1010. Current retest passed over HTTP and in Chrome. No fix applied or inferred. External feed-reader imports and treatment of future timestamps untested.",
+          "added_editorial_minutes": null
+        },
+        "followup_resume_20261226_0227CT": {
+          "feature": 30,
+          "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/",
+          "environment": "Live public Sites in cloud Chrome at 1363 × 936, keyboard and pointer controls. Work Mode (Codex).",
+          "history": "d76c69b39750c88221f1b463f2ef8d95662ea351",
+          "selector": "c50168a56d9e56b3cb056f2b8163a71fc82d125a",
+          "page_sha256": "939e9265d8c02889ba211b5a6466ac23bc1511c74f3b5a77b51a23dcd87de1c7",
+          "bindings": {
+            "script": "briefs/2026-12-16/audio/edition-47fd72226a523791.js",
+            "script_sha256": "47fd72226a523791ba4e91ec9586b707dabbe19523ee74d49727de9a884261e3",
+            "short": [
+              {
+                "chapter": 1,
+                "title": "Give a video agent a shot list and a stop rule",
+                "path": "briefs/2026-12-16/audio/6e8655aaaa2992fbb93c4240.mp3",
+                "sha256": "978cd04e722df96d2df92ab527dc21380f4fab2cbe069f7a32c49a004aae5a23"
+              },
+              {
+                "chapter": 5,
+                "title": "Make authors explain every AI-assisted code change",
+                "path": "briefs/2026-12-16/audio/09e4566325573735753ffa4b.mp3",
+                "sha256": "09e4566325573735753ffa4b237a5479c0fbc29335325a4c3df787d0281e9b65"
+              }
+            ]
+          },
+          "track": "Short summary",
+          "expected": "Pause and reload. Resume the same chapter, recording, position and speed without overlap.",
+          "speed": 1.5,
+          "columns": [
+            "UTC on December 26",
+            "action",
+            "recording chapter",
+            "seconds"
+          ],
+          "samples": [
+            [
+              "08:27:06.369",
+              "playing",
+              5,
+              3.139466
+            ],
+            [
+              "08:27:12.602",
+              "paused",
+              5,
+              12.409229
+            ],
+            [
+              "08:27:13.403",
+              "reload, Resume visible",
+              1,
+              0
+            ],
+            [
+              "08:27:17.914",
+              "Resume selected, title restored",
+              1,
+              0
+            ],
+            [
+              "08:27:21.430",
+              "playing",
+              5,
+              14.8343
+            ],
+            [
+              "08:27:22.012",
+              "paused",
+              5,
+              15.682308
+            ],
+            [
+              "08:27:23.042",
+              "restored 1× and End edition",
+              1,
+              0
+            ]
+          ],
+          "result": "Partial. Rate persisted across reload. Resume restored chapter and advancing file. The first currentSrc sample after Resume still named the initial chapter at zero seconds. One audio element with a source per sample. Exact seek instant, audible transition and continuous overlap not established. No confirmed regression. No fix applied.",
+          "scope": "One Short summary. No new companion, original article, physical device or microphone credit. File hashes are archived bindings, not a separate live media download.",
+          "next": "On an isolated copy, measure loadedmetadata, seek and first audible frame. Retest any confirmed repair on the live dated page.",
           "added_editorial_minutes": null
         }
       },
