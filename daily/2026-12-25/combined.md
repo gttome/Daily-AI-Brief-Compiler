@@ -193,7 +193,7 @@ Cloud Chrome desktop 1363×936 and external placement captures. Python byte chec
 | 4 | Agents for nontechnical readers | pass | Source attribution and seller escalation use decisions a nondeveloper can test. Both How it works disclosures opened and closed with Enter. |
 | 5 | Agent Skills | pass | One tagged Skill. A three-source legend preserves speaker, authority and conflicts. |
 | 6 | Premium illustrations | pass | Six distinct approved PNGs at 1200×630 and sheet. Exact bytes, 12 references and 24 placement captures matched. See itemized review. |
-| 7 | Zoom and previews | partial | Image worker opened all twelve desktop viewers, checked originals, Escape, focus and scroll. Mobile interaction and social previews remain open. |
+| 7 | Zoom and previews | partial | Image worker opened all twelve desktop viewers, checked originals, Escape, focus and scroll. Mobile interaction and social previews remain open. Follow-up. Six permanent URLs passed all 36 metadata and lesson checks. Mobile zoom and external card rendering remain open. |
 | 8 | Top 10 | partial | Ten provisional ranks and three direct matches. Short menu reached ranks nine and ten. Continuous audio and every outbound destination remain open. |
 | 9 | Videos | partial | Three signed-out advancing checks before release. Selected clips 360.760 and 299.602 seconds match 6:01 and 5:00 across all reader views. Fresh live third-party playback not repeated. |
 | 10 | Podcast recommendations | partial | Mistral Vibe and The Best Model Is Not on the Shelf have distinct permanent pages. Off-site playback remains untested. |
@@ -209,12 +209,12 @@ Cloud Chrome desktop 1363×936 and external placement captures. Python byte chec
 | 20 | In Practice | partial | Six unique In Practice tracks decoded to within one second. Both-version history still untested. |
 | 21 | Choice menus | partial | Short offered Podcast, In Practice and Next after a summary. Exhaustion and completion history open. |
 | 22 | Voice answers | blocked | No real microphone or physical-device evidence. |
-| 23 | Stop and Continue | partial | Short paused at 12.002 and resumed at 12.097 at 1.25×. Full paused at 4.320 and resumed at 4.409 at 1×. A speed change during pause preceded a zero reading. Repeat separately. |
+| 23 | Stop and Continue | partial | Short paused at 12.002 and resumed at 12.097 at 1.25×. Full paused at 4.320 and resumed at 4.409 at 1×. A speed change during pause preceded a zero reading. Repeat separately. Follow-up. Controlled direct play retained position through 4/4 paused speed changes. Welcome transition still needs a separate test. |
 | 24 | Next and transitions | partial | One summary-to-choice transition observed with one audio element. Explicit Next and prompt exhaustion untested. |
 | 25 | Article and Page | unverified | Named sections and valid and invalid spoken numbers untested. |
 | 26 | End Brief and End edition | partial | End edition stopped and reset both versions to zero. Spoken commands and timer cancellation unverified. |
-| 27 | Speed and chapter menu | partial | Tested 1× and 1.25×. Other rates and jumps pending. |
-| 28 | Read Along | partial | Read along displayed the Short choices. Full briefly displayed the welcome line after changing versions. Check synchronized text again before acceptance. |
+| 27 | Speed and chapter menu | partial | Tested 1× and 1.25×. Other rates and jumps pending. Follow-up. Observed 0.85×, 1×, 1.25×, 1.5× and 2× on the source-voice story. Chapter jumps remain open. |
+| 28 | Read Along | partial | Read along displayed the Short choices. Full briefly displayed the welcome line after changing versions. Check synchronized text again before acceptance. Follow-up. Full showed Summary at 13.497 and 15.082 s and Why it matters at 23.877 s. Welcome alignment remains open. |
 | 29 | Streaming and seeking | partial | 12/12 mid-file range requests returned 206 and correct bytes 4096–8191. Complete files decoded. Native seek and immutable object caching unverified. |
 | 30 | Resume and preferences | unverified | Reload with rate, position and chapter restoration untested. |
 | 31 | Help and setup | unverified | Real permission-denial and help path untested. |
@@ -228,10 +228,18 @@ Cloud Chrome desktop 1363×936 and external placement captures. Python byte chec
 | 39 | Watchlist feedback | unverified | No write and retrieval probe for Watchlist feedback. |
 | 40 | Analytics | unverified | Internal event exclusion unverified. |
 | 41 | Responsive layouts | partial | 24 mobile and desktop placement captures inspected. Broader zoom and device matrix incomplete. |
-| 42 | Accessibility | partial | Six nonempty image descriptions, six keyboard explanations, two keyboard disclosures and directory targets confirmed. Full focus review open. |
+| 42 | Accessibility | partial | Six nonempty image descriptions, six keyboard explanations, two keyboard disclosures and directory targets confirmed. Full focus review open. Follow-up. All six active desktop controls measured at least 44 × 44 CSS px on the dated page. Other layouts and focus review remain open. |
 | 43 | Browser recovery | unverified | No destructive or offline browser fault injection on production. |
 | 44 | Historical readers | partial | December 16 page and Watchlist matched archived hashes. Historical reader playback and zoom incomplete. |
 | 45 | Automation and rollback | partial | Exact release job, staging, selector, zero new Git binaries and offline archive verified. No live rollback drill. Owner intervention prevents an unattended pass. |
+
+### December 25, 11:15 p.m. Central check
+
+The final reader still serves sequence 24. All ten requested routes returned HTTP 200 with the correct revision. Home and the [December 26 reader](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-26/) each showed six explanation controls. Latest still showed zero. The protected renderer fix needs a live correction and retest. No images were replayed.
+
+All six permanent pages passed the canonical URL, title, description, image, large card and lesson checks. In desktop Chrome at 1,363 CSS pixels, the first agent story retained playback position in four paused speed changes across Short and Full. All six active controls met the 44-pixel minimum. The welcome transition, mobile behavior and third-party preview rendering remain open. The 45 feature ratings are unchanged.
+
+The video policy and locked preflight review confirmed nine distinct leads across nine families, seven outside existing clusters and no drought. Two independent non-news reserves remain outstanding. The owner-only vault inventory matched the verified marker and all 51 pack sizes. The earlier offline hash verification remains the basis for pack integrity. Provider headroom remains unknown. See the dated follow-up in the combined JSON for byte hashes, rate changes, route times and measurement limits.
 
 ## Ten improvements ranked by reader impact
 
