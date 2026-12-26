@@ -1,0 +1,52 @@
+{
+  "schema_version": "image-worker-recovery-v1",
+  "edition": "2026-12-26",
+  "cycle": "2026-12-25",
+  "execution_id": "images-dec26-20261226T0318Z-07ae2c63596a",
+  "observed_at": "2026-12-26 03:18:26 UTC",
+  "status": "WAITING_FOR_READER",
+  "slot": "21:15 America/Chicago primary",
+  "runtime": "ChatGPT Work/Codex",
+  "protected_main": "da6ea247021610ce84732825dae96af1bc6dd55d",
+  "history_sha": "b56839947228ecaf370f6db6623567be71423e86",
+  "image_job_available": false,
+  "canonical_image_branch_exists": false,
+  "native_lease_claimed": false,
+  "generation_started_at": null,
+  "native_calls": 0,
+  "active_workflow": {
+    "id": 51887000412,
+    "name": "shadow-compile",
+    "event": "repository_dispatch",
+    "head_sha": "da6ea247021610ce84732825dae96af1bc6dd55d",
+    "job_id": 160419389696,
+    "status": "in_progress",
+    "current_step": "Build and verify the required edition reader for new editions"
+  },
+  "signal_workflow": {
+    "id": 51886836044,
+    "event": "push",
+    "conclusion": "success",
+    "head_sha": "10367f4097baef2318cf9d3e66070d443299a6a6"
+  },
+  "live_selector": {
+    "edition": "2026-12-25",
+    "sequence": 22,
+    "revision": "58515014ed3586a57efbed7e58b51c7aacf218bf"
+  },
+  "intervention": {
+    "owner_intervention_this_invocation": false,
+    "earlier_cycle_owner_status_intervention": true
+  },
+  "command_outcomes": {
+    "message_checks": "NOT_APPLICABLE: no proposed image-package merge; no commit title/body submitted",
+    "post_release_verify_six": "NOT_RUN: target edition not staged or released; exact approved manifest absent",
+    "visual_checks": "NOT_STARTED: no target source-bound handoff or accepted artwork; all visual gates retained"
+  },
+  "launch_event": {
+    "image_release": null,
+    "duplicate_dispatch": false
+  },
+  "next_action": "Existing image owner: on exact staged immutable six-ID handoff and no active native owner, resume same edition under native fenced lease. Check completion first. Preserve accepted bytes and full visual reviews. Before merge separately test explicit clean title/body with verify_six.py --message; after release use exact approved manifest, verify propagation, log actual external-image-only-replacement event and run ID.",
+  "aar_path": "recovery/2026-12-26-image-aar.md"
+}
