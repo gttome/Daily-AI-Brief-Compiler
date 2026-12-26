@@ -6,7 +6,7 @@
   "role": "Monitor",
   "owner": "monitor-31a407d9-24b8-4ed7-9999-49430a79afc8",
   "execution_id": "monitor-31a407d9-24b8-4ed7-9999-49430a79afc8",
-  "heartbeat": "2026-12-26T03:27:56.802Z",
+  "heartbeat": "2026-12-26T03:28:18.636Z",
   "shadow_sha": "ddaa21b18eea6d5c32c548ef30748f3aa7777ba8",
   "protected_main": "da6ea247021610ce84732825dae96af1bc6dd55d",
   "runtime": "ChatGPT Codex; observed runtime, scheduler origin of inline status unknown",
@@ -127,13 +127,13 @@
       "owner_intervention": "Status request and expedite question; not unattended"
     }
   },
-  "pending_stage": "IMAGE_DISPATCH_PENDING",
-  "next_action": "Confirm the same staged revision and absence of another owner, then request the existing image worker once. Keep the prior edition live through approvals.",
+  "pending_stage": "IMAGE_DISPATCH_REQUESTED",
+  "next_action": "Monitor existing image worker claim, progress, grant, protected package approval and exact release run. Do not duplicate this dispatch. After actual final Sites activation independently verify public routes, six approved hashes and 24 placement reviews, archive under vault lease and finish the combined AAR.",
   "pending_request_sha256": "92428fe715435a3c8ca01d6074fca0cf692f5473605b0e746260b2b9db6ced1b",
   "aar_path": "recovery/2026-12-26-editorial-aar.md",
   "aar_blob": "d2d9e9c73e9cf80d4d63d59080fee7f01bbbfb30",
   "next_actions": [
-    "Confirm the same staged revision and absence of another owner, then request the existing image worker once. Keep the prior edition live through approvals."
+    "Monitor existing image worker claim, progress, grant, protected package approval and exact release run. Do not duplicate this dispatch. After actual final Sites activation independently verify public routes, six approved hashes and 24 placement reviews, archive under vault lease and finish the combined AAR."
   ],
   "protected_workflow": {
     "event": "push",
@@ -218,6 +218,12 @@
     "compiler": 51887000412,
     "attempt": 1,
     "compiler_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51887000412",
-    "first_image_slot": "WAITING_FOR_READER"
+    "first_image_slot": "WAITING_FOR_READER",
+    "dispatch_requested_utc": "2026-12-26T03:28:10.151Z",
+    "request_confirmed": true,
+    "schedule_changed": false,
+    "inline": false,
+    "worker_started_at": null,
+    "readback_status": "requested, start unconfirmed"
   }
 }
