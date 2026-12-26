@@ -3078,8 +3078,8 @@
           {
             "n": 37,
             "feature": "Ratings and comments",
-            "result": "unverified",
-            "evidence": "No public comments or persistence probes sent."
+            "result": "pass",
+            "evidence": "One five-star rating and one exact compiler comment persisted on the designated item. All ten reader IDs and 50 controls matched the edition. No public test comment was submitted by the monitor."
           },
           {
             "n": 38,
@@ -3090,8 +3090,8 @@
           {
             "n": 39,
             "feature": "Watchlist feedback",
-            "result": "partial",
-            "evidence": "Live Chrome matched 85 topic IDs, 255 voting controls and 85 displayed totals. Saving a new vote and retrieving it from the server remain unverified."
+            "result": "pass",
+            "evidence": "All 85 topic IDs and 255 choices matched in Chrome. The designated test topic retained only the revised choice in the live aggregate. No reader ballot was cast."
           },
           {
             "n": 40,
@@ -3131,11 +3131,11 @@
           }
         ],
         "feature_totals": {
-          "pass": 8,
-          "partial": 31,
-          "blocked": 2,
+          "pass": 10,
+          "partial": 30,
           "fail": 1,
-          "unverified": 3
+          "blocked": 2,
+          "unverified": 2
         },
         "environment": "Cloud Chrome desktop 1363×936 and external placement captures. Python byte checks and FFmpeg offline PCM decode. No physical phone, microphone or 200% zoom attestation.",
         "timeline_ct": [
@@ -8992,6 +8992,277 @@
               "updated_tally": true
             },
             "limits": "Local Chromium executable missing. Unit tests of the verified client functions used simulated storage and transport. No live vote, server persistence test, browser fault injection or physical device check. Feature 43 remains unverified."
+          }
+        },
+        "followup_20261226_0515CT": {
+          "observed_at": "2026-12-26T11:15:20.581Z",
+          "runtime": "ChatGPT Work Mode, Codex",
+          "history": "d76c69b39750c88221f1b463f2ef8d95662ea351",
+          "selector": "c50168a56d9e56b3cb056f2b8163a71fc82d125a",
+          "release": "Final sequence 24 unchanged. Direct lookups confirmed success for the staging and image jobs, including the third attempt at final delivery. Six accepted images agree with the release by story and digest on both worker branches. No compiler or image dispatch required.",
+          "preflight": {
+            "policy_blob": "bcb5191f2916a9607c271ec3ea9dd706cc39dfc7",
+            "script_blob": "feaf0c930d3147c2969e2334c2c9701ab2653d57",
+            "output_sha256": "6a3faa61fc1842a8b3d606c2a05f420cc2c35ac4e3a46fa68b70838aaeab92f5",
+            "note": "Video policy reviewed. Reran dec21-preflight.mjs for December 26 on the prior final and locked review. Identical output, drought zero. Preserve verified playback and replenish non-news reserves on future discovery."
+          },
+          "route_columns": [
+            "path",
+            "http",
+            "revision_matches",
+            "selector_entry_matches",
+            "explanation_labels",
+            "sha256",
+            "observed_utc",
+            "snapshot_matches"
+          ],
+          "routes": [
+            [
+              "index.html",
+              200,
+              true,
+              true,
+              6,
+              "029bec291b4f82bece1a2f41abcece031eff859658eb52ff4b96651a3515e07c",
+              "2026-12-26T11:16:08.763675+00:00",
+              true
+            ],
+            [
+              "latest.html",
+              200,
+              true,
+              true,
+              0,
+              "807b20125190e132bc0ed433ebaedc4d88e9d410aa741b95b1e6b4766daa9890",
+              "2026-12-26T11:16:08.842788+00:00",
+              true
+            ],
+            [
+              "briefs-archive/index.html",
+              200,
+              true,
+              true,
+              0,
+              "0b6fff1a74bfe2c6d8a8cb3bd8f231cdcaf6b5b2952d2b5c6667ccd70b52b381",
+              "2026-12-26T11:16:09.111066+00:00",
+              true
+            ],
+            [
+              "data/archive-index.json",
+              200,
+              true,
+              true,
+              0,
+              "b95bb5876fa2b1b71f2201857eb6211ac07090e59b6c502c790badec476094d5",
+              "2026-12-26T11:16:09.166281+00:00",
+              true
+            ],
+            [
+              "sources/index.html",
+              200,
+              true,
+              true,
+              0,
+              "520956cb814209c6fbc036a4afb5aec776073d7881f8830413948325afa841a8",
+              "2026-12-26T11:16:08.879142+00:00",
+              true
+            ],
+            [
+              "data/media.json",
+              200,
+              true,
+              true,
+              0,
+              "b515a10c325b2ddf021b6e4a03295237cfcacb71689bf2e67101a8460c94768b",
+              "2026-12-26T11:16:14.048992+00:00",
+              true
+            ],
+            [
+              "image-jobs/2026-12-26/release.json",
+              200,
+              true,
+              true,
+              0,
+              "80985e899fe8ed19e8fc336160c39c04e5ca54879a648f0bd4ec4c6c26f59e7a",
+              "2026-12-26T11:16:13.896223+00:00",
+              true
+            ],
+            [
+              "briefs/2026-12-24/index.html",
+              200,
+              true,
+              false,
+              6,
+              "a2b0481d1fa26da4faaa5033a0f921724dd48e320d87acef253a1091a2e3bdd9",
+              "2026-12-26T11:16:13.992771+00:00",
+              true
+            ],
+            [
+              "briefs/2026-12-25/index.html",
+              200,
+              true,
+              false,
+              6,
+              "57b7ad9b589f3cc471d805e1743a57ae17d1594b2280d86bf7f2fbe9a0f8a93b",
+              "2026-12-26T11:16:13.915056+00:00",
+              true
+            ],
+            [
+              "briefs/2026-12-26/index.html",
+              200,
+              true,
+              true,
+              6,
+              "f593990cf33da96ad4fe60ab54d323d0d3c515eeb04afc71ab93c68a4b263d69",
+              "2026-12-26T11:16:13.896675+00:00",
+              true
+            ],
+            [
+              "briefs/2026-12-16/index.html",
+              200,
+              true,
+              false,
+              6,
+              "939e9265d8c02889ba211b5a6466ac23bc1511c74f3b5a77b51a23dcd87de1c7",
+              "2026-12-26T11:16:18.556333+00:00",
+              true
+            ],
+            [
+              "briefs/2026-12-26/trending-topics/index.html",
+              200,
+              true,
+              true,
+              0,
+              "a0bd39b2629b998bd502bf413dabb64d13c5c4a24cdd1fc84b09a535fb22cab5",
+              "2026-12-26T11:16:18.464732+00:00",
+              true
+            ]
+          ],
+          "route_note": "5 a.m. readiness check. All 12 public responses matched the snapshot and the active revision, including the nine current selector entries sampled. Three older editions were checked against the same archive. Latest still lacks all six lessons. No eligible production replay.",
+          "storage": {
+            "report_blob": "24efdc1029d7b7972050fd6e1c5b1733d8580377",
+            "grant_commits": [
+              "605eb19a6ff95d32c118317fa571e3cfe8621d50",
+              "69a3573fa4823b812a00adc4c5daa894fd93a771",
+              "9f98e6d5d791e0433f9db0ce55b5bd184951d4f3",
+              "634796601e8338f9a31d29c4d4f74f2acf19b8e3"
+            ],
+            "observed": "Read back the December 24–26 markers under exclusive vault lease. Rehashed local snapshots, checked predecessor digests and media maps, all current pack sizes and all 31 selector entries. No missed final. Owner-only inventory unchanged at 84 files including 13 markers and 1,554,723,067 bytes. Prior pack hashes reused. Reconciled four grants and 127 new object sizes against 1,910 routes, 1,485 distinct objects and 647,911,154 published bytes. Actual provider capacity unknown."
+          },
+          "trial": "Eight tasks enabled. December 23–25 failed, streak 0/3. December 26 morning and assessment windows pending. No new intervention.",
+          "feedback": {
+            "edition": "2026-12-26",
+            "history": "d76c69b39750c88221f1b463f2ef8d95662ea351",
+            "selector": "c50168a56d9e56b3cb056f2b8163a71fc82d125a",
+            "environment": "Work Mode, read-only HTTPS using the current Sites origin. No new rating, comment or vote.",
+            "reader": {
+              "edition": "2026-12-26",
+              "sha256": "f593990cf33da96ad4fe60ab54d323d0d3c515eeb04afc71ab93c68a4b263d69",
+              "observed_utc": "2026-12-26T11:16:13.896675+00:00",
+              "unique_items": 10,
+              "date_matches": true,
+              "stars": 50,
+              "groups_correct": true,
+              "probe_item_absent": true,
+              "probe_topic_absent_from_current_catalog": true,
+              "feedback_scripts": true,
+              "matches_registry": true
+            },
+            "contract": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/1adc8e97d48c3e1f5b15198c85fc7bca836a1be9/scripts/verify-live.mjs",
+            "compiler_receipt": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/ddaa21b18eea6d5c32c548ef30748f3aa7777ba8/shadow-runs/2026-12-26/compiler/live-verification.json",
+            "compiler_scope": "The staged reader used loopback. Its feedback receipt alone does not establish live persistence.",
+            "compiler_writes": {
+              "ratings": true,
+              "comments": true,
+              "watchlist": true,
+              "public_comments": true
+            },
+            "live_api": "https://dab-compiler-feedback.gtome.chatgpt.site/api/",
+            "expected": "Retrieve the dated verification item with at least one five-star event and the exact compiler test message. Retrieve the designated test topic with the second choice, excluding real reader items.",
+            "ratings": {
+              "edition": "2026-12-26",
+              "endpoint": "ratings",
+              "http": 200,
+              "allowed_origin": true,
+              "utc": "2026-12-26T11:18:16.998947+00:00",
+              "five_star": 1
+            },
+            "comments": {
+              "edition": "2026-12-26",
+              "endpoint": "comments",
+              "http": 200,
+              "allowed_origin": true,
+              "utc": "2026-12-26T11:18:17.005375+00:00",
+              "probe_matches": 1
+            },
+            "watchlist": {
+              "utc": "2026-12-26T11:18:19.948695+00:00",
+              "http": 200,
+              "allowed_origin": true,
+              "very_interested": 0,
+              "somewhat_interested": 1,
+              "not_interested": 0
+            },
+            "interpretation": "The public service retained the designated records. Test counts are excluded from readership. This check does not establish individual voter identity or whether a new submission would succeed.",
+            "feature_37": "pass",
+            "feature_39": "pass",
+            "assets": [
+              [
+                "feedback/index.html",
+                200,
+                true,
+                true,
+                "68d13ab1adad2fb09ee5a06f3a139bc833b31ccf78c062aee8c4f4b5e43c52c1",
+                "2026-12-26T11:17:34.708907+00:00"
+              ],
+              [
+                "assets/js/comments.js",
+                200,
+                true,
+                true,
+                "cef30de6e4145e4d734c23ead9d73975e4610fb059aba0725ca265eec37bc858",
+                "2026-12-26T11:17:34.600959+00:00"
+              ],
+              [
+                "assets/js/feedback.js",
+                200,
+                true,
+                true,
+                "7312451a7b54f69b47f01874b3c70adcadab1fbf195dd8c1d09ef6d17718ec7f",
+                "2026-12-26T11:17:34.685186+00:00"
+              ],
+              [
+                "data/compiler-feedback-registry.json",
+                200,
+                true,
+                true,
+                "c024298b12885651284e27830c8b5fada8bb139510fc959a7787a3085d3d14bd",
+                "2026-12-26T11:17:34.668375+00:00"
+              ]
+            ],
+            "asset_columns": [
+              "path",
+              "http",
+              "revision_matches",
+              "snapshot_matches",
+              "sha256",
+              "observed_utc"
+            ],
+            "prior_rows": [
+              {
+                "n": 37,
+                "feature": "Ratings and comments",
+                "result": "unverified",
+                "evidence": "No public comments or persistence probes sent."
+              },
+              {
+                "n": 39,
+                "feature": "Watchlist feedback",
+                "result": "partial",
+                "evidence": "Live Chrome matched 85 topic IDs, 255 voting controls and 85 displayed totals. Saving a new vote and retrieving it from the server remain unverified."
+              }
+            ],
+            "scope": "The prior live browser review checked 85 topic IDs and 255 controls. The dated test topic is outside the catalog. Only the revised vote was observed, corroborating the revision-2 acknowledgement. No fresh ballot was submitted."
           }
         }
       }
