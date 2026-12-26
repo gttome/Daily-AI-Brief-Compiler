@@ -1,18 +1,273 @@
-**🟨 RELEASE PARTIAL**
-**TOP 10 PARTIAL** · **🟨 COMPILER UNVERIFIED** · **🟦 IMAGES 6/6 RELEASED** · **🟪 VISUAL QA 24/24 PASS**
+**🟩 RELEASE COMPLETE**
+**TOP 10 PARTIAL** · **🟩 COMPILER VERIFIED** · **🟦 IMAGES 6/6 RELEASED** · **🟪 VISUAL QA 24/24 PASS**
+
+
+# Daily AI Brief • December 26, 2026
+## Production after-action review
+
+[Read the dated edition](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-26/) · [Combined record](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/ad49cae1b1d505badde994cbb95529397c117b8c/daily/2026-12-25/combined.json) · [Recovery evidence](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/11658e5bca18a1ec9eeed289d4df8668d343e1aa/recovery/2026-12-26.json)
+
+**Published December 25 at 10:10:32 p.m. Chicago time**, 9 hours 49 minutes ahead of the 8 a.m. target. All 31 selector entries matched the public bytes. Six approved illustrations appeared correctly in all 24 reviewed placements. This result covers delivery. **The feature review remains open** with 7 passes, 24 partial results, 1 failure, 2 blocked and 11 unverified out of 45. Owner assistance rules out an unattended pass.
+
+**Use the dated link for all six image lessons.** [Latest](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/latest.html) displays the correct images but lacks all six questions and explanations. Its template carried an empty edition date. [PR 639](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/639) passed [validation](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51896073685) and merged as [a3ed68efc7](https://github.com/gttome/Daily-AI-Brief-Compiler/commit/a3ed68efc7b965c435546e42a567385fbf4fa1b9). An isolated replay restored all six pairs, preserving other bytes except for the date binding. The public selector still serves the original Latest file. The existing publisher supports staging, approved image delivery and additive ranking updates. A protected correction to Latest and a live retest are outstanding. Preserve the released art, then verify and archive the correction separately.
+
+| Publication evidence | Observed |
+|---|---|
+| [Final selector](https://github.com/gttome/Daily-AI-Brief-Compiler/commit/c50168a56d9e56b3cb056f2b8163a71fc82d125a) | Sequence 24, commit `c50168a56d9e56b3cb056f2b8163a71fc82d125a` |
+| [History](https://github.com/gttome/Daily-AI-Brief-Compiler/commit/d76c69b39750c88221f1b463f2ef8d95662ea351) | `d76c69b39750c88221f1b463f2ef8d95662ea351` |
+| [Actual push](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51893577735/attempts/3) | Attempt 3, job 160441671940. Sequence 23 was intermediate. |
+| Public confirmation | 2026-12-26T04:16:57.547503+00:00, 31 of 31 HTTP 200 with the expected revision and SHA-256 |
+| [Image evidence](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/1adc8e97d48c3e1f5b15198c85fc7bca836a1be9/external-image-packages/2026-12-26/reviews/live/semantic-pixel-review.json) | Six approvals, 14 browser captures, 24 placement reviews, image lease released |
+| [Editorial record](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/recovery/2026-12-26-editorial-aar.md) | Top 10 partial. Search and selection completed. Actual Work usage and added editorial minutes unknown. |
+
+## December 24–26 unattended audit
+
+| Edition | Verified files | Premium images | Placements | Independence | System |
+|---|---:|---:|---:|---|---|
+| [2026-12-24](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-24/) · [AAR](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/daily/2026-12-23/combined.json) | 31/31 | 6/6 | 24/24 | Owner assisted | Partial |
+| [2026-12-25](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-25/) · [AAR](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/daily/2026-12-24/combined.json) | 31/31 | 6/6 | 24/24 | Unproven | Partial |
+| [2026-12-26](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-26/) · [AAR](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/daily/2026-12-25/combined.json) | 31/31 | 6/6 | 24/24 | Owner assisted | Partial |
+
+Three editions published, 18 images and 72 placements verified. **Zero of three proven unattended.** The separate fully verified feature streak is zero. The latest due transition assessments covered December 23–25 and did not qualify for retirement. The December 26 assessment comes due at 3 p.m. Chicago time on December 26. No tasks were retired.
+
+## Timeline and recovery
+
+All times below are Central, December 25. [Compiler](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51887000412) · [Checkpoint](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/recovery/checkpoints/2026-12-26.json) · [Image PR](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/637) · [Review PR](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/638) · [Report assembly](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51896594114)
+
+- Dec 25 17:00 Top 10 inspection target. Partial evidence.
+- Primary started 19:15:02, first checkpoint 19:21:40, dispatched 19:30:34, open research ended 19:31:13. Owner expedited recovery 20:34–20:54. Guard observed without taking the work.
+- 20:53:01 selection lock
+- 21:15 image slot waiting for reader
+- 21:27:26 isolated reader staged, 21:27:40 history
+- 21:28:10 existing worker requested, 21:28:36 started, 21:38:41 first generation
+- 21:59:52 historical file 503, 22:01:33 staged index 503. Failed jobs 160440428886 and 160441074876 each followed by successful file readback before controlled retry.
+- 22:08:35 image receipt. Final selector 24 at 22:10:32. Sequence 23 intermediate.
+- 22:16:57 final public byte verification. Offline restore and marker verified after publication.
+
+Dec 23 stopped at 22/30. This cycle completed 30/30. Rank 7 fragment and rank 9 same-event video were excluded from direct matches. Production dates Dec 21–24. One paper. No substitution for the signed playback reserve. Dec 23 reserve 403 did not recur. Broader reserve diversity remains open.
+
+Restored pinned SVG dependency and corrected the state mismatch. Reconciled aliases before lock. Late staging missed the 21:15 image window by 12m40s. Monitor requested the existing worker after 30s. It started 26s later. No duplicate or lease takeover.
+
+PR 637 validation 51893378332 matched the approved image head. Four first accepts, two corrected drafts and five margin-only re-exports. verify_six.py passed six exact hashes and 12 live references. All 24 captures show the assigned art without missing placeholders or apparent clipping. Browser viewer checks are desktop only. Worker reporting PR 638 and report run 51896594114 succeeded. Release retry resolved 10m40s after first recorded failure. Precise detection latencies unknown.
+
+## Research and editorial decisions
+
+operations-reports recovery/video-policy.md applied. Three signed advancing results at 360.760, 299.602, 323.862 seconds. One news reserve. Two independent non-news reserves still needed.
+
+Ran recovery/dec21-preflight.mjs on the locked review with prior history. CONTINUE_EDITORIAL. Seven requests, 14 programs, nine leads from nine families, seven outside, zero drought.
+
+504/504 attempts. 204 accessible, 4 blocked, 296 failures. 91 video sources swept. 24 of 481 index entries inspected, 50 inaccessible and 407 unreviewed.
+
+249 screened, 40 retained, 10 provisional ranks, 30 guided searches, 10 dispositions. Direct matches at 4, 8 and 10.
+
+Owner assistance recorded. December 24–26 reached six images each. Zero of three proven unattended. Full feature streak zero.
+
+The team applied [video policy](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/recovery/video-policy.md) and reran [December 21 preflight](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/recovery/dec21-preflight.mjs). It also used [editorial progress](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/recovery/editorial-progress.md) and the [three-day audit](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/recovery/dec24-26.md). Unused fallback paths receive no credit.
+
+## Six stories and their public images
+
+Each permanent story matched the approved headline, summary and publisher URL. Each cue, question and answer pair appeared on Home, the dated reader and its permanent story. Latest was the exception. The review covered each dated and permanent diagram at both capture widths.
+
+### 1. [Can the compressed image reach Earth within the contact window?](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/stories/2026-12-26/dec26-satellite-budget/)
+
+[Publisher](https://arxiv.org/abs/2612.40572) · [Book](https://leanpub.com/reliablegenerativeai) · [Approved PNG](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/8b82a2aa2b9215dfe9eeb39c6ee9bb50c0106d9ebc269f5fd40c84022a06ce3d.png)
+
+**Exercise output** · A four-row timing budget and a list of measurements to request.
+
+**Cue** · Empty entropy-coder outline and Not measured label
+
+**Which stage still lacks a measured time?** The outlined entropy-coder stage is labeled Not measured. The 5.18 ms label covers the measured transforms on one image patch, not the complete path or a guaranteed downlink volume.
+
+SHA-256 `8b82a2aa2b9215dfe9eeb39c6ee9bb50c0106d9ebc269f5fd40c84022a06ce3d`
+
+### 2. [Check how much memory a packed model actually needs](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/stories/2026-12-26/dec26-local-memory/)
+
+[Publisher](https://huggingface.co/LoyalAI/Loyal-Puli-1.5-30B) · [Book](https://leanpub.com/reliable-context-engineering) · [Approved PNG](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/d73f3fb5711f6e3107c53e145f8103d3e92d2a0564c295f6f5c19015531a2f9e.png)
+
+**Exercise output** · A three-case memory test plan.
+
+**Cue** · 6.98 GB stored stack versus 9.6 GB short-chat envelope
+
+**Why are the two memory-related numbers separated?** The lower stack is stored files, while the upper envelope is peak memory during a short Mac chat. Neither number establishes long-session behavior. The disconnected rail calls for a representative test.
+
+SHA-256 `d73f3fb5711f6e3107c53e145f8103d3e92d2a0564c295f6f5c19015531a2f9e`
+
+### 3. [Find the deliveries that disappeared from a purchasing plan](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/stories/2026-12-26/dec26-chiller-reconciliation/)
+
+[Publisher](https://developers.googleblog.com/en/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/) · [Book](https://leanpub.com/genaipromptingguide) · [Approved PNG](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/14c823e588b557d7e5251f5dd34b104b9c057c2829463d68fa2316b6579dddc4.png)
+
+**Exercise output** · A short evidence request and three example fields.
+
+**Cue** · Solid receipt token versus empty planning slot
+
+**Which delivered item disappeared from the planning view?** The solid receipt token has a matching empty red outline in the planning snapshot. The discrepancy goes to Human check. Buyer decides is separate because an assistant finding does not authorize changing an order.
+
+SHA-256 `14c823e588b557d7e5251f5dd34b104b9c057c2829463d68fa2316b6579dddc4`
+
+### 4. [Keep the original beside an AI translation](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/stories/2026-12-26/dec26-translation-source/)
+
+[Publisher](https://www.judiciary.uk/wp-content/uploads/2026/12/Presidential-Guidance-The-Use-of-Artificial-Intelligence.pdf) · [Book](https://leanpub.com/GenAILearn) · [Approved PNG](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/384b174c23c69c05706a957d3d8f6f925d039c12b37ca5e8e4bd0ecaf2fc56bd.png)
+
+**Exercise output** · A two-line checklist for meaning retention.
+
+**Cue** · Retained original and enlarged qualifier between pages
+
+**What remains available when the translation is disputed?** The original stays beside the declared AI translation. The magnified qualifier shows a comparison point. The arrow says certification may be ordered, preserving the conditional rule for Employment Tribunals in England and Wales.
+
+SHA-256 `384b174c23c69c05706a957d3d8f6f925d039c12b37ca5e8e4bd0ecaf2fc56bd`
+
+### 5. [Teach an agent to keep the speaker attached to a request](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/stories/2026-12-26/dec26-source-voice-skill/)
+
+[Publisher](https://pydantic.dev/articles/trustworthy-agent-primitives) · [Book](https://leanpub.com/reliable-context-engineering) · [Approved PNG](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/e2abc741a3b746b081543151b66f632fd76864ed2e1e620d4816412771b3f37b.png)
+
+**Exercise output** · A three-source legend with permissions and a conflict rule.
+
+**Cue** · Distinct notches, retained calendars and conflict-to-owner arrow
+
+**Which feature keeps the two customer notes distinct?** Their round and triangular notches survive the handoff, with date cues retained. The conflict seam routes to the case owner. In this teaching example, conflicting notes are escalated rather than converted into policy.
+
+SHA-256 `e2abc741a3b746b081543151b66f632fd76864ed2e1e620d4816412771b3f37b`
+
+### 6. [Stop automated follow-up when a customer asks for a call](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/stories/2026-12-26/dec26-seller-routing/)
+
+[Publisher](https://www.salesforce.com/customer-stories/batteries-plus/agentic-lead-conversion/) · [Book](https://leanpub.com/reliablegenerativeai) · [Approved PNG](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/346cdae2543429b1b319f43a3a1b32ba112590c12ca0621a1f3c167a15c5bc17.png)
+
+**Exercise output** · Four categorized test replies and a pass condition.
+
+**Cue** · Red stop bar separate from teal seller-history arrow
+
+**Where does automated follow-up end?** The red route ends at Stops. A separate teal route carries a call request or technical question to Seller + history. The picture does not imply a completed booking or measured revenue gain.
+
+SHA-256 `346cdae2543429b1b319f43a3a1b32ba112590c12ca0621a1f3c167a15c5bc17`
+
+**Connect two stories** · Pair the missing delivery record with the source-aware agent. Retain the originating system and the human decision owner.
+
+## Listening evidence
+
+All 12 companion recordings decoded to within 0.03 seconds of the stated length at normal speed. All 12 mid-file reads returned HTTP 206 for bytes 4096–8191. The six original articles lacked approved text. Their disabled controls were visible. No restricted narration was fetched for timing.
+
+| Story | Track | Listed seconds | Decoded seconds | Difference |
+|---|---|---:|---:|---:|
+| source-voice-skill | [Podcast](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-26/audio/podcasts/6d15dc7b34f09318ead0.mp3) | 243.4 | 243.41 | 0.010 |
+| seller-routing | [Podcast](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-26/audio/podcasts/093ace53a7cce85f38e0.mp3) | 239.915 | 239.936 | 0.021 |
+| chiller-reconciliation | [Podcast](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-26/audio/podcasts/9979fee0f2ff44922b6c.mp3) | 241.647 | 241.66 | 0.013 |
+| translation-source | [Podcast](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-26/audio/podcasts/2ebec093c7a7f8c5e69b.mp3) | 244.722 | 244.742 | 0.020 |
+| satellite-budget | [Podcast](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-26/audio/podcasts/6988cf55b9679d159402.mp3) | 245.832 | 245.839 | 0.007 |
+| local-memory | [Podcast](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-26/audio/podcasts/11f62b1a1cfb18088722.mp3) | 245.235 | 245.239 | 0.004 |
+| source-voice-skill | [In Practice](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-26/audio/35e01514c67f2de8f1d9ac1c.mp3) | 123.584 | 123.602 | 0.018 |
+| seller-routing | [In Practice](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-26/audio/dce071b7c20d89eeea68b2a4.mp3) | 126.677 | 126.698 | 0.021 |
+| chiller-reconciliation | [In Practice](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-26/audio/d85b7df2b0d8ef21d1d839f2.mp3) | 129.103 | 129.122 | 0.019 |
+| translation-source | [In Practice](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-26/audio/b498d40c88830117c383116d.mp3) | 125.12 | 125.138 | 0.018 |
+| satellite-budget | [In Practice](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-26/audio/df6b3e47518c4a01567f671c.mp3) | 131.627 | 131.642 | 0.015 |
+| local-memory | [In Practice](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-26/audio/09edd287ee2cf3b62910a070.mp3) | 126.976 | 126.986 | 0.010 |
+
+## Storage and recovery evidence
+
+| Measure | Actual |
+|---|---:|
+| Published R2 objects / logical paths | 1,485 / 1,910 |
+| Published object bytes | 647,911,154 |
+| Deduplicated bytes | 35,812,466 |
+| Granted but unreferenced bytes, occupancy unknown | 78,052,536 |
+| Daily growth | 57,641,392 bytes |
+| Additional 90 / 365 / 1,095 day projection | 5.19 / 21.04 / 63.12 GB |
+| GitHub KiB / change | 1735427 / +1498 |
+| Unexpected new Git binaries | 0 |
+| Owner-only archive | 84 files, 1,554,723,067 bytes |
+| Reused packs / new packs | 49 / 2 |
+| New pack bytes / snapshot bytes | 57695640 / 685038 |
+| Objects / paths verified offline | 4,800 / 5,600 |
+| Missing final versions | 0 |
+
+127 new distinct objects compared with prior public map. All new hashes and sizes reconciled to grants. 7 review PNGs and 38 captures included. Raw grant totals overlap. Predecessor marker and snapshot matched. Rehashed 49 reused packs plus both new packs, snapshot and marker after download. All 31 selector bindings match. 5600 paths verified offline. Provider capacity unknown. The predecessor was sequence 22. The next monthly portable restore falls on January 1. No paid expansion was enabled. These straight-line projections reflect one observed daily increment. Provider capacity and actual bucket occupancy remain unknown.
+
+## All 45 feature outcomes
+
+Cloud Chrome desktop 1363×936 and external placement captures. Python byte checks and FFmpeg offline PCM decode. No physical phone, microphone or 200% zoom attestation. The table applies to the final history above. Detailed per-route timestamps, hashes, track files and range checks are in the linked recovery record.
+
+| # | Feature | Result | Evidence or open test |
+|---:|---|---|---|
+| 1 | Six articles | pass | All six headline, summary and original URL matches on six permanent pages. Dated reader loaded all six. |
+| 2 | Technical AI Engineering | pass | Satellite timing and packed-model memory separate measured quantities from deployment assumptions. |
+| 3 | Applied AI | pass | Supply-chain reconciliation and translation retention each have a practical check and output. |
+| 4 | Agents for nontechnical readers | pass | Source attribution and seller escalation use decisions a nondeveloper can test. Both How it works disclosures opened and closed with Enter. |
+| 5 | Agent Skills | pass | One tagged Skill. A three-source legend preserves speaker, authority and conflicts. |
+| 6 | Premium illustrations | pass | Six distinct approved PNGs at 1200×630 and sheet. Exact bytes, 12 references and 24 placement captures matched. See itemized review. |
+| 7 | Zoom and previews | partial | Image worker opened all twelve desktop viewers, checked originals, Escape, focus and scroll. Mobile interaction and social previews remain open. |
+| 8 | Top 10 | partial | Ten provisional ranks and three direct matches. Short menu reached ranks nine and ten. Continuous audio and every outbound destination remain open. |
+| 9 | Videos | partial | Three signed-out advancing checks before release. Selected clips 360.760 and 299.602 seconds match 6:01 and 5:00 across all reader views. Fresh live third-party playback not repeated. |
+| 10 | Podcast recommendations | partial | Mistral Vibe and The Best Model Is Not on the Shelf have distinct permanent pages. Off-site playback remains untested. |
+| 11 | Emerging Watchlist | partial | Prior 84 records became 85 with one new ID and zero removals. 18 archived, 67 active. Display shows one new, one updated and 65 carried. The editorial selection names seven carried items. Full reason audit open. |
+| 12 | Continue Learning | partial | Six distinct outputs and book targets. Connect two stories pairs purchasing evidence and source attribution. Actual chapter access and spoken repetition remain open. |
+| 13 | Sources | partial | 515 registry links and 68 Top 10 links meet 44px after refresh. Verified 22 standing pairs. Pilot destination coverage unresolved. |
+| 14 | Takeaways and navigation | partial | Six lessons and two technical disclosures opened with Enter. Full navigation return test pending. |
+| 15 | Home and latest | fail | Home, dated and six stories have all intended pairs. Latest has six images but zero of six pairs. PR 639 merged. Deployment and public retest open. |
+| 16 | Full and short narration | partial | Short advanced at 1× and 1.25×. Full advanced 0.188 to 3.338 seconds at 1×. Complete runs untested. |
+| 17 | Read the Article | partial | Six disabled Read article buttons with no approved text, six original URLs. Authorized branch unavailable. No restricted requests made for timing. |
+| 18 | Encrypted audio | blocked | No approved encrypted article on this edition. Recipient access untested. |
+| 19 | Article podcasts | pass | Six unique article podcast files matched readiness and decoded to within one second. Browser completion separate. |
+| 20 | In Practice | partial | Six unique In Practice tracks decoded to within one second. Both-version history still untested. |
+| 21 | Choice menus | partial | Short offered Podcast, In Practice and Next after a summary. Exhaustion and completion history open. |
+| 22 | Voice answers | blocked | No real microphone or physical-device evidence. |
+| 23 | Stop and Continue | partial | Short paused at 12.002 and resumed at 12.097 at 1.25×. Full paused at 4.320 and resumed at 4.409 at 1×. A speed change during pause preceded a zero reading. Repeat separately. |
+| 24 | Next and transitions | partial | One summary-to-choice transition observed with one audio element. Explicit Next and prompt exhaustion untested. |
+| 25 | Article and Page | unverified | Named sections and valid and invalid spoken numbers untested. |
+| 26 | End Brief and End edition | partial | End edition stopped and reset both versions to zero. Spoken commands and timer cancellation unverified. |
+| 27 | Speed and chapter menu | partial | Tested 1× and 1.25×. Other rates and jumps pending. |
+| 28 | Read Along | partial | Read along displayed the Short choices. Full briefly displayed the welcome line after changing versions. Check synchronized text again before acceptance. |
+| 29 | Streaming and seeking | partial | 12/12 mid-file range requests returned 206 and correct bytes 4096–8191. Complete files decoded. Native seek and immutable object caching unverified. |
+| 30 | Resume and preferences | unverified | Reload with rate, position and chapter restoration untested. |
+| 31 | Help and setup | unverified | Real permission-denial and help path untested. |
+| 32 | Permanent URLs | partial | All ten current permanent routes matched selector. Legacy parity not repeated. |
+| 33 | Archive search | unverified | Archive and index hashes match. Search interactions untested. |
+| 34 | Feeds | partial | Parsed Atom and JSON with 1190 unique IDs each and RSS with 129 unique IDs. Current date present. Full destination checks pending. |
+| 35 | Social sharing | unverified | Encoded sharing destinations untested. |
+| 36 | Calendar | unverified | Calendar event identity and timezone untested. |
+| 37 | Ratings and comments | unverified | No public comments or persistence probes sent. |
+| 38 | Subscription | unverified | Subscription route matched. No signup or email sent. |
+| 39 | Watchlist feedback | unverified | No write and retrieval probe for Watchlist feedback. |
+| 40 | Analytics | unverified | Internal event exclusion unverified. |
+| 41 | Responsive layouts | partial | 24 mobile and desktop placement captures inspected. Broader zoom and device matrix incomplete. |
+| 42 | Accessibility | partial | Six nonempty image descriptions, six keyboard explanations, two keyboard disclosures and directory targets confirmed. Full focus review open. |
+| 43 | Browser recovery | unverified | No destructive or offline browser fault injection on production. |
+| 44 | Historical readers | partial | December 16 page and Watchlist matched archived hashes. Historical reader playback and zoom incomplete. |
+| 45 | Automation and rollback | partial | Exact release job, staging, selector, zero new Git binaries and offline archive verified. No live rollback drill. Owner intervention prevents an unattended pass. |
+
+## Ten improvements ranked by reader impact
+
+1. Restore the six Latest questions and answers. Release owner should deploy the protected renderer through a reviewed Sites correction and compare all four views before reporting success.
+2. Handle transient reads without replaying accepted work. Release owner should retry only the failed object after a bounded delay and require its exact digest, including historical checks.
+3. Bind report generation to the final selector and monitor receipt. Reporting owner should replay the assembly offline with late evidence and compare saved publication, archive and image fields.
+4. Finish editorial checkpoints before handoff. Primary should surface missing fields every five minutes and demonstrate 30/30 without an owner rescue.
+5. Measure the gap between staging and a real image claim. Monitor should confirm a single claim within one minute on the next delayed handoff.
+6. Build two independent non-news video reserves. Editorial should document signed-out advancement for each reserve and retain archive exclusions.
+7. Separate attempted sources from inspected sources. Editorial should work down the 407 unreviewed entries and classify persistent access failures.
+8. Check playback after a speed or version change. Reader owner should reproduce the zero reading and stale welcome text, then verify the offset and highlight with one active voice.
+9. Verify storage headroom. Monitor should compare the actual free limits to 90-day growth and report missing capacity without activating overflow.
+10. Retest phone and keyboard accessibility. Reader owner should check both directories, zoom, disclosure focus and 44px targets on the next final revision.
+
+## Separate December 16 follow-up
+
+[December 16 reader](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/) · [Combined report](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/555b610aabad96b35597fa5103a24f61baf5f9ec/daily/2026-12-15/combined.json) · [Current Sources](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/sources/)
+
+The current directory matched 515 registered, 504 enabled, 11 pending, 287 articles, 103 podcasts, 91 videos, 91 research, 64 Watchlist and 68 standing Top 10 entries. All 22 added names and URLs occurred once in each applicable list. Search, filtering, keyboard expansion and the 44-pixel desktop targets passed after reload. The historical December 10 table is separate. Phone, zoom, external access and remaining Phase One evidence stay open. No December 16 completion is claimed.
+
+
+---
+
 
 # Daily AI Brief — Unified Production After-Action Report
 **Edition:** December 26, 2026 · **Production evening:** 2026-12-25 · **Timezone:** America/Chicago
 **Primary public reader:** [Open 2026-12-26 Brief](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-26/) · **Repository:** [Daily-AI-Brief-Compiler](https://github.com/gttome/Daily-AI-Brief-Compiler)
 
 > **IMPORTANT — VERIFIED PRODUCTION RESULT**
-> **Executive release result: PARTIAL.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **RECEIPTS_OBSERVED**. Compiler public status: **NOT VERIFIED**. Image release: **RELEASED_VERIFIED**. Direct 24-context visual quality: **24/24 PASS**. Autonomous completion: **FAIL_OWNER_RECOVERY**. Missing evidence must not be promoted to a success claim.
+> **Executive release result: COMPLETE.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **RECEIPTS_OBSERVED**. Compiler public status: **VERIFIED**. Image release: **RELEASED_VERIFIED**. Direct 24-context visual quality: **24/24 PASS**. Autonomous completion: **FAIL_OWNER_RECOVERY**. Missing evidence must not be promoted to a success claim.
 
 **🕒 Production stage durations:** **Top 10 Not recorded** · **Compiler final seal window 34m 25s** · **Premium Images 34m 10s** (evidence-bounded elapsed times; the start/end events differ).
 
 ## Evidence reconciliation
 
-Compiler final seal window: 34m 25s. Compiler state start to public verification: 132m 25s. Initial execution start not established; final seal window is not total runtime.
+Compiler final seal window: 34m 25s. Compiler state start to isolated staging: 132m 25s. Public activation at 22:10:32 CT. Initial execution start not established; final seal window is not total runtime.
 Image capability route preflight: RECORDED; scheduler origin remains UNPROVEN.
 Image efficiency: 4/6 first-pass accepts; 8 total attempts. Approved prospective efficiency target: at least 4/6 first-pass and no more than 8 total attempts, strictly advisory, with unchanged quality floor.
 Image review completed: 2026-12-26T04:13:05.217771+00:00; review-record commit: 2026-12-26T04:26:39.000Z; protected review merge: 2026-12-26T04:26:39.000Z.
@@ -104,7 +359,7 @@ One edition at a time. Missing evidence is not zero. Trend claims require compar
 | Top 10 received by Compiler | **RECEIVED_SNAPSHOT_BOUND** | Exact report snapshot bytes; consumed commit separately corroborated: YES |
 | Top 10 guided article/video/podcast searches | **RECEIPTS_OBSERVED** | Actual source-search receipts and selected/rejected topic outcomes |
 | Top 10 stage duration | **Not recorded** | Same-cycle run receipt only; no runtime or usage estimate |
-| Editorial publication | **NOT VERIFIED** | State and public reader integrity receipt |
+| Editorial publication | **VERIFIED** | Final selector and 31 matching public bytes |
 | **Unattended autonomy (separate from publication)** | **FAIL_OWNER_RECOVERY** | Owner incident receipt takes precedence over unverified producer self-attestation |
 | Recorded protected publishing gate failures | **0** | Actual same-edition GitHub failure sidecar only; earlier unrecorded failures remain unknown |
 | Articles | **6** | Exactly 2 technical / 2 knowledge-worker / 2 agents required |
@@ -124,11 +379,11 @@ One edition at a time. Missing evidence is not zero. Trend claims require compar
 | Recorded scheduler capability route | **UNPROVEN** | Same-invocation route receipt only; GitHub is not scheduler authentication |
 | Avoidable incomplete-staging CI failures | **Not independently audited** | Existing image-package push CI is disabled; exact-head protected PR CI remains required. A failure count requires actual workflow evidence |
 | Media | **2 videos + 2 podcasts** | Sealed bundle |
-| **Compiler final seal window** | **34m 25s (34.4 min)** | Final sealed-state timestamp → verified public reader; initial execution is separate |
+| **Compiler final seal window** | **34m 25s (34.4 min)** | Final sealed-state timestamp → isolated staging; initial execution is separate |
 | **Image processing stage duration** | **34m 10s** | First accepted PNG Git checkpoint to committed review record |
 | First accepted PNG to visual review completion | **20m 36s** | Uses the pixel review completion timestamp |
 | In Practice companion recordings | **6/6 within 120–180 seconds** | [Dated reader manifest](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-26/audio/readiness.json) |
-| Public Short and Full listening paths | **Unverified** | [Compiler audio check](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51887000412) |
+| Public Short and Full listening paths | **Partial** | [Compiler audio check](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51887000412) |
 | Image scheduled-to-final-review window | **Not independently recorded** | Only with a saved one-cycle schedule anchor; does not attest exact generation start |
 | Executor-observed generation-to-final-review | **47m 58s** | Only if the worker recorded a same-execution clock before its first native call; not independently verified provider runtime |
 | Accepted premium PNGs | **6 / 6** | Exact package and public release hashes |
@@ -369,7 +624,7 @@ Live image hashes verified: 6 / 6. Contexts: 24 passed, 0 issue(s), 0 gap(s) out
 | Canonical reader build | ✅ |
 | Reader parity | ✅ |
 | Public verification of dated edition | Not yet evidenced |
-| Final selector byte verification | NOT VERIFIED |
+| Final selector byte verification | 31/31 exact bytes at d76c69b39750c88221f1b463f2ef8d95662ea351 |
 | Scope | Byte-level delivery evidence only; full live feature checks, source-directory interactions and private archive verification remain independently reported by the monitor. |
 | Previous editions preserved | ✅ |
 | Permanent story routes and feeds | ✅ |
@@ -486,7 +741,7 @@ No current-edition postpublication incident register was available; this is **NO
 - Elapsed: 5880 seconds to seal; Not recorded seconds to verified publication.
 - Runs: last failure Not recorded; verified Not recorded.
 - Usage: Compiler Not recorded; Top 10 Not recorded. Image usage and component outcomes are reported in their existing lanes.
-- Final staged Pages budget: OVER_BUDGET · 1017310655 of 970000000 bytes.
+- Historical Pages budget only, inactive for Sites delivery: OVER_BUDGET · 1017310655 of 970000000 bytes.
 - Saved-pixel image detail / comparison evidence: RECORDED_CHECK_VALIDATED_IMAGE_SECTION.
 - Largest audio assets: briefs/2026-12-26/audio/b0bcebf959cc3501e7bcf2cc.mp3 (8169068 bytes), briefs/2026-12-15/audio/d50428d91f74036384f7e8aa.mp3 (7924460 bytes), briefs/2026-12-13/audio/89c0609fa748e75711c6558d.mp3 (6108284 bytes), briefs/2026-12-10/audio/mazda-podcast/podcast.mp3 (6049062 bytes), briefs/2026-12-14/audio/ab8d7047f2b5457a183e0688.mp3 (6005324 bytes), briefs/2026-12-11/audio/50532e3a876ae116c60929c7.mp3 (5978540 bytes), briefs/2026-12-10/audio/674f53c646788af1f8ced84a.mp3 (5852252 bytes), briefs/2026-12-12/audio/15b0ecf518b0bf1a7b9582f7.mp3 (5845484 bytes)
 
