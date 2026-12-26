@@ -2,26 +2,25 @@
   "schema_version": "image-worker-recovery-v1",
   "edition": "2026-12-26",
   "cycle": "2026-12-25",
-  "execution_id": "images-dec26-20261226T0318Z-07ae2c63596a",
-  "observed_at": "2026-12-26 03:18:26 UTC",
-  "status": "WAITING_FOR_READER",
+  "execution_id": "b8264075-6f30-8321-a247-9c016612a972",
+  "observed_at": "2026-12-26T03:56:57Z",
+  "status": "PACKAGE_CI_PENDING",
   "slot": "21:15 America/Chicago primary",
   "runtime": "ChatGPT Work/Codex",
   "protected_main": "da6ea247021610ce84732825dae96af1bc6dd55d",
-  "history_sha": "b56839947228ecaf370f6db6623567be71423e86",
-  "image_job_available": false,
-  "canonical_image_branch_exists": false,
-  "native_lease_claimed": false,
-  "generation_started_at": null,
-  "native_calls": 0,
+  "history_sha": "3244be89520e5caea56b511bc05d63def24f222c",
+  "image_job_available": true,
+  "canonical_image_branch_exists": true,
+  "native_lease_claimed": true,
+  "generation_started_at": "2026-12-26T03:38:41Z",
+  "native_calls": 8,
   "active_workflow": {
-    "id": 51887000412,
-    "name": "shadow-compile",
-    "event": "repository_dispatch",
-    "head_sha": "da6ea247021610ce84732825dae96af1bc6dd55d",
-    "job_id": 160419389696,
-    "status": "in_progress",
-    "current_step": "Build and verify the required edition reader for new editions"
+    "id": 51893378332,
+    "name": "compiler-validation",
+    "event": "pull_request",
+    "head_sha": "7caa74b75ae913a47c62063bf00a69d0d0e17e28",
+    "job_id": 160439780241,
+    "status": "in_progress"
   },
   "signal_workflow": {
     "id": 51886836044,
@@ -39,14 +38,44 @@
     "earlier_cycle_owner_status_intervention": true
   },
   "command_outcomes": {
-    "message_checks": "NOT_APPLICABLE: no proposed image-package merge; no commit title/body submitted",
-    "post_release_verify_six": "NOT_RUN: target edition not staged or released; exact approved manifest absent",
-    "visual_checks": "NOT_STARTED: no target source-bound handoff or accepted artwork; all visual gates retained"
+    "message_title": "exit 0: Message passed",
+    "message_body": "exit 0: Message passed",
+    "frozen_specs": "exit 0: SIX_FROZEN_SPECS_READY_FOR_GENERATION; both correction prompts revalidated",
+    "local_package": "exit 0: PRE_PR_PACKAGE_PASS exact head 7caa74b75ae913a47c62063bf00a69d0d0e17e28",
+    "post_release_verify_six": "PENDING actual release; exact approved manifest SHA-256 9e7c67743e9eeb1e01fbe3de995939e7599efa305eccb995234007d9c0952f08",
+    "visual_checks": "6/6 fullsize and 320px saved pixel PASS; 15 same-set pairs; six layout families. Live 24 contexts and 14 route captures pending"
   },
   "launch_event": {
     "image_release": null,
     "duplicate_dispatch": false
   },
-  "next_action": "Existing image owner: on exact staged immutable six-ID handoff and no active native owner, resume same edition under native fenced lease. Check completion first. Preserve accepted bytes and full visual reviews. Before merge separately test explicit clean title/body with verify_six.py --message; after release use exact approved manifest, verify propagation, log actual external-image-only-replacement event and run ID.",
-  "aar_path": "recovery/2026-12-26-image-aar.md"
+  "next_action": "Existing sole image worker is actively tracking PR637 exact-head CI. On passing protected checks merge with explicit clean title/body; verify actual external-image-only-replacement event/run ID, public propagation and full visual closeout. Do not duplicate dispatch or regenerate accepted PNGs.",
+  "aar_path": "recovery/2026-12-26-image-aar.md",
+  "prior_waiting_receipt": {
+    "execution_id": "images-dec26-20261226T0318Z-07ae2c63596a",
+    "observed_at": "2026-12-26 03:18:26 UTC",
+    "status": "WAITING_FOR_READER",
+    "history_sha": "b56839947228ecaf370f6db6623567be71423e86"
+  },
+  "accepted_images": 6,
+  "first_native_accepts": 4,
+  "accepted_hashes": [
+    "8b82a2aa2b9215dfe9eeb39c6ee9bb50c0106d9ebc269f5fd40c84022a06ce3d",
+    "d73f3fb5711f6e3107c53e145f8103d3e92d2a0564c295f6f5c19015531a2f9e",
+    "14c823e588b557d7e5251f5dd34b104b9c057c2829463d68fa2316b6579dddc4",
+    "384b174c23c69c05706a957d3d8f6f925d039c12b37ca5e8e4bd0ecaf2fc56bd",
+    "e2abc741a3b746b081543151b66f632fd76864ed2e1e620d4816412771b3f37b",
+    "346cdae2543429b1b319f43a3a1b32ba112590c12ca0621a1f3c167a15c5bc17"
+  ],
+  "metadata_head": "7caa74b75ae913a47c62063bf00a69d0d0e17e28",
+  "package_pr": 637,
+  "package_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/pull/637",
+  "r2": {
+    "grant": "grants/63ea20207defd1cb1c1db1de1cd8dc7735961c36740c045f2acfe27082a19b31.json",
+    "objects": 7,
+    "bytes": 6344906,
+    "exact_readbacks": 7,
+    "hydrate_exit_code": 0,
+    "returned_pngs_and_sheet_inspected": true
+  }
 }
