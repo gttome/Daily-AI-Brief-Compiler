@@ -5918,7 +5918,8 @@
             "issue": "Feed timing and tracking-link verification gap",
             "status": "OPEN",
             "actual": "10/10 current Atom/JSON targets exact revision; first tracked RSS URL shell denied HTTP403/1010; RSS date appears in titles but no pubDate; current feed instant is 18:00Z, not actual early publication; 1080 older date comparisons absent.",
-            "next": "Check real reader tracking-link route and distinguish edition clock from publication clock. Use approved protected Sites correction only on confirmed defect."
+            "next": "Check publication-time semantics and reader visibility in an isolated subscription before recommending a protected change.",
+            "retest_20261226": "Tracked RSS destination now reachable. All 1,080 historical edition dates matched on the December 26 snapshot. See followup_feeds_20261226_0115CT."
           },
           {
             "issue": "Two recommended podcast linked-player duration mismatches",
@@ -6501,8 +6502,8 @@
             "feature": 34,
             "name": "Feeds",
             "outcome": "partial",
-            "observed": "Feed paths included in revision-bound byte check; semantic RSS/Atom/JSON unique IDs outstanding. Follow-up: Actual parsed 119 unique RSS GUIDs and 1090 unique Atom/JSON IDs, 10/10 current date/link instants matching, all 10 permanent targets live HTTP200 revision. 1080 historical date comparisons missing; RSS no explicit pubDate; current timestamp 18:00Z later than actual release; query-tracked RSS link blocked by shell 403/1010 (canonical URL verified); actual tracking link browser usability remains unknown.",
-            "next_action": "Resume only missing evidence; no duplicate publication.",
+            "observed": "Feed paths included in revision-bound byte check; semantic RSS/Atom/JSON unique IDs outstanding. Follow-up: Actual parsed 119 unique RSS GUIDs and 1090 unique Atom/JSON IDs, 10/10 current date/link instants matching, all 10 permanent targets live HTTP200 revision. 1080 historical date comparisons missing; RSS no explicit pubDate; current timestamp 18:00Z later than actual release; query-tracked RSS link blocked by shell 403/1010 (canonical URL verified); actual tracking link browser usability remains unknown. December 26 retest at 07:22 UTC confirmed the tracked December 16 destination in Chrome and matched 1,080/1,080 older edition dates against the current archive. Feed clocks and original publication times remain distinct. See followup_feeds_20261226_0115CT.",
+            "next_action": "Check publication-time semantics and reader visibility in an isolated subscription before recommending a protected change.",
             "revision": "c16efd90bb2736e1d611d46812f4b7d460ed3865",
             "inspection_window_utc": "2026-12-16T07:15:02Z–07:20:15Z",
             "environment": "Live Sites / Microsoft Windows not presumed; cloud Chrome desktop and protected exact-revision evidence where noted; follow-up: public HTTPS and live cloud Chrome desktop.",
@@ -21431,6 +21432,128 @@
           "controls_pass": 0,
           "controls_fail": 6,
           "retest": "Historical targets remain too short. The Dec 26 desktop player passed all six heights. PRs 594 and 603 alone cannot establish deployment to the historical page. Retest this route after authorized historical correction. No new companion credit or full feature pass."
+        },
+        "followup_feeds_20261226_0115CT": {
+          "runtime": "ChatGPT Work Mode (Codex), public Sites HTTPS and cloud Chrome 1363 × 936",
+          "history": "d76c69b39750c88221f1b463f2ef8d95662ea351",
+          "selector": "c50168a56d9e56b3cb056f2b8163a71fc82d125a",
+          "scope": "Current archive and feeds only. Original December 16 results retained.",
+          "expected": "Unique items should match archive titles, permanent paths and edition dates. Tracked RSS requests should render the selected edition.",
+          "source_columns": [
+            "url",
+            "http",
+            "revision_matches",
+            "source_sha256",
+            "utc"
+          ],
+          "source": [
+            [
+              "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/feed.xml",
+              200,
+              true,
+              "d0ca098a30bfd9c061c2d5cd5e5b9d37eb0222f3055df6508dbee745462ce801",
+              "2026-12-26T07:19:32.065635+00:00"
+            ],
+            [
+              "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/feed.json",
+              200,
+              true,
+              "36ef7ea3aa74c618f74543f7c5a20e96c87bced762f62c6cb4f10a941177dc6e",
+              "2026-12-26T07:19:32.071841+00:00"
+            ],
+            [
+              "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/daily-feed.xml",
+              200,
+              true,
+              "282cc8ba6123f08ea5850636f84dc65e2085b90a46440964c0a82ea9783645e4",
+              "2026-12-26T07:19:31.872688+00:00"
+            ],
+            [
+              "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-26/?dab_source=rss",
+              200,
+              true,
+              "f593990cf33da96ad4fe60ab54d323d0d3c515eeb04afc71ab93c68a4b263d69",
+              "2026-12-26T07:19:31.798825+00:00"
+            ],
+            [
+              "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/?dab_source=rss",
+              200,
+              true,
+              "939e9265d8c02889ba211b5a6466ac23bc1511c74f3b5a77b51a23dcd87de1c7",
+              "2026-12-26T07:19:36.177942+00:00"
+            ]
+          ],
+          "archive_index": {
+            "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/data/archive-index.json",
+            "sha256": "b95bb5876fa2b1b71f2201857eb6211ac07090e59b6c502c790badec476094d5",
+            "utc": "2026-12-26T07:16:33.874337+00:00"
+          },
+          "archive_join": {
+            "all": {
+              "n": 1190,
+              "date_eq": 1190,
+              "urls": 1190,
+              "route_date": 1190,
+              "match_titles": 1190,
+              "json_date": 10,
+              "instant_eq": 10
+            },
+            "through_Dec15": {
+              "n": 1080,
+              "date_eq": 1080,
+              "urls": 1080,
+              "route_date": 1080,
+              "match_titles": 1080,
+              "json_date": 0,
+              "instant_eq": 0
+            },
+            "Dec16": {
+              "n": 10,
+              "date_eq": 10,
+              "urls": 10,
+              "route_date": 10,
+              "match_titles": 10,
+              "json_date": 0,
+              "instant_eq": 0
+            },
+            "Dec26": {
+              "n": 10,
+              "date_eq": 10,
+              "urls": 10,
+              "route_date": 10,
+              "match_titles": 10,
+              "json_date": 10,
+              "instant_eq": 10
+            }
+          },
+          "results": "Atom, JSON and archive each have 1,190 unique matching IDs. All 1,190 titles, links, path dates and Atom UTC dates matched. All story targets resolved in the verified snapshot. The 129 distinct RSS GUIDs matched their link paths, dated titles and snapshot routes. No RSS pubDate. Only the 10 current JSON items carry publication times. Snapshot checks do not imply individual network tests.",
+          "tracked": [
+            {
+              "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-26/?dab_source=rss",
+              "http": 200,
+              "revision_matches": true,
+              "decorated_sha256": "589200c849444917e70abd7e14bde023b2d06c5f4d73bf2d3936d3815c92a597",
+              "labels": 6,
+              "title": "Daily Generative AI Brief - December 26, 2026 | Daily Generative AI Brief",
+              "utc": "2026-12-26T07:19:50.827346+00:00",
+              "chrome_utc": "2026-12-26T07:22:21.115Z",
+              "chrome_result": "Correct dated title, six matching dated story links and six Show explanation controls. Tracked address retained."
+            },
+            {
+              "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-16/?dab_source=rss",
+              "http": 200,
+              "revision_matches": true,
+              "decorated_sha256": "c592c94053d04e496d1c196eb3cd8918b9fdd2f93e6005aef2f2fbd4da43c002",
+              "labels": 6,
+              "title": "Daily Generative AI Brief - December 16, 2026 | Daily Generative AI Brief",
+              "utc": "2026-12-26T07:19:55.530024+00:00",
+              "chrome_utc": "2026-12-26T07:22:19.732Z",
+              "chrome_result": "Correct dated title, six matching dated story links and six Show explanation controls. Tracked address retained."
+            }
+          ],
+          "timing": "December 16 now has ten midnight UTC Atom values. The ten current December 26 JSON and Atom timestamps agree at 18:00 UTC, later than confirmed delivery at 04:10:32 UTC. Edition dates cannot establish delivery time.",
+          "outcome": "Partial. The previous December 16 tracked request returned 403/1010. Current retest passed over HTTP and in Chrome. No fix applied or inferred. External feed-reader imports and treatment of future timestamps untested.",
+          "added_editorial_minutes": null
         }
       },
       "private_drive_recovery": {
