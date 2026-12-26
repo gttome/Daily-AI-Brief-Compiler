@@ -1,0 +1,285 @@
+{
+  "edition_date": "2026-12-26",
+  "status": "DRAFT_NOT_LOCKED",
+  "observed_at": "2026-12-26T02:43:38.531Z",
+  "stories": [
+    {
+      "id": "dec26-satellite-budget",
+      "headline": "Can the compressed image reach Earth within the contact window?",
+      "focus": "Technical AI Engineering",
+      "agent_skills": false,
+      "top10_rank": null,
+      "topic_id": "dpu-evidence",
+      "topics": [
+        "Edge inference",
+        "Compression latency",
+        "Downlink budget"
+      ],
+      "permanent_route": "/stories/2026-12-26/dec26-satellite-budget/",
+      "limitations": "Only one module, memory error correction disabled, no flight or ground-scale accuracy validation; compression bit rate not measured.",
+      "summary": "Taipei Tech researchers timed four learned compression transforms on a dual-accelerator CubeSat module. One core processed a 256-by-256 patch in 5.18 milliseconds. The authors extrapolated roughly one third of a second for a larger window, excluding the still untested entropy coder. The intended mission has not flown.",
+      "why_it_matters": "Before promising a downlink volume, list each measured processing stage and each unmeasured one. Ask for the encoder time and actual link rate. Use both to calculate a conservative frame budget before approving the payload design.",
+      "image_alt_intent": "Satellite bench module beside a timing strip with an unmeasured encoder segment and a finite ground contact window",
+      "coverage_labels": [
+        "Technical AI Engineering"
+      ],
+      "reading_time_minutes": 37,
+      "related_coverage": "Only one module, memory error correction disabled, no flight or ground-scale accuracy validation; compression bit rate not measured.",
+      "source": {
+        "url": "https://arxiv.org/abs/2612.40572",
+        "title": "An Onboard Earth-Observation Processing Chain on a Dual-DPU CubeSat Module",
+        "publisher": "National Taipei University of Technology via arXiv",
+        "published_at": "2026-12-24T08:30:35Z",
+        "publication_precision": "timestamp",
+        "scope": "Full main paper v1 abstract, sections I–IX, tables and limitations read contiguously; author disclosures reviewed; no independent replication or image reanalysis. PDF copyright conflict separately recorded.",
+        "retrieved_at": "2026-12-26T02:16:54.960318+00:00",
+        "full_source_read": true,
+        "read_evidence": {
+          "status": "verified",
+          "method": "publisher_main_text",
+          "read_at": "2026-12-26T02:43:23.962Z",
+          "scope": "Full main paper v1 abstract, sections I–IX, tables and limitations read contiguously; author disclosures reviewed; no independent replication or image reanalysis. PDF copyright conflict separately recorded.",
+          "full_source_read": true
+        },
+        "freshness_reason": "The December 25 SAP migration paper documents software modernization and missing functional-equivalence proof, not real accelerator timing; the later December 24 KV cache and quantization abstracts measure different memory and arithmetic mechanisms. The CubeSat timing gives a distinct engineering budget separating measured transforms from an unmeasured encoder."
+      }
+    },
+    {
+      "id": "dec26-local-memory",
+      "headline": "Check how much memory a packed model actually needs",
+      "focus": "Technical AI Engineering",
+      "agent_skills": false,
+      "top10_rank": 4,
+      "topic_id": "loyal-puli15",
+      "topics": [
+        "Model packing",
+        "Peak memory",
+        "Local inference"
+      ],
+      "permanent_route": "/stories/2026-12-26/dec26-local-memory/",
+      "limitations": "Vendor measurements on specific hosts; short prompts and different memory units do not establish long-context reliability or equivalent accuracy.",
+      "summary": "LoyalAI’s model card reports 6.98 GB of stored files for Puli 1.5, while a short chat on an Apple M5 Max reached 9.6 GB of memory. The H200 test reports a separate GPU memory measure. Two matching prompts cannot establish equivalent performance across long conversations or complicated tasks.",
+      "why_it_matters": "Measure the disk footprint and peak memory separately on your intended machine. Run the same short request and a representative long conversation. Record whether quality and memory stay within your limits before selecting the packed version.",
+      "image_alt_intent": "Three side-by-side storage and memory measurements on a workstation, with an unmeasured long session marked separately",
+      "coverage_labels": [
+        "Technical AI Engineering"
+      ],
+      "reading_time_minutes": 8,
+      "related_coverage": "Vendor measurements on specific hosts; short prompts and different memory units do not establish long-context reliability or equivalent accuracy.",
+      "source": {
+        "url": "https://huggingface.co/LoyalAI/Loyal-Puli-1.5-30B",
+        "title": "Loyal Puli 1.5",
+        "publisher": "LoyalAI",
+        "published_at": "2026-12-24T12:33:28Z",
+        "publication_precision": "timestamp",
+        "scope": "Complete original model card and dated model API revision reviewed; packing and benchmark methods, constraints and limits. No independent replication.",
+        "retrieved_at": "2026-12-26T02:18:17.753179+00:00",
+        "full_source_read": true,
+        "read_evidence": {
+          "status": "verified",
+          "method": "publisher_main_text",
+          "read_at": "2026-12-26T02:43:23.962Z",
+          "scope": "Complete original model card and dated model API revision reviewed; packing and benchmark methods, constraints and limits. No independent replication.",
+          "full_source_read": true
+        },
+        "freshness_reason": "The later December 24 cross-layer cache abstract changes KV storage, not packaged model footprint versus observed working memory; the December 25 SAP migration study has no local inference measurement. Puli provides explicit numbers for two different resource measures."
+      }
+    },
+    {
+      "id": "dec26-chiller-reconciliation",
+      "headline": "Find the deliveries that disappeared from a purchasing plan",
+      "focus": "Applied Generative AI for Knowledge Workers",
+      "agent_skills": false,
+      "top10_rank": 8,
+      "topic_id": "google-adk-mcp-supply-chain",
+      "topics": [
+        "Procurement reconciliation",
+        "Planning snapshots",
+        "Human verification"
+      ],
+      "permanent_route": "/stories/2026-12-26/dec26-chiller-reconciliation/",
+      "limitations": "Vendor case account; no independent error rate, controlled outcome or evidence of general effectiveness.",
+      "summary": "Google describes how its data center supply chain team found direct-to-site chiller units missing after a planning synchronization. The program manager and planner compared purchase orders, receipts, issue records and planning data. People checked the flagged units and leadership changed the order. Google provides no independently verified savings estimate.",
+      "why_it_matters": "Take one order and match each delivered unit to its destination and planning snapshot. Flag units that disappear during synchronization, then count discrepancies still unresolved. Keep the decision to change quantities with the person authorized to purchase.",
+      "image_alt_intent": "A chiller shipment split between warehouse and direct delivery with one missing record in a planning snapshot",
+      "coverage_labels": [
+        "Applied Generative AI for Knowledge Workers"
+      ],
+      "reading_time_minutes": 10,
+      "related_coverage": "Vendor case account; no independent error rate, controlled outcome or evidence of general effectiveness.",
+      "source": {
+        "url": "https://developers.googleblog.com/en/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+        "title": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
+        "publisher": "Google Developers",
+        "published_at": "2026-12-22",
+        "publication_precision": "day",
+        "scope": "Complete original main text, chiller case and decision roles including human verification and limitations; no independent evaluation.",
+        "retrieved_at": "2026-12-26T02:16:54.368321+00:00",
+        "full_source_read": true,
+        "read_evidence": {
+          "status": "verified",
+          "method": "publisher_main_text",
+          "read_at": "2026-12-26T02:43:23.962Z",
+          "scope": "Complete original main text, chiller case and decision roles including human verification and limitations; no independent evaluation.",
+          "full_source_read": true
+        },
+        "freshness_reason": "The December 25 AXET/GAIA migration study reports a staged code conversion, not reconciling actual purchase records. Yellow.ai’s December 25 service guide provides bounded workflows but no comparable purchasing anomaly. Google describes a specific planning-sync omission and verified human purchase decision."
+      }
+    },
+    {
+      "id": "dec26-translation-source",
+      "headline": "Keep the original beside an AI translation",
+      "focus": "Applied Generative AI for Knowledge Workers",
+      "agent_skills": false,
+      "top10_rank": 7,
+      "topic_id": "uk-employment-tribunal-ai-guidance",
+      "topics": [
+        "Translation provenance",
+        "Document control",
+        "Human review"
+      ],
+      "permanent_route": "/stories/2026-12-26/dec26-translation-source/",
+      "limitations": "England and Wales Employment Tribunals only; no measured translation accuracy or general legal advice.",
+      "summary": "New guidance for Employment Tribunals in England and Wales addresses documents translated by AI. A party must identify the AI translation and provide the source document; the tribunal may require certification if the translation is disputed. This is guidance for a particular jurisdiction, not a general rule for every workplace.",
+      "why_it_matters": "Practice on a fictional document: align each translated sentence with the original and flag missing qualifications or doubts. Ask an appropriate human reviewer to resolve the differences before the document is shared. Do not treat this exercise as legal advice.",
+      "image_alt_intent": "Two versions of a fictional employment document with aligned passages, the original visibly retained for comparison",
+      "coverage_labels": [
+        "Applied Generative AI for Knowledge Workers"
+      ],
+      "reading_time_minutes": 40,
+      "related_coverage": "England and Wales Employment Tribunals only; no measured translation accuracy or general legal advice.",
+      "source": {
+        "url": "https://www.judiciary.uk/wp-content/uploads/2026/12/Presidential-Guidance-The-Use-of-Artificial-Intelligence.pdf",
+        "title": "Presidential Guidance: The use of artificial intelligence in proceedings before the Employment Tribunals (England and Wales)",
+        "publisher": "Courts and Tribunals Judiciary",
+        "published_at": "2026-12-21",
+        "publication_precision": "day",
+        "scope": "Complete 18-page original guidance PDF, including paragraph 40 and review/commencement. Official landing lists PDF on 21 December 2026. Not legal advice.",
+        "retrieved_at": "2026-12-26T02:16:53.960324+00:00",
+        "full_source_read": true,
+        "read_evidence": {
+          "status": "verified",
+          "method": "publisher_main_text",
+          "read_at": "2026-12-26T02:43:23.962Z",
+          "scope": "Complete 18-page original guidance PDF, including paragraph 40 and review/commencement. Official landing lists PDF on 21 December 2026. Not legal advice.",
+          "full_source_read": true
+        },
+        "freshness_reason": "The December 24 Beyond the Bar report discusses suspected invented citations and a different December 21 appeal; the original SAP code migration paper dated December 25 has a different translation target. The December 23 Batteries Plus account has no document-translation process. The tribunal’s original paragraph 40 is direct evidence for retaining originals and labeling machine translation."
+      }
+    },
+    {
+      "id": "dec26-source-voice-skill",
+      "headline": "Teach an agent to keep the speaker attached to a request",
+      "focus": "Agents for Everyone",
+      "agent_skills": true,
+      "top10_rank": 10,
+      "topic_id": "pydantic-trustworthy-agent-primitives",
+      "topics": [
+        "Agent Skills",
+        "Source identity",
+        "Handoff integrity"
+      ],
+      "permanent_route": "/stories/2026-12-26/dec26-source-voice-skill/",
+      "limitations": "Publisher engineering account and proposals; no independent replication or business performance result, and not an instruction to execute external requests.",
+      "summary": "Douwe Maan describes agent software that can accidentally pass outside text to a model as if it came from the user or operator. He reports that messages can also be lost or reordered as tools translate between interfaces. Pydantic proposes explicit source and authority labels, without measuring business outcomes.",
+      "why_it_matters": "Teaching example. Save an Agent Skill that accepts a fictional policy and two conflicting customer notes. Produce a handoff table with each speaker, date and original line. Check all three labels after summarizing. Stop and escalate any contradiction to the case owner.",
+      "image_alt_intent": "Three differently labeled fictional messages entering a short handoff table with a retained speaker label and an unresolved conflict",
+      "coverage_labels": [
+        "Agents for Everyone"
+      ],
+      "reading_time_minutes": 30,
+      "related_coverage": "Publisher engineering account and proposals; no independent replication or business performance result, and not an instruction to execute external requests.",
+      "source": {
+        "url": "https://pydantic.dev/articles/trustworthy-agent-primitives",
+        "title": "Bitter Lesson-proof primitives for building trustworthy agents",
+        "publisher": "Pydantic",
+        "published_at": "2026-12-24T09:00:00Z",
+        "publication_precision": "timestamp",
+        "scope": "Complete original 30-minute article, introduction through final paragraph and proposed primitives; source identity, ordering, authority and translation bugs, limitations and publisher interest. No independent evaluation.",
+        "retrieved_at": "2026-12-26T02:16:54.336322+00:00",
+        "full_source_read": true,
+        "read_evidence": {
+          "status": "verified",
+          "method": "publisher_main_text",
+          "read_at": "2026-12-26T02:43:23.962Z",
+          "scope": "Complete original 30-minute article, introduction through final paragraph and proposed primitives; source identity, ordering, authority and translation bugs, limitations and publisher interest. No independent evaluation.",
+          "full_source_read": true
+        },
+        "freshness_reason": "The December 25 Yellow.ai guide covers service escalation generally; the later December 24 embodied-agent abstract measures physical tasks, not role identity. Pydantic directly describes loss of source and authority during representation changes. This skill tests attribution surviving handoff, rather than package creation, permissions or source citation."
+      },
+      "agent_skills_evidence": "Reusable, nontechnical skill: receive the policy and fictional notes as data, annotate each speaker, date, original line and authority, create a compact handoff, compare it to each source; send contradictions to the case owner rather than treating data as instructions.",
+      "audience_fit": {
+        "requires_programming": false,
+        "prerequisite_level": "general_office_tools",
+        "intended_user": "A customer support coordinator preparing a handoff between helpers.",
+        "practical_action": "Teaching example. Save an Agent Skill that accepts a fictional policy and two conflicting customer notes. Produce a handoff table with each speaker, date and original line. Check all three labels after summarizing. Stop and escalate any contradiction to the case owner.",
+        "review_action": "Compare speakers, dates, lines and authority against each source before forwarding.",
+        "usable_outcome": "A traceable handoff table with unresolved contradictions assigned to the case owner."
+      }
+    },
+    {
+      "id": "dec26-seller-routing",
+      "headline": "Stop automated follow-up when a customer asks for a call",
+      "focus": "Agents for Everyone",
+      "agent_skills": false,
+      "top10_rank": null,
+      "topic_id": "agent-seller-routing",
+      "topics": [
+        "Sales follow-up",
+        "Human handoff",
+        "Customer intent"
+      ],
+      "permanent_route": "/stories/2026-12-26/dec26-seller-routing/",
+      "limitations": "Vendor/customer account, no controlled causal study; pipeline and meeting requests are not revenue or completed bookings.",
+      "summary": "Salesforce reports that Batteries Plus deployed an assistant to contact potential business customers. When someone requested a call or asked a technical question, it routed the conversation to a seller with the history attached. The company reports 764 opportunities after deployment; it does not establish that the agent caused them.",
+      "why_it_matters": "Teaching example. Sort ten fictional replies into call request, booking, opt-out or uncertain. Have a seller mark missed requests and unwanted follow-ups. Before any real use, require the assistant to stop automated messages when a human takes over.",
+      "image_alt_intent": "A customer reply requesting a call stops a sequence of automated messages and routes the conversation history to a seller",
+      "coverage_labels": [
+        "Agents for Everyone"
+      ],
+      "reading_time_minutes": 6,
+      "related_coverage": "Vendor/customer account, no controlled causal study; pipeline and meeting requests are not revenue or completed bookings.",
+      "source": {
+        "url": "https://www.salesforce.com/customer-stories/batteries-plus/agentic-lead-conversion/",
+        "title": "Batteries Plus turns untapped demand into growth with Agentforce",
+        "publisher": "Salesforce",
+        "published_at": "2026-12-23",
+        "publication_precision": "day",
+        "scope": "Complete original dated vendor customer account, pilot, deployment, seller routing, quantitative statements and limitations; no independent causal evaluation.",
+        "retrieved_at": "2026-12-26T02:23:52.977669+00:00",
+        "full_source_read": true,
+        "read_evidence": {
+          "status": "verified",
+          "method": "publisher_main_text",
+          "read_at": "2026-12-26T02:43:23.962Z",
+          "scope": "Complete original dated vendor customer account, pilot, deployment, seller routing, quantitative statements and limitations; no independent causal evaluation.",
+          "full_source_read": true
+        },
+        "freshness_reason": "Yellow.ai’s December 25 guide describes broad autonomy and escalation patterns, with vendor examples. Batteries Plus provides a named actual deployment that stops the automated sequence at a seller handoff. The December 24 embodied-agent paper does not address customer replies."
+      },
+      "audience_fit": {
+        "requires_programming": false,
+        "prerequisite_level": "general_office_tools",
+        "intended_user": "A sales coordinator reviewing automated customer follow-up.",
+        "practical_action": "Teaching example. Sort ten fictional replies into call request, booking, opt-out or uncertain. Have a seller mark missed requests and unwanted follow-ups. Before any real use, require the assistant to stop automated messages when a human takes over.",
+        "review_action": "Check the reply classifications and confirm automated follow-up stops when the seller accepts.",
+        "usable_outcome": "A checked reply disposition log and a stop-or-escalate decision."
+      }
+    }
+  ],
+  "status_details": "All six original article texts now read in their main scope; final verified identity, archive, candidate mappings, preflight, semantic and companion checks still pending.",
+  "comparisons": {
+    "paper": "arxiv HTML lines 56–380 including Tables I–VI and limitations, with overlap checked; PDF notice conflicting with repository CC BY metadata, no full narration",
+    "pydantic": "main text start through end read, no related posts counted",
+    "tribunal": "official landing also dated December 21, lists AI guidance dated December 21",
+    "archive": [
+      "Dec24 expert-memory tradeoff vs current disk/runtime distinction",
+      "Dec21 context allocation vs current disk/runtime distinction",
+      "Dec19 reconciliation vs missing site record in ordering snapshot",
+      "Dec23 transcript words vs AI translation originals",
+      "Dec24 evidence-skill cites documents vs authority labels on conflicting messages",
+      "Dec23 refund promises and Dec22 routing versus stop automated sales follow-up; compare earlier full skill history"
+    ],
+    "fallback": "Additional original source comparisons: Yellow.ai dated Dec25 opening and authority sections; AXET/GAIA Dec25 abstract/introduction/method limits; Beyond the Bar Dec24 lead report (underlying case dates December21 or earlier); primary technical candidate abstractions already logged by Monitor. No claimed full reads of these comparisons."
+  }
+}
