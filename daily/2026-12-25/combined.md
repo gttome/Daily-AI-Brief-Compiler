@@ -5,7 +5,7 @@
 # Daily AI Brief • December 26, 2026
 ## Production after-action review
 
-[Read the dated edition](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-26/) · [Combined record](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/6ce987fda4c67837edbdda4b39e5098534f1a24c/daily/2026-12-25/combined.json) · [Recovery evidence](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/e8b25050e970b8c290d7b197c44fd03df5a0b1b7/recovery/2026-12-26.json)
+[Read the dated edition](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-26/) · [Combined record](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/861a8f642cd708cc2d8b9dcbbf0b8f6cc9e2eb1b/daily/2026-12-25/combined.json) · [Recovery evidence](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/7eae63d37b4b6aa8cce9e9a1e908d3774ea6a587/recovery/2026-12-26.json)
 
 **Published December 25 at 10:10:32 p.m. Chicago time**, 9 hours 49 minutes ahead of the 8 a.m. target. All 31 selector entries matched the public bytes. Six approved illustrations appeared correctly in all 24 reviewed placements. This result covers delivery. **The feature review remains open** with 10 passes, 29 partial results, 2 failures, 2 blocked and 2 unverified out of 45. Owner assistance rules out an unattended pass.
 
@@ -28,7 +28,9 @@
 | [2026-12-25](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-25/) · [AAR](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/daily/2026-12-24/combined.json) | 31/31 | 6/6 | 24/24 | Unproven | Partial |
 | [2026-12-26](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-26/) · [AAR](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/daily/2026-12-25/combined.json) | 31/31 | 6/6 | 24/24 | Owner assisted | Partial |
 
-Three editions published, 18 images and 72 placements verified. **Zero of three proven unattended.** The separate fully verified feature streak is zero. The latest due transition assessments covered December 23–25 and did not qualify for retirement. The December 26 assessment comes due at 3 p.m. Chicago time on December 26. No tasks were retired.
+Three editions published, 18 images and 72 placements verified. **Zero of three proven unattended.** The separate fully verified feature streak is zero. [December 26 transition assessment](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/f7dfbb8e9e171ec25bab7d9f7494a0d2d1ba7d47/consolidation/v1/2026-12-26/result.json) — December 24–26 each failed the transition trial. Streak 0/3. The approved checker returned HOLD. All eight roles remain enabled.
+
+All three monitoring windows were covered. Owner assistance and the rights fallback each disqualified the edition. The six-row comparison remains partial. At 3:16 p.m. Chicago time, 14 of 14 public routes matched the final snapshot. Latest still lacked six image lessons, and two Watchlist assessments still overstated confidence. The [video policy](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/e7bccbb81dc9e285b1126d05060ff66483d9c565/recovery/video-policy.md) and [preflight](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/e7bccbb81dc9e285b1126d05060ff66483d9c565/recovery/dec21-preflight.mjs) were rechecked with unchanged results. The [recovery record](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/7eae63d37b4b6aa8cce9e9a1e908d3774ea6a587/recovery/2026-12-26.json) includes the evidence and remaining checks.
 
 ## Timeline and recovery
 
