@@ -5,9 +5,9 @@
 # Daily AI Brief • December 26, 2026
 ## Production after-action review
 
-[Read the dated edition](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-26/) · [Combined record](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/91b711b6faa193667dd328d50c121be5d29241a9/daily/2026-12-25/combined.json) · [Recovery evidence](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/e55383dee0fcd130e0c684f8d1c64ace86aba951/recovery/2026-12-26.json)
+[Read the dated edition](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-26/) · [Combined record](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/a211ab383eab6a32ada7c65172f407998e5f131d/daily/2026-12-25/combined.json) · [Recovery evidence](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/4d90fae39bf261e094f016fb1b977ea3250d7a4a/recovery/2026-12-26.json)
 
-**Published December 25 at 10:10:32 p.m. Chicago time**, 9 hours 49 minutes ahead of the 8 a.m. target. All 31 selector entries matched the public bytes. Six approved illustrations appeared correctly in all 24 reviewed placements. This result covers delivery. **The feature review remains open** with 8 passes, 31 partial results, 1 failure, 2 blocked and 3 unverified out of 45. Owner assistance rules out an unattended pass.
+**Published December 25 at 10:10:32 p.m. Chicago time**, 9 hours 49 minutes ahead of the 8 a.m. target. All 31 selector entries matched the public bytes. Six approved illustrations appeared correctly in all 24 reviewed placements. This result covers delivery. **The feature review remains open** with 10 passes, 30 partial results, 1 failure, 2 blocked and 2 unverified out of 45. Owner assistance rules out an unattended pass.
 
 **Use the dated link for all six image lessons.** [Latest](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/latest.html) displays the correct images but lacks all six questions and explanations. Its template carried an empty edition date. [PR 639](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/639) passed [validation](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51896073685) and merged as [a3ed68efc7](https://github.com/gttome/Daily-AI-Brief-Compiler/commit/a3ed68efc7b965c435546e42a567385fbf4fa1b9). An isolated replay restored all six pairs, preserving other bytes except for the date binding. The public selector still serves the original Latest file. The existing publisher supports staging, approved image delivery and additive ranking updates. A protected correction to Latest and a live retest are outstanding. Preserve the released art, then verify and archive the correction separately.
 
@@ -223,9 +223,9 @@ Cloud Chrome desktop 1363×936 and external placement captures. Python byte chec
 | 34 | Feeds | partial | All 1,190 feed titles, URLs and edition dates matched the archive. All 129 RSS GUIDs matched snapshot paths. December 16 and 26 tracked links rendered in Chrome. Client handling of publication times remains open. |
 | 35 | Social sharing | partial | All 50 encoded links targeted the matching item, including 10 links to two verified video anchors. No posting, native sharing or external composer test. |
 | 36 | Calendar | partial | All three provider choices produced the expected link types. Four offline time and recurrence tests passed. Different starts can share a calendar UID. Client imports and alerts remain untested. |
-| 37 | Ratings and comments | unverified | No public comments or persistence probes sent. |
+| 37 | Ratings and comments | pass | One five-star rating and one exact compiler comment persisted on the designated item. All ten reader IDs and 50 controls matched the edition. No public test comment was submitted by the monitor. |
 | 38 | Subscription | unverified | Subscription route matched. No signup or email sent. |
-| 39 | Watchlist feedback | partial | Live Chrome matched 85 topic IDs, 255 voting controls and 85 displayed totals. Saving a new vote and retrieving it from the server remain unverified. |
+| 39 | Watchlist feedback | pass | All 85 topic IDs and 255 choices matched in Chrome. The designated test topic retained only the revised choice in the live aggregate. No reader ballot was cast. |
 | 40 | Analytics | partial | Counter readback matched 12 internal Share dialog opens. All were cancelled. Exclude 12 from engagement. Actual reader counts and internal traffic filtering remain unverified. |
 | 41 | Responsive layouts | partial | 24 mobile and desktop placement captures inspected. Broader zoom and device matrix incomplete. |
 | 42 | Accessibility | partial | Six nonempty image descriptions, six keyboard explanations, two keyboard disclosures and directory targets confirmed. Full focus review open. Follow-up. All six active desktop controls measured at least 44 × 44 CSS px on the dated page. Other layouts and focus review remain open. |
@@ -276,6 +276,21 @@ Cloud Chrome showed all 67 active and 18 archived topics across 12 [Watchlist pa
 No live vote was submitted. In an isolated test, a failed request left the vote pending. A retry reused the same payload, and changing the choice advanced the revision. The test used simulated storage and responses. Server persistence and offline browser recovery remain open.
 
 The monitor applied the video policy and reran the December 21 preflight against the locked review. Its output matched the previous digest. All 11 sampled public routes matched the snapshot, including Latest with zero explanations. The 127 new media objects matched their grants. The December 24–26 archive receipts and 51 required packs reconciled under the vault lease. Provider headroom remains unknown.
+
+### December 26 readiness and feedback check at 5:18 a.m. Central
+
+The [compiler receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/ddaa21b18eea6d5c32c548ef30748f3aa7777ba8/shadow-runs/2026-12-26/compiler/live-verification.json) recorded test writes while the candidate ran locally. To check persistence independently, the monitor read the existing [test rating](https://dab-compiler-feedback.gtome.chatgpt.site/api/ratings?brief_date=2026-12-26&item_id=dab-story-compiler-2026-12-26-verification-probe), [test comment](https://dab-compiler-feedback.gtome.chatgpt.site/api/comments?brief_date=2026-12-26&item_id=dab-story-compiler-2026-12-26-verification-probe) and [Watchlist totals](https://dab-compiler-feedback.gtome.chatgpt.site/api/watchlist) through the live service. All three returned HTTP 200 and allowed the Sites origin.
+
+The [designated test identifiers](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/1adc8e97d48c3e1f5b15198c85fc7bca836a1be9/scripts/verify-live.mjs) were separate from the ten published items and the 85 current topics. The stored five-star event and exact verification message matched. Only the revised Watchlist choice remained. This closes the persistence checks for features 37 and 39. The monitor submitted no new votes or comments. Exclude these test records from audience metrics.
+
+| Edition | Five-star tests | Matching comments | Revised test choices |
+|---|---:|---:|---:|
+| December 16 | 3 | 3 | 3 |
+| December 24 | 1 | 1 | 1 |
+| December 25 | 1 | 1 | 1 |
+| December 26 | 1 | 1 | 1 |
+
+Historical topic mapping remains partial. All 12 sampled public routes matched the archived bytes. Latest still lacks the six explanations. The video policy and locked December 21 preflight were rechecked with unchanged results. All 127 new media objects matched their grants. The owner-only vault receipts for December 24–26 matched the final selector and predecessor chain. Provider capacity remains unknown.
 
 ## Ten improvements ranked by reader impact
 
