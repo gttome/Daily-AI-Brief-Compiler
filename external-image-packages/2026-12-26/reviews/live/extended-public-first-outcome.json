@@ -1,0 +1,11 @@
+{
+  "command": [
+    "python3",
+    "build/dec26/verify_public.py"
+  ],
+  "started_at": "2026-12-26T04:14:49.724229+00:00",
+  "completed_at": "2026-12-26T04:15:53.864978+00:00",
+  "exit_code": 1,
+  "stdout": "",
+  "stderr": "Traceback (most recent call last):\n  File \"/workspace/scratch/32db77896cad/brief/build/dec26/verify_public.py\", line 28, in <module>\n    parser=Images();parser.feed(pages[p][0].decode());text=' '.join(parser.text);assert q['question'] in text,(p,q['question']);assert q['explanation'] in text,(p,'explanation')\n                                                                                        ^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('latest.html', 'Which stage still lacks a measured time?')\n"
+}

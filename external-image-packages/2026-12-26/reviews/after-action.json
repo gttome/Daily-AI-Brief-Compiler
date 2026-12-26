@@ -4,7 +4,7 @@
   "job_sha256": "62ae28d0759c6a333bfce6153df4d6a8cecca2b8948aba299c9870362e7218d4",
   "original_source_commit_sha": "ddaa21b18eea6d5c32c548ef30748f3aa7777ba8",
   "original_bundle_sha256": "f870f90ecc1eabde76477bde991f1621c5247d47975343d8a5fc83a54dc3a4aa",
-  "status": "PACKAGE_READY_PENDING_PROTECTED_RELEASE",
+  "status": "PUBLISHED_COMPLETE_WITH_OPEN_READER_FIGURE_FOLLOWUP",
   "human_readable_path": "external-image-packages/2026-12-26/reviews/after-action.md",
   "production": {
     "actual_generation_count": 8,
@@ -26,7 +26,10 @@
     "unique_invocation_id": "b8264075-6f30-8321-a247-9c016612a972",
     "native_completed_observed_before": "2026-12-26T03:49:02Z",
     "staged_reader_ready_at": "2026-12-26T03:27:26.530Z",
-    "seven_r2_verified_at": "2026-12-26T03:53:22.193651+00:00"
+    "seven_r2_verified_at": "2026-12-26T03:53:22.193651+00:00",
+    "final_verification_observed_before": "2026-12-26T04:20:22.927684+00:00",
+    "slot": "Same-role resume of December 25 evening cycle after staged reader handoff",
+    "lease_renewal_note": "Same owner renewed canonical state at 04:12:32Z with exact expected head and exact readback. Prior lease expired 04:12:06Z while matching protected release actively progressed; no native or publication write was issued by this worker during that 26-second gap. Active workflow precluded takeover."
   },
   "images": [
     {
@@ -66,17 +69,62 @@
     "basis": "UNKNOWN: no authoritative edition-specific billing or allowance telemetry"
   },
   "publication": {
-    "state": "NOT_YET_RELEASED",
-    "actual_launch_event": null,
-    "workflow_run_id": null,
+    "state": "RELEASED_VERIFIED",
+    "actual_launch_event": "push",
+    "workflow_run_id": 51893577735,
     "duplicate_dispatch": false,
-    "expected_history": "3244be89520e5caea56b511bc05d63def24f222c"
+    "expected_history": "3244be89520e5caea56b511bc05d63def24f222c",
+    "result": "RELEASED_VERIFIED",
+    "verified_at": "2026-12-26T04:08:35.628Z",
+    "release_workflow_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/51893577735",
+    "workflow_attempt": 3,
+    "workflow_conclusion": "success",
+    "workflow_completed_observed_at": "2026-12-26T04:15:01Z",
+    "package_pr": 637,
+    "package_head": "7caa74b75ae913a47c62063bf00a69d0d0e17e28",
+    "package_ci_run_id": 51893378332,
+    "protected_merge_sha": "7658229a8f22fd928fa0dc963a679b47abc9fa52",
+    "release_launched_at": "2026-12-26T03:58:16Z",
+    "repeat_release_actions_issued_by_image_worker": 0,
+    "final_history_sha": "d76c69b39750c88221f1b463f2ef8d95662ea351",
+    "final_selector_sequence": 24,
+    "final_stage": "final",
+    "approved_manifest_sha256": "9e7c67743e9eeb1e01fbe3de995939e7599efa305eccb995234007d9c0952f08",
+    "release_artifact": {
+      "id": 17891610789,
+      "sha256": "d47a7611a4514556fdddf4303b1d7cf810fe9165a16f2fb9758fddbde3237cda",
+      "workflow_run_id": 51893577735,
+      "run_attempt": 3,
+      "head_sha": "7658229a8f22fd928fa0dc963a679b47abc9fa52",
+      "captured_pngs_stored_in": "R2 only",
+      "capture_png_readback_count": 38,
+      "capture_metadata_and_rgb_proofs_matched": true
+    },
+    "independent_verification": {
+      "observed_at": "2026-12-26T04:20:22.927684+00:00",
+      "accepted_hashes": 6,
+      "dated_permanent_pairings": 12,
+      "image_contexts_semantically_reviewed": 24,
+      "route_overviews_reviewed": 14,
+      "capture_hash_readbacks": 38,
+      "supplemental_exit_code": 0
+    },
+    "workflow_checks": {
+      "independent_http_digest_checks": 45,
+      "oct8_objects": 17,
+      "audio": "PASS",
+      "public_status": "PUBLIC_STATUS_VERIFIED"
+    },
+    "retry_provenance": "The shared owner-recovery AAR confirms failed-job retries 2 and 3. This image invocation issued none; no duplicate workflow dispatch."
   },
   "owner_intervention": {
     "this_invocation": false,
     "earlier_editorial_status_and_expedite": true,
     "personal_artistic_acceptance": "UNKNOWN",
-    "note": "Existing Monitor requested this same image owner after staging; prior editorial status questions are preserved. This is not proof of an unattended whole-edition outcome."
+    "note": "Existing Monitor requested this same image owner after staging; prior editorial status questions are preserved. This is not proof of an unattended whole-edition outcome.",
+    "whole_edition_owner_assisted": true,
+    "confirmed_sequence": "Shared recovery AAR records George requested status and immediate completion at 10:00 PM Central, with protected merge and failed-job retries performed in that recovery. No new owner prompt was received by this image invocation.",
+    "unattended_autonomy": "NOT_PASSED_OWNER_ASSISTED"
   },
   "r2": {
     "edition": "2026-12-26",
@@ -143,8 +191,27 @@
       "stdout": "Message passed"
     },
     "post_release": {
-      "state": "PENDING_RELEASE",
+      "command": [
+        "python3",
+        "build/dec26/verify_six.py",
+        "2026-12-26",
+        "external-image-packages/2026-12-26/manifest.json"
+      ],
+      "started_at": "2026-12-26T04:14:49.723396+00:00",
+      "completed_at": "2026-12-26T04:15:09.600513+00:00",
+      "exit_code": 0,
+      "stdout": "['dec26-satellite-budget', 'dec26-local-memory', 'dec26-chiller-reconciliation', 'dec26-translation-source', 'dec26-source-voice-skill', 'dec26-seller-routing']\n",
+      "stderr": "",
+      "result": "PASS",
       "exact_manifest_sha256": "9e7c67743e9eeb1e01fbe3de995939e7599efa305eccb995234007d9c0952f08"
+    },
+    "actual_merge_message_checks": {
+      "title": "Publish six approved December 26 premium illustrations (#637)",
+      "body": "Release the six reviewed illustrations for the sealed December 26 edition using the verified storage manifest.",
+      "title_exit_code": 0,
+      "body_exit_code": 0,
+      "outcomes": "Message passed separately for both actual fields",
+      "note": "Submitted explicit clean merge fields differed from observed merge text during concurrent owner recovery. Actual title and body independently passed; no origin attribution inferred from shared actor."
     }
   },
   "top10_url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-26/trending-topics/",
@@ -182,13 +249,18 @@
   ],
   "private_drive_recovery": "Existing Monitor owns private Drive verification after final revision; image worker does not upload private backup",
   "live_visual_review": {
-    "state": "PENDING",
+    "state": "PASS",
     "required_contexts": 24,
-    "reviewed_contexts": 0
+    "reviewed_contexts": 24,
+    "reviewed_at": "2026-12-26T04:13:05.217771+00:00",
+    "review_path": "external-image-packages/2026-12-26/reviews/live/semantic-pixel-review.json"
   },
   "route_review": {
-    "state": "PENDING",
-    "required_captures": 14
+    "state": "PASS",
+    "required_captures": 14,
+    "reviewed_captures": 14,
+    "review_path": "external-image-packages/2026-12-26/reviews/live/browser14-review.json",
+    "note": "Supplemental route overview captures use the workflow legacy 390px mobile viewport. The mandatory 24 image-area contexts independently use actual 320px mobile and 1440px desktop viewports. Overview captures do not certify offscreen art."
   },
   "first_export_observations": [
     {
@@ -510,6 +582,21 @@
       "phase": "Read-only source repository checkout",
       "issue": "Initial Git clone used the wrong CA bundle and an unauthorized mirror URL required credentials.",
       "correction": "Used the existing trusted SSL_CERT_FILE CA with the public authorized repository, retained verification and switched to a metadata-only sparse checkout."
+    },
+    {
+      "phase": "Protected release attempt 1",
+      "issue": "HTTP 503 at 03:59:52.665Z for protected Oct8 m01, job 160440428886. Underlying service cause unknown.",
+      "correction": "Independent 200 readback at 04:01:38Z matched 789065 bytes and protected SHA-256 dd1dca5333a5e156880f1b575ddae3ec1c42f1656d0be5e879f253903fe1633f; same run retried, all gates preserved."
+    },
+    {
+      "phase": "Protected release attempt 2",
+      "issue": "HTTP 503 at 04:01:33.063Z for pinned staged December 26 index, job 160441074876. Underlying service cause unknown.",
+      "correction": "Independent pinned source GET returned 200 and matched history digest d4a1621951169d534e5d4db532cc09fa8aebd7a82823aeace678f672edbd2da3. Same run attempt 3 completed, no regenerated assets."
+    },
+    {
+      "phase": "Extended reader figure lesson readback",
+      "issue": "At 04:15:53Z latest.html had all six approved images but zero figure questions/explanations. Its body has empty data-brief-date, so refreshFigures returns early.",
+      "correction": "OPEN precise handoff in operations-reports recovery/2026-12-26-image-worker.json to actually active Monitor dea46660-dd78-8329-8f79-dbdcb01a3364. Preserve six image hashes; narrow latest reader correction only. Retired Pages lane remains disabled."
     }
   ],
   "storage_budget": {
@@ -521,16 +608,130 @@
   },
   "change_evaluations": [
     {
-      "change_id": "IMG19-04",
-      "reviewed_edition": "2026-12-26",
+      "change_id": "IMG19-01",
       "decision": "keep",
-      "outcome": "inconclusive",
-      "reason": "Frozen arrow planning was applied; two native drafts still required targeted saved-pixel correction. Keep the review gate; no claim of reduced future defects.",
       "evidence_refs": [
-        "external-image-packages/2026-12-26/reviews/dec26-seller-routing-attempt1-rejection.json",
-        "external-image-packages/2026-12-26/reviews/six-frozen-specs.json"
-      ]
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/877897ed6bb5680efbde0cfb5585702aec2fcaf1/external-image-packages/2026-12-26/reviews/live/semantic-pixel-review.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/7658229a8f22fd928fa0dc963a679b47abc9fa52/external-image-packages/2026-12-26/manifest.json"
+      ],
+      "reviewed_edition": "2026-12-26",
+      "result": "met",
+      "reason": "Six concrete source-supported mechanisms and six hash-bound 320px findings preserved."
+    },
+    {
+      "change_id": "IMG19-02",
+      "decision": "keep",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/877897ed6bb5680efbde0cfb5585702aec2fcaf1/external-image-packages/2026-12-26/reviews/live/semantic-pixel-review.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/7658229a8f22fd928fa0dc963a679b47abc9fa52/external-image-packages/2026-12-26/manifest.json"
+      ],
+      "reviewed_edition": "2026-12-26",
+      "result": "met",
+      "reason": "Six observed layout families, maximum repeated family one; six treatments, 15 actual color/grayscale pairs."
+    },
+    {
+      "change_id": "IMG19-03",
+      "decision": "keep",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/877897ed6bb5680efbde0cfb5585702aec2fcaf1/external-image-packages/2026-12-26/reviews/live/semantic-pixel-review.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/7658229a8f22fd928fa0dc963a679b47abc9fa52/external-image-packages/2026-12-26/manifest.json"
+      ],
+      "reviewed_edition": "2026-12-26",
+      "result": "met",
+      "reason": "Five layout-and-treatment combinations differ versus nearest December 25 matches; seven recent actual sets inspected. This is a reviewer observation, not owner artistic acceptance."
+    },
+    {
+      "change_id": "IMG19-04",
+      "decision": "keep",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/877897ed6bb5680efbde0cfb5585702aec2fcaf1/external-image-packages/2026-12-26/reviews/live/semantic-pixel-review.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/7658229a8f22fd928fa0dc963a679b47abc9fa52/external-image-packages/2026-12-26/manifest.json"
+      ],
+      "reviewed_edition": "2026-12-26",
+      "result": "inconclusive",
+      "reason": "4/6 first-native accepts and 8 calls meet advisory goals; identical yield/calls to December 25, no causal improvement established."
+    },
+    {
+      "change_id": "IMG19-05",
+      "decision": "revise",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/877897ed6bb5680efbde0cfb5585702aec2fcaf1/external-image-packages/2026-12-26/reviews/live/semantic-pixel-review.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/7658229a8f22fd928fa0dc963a679b47abc9fa52/external-image-packages/2026-12-26/manifest.json"
+      ],
+      "reviewed_edition": "2026-12-26",
+      "result": "not_met",
+      "reason": "Five first-native exports failed margins, five spacing-only exports repaired them. Final six meet the 40px floor; two native corrections repaired explanatory/pseudo-writing defects. Planned insets did not prevent first-export defects."
+    },
+    {
+      "change_id": "IMG19-06",
+      "decision": "keep",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/877897ed6bb5680efbde0cfb5585702aec2fcaf1/external-image-packages/2026-12-26/reviews/live/semantic-pixel-review.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/7658229a8f22fd928fa0dc963a679b47abc9fa52/external-image-packages/2026-12-26/manifest.json"
+      ],
+      "reviewed_edition": "2026-12-26",
+      "result": "inconclusive",
+      "reason": "Complete actual 24-context receipt staged and exact artifact digests checked; protected closeout and unified convergence must be verified after merge."
+    },
+    {
+      "change_id": "IMG19-07",
+      "decision": "keep",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/877897ed6bb5680efbde0cfb5585702aec2fcaf1/external-image-packages/2026-12-26/reviews/live/semantic-pixel-review.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/7658229a8f22fd928fa0dc963a679b47abc9fa52/external-image-packages/2026-12-26/manifest.json"
+      ],
+      "reviewed_edition": "2026-12-26",
+      "result": "inconclusive",
+      "reason": "Owner personal artistic acceptance and measured adoption/usage remain UNKNOWN."
+    },
+    {
+      "change_id": "IMG19-08",
+      "decision": "keep",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/877897ed6bb5680efbde0cfb5585702aec2fcaf1/external-image-packages/2026-12-26/reviews/live/semantic-pixel-review.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/7658229a8f22fd928fa0dc963a679b47abc9fa52/external-image-packages/2026-12-26/manifest.json"
+      ],
+      "reviewed_edition": "2026-12-26",
+      "result": "inconclusive",
+      "reason": "Rejected Dec4 and locked Dec6 actual references informed genuine work; one edition is not evidence of sustained reduction in recurring defects."
+    },
+    {
+      "change_id": "NOV28-IMG-05",
+      "decision": "keep",
+      "evidence_refs": [
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/877897ed6bb5680efbde0cfb5585702aec2fcaf1/external-image-packages/2026-12-26/reviews/live/semantic-pixel-review.json",
+        "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/7658229a8f22fd928fa0dc963a679b47abc9fa52/external-image-packages/2026-12-26/manifest.json"
+      ],
+      "reviewed_edition": "2026-12-26",
+      "result": "met",
+      "reason": "24 individual saved live contexts have actual pixel observations; 14 route overviews separately inspected, not substituted for image-region QA."
     }
   ],
-  "next_action": "Protected exact-head PR CI, explicit clean squash title/body, actual image-only launch event/run verification, six public hashes, 24 saved-pixel contexts, 14 route captures, exact-manifest supplemental test and daily AAR convergence."
+  "next_action": "Protected exact-head PR CI, explicit clean squash title/body, actual image-only launch event/run verification, six public hashes, 24 saved-pixel contexts, 14 route captures, exact-manifest supplemental test and daily AAR convergence.",
+  "visual_review": {
+    "result": "PASS",
+    "reviewed_targets": 24,
+    "expected_targets": 24,
+    "review_path": "external-image-packages/2026-12-26/reviews/live/semantic-pixel-review.json"
+  },
+  "reader_feature_followup": {
+    "status": "OPEN",
+    "path": "latest.html",
+    "source_sha256": "807b20125190e132bc0ed433ebaedc4d88e9d410aa741b95b1e6b4766daa9890",
+    "source_root_cause": "body data-brief-date is empty",
+    "missing_questions": 6,
+    "missing_explanations": 6,
+    "other_required_image_placements": "PASS",
+    "existing_monitor_run": "dea46660-dd78-8329-8f79-dbdcb01a3364",
+    "image_replacement_repeat_permitted": false,
+    "complete_45_feature_audit_claimed": false
+  },
+  "notes": [
+    "Readiness 03:27:26.530Z; actual generation start 03:38:41Z; native completion observed before 03:49:02Z; seven exact R2 readbacks 03:53:22.193651Z. Image activation revision 52ca68d56b0d691fe5c7d3a804080c8ca5e87ed2, final revision d76c69b39750c88221f1b463f2ef8d95662ea351, sequence 24.",
+    "Supplemental post-release command passed with exact approved manifest; actual title and body were nonempty and clean. CI suppression was absent. No added image context count of zero.",
+    "Final workflow readback propagated successfully after bounded waits. No repeat release action was issued while the matching attempt was active.",
+    "Local Chromium launcher was missing its binary; no local viewer interaction PASS is claimed. Real production captures are inspected and hash-bound; full zoom/original/dismiss/return behavior remains an independent Monitor feature check.",
+    "Whole-edition release is owner-assisted; all 45 reader features and private Drive are not certified by this image closeout. Latest figure-lesson defect is OPEN, with exact next action handed to existing active Monitor.",
+    "Usage, billing allocation, provider capacity and owner personal artistic acceptance remain UNKNOWN. No paid APIs, new tasks, accepted-image regeneration or new Git binaries."
+  ]
 }
