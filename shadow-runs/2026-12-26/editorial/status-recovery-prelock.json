@@ -1,0 +1,161 @@
+{
+  "edition_date": "2026-12-26",
+  "checked_at": "2026-12-26T02:51:30Z",
+  "policy_blob": "bcb5191f2916a9607c271ec3ea9dd706cc39dfc7",
+  "script_blob": "feaf0c930d3147c2969e2334c2c9701ab2653d57",
+  "review": {
+    "day": "2026-12-26",
+    "leads": [
+      {
+        "id": "cube-dpu",
+        "url": "https://arxiv.org/abs/2612.40572",
+        "date": "2026-12-24",
+        "family": "CubeSat research authors",
+        "closest": "Agentic workloads move toward measured edge inference",
+        "delta": "Primary abstract confirms tests on flight-representative hardware and an instrument with two accelerator units. A planned 2028 launch is not in-orbit operation.",
+        "disposition": "Independent outside-topic lead; read full paper and comparison timing before advancing.",
+        "outside": true
+      },
+      {
+        "id": "pnnl-instrument",
+        "url": "https://www.pnnl.gov/news-media/linchpin-how-pnnl-researchers-connected-autonomous-agents-exquisitely-complex-scientific",
+        "date": "2026-12-21",
+        "family": "PNNL",
+        "closest": "Autonomous wet-lab agent control",
+        "delta": "Top 10 original-page observation: instrument control retrofit, lab's own speed report.",
+        "disposition": "Potential material update, not new, independent lab evidence and audience overlap check pending.",
+        "outside": false
+      },
+      {
+        "id": "labatlas",
+        "url": "https://arxiv.org/abs/2612.35038",
+        "date": "2026-12-21",
+        "family": "LabAtlas team",
+        "closest": "Wet-lab agent evaluation",
+        "delta": "45 simulated protocols in scope; not physical instrument repeatability.",
+        "disposition": "Adjacent existing identification; preserve original review as bounded lead, no biological methods work.",
+        "outside": false
+      },
+      {
+        "id": "l2-feedback",
+        "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.2038588/full",
+        "date": "2026-12-23",
+        "family": "L2 study authors",
+        "closest": "Curriculum-grounded professional assistants",
+        "delta": "Direct review of the methods, contrast and limitations. 373 learners, 12 intact classes, four weeks later on an unaided task. Class assignment was nonrandom.",
+        "disposition": "New topic proposed. No claim that AI itself caused the gain.",
+        "outside": true
+      },
+      {
+        "id": "synthesis-feedback",
+        "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1946419/full",
+        "date": "2026-12-22",
+        "family": "Educational meta-analysis authors",
+        "closest": "Curriculum-grounded professional assistants",
+        "delta": "Top 10 partial methods: heterogeneous pooled studies; overlaps educational topic but distinct method.",
+        "disposition": "A synthesis with different interventions does not replicate delayed unaided performance.",
+        "outside": true
+      },
+      {
+        "id": "teacher-human",
+        "url": "https://link.springer.com/article/10.1186/s41239-026-00653-2",
+        "date": "2026-12-24",
+        "family": "Springer teacher feedback authors",
+        "closest": "Curriculum-grounded professional assistants",
+        "delta": "Indexed teacher-in-loop comparison; upstream HTTP503 prevented original access.",
+        "disposition": "Fresh 503, no original text credit.",
+        "outside": true
+      },
+      {
+        "id": "ensemble-notice",
+        "url": "https://cw3e.ucsd.edu/cw3e-publication-notice-high-resolution-large-ensemble-for-extreme-precipitation-forecasting-with-multiple-ai-weather-models/",
+        "date": "2026-12-09",
+        "family": "UC San Diego",
+        "closest": "Regional forecast research in final December 25",
+        "delta": "Secondary dated notice for original old paper; ensemble uncertainty differs from deterministic model.",
+        "disposition": "Original stale; hold as related multi-model context.",
+        "outside": true
+      },
+      {
+        "id": "wmo-pilot",
+        "url": "https://wmo.int/media/news/wmogoogle-flood-forecasting-pilot-shows-ai-potential-and-limitation",
+        "date": "2026-12-16",
+        "family": "World Meteorological Organization",
+        "closest": "Governed public-service process agents",
+        "delta": "Field pilot documents independent operational constraints but predates window.",
+        "disposition": "Reject freshness as a new item; no unverified numerical pair.",
+        "outside": true
+      },
+      {
+        "id": "direct-interpretation",
+        "url": "https://linggua.ai/en/blog/26-language-cross-pair-benchmark/",
+        "date": "2026-12-21",
+        "family": "Linggua",
+        "closest": "Full-duplex human interaction models",
+        "outside": true,
+        "delta": "First-party evaluation of 110 runs across 48 directions. Time from audio start to first output differs from post-sentence latency.",
+        "disposition": "Keep separate from measured duplex turn-taking. No independent accessibility outcomes. No update."
+      }
+    ],
+    "players": [
+      {
+        "route": "audio.nerranetwork.com/native",
+        "family": "Nerra Network",
+        "slot": "general",
+        "eligible": true,
+        "native": true,
+        "reserve": false,
+        "nonNews": true,
+        "failure": null
+      },
+      {
+        "route": "thecircle.ai/native",
+        "family": "TheCircle.ai",
+        "slot": "agent",
+        "eligible": true,
+        "native": true,
+        "reserve": false,
+        "nonNews": true,
+        "failure": null
+      },
+      {
+        "route": "finance.yahoo.com/Bloomberg",
+        "family": "Bloomberg",
+        "slot": "general",
+        "eligible": true,
+        "native": true,
+        "reserve": true,
+        "nonNews": false,
+        "failure": null
+      },
+      {
+        "route": "youtube.com/watch",
+        "family": "Fahd Mirza",
+        "slot": "agent",
+        "eligible": false,
+        "native": false,
+        "reserve": false,
+        "nonNews": true,
+        "failure": "zero"
+      }
+    ]
+  },
+  "result": {
+    "active": 66,
+    "drought": 0,
+    "actions": [
+      "Replenish non-news reserves"
+    ],
+    "retire": [
+      "youtube.com/watch"
+    ]
+  },
+  "strict_coverage": {
+    "attempted": 30,
+    "expected": 30,
+    "selection_mapping_status": "MATCHES_EDITION_BUNDLE",
+    "defects": []
+  },
+  "reserve_gap": "Only one third independent protected passing reserve (Bloomberg, a news channel, not selected). Previous six exact reviews and ninety-one video discovery attempts; other advancing alternates share the selected publishers. No two distinct non-news reserves verified. Hard cap retained, protected three-publisher receipt PASS. No duplicate probe.",
+  "watchlist": "Retained actual evidence. Canonical legacy aliases used for three existing topics; unchanged carried rubrics inherited by exact prior identity. Predeploy canonical reader validated 85 topics; one new, one materially updated, seven rechecked carried."
+}
