@@ -174,8 +174,8 @@
       {
         "n": 11,
         "feature": "Emerging Watchlist",
-        "result": "partial",
-        "evidence": "Prior 84 records became 85 with one new ID and zero removals. 18 archived, 67 active. Display shows one new, one updated and 65 carried. The editorial selection names seven carried items. Full reason audit open."
+        "result": "fail",
+        "evidence": "The count reconciles to 85 topics. Both material reviews overstate confidence and lose their caveats on the public research page. PR #640 fixed compiler output in isolation. The live correction remains open."
       },
       {
         "n": 12,
@@ -384,8 +384,8 @@
     ],
     "feature_totals": {
       "pass": 10,
-      "partial": 30,
-      "fail": 1,
+      "partial": 29,
+      "fail": 2,
       "blocked": 2,
       "unverified": 2
     },
@@ -1029,10 +1029,21 @@
         "actual": "807b20125190e132bc0ed433ebaedc4d88e9d410aa741b95b1e6b4766daa9890",
         "tested": "4ba6e7bb9ed8c1db61b54852ffa8ca513af0c8721ae09babd7c1dbf82bd21184",
         "result": "Isolated test restored six lesson blocks with all non-target bytes unchanged. No live correction. Current protected path handles staging, image release or additive rankings only."
+      },
+      {
+        "pr": 640,
+        "base": "1adc8e97d48c3e1f5b15198c85fc7bca836a1be9",
+        "tested_head": "4b173356a16bf4e7480770ee479cc982a3869eb6",
+        "validation": 51947132716,
+        "job": 160610517457,
+        "main": "17fc7408275162140b58f2a64b0d7043526d23d4",
+        "result": "Compiler validation passed on PR. Both files match the merged main commit. Separate push run not observed at initial lookup. No release triggered. Watchlist assessments still wrong live.",
+        "offline_data_sha256": "564f6a742e60ea30e27133b773cac29e0680c50923f6ddca492fd6214592372d",
+        "offline_research_sha256": "9fe49f41e981ec4197c637a41e76cded6af5c7c4ed2aa3ce8ce8a38a120cc89e"
       }
     ],
     "ranked_improvements": [
-      "Restore the six Latest questions and answers. Release owner should deploy the protected renderer through a reviewed Sites correction and compare all four views before reporting success.",
+      "Correct both Watchlist assessments and the six missing Latest lessons. Release owner should compare the sealed assessments and all four reader views before and after a protected Sites correction.",
       "Handle transient reads without replaying accepted work. Release owner should retry only the failed object after a bounded delay and require its exact digest, including historical checks.",
       "Bind report generation to the final selector and monitor receipt. Reporting owner should replay the assembly offline with late evidence and compare saved publication, archive and image fields.",
       "Finish editorial checkpoints before handoff. Primary should surface missing fields every five minutes and demonstrate 30/30 without an owner rescue.",
@@ -6515,6 +6526,259 @@
           }
         ],
         "scope": "The prior live browser review checked 85 topic IDs and 255 controls. The dated test topic is outside the catalog. Only the revised vote was observed, corroborating the revision-2 acknowledgement. No fresh ballot was submitted."
+      }
+    },
+    "followup_20261226_0615CT": {
+      "observed_at": "2026-12-26T12:15:21.693Z",
+      "runtime": "ChatGPT Work Mode, Codex",
+      "history": "d76c69b39750c88221f1b463f2ef8d95662ea351",
+      "selector": "c50168a56d9e56b3cb056f2b8163a71fc82d125a",
+      "release": "Final sequence 24 unchanged. Direct lookups confirmed success for the staging and image jobs, including the third attempt at final delivery. Six accepted images agree with the release by story and digest on both worker branches. No compiler or image dispatch required.",
+      "preflight": {
+        "policy_blob": "bcb5191f2916a9607c271ec3ea9dd706cc39dfc7",
+        "script_blob": "feaf0c930d3147c2969e2334c2c9701ab2653d57",
+        "output_sha256": "6a3faa61fc1842a8b3d606c2a05f420cc2c35ac4e3a46fa68b70838aaeab92f5",
+        "note": "Video policy reviewed. Reran dec21-preflight.mjs for December 26 on the prior final and locked review. Identical output, drought zero. Preserve verified playback and replenish non-news reserves on future discovery.",
+        "editorial_progress": "6e8d002411c2c490d9effe5e4d52b86b4c443b9d",
+        "audit_instructions": "087f4def5126c041d8b4f480be40ab75423ffef1"
+      },
+      "route_columns": [
+        "path",
+        "http",
+        "revision_matches",
+        "selector_entry_matches",
+        "explanation_labels",
+        "sha256",
+        "observed_utc",
+        "snapshot_matches"
+      ],
+      "routes": [
+        [
+          "index.html",
+          200,
+          true,
+          true,
+          6,
+          "029bec291b4f82bece1a2f41abcece031eff859658eb52ff4b96651a3515e07c",
+          "2026-12-26T12:16:11.340943+00:00",
+          true
+        ],
+        [
+          "latest.html",
+          200,
+          true,
+          true,
+          0,
+          "807b20125190e132bc0ed433ebaedc4d88e9d410aa741b95b1e6b4766daa9890",
+          "2026-12-26T12:16:11.572304+00:00",
+          true
+        ],
+        [
+          "briefs-archive/index.html",
+          200,
+          true,
+          true,
+          0,
+          "0b6fff1a74bfe2c6d8a8cb3bd8f231cdcaf6b5b2952d2b5c6667ccd70b52b381",
+          "2026-12-26T12:16:11.843327+00:00",
+          true
+        ],
+        [
+          "data/archive-index.json",
+          200,
+          true,
+          true,
+          0,
+          "b95bb5876fa2b1b71f2201857eb6211ac07090e59b6c502c790badec476094d5",
+          "2026-12-26T12:16:11.786838+00:00",
+          true
+        ],
+        [
+          "sources/index.html",
+          200,
+          true,
+          true,
+          0,
+          "520956cb814209c6fbc036a4afb5aec776073d7881f8830413948325afa841a8",
+          "2026-12-26T12:16:11.638910+00:00",
+          true
+        ],
+        [
+          "data/media.json",
+          200,
+          true,
+          true,
+          0,
+          "b515a10c325b2ddf021b6e4a03295237cfcacb71689bf2e67101a8460c94768b",
+          "2026-12-26T12:16:17.033422+00:00",
+          true
+        ],
+        [
+          "image-jobs/2026-12-26/release.json",
+          200,
+          true,
+          true,
+          0,
+          "80985e899fe8ed19e8fc336160c39c04e5ca54879a648f0bd4ec4c6c26f59e7a",
+          "2026-12-26T12:16:16.727776+00:00",
+          true
+        ],
+        [
+          "briefs/2026-12-24/index.html",
+          200,
+          true,
+          false,
+          6,
+          "a2b0481d1fa26da4faaa5033a0f921724dd48e320d87acef253a1091a2e3bdd9",
+          "2026-12-26T12:16:16.891789+00:00",
+          true
+        ],
+        [
+          "briefs/2026-12-25/index.html",
+          200,
+          true,
+          false,
+          6,
+          "57b7ad9b589f3cc471d805e1743a57ae17d1594b2280d86bf7f2fbe9a0f8a93b",
+          "2026-12-26T12:16:16.969021+00:00",
+          true
+        ],
+        [
+          "briefs/2026-12-26/index.html",
+          200,
+          true,
+          true,
+          6,
+          "f593990cf33da96ad4fe60ab54d323d0d3c515eeb04afc71ab93c68a4b263d69",
+          "2026-12-26T12:16:16.892436+00:00",
+          true
+        ],
+        [
+          "briefs/2026-12-16/index.html",
+          200,
+          true,
+          false,
+          6,
+          "939e9265d8c02889ba211b5a6466ac23bc1511c74f3b5a77b51a23dcd87de1c7",
+          "2026-12-26T12:16:19.730028+00:00",
+          true
+        ],
+        [
+          "briefs/2026-12-26/trending-topics/index.html",
+          200,
+          true,
+          true,
+          0,
+          "a0bd39b2629b998bd502bf413dabb64d13c5c4a24cdd1fc84b09a535fb22cab5",
+          "2026-12-26T12:16:19.776644+00:00",
+          true
+        ],
+        [
+          "data/watchlist.json",
+          200,
+          true,
+          false,
+          0,
+          "263313b1f484685584c9ca670dac18ca590b35a38cb7b03b7c9f99749c20456f",
+          "2026-12-26T12:16:19.942907+00:00",
+          true
+        ]
+      ],
+      "route_note": "13/13 matched archived bytes and active revision including nine selector entries. Three prior editions and rolling Watchlist data were supplemental checks. Latest still has zero of six explanations.",
+      "storage": {
+        "report_blob": "24efdc1029d7b7972050fd6e1c5b1733d8580377",
+        "grant_commits": [
+          "605eb19a6ff95d32c118317fa571e3cfe8621d50",
+          "69a3573fa4823b812a00adc4c5daa894fd93a771",
+          "9f98e6d5d791e0433f9db0ce55b5bd184951d4f3",
+          "634796601e8338f9a31d29c4d4f74f2acf19b8e3"
+        ],
+        "observed": "Read back the December 24–26 markers under exclusive vault lease. Rehashed local snapshots, checked predecessor digests and media maps, all current pack sizes and all 31 selector entries. No missed final. Owner-only inventory unchanged at 84 files including 13 markers and 1,554,723,067 bytes. Prior pack hashes reused. Reconciled four grants and 127 new object sizes against 1,910 routes, 1,485 distinct objects and 647,911,154 published bytes. Actual provider capacity unknown."
+      },
+      "trial": "Eight tasks enabled. December 23–25 failed, streak 0/3. December 26 morning and assessment windows pending. No new intervention.",
+      "watchlist": {
+        "result": "FAIL_PUBLIC_ASSESSMENT",
+        "prior_count": 84,
+        "total": 85,
+        "active": 67,
+        "archived": 18,
+        "new": 1,
+        "updated": 1,
+        "carried": 65,
+        "reviewed_carries": 7,
+        "other_carries": 58,
+        "dropped": 0,
+        "identity": "All prior IDs and distinct prior source URLs remain. Three positional development IDs changed their references. Do not use position alone for evidence deduplication.",
+        "sealed_sha256": "f870f90ecc1eabde76477bde991f1621c5247d47975343d8a5fc83a54dc3a4aa",
+        "prior_sha256": "bbc52f31dee2ab94aee01dd779c50eda126b6fb4ed97d2d1681b5d389c9fb9c0",
+        "live_renderer_sha256": "533c2ed93c19ef3d3ffca9027731dc832363e8c7d077f1717bf42ec91cc29c13",
+        "renderer_time": "2026-12-26T12:22:12.847668Z",
+        "page_sha256": "a047a65994a31d632a21383e465c93f8d726b289a72f81c1942688436488a820",
+        "page_time": "2026-12-26T12:24:33.920743Z",
+        "checks": [
+          {
+            "id": "dab-topic-harness-engineering",
+            "expected": "limited, early_signal. Design account without measured cross-product reductions. Seek independent attribution tests.",
+            "actual": "strong, gaining_evidence. Inherited prior limitations and next step."
+          },
+          {
+            "id": "dab-topic-writing-skills-that-persist-after-ai-help-ends",
+            "expected": "limited. Nonrandom class assignment, compare the same coaching with and without AI. Teachers and workplace trainers.",
+            "actual": "moderate. Generic audience, limitation and next step."
+          }
+        ],
+        "retest_columns": [
+          "path",
+          "HTTP",
+          "history",
+          "sha256",
+          "utc",
+          "confidence in checks order when applicable"
+        ],
+        "post_merge_public": [
+          [
+            "data/watchlist.json",
+            200,
+            "d76c69b39750c88221f1b463f2ef8d95662ea351",
+            "263313b1f484685584c9ca670dac18ca590b35a38cb7b03b7c9f99749c20456f",
+            "2026-12-26T12:25:39.994386+00:00",
+            [
+              "strong",
+              "moderate"
+            ]
+          ],
+          [
+            "watchlist/research/",
+            200,
+            "d76c69b39750c88221f1b463f2ef8d95662ea351",
+            "4dff0880fd298020b5890f0fe8ecdd0851c28dcf50c28c8601d00a53ce99a528",
+            "2026-12-26T12:25:40.007463+00:00",
+            [
+              "strong",
+              "moderate"
+            ]
+          ],
+          [
+            "latest.html",
+            200,
+            "d76c69b39750c88221f1b463f2ef8d95662ea351",
+            "807b20125190e132bc0ed433ebaedc4d88e9d410aa741b95b1e6b4766daa9890",
+            "2026-12-26T12:25:39.969779+00:00"
+          ]
+        ],
+        "isolated": "Original compiler matched exact live JSON. 1/4 tests passed before, 4/4 after. Replayed both assessments against the sealed bundle and prior data. Matched all five assessed fields in both cases and changed eight values. All other 83 topics, scores, evidence and remaining edition content unchanged. Isolated research HTML replaced only two matching evidence sections using the protected renderer.",
+        "repair": {
+          "pr": 640,
+          "base": "1adc8e97d48c3e1f5b15198c85fc7bca836a1be9",
+          "tested_head": "4b173356a16bf4e7480770ee479cc982a3869eb6",
+          "validation": 51947132716,
+          "job": 160610517457,
+          "main": "17fc7408275162140b58f2a64b0d7043526d23d4",
+          "result": "Compiler validation passed on PR. Both files match the merged main commit. Separate push run not observed at initial lookup. No release triggered. Watchlist assessments still wrong live.",
+          "offline_data_sha256": "564f6a742e60ea30e27133b773cac29e0680c50923f6ddca492fd6214592372d",
+          "offline_research_sha256": "9fe49f41e981ec4197c637a41e76cded6af5c7c4ed2aa3ce8ce8a38a120cc89e"
+        },
+        "next": "Use a reviewed Sites text correction for both rolling data and research HTML and Latest. Compare current hashes first. The Pages-only workflow is retired and the current Sites ranking path rejects unrelated changes. Do not replay images. Recheck both cards, all other topics and reader surfaces live, then verify and archive the new final revision."
       }
     }
   }
