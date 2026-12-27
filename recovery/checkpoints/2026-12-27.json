@@ -6,8 +6,8 @@
   "role": "Monitor",
   "owner": "monitor-dec27-1798337642387",
   "execution_id": "primary-dec27-20261227011744000-7c1f",
-  "heartbeat": "2026-12-27T03:00:36.867Z",
-  "protected_main": "a79a468906d8b4aa7bfcf840a782125bddecde94",
+  "heartbeat": "2026-12-27T03:33:25.718Z",
+  "protected_main": "39fe2e893cf7ba612a7c96e8528ce3085da2f688",
   "shadow_sha": "bff5a285acdbb4af706367457b91ab9d0d8319a5",
   "runtime": "ChatGPT Work Mode (Codex)",
   "billing": null,
@@ -427,17 +427,47 @@
       "history": "ac335bd7b17ddaa2cae8c0330803ca032a25f24a",
       "job_sha256": "6c3d7dc3b1486c24bd8ff938cc6eea2bb2934081f539441bbf3d36a7d1d0e2c6",
       "source_commit_sha": "bff5a285acdbb4af706367457b91ab9d0d8319a5"
-    }
+    },
+    "compiler_handoff": {
+      "workflow_run_id": 52045814587,
+      "attempt": 1,
+      "stage": "READER_STAGED",
+      "heartbeat": "2026-12-27T03:00:36.867Z",
+      "protected_main": "a79a468906d8b4aa7bfcf840a782125bddecde94"
+    },
+    "release_observations": [
+      {
+        "observed_at": "2026-12-27T03:33:25.718Z",
+        "stage": "FINAL_READBACK_PENDING",
+        "workflow_run_id": 52050277613,
+        "attempt": 2,
+        "main": "39fe2e893cf7ba612a7c96e8528ce3085da2f688",
+        "selector": "90be4a6c965ad8f9111730623bce5e4968d5fe27",
+        "history": "b137fb32b40d0f08a2e17c81772fb734f806238d",
+        "original_job_sha256": "6c3d7dc3b1486c24bd8ff938cc6eea2bb2934081f539441bbf3d36a7d1d0e2c6",
+        "original_bundle_sha256": "f30df996863cfe09b52c65b4b806d1fdae6f515853d0143cf3afa9aeb90afc9b",
+        "publication_receipt_sha256": "b763d063b211b0d57aeabe27942cd2446e12c81661614bb9c7a0e30df77edad0",
+        "media_sha256": "8532bdf2dfacdccb5467c871900b5996a461a4362de66fd62b09a73b2b62892d",
+        "prior_recovery": "d7b145046e57a95e1c4813a270713c55ca54d2f2",
+        "aar": "8de6dac80fae92337012f7fdb1c97ef2686d1d4a",
+        "notes": {
+          "rollback": "31/31 restored",
+          "sequence27": "35/35 live hashes incl 6 PNGs, 17 rendered HTTP routes, 57/57 public audio ranges",
+          "sequence28": "At 03:32 UTC 30 routes on sequence 27, receipt 404, 6 approved binaries matched. Recheck final revision.",
+          "drive": "Deferred to monitor after verification."
+        }
+      }
+    ]
   },
-  "pending_stage": "READER_STAGED",
-  "next_action": "December 27 image worker active. Preserve this staging run and respect the canonical image lease.",
+  "pending_stage": "FINAL_READBACK_PENDING",
+  "next_action": "Observe corrected release attempt 2 and check live final revision, receipt, media and review status. Existing worker retains the six images. Do not redispatch.",
   "owner_intervention": {
     "observed": false,
     "unattended_publication_verified": false
   },
   "aar_path": "recovery/2026-12-27-editorial-aar.md",
-  "stage": "READER_STAGED",
-  "blocker": null,
+  "stage": "FINAL_READBACK_PENDING",
+  "blocker": "Observe corrected release attempt 2 and check live final revision, receipt, media and review status. Existing worker retains the six images. Do not redispatch.",
   "authoritative_path": "shadow/2026-12-27",
   "selection_locked": true,
   "first_action": "December 27 image worker active. Preserve this staging run and respect the canonical image lease.",
@@ -462,8 +492,8 @@
     "December 25 already covers lead 5.",
     "Big Technology feed duration 1901 s versus delivered 1923.5004 s. Transcript alignment unverified."
   ],
-  "aar_blob": "69538021e23759f208a7316ac234a96893b6c45f",
-  "aar_commit": "fc676124372d8b6f76a5c881960577a753e6b34c",
+  "aar_blob": "8de6dac80fae92337012f7fdb1c97ef2686d1d4a",
+  "aar_commit": "3ce3ff08c4cdf42fe26ba6d09161a2c40ea128db",
   "next_owner": "Images",
   "continuation": {
     "ref": "operations-reports",
@@ -481,8 +511,8 @@
     "stage": "PRESEAL_VIDEO_RESERVE_UNRESOLVED"
   },
   "next_actions": [
-    "December 27 image worker active. Preserve this staging run and respect the canonical image lease."
+    "Observe corrected release attempt 2 and check live final revision, receipt, media and review status. Existing worker retains the six images. Do not redispatch."
   ],
-  "workflow_run_id": 52045814587,
-  "attempt": 1
+  "workflow_run_id": 52050277613,
+  "attempt": 2
 }
