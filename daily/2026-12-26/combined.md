@@ -1,12 +1,12 @@
-**🟨 RELEASE NOT VERIFIED**
-**TOP 10 PARTIAL** · **🟨 COMPILER UNVERIFIED** · **🟨 IMAGES NOT YET COMPLETE** · **🟨 VISUAL QA NOT YET VERIFIED**
+**🟨 RELEASE PARTIAL**
+**TOP 10 PARTIAL** · **🟨 COMPILER UNVERIFIED** · **🟦 IMAGES 6/6 RELEASED** · **🟨 VISUAL QA NOT YET VERIFIED**
 
 # Daily AI Brief — Unified Production After-Action Report
 **Edition:** December 27, 2026 · **Production evening:** 2026-12-26 · **Timezone:** America/Chicago
 **Primary public reader:** [Open 2026-12-27 Brief](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-27/) · **Repository:** [Daily-AI-Brief-Compiler](https://github.com/gttome/Daily-AI-Brief-Compiler)
 
 > **IMPORTANT — VERIFIED PRODUCTION RESULT**
-> **Executive release result: NOT VERIFIED.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **RECEIPTS_OBSERVED**. Compiler public status: **NOT VERIFIED**. Image release: **not complete**. Direct 24-context visual quality: **not yet evidenced**. Autonomous completion: **FAIL_OWNER_RECOVERY**. Missing evidence must not be promoted to a success claim.
+> **Executive release result: PARTIAL.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **RECEIPTS_OBSERVED**. Compiler public status: **NOT VERIFIED**. Image release: **RELEASED_VERIFIED**. Direct 24-context visual quality: **not yet evidenced**. Autonomous completion: **FAIL_OWNER_RECOVERY**. Missing evidence must not be promoted to a success claim.
 
 **🕒 Production stage durations:** **Top 10 Not recorded** · **Compiler final seal window 30m 20s** · **Premium Images Not independently recorded** (evidence-bounded elapsed times; the start/end events differ).
 
@@ -67,9 +67,20 @@ Not inspected includes every index without a recorded editorial inspection; this
 
 ### Image attempts and rework
 
-![Image attempts and rework: not recorded](charts/image-rework.svg)
+![Image attempts and rework: recorded results](charts/image-rework.svg)
 
-**Not recorded:** current-edition evidence is missing or inconsistent.
+**6 attempts; 6 of 6 images accepted on their first attempt.**
+
+Recorded ongoing from November 17 target: at least 4/6 first-pass accepts; no more than 8 total native calls. This is an efficiency target, not a quality cutoff.
+
+| Image | Accepted | Rejected | Total attempts |
+|---|---:|---:|---:|
+| Which editing tools earn their place in a coding agent? | 1 | 0 | 1 |
+| Can a laptop handle the coding and the fact checking? | 1 | 0 | 1 |
+| What did the performer agree to? | 1 | 0 | 1 |
+| Has the supplier signed a lease or delivered capacity? | 1 | 0 | 1 |
+| Can one handover skill serve two jobs without mixing their details? | 1 | 0 | 1 |
+| Can an agent change one part of a drawing and leave the rest alone? | 1 | 0 | 1 |
 
 Generation attempts measure rework, not runtime or cost. Quality and publication checks remain separate.
 
@@ -121,12 +132,12 @@ One edition at a time. Missing evidence is not zero. Trend claims require compar
 | Public Short and Full listening paths | **Unverified** | [Compiler audio check](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/52045814587) |
 | Image scheduled-to-final-review window | **Not independently recorded** | Only with a saved one-cycle schedule anchor; does not attest exact generation start |
 | Executor-observed generation-to-final-review | **Not independently recorded** | Only if the worker recorded a same-execution clock before its first native call; not independently verified provider runtime |
-| Accepted premium PNGs | **Not complete / 6** | Exact package and public release hashes |
+| Accepted premium PNGs | **6 / 6** | Exact package and public release hashes |
 | Native image generation attempts | **6** | Image worker AAR; no estimation |
 | Rejected candidates | **0** | Image worker AAR |
 | Final worker checkpoint reconciliation | **MISMATCH** | Oct25+ verifies exact generation count, per-story attempts, six accepted story/image/hash bindings and final release |
 | Saved visual contexts | **Unverified** | Dated/permanent desktop/mobile review |
-| Public SHA-256 checks | **Not recorded** | Image release receipt |
+| Public SHA-256 checks | **45** | Image release receipt |
 | October 8 immutable history | **17 / 17** | Independent content-preservation checks |
 | **Owner-reported weekly Work usage for this run** | **Not reported** | No per-cycle usage supplied |
 
@@ -317,34 +328,34 @@ First-export margins measured: 6/6. Margin failures: 6.
 
 ## Per-context live image findings
 
-Live image hashes verified: Unknown / 6. Contexts: 0 passed, 0 issue(s), 24 gap(s) out of 24. Capture is not semantic inspection.
+Live image hashes verified: 6 / 6. Contexts: 0 passed, 0 issue(s), 24 gap(s) out of 24. Capture is not semantic inspection.
 
 | Exact target | Result | Finding or gap |
 |---|---|---|
-| dec27-tool-list-test:dated_brief:desktop | GAP | Live release hashes are not verified. |
-| dec27-tool-list-test:dated_brief:mobile | GAP | Live release hashes are not verified. |
-| dec27-tool-list-test:permanent_story:desktop | GAP | Live release hashes are not verified. |
-| dec27-tool-list-test:permanent_story:mobile | GAP | Live release hashes are not verified. |
-| dec27-laptop-lag:dated_brief:desktop | GAP | Live release hashes are not verified. |
-| dec27-laptop-lag:dated_brief:mobile | GAP | Live release hashes are not verified. |
-| dec27-laptop-lag:permanent_story:desktop | GAP | Live release hashes are not verified. |
-| dec27-laptop-lag:permanent_story:mobile | GAP | Live release hashes are not verified. |
-| dec27-voice-uses:dated_brief:desktop | GAP | Live release hashes are not verified. |
-| dec27-voice-uses:dated_brief:mobile | GAP | Live release hashes are not verified. |
-| dec27-voice-uses:permanent_story:desktop | GAP | Live release hashes are not verified. |
-| dec27-voice-uses:permanent_story:mobile | GAP | Live release hashes are not verified. |
-| dec27-capacity-claims:dated_brief:desktop | GAP | Live release hashes are not verified. |
-| dec27-capacity-claims:dated_brief:mobile | GAP | Live release hashes are not verified. |
-| dec27-capacity-claims:permanent_story:desktop | GAP | Live release hashes are not verified. |
-| dec27-capacity-claims:permanent_story:mobile | GAP | Live release hashes are not verified. |
-| dec27-handover-skill:dated_brief:desktop | GAP | Live release hashes are not verified. |
-| dec27-handover-skill:dated_brief:mobile | GAP | Live release hashes are not verified. |
-| dec27-handover-skill:permanent_story:desktop | GAP | Live release hashes are not verified. |
-| dec27-handover-skill:permanent_story:mobile | GAP | Live release hashes are not verified. |
-| dec27-editable-drafts:dated_brief:desktop | GAP | Live release hashes are not verified. |
-| dec27-editable-drafts:dated_brief:mobile | GAP | Live release hashes are not verified. |
-| dec27-editable-drafts:permanent_story:desktop | GAP | Live release hashes are not verified. |
-| dec27-editable-drafts:permanent_story:mobile | GAP | Live release hashes are not verified. |
+| dec27-tool-list-test:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec27-tool-list-test:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec27-tool-list-test:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec27-tool-list-test:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec27-laptop-lag:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec27-laptop-lag:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec27-laptop-lag:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec27-laptop-lag:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec27-voice-uses:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec27-voice-uses:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec27-voice-uses:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec27-voice-uses:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec27-capacity-claims:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec27-capacity-claims:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec27-capacity-claims:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec27-capacity-claims:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec27-handover-skill:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec27-handover-skill:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec27-handover-skill:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec27-handover-skill:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec27-editable-drafts:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec27-editable-drafts:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec27-editable-drafts:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec27-editable-drafts:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
 
 
 ## Track 1 — Compiler
@@ -379,7 +390,7 @@ Live image hashes verified: Unknown / 6. Contexts: 0 passed, 0 issue(s), 24 gap(
 
 ## Track 2 — Premium images
 
-**Public status:** `NOT_OBSERVED` · **Saved images:** 0/6 · **Actual generation attempts:** 6 · **Rejected candidates:** 0.
+**Public status:** `RELEASED_VERIFIED` · **Saved images:** 6/6 · **Actual generation attempts:** 6 · **Rejected candidates:** 0.
 
 ### Image production duration — Git-verified milestones
 
@@ -402,21 +413,31 @@ Live image hashes verified: Unknown / 6. Contexts: 0 passed, 0 issue(s), 24 gap(
 
 | Source-bound image | Attempts | File size | Public page |
 |---|---:|---:|---|
+| Which editing tools earn their place in a coding agent? | 1 | 0.69 MiB | [View original](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/b82e0945e7edf01a819e9680d6c487c0b24eada3f0d37b326ed4a61023b0edd4.png) |
+| Can a laptop handle the coding and the fact checking? | 1 | 0.66 MiB | [View original](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/6082fde01947df1e4def6a69c3dea33623c828ff5ec79ee780f625ed55fb51cf.png) |
+| What did the performer agree to? | 1 | 0.64 MiB | [View original](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/2a600ade7374f27fb52689b0ecf7ac08a25354278abb5c8950e5e01f8eea407a.png) |
+| Has the supplier signed a lease or delivered capacity? | 1 | 0.65 MiB | [View original](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/9f1bb25fafadc34086ec29a3a5f800a900c8c600479e7d4b4f74ffa7d14ddba2.png) |
+| Can one handover skill serve two jobs without mixing their details? | 1 | 0.58 MiB | [View original](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/fc4692907ac5dcf8fd9f5b933ee91f220a25900a9bc994311991a26276bd42d6.png) |
+| Can an agent change one part of a drawing and leave the rest alone? | 1 | 0.49 MiB | [View original](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/b3281fac00b3ef4a07731c4a30cfcc7eafed77df0eb6bef71d3c73a7dc419470.png) |
 
 **Immutable-release and visual gates:**
 
 | Release gate | Result |
 |---|:---:|
-| Protected public image receipt | Not yet evidenced |
-| Accepted-image Git hash bindings | Not yet evidenced |
-| Six live PNGs | Not verified |
-| Dated/permanent story placements | Not verified |
+| Protected public image receipt | ✅ |
+| Accepted-image Git hash bindings | ✅ |
+| Six live PNGs | 6/6 |
+| Dated/permanent story placements | 12/12 recorded in release evidence |
 | Desktop/mobile visual inspection | Not verified |
-| Historical Oct 8 integrity | Not verified |
+| Historical Oct 8 integrity | 17/17 |
 
 ### Published premium illustrations
 
-No six-image public release gallery available yet.
+<table>
+<tr><td width="50%"><a href="https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/b82e0945e7edf01a819e9680d6c487c0b24eada3f0d37b326ed4a61023b0edd4.png"><img src="https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/b82e0945e7edf01a819e9680d6c487c0b24eada3f0d37b326ed4a61023b0edd4.png" alt="Diagram for dec27-tool-list-test" width="420"/></a><br/><b>Which editing tools earn their place in a coding agent?</b></td><td width="50%"><a href="https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/6082fde01947df1e4def6a69c3dea33623c828ff5ec79ee780f625ed55fb51cf.png"><img src="https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/6082fde01947df1e4def6a69c3dea33623c828ff5ec79ee780f625ed55fb51cf.png" alt="Diagram for dec27-laptop-lag" width="420"/></a><br/><b>Can a laptop handle the coding and the fact checking?</b></td></tr>
+<tr><td width="50%"><a href="https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/2a600ade7374f27fb52689b0ecf7ac08a25354278abb5c8950e5e01f8eea407a.png"><img src="https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/2a600ade7374f27fb52689b0ecf7ac08a25354278abb5c8950e5e01f8eea407a.png" alt="Diagram for dec27-voice-uses" width="420"/></a><br/><b>What did the performer agree to?</b></td><td width="50%"><a href="https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/9f1bb25fafadc34086ec29a3a5f800a900c8c600479e7d4b4f74ffa7d14ddba2.png"><img src="https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/9f1bb25fafadc34086ec29a3a5f800a900c8c600479e7d4b4f74ffa7d14ddba2.png" alt="Diagram for dec27-capacity-claims" width="420"/></a><br/><b>Has the supplier signed a lease or delivered capacity?</b></td></tr>
+<tr><td width="50%"><a href="https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/fc4692907ac5dcf8fd9f5b933ee91f220a25900a9bc994311991a26276bd42d6.png"><img src="https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/fc4692907ac5dcf8fd9f5b933ee91f220a25900a9bc994311991a26276bd42d6.png" alt="Diagram for dec27-handover-skill" width="420"/></a><br/><b>Can one handover skill serve two jobs without mixing their details?</b></td><td width="50%"><a href="https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/b3281fac00b3ef4a07731c4a30cfcc7eafed77df0eb6bef71d3c73a7dc419470.png"><img src="https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/b3281fac00b3ef4a07731c4a30cfcc7eafed77df0eb6bef71d3c73a7dc419470.png" alt="Diagram for dec27-editable-drafts" width="420"/></a><br/><b>Can an agent change one part of a drawing and leave the rest alone?</b></td></tr>
+</table>
 
 ## Incidents, corrections and learning
 
@@ -525,12 +546,12 @@ No image-stage correction receipts were available for this cycle.
 | Independent Sites final byte verification and reporting recovery | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/recovery/2026-12-27.json) |
 | Observed editorial index retries | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-27/shadow-runs/2026-12-27/editorial/source-item-retries.json) |
 | Published player playback receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-27/shadow-runs/2026-12-27/compiler/postpublish-video-playback.json) |
-| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c416cdba3631dbe9b878f28f9352dc2990f19609/signals/ai-topic-top10/2026-12-26.json) |
-| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c416cdba3631dbe9b878f28f9352dc2990f19609/signals/ai-topic-top10/2026-12-26.aar.json) |
+| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/58cf2760941d2a071cb1a038ff3dae644574943f/signals/ai-topic-top10/2026-12-26.json) |
+| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/58cf2760941d2a071cb1a038ff3dae644574943f/signals/ai-topic-top10/2026-12-26.aar.json) |
 | Compiler Top 10 input snapshot | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-27/shadow-runs/2026-12-27/editorial/trend-input.json) |
 | Top 10 article/video/podcast search coverage | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-27/shadow-runs/2026-12-27/editorial/trend-search-coverage.json) |
 
-**Image workflow:** Not yet available.
+**Image workflow:** [Workflow evidence](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/52050277613).
 
 ---
 
@@ -643,13 +664,13 @@ Pending: 0; overdue: 0; reviewed: 63. Implemented controls await measured result
 | 2026-12-24 | 6/481 (1%) | 4 | 8 | 0 | 0 |
 | 2026-12-25 | 6/481 (1%) | 4 | 8 | 0 | 1 |
 | 2026-12-26 | 24/481 (5%) | 4 | 8 | 0 | 3 |
-| 2026-12-27 | 228/481 (47%) | Not recorded | Not recorded | 1 | Not recorded |
+| 2026-12-27 | 228/481 (47%) | 6 | 6 | 1 | Not recorded |
 
 | Measure | Recorded editions | Window median |
 |---|---:|---:|
 | coverage percent | 7 | 1 |
-| first pass accepted | 5 | 4 |
-| image attempts | 5 | 8 |
+| first pass accepted | 6 | 4.5 |
+| image attempts | 6 | 7.5 |
 | top10 linked items | 3 | 1 |
 | publication failures | 7 | 0 |
 
