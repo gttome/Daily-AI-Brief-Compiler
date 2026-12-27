@@ -3,7 +3,7 @@
   "check": "evening",
   "owner": "monitor",
   "observed_at": "2026-12-27T03:15:59.493Z",
-  "outcome": "IN_PROGRESS_IMAGE_RELEASE",
+  "outcome": "IN_PROGRESS_IMAGE_RECOVERY",
   "examined_revision": "bff5a285acdbb4af706367457b91ab9d0d8319a5",
   "reader_revision": "b073ece19897a4aa666c052ba0c191b44656d2d7",
   "evidence_refs": [
@@ -11,13 +11,22 @@
     "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/ac335bd7b17ddaa2cae8c0330803ca032a25f24a/site/image-jobs/2026-12-27/job.json",
     "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/28d481a42a1556f6b6bf983304eeddc3345d94bb/external-image-packages/2026-12-27/reviews/worker-state.json",
     "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/b073ece19897a4aa666c052ba0c191b44656d2d7/active.json",
-    "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/52048879803"
+    "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/52048879803",
+    "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/ceecafad31c4f60ca16db07cdf984f41b5fa9b8c/active.json",
+    "https://github.com/gttome/Daily-AI-Brief-Compiler/pull/643",
+    "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/52050277613/attempts/2"
   ],
   "observations": {
     "reader": "Staging attempt 1 verified. Job and index match six sealed story IDs. Owner recovery recorded in sealed provenance.",
     "images": "Six approved hashes in package. Protected push in progress. No redispatch. Sequence 25 is not proof of final sync.",
     "preflight": "Video policy applied. Node preflight returned CONTINUE_EDITORIAL for the three protected slots. Selection locked before receipt expiry.",
-    "activation": false
+    "activation": false,
+    "recovery": {
+      "at": "2026-12-27T03:28:04.496Z",
+      "initial": "Latest diagram lesson mismatch reproduced three times. Rollback step passed. Independent rollback readback 31/31 matched December 26 by 03:24:20Z.",
+      "validation": "PR 643 corrected an early filename match in the path guard, then passed. Protected merge 39fe2e893cf7ba612a7c96e8528ce3085da2f688.",
+      "retry": "Attempt 1 on corrected main encountered HTTP 503 on the pinned staged page. All seven retested successfully. Existing attempt 2 in progress. Approved package preserved. Owner assistance recorded."
+    }
   },
   "next_action": "Verify final release commit, current Sites bytes and all six hashes, archive after final sync and audit 24 placements. Preserve the active worker."
 }
