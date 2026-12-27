@@ -125,7 +125,8 @@ jobs:
             if [[ "${LESSON_RECOVERY:-}" == true ]]; then
               test "$GITHUB_EVENT_NAME" = push
               test "$(git rev-parse "$GITHUB_SHA^1")" = "$PACKAGE_MERGE_HEAD"
-              test "$(git diff --name-only --no-renames "$PACKAGE_MERGE_HEAD" "$GITHUB_SHA")" = "$(printf '%s\n' '.github/workflows/external-image-only-replacement.yml' 'config/image-release-live-resume-2026-12-27.json' 'scripts/verify-external-image-live.mjs' 'tests/latest-figure-verification.test.mjs')"
+              # Bind the complete sorted four-path diff here. Only the workflow, resume config, lesson verifier and regression test change.
+              test "$(git diff --name-only --no-renames "$PACKAGE_MERGE_HEAD" "$GITHUB_SHA" | sha256sum | cut -d" " -f1)" = "5d802fb95c93c2026d073186d25d3f65c2eb4394c3e56141d3540dba5354a94f"
               gh api "repos/$GITHUB_REPOSITORY/actions/runs/52048879803" |
                 jq -e --arg merge "$PACKAGE_MERGE_HEAD" '.head_sha==$merge and .path==".github/workflows/external-image-only-replacement.yml" and .conclusion=="failure"' >/dev/null
               gh api "repos/$GITHUB_REPOSITORY/actions/jobs/160934917639" |
