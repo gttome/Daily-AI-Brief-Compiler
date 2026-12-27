@@ -9,6 +9,7 @@ on:
       - 'external-image-packages/**/manifest.json'
       - 'config/image-release-live-resume-2026-11-17.json'
       - 'config/image-release-live-resume-2026-12-12.json'
+      - 'config/image-release-live-resume-2026-12-27.json'
   workflow_dispatch:
     inputs:
       edition_date:
@@ -69,7 +70,18 @@ jobs:
           set -euo pipefail
           RESUME=config/image-release-live-resume-2026-11-17.json
           WRAP=config/image-release-live-resume-2026-12-12.json
-          if [[ "$GITHUB_EVENT_NAME" == push ]] && git diff --name-only "$GITHUB_SHA^1" "$GITHUB_SHA" | grep -Fx "$WRAP" >/dev/null; then
+          LESSONS=config/image-release-live-resume-2026-12-27.json
+          if [[ "$GITHUB_EVENT_NAME" == push ]] && git diff --name-only "$GITHUB_SHA^1" "$GITHUB_SHA" | grep -Fx "$LESSONS" >/dev/null; then
+            test "$(jq -cS . "$LESSONS")" = "$(jq -cS . <<< '{"edition_date":"2026-12-27","original_release_run_id":52048879803,"package_pr":642,"package_pr_head":"28d481a42a1556f6b6bf983304eeddc3345d94bb","package_merge_head":"c01bedb1a689638aa4378cbb3c990cc3c3d0caa0","history_head":"ac335bd7b17ddaa2cae8c0330803ca032a25f24a"}')"
+            {
+              echo "TARGET_DATE=2026-12-27"
+              echo "PACKAGE_PR=642"
+              echo "PACKAGE_PR_HEAD=28d481a42a1556f6b6bf983304eeddc3345d94bb"
+              echo "PACKAGE_MERGE_HEAD=c01bedb1a689638aa4378cbb3c990cc3c3d0caa0"
+              echo "HISTORY_HEAD=ac335bd7b17ddaa2cae8c0330803ca032a25f24a"
+              echo "LESSON_RECOVERY=true"
+            } >> "$GITHUB_ENV"
+          elif [[ "$GITHUB_EVENT_NAME" == push ]] && git diff --name-only "$GITHUB_SHA^1" "$GITHUB_SHA" | grep -Fx "$WRAP" >/dev/null; then
             test "$(jq -cS . "$WRAP")" = "$(jq -cS . <<< '{"edition_date":"2026-12-12","original_release_run_id":48936554188,"package_pr":520,"package_pr_head":"73bfe5cb2756ef9165456121cdc9b1377194cdf0","package_merge_head":"77a21496a93d911de145734e7ffa081d8d23cb8b","history_head":"32c214e2f18e6c84887f4be26db5df43c8b9bdf6","publication_policy_commit":"3aeb200c48dbf57f7b6b3cdcf501aea5066f7e92"}')"
             {
               echo "TARGET_DATE=2026-12-12"
@@ -110,7 +122,16 @@ jobs:
           test "$(git ls-remote origin refs/heads/main | awk '{print $1}')" = "$GITHUB_SHA"
           if [[ "$GITHUB_SHA" != "$PACKAGE_MERGE_HEAD" ]]; then
             git merge-base --is-ancestor "$PACKAGE_MERGE_HEAD" "$GITHUB_SHA"
-            if [[ "${WRAP_RECOVERY:-}" == true ]]; then
+            if [[ "${LESSON_RECOVERY:-}" == true ]]; then
+              test "$GITHUB_EVENT_NAME" = push
+              test "$(git rev-parse "$GITHUB_SHA^1")" = "$PACKAGE_MERGE_HEAD"
+              # Bind the complete sorted four-path diff here. Only the workflow, resume config, lesson verifier and regression test change.
+              test "$(git diff --name-only --no-renames "$PACKAGE_MERGE_HEAD" "$GITHUB_SHA" | sha256sum | cut -d" " -f1)" = "5d802fb95c93c2026d073186d25d3f65c2eb4394c3e56141d3540dba5354a94f"
+              gh api "repos/$GITHUB_REPOSITORY/actions/runs/52048879803" |
+                jq -e --arg merge "$PACKAGE_MERGE_HEAD" '.head_sha==$merge and .path==".github/workflows/external-image-only-replacement.yml" and .conclusion=="failure"' >/dev/null
+              gh api "repos/$GITHUB_REPOSITORY/actions/jobs/160934917639" |
+                jq -e '.run_id==52048879803 and any(.steps[]; (.name|startswith("Independently verify changed pages")) and .conclusion=="failure") and any(.steps[]; (.name|startswith("Restore previous verified reader")) and .conclusion=="success")' >/dev/null
+            elif [[ "${WRAP_RECOVERY:-}" == true ]]; then
               test "$GITHUB_EVENT_NAME" = push
               # Pin the intervening owner directive separately from the four-file repair.
               policy_commit=3aeb200c48dbf57f7b6b3cdcf501aea5066f7e92
