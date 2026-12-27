@@ -112,3 +112,20 @@ Observed in ChatGPT Work Mode (Codex) through 2026-12-27T03:28:31.465Z. This is 
 - All 57 distinct public Short/Full chapter and download ranges passed during sequence 27. Final revision Short and Full matched the map, decoded without errors at 640.032 and 1096.320 seconds and returned correct HTTP 206 seek bytes. No restricted narration requested.
 - Independently verified all 38 capture hashes and the contact sheet. Inspected 14 browser views and 24 placements on dated and story pages. Desktop and narrow views show the matching lease timeline, parcel layer, separate folders, time gaps, toolboxes and split microphone with relevant cues. Mobile labels are small and enlargement is offered. Interaction and real-device testing remain separate. No image regeneration.
 - Map has 2,075 routes and 1,612 distinct objects. All 127 additions match authorized keys, totalling 56,029,078 bytes by grant. No prior keys lost. Provider capacity, private archive closeout, worker signoff, full feature results and final combined report remain separate. Do not count this as unassisted.
+
+### Final image signoff and revised priorities
+
+The [image AAR](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/e4a21c9ece358e79cd0674827ceea0c7982bfaac/external-image-packages/2026-12-27/reviews/after-action.md), [independent checks](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/e4a21c9ece358e79cd0674827ceea0c7982bfaac/external-image-packages/2026-12-27/reviews/live/independent-public-verification.json) and [visual review](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/e4a21c9ece358e79cd0674827ceea0c7982bfaac/external-image-packages/2026-12-27/reviews/live/image-element24/semantic-verification.json) merged in [PR 644](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/644). The package branch and main both show PUBLISHED_COMPLETE and lease release for attempt 2. The review covers 24/24 targets with zero recorded defects and reports 81 public media checks on the final revision. This closes the worker signoff listed above. Private backup and reporting remain independent. George requested recovery, so this edition cannot count as unattended.
+
+| Rank | Recommended improvement | Verification |
+|---|---|---|
+| 1 | Keep the Latest diagram lesson regression in protected validation. | Test six matching revisions and a stale revision before activation. |
+| 2 | Exercise the real Latest transformation on the staged edition. | Require byte parity with the rendered candidate including all six questions. |
+| 3 | Distinguish temporary upstream 503s from changed staging files. | Recheck all seven pinned digests and stop on a mismatch. |
+| 4 | Check the final public receipt alongside the selector. | Require agreement across all 31 entries before notification. |
+| 5 | Track rollback propagation independently of the Git write. | Record first and last mismatched routes and the time of full restoration. |
+| 6 | Test ordering against actual workflow steps. | Preserve the existing gate and catch misleading filename mentions in fixtures. |
+| 7 | Measure In Practice audio immediately after synthesis. | Flag the 118.9-second case before packaging and retain passing tracks. |
+| 8 | Retain signed-out video reserves by distinct publisher. | Confirm freshness, non-news eligibility and actual progression at lock. |
+| 9 | Keep zero-new Watchlist days auditable. | Show the seven carry decisions and separate discovery from accepted changes. |
+| 10 | Reconcile the generated report against the final worker and recovery receipts. | Verify readback after regeneration and list any missing private or user-device tests. |
