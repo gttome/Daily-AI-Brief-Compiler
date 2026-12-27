@@ -3,7 +3,7 @@
   "check": "evening",
   "owner": "monitor",
   "observed_at": "2026-12-27T03:15:59.493Z",
-  "outcome": "IN_PROGRESS_IMAGE_RECOVERY",
+  "outcome": "RECOVERED_OWNER_ASSISTED",
   "examined_revision": "bff5a285acdbb4af706367457b91ab9d0d8319a5",
   "reader_revision": "b073ece19897a4aa666c052ba0c191b44656d2d7",
   "evidence_refs": [
@@ -14,7 +14,10 @@
     "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/52048879803",
     "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/ceecafad31c4f60ca16db07cdf984f41b5fa9b8c/active.json",
     "https://github.com/gttome/Daily-AI-Brief-Compiler/pull/643",
-    "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/52050277613/attempts/2"
+    "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/52050277613/attempts/2",
+    "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/90be4a6c965ad8f9111730623bce5e4968d5fe27/active.json",
+    "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/b137fb32b40d0f08a2e17c81772fb734f806238d/site/image-jobs/2026-12-27/release.json",
+    "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/a885ab24b4db520cea36d83ab6ca8043889e4cc0/recovery/2026-12-27-editorial-aar.md"
   ],
   "observations": {
     "reader": "Staging attempt 1 verified. Job and index match six sealed story IDs. Owner recovery recorded in sealed provenance.",
@@ -26,7 +29,20 @@
       "initial": "Latest diagram lesson mismatch reproduced three times. Rollback step passed. Independent rollback readback 31/31 matched December 26 by 03:24:20Z.",
       "validation": "PR 643 corrected an early filename match in the path guard, then passed. Protected merge 39fe2e893cf7ba612a7c96e8528ce3085da2f688.",
       "retry": "Attempt 1 on corrected main encountered HTTP 503 on the pinned staged page. All seven retested successfully. Existing attempt 2 in progress. Approved package preserved. Owner assistance recorded."
+    },
+    "final": {
+      "at": "2026-12-27T03:36:43.879Z",
+      "reader": "b0ab28792383532c13f46b0a3a473ea50ef68845",
+      "sequence": 28,
+      "approved_pngs": 6,
+      "route_hashes": 31,
+      "placement_reviews": 24,
+      "route_captures": 14,
+      "public_release_verified": true,
+      "owner_assisted": true,
+      "unassisted_trial_credit": false,
+      "remaining": "Separate archive, private comparison and final AAR reconciliation."
     }
   },
-  "next_action": "Verify final release commit, current Sites bytes and all six hashes, archive after final sync and audit 24 placements. Preserve the active worker."
+  "next_action": "No replay. Retain all owners and continue remaining checks at the proper windows."
 }
