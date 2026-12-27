@@ -10,14 +10,12 @@
 
 **🕒 Production stage durations:** **Top 10 Not recorded** · **Compiler final seal window 30m 20s** · **Premium Images Not independently recorded** (evidence-bounded elapsed times; the start/end events differ).
 
-> **CLOSEOUT WARNING:** The exact image worker has not released its lease and recorded PUBLISHED_COMPLETE with the six accepted hashes.
-
 ## Evidence reconciliation
 
 Compiler final seal window: 30m 20s. Compiler state start to public verification: 104m 02s. Observed execution and final seal windows are distinct.
 Image capability route preflight: RECORDED; scheduler origin remains UNPROVEN.
 Image efficiency: 6/6 first-pass accepts; 6 total attempts. Approved prospective efficiency target: at least 4/6 first-pass and no more than 8 total attempts, strictly advisory, with unchanged quality floor.
-Image review completed: Not recorded; review-record commit: Not recorded; protected review merge: Not recorded.
+Image review completed: 2026-12-27T03:35:02.815Z; review-record commit: Not recorded; protected review merge: Not recorded.
 Eligible source indexes: 481; editorial inspections reported: 228 (47.4%); inaccessible in editorial audit: 253; explicitly unreviewed IDs: 0; unclassified editorial IDs: 0. Automated index parsing is separate from editorial inspection and cannot substantiate exhaustive freshness claims.
 
 Registered video sources: 91; attempted this edition: 91; unattempted: 0; enabled: 91; qualification-only: 0; sources yielding candidate URLs: 0. Status: REPORTED_ALL_ATTEMPTED. Attempt evidence is not automatic proof of source-content review or playback.
@@ -135,7 +133,7 @@ One edition at a time. Missing evidence is not zero. Trend claims require compar
 | Accepted premium PNGs | **6 / 6** | Exact package and public release hashes |
 | Native image generation attempts | **6** | Image worker AAR; no estimation |
 | Rejected candidates | **0** | Image worker AAR |
-| Final worker checkpoint reconciliation | **MISMATCH** | Oct25+ verifies exact generation count, per-story attempts, six accepted story/image/hash bindings and final release |
+| Final worker checkpoint reconciliation | **PASS** | Oct25+ verifies exact generation count, per-story attempts, six accepted story/image/hash bindings and final release |
 | Saved visual contexts | **Unverified** | Dated/permanent desktop/mobile review |
 | Public SHA-256 checks | **45** | Image release receipt |
 | October 8 immutable history | **17 / 17** | Independent content-preservation checks |
@@ -449,7 +447,13 @@ No current-edition postpublication incident register was available; this is **NO
 **Editor recovery classification:** FAIL_OWNER_RECOVERY. **Owner intervention:** Documented and required. **Protected same-edition failures recorded:** 1. 
 **Latest failed protected stage:** READER_COMPATIBILITY; [Action evidence](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/52044863633). Exact stage durations are available only where real source timestamps exist.
 
-No image-stage correction receipts were available for this cycle.
+| Stage | Verified issue | Corrective action |
+|---|---|---|
+| Reader preparation | The sixth In Practice clip ran 118.9 seconds, below two minutes. | Added an independent layer review exercise, remeasured at 129.5 seconds and checked the twelve live article endings. |
+| Initial export | Each first export had at least one margin below 40 pixels. | Recentered the whole composition on white within the safe inset before accepting each hash. |
+| First release 52048879803 | Three latest_mirror_drift failures caused automatic restoration. The verifier omitted all six matching lessons. | PR 643 rebuilt the expected page from the original template and approved manifest. Byte equality and stale revision regression tests passed. |
+| Correction validation | The first repair file listing confused the workflow ordering assertion. | Bound the four exact repair paths by digest. All 972 tests passed without changing the ordering test. |
+| Second release 52050277613 attempt 1 | GitHub raw returned 503 on the original dated page. | Rechecked all seven staged pages against exact digests before rerunning the failed job. Attempt two passed. |
 
 > **OPERATIONAL NOTE**
 > This report distinguishes a published and verified production outcome from scheduler metadata exposed to another conversation. Lack of a live host heartbeat in a separate normal chat is not a Compiler production failure.
@@ -546,8 +550,8 @@ No image-stage correction receipts were available for this cycle.
 | Independent Sites final byte verification and reporting recovery | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/recovery/2026-12-27.json) |
 | Observed editorial index retries | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-27/shadow-runs/2026-12-27/editorial/source-item-retries.json) |
 | Published player playback receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-27/shadow-runs/2026-12-27/compiler/postpublish-video-playback.json) |
-| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/58cf2760941d2a071cb1a038ff3dae644574943f/signals/ai-topic-top10/2026-12-26.json) |
-| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/58cf2760941d2a071cb1a038ff3dae644574943f/signals/ai-topic-top10/2026-12-26.aar.json) |
+| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c4b92e01fa9c4e2648dc4304025236cb64f95fd7/signals/ai-topic-top10/2026-12-26.json) |
+| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c4b92e01fa9c4e2648dc4304025236cb64f95fd7/signals/ai-topic-top10/2026-12-26.aar.json) |
 | Compiler Top 10 input snapshot | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-27/shadow-runs/2026-12-27/editorial/trend-input.json) |
 | Top 10 article/video/podcast search coverage | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-27/shadow-runs/2026-12-27/editorial/trend-search-coverage.json) |
 
