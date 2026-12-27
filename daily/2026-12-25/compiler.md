@@ -5,8 +5,8 @@
 | Dimension | Observed evidence |
 |---|---|
 | Execution | START_OBSERVED |
-| Result | PARTIAL |
-| Publication | PARTIAL |
+| Result | SUCCESS |
+| Publication | VERIFIED |
 | Scheduled runtime | UNPROVEN |
 | GitHub capability | UNPROVEN |
 | Started | 2026-12-26T01:15:01.761811Z |
@@ -35,7 +35,7 @@
 
 ## Evidence and limitations
 
-- Complete protected public Compiler verification evidence is missing
+- No defect recorded in available edition-scoped evidence; this does not establish zero defects
 
 ### Daily improvement evidence
 
@@ -85,7 +85,7 @@
 ### Watchlist and recovery
 
 - Sealed Watchlist: 1 new / 1 updated / 7 carried / 0 dropped. The new article about agent authority does not test whether two Workspace clients receive consistent permissions. The new feedback studies measure classroom learning and provide no new validation on held-out drug responses. The new work on preserving message sources does not measure how often monitors detect concealed behavior. The satellite paper measures image processing on two accelerators. It does not benchmark an agent completing a task on a local device. The new local model card measures one model. It adds no comparable traffic series for managed routers. The case about sales replies explains routing rules. It does not evaluate safeguards across changing tasks. The new source-labeling proposal does not document an organization reviewing skill ownership over time.
-- Existing recovery receipt: not recorded.
+- Existing recovery receipt: recorded; inspect the edition-scoped recovery JSON for actual runner and outcome.
 
 ## Operational result
 
