@@ -1,6 +1,7 @@
 import {publicImage,packagePath} from './pinned-images.mjs';
 // Independent public HTTP/byte/SHA verification of an actual Pages replacement.
 import fs from 'node:fs';
+import {refreshFigures} from './figure-lesson.mjs';
 import {mirrorLatest} from './latest-image-mirror.mjs';
 import path from 'node:path';
 import crypto from 'node:crypto';
@@ -42,6 +43,16 @@ export async function checkLiveBinary({route,sha256,bytes,verifiedUrl,baseUrl=OC
   if(found!==sha256||received.length!==bytes)fail('live_byte_or_sha256_mismatch:'+route);
   return {route,url,http:200,bytes:received.length,sha256:found};
 }
+// Reconstruct the exact reviewed Latest page from the pristine template.
+export function expectedLatestWithLessons(before,dated,date,images,phaseOne){
+  const mirrored=mirrorLatest(before,dated,date,images);
+  if(date<'2026-12-27')return mirrored;
+  if(phaseOne?.date!==date)fail('latest_lesson_date');
+  const expected=refreshFigures(mirrored,date,images,phaseOne,'latest.html');
+  if(!phaseOne.off?.includes('figures')&&(expected.match(/<!--p1-figure-->/g)||[]).length!==6)
+    fail('latest_six_lessons_required');
+  return expected;
+}
 export async function verifyExternalImageLive({receipt,stagedSiteRoot,priorHistoryRoot,baseUrl=OCT8_PUBLIC_BASE,fetchImpl=fetch}){
   if(receipt?.schema_version!=='external-compiler-image-only-replacement-preparation-v1'||
     receipt.result!=='PREPARED_ONLY'||receipt.publication_verified!==false||
@@ -74,7 +85,10 @@ export async function verifyExternalImageLive({receipt,stagedSiteRoot,priorHisto
   if(changed.has('latest.html')){
     if(date<'2026-12-13'||!changed.has('index.html'))fail('unexpected_latest_route');
     const before=fs.readFileSync(path.join(priorHistoryRoot,'latest.html'),'utf8');
-    const expected=mirrorLatest(before,fs.readFileSync(path.join(stagedSiteRoot,dated),'utf8'),date,images);
+    const phaseOne=date>='2026-12-27'
+      ? JSON.parse(fs.readFileSync('external-image-packages/'+date+'/manifest.json','utf8')).phaseOne
+      : undefined;
+    const expected=expectedLatestWithLessons(before,fs.readFileSync(path.join(stagedSiteRoot,dated),'utf8'),date,images,phaseOne);
     if(expected===before||expected!==fs.readFileSync(path.join(stagedSiteRoot,'latest.html'),'utf8'))fail('latest_mirror_drift');
     allowed.add('latest.html');
   }
