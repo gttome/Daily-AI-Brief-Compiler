@@ -177,3 +177,11 @@ Follow-up to the 04:15 access gap, recorded 2026-12-27T11:21:26.744Z. Work Mode 
 These follow-ups retain the original 45 rows. Applying the two newly passing checks and four partial observations gives 11 pass, 21 partial, 11 unverified, 2 blocked and 0 observed failures. The edition remains owner-assisted. No unattended credit.
 
 The private vault matches all 31 entries and both snapshot hashes, with 53 required packs present and no missing predecessor packs. All 127 newly referenced objects were granted, totaling 56,029,078 bytes. Capacity remains unknown. The December 16 Sources follow-up is separate. At 1363 × 936 the registry links remain 27.27 and 24 pixels tall on the existing stylesheet. Retest [PR 646](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/646) after it reaches the public reader.
+
+## December 27 morning readiness · 07:15 Central
+
+[Morning inspection](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/dd312e8a0b03a196bafb69ccc052a2233713b5a1/consolidation/v1/2026-12-27/morning.json) · [Video policy](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/dd312e8a0b03a196bafb69ccc052a2233713b5a1/recovery/video-policy.md) · [Preflight](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/dd312e8a0b03a196bafb69ccc052a2233713b5a1/recovery/dec21-preflight.mjs)
+
+Work Mode reran the pinned script on the December 26 final Watchlist. Exit 0, SHA-256 `d615230fa33efa9f58ab08ecd5adb578d6159796810911dd3d7bc3ce23a7c800`. Seven requests and 14 published programs were available. Microsoft Mechanics yielded zero parsed items. The refresh warning concerns receipt age at inspection. The matching protected request had three advancing signed-out players at 01:47:38 UTC, before selection locked at 02:29:12 UTC. No sealed input changed.
+
+All 31 public files returned HTTP 200 with matching hashes at selector sequence 28, including the six approved PNGs. Home, Latest, the dated reader and the corresponding video pages displayed 5:08 and 4:57. Prior playback checks and 24 visual inspections remain the evidence for those tests. Both archive snapshots matched their receipts and all 53 packs were present. Provider headroom remains unknown. The Guard checked without intervening. Earlier owner assistance and rights fallback still preclude unattended credit.
