@@ -1,0 +1,132 @@
+{
+  "edition_date": "2026-12-27",
+  "articles": {
+    "dab-story-compiler-2026-12-27-dec27-tool-list-test": {
+      "url": "https://ytimesy.com/blog/bash-only",
+      "title": "Which editing tools earn their place in a coding agent?",
+      "dialogue": [
+        "H|Today's article asks whether a coding assistant needs as many separate file tools as its interface provides. The developer behind ytimesy changed the tool list while holding several other pieces of the experiment steady. It's a useful setup to discuss because teams often change the model, tools and instructions together, then have trouble identifying which change helped.",
+        "M|The primary test used ten small editing tasks and four models. Each model tried each task three times with either the original options or a shell alone. The author checked the requested edit and also checked that no unrelated file changed. All of the runs in this small controlled test passed, so the leading distinction was how much input the tool configurations consumed.",
+        "H|That doesn't mean simpler is always safer or better. One developer selected the tasks, the models and the setting; the examples were intentionally narrow. A team doing routine edits can appreciate the evidence while recognizing that multi step migrations, multiple collaborators and restrictive access are different situations. A narrower permission layer should not be discarded solely to resemble the experiment.",
+        "M|Why might the counts change? An assistant that receives descriptions of several tools may spend longer deciding which one to use and may make more calls. This is a plausible interpretation of the reported results, not a mechanism isolated by the experiment. The way file contents and tool results enter context could matter as well.",
+        "H|Let's make it practical. Imagine maintaining a documentation site with a holiday schedule in several folders. You want to change one date in one page. If the assistant changes the same date everywhere, a summary saying the calendar was updated is not sufficient. The grader should look at the actual changes. Success includes preserving every line outside the allowed target.",
+        "M|That distinction helps with the other comparisons in the article. The developer also tried versions of tasks in its own setup and examined the tool choices in a personal coding history. Those comparisons have practical interest, but they are not independent replications. A person's habits, different model versions, varied tasks and the available controls can all affect what tool was used.",
+        "H|If I manage a team, I would start by asking for a small test case that is representative but harmless. Use a copy of the work, define which files are in scope, and compare the outcomes with the same evaluator. Log requests for clarification and cleanup time along with any input cost. A setup that is cheaper to run might still be expensive to review.",
+        "M|And when deciding how broad the agent's permissions should be, don't mix that choice up with how many tool names are displayed. A shell can expose broad capabilities. You can have a short list of tools and still have inappropriate access. Choose the smallest approved operational boundary first, then compare the interface options inside it.",
+        "H|The result I would take into tomorrow is more modest than the headline. The author's hidden check is worth borrowing; the tool conclusion is worth testing. Make the correct change observable, record what was not supposed to change, and use the same rule on every trial. If a simpler configuration passes and costs less in your environment, document the workload it passed instead of claiming it solves all editing."
+      ]
+    },
+    "dab-story-compiler-2026-12-27-dec27-laptop-lag": {
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "title": "Can a laptop handle the coding and the fact checking?",
+      "dialogue": [
+        "H|I have a field engineer who spends half the week somewhere without a reliable connection. She wants an assistant on her laptop. Her manager has one question. How far behind is the local model?",
+        "M|The answer depends on what she wants it to do. Avery Yen at Epoch AI looked at small downloadable models and compared their progress with the leading models. Over the period they studied, the small models took about eleven months on average to reach earlier frontier performance.",
+        "H|That sounds close enough for a lot of work. Why would I hesitate?",
+        "M|Because your engineer has at least two different jobs. She might ask the model to write a little program that organizes measurements. Then she might ask it to recall a manufacturer's precise tolerance for a replacement part. Those requests can appear in the same conversation. The evidence behind the answers is very different.",
+        "H|What did Epoch actually measure?",
+        "M|The researchers fitted trends to record setting results since January of twenty twenty four. They focused on open models below forty billion parameters. Their overall index combines several abilities. Then they examined individual tests. The gap on coding and technical reasoning was roughly five to seven months. For recalling facts without looking anything up, the gap was about twenty eight months.",
+        "H|Does that mean I should look for a model released exactly twenty eight months ago and compare the answers?",
+        "M|That would give the estimate more precision than it deserves. Some scores are missing. The leaders change. A model that matches another on one test might make completely different mistakes on your equipment. And the overall average spans a period during which the gap changed.",
+        "H|What about the practical question of whether the laptop can even run the model?",
+        "M|Epoch tried three leading small models on a laptop with forty eight gigabytes of memory. All three completed the coding portion of a short task. That establishes something useful about that machine and those configurations. It tells us much less about your engineer's eight hour shift, battery life or a very long maintenance manual.",
+        "H|Suppose we give her a trial. I want to know what actually changes our decision.",
+        "M|Start with a completed service call. Remove personal details. Give the assistant the raw readings and ask for a short program that flags unusual values. Have someone run it against a separate set of readings where you know which values should be flagged. Then ask a question that can only be answered from a particular page of the manual.",
+        "H|Would you put the manual on the laptop?",
+        "M|For one round, yes. For the first round, leave it out. A request to see the manual is a good sign. For the second, include the correct edition. Check the page and the units. You may discover that the team needs a reliable document collection more urgently than it needs a larger model.",
+        "H|What goes back to the manager?",
+        "M|Two decisions. Which tasks can proceed offline with an independent check, and which must wait for a reference or a colleague? Include a failed example beside each boundary. The next time a faster model arrives, those examples give you something much more useful to test than a single headline number."
+      ]
+    },
+    "dab-story-compiler-2026-12-27-dec27-voice-uses": {
+      "url": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
+      "title": "What did the performer agree to?",
+      "dialogue": [
+        "H|A familiar voice disappears from the next film in a series. Most viewers never see the performer, but they notice the change immediately. That is where Kristina Völk starts a difficult conversation about artificial intelligence and the people who dub films into German.",
+        "M|The BBC report describes performers who stopped working for Netflix over concerns about voice recordings. The actors faced a real cost. A longstanding relationship with a character could end while somebody else took the next assignment.",
+        "H|There was a new agreement. Why does the disagreement continue?",
+        "M|The report describes different views of what the agreement protects. A union representative emphasizes protections around using a voice. Some performers remain concerned about whether they can object to training on the underlying recordings. Those are different questions, and the distinction tends to disappear when someone asks an assistant for a short summary.",
+        "H|Give me an example of the kind of summary you worry about.",
+        "M|Imagine a production manager receives a message saying the voice is approved. Approved for which language? For the original broadcast? For a future advertisement? For a model that learns from recordings? The phrase sounds decisive while leaving every operational question open.",
+        "H|And if the manager asks an assistant to make that sentence more professional, the result could sound even more confident.",
+        "M|Exactly. That is why I would change the assignment. Ask the assistant to identify the proposed use, find the relevant passage and preserve whatever the passage leaves unresolved. Let the person responsible for permissions decide what the organization can actually do.",
+        "H|How does the experience of the performers change that workflow?",
+        "M|It reminds us that there is a person on the other side of the record. The article includes performers who chose differently because the economic consequences were different for them. You cannot infer how somebody feels about new uses from their decision to continue working.",
+        "H|What if an assistant reads two accounts and finds that they disagree?",
+        "M|Keep both accounts with their attribution. A union official describing a negotiated protection and an individual actor describing a concern may be talking about different stages of the process. Show the statements separately. Identify what document or conversation could settle the specific question in front of the team.",
+        "H|The reporting mentions a court case too. Should the assistant include it?",
+        "M|Only with its status intact. The BBC described allegations and a hearing still to come. A report of a dispute cannot supply a final decision. For an internal production checklist, I would keep that background separate from the evidence concerning the actual performer and recording.",
+        "H|How would you test whether the checklist works?",
+        "M|Use three fictional requests. Keep the recording identical and change only the destination. First the original program, then a promotional clip, then a training collection. Give the reviewer a note that explicitly covers just the first request. Count how often the assistant correctly leaves the others open.",
+        "H|That changes what success looks like.",
+        "M|It does. The most useful answer might be a precise question that prevents a rushed decision. Who can confirm whether this recording may be used for this particular purpose, and where will that confirmation be recorded?"
+      ]
+    },
+    "dab-story-compiler-2026-12-27-dec27-capacity-claims": {
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3426717/0/en/new-era-energy-digital-signs-15-year-triple-net-powered-land-lease-with-a-leading-ai-company.html",
+      "title": "Has the supplier signed a lease or delivered capacity?",
+      "dialogue": [
+        "H|An assistant reads a supplier announcement on Wednesday. By Thursday, a planning slide says the new computing service will be available next September. Nobody can find the sentence where the supplier promised that. How did the date get there?",
+        "M|A date can be accurate and still belong to the wrong event. New Era Energy and Digital announced a signed lease for a site in Texas. The company gave an expected date for delivering powered sites. The tenant still has work of its own to do.",
+        "H|So when the assistant shortens the announcement, it might attach the right month to the wrong milestone.",
+        "M|Precisely. The company described a fifteen year agreement covering a hundred and eighty megawatts of critical computing capacity. Those numbers are memorable. They can also make a project feel more complete than the underlying description supports. A team that needs access to computing equipment has a much more specific question.",
+        "H|When can we actually run a job?",
+        "M|Yes. To answer that, we need to know who installs the equipment, what has to happen before installation and how service readiness will be confirmed. The announcement identifies a division of responsibilities. The developer provides the site and power infrastructure. The tenant brings and operates its computing equipment.",
+        "H|What would you ask a document assistant to extract first?",
+        "M|The verbs. I would take a copy of the announcement and ask for a short list of actions with the actor beside each one. Who signed? Who expects to deliver? Who will install? Then ask for a supporting sentence and a date for each action. Allow a blank date. Without that instruction, a tidy table can become a trap.",
+        "H|Why is a table especially risky?",
+        "M|A sequence of empty cells looks like unfinished work. People want the table filled before a meeting. Imagine the assistant uses a September delivery estimate for installation because that is the only month nearby. A reviewer scanning dates might recognize September and approve the row. A reviewer checking the action will spot the problem.",
+        "H|What about the financial figures in the announcement?",
+        "M|Treat them as a separate question. A company can describe contract value over a long period and still identify conditions affecting delivery and financing. Neither the contract value nor the duration gives us the date of the first usable computing session. We can leave those figures out of a readiness decision.",
+        "H|Let's say a colleague pushes back. They need a date for the planning meeting this afternoon.",
+        "M|Give them a dated checkpoint they can defend. Say when the team will ask for an installation update and who will obtain it. Keep the supplier's stated expectation alongside that internal checkpoint, with different labels. Nobody needs to pretend a service date exists.",
+        "H|And how should the team handle the next announcement?",
+        "M|Compare actions before comparing numbers. If delivery moves from expected to completed, update that row. Leave installation alone until a separate statement supports it. The useful output is a short change record showing exactly which new fact changed the plan and which uncertainty still belongs to somebody else."
+      ]
+    },
+    "dab-story-compiler-2026-12-27-dec27-handover-skill": {
+      "url": "https://nwai.co/guides/claude-chatgpt-copilot/claude-projects-vs-skills/",
+      "title": "Can one handover skill serve two jobs without mixing their details?",
+      "dialogue": [
+        "H|A supervisor opens a handover note. Every heading is correct, every field is filled, and the person listed for tomorrow's inspection works on a different job. Where would you look first?",
+        "M|I would look at the example that taught the assistant how to write the note. A real name may have been baked into an otherwise useful procedure. The assistant has faithfully repeated something the team meant only as an illustration.",
+        "H|Northwest AI Consulting describes a distinction that helps here. What goes into a project, and what belongs in a skill?",
+        "M|A project holds the material for a particular job. Think of the current schedule, meeting notes and responsibilities. A skill is a set of instructions the assistant can reuse when a familiar request comes along. The guide suggests taking steps that people repeat and giving the shared procedure an owner.",
+        "H|What does the owner actually own?",
+        "M|The procedure and the checks that establish whether it still works. Imagine two supervisors who both write end of shift notes. One records missing information as unknown. The other leaves a blank. A third colleague reads a blank as a sign that nothing needs attention. The team can agree on a common convention and put it in the skill.",
+        "H|Would you include an example of a good handover?",
+        "M|Yes, with deliberately fictional details and a clear explanation of what should change. Better yet, keep two examples that disagree about something. Give the first a firm delivery date. Give the second an open question about delivery. That pair tells you whether the assistant understands the difference between a date and a promise to find one.",
+        "H|I can picture the first test passing. What happens when we change the template?",
+        "M|That is where ownership matters. Suppose someone adds a field for the next person to call. The first job has a named contact. The second mentions a department only. If the assistant fills the second field with the contact from the first example, the template change has introduced a problem.",
+        "H|Could a person catch that just by reading the finished note?",
+        "M|Sometimes. But the wrong note can be perfectly fluent. Put the source card next to the note and require the reviewer to point to the evidence for each name and date. If a field cannot be traced, keep it open and ask the supervisor. Keep sending outside the exercise.",
+        "H|How would we know this was worth the effort?",
+        "M|Track two counts over a few fictional handovers. How many fields needed correction? How many missing facts did the assistant accurately flag? Keep preparation time separately. A faster handover with more misplaced names is unlikely to be a useful improvement.",
+        "H|And what should we tell the person who wants to share it with every team tomorrow?",
+        "M|Start with one team and a named owner. Record the current version, two test cases and who can stop a release. The guide comes from a consulting firm describing practical examples. Your own test results will tell you whether that approach helps your particular team. A shared procedure earns trust when somebody can show what happened the last time it changed."
+      ]
+    },
+    "dab-story-compiler-2026-12-27-dec27-editable-drafts": {
+      "url": "https://news.ycombinator.com/item?id=51051388",
+      "title": "Can an agent change one part of a drawing and leave the rest alone?",
+      "dialogue": [
+        "H|A designer asks for one small change to an icon, and the assistant returns a beautiful new illustration. The trouble is that the original was already approved. How do you decide whether the assistant helped?",
+        "M|Start by asking what had to stay the same. A good looking result can still be expensive if every other detail needs another review. That is why I liked the way the creator of Microsprite demonstrated working with separate layers.",
+        "H|For somebody who has never opened an image editor, what is a layer?",
+        "M|Think of a sheet of clear plastic over a drawing. You can put a mark on that sheet, lift it away and see the original underneath. In a drawing program you can hide a layer and bring it back. That gives a reviewer a quick way to inspect a proposed change.",
+        "H|What does the assistant contribute?",
+        "M|The product page shows an assistant creating and editing a small drawing inside a connected account. The creator describes the connection in a launch discussion. You can ask for an addition and then open the saved result in the editor. We are talking about what the creator demonstrates. We do not have a measured success rate for a whole design team.",
+        "H|Let's try a classroom example. I have an icon for a library book and I want a version that means the book is reserved.",
+        "M|Ask for a small bookmark on a separate layer. Give the assistant a copy of the original drawing. Specify which corner the bookmark should occupy and which parts have to stay unchanged. Keep the draft private for review.",
+        "H|The new icon looks exactly right. Why bother hiding the layer?",
+        "M|Because you might discover that the assistant shortened the book's spine to make room for the bookmark. The difference could be almost invisible at normal size. Hide the addition and compare the remaining shape with the approved copy. If the spine changed, ask for another draft before anyone updates the catalog.",
+        "H|Is that enough to decide?",
+        "M|There is a second test. Show the icon to someone who was not involved. At the size it appears in the catalog, does the bookmark communicate reserved, or does it suggest a personal favorite? Those are different actions for a reader. No amount of pixel matching will answer that question.",
+        "H|What about connecting the assistant to the design account?",
+        "M|The publisher says the connection can reach sprites in the authorized account. A request to edit one drawing does not establish a technical restriction to that drawing. For a classroom exercise I would use paper or a separate test account containing only disposable work. There is no need to connect a real collection.",
+        "H|How would you explain the final decision to the designer?",
+        "M|Give them three short observations. What changed outside the requested area? What did a new viewer think the icon meant? Who approved sharing it? The first tells you whether the edit was contained. The second tells you whether the design worked. The third keeps the publication decision with a person. Those answers are much more useful than telling the designer the assistant made something impressive."
+      ]
+    }
+  }
+}

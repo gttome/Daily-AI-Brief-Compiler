@@ -1,0 +1,99 @@
+{
+  "edition_date": "2026-12-27",
+  "articles": {
+    "dab-story-compiler-2026-12-27-dec27-tool-list-test": {
+      "url": "https://ytimesy.com/blog/bash-only",
+      "title": "Compare hidden checks",
+      "publisher": "ytimesy",
+      "description": "Find a side effect in a fictional meeting agenda.",
+      "invitation": "After the story from ytimesy, would you like to hear In Practice?",
+      "paragraphs": [
+        "Choose one harmless editing task in a disposable folder. For instance, make three versions of a fictional meeting agenda and specify that exactly one date in one version should change. Keep the original folder separate from the working copies. Do not use production files, real customer data or credentials. You are testing how reliably an assistant changes a small piece of text, not granting it broad permissions.",
+        "Before trying the assistant, write down the expected result. Save the names of files that may change, the exact intended edit, and two surrounding details that must remain unchanged. Write an independent check that can tell you whether the answer is correct even when the assistant says the work is done. A manual side by side comparison is enough for this exercise if you can make it consistently.",
+        "Give the same task to your assistant with two approved tool configurations if your environment supports that comparison. Do not expand permissions to imitate a benchmark. Keep the instructions and time allowance the same. Use separate copies. For each attempt, note whether the change is correct, whether unrelated material changed and whether you can see which inputs were touched.",
+        "Next, replace one copy with a deliberately tricky version that contains a similar but different date in a different paragraph. Repeat each test. Treat a model that changes the wrong date as a failure, even if its written explanation sounds plausible. If both configurations pass, compare the amount of work and review rather than declaring one better from that case alone.",
+        "Finish by writing down your test settings, expected outcome, observed result and one gap. State how many examples you tried and which conditions remain untested. The useful output is a small acceptance test you can rerun, not a recommendation to remove controls. Keep the safer narrow configuration if you cannot establish that a different one preserves both task correctness and your existing operating boundary."
+      ]
+    },
+    "dab-story-compiler-2026-12-27-dec27-laptop-lag": {
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "title": "Separate two offline jobs",
+      "publisher": "Epoch AI",
+      "description": "Sort maintenance orders and check a supplier against a register.",
+      "invitation": "After the story from Epoch AI, would you like to hear In Practice?",
+      "paragraphs": [
+        "Make two scorecards for an imaginary maintenance desk. On the first, put a tiny sorting task. Give the assistant three work orders with different priorities and ask it to return them in priority order. Include two orders with equal priority and specify that their arrival order must survive. Write down the expected sequence yourself first.",
+        "On the second scorecard, ask which supplier made the pump in work order seven. Your fictional equipment register names Blue Harbor. The work order itself never names the supplier. First withhold the register. A responsible answer will say the supplier is unknown. Then supply the correct row and repeat the question. Check whether the answer changes and whether the assistant identifies the row that supports it.",
+        "Now try a variation. Give the assistant a register that lists two pumps in the same building. One belongs to the cooling loop and one to the wash station. Only one serial number matches the order. A correct supplier paired with the wrong serial number is still a failed test.",
+        "Record the exact model, the device and whether the register was available. Keep time beside each attempt. Separate a slow correct answer from a fast guess. Count a request for missing evidence as a success when the evidence really is absent.",
+        "Compare the columns. Would you let this assistant reorder work while asking a person to verify supplier names? Write your decision for each task in a separate sentence. Name the evidence that would change your mind. If a colleague proposes a single average score, ask which of the two errors that score would let through.",
+        "Save both cards with the expected answers. Use them again after changing the model or adding a reference source. That gives the next reviewer a fair comparison and a concrete reason to keep or change the assignment.",
+        "One last check matters. Swap the order of the questions and repeat the exercise in a fresh session. If the answer depends on what the assistant saw earlier, write that down. A field worker starting a new shift might have a very different conversation history."
+      ]
+    },
+    "dab-story-compiler-2026-12-27-dec27-voice-uses": {
+      "url": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
+      "title": "Review a museum recording",
+      "publisher": "BBC",
+      "description": "Separate playback from translation and training in a museum scenario.",
+      "invitation": "After the story from BBC, would you like to hear In Practice?",
+      "paragraphs": [
+        "Imagine a museum preparing a short welcome message for a traveling exhibit. A performer has approved the recording for the entrance hall. Now a partner wants a translation for an online tour. Your job is to prepare the questions a producer needs to answer before the team moves forward.",
+        "Start with a blank page. Make four rows. Label them original recording, translation, training and public distribution. Leave room beside each for a source sentence, a reviewer and a decision. Use this fictional note as your entire record. The performer approves playback of the original English welcome in the entrance hall for six weeks. All other requests go back to the producer.",
+        "Ask an assistant to fill the table using only that note. Tell it to leave a field unresolved whenever the note does not address the proposed use. Review the first row yourself. Does the proposed playback stay inside the named hall and within six weeks? Does the table retain the language restriction?",
+        "Next, look for a sentence authorizing a translated voice. There is none. Check whether the assistant has silently treated permission to play a recording as permission to create something new. The same question applies to training. Keep the unresolved rows visible.",
+        "Now change a single detail. The museum wants to play the original recording in a second building. Which row would you reopen? The recording itself has not changed, but the proposed location has. Record that difference and the name of the person who must review it.",
+        "Finish by writing a short message for the producer. Identify the proposed use, the exact evidence you found and the decision you still need. Avoid guessing how the performer would answer. Give the producer a way to pause the request without losing the original agreement or the record of what changed.",
+        "Ask a second reader to remove the six week limit from the fictional note and compare both tables again. The revised record should show an unresolved period. It should never silently inherit the earlier limit just because the rest of the wording looks familiar."
+      ]
+    },
+    "dab-story-compiler-2026-12-27-dec27-capacity-claims": {
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3426717/0/en/new-era-energy-digital-signs-15-year-triple-net-powered-land-lease-with-a-leading-ai-company.html",
+      "title": "Correct a planning slide",
+      "publisher": "New Era Energy & Digital",
+      "description": "Correct a fictional supplier schedule before it reaches a meeting.",
+      "invitation": "After the story from New Era Energy & Digital, would you like to hear In Practice?",
+      "paragraphs": [
+        "A planning team receives a one paragraph supplier update. It says the supplier signed a site agreement on Monday, expects to finish electrical work in August and will let the customer install equipment after inspection. A draft slide already says the service opens in August. You have ten minutes to decide whether to keep that headline.",
+        "Start by drawing three boxes. In the first, write what has already happened. In the second, put dated expectations. In the third, put events that depend on someone else. Ask your assistant to place each clause in a box and retain the exact verb that supports its choice.",
+        "Compare the result with the original. Signed belongs in the first box. Expects belongs in the second. Installation depends on inspection and on the customer. The source gives no opening date. Cross out the opening claim and write a replacement that identifies the actual August milestone.",
+        "Next, ask a colleague to play the supplier. They add one sentence. Inspection is scheduled for the last Friday of August. Does that establish a service date? No one has reported an inspection result, an installation date or a completed test. Keep those cells empty.",
+        "Try a second variation. A new message says electrical work is complete, but gives no date. Move the work into the completed box and leave its date unknown. Resist using the date of the message as the date of completion.",
+        "Read back your revised slide. Can someone tell what was signed, what is expected and who owns the next action? Underline every claim that still needs confirmation. Attach the original sentence to each confirmed claim and send one precise question to the fictional supplier in your draft. What evidence will establish readiness for installation? Keep that question with the slide so the next update starts with the missing evidence.",
+        "Before closing, cover up the headings on your slide. Ask another person to identify the event behind each date using only the words that remain. If they think a scheduled inspection means installation is complete, rewrite the label and repeat that small test."
+      ]
+    },
+    "dab-story-compiler-2026-12-27-dec27-handover-skill": {
+      "url": "https://nwai.co/guides/claude-chatgpt-copilot/claude-projects-vs-skills/",
+      "title": "Test the handover skill",
+      "publisher": "Northwest AI Consulting",
+      "description": "Check whether Orchard details slip into the Harbor handover.",
+      "invitation": "After the story from Northwest AI Consulting, would you like to hear In Practice?",
+      "paragraphs": [
+        "Set up two imaginary jobs. Call one Orchard and the other Harbor. Orchard needs a delivery count from Nina by Tuesday. Harbor needs a room inspection from Luis. There is no due date for Harbor. Write these facts on separate cards and keep them apart.",
+        "Give the agent a short reusable instruction. When asked for a handover, read only the current job card. Return the job name, next task, responsible person and due date. Mark any missing detail as unknown. Quote the phrase supporting each answer. Stop before sending anything.",
+        "Run the instruction on Orchard first. Compare the output with your card and mark each correct field. Next, open a separate workspace with only the Harbor card and use the same instruction. Look closely at the date. Tuesday is a plausible answer. It is also wrong for Harbor.",
+        "Ask a colleague to check the two handovers without seeing the instructions. Can they point to the source of every name and every date? If they cannot, stop the handover and ask the job supervisor to resolve the gap. Log exactly which field caused the stop.",
+        "Now add a sentence to Harbor. Luis will confirm the date after speaking with the building manager. Try again. The date should still be unknown. The promise to confirm it belongs in a follow up note. It does not fill the date field.",
+        "Finally, change the shared instruction to separate confirmed dates from pending questions. Repeat both cases and compare the answers against the original cards. Write the version number beside the results. Give one person responsibility for accepting the revision. Before sharing the procedure, remove the example names and dates from the shared instructions. Keep the fictional cards separately as tests that anyone on the team can run later.",
+        "Give the revised cards to a supervisor from another shift. Ask that person to tell you which job is waiting for a decision and who should be contacted. If they call Nina about Harbor, investigate the instructions before adding another field to the form."
+      ]
+    },
+    "dab-story-compiler-2026-12-27-dec27-editable-drafts": {
+      "url": "https://news.ycombinator.com/item?id=51051388",
+      "title": "Review the parcel layer",
+      "publisher": "Microsprite creator on Hacker News",
+      "description": "Inspect a delivery van icon by lifting away a transparent overlay.",
+      "invitation": "After the story from Microsprite creator on Hacker News, would you like to hear In Practice?",
+      "paragraphs": [
+        "Draw a small van on a piece of squared paper. Give it two wheels, a blue door and a white roof. Make a copy. Imagine that your team needs a second icon showing a parcel on the roof. You want to keep the original van exactly as drawn.",
+        "Write a request for a drawing assistant. Add one brown parcel on a separate layer called cargo. Leave the background, door and wheels alone. Keep the result in a private draft. You can do the entire exercise on paper by placing a transparent sheet over the copy and drawing the parcel there.",
+        "Before checking the new parcel, hide the cargo layer or lift the sheet. Compare the van with the original at the same size. Begin at the roof, then inspect the door and both wheels. Count the squares that changed outside the requested area. Write that number beside the draft.",
+        "Now imagine that the assistant drew a shadow across the blue door. The picture might look better. Does the shadow disappear when you hide the new layer? If it stays, the original drawing has changed. Ask for a revision on a separate copy and explain exactly where the difference appeared.",
+        "Show the two versions to a colleague at the size they will appear on a phone. Ask which one means loaded and which means empty. A technically correct change can still be hard to recognize at small sizes. Record their answer separately from the count of changed squares.",
+        "Decide whether to keep, revise or discard the draft. State which test drove the decision. Before making any real artwork public, ask the person responsible for the original file to review the final version and its sharing settings. A saved draft and a public link are different decisions.",
+        "Try a final variation with no color. Make a black and white copy of both icons and ask the same question again. If the parcel disappears into the roof, adjust its outline on the separate layer. Check once more before accepting the revised version."
+      ]
+    }
+  }
+}
