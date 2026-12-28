@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import crypto from 'node:crypto';
-import {assertPublishedImageContinuity} from '../scripts/assert-published-image-continuity.mjs';
+import {assertPublishedImageContinuity,bindsPublishedPackage} from '../scripts/assert-published-image-continuity.mjs';
 
 const BASE='https://gttome.github.io/Daily-AI-Brief-Compiler/';
 const date='2026-10-16';
@@ -163,4 +163,15 @@ test('missing PNG, altered accepted bytes, lost receipt, and missing index block
       assert.throws(()=>check(f),/published_image_continuity:/);
     }finally{clean(f);}
   }
+});
+
+test('pinned publication still rejects unrelated resumes, including the same date',()=>{
+  const receipt={edition_date:'2026-12-27',protected_main_commit:'a'.repeat(40),staged_package_head:'b'.repeat(40)};
+  const checkReceipt=()=>bindsPublishedPackage(Buffer.from(JSON.stringify(receipt)),Buffer.from('{}'));
+  assert.equal(checkReceipt(),false);
+  receipt.staged_package_head=receipt.protected_main_commit;
+  assert.equal(checkReceipt(),true);
+  delete receipt.staged_package_head;
+  delete receipt.protected_main_commit;
+  assert.equal(checkReceipt(),false);
 });
