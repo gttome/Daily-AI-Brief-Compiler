@@ -6,7 +6,7 @@
   "role": "Monitor",
   "owner": "monitor-dec28-020449-f8e2",
   "execution_id": "monitor-dec28-020449-f8e2",
-  "heartbeat": "2026-12-28T02:53:49.000Z",
+  "heartbeat": "2026-12-28T02:55:19.000Z",
   "protected_main": "59cc33fb087d052032b508ee58c8af3cd48f0e3a",
   "shadow_sha": "d46c57e64bfb15edc6660cd8cca3cf02b551ecc0",
   "runtime": "ChatGPT Work Mode; connected GitHub and local Node 24.24.0; billing unknown",
@@ -144,11 +144,12 @@
         "dab-story-compiler-2026-12-28-dec28-keep-earlier-promises": 129.579
       }
     },
-    "reader_attempt1": "Run 52209151175 passed audio and failed protection of prior release. Resume receipt at 39fe2e89 has original PR 642 merge c01bedb1. All six original image objects read and rehashed. Checked immutable prior receipt, job and manifest. Seven local tests passed."
+    "reader_attempt1": "Run 52209151175 passed audio and failed protection of prior release. Resume receipt at 39fe2e89 has original PR 642 merge c01bedb1. All six original image objects read and rehashed. Checked immutable prior receipt, job and manifest. Seven local tests passed.",
+    "repair": "PR647 7700d41e. CI 52212776595 PASS. Replayed 6 images 12 pairings in December 27 historical fixture. Rerun request accepted, same sealed December 28 source."
   },
-  "pending_stage": "PR647_VERIFY_PRESERVATION",
+  "pending_stage": "READER_ATTEMPT_2",
   "next_actions": [
-    "PR 647 validation 52212776595. After merge retry failed job only, reader checks out current main. No editorial changes or duplicated image job."
+    "Monitor job 52209151175 attempt 2. Do not dispatch twice. After verified reader stage, check image index job and acquire native worker."
   ],
   "owner_intervention": {
     "observed": true,
@@ -156,8 +157,8 @@
   },
   "workflow": {
     "id": 52209151175,
-    "attempt": 1,
-    "status": "failed_preservation"
+    "attempt": 2,
+    "status": "rerun_accepted"
   },
   "request": {
     "blob": "cf8f7330c8d1c7c1efbcb5aa49214368d1aa6794",
@@ -170,7 +171,7 @@
     "commit": "a9d6064beeb79da482f5a92eee8850ecab63b548",
     "path": "shadow-runs/2026-12-28/continuation.json"
   },
-  "ownership_status": "Monitor repairing preserved package binding",
+  "ownership_status": "Production released to protected reader attempt 2",
   "image_worker_next": "No staged reader/image job. Wait for actual protected reader artifacts, not this continuation alone.",
   "public_activated": false
 }
