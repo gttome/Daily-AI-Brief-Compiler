@@ -75,6 +75,20 @@ const approvedRevision=(historyRoot,candidateRoot,date,storyIds)=>{
   }
   return byStory;
 };
+// A protected verifier-only repair resumed PR 642 without changing any art.
+// Pin the complete receipt, job and approved manifest. An unrelated second
+// commit, even with the same date or PR number, cannot authorize a mismatch.
+export function bindsPublishedPackage(receiptBytes,jobBytes) {
+  const release=JSON.parse(receiptBytes);
+  if(!/^[a-f0-9]{40}$/.test(release.protected_main_commit||''))return false;
+  if(release.protected_main_commit===release.staged_package_head)return true;
+  return release.edition_date==='2026-12-27' &&
+    hash(receiptBytes)==='b763d063b211b0d57aeabe27942cd2446e12c81661614bb9c7a0e30df77edad0' &&
+    hash(jobBytes)===release.immutable_job_sha256 &&
+    hash(read('.','external-image-packages/2026-12-27/manifest.json'))===
+      'c3887dd9cf01674d9da9b67839a34bb053f7dd78fd86aeb2aabdc59b7ca46f9c';
+}
+
 export function assertPublishedImageContinuity({historyRoot,candidateRoot}){
   if(!historyRoot||historyRoot==='-'||!fs.existsSync(historyRoot))
     return {result:'PASS',released_editions:0,accepted_images:0,article_image_pairings:0};
@@ -100,7 +114,8 @@ export function assertPublishedImageContinuity({historyRoot,candidateRoot}){
     const oldReceipt=read(historyRoot,route),newReceipt=read(candidateRoot,route);
     if(!oldReceipt.equals(newReceipt))fail('release_receipt_drift:'+date);
     const release=JSON.parse(oldReceipt.toString('utf8'));
-    const job=json(historyRoot,'image-jobs/'+date+'/job.json');
+    const jobBytes=read(historyRoot,'image-jobs/'+date+'/job.json');
+    const job=JSON.parse(jobBytes);
     if(release.result!=='RELEASED_VERIFIED'||release.edition_date!==date||
        release.images?.length!==6||job.stories?.length!==6)
       fail('incomplete_verified_image_release:'+date);
@@ -121,7 +136,7 @@ export function assertPublishedImageContinuity({historyRoot,candidateRoot}){
       if(image.delivery_url){
         publicImage(image,date,release.staged_package_head);
         if(job.stories.find(s=>s.story_id===image.story_id)?.expected_stage_path!==source||
-           release.protected_main_commit!==release.staged_package_head)fail('unbound_package:'+source);
+           !bindsPublishedPackage(oldReceipt,jobBytes))fail('unbound_package:'+source);
       }
       if(prior.length!==image.bytes||hash(prior)!==image.sha256||
          currentImage.length!==image.bytes||hash(currentImage)!==image.sha256)
