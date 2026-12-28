@@ -16,7 +16,7 @@
     "image-release.json": "b6a2116dc7bf482214f68cd92e0887e037429af85ad17a3926709cbddabafd30",
     "image-route-preflight.json": "7fcef2a6e0ab646b1d0dc2a434fb7963ce280a300aec1f2ff4b1ab0c9f5820ec",
     "image-timing.json": "2f9e40e0ca20a1c342b697b5ee80825bda377053bb9ece50db3c8e360b3bc58a",
-    "image-worker-state.json": "1f8e3e0b13cafee0273418e4f147313b6e2c35278d0ac96e932b7ab7e7d60c7d",
+    "image-worker-state.json": "b2ec87d9e95070d2323dc10aa75cc298ab0d9f2a15052c37e3f4af10f7271683",
     "in-practice-playback.json": "b7439d13c425613ce1173767af9dc532cf5234ea9bba54dba5ae95d0d63a5863",
     "in-practice-status.json": "545d64f40bd67c9a3b35e3787fa13aaa0bb35b7e9b6be0ab6a8ddc2b8a9ffddd",
     "pages-budget.json": "88919a989e0c7781b9518dcaca355293cc1e1a379acb8e53f72049e650a9eeda",
@@ -27,25 +27,25 @@
     "published-watchlist.json": "e3382d3051897acfc12cfd8fa577dd851003cfcd585ead3c105a7f3752ab6854",
     "reader-readiness.json": "ad02e3b459bb47f9821f8a4e09dc8f59b92cfbcb1767157fd02062303b2bd736",
     "recent-article-history.json": "fadb172e59d521d15b3ed6b341109acc0ce2bc50c97879656588cdb68c8e84a5",
-    "recovery-receipt.json": "0640b4cd31ff58067c6a2f573001b2de49540669203d72af50842ac26699be1e",
+    "recovery-receipt.json": "9711f3041c918ff6d635df475b316d6da2976d4daa86a1aa0177605fd19bbd4b",
     "source-item-census.json": "e7ad8b88fc638c4bc639be1f4583c545842f339960b0dd0f5f2ae0b3679c8cf6",
     "source-item-retries.json": "a76155a521572e8e94f86ef6841eec54c5870133abd2695eae0ede85105ef4d4",
     "top10-after-action.json": "f4020cd9fe18d1aa737a1a2929ba2d3ede35393d48e3963537d0c8e79e2ac5c4",
     "top10-baseline.json": "bcb0e6514cc428837f729b3590505394e8051610aa9cf8eaa8cd9544bcba2a37",
     "top10-outcome-baseline.json": "c17bf2b7b954838b40b9a8ea71ac49ebd1c7a87a802ba5909c2d5ae4b2cdc4bc",
-    "top10-previous-aar.json": "1693115c2ced131c526e1479e8ccc0feaf7e8c9bfd01a6a39e26b09f496928c5",
+    "top10-previous-aar.json": "b333c175234f9bcfade5a1bffe9c6698aa18b6601739bc3dd9520b0d059228b7",
     "top10-previous-report.json": "7752363701af0640b442dc11c4a9455a3e511bb866b6ebe506d9fef1ac3e8232",
-    "top10-report-source.json": "4d5f6bd7766dc6cd9e4de3c6d0c3df1bfdd655467d8a81598b8eff7eb02dd73a",
+    "top10-report-source.json": "325067e454360b06fec30e6c46f85ada2ccd13e3bc8b69e70ebf496fa928188d",
     "top10-report.json": "6d474d603185ed5144430dbed4c3513d36b0bbe5fa6cd093ad14c44c8c6687d7",
     "trend-consumed-report.json": "6d474d603185ed5144430dbed4c3513d36b0bbe5fa6cd093ad14c44c8c6687d7",
-    "trend-consumed-source.json": "06cd7b7373cb4dec223c7ba2ebed3d2fc7b15f1a3b9a80949fc2e042c2f176a3",
+    "trend-consumed-source.json": "a248aa1f1669fbfead2c611a77d6b3b4e172620973ea41d50abd7ffb424297ea",
     "trend-consumed-verification.json": "ac59f95f9a1377de10713f3fa4d9b43968ac4d0965635fff457833bbfa50257f",
     "trend-input.json": "c475e314fa41b6d6e1e60e1ecd0af9de4f4c93e44dc4dd202f007c15368abc26",
     "trend-search-coverage.json": "9338e9a6dec4f51f3245a13f3fee0327a5a892f2b20e9504cce86749b3b2547b",
     "video-playback-failures.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
   },
   "production_state": {
-    "compiler": "NOT_VERIFIED",
+    "compiler": "VERIFIED",
     "premium_images": "RELEASE_AND_VISUAL_VERIFIED",
     "top10_search": "RECEIPTS_OBSERVED",
     "autonomy": "FAIL_OWNER_RECOVERY"
@@ -544,7 +544,7 @@
     "coverage_denominator": 481,
     "first_pass_accepted": 5,
     "image_attempts": 7,
-    "top10_linked_items": null,
+    "top10_linked_items": 6,
     "publication_failures": 2
   },
   "failures": [
@@ -1314,9 +1314,17 @@
     }
   ],
   "video_publisher_families": {
-    "status": "NOT_RECORDED",
-    "families": [],
-    "original_programs": 0
+    "status": "VERIFIED",
+    "families": [
+      "publisher-host:audio.nerranetwork.com",
+      "publisher-host:thecircle.ai"
+    ],
+    "original_programs": 2,
+    "source_urls": [
+      "https://audio.nerranetwork.com/video/models_agents_beginners/MAB_Ep270_20261227.mp4",
+      "https://thecircle.ai/media/podcast/ai-marketing/2026/the-synthetic-ugc-backlash-when-ai-clones-erode-brand-trust-468d6fd5.mp4"
+    ],
+    "evidence": "validated_original_publisher_identity_in_selected_edition_bundle"
   },
   "video_discovery": {
     "status": "RECORDED",
