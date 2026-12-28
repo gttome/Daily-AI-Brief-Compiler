@@ -6,7 +6,7 @@
   "role": "Monitor",
   "owner": "monitor-dec28-020449-f8e2",
   "execution_id": "monitor-dec28-020449-f8e2",
-  "heartbeat": "2026-12-28T02:22:16.000Z",
+  "heartbeat": "2026-12-28T02:33:36.705Z",
   "protected_main": "59cc33fb087d052032b508ee58c8af3cd48f0e3a",
   "shadow_sha": "5cd061ae09aadf09381adbc8ea14b8f6d2ddf49d",
   "runtime": "ChatGPT Work Mode; connected GitHub and local Node 24.24.0; billing unknown",
@@ -143,20 +143,53 @@
         "dab-story-compiler-2026-12-28-dec28-second-task": 132.395,
         "dab-story-compiler-2026-12-28-dec28-keep-earlier-promises": 129.579
       }
+    },
+    "preseal_workflow": {
+      "id": 52202791754,
+      "status": "receipt_pass"
+    },
+    "verified_seal": {
+      "commit": "5cd061ae09aadf09381adbc8ea14b8f6d2ddf49d",
+      "bundle_sha256": "f9f719ed0ede08028daa4f64046c586daacfc79fc04f105bda8a19805ac8b58b",
+      "blob": "8196b284fad68fb83f5e40472d3e407b498db3f5",
+      "searches": 30,
+      "mappings": 6,
+      "coverage_blob": "5a293c68598ae17304555667f04aba17e00846fd",
+      "receipt_blob": "4c4d572570e2acf2825889d7b8fa01bbb071c00b",
+      "checked_at": "2026-12-28T02:33:36.705Z"
+    },
+    "protected_signal": {
+      "id": 52208955595,
+      "attempt": 1,
+      "job": 161448007950,
+      "result": "success"
+    },
+    "monitor_aar": {
+      "path": "recovery/2026-12-28-editorial-aar.md",
+      "blob": "6be9748fab499d83fe0a990887ac2fe36d673488",
+      "video_handoff": "recovery/2026-12-28-video-handoff.md",
+      "handoff_blob": "56fbdf15c82605ea44335ca16ffcb89fb7f89b98",
+      "preflight": "CONTINUE_EDITORIAL",
+      "sha256": "0e47d45ca87b6fd18b172e88756bd763fd60246f885cd5edc461decae173ce41"
     }
   },
   "pending_stage": "PROTECTED_READER_BUILD",
   "next_actions": [
-    "Inspect protected signal and shadow-compile at sealed commit. Preserve exact digest and avoid duplicate dispatch.",
-    "Check READER_STAGED job and index, hand to native image worker then verify six live assets, latest and dated edition."
+    "Inspect job 161448651372 in run 52209151175 including final staging, inventory and image job. Check any failure against latest receipt and successor. Do not repeat the successful signal or preseal request.",
+    "When READER_STAGED, match the six immutable source IDs, sealed digest, staged history and index. Use the sole image worker and check real ownership before any eligible dispatch.",
+    "Keep the agent-video scope and independent reserve gap open in the AAR. Preserve the seal. Use protected correction after verified publication. Include updated recovery/2026-12-28-video-handoff.md."
   ],
   "owner_intervention": {
     "observed": true,
     "verified_unattended_publication": false
   },
   "workflow": {
-    "id": 52202791754,
-    "status": "receipt_pass"
+    "id": 52209151175,
+    "job": 161448651372,
+    "attempt": 1,
+    "status": "in_progress",
+    "step": "Build and verify the required edition reader for new editions",
+    "observed_at": "2026-12-28T02:33:36.705Z"
   },
   "request": {
     "blob": "cf8f7330c8d1c7c1efbcb5aa49214368d1aa6794",
@@ -169,7 +202,7 @@
     "commit": "a9d6064beeb79da482f5a92eee8850ecab63b548",
     "path": "shadow-runs/2026-12-28/continuation.json"
   },
-  "ownership_status": "Monitor released after verified editorial submission",
+  "ownership_status": "Production lease released. Protected compiler owns this attempt. Monitor observation only.",
   "image_worker_next": "No staged reader/image job. Wait for actual protected reader artifacts, not this continuation alone.",
   "public_activated": false
 }
