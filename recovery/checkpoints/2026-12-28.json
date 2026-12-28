@@ -4,11 +4,11 @@
   "edition_date": "2026-12-28",
   "cycle": "2026-12-27",
   "role": "Monitor",
-  "owner": "monitor-28-1798428134542",
-  "execution_id": "monitor-28-1798428134542",
-  "heartbeat": "2026-12-28T03:23:32.537Z",
+  "owner": "monitor-dec28-020449-f8e2",
+  "execution_id": "monitor-dec28-020449-f8e2",
+  "heartbeat": "2026-12-28T03:47:27.000Z",
   "protected_main": "7700d41e13d119a74a620355469d8fa6c1777da1",
-  "shadow_sha": "3f0551ee1862e7a33cc2c9fc83464ba10b74bf7e",
+  "shadow_sha": "1a6a089e26a3b86866724995bf6dfe79506a6b08",
   "runtime": "ChatGPT Work Mode; connected GitHub and local Node 24.24.0; billing unknown",
   "completed": {
     "exact_trend_input": "6d474d603185ed5144430dbed4c3513d36b0bbe5fa6cd093ad14c44c8c6687d7",
@@ -147,24 +147,16 @@
     "reader_attempt1": "Run 52209151175 passed audio and failed protection of prior release. Resume receipt at 39fe2e89 has original PR 642 merge c01bedb1. All six original image objects read and rehashed. Checked immutable prior receipt, job and manifest. Seven local tests passed.",
     "repair": "PR647 7700d41e. CI 52212776595 PASS. Replayed 6 images 12 pairings in December 27 historical fixture. Rerun request accepted, same sealed December 28 source.",
     "attempt2": "Job 161460952894 passed preservation but stale event SHA stopped isolated publication at 03:17:58 UTC. Fresh signal 3f0551ee unchanged editorial seal.",
-    "monitor_followup": {
-      "previous_workflow": {
-        "id": 52209151175,
-        "attempt": 2,
-        "status": "rerun_accepted"
-      },
-      "signal": 52215870087,
-      "signal_result": "success",
-      "signal_head": "3f0551ee1862e7a33cc2c9fc83464ba10b74bf7e",
-      "bundle_sha256": "f9f719ed0ede08028daa4f64046c586daacfc79fc04f105bda8a19805ac8b58b",
-      "preflight_sha256": "0e47d45ca87b6fd18b172e88756bd763fd60246f885cd5edc461decae173ce41",
-      "handoff_blob": "24af2d6012dabc32894d8d113dba86d3e3e364b8",
-      "dispatch": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/52216029202/job/161470722716"
+    "image_dispatch": {
+      "at": "2026-12-28T03:47:26.798Z",
+      "history": "a605d9a01f1a5eb80b4f05a63049fca955581984",
+      "task": "6ad6310597b0819096a8d0f1b46bffc9",
+      "result": "inline_run"
     }
   },
-  "pending_stage": "READER_BUILD_IN_PROGRESS",
+  "pending_stage": "IMAGE_WORKER_DISPATCHED",
   "next_actions": [
-    "Verify final protected run, actual staged history, six sealed story IDs, job, index and image ownership. Dispatch existing worker once only when eligible. Check newer successes and real failed steps before any repair."
+    "Check canonical image branch and sole worker lease. Monitor completion and public readback."
   ],
   "owner_intervention": {
     "observed": true,
@@ -173,8 +165,7 @@
   "workflow": {
     "id": 52216029202,
     "attempt": 1,
-    "job_id": 161470722716,
-    "status": "in_progress"
+    "status": "success"
   },
   "request": {
     "blob": "cf8f7330c8d1c7c1efbcb5aa49214368d1aa6794",
@@ -187,7 +178,7 @@
     "commit": "a9d6064beeb79da482f5a92eee8850ecab63b548",
     "path": "shadow-runs/2026-12-28/continuation.json"
   },
-  "ownership_status": "Protected shadow-compile owns reader build on repaired main. Monitor confirmed successor and has no production work in flight. Do not re-signal.",
-  "image_worker_next": "No staged reader/image job. Wait for actual protected reader artifacts, not this continuation alone.",
+  "ownership_status": "Production released to the sole inline image worker",
+  "image_worker_next": "Verified READER_STAGED, immutable job 10692f90 and matching six. Inline native worker dispatched in current conversation. Do not duplicate.",
   "public_activated": false
 }
