@@ -4,7 +4,7 @@
   "job_sha256": "10692f903704b85a4982f66d9189dfa4d38547eb0e5e7f4ad1910acd0dc53587",
   "original_source_commit_sha": "1a6a089e26a3b86866724995bf6dfe79506a6b08",
   "original_bundle_sha256": "f9f719ed0ede08028daa4f64046c586daacfc79fc04f105bda8a19805ac8b58b",
-  "status": "PENDING_RELEASE",
+  "status": "PUBLISHED_COMPLETE",
   "human_readable_path": "external-image-packages/2026-12-28/reviews/after-action.md",
   "production": {
     "actual_generation_count": 7,
@@ -64,8 +64,19 @@
     "basis": "UNKNOWN"
   },
   "publication": {
-    "state": "PENDING",
-    "expected_history": "a605d9a01f1a5eb80b4f05a63049fca955581984"
+    "state": "RELEASED_VERIFIED",
+    "actual_launch_event": "push",
+    "workflow_run_id": 52221050959,
+    "attempt": 1,
+    "duplicate_dispatch": false,
+    "expected_history": "a605d9a01f1a5eb80b4f05a63049fca955581984",
+    "result": "RELEASED_VERIFIED",
+    "verified_at": "2026-12-28T04:18:03.255Z",
+    "release_workflow_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/52221050959",
+    "protected_package_pr": 648,
+    "protected_repair_pr": 647,
+    "live_history": "22d895b27252018ab9180eae0f70d354eb46b858",
+    "live_sequence": 30
   },
   "owner_intervention": "Owner requested immediate recovery after the original producer stalled. No owner artwork review claimed.",
   "r2": {
@@ -505,6 +516,11 @@
       "phase": "Image export",
       "issue": "All six initial exports missed the minimum edge clearance.",
       "correction": "Recentered with white margins and reviewed full size and mobile exports."
+    },
+    {
+      "phase": "Public readback",
+      "issue": "Early checks saw previous revision and HTTP 404 during propagation.",
+      "correction": "Preserved the approved release. Rechecked until all 31 digests and six story bindings matched."
     }
   ],
   "storage_budget": {
@@ -514,7 +530,7 @@
     "provider_capacity": "UNKNOWN",
     "additional_paid_service_used": false
   },
-  "next_action": "Run protected release and verify deployed pixels and links.",
+  "next_action": "Preserve approved artwork and record reporting merge time in the operations AAR.",
   "private_drive_recovery": "Separate existing monitor responsibility. No backup claim from image verification.",
   "change_evaluations": [
     {
@@ -597,5 +613,33 @@
         "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/993eb618bf209815e49355494e1bb4dfdcd50b4188823a5e798565430c8e2607.png"
       ]
     }
-  ]
+  ],
+  "supplemental_test": {
+    "result": "PASS",
+    "expected": 6,
+    "verified": 6,
+    "message_tests": [
+      "PASS",
+      "PASS"
+    ]
+  },
+  "live_visual_review": {
+    "state": "PASS",
+    "required_contexts": 24,
+    "reviewed_contexts": 24,
+    "reviewed_at": "2026-12-28T04:18:03.255Z",
+    "review_path": "external-image-packages/2026-12-28/reviews/live/semantic-pixel-review.json"
+  },
+  "route_review": {
+    "state": "PASS",
+    "required_captures": 14,
+    "reviewed_captures": 14,
+    "review_path": "external-image-packages/2026-12-28/reviews/live/browser14-review.json"
+  },
+  "visual_review": {
+    "result": "PASS",
+    "reviewed_targets": 24,
+    "expected_targets": 24,
+    "review_path": "external-image-packages/2026-12-28/reviews/live/semantic-pixel-review.json"
+  }
 }
