@@ -6,8 +6,8 @@
   "role": "Monitor",
   "owner": "monitor-dec28-020449-f8e2",
   "execution_id": "monitor-dec28-020449-f8e2",
-  "heartbeat": "2026-12-28T03:47:27.000Z",
-  "protected_main": "7700d41e13d119a74a620355469d8fa6c1777da1",
+  "heartbeat": "2026-12-28T04:33:55.375Z",
+  "protected_main": "64d5bf952d3d54bc0c109c6b6622c25b90240354",
   "shadow_sha": "1a6a089e26a3b86866724995bf6dfe79506a6b08",
   "runtime": "ChatGPT Work Mode; connected GitHub and local Node 24.24.0; billing unknown",
   "completed": {
@@ -152,11 +152,23 @@
       "history": "a605d9a01f1a5eb80b4f05a63049fca955581984",
       "task": "6ad6310597b0819096a8d0f1b46bffc9",
       "result": "inline_run"
-    }
+    },
+    "final_activation": {
+      "result": "RELEASED_VERIFIED",
+      "verified_at": "2026-12-28T04:08:56.662Z",
+      "history": "22d895b27252018ab9180eae0f70d354eb46b858",
+      "selector_commit": "f71a02a98e3dd770e1326460e90f3bb155b02b66",
+      "release_run": 52221050959,
+      "images": 6,
+      "placements": 24,
+      "worker_closeout": "64d5bf952d3d54bc0c109c6b6622c25b90240354",
+      "archive": "VERIFIED"
+    },
+    "prior_stage": "IMAGE_WORKER_DISPATCHED"
   },
-  "pending_stage": "IMAGE_WORKER_DISPATCHED",
+  "pending_stage": "RELEASED_VERIFIED",
   "next_actions": [
-    "Check canonical image branch and sole worker lease. Monitor completion and public readback."
+    "Preserve the verified release. Monitor the linked open AAR items without rerunning publication."
   ],
   "owner_intervention": {
     "observed": true,
@@ -178,7 +190,7 @@
     "commit": "a9d6064beeb79da482f5a92eee8850ecab63b548",
     "path": "shadow-runs/2026-12-28/continuation.json"
   },
-  "ownership_status": "Production released to the sole inline image worker",
-  "image_worker_next": "Verified READER_STAGED, immutable job 10692f90 and matching six. Inline native worker dispatched in current conversation. Do not duplicate.",
-  "public_activated": false
+  "ownership_status": "No publishing work pending. Final selector, worker closure and private archive verified.",
+  "image_worker_next": "Closed. Do not dispatch or regenerate.",
+  "public_activated": true
 }
