@@ -6,9 +6,9 @@
   "role": "Monitor",
   "owner": "monitor-dec28-020449-f8e2",
   "execution_id": "monitor-dec28-020449-f8e2",
-  "heartbeat": "2026-12-28T02:55:19.000Z",
+  "heartbeat": "2026-12-28T03:18:35.000Z",
   "protected_main": "59cc33fb087d052032b508ee58c8af3cd48f0e3a",
-  "shadow_sha": "d46c57e64bfb15edc6660cd8cca3cf02b551ecc0",
+  "shadow_sha": "3f0551ee1862e7a33cc2c9fc83464ba10b74bf7e",
   "runtime": "ChatGPT Work Mode; connected GitHub and local Node 24.24.0; billing unknown",
   "completed": {
     "exact_trend_input": "6d474d603185ed5144430dbed4c3513d36b0bbe5fa6cd093ad14c44c8c6687d7",
@@ -145,11 +145,12 @@
       }
     },
     "reader_attempt1": "Run 52209151175 passed audio and failed protection of prior release. Resume receipt at 39fe2e89 has original PR 642 merge c01bedb1. All six original image objects read and rehashed. Checked immutable prior receipt, job and manifest. Seven local tests passed.",
-    "repair": "PR647 7700d41e. CI 52212776595 PASS. Replayed 6 images 12 pairings in December 27 historical fixture. Rerun request accepted, same sealed December 28 source."
+    "repair": "PR647 7700d41e. CI 52212776595 PASS. Replayed 6 images 12 pairings in December 27 historical fixture. Rerun request accepted, same sealed December 28 source.",
+    "attempt2": "Job 161460952894 passed preservation but stale event SHA stopped isolated publication at 03:17:58 UTC. Fresh signal 3f0551ee unchanged editorial seal."
   },
-  "pending_stage": "READER_ATTEMPT_2",
+  "pending_stage": "FRESH_MAIN_SIGNAL",
   "next_actions": [
-    "Monitor job 52209151175 attempt 2. Do not dispatch twice. After verified reader stage, check image index job and acquire native worker."
+    "Verify latest bundle-ready-signal 3f0551ee, protected compiler on 7700d41e, then staged job and index. Do not rerun old event."
   ],
   "owner_intervention": {
     "observed": true,
@@ -171,7 +172,7 @@
     "commit": "a9d6064beeb79da482f5a92eee8850ecab63b548",
     "path": "shadow-runs/2026-12-28/continuation.json"
   },
-  "ownership_status": "Production released to protected reader attempt 2",
+  "ownership_status": "Fresh signal requested after stale event SHA. Observe and do not duplicate.",
   "image_worker_next": "No staged reader/image job. Wait for actual protected reader artifacts, not this continuation alone.",
   "public_activated": false
 }
