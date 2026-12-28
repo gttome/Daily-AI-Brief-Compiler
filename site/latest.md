@@ -1,246 +1,246 @@
-# Daily Generative AI Brief — December 27, 2026
+# Daily Generative AI Brief — December 28, 2026
 
-**Published:** December 27, 2026  
+**Published:** December 28, 2026  
 **Coverage period:** December 22–26, 2026
 
 <!-- reader-release:start -->
-<section class="edition-overview" id="edition-overview"><p class="book-kicker">IN THIS EDITION · 6 ARTICLES / 2 VIDEOS / 2 PODCASTS</p><h2>Choose what matters to your work</h2><ol><li><a href="#reading-dab-story-2026-12-27-m12">Can one handover skill serve two jobs without mixing their details?</a><span>Article · about 7 min source read</span></li><li><a href="#reading-dab-story-2026-12-27-m14">Can an agent change one part of a drawing and leave the rest alone?</a><span>Article · about 3 min source read</span></li><li><a href="#reading-dab-story-2026-12-27-m10">What did the performer agree to?</a><span>Article · about 6 min source read</span></li><li><a href="#reading-dab-story-2026-12-27-m11">Has the supplier signed a lease or delivered capacity?</a><span>Article · about 7 min source read</span></li><li><a href="#reading-dab-story-2026-12-27-m01">Which editing tools earn their place in a coding agent?</a><span>Article · about 5 min source read</span></li><li><a href="#reading-dab-story-2026-12-27-m02">Can a laptop handle the coding and the fact checking?</a><span>Article · about 10 min source read</span></li><li><a href="#general">Ep 269: Alibaba Launches HappyShrimp 2.0 Music AI</a><span>Video · 5:08</span></li><li><a href="#agents-for-non-technical-people">Japan&#39;s 44-Page Blueprint for Agency AI Rules</a><span>Video · 4:57</span></li><li><a href="#podcast-dab-podcast-2026-12-27-1">Ling-3.3-Flash and Interfaces for Agents</a><span>Podcast · 2:16</span></li><li><a href="#podcast-dab-podcast-2026-12-27-2">Daily Brief — December 26, 2026</a><span>Podcast · 7:29</span></li></ol></section>
+<section class="edition-overview" id="edition-overview"><p class="book-kicker">IN THIS EDITION · 6 ARTICLES / 2 VIDEOS / 2 PODCASTS</p><h2>Choose what matters to your work</h2><ol><li><a href="#reading-dab-story-2026-12-28-m12">Does an improved assistant still work on a different task?</a><span>Article · about 1 min source read</span></li><li><a href="#reading-dab-story-2026-12-28-m14">Build a skill that checks earlier promises after every change</a><span>Article · about 1 min source read</span></li><li><a href="#reading-dab-story-2026-12-28-m10">Which AI tool did you still use in week two?</a><span>Article · about 1 min source read</span></li><li><a href="#reading-dab-story-2026-12-28-m11">What can a chip capacity estimate tell a buyer?</a><span>Article · about 1 min source read</span></li><li><a href="#reading-dab-story-2026-12-28-m01">Will a small model file fit your laptop once you start working?</a><span>Article · about 1 min source read</span></li><li><a href="#reading-dab-story-2026-12-28-m02">Which robot trials counted as a success?</a><span>Article · about 1 min source read</span></li><li><a href="#general">Ep 270: Ethan Mollick&#39;s AI Waterloo Sightlines</a><span>Video · 5:12</span></li><li><a href="#agents-for-non-technical-people">The Synthetic UGC Backlash: When AI Clones Erode Brand Trust</a><span>Video · 4:31</span></li><li><a href="#podcast-dab-podcast-2026-12-28-1">GM and Google Cloud&#39;s Blueprint for Hybrid Edge-Cloud AI</a><span>Podcast · 5:13</span></li><li><a href="#podcast-dab-podcast-2026-12-28-2">OpenAI’s agents got married, plus Claude Opus 5.6 and GPT-Ada — ThursdAI Dec 24, 2026</a><span>Podcast · 15:39</span></li></ol></section>
 <!-- reader-release:end -->
 
-<span id="reading-dab-story-2026-12-27-m12"></span>
+<span id="reading-dab-story-2026-12-28-m12"></span>
 
-## 1. Can one handover skill serve two jobs without mixing their details?
+## 1. Does an improved assistant still work on a different task?
 
 <!-- reader-release:start -->
-<aside class="reading-context" aria-label="Reading context"><div class="reading-meta"><span class="coverage-label">Extended recency fallback</span><span title="Reading time uses verified publisher metadata when available; otherwise it is estimated from the linked source’s main text at 200 words per minute. Navigation and unrelated promotional material are excluded. Unavailable means a reliable reading-time estimate has not been verified.">Source article · about 7 min read</span></div><p class="recency-disclosure"><strong>Originally published:</strong> 22 Dec 2026</p></aside>
+<aside class="reading-context" aria-label="Reading context"><div class="reading-meta"><span class="coverage-label">Extended recency fallback</span><span title="Reading time uses verified publisher metadata when available; otherwise it is estimated from the linked source’s main text at 200 words per minute. Navigation and unrelated promotional material are excluded. Unavailable means a reliable reading-time estimate has not been verified.">Source article · about 1 min read</span></div><p class="recency-disclosure"><strong>Originally published:</strong> 24 Dec 2026</p></aside>
 <!-- reader-release:end -->
 
 **Focus: Agents for Everyone**
 
-**Date:** December 22, 2026
+**Date:** December 24, 2026
 
-**Topics:** Agent Skills, Job handovers, Project files
+**Topics:** Agent testing, Transfer, Workflow design
 
-<span class="story-data" data-story-id="dab-story-2026-12-27-m12" data-story-url="/stories/2026-12-27/dec27-handover-skill/" hidden></span>
+<span class="story-data" data-story-id="dab-story-2026-12-28-m12" data-story-url="/stories/2026-12-28/dec28-second-task/" hidden></span>
 
-<a href="{{ '/stories/2026-12-27/dec27-handover-skill/' | relative_url }}" data-item-id="dab-story-2026-12-27-m12" data-edition-date="2026-12-27" data-action="permanent_page_clicks">Open the permanent story page</a>
+<a href="{{ '/stories/2026-12-28/dec28-second-task/' | relative_url }}" data-item-id="dab-story-2026-12-28-m12" data-edition-date="2026-12-28" data-action="permanent_page_clicks">Open the permanent story page</a>
 
 **Evidence:** Publisher Authored  
 **Availability:** Available
 
-![Illustration pending for Can one handover skill serve two jobs without mixing their details?. Planned illustration: Two differently colored project folders feeding one reusable checklist, with one incorrect name flagged for a supervisor](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/images/2026-12-27/illustration-pending.svg?v=fe54b845623b)
+![Illustration pending for Does an improved assistant still work on a different task?. Planned illustration: Two copies of an assistant workflow beside a sorted invoice stack and a refund request with an unfamiliar exception](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/images/2026-12-28/illustration-pending.svg?v=fe54b845623b)
 
-**Summary:** Northwest AI Consulting describes how contractors can keep job files in separate projects while sharing a repeatable procedure. Its guide suggests testing that procedure on past work and making one person responsible for updates. The examples come from client training conversations. They offer a starting point for a handover experiment.
+**Summary:** Researchers let AI agents revise the instructions and tools around a model while keeping the model itself fixed. They then tried the revised setups on tasks the agents had not practiced. Improvements on one type of work did not reliably carry over to another kind of assignment.
 
-**Why it matters:** Give an agent one fictional job file and a shared checklist. Ask for the next task, responsible person and due date. Repeat with another file. Stop and ask the supervisor if a name crosses between jobs.
+**Why it matters:** If an assistant gets better at sorting invoices, try it on an unfamiliar refund request before widening its duties. Keep the old setup available and compare errors on the same examples under both versions.
 
 <!-- reader-release:start -->
-<aside class="book-bridge"><p class="book-kicker">READ DEEPER · GENERATIVE AI PROFESSIONAL SERIES</p><h3>Reliable Generative AI Context Engineering</h3><p class="chapter">Agent Skills — Compare two versions of the shared instructions after removing a job specific name.</p><p>Give an agent one fictional job file and a shared checklist. Ask for the next task, responsible person and due date. Repeat with another file. Stop and ask the supervisor if a name crosses between jobs.</p><p><a class="book-cta" href="https://leanpub.com/reliable-context-engineering" target="_blank" rel="noopener noreferrer">Get the book and explore contents ↗</a></p><p class="small-note">The link opens the Leanpub.com book webpage; chapter access requires the book.</p></aside>
+<aside class="book-bridge"><p class="book-kicker">READ DEEPER · GENERATIVE AI PROFESSIONAL SERIES</p><h3>Reliable Generative AI Context Engineering</h3><p class="chapter">Agent testing — Set aside three unusual cases before tuning the instructions.</p><p>If an assistant gets better at sorting invoices, try it on an unfamiliar refund request before widening its duties. Keep the old setup available and compare errors on the same examples under both versions.</p><p><a class="book-cta" href="https://leanpub.com/reliable-context-engineering" target="_blank" rel="noopener noreferrer">Get the book and explore contents ↗</a></p><p class="small-note">The link opens the Leanpub.com book webpage; chapter access requires the book.</p></aside>
 <!-- reader-release:end -->
 
-**Source:** <a href="https://nwai.co/guides/claude-chatgpt-copilot/claude-projects-vs-skills/" data-item-id="dab-story-2026-12-27-m12" data-edition-date="2026-12-27" data-action="source_clicks">Claude Projects vs Skills: Which One Should Contractors Use?</a>
+**Source:** <a href="https://arxiv.org/html/2612.41450v1" data-item-id="dab-story-2026-12-28-m12" data-edition-date="2026-12-28" data-action="source_clicks">RSIBench: Can AI Agents Improve Their Own Harnesses?</a>
 
-<div class="story-feedback story-feedback-compact star-feedback" data-feedback-scale="stars" data-feedback-brief-date="2026-12-27" data-feedback-story-id="dab-story-compiler-2026-12-27-dec27-handover-skill">
+<div class="story-feedback story-feedback-compact star-feedback" data-feedback-scale="stars" data-feedback-brief-date="2026-12-28" data-feedback-story-id="dab-story-compiler-2026-12-28-dec28-second-task">
   <span class="feedback-prompt">How useful was this?</span>
   <div class="feedback-buttons" role="group" aria-label="Rate usefulness from 1 to 5 stars"><button type="button" data-feedback-rating="1" title="1 — Not useful" aria-label="1 star: Not useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="2" title="2 — Slightly useful" aria-label="2 stars: Slightly useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="3" title="3 — Useful" aria-label="3 stars: Useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="4" title="4 — Very useful" aria-label="4 stars: Very useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="5" title="5 — Extremely useful" aria-label="5 stars: Extremely useful" aria-pressed="false">☆</button></div>
   <span class="feedback-privacy">Anonymous feedback. No name or email collected.</span>
   <span class="feedback-status" aria-live="polite"></span>
 </div>
 
-<span id="reading-dab-story-2026-12-27-m14"></span>
+<span id="reading-dab-story-2026-12-28-m14"></span>
 
-## 2. Can an agent change one part of a drawing and leave the rest alone?
+## 2. Build a skill that checks earlier promises after every change
 
 <!-- reader-release:start -->
-<aside class="reading-context" aria-label="Reading context"><div class="reading-meta"><span class="coverage-label">Recency fallback</span><span title="Reading time uses verified publisher metadata when available; otherwise it is estimated from the linked source’s main text at 200 words per minute. Navigation and unrelated promotional material are excluded. Unavailable means a reliable reading-time estimate has not been verified.">Source article · about 3 min read</span></div><p class="recency-disclosure"><strong>Originally published:</strong> 25 Dec 2026</p></aside>
+<aside class="reading-context" aria-label="Reading context"><div class="reading-meta"><span class="coverage-label">Extended recency fallback</span><span title="Reading time uses verified publisher metadata when available; otherwise it is estimated from the linked source’s main text at 200 words per minute. Navigation and unrelated promotional material are excluded. Unavailable means a reliable reading-time estimate has not been verified.">Source article · about 1 min read</span></div><p class="recency-disclosure"><strong>Originally published:</strong> 24 Dec 2026</p></aside>
 <!-- reader-release:end -->
 
 **Focus: Agents for Everyone**
 
-**Date:** December 25, 2026
+**Date:** December 24, 2026
 
-**Topics:** Editable drafts, Layer review, Creative control
+**Topics:** Agent skills, Change requests, Regression checks
 
-<span class="story-data" data-story-id="dab-story-2026-12-27-m14" data-story-url="/stories/2026-12-27/dec27-editable-drafts/" hidden></span>
+<span class="story-data" data-story-id="dab-story-2026-12-28-m14" data-story-url="/stories/2026-12-28/dec28-keep-earlier-promises/" hidden></span>
 
-<a href="{{ '/stories/2026-12-27/dec27-editable-drafts/' | relative_url }}" data-item-id="dab-story-2026-12-27-m14" data-edition-date="2026-12-27" data-action="permanent_page_clicks">Open the permanent story page</a>
+<a href="{{ '/stories/2026-12-28/dec28-keep-earlier-promises/' | relative_url }}" data-item-id="dab-story-2026-12-28-m14" data-edition-date="2026-12-28" data-action="permanent_page_clicks">Open the permanent story page</a>
 
 **Evidence:** Publisher Authored  
 **Availability:** Available
 
-![Illustration pending for Can an agent change one part of a drawing and leave the rest alone?. Planned illustration: Pixel art delivery van on a transparent canvas with the parcel raised on a separate layer and the unchanged van below](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/images/2026-12-27/illustration-pending.svg?v=fe54b845623b)
+![Illustration pending for Build a skill that checks earlier promises after every change. Planned illustration: A booking form with a new guest field beside a checklist that keeps earlier date and cancellation tests visible](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/images/2026-12-28/illustration-pending.svg?v=fe54b845623b)
 
-**Summary:** Microsprite’s creator describes a browser editor that lets a connected assistant draw and revise artwork in a signed in account. The product demonstration puts a change on its own layer. That gives a reviewer a simple way to check what moved before sharing the result. The demonstration provides no reliability rate.
+**Summary:** A research team tested coding assistants as people changed the requirements for a game. Of the 53 builds that passed every test for the final request, 25 failed at least one earlier test. A player could get the new feature and lose something that had worked before.
 
-**Why it matters:** Try a disposable drawing of a delivery van. Ask the assistant to put a parcel on a separate layer. Hide that layer and compare the van against the original. Keep the draft private if anything else changed.
+**Why it matters:** Give your assistant a reusable checklist. When you change a booking form, ask it to test the new field and repeat the earlier checks for dates and cancellations. Review any missing result before accepting the change.
 
 <!-- reader-release:start -->
-<aside class="book-bridge"><p class="book-kicker">READ DEEPER · GENERATIVE AI PROFESSIONAL SERIES</p><h3>Reliable Generative AI</h3><p class="chapter">Editable drafts — Ask two readers what a proposed icon means at its actual display size.</p><p>Try a disposable drawing of a delivery van. Ask the assistant to put a parcel on a separate layer. Hide that layer and compare the van against the original. Keep the draft private if anything else changed.</p><p><a class="book-cta" href="https://leanpub.com/reliablegenerativeai" target="_blank" rel="noopener noreferrer">Get the book and explore contents ↗</a></p><p class="small-note">The link opens the Leanpub.com book webpage; chapter access requires the book.</p></aside>
+<aside class="book-bridge"><p class="book-kicker">READ DEEPER · GENERATIVE AI PROFESSIONAL SERIES</p><h3>Reliable Generative AI</h3><p class="chapter">Agent skills — Run the checklist on a copy with one intentionally broken rule.</p><p>Give your assistant a reusable checklist. When you change a booking form, ask it to test the new field and repeat the earlier checks for dates and cancellations. Review any missing result before accepting the change.</p><p><a class="book-cta" href="https://leanpub.com/reliablegenerativeai" target="_blank" rel="noopener noreferrer">Get the book and explore contents ↗</a></p><p class="small-note">The link opens the Leanpub.com book webpage; chapter access requires the book.</p></aside>
 <!-- reader-release:end -->
 
-**Source:** <a href="https://news.ycombinator.com/item?id=51051388" data-item-id="dab-story-2026-12-27-m14" data-edition-date="2026-12-27" data-action="source_clicks">Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP</a>
+**Source:** <a href="https://arxiv.org/html/2612.41291v1" data-item-id="dab-story-2026-12-28-m14" data-edition-date="2026-12-28" data-action="source_clicks">3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements</a>
 
-<div class="story-feedback story-feedback-compact star-feedback" data-feedback-scale="stars" data-feedback-brief-date="2026-12-27" data-feedback-story-id="dab-story-compiler-2026-12-27-dec27-editable-drafts">
+<div class="story-feedback story-feedback-compact star-feedback" data-feedback-scale="stars" data-feedback-brief-date="2026-12-28" data-feedback-story-id="dab-story-compiler-2026-12-28-dec28-keep-earlier-promises">
   <span class="feedback-prompt">How useful was this?</span>
   <div class="feedback-buttons" role="group" aria-label="Rate usefulness from 1 to 5 stars"><button type="button" data-feedback-rating="1" title="1 — Not useful" aria-label="1 star: Not useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="2" title="2 — Slightly useful" aria-label="2 stars: Slightly useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="3" title="3 — Useful" aria-label="3 stars: Useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="4" title="4 — Very useful" aria-label="4 stars: Very useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="5" title="5 — Extremely useful" aria-label="5 stars: Extremely useful" aria-pressed="false">☆</button></div>
   <span class="feedback-privacy">Anonymous feedback. No name or email collected.</span>
   <span class="feedback-status" aria-live="polite"></span>
 </div>
 
-<span id="reading-dab-story-2026-12-27-m10"></span>
+<span id="reading-dab-story-2026-12-28-m10"></span>
 
-## 3. What did the performer agree to?
+## 3. Which AI tool did you still use in week two?
 
 <!-- reader-release:start -->
-<aside class="reading-context" aria-label="Reading context"><div class="reading-meta"><span class="coverage-label">New development</span><span title="Reading time uses verified publisher metadata when available; otherwise it is estimated from the linked source’s main text at 200 words per minute. Navigation and unrelated promotional material are excluded. Unavailable means a reliable reading-time estimate has not been verified.">Source article · about 6 min read</span></div><p class="recency-disclosure"><strong>Originally published:</strong> 26 Dec 2026</p></aside>
+<aside class="reading-context" aria-label="Reading context"><div class="reading-meta"><span class="coverage-label">Recency fallback</span><span title="Reading time uses verified publisher metadata when available; otherwise it is estimated from the linked source’s main text at 200 words per minute. Navigation and unrelated promotional material are excluded. Unavailable means a reliable reading-time estimate has not been verified.">Source article · about 1 min read</span></div><p class="recency-disclosure"><strong>Originally published:</strong> 26 Dec 2026</p></aside>
 <!-- reader-release:end -->
 
 **Focus: Applied Generative AI for Knowledge Workers**
 
 **Date:** December 26, 2026
 
-**Topics:** Voice reuse, Dubbing, Consent records
+**Topics:** Tool adoption, Usage logs, Renewal decisions
 
-<span class="story-data" data-story-id="dab-story-2026-12-27-m10" data-story-url="/stories/2026-12-27/dec27-voice-uses/" hidden></span>
+<span class="story-data" data-story-id="dab-story-2026-12-28-m10" data-story-url="/stories/2026-12-28/dec28-second-week/" hidden></span>
 
-<a href="{{ '/stories/2026-12-27/dec27-voice-uses/' | relative_url }}" data-item-id="dab-story-2026-12-27-m10" data-edition-date="2026-12-27" data-action="permanent_page_clicks">Open the permanent story page</a>
+<a href="{{ '/stories/2026-12-28/dec28-second-week/' | relative_url }}" data-item-id="dab-story-2026-12-28-m10" data-edition-date="2026-12-28" data-action="permanent_page_clicks">Open the permanent story page</a>
 
 **Evidence:** Publisher Authored  
 **Availability:** Available
 
-![Illustration pending for What did the performer agree to?. Planned illustration: Recording booth with three distinct permission cards for recording, training and reuse and an unanswered field highlighted](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/images/2026-12-27/illustration-pending.svg?v=fe54b845623b)
+![Illustration pending for Which AI tool did you still use in week two?. Planned illustration: A desk calendar with four weekly rows and recurring task cards showing one tool fading while a second stays in use](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/images/2026-12-28/illustration-pending.svg?v=fe54b845623b)
 
-**Summary:** BBC reporter Kristina Völk describes German dubbing actors who disagree about a new Netflix agreement. The union points to protections for how a voice may be used. Some performers remain concerned about training on recordings and the cost of refusing work. The report also describes a contested case awaiting a hearing.
+**Summary:** Jeremy Cai looked back at his own work after trying new AI models. Some tools dominated his first few days and then disappeared from his routine. In his records, the second week gave a better indication of which models he would still use in the fourth week.
 
-**Why it matters:** Ask an assistant to separate recording, model training and reuse in a draft production brief. Have the producer check each entry against the signed record. Count unresolved uses before anyone schedules a recording session.
+**Why it matters:** Before renewing a subscription, pick one recurring task and record which tool you reach for after the launch excitement fades. Count completed tasks and corrections alongside visits. Usage alone cannot tell you whether the work improved.
 
 <!-- reader-release:start -->
-<aside class="book-bridge"><p class="book-kicker">READ DEEPER · GENERATIVE AI PROFESSIONAL SERIES</p><h3>Generative AI Professional Prompt Engineering Guide</h3><p class="chapter">Voice reuse — Draft a request asking a producer to clarify a proposed change in distribution.</p><p>Ask an assistant to separate recording, model training and reuse in a draft production brief. Have the producer check each entry against the signed record. Count unresolved uses before anyone schedules a recording session.</p><p><a class="book-cta" href="https://leanpub.com/genaipromptingguide" target="_blank" rel="noopener noreferrer">Get the book and explore contents ↗</a></p><p class="small-note">The link opens the Leanpub.com book webpage; chapter access requires the book.</p></aside>
+<aside class="book-bridge"><p class="book-kicker">READ DEEPER · GENERATIVE AI PROFESSIONAL SERIES</p><h3>Generative AI Professional Prompt Engineering Guide</h3><p class="chapter">Tool adoption — Compare the last two completed reports with the first two.</p><p>Before renewing a subscription, pick one recurring task and record which tool you reach for after the launch excitement fades. Count completed tasks and corrections alongside visits. Usage alone cannot tell you whether the work improved.</p><p><a class="book-cta" href="https://leanpub.com/genaipromptingguide" target="_blank" rel="noopener noreferrer">Get the book and explore contents ↗</a></p><p class="small-note">The link opens the Leanpub.com book webpage; chapter access requires the book.</p></aside>
 <!-- reader-release:end -->
 
-**Source:** <a href="https://www.bbc.com/news/articles/c3rrr5gdreveo" data-item-id="dab-story-2026-12-27-m10" data-edition-date="2026-12-27" data-action="source_clicks">German voice actors who fear being dubbed out of existence by AI</a>
+**Source:** <a href="https://jeremycai.com/writing/new-model-decay" data-item-id="dab-story-2026-12-28-m10" data-edition-date="2026-12-28" data-action="source_clicks">New Model Decay</a>
 
-<div class="story-feedback story-feedback-compact star-feedback" data-feedback-scale="stars" data-feedback-brief-date="2026-12-27" data-feedback-story-id="dab-story-compiler-2026-12-27-dec27-voice-uses">
+<div class="story-feedback story-feedback-compact star-feedback" data-feedback-scale="stars" data-feedback-brief-date="2026-12-28" data-feedback-story-id="dab-story-compiler-2026-12-28-dec28-second-week">
   <span class="feedback-prompt">How useful was this?</span>
   <div class="feedback-buttons" role="group" aria-label="Rate usefulness from 1 to 5 stars"><button type="button" data-feedback-rating="1" title="1 — Not useful" aria-label="1 star: Not useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="2" title="2 — Slightly useful" aria-label="2 stars: Slightly useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="3" title="3 — Useful" aria-label="3 stars: Useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="4" title="4 — Very useful" aria-label="4 stars: Very useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="5" title="5 — Extremely useful" aria-label="5 stars: Extremely useful" aria-pressed="false">☆</button></div>
   <span class="feedback-privacy">Anonymous feedback. No name or email collected.</span>
   <span class="feedback-status" aria-live="polite"></span>
 </div>
 
-<span id="reading-dab-story-2026-12-27-m11"></span>
+<span id="reading-dab-story-2026-12-28-m11"></span>
 
-## 4. Has the supplier signed a lease or delivered capacity?
+## 4. What can a chip capacity estimate tell a buyer?
 
 <!-- reader-release:start -->
-<aside class="reading-context" aria-label="Reading context"><div class="reading-meta"><span class="coverage-label">Extended recency fallback</span><span title="Reading time uses verified publisher metadata when available; otherwise it is estimated from the linked source’s main text at 200 words per minute. Navigation and unrelated promotional material are excluded. Unavailable means a reliable reading-time estimate has not been verified.">Source article · about 7 min read</span></div><p class="recency-disclosure"><strong>Originally published:</strong> 23 Dec 2026</p></aside>
+<aside class="reading-context" aria-label="Reading context"><div class="reading-meta"><span class="coverage-label">Extended recency fallback</span><span title="Reading time uses verified publisher metadata when available; otherwise it is estimated from the linked source’s main text at 200 words per minute. Navigation and unrelated promotional material are excluded. Unavailable means a reliable reading-time estimate has not been verified.">Source article · about 1 min read</span></div><p class="recency-disclosure"><strong>Originally published:</strong> 22 Dec 2026</p></aside>
 <!-- reader-release:end -->
 
 **Focus: Applied Generative AI for Knowledge Workers**
 
-**Date:** December 23, 2026
-
-**Topics:** Document review, Delivery dates, AI infrastructure
-
-<span class="story-data" data-story-id="dab-story-2026-12-27-m11" data-story-url="/stories/2026-12-27/dec27-capacity-claims/" hidden></span>
-
-<a href="{{ '/stories/2026-12-27/dec27-capacity-claims/' | relative_url }}" data-item-id="dab-story-2026-12-27-m11" data-edition-date="2026-12-27" data-action="permanent_page_clicks">Open the permanent story page</a>
-
-**Evidence:** Publisher Authored  
-**Availability:** Available
-
-![Illustration pending for Has the supplier signed a lease or delivered capacity?. Planned illustration: An overhead view of an empty powered site alongside a signed lease and a dotted timeline leading to future installation](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/images/2026-12-27/illustration-pending.svg?v=fe54b845623b)
-
-**Summary:** New Era Energy and Digital announced a fifteen year lease covering 180 megawatts of critical computing capacity in Texas. The company expects to deliver powered sites in September 2027. The unnamed tenant would install and operate its own equipment. Those distinctions matter when an AI assistant turns a supplier announcement into a schedule.
-
-**Why it matters:** Ask the assistant to label each milestone signed, expected or unconfirmed and quote its supporting sentence. Have a project manager check every date before copying it into a plan. Reject any unsupported change in status.
-
-<!-- reader-release:start -->
-<aside class="book-bridge"><p class="book-kicker">READ DEEPER · GENERATIVE AI PROFESSIONAL SERIES</p><h3>Generative AI Prompt Engineering Learning Ecosystem</h3><p class="chapter">Document review — Write a prompt that preserves a conditional verb when summarizing a supplier update.</p><p>Ask the assistant to label each milestone signed, expected or unconfirmed and quote its supporting sentence. Have a project manager check every date before copying it into a plan. Reject any unsupported change in status.</p><p><a class="book-cta" href="https://leanpub.com/GenAILearn" target="_blank" rel="noopener noreferrer">Get the book and explore contents ↗</a></p><p class="small-note">The link opens the Leanpub.com book webpage; chapter access requires the book.</p></aside>
-<!-- reader-release:end -->
-
-**Source:** <a href="https://www.globenewswire.com/news-release/2026/12/23/3426717/0/en/new-era-energy-digital-signs-15-year-triple-net-powered-land-lease-with-a-leading-ai-company.html" data-item-id="dab-story-2026-12-27-m11" data-edition-date="2026-12-27" data-action="source_clicks">New Era Energy &amp; Digital Signs 15-Year Triple-Net Powered Land Lease with a Leading AI Company</a>
-
-<div class="story-feedback story-feedback-compact star-feedback" data-feedback-scale="stars" data-feedback-brief-date="2026-12-27" data-feedback-story-id="dab-story-compiler-2026-12-27-dec27-capacity-claims">
-  <span class="feedback-prompt">How useful was this?</span>
-  <div class="feedback-buttons" role="group" aria-label="Rate usefulness from 1 to 5 stars"><button type="button" data-feedback-rating="1" title="1 — Not useful" aria-label="1 star: Not useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="2" title="2 — Slightly useful" aria-label="2 stars: Slightly useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="3" title="3 — Useful" aria-label="3 stars: Useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="4" title="4 — Very useful" aria-label="4 stars: Very useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="5" title="5 — Extremely useful" aria-label="5 stars: Extremely useful" aria-pressed="false">☆</button></div>
-  <span class="feedback-privacy">Anonymous feedback. No name or email collected.</span>
-  <span class="feedback-status" aria-live="polite"></span>
-</div>
-
-<span id="reading-dab-story-2026-12-27-m01"></span>
-
-## 5. Which editing tools earn their place in a coding agent?
-
-<!-- reader-release:start -->
-<aside class="reading-context" aria-label="Reading context"><div class="reading-meta"><span class="coverage-label">Recency fallback</span><span title="Reading time uses verified publisher metadata when available; otherwise it is estimated from the linked source’s main text at 200 words per minute. Navigation and unrelated promotional material are excluded. Unavailable means a reliable reading-time estimate has not been verified.">Source article · about 5 min read</span></div><p class="recency-disclosure"><strong>Originally published:</strong> 25 Dec 2026</p></aside>
-<!-- reader-release:end -->
-
-**Focus: Technical AI Engineering**
-
-**Date:** December 25, 2026
-
-**Topics:** Tool selection, Hidden checks, File changes
-
-<span class="story-data" data-story-id="dab-story-2026-12-27-m01" data-story-url="/stories/2026-12-27/dec27-tool-list-test/" hidden></span>
-
-<a href="{{ '/stories/2026-12-27/dec27-tool-list-test/' | relative_url }}" data-item-id="dab-story-2026-12-27-m01" data-edition-date="2026-12-27" data-action="permanent_page_clicks">Open the permanent story page</a>
-
-**Evidence:** Publisher Authored  
-**Availability:** Available
-
-![Illustration pending for Which editing tools earn their place in a coding agent?. Planned illustration: Two workbenches with different tool trays, matching repaired files and a magnifier over a separate change log](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/images/2026-12-27/illustration-pending.svg?v=fe54b845623b)
-
-**Summary:** The developer ytimesy compared two tool configurations on ten small editing tasks. Four models passed the hidden checks across repeated trials, including checks for unintended file changes. That leaves a useful question for engineering teams. When both setups pass, what evidence would justify maintaining the more complicated one?
-
-**Why it matters:** Run both configurations on the same disposable project. Ask a reviewer to inspect the complete change list before revealing which configuration produced it. Compare unexpected edits, completion time and the number of manual repairs.
-
-<!-- reader-release:start -->
-<aside class="book-bridge"><p class="book-kicker">READ DEEPER · GENERATIVE AI PROFESSIONAL SERIES</p><h3>Reliable Generative AI</h3><p class="chapter">Tool selection — Write a test that catches an unexpected edit to a neighboring file.</p><p>Run both configurations on the same disposable project. Ask a reviewer to inspect the complete change list before revealing which configuration produced it. Compare unexpected edits, completion time and the number of manual repairs.</p><p><a class="book-cta" href="https://leanpub.com/reliablegenerativeai" target="_blank" rel="noopener noreferrer">Get the book and explore contents ↗</a></p><p class="small-note">The link opens the Leanpub.com book webpage; chapter access requires the book.</p></aside>
-<!-- reader-release:end -->
-
-**Source:** <a href="https://ytimesy.com/blog/bash-only" data-item-id="dab-story-2026-12-27-m01" data-edition-date="2026-12-27" data-action="source_clicks">Bash is the only tool a coding agent needs</a>
-
-<div class="story-feedback story-feedback-compact star-feedback" data-feedback-scale="stars" data-feedback-brief-date="2026-12-27" data-feedback-story-id="dab-story-compiler-2026-12-27-dec27-tool-list-test">
-  <span class="feedback-prompt">How useful was this?</span>
-  <div class="feedback-buttons" role="group" aria-label="Rate usefulness from 1 to 5 stars"><button type="button" data-feedback-rating="1" title="1 — Not useful" aria-label="1 star: Not useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="2" title="2 — Slightly useful" aria-label="2 stars: Slightly useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="3" title="3 — Useful" aria-label="3 stars: Useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="4" title="4 — Very useful" aria-label="4 stars: Very useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="5" title="5 — Extremely useful" aria-label="5 stars: Extremely useful" aria-pressed="false">☆</button></div>
-  <span class="feedback-privacy">Anonymous feedback. No name or email collected.</span>
-  <span class="feedback-status" aria-live="polite"></span>
-</div>
-
-<span id="reading-dab-story-2026-12-27-m02"></span>
-
-## 6. Can a laptop handle the coding and the fact checking?
-
-<!-- reader-release:start -->
-<aside class="reading-context" aria-label="Reading context"><div class="reading-meta"><span class="coverage-label">Extended recency fallback</span><span title="Reading time uses verified publisher metadata when available; otherwise it is estimated from the linked source’s main text at 200 words per minute. Navigation and unrelated promotional material are excluded. Unavailable means a reliable reading-time estimate has not been verified.">Source article · about 10 min read</span></div><p class="recency-disclosure"><strong>Originally published:</strong> 22 Dec 2026</p></aside>
-<!-- reader-release:end -->
-
-**Focus: Technical AI Engineering**
-
 **Date:** December 22, 2026
 
-**Topics:** Local models, Benchmark gaps, Factual recall
+**Topics:** Supplier evidence, Capacity planning, Purchasing
 
-<span class="story-data" data-story-id="dab-story-2026-12-27-m02" data-story-url="/stories/2026-12-27/dec27-laptop-lag/" hidden></span>
+<span class="story-data" data-story-id="dab-story-2026-12-28-m11" data-story-url="/stories/2026-12-28/dec28-capacity-estimates/" hidden></span>
 
-<a href="{{ '/stories/2026-12-27/dec27-laptop-lag/' | relative_url }}" data-item-id="dab-story-2026-12-27-m02" data-edition-date="2026-12-27" data-action="permanent_page_clicks">Open the permanent story page</a>
+<a href="{{ '/stories/2026-12-28/dec28-capacity-estimates/' | relative_url }}" data-item-id="dab-story-2026-12-28-m11" data-edition-date="2026-12-28" data-action="permanent_page_clicks">Open the permanent story page</a>
 
 **Evidence:** Publisher Authored  
 **Availability:** Available
 
-![Illustration pending for Can a laptop handle the coding and the fact checking?. Planned illustration: Laptop on a workshop desk showing separate timelines for coding and factual recall, with the overall average clearly distinguished](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/images/2026-12-27/illustration-pending.svg?v=fe54b845623b)
+![Illustration pending for What can a chip capacity estimate tell a buyer?. Planned illustration: A procurement planner comparing a factory capacity forecast with a supplier order showing an empty delivery date field](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/images/2026-12-28/illustration-pending.svg?v=fe54b845623b)
 
-**Summary:** Avery Yen at Epoch AI estimated that small open models reached earlier frontier performance after an average of 11.2 months. The gap varied by task. Coding and technical reasoning lagged roughly five to seven months, while offline factual recall trailed by about 28 months. Some comparisons lack scores from leading models.
+**Summary:** Epoch AI estimated how much of the world's advanced chip printing capacity went into Nvidia's AI chips. The researchers combined chip sales estimates with the number of printing steps each chip needs. They also counted memory production, which takes up a substantial share of the work.
 
-**Why it matters:** Give a local model a coding assignment and a separate set of factual questions with known answers. Score the two independently. Require a reference check for factual claims even when the generated program passes its tests.
+**Why it matters:** A rise in estimated factory demand gives you a reason to ask questions. Before changing a project deadline, ask the supplier for an allocation, a delivery window and the date it last confirmed both.
 
 <!-- reader-release:start -->
-<aside class="book-bridge"><p class="book-kicker">READ DEEPER · GENERATIVE AI PROFESSIONAL SERIES</p><h3>Reliable Generative AI Context Engineering</h3><p class="chapter">Local models — List the documents an offline assistant would need to answer three equipment questions.</p><p>Give a local model a coding assignment and a separate set of factual questions with known answers. Score the two independently. Require a reference check for factual claims even when the generated program passes its tests.</p><p><a class="book-cta" href="https://leanpub.com/reliable-context-engineering" target="_blank" rel="noopener noreferrer">Get the book and explore contents ↗</a></p><p class="small-note">The link opens the Leanpub.com book webpage; chapter access requires the book.</p></aside>
+<aside class="book-bridge"><p class="book-kicker">READ DEEPER · GENERATIVE AI PROFESSIONAL SERIES</p><h3>Generative AI Prompt Engineering Learning Ecosystem</h3><p class="chapter">Supplier evidence — Mark each planning assumption as estimated or confirmed by a supplier.</p><p>A rise in estimated factory demand gives you a reason to ask questions. Before changing a project deadline, ask the supplier for an allocation, a delivery window and the date it last confirmed both.</p><p><a class="book-cta" href="https://leanpub.com/GenAILearn" target="_blank" rel="noopener noreferrer">Get the book and explore contents ↗</a></p><p class="small-note">The link opens the Leanpub.com book webpage; chapter access requires the book.</p></aside>
 <!-- reader-release:end -->
 
-**Source:** <a href="https://epoch.ai/data-insights/laptop-open-models-eci-gap" data-item-id="dab-story-2026-12-27-m02" data-edition-date="2026-12-27" data-action="source_clicks">Frontier AI performance arrives in laptop-sized open models approximately 11 months later</a>
+**Source:** <a href="https://epoch.ai/data-insights/nvidia-euv-capacity-share" data-item-id="dab-story-2026-12-28-m11" data-edition-date="2026-12-28" data-action="source_clicks">Nvidia’s AI chips use 6–9% of world EUV capacity, up from 1% in 2023</a>
 
-<div class="story-feedback story-feedback-compact star-feedback" data-feedback-scale="stars" data-feedback-brief-date="2026-12-27" data-feedback-story-id="dab-story-compiler-2026-12-27-dec27-laptop-lag">
+<div class="story-feedback story-feedback-compact star-feedback" data-feedback-scale="stars" data-feedback-brief-date="2026-12-28" data-feedback-story-id="dab-story-compiler-2026-12-28-dec28-capacity-estimates">
+  <span class="feedback-prompt">How useful was this?</span>
+  <div class="feedback-buttons" role="group" aria-label="Rate usefulness from 1 to 5 stars"><button type="button" data-feedback-rating="1" title="1 — Not useful" aria-label="1 star: Not useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="2" title="2 — Slightly useful" aria-label="2 stars: Slightly useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="3" title="3 — Useful" aria-label="3 stars: Useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="4" title="4 — Very useful" aria-label="4 stars: Very useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="5" title="5 — Extremely useful" aria-label="5 stars: Extremely useful" aria-pressed="false">☆</button></div>
+  <span class="feedback-privacy">Anonymous feedback. No name or email collected.</span>
+  <span class="feedback-status" aria-live="polite"></span>
+</div>
+
+<span id="reading-dab-story-2026-12-28-m01"></span>
+
+## 5. Will a small model file fit your laptop once you start working?
+
+<!-- reader-release:start -->
+<aside class="reading-context" aria-label="Reading context"><div class="reading-meta"><span class="coverage-label">Extended recency fallback</span><span title="Reading time uses verified publisher metadata when available; otherwise it is estimated from the linked source’s main text at 200 words per minute. Navigation and unrelated promotional material are excluded. Unavailable means a reliable reading-time estimate has not been verified.">Source article · about 1 min read</span></div><p class="recency-disclosure"><strong>Originally published:</strong> 23 Dec 2026</p></aside>
+<!-- reader-release:end -->
+
+**Focus: Technical AI Engineering**
+
+**Date:** December 23, 2026
+
+**Topics:** Model compression, Memory use, Local testing
+
+<span class="story-data" data-story-id="dab-story-2026-12-28-m01" data-story-url="/stories/2026-12-28/dec28-memory-budget/" hidden></span>
+
+<a href="{{ '/stories/2026-12-28/dec28-memory-budget/' | relative_url }}" data-item-id="dab-story-2026-12-28-m01" data-edition-date="2026-12-28" data-action="permanent_page_clicks">Open the permanent story page</a>
+
+**Evidence:** Publisher Authored  
+**Availability:** Available
+
+![Illustration pending for Will a small model file fit your laptop once you start working?. Planned illustration: A laptop screen showing two document lengths beside a memory meter with separate bands for the model and the conversation](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/images/2026-12-28/illustration-pending.svg?v=fe54b845623b)
+
+**Summary:** Fermion Research reports that its compressed Neutrino-2 model fits in a 4.8 GB file. Running it also takes space for the conversation. The team measured speed on a specific laptop and compared answers across nine tests. Those results give you a starting point for checking your own machine.
+
+**Why it matters:** Try the same question with a short note and a long report. Record peak memory, time to the first word and whether the answer finishes correctly. Keep other applications open as usual.
+
+<!-- reader-release:start -->
+<aside class="book-bridge"><p class="book-kicker">READ DEEPER · GENERATIVE AI PROFESSIONAL SERIES</p><h3>Reliable Generative AI</h3><p class="chapter">Model compression — Repeat both runs after changing only the conversation length.</p><p>Try the same question with a short note and a long report. Record peak memory, time to the first word and whether the answer finishes correctly. Keep other applications open as usual.</p><p><a class="book-cta" href="https://leanpub.com/reliablegenerativeai" target="_blank" rel="noopener noreferrer">Get the book and explore contents ↗</a></p><p class="small-note">The link opens the Leanpub.com book webpage; chapter access requires the book.</p></aside>
+<!-- reader-release:end -->
+
+**Source:** <a href="https://www.fermionresearch.com/research/neutrino-2/" data-item-id="dab-story-2026-12-28-m01" data-edition-date="2026-12-28" data-action="source_clicks">Neutrino-2: Frontier 26B Reasoning in 4.8 GB</a>
+
+<div class="story-feedback story-feedback-compact star-feedback" data-feedback-scale="stars" data-feedback-brief-date="2026-12-28" data-feedback-story-id="dab-story-compiler-2026-12-28-dec28-memory-budget">
+  <span class="feedback-prompt">How useful was this?</span>
+  <div class="feedback-buttons" role="group" aria-label="Rate usefulness from 1 to 5 stars"><button type="button" data-feedback-rating="1" title="1 — Not useful" aria-label="1 star: Not useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="2" title="2 — Slightly useful" aria-label="2 stars: Slightly useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="3" title="3 — Useful" aria-label="3 stars: Useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="4" title="4 — Very useful" aria-label="4 stars: Very useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="5" title="5 — Extremely useful" aria-label="5 stars: Extremely useful" aria-pressed="false">☆</button></div>
+  <span class="feedback-privacy">Anonymous feedback. No name or email collected.</span>
+  <span class="feedback-status" aria-live="polite"></span>
+</div>
+
+<span id="reading-dab-story-2026-12-28-m02"></span>
+
+## 6. Which robot trials counted as a success?
+
+<!-- reader-release:start -->
+<aside class="reading-context" aria-label="Reading context"><div class="reading-meta"><span class="coverage-label">Recency fallback</span><span title="Reading time uses verified publisher metadata when available; otherwise it is estimated from the linked source’s main text at 200 words per minute. Navigation and unrelated promotional material are excluded. Unavailable means a reliable reading-time estimate has not been verified.">Source article · about 1 min read</span></div><p class="recency-disclosure"><strong>Originally published:</strong> 26 Dec 2026</p></aside>
+<!-- reader-release:end -->
+
+**Focus: Technical AI Engineering**
+
+**Date:** December 26, 2026
+
+**Topics:** Robot testing, Simulation, Evidence quality
+
+<span class="story-data" data-story-id="dab-story-2026-12-28-m02" data-story-url="/stories/2026-12-28/dec28-robot-trials/" hidden></span>
+
+<a href="{{ '/stories/2026-12-28/dec28-robot-trials/' | relative_url }}" data-item-id="dab-story-2026-12-28-m02" data-edition-date="2026-12-28" data-action="permanent_page_clicks">Open the permanent story page</a>
+
+**Evidence:** Publisher Authored  
+**Availability:** Available
+
+![Illustration pending for Which robot trials counted as a success?. Planned illustration: An engineer comparing a simulated gripper placing a peg with a real gripper beside a tray of parts under workshop lighting](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/images/2026-12-28/illustration-pending.svg?v=fe54b845623b)
+
+**Summary:** The OpenMOSS team tested a robot control model on unfamiliar tasks in a simulator. Its updated model completed 190 of 250 valid trials. The starting model completed 59 of 247. The researchers also describe tasks that remain difficult, including handling objects that need to fit together precisely.
+
+**Why it matters:** Ask for the total attempts, exclusions and conditions behind each score. Before budgeting for equipment, have the supplier demonstrate one awkward part from your own line under ordinary lighting and record every attempt.
+
+<!-- reader-release:start -->
+<aside class="book-bridge"><p class="book-kicker">READ DEEPER · GENERATIVE AI PROFESSIONAL SERIES</p><h3>Reliable Generative AI Context Engineering</h3><p class="chapter">Robot testing — Write down what counts as a dropped part before the demonstration.</p><p>Ask for the total attempts, exclusions and conditions behind each score. Before budgeting for equipment, have the supplier demonstrate one awkward part from your own line under ordinary lighting and record every attempt.</p><p><a class="book-cta" href="https://leanpub.com/reliable-context-engineering" target="_blank" rel="noopener noreferrer">Get the book and explore contents ↗</a></p><p class="small-note">The link opens the Leanpub.com book webpage; chapter access requires the book.</p></aside>
+<!-- reader-release:end -->
+
+**Source:** <a href="https://huggingface.co/OpenMOSS-Team/ETA-RL-27B" data-item-id="dab-story-2026-12-28-m02" data-edition-date="2026-12-28" data-action="source_clicks">OpenMOSS-Team/ETA-RL-27B</a>
+
+<div class="story-feedback story-feedback-compact star-feedback" data-feedback-scale="stars" data-feedback-brief-date="2026-12-28" data-feedback-story-id="dab-story-compiler-2026-12-28-dec28-robot-trials">
   <span class="feedback-prompt">How useful was this?</span>
   <div class="feedback-buttons" role="group" aria-label="Rate usefulness from 1 to 5 stars"><button type="button" data-feedback-rating="1" title="1 — Not useful" aria-label="1 star: Not useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="2" title="2 — Slightly useful" aria-label="2 stars: Slightly useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="3" title="3 — Useful" aria-label="3 stars: Useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="4" title="4 — Very useful" aria-label="4 stars: Very useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="5" title="5 — Extremely useful" aria-label="5 stars: Extremely useful" aria-pressed="false">☆</button></div>
   <span class="feedback-privacy">Anonymous feedback. No name or email collected.</span>
@@ -253,27 +253,27 @@
 
 ## 7. General
 
-### Ep 269: Alibaba Launches HappyShrimp 2.0 Music AI
+### Ep 270: Ethan Mollick's AI Waterloo Sightlines
 
 <!-- reader-release:start -->
 <aside class="reading-context" aria-label="Reading context"><div class="reading-meta"><span class="coverage-label">New AI video</span></div></aside>
 <!-- reader-release:end -->
 
-<a href="{{ '/videos/2026-12-27/general/' | relative_url }}" data-item-id="dab-video-2026-12-27-general" data-edition-date="2026-12-27" data-action="permanent_page_clicks">Open the permanent video page</a>  
+<a href="{{ '/videos/2026-12-28/general/' | relative_url }}" data-item-id="dab-video-2026-12-28-general" data-edition-date="2026-12-28" data-action="permanent_page_clicks">Open the permanent video page</a>  
 **Channel:** Models & Agents for Beginners  
-**Date:** December 26, 2026  
-**Duration:** 5:08  
+**Date:** December 27, 2026  
+**Duration:** 5:12  
 **Format:** Video
 
-**Summary:** Models & Agents for Beginners uses HappyShrimp 2.0 to explore what happens when a music tool can imitate a voice. The concrete question is who may authorize the recording, lyrics and voice before a demo leaves the studio.
+**Summary:** A reconstruction of Waterloo asks what Napoleon could see from a particular position. This AI narrated episode also considers the limits of writing detectors. Use the first example to separate a convincing image from evidence about what an observer could actually see.
 
-**Why it matters:** Write down the sources of the voice, words and music for a fictional demo. Have the producer mark who can clear each one before a client hears it.
+**Why it matters:** Draw the sightline on a map before opening the reconstruction. Label the location, time and any missing terrain evidence. Compare those notes with the view the model produced.
 
 
 
-**Source:** <a href="https://audio.nerranetwork.com/video/models_agents_beginners/MAB_Ep269_20261226.mp4" data-item-id="dab-video-2026-12-27-general" data-edition-date="2026-12-27" data-action="source_clicks" target="_blank" rel="noopener noreferrer">Watch on Models &amp; Agents for Beginners</a>
+**Source:** <a href="https://audio.nerranetwork.com/video/models_agents_beginners/MAB_Ep270_20261227.mp4" data-item-id="dab-video-2026-12-28-general" data-edition-date="2026-12-28" data-action="source_clicks" target="_blank" rel="noopener noreferrer">Watch on Models &amp; Agents for Beginners</a>
 
-<div class="story-feedback story-feedback-compact star-feedback" data-feedback-scale="stars" data-feedback-brief-date="2026-12-27" data-feedback-story-id="dab-video-compiler-2026-12-27-general">
+<div class="story-feedback story-feedback-compact star-feedback" data-feedback-scale="stars" data-feedback-brief-date="2026-12-28" data-feedback-story-id="dab-video-compiler-2026-12-28-general">
   <span class="feedback-prompt">How useful was this?</span>
   <div class="feedback-buttons" role="group" aria-label="Rate usefulness from 1 to 5 stars"><button type="button" data-feedback-rating="1" title="1 — Not useful" aria-label="1 star: Not useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="2" title="2 — Slightly useful" aria-label="2 stars: Slightly useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="3" title="3 — Useful" aria-label="3 stars: Useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="4" title="4 — Very useful" aria-label="4 stars: Very useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="5" title="5 — Extremely useful" aria-label="5 stars: Extremely useful" aria-pressed="false">☆</button></div>
   <span class="feedback-privacy">Anonymous feedback. No name or email collected.</span>
@@ -284,27 +284,27 @@
 
 ## 8. Agents for Everyone
 
-### Japan's 44-Page Blueprint for Agency AI Rules
+### The Synthetic UGC Backlash: When AI Clones Erode Brand Trust
 
 <!-- reader-release:start -->
 <aside class="reading-context" aria-label="Reading context"><div class="reading-meta"><span class="coverage-label">Recent AI video fallback</span></div></aside>
 <!-- reader-release:end -->
 
-<a href="{{ '/videos/2026-12-27/agent-skills/' | relative_url }}" data-item-id="dab-video-2026-12-27-agent-skills" data-edition-date="2026-12-27" data-action="permanent_page_clicks">Open the permanent video page</a>  
+<a href="{{ '/videos/2026-12-28/agent-skills/' | relative_url }}" data-item-id="dab-video-2026-12-28-agent-skills" data-edition-date="2026-12-28" data-action="permanent_page_clicks">Open the permanent video page</a>  
 **Channel:** TheCircle.ai  
 **Date:** December 25, 2026  
-**Duration:** 4:57  
+**Duration:** 4:31  
 **Format:** Video
 
-**Summary:** TheCircle.ai discusses a voluntary Japanese advertising guide. Follow the path from a creative request to a client presentation and listen for where a person needs to review risk and explain the use of AI. The agency example can also help teams supervising an assistant.
+**Summary:** Two synthetic voices discuss creator style product clips that feature invented people. The hosts distinguish a demonstration of the technology from evidence that a company ran the clips as paid advertising. That distinction matters when someone presents a sample as proof of customer trust.
 
-**Why it matters:** Give an assistant a fictional campaign and ask it to draft a client disclosure. Assign a person to check the disclosure against the actual creative process before it goes out.
+**Why it matters:** Mark the person, the claim and the evidence for actual product use. Ask a reviewer whether the clip could be mistaken for a customer testimonial before you release it.
 
 
 
-**Source:** <a href="https://thecircle.ai/media/podcast/ai-marketing/2026/japans-44-page-blueprint-for-agency-ai-rules-a99c8c69.mp4" data-item-id="dab-video-2026-12-27-agent-skills" data-edition-date="2026-12-27" data-action="source_clicks" target="_blank" rel="noopener noreferrer">Watch on TheCircle.ai</a>
+**Source:** <a href="https://thecircle.ai/media/podcast/ai-marketing/2026/the-synthetic-ugc-backlash-when-ai-clones-erode-brand-trust-468d6fd5.mp4" data-item-id="dab-video-2026-12-28-agent-skills" data-edition-date="2026-12-28" data-action="source_clicks" target="_blank" rel="noopener noreferrer">Watch on TheCircle.ai</a>
 
-<div class="story-feedback story-feedback-compact star-feedback" data-feedback-scale="stars" data-feedback-brief-date="2026-12-27" data-feedback-story-id="dab-video-compiler-2026-12-27-agent-skills">
+<div class="story-feedback story-feedback-compact star-feedback" data-feedback-scale="stars" data-feedback-brief-date="2026-12-28" data-feedback-story-id="dab-video-compiler-2026-12-28-agent-skills">
   <span class="feedback-prompt">How useful was this?</span>
   <div class="feedback-buttons" role="group" aria-label="Rate usefulness from 1 to 5 stars"><button type="button" data-feedback-rating="1" title="1 — Not useful" aria-label="1 star: Not useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="2" title="2 — Slightly useful" aria-label="2 stars: Slightly useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="3" title="3 — Useful" aria-label="3 stars: Useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="4" title="4 — Very useful" aria-label="4 stars: Very useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="5" title="5 — Extremely useful" aria-label="5 stars: Extremely useful" aria-pressed="false">☆</button></div>
   <span class="feedback-privacy">Anonymous feedback. No name or email collected.</span>
@@ -313,70 +313,70 @@
 
 ## Worth Listening — Podcasts
 
-<span id="podcast-dab-podcast-2026-12-27-1"></span>
+<span id="podcast-dab-podcast-2026-12-28-1"></span>
 
-### 9. Ling-3.3-Flash and Interfaces for Agents
+### 9. GM and Google Cloud's Blueprint for Hybrid Edge-Cloud AI
 
 <!-- reader-release:start -->
-<aside class="reading-context" aria-label="Reading context"><div class="reading-meta"><span class="coverage-label">New AI podcast episode</span></div></aside>
+<aside class="reading-context" aria-label="Reading context"><div class="reading-meta"><span class="coverage-label">Recent AI podcast episode fallback</span></div></aside>
 <!-- reader-release:end -->
 
-<span class="podcast-data" data-podcast-id="dab-podcast-2026-12-27-1" data-podcast-title="Ling-3.3-Flash and Interfaces for Agents" data-podcast-url="/podcasts/2026-12-27/ling-3-3-flash-and-interfaces-for-agents/" hidden></span>
+<span class="podcast-data" data-podcast-id="dab-podcast-2026-12-28-1" data-podcast-title="GM and Google Cloud&apos;s Blueprint for Hybrid Edge-Cloud AI" data-podcast-url="/podcasts/2026-12-28/gm-and-google-cloud-s-blueprint-for-hybrid-edge-cloud-ai/" hidden></span>
 
-<a href="{{ '/podcasts/2026-12-27/ling-3-3-flash-and-interfaces-for-agents/' | relative_url }}" data-item-id="dab-podcast-2026-12-27-1" data-edition-date="2026-12-27" data-action="permanent_page_clicks">Open the permanent podcast page</a>
+<a href="{{ '/podcasts/2026-12-28/gm-and-google-cloud-s-blueprint-for-hybrid-edge-cloud-ai/' | relative_url }}" data-item-id="dab-podcast-2026-12-28-1" data-edition-date="2026-12-28" data-action="permanent_page_clicks">Open the permanent podcast page</a>
 
-**Show:** Hot Podcast  
+**Show:** TheCircle.ai Technology  
 **Focus:** Agents for Everyone  
-**Date:** December 26, 2026  
-**Duration:** 2:16  
+**Date:** December 23, 2026  
+**Duration:** 5:13  
 
-**Summary:** Synthetic hosts Sveva, Stefano and Matteo pair an open model announcement with a design question. Can users see the context an agent is about to use and decide whether to authorize its next action? Their approval card is a proposed example.
+**Summary:** A discussion of the OnStar assistant asks which requests a car can handle locally and which need a network connection. The synthetic hosts use a handoff to a person to illustrate what happens when an automated response cannot finish a request.
 
-**Why it matters:** Sketch a confirmation with the document name, proposed action and recipient. Ask a colleague to identify the consequence and remove an irrelevant attachment before approving.
+**Why it matters:** List three requests your team receives. For each one, identify what still works offline, which information must travel and how someone can reach a person when the connection fails.
 
 
 
 **Coverage:** Selected for this edition.
 
 
-**Listen / watch:** <a href="https://hotskills.dev/podcast/2026-12-26/" data-item-id="dab-podcast-2026-12-27-1" data-edition-date="2026-12-27" data-action="source_clicks" target="_blank" rel="noopener noreferrer">Hot Podcast</a>
+**Listen / watch:** <a href="https://thecircle.ai/podcast/technology/gm-and-google-clouds-blueprint-for-hybrid-edge-cloud-ai" data-item-id="dab-podcast-2026-12-28-1" data-edition-date="2026-12-28" data-action="source_clicks" target="_blank" rel="noopener noreferrer">TheCircle.ai Technology</a>
 
-<div class="story-feedback story-feedback-compact star-feedback" data-feedback-scale="stars" data-feedback-brief-date="2026-12-27" data-feedback-story-id="dab-podcast-compiler-2026-12-27-1">
+<div class="story-feedback story-feedback-compact star-feedback" data-feedback-scale="stars" data-feedback-brief-date="2026-12-28" data-feedback-story-id="dab-podcast-compiler-2026-12-28-1">
   <span class="feedback-prompt">How useful was this?</span>
   <div class="feedback-buttons" role="group" aria-label="Rate usefulness from 1 to 5 stars"><button type="button" data-feedback-rating="1" title="1 — Not useful" aria-label="1 star: Not useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="2" title="2 — Slightly useful" aria-label="2 stars: Slightly useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="3" title="3 — Useful" aria-label="3 stars: Useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="4" title="4 — Very useful" aria-label="4 stars: Very useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="5" title="5 — Extremely useful" aria-label="5 stars: Extremely useful" aria-pressed="false">☆</button></div>
   <span class="feedback-privacy">Anonymous feedback. No name or email collected.</span>
   <span class="feedback-status" aria-live="polite"></span>
 </div>
 
-<span id="podcast-dab-podcast-2026-12-27-2"></span>
+<span id="podcast-dab-podcast-2026-12-28-2"></span>
 
-### 10. Daily Brief — December 26, 2026
+### 10. OpenAI’s agents got married, plus Claude Opus 5.6 and GPT-Ada — ThursdAI Dec 24, 2026
 
 <!-- reader-release:start -->
-<aside class="reading-context" aria-label="Reading context"><div class="reading-meta"><span class="coverage-label">New AI podcast episode</span></div></aside>
+<aside class="reading-context" aria-label="Reading context"><div class="reading-meta"><span class="coverage-label">Recent AI podcast episode fallback</span></div></aside>
 <!-- reader-release:end -->
 
-<span class="podcast-data" data-podcast-id="dab-podcast-2026-12-27-2" data-podcast-title="Daily Brief — December 26, 2026" data-podcast-url="/podcasts/2026-12-27/daily-brief-december-26-2026/" hidden></span>
+<span class="podcast-data" data-podcast-id="dab-podcast-2026-12-28-2" data-podcast-title="OpenAI’s agents got married, plus Claude Opus 5.6 and GPT-Ada — ThursdAI Dec 24, 2026" data-podcast-url="/podcasts/2026-12-28/openai-s-agents-got-married-plus-claude-opus-5-6-and-gpt-ada-thursdai-dec-24-2026/" hidden></span>
 
-<a href="{{ '/podcasts/2026-12-27/daily-brief-december-26-2026/' | relative_url }}" data-item-id="dab-podcast-2026-12-27-2" data-edition-date="2026-12-27" data-action="permanent_page_clicks">Open the permanent podcast page</a>
+<a href="{{ '/podcasts/2026-12-28/openai-s-agents-got-married-plus-claude-opus-5-6-and-gpt-ada-thursdai-dec-24-2026/' | relative_url }}" data-item-id="dab-podcast-2026-12-28-2" data-edition-date="2026-12-28" data-action="permanent_page_clicks">Open the permanent podcast page</a>
 
-**Show:** Jay’s AI  
+**Show:** ThursdAI  
 **Focus:** Agents for Everyone  
-**Date:** December 26, 2026  
-**Duration:** 7:29  
+**Date:** December 24, 2026  
+**Duration:** 15:39  
 
-**Summary:** Nolan compares model launches and the tools used to run agents. Listen for the distinction between starting a sandbox from a prepared pool and requesting one over a network. Later segments cover hardware and policy. The speed figures come from the project.
+**Summary:** Alex Volkov describes an experiment in which AI agents organized a wedding. The holiday episode also surveys new models and voice tools. Volkov discloses that he used an AI copy of his voice while ill. Treat the wedding as an anecdote about generated behavior.
 
-**Why it matters:** Ask for separate timings for startup, network travel and the full task. A quick startup figure alone cannot establish how long a user waits for an answer.
+**Why it matters:** Write down which actions the participants actually observed. Cross out any claims about feelings or intentions that depend entirely on what the agents said. Keep a separate note for the host’s interpretation.
 
 
 
 **Coverage:** Selected for this edition.
 
 
-**Listen / watch:** <a href="https://rss.jaysserver.ai/audio/brief/ep-e8f64b4e-d5b1-4281-a777-e156b3440b56-ced5cbf454d42f69a11b.mp3" data-item-id="dab-podcast-2026-12-27-2" data-edition-date="2026-12-27" data-action="source_clicks" target="_blank" rel="noopener noreferrer">Jay’s AI</a>
+**Listen / watch:** <a href="https://thursdai.news/ep/dec-24-2026" data-item-id="dab-podcast-2026-12-28-2" data-edition-date="2026-12-28" data-action="source_clicks" target="_blank" rel="noopener noreferrer">ThursdAI</a>
 
-<div class="story-feedback story-feedback-compact star-feedback" data-feedback-scale="stars" data-feedback-brief-date="2026-12-27" data-feedback-story-id="dab-podcast-compiler-2026-12-27-2">
+<div class="story-feedback story-feedback-compact star-feedback" data-feedback-scale="stars" data-feedback-brief-date="2026-12-28" data-feedback-story-id="dab-podcast-compiler-2026-12-28-2">
   <span class="feedback-prompt">How useful was this?</span>
   <div class="feedback-buttons" role="group" aria-label="Rate usefulness from 1 to 5 stars"><button type="button" data-feedback-rating="1" title="1 — Not useful" aria-label="1 star: Not useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="2" title="2 — Slightly useful" aria-label="2 stars: Slightly useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="3" title="3 — Useful" aria-label="3 stars: Useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="4" title="4 — Very useful" aria-label="4 stars: Very useful" aria-pressed="false">☆</button><button type="button" data-feedback-rating="5" title="5 — Extremely useful" aria-label="5 stars: Extremely useful" aria-pressed="false">☆</button></div>
   <span class="feedback-privacy">Anonymous feedback. No name or email collected.</span>
@@ -393,7 +393,7 @@
 
 ## Editorial takeaway
 
-Run both configurations on the same disposable project. Ask a reviewer to inspect the complete change list before revealing which configuration produced it. Compare unexpected edits, completion time and the number of manual repairs.
+Try the same question with a short note and a long report. Record peak memory, time to the first word and whether the answer finishes correctly. Keep other applications open as usual.
 
 <!-- reader-release:start -->
 <aside class="series-invitation" id="explore-series"><p class="book-kicker">CONTINUE LEARNING</p><h2>Explore the Generative AI Professional Series</h2><p>Take the next step from today’s developments to deeper professional learning with books on prompting, context, and reliable AI.</p><p><a class="book-cta" href="https://leanpub.com/u/george-tome" target="_blank" rel="noopener noreferrer">Explore the books ↗</a></p><p class="small-note">Purchasing a book supports continued development of the series and the Daily Generative AI Brief.</p></aside>
