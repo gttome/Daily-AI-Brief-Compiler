@@ -30,3 +30,7 @@ Prevent recurrence by reconciling completed matching video receipts before readi
 ## Repair merged and tested
 
 [Compiler validation](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/52212776595) passed for 40f62d85. The December 27 archived page subset passed the patched validator with six approved images, twelve pairings and zero regenerations. [The protected merge](https://github.com/gttome/Daily-AI-Brief-Compiler/commit/7700d41e13d119a74a620355469d8fa6c1777da1) completed at 20:55 CT. Requested [attempt 2](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/52209151175/attempts/2) immediately. GitHub issued job 161460952894. No editorial inputs were replaced.
+
+## Fresh protected dispatch required
+
+At 21:17:58 CT the second attempt passed preservation but stopped during isolated delivery. I had used GitHub's retry of the existing job after a change to main. That retained the original event SHA. The publisher requires the event SHA, checkout and current main to agree. Kept this safeguard intact. Requested a [fresh signal](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/52215870087) at 21:18:28 CT with a recovery note in compiler state and the identical f9f719ed… bundle. For future repairs, compare event SHA to current main before choosing between a retry and a new dispatch.
