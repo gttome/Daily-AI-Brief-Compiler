@@ -1,0 +1,50 @@
+{
+  "schema_version": "image-worker-recovery-v1",
+  "edition_date": "2026-12-28",
+  "cycle_date": "2026-12-27",
+  "execution_id": "cdc49904-0c38-43bf-ac16-2e6a6d551753",
+  "status": "WAITING_FOR_READER",
+  "observed_at": "2026-12-28T03:13:29Z",
+  "runtime": "ChatGPT Work Mode; GitHub connector and local Python",
+  "protected_main": "7700d41e13d119a74a620355469d8fa6c1777da1",
+  "readiness": {
+    "immutable_job": "ABSENT_HTTP_404",
+    "index_latest_eligible_date": null,
+    "latest_index_edition": "2026-12-27",
+    "latest_index_status": "RELEASED_VERIFIED"
+  },
+  "active_workflow": {
+    "run_id": 52209151175,
+    "attempt": 2,
+    "event": "repository_dispatch",
+    "observed_status": "in_progress",
+    "job_id": 161460952894,
+    "observed_step": "Build and verify the required edition reader for new editions"
+  },
+  "ownership": {
+    "image_lease_claimed": false,
+    "production_owner": "monitor-dec28-020449-f8e2",
+    "production_workflow_active": true
+  },
+  "generation": {
+    "native_calls": 0,
+    "generation_started_at": null,
+    "accepted_assets_changed": false
+  },
+  "verification": {
+    "supplemental_release_check": "NOT_RUN: edition approved manifest and release receipt unavailable",
+    "merge_message_checks": "NOT_APPLICABLE: no merge or package commit proposed",
+    "visual_checks": "NOT_RUN: no staged image job or new pixels; all visual gates retained",
+    "public_propagation": "No activation attempted; reader-live remains December 27 sequence 28"
+  },
+  "intervention": {
+    "owner_prompt_in_this_run": false,
+    "prior_edition_owner_intervention_observed": true,
+    "prior_evidence": "recovery/checkpoints/2026-12-28.json"
+  },
+  "actual_image_launch_event": null,
+  "image_workflow_run_id": null,
+  "duplicate_dispatches": 0,
+  "next_action": "On existing authorized retry, check completion, current job/index and writers first. If staged, resume canonical package under native fenced lease; otherwise retain WAITING_FOR_READER. Do not duplicate active reader run.",
+  "usage": "UNKNOWN"
+}
