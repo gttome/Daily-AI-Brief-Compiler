@@ -20,3 +20,9 @@ The owner requested immediate repair. This was an assisted recovery. The initial
 - [Editorial submission](https://github.com/gttome/Daily-AI-Brief-Compiler/commit/5cd061ae09aadf09381adbc8ea14b8f6d2ddf49d) at 20:22 CT passed [protected signal](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/52208955595). [Reader build](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/52209151175) started 20:23 CT. The image handoff and live verification remain outstanding at this milestone.
 
 Prevent recurrence by reconciling completed matching video receipts before reading stale stage labels. Check duplicate event IDs before selecting stories, compare audio length to feed duration, and measure exercise audio before submission.
+
+## Preservation failure at 20:51 CT
+
+[Run 52209151175, attempt 1](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/52209151175/attempts/1) passed source checks, the archive check, video playback, reader audio and MP3 verification. At 02:51:37 UTC the preservation test rejected the first December 27 PNG because the approved package merge c01bedb1 and verifier-only resume 39fe2e89 were different commits. No public activation occurred. The two hashes represent different steps of the approved December 27 release. The original six images were downloaded by hash and matched all six job paths, byte lengths and SHA-256 digests.
+
+[PR 647](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/647) binds the historical resume to the exact immutable receipt b763d063…, original job 6c3d7dc3… and manifest c3887dd9… . The ordinary equality rule remains in force for all unrelated releases. The candidate passed all seven local tests and an additional check accepting the real receipt and rejecting independent mutations of the job and release bytes. Production must still pass the complete preservation run. A future resume should test the following day's preservation check before marking recovery complete.
