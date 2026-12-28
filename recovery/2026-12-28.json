@@ -1,0 +1,51 @@
+{
+  "schema_version": "daily-brief-recovery-v1",
+  "edition_date": "2026-12-28",
+  "cycle_date": "2026-12-27",
+  "source_branch": "shadow/2026-12-28",
+  "source_head": "3f0551ee1862e7a33cc2c9fc83464ba10b74bf7e",
+  "aar_requirements": {
+    "compiler": "shadow-runs/2026-12-28/aar.md",
+    "interim": "recovery/2026-12-28-editorial-aar.md",
+    "video_handoff": "recovery/2026-12-28-video-handoff.md",
+    "verification_pending": true
+  },
+  "observed_at": "2026-12-28T03:23:32.537Z",
+  "status": "RECOVERY_IN_PROGRESS",
+  "stage": "READER_BUILD_IN_PROGRESS",
+  "live_reader": "b0ab28792383532c13f46b0a3a473ea50ef68845",
+  "blocker": "Awaiting final result of current-main build after failed preservation and stale event checks.",
+  "next_action": "Verify final protected run, actual staged history, six sealed story IDs, job, index and image ownership. Dispatch existing worker once only when eligible. Check newer successes and real failed steps before any repair.",
+  "immediate_recovery": {
+    "original_run": 52209151175,
+    "attempts": [
+      {
+        "attempt": 1,
+        "job": 161448651372,
+        "failed": "unbound_package",
+        "repair": "PR 647"
+      },
+      {
+        "attempt": 2,
+        "job": 161460952894,
+        "failed": "stale code",
+        "repair": "Fresh protected event on repaired main"
+      }
+    ],
+    "signal": 52215870087,
+    "run": 52216029202,
+    "attempt": 1,
+    "job": 161470722716,
+    "workflow": "shadow-compile",
+    "protected_main": "7700d41e13d119a74a620355469d8fa6c1777da1",
+    "bundle_sha256": "f9f719ed0ede08028daa4f64046c586daacfc79fc04f105bda8a19805ac8b58b",
+    "owner_assisted": true,
+    "monitor_dispatches": 0,
+    "report": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/abd2b4d635887d1a48ebee21988fddd5032abe15/recovery/2026-12-28-editorial-aar.md"
+  },
+  "image_recovery": {
+    "status": "WAITING_FOR_READER",
+    "dispatches_by_monitor": 0
+  },
+  "public_reader_verified": false
+}
