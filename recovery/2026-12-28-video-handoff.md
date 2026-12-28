@@ -4,6 +4,12 @@
 
 [Edition](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-28/) · [Top 10](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-28/trending-topics/) · [Release receipt](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/image-jobs/2026-12-28/release.json) · [Six-up sheet](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/993eb618bf209815e49355494e1bb4dfdcd50b4188823a5e798565430c8e2607.png) · [Image AAR](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-28/reviews/after-action.md) · [Capture review](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-28/reviews/live/semantic-pixel-review.json)
 
+## Final reconciliation
+
+The [unified report](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/daily/2026-12-27/combined.md) confirms RELEASE COMPLETE, COMPILER VERIFIED, IMAGES 6/6 RELEASED and VISUAL QA 24/24 PASS. The initial report lacked the final reader receipt and the separate actual generation count field. The verified 31-entry receipt and [PR 650](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/650) reconciled both. [Reconciliation run](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/52223835498) passed.
+
+All ten topics are visible. The ranking remains provisional because X was inaccessible and source coverage was incomplete. Treat the order as an indication of attention across the sources reached.
+
 ## What held up publication
 
 The compiler released its work before the video proof arrived. The successful result was documented, but the draft still had no selected mappings and one study was assigned twice. Recovery matched the original proof, removed the duplicate, completed selection and sealed the package. A separate build check could not reconcile the previous edition’s approved image commit with its later verification commit. [PR 647](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/647) verified that exact prior release. An old event still referred to the earlier commit. A fresh build on the merged revision passed.
