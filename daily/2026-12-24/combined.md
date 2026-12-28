@@ -558,8 +558,8 @@ No current-edition postpublication incident register was available; this is **NO
 | Independent Sites final byte verification and reporting recovery | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/recovery/2026-12-25.json) |
 | Observed editorial index retries | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-25/shadow-runs/2026-12-25/editorial/source-item-retries.json) |
 | Published player playback receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-25/shadow-runs/2026-12-25/compiler/postpublish-video-playback.json) |
-| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/d4ee4af02818448c26724d119ba86b0b396f858e/signals/ai-topic-top10/2026-12-24.json) |
-| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/d4ee4af02818448c26724d119ba86b0b396f858e/signals/ai-topic-top10/2026-12-24.aar.json) |
+| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/4217d52b8de54ef4b2945c842ff11403b7eb49ad/signals/ai-topic-top10/2026-12-24.json) |
+| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/4217d52b8de54ef4b2945c842ff11403b7eb49ad/signals/ai-topic-top10/2026-12-24.aar.json) |
 | Compiler Top 10 input snapshot | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-25/shadow-runs/2026-12-25/editorial/trend-input.json) |
 | Top 10 article/video/podcast search coverage | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-25/shadow-runs/2026-12-25/editorial/trend-search-coverage.json) |
 

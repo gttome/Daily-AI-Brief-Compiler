@@ -494,7 +494,7 @@ No image-stage correction receipts were available for this cycle.
 - Applied Generative AI for Knowledge Workers: 2 considered, 0 verified in 24 hours, 2 without precise original time.
 - Agents for Everyone: 2 considered, 0 verified in 24 hours, 2 without precise original time.
 - Uncategorized: 4 considered, 0 verified in 24 hours, 4 without precise original time.
-- Rolling article publisher-label counts (2 observed editions, up to seven): {"ace music":1,"anthropic":1,"google developers blog":1,"kevin stratvert":1,"kevork sulahian on hugging face":1,"microsoft official blog":1,"mini-frontier-lab authors":1,"moonshot ai":1,"quesma":1,"simon willison":1,"thinking machines lab":1,"unsloth":1}.
+- Rolling article publisher-label counts (1 observed editions, up to seven): {"ace music":1,"moonshot ai":1,"quesma":1,"simon willison":1,"thinking machines lab":1,"unsloth":1}.
 - dec14-base-checkpoint-evaluation: The Dec 11 original model card provides a current, explicit boundary between a base checkpoint and an assistant; newer reaction posts did not add a more direct test artifact. The selected source uniquely supplies the mechanism used in this story and the newer alternative does not.
 - dec14-local-training-monitor: The original Dec 11 changelog is the most current exact change record; a third-party forum summary was checked but did not independently reproduce the performance claims. The selected source uniquely supplies the mechanism used in this story and the newer alternative does not.
 - dec14-local-music-license-check: The Dec 11 repository is the original release and the specific issue supplies a current counterexample; newer social summaries offered less inspectable evidence. The selected source uniquely supplies the mechanism used in this story and the newer alternative does not.
@@ -555,8 +555,8 @@ No image-stage correction receipts were available for this cycle.
 | Observed editorial index retries | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-14/shadow-runs/2026-12-14/editorial/source-item-retries.json) |
 | Scientific paper selection review | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-14/shadow-runs/2026-12-14/editorial/scientific-paper-coverage.json) |
 | Published player playback receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-14/shadow-runs/2026-12-14/compiler/postpublish-video-playback.json) |
-| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/d4ee4af02818448c26724d119ba86b0b396f858e/signals/ai-topic-top10/2026-12-13.json) |
-| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/d4ee4af02818448c26724d119ba86b0b396f858e/signals/ai-topic-top10/2026-12-13.aar.json) |
+| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/4217d52b8de54ef4b2945c842ff11403b7eb49ad/signals/ai-topic-top10/2026-12-13.json) |
+| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/4217d52b8de54ef4b2945c842ff11403b7eb49ad/signals/ai-topic-top10/2026-12-13.aar.json) |
 | Compiler Top 10 input snapshot | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-14/shadow-runs/2026-12-14/editorial/trend-input.json) |
 | Top 10 article/video/podcast search coverage | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-14/shadow-runs/2026-12-14/editorial/trend-search-coverage.json) |
 

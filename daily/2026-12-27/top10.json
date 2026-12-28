@@ -1,0 +1,773 @@
+{
+  "schema_version": "daily-ai-topic-top10-aar-v1",
+  "lane": "top10",
+  "cycle_date": "2026-12-27",
+  "edition_date": "2026-12-28",
+  "applicable": true,
+  "expected_local_start": "17:00 America/Chicago",
+  "result": "PARTIAL",
+  "report_available": true,
+  "report_valid": true,
+  "report_status": "partial",
+  "report_freshness": "FRESH_AT_CONSUMPTION",
+  "topic_count": 10,
+  "generated_at": "2026-12-27T23:22:12.568901+00:00",
+  "topics": [
+    {
+      "rank": 1,
+      "topic_id": "epoch-nvidia-euv-capacity",
+      "name": "Nvidia AI chip demand takes a larger share of EUV capacity",
+      "summary": "Epoch AI estimates Nvidia flagship AI chips used 6–9% of global EUV lithography capacity in 2026, versus about 1% in 2023; memory accounts for about 60% of the increase.",
+      "confidence": "medium",
+      "attention_band": "limited",
+      "brief_priority": "advisory",
+      "freshness": "Dec 22 data insight, fresh Dec 27 community discussion and independent explanation",
+      "why_now": "Dec 22 data insight, fresh Dec 27 community discussion and independent explanation",
+      "rank_semantics": "Provisional editorial order, not exact global popularity",
+      "evidence_urls": [
+        "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+        "https://www.vlsi.kr/en/nvidia-euv-6-9-58-factcheck-en/",
+        "https://news.ycombinator.com/item?id=51073598"
+      ],
+      "limitations": [
+        "Estimates depend on unpublished supplier mix and yields, exposure timing and forecasts from Q2 2026 onward; not all AI chips or Nvidia-specific allocation.",
+        "No full AV or independently measured global popularity; downstream selection pending."
+      ]
+    },
+    {
+      "rank": 2,
+      "topic_id": "fermion-neutrino2",
+      "name": "Neutrino-2 compression gets independent tests and new runtime updates",
+      "summary": "Fermion released a 26.4B reasoning model in a 4.8GB file, reporting average 98.8% original benchmark retention; independent Dec 25 RTX 4080 tests were close on three measured accuracy checks but found no draft-head speedup there. Dec 26–27 changelog describes CPU/Vulkan and concurrency/runtime fixes.",
+      "confidence": "medium",
+      "attention_band": "limited",
+      "brief_priority": "advisory",
+      "freshness": "Same Dec 23 event (earlier edition); new Dec 25 independent test and Dec 26–27 releases, not rebranded as first launch.",
+      "why_now": "Same Dec 23 event (earlier edition); new Dec 25 independent test and Dec 26–27 releases, not rebranded as first launch.",
+      "rank_semantics": "Provisional editorial order, not exact global popularity",
+      "evidence_urls": [
+        "https://www.fermionresearch.com/research/neutrino-2/",
+        "https://miyagadget.page/en/blog/2026/12/25/neutrino-2-rtx4080-claims-check-en/",
+        "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
+        "https://www.fermionresearch.com/changelog/",
+        "https://www.youtube.com/watch?v=SLDc0uNnbBs",
+        "https://news.ycombinator.com/item?id=51033885",
+        "https://huggingface.co/FermionResearch/Neutrino-2"
+      ],
+      "limitations": [
+        "Vendor 30K vs independent 4K reasoning budget; GPQA-Diamond 85.6→78.8; observed user repetition/loops, restricted license, weight file not total runtime memory; runtime fixes not independently retested.",
+        "No full AV or independently measured global popularity; downstream selection pending."
+      ]
+    },
+    {
+      "rank": 3,
+      "topic_id": "3dgameagentbench",
+      "name": "Game-building agents can miss earlier requirements despite passing the last request",
+      "summary": "3DGameAgentBench followed 65 games and 529 requests across 25 configurations. Among 1,525 paired evaluations, 53 deliveries passed all final-turn tests; 25 of these failed at least one earlier test.",
+      "confidence": "medium",
+      "attention_band": "limited",
+      "brief_priority": "advisory",
+      "freshness": "Dec 24 preprint; recent paper community and independent explanation.",
+      "why_now": "Dec 24 preprint; recent paper community and independent explanation.",
+      "rank_semantics": "Provisional editorial order, not exact global popularity",
+      "evidence_urls": [
+        "https://arxiv.org/html/2612.41291v1",
+        "https://github.com/suyoumo/3DGameAgentBench",
+        "https://digintoai.com/en/articles/3dgameagentbench-coding-agents-earlier-requirements-7e40074f6f86",
+        "https://www.youtube.com/watch?v=9h4gVS6jTzo",
+        "https://huggingface.co/papers/2612.41291"
+      ],
+      "limitations": [
+        "Tests isolate prepared mechanics; subset skew and unresolved verdicts; not proof a feature previously worked or that all games regress.",
+        "No full AV or independently measured global popularity; downstream selection pending."
+      ]
+    },
+    {
+      "rank": 4,
+      "topic_id": "rsibench",
+      "name": "Agents improve fixed-weight harnesses, but gains do not always transfer",
+      "summary": "RSIBench tested seven models on 100 tasks with disjoint training/held-out sets. All seven had positive overall lifts in this experiment (0.55–8.33 percentage points), while GPT-5.5 lost 8.33 points on held-out Science.",
+      "confidence": "medium",
+      "attention_band": "limited",
+      "brief_priority": "advisory",
+      "freshness": "Dec 24 preprint; Dec 26 recap and community engagement.",
+      "why_now": "Dec 24 preprint; Dec 26 recap and community engagement.",
+      "rank_semantics": "Provisional editorial order, not exact global popularity",
+      "evidence_urls": [
+        "https://arxiv.org/html/2612.41450v1",
+        "https://lacuna.tiptreesystems.com/work/rsibench-can-ai-agents-improve-their-own-harnesses-fqak",
+        "https://www.youtube.com/watch?v=9h4gVS6jTzo",
+        "https://huggingface.co/papers/2612.41450"
+      ],
+      "limitations": [
+        "Single-search protocol, small domain splits, fixed weights; transfer varies, not evidence of self-improving model weights.",
+        "No full AV or independently measured global popularity; downstream selection pending."
+      ]
+    },
+    {
+      "rank": 5,
+      "topic_id": "openmoss-eta-rl-27b",
+      "name": "OpenMOSS releases an embodied reasoning checkpoint with simulation results",
+      "summary": "ETA-RL-27B model card reports 1,736/2,190 simulation episodes successful (79.27%) and 76% in an unseen VLABench suite versus 23.89% for base.",
+      "confidence": "medium",
+      "attention_band": "limited",
+      "brief_priority": "advisory",
+      "freshness": "Dec 26 model creation and current community counters.",
+      "why_now": "Dec 26 model creation and current community counters.",
+      "rank_semantics": "Provisional editorial order, not exact global popularity",
+      "evidence_urls": [
+        "https://huggingface.co/OpenMOSS-Team/ETA-RL-27B",
+        "https://github.com/OpenMOSS/OpenETA-RL",
+        "https://neuralbrew.ai/en/articles/2026/12/openmoss-eta-rl-27b-agent-robotique-rl-simulation-sans-demonstration/",
+        "https://huggingface.co/OpenMOSS-Team/ETA-RL-27B"
+      ],
+      "limitations": [
+        "Author-controlled BF16 and verifier setup; physical performance not guaranteed, no equivalent independent real-world replication; supervision remains necessary.",
+        "No full AV or independently measured global popularity; downstream selection pending."
+      ]
+    },
+    {
+      "rank": 6,
+      "topic_id": "intel-d270-software-readiness",
+      "name": "Intel D270 inference preview highlights serving software readiness",
+      "summary": "Intel published early Qwen4-35B-A3B inference measurements with vLLM and SGLang: up to about 2,119.5 aggregate output tokens/s at 64 concurrent requests on one preproduction 160 GiB card.",
+      "confidence": "medium",
+      "attention_band": "limited",
+      "brief_priority": "advisory",
+      "freshness": "Dec 23 vendor report, renewed Dec 27 discussion.",
+      "why_now": "Dec 23 vendor report, renewed Dec 27 discussion.",
+      "rank_semantics": "Provisional editorial order, not exact global popularity",
+      "evidence_urls": [
+        "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+        "https://www.quantumbytz.com/articles/intel-d270-qwen4-inference-software-stack-test",
+        "https://news.ycombinator.com/item?id=51070459"
+      ],
+      "limitations": [
+        "480GB is a possible partner design rather than tested board; 350W cap, low-precision weights/cache, forced output workload and development branches; no comparable competitor test or production pricing.",
+        "No full AV or independently measured global popularity; downstream selection pending."
+      ]
+    },
+    {
+      "rank": 7,
+      "topic_id": "sanseido-gyurareru-word",
+      "name": "Japanese dictionary editors’ AI-era new word renews debate over obsolescence",
+      "summary": "Japan’s Sanseidō dictionary editors selected gyurareru, a word associated with being outdone or pushed aside by AI. December 27 discussion renews attention to the December selection.",
+      "confidence": "low",
+      "attention_band": "limited",
+      "brief_priority": "advisory",
+      "freshness": "Dec 1 selection, Nippon Dec 17 English coverage, fresh Dec 27 reporting and discussion; seven-day window is renewed coverage, not original event.",
+      "why_now": "Dec 1 selection, Nippon Dec 17 English coverage, fresh Dec 27 reporting and discussion; seven-day window is renewed coverage, not original event.",
+      "rank_semantics": "Provisional editorial order, not exact global popularity",
+      "evidence_urls": [
+        "https://www.nippon.com/en/articles/-/58275",
+        "https://www.techradar.com/ai-platforms-assistants/japan-has-a-term-for-losing-your-job-to-ai-and-dictionary-editors-just-voted-it-word-of-the-year",
+        "https://www.gifu-np.co.jp/articles/-/825312",
+        "https://www.nippon.com/ja/articles/-/58243",
+        "https://news.ycombinator.com/item?id=51072023"
+      ],
+      "limitations": [
+        "Dictionary publisher site returned 503. Secondary reports/editor interview contextualize meaning; no labor-market measure, and not all Japanese people use this expression.",
+        "No full AV or independently measured global popularity; downstream selection pending."
+      ]
+    },
+    {
+      "rank": 8,
+      "topic_id": "jeremy-cai-new-model-decay",
+      "name": "A personal AI usage log distinguishes novelty from durable use",
+      "summary": "Jeremy Cai examined 18 models released from late April to late November; he tried 17 within three days and by week four only five still accounted for at least a fifth of his work.",
+      "confidence": "medium",
+      "attention_band": "limited",
+      "brief_priority": "advisory",
+      "freshness": "Dec 26 original (publisher metadata), renewed Dec 27 HN discussion.",
+      "why_now": "Dec 26 original (publisher metadata), renewed Dec 27 HN discussion.",
+      "rank_semantics": "Provisional editorial order, not exact global popularity",
+      "evidence_urls": [
+        "https://jeremycai.com/writing/new-model-decay",
+        "https://forum.devtalk.com/t/new-model-decay/253029",
+        "https://news.ycombinator.com/item?id=51070318"
+      ],
+      "limitations": [
+        "Single self-tracked user, selection effects, changing tools and task mix; not a population estimate or causal finding.",
+        "No full AV or independently measured global popularity; downstream selection pending."
+      ]
+    },
+    {
+      "rank": 9,
+      "topic_id": "trace-act-hr11301",
+      "name": "Proposed TRACE Act would change registration for certain downloadable AI models",
+      "summary": "Introduced H.R. 11301 proposes registration for uploads/downloads of defined covered models, with limitations on use and retention. It is a proposal, not current law.",
+      "confidence": "medium",
+      "attention_band": "limited",
+      "brief_priority": "advisory",
+      "freshness": "Dec 9 introduction; Dec 17 reporting, renewed Dec 27 community discussion.",
+      "why_now": "Dec 9 introduction; Dec 17 reporting, renewed Dec 27 community discussion.",
+      "rank_semantics": "Provisional editorial order, not exact global popularity",
+      "evidence_urls": [
+        "https://www.govinfo.gov/content/pkg/BILLS-119hr11301ih/xhtml/BILLS-119hr11301ih.html",
+        "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+        "https://news.ycombinator.com/item?id=51068225"
+      ],
+      "limitations": [
+        "Policy and privacy impacts only. Coverage definitions and thresholds matter; not all open weights; no technical offensive or cryptanalytic research, operations or instructions. No prediction of enactment.",
+        "No full AV or independently measured global popularity; downstream selection pending."
+      ]
+    },
+    {
+      "rank": 10,
+      "topic_id": "bair-hardening-neural-networks-space",
+      "name": "Fault-aware neural-network design tests resilience to memory corruption",
+      "summary": "Berkeley researchers describe Projection Healing, a model-level detection and correction approach reporting roughly twice the survivability of an unprotected network on commodity hardware.",
+      "confidence": "medium",
+      "attention_band": "limited",
+      "brief_priority": "advisory",
+      "freshness": "Dec 22 original BAIR article; Dec 26 community resurfacing.",
+      "why_now": "Dec 22 original BAIR article; Dec 26 community resurfacing.",
+      "rank_semantics": "Provisional editorial order, not exact global popularity",
+      "evidence_urls": [
+        "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+        "https://arxiv.org/abs/2610.27621",
+        "https://news.ycombinator.com/item?id=51055548"
+      ],
+      "limitations": [
+        "Lab tests, not deployment qualification; not substitute for ECC, shielding or hardware redundancy; scale and scrub schedules open.",
+        "No full AV or independently measured global popularity; downstream selection pending."
+      ]
+    }
+  ],
+  "sample_scope": {
+    "retained_topics": 10,
+    "screened_distinct_items": 109,
+    "retained_distinct_items": 38,
+    "category_counts": {
+      "original_document": {
+        "screened": 31,
+        "retained": 16
+      },
+      "independent_report": {
+        "screened": 23,
+        "retained": 12
+      },
+      "public_discussion": {
+        "screened": 46,
+        "retained": 8
+      },
+      "video": {
+        "screened": 3,
+        "retained": 2
+      },
+      "podcast": {
+        "screened": 6,
+        "retained": 0
+      }
+    },
+    "complete_original_ranked_articles": 4,
+    "complete_ranked_model_cards": 1,
+    "complete_ranked_original_readmes": 0,
+    "complete_ranked_independent_articles": 5,
+    "complete_exposed_caption_sets": 2,
+    "complete_publisher_transcripts": 1,
+    "full_video_reviews": 0,
+    "full_audio_reviews": 0,
+    "native_player_routes_tested": 2,
+    "native_player_routes_advancing": 2,
+    "native_program_samples_advancing": 2,
+    "direct_counter_items_ranked": 13,
+    "matched_ranked_counter_observer_pairs": 10,
+    "standing_source_registry": 68,
+    "source_registry_routes_attempted": 68,
+    "added_routes_attempted": 22,
+    "added_routes_http200": 17,
+    "added_routes_inaccessible": 5,
+    "added_routes_unattempted": 0,
+    "added_substantive_reviews": 0,
+    "added_unique_rank_eligible_leads": 0,
+    "added_confirmed_duplicate_leads": 0,
+    "added_rank_contributions": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0
+    },
+    "x_direct_verified": 0,
+    "x_direct_attempts": 3,
+    "x_indexed_or_linked_screened": 3,
+    "x_attention_retained": 0,
+    "watchlist_leads": 9,
+    "watchlist_outside_leads": 4,
+    "watchlist_source_families": 9,
+    "event_candidate_leads": 44,
+    "limitation": "Conservative counted pages and inspected HN metadata; raw search returns/index scans not counted as distinct source items automatically. Complete source counts scoped, not retrieval counts. Cross-role totals unknown."
+  },
+  "ranking_basis": "Event-matched direct HN, HF, and two exact program counters with bounded claim verification, freshness, utility and diverse domains; no cross-platform sums or inferred attention.",
+  "source_commit": "4217d52b8de54ef4b2945c842ff11403b7eb49ad",
+  "source_blob_sha": "e5733c753a9c6bad6290d6a76aca5779447c4f6e",
+  "report_sha256": "6d474d603185ed5144430dbed4c3513d36b0bbe5fa6cd093ad14c44c8c6687d7",
+  "consumed_source_commit": "201653954fc6c82985ef1179b02e1432a55391dd",
+  "consumed_commit_independently_verified": true,
+  "handoff_status": "RECEIVED_SNAPSHOT_BOUND",
+  "search_status": "RECEIPTS_OBSERVED",
+  "search_counts": {
+    "article": {
+      "recorded": 10,
+      "attempted": 10,
+      "not_attempted": 0
+    },
+    "video": {
+      "recorded": 10,
+      "attempted": 10,
+      "not_attempted": 0
+    },
+    "podcast": {
+      "recorded": 10,
+      "attempted": 10,
+      "not_attempted": 0
+    }
+  },
+  "receipt_diagnostics": {
+    "raw_search_rows": 30,
+    "raw_distinct_topic_format_pairs": 30,
+    "noncanonical_outcomes": [],
+    "raw_selected_mapping_rows": 6,
+    "noncanonical_mapping_rows": 0,
+    "interpretation": "Unverified producer rows are retained for diagnosis only; they do not count as schema-valid searches or bundle-verified selections."
+  },
+  "search_identity_policy": "EXACT_CONSUMED_TOPIC_AND_FORMAT_QUERY",
+  "selection_mapping_status": "MATCHES_EDITION_BUNDLE",
+  "selection_mappings_reported": 6,
+  "same_event_observations": [],
+  "selected_mappings": [
+    {
+      "topic_id": "fermion-neutrino2",
+      "format": "article",
+      "item_id": "dec28-memory-budget",
+      "url": "https://www.fermionresearch.com/research/neutrino-2/",
+      "reason": "Try the same question with a short note and a long report. Record peak memory, time to the first word and whether the answer finishes correctly. Keep other applications open as usual."
+    },
+    {
+      "topic_id": "openmoss-eta-rl-27b",
+      "format": "article",
+      "item_id": "dec28-robot-trials",
+      "url": "https://huggingface.co/OpenMOSS-Team/ETA-RL-27B",
+      "reason": "Ask for the total attempts, exclusions and conditions behind each score. Before budgeting for equipment, have the supplier demonstrate one awkward part from your own line under ordinary lighting and record every attempt."
+    },
+    {
+      "topic_id": "jeremy-cai-new-model-decay",
+      "format": "article",
+      "item_id": "dec28-second-week",
+      "url": "https://jeremycai.com/writing/new-model-decay",
+      "reason": "Before renewing a subscription, pick one recurring task and record which tool you reach for after the launch excitement fades. Count completed tasks and corrections alongside visits. Usage alone cannot tell you whether the work improved."
+    },
+    {
+      "topic_id": "epoch-nvidia-euv-capacity",
+      "format": "article",
+      "item_id": "dec28-capacity-estimates",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "reason": "A rise in estimated factory demand gives you a reason to ask questions. Before changing a project deadline, ask the supplier for an allocation, a delivery window and the date it last confirmed both."
+    },
+    {
+      "topic_id": "rsibench",
+      "format": "article",
+      "item_id": "dec28-second-task",
+      "url": "https://arxiv.org/html/2612.41450v1",
+      "reason": "If an assistant gets better at sorting invoices, try it on an unfamiliar refund request before widening its duties. Keep the old setup available and compare errors on the same examples under both versions."
+    },
+    {
+      "topic_id": "3dgameagentbench",
+      "format": "article",
+      "item_id": "dec28-keep-earlier-promises",
+      "url": "https://arxiv.org/html/2612.41291v1",
+      "reason": "Give your assistant a reusable checklist. When you change a booking form, ask it to test the new field and repeat the earlier checks for dates and cancellations. Review any missing result before accepting the change."
+    }
+  ],
+  "end_to_end_ready": false,
+  "started_at": null,
+  "finished_at": "2026-12-27T23:31:50.456465+00:00",
+  "elapsed_minutes": null,
+  "usage_percent": null,
+  "cost_usd": null,
+  "autonomy_status": "UNPROVEN",
+  "errors": [
+    "Five additions and five other standing routes inaccessible; X status links 403; exact YouTube playback stalled; no full AV or protected video. New rank5 code license conflict unresolved; insufficient attention diversity."
+  ],
+  "improvements": [
+    "Early independent native and outside-topic research; exact native OpenMOSS route adds third advancing visual sample (ineligible).",
+    "Rank8 original date corrected and three stale searches rerun prior to freeze; final 30 current producer slots.",
+    "Exact OpenMOSS RL technical report plus two complete independent articles improves rank5 depth +7.5, overall +0.75; no attention inflation.",
+    "Nerra complete publisher transcript newly read; incomplete AV remains. Direct counters 10/10 matched observer pairs."
+  ],
+  "defects": [],
+  "limitations": [
+    "The report labels its research partial.",
+    "All ten ranks advisory/provisional; only bounded source attention. X blocked; no protected playback or complete AV.",
+    "Original Japan selection index blocked; confidence low; original event older than seven days with renewed current discussion. TRACE bill older, current reporting; policy only.",
+    "No compiler searches or final selections inferred.",
+    "Top 10 elapsed time is not supported by valid, collection-bounded start/finish timestamps."
+  ],
+  "note": "Report, source-readback and search receipts are separate observations. Snapshot binding verifies the collected report bytes; the consumed commit is independently corroborated only when the separately fetched source bytes match. These records do not independently attest scheduler identity or source truth. Top 10 reporting does not change Brief/image release status.",
+  "topic_dispositions": [
+    {
+      "topic_id": "epoch-nvidia-euv-capacity",
+      "name": "Nvidia AI chip demand takes a larger share of EUV capacity",
+      "searched_formats": [
+        "article",
+        "video",
+        "podcast"
+      ],
+      "verified_selected_count": 1,
+      "status": "SELECTED"
+    },
+    {
+      "topic_id": "fermion-neutrino2",
+      "name": "Neutrino-2 compression gets independent tests and new runtime updates",
+      "searched_formats": [
+        "article",
+        "video",
+        "podcast"
+      ],
+      "verified_selected_count": 1,
+      "status": "SELECTED"
+    },
+    {
+      "topic_id": "3dgameagentbench",
+      "name": "Game-building agents can miss earlier requirements despite passing the last request",
+      "searched_formats": [
+        "article",
+        "video",
+        "podcast"
+      ],
+      "verified_selected_count": 1,
+      "status": "SELECTED"
+    },
+    {
+      "topic_id": "rsibench",
+      "name": "Agents improve fixed-weight harnesses, but gains do not always transfer",
+      "searched_formats": [
+        "article",
+        "video",
+        "podcast"
+      ],
+      "verified_selected_count": 1,
+      "status": "SELECTED"
+    },
+    {
+      "topic_id": "openmoss-eta-rl-27b",
+      "name": "OpenMOSS releases an embodied reasoning checkpoint with simulation results",
+      "searched_formats": [
+        "article",
+        "video",
+        "podcast"
+      ],
+      "verified_selected_count": 1,
+      "status": "SELECTED"
+    },
+    {
+      "topic_id": "intel-d270-software-readiness",
+      "name": "Intel D270 inference preview highlights serving software readiness",
+      "searched_formats": [
+        "article",
+        "video",
+        "podcast"
+      ],
+      "verified_selected_count": 0,
+      "status": "SEARCHED_NOT_SELECTED"
+    },
+    {
+      "topic_id": "sanseido-gyurareru-word",
+      "name": "Japanese dictionary editors’ AI-era new word renews debate over obsolescence",
+      "searched_formats": [
+        "article",
+        "video",
+        "podcast"
+      ],
+      "verified_selected_count": 0,
+      "status": "SEARCHED_NOT_SELECTED"
+    },
+    {
+      "topic_id": "jeremy-cai-new-model-decay",
+      "name": "A personal AI usage log distinguishes novelty from durable use",
+      "searched_formats": [
+        "article",
+        "video",
+        "podcast"
+      ],
+      "verified_selected_count": 1,
+      "status": "SELECTED"
+    },
+    {
+      "topic_id": "trace-act-hr11301",
+      "name": "Proposed TRACE Act would change registration for certain downloadable AI models",
+      "searched_formats": [
+        "article",
+        "video",
+        "podcast"
+      ],
+      "verified_selected_count": 0,
+      "status": "SEARCHED_NOT_SELECTED"
+    },
+    {
+      "topic_id": "bair-hardening-neural-networks-space",
+      "name": "Fault-aware neural-network design tests resilience to memory corruption",
+      "searched_formats": [
+        "article",
+        "video",
+        "podcast"
+      ],
+      "verified_selected_count": 0,
+      "status": "SEARCHED_NOT_SELECTED"
+    }
+  ],
+  "ranking_status": null,
+  "daily_improvement": {
+    "schema_version": "daily-ai-topic-top10-improvement-aar-v1",
+    "baseline_id": "nov03-2026-v1",
+    "baseline_status": "INPUT_FROZEN",
+    "baseline_input": {
+      "topic_count": 10,
+      "validation_resource_count": 14,
+      "additional_video_metadata_records": 63,
+      "additional_video_channels": 21,
+      "total_video_observations": 79,
+      "unique_videos": 71,
+      "full_video_reviews": 0,
+      "direct_youtube_counter_verifications": 0,
+      "broader_evidence_band_topics": 3,
+      "limited_evidence_band_topics": 7,
+      "matched_growth_observations": 0
+    },
+    "baseline_input_sha256": "bcb0e6514cc428837f729b3590505394e8051610aa9cf8eaa8cd9544bcba2a37",
+    "current_input": {
+      "topic_count": 10,
+      "validation_resource_count": null,
+      "additional_video_metadata_records": null,
+      "additional_video_channels": null,
+      "total_video_observations": null,
+      "unique_videos": null,
+      "full_video_reviews": null,
+      "direct_youtube_counter_verifications": null,
+      "broader_evidence_band_topics": 0,
+      "limited_evidence_band_topics": 10
+    },
+    "input_delta_from_baseline": {
+      "topic_count": 0,
+      "validation_resource_count": null,
+      "additional_video_metadata_records": null,
+      "additional_video_channels": null,
+      "total_video_observations": null,
+      "unique_videos": null,
+      "full_video_reviews": null,
+      "direct_youtube_counter_verifications": null,
+      "broader_evidence_band_topics": -3,
+      "limited_evidence_band_topics": 3
+    },
+    "previous_cycle": "2026-12-26",
+    "previous_report_sha256": "7752363701af0640b442dc11c4a9455a3e511bb866b6ebe506d9fef1ac3e8232",
+    "previous_aar_sha256": "bddf8236c193de2ec1d7fad4d0c718887a2411272d5c4200acc10efd650e3c8f",
+    "input_delta_from_previous": {
+      "topic_count": 0,
+      "validation_resource_count": null,
+      "additional_video_metadata_records": null,
+      "additional_video_channels": null,
+      "total_video_observations": null,
+      "unique_videos": null,
+      "full_video_reviews": null,
+      "direct_youtube_counter_verifications": null,
+      "broader_evidence_band_topics": 0,
+      "limited_evidence_band_topics": 0
+    },
+    "source_registry_changes": {
+      "added": [],
+      "removed": []
+    },
+    "outcome_metrics_status": "OBSERVED",
+    "outcome_metrics": {
+      "expected_topic_format_pairs": 30,
+      "attempted_topic_format_pairs": 30,
+      "explicitly_unattempted_pairs": 0,
+      "discovered_candidate_count": 6,
+      "searched_source_host_count": 64,
+      "selected_article_count": 6,
+      "selected_video_count": 0,
+      "selected_podcast_count": 0
+    },
+    "outcome_baseline_status": "FROZEN_AFTER_VERIFIED_PUBLICATION",
+    "outcome_baseline_sha256": "c17bf2b7b954838b40b9a8ea71ac49ebd1c7a87a802ba5909c2d5ae4b2cdc4bc",
+    "outcome_delta_from_baseline": {
+      "expected_topic_format_pairs": 0,
+      "attempted_topic_format_pairs": 0,
+      "explicitly_unattempted_pairs": 0,
+      "discovered_candidate_count": -34,
+      "searched_source_host_count": 48,
+      "selected_article_count": 3,
+      "selected_video_count": 0,
+      "selected_podcast_count": -1
+    },
+    "outcome_delta_from_previous": {
+      "expected_topic_format_pairs": 0,
+      "attempted_topic_format_pairs": 0,
+      "explicitly_unattempted_pairs": 0,
+      "discovered_candidate_count": 2,
+      "searched_source_host_count": 8,
+      "selected_article_count": 2,
+      "selected_video_count": 0,
+      "selected_podcast_count": 0
+    },
+    "candidate_review_depth": {
+      "status": "NOT_RECORDED",
+      "reviewed_candidate_count": null,
+      "qualified_candidate_count": null,
+      "rejected_candidate_count": null,
+      "metadata_only_count": null,
+      "full_video_reviews": null,
+      "transcript_reviews": null
+    },
+    "candidate_review_delta_from_previous": {
+      "reviewed_candidate_count": null,
+      "qualified_candidate_count": null,
+      "rejected_candidate_count": null,
+      "metadata_only_count": null,
+      "full_video_reviews": null,
+      "transcript_reviews": null
+    },
+    "candidate_review_baseline_status": "NOT_RECORDED_IN_FROZEN_NOV03_BASELINE",
+    "change_log_status": "RECORDED",
+    "change_log": {
+      "baseline_id": "nov03-2026-v1",
+      "previous_report_date": "2026-12-26",
+      "method_version": "2026-12-27-scope-gated-native-recovery-v1",
+      "changes": [
+        {
+          "change": "Native and independent outside Watchlist first; safe eligibility; exact captions even when CC unavailable; second direct article and counter pass",
+          "reason": "Repeated missing playback, weak independence or inaccessible indexes",
+          "expected_effect": "Two complete exposed caption sets and ten matched observer pair ranks; full AV remains zero."
+        }
+      ],
+      "resource_candidates": [
+        {
+          "id": "workplacehtml",
+          "url": "https://arxiv.org/html/2612.39877v1",
+          "date": "2026-12-23",
+          "family": "Workplace workflow study authors",
+          "closest": "Workplace AI changes task time before meeting load / writing skills persist",
+          "delta": "251 enterprise survey, 103 randomized workers; continuous AI improved evaluated quality but engagement and ownership declined; timing mechanism distinct from aggregate work time.",
+          "disposition": "Research lead only; direct source / bounded scope, independent event evidence and final existing-topic reconciliation needed; no new item declared",
+          "outside": true,
+          "access": "200",
+          "observed_at": "2026-12-27T23:13:35.347922+00:00"
+        },
+        {
+          "id": "cadflowhtml",
+          "url": "https://arxiv.org/html/2612.41332v1",
+          "date": "2026-12-24",
+          "family": "CADFlow authors",
+          "closest": "Professional-task agent benchmarks / repairable 3D designs",
+          "delta": "Professional parametric CAD with editable artifacts, consistency and expert alignment; closely related existing topic.",
+          "disposition": "Research lead only; direct source / bounded scope, independent event evidence and final existing-topic reconciliation needed; no new item declared",
+          "outside": false,
+          "access": "200",
+          "observed_at": "2026-12-27T23:13:35.360240+00:00"
+        },
+        {
+          "id": "wamhtml",
+          "url": "https://arxiv.org/html/2612.41454v1",
+          "date": "2026-12-24",
+          "family": "WAM comparison authors",
+          "closest": "Native multimodal world simulation (archived) / supervised robotic ultrasound",
+          "delta": "Matched action expert and demonstrations; WAM won 62/114 tasks, sensitivity to background changes; physical robustness evidence separate.",
+          "disposition": "Research lead only; direct source / bounded scope, independent event evidence and final existing-topic reconciliation needed; no new item declared",
+          "outside": true,
+          "access": "200",
+          "observed_at": "2026-12-27T23:13:35.472643+00:00"
+        },
+        {
+          "id": "wedexhtml",
+          "url": "https://arxiv.org/html/2612.40532v1",
+          "date": "2026-12-24",
+          "family": "WorldEngine WEDex authors",
+          "closest": "Open agent hardware / supervised robotic ultrasound",
+          "delta": "Real-world dual dexterous hands, 33 tasks and 4,305 trials; repeatability and contact manipulation distinct from existing ultrasound.",
+          "disposition": "Research lead only; direct source / bounded scope, independent event evidence and final existing-topic reconciliation needed; no new item declared",
+          "outside": true,
+          "access": "200",
+          "observed_at": "2026-12-27T23:13:35.432117+00:00"
+        },
+        {
+          "id": "see2workhtml",
+          "url": "https://arxiv.org/html/2612.39200v1",
+          "date": "2026-12-23",
+          "family": "See2Work authors",
+          "closest": "Professional-task agent benchmarks / synthetic enterprise evaluation",
+          "delta": "120 visual working tasks in nine occupational domains; 2.5–11.7% fully satisfy criteria, close overlap.",
+          "disposition": "Research lead only; direct source / bounded scope, independent event evidence and final existing-topic reconciliation needed; no new item declared",
+          "outside": false,
+          "access": "200",
+          "observed_at": "2026-12-27T23:13:35.400256+00:00"
+        },
+        {
+          "id": "cosypost",
+          "url": "https://cosyai.org/cooperative-self-hosting/",
+          "date": null,
+          "family": "CosyAI cooperative",
+          "closest": "Sovereign open AI organized infrastructure / desktop-scale model clusters (archived)",
+          "delta": "Co-ownership pledges separate usage charges; project not financed or independently established; same broad cooperative trend as recent Inference Cooperative.",
+          "disposition": "Research lead only; direct source / bounded scope, independent event evidence and final existing-topic reconciliation needed; no new item declared",
+          "outside": false,
+          "access": "200",
+          "observed_at": "2026-12-27T23:13:37.253655+00:00"
+        },
+        {
+          "id": "tax",
+          "url": "https://blog.colelabs.dev/posts/irs-solving-part1/",
+          "date": "2026-12-23",
+          "family": "Andrew Cole",
+          "closest": "Audited long-form business reasoning",
+          "delta": "Practical tax scenario personal test, separate regulated workflow; no independent validation or recommendation.",
+          "disposition": "Research lead only; direct source / bounded scope, independent event evidence and final existing-topic reconciliation needed; no new item declared",
+          "outside": true,
+          "access": "200",
+          "observed_at": "2026-12-27T23:05:39.309497+00:00"
+        },
+        {
+          "id": "omni",
+          "url": "https://arxiv.org/html/2612.35524v1",
+          "date": "2026-12-21",
+          "family": "Omni-Agent authors",
+          "closest": "Native multimodal world simulation (archived) / AI harness engineering",
+          "delta": "Authors broaden modality-specific harness, possible archived overlap; older preprint, not strong distinct update.",
+          "disposition": "Research lead only; direct source / bounded scope, independent event evidence and final existing-topic reconciliation needed; no new item declared",
+          "outside": false,
+          "access": "200",
+          "observed_at": "2026-12-27T23:05:42.235895+00:00"
+        },
+        {
+          "id": "space",
+          "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+          "date": "2026-12-22",
+          "family": "Berkeley BAIR researchers",
+          "closest": "Weight-space model repair / agentic edge inference",
+          "delta": "Radiation-tolerance check embedded into weights, distinct from ordinary model behavior repair; also Top 10 overlap.",
+          "disposition": "Research lead only; direct source / bounded scope, independent event evidence and final existing-topic reconciliation needed; no new item declared",
+          "outside": false,
+          "access": "200",
+          "observed_at": "2026-12-27T23:05:39.772765+00:00"
+        }
+      ],
+      "actual_outcome": "No production outcome inferred; prior live reader verified separately.",
+      "observed_effects": "Two exact caption sets, observer pairs on ten ranks; no full AV.",
+      "next_improvement": "Recover native independent non-news programs and event-specific second/third families; switch away from retired stalled player.",
+      "limitations": [
+        "No downstream outcome or billing claim; targets advisory."
+      ]
+    },
+    "reported_impact_observations": null,
+    "reported_impact_status": "NOT_RECORDED",
+    "reported_impact_interpretation": "Preserved producer claims from the original observation time. Pending statuses may be superseded by current reconciled metrics; candidate-quality claims require the separate validated review ledger.",
+    "next_improvement": "Recover native independent non-news programs and event-specific second/third families; switch away from retired stalled player.",
+    "interpretation": "Counts show coverage and observed association, not audience popularity, source independence, candidate quality or causal uplift. Compare source/method changes before interpreting deltas. Unknown values are not zero. Publication, reader corrections, runtime and image outcomes retain their separate AAR evidence."
+  }
+}

@@ -53,7 +53,7 @@
 - Applied Generative AI for Knowledge Workers: 2 considered, 0 verified in 24 hours, 2 without precise original time.
 - Agents for Everyone: 2 considered, 0 verified in 24 hours, 2 without precise original time.
 - Uncategorized: 4 considered, 0 verified in 24 hours, 4 without precise original time.
-- Rolling article publisher-label counts (2 observed editions, up to seven): {"ace music":1,"anthropic":1,"google developers blog":1,"kevin stratvert":1,"kevork sulahian on hugging face":1,"microsoft official blog":1,"mini-frontier-lab authors":1,"moonshot ai":1,"quesma":1,"simon willison":1,"thinking machines lab":1,"unsloth":1}.
+- Rolling article publisher-label counts (1 observed editions, up to seven): {"ace music":1,"moonshot ai":1,"quesma":1,"simon willison":1,"thinking machines lab":1,"unsloth":1}.
 - dec14-base-checkpoint-evaluation: The Dec 11 original model card provides a current, explicit boundary between a base checkpoint and an assistant; newer reaction posts did not add a more direct test artifact. The selected source uniquely supplies the mechanism used in this story and the newer alternative does not.
 - dec14-local-training-monitor: The original Dec 11 changelog is the most current exact change record; a third-party forum summary was checked but did not independently reproduce the performance claims. The selected source uniquely supplies the mechanism used in this story and the newer alternative does not.
 - dec14-local-music-license-check: The Dec 11 repository is the original release and the specific issue supplies a current counterexample; newer social summaries offered less inspectable evidence. The selected source uniquely supplies the mechanism used in this story and the newer alternative does not.
