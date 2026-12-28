@@ -1,0 +1,40 @@
+{
+  "edition_date": "2026-12-28",
+  "execution_id": "primary-dec28-20261228012047000-31cd",
+  "attempts": [
+    {
+      "run": "52209151175",
+      "attempt": "1",
+      "digest": "f9f719ed0ede08028daa4f64046c586daacfc79fc04f105bda8a19805ac8b58b",
+      "verified": false,
+      "observed_at": "2026-12-28T02:51:38.262Z",
+      "stage": "PUBLICATION_PIPELINE",
+      "optional": null,
+      "preflight": {
+        "issues": [],
+        "advisory": true
+      }
+    }
+  ],
+  "incidents": [
+    {
+      "stage": "PUBLICATION_PIPELINE",
+      "run": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/52209151175",
+      "attempt": 1,
+      "observed_at": "2026-12-28T02:51:37.344Z",
+      "occurrence": 1,
+      "reason": null,
+      "publication_recovered_at": null,
+      "seconds_to_reader": null
+    }
+  ],
+  "priorities": [
+    {
+      "stage": "PUBLICATION_PIPELINE",
+      "count": 1,
+      "prevention": "Identify the first failing command",
+      "recovery": "Compare live and archived hashes before resuming the affected stage",
+      "evidence": "postpublish-integrity.json"
+    }
+  ]
+}
