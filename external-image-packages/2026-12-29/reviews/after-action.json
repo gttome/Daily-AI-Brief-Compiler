@@ -4,7 +4,7 @@
   "job_sha256": "a1dbc98e7f55c32ec2baa6a9e21756e631e94e764aee685697749d912eb2f6a2",
   "original_source_commit_sha": "5a8ab1d6e1156d3228cacb39ee4a3f8c0cb363cf",
   "original_bundle_sha256": "587031471f323b81bedfbdc5b8ca923a962c26e5d3a89a06b4c04a2320b7ecb4",
-  "status": "REVIEWED_PENDING_RELEASE",
+  "status": "PUBLISHED_COMPLETE",
   "human_readable_path": "external-image-packages/2026-12-29/reviews/after-action.md",
   "production": {
     "actual_generation_count": 6,
@@ -62,7 +62,17 @@
     "basis": "UNKNOWN"
   },
   "publication": {
-    "status": "PENDING_PROTECTED_CI"
+    "state": "RELEASED_VERIFIED",
+    "actual_launch_event": "push",
+    "workflow_run_id": 52453124533,
+    "attempt": 1,
+    "duplicate_dispatch": false,
+    "expected_history": "894de99eefc7c26a55a2f7b584a8b623d612fea6",
+    "result": "RELEASED_VERIFIED",
+    "verified_at": "2026-12-29T05:10:02.014Z",
+    "release_workflow_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/52453124533",
+    "protected_package_pr": 652,
+    "live_history": "cae8c6cf26c4cbfba271d3a2b686f41183dc6afb"
   },
   "owner_intervention": "Owner requested immediate recovery of the video blockage. No personal art approval assumed.",
   "r2": {
@@ -228,5 +238,32 @@
     "The bin labeled Stock now is empty. A pink carton in the morning inset reappears in the Sold later basket. Hold the order until someone checks current stock. At 320 px I can point to the pink carton in both earlier views and the empty bin on the left. Hold order and Check again remain legible.",
     "Only the hook under Agreed carries a tag with Lina’s name. The empty hook under Asked shows why a meeting recap should leave a task unassigned if nobody agreed. At 320 px I can point to Lina on the left and read No owner below the empty hook on the right. Both headings are legible."
   ],
-  "next_action": "Verify protected CI, deployment and desktop and mobile placement before closing."
+  "next_action": "Monitor the next three unattended editions and compare first export margins.",
+  "visual_review": {
+    "result": "PASS",
+    "reviewed_targets": 24,
+    "expected_targets": 24,
+    "review_path": "external-image-packages/2026-12-29/reviews/live/semantic-pixel-review.json"
+  },
+  "supplemental_test": {
+    "command": "python3 verify_six.py 2026-12-29 approved-manifest.json",
+    "result": "PASS",
+    "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-29/",
+    "actual_output": "['dec29-two-entrances', 'dec29-meeting-memory', 'dec29-second-conversation', 'dec29-clip-context', 'dec29-stock-age', 'dec29-teach-a-recap']",
+    "early_checks": "Public release receipt was still propagating. Rechecked both records, all 31 selector bindings then passed. No duplicate action.",
+    "checked_at": "2026-12-29T05:10:01.626Z"
+  },
+  "route_review": {
+    "result": "PASS",
+    "capture_count": 14
+  },
+  "live_visual_review": {
+    "schema_version": "external-image-element24-verification-v1",
+    "result": "VISUAL_24_VERIFIED",
+    "expected_targets": 24,
+    "captured_targets": 24,
+    "reviewed_pass": 24,
+    "defects": [],
+    "automatic_screenshot_count_not_visual_pass": true
+  }
 }

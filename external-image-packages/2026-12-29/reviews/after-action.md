@@ -1,6 +1,6 @@
 # 2026-12-29 premium image after-action report
 
-**Status: REVIEWED_PENDING_RELEASE**. This is image-lane status, not unattended certification of the editorial producer.
+**Status: PUBLISHED_COMPLETE**. This is image-lane status, not unattended certification of the editorial producer.
 
 | Metric | Observed result |
 |---|---|
@@ -11,9 +11,9 @@
 | First accepted binary commit | 531cf25e6c90689ee4aa53d230a09ed61be0197d |
 | Executor observed run start | 2026-12-29T04:50:47.731Z (self-attested, not scheduler telemetry) |
 | First native generation clock | 2026-12-29T04:51:19.223Z (observed before tool call) |
-| Public release | Not recorded |
-| Public verified time | Not recorded |
-| Final saved-context review | Not recorded; Not recorded targets |
+| Public release | RELEASED_VERIFIED |
+| Public verified time | 2026-12-29T05:10:02.014Z |
+| Final saved-context review | PASS; 24 targets |
 | Weekly usage | UNKNOWN |
 
 ## First export and native effort
@@ -125,7 +125,7 @@ Job SHA-256: a1dbc98e7f55c32ec2baa6a9e21756e631e94e764aee685697749d912eb2f6a2. O
 
 The actual generation start is 2026-12-29T04:51:19.223Z; its provenance is executor_observed_before_first_native_call. No precise active native runtime is inferred.
 
-Visual review path: Not recorded. Real pixel inspection is required; neither workflow success nor screenshot counts imply visual PASS.
+Visual review path: external-image-packages/2026-12-29/reviews/live/semantic-pixel-review.json. Real pixel inspection is required; neither workflow success nor screenshot counts imply visual PASS.
 
 Blue and yellow windows have separate badge readers on either side of a single rack of orange boxes. Both interfaces need an access check. At 320 px I can point to a black reader at each window. Same stock spans both, and Check both stays clear below.
 
