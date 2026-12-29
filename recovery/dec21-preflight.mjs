@@ -109,6 +109,44 @@ async function receiptAction(day,requestBytes,receipt,now){
  return {action:'CONTINUE_EDITORIAL',keep,lockDeadlineUTC:new Date(Date.parse(receipt.checked_at)+14400000).toISOString(),reason:'No further discovery for these slots. Run authoritative verifyPresealReceipt with the final bundle.'};
 }
 
+// Discovery handoff only. Preserve exact review identities and expose missing work.
+export async function currentVideoDraft(day,get,override=null){
+ const repo='gttome/Daily-AI-Brief-Compiler';
+ const readHead=async()=>{
+   const ref=JSON.parse(await get('https://api.github.com/repos/'+repo+'/git/ref/heads/shadow/'+day));
+   if(ref.ref!=='refs/heads/shadow/'+day||ref.object?.type!=='commit'||!/^[a-f0-9]{40}$/.test(ref.object.sha))throw Error('shadow reference');
+   return ref.object.sha;
+ };
+ const head=await readHead();
+ if(override&&override.head!==head)return {head,conflict:true};
+ const path='https://raw.githubusercontent.com/'+repo+'/'+head+'/shadow-runs/'+day+'/editorial/';
+ const json=async p=>{const x=JSON.parse(await get(path+p+'.json'));if(x.edition_date!==day)throw Error('date');return x};
+ const [draft,monitor,request,receipt]=await Promise.allSettled([json('primary-research-draft'),json('monitor-recovery-review'),get(path+'preseal-video-request.json'),json('preseal-video-receipt')]);
+ if(await readHead()!==head)throw Error('Head moved');
+ const result={head,draft:draft.value,monitor:monitor.value};
+ if(request.value&&receipt.value)result.pair={head,request:request.value,receipt:receipt.value};
+ return result;
+}
+export function resumeReviews(day,snapshot,input){
+ const prior=(input.requests||[]).flatMap(r=>(r.video_prequalification?.candidates||[]).filter(c=>c.content_reviewed===true&&c.review_method&&c.checked_at&&Date.parse(c.checked_at)>0).map(c=>({...c,reviewEdition:r.edition_date}))).sort((a,b)=>Date.parse(b.checked_at)-Date.parse(a.checked_at));
+ const excluded=new Set([...(input.published||[]),...(input.exclude||[])]);
+ const draft=snapshot.draft,monitor=snapshot.monitor;
+ const rows=Array.isArray(draft?.video)&&draft.edition_date===day?draft.video:[];
+ const candidates=[];
+ for(const r of rows){
+  if(!r||!r.publisher||typeof r.url!=='string'||!r.url.startsWith('https://')||excluded.has(r.url)||excluded.has(r.source))continue;
+  const age=(Date.parse(day)-Date.parse(r.original_date))/86400000;
+  if(!(age>=0&&age<=7)||!Number.isFinite(r.seconds)||r.seconds<180||r.seconds>1200)continue;
+  const c=prior.find(p=>p.url===r.url&&p.original_date===r.original_date&&p.publisher===r.publisher&&(!r.source||r.source===p.source_url));
+  const advancing=Array.isArray(r.progress)&&r.progress.length===2&&r.progress.every(Number.isFinite)&&r.progress[0]>=0&&r.progress[1]<=r.seconds&&r.progress[1]-r.progress[0]>1.2;
+  candidates.push({url:r.url,publisher:r.publisher,date:r.original_date,seconds:r.seconds,observed:draft.observed_at,progress:r.progress,scope:r.scope,
+    priorReview:c?{edition:c.reviewEdition,source:c.source_url,title:c.title,method:c.review_method,checked_at:c.checked_at}:null,
+    next:!advancing?'Retire stalled route after real attempt. Check alternate host.':!c?'Review program content and original identity.':'Confirm identical program, original review and current eligibility. Submit when full pool is ready.',
+    withinTenMinutes:r.seconds<=600,advancing,protectedPass:false});
+ }
+ const lead=monitor?.edition_date===day?monitor.video?.candidate:null;
+ return {head:snapshot.head,joined:candidates.filter(c=>c.advancing&&c.priorReview).length,candidates,monitorLead:lead?.source&&!excluded.has(lead.source)?lead:null,scope:'Discovery only. No signed pass or content credit inferred. Verify against current head. No automatic submission.'};
+}
 async function discoverVideo(day,input,get){
  const feeds=[
   ['StarkMind','https://starkmind.ai/rss.xml'],
@@ -152,16 +190,17 @@ try{
  const fetchText=async url=>(await promisify(execFile)('curl',['-q','--proto','=https','--max-time','12','--max-filesize','5000000','-fsS',url],{maxBuffer:5100000})).stdout;
  const input=fs.existsSync('video-input-'+day+'.json')?read('video-input-'+day+'.json'):{};
  if(!review){
-  const root='https://raw.githubusercontent.com/gttome/Daily-AI-Brief-Compiler/shadow/'+day+'/shadow-runs/'+day+'/editorial/';
+
   // Supply both exact blobs read at ONE current GitHub branch head to avoid a stale raw CDN pair.
   const pinned='video-pair-'+day+'.json';
+  const snapshotCheck=currentVideoDraft(day,fetchText,fs.existsSync(pinned)?read(pinned):null).catch(()=>null);
   const receiptCheck=fs.existsSync(pinned)?(async()=>{
    const pair=read(pinned);
    if(!/^[0-9a-f]{40}$/.test(pair.head)||typeof pair.request!=='string'||!pair.receipt)throw Error('Incomplete pinned video evidence');
    return {...await receiptAction(day,pair.request,pair.receipt,Date.now()),head:pair.head};
-  })().catch(()=>({action:'RECONCILE',reason:'Invalid pinned pair. Reload both files at current head.'})):Promise.allSettled(['request','receipt'].map(k=>fetchText(root+'preseal-video-'+k+'.json'))).then(async ([req,rec])=>{
-   if(req.status!=='fulfilled'||rec.status!=='fulfilled')return {action:'CHECK_BRANCH',reason:'Request or receipt unavailable. Check exact branch and workflow with GitHub before deciding whether to submit.'};
-   return receiptAction(day,req.value,JSON.parse(rec.value),Date.now());
+  })().catch(()=>({action:'RECONCILE',reason:'Invalid pinned pair. Reload both files at current head.'})):snapshotCheck.then(async snap=>{
+   if(!snap?.pair)return {action:'CHECK_BRANCH',reason:'Check current request, receipt and any active workflow at exact GitHub head. Never infer absence from raw cache.'};
+   return {...await receiptAction(day,snap.pair.request,snap.pair.receipt,Date.now()),head:snap.head};
   }).catch(()=>({action:'RECONCILE',reason:'Check GitHub originals directly.'}));
   if(!input.requests?.length){
    const past=Array.from({length:7},(_,i)=>iso(n-1-i));
@@ -185,6 +224,11 @@ try{
   input.exclude=[...new Set([...(input.exclude||[]),...input.published,'https://blogs.nvidia.com/wp-content/uploads/2026/10/zero-to-alpamayo-under-10MB.mp4'])];
   plan.videoDiscovery=await discoverVideo(day,input,fetchText);
   plan.videoRecovery=await receiptCheck;
+  const snapshot=await snapshotCheck;
+  if(snapshot?.conflict)plan.videoRecovery={action:'RECONCILE',reason:'Pinned head differs from remote. Reload at the current GitHub head.'};
+  else if(snapshot)plan.videoDiscovery.resume=resumeReviews(day,snapshot,input);
+  else plan.actions.push('Read primary and monitor drafts at exact shadow head. Resolve missing or inaccessible draft evidence manually.');
+  plan.actions.push('Recheck exact GitHub head and protected receipt before acting. No raw cache alone authorizes a decision.');
   if(!plan.videoRecovery.head){
    plan.videoRecovery.verifyCurrentHead=true;
    plan.actions.push('Before any replacement or continuation, read both files at the current GitHub head. Raw CDN can return a matching but superseded pair. Supply video-pair-'+day+'.json with head, exact request string, receipt object and rerun.');
