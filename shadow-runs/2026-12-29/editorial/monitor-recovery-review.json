@@ -1,8 +1,8 @@
 {
   "schema_version": "monitor-editorial-recovery-v1",
   "edition_date": "2026-12-29",
-  "observed_at": "2026-12-29T03:21:36.795Z",
-  "base_shadow": "fddcbe87ec8596c8a26b39017167bb22b869f68a",
+  "observed_at": "2026-12-29T03:28:48.974Z",
+  "base_shadow": "8052c9a22d4f1b4c06f182d7031f6a57ae0ac0ca",
   "primary_draft_blob": "acf058c769da4103312383ec32ee7539b69dceb7",
   "protected_main": "84e83588319aefe7295eb695772d82302f1366f5",
   "status": "OPEN_UNSEALED",
@@ -118,6 +118,32 @@
       {
         "publisher": "Zapier / Make / Microsoft / OpenAI",
         "reason": "Additional original date search returned Dec18 Zapier guide outside window, Dec1 AI by Zapier guide, Apr 2025 Make launch/how-to, older Microsoft guide, Feb11 2026 OpenAI developer guide and living docs. No qualifying original video or accessible skill article."
+      },
+      {
+        "publisher": "Adwait Bokade",
+        "url": "https://www.adwait.me/writings/ai-editor-that-finds-your-reel-hook",
+        "reason": "Original developer article describes approximately five-minute MindMatrix demo but actual embed is YouTube-nocookie, unmeasured; exact day on original only month; HN direct access failed. No retired route retry; no full transcript/playback or credit."
+      },
+      {
+        "publisher": "Dan Martell",
+        "url": "https://www.danmartell.com/how-to-build-an-ai-content-engine/",
+        "reason": "Original Dec28 text includes self-authored YouTube program link, runtime/date/full transcript not established. Other Dec26 0:53 short unsuitable. No original native independent player verified."
+      },
+      {
+        "publisher": "Kong / Ally",
+        "reason": "Dec24 explanatory summary of summit talk and original YouTube link; no measured qualifying runtime, original event date or native original player. No retry."
+      },
+      {
+        "publisher": "Chaos Communication Congress",
+        "reason": "Original Dec27–28 conference listings yielded 38–41 minute talks; too long; not candidate."
+      },
+      {
+        "publisher": "Paintbrush / Prograamer / Golpo",
+        "reason": "Actual article original dates Nov18/Nov11/months earlier; December updates are not new video originals. No fresh eligible program."
+      },
+      {
+        "publisher": "ARIX NOVA",
+        "reason": "Dec28 creator post says demo sped up ~10× from about seven minutes; edited actual program runtime and full captions unavailable, not eligible. Self-report; no tested player."
       }
     ],
     "protected_request": null,
@@ -256,6 +282,72 @@
       "evidence": "Reported successful training path 1900 H200 GPU hours excludes unsuccessful ablations, eval, data generation; baselines' costs estimated rather than measured. H200 batch 1, warm CUDA graphs, four benchmark unweighted mean. Basil1B-TSD BF16 configuration reported 903 tokens/s and 50.9 average accuracy vs SDAR 50.8. FP8 peak 1419 tokens/s is a different configuration, not equivalent accuracy. OF-decoder correct answers/min 162 vs DiffusionGemma26B 205; batching narrows advantage, larger Qwen stronger. No safety results inferred.",
       "proposed_outcome": "Evaluate fixed workload, hardware and batch settings, hold accuracy guardrail, report correct outcomes per minute and p95 latency. No performance claim outside paper setting.",
       "rights": "Exact v1 paper CC BY 4.0 shown; model Apache 2 separate. No final narration rights or listening suitability; equations and benchmark tables make full spoken format challenging. Technical-only reserve; full text, novelty, source/cutoff and quality gates remain."
+    },
+    {
+      "lane": "Agents for Everyone",
+      "proposed_skill": true,
+      "title": "How to teach your company’s agent one of your skills (original first-person section in Context Window)",
+      "publisher": "Every / Becky Isjwara, newsletter edited by Grant Harvey",
+      "url": "https://every.to/context-window/claude-wrote-most-of-an-irs-app",
+      "published": "2026-12-27",
+      "scope": "Full exposed newsletter body lines 13–91 inspected, including original first-person workflow lines 32–55, separate protocol lines 74–80, promotional/subscription disclosures. Original story section is distinct from roundup links. Enabled Every — Applied AI Editorial article registry entry. Exact individual section is not a standalone article URL; verify edition eligibility and whole-article attribution before final. First-person account of transferring a caption and publishing procedure from personal Codex to a shared Slack agent; another colleague reportedly used previously shared skill to turn an article into a video in October. No controlled measurements, no independent result, no claim October use is a fresh event.",
+      "decision": "Strong candidate for exactly one nontechnical Agent Skills slot. Demonstrate a handoff packet from an agent-assisted work session that an independent teammate or clean agent session can follow without the original teacher. Explicit instruction about preconditions, expected output, data permissions and approved handoff. Do not schedule, send messages or connect accounts for exercise. Original system uses Every Agent/Slack and personal connector, with subscription promotion; free exercise does not require them. Check actual source qualification of embedded newsletter section and source-publisher rotation, no automatic final selection.",
+      "novelty": "Pinned archive index b78cdfb15471cee55dea10678f542d9c29e1cc87 Nov29–Dec28: no exact title/Every publisher name; adjacent Dec6 shared instructions across assistants, Dec7 team-agent approvals, Dec9 version drift, Dec14 replay and Dec27 multi-job handover. Distinct intended result is a colleague independently completing a new task after an agent-mediated teaching handoff, not merely copied instructions or same input replay; full original URL/body and semantic gate remain.",
+      "rights": "Publicly exposed text; no article-specific reuse grant verified. Original narration not authorized by this review.",
+      "original_written_draft": {
+        "headline": "Can a colleague use the agent skill without its creator?",
+        "business_problem": "A person has learned a repeatable way to turn a team update into a publishable draft, but teaching it to others consumes their time.",
+        "measurable_outcome": "After transfer, a fresh assistant handles two fictional updates without teacher intervention, identifies every required field and flags missing facts. Compare the number meeting the checklist and time to review against the first manual handoff; these are proposed measures, not reported case results.",
+        "summary": "Every's Becky Isjwara describes teaching a company-wide agent a workflow by having her own AI assistant explain the procedure. The shared assistant learned a sequence for preparing social-media copy. A colleague later reused an earlier taught video skill without waiting for her. The account describes a practical example, not a measured productivity experiment.",
+        "visible_limits": "The original workflow used business tools and permissions; accepting a lesson is not evidence that the next task succeeds. The report is author self-observation and includes product promotion. Skip access to real shared workspaces and actual publishing in the exercise.",
+        "how_it_works": "Work through one safe task with your assistant, then ask it to prepare a neutral teaching packet: what starts the task, what sources it may use, which outputs must be produced, what to do when evidence is absent and what actions remain human-only. Supply the packet and new fictional input to a clean session, then score the result. Fix the packet where it fails rather than explaining the answer each time.",
+        "read_deeper": "In any available no-cost chat session, draft a short internal newsletter update from a fictional agenda. Ask the session to write a reusable teaching packet with input schema, three acceptance checks and an explicit missing-information rule. Open a clean session and test the packet on two new fictional agendas, one with no owner. Return the packet, two outputs, acceptance score and review-time log; no real team data or posting.",
+        "scope": "Unsealed original draft; no actual agent experiment run, no narrated audio generated."
+      }
+    },
+    {
+      "lane": "Agents for Everyone",
+      "proposed_skill": true,
+      "title": "How I Posted 213 Pieces of Content in One Week (Without Making AI Slop)",
+      "publisher": "Dan Martell",
+      "url": "https://www.danmartell.com/how-to-build-an-ai-content-engine/",
+      "published": "2026-12-28",
+      "scope": "Original article full body reviewed lines 34–142, concrete transcript/clip selection, editor checks, approval workflow, automated publication loop and marketing disclosures. Author reports 213 posts in a week and more than half took none of his time; time/quality are not independently measured, no denominators for the stated 99% tolerance, published volume not evidence of quality.",
+      "decision": "Alternate accessible agent-skill candidate (not alongside the Every skill). Test the clipping decision using own fictional timestamp transcript, demand three context-preserving segment proposals with reason and privacy check, review and select manually; outputs only, no real footage upload, credentials, posting or paid dependencies. Source recommends a later automatic publishing loop; do not imply that qualifies safe authorization or eliminate human approval.",
+      "novelty": "Dec16 Flow/video-agent shot list and stop rule, Dec21 marketing measurement and Dec24 claim-attribution skill are adjacent. Distinct clipping-from-existing-recording and context integrity, need exact original novelty and fallback.",
+      "rights": "No narration grant; promotional source not found in registry by name, do not promote without approved fallback and quality. Linked original video YouTube, no independently eligible origin or runtime/full content, route retired."
+    },
+    {
+      "lane": "Agents for Everyone",
+      "proposed_skill": false,
+      "title": "How to Build an AI Agent for Business: From Task to Tools",
+      "publisher": "Rajabot Newsroom",
+      "url": "https://www.rajabot.com/en/how-to-build-an-ai-agent/",
+      "published": "2026-12-26T17:00:00+07:00",
+      "scope": "Full original body lines 100–210, including concrete hypothetical distributor workflow from unstructured order inputs to draft, four build paths, read/write boundary, handling corrected orders and missing addresses, test plan and costs. Affiliate/vendor referral link to Agentiq; cited old guides and recent survey, no independent new outcome or original deployed case.",
+      "decision": "Possible nontechnical agent-only alternative focused on decisions about corrected orders rather than reusable skill label. Fictional orders and read-only stock list; return draft order with explicit conflict/stock discrepancy, route exceptions to human; measure accepted-without-correction count and time, no actual writes. Source provides example, not evidence of measured success. Adjacent Dec18 order lookup, Dec19 quote approvals and Dec21 reconciliation; high overlap, need genuinely distinct mechanism or reject.",
+      "rights": "All rights reserved, no narration permission; not exact registry original, eligible fallback unresolved."
+    },
+    {
+      "lane": "Applied Generative AI for Knowledge Workers",
+      "title": "My ongoing experiment in accelerating research with AI",
+      "publisher": "Joshua Gans",
+      "url": "https://joshuagans.substack.com/p/my-ongoing-experiment-in-accelerating",
+      "published": "2026-12-23",
+      "scope": "Complete exposed original article body lines 10–91; author's two-year personal economics workflow, lower-quality projects and long papers initially, reader/referee bottleneck, then narrower main argument. Date independently backed by author's homepage https://www.joshuagans.com/. Earlier research and linked studies not all read. Narrative accessible as decision-document lesson, technical theorem work not a nontechnical exercise.",
+      "decision": "Potential reserve applied story: measure a short decision-ready memo against a longer AI draft on a fictional business case; require same core argument, clear decision and explicit evidence gaps; independent reviewer times review and checks completeness. No claim of measured time savings; author expressly reports no overall improvement in idea-to-publication time and recent effects still uncertain.",
+      "novelty": "Dec9 More research projects started. Did more papers finish? and Dec20 reviewer oversight directly related; differentiate removing excessive low-value detail from broad productivity or exclude. Source not found by registry name, exact eligibility/fallback pending.",
+      "rights": "No narration grant; original source includes figure references and prior links; no copying."
+    },
+    {
+      "lane": "Applied Generative AI for Knowledge Workers",
+      "title": "I Built an AI Editor That Finds the Hook Inside Your Own Reel",
+      "publisher": "Adwait Bokade",
+      "url": "https://www.adwait.me/writings/ai-editor-that-finds-your-reel-hook",
+      "published": "December 2026 (exact original day unestablished; indexed Dec28 14:22Z HN report)",
+      "scope": "Full original article lines 9–95 read. Hackathon prototype. Predicts model-based attention from picture, audio and words, then proposes a hook and check for meaning before trimming. One 71-second clip predicted 3-second retention 75→91% and average watch time 42→55%; no observed Instagram retention. Two of three hook tests had no meaningful predicted improvement; first popularity predictor 8/19, later model on 110 clips no better than chance.",
+      "decision": "Distinct accessible applied reserve: compare two opening sentences from same fictional marketing transcript; rate coherence and message preservation, then specify observed retention to compare only if separately authorized, not a prediction equals audience response. No actual social posting, video upload or paid model. Source links original five-minute demo via YouTube-nocookie, not separately native eligible player.",
+      "limits": "Exact date on original only month; independent index says Dec28, direct HN item inaccessible from web read, no changed route retry. Original day/cutoff, exact publisher and source fallback unresolved. Archive screen adjacent Dec16 Flow video agent, Dec21 campaign measurement, but predicted-vs-observed attention distinctive. No rights grant."
     }
   ],
   "podcast_lead": {
@@ -283,7 +375,8 @@
     "FastAPI rank-1 technical candidate has examined original content and dated release linkage; exact tagged tutorial, novelty and source qualification remain. Basil Dec22 original abstract only; not a full-text candidate.",
     "Two additional original article dispositions, four freshness rejections and five new/incomplete video lead dispositions are durable; verify source pool and archive before promoting. Never misstate the date-index signal as original date.",
     "Archive index and exact tagged FastAPI source/permission evidence reviewed; two technical candidate paths now have dated original evidence but final eligibility/novelty gates open. AI Daily Brief third podcast lead has fully exposed publisher transcript and 43-min metadata, fallback and source-clock limits; no measured playback. No approved video candidate added.",
-    "Basil partial original paper read, one technically specific candidate review (still not full source or final clearance); nine new source and route-family dispositions without eligible video. Allowed original source discovery only, no bypass of denied external-origin browser or media route."
+    "Basil partial original paper read, one technically specific candidate review (still not full source or final clearance); nine new source and route-family dispositions without eligible video. Allowed original source discovery only, no bypass of denied external-origin browser or media route.",
+    "Every enabled source: full actual Dec27 first-person original teaching workflow inside newsletter examined and original unsealed Agent Skills copy drafted; exact section eligibility, full novelty and final 2/2/2 gate pending. Four additional candidate reviews, five article rejects and six video lead dispositions preserved. MindMatrix and Martell distinct originals but only retired YouTube embed/link, no protected pass. Date-index discrepancies explicitly retained. Prefer registered Every provisional skill if qualified; no claim selection or measured effect."
   ],
   "registry_check": {
     "blob": "0b6f16057e0c65fe4112f77608c792076e5f2b30",
@@ -406,6 +499,35 @@
       "publisher": "Every",
       "title": "Why Your AI Skills Don't Scale",
       "reason": "Original Dec13; Dec28 update not qualifying fresh publication."
+    },
+    {
+      "title": "Your AI training budget Is solving the wrong problem",
+      "publisher": "Fast Company Impact Council / Debbie Dyson",
+      "url": "https://www.fastcompany.com/91663266/your-ai-training-budget-is-solving-the-wrong-problem",
+      "reason": "Dec23 commentary original body lines 31–79 and Dec15 original SkillsRight survey checked. Survey excludes four-year college graduates, was fielded Oct16–Nov3 2025 and AI questions random half-samples ~1,600, not full 3,200; distinct older Gallup 2026 indicator. No fresh underlying event; commentary and member contributor conflicts, data scope and causal claim uncertainty. Lead only.",
+      "source": "https://skillsright.org/news/workers-and-ai-at-work-and-in-hiring/"
+    },
+    {
+      "title": "Partnering with Japan's creators on responsible AI",
+      "publisher": "Google",
+      "url": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/japan-creative-community-ai-responsible-2026/",
+      "reason": "Dec23 vendor annual roundup (full substantive body lines 267–280); no original project-date or specific measured outcome for current selection. Preserve as lead only."
+    },
+    {
+      "title": "Retail Optimization builds custom agents in Box",
+      "publisher": "Box via Dev48",
+      "reason": "Aggregator claimed Dec28 article but time shown Dec29 03:58Z after actual observation (~03:24Z); no matching Box original surfaced. Cannot qualify source/date. No future evidence promoted."
+    },
+    {
+      "title": "Small AI Pilot: Test Automation Safely in Your Business",
+      "publisher": "Herby Design",
+      "reason": "Dec27 vendor guide, generic pilot with fictional tasks; existing near-duplicate source verification and permission pattern. No distinct outcome, original demonstrated results or registry match."
+    },
+    {
+      "title": "How to Govern AI Agents That Will Do Anything to Finish the Job",
+      "publisher": "Kong / Ally Bank speaker",
+      "url": "https://www.konghq.com/blog/enterprise/govern-ai-agents-with-ally-financial",
+      "reason": "Dec24 original explanatory event summary, explicit hypothetical refund scenario not actual Ally case. Developer/API controls duplicate other recent technical paths; full event YouTube link, not current eligible original media. Separate speaker anecdote not independent outcome."
     }
   ],
   "current_live_check": {
