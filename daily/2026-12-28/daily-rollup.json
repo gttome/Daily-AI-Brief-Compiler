@@ -1,0 +1,721 @@
+{
+  "schema_version": "daily-compiler-rollup-v1",
+  "cycle_date": "2026-12-28",
+  "edition_date": "2026-12-29",
+  "evidence_digest": "8603d470d8bcd3297b1fe7913291243ea9111f1a26c52641de035292e36e8075",
+  "compiler": {
+    "execution": "START_OBSERVED",
+    "result": "PARTIAL",
+    "publication": "PARTIAL",
+    "autonomy_status": "FAIL_OWNER_RECOVERY",
+    "owner_intervention_required": true
+  },
+  "images": {
+    "execution": "START_OBSERVED",
+    "result": "PARTIAL",
+    "publication": "PARTIAL"
+  },
+  "top10": {
+    "schema_version": "daily-ai-topic-top10-aar-v1",
+    "lane": "top10",
+    "cycle_date": "2026-12-28",
+    "edition_date": "2026-12-29",
+    "applicable": true,
+    "expected_local_start": "17:00 America/Chicago",
+    "result": "PARTIAL",
+    "report_available": true,
+    "report_valid": true,
+    "report_status": "partial",
+    "report_freshness": "FRESH_AT_CONSUMPTION",
+    "topic_count": 10,
+    "generated_at": "2026-12-28T23:26:22.126728+00:00",
+    "topics": [
+      {
+        "rank": 1,
+        "topic_id": "fastapi-native-mcp",
+        "name": "FastAPI adds a built-in MCP server",
+        "summary": "FastAPI 0.169.0 lets existing Python services expose tools through an integrated FastMCP server; developers need not deploy a separate service for that interface.",
+        "confidence": "medium",
+        "attention_band": "limited",
+        "brief_priority": "advisory",
+        "freshness": "Dec 27 release; Dec 28 direct Hacker News discussion and independent developer explanation.",
+        "why_now": "Dec 27 release; Dec 28 direct Hacker News discussion and independent developer explanation.",
+        "rank_semantics": "Provisional advisory order; unranked within limited qualitative attention band; not global popularity",
+        "evidence_urls": [
+          "https://fastapi.tiangolo.com/tutorial/mcp/",
+          "https://fastapi.tiangolo.com/release-notes/",
+          "https://azeemhassni.com/blog/wire-fastapi-native-mcp-support/",
+          "https://www.reddit.com/r/FastAPI/comments/1yvkn3j/fastapi_now_supports_mcp_powered_by_fastmcp/",
+          "https://news.ycombinator.com/item?id=51086720"
+        ],
+        "limitations": [
+          "Explicit MCP authentication and authorization remain necessary; FastAPI route dependencies do not automatically cover MCP tools. No measured production reliability or adoption.",
+          "No full verified AV or global popularity; downstream selection pending."
+        ]
+      },
+      {
+        "rank": 2,
+        "topic_id": "telegram-tinyasr-independent-evaluation",
+        "name": "TinyASR gets an independent test on Russian speech",
+        "summary": "Telegram’s compact on-device speech recognizer covers 75 languages; a recent practitioner test found fast short-clip CPU transcription but weaker noisy command accuracy and slower long-meeting transcription than GPU Whisper.",
+        "confidence": "medium",
+        "attention_band": "limited",
+        "brief_priority": "advisory",
+        "freshness": "Model card created Dec 17, updated Dec 28; Dec 27–28 independent Habr evaluation and Dec 26 short video. This is renewed evaluation, not a new original model launch.",
+        "why_now": "Model card created Dec 17, updated Dec 28; Dec 27–28 independent Habr evaluation and Dec 26 short video. This is renewed evaluation, not a new original model launch.",
+        "rank_semantics": "Provisional advisory order; unranked within limited qualitative attention band; not global popularity",
+        "evidence_urls": [
+          "https://huggingface.co/TelegramMessenger/TinyASR",
+          "https://github.com/dkaraush/tinyasr",
+          "https://habr.com/ru/articles/1125866/",
+          "https://squarenews.ru/news/tinyasr/tinyasr-ot-telegram-protiv-whisper-i-gigaam-test-na-1-015-russkih-zapisyah-i-odnoy-planerke/",
+          "https://dkaraush.github.io/tinyasr/benchmark.html",
+          "https://www.reddit.com/r/LocalLLaMA/comments/1yu4c59/tinyasr_a_tiny_model_from_telegram/",
+          "https://huggingface.co/TelegramMessenger/TinyASR",
+          "https://www.youtube.com/watch?v=hFx9_Zwgewo"
+        ],
+        "limitations": [
+          "One machine, 1,015 Russian recordings and one meeting; different hardware and loaded GPU; no meeting word-error ground truth; not a general multilingual result. Model downloads untracked/zero API field is not zero adoption.",
+          "No full verified AV or global popularity; downstream selection pending."
+        ]
+      },
+      {
+        "rank": 3,
+        "topic_id": "sand-ai-magi-2-weights",
+        "name": "Sand AI releases MAGI-2 weights with noncommercial limits",
+        "summary": "The audio-video generator’s published weights are 482B total parameters (about 27B active per token); it jointly generates video and audio, but commercial uses including internal evaluations require written permission.",
+        "confidence": "medium",
+        "attention_band": "limited",
+        "brief_priority": "advisory",
+        "freshness": "Dec 28 release coverage and same-day model metadata update; direct model community likes.",
+        "why_now": "Dec 28 release coverage and same-day model metadata update; direct model community likes.",
+        "rank_semantics": "Provisional advisory order; unranked within limited qualitative attention band; not global popularity",
+        "evidence_urls": [
+          "https://huggingface.co/sand-ai/MAGI-2",
+          "https://github.com/SandAI-org/MAGI-2",
+          "https://neuralbrew.ai/en/articles/2026/12/sand-ai-magi-2-open-weights-non-commercial-license/",
+          "https://tsnmedia.org/sand-ai-magi-2-weights-licence/",
+          "https://www.reddit.com/r/StableDiffusion/comments/1yvpi5s/magi_2_open_sourced/",
+          "https://x.com/SandAI_HQ/status/2137579376325886436",
+          "https://huggingface.co/sand-ai/MAGI-2"
+        ],
+        "limitations": [
+          "Non-commercial community license is not unrestricted open source; author reports eight GPUs of roughly 240GB each, no independent quality or cost benchmark; downloads not tracked.",
+          "No full verified AV or global popularity; downstream selection pending."
+        ]
+      },
+      {
+        "rank": 4,
+        "topic_id": "deepseek-engineer-year-end-essay",
+        "name": "DeepSeek engineer’s year-end essay describes fast-changing AI work",
+        "summary": "A Dec 27 personal reflection attributed to DeepSeek kernel engineer Liu Shengyu describes a shift from hand-crafted engineering to teaching models to do some of the work.",
+        "confidence": "low",
+        "attention_band": "limited",
+        "brief_priority": "advisory",
+        "freshness": "Dec 28 translation, Chinese reporting and directly observed Hacker News discussion.",
+        "why_now": "Dec 28 translation, Chinese reporting and directly observed Hacker News discussion.",
+        "rank_semantics": "Provisional advisory order; unranked within limited qualitative attention band; not global popularity",
+        "evidence_urls": [
+          "https://mp.weixin.qq.com/s/UusYj64MH4KPv96ErEuuWg",
+          "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+          "https://m.ithome.com/html/1048403.htm",
+          "https://m.cnyes.com/news/id/6706948",
+          "https://news.ycombinator.com/item?id=51093131"
+        ],
+        "limitations": [
+          "Personal essay, translated and reported, not a DeepSeek product release, performance validation or reliable prediction. Original WeChat page blocked, no primary experimental evidence.",
+          "No full verified AV or global popularity; downstream selection pending."
+        ]
+      },
+      {
+        "rank": 5,
+        "topic_id": "dexmal-dm1-flash-open-weights",
+        "name": "Dexmal opens DM1-Flash embodied model weights",
+        "summary": "Dexmal releases a 5B robot foundation model; its card reports simulation and real-world task evaluations, including 336 successes in 534 author-defined trials.",
+        "confidence": "medium",
+        "attention_band": "limited",
+        "brief_priority": "advisory",
+        "freshness": "Dec 28 release coverage, direct model metadata update and recovered model card.",
+        "why_now": "Dec 28 release coverage, direct model metadata update and recovered model card.",
+        "rank_semantics": "Provisional advisory order; unranked within limited qualitative attention band; not global popularity",
+        "evidence_urls": [
+          "https://huggingface.co/Dexmal/DM1-Flash",
+          "https://github.com/dexmal/opendm",
+          "https://pandaily.com/dexmal-open-sources-dm1-flash-5b-embodied-foundation-model",
+          "https://www.bjnews.com.cn/detail/1798440663129803.html",
+          "https://x.com/Dexmal_AI/status/2137473187172773952",
+          "https://huggingface.co/Dexmal/DM1-Flash"
+        ],
+        "limitations": [
+          "62.92% is 336/534 on the author’s task/trial mix; unseen-task results are weaker, simulations and physical trials are not interchangeable; no independent real-robot replication.",
+          "No full verified AV or global popularity; downstream selection pending."
+        ]
+      },
+      {
+        "rank": 6,
+        "topic_id": "meta-stem-fission-code",
+        "name": "Meta’s Stem Fission music-separation code draws fresh attention",
+        "summary": "Meta’s research uses frozen pretrained audio embeddings and a staged training recipe to separate a mix into vocals, drums, bass and other stems.",
+        "confidence": "medium",
+        "attention_band": "limited",
+        "brief_priority": "advisory",
+        "freshness": "Paper Dec 17, repository created Dec 23 and pushed Dec 26; HN Show HN Dec 28 and repository counters.",
+        "why_now": "Paper Dec 17, repository created Dec 23 and pushed Dec 26; HN Show HN Dec 28 and repository counters.",
+        "rank_semantics": "Provisional advisory order; unranked within limited qualitative attention band; not global popularity",
+        "evidence_urls": [
+          "https://arxiv.org/html/2612.27694v1",
+          "https://github.com/facebookresearch/stem-fission",
+          "https://huggingface.co/facebook/stem-fission",
+          "https://www.reddit.com/r/audioengineering/comments/1yvy35t/stem_fission_a_new_music_source_separation_model/",
+          "https://news.ycombinator.com/item?id=51094636",
+          "https://github.com/facebookresearch/stem-fission"
+        ],
+        "limitations": [
+          "Author-reported benchmark and listening study, single-seed ablations, residual other-stem weakness; no independent listening test or rights to use copyrighted songs implied.",
+          "No full verified AV or global popularity; downstream selection pending."
+        ]
+      },
+      {
+        "rank": 7,
+        "topic_id": "uspace-streaming-spatial-mlmm",
+        "name": "USpace combines streaming spatial reasoning and 3D reconstruction",
+        "summary": "Researchers propose one native multimodal model that answers questions about a video stream while estimating scene geometry, sharing a representation rather than bolting together unrelated outputs.",
+        "confidence": "medium",
+        "attention_band": "limited",
+        "brief_priority": "advisory",
+        "freshness": "Dec 24 preprint with current Hugging Face paper votes and Dec 28 episode listing.",
+        "why_now": "Dec 24 preprint with current Hugging Face paper votes and Dec 28 episode listing.",
+        "rank_semantics": "Provisional advisory order; unranked within limited qualitative attention band; not global popularity",
+        "evidence_urls": [
+          "https://arxiv.org/html/2612.41456v1",
+          "https://github.com/H-EmbodVis/Uspace",
+          "https://b1brainpodcast.com/news/2026-12-28-14-uspace-one-multimodal-llm-unifies-streaming-spatial-reasoning/",
+          "https://huggingface.co/papers/2612.41456"
+        ],
+        "limitations": [
+          "Preprint with author benchmarks; cache still grows with stream length, large viewpoint changes remain problematic, no independent real-world evaluation.",
+          "No full verified AV or global popularity; downstream selection pending."
+        ]
+      },
+      {
+        "rank": 8,
+        "topic_id": "ai-research-statistical-practice",
+        "name": "Study of AI-favored research methods gets renewed scrutiny",
+        "summary": "A preprint combines 1.4 million preprints, more than half a million public peer reviews and agent experiments, finding increased mention of certain statistical methods and weaker verifiability of preregistration claims.",
+        "confidence": "medium",
+        "attention_band": "insufficient",
+        "brief_priority": "advisory",
+        "freshness": "Original preprint Dec 18; HN discussion Dec 21, tracker-indexed Dec 22 author announcement, full independent Decoder article Dec 28. Renewed coverage, not a new paper or a high-attention claim.",
+        "why_now": "Original preprint Dec 18; HN discussion Dec 21, tracker-indexed Dec 22 author announcement, full independent Decoder article Dec 28. Renewed coverage, not a new paper or a high-attention claim.",
+        "rank_semantics": "Provisional advisory order; unranked within limited qualitative attention band; not global popularity",
+        "evidence_urls": [
+          "https://arxiv.org/html/2612.31175v1",
+          "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
+          "https://digg.com/ai/65lipgqm",
+          "https://x.com/ManuelTonneau/status/2135388751627264447",
+          "https://news.ycombinator.com/item?id=50987940"
+        ],
+        "limitations": [
+          "Observational associations and AI-use indicators are imperfect; not causal proof, preprint not peer reviewed. HN thread older than seven days by hours; Digg aggregates overlapping sources and is not a direct X counter.",
+          "No full verified AV or global popularity; downstream selection pending."
+        ]
+      },
+      {
+        "rank": 9,
+        "topic_id": "basil-1b-reasoning-diffusion",
+        "name": "Basil 1B offers a resource-efficient diffusion reasoner",
+        "summary": "A Basel research team publishes a roughly 1B-parameter diffusion model specialized for math and code, reporting compact training and high-throughput inference on a single H200 in specified tasks.",
+        "confidence": "medium",
+        "attention_band": "limited",
+        "brief_priority": "advisory",
+        "freshness": "Dec 22 paper, current model and paper community counters observed Dec 28.",
+        "why_now": "Dec 22 paper, current model and paper community counters observed Dec 28.",
+        "rank_semantics": "Provisional advisory order; unranked within limited qualitative attention band; not global popularity",
+        "evidence_urls": [
+          "https://huggingface.co/Rhine-AI/basil-1b",
+          "https://arxiv.org/html/2612.37545v1",
+          "https://www.unibas.ch/en/News-Events/News/Uni-Research/Basil-1B-Basel-AI-Model-for-Math-Code-Diffusion-Reasoning-data-efficient.html",
+          "https://huggingface.co/Rhine-AI/basil-1b",
+          "https://huggingface.co/papers/2612.37545"
+        ],
+        "limitations": [
+          "Author-reported training and speed; 49.71% average on four named tasks at 1185 tokens/s under specific conditions, not overall accuracy/speed for every workload; English specialized, no general safety eval.",
+          "No full verified AV or global popularity; downstream selection pending."
+        ]
+      },
+      {
+        "rank": 10,
+        "topic_id": "biology-verification-latency-essay",
+        "name": "An essay on biology’s verification bottleneck sparks debate",
+        "summary": "Bart Kolendowski argues that AI can speed up planning and analysis faster than it can eliminate the time and uncertainty of physical validation, highlighting the distinction between candidate generation and verified outcomes.",
+        "confidence": "medium",
+        "attention_band": "limited",
+        "brief_priority": "advisory",
+        "freshness": "Dec 26 original essay and current Dec 28 HN discussion counters; replaces Korea policy lead lacking measured event-matched attention.",
+        "why_now": "Dec 26 original essay and current Dec 28 HN discussion counters; replaces Korea policy lead lacking measured event-matched attention.",
+        "rank_semantics": "Provisional advisory order; unranked within limited qualitative attention band; not global popularity",
+        "evidence_urls": [
+          "https://bartkolendowski.com/writing/biology-is-not-math.html",
+          "https://news.ycombinator.com/item?id=51065739"
+        ],
+        "limitations": [
+          "Opinion/illustrative estimates, not a controlled empirical study. Do not adopt sweeping assertions about mathematicians, biology, or forecasts as verified findings; no clinical or lab procedures reproduced or recommended.",
+          "No full verified AV or global popularity; downstream selection pending."
+        ]
+      }
+    ],
+    "sample_scope": {
+      "retained_topics": 10,
+      "screened_distinct_items": 128,
+      "retained_distinct_items": 35,
+      "category_counts": {
+        "independent_report": {
+          "screened": 20,
+          "retained": 9
+        },
+        "original_document": {
+          "screened": 52,
+          "retained": 21
+        },
+        "podcast": {
+          "screened": 1,
+          "retained": 0
+        },
+        "public_discussion": {
+          "screened": 29,
+          "retained": 4
+        },
+        "video": {
+          "screened": 26,
+          "retained": 1
+        }
+      },
+      "complete_original_ranked_articles": 2,
+      "complete_ranked_model_cards": 4,
+      "complete_ranked_original_readmes": 0,
+      "complete_ranked_independent_articles": 7,
+      "complete_exposed_caption_sets": 1,
+      "complete_publisher_transcripts": 1,
+      "full_video_reviews": 0,
+      "full_audio_reviews": 0,
+      "native_player_routes_tested": 2,
+      "native_player_routes_advancing": 1,
+      "native_program_samples_advancing": 1,
+      "direct_counter_items_ranked": 12,
+      "matched_ranked_counter_observer_pairs": 10,
+      "valid_platform_measurement_time_pairs": 0,
+      "standing_source_registry": 68,
+      "source_registry_routes_attempted": 68,
+      "added_routes_attempted": 22,
+      "added_routes_inaccessible": 9,
+      "added_substantive_reviews": 1,
+      "watchlist_leads": 10,
+      "watchlist_source_families": 10,
+      "watchlist_outside_leads": 5,
+      "x_direct_attempts": 4,
+      "x_direct_verified": 0,
+      "x_attention_retained": 0,
+      "limitation": "Conservative screened item ledger: actual direct text/title or inspected media metadata; excludes inaccessible bodies, pure index routes and the majority of broad search snippet results. Full program AV 0; complete exposed 3-cue set not verified full speech. Cross-role totals unknown; API counter measurements observer times only.",
+      "full_original_documents_ranked": 6,
+      "producer_prefreeze_format_searches": 30,
+      "producer_superseded_slots": 6,
+      "source_registry_added_url_id_matches": 22
+    },
+    "ranking_basis": "Named distinct eligible events and bounded original claim evidence, current direct public attention where available, reader relevance, novelty and practical utility; no quota or coverage-as-attention. Excluded cryptanalysis and other out-of-scope material before ranking; older items transparently renewed. Final exact query handoff, no downstream searches claimed.",
+    "source_commit": "c55e4be5040a52a9c81a2b0be455026597ec993c",
+    "source_blob_sha": "cabd3481414fb29668f8519ff0c4926ebd6abe92",
+    "report_sha256": "298968ffc23fe26aa927fad344f2ed58723abc5c91c1442042049bee1c18399a",
+    "consumed_source_commit": "114158f0bd478492a77de50fb819beb750996f06",
+    "consumed_commit_independently_verified": true,
+    "handoff_status": "RECEIVED_SNAPSHOT_BOUND",
+    "search_status": "RECEIPTS_OBSERVED",
+    "search_counts": {
+      "article": {
+        "recorded": 10,
+        "attempted": 10,
+        "not_attempted": 0
+      },
+      "video": {
+        "recorded": 10,
+        "attempted": 10,
+        "not_attempted": 0
+      },
+      "podcast": {
+        "recorded": 10,
+        "attempted": 10,
+        "not_attempted": 0
+      }
+    },
+    "receipt_diagnostics": {
+      "raw_search_rows": 30,
+      "raw_distinct_topic_format_pairs": 30,
+      "noncanonical_outcomes": [],
+      "raw_selected_mapping_rows": 2,
+      "noncanonical_mapping_rows": 0,
+      "interpretation": "Unverified producer rows are retained for diagnosis only; they do not count as schema-valid searches or bundle-verified selections."
+    },
+    "search_identity_policy": "EXACT_CONSUMED_TOPIC_AND_FORMAT_QUERY",
+    "selection_mapping_status": "MATCHES_EDITION_BUNDLE",
+    "selection_mappings_reported": 2,
+    "same_event_observations": [],
+    "selected_mappings": [
+      {
+        "topic_id": "fastapi-native-mcp",
+        "format": "article",
+        "item_id": "dec29-two-entrances",
+        "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+        "reason": "Before rollout, ask the service owner to demonstrate both interfaces with fictional stock records. Record which users should receive an answer and which should be refused. Require matching decisions before approving either route."
+      },
+      {
+        "topic_id": "telegram-tinyasr-independent-evaluation",
+        "format": "article",
+        "item_id": "dec29-meeting-memory",
+        "url": "https://habr.com/ru/articles/1125866/",
+        "reason": "Try both methods on one approved recording and compare peak memory and elapsed time. Then check names, quantities and decisions against the audio. Two identical transcripts can share the same mistake, especially on unfamiliar terms."
+      }
+    ],
+    "end_to_end_ready": false,
+    "started_at": null,
+    "finished_at": "2026-12-28T23:45:52.804621+00:00",
+    "elapsed_minutes": null,
+    "usage_percent": null,
+    "cost_usd": null,
+    "autonomy_status": "UNPROVEN",
+    "errors": [
+      "All ten ranks provisional; recovered mean 67.5 misses 85 goal. Rank 4 remains 47.5 (primary original inaccessible); reviewed alternatives, no post-freeze identity substitution.",
+      "Nine of 22 added route indexes unavailable or thin; all four linked X posts 403. Browser tool unavailable; supported cloud browser exact title/cue path showed signed-in avatar and stalled playback; no sign-in attempted. Zero full AV/audio review, zero protected video qualification.",
+      "No valid platform measurement-time pairs, no three-family event, no qualifying native general/agent reserves. Compiler, selection, images, reader release for edition 29 unobserved."
+    ],
+    "improvements": [
+      "Executed independent native-video and outside-topic Watchlist early; 10 leads from 10 families, five outside; two native player routes, one advancing sample plus 3 whole stream decodes (not playback). Retired zero routes and sourced new alternatives.",
+      "All 68 standing routes / 22 additions checked; 12 targeted fallback searches; 1 full new unique ranked contribution at rank 8, 4 contextual leads; no attention merely from coverage.",
+      "Before freeze replaced two eligible but weaker tentative candidates; six superseded canonical format slots, replacement triples and full final 30 rerun. Exact ten ranks and commit/blob/hash readback; base unchanged.",
+      "Once-per-base additive post-base gap recovery yielded eight new screens, 5 retained supporting leads, four complete independent articles and upgrade of Habr to full body; two-family breadth 1→5, score 61.5→67.5. Exact media and evidence receipts preserve prior reports.",
+      "Reobserved ten rank observer pairs, no validated platform time or computed velocity. Direct X searches logged; zero access/retained."
+    ],
+    "defects": [],
+    "limitations": [
+      "The report labels its research partial.",
+      "Partial research: no full video or audio playback; single short exposed auto-caption set, one separate publisher transcript.",
+      "No protected video/player or archive qualification; signed-in result discovery only.",
+      "No verified direct X posts, no global popularity claim, no forced attention from publisher coverage.",
+      "Ten stable event IDs and thirty query slots; all selected-source IDs and downstream outcomes pending.",
+      "Rank 8 old HN observation and tracker context only; fresh independent coverage is not engagement. Rank 4 original blocked, all first-person claims qualified.",
+      "No proof of actual scheduler host, billing, cross-role deduplicated total or E29 live release.",
+      "Top 10 elapsed time is not supported by valid, collection-bounded start/finish timestamps."
+    ],
+    "note": "Report, source-readback and search receipts are separate observations. Snapshot binding verifies the collected report bytes; the consumed commit is independently corroborated only when the separately fetched source bytes match. These records do not independently attest scheduler identity or source truth. Top 10 reporting does not change Brief/image release status.",
+    "topic_dispositions": [
+      {
+        "topic_id": "fastapi-native-mcp",
+        "name": "FastAPI adds a built-in MCP server",
+        "searched_formats": [
+          "article",
+          "video",
+          "podcast"
+        ],
+        "verified_selected_count": 1,
+        "status": "SELECTED"
+      },
+      {
+        "topic_id": "telegram-tinyasr-independent-evaluation",
+        "name": "TinyASR gets an independent test on Russian speech",
+        "searched_formats": [
+          "article",
+          "video",
+          "podcast"
+        ],
+        "verified_selected_count": 1,
+        "status": "SELECTED"
+      },
+      {
+        "topic_id": "sand-ai-magi-2-weights",
+        "name": "Sand AI releases MAGI-2 weights with noncommercial limits",
+        "searched_formats": [
+          "article",
+          "video",
+          "podcast"
+        ],
+        "verified_selected_count": 0,
+        "status": "SEARCHED_NOT_SELECTED"
+      },
+      {
+        "topic_id": "deepseek-engineer-year-end-essay",
+        "name": "DeepSeek engineer’s year-end essay describes fast-changing AI work",
+        "searched_formats": [
+          "article",
+          "video",
+          "podcast"
+        ],
+        "verified_selected_count": 0,
+        "status": "SEARCHED_NOT_SELECTED"
+      },
+      {
+        "topic_id": "dexmal-dm1-flash-open-weights",
+        "name": "Dexmal opens DM1-Flash embodied model weights",
+        "searched_formats": [
+          "article",
+          "video",
+          "podcast"
+        ],
+        "verified_selected_count": 0,
+        "status": "SEARCHED_NOT_SELECTED"
+      },
+      {
+        "topic_id": "meta-stem-fission-code",
+        "name": "Meta’s Stem Fission music-separation code draws fresh attention",
+        "searched_formats": [
+          "article",
+          "video",
+          "podcast"
+        ],
+        "verified_selected_count": 0,
+        "status": "SEARCHED_NOT_SELECTED"
+      },
+      {
+        "topic_id": "uspace-streaming-spatial-mlmm",
+        "name": "USpace combines streaming spatial reasoning and 3D reconstruction",
+        "searched_formats": [
+          "article",
+          "video",
+          "podcast"
+        ],
+        "verified_selected_count": 0,
+        "status": "SEARCHED_NOT_SELECTED"
+      },
+      {
+        "topic_id": "ai-research-statistical-practice",
+        "name": "Study of AI-favored research methods gets renewed scrutiny",
+        "searched_formats": [
+          "article",
+          "video",
+          "podcast"
+        ],
+        "verified_selected_count": 0,
+        "status": "SEARCHED_NOT_SELECTED"
+      },
+      {
+        "topic_id": "basil-1b-reasoning-diffusion",
+        "name": "Basil 1B offers a resource-efficient diffusion reasoner",
+        "searched_formats": [
+          "article",
+          "video",
+          "podcast"
+        ],
+        "verified_selected_count": 0,
+        "status": "SEARCHED_NOT_SELECTED"
+      },
+      {
+        "topic_id": "biology-verification-latency-essay",
+        "name": "An essay on biology’s verification bottleneck sparks debate",
+        "searched_formats": [
+          "article",
+          "video",
+          "podcast"
+        ],
+        "verified_selected_count": 0,
+        "status": "SEARCHED_NOT_SELECTED"
+      }
+    ],
+    "ranking_status": null,
+    "daily_improvement": {
+      "schema_version": "daily-ai-topic-top10-improvement-aar-v1",
+      "baseline_id": "nov03-2026-v1",
+      "baseline_status": "INPUT_FROZEN",
+      "baseline_input": {
+        "topic_count": 10,
+        "validation_resource_count": 14,
+        "additional_video_metadata_records": 63,
+        "additional_video_channels": 21,
+        "total_video_observations": 79,
+        "unique_videos": 71,
+        "full_video_reviews": 0,
+        "direct_youtube_counter_verifications": 0,
+        "broader_evidence_band_topics": 3,
+        "limited_evidence_band_topics": 7,
+        "matched_growth_observations": 0
+      },
+      "baseline_input_sha256": "bcb0e6514cc428837f729b3590505394e8051610aa9cf8eaa8cd9544bcba2a37",
+      "current_input": {
+        "topic_count": 10,
+        "validation_resource_count": null,
+        "additional_video_metadata_records": null,
+        "additional_video_channels": null,
+        "total_video_observations": null,
+        "unique_videos": null,
+        "full_video_reviews": null,
+        "direct_youtube_counter_verifications": null,
+        "broader_evidence_band_topics": 0,
+        "limited_evidence_band_topics": 9
+      },
+      "input_delta_from_baseline": {
+        "topic_count": 0,
+        "validation_resource_count": null,
+        "additional_video_metadata_records": null,
+        "additional_video_channels": null,
+        "total_video_observations": null,
+        "unique_videos": null,
+        "full_video_reviews": null,
+        "direct_youtube_counter_verifications": null,
+        "broader_evidence_band_topics": -3,
+        "limited_evidence_band_topics": 2
+      },
+      "previous_cycle": "2026-12-27",
+      "previous_report_sha256": "6d474d603185ed5144430dbed4c3513d36b0bbe5fa6cd093ad14c44c8c6687d7",
+      "previous_aar_sha256": "4e01a4d93e56bb4c6b019d6e99de379abf4412203bc67d91018d06d4c24cdead",
+      "input_delta_from_previous": {
+        "topic_count": 0,
+        "validation_resource_count": null,
+        "additional_video_metadata_records": null,
+        "additional_video_channels": null,
+        "total_video_observations": null,
+        "unique_videos": null,
+        "full_video_reviews": null,
+        "direct_youtube_counter_verifications": null,
+        "broader_evidence_band_topics": 0,
+        "limited_evidence_band_topics": -1
+      },
+      "source_registry_changes": {
+        "added": [],
+        "removed": []
+      },
+      "outcome_metrics_status": "OBSERVED",
+      "outcome_metrics": {
+        "expected_topic_format_pairs": 30,
+        "attempted_topic_format_pairs": 30,
+        "explicitly_unattempted_pairs": 0,
+        "discovered_candidate_count": 2,
+        "searched_source_host_count": 52,
+        "selected_article_count": 2,
+        "selected_video_count": 0,
+        "selected_podcast_count": 0
+      },
+      "outcome_baseline_status": "FROZEN_AFTER_VERIFIED_PUBLICATION",
+      "outcome_baseline_sha256": "c17bf2b7b954838b40b9a8ea71ac49ebd1c7a87a802ba5909c2d5ae4b2cdc4bc",
+      "outcome_delta_from_baseline": {
+        "expected_topic_format_pairs": 0,
+        "attempted_topic_format_pairs": 0,
+        "explicitly_unattempted_pairs": 0,
+        "discovered_candidate_count": -38,
+        "searched_source_host_count": 36,
+        "selected_article_count": -1,
+        "selected_video_count": 0,
+        "selected_podcast_count": -1
+      },
+      "outcome_delta_from_previous": {
+        "expected_topic_format_pairs": 0,
+        "attempted_topic_format_pairs": 0,
+        "explicitly_unattempted_pairs": 0,
+        "discovered_candidate_count": -4,
+        "searched_source_host_count": -12,
+        "selected_article_count": -4,
+        "selected_video_count": 0,
+        "selected_podcast_count": 0
+      },
+      "candidate_review_depth": {
+        "status": "NOT_RECORDED",
+        "reviewed_candidate_count": null,
+        "qualified_candidate_count": null,
+        "rejected_candidate_count": null,
+        "metadata_only_count": null,
+        "full_video_reviews": null,
+        "transcript_reviews": null
+      },
+      "candidate_review_delta_from_previous": {
+        "reviewed_candidate_count": null,
+        "qualified_candidate_count": null,
+        "rejected_candidate_count": null,
+        "metadata_only_count": null,
+        "full_video_reviews": null,
+        "transcript_reviews": null
+      },
+      "candidate_review_baseline_status": "NOT_RECORDED_IN_FROZEN_NOV03_BASELINE",
+      "change_log_status": "RECORDED",
+      "change_log": {
+        "baseline_id": "nov03-2026-v1",
+        "previous_report_date": "2026-12-27",
+        "previous_methodology_version": "2026-11-03.2",
+        "changes": [
+          "Early independent native/Watchlist discovery before ranking, exact original routes and retired failures.",
+          "All 68 registry routes including 22 Dec 15 additions; direct + targeted public fallback.",
+          "Two prefrozen topic substitutions and actual replacement slots; exact ten event identities.",
+          "Direct same-item re-observation, strict upstream measurement-clock gap."
+        ],
+        "reasons": [
+          "Prior AV zero; repeated route failures and Watchlist drought.",
+          "Prior added-source original yield zero.",
+          "Prefer eligible measured event leads and preserve original input history.",
+          "Avoid treating observer snapshots as true velocity."
+        ],
+        "expected_effects": "Stronger provenance and more independent leads; not proof of future production improvement.",
+        "resource_candidates": [
+          {
+            "url": "https://habr.com/ru/articles/1125866/",
+            "role": "independent test",
+            "access": "HTTP 200; partial article",
+            "independence": "Practitioner testing, commercial affiliation; same mirror merged",
+            "decision": "retain rank2 caveat",
+            "reason": "Matched independent workload comparison",
+            "contribution": "Distinguishes short vs long, accuracy and hardware limits"
+          },
+          {
+            "url": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
+            "role": "independent coverage",
+            "access": "HTTP 200 full article",
+            "independence": "Independent publisher; not replication",
+            "decision": "retain rank8 background",
+            "reason": "New dated substantive review",
+            "contribution": "Fresh verification context"
+          }
+        ],
+        "observed_effects": "22/22 additions, one substantive new ranked background source; two native paths tested, still zero eligible protected programs. Ten Watchlist leads five outside, no editorial selection observed.",
+        "next_improvement": "Resolve exact native alternatives across independent families using original verified dates, complete program text and data; third attention family goal missed.",
+        "limitations": "No scheduler host or actual billing proof; no downstream selection or publication proof."
+      },
+      "reported_impact_observations": null,
+      "reported_impact_status": "NOT_RECORDED",
+      "reported_impact_interpretation": "Preserved producer claims from the original observation time. Pending statuses may be superseded by current reconciled metrics; candidate-quality claims require the separate validated review ledger.",
+      "next_improvement": "Resolve exact native alternatives across independent families using original verified dates, complete program text and data; third attention family goal missed.",
+      "interpretation": "Counts show coverage and observed association, not audience popularity, source independence, candidate quality or causal uplift. Compare source/method changes before interpreting deltas. Unknown values are not zero. Publication, reader corrections, runtime and image outcomes retain their separate AAR evidence."
+    }
+  },
+  "end_to_end_system_result": "PARTIAL",
+  "combined_result": "PARTIAL",
+  "next_run": "UNKNOWN",
+  "note": "A previous-cycle outcome or absent report alone does not block a new current-date Primary; current scheduled host/tool availability requires separate genuine proof.",
+  "independent_aar_reconciliation": true,
+  "reader_or_images_republished": false,
+  "source_evidence_hashes": {
+    "top10-baseline": "bcb0e6514cc428837f729b3590505394e8051610aa9cf8eaa8cd9544bcba2a37",
+    "top10-outcome-baseline": "c17bf2b7b954838b40b9a8ea71ac49ebd1c7a87a802ba5909c2d5ae4b2cdc4bc",
+    "top10-previous-report": "6d474d603185ed5144430dbed4c3513d36b0bbe5fa6cd093ad14c44c8c6687d7",
+    "top10-previous-aar": "4e01a4d93e56bb4c6b019d6e99de379abf4412203bc67d91018d06d4c24cdead",
+    "trend-consumed-source": "80c728bc6affcef2da959ed444931389e2c6143022fa6abc7c8fdb4539195968",
+    "trend-consumed-report": "298968ffc23fe26aa927fad344f2ed58723abc5c91c1442042049bee1c18399a",
+    "image-route-preflight": "fcc0405ea58c8ba9e0a0156a3547025df500ded2506898dc8b88f1a862115a67",
+    "compiler-state": "b33caff69f1489dfaac688ee35dc9b4e115158ed9a7c111c5533fc1c83cc5d09",
+    "compile-receipt": "a75b947571cee66f98edd5a9ca057feb24c288bfbf83263f1217378193b94928",
+    "postpublish-integrity": "550ccaae9ca8d198555a73d6a66508a3dcf0d51f111ad5236c3f15eee25103d4",
+    "edition-bundle": "587031471f323b81bedfbdc5b8ca923a962c26e5d3a89a06b4c04a2320b7ecb4",
+    "image-job": "a1dbc98e7f55c32ec2baa6a9e21756e631e94e764aee685697749d912eb2f6a2",
+    "image-manifest": "cff789610673d668f94d248c0accf018455d201fd436da08d223921cafdeb1d0",
+    "image-recurring-assignment": "be909d17252efea5a1c08b7639ffca2ce95b18ed9144e5fa4df238793a51221b",
+    "image-after-action": "5b37ed0abf8bb4d34e6c62febb3235f89ae46baaf9f09d482037de2befafb88b",
+    "image-timing": "395f0918df12ca94f88a562bde72eaac2bad72f01b1956939ac2e8547df5d963",
+    "publication-health": "32968d9b68b75832c6a8d1c09dd9ebe325ced2850f7f62a8b93344ab6e53f3b8",
+    "video-playback-failures": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "source-item-census": "b90d4afd36b84a2a2ba0d3a6ad4c4482d33391b1c0e62d3aa1ab476c4a02cf88",
+    "source-item-retries": "690fd31d53b7214920edb97e40c361cba6190e661e5a968c866449e2fc2818a4",
+    "postpublish-video-playback": "f9c74782df6a7bc7ec79fb1ac76569caaaa42168441a4e91c87a88aabba9b1e7",
+    "top10-report": "298968ffc23fe26aa927fad344f2ed58723abc5c91c1442042049bee1c18399a",
+    "top10-after-action": "2269f173e31a402169fb32ef1a8f2d8900102b3d056bd01f5164c1e9d98df0f4",
+    "top10-report-source": "7f4596736b00943150686d1f3d9ccaaeeb9eeb4745354a5fda77b328057eade2",
+    "trend-input": "993e23af90d31af01a108f4132c24d8f7709bf324a0987324a9781e0ec7e2e09",
+    "trend-search-coverage": "70251e3c156e595cdcf02d3e8a933267073b516862144b94285b09179c9a7e52",
+    "pages-budget": "9cc0c54f0742d6a37d8fcf1079a11df355f8a823d152cf336bd45347de89e687",
+    "recent-article-history": "da2d97e5e4933488c2159e10990be81bd4ceeded53cc27abf54393df2b0cf19f",
+    "recovery-receipt": "cdcbdc7f19ec4a7b216b580b385fa9b8b767a8091e1d06c99c6919d9f889f7a2",
+    "preseal-video-attempts": "81425d4df04561b8120b01418330c24194fe621ad1ecf295f513e774b7fbea53"
+  },
+  "oct28_source_readiness": null
+}

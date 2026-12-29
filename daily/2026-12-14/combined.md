@@ -501,7 +501,7 @@ No current-edition postpublication incident register was available; this is **NO
 - Applied Generative AI for Knowledge Workers: 2 considered, 1 verified in 24 hours, 1 without precise original time.
 - Agents for Everyone: 2 considered, 0 verified in 24 hours, 2 without precise original time.
 - Uncategorized: 3 considered, 2 verified in 24 hours, 1 without precise original time.
-- Rolling article publisher-label counts (2 observed editions, up to seven): {"ace music":1,"deepseek":1,"google":1,"moonshot ai":1,"openai":1,"pasha and collaborators":1,"quesma":1,"roblox":1,"simon willison":1,"thinking machines lab":1,"toolvisor authors":1,"unsloth":1}.
+- Rolling article publisher-label counts (1 observed editions, up to seven): {"deepseek":1,"google":1,"openai":1,"pasha and collaborators":1,"roblox":1,"toolvisor authors":1}.
 - dec15-isolate-agent-tool-writes: ToolVisor: Speculative Tool Execution for Agent Planning directly supplies the tool isolation mechanism used in this story. The newer Reuters item covers Gemini rollout and cannot substantiate this different bounded claim, so relevance outweighs recency.
 - dec15-deepseek-long-task-check: DeepSeek-V4.1-Flash-1214 directly supplies the long context mechanism used in this story. The newer Reuters item covers Gemini rollout and cannot substantiate this different bounded claim, so relevance outweighs recency.
 - dec15-gemini-agent-approval-boundary: Meet the new Gemini agent, built to stay steps ahead directly supplies the personal agents mechanism used in this story. The newer Reuters item covers Gemini rollout and cannot substantiate this different bounded claim, so relevance outweighs recency.
@@ -562,8 +562,8 @@ No current-edition postpublication incident register was available; this is **NO
 | Observed editorial index retries | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-15/shadow-runs/2026-12-15/editorial/source-item-retries.json) |
 | Scientific paper selection review | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-15/shadow-runs/2026-12-15/editorial/scientific-paper-coverage.json) |
 | Published player playback receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-15/shadow-runs/2026-12-15/compiler/postpublish-video-playback.json) |
-| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/419da81f802e79b5ad4c056c84da66c2d98be58e/signals/ai-topic-top10/2026-12-14.json) |
-| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/419da81f802e79b5ad4c056c84da66c2d98be58e/signals/ai-topic-top10/2026-12-14.aar.json) |
+| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c55e4be5040a52a9c81a2b0be455026597ec993c/signals/ai-topic-top10/2026-12-14.json) |
+| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c55e4be5040a52a9c81a2b0be455026597ec993c/signals/ai-topic-top10/2026-12-14.aar.json) |
 | Compiler Top 10 input snapshot | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-15/shadow-runs/2026-12-15/editorial/trend-input.json) |
 | Top 10 article/video/podcast search coverage | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-15/shadow-runs/2026-12-15/editorial/trend-search-coverage.json) |
 

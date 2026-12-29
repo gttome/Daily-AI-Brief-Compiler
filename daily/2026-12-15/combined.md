@@ -494,7 +494,7 @@ No current-edition postpublication incident register was available; this is **NO
 - Applied Generative AI for Knowledge Workers: 2 considered, 0 verified in 24 hours, 2 without precise original time.
 - Agents for Everyone: 2 considered, 0 verified in 24 hours, 2 without precise original time.
 - Uncategorized: 3 considered, 0 verified in 24 hours, 3 without precise original time.
-- Rolling article publisher-label counts (3 observed editions, up to seven): {"ace music":1,"comma.ai":1,"deepseek":1,"google":1,"google deepmind":1,"google labs":1,"moonshot ai":1,"n8n community":1,"openai":1,"pasha and collaborators":1,"perplexity":1,"quesma":1,"roblox":1,"simon willison":1,"the go blog":1,"thinking machines lab":1,"toolvisor authors":1,"unsloth":1}.
+- Rolling article publisher-label counts (2 observed editions, up to seven): {"comma.ai":1,"deepseek":1,"google":1,"google deepmind":1,"google labs":1,"n8n community":1,"openai":1,"pasha and collaborators":1,"perplexity":1,"roblox":1,"the go blog":1,"toolvisor authors":1}.
 - dec16-go-review-ai-changes: The Go policy was older than 24 hours but supplied a directly observed contribution-volume and review-governance mechanism; the fresh openpilot item addressed a different physical-safety lane and was retained separately.
 - dec16-browser-agent-eval: The Perplexity original was older, but it uniquely exposed task-count, score and cost evidence for browser-agent evaluation; the fresher Lyria item did not offer a stronger source in this engineering lane.
 - dec16-agent-iteration-ledger: The n8n treatment was older than the daily window, yet it supplied the only complete operation-ID, idempotency and unknown-outcome recovery pattern; the fresh Flow preview was selected for a separate agent-planning decision.
@@ -555,8 +555,8 @@ No current-edition postpublication incident register was available; this is **NO
 | Independent Sites final byte verification and reporting recovery | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/recovery/2026-12-16.json) |
 | Observed editorial index retries | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-16/shadow-runs/2026-12-16/editorial/source-item-retries.json) |
 | Published player playback receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-16/shadow-runs/2026-12-16/compiler/postpublish-video-playback.json) |
-| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/419da81f802e79b5ad4c056c84da66c2d98be58e/signals/ai-topic-top10/2026-12-15.json) |
-| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/419da81f802e79b5ad4c056c84da66c2d98be58e/signals/ai-topic-top10/2026-12-15.aar.json) |
+| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c55e4be5040a52a9c81a2b0be455026597ec993c/signals/ai-topic-top10/2026-12-15.json) |
+| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c55e4be5040a52a9c81a2b0be455026597ec993c/signals/ai-topic-top10/2026-12-15.aar.json) |
 | Compiler Top 10 input snapshot | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-16/shadow-runs/2026-12-16/editorial/trend-input.json) |
 
 **Image workflow:** [Workflow evidence](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/49731165428).
