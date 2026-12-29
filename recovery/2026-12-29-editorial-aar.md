@@ -4,6 +4,12 @@
 
 [Read the edition](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-29/) · [Top 10](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-29/trending-topics/) · [Release receipt](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/image-jobs/2026-12-29/release.json) · [Protected release](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/52453124533) · [Image review](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-29/reviews/live/semantic-pixel-review.json) · [Production record](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/recovery/2026-12-29.json)
 
+## Final reconciliation
+
+The [unified AAR](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/daily/2026-12-28/combined.md) regenerated successfully in [run 52455222815](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/52455222815). Its release result is COMPLETE, with the compiler verified, 6/6 images released, 24/24 visual checks, 31/31 public file matches and the worker closed. The post-merge validation also passed. This was owner-assisted.
+
+The separate Top 10 research result remains PARTIAL. All ten ranks are live. The early scan screened 128 distinct items and retained 35. It could not verify direct X posts or full audiovisual playback during ranking. The later protected checks apply to the edition's two selected videos, not the whole ranking sample. The list does not establish global popularity.
+
 ## What delayed the edition
 
 George requested immediate recovery after the original video search stalled. Work on the same programs was split across drafts. The original process had no protected playback request to evaluate. Discovery kept returning a narrow set of feeds and could discard useful later entries. The cache could also return an internally consistent but old request and result. Those were separate from the production HTTP 403 on a video that had played locally.
