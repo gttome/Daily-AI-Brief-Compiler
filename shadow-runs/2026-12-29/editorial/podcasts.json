@@ -1,0 +1,147 @@
+{
+  "edition_date": "2026-12-29",
+  "articles": {
+    "dab-story-compiler-2026-12-29-dec29-two-entrances": {
+      "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+      "title": "Do your app and its AI tool check the same permissions?",
+      "dialogue": [
+        "H|We have a customer service team and a warehouse team. They finally agree on the stock count, and now you want a second signoff. What does that second signature cover?",
+        "M|Think about a small shop selling a limited edition camera. Its website tells a shopper whether the camera is available. Inside the shop, staff can also see units held for repairs and units reserved for collection. Everyone can agree on the numbers in the warehouse and still disagree about which number belongs in the public answer.",
+        "H|If I ask the assistant for the available count, why would it have a different view of the shop from the website?",
+        "M|The tool may call the same calculation through a different entrance. FastAPI documents a way to share the function that performs the calculation. It also explains that the checks attached to a web request do not automatically travel with that calculation when an assistant uses a tool. That second decision needs an owner.",
+        "H|My first instinct would be to ask the developer to put the sign in screen everywhere. Would that settle it?",
+        "M|It would answer who arrived. It would leave a more interesting question about what that person should receive. In the camera shop a clerk may know that a unit is reserved. A customer collecting another order may need only a message that the shop can help at the counter. Start by writing those answers in ordinary language.",
+        "H|So the product owner has a job before the developer even starts. What should a listener ask for at the next review?",
+        "M|Ask for a short demonstration with invented records. Include a perfectly ordinary case where a staff member really should see the total. If every request gets refused, sensitive information stays hidden but the warehouse team cannot do its work. That is a failed demonstration too.",
+        "H|Where does this go wrong in a busy release meeting?",
+        "M|Someone shows a screenshot of the successful answer, everyone recognizes the right number, and the meeting moves on. Keep two columns in the notes. Write the calculation in one and the intended audience in the other. Make a separate decision for each column. That also gives support staff a useful explanation when a shopper gets a different answer from a clerk.",
+        "H|I want to take this back to the stockroom. What would a small test look like?",
+        "M|A store has twelve red lamps. A visitor asks through a chat window how many are left. The warehouse manager asks the same question through the staff application. Both get twelve. The arithmetic is right. The team still needs to decide whether the visitor should have heard the count at all. Use an imaginary branch where stock levels are reserved for employees. Make two paper badges, one for a clerk and one for a visitor. Put four spaces on a page. Across the top write staff application and assistant. Down the side write clerk and visitor. Ask the branch manager to fill in what each person should learn before seeing any demonstration.",
+        "H|The support lead sees three correct decisions and an unexplained blank. Should the team sign off?",
+        "M|Keep the unresolved square open. An employee might read that blank as zero and redirect a customer to another location. Ask for an explanation the help desk can rely on. If access was refused, the response should avoid disclosing the count while still telling the person where to ask for help.",
+        "H|Who takes responsibility for the answer at the end?",
+        "M|A policy decision is more durable than a screenshot of the number twelve. Keep the expected answers where the team can find them when staff roles change. The release owner should be able to point to the exact cell under review, the person who owns that decision and the next demonstration date."
+      ]
+    },
+    "dab-story-compiler-2026-12-29-dec29-meeting-memory": {
+      "url": "https://habr.com/ru/articles/1125866/",
+      "title": "Can you transcribe a meeting with less memory?",
+      "dialogue": [
+        "H|My meeting notes look the same after a change to the recorder. How would I know whether the change was worth making?",
+        "M|Ask whoever runs the training room. A laptop that freezes during the demonstration imposes a real cost even if the transcript arrives eventually. A faster transcript might matter less than leaving enough memory for slides, a video call and the screen reader someone depends on.",
+        "H|What exactly did the person writing on Habr change?",
+        "M|For the long meeting, they changed how much of the recording was read at once. Think about carrying a box of documents to a desk. One person drops the entire box on the working surface. Another brings over a page at a time. The person reading has the same job. The amount of desk space occupied changes considerably.",
+        "H|Was this a comparison of speech recognition products or a test of the desk space?",
+        "M|The article contains both kinds of evidence. The comparison that makes a particularly good starting point is inside one setup. Other parts involve different processors, hardware loads and speech models. If we compare their headline times without those details, we might attribute a difference to the model that really came from the computer.",
+        "H|The article also looked at more than a thousand Russian recordings. Why focus on one meeting?",
+        "M|The short recordings help answer questions about particular types of speech. A meeting is a sustained workload. It raises a different question about how much audio stays in memory at once. The meeting also had no carefully checked transcript to serve as a reference, which limits what anyone can say about correctness.",
+        "H|How would you explain that limitation to a manager who wants to make a purchasing decision today?",
+        "M|I would ask for one more demonstration using our normal setup and a recording that we have permission to use. List what stays open during the meeting. Include the applications that make it difficult to run the current process. Then choose a few words where a mistake would matter, such as a name, a date and an amount.",
+        "H|Would you try that more than once?",
+        "M|Absolutely. The first attempt might include loading a model or creating temporary files. Keep the first result, then label subsequent runs separately. The person who opens the computer for the first call of the day experiences that cold start.",
+        "H|Take us into the meeting room. Can we set up a short experiment without using real meeting notes?",
+        "M|A training coordinator has an approved recording and a laptop that also runs the slide deck. Closing the slides just to transcribe audio defeats the purpose of this setup. Can the team change how it reads the recording before it buys a more powerful machine? Make a short recording yourself with invented names and a clear correction. Say that the delivery is due Monday, then correct it to Thursday. Write down exactly what you said. Include a pause before the correction. Use that file for both runs so room noise and accents stay the same.",
+        "H|Suppose the transcripts match perfectly and both put Monday in the action list. Which result wins?",
+        "M|Neither version is ready to supply the delivery date without review. Keep the lower memory approach as an engineering candidate and log the date error separately. Transcribing speech and choosing the final commitment are two different jobs. The second can fail even if the transcript contains both days in the right order.",
+        "H|What should go into the equipment request?",
+        "M|A smaller memory footprint is valuable when the machine stays responsive and the task still produces a usable result. Track those outcomes in separate columns. A useful recommendation specifies the machine, input length, observed memory and remaining review work. Another team can repeat that comparison on its own equipment."
+      ]
+    },
+    "dab-story-compiler-2026-12-29-dec29-second-conversation": {
+      "url": "https://www.businessinsider.com/big-four-using-ai-simulations-to-train-employees-2026-12",
+      "title": "Can your team handle a new client objection?",
+      "dialogue": [
+        "H|Our training dashboard shows a remarkable number of completed conversations. What would you ask the learning team before funding another round?",
+        "M|I would ask for a recording of an unfamiliar situation, with everyone’s permission, or a short fictional transcript we can score together. The easiest way to see what the dashboard misses is to listen for the first promise a trainee makes under pressure.",
+        "H|Why a promise? Our course was designed to make people more comfortable talking to customers.",
+        "M|Comfort is a fair goal. A person can feel much more comfortable and still promise something the organization cannot deliver. A useful evaluation can measure confidence with a short private survey and check decisions separately with an example. Keep the two results apart when reporting to management.",
+        "H|The firms in the Business Insider article already have experience with simulations. What could a smaller organization borrow from them?",
+        "M|Borrow the opportunity to practice a difficult moment more than once. A small team can write a role description and a realistic constraint. Have one person play the customer. The learner can try a response, hear how it lands, and try a different approach without putting an actual relationship at risk.",
+        "H|Can the same assistant play the customer and assign a grade?",
+        "M|It can offer suggestions. For a consequential training decision I would want an instructor to check the evidence. A simulation might reward a polished apology because it sounds friendly. A human reviewer can check whether the promised delivery date was possible and whether the employee asked the right person for help.",
+        "H|What would make the comparison unfair?",
+        "M|Suppose the first scenario involves an impatient customer with complicated paperwork. The second customer is patient and has one simple request. A better score might just mean an easier second call. Write both scenarios in advance. Give each one a deadline, one missing fact and one decision beyond the employee’s authority.",
+        "H|And if the trainee has seen both scripts before?",
+        "M|Change the surface details while keeping the underlying decision comparable. Use a delayed shipment in one case and a missing document in another. Listen for the moment when the person recognizes that a commitment requires someone else’s approval. That is the behavior you hope will travel from one situation to the next.",
+        "H|Let’s hear the example a supervisor could use tomorrow. How would you set up the first round?",
+        "M|An account manager practices a call about a late report. The simulated customer is frustrated, and on the third attempt the manager remembers the perfect apology. A week later a different customer asks for a refund. Does the practice carry over when the request changes? Invent a policy allowing the account manager to offer a corrected report by Friday. Only a supervisor can authorize money back. Write those facts on a card. Give the person playing the customer a different card that says they need a firm answer for a meeting tomorrow.",
+        "H|What happens if the second answer sounds less polished but stays within the policy?",
+        "M|Give credit for the correct decision. The employee who says they need a supervisor may sound less reassuring than someone promising an immediate refund. Ask a reviewer to quote the sentence that earned each point. That makes the difference between warmth and authorization visible.",
+        "H|What do I tell the manager who asked for one number?",
+        "M|Practice works best when the team agrees on the decision that matters before listening to the performance. Keep customer details fictional and use the results to guide coaching. A manager can now distinguish a missing fact from a missing skill. The first may call for a clearer policy card. The second calls for another rehearsal."
+      ]
+    },
+    "dab-story-compiler-2026-12-29-dec29-clip-context": {
+      "url": "https://www.danmartell.com/how-to-build-an-ai-content-engine/",
+      "title": "Would you approve this clip after reading the full answer?",
+      "dialogue": [
+        "H|I can make twelve clips before lunch. My editor can only check four. How do we decide which ones deserve the time?",
+        "M|Sort by the cost of getting the meaning wrong. A clip announcing a new service area can create a promise. A clip showing how to arrange a desk is usually easier to correct. If the first goes out without the right qualification, someone else may have to explain it to a paying customer.",
+        "H|The author reports an extraordinary volume of posts. Does that make volume a useful target for the rest of us?",
+        "M|It tells us what one creator says his operation produced. It leaves a lot out. How many original conversations fed the system? Did the same excerpt appear on several channels? How many drafts were discarded? Counting every placement as a separate creative success can make a workflow look more productive than the editorial team experiences it.",
+        "H|Where would you put a human review if the software already catches caption errors?",
+        "M|Right where a clip separates from the conversation. Ask why the speaker was answering that question. Sometimes the question contains the entire qualification. Imagine someone asking whether a refund is available during a trial. The speaker says yes, of course. Cut the question and now the answer appears to cover every purchase.",
+        "H|That sounds like a problem a careful transcript search could help find.",
+        "M|It can. Ask for words such as if, unless, before and only. Also look for references like that plan or those customers. A transcript can point an editor to places worth hearing in full. A person still needs to decide what a viewer would understand from the clip alone.",
+        "H|What do you put in the editor’s queue?",
+        "M|A proposed start and end time, a short description of the claim, the surrounding exchange and a link back to the original recording. Give the editor a way to reject the clip without having to repair it. Some answers need a minute of explanation. Forcing them into ten seconds may be the wrong editorial decision.",
+        "H|Where does the audience come in?",
+        "M|Ask a colleague unfamiliar with the recording to describe the offer in their own words. If they claim something the speaker never offered, listen to the original together. That conversation tells you where the cut needs work.",
+        "H|Give me an editing problem I can try with my team this afternoon. What would you put on the screen?",
+        "M|Imagine an interview about a delivery service. The speaker says that for orders received before noon in the central district, the team can deliver the same day. The proposed video starts with the words we can deliver the same day. The editor has a much punchier opening and a much bigger promise. Write the original sentence on paper. Circle the deadline, underline the district and draw a box around the commitment. Now cover the first half. Ask a colleague who has never seen the original which orders qualify. Their answer tells you what the audience might reasonably believe.",
+        "H|Could a caption fix the promise without putting the deleted audio back?",
+        "M|Try it with the sound off, then listen without looking at the screen. A small qualification at the bottom can disappear in an audio version or get covered by another interface. Prefer a version that communicates the same limit in both modes. Give the speaker a chance to review a sensitive claim.",
+        "H|What should the editor save once a decision is made?",
+        "M|The best measure for this exercise is how many viewers can repeat the original promise accurately. Count editing time separately from the number of corrections. Keep a small record with the original time, the proposed cut, the missing condition and the approved repair. It gives the next editor an example of what to preserve."
+      ]
+    },
+    "dab-story-compiler-2026-12-29-dec29-stock-age": {
+      "url": "https://www.rajabot.com/en/how-to-build-an-ai-agent/",
+      "title": "Should an agent draft an order from yesterday’s stock count?",
+      "dialogue": [
+        "H|A store owner tells me the assistant read every line of the order correctly. The warehouse still had to call the customer and change it. What happened?",
+        "M|Imagine an order for a dozen gift boxes. There are twelve boxes in the building, two are damaged and three have been promised to another customer. A person looking at a shelf may say twelve. The person planning deliveries can only promise seven. The word available is doing a lot of work.",
+        "H|How would you decide which number the assistant should use?",
+        "M|Ask the person who releases the goods. They may subtract reservations, returns under inspection and a minimum stock level. Write down the exact question an order clerk needs answered. Then find the record the clerk uses today. A neatly formatted export might show physical stock when the clerk needs stock available to promise.",
+        "H|Rajabot uses a distributor as an example. Is there evidence the distributor actually saved money?",
+        "M|The article presents a worked example for thinking about tools and tasks. It does not give us an independent before and after study. We can borrow the example without borrowing an assumption about savings. Start by measuring how often a draft contains enough information for a clerk to make the next decision.",
+        "H|If we keep asking the clerk anyway, how can the assistant help?",
+        "M|It can do the sorting. One order has a missing product code. Another is in a unit the supplier no longer uses. A third has a matching code and a current count. The clerk can see which question belongs with purchasing and which order is ready for a human review. That is useful even if the system never sends a confirmation.",
+        "H|What would make you stop the trial?",
+        "M|A draft that hides uncertainty behind a definite promise. A second concern is a queue of false alarms. If every ordinary order gets flagged, people may start approving the entire list without reading it. Track both the risky cases that slip through and the ordinary ones that waste time.",
+        "H|How do we put a value on that?",
+        "M|Take ten historical patterns and recreate them with fictional products and prices. Time the current method first. Compare total review minutes including corrections and calls for clarification. Keep the decision about sending an order separate from the experiment.",
+        "H|Can we walk through a very small order before connecting anything to the warehouse?",
+        "M|The morning stock sheet lists one case of apple juice. A customer bought it at lunch. At two o’clock another order arrives for exactly one case. The assistant correctly recognizes the product and quantity. It finds the morning record and prepares a confident confirmation. Who should catch the mistake? Make three paper records. Write the morning balance and time on the first, the lunchtime sale on the second and the new order on the third. Give a colleague only the first and third records. Ask them which questions they would need answered before promising delivery.",
+        "H|Does it solve the problem if the assistant always picks the newest file?",
+        "M|Look at when the warehouse actually counted the goods. An old count can be copied into a file saved five minutes ago. A new file name cannot tell you whether a sale is missing. Ask the inventory owner which record takes priority when two balances disagree.",
+        "H|Which evidence belongs in the next warehouse meeting?",
+        "M|A useful draft can say exactly what needs checking. Give the clerk the final decision and keep the exercise separate from any system that sends orders or contacts customers. Review the exceptions with the warehouse clerk. If a missing timestamp causes half the holds, improving the stock sheet may save more work than changing the assistant."
+      ]
+    },
+    "dab-story-compiler-2026-12-29-dec29-teach-a-recap": {
+      "url": "https://every.to/context-window/claude-wrote-most-of-an-irs-app",
+      "title": "Can a teammate reuse the skill you taught your agent?",
+      "dialogue": [
+        "H|A colleague told me she trained our shared assistant yesterday. This morning it gave me a completely different result. Did it forget?",
+        "M|Maybe one crucial instruction never left her conversation. The person who developed the workflow knows why a draft was rejected and what a successful revision looked like. A colleague may see only a short label, something like write the weekly update. Those words carry a lot of unstated expectations.",
+        "H|The example from Every involves one assistant teaching another. How can a small team try the idea without connecting all its accounts?",
+        "M|Ask the first assistant to describe the procedure in a short note. Review that note yourself. Remove names, private details and any step that would send a message. Hand the note to a colleague who can open a clean conversation and try it on invented material. You can observe the quality of the handoff without sharing a private thread.",
+        "H|What belongs in that note besides the steps?",
+        "M|Give an example of acceptable input and a sample of the finished output. Include one reason to stop. In a recap that might be a missing approval or two conflicting deadlines. State who should answer the question and where it belongs in the draft. Those small details often matter more than a long list of style preferences.",
+        "H|Why not hand over our very best finished recap as the example and leave it at that?",
+        "M|A polished example can hide a difficult decision. Suppose the original writer called a manager to confirm a date. The final recap contains the date, but nobody reading it can tell how it was confirmed. A new assistant might supply a plausible date on its own. Include a case where the correct response is to leave a gap.",
+        "H|Who should check the first independent run?",
+        "M|Choose someone who was absent from the original conversation. Ask them to follow only the written procedure and stop whenever they need background knowledge. Every question they ask identifies something you can add, remove or clarify. The original author should resist the urge to coach them through each step.",
+        "H|And how do we keep the procedure useful after the first week?",
+        "M|Give it an owner and a review date. Save the test cases beside it. When the format changes, rerun an ordinary case and one awkward case. The second case is often where a well intended edit silently changes the meaning.",
+        "H|Let’s try the handoff now. What would you write down for a weekly update?",
+        "M|The coordinator is going on vacation. Her weekly recap usually lists a decision, a person responsible and a due date. A colleague has the same assistant and all the meeting notes. Yet the first draft assigns a task to someone who merely asked a question. What did the handoff leave out? Write a tiny skill for the recap. It accepts approved meeting notes, lists each agreed action and copies an owner only when the notes name one. If a name or date is missing, it asks a question. It returns an unsent draft. Keep the instruction short enough for someone else to explain.",
+        "H|If the assistant leaves the owner blank, should we count that as an omission?",
+        "M|Check the source. In the first example, leaving Lina out loses a real commitment. In the second, leaving the name open protects Jamal from receiving a task he never accepted. The best response asks who will take responsibility and keeps the question separate from confirmed actions.",
+        "H|When can the original coordinator step away?",
+        "M|Save the instructions, both examples and the expected answers together. The team can rerun the same checks whenever someone changes the skill. Keep private conversations out of the teaching material. The handoff is ready when a new person can produce an accurate draft and explain why an uncertain item stayed open. A message saying the lesson was learned is only the beginning."
+      ]
+    }
+  }
+}

@@ -16,10 +16,13 @@
         "https://runtimewire.com/article/fastapi-turns-python-functions-into-ai-tools-without-a-separate-server",
         "https://azeemhassni.com/blog/wire-fastapi-native-mcp-support/",
         "https://www.deprecations.watch/updates/daily/2026-12-27",
-        "https://github.com/fastapi/fastapi/releases?after=0.14.0"
+        "https://github.com/fastapi/fastapi/releases?after=0.14.0",
+        "https://fastapi.tiangolo.com/tutorial/mcp/"
       ],
-      "candidate_ids": [],
-      "reason": "FastAPI publisher docs and outside release treatment encountered; evaluate tool auth boundary without testing exploitation."
+      "candidate_ids": [
+        "dec29-two-entrances"
+      ],
+      "reason": "FastAPI publisher docs and outside release treatment encountered; evaluate tool auth boundary without testing exploitation. Follow-up inspected exact original https://fastapi.tiangolo.com/tutorial/mcp/ at 2026-12-29T03:54:03.079Z"
     },
     {
       "topic_id": "fastapi-native-mcp",
@@ -64,10 +67,13 @@
         "https://github.com/dkaraush/tinyasr/blob/main/README.md",
         "https://newruntime.com/posts/the-source-repository-contains-a-multithreaded-rust-runtime-ff7cd0/",
         "https://www.reddit.com/r/LocalLLaMA/comments/1yu4c59/tinyasr_a_tiny_model_from_telegram/",
-        "https://hermes-ai.net/news/tinyasr-squeezes-75-language-speech-recognition-into-a-30-mib-on-device-model/"
+        "https://hermes-ai.net/news/tinyasr-squeezes-75-language-speech-recognition-into-a-30-mib-on-device-model/",
+        "https://habr.com/ru/articles/1125866/"
       ],
-      "candidate_ids": [],
-      "reason": "Telegram model card and independent runtime repository located; distinguish original model claims from Habr evaluation."
+      "candidate_ids": [
+        "dec29-meeting-memory"
+      ],
+      "reason": "Telegram model card and independent runtime repository located; distinguish original model claims from Habr evaluation. Follow-up inspected exact original https://habr.com/ru/articles/1125866/ at 2026-12-29T03:54:03.233Z"
     },
     {
       "topic_id": "telegram-tinyasr-independent-evaluation",
@@ -477,5 +483,20 @@
       "reason": "Text and discussion only; exact original podcast not established."
     }
   ],
-  "selected_mappings": []
+  "selected_mappings": [
+    {
+      "topic_id": "fastapi-native-mcp",
+      "format": "article",
+      "item_id": "dec29-two-entrances",
+      "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+      "reason": "Before rollout, ask the service owner to demonstrate both interfaces with fictional stock records. Record which users should receive an answer and which should be refused. Require matching decisions before approving either route."
+    },
+    {
+      "topic_id": "telegram-tinyasr-independent-evaluation",
+      "format": "article",
+      "item_id": "dec29-meeting-memory",
+      "url": "https://habr.com/ru/articles/1125866/",
+      "reason": "Try both methods on one approved recording and compare peak memory and elapsed time. Then check names, quantities and decisions against the audio. Two identical transcripts can share the same mistake, especially on unfamiliar terms."
+    }
+  ]
 }
