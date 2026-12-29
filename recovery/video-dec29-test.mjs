@@ -1,0 +1,25 @@
+// Offline regression against actual December 29 request and receipt pairs.
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+const [script,before,failed,after,passed]=process.argv.slice(2);
+const source=fs.readFileSync(script,'utf8');
+const core=source.slice(source.indexOf('function parseFeed('),source.indexOf('try{\n const {execFile}'));
+const {parseFeed,discoverVideo,receiptAction}=await import('data:text/javascript;base64,'+Buffer.from(core+'\nexport {parseFeed,discoverVideo,receiptAction}').toString('base64'));
+const day='2026-12-29';
+const feed='<item><title>Independent replay</title><link>https://example.org/video</link><pubDate>2026-12-28</pubDate></item>';
+assert.equal(parseFeed(feed,'Independent')[0].url,'https://example.org/video');
+const request=JSON.parse(fs.readFileSync(before));
+const first=request.video_prequalification.candidates[0];
+const v=await discoverVideo(day,{requests:[request],published:[first.url]},async()=>{throw Error('offline')});
+assert(!v.reviewIndex.queue.some(c=>c.url===first.url));
+assert(v.reviewIndex.queue.length>0);
+assert(v.reviewIndex.queue.every(x=>!x.playback_verified&&!x.public_player_checked));
+const replay=async(q,r,delta=0)=>{const rec=JSON.parse(fs.readFileSync(r));return receiptAction(day,fs.readFileSync(q),rec,Date.parse(rec.checked_at)+delta)};
+const partial=await replay(before,failed);
+assert.equal(partial.action,'REPLACE_FAILED_ONLY');
+assert.deepEqual(partial.keep.map(x=>x.slot),[2,3]);
+assert.deepEqual(partial.replace.map(x=>x.slot),[1]);
+assert.equal((await replay(after,failed)).action,'RECONCILE');
+assert.equal((await replay(after,passed)).action,'CONTINUE_EDITORIAL');
+assert.equal((await replay(after,passed,14400001)).action,'REFRESH_EVIDENCE');
+console.log('PASS 10 assertions');

@@ -56,14 +56,16 @@ function parseFeed(xml,family){
    const episode=body.match(/\/models_agents_beginners\/(MAB_Ep\d+_\d{8})\.mp3/);
    if(episode)urls.push('https://audio.nerranetwork.com/video/models_agents_beginners/'+episode[1]+'.mp4');
   }
-  if(!urls.length&&['OpenAI','Nerra Network'].includes(family))urls.push(source_url);
-  for(const url of new Set(urls))result.push({family,title,url,source_url,original_date:new Date(ts).toISOString().slice(0,10),basis:family==='Nerra Network'?'Episode ID inferred from audio. Verify public video, transcript and date.':'feed date only'});
+  // A feed item may point to a complete native replay without an enclosure.
+  if(!urls.length && /video|replay|summit|watch|demo|webinar|episode/i.test(body) && source_url)urls.push(source_url);
+  if(!urls.length && ['OpenAI','Nerra Network'].includes(family))urls.push(source_url);
+  for(const url of new Set(urls))result.push({family,title,url,source_url,original_date:new Date(ts).toISOString().slice(0,10),basis:url===source_url?'Publisher page only. Inspect the native player and original program.':family==='Nerra Network'?'Episode ID inferred from audio. Verify public video, transcript and date.':'feed date only'});
  }
  return result;
 }
 function rotate(day,rows,excluded=[]){
  const seen=new Set(excluded),groups=new Map();
- const safe=s=>typeof s==='string'&&/^https:\/\/[a-z0-9.-]+\/[^\s<>]*$/i.test(s);
+ const safe=s=>URL.canParse(s)&&typeof s==='string'&&/^https:\/\/[a-z0-9.-]+\/[^\s<>]*$/i.test(s);
  const leads=[];
  for(const r of rows){
   const age=(Date.parse(day)-Date.parse(r.original_date))/86400000;
@@ -108,6 +110,7 @@ async function receiptAction(day,requestBytes,receipt,now){
 
 async function discoverVideo(day,input,get){
  const feeds=[
+  ['StarkMind','https://starkmind.ai/rss.xml'],
   ['TheCircle.ai','https://thecircle.ai/podcast/technology/feed.xml'],
   ['TheCircle.ai','https://thecircle.ai/podcast/ai-marketing/feed.xml'],
   ['NVIDIA','https://blogs.nvidia.com/feed/'],
@@ -120,7 +123,23 @@ async function discoverVideo(day,input,get){
   family:c.publisher,title:c.title,url:c.url,source_url:c.source_url,original_date:c.original_date,minutes:c.duration_minutes,basis:'prior request, recheck all evidence'
  })));
  const rows=results.flatMap(r=>r.status==='fulfilled'?r.value:[]);
- const output=rotate(day,[...previous,...rows],input.exclude||[]);
+ // Merge evidence across owners, but never transfer a pass or automatically submit.
+ const published=new Set(input.published||[]);
+ const sourceAliases=previous.filter(x=>published.has(x.url)).map(x=>x.source_url);
+ const extra=(input.publisherLeads||[]).map(({family,title,url,source_url,original_date,minutes})=>({family,title,url,source_url,original_date,minutes,basis:'Publisher lead only. Independently verify identity, content and playback.'}));
+ const output=rotate(day,[...extra,...rows,...previous],[...(input.exclude||[]),...published,...sourceAliases]);
+ const used=new Set(previous.filter(x=>published.has(x.url)).map(x=>x.family.toLowerCase()));
+ const rank=x=>Number(used.has(x.family.toLowerCase()))*4+Number(x.basis.startsWith('Episode ID inferred'))*2+Number(x.minutes>10);
+ const first=new Set();
+ const order=new Map(output.queue.map(x=>{const k=x.family.trim().toLowerCase(),v=first.has(k)?10:0;first.add(k);return [x,v+rank(x)]}));
+ output.queue.sort((a,b)=>order.get(a)-order.get(b));
+ const byUrl=new Map();
+ for(const item of [...(input.requests||[]).flatMap(j=>j.video_prequalification?.candidates||[]),...(input.reviews||[])]){
+   if(!item?.content_reviewed||!item.public_player_checked||!Number.isFinite(Date.parse(item.checked_at))||!item.source_url||!item.review_method)continue;
+   if(!byUrl.has(item.url)||Date.parse(byUrl.get(item.url).checked_at)<Date.parse(item.checked_at))byUrl.set(item.url,item);
+ }
+ output.reviewIndex=rotate(day,[...byUrl.values()].map(c=>({family:c.publisher,title:c.title,url:c.url,source_url:c.source_url,original_date:c.original_date,minutes:c.duration_minutes,reviewed:c.checked_at,basis:'Historical review only. Recheck date, availability, eligibility and archive. Never carry a pass.'})),[...(input.exclude||[]),...published,...sourceAliases]);
+ output.reviewIndex.next='Join matching exact program transcripts and current player observations before starting fresh searches. Recheck each source. Use presealCandidates on the reviewed request; only the protected job can pass playback.';
  output.feeds=results.map((r,i)=>({url:feeds[i][1],parsed:r.status==='fulfilled'?r.value.length:null}));
  output.priorRequests=(input.requests||[]).length;
  output.next=output.priorRequests<7?'Load missing prior requests, exclude archive and failed URLs, then check one player per family first':'Check one per family first. Complete six substantive reviews and submit eligible three promptly.';
@@ -133,7 +152,13 @@ try{
  const input=fs.existsSync('video-input-'+day+'.json')?read('video-input-'+day+'.json'):{};
  if(!review){
   const root='https://raw.githubusercontent.com/gttome/Daily-AI-Brief-Compiler/shadow/'+day+'/shadow-runs/'+day+'/editorial/';
-  const receiptCheck=Promise.allSettled(['request','receipt'].map(k=>fetchText(root+'preseal-video-'+k+'.json'))).then(async ([req,rec])=>{
+  // Supply both exact blobs read at ONE current GitHub branch head to avoid a stale raw CDN pair.
+  const pinned='video-pair-'+day+'.json';
+  const receiptCheck=fs.existsSync(pinned)?(async()=>{
+   const pair=read(pinned);
+   if(!/^[0-9a-f]{40}$/.test(pair.head)||typeof pair.request!=='string'||!pair.receipt)throw Error('Incomplete pinned video evidence');
+   return {...await receiptAction(day,pair.request,pair.receipt,Date.now()),head:pair.head};
+  })().catch(()=>({action:'RECONCILE',reason:'Invalid pinned pair. Reload both files at current head.'})):Promise.allSettled(['request','receipt'].map(k=>fetchText(root+'preseal-video-'+k+'.json'))).then(async ([req,rec])=>{
    if(req.status!=='fulfilled'||rec.status!=='fulfilled')return {action:'CHECK_BRANCH',reason:'Request or receipt unavailable. Check exact branch and workflow with GitHub before deciding whether to submit.'};
    return receiptAction(day,req.value,JSON.parse(rec.value),Date.now());
   }).catch(()=>({action:'RECONCILE',reason:'Check GitHub originals directly.'}));
@@ -159,7 +184,24 @@ try{
   input.exclude=[...new Set([...(input.exclude||[]),...input.published,'https://blogs.nvidia.com/wp-content/uploads/2026/10/zero-to-alpamayo-under-10MB.mp4'])];
   plan.videoDiscovery=await discoverVideo(day,input,fetchText);
   plan.videoRecovery=await receiptCheck;
-  if(plan.videoRecovery.action==='CONTINUE_EDITORIAL')plan.videoDiscovery.queue=[];
+  if(!plan.videoRecovery.head){
+   plan.videoRecovery.verifyCurrentHead=true;
+   plan.actions.push('Before any replacement or continuation, read both files at the current GitHub head. Raw CDN can return a matching but superseded pair. Supply video-pair-'+day+'.json with head, exact request string, receipt object and rerun.');
+  }
+  if(plan.videoRecovery.action==='CONTINUE_EDITORIAL'){
+   plan.videoDiscovery.queue=[];
+   plan.videoDiscovery.reviewIndex.queue=[];
+   plan.videoDiscovery.next='Continue editorial work. Confirm lock window and exact receipt with protected validator.';
+  }else if(plan.videoRecovery.action==='REPLACE_FAILED_ONLY'){
+   const blocked=new Set([...plan.videoRecovery.keep,...plan.videoRecovery.replace].map(x=>x.url));
+   const deniedHosts=new Set(plan.videoRecovery.replace.filter(x=>/HTTP 403/i.test(x.reason)).map(x=>new URL(x.url).hostname));
+   const usable=x=>!blocked.has(x.url)&&!deniedHosts.has(new URL(x.url).hostname);
+   for(const pool of [plan.videoDiscovery,plan.videoDiscovery.reviewIndex]){
+    pool.queue=pool.queue.filter(usable);
+    pool.families=new Set(pool.queue.map(x=>x.family.toLowerCase())).size;
+   }
+   plan.videoDiscovery.next='Keep passing slots. Review a different publisher for each failure. Never resubmit an unchanged request.';
+  }
   plan.videoDiscovery.recentPublished=input.published.length;
   if(input.published.length<14||plan.videoDiscovery.priorRequests<7)plan.actions.push('Fill history gaps with GitHub connector. Verify archive independently.');
  }
