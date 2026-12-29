@@ -1,8 +1,8 @@
 {
   "schema_version": "monitor-editorial-recovery-v1",
   "edition_date": "2026-12-29",
-  "observed_at": "2026-12-29T02:21:44.149Z",
-  "base_shadow": "6c1f78bbe7799b64882364a343f50b84a0ba2a97",
+  "observed_at": "2026-12-29T02:29:30.954Z",
+  "base_shadow": "8bbc49021d28af8e1c14c1abca9d2f8eda58c0e9",
   "primary_draft_blob": "acf058c769da4103312383ec32ee7539b69dceb7",
   "protected_main": "84e83588319aefe7295eb695772d82302f1366f5",
   "status": "OPEN_UNSEALED",
@@ -60,6 +60,21 @@
         "publisher": "SillyGoose / IndyDevDan",
         "date": "2026-12-28",
         "reason": "Third-party repackaging, developer-focused, no validated original media route; no candidate."
+      },
+      {
+        "publisher": "The AI Daily Brief",
+        "title": "AI Projects for Your Holiday Break",
+        "url": "https://www.youtube.com/watch?v=T7UQ6aPqtuU",
+        "reason": "Official channel metadata 42:46, too long for video; same content originally podcast Dec24, not new original Dec28. Preserve podcast lead, do not double count or retry denied playback."
+      },
+      {
+        "publisher": "Heym",
+        "url": "https://heym.run/",
+        "reason": "Native landing setup video advertised under two minutes; no eligible original dated tutorial established; other tutorial links YouTube."
+      },
+      {
+        "publisher": "NORA",
+        "reason": "Dec28 syndicated GetNews vendor promotion; no independently reviewed original eligible program."
       }
     ],
     "protected_request": null,
@@ -133,10 +148,28 @@
       "title": "MCP — FastAPI tutorial (release-bound candidate)",
       "publisher": "FastAPI / Sebastián Ramírez and contributors",
       "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
-      "published": "Introduced in 0.169.0 release notes, 2026-12-27; patch 0.169.1 same date; 0.170.0 and 0.170.1 notes 2026-12-28; exact tagged tutorial must be reconciled.",
+      "published": "2026-12-27; original publisher release 0.169.0, GitHub release display 12:53 (timezone unspecified); 0.169.1 unchanged tutorial blob. Do not infer exact UTC.",
       "scope": "Actual first-party tutorial inspected across substantive examples and access-control/dependency discussion. Current tutorial is living documentation; release notes establish dated capability, not necessarily the exact current tutorial version.",
       "decision": "Potential rank-1 technical story: reuse a business operation through HTTP and a typed agent tool, but treat the two authorization surfaces independently. On isolated synthetic fixtures, compare expected outputs for the same permitted input and test rejected identities and missing privileges on both interfaces. Avoid unintended access and keep real secrets out of tests. No live exploit, deployment, installation, performance measurement or complete test claim.",
-      "limits": "Confirm exact version-specific original, registry/fallback, 30-day novelty, full editorial standards and dated cutoff. Code-dependent; not suitable for nontechnical slots. MIT repository license inspected on master; exact tutorial-version permission and any exclusions not established; no full-text narration rights claimed."
+      "limits": "Audience: technical only. Registry exact name/domain absent; source qualification/fallback and final gates required. License: tagged repository MIT document explicitly includes associated documentation and requires preservation of notices, blob 3e92463e6bd522a2a21e5f0a80d8089d6c4be20d; source https://github.com/fastapi/fastapi/blob/0.169.0/LICENSE. Potential exact-tag text permission, not a final narration approval; embedded code/CLI examples may be unsuitable for coherent full listening, do not silently abridge. No public text/recording copied. No measured result claimed.",
+      "version_evidence": {
+        "url": "https://github.com/fastapi/fastapi/blob/0.169.0/docs/en/docs/tutorial/mcp.md",
+        "blob": "83adcde38d11589bbba76584c4c1b0ad332bb972",
+        "introduced_by": "https://github.com/fastapi/fastapi/pull/17036",
+        "release_url": "https://github.com/fastapi/fastapi/releases/tag/0.169.0",
+        "examples": [
+          "339be0453f5ba66b6eed7d07195cfb750c5a2920",
+          "e98eac25934ed538cf1dbab4082e6b2023a92fa3",
+          "c6b1f2b1bdb5b40bdbcc4bb00d1092ac2595fa8e"
+        ],
+        "scope": "Pinned tutorial text and all three linked code examples read in full; subsequent 0.169.1 same blob. No external code run. First-party official date; directly matches rank-1 coverage actual release-note source."
+      },
+      "original_written_draft": {
+        "headline": "Does a tool inherit the permissions of its web API?",
+        "summary": "FastAPI added built-in MCP support on December 27. Its pinned tutorial demonstrates reusing a small inventory function through both a web endpoint and an agent tool. The documentation warns that web dependencies do not automatically protect the tool interface; both have their own access controls. The examples are synthetic, not a measured production security outcome.",
+        "why_it_matters": "In an isolated test environment, use expected results for an allowed identity and a refusal for a denied identity on each interface. Keep real data and credentials out of the example. Record the four outcomes before making the tool available to an agent.",
+        "scope": "Original draft, not sealed; no code execution or attack simulation."
+      }
     },
     {
       "lane": "Agents for Everyone",
@@ -158,6 +191,17 @@
       "scope": "Original article body read. Reported company trial Dec16 and formal rollout Dec22, human work includes problem definition, decisions and communication; exceptions require approval. No independently measured output or company response.",
       "decision": "Potential governance discussion, compare with stronger Dec23 Big Four candidate (same publisher, do not select both). Practice: on a small synthetic internal task write permitted steps, measured quality target, exception and escalation criteria; compare to human-only baseline.",
       "limits": "Requires registry/fallback, novelty, source qualification, actual outcomes unknown and no full-text narration permission. Company mandate not evidence of improvement."
+    },
+    {
+      "lane": "Technical AI Engineering",
+      "rank": 2,
+      "title": "TinyASR от Telegram против Whisper и GigaAM: тест на 1 015 русских записях и одной планёрке",
+      "publisher": "Habr / independent transcription-product practitioner",
+      "url": "https://habr.com/ru/articles/1125866/",
+      "published": "2026-12-27T23:57:13Z",
+      "scope": "Reuse original primary full 13,469-character review in primary draft acf058c769da4103312383ec32ee7539b69dceb7; do not claim new full-text read. 1,015 Russian recordings and one long meeting, reference absent for meeting, compute hardware and loaded GPU differ.",
+      "decision": "Conditional technical candidate if exact fallback and novelty pass. Differentiate from Dec8/11 previous transcription lessons by focusing on when interim streaming words become stable: in an isolated prerecorded synthetic test, mark revisions and time-to-finalization for overwritten phrases before triggering actions. Separately record long vs short duration; don't compare unequal hardware as a general speed ranking.",
+      "limits": "Habr/Telegram not explicitly enabled by registry domain/name; eligibility required. No original narration rights cleared, no production performance, not a final selection."
     }
   ],
   "podcast_lead": {
@@ -182,7 +226,8 @@
     "Complete final 30-search mappings, six story copy, claims, rights, companions and both podcasts' written reading timings; finish Watchlist and semantic/selection validation.",
     "No immutable staged job; image dispatch ineligible. Do not activate reader or dispatch from draft.",
     "FastAPI rank-1 technical candidate has examined original content and dated release linkage; exact tagged tutorial, novelty and source qualification remain. Basil Dec22 original abstract only; not a full-text candidate.",
-    "Two additional original article dispositions, four freshness rejections and five new/incomplete video lead dispositions are durable; verify source pool and archive before promoting. Never misstate the date-index signal as original date."
+    "Two additional original article dispositions, four freshness rejections and five new/incomplete video lead dispositions are durable; verify source pool and archive before promoting. Never misstate the date-index signal as original date.",
+    "Archive index and exact tagged FastAPI source/permission evidence reviewed; two technical candidate paths now have dated original evidence but final eligibility/novelty gates open. AI Daily Brief third podcast lead has fully exposed publisher transcript and 43-min metadata, fallback and source-clock limits; no measured playback. No approved video candidate added."
   ],
   "registry_check": {
     "blob": "0b6f16057e0c65fe4112f77608c792076e5f2b30",
@@ -206,9 +251,17 @@
       "Trace Brief",
       "Working Evidence",
       "Business Insider",
-      "VentureBeat"
+      "VentureBeat",
+      "Silent Valet",
+      "FastAPI",
+      "Habr",
+      "Telegram",
+      "AI Skills Central",
+      "Futurepedia",
+      "CNN",
+      "TheCircle"
     ],
-    "note": "Nonregistry originals may be considered only after documenting eligible fallback rule and actual dated searches; none promoted. Recent vendor source Glean Dec 22 release note mostly permission/feature patch, Google 70 tips Dec 21 stale or near cutoff and roundup; Zapier Dec18 stale; Every Dec27 round-up and Dec23 skill portability lead, full source/novelty still unresolved. No old update used as a fresh original. New Silent Valet eligibility not established; AI Skills Central candidates rejected on actual source dates without promoting index dates."
+    "note": "Nonregistry originals may be considered only after documenting eligible fallback rule and actual dated searches; none promoted. Recent vendor source Glean Dec 22 release note mostly permission/feature patch, Google 70 tips Dec 21 stale or near cutoff and roundup; Zapier Dec18 stale; Every Dec27 round-up and Dec23 skill portability lead, full source/novelty still unresolved. No old update used as a fresh original. New Silent Valet eligibility not established; AI Skills Central candidates rejected on actual source dates without promoting index dates. Exact protected 515-entry registry checked by source name/domain/publisher/endpoint, not qualification verdict. IBM Technology video enabled; How I AI, Latent Space, AI Daily Brief enabled. TheCircle publishing route not matched by exact name/domain, prior separately reviewed evidence retained, require eligibility and overexposure exception."
   },
   "podcasts": [
     {
@@ -249,7 +302,29 @@
       "word_count": 179,
       "estimated_written_reading_minutes": 1,
       "reading_estimate_method": "Draft only at 200 wpm; not program duration; recompute final canonical validator.",
-      "disposition": "Technical near-miss; validate exact episode revision/runtime discrepancy, full transcript, novelty vs prior agent-monitoring topics, then use only if independent and diverse."
+      "disposition": "Technical near-miss; validate exact episode revision/runtime discrepancy, full transcript, novelty vs prior agent-monitoring topics, then use only if independent and diverse. New corroboration check: https://www.goodfire.com/research/reward-hacking-activation-monitors is original Sep17 study, not new article; exact 28.6% and 1.1% not found in accessible main text. Treat numbers as podcast publisher-reported, not independently confirmed. Intro repeats Dec22/28 agent oversight; keep as lower-ranked reserve, not fresh research claim."
+    },
+    {
+      "title": "6 Things to Build With AI Before 2027",
+      "publisher": "The AI Daily Brief / Nathaniel Whittemore and Nufar Gaspar",
+      "registry_route": "https://aidailybrief.ai/",
+      "publisher_url": "https://aidailybrief.ai/e/2026-12-24",
+      "episode_url": "https://podcasts.apple.com/us/podcast/6-things-to-build-with-ai-before-2027/id1680633614?i=1000809250179",
+      "published": "2026-12-24",
+      "runtime_evidence": {
+        "publisher_listing": "43 min",
+        "apple_listing": "43m",
+        "publisher_transcript_end": "43:00",
+        "related_later_video": "42:46, Dec28 YouTube upload titled AI Projects for Your Holiday Break; not original publication or audio identity",
+        "measured_decode": "not performed; no media fetch after security rejection"
+      },
+      "transcript_url": "https://aidailybrief.ai/e/2026-12-24/transcript.md",
+      "review_scope": "Original publisher transcript all 221 exposed lines in overlapping 0–37,31–107,93–201,183–220 windows; 0:00 to 43:00 ending; ads at 23–25m, initial sponsor, Apple ad list differs (dynamic ads possible); source original date Dec24, not Dec28 later video. Full text reviewed, not full audio or decoded timing.",
+      "original_written_draft": "The December 24 holiday-project episode asks listeners to practice an AI workflow from idea to finished output, rather than collecting isolated prompting tricks. Nathaniel Whittemore and Nufar Gaspar discuss personal knowledge systems, content projects, planning hubs, games and single-user software. Their strongest transferable idea is that the person using the tools remains responsible for the scope, decisions and maintenance. They describe a personal knowledge folder with an index, separate sources of truth and recurring reviews for stale or conflicting notes. Their examples are personal accounts, not independently measured benefits. Try a smaller, free version with invented records: create an index for a fictional library fundraiser, include three decisions and their supporting records, and have an assistant identify a conflicting date and a missing owner. Compare the result against your own answer key and revise the procedure if it misses either issue. Do not connect real email, medical data, calendars or external services for the exercise. The source includes sponsored breaks and mentions paid tools; neither the advertising claims nor the use of an AI health coach is a recommendation. Evaluate accuracy and maintenance effort, not just how polished the result looks.",
+      "word_count": 191,
+      "estimated_written_reading_minutes": 1,
+      "reading_estimate_method": "Whitespaced word count at 200 wpm, rounded up; not audio duration; final validator pending.",
+      "disposition": "Nontechnical alternate podcast with concrete project scope, source record/listing and full transcript. Prefer to unresolved Latent Space technical-only lead if all final standards, fallback (Dec24 versus newer candidates), exact episode/audio version and duration, promotion/novelty and source gates pass. Avoid health/diet advice and paid services; no actual audio rights or measured runtime claim."
     }
   ],
   "article_rejections": [
@@ -280,5 +355,75 @@
   "current_live_check": {
     "status": "blocked",
     "scope": "Auto-review denied external origin execution; no alternative route attempted. Earlier direct verified Dec28 final evidence preserved; selector and storage records unchanged. No fresh live verification asserted."
-  }
+  },
+  "archive_novelty_review": {
+    "source": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow-pages-history/site/data/archive-index.json",
+    "archive_blob": "b78cdfb15471cee55dea10678f542d9c29e1cc87",
+    "date_range": [
+      "2026-11-29",
+      "2026-12-28"
+    ],
+    "dates": 30,
+    "counts": {
+      "articles": 180,
+      "podcasts": 60,
+      "videos": 60
+    },
+    "method": "Reviewed index titles, companies, topics and summaries against candidates; 42 predecessor story originals and 28 media identities additionally checked in seven preserved Dec22–28 bundles. Index links point to permanent reader routes: full 30-day original URL/source/body or semantic-validator result not established.",
+    "dispositions": [
+      {
+        "candidate": "FastAPI",
+        "outcome": "No exact title/publisher found in 30-day index. Closest Dec9 per-agent identity and Dec22/24 permissions/delegation, Dec20 saved permissions. Distinct exact two-interface authorization test, technical-only; review full archives and eligible fallback before selection."
+      },
+      {
+        "candidate": "TinyASR",
+        "outcome": "Dec8 transcript timing and Dec11 words-on-small-model review overlap basic speech-recognition testing. Different independent cross-compute/streaming interim-to-final test; don't repeat generic transcript accuracy. Distinct outcome uncertain until full semantic review."
+      },
+      {
+        "candidate": "João Queirós / Silent Valet",
+        "outcome": "No explicit expense/invoice text match, but recurrent generic source-validation / permission skills Dec24, Dec25, Dec27, Dec28; Dec19 quote approvals similar. Avoid generic skill-building or changed surface noun; qualify concrete new action/output only if truly distinct. No final approval."
+      },
+      {
+        "candidate": "Baserow",
+        "outcome": "No direct competitor-price/research match in index; freshness at window edge and eligibility unresolved."
+      },
+      {
+        "candidate": "Big Four",
+        "outcome": "No direct employee-training AI roleplay match in 30-day index; technical simulations are different. Prefer over same-publisher MetaReal if fully qualified; independent measurement not established."
+      },
+      {
+        "candidate": "How I AI",
+        "outcome": "Dec25 show appeared, clear latest three Dec26–28 hard cooldown; seven-edition preferred gap not met. Dec8 prototype scope related; Loom case should focus on small reviewable design-to-engineering handoff."
+      },
+      {
+        "candidate": "Latent Space",
+        "outcome": "No program label in last seven; adjacent topics Dec4, Dec22, Dec28 and stale underlying Goodfire Sept17 study. Exact podcast runtime/title version unresolved; prefer distinctly accessible candidate."
+      },
+      {
+        "candidate": "AI Daily Brief",
+        "outcome": "No exact show name or canonical episode title in 30-day index; three/seven gaps supported by index titles and seven full bundle media rows, full stable-ID archive check pending."
+      },
+      {
+        "candidate": "TheCircle.ai",
+        "outcome": "7/7 previous videos from this family and Dec28 podcast; high overexposure warning requiring documented exception or different candidate. Distinct program not duplicate by title, no new playback pass."
+      },
+      {
+        "candidate": "Models & Agents for Beginners",
+        "outcome": "6/7 previous videos; high overexposure warning."
+      },
+      {
+        "candidate": "StarkMind",
+        "outcome": "No exact show/name/title in 30-day index; still source eligibility and actual signed-out advancing playback blocked."
+      }
+    ]
+  },
+  "podcast_rejections": [
+    {
+      "publisher": "AI in Business / Emerj",
+      "title": "Enabling Private-Sector AI Adoption in Dubai",
+      "date": "2026-12-24",
+      "url": "https://emerj.com/podcast-episodes/enabling-private-sector-ai-adoption-in-dubai-with-dr-marwan-alzarouni/",
+      "reason": "Original page dated; actual original audio link listed, episode sponsorship from guest's own department disclosed, no complete public transcript or exact program duration established. Do not select as independent full-content candidate."
+    }
+  ]
 }
