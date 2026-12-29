@@ -1535,8 +1535,8 @@
     },
     "image_review": {
       "semantic_review_completed_at": "2026-12-29T05:10:02.014Z",
-      "review_record_commit_at": null,
-      "review_merge_at": null
+      "review_record_commit_at": "2026-12-29T05:12:09.000Z",
+      "review_merge_at": "2026-12-29T05:12:09.000Z"
     },
     "usage_percent": null,
     "usage_caveat": "No inferred usage or cost; use independently provided usage evidence only."
@@ -1544,7 +1544,7 @@
   "oct28_source_readiness": null,
   "cycle_date": "2026-12-28",
   "edition_date": "2026-12-29",
-  "result": "PARTIAL",
+  "result": "COMPLETE",
   "top10": {
     "schema_version": "daily-ai-topic-top10-aar-v1",
     "lane": "top10",
@@ -1852,7 +1852,7 @@
       "source_registry_added_url_id_matches": 22
     },
     "ranking_basis": "Named distinct eligible events and bounded original claim evidence, current direct public attention where available, reader relevance, novelty and practical utility; no quota or coverage-as-attention. Excluded cryptanalysis and other out-of-scope material before ranking; older items transparently renewed. Final exact query handoff, no downstream searches claimed.",
-    "source_commit": "bb3c08c2c9e2969e3c349acf5a63b349da32154b",
+    "source_commit": "0a6463259b8a8b381dc99b2b378a3d978e875bc7",
     "source_blob_sha": "cabd3481414fb29668f8519ff0c4926ebd6abe92",
     "report_sha256": "298968ffc23fe26aa927fad344f2ed58723abc5c91c1442042049bee1c18399a",
     "consumed_source_commit": "114158f0bd478492a77de50fb819beb750996f06",
@@ -2092,7 +2092,7 @@
       },
       "previous_cycle": "2026-12-27",
       "previous_report_sha256": "6d474d603185ed5144430dbed4c3513d36b0bbe5fa6cd093ad14c44c8c6687d7",
-      "previous_aar_sha256": "e439a001988cbfccc0975071239f2102c1e6964bf3cd12b1cd63c2ff9e7bd306",
+      "previous_aar_sha256": "5b6ca3e457442641d0af3faf1cdeace0439423fdc3f7aa9e915c1ecc785fecd6",
       "input_delta_from_previous": {
         "topic_count": 0,
         "validation_resource_count": null,
@@ -2239,14 +2239,14 @@
   "postpublication_video_playback_status": "TWO_PUBLISHED_VIDEOS_PLAYBACK_PASS",
   "image_route_preflight_recorded": true,
   "ci_incomplete_staging_failures_audited": false,
-  "publication_and_visual_complete": false,
-  "compiler_verified": false,
+  "publication_and_visual_complete": true,
+  "compiler_verified": true,
   "images_released": true,
-  "visual_24_pass": false,
+  "visual_24_pass": true,
   "image_count": 6,
   "work_usage_percent": null,
   "work_usage_source": null,
-  "generation_start_observed_at": null,
+  "generation_start_observed_at": "2026-12-29T04:51:19.223Z",
   "scheduler_start_attested": false,
   "scientific_paper_coverage": {
     "status": "NOT_RECORDED",
@@ -2282,7 +2282,7 @@
     },
     {
       "title": "Image review",
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-29/reviews/live/image-element24/semantic-reviews.json"
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-29/reviews/live/semantic-pixel-review.json"
     },
     {
       "title": "Original image AAR",
@@ -2302,11 +2302,11 @@
     },
     {
       "title": "Top 10 ranked topic report",
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/bb3c08c2c9e2969e3c349acf5a63b349da32154b/signals/ai-topic-top10/2026-12-28.json"
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/0a6463259b8a8b381dc99b2b378a3d978e875bc7/signals/ai-topic-top10/2026-12-28.json"
     },
     {
       "title": "Top 10 run after-action receipt",
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/bb3c08c2c9e2969e3c349acf5a63b349da32154b/signals/ai-topic-top10/2026-12-28.aar.json"
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/0a6463259b8a8b381dc99b2b378a3d978e875bc7/signals/ai-topic-top10/2026-12-28.aar.json"
     },
     {
       "title": "Compiler Top 10 input snapshot",
@@ -2317,7 +2317,18 @@
       "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-29/shadow-runs/2026-12-29/editorial/trend-search-coverage.json"
     }
   ],
-  "sites_final_byte_verification": null,
+  "sites_final_byte_verification": {
+    "history": "cae8c6cf26c4cbfba271d3a2b686f41183dc6afb",
+    "selector_commit": "29887f0b06d26a39f885a36d03ddf3e61ba241a5",
+    "sequence": 32,
+    "stage": "final",
+    "checked_at": "2026-12-29T05:09:31Z",
+    "passed": 31,
+    "expected": 31,
+    "proof_scope": "FINAL_SELECTOR_BYTES_ONLY",
+    "release_run": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/52453124533",
+    "dated_url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-29/"
+  },
   "charts": {
     "schema_version": "daily-ai-brief-aar-charts-v1",
     "edition_date": "2026-12-29",
@@ -2397,8 +2408,26 @@
         "id": "top10-selection",
         "title": "Top 10 links to published items",
         "description": "Unique published items by format, not the number of topic mappings.",
-        "status": "NOT_RECORDED",
-        "rows": null,
+        "status": "OBSERVED",
+        "rows": [
+          {
+            "label": "Articles",
+            "linked": 2,
+            "other": 4
+          },
+          {
+            "label": "Videos",
+            "linked": 0,
+            "other": 2
+          },
+          {
+            "label": "Podcasts",
+            "linked": 0,
+            "other": 2
+          }
+        ],
+        "linked_items": 2,
+        "total_items": 10,
         "note": "No selection quota. Topic linkage does not establish better quality, popularity or causal improvement."
       }
     ],
@@ -2681,24 +2710,18 @@
       "edition_date": "2026-12-29",
       "cycle_date": "2026-12-28",
       "source_branch": "shadow/2026-12-29",
-      "source_head": "6d203a87a596ab496471dd6e30bc7accbc2fd1e9",
+      "source_head": "5a8ab1d6e1156d3228cacb39ee4a3f8c0cb363cf",
       "aar_requirements": {
         "compiler": "shadow-runs/2026-12-29/aar.md",
         "interim": "recovery/2026-12-29-editorial-aar.md",
         "verification_pending": true
       },
-      "observed_at": "2026-12-29T04:27:22.427Z",
-      "status": "ACTIVE_PROTECTED_COMPILER",
-      "stage": "READER_BUILD_IN_PROGRESS",
-      "live_reader": {
-        "edition": "2026-12-28",
-        "history": "22d895b27252018ab9180eae0f70d354eb46b858",
-        "sequence": 30,
-        "stage": "final",
-        "scope": "Current repository selector unchanged; prior actual verification retained, not a fresh direct live check. Guard prior Dec29 404. No activation evidence."
-      },
+      "observed_at": "2026-12-29T05:15:00.901Z",
+      "status": "RELEASED_VERIFIED",
+      "stage": "PUBLISHED_COMPLETE",
+      "live_reader": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-29/",
       "blocker": null,
-      "next_action": "Observe actual matching shadow-compile run 52446303799, job 162241249527, through READER_STAGED and exact immutable six-story job; do not duplicate active work. Then dispatch sole existing image worker once for staged revision when eligible. Verify final activation after all six approvals, actual live bytes and AAR.",
+      "next_action": "Preserve publication and review the next three unattended cycles.",
       "immediate_recovery": {
         "original_run": null,
         "attempts": [],
@@ -2712,15 +2735,15 @@
         "outcome": "16 dated or partial original candidate dispositions, enabled Every first-person reusable skill draft and explicit novelty/date limits; zero protected video passes and no immutable staged job. Earlier Guard fallback preserved. No retry/dispatch."
       },
       "image_recovery": {
-        "status": "WAITING_FOR_VERIFIED_STAGED_JOB",
-        "accepted": 0,
-        "released": 0,
-        "placements_verified": 0,
-        "dispatches_by_monitor": 0,
-        "observed_at": "2026-12-29T03:14:04Z",
-        "readiness_blob": "b9ef10766665673a9b38f0b27984e40c7e709dbd"
+        "status": "PUBLISHED_COMPLETE",
+        "accepted": 6,
+        "released": 6,
+        "placements_verified": 24,
+        "release_run": 52453124533,
+        "dispatches_by_monitor": 1,
+        "dispatches_by_immediate_recovery": 0
       },
-      "public_reader_verified": false,
+      "public_reader_verified": true,
       "evening_observation": {
         "observed_at": "2026-12-29T02:31:03Z",
         "status": "BLOCKED_EDITORIAL_CONTINUATION",
@@ -2821,6 +2844,486 @@
         "last_checked_at": "2026-12-29T04:35:24.836Z",
         "image_job_found": false,
         "image_release_found": false
+      },
+      "pre_release_observation": {
+        "status": "ACTIVE_PROTECTED_COMPILER",
+        "stage": "READER_BUILD_IN_PROGRESS",
+        "blocker": null,
+        "live_reader": {
+          "edition": "2026-12-28",
+          "history": "22d895b27252018ab9180eae0f70d354eb46b858",
+          "sequence": 30,
+          "stage": "final",
+          "scope": "Current repository selector unchanged; prior actual verification retained, not a fresh direct live check. Guard prior Dec29 404. No activation evidence."
+        }
+      },
+      "sites_final_live_verification": {
+        "schema": "brief-live-v1",
+        "edition": "2026-12-29",
+        "sequence": 32,
+        "stage": "final",
+        "history": "cae8c6cf26c4cbfba271d3a2b686f41183dc6afb",
+        "entries": {
+          "briefs-archive/index.html": "8215ec8f9fe4eb5b7469f091d3487afcd8a5bfe689376c0c24fa80e5438b3d14",
+          "briefs/2026-12-29/audio/readiness.json": "c1c3545fa347a356362d408cd6f5d00266910bd1ef27640e1dd8ea510a9ec7e2",
+          "briefs/2026-12-29/index.html": "e1d08932feee7053680a0c53c596975713823326fcd078d0afa47b9db07f68cb",
+          "briefs/2026-12-29/trending-topics/index.html": "7d26c38663e2521a858e64d1284f10742c529615f1e47e94737435e6d00cafcf",
+          "daily-feed.xml": "2728ed9e6fa41cb837b7ebcda64e84a715d42edec2a042985423c9344363c652",
+          "data/archive-index.json": "f16ce83d602c143f5e84cfea16aa21c38ed163edc41c736e8eec78d41855eb86",
+          "feed.json": "29436e7a03a325e6a0daf90f32e4261054d4483e90060537d938b2a0b743b21b",
+          "feed.xml": "0dc431e8773c56928e832a46144ac84919da7c81421679a8f0b4d73d8f23d7eb",
+          "index.html": "23387e87bc11f6c1027d1d52760ef6ff536c0e4cdf861f44eadd6af9abc06941",
+          "latest.html": "e270d1213d4125cd8f9c15cdfc0fcc60ad7332024a172601623aa6fb21e20ca9",
+          "podcasts/2026-12-29/6-things-to-build-with-ai-before-2027/index.html": "0c2411aea20f9ad0a01dbc41316f24ae3461acaae8a93bef29557fb3e941055f",
+          "podcasts/2026-12-29/inside-loom-s-ai-playbook-codex-cursor-and-tiny-teams/index.html": "4fbb83d399af2fdde5be8008e9d41698520a244b7f461e7532d206237bd6ebd1",
+          "sources/index.html": "3644093681139022913dd449683d4f7ba0a728d952c0f3f4ac90bd0987738f17",
+          "stories/2026-12-29/dec29-clip-context/index.html": "0203b0ab06a4c72e2a7c5d865ebdfb6b240dfc5c1aec41282a31db2a2ff09213",
+          "stories/2026-12-29/dec29-meeting-memory/index.html": "5fe858d92990b74215522182f6a810573e3a13ab8a67fc269e56cf604619f1e8",
+          "stories/2026-12-29/dec29-second-conversation/index.html": "10a91697c1f4432b4bf44df36a287165752ddc61c99b275167fbd94253f42f7a",
+          "stories/2026-12-29/dec29-stock-age/index.html": "5e799b7f7b68c31183ab2a6e6bd15640a597c1b798f11cb2f3766c5878218453",
+          "stories/2026-12-29/dec29-teach-a-recap/index.html": "3333592406dfefaf731267e5960dbd1112e2d3d428564c3c6084764a706b364a",
+          "stories/2026-12-29/dec29-two-entrances/index.html": "aa817151adc1301440d2fd1f1453dba58869fb591073caf2206617a222c1d673",
+          "subscribe/index.html": "bf377a5b6918ce3eab6f8f9045808db0faf53746618791f4865c2e0b50b9f6c5",
+          "videos/2026-12-29/agent-skills/index.html": "d92640d8e85cc16c0877c0e5a6f3010a8347eb72f76d449d17d9917c3d49c950",
+          "videos/2026-12-29/general/index.html": "4abcea74b885779b938fffe13b285df00e400fd95fdf39a4f436d046476237f9",
+          "image-jobs/index.json": "6a0352dfa5c4ddfd6baf756c6296acf38866e2a6eb93f3ed35ea1a589b411138",
+          "image-jobs/2026-12-29/release.json": "597b0ac87a2de464f8e7a2239cdca5d840534e4c53157c2df0ce0322ff632ab5",
+          "data/media.json": "4d5c45e565746968a7fec07cf4de47c4a0a665d71903506509644a639ef0b404",
+          "briefs/images/2026-12-29/dab-edition-2026-12-29-m01.png": "d0fe23608a24a65dde72afe28f77025c3ee1b21935540c8ceefc761e97cfb1f5",
+          "briefs/images/2026-12-29/dab-edition-2026-12-29-m02.png": "864ee08ee58c6107a0ec62bb0e734fa8365c6ca048a93ea51b3a2764554fb26c",
+          "briefs/images/2026-12-29/dab-edition-2026-12-29-m10.png": "12c7f2a7004e2033420b74e94a90c992a22c26b2465c5e524a9fa9090a106bd8",
+          "briefs/images/2026-12-29/dab-edition-2026-12-29-m11.png": "8729327785cd3bf017d550218ae7109d03a4a8f21e5856befe3ad843ba9e8e65",
+          "briefs/images/2026-12-29/dab-edition-2026-12-29-m12.png": "0c4c16fbd7e671db776dcdf1c7bd1761f1f838cde20cf1f527cc5153a1690189",
+          "briefs/images/2026-12-29/dab-edition-2026-12-29-m14.png": "bc6fcee92688f0f4fc0307ce798ea5f1cc7bf3c3f2f1b735aa8fcfee4d44ec90"
+        },
+        "media": "4d5c45e565746968a7fec07cf4de47c4a0a665d71903506509644a639ef0b404",
+        "selector_commit": "29887f0b06d26a39f885a36d03ddf3e61ba241a5",
+        "checked_at": "2026-12-29T05:09:31Z",
+        "passed": 31,
+        "expected": 31
+      },
+      "release_run": 52453124533,
+      "visual_review": {
+        "reviewed": 24,
+        "passed": 24,
+        "route_captures": 14,
+        "review_pr": 653
+      },
+      "monitor_final": {
+        "edition": "2026-12-29",
+        "cycle": "2026-12-28",
+        "status": "RELEASED_VERIFIED",
+        "observed_at": "2026-12-29T05:15:00.901Z",
+        "runtime": "Work Mode, GitHub Actions, Edge and local hash verification",
+        "edition_url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-29/",
+        "top10_url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-29/trending-topics/",
+        "selector": "29887f0b06d26a39f885a36d03ddf3e61ba241a5",
+        "history": "cae8c6cf26c4cbfba271d3a2b686f41183dc6afb",
+        "sequence": 32,
+        "receipt_commit": "fea6fda140a5fd621ef48667dc9df4f3b624cf8c",
+        "main_activation": "2f2e85bd42db517cfb4897795876929ad9c037d8",
+        "main_reporting": "66a442b5f5db789d87e8ca7119254a3b8dcc0de3",
+        "reader_verified": 31,
+        "reader_expected": 31,
+        "job_sha256": "a1dbc98e7f55c32ec2baa6a9e21756e631e94e764aee685697749d912eb2f6a2",
+        "bundle_sha256": "587031471f323b81bedfbdc5b8ca923a962c26e5d3a89a06b4c04a2320b7ecb4",
+        "asset_review": {
+          "accepted": 6,
+          "attempts": 6,
+          "contexts": 24,
+          "screenshots": 14,
+          "downloaded": 38
+        },
+        "timing": {
+          "compiler_run": 52446303799,
+          "release_run": 52453124533,
+          "worker_start": "2026-12-29T04:50:47.731Z",
+          "first_native_call": "2026-12-29T04:51:19.223Z",
+          "verified": "2026-12-29T05:09:31Z"
+        },
+        "video_policy": {
+          "code": "544ef6b7cdf0e5566188836d388425c544815f70",
+          "policy": "fb5c6572c091ff6104b5af677d94d43a76550cd7",
+          "test": "98e288628fda301d5bd686b58d7906e1787b04c7",
+          "assertions": 20,
+          "receipt_run": 52444417318,
+          "video_seconds": [
+            321.26,
+            307.811
+          ]
+        },
+        "stories": [
+          {
+            "story_id": "dec29-two-entrances",
+            "sha256": "d0fe23608a24a65dde72afe28f77025c3ee1b21935540c8ceefc761e97cfb1f5"
+          },
+          {
+            "story_id": "dec29-meeting-memory",
+            "sha256": "864ee08ee58c6107a0ec62bb0e734fa8365c6ca048a93ea51b3a2764554fb26c"
+          },
+          {
+            "story_id": "dec29-second-conversation",
+            "sha256": "12c7f2a7004e2033420b74e94a90c992a22c26b2465c5e524a9fa9090a106bd8"
+          },
+          {
+            "story_id": "dec29-clip-context",
+            "sha256": "8729327785cd3bf017d550218ae7109d03a4a8f21e5856befe3ad843ba9e8e65"
+          },
+          {
+            "story_id": "dec29-stock-age",
+            "sha256": "0c4c16fbd7e671db776dcdf1c7bd1761f1f838cde20cf1f527cc5153a1690189"
+          },
+          {
+            "story_id": "dec29-teach-a-recap",
+            "sha256": "bc6fcee92688f0f4fc0307ce798ea5f1cc7bf3c3f2f1b735aa8fcfee4d44ec90"
+          }
+        ],
+        "audio": {
+          "chapters": 28,
+          "ranges_verified": 119,
+          "practice": 6,
+          "podcasts": 6,
+          "full_source_recordings": 0
+        },
+        "storage": {
+          "media_paths": 2404,
+          "distinct_media": 1865,
+          "provider_capacity": "Unknown",
+          "new_git_media": 0,
+          "private_new_pack_bytes": 56257282,
+          "private_catalog_bytes": 770300,
+          "private_total_pack_bytes": 1643327612
+        },
+        "archive": {
+          "status": "VERIFIED",
+          "paths": 6145,
+          "objects": 5300,
+          "packs": 57,
+          "verified_bindings": 31,
+          "readback": true
+        },
+        "system_status": "PUBLICATION_AND_RESTORE_VERIFIED",
+        "unattended_streak": 0,
+        "owner_assisted": true,
+        "feature_totals": {
+          "PASS": 18,
+          "PARTIAL": 17,
+          "UNVERIFIED": 10
+        },
+        "features": [
+          {
+            "id": 1,
+            "feature": "Six articles",
+            "result": "PASS",
+            "evidence": "Six unique story IDs, all six original URLs, headlines and correctly matched permanent pages."
+          },
+          {
+            "id": 2,
+            "feature": "Technical AI Engineering",
+            "result": "PASS",
+            "evidence": "Two engineering articles on independent access checks and measured transcription memory."
+          },
+          {
+            "id": 3,
+            "feature": "Applied AI",
+            "result": "PASS",
+            "evidence": "Two practical decisions covering rehearsal transfer and reviewing clips for dropped conditions."
+          },
+          {
+            "id": 4,
+            "feature": "Agents for nontechnical readers",
+            "result": "PASS",
+            "evidence": "Two agent examples use stock and assignment decisions, with explicit teaching examples."
+          },
+          {
+            "id": 5,
+            "feature": "Agent Skills",
+            "result": "PASS",
+            "evidence": "Only dec29-teach-a-recap has the Agent Skills flag. It separates an agreement from a question."
+          },
+          {
+            "id": 6,
+            "feature": "Premium illustrations",
+            "result": "PASS",
+            "evidence": "Six approved hashes, 1200×630, visual sheet, 14 browser screenshots and all 24 image contexts checked."
+          },
+          {
+            "id": 7,
+            "feature": "Zoom and previews",
+            "result": "PARTIAL",
+            "evidence": "Opened and dismissed all six dialogs in Edge, matching six original PNG URLs. Six social and JSON-LD image bindings confirmed. Mobile placement verified, mobile zoom interaction untested."
+          },
+          {
+            "id": 8,
+            "feature": "Top 10",
+            "result": "PASS",
+            "evidence": "Ranks 1 through 10, two coverage references, metrics guide and 44 new-tab targets. The Sites reader includes the Top 10 audio entry."
+          },
+          {
+            "id": 9,
+            "feature": "Videos",
+            "result": "PASS",
+            "evidence": "Signed-out playback, production recheck, home, dated, latest and permanent labels agree at 5:21 and 5:08. Backup excluded."
+          },
+          {
+            "id": 10,
+            "feature": "Podcast recommendations",
+            "result": "PASS",
+            "evidence": "Two linked episodes with show and duration. Both original streams were decoded end to end before seal."
+          },
+          {
+            "id": 11,
+            "feature": "Emerging Watchlist",
+            "result": "PARTIAL",
+            "evidence": "Prior watchlist and current selection reviewed. Four featured carryovers, zero new or updated picks, no removals. Full reader voting not tested."
+          },
+          {
+            "id": 12,
+            "feature": "Continue Learning",
+            "result": "PASS",
+            "evidence": "Six source-specific book pairings and exercises with output prompts. Eight Leanpub links rendered."
+          },
+          {
+            "id": 13,
+            "feature": "Sources",
+            "result": "PASS",
+            "evidence": "All 21 pilot names and destinations verified. 515 listed routes and 504 enabled."
+          },
+          {
+            "id": 14,
+            "feature": "Takeaways and navigation",
+            "result": "PARTIAL",
+            "evidence": "Navigation and attached prompts confirmed on six story pages. Return-position persistence unverified."
+          },
+          {
+            "id": 15,
+            "feature": "Home and latest",
+            "result": "PASS",
+            "evidence": "Homepage and latest match the final selector and show every approved hash. The dated edition matches as well."
+          },
+          {
+            "id": 16,
+            "feature": "Full and short narration",
+            "result": "PASS",
+            "evidence": "Short and Full controls switched distinct MP3s in Edge. Readiness shows 28 chapters. Observed transition from intro to first story."
+          },
+          {
+            "id": 17,
+            "feature": "Read the Article",
+            "result": "PARTIAL",
+            "evidence": "No authorized external source narration supplied. Publisher links present. Enabling authorized full-text playback untested."
+          },
+          {
+            "id": 18,
+            "feature": "Encrypted audio",
+            "result": "UNVERIFIED",
+            "evidence": "Zero private source recordings in this bundle. No private access requested."
+          },
+          {
+            "id": 19,
+            "feature": "Article podcasts",
+            "result": "PASS",
+            "evidence": "Six distinct article podcast recordings between 226.538 and 238.672 seconds. Matching story IDs and media checks."
+          },
+          {
+            "id": 20,
+            "feature": "In Practice",
+            "result": "PASS",
+            "evidence": "Six practice recordings from 138.155 to 144.768 seconds. Both reading lengths present."
+          },
+          {
+            "id": 21,
+            "feature": "Choice menus",
+            "result": "UNVERIFIED",
+            "evidence": "Did not exercise every remaining-choice permutation."
+          },
+          {
+            "id": 22,
+            "feature": "Voice answers",
+            "result": "UNVERIFIED",
+            "evidence": "No microphone session or simulated speech commands."
+          },
+          {
+            "id": 23,
+            "feature": "Stop and Continue",
+            "result": "PARTIAL",
+            "evidence": "Pause, Continue and resumed player state verified in Edge. Exact saved offset not instrumented."
+          },
+          {
+            "id": 24,
+            "feature": "Next and transitions",
+            "result": "PARTIAL",
+            "evidence": "Introduction advanced to the first story. No exhaustive single-voice transition test."
+          },
+          {
+            "id": 25,
+            "feature": "Article and Page",
+            "result": "UNVERIFIED",
+            "evidence": "No valid and invalid voice command matrix."
+          },
+          {
+            "id": 26,
+            "feature": "End Brief and End edition",
+            "result": "PARTIAL",
+            "evidence": "End edition returned to the start control. Spoken equivalents not tested."
+          },
+          {
+            "id": 27,
+            "feature": "Speed and chapter menu",
+            "result": "PARTIAL",
+            "evidence": "Five speed choices and chapter menu visible. Default 1× and Top 10 entry confirmed. All rate changes untested."
+          },
+          {
+            "id": 28,
+            "feature": "Read Along",
+            "result": "PARTIAL",
+            "evidence": "Read Along control and region visible. Scroll synchronization not independently certified."
+          },
+          {
+            "id": 29,
+            "feature": "Streaming and seeking",
+            "result": "PARTIAL",
+            "evidence": "All 119 audio objects served 206 for bytes 2048 through 4095. Full files were independently downloaded and hashed during backup. Playback seeking by dragging was not separately tested."
+          },
+          {
+            "id": 30,
+            "feature": "Resume and preferences",
+            "result": "UNVERIFIED",
+            "evidence": "No persistent preference changes or reload test."
+          },
+          {
+            "id": 31,
+            "feature": "Help and setup",
+            "result": "PARTIAL",
+            "evidence": "Help, keyboard skip target and focus on stop verified. No microphone permission change."
+          },
+          {
+            "id": 32,
+            "feature": "Permanent URLs",
+            "result": "PARTIAL",
+            "evidence": "All six Sites permanent links and October 8 controls passed. Exhaustive dual-origin testing of all historical dates deferred."
+          },
+          {
+            "id": 33,
+            "feature": "Archive search",
+            "result": "PARTIAL",
+            "evidence": "Archive loads and contains Dec 29. Interactive filter combinations not tested."
+          },
+          {
+            "id": 34,
+            "feature": "Feeds",
+            "result": "PASS",
+            "evidence": "RSS 132 distinct identifiers, Atom 1,221 including the feed, JSON 1,220 unique item IDs. All include the new edition."
+          },
+          {
+            "id": 35,
+            "feature": "Social sharing",
+            "result": "PARTIAL",
+            "evidence": "Share controls visible. No social message sent."
+          },
+          {
+            "id": 36,
+            "feature": "Calendar",
+            "result": "PARTIAL",
+            "evidence": "Single recurring daily five-minute calendar reminder with a stable UID and floating 09:00 start. No explicit Chicago zone."
+          },
+          {
+            "id": 37,
+            "feature": "Ratings and comments",
+            "result": "UNVERIFIED",
+            "evidence": "No public rating or comment submitted."
+          },
+          {
+            "id": 38,
+            "feature": "Subscription",
+            "result": "UNVERIFIED",
+            "evidence": "No live email signup performed."
+          },
+          {
+            "id": 39,
+            "feature": "Watchlist feedback",
+            "result": "UNVERIFIED",
+            "evidence": "No feedback data written."
+          },
+          {
+            "id": 40,
+            "feature": "Analytics",
+            "result": "UNVERIFIED",
+            "evidence": "No analytics or audience attribution certification."
+          },
+          {
+            "id": 41,
+            "feature": "Responsive layouts",
+            "result": "PASS",
+            "evidence": "Seven routes at 1440 and 320 px. Twenty-four complete image placements with no clipping or overflow."
+          },
+          {
+            "id": 42,
+            "feature": "Accessibility",
+            "result": "PARTIAL",
+            "evidence": "Skip link, six image alt texts, accessible zoom buttons and focus return checked. No comprehensive assistive technology test."
+          },
+          {
+            "id": 43,
+            "feature": "Browser recovery",
+            "result": "UNVERIFIED",
+            "evidence": "No forced outage or offline test on the public reader."
+          },
+          {
+            "id": 44,
+            "feature": "Historical readers",
+            "result": "PARTIAL",
+            "evidence": "Seventeen October 8 controls verified. Prior snapshot verified across 5,963 paths. Historical audio interaction not repeated."
+          },
+          {
+            "id": 45,
+            "feature": "Automation and rollback",
+            "result": "PASS",
+            "evidence": "Owner-assisted production. One protected image package merge and one automatic push release. Selector, current release, archive and private restore verified. No new binary assets committed to Git."
+          }
+        ],
+        "ranked_improvements": [
+          {
+            "rank": 1,
+            "action": "Measure days to three consecutive unattended video recoveries."
+          },
+          {
+            "rank": 2,
+            "action": "Submit the first eligible protected request before another broad feed sweep."
+          },
+          {
+            "rank": 3,
+            "action": "Track runner-specific HTTP denials and preserve passing slots."
+          },
+          {
+            "rank": 4,
+            "action": "Add fresh general and agent options from independent non-news publishers."
+          },
+          {
+            "rank": 5,
+            "action": "Use the current Sites origin in the advisory Top 10 test."
+          },
+          {
+            "rank": 6,
+            "action": "Capture render progress and actual audio production duration in checkpoints."
+          },
+          {
+            "rank": 7,
+            "action": "Use generous outer margins on the initial export before review."
+          },
+          {
+            "rank": 8,
+            "action": "Validate the nested release run ID and selector proof before filing any review."
+          },
+          {
+            "rank": 9,
+            "action": "Measure remaining storage against 90 days of observed growth."
+          },
+          {
+            "rank": 10,
+            "action": "Complete remaining interactive checks without writing public test feedback."
+          }
+        ]
       }
     },
     "compiler_timing": {
@@ -2942,153 +3445,153 @@
     "expected_targets": 24,
     "live_hashes_verified": 6,
     "unavailable_target_id_count": 0,
-    "pass_count": 0,
+    "pass_count": 24,
     "issue_count": 0,
-    "gap_count": 24,
+    "gap_count": 0,
     "targets": [
       {
         "target_id": "dec29-two-entrances:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Blue and yellow windows have separate badge readers on either side of a single rack of orange boxes. Both interfaces need an access check. The dated brief shows the full composition within the margin.",
+        "capture_sha256": "0acb6a2230cde6a18f3488dcd283ac96771a9e0bded34969ed811753cdca1a60"
       },
       {
         "target_id": "dec29-two-entrances:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "At 320 px I can point to a black reader at each window. Same stock spans both, and Check both stays clear below. The dated brief shows the full composition within the margin.",
+        "capture_sha256": "2c8434085c01d7a220ef3d0e0e17d90ef9d6c75f6de154f531d89f93ccd06b91"
       },
       {
         "target_id": "dec29-two-entrances:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Blue and yellow windows have separate badge readers on either side of a single rack of orange boxes. Both interfaces need an access check. The permanent story shows the full composition within the margin.",
+        "capture_sha256": "6056f9c7bbf496c7866f315d8a38cc191d92e9be270143637cc5f86ac06f2b27"
       },
       {
         "target_id": "dec29-two-entrances:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "At 320 px I can point to a black reader at each window. Same stock spans both, and Check both stays clear below. The permanent story shows the full composition within the margin.",
+        "capture_sha256": "13a55852ef3bc76f50437251d5555ee24da61a977f47256f8341cf4601e942c3"
       },
       {
         "target_id": "dec29-meeting-memory:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "A purple reel labeled Whole file sits beside 459 MB. A short section of tape passes through a reading head to the cassette beside 176 MB. The numbers describe memory in one test. The dated brief shows the full composition within the margin.",
+        "capture_sha256": "7151175f928247c18dc4468408690d0ace481e19d19b968c3e8c221f58f9e973"
       },
       {
         "target_id": "dec29-meeting-memory:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "At 320 px I can point to 176 MB beneath Short pieces and 459 MB at the large reel. The qualification One test remains distinct. The dated brief shows the full composition within the margin.",
+        "capture_sha256": "411cbc68dcaae2fbdb683d6228b2d027888e3996c94161d7b06c370399cc725c"
       },
       {
         "target_id": "dec29-meeting-memory:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "A purple reel labeled Whole file sits beside 459 MB. A short section of tape passes through a reading head to the cassette beside 176 MB. The numbers describe memory in one test. The permanent story shows the full composition within the margin.",
+        "capture_sha256": "9c35074a795c2090659dd30eca26ef923485bae86d278171e6fd52b1b87c553a"
       },
       {
         "target_id": "dec29-meeting-memory:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "At 320 px I can point to 176 MB beneath Short pieces and 459 MB at the large reel. The qualification One test remains distinct. The permanent story shows the full composition within the margin.",
+        "capture_sha256": "e9e9c23a915696f82ce6100dc275336417c00b0746384ba3feda2b3b39011431"
       },
       {
         "target_id": "dec29-second-conversation:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "A red receiver repeats across the top row. Below it, an open parcel next to a green phone represents a new client problem for a reviewer to check. The dated brief shows the full composition within the margin.",
+        "capture_sha256": "cf8f7f79648a6f6964e689d31127fda4fe7aadae3788e9f41ef8491dfde22242"
       },
       {
         "target_id": "dec29-second-conversation:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "At 320 px I can point to the parcel beside New case and read Check reply across the same row. The red receiver stays separate above. The dated brief shows the full composition within the margin.",
+        "capture_sha256": "5638a26d4ecdbec27470a598dd12d48a65dfc580fa0ff98c60fe9642b1adb31c"
       },
       {
         "target_id": "dec29-second-conversation:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "A red receiver repeats across the top row. Below it, an open parcel next to a green phone represents a new client problem for a reviewer to check. The permanent story shows the full composition within the margin.",
+        "capture_sha256": "09be2d482dc0914241c7ff75649136b73ead8aff953f96d52334c1848236c968"
       },
       {
         "target_id": "dec29-second-conversation:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "At 320 px I can point to the parcel beside New case and read Check reply across the same row. The red receiver stays separate above. The permanent story shows the full composition within the margin.",
+        "capture_sha256": "e7bb6aaa4a277bec42b836b66deac72822b6d7a8d8fcfd87aedbd59891c7747d"
       },
       {
         "target_id": "dec29-clip-context:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "A film strip pairs a morning clock with an orange delivery van. The cropped clip keeps the van and loses the before-noon condition in this example. The dated brief shows the full composition within the margin.",
+        "capture_sha256": "ae6b4cd67b93562b838eba649b5ee0cd431706ec9f941539bb9aa321dc54aa31"
       },
       {
         "target_id": "dec29-clip-context:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "At 320 px I can point to the clock at the end of the Lost detail line. Only the van is inside the brackets on the right. The dated brief shows the full composition within the margin.",
+        "capture_sha256": "586277ae549da996d5e386df1ec2987574fc033c2566b028d1f8765f7db24c29"
       },
       {
         "target_id": "dec29-clip-context:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "A film strip pairs a morning clock with an orange delivery van. The cropped clip keeps the van and loses the before-noon condition in this example. The permanent story shows the full composition within the margin.",
+        "capture_sha256": "c7e634382459966ca51847598cc529f008dcc329bfa528d27add0ad54f98f410"
       },
       {
         "target_id": "dec29-clip-context:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "At 320 px I can point to the clock at the end of the Lost detail line. Only the van is inside the brackets on the right. The permanent story shows the full composition within the margin.",
+        "capture_sha256": "57e1c7c65f2b2c366385e1ddb6f32117a58a0d34d3cea4618c08f8233627aedf"
       },
       {
         "target_id": "dec29-stock-age:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The bin labeled Stock now is empty. A pink carton in the morning inset reappears in the Sold later basket. Hold the order until someone checks current stock. The dated brief shows the full composition within the margin.",
+        "capture_sha256": "e83dd415193da1cc65740c68fc2d6bc87f404cb2c464e31bd49af1790da66e8b"
       },
       {
         "target_id": "dec29-stock-age:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "At 320 px I can point to the pink carton in both earlier views and the empty bin on the left. Hold order and Check again remain legible. The dated brief shows the full composition within the margin.",
+        "capture_sha256": "ffebd9519e5f311b844377091c21bc82fe341a39fbb7bf60b8a27832a4da8d14"
       },
       {
         "target_id": "dec29-stock-age:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The bin labeled Stock now is empty. A pink carton in the morning inset reappears in the Sold later basket. Hold the order until someone checks current stock. The permanent story shows the full composition within the margin.",
+        "capture_sha256": "2548dfe2cd6acaea47afe1a8f97ae8bd19a4dd3cc9ab0e918c20d48bb12ac539"
       },
       {
         "target_id": "dec29-stock-age:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "At 320 px I can point to the pink carton in both earlier views and the empty bin on the left. Hold order and Check again remain legible. The permanent story shows the full composition within the margin.",
+        "capture_sha256": "cc76715a8cede5c67cbf0b0a1f1bcb647b151bc50bade4238d8933eb9a2dac37"
       },
       {
         "target_id": "dec29-teach-a-recap:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Only the hook under Agreed carries a tag with Lina’s name. The empty hook under Asked shows why a meeting recap should leave a task unassigned if nobody agreed. The dated brief shows the full composition within the margin.",
+        "capture_sha256": "d6a25315d926f9ec31e2a4c59059410b985dbde2fca5d294f3e4e7d551f12913"
       },
       {
         "target_id": "dec29-teach-a-recap:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "At 320 px I can point to Lina on the left and read No owner below the empty hook on the right. Both headings are legible. The dated brief shows the full composition within the margin.",
+        "capture_sha256": "27dd4e570974d6282048fa62451385d0070998b276203c94bde8de5fecb05e51"
       },
       {
         "target_id": "dec29-teach-a-recap:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Only the hook under Agreed carries a tag with Lina’s name. The empty hook under Asked shows why a meeting recap should leave a task unassigned if nobody agreed. The permanent story shows the full composition within the margin.",
+        "capture_sha256": "f872f0b87859987b019685aa3599e0baaef1a949634a8ae26aeccdda558906f9"
       },
       {
         "target_id": "dec29-teach-a-recap:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "At 320 px I can point to Lina on the left and read No owner below the empty hook on the right. Both headings are legible. The permanent story shows the full composition within the margin.",
+        "capture_sha256": "4c0717aa92665810bba64d63c2499b4ae000b0833357104dbf596a30e8bd5734"
       }
     ]
   },
@@ -3214,8 +3717,8 @@
     }
   },
   "status_dimensions": {
-    "publication": "NOT_VERIFIED",
-    "images": "INCOMPLETE",
+    "publication": "VERIFIED",
+    "images": "RELEASED_AND_24_CONTEXTS_VERIFIED",
     "top10": "RECEIPTS_OBSERVED",
     "system": "PARTIAL",
     "autonomy": "FAIL_OWNER_RECOVERY",
@@ -3299,7 +3802,7 @@
         "coverage_denominator": 481,
         "first_pass_accepted": 6,
         "image_attempts": 6,
-        "top10_linked_items": null,
+        "top10_linked_items": 2,
         "publication_failures": 0
       }
     ],
@@ -3317,8 +3820,8 @@
         "median": 7.5
       },
       "top10_linked_items": {
-        "recorded_editions": 5,
-        "median": 3
+        "recorded_editions": 6,
+        "median": 2.5
       },
       "publication_failures": {
         "recorded_editions": 7,
@@ -12100,18 +12603,18 @@
       "status": "INCOMPLETE",
       "window_first": "2026-12-23",
       "window_last": "2026-12-29",
-      "recorded_editions": 5,
+      "recorded_editions": 6,
       "required_editions": 7,
-      "selected_slots": 10,
+      "selected_slots": 12,
       "distinct_families": 2,
       "selected_family_counts": {
-        "publisher-host:audio.nerranetwork.com": 5,
-        "publisher-host:thecircle.ai": 5
+        "publisher-host:audio.nerranetwork.com": 6,
+        "publisher-host:thecircle.ai": 6
       },
-      "largest_family_selections": 5,
+      "largest_family_selections": 6,
       "largest_family_share": 0.5,
       "concentration_hhi": 0.5,
-      "adjacent_edition_family_repeats": 8,
+      "adjacent_edition_family_repeats": 10,
       "variety_target_status": "NOT_EVALUABLE",
       "goals": {
         "minimum_distinct_families": 5,
@@ -12471,7 +12974,7 @@
       "archive_blocks": 0,
       "unresolved_probes": 0,
       "manual_intervention": true,
-      "published_verified": false
+      "published_verified": true
     }
   }
 }
