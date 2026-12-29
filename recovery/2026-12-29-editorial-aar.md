@@ -1,3 +1,130 @@
+# December 29 Daily Generative AI Brief
+
+**Published and verified live. Owner-assisted recovery.** The public reader passed all 31 file comparisons and all six approved illustrations passed desktop and mobile review. The private recovery copy passed a separate restore check. This release does not count as an unattended success.
+
+[Read the edition](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-29/) · [Top 10](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-29/trending-topics/) · [Release receipt](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/image-jobs/2026-12-29/release.json) · [Protected release](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/52453124533) · [Image review](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-29/reviews/live/semantic-pixel-review.json) · [Production record](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/recovery/2026-12-29.json)
+
+## What delayed the edition
+
+George requested immediate recovery after the original video search stalled. Work on the same programs was split across drafts. The original process had no protected playback request to evaluate. Discovery kept returning a narrow set of feeds and could discard useful later entries. The cache could also return an internally consistent but old request and result. Those were separate from the production HTTP 403 on a video that had played locally.
+
+The recovery code now reads the dated GitHub revision, matches drafts and prior program reviews by identity, catches a changed revision, keeps passing slots, and removes refused hosts from the replacement queue. The established production runner still checks signed-out playback, measured time, originality and archive history. A stale or incomplete result cannot qualify a video. The [standing procedure](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/recovery/video-policy.md), [implementation](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/recovery/dec21-preflight.mjs) and [tests](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/recovery/video-dec29-test.mjs) are saved in the locations the existing jobs read. All 20 assertions passed. Replaying the real inputs without a supplied receipt correctly ended discovery. The next three unattended editions are the operational test.
+
+| Check | Outcome |
+|---|---|
+| [First probe](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/52443556829) | StarkMind returned 403. Kept the two advancing players. |
+| [Replacement](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/52443879658) | Playback passed but the choices lacked a dedicated agent lesson. |
+| [Final probe](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/52444417318) | Nerra 5:21 and TheCircle 5:08 passed. The 10:15 program was reserve only. Checked 103 archive editions. |
+| [Reader](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/52446303799) | Six articles, two recommendations per media type, 28 chapters and two reading lengths. Six 2:18–2:25 practice tracks and six 3:47–3:59 discussions. No full-text source recording. |
+| Top 10 | Thirty search checks and two story links. The retired Pages advisory took about three minutes. Live Sites rankings 1–10 passed separately. |
+| [Art package](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/652) | Six generations, six accepted, zero creative retries. All six first exports needed more margin. Corrected spacing and measured at least 65 pixels on all sides. All seven stored PNGs totaled 5,435,180 bytes. |
+| [Release](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/52453124533) | Automatic push, attempt 1. Both merge messages passed the supplemental check. No duplicate dispatch. Image and index records propagated later than the pages. The first receipt queries returned 404. Final checks passed without redeployment. |
+| [Desktop and mobile review](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/653) | 38 distinct capture files matched the final inventory. Inspected 14 page views and 24 image placements. All six zoom dialogs opened and closed with the correct original link. |
+| [Reporting correction](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/654) | The first report lacked the final selector receipt and could not read the top-level workflow ID. Supplied the verified receipt and nested evidence reference without changing the original reviews or reader. |
+
+## Timeline
+
+Times are Central on December 28 for the December 29 edition. Detailed historical entries below use UTC where marked.
+
+| Time | Event |
+|---|---|
+| 7:15 p.m. | Primary cycle started. |
+| 9:15 p.m. | Image worker found no eligible reader. |
+| 9:54 p.m. | Final protected video receipt passed. |
+| 10:05 p.m. | Editorial package sealed. |
+| 10:15 p.m. | Image retry correctly deferred while the reader was building. |
+| 10:10–10:45 p.m. | Audio rendering and required reader checks. |
+| 10:50 p.m. | Verified staged job and invoked the existing image worker inline. |
+| 10:55–10:56 p.m. | All final exports completed and downloaded from storage. |
+| 11:01 p.m. | Automatic release began after protected merge. |
+| 11:04 p.m. | Public pages showed the six images. |
+| 11:09 p.m. | Final receipt, independent image downloads and all 31 file comparisons passed. |
+| 11:12 p.m. | Private archive verified and marker read back. |
+
+## Article decisions and exercises
+
+- [Do your app and its AI tool check the same permissions?](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/stories/2026-12-29/dec29-two-entrances/) · [Source](https://fastapi.tiangolo.com/tutorial/mcp/) · *Reliable Generative AI*. Before rollout, ask the service owner to demonstrate both interfaces with fictional stock records. Record which users should receive an answer and which should be refused. Require matching decisions before approving either route.
+- [Can you transcribe a meeting with less memory?](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/stories/2026-12-29/dec29-meeting-memory/) · [Source](https://habr.com/ru/articles/1125866/) · *Reliable Generative AI Context Engineering*. Try both methods on one approved recording and compare peak memory and elapsed time. Then check names, quantities and decisions against the audio. Two identical transcripts can share the same mistake, especially on unfamiliar terms.
+- [Can your team handle a new client objection?](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/stories/2026-12-29/dec29-second-conversation/) · [Source](https://www.businessinsider.com/big-four-using-ai-simulations-to-train-employees-2026-12) · *Generative AI Professional Prompt Engineering Guide*. Give staff a fresh scenario a week after practice. Ask a reviewer who does not know which version came first to score factual accuracy, listening and escalation. Look for fewer unsupported promises in the second conversation.
+- [Would you approve this clip after reading the full answer?](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/stories/2026-12-29/dec29-clip-context/) · [Source](https://www.danmartell.com/how-to-build-an-ai-content-engine/) · *Generative AI Prompt Engineering Learning Ecosystem*. Pair each proposed clip with the sentence before it and the sentence after it. Have an editor identify the speaker, the claim and any qualification. Track how often the editor restores context before approving the cut.
+- [Should an agent draft an order from yesterday’s stock count?](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/stories/2026-12-29/dec29-stock-age/) · [Source](https://www.rajabot.com/en/how-to-build-an-ai-agent/) · *Reliable Generative AI Context Engineering*. Give the agent ten invented orders and two stock sheets with different dates. Count how often it flags a stale balance before drafting a promise. Ask a person to resolve every uncertain quantity and keep sending switched off.
+- [Can a teammate reuse the skill you taught your agent?](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/stories/2026-12-29/dec29-teach-a-recap/) · [Source](https://every.to/context-window/claude-wrote-most-of-an-irs-app) · *Reliable Generative AI*. Save a recap skill with an input, a short format and a rule for missing facts. Give a teammate two fictional updates. Count unsupported claims, omitted actions and corrections before accepting either draft. Leave publishing to a person.
+
+## Storage and recovery
+
+The live revision is `cae8c6cf26c4cbfba271d3a2b686f41183dc6afb` at sequence 32. The full history and serving revision had the same release receipt. All 119 audio ranges returned the requested 2,048 bytes. The production map contains 2,404 routes and 1,865 unique media keys. Public image transport used only the approved storage grant. No new media entered Git or Releases. The private snapshot and two new packs passed byte-for-byte download checks. The offline verification covered 57 packs, 5,300 objects, 6,145 paths and all 31 selector entries. It was a verification run without writing a complete restored site. Provider headroom, actual Work allowance and billing were unavailable.
+
+The two new recovery packs totaled 56,257,282 bytes. Holding that one day's volume constant would add roughly 5.06 GB in 90 days, 20.53 GB in 365 days or 61.60 GB in 1,095 days, before catalog growth. These are planning scenarios. The archive currently has 1,643,327,612 pack bytes. Provider capacity and Git storage growth require independent measurement. No paid expansion was enabled.
+
+## Feature audit
+
+Of 45 checks, 18 passed, 17 had partial coverage and 10 were unverified. Missing interactive evidence remains open. Publication and image checks are complete.
+
+| # | Feature | Result | Evidence |
+|---:|---|---|---|
+| 1 | Six articles | PASS | Six unique story IDs, all six original URLs, headlines and correctly matched permanent pages. |
+| 2 | Technical AI Engineering | PASS | Two engineering articles on independent access checks and measured transcription memory. |
+| 3 | Applied AI | PASS | Two practical decisions covering rehearsal transfer and reviewing clips for dropped conditions. |
+| 4 | Agents for nontechnical readers | PASS | Two agent examples use stock and assignment decisions, with explicit teaching examples. |
+| 5 | Agent Skills | PASS | Only dec29-teach-a-recap has the Agent Skills flag. It separates an agreement from a question. |
+| 6 | Premium illustrations | PASS | Six approved hashes, 1200×630, visual sheet, 14 browser screenshots and all 24 image contexts checked. |
+| 7 | Zoom and previews | PARTIAL | Opened and dismissed all six dialogs in Edge, matching six original PNG URLs. Six social and JSON-LD image bindings confirmed. Mobile placement verified, mobile zoom interaction untested. |
+| 8 | Top 10 | PASS | Ranks 1 through 10, two coverage references, metrics guide and 44 new-tab targets. The Sites reader includes the Top 10 audio entry. |
+| 9 | Videos | PASS | Signed-out playback, production recheck, home, dated, latest and permanent labels agree at 5:21 and 5:08. Backup excluded. |
+| 10 | Podcast recommendations | PASS | Two linked episodes with show and duration. Both original streams were decoded end to end before seal. |
+| 11 | Emerging Watchlist | PARTIAL | Prior watchlist and current selection reviewed. Four featured carryovers, zero new or updated picks, no removals. Full reader voting not tested. |
+| 12 | Continue Learning | PASS | Six source-specific book pairings and exercises with output prompts. Eight Leanpub links rendered. |
+| 13 | Sources | PASS | All 21 pilot names and destinations verified. 515 listed routes and 504 enabled. |
+| 14 | Takeaways and navigation | PARTIAL | Navigation and attached prompts confirmed on six story pages. Return-position persistence unverified. |
+| 15 | Home and latest | PASS | Homepage and latest match the final selector and show every approved hash. The dated edition matches as well. |
+| 16 | Full and short narration | PASS | Short and Full controls switched distinct MP3s in Edge. Readiness shows 28 chapters. Observed transition from intro to first story. |
+| 17 | Read the Article | PARTIAL | No authorized external source narration supplied. Publisher links present. Enabling authorized full-text playback untested. |
+| 18 | Encrypted audio | UNVERIFIED | Zero private source recordings in this bundle. No private access requested. |
+| 19 | Article podcasts | PASS | Six distinct article podcast recordings between 226.538 and 238.672 seconds. Matching story IDs and media checks. |
+| 20 | In Practice | PASS | Six practice recordings from 138.155 to 144.768 seconds. Both reading lengths present. |
+| 21 | Choice menus | UNVERIFIED | Did not exercise every remaining-choice permutation. |
+| 22 | Voice answers | UNVERIFIED | No microphone session or simulated speech commands. |
+| 23 | Stop and Continue | PARTIAL | Pause, Continue and resumed player state verified in Edge. Exact saved offset not instrumented. |
+| 24 | Next and transitions | PARTIAL | Introduction advanced to the first story. No exhaustive single-voice transition test. |
+| 25 | Article and Page | UNVERIFIED | No valid and invalid voice command matrix. |
+| 26 | End Brief and End edition | PARTIAL | End edition returned to the start control. Spoken equivalents not tested. |
+| 27 | Speed and chapter menu | PARTIAL | Five speed choices and chapter menu visible. Default 1× and Top 10 entry confirmed. All rate changes untested. |
+| 28 | Read Along | PARTIAL | Read Along control and region visible. Scroll synchronization not independently certified. |
+| 29 | Streaming and seeking | PARTIAL | All 119 audio objects served 206 for bytes 2048 through 4095. Full files were independently downloaded and hashed during backup. Playback seeking by dragging was not separately tested. |
+| 30 | Resume and preferences | UNVERIFIED | No persistent preference changes or reload test. |
+| 31 | Help and setup | PARTIAL | Help, keyboard skip target and focus on stop verified. No microphone permission change. |
+| 32 | Permanent URLs | PARTIAL | All six Sites permanent links and October 8 controls passed. Exhaustive dual-origin testing of all historical dates deferred. |
+| 33 | Archive search | PARTIAL | Archive loads and contains Dec 29. Interactive filter combinations not tested. |
+| 34 | Feeds | PASS | RSS 132 distinct identifiers, Atom 1,221 including the feed, JSON 1,220 unique item IDs. All include the new edition. |
+| 35 | Social sharing | PARTIAL | Share controls visible. No social message sent. |
+| 36 | Calendar | PARTIAL | Single recurring daily five-minute calendar reminder with a stable UID and floating 09:00 start. No explicit Chicago zone. |
+| 37 | Ratings and comments | UNVERIFIED | No public rating or comment submitted. |
+| 38 | Subscription | UNVERIFIED | No live email signup performed. |
+| 39 | Watchlist feedback | UNVERIFIED | No feedback data written. |
+| 40 | Analytics | UNVERIFIED | No analytics or audience attribution certification. |
+| 41 | Responsive layouts | PASS | Seven routes at 1440 and 320 px. Twenty-four complete image placements with no clipping or overflow. |
+| 42 | Accessibility | PARTIAL | Skip link, six image alt texts, accessible zoom buttons and focus return checked. No comprehensive assistive technology test. |
+| 43 | Browser recovery | UNVERIFIED | No forced outage or offline test on the public reader. |
+| 44 | Historical readers | PARTIAL | Seventeen October 8 controls verified. Prior snapshot verified across 5,963 paths. Historical audio interaction not repeated. |
+| 45 | Automation and rollback | PASS | Owner-assisted production. One protected image package merge and one automatic push release. Selector, current release, archive and private restore verified. No new binary assets committed to Git. |
+
+## Ranked follow-up
+
+1. Measure days to three consecutive unattended video recoveries.
+2. Submit the first eligible protected request before another broad feed sweep.
+3. Track runner-specific HTTP denials and preserve passing slots.
+4. Add fresh general and agent options from independent non-news publishers.
+5. Use the current Sites origin in the advisory Top 10 test.
+6. Capture render progress and actual audio production duration in checkpoints.
+7. Use generous outer margins on the initial export before review.
+8. Validate the nested release run ID and selector proof before filing any review.
+9. Measure remaining storage against 90 days of observed growth.
+10. Complete remaining interactive checks without writing public test feedback.
+
+## Historical production log
+
+The earlier entries retain the original observations and unresolved states at each checkpoint. The final verification above supersedes their release status.
+
 ## Dec. 29 editorial AAR — interim, not a release
 
 Observed at 2026-12-29T01:34:45.000Z; Primary began 01:15:00Z (7:15 p.m. Central Dec. 28), Work Mode with GitHub connector and Node. Scheduler origin and billing independently unproved. Source and role constraints pinned at protected main `84e83588319aefe7295eb695772d82302f1366f5`; this review head `dd337cf8d2eab299091483dcdbbfc3575106550e`. In this invocation no owner intervention, new job, paid call, old retry, or image call observed. The edition is still unlocked; no image job, no activation, no unattended success. The preceding Dec. 28 final revision `22d895b27252018ab9180eae0f70d354eb46b858` was independently read back: exact HTML, dated Top 10, media map and six approved PNG hashes matched. Its dated record reports owner assistance. Do not count it toward unattended streak.
