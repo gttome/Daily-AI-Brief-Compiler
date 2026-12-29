@@ -83,7 +83,8 @@ function rotate(day,rows,excluded=[]){
   groups.get(key).push(r);
  }
  const queue=[];
- for(let i=0;i<6;i++)for(const group of groups.values())if(group[i])queue.push(group[i]);
+ for(const group of groups.values())group.sort((a,b)=>Number(/\bagents?\b/i.test(b.title))-Number(/\bagents?\b/i.test(a.title))||a.age-b.age);
+ for(let i=0;i<Math.max(0,...Array.from(groups.values(),g=>g.length));i++)for(const group of groups.values())if(group[i])queue.push(group[i]);
  return {families:groups.size,queue,scope:'Unverified leads. No review or receipt credit. Resolve embedded players and original dates.'};
 }
 
