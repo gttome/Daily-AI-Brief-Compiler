@@ -4,10 +4,10 @@
   "edition_date": "2026-12-30",
   "cycle": "2026-12-29",
   "role": "Monitor",
-  "owner": "monitor-dec30-1798594959449",
-  "execution_id": "monitor-dec30-1798594959449",
+  "owner": "monitor-dec30-explicit-1798595571590",
+  "execution_id": "monitor-dec30-explicit-1798595571590",
   "initial_execution_observed_at": "2026-12-30T01:19:15.550271Z",
-  "heartbeat": "2026-12-30T01:48:56.346Z",
+  "heartbeat": "2026-12-30T02:04:43.667Z",
   "protected_main": "423eb5864ac2a7c4a2329ebe0e82ceb81e83066d",
   "shadow_sha": "0c12cd6380c4425128c2440e0da05a206b1d170d",
   "runtime": "ChatGPT Work Mode; GitHub connector; Node 24.24.0; first-party task run metadata observed; billing unknown",
@@ -85,11 +85,11 @@
     "inclusionai_full_av_review": false,
     "continuation": {
       "path": "shadow-runs/2026-12-30/continuation.json",
-      "blob_sha": "39767c50a123ee882a37b933e2d794e1fa824ce3"
+      "blob_sha": "f29b7008434b704d952d93f9013fa1c1cb8ae6ab"
     },
     "aar": {
       "path": "recovery/2026-12-30-editorial-aar.md",
-      "blob_sha": "ea7c47f9af1bdefa2bbbfacd7ae268de0adcf5ef"
+      "blob_sha": "b0b838bc9c0ce77ea73157f87ae503dc2638255f"
     },
     "preseal_local_diagnostic": {
       "result": "production_evidence:video_candidate_review_incomplete:1",
@@ -116,24 +116,67 @@
       "first_missing": "editorial/preseal-video-request.json",
       "original_validation_diagnostic": "production_evidence:video_candidate_review_incomplete:1",
       "new_protected_request": false
+    },
+    "immediate_preflight": {
+      "result": "CHECK_BRANCH",
+      "watchlist_blob": "68d53e0c3568523712db333edaf9d779155236da",
+      "script": "baa097fe5bc09e19510a021c24a530696c0378fa",
+      "sha256": "c28c3a837db70f22803b654156ba3735782c981a3632292cbd2bdecb3f538707",
+      "prior_requests": 7,
+      "prior_programs": 14,
+      "queue": 20,
+      "exit_code": 0
+    },
+    "immediate_video_recovery": {
+      "status": "BLOCKED_CONTENT_AND_DISTINCT_RESERVE",
+      "new_video_qualified": 0,
+      "native_video_short_advance": {
+        "seconds": 74.8,
+        "progress": [
+          2,
+          8
+        ]
+      },
+      "native_podcast_advances": 2,
+      "third_distinct_eligible_reserve": false,
+      "new_protected_request": false,
+      "additional_x_route_http": 403
+    },
+    "podcast_advances": {
+      "SandRise": {
+        "duration_seconds": 310.674286,
+        "sampled_seconds": [
+          0.031306,
+          4.819275
+        ]
+      },
+      "Orvera": {
+        "duration_seconds": 2623,
+        "sampled_seconds": [
+          110,
+          173
+        ],
+        "transcript_last_seconds": 2607,
+        "coverage_scope": "text, not continuous AV"
+      }
     }
   },
   "pending_stage": "EDITORIAL_CONTINUATION_BEFORE_LOCK",
   "next_actions": [
     "Resume from current shadow head and saved monitor source review, checkpoint and AAR under exact production lease. Preserve original Primary inputs and completed 30 searches; do not repeat unaltered source reviews.",
     "From authorized existing runtime only when access is permitted, complete exact first missing full candidate content review and independent eligible reserve(s). No bypass of denied origin. Run protected preseal once only when eligible; preserve passing signed seconds.",
-    "Complete both actual podcasts (SandRise provisional 156-word draft separate from 311-second duration, no playback claim; Eye on AI source not established), remaining rights/version/reading estimates, lane fit, final percentages, novelty, companion handoff, mappings and Watchlist. Strict/semantic validation, exact seal and stage remain pending.",
+    "Complete both actual podcast qualifications: SandRise native playback advanced, complete untimed text; Orvera native playback advanced, original timestamped transcript 0:00–43:27, four-block provisional copy in AAR. Confirm archive, coverage, source relevance and final source/reading metrics. Continue remaining rights/version estimates, lane fit, percentages, novelty, companions, mappings and Watchlist.",
     "Image worker: no immutable job. Advance only from protected staging handoff on history SHA with exact sealed source and six story IDs. No public activation until six approved image checks and exact live readback. Private Drive recovery remains Monitor-only."
   ],
   "workflow": {
     "run_id": null,
     "attempt": null
   },
-  "previous_heartbeat": "2026-12-30T01:40:40.000Z",
+  "previous_heartbeat": "2026-12-30T01:48:56.346Z",
   "owner_intervention": {
-    "observed": false,
-    "scope": "Current Primary and monitor invocations only; no verified unattended completed edition",
+    "observed": true,
+    "scope": "Owner requested immediate Dec30 recovery, inline Monitor run; publication not verified",
     "verified_unattended": false
   },
-  "previous_owner": "primary-dec30-5be4bf46-f698-8330-b27e-b750344fa33d"
+  "previous_owner": "monitor-dec30-1798594959449"
 }
