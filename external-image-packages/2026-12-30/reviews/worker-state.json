@@ -11,17 +11,17 @@
   "host_execution_observed_at": "2026-12-30T12:11:14Z",
   "host_execution_observed_at_provenance": "executor_observed_in_same_invocation",
   "lease_status": "ACTIVE",
-  "lease_expires_at": "2026-12-30T12:32:22.822Z",
+  "lease_expires_at": "2026-12-30T12:33:37.504Z",
   "phase": "GENERATING",
-  "generation_count": 1,
+  "generation_count": 2,
   "accepted_images": [],
   "accepted_hashes": [],
   "runtime": "ChatGPT Work/Codex",
   "execution_id": "dec30-resume-1798632725262",
-  "updated_at": "2026-12-30T12:12:22.822Z",
-  "last_progress_at": "2026-12-30T12:12:22.822Z",
+  "updated_at": "2026-12-30T12:13:37.504Z",
+  "last_progress_at": "2026-12-30T12:13:37.504Z",
   "next_action": "Generate first source-specific image using exact frozen spec and inspect actual pixels.",
-  "frozen_spec_sha256": "9a7db1d18977d274b37b28e596e3b640582ba638599a7669aef3edec410bedeb",
+  "frozen_spec_sha256": "14dc15b631a5d8222296a1cb09fa677831a8bea8bc6d9929da456e9c4f068764",
   "firstpass_result": "SIX_FROZEN_SPECS_READY_FOR_GENERATION",
   "route_result": "CAPABILITY_ROUTE_PROVEN",
   "preflight_pass_at": "2026-12-30T12:06:47.820Z",
@@ -38,6 +38,15 @@
   "generation_started_at_provenance": "executor_observed_before_first_native_call",
   "generation_start_source": "executor_observed_before_first_native_call",
   "current_story": "dec30-wait-for-tool-not-audio",
-  "current_attempt": 1,
-  "native_call_status": "ABOUT_TO_CALL"
+  "current_attempt": 2,
+  "native_call_status": "ABOUT_TO_CALL",
+  "rejected_candidates": [
+    {
+      "story_id": "dec30-wait-for-tool-not-audio",
+      "attempt": 1,
+      "sha256": "762c43825fcbf9ab5f8316df58cfe777ab203268ebb40a34834ec46986becf88",
+      "defect": "Unapproved standalone A and B characters on three round tokens; all five approved labels legible and correct source relationship; margin 141/134/134/80.",
+      "observed_at": "2026-12-30T12:13:37.504Z"
+    }
+  ]
 }
