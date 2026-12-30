@@ -2,14 +2,14 @@
   "schema_version": "daily-brief-recovery-v1",
   "edition_date": "2026-12-30",
   "cycle_date": "2026-12-29",
-  "observed_at": "2026-12-30T12:35:41.296Z",
+  "observed_at": "2026-12-30T13:04:46Z",
   "source_branch": "shadow/2026-12-30",
-  "source_head": "d78e5f929343b573ab875321dc3fe69a0530a67c",
-  "status": "RECOVERY_CONTINUING",
-  "stage": "LIVE_READER_IMAGES_STAGE_FINAL_PENDING",
-  "blocker": "Actual public reader, Top10 and six permanent stories HTTP 200; all six approved PNG hashes and pairings exact. Final selector, release receipt, protected live visual reviews and backup still pending.",
-  "next_action": "Continue active exact push run 52750443220; do not dispatch a new job. Inspect final revision, actual 24 screenshots and 14 routes, private archive, final 45-feature AAR, rights and completion notice. Images-stage link supplied to owner, not completion notice.",
-  "public_reader_verified": false,
+  "source_head": "c26cfeb50f18283ff26060c7febbe301866b0aa1",
+  "status": "PUBLIC_RELEASE_AND_VISUALS_VERIFIED_CLOSEOUT_OPEN",
+  "stage": "POST_RELEASE_CLOSEOUT",
+  "blocker": "Final private Drive archive/restore verification and combined reader-feature AAR still require evidence; no unresolved publication or image-placement defect observed in this check.",
+  "next_action": "Monitor verify newest private backup against this exact final revision and reconcile remaining 45-feature/combined AAR evidence; do not reopen the published edition or rerun images.",
+  "public_reader_verified": true,
   "guard_media_continuation": {
     "artifact": "shadow-runs/2026-12-30/editorial/guard-media-recovery-review.json",
     "artifact_blob": "e797de4dcdb641dda1e64b5e2eea371a6eae60a1",
@@ -1254,5 +1254,21 @@
     "release_receipt_http": 404,
     "final_verified": false,
     "evidence_path": "recovery/2026-12-30-live-images-stage.json"
+  },
+  "guard_final_visual_closeout": {
+    "observed_at": "2026-12-30T13:04:46Z",
+    "release_verified": true,
+    "live_final_revision": "a84abe7ffd8f6e36e2c8d2ae7009948b41de1ff9",
+    "live_selector_sequence": 34,
+    "live_image_count": 6,
+    "live_visual_review_count": 24,
+    "live_route_capture_review_count": 14,
+    "independent_http_exact_count": 30,
+    "visual_review_path": "recovery/2026-12-30-live-visual-review.json",
+    "protected_release_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/52750443220",
+    "public_release_verified_at": "2026-12-30T12:38:08.978Z",
+    "private_archive_verification": "MONITOR_READBACK_NOT_YET_VERIFIED_BY_GUARD",
+    "combined_aar_status": "OPEN_REMAINING_READER_FEATURE_AND_VAULT_CLOSEOUT",
+    "no_public_rework": true
   }
 }
