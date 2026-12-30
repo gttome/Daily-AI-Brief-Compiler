@@ -1649,7 +1649,7 @@
     "report_status": "partial",
     "handoff_status": "RECEIVED_SNAPSHOT_BOUND",
     "search_status": "RECEIPTS_OBSERVED",
-    "source_commit": "1e9c2879784c590ae1f6d42677c79846df187316",
+    "source_commit": "ba7618971cc11fe6c83deaf381658a76254a4947",
     "report_sha256": "6318fdee881439fafcee643c84111d96a4c87ccb2b9ba7cf30ce6e5fe2d4e9f9"
   },
   "edition_improvement_evidence": {
@@ -1927,13 +1927,13 @@
       "schema_version": "daily-brief-recovery-v1",
       "edition_date": "2026-12-30",
       "cycle_date": "2026-12-29",
-      "observed_at": "2026-12-30T12:32:10.821Z",
+      "observed_at": "2026-12-30T12:35:41.296Z",
       "source_branch": "shadow/2026-12-30",
       "source_head": "d78e5f929343b573ab875321dc3fe69a0530a67c",
       "status": "RECOVERY_CONTINUING",
-      "stage": "PROTECTED_IMAGE_RELEASE_RUNNING",
-      "blocker": "Protected PR merged, release run active; final Sites selector and 24 live visual reviews not yet verified.",
-      "next_action": "Observe push-triggered exact release run 52750443220; no duplicate dispatch. When final, verify selector, receipt and six images live; 24 visuals, rights, private vault, 45 feature AAR. Reconcile original run before action.",
+      "stage": "LIVE_READER_IMAGES_STAGE_FINAL_PENDING",
+      "blocker": "Actual public reader, Top10 and six permanent stories HTTP 200; all six approved PNG hashes and pairings exact. Final selector, release receipt, protected live visual reviews and backup still pending.",
+      "next_action": "Continue active exact push run 52750443220; do not dispatch a new job. Inspect final revision, actual 24 screenshots and 14 routes, private archive, final 45-feature AAR, rights and completion notice. Images-stage link supplied to owner, not completion notice.",
       "public_reader_verified": false,
       "guard_media_continuation": {
         "artifact": "shadow-runs/2026-12-30/editorial/guard-media-recovery-review.json",
@@ -3165,6 +3165,20 @@
         "latest_due_streak": 0,
         "owner_rescue": true,
         "legacy_tasks_unchanged": true
+      },
+      "live_images_stage": {
+        "observed_at": "2026-12-30T12:35:07.556414+00:00",
+        "history": "933e873b4c46efd9ea7736daab6571ba2c2c0866",
+        "stage": "images",
+        "dated_http": 200,
+        "homepage_http": 200,
+        "latest_http": 200,
+        "top10_http": 200,
+        "permanent_story_http_200": 6,
+        "approved_live_image_hashes": 6,
+        "release_receipt_http": 404,
+        "final_verified": false,
+        "evidence_path": "recovery/2026-12-30-live-images-stage.json"
       }
     },
     "compiler_timing": {

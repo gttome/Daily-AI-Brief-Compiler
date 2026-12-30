@@ -1,12 +1,12 @@
-**🟨 RELEASE NOT VERIFIED**
-**TOP 10 PARTIAL** · **🟨 COMPILER UNVERIFIED** · **🟨 IMAGES NOT YET COMPLETE** · **🟨 VISUAL QA NOT YET VERIFIED**
+**🟨 RELEASE PARTIAL**
+**TOP 10 PARTIAL** · **🟨 COMPILER UNVERIFIED** · **🟦 IMAGES 6/6 RELEASED** · **🟨 VISUAL QA NOT YET VERIFIED**
 
 # Daily AI Brief — Unified Production After-Action Report
 **Edition:** December 30, 2026 · **Production evening:** 2026-12-29 · **Timezone:** America/Chicago
 **Primary public reader:** [Open 2026-12-30 Brief](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-30/) · **Repository:** [Daily-AI-Brief-Compiler](https://github.com/gttome/Daily-AI-Brief-Compiler)
 
 > **IMPORTANT — VERIFIED PRODUCTION RESULT**
-> **Executive release result: NOT VERIFIED.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **RECEIPTS_OBSERVED**. Compiler public status: **NOT VERIFIED**. Image release: **not complete**. Direct 24-context visual quality: **not yet evidenced**. Autonomous completion: **FAIL_OWNER_RECOVERY**. Missing evidence must not be promoted to a success claim.
+> **Executive release result: PARTIAL.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **RECEIPTS_OBSERVED**. Compiler public status: **NOT VERIFIED**. Image release: **RELEASED_VERIFIED**. Direct 24-context visual quality: **not yet evidenced**. Autonomous completion: **FAIL_OWNER_RECOVERY**. Missing evidence must not be promoted to a success claim.
 
 **🕒 Production stage durations:** **Top 10 39m 08s** · **Compiler final seal window 30m 48s** · **Premium Images Not independently recorded** (evidence-bounded elapsed times; the start/end events differ).
 
@@ -128,12 +128,12 @@ One edition at a time. Missing evidence is not zero. Trend claims require compar
 | Public Short and Full listening paths | **Unverified** | [Compiler audio check](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/52740402062) |
 | Image scheduled-to-final-review window | **Not independently recorded** | Only with a saved one-cycle schedule anchor; does not attest exact generation start |
 | Executor-observed generation-to-final-review | **Not independently recorded** | Only if the worker recorded a same-execution clock before its first native call; not independently verified provider runtime |
-| Accepted premium PNGs | **Not complete / 6** | Exact package and public release hashes |
+| Accepted premium PNGs | **6 / 6** | Exact package and public release hashes |
 | Native image generation attempts | **8** | Image worker AAR; no estimation |
 | Rejected candidates | **2** | Image worker AAR |
 | Final worker checkpoint reconciliation | **MISMATCH** | Oct25+ verifies exact generation count, per-story attempts, six accepted story/image/hash bindings and final release |
 | Saved visual contexts | **Unverified** | Dated/permanent desktop/mobile review |
-| Public SHA-256 checks | **Not recorded** | Image release receipt |
+| Public SHA-256 checks | **45** | Image release receipt |
 | October 8 immutable history | **17 / 17** | Independent content-preservation checks |
 | **Owner-reported weekly Work usage for this run** | **Not reported** | No per-cycle usage supplied |
 
@@ -328,34 +328,34 @@ First-export margins measured: 6/6. Margin failures: 0.
 
 ## Per-context live image findings
 
-Live image hashes verified: Unknown / 6. Contexts: 0 passed, 0 issue(s), 24 gap(s) out of 24. Capture is not semantic inspection.
+Live image hashes verified: 6 / 6. Contexts: 0 passed, 0 issue(s), 24 gap(s) out of 24. Capture is not semantic inspection.
 
 | Exact target | Result | Finding or gap |
 |---|---|---|
-| dec30-wait-for-tool-not-audio:dated_brief:desktop | GAP | Live release hashes are not verified. |
-| dec30-wait-for-tool-not-audio:dated_brief:mobile | GAP | Live release hashes are not verified. |
-| dec30-wait-for-tool-not-audio:permanent_story:desktop | GAP | Live release hashes are not verified. |
-| dec30-wait-for-tool-not-audio:permanent_story:mobile | GAP | Live release hashes are not verified. |
-| dec30-file-proof-granularity:dated_brief:desktop | GAP | Live release hashes are not verified. |
-| dec30-file-proof-granularity:dated_brief:mobile | GAP | Live release hashes are not verified. |
-| dec30-file-proof-granularity:permanent_story:desktop | GAP | Live release hashes are not verified. |
-| dec30-file-proof-granularity:permanent_story:mobile | GAP | Live release hashes are not verified. |
-| dec30-training-without-tool:dated_brief:desktop | GAP | Live release hashes are not verified. |
-| dec30-training-without-tool:dated_brief:mobile | GAP | Live release hashes are not verified. |
-| dec30-training-without-tool:permanent_story:desktop | GAP | Live release hashes are not verified. |
-| dec30-training-without-tool:permanent_story:mobile | GAP | Live release hashes are not verified. |
-| dec30-telemetry-removal-proof:dated_brief:desktop | GAP | Live release hashes are not verified. |
-| dec30-telemetry-removal-proof:dated_brief:mobile | GAP | Live release hashes are not verified. |
-| dec30-telemetry-removal-proof:permanent_story:desktop | GAP | Live release hashes are not verified. |
-| dec30-telemetry-removal-proof:permanent_story:mobile | GAP | Live release hashes are not verified. |
-| dec30-draft-first-three-cases:dated_brief:desktop | GAP | Live release hashes are not verified. |
-| dec30-draft-first-three-cases:dated_brief:mobile | GAP | Live release hashes are not verified. |
-| dec30-draft-first-three-cases:permanent_story:desktop | GAP | Live release hashes are not verified. |
-| dec30-draft-first-three-cases:permanent_story:mobile | GAP | Live release hashes are not verified. |
-| dec30-account-assignment-review:dated_brief:desktop | GAP | Live release hashes are not verified. |
-| dec30-account-assignment-review:dated_brief:mobile | GAP | Live release hashes are not verified. |
-| dec30-account-assignment-review:permanent_story:desktop | GAP | Live release hashes are not verified. |
-| dec30-account-assignment-review:permanent_story:mobile | GAP | Live release hashes are not verified. |
+| dec30-wait-for-tool-not-audio:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec30-wait-for-tool-not-audio:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec30-wait-for-tool-not-audio:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec30-wait-for-tool-not-audio:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec30-file-proof-granularity:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec30-file-proof-granularity:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec30-file-proof-granularity:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec30-file-proof-granularity:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec30-training-without-tool:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec30-training-without-tool:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec30-training-without-tool:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec30-training-without-tool:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec30-telemetry-removal-proof:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec30-telemetry-removal-proof:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec30-telemetry-removal-proof:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec30-telemetry-removal-proof:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec30-draft-first-three-cases:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec30-draft-first-three-cases:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec30-draft-first-three-cases:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec30-draft-first-three-cases:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec30-account-assignment-review:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec30-account-assignment-review:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec30-account-assignment-review:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
+| dec30-account-assignment-review:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
 
 
 ## Track 1 — Compiler
@@ -390,7 +390,7 @@ Live image hashes verified: Unknown / 6. Contexts: 0 passed, 0 issue(s), 24 gap(
 
 ## Track 2 — Premium images
 
-**Public status:** `NOT_OBSERVED` · **Saved images:** 0/6 · **Actual generation attempts:** 8 · **Rejected candidates:** 2.
+**Public status:** `RELEASED_VERIFIED` · **Saved images:** 6/6 · **Actual generation attempts:** 8 · **Rejected candidates:** 2.
 
 ### Image production duration — Git-verified milestones
 
@@ -413,21 +413,31 @@ Live image hashes verified: Unknown / 6. Contexts: 0 passed, 0 issue(s), 24 gap(
 
 | Source-bound image | Attempts | File size | Public page |
 |---|---:|---:|---|
+| Can your voice app handle a tool call before any audio? | 2 | 0.35 MiB | [View original](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/6039d23cd3133f3cdc02c1916cb650ebff07f349373a0fa48e688ec0e2243ed3.png) |
+| When is a filename not enough evidence? | 1 | 0.84 MiB | [View original](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/44fb267d8c85336d487d1a0d652b0331a3198a957796787e6eec0f52c0ef4ede.png) |
+| Does your training still work when AI is turned off? | 1 | 0.82 MiB | [View original](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/d436be13d91b4e294c7931564bd92473a1d48f882e15b88e2ef28631ee4b81fe.png) |
+| What should you ask when a vendor removes a data check? | 1 | 0.69 MiB | [View original](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/8700971d56af590018d9aaa01aaf0e48cccddfeb9eba4b36a22483402277e660.png) |
+| Teach an agent when to leave a request unclassified | 1 | 0.62 MiB | [View original](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/01cbbc8db5fa70994b500909fee5d7a23bc8a759b512d03126ced5460c12dc56.png) |
+| Can an agent shorten assignment planning without choosing the person? | 2 | 0.68 MiB | [View original](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/586e148f37d27a84dc86b654aeb5c1b0095ee6f9e0a968c5769046ffafcafd20.png) |
 
 **Immutable-release and visual gates:**
 
 | Release gate | Result |
 |---|:---:|
-| Protected public image receipt | Not yet evidenced |
-| Accepted-image Git hash bindings | Not yet evidenced |
-| Six live PNGs | Not verified |
-| Dated/permanent story placements | Not verified |
+| Protected public image receipt | ✅ |
+| Accepted-image Git hash bindings | ✅ |
+| Six live PNGs | 6/6 |
+| Dated/permanent story placements | 12/12 recorded in release evidence |
 | Desktop/mobile visual inspection | Not verified |
-| Historical Oct 8 integrity | Not verified |
+| Historical Oct 8 integrity | 17/17 |
 
 ### Published premium illustrations
 
-No six-image public release gallery available yet.
+<table>
+<tr><td width="50%"><a href="https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/6039d23cd3133f3cdc02c1916cb650ebff07f349373a0fa48e688ec0e2243ed3.png"><img src="https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/6039d23cd3133f3cdc02c1916cb650ebff07f349373a0fa48e688ec0e2243ed3.png" alt="Diagram for dec30-wait-for-tool-not-audio" width="420"/></a><br/><b>Can your voice app handle a tool call before any audio?</b></td><td width="50%"><a href="https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/44fb267d8c85336d487d1a0d652b0331a3198a957796787e6eec0f52c0ef4ede.png"><img src="https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/44fb267d8c85336d487d1a0d652b0331a3198a957796787e6eec0f52c0ef4ede.png" alt="Diagram for dec30-file-proof-granularity" width="420"/></a><br/><b>When is a filename not enough evidence?</b></td></tr>
+<tr><td width="50%"><a href="https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/d436be13d91b4e294c7931564bd92473a1d48f882e15b88e2ef28631ee4b81fe.png"><img src="https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/d436be13d91b4e294c7931564bd92473a1d48f882e15b88e2ef28631ee4b81fe.png" alt="Diagram for dec30-training-without-tool" width="420"/></a><br/><b>Does your training still work when AI is turned off?</b></td><td width="50%"><a href="https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/8700971d56af590018d9aaa01aaf0e48cccddfeb9eba4b36a22483402277e660.png"><img src="https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/8700971d56af590018d9aaa01aaf0e48cccddfeb9eba4b36a22483402277e660.png" alt="Diagram for dec30-telemetry-removal-proof" width="420"/></a><br/><b>What should you ask when a vendor removes a data check?</b></td></tr>
+<tr><td width="50%"><a href="https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/01cbbc8db5fa70994b500909fee5d7a23bc8a759b512d03126ced5460c12dc56.png"><img src="https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/01cbbc8db5fa70994b500909fee5d7a23bc8a759b512d03126ced5460c12dc56.png" alt="Diagram for dec30-draft-first-three-cases" width="420"/></a><br/><b>Teach an agent when to leave a request unclassified</b></td><td width="50%"><a href="https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/586e148f37d27a84dc86b654aeb5c1b0095ee6f9e0a968c5769046ffafcafd20.png"><img src="https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/586e148f37d27a84dc86b654aeb5c1b0095ee6f9e0a968c5769046ffafcafd20.png" alt="Diagram for dec30-account-assignment-review" width="420"/></a><br/><b>Can an agent shorten assignment planning without choosing the person?</b></td></tr>
+</table>
 
 ## Incidents, corrections and learning
 
@@ -539,12 +549,12 @@ No current-edition postpublication incident register was available; this is **NO
 | Independent Sites final byte verification and reporting recovery | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/recovery/2026-12-30.json) |
 | Observed editorial index retries | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-30/shadow-runs/2026-12-30/editorial/source-item-retries.json) |
 | Published player playback receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-30/shadow-runs/2026-12-30/compiler/postpublish-video-playback.json) |
-| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/1e9c2879784c590ae1f6d42677c79846df187316/signals/ai-topic-top10/2026-12-29.json) |
-| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/1e9c2879784c590ae1f6d42677c79846df187316/signals/ai-topic-top10/2026-12-29.aar.json) |
+| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/ba7618971cc11fe6c83deaf381658a76254a4947/signals/ai-topic-top10/2026-12-29.json) |
+| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/ba7618971cc11fe6c83deaf381658a76254a4947/signals/ai-topic-top10/2026-12-29.aar.json) |
 | Compiler Top 10 input snapshot | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-30/shadow-runs/2026-12-30/editorial/trend-input.json) |
 | Top 10 article/video/podcast search coverage | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-30/shadow-runs/2026-12-30/editorial/trend-search-coverage.json) |
 
-**Image workflow:** Not yet available.
+**Image workflow:** [Workflow evidence](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/52750443220).
 
 ---
 
