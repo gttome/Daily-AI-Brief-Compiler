@@ -63,13 +63,13 @@ function parseFeed(xml,family){
  }
  return result;
 }
-function rotate(day,rows,excluded=[]){
+function rotate(day,rows,excluded=[],older=false){
  const seen=new Set(excluded),groups=new Map();
  const safe=s=>URL.canParse(s)&&typeof s==='string'&&/^https:\/\/[a-z0-9.-]+\/[^\s<>]*$/i.test(s);
  const leads=[];
  for(const r of rows){
   const age=(Date.parse(day)-Date.parse(r.original_date))/86400000;
-  if(!(age>=0&&age<=7)||!r.family||!safe(r.url)||!safe(r.source_url)||!r.title)continue;
+  if(!(older ? age>7 && age<=30 && (r.minutes==null || r.minutes<=10) : age>=0&&age<=7)||!r.family||!safe(r.url)||!safe(r.source_url)||!r.title)continue;
   if(r.minutes!=null&&!(r.minutes>=3&&r.minutes<=20))continue;
   if(/\/previews\/|short\d*\.mp4/i.test(r.url))continue;
   leads.push({...r,age});
@@ -167,6 +167,10 @@ async function discoverVideo(day,input,get){
  const sourceAliases=previous.filter(x=>published.has(x.url)).map(x=>x.source_url);
  const extra=(input.publisherLeads||[]).map(({family,title,url,source_url,original_date,minutes})=>({family,title,url,source_url,original_date,minutes,basis:'Publisher lead only. Independently verify identity, content and playback.'}));
  const output=rotate(day,[...extra,...rows,...previous],[...(input.exclude||[]),...published,...sourceAliases]);
+ if(day>='2026-12-30'){
+   output.educationalFallback=rotate(day,[...extra,...rows,...previous],[...(input.exclude||[]),...published,...sourceAliases],true);
+   output.educationalFallback.scope='Discovery only after fresh pool exhaustion. Exclude news, repeats and non-educational material. Check original date, 3–10 min, publisher, full content, archive and fresh playback. Supply educational_fallback evidence per video-policy.md before probe and selection.';
+ }
  const used=new Set(previous.filter(x=>published.has(x.url)).map(x=>x.family.toLowerCase()));
  const rank=x=>Number(used.has(x.family.toLowerCase()))*4+Number(x.basis.startsWith('Episode ID inferred'))*2+Number(x.minutes>10);
  const first=new Set();
