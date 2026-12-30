@@ -7,7 +7,7 @@
   "owner": "monitor-0515-1798629477000",
   "execution_id": "monitor-0515-1798629477000",
   "initial_execution_observed_at": "2026-12-30T01:19:15.550271Z",
-  "heartbeat": "2026-12-30T11:26:59Z",
+  "heartbeat": "2026-12-30T11:33:02Z",
   "protected_main": "3c37320ff3aa2d010f08828e464ce10ac90cbe28",
   "shadow_sha": "d78e5f929343b573ab875321dc3fe69a0530a67c",
   "runtime": "ChatGPT Work/Codex; GitHub connector, Node preflight replay, public web search and signed-out cloud browser, Drive metadata; actual usage unknown",
@@ -1445,22 +1445,293 @@
       "image_job": false,
       "approved_images": 0,
       "live": false
+    },
+    "monitor_0515_workflow_and_reconciliation": {
+      "observed_at": "2026-12-30T11:33:02Z",
+      "signal": {
+        "id": 52740183137,
+        "job_id": 163231153147,
+        "status": "completed",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run actions/setup-node@v4",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run node scripts/check-current-shadow-ready.mjs >> \"$GITHUB_OUTPUT\"",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Check three proposed programs in the protected runner before seal",
+            "status": "completed",
+            "conclusion": "skipped"
+          },
+          {
+            "name": "Run actions/upload-artifact@v4",
+            "status": "completed",
+            "conclusion": "skipped"
+          },
+          {
+            "name": "Run existing complete semantic checks before media work and dispatch",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Bind all six In Practice and article podcasts before dispatch",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Reject previously published media using full history for Oct26+",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Forecast reader capacity from the exact current Pages history tree",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Check existing reader compatibility against actual history before dispatch",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Check signed-out advancing public video playback before reader dispatch",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Signal protected-main compiler",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Persist failed gate for same-edition authorized recovery (no new agent)",
+            "status": "completed",
+            "conclusion": "skipped"
+          },
+          {
+            "name": "Post Run actions/setup-node@v4",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Post Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      },
+      "compiler": {
+        "id": 52740402062,
+        "attempt": 1,
+        "job_id": 163231899952,
+        "status": "in_progress",
+        "conclusion": null,
+        "head": "3c37320ff3aa2d010f08828e464ce10ac90cbe28",
+        "created_at": "2026-12-30T11:27:37Z",
+        "completed_steps": [
+          {
+            "name": "Set up job",
+            "conclusion": "success"
+          },
+          {
+            "name": "Pull ghcr.io/actions/jekyll-build-pages:v1.0.13",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run actions/checkout@v4",
+            "conclusion": "success"
+          },
+          {
+            "name": "Bind disposable publisher checkout to the production reader",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run actions/setup-node@v4",
+            "conclusion": "success"
+          },
+          {
+            "name": "Validate target identity",
+            "conclusion": "success"
+          },
+          {
+            "name": "Check out exact semantic branch as worktree",
+            "conclusion": "success"
+          },
+          {
+            "name": "Require sealed semantic bundle without rework",
+            "conclusion": "success"
+          },
+          {
+            "name": "Inspect current enabled editorial source indexes with first-party dated evidence",
+            "conclusion": "success"
+          },
+          {
+            "name": "Freeze last verified published Watchlist for every new edition",
+            "conclusion": "success"
+          },
+          {
+            "name": "Validate exact public Watchlist compatibility before reader build",
+            "conclusion": "success"
+          },
+          {
+            "name": "Materialize canonical production reader from sealed bundle",
+            "conclusion": "success"
+          },
+          {
+            "name": "Build canonical reader with GitHub Pages Jekyll",
+            "conclusion": "success"
+          },
+          {
+            "name": "Copy rendered pages to a runner-owned directory",
+            "conclusion": "success"
+          },
+          {
+            "name": "Add the dated research ranking to this edition",
+            "conclusion": "success"
+          },
+          {
+            "name": "Apply off-page reader link standard with or without a ranking",
+            "conclusion": "success"
+          },
+          {
+            "name": "Verify built reader parity surfaces",
+            "conclusion": "success"
+          },
+          {
+            "name": "Recheck evidence-backed public video availability before Sites activation",
+            "conclusion": "success"
+          },
+          {
+            "name": "Restore previously verified permanent pages",
+            "conclusion": "success"
+          },
+          {
+            "name": "Enforce published media non-repetition before deployment",
+            "conclusion": "success"
+          },
+          {
+            "name": "Preserve missing prior permanent pages without rewriting canonical reader",
+            "conclusion": "success"
+          },
+          {
+            "name": "Select the narration Python runtime",
+            "conclusion": "success"
+          }
+        ],
+        "current_steps": [
+          "Build and verify the required edition reader for new editions"
+        ]
+      },
+      "live": {
+        "edition": "2026-12-29",
+        "sequence": 32,
+        "history": "cae8c6cf26c4cbfba271d3a2b686f41183dc6afb",
+        "selector_blob": "a90833dad36f244072a0e05c3456b6ddfee0b3f9",
+        "dec30": "TEMPORARILY_UNAVAILABLE",
+        "archive_verified_dates": 22,
+        "immutable_image_job": false,
+        "verified_images": 0
+      },
+      "storage": {
+        "ledger_blob": "34a7ad3598b7d592d99f0a8b738f13f26ac4f4e8",
+        "media_blob": "dd35a506b55ab0cb9772636727dac1ae6d500f40",
+        "routes": 2404,
+        "objects": 1865,
+        "bytes": 815715929,
+        "grant_inventory": 62,
+        "grant_latest_objects_matched": 38,
+        "prior_audio_grants_matched": [
+          135,
+          135
+        ],
+        "image_grant_objects_matched": 7,
+        "provider_capacity": null,
+        "additional_90_day_bytes": 5069116170
+      },
+      "vault": {
+        "verified_markers": 16,
+        "objects": 96,
+        "bytes": 1724551906,
+        "shared_objects": 0,
+        "calendar_gaps": 0,
+        "unchanged_selector": true,
+        "reused_packs": true,
+        "latest_and_predecessor_marker_snapshot_checksum_metadata_verified": true,
+        "lease_released": true
+      },
+      "rights": {
+        "report_version": 36,
+        "dated_entries": 22,
+        "complete": 2,
+        "partial": 20,
+        "legacy_enabled": true,
+        "last_run": "no_update",
+        "new_live": false,
+        "write": false
+      },
+      "trial": {
+        "phase": "TRIAL",
+        "latest_due_dates": [
+          "2026-12-27",
+          "2026-12-28",
+          "2026-12-29"
+        ],
+        "latest_results": [
+          "FAIL",
+          "FAIL",
+          "FAIL"
+        ],
+        "streak": 0,
+        "dec30_fallback_guard_present": true,
+        "morning_window_not_yet_due": true
+      },
+      "historical": {
+        "dec16_phase_one": "OPEN_BLOCKED_HISTORICAL_SITES_CORRECTION; saved combined report readback; no new revision; do not mark passed",
+        "dec24_26": [
+          "VERIFIED / FAIL_OWNER_RECOVERY",
+          "VERIFIED / UNPROVEN",
+          "VERIFIED / FAIL_OWNER_RECOVERY"
+        ],
+        "dec28": "VERIFIED final and video handoff AAR present"
+      },
+      "next": "Continue exact protected compiler run, inspect explicit failure immediately. Upon actual reader staging and immutable job verify exact IDs, lease and dispatch existing image worker once. No activation before six approved images. Confirm final live, new vault, final AAR and comparison only after publication."
     }
   },
-  "pending_stage": "BUNDLE_READY_SIGNAL_PROTECTED_WORKFLOW",
+  "pending_stage": "PROTECTED_COMPILER_RENDER_IN_PROGRESS",
   "next_actions": [
-    "Observe exact signal run 52740183137, never re-signal while queued/running. On genuine failure inspect job logs and recover first failed gate. On compiler staging verify immutable image job then dispatch sole image worker once. Final live, Drive, AAR remain outstanding."
+    "Continue exact protected compiler run, inspect explicit failure immediately. Upon actual reader staging and immutable job verify exact IDs, lease and dispatch existing image worker once. No activation before six approved images. Confirm final live, new vault, final AAR and comparison only after publication."
   ],
   "workflow": {
-    "id": 52710762879,
+    "id": 52740402062,
     "attempt": 1,
-    "workflow": "bundle-ready-signal",
-    "source_head": "6a449a00a9bcd4630ef9a02d97dcaf1ce0f76d94",
-    "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/52710762879",
-    "status": "completed",
-    "created_at": "2026-12-30T08:22:19.649Z",
-    "conclusion": "success",
-    "job_id": 163132131282
+    "workflow": "shadow-compile",
+    "source_head": "d78e5f929343b573ab875321dc3fe69a0530a67c",
+    "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/52740402062",
+    "status": "in_progress",
+    "created_at": "2026-12-30T11:27:37Z",
+    "conclusion": null,
+    "job_id": 163231899952
   },
   "previous_heartbeat": "2026-12-30T09:35:26.056Z",
   "owner_intervention": {
@@ -1484,13 +1755,13 @@
     "policy_blob": "2795e0101ed29aed25777faf7238ce9f162c5baa",
     "scope": "30-day non-news educational previously unpublished fallback after fresh exhaustion"
   },
-  "heartbeat_at": "2026-12-30T10:38:05Z",
-  "heartbeat_utc": "2026-12-30T10:38:05Z",
+  "heartbeat_at": "2026-12-30T11:33:02Z",
+  "heartbeat_utc": "2026-12-30T11:33:02Z",
   "guard_0055_milestone": {
     "observed_at": "2026-12-30T07:07:23Z",
     "result": "PROTECTED_PROBE_SUBMITTED_AND_RUN_CONFIRMED",
     "candidate_count": 6
   },
-  "workflow_id": 52740183137,
+  "workflow_id": 52740402062,
   "workflow_attempt": 1
 }
