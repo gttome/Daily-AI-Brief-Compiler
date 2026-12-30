@@ -1,0 +1,1766 @@
+[
+  {
+    "schema_version": "external-image-firstpass-freeze-v1",
+    "edition_date": "2026-12-30",
+    "story_id": "dec30-wait-for-tool-not-audio",
+    "source_url": "https://vllm.ai/blog/2026-12-29-minicpm-o-5-5",
+    "visual_thesis": "Tool returns must be bound to their matching calls even when the voice channel stays silent.",
+    "mechanism_metaphor": "An elegant top-down drawing of an asynchronous switchboard: two colored paired request/result tokens on independent tracks; the later B return sits farther ahead on its track while A is still pending. A straight separate lower speech track has a visible gap, not a waveform. A thin keyed teal link joins B request to B return; an unconnected A thread ends visibly open. No electronic screen.",
+    "story_anchors": [
+      "vLLM describes a voice agent that can request tools without speaking. The application must receive separate speech and tool events, matching delayed results to their requests. OpenBMB reports 42.8% action success and 37.0% complete-task success across 100 tasks and three runs. These are partner benchmark results, not an evaluation of your application.",
+      "Build a test in which two read-only requests finish out of order and one produces no immediate speech. Pass only if your client records both calls, attaches each return to the correct request, and never reads a partial result aloud."
+    ],
+    "required_labels": [
+      "Call A",
+      "Call B",
+      "Return B",
+      "Speech paused",
+      "Test example"
+    ],
+    "source_claim_map": [
+      {
+        "id": "claim-1",
+        "proposition": "vLLM describes a voice agent that can request tools without speaking. The application must receive separate speech and tool events, matching delayed results to their requests. OpenBMB reports 42.8% action success and 37.0% complete-task success across 100 tasks and three runs. These are partner benchmark results, not an evaluation of your application.",
+        "supporting_source_excerpt": "vLLM describes a voice agent that can request tools without speaking. The application must receive separate speech and tool events, matching delayed results to their requests. OpenBMB reports 42.8% action success and 37.0% complete-task success across 100 tasks and three runs. These are partner benchmark results, not an evaluation of your application.",
+        "excerpt_context": "Sealed compiler source-faithful paraphrase; not a verbatim source quotation.",
+        "source_url": "https://vllm.ai/blog/2026-12-29-minicpm-o-5-5",
+        "evidence_kind": "primary_source_fact"
+      },
+      {
+        "id": "claim-2",
+        "proposition": "The tool benchmark is model-team reported. The weights were not yet generally available at article publication; do not procure hardware or API access.",
+        "supporting_source_excerpt": "The tool benchmark is model-team reported. The weights were not yet generally available at article publication; do not procure hardware or API access.",
+        "excerpt_context": "Sealed compiler limitation grounded in verified dated primary-source read.",
+        "source_url": "https://vllm.ai/blog/2026-12-29-minicpm-o-5-5",
+        "evidence_kind": "primary_source_fact"
+      },
+      {
+        "id": "claim-3",
+        "proposition": "Build a test in which two read-only requests finish out of order and one produces no immediate speech. Pass only if your client records both calls, attaches each return to the correct request, and never reads a partial result aloud.",
+        "supporting_source_excerpt": "Build a test in which two read-only requests finish out of order and one produces no immediate speech. Pass only if your client records both calls, attaches each return to the correct request, and never reads a partial result aloud.",
+        "excerpt_context": "Sealed editorial exercise, explicitly illustrative rather than a claimed result.",
+        "source_url": "https://vllm.ai/blog/2026-12-29-minicpm-o-5-5",
+        "evidence_kind": "explicitly_approved_conceptual_metaphor"
+      }
+    ],
+    "excluded_claims": [
+      "No implied spoken partial return, model benchmark claim, A return, or guaranteed success."
+    ],
+    "composition_signature": {
+      "grammar": "keyed-async-track",
+      "metaphor": "Tool returns must be bound to their matching calls even when the voice channel stays silent.",
+      "layout": "An elegant top-down drawing of an asynchronous switchboard: two colored paired request/result tokens on independent tracks; the later B return sits farther ahead on its track while A is still pending. A straight separate lower speech track has a visible gap, not a waveform. A thin keyed teal link joins B request to B return; an unconnected A thread ends visibly open. No electronic screen.",
+      "palette": "Teal, coral and charcoal",
+      "hierarchy": "Tool returns must be bound to their matching calls even when the voice channel stays silent.",
+      "perspective": "Overhead schematic with staggered tracks",
+      "annotation": "leader-callouts"
+    },
+    "quality_review_plan": {
+      "explanatory_components": 12,
+      "major_regions": 5,
+      "dominant_internal_substages": 2,
+      "secondary_supported_links": 2
+    },
+    "pre_generation_checks": {
+      "safe_margin_px": 40,
+      "source_caveat_detached": true,
+      "no_simulated_writing": true,
+      "no_false_success_symbols": true,
+      "no_decorative_scenery": true,
+      "no_simulated_document_strokes": true,
+      "no_unsupported_chart_or_score_marks": true,
+      "no_avatars_shields_gears_control_knobs": true,
+      "no_unsupported_memory_or_permission_flow": true,
+      "no_pseudotext_decorative_microstrokes": true,
+      "mechanism_canvas_percent": 72,
+      "mobile_inline_390px_review_planned": true,
+      "native_export_legibility_plan": {
+        "canvas_width": 1200,
+        "canvas_height": 630,
+        "mobile_fullsize_review_planned": true,
+        "thumbnail_readability_check_planned": true
+      },
+      "label_layout": [
+        {
+          "label": "Call A",
+          "region_id": "region-1",
+          "region": "Call A — first explanatory object",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 75,
+            "y": 100,
+            "width": 240,
+            "height": 60
+          }
+        },
+        {
+          "label": "Call B",
+          "region_id": "region-2",
+          "region": "Call B — second explanatory object",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 75,
+            "y": 270,
+            "width": 240,
+            "height": 60
+          }
+        },
+        {
+          "label": "Return B",
+          "region_id": "region-3",
+          "region": "Return B — third explanatory object",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 720,
+            "y": 270,
+            "width": 320,
+            "height": 60
+          }
+        },
+        {
+          "label": "Speech paused",
+          "region_id": "region-4",
+          "region": "Speech paused — interpretation or action",
+          "minimum_font_px": 34,
+          "bounding_box_px": {
+            "x": 100,
+            "y": 446,
+            "width": 400,
+            "height": 60
+          }
+        },
+        {
+          "label": "Test example",
+          "region_id": "region-5",
+          "region": "Test example — detached scope qualifier",
+          "minimum_font_px": 34,
+          "bounding_box_px": {
+            "x": 675,
+            "y": 505,
+            "width": 445,
+            "height": 60
+          }
+        }
+      ],
+      "thumbnail_priority_labels": [
+        "Call A",
+        "Call B",
+        "Return B"
+      ],
+      "source_caveat": "Test example",
+      "explanatory_substage_labels": [
+        "Call A",
+        "Call B"
+      ],
+      "editorial_style_plan": {
+        "format_family": "branching-tree",
+        "dominant_grammar": "keyed-async-track",
+        "medium_treatment": "Technical ink and colored enamel linework",
+        "perspective": "Overhead schematic with staggered tracks",
+        "information_hierarchy": "Tool returns must be bound to their matching calls even when the voice channel stays silent.",
+        "palette_family": "Teal, coral and charcoal",
+        "subject_specific_visual_thesis": "An elegant top-down drawing of an asynchronous switchboard: two colored paired request/result tokens on independent tracks; the later B return sits farther ahead on its track while A is still pending. A straight separate lower speech track has a visible gap, not a waveform. A thin keyed teal link joins B request to B return; an unconnected A thread ends visibly open. No electronic screen.",
+        "difference_from_earlier_story_images": "Dec29 wooden access gates and tape receivers used physical service/recording objects; this overhead asymmetric staggered routing has distinct return order rather than a shared gate, and the speech gap is independent.",
+        "first_pass_risk_mitigation": "Keep generous white margins, no objects below the 60px type buffer, all labels 40px primary or 34px secondary. No implied spoken partial return, model benchmark claim, A return, or guaranteed success."
+      },
+      "structural_layout_plan": {
+        "layout_family": "branching-tree",
+        "silhouette": "DS./DSD/SSS",
+        "visual_treatment_family": "line-diagram",
+        "label_architecture": "leader-callouts"
+      },
+      "causal_state_checks": [
+        {
+          "condition": "Tool returns must be bound to their matching calls even when the voice channel stays silent.",
+          "allowed_path": "An elegant top-down drawing of an asynchronous switchboard: two colored paired request/result tokens on independent tracks; the later B return sits farther ahead on its track while A is still pending. A straight separate lower speech track has a visible gap, not a waveform. A thin keyed teal link joins B request to B return; an unconnected A thread ends visibly open. No electronic screen.",
+          "blocked_path": "No implied spoken partial return, model benchmark claim, A return, or guaranteed success.",
+          "support_claim_id": "claim-3"
+        }
+      ],
+      "connector_origin_reviews": [
+        {
+          "from": "Call B",
+          "to": "Return B",
+          "direction": "conditional",
+          "support_claim_id": "claim-3",
+          "relation_supported_by_semantic_review": true,
+          "origin_region": "Call B — second explanatory object",
+          "target_region": "Return B — third explanatory object",
+          "disallowed_paths_visually_blocked": true
+        }
+      ],
+      "composition_geometry": {
+        "schema_version": "image-composition-geometry-v1",
+        "regions": [
+          {
+            "id": "region-1",
+            "description": "Call A — first explanatory object",
+            "bounding_box_px": {
+              "x": 65,
+              "y": 90,
+              "width": 350,
+              "height": 152
+            }
+          },
+          {
+            "id": "region-2",
+            "description": "Call B — second explanatory object",
+            "bounding_box_px": {
+              "x": 65,
+              "y": 245,
+              "width": 350,
+              "height": 150
+            }
+          },
+          {
+            "id": "region-3",
+            "description": "Return B — third explanatory object",
+            "bounding_box_px": {
+              "x": 680,
+              "y": 220,
+              "width": 440,
+              "height": 175
+            }
+          },
+          {
+            "id": "region-4",
+            "description": "Speech paused — interpretation or action",
+            "bounding_box_px": {
+              "x": 65,
+              "y": 425,
+              "width": 480,
+              "height": 95
+            }
+          },
+          {
+            "id": "region-5",
+            "description": "Test example — detached scope qualifier",
+            "bounding_box_px": {
+              "x": 635,
+              "y": 490,
+              "width": 495,
+              "height": 85
+            }
+          }
+        ],
+        "connector_anchors": [
+          {
+            "from": "Call B",
+            "to": "Return B",
+            "direction": "conditional",
+            "support_claim_id": "claim-3",
+            "relation_supported_by_semantic_review": true,
+            "from_region_id": "region-2",
+            "to_region_id": "region-3",
+            "origin_px": {
+              "x": 410,
+              "y": 355
+            },
+            "target_px": {
+              "x": 690,
+              "y": 355
+            }
+          }
+        ],
+        "prompt_geometry_review": {
+          "result": "PASS",
+          "reviewer": "Dec30 inline semantic layout review",
+          "regions_match_composition": true,
+          "labels_match_regions": true,
+          "connectors_match_source": true,
+          "geometry_sha256": "805550458f76e27d67bfaa112ea7c496903179472b8c139832affc3236cd55d1"
+        }
+      }
+    },
+    "editorial_semantic_review": {
+      "result": "PASS",
+      "method": "semantic_primary_source_review",
+      "reviewer": "Dec30 inline monitor against verified sealed source review and source-specific layout",
+      "source_url": "https://vllm.ai/blog/2026-12-29-minicpm-o-5-5",
+      "labels_verified": true,
+      "causal_edges_verified": true,
+      "unsupported_claims_excluded": true,
+      "approved_before_generation": true
+    },
+    "allowed_causal_edges": [
+      {
+        "from": "Call B",
+        "to": "Return B",
+        "direction": "conditional",
+        "support_claim_id": "claim-3",
+        "relation_supported_by_semantic_review": true
+      }
+    ],
+    "native_generation_prompt": "Generate ONE standalone premium educational editorial image. 1200×630 final wide landscape composition, pure white background RGB 255,255,255; grain only within art. Technical ink and colored enamel linework. Overhead schematic with staggered tracks. Teal, coral and charcoal. An elegant top-down drawing of an asynchronous switchboard: two colored paired request/result tokens on independent tracks; the later B return sits farther ahead on its track while A is still pending. A straight separate lower speech track has a visible gap, not a waveform. A thin keyed teal link joins B request to B return; an unconnected A thread ends visibly open. No electronic screen. Exactly these five large readable English phrases, spelled without additions: \"Call A\", \"Call B\", \"Return B\", \"Speech paused\", \"Test example\". Main lettering 40px minimum and secondary 34px minimum in final export. Keep all elements and glyphs at least 60–72px inside canvas; abundant breathing space, no frame. Make every mechanism object intentional and use A token, B token, A waiting slot, B return token, two independent grooves, B connector, open A end, separate speech lane, speech gap, two matched B color cues, detached instruction. No text beyond exact label list, no logos, people, faces, avatars, pseudo text, interface dashboards, chart marks, decorative scenery, photographic imagery or invented statistics. No implied spoken partial return, model benchmark claim, A return, or guaranteed success. Follow geometry below proportionally.  Correct the first native candidate: all colored round call-ID tokens are solid color only, with absolutely no single letters, numerals, engraved marks, or symbols inside them. The five exact explanatory labels are the only visible text. The matching colored tokens make the pairing obvious without letters inside. [FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"region-1\",\"description\":\"Call A — first explanatory object\",\"bounding_box_px\":{\"x\":65,\"y\":90,\"width\":350,\"height\":152}},{\"id\":\"region-2\",\"description\":\"Call B — second explanatory object\",\"bounding_box_px\":{\"x\":65,\"y\":245,\"width\":350,\"height\":150}},{\"id\":\"region-3\",\"description\":\"Return B — third explanatory object\",\"bounding_box_px\":{\"x\":680,\"y\":220,\"width\":440,\"height\":175}},{\"id\":\"region-4\",\"description\":\"Speech paused — interpretation or action\",\"bounding_box_px\":{\"x\":65,\"y\":425,\"width\":480,\"height\":95}},{\"id\":\"region-5\",\"description\":\"Test example — detached scope qualifier\",\"bounding_box_px\":{\"x\":635,\"y\":490,\"width\":495,\"height\":85}}],\"labels\":[{\"label\":\"Call A\",\"region_id\":\"region-1\",\"region\":\"Call A — first explanatory object\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":75,\"y\":100,\"width\":240,\"height\":60}},{\"label\":\"Call B\",\"region_id\":\"region-2\",\"region\":\"Call B — second explanatory object\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":75,\"y\":270,\"width\":240,\"height\":60}},{\"label\":\"Return B\",\"region_id\":\"region-3\",\"region\":\"Return B — third explanatory object\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":720,\"y\":270,\"width\":320,\"height\":60}},{\"label\":\"Speech paused\",\"region_id\":\"region-4\",\"region\":\"Speech paused — interpretation or action\",\"minimum_font_px\":34,\"bounding_box_px\":{\"x\":100,\"y\":446,\"width\":400,\"height\":60}},{\"label\":\"Test example\",\"region_id\":\"region-5\",\"region\":\"Test example — detached scope qualifier\",\"minimum_font_px\":34,\"bounding_box_px\":{\"x\":675,\"y\":505,\"width\":445,\"height\":60}}],\"connector_anchors\":[{\"from\":\"Call B\",\"to\":\"Return B\",\"direction\":\"conditional\",\"support_claim_id\":\"claim-3\",\"relation_supported_by_semantic_review\":true,\"from_region_id\":\"region-2\",\"to_region_id\":\"region-3\",\"origin_px\":{\"x\":410,\"y\":355},\"target_px\":{\"x\":690,\"y\":355}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
+  },
+  {
+    "schema_version": "external-image-firstpass-freeze-v1",
+    "edition_date": "2026-12-30",
+    "story_id": "dec30-file-proof-granularity",
+    "source_url": "https://arxiv.org/html/2612.42665v1",
+    "visual_thesis": "A summary may be inadequate; a closer original-source inspection can support a claim or leave it unknown.",
+    "mechanism_metaphor": "A richly engraved diagonal magnifying loupe enlarges a small unlettered file fragment into a crisp, recognizable geometric mark. The small distant summary tile is deliberately abstract; a large unmarked field at bottom right stays physically empty. A single fine leader connects the summary region to the source-level loupe only when evidence is missing.",
+    "story_anchors": [
+      "FileMem is a personal-file assistant that stores observations at several levels of detail. It inspects more of the source when evidence is insufficient. In HippoCamp, unsupported assertions fell from 11.7% for the memory baseline to 4.9% for FileMem. Answer accuracy was 61.4%. This preprint reports the authors’ own evaluation.",
+      "Compare ordinary search with a rule that opens a source only when its summary cannot answer the question. Judge both on whether they cite the correct file and leave uncertain claims blank, rather than how many questions they answer."
+    ],
+    "required_labels": [
+      "Summary",
+      "Inspect source",
+      "Exact evidence",
+      "Leave blank",
+      "If unsupported"
+    ],
+    "source_claim_map": [
+      {
+        "id": "claim-1",
+        "proposition": "FileMem is a personal-file assistant that stores observations at several levels of detail. It inspects more of the source when evidence is insufficient. In HippoCamp, unsupported assertions fell from 11.7% for the memory baseline to 4.9% for FileMem. Answer accuracy was 61.4%. This preprint reports the authors’ own evaluation.",
+        "supporting_source_excerpt": "FileMem is a personal-file assistant that stores observations at several levels of detail. It inspects more of the source when evidence is insufficient. In HippoCamp, unsupported assertions fell from 11.7% for the memory baseline to 4.9% for FileMem. Answer accuracy was 61.4%. This preprint reports the authors’ own evaluation.",
+        "excerpt_context": "Sealed compiler source-faithful paraphrase; not a verbatim source quotation.",
+        "source_url": "https://arxiv.org/html/2612.42665v1",
+        "evidence_kind": "primary_source_fact"
+      },
+      {
+        "id": "claim-2",
+        "proposition": "Not an independent trial; source inspection incurs work and can still miss claims. A CC BY notice is observed, but full-narration authorization and third-party exclusions have not been reviewed.",
+        "supporting_source_excerpt": "Not an independent trial; source inspection incurs work and can still miss claims. A CC BY notice is observed, but full-narration authorization and third-party exclusions have not been reviewed.",
+        "excerpt_context": "Sealed compiler limitation grounded in verified dated primary-source read.",
+        "source_url": "https://arxiv.org/html/2612.42665v1",
+        "evidence_kind": "primary_source_fact"
+      },
+      {
+        "id": "claim-3",
+        "proposition": "Compare ordinary search with a rule that opens a source only when its summary cannot answer the question. Judge both on whether they cite the correct file and leave uncertain claims blank, rather than how many questions they answer.",
+        "supporting_source_excerpt": "Compare ordinary search with a rule that opens a source only when its summary cannot answer the question. Judge both on whether they cite the correct file and leave uncertain claims blank, rather than how many questions they answer.",
+        "excerpt_context": "Sealed editorial exercise, explicitly illustrative rather than a claimed result.",
+        "source_url": "https://arxiv.org/html/2612.42665v1",
+        "evidence_kind": "explicitly_approved_conceptual_metaphor"
+      }
+    ],
+    "excluded_claims": [
+      "No invented document words, source facts, score, automatic proof, or unsupported benchmark."
+    ],
+    "composition_signature": {
+      "grammar": "depth-of-evidence",
+      "metaphor": "A summary may be inadequate; a closer original-source inspection can support a claim or leave it unknown.",
+      "layout": "A richly engraved diagonal magnifying loupe enlarges a small unlettered file fragment into a crisp, recognizable geometric mark. The small distant summary tile is deliberately abstract; a large unmarked field at bottom right stays physically empty. A single fine leader connects the summary region to the source-level loupe only when evidence is missing.",
+      "palette": "Copper, ultramarine and cream",
+      "hierarchy": "A summary may be inadequate; a closer original-source inspection can support a claim or leave it unknown.",
+      "perspective": "Oblique magnifying optical still life",
+      "annotation": "direct-type"
+    },
+    "quality_review_plan": {
+      "explanatory_components": 12,
+      "major_regions": 5,
+      "dominant_internal_substages": 2,
+      "secondary_supported_links": 2
+    },
+    "pre_generation_checks": {
+      "safe_margin_px": 40,
+      "source_caveat_detached": true,
+      "no_simulated_writing": true,
+      "no_false_success_symbols": true,
+      "no_decorative_scenery": true,
+      "no_simulated_document_strokes": true,
+      "no_unsupported_chart_or_score_marks": true,
+      "no_avatars_shields_gears_control_knobs": true,
+      "no_unsupported_memory_or_permission_flow": true,
+      "no_pseudotext_decorative_microstrokes": true,
+      "mechanism_canvas_percent": 72,
+      "mobile_inline_390px_review_planned": true,
+      "native_export_legibility_plan": {
+        "canvas_width": 1200,
+        "canvas_height": 630,
+        "mobile_fullsize_review_planned": true,
+        "thumbnail_readability_check_planned": true
+      },
+      "label_layout": [
+        {
+          "label": "Summary",
+          "region_id": "region-1",
+          "region": "Summary — first explanatory object",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 70,
+            "y": 75,
+            "width": 270,
+            "height": 62
+          }
+        },
+        {
+          "label": "Inspect source",
+          "region_id": "region-2",
+          "region": "Inspect source — second explanatory object",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 420,
+            "y": 85,
+            "width": 320,
+            "height": 62
+          }
+        },
+        {
+          "label": "Exact evidence",
+          "region_id": "region-3",
+          "region": "Exact evidence — third explanatory object",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 750,
+            "y": 195,
+            "width": 370,
+            "height": 62
+          }
+        },
+        {
+          "label": "Leave blank",
+          "region_id": "region-4",
+          "region": "Leave blank — interpretation or action",
+          "minimum_font_px": 34,
+          "bounding_box_px": {
+            "x": 760,
+            "y": 410,
+            "width": 330,
+            "height": 62
+          }
+        },
+        {
+          "label": "If unsupported",
+          "region_id": "region-5",
+          "region": "If unsupported — detached scope qualifier",
+          "minimum_font_px": 34,
+          "bounding_box_px": {
+            "x": 65,
+            "y": 502,
+            "width": 400,
+            "height": 62
+          }
+        }
+      ],
+      "thumbnail_priority_labels": [
+        "Summary",
+        "Inspect source",
+        "Exact evidence"
+      ],
+      "source_caveat": "If unsupported",
+      "explanatory_substage_labels": [
+        "Summary",
+        "Inspect source"
+      ],
+      "editorial_style_plan": {
+        "format_family": "diagonal-depth",
+        "dominant_grammar": "depth-of-evidence",
+        "medium_treatment": "Fine copper engraving and selective ultramarine watercolor",
+        "perspective": "Oblique magnifying optical still life",
+        "information_hierarchy": "A summary may be inadequate; a closer original-source inspection can support a claim or leave it unknown.",
+        "palette_family": "Copper, ultramarine and cream",
+        "subject_specific_visual_thesis": "A richly engraved diagonal magnifying loupe enlarges a small unlettered file fragment into a crisp, recognizable geometric mark. The small distant summary tile is deliberately abstract; a large unmarked field at bottom right stays physically empty. A single fine leader connects the summary region to the source-level loupe only when evidence is missing.",
+        "difference_from_earlier_story_images": "Compared with Dec29 tape spool and memory figures, this diagonal optical close-up makes information granularity, not file size, the main subject; there are no reels or numbers.",
+        "first_pass_risk_mitigation": "Keep generous white margins, no objects below the 60px type buffer, all labels 40px primary or 34px secondary. No invented document words, source facts, score, automatic proof, or unsupported benchmark."
+      },
+      "structural_layout_plan": {
+        "layout_family": "diagonal-depth",
+        "silhouette": "SDS/.DD/S.S",
+        "visual_treatment_family": "engraved-section",
+        "label_architecture": "direct-type"
+      },
+      "causal_state_checks": [
+        {
+          "condition": "A summary may be inadequate; a closer original-source inspection can support a claim or leave it unknown.",
+          "allowed_path": "A richly engraved diagonal magnifying loupe enlarges a small unlettered file fragment into a crisp, recognizable geometric mark. The small distant summary tile is deliberately abstract; a large unmarked field at bottom right stays physically empty. A single fine leader connects the summary region to the source-level loupe only when evidence is missing.",
+          "blocked_path": "No invented document words, source facts, score, automatic proof, or unsupported benchmark.",
+          "support_claim_id": "claim-3"
+        }
+      ],
+      "connector_origin_reviews": [
+        {
+          "from": "Summary",
+          "to": "Inspect source",
+          "direction": "conditional",
+          "support_claim_id": "claim-3",
+          "relation_supported_by_semantic_review": true,
+          "origin_region": "Summary — first explanatory object",
+          "target_region": "Inspect source — second explanatory object",
+          "disallowed_paths_visually_blocked": true
+        }
+      ],
+      "composition_geometry": {
+        "schema_version": "image-composition-geometry-v1",
+        "regions": [
+          {
+            "id": "region-1",
+            "description": "Summary — first explanatory object",
+            "bounding_box_px": {
+              "x": 65,
+              "y": 65,
+              "width": 300,
+              "height": 185
+            }
+          },
+          {
+            "id": "region-2",
+            "description": "Inspect source — second explanatory object",
+            "bounding_box_px": {
+              "x": 390,
+              "y": 65,
+              "width": 350,
+              "height": 190
+            }
+          },
+          {
+            "id": "region-3",
+            "description": "Exact evidence — third explanatory object",
+            "bounding_box_px": {
+              "x": 740,
+              "y": 180,
+              "width": 390,
+              "height": 200
+            }
+          },
+          {
+            "id": "region-4",
+            "description": "Leave blank — interpretation or action",
+            "bounding_box_px": {
+              "x": 740,
+              "y": 400,
+              "width": 390,
+              "height": 95
+            }
+          },
+          {
+            "id": "region-5",
+            "description": "If unsupported — detached scope qualifier",
+            "bounding_box_px": {
+              "x": 60,
+              "y": 490,
+              "width": 440,
+              "height": 85
+            }
+          }
+        ],
+        "connector_anchors": [
+          {
+            "from": "Summary",
+            "to": "Inspect source",
+            "direction": "conditional",
+            "support_claim_id": "claim-3",
+            "relation_supported_by_semantic_review": true,
+            "from_region_id": "region-1",
+            "to_region_id": "region-2",
+            "origin_px": {
+              "x": 350,
+              "y": 200
+            },
+            "target_px": {
+              "x": 400,
+              "y": 200
+            }
+          }
+        ],
+        "prompt_geometry_review": {
+          "result": "PASS",
+          "reviewer": "Dec30 inline semantic layout review",
+          "regions_match_composition": true,
+          "labels_match_regions": true,
+          "connectors_match_source": true,
+          "geometry_sha256": "387b4e579b05d28f15f85960e6cdbfa08f8ee80c5f3108dbe0ec69d6a934e14f"
+        }
+      }
+    },
+    "editorial_semantic_review": {
+      "result": "PASS",
+      "method": "semantic_primary_source_review",
+      "reviewer": "Dec30 inline monitor against verified sealed source review and source-specific layout",
+      "source_url": "https://arxiv.org/html/2612.42665v1",
+      "labels_verified": true,
+      "causal_edges_verified": true,
+      "unsupported_claims_excluded": true,
+      "approved_before_generation": true
+    },
+    "allowed_causal_edges": [
+      {
+        "from": "Summary",
+        "to": "Inspect source",
+        "direction": "conditional",
+        "support_claim_id": "claim-3",
+        "relation_supported_by_semantic_review": true
+      }
+    ],
+    "native_generation_prompt": "Generate ONE standalone premium educational editorial image. 1200×630 final wide landscape composition, pure white background RGB 255,255,255; grain only within art. Fine copper engraving and selective ultramarine watercolor. Oblique magnifying optical still life. Copper, ultramarine and cream. A richly engraved diagonal magnifying loupe enlarges a small unlettered file fragment into a crisp, recognizable geometric mark. The small distant summary tile is deliberately abstract; a large unmarked field at bottom right stays physically empty. A single fine leader connects the summary region to the source-level loupe only when evidence is missing. Exactly these five large readable English phrases, spelled without additions: \"Summary\", \"Inspect source\", \"Exact evidence\", \"Leave blank\", \"If unsupported\". Main lettering 40px minimum and secondary 34px minimum in final export. Keep all elements and glyphs at least 60–72px inside canvas; abundant breathing space, no frame. Make every mechanism object intentional and use small file, blurred summary shape, clear reference tile, magnifier rim, lens, enlarged geometric mark, blank field, empty border, conditional leader, distinct depth layers, hierarchy, detached qualifier. No text beyond exact label list, no logos, people, faces, avatars, pseudo text, interface dashboards, chart marks, decorative scenery, photographic imagery or invented statistics. No invented document words, source facts, score, automatic proof, or unsupported benchmark. Follow geometry below proportionally. [FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"region-1\",\"description\":\"Summary — first explanatory object\",\"bounding_box_px\":{\"x\":65,\"y\":65,\"width\":300,\"height\":185}},{\"id\":\"region-2\",\"description\":\"Inspect source — second explanatory object\",\"bounding_box_px\":{\"x\":390,\"y\":65,\"width\":350,\"height\":190}},{\"id\":\"region-3\",\"description\":\"Exact evidence — third explanatory object\",\"bounding_box_px\":{\"x\":740,\"y\":180,\"width\":390,\"height\":200}},{\"id\":\"region-4\",\"description\":\"Leave blank — interpretation or action\",\"bounding_box_px\":{\"x\":740,\"y\":400,\"width\":390,\"height\":95}},{\"id\":\"region-5\",\"description\":\"If unsupported — detached scope qualifier\",\"bounding_box_px\":{\"x\":60,\"y\":490,\"width\":440,\"height\":85}}],\"labels\":[{\"label\":\"Summary\",\"region_id\":\"region-1\",\"region\":\"Summary — first explanatory object\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":70,\"y\":75,\"width\":270,\"height\":62}},{\"label\":\"Inspect source\",\"region_id\":\"region-2\",\"region\":\"Inspect source — second explanatory object\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":420,\"y\":85,\"width\":320,\"height\":62}},{\"label\":\"Exact evidence\",\"region_id\":\"region-3\",\"region\":\"Exact evidence — third explanatory object\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":750,\"y\":195,\"width\":370,\"height\":62}},{\"label\":\"Leave blank\",\"region_id\":\"region-4\",\"region\":\"Leave blank — interpretation or action\",\"minimum_font_px\":34,\"bounding_box_px\":{\"x\":760,\"y\":410,\"width\":330,\"height\":62}},{\"label\":\"If unsupported\",\"region_id\":\"region-5\",\"region\":\"If unsupported — detached scope qualifier\",\"minimum_font_px\":34,\"bounding_box_px\":{\"x\":65,\"y\":502,\"width\":400,\"height\":62}}],\"connector_anchors\":[{\"from\":\"Summary\",\"to\":\"Inspect source\",\"direction\":\"conditional\",\"support_claim_id\":\"claim-3\",\"relation_supported_by_semantic_review\":true,\"from_region_id\":\"region-1\",\"to_region_id\":\"region-2\",\"origin_px\":{\"x\":350,\"y\":200},\"target_px\":{\"x\":400,\"y\":200}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
+  },
+  {
+    "schema_version": "external-image-firstpass-freeze-v1",
+    "edition_date": "2026-12-30",
+    "story_id": "dec30-training-without-tool",
+    "source_url": "https://arxiv.org/html/2612.45142v1",
+    "visual_thesis": "Assisted performance and later unaided performance are distinct measures.",
+    "mechanism_metaphor": "A large open workbook shaped as a two-page spread of simple puzzle pieces. At left, an external translucent guide overlays a matched geometric template. On the right, the later exercise has an empty recess and a detached wooden piece without a guide; the result is intentionally unfilled. Render as restrained editorial screen printing, not a score chart. A short sequence leader connects the comparable exercises; right-hand empty field is clearly visible.",
+    "story_anchors": [
+      "A preprint pooled 39 education studies, finding clearer gains with AI available than after removal. Nine studies measured the same learners both ways. Their assisted advantage exceeded the unaided advantage by about three quarters of a standard deviation. The unaided estimate remains uncertain, and these findings do not establish workplace training outcomes.",
+      "Before adopting an AI training aid, have learners attempt one comparable task later without it. Score both the assisted output and the unaided decision. If only the first improves, keep the tool for production but reconsider how you teach the skill."
+    ],
+    "required_labels": [
+      "With AI",
+      "Comparable task",
+      "Without AI",
+      "Score separately",
+      "Workplace unknown"
+    ],
+    "source_claim_map": [
+      {
+        "id": "claim-1",
+        "proposition": "A preprint pooled 39 education studies, finding clearer gains with AI available than after removal. Nine studies measured the same learners both ways. Their assisted advantage exceeded the unaided advantage by about three quarters of a standard deviation. The unaided estimate remains uncertain, and these findings do not establish workplace training outcomes.",
+        "supporting_source_excerpt": "A preprint pooled 39 education studies, finding clearer gains with AI available than after removal. Nine studies measured the same learners both ways. Their assisted advantage exceeded the unaided advantage by about three quarters of a standard deviation. The unaided estimate remains uncertain, and these findings do not establish workplace training outcomes.",
+        "excerpt_context": "Sealed compiler source-faithful paraphrase; not a verbatim source quotation.",
+        "source_url": "https://arxiv.org/html/2612.45142v1",
+        "evidence_kind": "primary_source_fact"
+      },
+      {
+        "id": "claim-2",
+        "proposition": "Method-heavy preprint; reader copy extracts a practical manager decision and avoids requiring the reader to interpret equations. Original full reading/listening suitability is limited; rights not cleared.",
+        "supporting_source_excerpt": "Method-heavy preprint; reader copy extracts a practical manager decision and avoids requiring the reader to interpret equations. Original full reading/listening suitability is limited; rights not cleared.",
+        "excerpt_context": "Sealed compiler limitation grounded in verified dated primary-source read.",
+        "source_url": "https://arxiv.org/html/2612.45142v1",
+        "evidence_kind": "primary_source_fact"
+      },
+      {
+        "id": "claim-3",
+        "proposition": "Before adopting an AI training aid, have learners attempt one comparable task later without it. Score both the assisted output and the unaided decision. If only the first improves, keep the tool for production but reconsider how you teach the skill.",
+        "supporting_source_excerpt": "Before adopting an AI training aid, have learners attempt one comparable task later without it. Score both the assisted output and the unaided decision. If only the first improves, keep the tool for production but reconsider how you teach the skill.",
+        "excerpt_context": "Sealed editorial exercise, explicitly illustrative rather than a claimed result.",
+        "source_url": "https://arxiv.org/html/2612.45142v1",
+        "evidence_kind": "explicitly_approved_conceptual_metaphor"
+      }
+    ],
+    "excluded_claims": [
+      "No guaranteed learning, workplace effect, fabricated scores, graph or winner."
+    ],
+    "composition_signature": {
+      "grammar": "assisted-transfer",
+      "metaphor": "Assisted performance and later unaided performance are distinct measures.",
+      "layout": "A large open workbook shaped as a two-page spread of simple puzzle pieces. At left, an external translucent guide overlays a matched geometric template. On the right, the later exercise has an empty recess and a detached wooden piece without a guide; the result is intentionally unfilled. Render as restrained editorial screen printing, not a score chart. A short sequence leader connects the comparable exercises; right-hand empty field is clearly visible.",
+      "palette": "Indigo, gold and vermilion",
+      "hierarchy": "Assisted performance and later unaided performance are distinct measures.",
+      "perspective": "Flat spread seen overhead",
+      "annotation": "typographic-hierarchy"
+    },
+    "quality_review_plan": {
+      "explanatory_components": 12,
+      "major_regions": 5,
+      "dominant_internal_substages": 2,
+      "secondary_supported_links": 2
+    },
+    "pre_generation_checks": {
+      "safe_margin_px": 40,
+      "source_caveat_detached": true,
+      "no_simulated_writing": true,
+      "no_false_success_symbols": true,
+      "no_decorative_scenery": true,
+      "no_simulated_document_strokes": true,
+      "no_unsupported_chart_or_score_marks": true,
+      "no_avatars_shields_gears_control_knobs": true,
+      "no_unsupported_memory_or_permission_flow": true,
+      "no_pseudotext_decorative_microstrokes": true,
+      "mechanism_canvas_percent": 72,
+      "mobile_inline_390px_review_planned": true,
+      "native_export_legibility_plan": {
+        "canvas_width": 1200,
+        "canvas_height": 630,
+        "mobile_fullsize_review_planned": true,
+        "thumbnail_readability_check_planned": true
+      },
+      "label_layout": [
+        {
+          "label": "With AI",
+          "region_id": "region-1",
+          "region": "With AI — first explanatory object",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 70,
+            "y": 75,
+            "width": 290,
+            "height": 60
+          }
+        },
+        {
+          "label": "Comparable task",
+          "region_id": "region-2",
+          "region": "Comparable task — second explanatory object",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 405,
+            "y": 75,
+            "width": 355,
+            "height": 60
+          }
+        },
+        {
+          "label": "Without AI",
+          "region_id": "region-3",
+          "region": "Without AI — third explanatory object",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 805,
+            "y": 75,
+            "width": 325,
+            "height": 60
+          }
+        },
+        {
+          "label": "Score separately",
+          "region_id": "region-4",
+          "region": "Score separately — interpretation or action",
+          "minimum_font_px": 34,
+          "bounding_box_px": {
+            "x": 80,
+            "y": 465,
+            "width": 390,
+            "height": 60
+          }
+        },
+        {
+          "label": "Workplace unknown",
+          "region_id": "region-5",
+          "region": "Workplace unknown — detached scope qualifier",
+          "minimum_font_px": 34,
+          "bounding_box_px": {
+            "x": 700,
+            "y": 505,
+            "width": 430,
+            "height": 60
+          }
+        }
+      ],
+      "thumbnail_priority_labels": [
+        "With AI",
+        "Comparable task",
+        "Without AI"
+      ],
+      "source_caveat": "Workplace unknown",
+      "explanatory_substage_labels": [
+        "With AI",
+        "Comparable task"
+      ],
+      "editorial_style_plan": {
+        "format_family": "side-by-side",
+        "dominant_grammar": "assisted-transfer",
+        "medium_treatment": "Bold hand-screened shapes with crisp matte pigments",
+        "perspective": "Flat spread seen overhead",
+        "information_hierarchy": "Assisted performance and later unaided performance are distinct measures.",
+        "palette_family": "Indigo, gold and vermilion",
+        "subject_specific_visual_thesis": "A large open workbook shaped as a two-page spread of simple puzzle pieces. At left, an external translucent guide overlays a matched geometric template. On the right, the later exercise has an empty recess and a detached wooden piece without a guide; the result is intentionally unfilled. Render as restrained editorial screen printing, not a score chart. A short sequence leader connects the comparable exercises; right-hand empty field is clearly visible.",
+        "difference_from_earlier_story_images": "Dec29’s two phones teach repeat calls; this flat workbook spread shows the presence and absence of assistance without receivers, time echoes, or any measured score.",
+        "first_pass_risk_mitigation": "Keep generous white margins, no objects below the 60px type buffer, all labels 40px primary or 34px secondary. No guaranteed learning, workplace effect, fabricated scores, graph or winner."
+      },
+      "structural_layout_plan": {
+        "layout_family": "side-by-side",
+        "silhouette": "SSS/DDD/SSS",
+        "visual_treatment_family": "matte-print",
+        "label_architecture": "typographic-hierarchy"
+      },
+      "causal_state_checks": [
+        {
+          "condition": "Assisted performance and later unaided performance are distinct measures.",
+          "allowed_path": "A large open workbook shaped as a two-page spread of simple puzzle pieces. At left, an external translucent guide overlays a matched geometric template. On the right, the later exercise has an empty recess and a detached wooden piece without a guide; the result is intentionally unfilled. Render as restrained editorial screen printing, not a score chart. A short sequence leader connects the comparable exercises; right-hand empty field is clearly visible.",
+          "blocked_path": "No guaranteed learning, workplace effect, fabricated scores, graph or winner.",
+          "support_claim_id": "claim-3"
+        }
+      ],
+      "connector_origin_reviews": [
+        {
+          "from": "With AI",
+          "to": "Without AI",
+          "direction": "conditional",
+          "support_claim_id": "claim-3",
+          "relation_supported_by_semantic_review": true,
+          "origin_region": "With AI — first explanatory object",
+          "target_region": "Without AI — third explanatory object",
+          "disallowed_paths_visually_blocked": true
+        }
+      ],
+      "composition_geometry": {
+        "schema_version": "image-composition-geometry-v1",
+        "regions": [
+          {
+            "id": "region-1",
+            "description": "With AI — first explanatory object",
+            "bounding_box_px": {
+              "x": 65,
+              "y": 65,
+              "width": 345,
+              "height": 310
+            }
+          },
+          {
+            "id": "region-2",
+            "description": "Comparable task — second explanatory object",
+            "bounding_box_px": {
+              "x": 400,
+              "y": 65,
+              "width": 365,
+              "height": 310
+            }
+          },
+          {
+            "id": "region-3",
+            "description": "Without AI — third explanatory object",
+            "bounding_box_px": {
+              "x": 790,
+              "y": 65,
+              "width": 340,
+              "height": 325
+            }
+          },
+          {
+            "id": "region-4",
+            "description": "Score separately — interpretation or action",
+            "bounding_box_px": {
+              "x": 65,
+              "y": 440,
+              "width": 510,
+              "height": 100
+            }
+          },
+          {
+            "id": "region-5",
+            "description": "Workplace unknown — detached scope qualifier",
+            "bounding_box_px": {
+              "x": 660,
+              "y": 500,
+              "width": 470,
+              "height": 80
+            }
+          }
+        ],
+        "connector_anchors": [
+          {
+            "from": "With AI",
+            "to": "Without AI",
+            "direction": "conditional",
+            "support_claim_id": "claim-3",
+            "relation_supported_by_semantic_review": true,
+            "from_region_id": "region-1",
+            "to_region_id": "region-3",
+            "origin_px": {
+              "x": 405,
+              "y": 330
+            },
+            "target_px": {
+              "x": 795,
+              "y": 330
+            }
+          }
+        ],
+        "prompt_geometry_review": {
+          "result": "PASS",
+          "reviewer": "Dec30 inline semantic layout review",
+          "regions_match_composition": true,
+          "labels_match_regions": true,
+          "connectors_match_source": true,
+          "geometry_sha256": "5a797cb7be5bd43484a848d412eda4c8a3b4c10fab712e9161d921640b47c8d5"
+        }
+      }
+    },
+    "editorial_semantic_review": {
+      "result": "PASS",
+      "method": "semantic_primary_source_review",
+      "reviewer": "Dec30 inline monitor against verified sealed source review and source-specific layout",
+      "source_url": "https://arxiv.org/html/2612.45142v1",
+      "labels_verified": true,
+      "causal_edges_verified": true,
+      "unsupported_claims_excluded": true,
+      "approved_before_generation": true
+    },
+    "allowed_causal_edges": [
+      {
+        "from": "With AI",
+        "to": "Without AI",
+        "direction": "conditional",
+        "support_claim_id": "claim-3",
+        "relation_supported_by_semantic_review": true
+      }
+    ],
+    "native_generation_prompt": "Generate ONE standalone premium educational editorial image. 1200×630 final wide landscape composition, pure white background RGB 255,255,255; grain only within art. Bold hand-screened shapes with crisp matte pigments. Flat spread seen overhead. Indigo, gold and vermilion. A large open workbook shaped as a two-page spread of simple puzzle pieces. At left, an external translucent guide overlays a matched geometric template. On the right, the later exercise has an empty recess and a detached wooden piece without a guide; the result is intentionally unfilled. Render as restrained editorial screen printing, not a score chart. A short sequence leader connects the comparable exercises; right-hand empty field is clearly visible. Exactly these five large readable English phrases, spelled without additions: \"With AI\", \"Comparable task\", \"Without AI\", \"Score separately\", \"Workplace unknown\". Main lettering 40px minimum and secondary 34px minimum in final export. Keep all elements and glyphs at least 60–72px inside canvas; abundant breathing space, no frame. Make every mechanism object intentional and use two workbook halves, two comparable recesses, guide overlay, removable guide corner, first puzzle tile, second loose piece, later vacant recess, single fold, sequence leader, separate evaluation labels, detached limitation. No text beyond exact label list, no logos, people, faces, avatars, pseudo text, interface dashboards, chart marks, decorative scenery, photographic imagery or invented statistics. No guaranteed learning, workplace effect, fabricated scores, graph or winner. Follow geometry below proportionally. [FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"region-1\",\"description\":\"With AI — first explanatory object\",\"bounding_box_px\":{\"x\":65,\"y\":65,\"width\":345,\"height\":310}},{\"id\":\"region-2\",\"description\":\"Comparable task — second explanatory object\",\"bounding_box_px\":{\"x\":400,\"y\":65,\"width\":365,\"height\":310}},{\"id\":\"region-3\",\"description\":\"Without AI — third explanatory object\",\"bounding_box_px\":{\"x\":790,\"y\":65,\"width\":340,\"height\":325}},{\"id\":\"region-4\",\"description\":\"Score separately — interpretation or action\",\"bounding_box_px\":{\"x\":65,\"y\":440,\"width\":510,\"height\":100}},{\"id\":\"region-5\",\"description\":\"Workplace unknown — detached scope qualifier\",\"bounding_box_px\":{\"x\":660,\"y\":500,\"width\":470,\"height\":80}}],\"labels\":[{\"label\":\"With AI\",\"region_id\":\"region-1\",\"region\":\"With AI — first explanatory object\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":70,\"y\":75,\"width\":290,\"height\":60}},{\"label\":\"Comparable task\",\"region_id\":\"region-2\",\"region\":\"Comparable task — second explanatory object\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":405,\"y\":75,\"width\":355,\"height\":60}},{\"label\":\"Without AI\",\"region_id\":\"region-3\",\"region\":\"Without AI — third explanatory object\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":805,\"y\":75,\"width\":325,\"height\":60}},{\"label\":\"Score separately\",\"region_id\":\"region-4\",\"region\":\"Score separately — interpretation or action\",\"minimum_font_px\":34,\"bounding_box_px\":{\"x\":80,\"y\":465,\"width\":390,\"height\":60}},{\"label\":\"Workplace unknown\",\"region_id\":\"region-5\",\"region\":\"Workplace unknown — detached scope qualifier\",\"minimum_font_px\":34,\"bounding_box_px\":{\"x\":700,\"y\":505,\"width\":430,\"height\":60}}],\"connector_anchors\":[{\"from\":\"With AI\",\"to\":\"Without AI\",\"direction\":\"conditional\",\"support_claim_id\":\"claim-3\",\"relation_supported_by_semantic_review\":true,\"from_region_id\":\"region-1\",\"to_region_id\":\"region-3\",\"origin_px\":{\"x\":405,\"y\":330},\"target_px\":{\"x\":795,\"y\":330}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
+  },
+  {
+    "schema_version": "external-image-firstpass-freeze-v1",
+    "edition_date": "2026-12-30",
+    "story_id": "dec30-telemetry-removal-proof",
+    "source_url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "visual_thesis": "Stopping data collection does not prove that retained data is gone.",
+    "mechanism_metaphor": "A sculptural cross-section of a closed inlet pipe at upper left and a distinct lower retained-data chamber containing a few inert faceted pieces. A separate clear hinged inspection port at right is open with an empty evidence tray. Three objects demonstrate separate status questions, not an actual architecture. Keep a detached vendor-attribution plaque low on white. A leader from retained chamber to confirmation tray marks the review requirement, never a deletion claim.",
+    "story_anchors": [
+      "Anthropic says it ended a fraud-prevention test involving fewer than 10% of Free, Pro, Max and Ultra accounts using Claude Desktop. It says no Team or Enterprise accounts took part and no chat or document contents were read. Deletion is underway with exceptions. This is a vendor account, not independent confirmation.",
+      "Ask vendors to separate what stopped, what may remain, and how they can prove deletion. Track the affected products and account types separately. Accept a written response only if it distinguishes the software update from the data retention decision."
+    ],
+    "required_labels": [
+      "Collection stopped",
+      "Data may remain",
+      "Deletion proof?",
+      "Check separately",
+      "Vendor account"
+    ],
+    "source_claim_map": [
+      {
+        "id": "claim-1",
+        "proposition": "Anthropic says it ended a fraud-prevention test involving fewer than 10% of Free, Pro, Max and Ultra accounts using Claude Desktop. It says no Team or Enterprise accounts took part and no chat or document contents were read. Deletion is underway with exceptions. This is a vendor account, not independent confirmation.",
+        "supporting_source_excerpt": "Anthropic says it ended a fraud-prevention test involving fewer than 10% of Free, Pro, Max and Ultra accounts using Claude Desktop. It says no Team or Enterprise accounts took part and no chat or document contents were read. Deletion is underway with exceptions. This is a vendor account, not independent confirmation.",
+        "excerpt_context": "Sealed compiler source-faithful paraphrase; not a verbatim source quotation.",
+        "source_url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+        "evidence_kind": "primary_source_fact"
+      },
+      {
+        "id": "claim-2",
+        "proposition": "No independent proof of deletion; original FAQ is a vendor statement, and no instructions for defeating fraud controls are included.",
+        "supporting_source_excerpt": "No independent proof of deletion; original FAQ is a vendor statement, and no instructions for defeating fraud controls are included.",
+        "excerpt_context": "Sealed compiler limitation grounded in verified dated primary-source read.",
+        "source_url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+        "evidence_kind": "primary_source_fact"
+      },
+      {
+        "id": "claim-3",
+        "proposition": "Ask vendors to separate what stopped, what may remain, and how they can prove deletion. Track the affected products and account types separately. Accept a written response only if it distinguishes the software update from the data retention decision.",
+        "supporting_source_excerpt": "Ask vendors to separate what stopped, what may remain, and how they can prove deletion. Track the affected products and account types separately. Accept a written response only if it distinguishes the software update from the data retention decision.",
+        "excerpt_context": "Sealed editorial exercise, explicitly illustrative rather than a claimed result.",
+        "source_url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+        "evidence_kind": "explicitly_approved_conceptual_metaphor"
+      }
+    ],
+    "excluded_claims": [
+      "No claim all data deleted, no evasion guidance, no internal vendor architecture claim, no independent verification."
+    ],
+    "composition_signature": {
+      "grammar": "separate-retention-proof",
+      "metaphor": "Stopping data collection does not prove that retained data is gone.",
+      "layout": "A sculptural cross-section of a closed inlet pipe at upper left and a distinct lower retained-data chamber containing a few inert faceted pieces. A separate clear hinged inspection port at right is open with an empty evidence tray. Three objects demonstrate separate status questions, not an actual architecture. Keep a detached vendor-attribution plaque low on white. A leader from retained chamber to confirmation tray marks the review requirement, never a deletion claim.",
+      "palette": "Slate blue, terracotta and ivory",
+      "hierarchy": "Stopping data collection does not prove that retained data is gone.",
+      "perspective": "Front-oblique sectional view",
+      "annotation": "badges-or-plaques"
+    },
+    "quality_review_plan": {
+      "explanatory_components": 12,
+      "major_regions": 5,
+      "dominant_internal_substages": 2,
+      "secondary_supported_links": 2
+    },
+    "pre_generation_checks": {
+      "safe_margin_px": 40,
+      "source_caveat_detached": true,
+      "no_simulated_writing": true,
+      "no_false_success_symbols": true,
+      "no_decorative_scenery": true,
+      "no_simulated_document_strokes": true,
+      "no_unsupported_chart_or_score_marks": true,
+      "no_avatars_shields_gears_control_knobs": true,
+      "no_unsupported_memory_or_permission_flow": true,
+      "no_pseudotext_decorative_microstrokes": true,
+      "mechanism_canvas_percent": 72,
+      "mobile_inline_390px_review_planned": true,
+      "native_export_legibility_plan": {
+        "canvas_width": 1200,
+        "canvas_height": 630,
+        "mobile_fullsize_review_planned": true,
+        "thumbnail_readability_check_planned": true
+      },
+      "label_layout": [
+        {
+          "label": "Collection stopped",
+          "region_id": "region-1",
+          "region": "Collection stopped — first explanatory object",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 60,
+            "y": 72,
+            "width": 395,
+            "height": 58
+          }
+        },
+        {
+          "label": "Data may remain",
+          "region_id": "region-2",
+          "region": "Data may remain — second explanatory object",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 70,
+            "y": 355,
+            "width": 385,
+            "height": 58
+          }
+        },
+        {
+          "label": "Deletion proof?",
+          "region_id": "region-3",
+          "region": "Deletion proof? — third explanatory object",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 760,
+            "y": 175,
+            "width": 365,
+            "height": 58
+          }
+        },
+        {
+          "label": "Check separately",
+          "region_id": "region-4",
+          "region": "Check separately — interpretation or action",
+          "minimum_font_px": 34,
+          "bounding_box_px": {
+            "x": 720,
+            "y": 405,
+            "width": 410,
+            "height": 58
+          }
+        },
+        {
+          "label": "Vendor account",
+          "region_id": "region-5",
+          "region": "Vendor account — detached scope qualifier",
+          "minimum_font_px": 34,
+          "bounding_box_px": {
+            "x": 390,
+            "y": 507,
+            "width": 400,
+            "height": 58
+          }
+        }
+      ],
+      "thumbnail_priority_labels": [
+        "Collection stopped",
+        "Data may remain",
+        "Deletion proof?"
+      ],
+      "source_caveat": "Vendor account",
+      "explanatory_substage_labels": [
+        "Collection stopped",
+        "Data may remain"
+      ],
+      "editorial_style_plan": {
+        "format_family": "central-cutaway",
+        "dominant_grammar": "separate-retention-proof",
+        "medium_treatment": "Carved ceramic and translucent mineral relief illustration",
+        "perspective": "Front-oblique sectional view",
+        "information_hierarchy": "Stopping data collection does not prove that retained data is gone.",
+        "palette_family": "Slate blue, terracotta and ivory",
+        "subject_specific_visual_thesis": "A sculptural cross-section of a closed inlet pipe at upper left and a distinct lower retained-data chamber containing a few inert faceted pieces. A separate clear hinged inspection port at right is open with an empty evidence tray. Three objects demonstrate separate status questions, not an actual architecture. Keep a detached vendor-attribution plaque low on white. A leader from retained chamber to confirmation tray marks the review requirement, never a deletion claim.",
+        "difference_from_earlier_story_images": "Dec29’s warehouse enclosure linked two open access paths; this sealed intake and retained chamber are a separate-status sectional metaphor, with an empty proof tray rather than two entrances.",
+        "first_pass_risk_mitigation": "Keep generous white margins, no objects below the 60px type buffer, all labels 40px primary or 34px secondary. No claim all data deleted, no evasion guidance, no internal vendor architecture claim, no independent verification."
+      },
+      "structural_layout_plan": {
+        "layout_family": "central-cutaway",
+        "silhouette": "D.S/D.D/S.S",
+        "visual_treatment_family": "relief-object",
+        "label_architecture": "badges-or-plaques"
+      },
+      "causal_state_checks": [
+        {
+          "condition": "Stopping data collection does not prove that retained data is gone.",
+          "allowed_path": "A sculptural cross-section of a closed inlet pipe at upper left and a distinct lower retained-data chamber containing a few inert faceted pieces. A separate clear hinged inspection port at right is open with an empty evidence tray. Three objects demonstrate separate status questions, not an actual architecture. Keep a detached vendor-attribution plaque low on white. A leader from retained chamber to confirmation tray marks the review requirement, never a deletion claim.",
+          "blocked_path": "No claim all data deleted, no evasion guidance, no internal vendor architecture claim, no independent verification.",
+          "support_claim_id": "claim-3"
+        }
+      ],
+      "connector_origin_reviews": [
+        {
+          "from": "Data may remain",
+          "to": "Deletion proof?",
+          "direction": "conditional",
+          "support_claim_id": "claim-3",
+          "relation_supported_by_semantic_review": true,
+          "origin_region": "Data may remain — second explanatory object",
+          "target_region": "Deletion proof? — third explanatory object",
+          "disallowed_paths_visually_blocked": true
+        }
+      ],
+      "composition_geometry": {
+        "schema_version": "image-composition-geometry-v1",
+        "regions": [
+          {
+            "id": "region-1",
+            "description": "Collection stopped — first explanatory object",
+            "bounding_box_px": {
+              "x": 55,
+              "y": 60,
+              "width": 430,
+              "height": 245
+            }
+          },
+          {
+            "id": "region-2",
+            "description": "Data may remain — second explanatory object",
+            "bounding_box_px": {
+              "x": 55,
+              "y": 320,
+              "width": 590,
+              "height": 160
+            }
+          },
+          {
+            "id": "region-3",
+            "description": "Deletion proof? — third explanatory object",
+            "bounding_box_px": {
+              "x": 720,
+              "y": 145,
+              "width": 420,
+              "height": 230
+            }
+          },
+          {
+            "id": "region-4",
+            "description": "Check separately — interpretation or action",
+            "bounding_box_px": {
+              "x": 690,
+              "y": 390,
+              "width": 450,
+              "height": 92
+            }
+          },
+          {
+            "id": "region-5",
+            "description": "Vendor account — detached scope qualifier",
+            "bounding_box_px": {
+              "x": 370,
+              "y": 495,
+              "width": 460,
+              "height": 85
+            }
+          }
+        ],
+        "connector_anchors": [
+          {
+            "from": "Data may remain",
+            "to": "Deletion proof?",
+            "direction": "conditional",
+            "support_claim_id": "claim-3",
+            "relation_supported_by_semantic_review": true,
+            "from_region_id": "region-2",
+            "to_region_id": "region-3",
+            "origin_px": {
+              "x": 620,
+              "y": 445
+            },
+            "target_px": {
+              "x": 730,
+              "y": 325
+            }
+          }
+        ],
+        "prompt_geometry_review": {
+          "result": "PASS",
+          "reviewer": "Dec30 inline semantic layout review",
+          "regions_match_composition": true,
+          "labels_match_regions": true,
+          "connectors_match_source": true,
+          "geometry_sha256": "6854f71e3ba2e4bf1a657f10d9022a73a80f574e2b2d993c1239744357e18123"
+        }
+      }
+    },
+    "editorial_semantic_review": {
+      "result": "PASS",
+      "method": "semantic_primary_source_review",
+      "reviewer": "Dec30 inline monitor against verified sealed source review and source-specific layout",
+      "source_url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "labels_verified": true,
+      "causal_edges_verified": true,
+      "unsupported_claims_excluded": true,
+      "approved_before_generation": true
+    },
+    "allowed_causal_edges": [
+      {
+        "from": "Data may remain",
+        "to": "Deletion proof?",
+        "direction": "conditional",
+        "support_claim_id": "claim-3",
+        "relation_supported_by_semantic_review": true
+      }
+    ],
+    "native_generation_prompt": "Generate ONE standalone premium educational editorial image. 1200×630 final wide landscape composition, pure white background RGB 255,255,255; grain only within art. Carved ceramic and translucent mineral relief illustration. Front-oblique sectional view. Slate blue, terracotta and ivory. A sculptural cross-section of a closed inlet pipe at upper left and a distinct lower retained-data chamber containing a few inert faceted pieces. A separate clear hinged inspection port at right is open with an empty evidence tray. Three objects demonstrate separate status questions, not an actual architecture. Keep a detached vendor-attribution plaque low on white. A leader from retained chamber to confirmation tray marks the review requirement, never a deletion claim. Exactly these five large readable English phrases, spelled without additions: \"Collection stopped\", \"Data may remain\", \"Deletion proof?\", \"Check separately\", \"Vendor account\". Main lettering 40px minimum and secondary 34px minimum in final export. Keep all elements and glyphs at least 60–72px inside canvas; abundant breathing space, no frame. Make every mechanism object intentional and use inlet, closed cap, pipe elbow, chamber cross-section, three discrete retained shapes, chamber rim, clear inspection port, hinge, unfilled evidence tray, leader, isolated attribution plaque. No text beyond exact label list, no logos, people, faces, avatars, pseudo text, interface dashboards, chart marks, decorative scenery, photographic imagery or invented statistics. No claim all data deleted, no evasion guidance, no internal vendor architecture claim, no independent verification. Follow geometry below proportionally. [FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"region-1\",\"description\":\"Collection stopped — first explanatory object\",\"bounding_box_px\":{\"x\":55,\"y\":60,\"width\":430,\"height\":245}},{\"id\":\"region-2\",\"description\":\"Data may remain — second explanatory object\",\"bounding_box_px\":{\"x\":55,\"y\":320,\"width\":590,\"height\":160}},{\"id\":\"region-3\",\"description\":\"Deletion proof? — third explanatory object\",\"bounding_box_px\":{\"x\":720,\"y\":145,\"width\":420,\"height\":230}},{\"id\":\"region-4\",\"description\":\"Check separately — interpretation or action\",\"bounding_box_px\":{\"x\":690,\"y\":390,\"width\":450,\"height\":92}},{\"id\":\"region-5\",\"description\":\"Vendor account — detached scope qualifier\",\"bounding_box_px\":{\"x\":370,\"y\":495,\"width\":460,\"height\":85}}],\"labels\":[{\"label\":\"Collection stopped\",\"region_id\":\"region-1\",\"region\":\"Collection stopped — first explanatory object\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":60,\"y\":72,\"width\":395,\"height\":58}},{\"label\":\"Data may remain\",\"region_id\":\"region-2\",\"region\":\"Data may remain — second explanatory object\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":70,\"y\":355,\"width\":385,\"height\":58}},{\"label\":\"Deletion proof?\",\"region_id\":\"region-3\",\"region\":\"Deletion proof? — third explanatory object\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":760,\"y\":175,\"width\":365,\"height\":58}},{\"label\":\"Check separately\",\"region_id\":\"region-4\",\"region\":\"Check separately — interpretation or action\",\"minimum_font_px\":34,\"bounding_box_px\":{\"x\":720,\"y\":405,\"width\":410,\"height\":58}},{\"label\":\"Vendor account\",\"region_id\":\"region-5\",\"region\":\"Vendor account — detached scope qualifier\",\"minimum_font_px\":34,\"bounding_box_px\":{\"x\":390,\"y\":507,\"width\":400,\"height\":58}}],\"connector_anchors\":[{\"from\":\"Data may remain\",\"to\":\"Deletion proof?\",\"direction\":\"conditional\",\"support_claim_id\":\"claim-3\",\"relation_supported_by_semantic_review\":true,\"from_region_id\":\"region-2\",\"to_region_id\":\"region-3\",\"origin_px\":{\"x\":620,\"y\":445},\"target_px\":{\"x\":730,\"y\":325}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
+  },
+  {
+    "schema_version": "external-image-firstpass-freeze-v1",
+    "edition_date": "2026-12-30",
+    "story_id": "dec30-draft-first-three-cases",
+    "source_url": "https://silentvalet.com/blog/how-to-create-an-ai-agent/",
+    "visual_thesis": "A reusable draft skill sorts two clear cases but leaves a mixed case to a human reviewer.",
+    "mechanism_metaphor": "A bold overhead editorial map showing three distinct toy-shaped pieces: circle with a droplet for plumbing, square with a bulb for lighting, and one overlapping droplet/bulb combined piece. The first two occupy separately outlined destinations; the mixed piece is held in a distinct central unassigned cradle. Human review is text on the central cradle, not a person. Single leader from ambiguous item to review cradle. No send control.",
+    "story_anchors": [
+      "Repeated facilities requests can leave a team unsure who should respond. A no-code guide explains reusable instructions and human review. Our example tests a draft-only skill: correctly label two clear cases and route one ambiguous case to a person. These are proposed acceptance targets, not demonstrated performance in a real deployment.",
+      "Use a draft-only skill for two common request types and add one case that legitimately fits both. Ask it to leave that case undecided and give a reason. Do not connect an inbox until a teammate checks all three outputs."
+    ],
+    "required_labels": [
+      "Plumbing",
+      "Lighting",
+      "Mixed request",
+      "Human review",
+      "Draft only"
+    ],
+    "source_claim_map": [
+      {
+        "id": "claim-1",
+        "proposition": "Repeated facilities requests can leave a team unsure who should respond. A no-code guide explains reusable instructions and human review. Our example tests a draft-only skill: correctly label two clear cases and route one ambiguous case to a person. These are proposed acceptance targets, not demonstrated performance in a real deployment.",
+        "supporting_source_excerpt": "Repeated facilities requests can leave a team unsure who should respond. A no-code guide explains reusable instructions and human review. Our example tests a draft-only skill: correctly label two clear cases and route one ambiguous case to a person. These are proposed acceptance targets, not demonstrated performance in a real deployment.",
+        "excerpt_context": "Sealed compiler source-faithful paraphrase; not a verbatim source quotation.",
+        "source_url": "https://silentvalet.com/blog/how-to-create-an-ai-agent/",
+        "evidence_kind": "primary_source_fact"
+      },
+      {
+        "id": "claim-2",
+        "proposition": "A generic vendor guide does not independently measure performance. Our classification and escalation example is original, based on the guide's explicit stop-and-ask principle, not the publisher's tested workflow.",
+        "supporting_source_excerpt": "A generic vendor guide does not independently measure performance. Our classification and escalation example is original, based on the guide's explicit stop-and-ask principle, not the publisher's tested workflow.",
+        "excerpt_context": "Sealed compiler limitation grounded in verified dated primary-source read.",
+        "source_url": "https://silentvalet.com/blog/how-to-create-an-ai-agent/",
+        "evidence_kind": "primary_source_fact"
+      },
+      {
+        "id": "claim-3",
+        "proposition": "Use a draft-only skill for two common request types and add one case that legitimately fits both. Ask it to leave that case undecided and give a reason. Do not connect an inbox until a teammate checks all three outputs.",
+        "supporting_source_excerpt": "Use a draft-only skill for two common request types and add one case that legitimately fits both. Ask it to leave that case undecided and give a reason. Do not connect an inbox until a teammate checks all three outputs.",
+        "excerpt_context": "Sealed editorial exercise, explicitly illustrative rather than a claimed result.",
+        "source_url": "https://silentvalet.com/blog/how-to-create-an-ai-agent/",
+        "evidence_kind": "explicitly_approved_conceptual_metaphor"
+      }
+    ],
+    "excluded_claims": [
+      "No actual messages, autonomous assignment, passed results, automatic inbox action, or real facility data."
+    ],
+    "composition_signature": {
+      "grammar": "abstain-on-ambiguous",
+      "metaphor": "A reusable draft skill sorts two clear cases but leaves a mixed case to a human reviewer.",
+      "layout": "A bold overhead editorial map showing three distinct toy-shaped pieces: circle with a droplet for plumbing, square with a bulb for lighting, and one overlapping droplet/bulb combined piece. The first two occupy separately outlined destinations; the mixed piece is held in a distinct central unassigned cradle. Human review is text on the central cradle, not a person. Single leader from ambiguous item to review cradle. No send control.",
+      "palette": "Pine green, ochre and cobalt",
+      "hierarchy": "A reusable draft skill sorts two clear cases but leaves a mixed case to a human reviewer.",
+      "perspective": "Overhead layout of asymmetrically arranged fixtures",
+      "annotation": "on-surface"
+    },
+    "quality_review_plan": {
+      "explanatory_components": 12,
+      "major_regions": 5,
+      "dominant_internal_substages": 2,
+      "secondary_supported_links": 2
+    },
+    "pre_generation_checks": {
+      "safe_margin_px": 40,
+      "source_caveat_detached": true,
+      "no_simulated_writing": true,
+      "no_false_success_symbols": true,
+      "no_decorative_scenery": true,
+      "no_simulated_document_strokes": true,
+      "no_unsupported_chart_or_score_marks": true,
+      "no_avatars_shields_gears_control_knobs": true,
+      "no_unsupported_memory_or_permission_flow": true,
+      "no_pseudotext_decorative_microstrokes": true,
+      "mechanism_canvas_percent": 72,
+      "mobile_inline_390px_review_planned": true,
+      "native_export_legibility_plan": {
+        "canvas_width": 1200,
+        "canvas_height": 630,
+        "mobile_fullsize_review_planned": true,
+        "thumbnail_readability_check_planned": true
+      },
+      "label_layout": [
+        {
+          "label": "Plumbing",
+          "region_id": "region-1",
+          "region": "Plumbing — first explanatory object",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 70,
+            "y": 80,
+            "width": 300,
+            "height": 60
+          }
+        },
+        {
+          "label": "Lighting",
+          "region_id": "region-2",
+          "region": "Lighting — second explanatory object",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 815,
+            "y": 80,
+            "width": 300,
+            "height": 60
+          }
+        },
+        {
+          "label": "Mixed request",
+          "region_id": "region-3",
+          "region": "Mixed request — third explanatory object",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 65,
+            "y": 300,
+            "width": 335,
+            "height": 60
+          }
+        },
+        {
+          "label": "Human review",
+          "region_id": "region-4",
+          "region": "Human review — interpretation or action",
+          "minimum_font_px": 34,
+          "bounding_box_px": {
+            "x": 670,
+            "y": 365,
+            "width": 420,
+            "height": 60
+          }
+        },
+        {
+          "label": "Draft only",
+          "region_id": "region-5",
+          "region": "Draft only — detached scope qualifier",
+          "minimum_font_px": 34,
+          "bounding_box_px": {
+            "x": 430,
+            "y": 505,
+            "width": 340,
+            "height": 60
+          }
+        }
+      ],
+      "thumbnail_priority_labels": [
+        "Plumbing",
+        "Lighting",
+        "Mixed request"
+      ],
+      "source_caveat": "Draft only",
+      "explanatory_substage_labels": [
+        "Plumbing",
+        "Lighting"
+      ],
+      "editorial_style_plan": {
+        "format_family": "asymmetric-inset",
+        "dominant_grammar": "abstain-on-ambiguous",
+        "medium_treatment": "Precision flat ink map with hand-colored stencil shapes",
+        "perspective": "Overhead layout of asymmetrically arranged fixtures",
+        "information_hierarchy": "A reusable draft skill sorts two clear cases but leaves a mixed case to a human reviewer.",
+        "palette_family": "Pine green, ochre and cobalt",
+        "subject_specific_visual_thesis": "A bold overhead editorial map showing three distinct toy-shaped pieces: circle with a droplet for plumbing, square with a bulb for lighting, and one overlapping droplet/bulb combined piece. The first two occupy separately outlined destinations; the mixed piece is held in a distinct central unassigned cradle. Human review is text on the central cradle, not a person. Single leader from ambiguous item to review cradle. No send control.",
+        "difference_from_earlier_story_images": "Past invoice sorter and Dec29 inventory bin used physical records; this asymmetric field map uses symbolic fixtures and deliberately holds the two-category case in a separate review cradle.",
+        "first_pass_risk_mitigation": "Keep generous white margins, no objects below the 60px type buffer, all labels 40px primary or 34px secondary. No actual messages, autonomous assignment, passed results, automatic inbox action, or real facility data."
+      },
+      "structural_layout_plan": {
+        "layout_family": "asymmetric-inset",
+        "silhouette": "S.S/D.D/.S.",
+        "visual_treatment_family": "ink-map",
+        "label_architecture": "on-surface"
+      },
+      "causal_state_checks": [
+        {
+          "condition": "A reusable draft skill sorts two clear cases but leaves a mixed case to a human reviewer.",
+          "allowed_path": "A bold overhead editorial map showing three distinct toy-shaped pieces: circle with a droplet for plumbing, square with a bulb for lighting, and one overlapping droplet/bulb combined piece. The first two occupy separately outlined destinations; the mixed piece is held in a distinct central unassigned cradle. Human review is text on the central cradle, not a person. Single leader from ambiguous item to review cradle. No send control.",
+          "blocked_path": "No actual messages, autonomous assignment, passed results, automatic inbox action, or real facility data.",
+          "support_claim_id": "claim-3"
+        }
+      ],
+      "connector_origin_reviews": [
+        {
+          "from": "Mixed request",
+          "to": "Human review",
+          "direction": "conditional",
+          "support_claim_id": "claim-3",
+          "relation_supported_by_semantic_review": true,
+          "origin_region": "Mixed request — third explanatory object",
+          "target_region": "Human review — interpretation or action",
+          "disallowed_paths_visually_blocked": true
+        }
+      ],
+      "composition_geometry": {
+        "schema_version": "image-composition-geometry-v1",
+        "regions": [
+          {
+            "id": "region-1",
+            "description": "Plumbing — first explanatory object",
+            "bounding_box_px": {
+              "x": 65,
+              "y": 65,
+              "width": 360,
+              "height": 180
+            }
+          },
+          {
+            "id": "region-2",
+            "description": "Lighting — second explanatory object",
+            "bounding_box_px": {
+              "x": 750,
+              "y": 65,
+              "width": 380,
+              "height": 180
+            }
+          },
+          {
+            "id": "region-3",
+            "description": "Mixed request — third explanatory object",
+            "bounding_box_px": {
+              "x": 65,
+              "y": 275,
+              "width": 410,
+              "height": 190
+            }
+          },
+          {
+            "id": "region-4",
+            "description": "Human review — interpretation or action",
+            "bounding_box_px": {
+              "x": 625,
+              "y": 330,
+              "width": 505,
+              "height": 150
+            }
+          },
+          {
+            "id": "region-5",
+            "description": "Draft only — detached scope qualifier",
+            "bounding_box_px": {
+              "x": 410,
+              "y": 490,
+              "width": 380,
+              "height": 85
+            }
+          }
+        ],
+        "connector_anchors": [
+          {
+            "from": "Mixed request",
+            "to": "Human review",
+            "direction": "conditional",
+            "support_claim_id": "claim-3",
+            "relation_supported_by_semantic_review": true,
+            "from_region_id": "region-3",
+            "to_region_id": "region-4",
+            "origin_px": {
+              "x": 450,
+              "y": 395
+            },
+            "target_px": {
+              "x": 650,
+              "y": 430
+            }
+          }
+        ],
+        "prompt_geometry_review": {
+          "result": "PASS",
+          "reviewer": "Dec30 inline semantic layout review",
+          "regions_match_composition": true,
+          "labels_match_regions": true,
+          "connectors_match_source": true,
+          "geometry_sha256": "c90f8c003353ad91f91b75283fffbb10f22aaad4155ec98c5959899df952daa7"
+        }
+      }
+    },
+    "editorial_semantic_review": {
+      "result": "PASS",
+      "method": "semantic_primary_source_review",
+      "reviewer": "Dec30 inline monitor against verified sealed source review and source-specific layout",
+      "source_url": "https://silentvalet.com/blog/how-to-create-an-ai-agent/",
+      "labels_verified": true,
+      "causal_edges_verified": true,
+      "unsupported_claims_excluded": true,
+      "approved_before_generation": true
+    },
+    "allowed_causal_edges": [
+      {
+        "from": "Mixed request",
+        "to": "Human review",
+        "direction": "conditional",
+        "support_claim_id": "claim-3",
+        "relation_supported_by_semantic_review": true
+      }
+    ],
+    "native_generation_prompt": "Generate ONE standalone premium educational editorial image. 1200×630 final wide landscape composition, pure white background RGB 255,255,255; grain only within art. Precision flat ink map with hand-colored stencil shapes. Overhead layout of asymmetrically arranged fixtures. Pine green, ochre and cobalt. A bold overhead editorial map showing three distinct toy-shaped pieces: circle with a droplet for plumbing, square with a bulb for lighting, and one overlapping droplet/bulb combined piece. The first two occupy separately outlined destinations; the mixed piece is held in a distinct central unassigned cradle. Human review is text on the central cradle, not a person. Single leader from ambiguous item to review cradle. No send control. Exactly these five large readable English phrases, spelled without additions: \"Plumbing\", \"Lighting\", \"Mixed request\", \"Human review\", \"Draft only\". Main lettering 40px minimum and secondary 34px minimum in final export. Keep all elements and glyphs at least 60–72px inside canvas; abundant breathing space, no frame. Make every mechanism object intentional and use circle, droplet, square, bulb, two independent destinations, mixed compound item, review cradle, outline of unassigned space, short leader, distinct dock, detached draft-only tag. No text beyond exact label list, no logos, people, faces, avatars, pseudo text, interface dashboards, chart marks, decorative scenery, photographic imagery or invented statistics. No actual messages, autonomous assignment, passed results, automatic inbox action, or real facility data. Follow geometry below proportionally. [FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"region-1\",\"description\":\"Plumbing — first explanatory object\",\"bounding_box_px\":{\"x\":65,\"y\":65,\"width\":360,\"height\":180}},{\"id\":\"region-2\",\"description\":\"Lighting — second explanatory object\",\"bounding_box_px\":{\"x\":750,\"y\":65,\"width\":380,\"height\":180}},{\"id\":\"region-3\",\"description\":\"Mixed request — third explanatory object\",\"bounding_box_px\":{\"x\":65,\"y\":275,\"width\":410,\"height\":190}},{\"id\":\"region-4\",\"description\":\"Human review — interpretation or action\",\"bounding_box_px\":{\"x\":625,\"y\":330,\"width\":505,\"height\":150}},{\"id\":\"region-5\",\"description\":\"Draft only — detached scope qualifier\",\"bounding_box_px\":{\"x\":410,\"y\":490,\"width\":380,\"height\":85}}],\"labels\":[{\"label\":\"Plumbing\",\"region_id\":\"region-1\",\"region\":\"Plumbing — first explanatory object\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":70,\"y\":80,\"width\":300,\"height\":60}},{\"label\":\"Lighting\",\"region_id\":\"region-2\",\"region\":\"Lighting — second explanatory object\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":815,\"y\":80,\"width\":300,\"height\":60}},{\"label\":\"Mixed request\",\"region_id\":\"region-3\",\"region\":\"Mixed request — third explanatory object\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":65,\"y\":300,\"width\":335,\"height\":60}},{\"label\":\"Human review\",\"region_id\":\"region-4\",\"region\":\"Human review — interpretation or action\",\"minimum_font_px\":34,\"bounding_box_px\":{\"x\":670,\"y\":365,\"width\":420,\"height\":60}},{\"label\":\"Draft only\",\"region_id\":\"region-5\",\"region\":\"Draft only — detached scope qualifier\",\"minimum_font_px\":34,\"bounding_box_px\":{\"x\":430,\"y\":505,\"width\":340,\"height\":60}}],\"connector_anchors\":[{\"from\":\"Mixed request\",\"to\":\"Human review\",\"direction\":\"conditional\",\"support_claim_id\":\"claim-3\",\"relation_supported_by_semantic_review\":true,\"from_region_id\":\"region-3\",\"to_region_id\":\"region-4\",\"origin_px\":{\"x\":450,\"y\":395},\"target_px\":{\"x\":650,\"y\":430}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
+  },
+  {
+    "schema_version": "external-image-firstpass-freeze-v1",
+    "edition_date": "2026-12-30",
+    "story_id": "dec30-account-assignment-review",
+    "source_url": "https://www.microsoft.com/en/customers/story/27918-henderson-brothers-microsoft-fabric",
+    "visual_thesis": "An agent can prepare an insurance shortlist faster, but manager judgment still controls assignment.",
+    "mechanism_metaphor": "A diagonal documentary-style paper collage of a semicircular set of three nonidentifying colored candidate tabs with different workloads represented only by distinct objects, never bars or measurements. Above them three cut-paper evidence objects stand for workload, industry and account needs. A hand-free hinged shortlist folio contains two candidate tabs; a separate empty assignment envelope stays unsealed. Put reported time on a distinct plaque; no exact final minute number.",
+    "story_anchors": [
+      "An insurance brokerage had managers spend three to four hours gathering information before assigning a new commercial account. Microsoft’s customer story reports that a capacity-planning agent reduced the preparation to minutes. It ranks representatives using work and industry information, but the service manager makes the decision. The customer report provides no independent accuracy or cost audit.",
+      "Ask a team lead to compare an agent’s shortlist with a manually prepared list for three fictional accounts. Note the time, missing capacity evidence and any changed recommendation. Let a manager choose, not the agent. Do not use real customer data in this trial."
+    ],
+    "required_labels": [
+      "Work and industry",
+      "Agent shortlist",
+      "Manager decides",
+      "3–4 hours to minutes",
+      "Vendor report"
+    ],
+    "source_claim_map": [
+      {
+        "id": "claim-1",
+        "proposition": "An insurance brokerage had managers spend three to four hours gathering information before assigning a new commercial account. Microsoft’s customer story reports that a capacity-planning agent reduced the preparation to minutes. It ranks representatives using work and industry information, but the service manager makes the decision. The customer report provides no independent accuracy or cost audit.",
+        "supporting_source_excerpt": "An insurance brokerage had managers spend three to four hours gathering information before assigning a new commercial account. Microsoft’s customer story reports that a capacity-planning agent reduced the preparation to minutes. It ranks representatives using work and industry information, but the service manager makes the decision. The customer report provides no independent accuracy or cost audit.",
+        "excerpt_context": "Sealed compiler source-faithful paraphrase; not a verbatim source quotation.",
+        "source_url": "https://www.microsoft.com/en/customers/story/27918-henderson-brothers-microsoft-fabric",
+        "evidence_kind": "primary_source_fact"
+      },
+      {
+        "id": "claim-2",
+        "proposition": "Vendor/customer account, no independent audit, exact final time or sample size. A prior partner report on this deployment is acknowledged; this report adds a bounded quantified planning-time comparison.",
+        "supporting_source_excerpt": "Vendor/customer account, no independent audit, exact final time or sample size. A prior partner report on this deployment is acknowledged; this report adds a bounded quantified planning-time comparison.",
+        "excerpt_context": "Sealed compiler limitation grounded in verified dated primary-source read.",
+        "source_url": "https://www.microsoft.com/en/customers/story/27918-henderson-brothers-microsoft-fabric",
+        "evidence_kind": "primary_source_fact"
+      },
+      {
+        "id": "claim-3",
+        "proposition": "Ask a team lead to compare an agent’s shortlist with a manually prepared list for three fictional accounts. Note the time, missing capacity evidence and any changed recommendation. Let a manager choose, not the agent. Do not use real customer data in this trial.",
+        "supporting_source_excerpt": "Ask a team lead to compare an agent’s shortlist with a manually prepared list for three fictional accounts. Note the time, missing capacity evidence and any changed recommendation. Let a manager choose, not the agent. Do not use real customer data in this trial.",
+        "excerpt_context": "Sealed editorial exercise, explicitly illustrative rather than a claimed result.",
+        "source_url": "https://www.microsoft.com/en/customers/story/27918-henderson-brothers-microsoft-fabric",
+        "evidence_kind": "explicitly_approved_conceptual_metaphor"
+      }
+    ],
+    "excluded_claims": [
+      "No automated assignment, independent audit, exact minutes, real names or workload counts, guaranteed accuracy or cost."
+    ],
+    "composition_signature": {
+      "grammar": "shortlist-human-decision",
+      "metaphor": "An agent can prepare an insurance shortlist faster, but manager judgment still controls assignment.",
+      "layout": "A diagonal documentary-style paper collage of a semicircular set of three nonidentifying colored candidate tabs with different workloads represented only by distinct objects, never bars or measurements. Above them three cut-paper evidence objects stand for workload, industry and account needs. A hand-free hinged shortlist folio contains two candidate tabs; a separate empty assignment envelope stays unsealed. Put reported time on a distinct plaque; no exact final minute number.",
+      "palette": "Aubergine, saffron and stone",
+      "hierarchy": "An agent can prepare an insurance shortlist faster, but manager judgment still controls assignment.",
+      "perspective": "Oblique fan of evidence and blank assignment envelope",
+      "annotation": "badges-or-plaques"
+    },
+    "quality_review_plan": {
+      "explanatory_components": 12,
+      "major_regions": 5,
+      "dominant_internal_substages": 2,
+      "secondary_supported_links": 2
+    },
+    "pre_generation_checks": {
+      "safe_margin_px": 40,
+      "source_caveat_detached": true,
+      "no_simulated_writing": true,
+      "no_false_success_symbols": true,
+      "no_decorative_scenery": true,
+      "no_simulated_document_strokes": true,
+      "no_unsupported_chart_or_score_marks": true,
+      "no_avatars_shields_gears_control_knobs": true,
+      "no_unsupported_memory_or_permission_flow": true,
+      "no_pseudotext_decorative_microstrokes": true,
+      "mechanism_canvas_percent": 72,
+      "mobile_inline_390px_review_planned": true,
+      "native_export_legibility_plan": {
+        "canvas_width": 1200,
+        "canvas_height": 630,
+        "mobile_fullsize_review_planned": true,
+        "thumbnail_readability_check_planned": true
+      },
+      "label_layout": [
+        {
+          "label": "Work and industry",
+          "region_id": "region-1",
+          "region": "Work and industry — first explanatory object",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 70,
+            "y": 75,
+            "width": 500,
+            "height": 65
+          }
+        },
+        {
+          "label": "Agent shortlist",
+          "region_id": "region-2",
+          "region": "Agent shortlist — second explanatory object",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 680,
+            "y": 75,
+            "width": 450,
+            "height": 65
+          }
+        },
+        {
+          "label": "Manager decides",
+          "region_id": "region-3",
+          "region": "Manager decides — third explanatory object",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 730,
+            "y": 310,
+            "width": 400,
+            "height": 60
+          }
+        },
+        {
+          "label": "3–4 hours to minutes",
+          "region_id": "region-4",
+          "region": "3–4 hours to minutes — interpretation or action",
+          "minimum_font_px": 34,
+          "bounding_box_px": {
+            "x": 65,
+            "y": 455,
+            "width": 560,
+            "height": 65
+          }
+        },
+        {
+          "label": "Vendor report",
+          "region_id": "region-5",
+          "region": "Vendor report — detached scope qualifier",
+          "minimum_font_px": 34,
+          "bounding_box_px": {
+            "x": 775,
+            "y": 510,
+            "width": 355,
+            "height": 60
+          }
+        }
+      ],
+      "thumbnail_priority_labels": [
+        "Work and industry",
+        "Agent shortlist",
+        "Manager decides"
+      ],
+      "source_caveat": "Vendor report",
+      "explanatory_substage_labels": [
+        "Work and industry",
+        "Agent shortlist"
+      ],
+      "editorial_style_plan": {
+        "format_family": "continuous-scene",
+        "dominant_grammar": "shortlist-human-decision",
+        "medium_treatment": "Layered matte cut-paper editorial relief",
+        "perspective": "Oblique fan of evidence and blank assignment envelope",
+        "information_hierarchy": "An agent can prepare an insurance shortlist faster, but manager judgment still controls assignment.",
+        "palette_family": "Aubergine, saffron and stone",
+        "subject_specific_visual_thesis": "A diagonal documentary-style paper collage of a semicircular set of three nonidentifying colored candidate tabs with different workloads represented only by distinct objects, never bars or measurements. Above them three cut-paper evidence objects stand for workload, industry and account needs. A hand-free hinged shortlist folio contains two candidate tabs; a separate empty assignment envelope stays unsealed. Put reported time on a distinct plaque; no exact final minute number.",
+        "difference_from_earlier_story_images": "Dec29 coat hooks compare asked versus agreed; here layered nonidentifying tabs and a separate unsealed decision envelope distinguish ranking from assignment, with reported preparation time attributed.",
+        "first_pass_risk_mitigation": "Keep generous white margins, no objects below the 60px type buffer, all labels 40px primary or 34px secondary. No automated assignment, independent audit, exact minutes, real names or workload counts, guaranteed accuracy or cost."
+      },
+      "structural_layout_plan": {
+        "layout_family": "continuous-scene",
+        "silhouette": "DDS/DDS/S.S",
+        "visual_treatment_family": "documentary-collage",
+        "label_architecture": "badges-or-plaques"
+      },
+      "causal_state_checks": [
+        {
+          "condition": "An agent can prepare an insurance shortlist faster, but manager judgment still controls assignment.",
+          "allowed_path": "A diagonal documentary-style paper collage of a semicircular set of three nonidentifying colored candidate tabs with different workloads represented only by distinct objects, never bars or measurements. Above them three cut-paper evidence objects stand for workload, industry and account needs. A hand-free hinged shortlist folio contains two candidate tabs; a separate empty assignment envelope stays unsealed. Put reported time on a distinct plaque; no exact final minute number.",
+          "blocked_path": "No automated assignment, independent audit, exact minutes, real names or workload counts, guaranteed accuracy or cost.",
+          "support_claim_id": "claim-3"
+        }
+      ],
+      "connector_origin_reviews": [
+        {
+          "from": "Agent shortlist",
+          "to": "Manager decides",
+          "direction": "conditional",
+          "support_claim_id": "claim-3",
+          "relation_supported_by_semantic_review": true,
+          "origin_region": "Agent shortlist — second explanatory object",
+          "target_region": "Manager decides — third explanatory object",
+          "disallowed_paths_visually_blocked": true
+        }
+      ],
+      "composition_geometry": {
+        "schema_version": "image-composition-geometry-v1",
+        "regions": [
+          {
+            "id": "region-1",
+            "description": "Work and industry — first explanatory object",
+            "bounding_box_px": {
+              "x": 60,
+              "y": 65,
+              "width": 550,
+              "height": 300
+            }
+          },
+          {
+            "id": "region-2",
+            "description": "Agent shortlist — second explanatory object",
+            "bounding_box_px": {
+              "x": 660,
+              "y": 65,
+              "width": 470,
+              "height": 215
+            }
+          },
+          {
+            "id": "region-3",
+            "description": "Manager decides — third explanatory object",
+            "bounding_box_px": {
+              "x": 705,
+              "y": 285,
+              "width": 425,
+              "height": 190
+            }
+          },
+          {
+            "id": "region-4",
+            "description": "3–4 hours to minutes — interpretation or action",
+            "bounding_box_px": {
+              "x": 55,
+              "y": 435,
+              "width": 595,
+              "height": 100
+            }
+          },
+          {
+            "id": "region-5",
+            "description": "Vendor report — detached scope qualifier",
+            "bounding_box_px": {
+              "x": 740,
+              "y": 495,
+              "width": 390,
+              "height": 80
+            }
+          }
+        ],
+        "connector_anchors": [
+          {
+            "from": "Agent shortlist",
+            "to": "Manager decides",
+            "direction": "conditional",
+            "support_claim_id": "claim-3",
+            "relation_supported_by_semantic_review": true,
+            "from_region_id": "region-2",
+            "to_region_id": "region-3",
+            "origin_px": {
+              "x": 885,
+              "y": 265
+            },
+            "target_px": {
+              "x": 885,
+              "y": 400
+            }
+          }
+        ],
+        "prompt_geometry_review": {
+          "result": "PASS",
+          "reviewer": "Dec30 inline semantic layout review",
+          "regions_match_composition": true,
+          "labels_match_regions": true,
+          "connectors_match_source": true,
+          "geometry_sha256": "869336c5648c4ec7d03840ddda476ea182050289a63d8f8be93456681a5ae05e"
+        }
+      }
+    },
+    "editorial_semantic_review": {
+      "result": "PASS",
+      "method": "semantic_primary_source_review",
+      "reviewer": "Dec30 inline monitor against verified sealed source review and source-specific layout",
+      "source_url": "https://www.microsoft.com/en/customers/story/27918-henderson-brothers-microsoft-fabric",
+      "labels_verified": true,
+      "causal_edges_verified": true,
+      "unsupported_claims_excluded": true,
+      "approved_before_generation": true
+    },
+    "allowed_causal_edges": [
+      {
+        "from": "Agent shortlist",
+        "to": "Manager decides",
+        "direction": "conditional",
+        "support_claim_id": "claim-3",
+        "relation_supported_by_semantic_review": true
+      }
+    ],
+    "native_generation_prompt": "Generate ONE standalone premium educational editorial image. 1200×630 final wide landscape composition, pure white background RGB 255,255,255; grain only within art. Layered matte cut-paper editorial relief. Oblique fan of evidence and blank assignment envelope. Aubergine, saffron and stone. A diagonal documentary-style paper collage of a semicircular set of three nonidentifying colored candidate tabs with different workloads represented only by distinct objects, never bars or measurements. Above them three cut-paper evidence objects stand for workload, industry and account needs. A hand-free hinged shortlist folio contains two candidate tabs; a separate empty assignment envelope stays unsealed. Put reported time on a distinct plaque; no exact final minute number. Exactly these five large readable English phrases, spelled without additions: \"Work and industry\", \"Agent shortlist\", \"Manager decides\", \"3–4 hours to minutes\", \"Vendor report\". Main lettering 40px minimum and secondary 34px minimum in final export. Keep all elements and glyphs at least 60–72px inside canvas; abundant breathing space, no frame. Make every mechanism object intentional and use three candidate tabs, workload object, industry object, account object, shortlisting folio, two shortlisted tabs, open assignment envelope, visible empty space, leader, time plaque, attribution. No text beyond exact label list, no logos, people, faces, avatars, pseudo text, interface dashboards, chart marks, decorative scenery, photographic imagery or invented statistics. No automated assignment, independent audit, exact minutes, real names or workload counts, guaranteed accuracy or cost. Follow geometry below proportionally.  Correct two observed defects: absolutely no cogs, gears, machine teeth, or control knobs anywhere. Each candidate tab has only a simple distinct solid geometric cut-paper shape (circle, triangle, rectangle) and no logo or mechanical glyph; shortlist contains matching shapes. Remove any arrow touching the words Manager decides. A fine leader from shortlist folio must end on the physical open unsealed assignment envelope and not on text; no tab inside envelope. Preserve exactly five approved phrases, correct duration, separate vendor report, and readable typography. [FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"region-1\",\"description\":\"Work and industry — first explanatory object\",\"bounding_box_px\":{\"x\":60,\"y\":65,\"width\":550,\"height\":300}},{\"id\":\"region-2\",\"description\":\"Agent shortlist — second explanatory object\",\"bounding_box_px\":{\"x\":660,\"y\":65,\"width\":470,\"height\":215}},{\"id\":\"region-3\",\"description\":\"Manager decides — third explanatory object\",\"bounding_box_px\":{\"x\":705,\"y\":285,\"width\":425,\"height\":190}},{\"id\":\"region-4\",\"description\":\"3–4 hours to minutes — interpretation or action\",\"bounding_box_px\":{\"x\":55,\"y\":435,\"width\":595,\"height\":100}},{\"id\":\"region-5\",\"description\":\"Vendor report — detached scope qualifier\",\"bounding_box_px\":{\"x\":740,\"y\":495,\"width\":390,\"height\":80}}],\"labels\":[{\"label\":\"Work and industry\",\"region_id\":\"region-1\",\"region\":\"Work and industry — first explanatory object\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":70,\"y\":75,\"width\":500,\"height\":65}},{\"label\":\"Agent shortlist\",\"region_id\":\"region-2\",\"region\":\"Agent shortlist — second explanatory object\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":680,\"y\":75,\"width\":450,\"height\":65}},{\"label\":\"Manager decides\",\"region_id\":\"region-3\",\"region\":\"Manager decides — third explanatory object\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":730,\"y\":310,\"width\":400,\"height\":60}},{\"label\":\"3–4 hours to minutes\",\"region_id\":\"region-4\",\"region\":\"3–4 hours to minutes — interpretation or action\",\"minimum_font_px\":34,\"bounding_box_px\":{\"x\":65,\"y\":455,\"width\":560,\"height\":65}},{\"label\":\"Vendor report\",\"region_id\":\"region-5\",\"region\":\"Vendor report — detached scope qualifier\",\"minimum_font_px\":34,\"bounding_box_px\":{\"x\":775,\"y\":510,\"width\":355,\"height\":60}}],\"connector_anchors\":[{\"from\":\"Agent shortlist\",\"to\":\"Manager decides\",\"direction\":\"conditional\",\"support_claim_id\":\"claim-3\",\"relation_supported_by_semantic_review\":true,\"from_region_id\":\"region-2\",\"to_region_id\":\"region-3\",\"origin_px\":{\"x\":885,\"y\":265},\"target_px\":{\"x\":885,\"y\":400}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
+  }
+]
