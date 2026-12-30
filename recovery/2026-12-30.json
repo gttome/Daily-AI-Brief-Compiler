@@ -2,13 +2,13 @@
   "schema_version": "daily-brief-recovery-v1",
   "edition_date": "2026-12-30",
   "cycle_date": "2026-12-29",
-  "observed_at": "2026-12-30T10:38:05Z",
+  "observed_at": "2026-12-30T11:26:59Z",
   "source_branch": "shadow/2026-12-30",
-  "source_head": "bc52d0da81db2185588d6c7bb742611d5ea45118",
+  "source_head": "d78e5f929343b573ab875321dc3fe69a0530a67c",
   "status": "RECOVERY_CONTINUING",
-  "stage": "EDITORIAL_COMPANION_AND_FINAL_BUNDLE",
-  "blocker": "Five original companion pairs remain, actual dated final bundle and immutable image handoff absent; reader unavailable.",
-  "next_action": "Resume FileMem and the remaining four original companion script pairs using saved 04:15 draft, then exact full handoff/rights/semantic and measured audio checks; seal against still-valid 3/3 video proof; dispatch sole image worker at eligible immutable job; verify final Sites and six images, complete reports/archive independently.",
+  "stage": "BUNDLE_READY_SIGNAL_PROTECTED_WORKFLOW",
+  "blocker": "Sealed exact bundle and all editorial handoffs pass; protected predispatch signal queued; actual rendered audio, staged reader and six premium image approvals remain pending.",
+  "next_action": "Observe exact signal run 52740183137, never re-signal while queued/running. On genuine failure inspect job logs and recover first failed gate. On compiler staging verify immutable image job then dispatch sole image worker once. Final live, Drive, AAR remain outstanding.",
   "public_reader_verified": false,
   "guard_media_continuation": {
     "artifact": "shadow-runs/2026-12-30/editorial/guard-media-recovery-review.json",
@@ -849,5 +849,30 @@
     "script_pairs_remaining": 5,
     "phase_one_draft_shape": "PASS",
     "actual_media_rendered": 0
+  },
+  "monitor_0515_seal": {
+    "source_commit": "d78e5f929343b573ab875321dc3fe69a0530a67c",
+    "bundle_blob": "994d09926fbe641da2980d8fd8d270625661ae48",
+    "bundle_sha256": "aba5e46289ee4344bd3b35639782f294b49a5c884a9612632d73797042292f95",
+    "state_blob": "59826b86ace1497b304bc2f33e2ae1a74aff4624",
+    "local_checks": [
+      "PASS exact semantic",
+      "PASS exact request/receipt (348.8 and 227.000001 original request; 349 and 227 seconds observed-rounded display)",
+      "PASS read claims six occurrences",
+      "PASS six original companion pairs and Phase One bindings",
+      "PASS Watchlist 85 topics and last verified continuity",
+      "PASS 30/30 trend searches and 3 exact mappings"
+    ],
+    "signal": {
+      "id": 52740183137,
+      "attempt": 1,
+      "status": "queued",
+      "head": "d78e5f929343b573ab875321dc3fe69a0530a67c",
+      "created_at": "2026-12-30T11:26:12Z"
+    },
+    "actual_audio_rendered": false,
+    "image_job": false,
+    "approved_images": 0,
+    "live": false
   }
 }
