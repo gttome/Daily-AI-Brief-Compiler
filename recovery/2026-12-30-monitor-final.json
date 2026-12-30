@@ -1077,7 +1077,7 @@
       "fallback_intervention": true
     },
     "sources_layout": {
-      "status": "CONFIRMED_LIVE_DEFECT_PROTECTED_PR_PENDING",
+      "status": "PROTECTED_SOURCE_MERGED_LIVE_OPEN",
       "observed_at": "2026-12-30T15:22:24Z",
       "recorded_at": "2026-12-30T15:24:34.132Z",
       "edition": "2026-12-30",
@@ -1126,12 +1126,27 @@
         "ci_run": 52780016593,
         "ci_status": "queued",
         "source_readback": true,
-        "approved_asset_regeneration": false
+        "approved_asset_regeneration": false,
+        "final_state": {
+          "status": "PROTECTED_SOURCE_MERGED_LIVE_OPEN",
+          "observed_at": "2026-12-30T15:26:59.302Z",
+          "pr": "https://github.com/gttome/Daily-AI-Brief-Compiler/pull/657",
+          "source_commit": "93f6407d2811e579231f5b1a10e95e05683a0db2",
+          "pr_head": "7682618931081c58f19a885a933e986c1d06f35f",
+          "exact_head_protected_run": 52780016593,
+          "pr_validation": "SUCCESS",
+          "main_source_blob": "6be586a74736521d7e50d40534adbd8597a240e4",
+          "main_push_run": 52780569966,
+          "main_push_status": "in_progress at readback",
+          "live_selector_unchanged": true,
+          "scope": "Source correction only; no new activation, image job, archive write or change to live media. Current live actual overlap remains open.",
+          "next": "Use the existing eligible protected deployment or next normal unlocked edition; verify actual new CSS and DOM; no replay of verified image job, no custom selector edit, no duplicate dispatch."
+        }
       },
       "retest": {
         "status": "OPEN",
         "expected": "Current live production only after protected eligible activation; verify zero intersection, ≥44px, focus, search and filters, mobile widths and zoom; no direct selector edit.",
-        "next": "Wait on normal protected CI, merge only if exact-head green; check existing authorized Sites correction route or next unlocked edition, then verify deployed bytes and actual DOM. Do not rerun verified image job solely for CSS."
+        "next": "Use the existing eligible protected deployment or next normal unlocked edition; verify actual new CSS and DOM; no replay of verified image job, no custom selector edit, no duplicate dispatch."
       },
       "totals": {
         "targeted_tests": 1,
