@@ -1,0 +1,91 @@
+{
+  "schema_version": "dec30-monitor-semantic-validation-v1",
+  "edition_date": "2026-12-30",
+  "observed_at": "2026-12-30T11:25:57Z",
+  "role": "End-to-end monitor",
+  "protected_main": "3c37320ff3aa2d010f08828e464ce10ac90cbe28",
+  "basis_shadow_sha": "23a7430986a7b2ee0e1db2013ab506d1f01c56d0",
+  "scope": "Local read-only exact protected validation; no render, image acceptance, staging, release or publication claimed.",
+  "checks": [
+    "{\"result\":\"PASS\",\"edition_date\":\"2026-12-30\",\"bundle_sha256\":\"aba5e46289ee4344bd3b35639782f294b49a5c884a9612632d73797042292f95\",\"scope\":\"deterministic validation only; no production execution or publication\"}",
+    "Six In Practice scripts match the selected stories for 2026-12-30",
+    "Six podcast scripts match the selected stories for 2026-12-30",
+    "Phase One editorial bindings verified 2026-12-30 ['audio', 'figures', 'leads', 'learning']",
+    "{\"result\":\"PASS\",\"edition_date\":\"2026-12-30\",\"topics_checked\":85,\"prior_continuity_checked\":true,\"validator\":\"canonical_published_reader_watchlist\"}",
+    "{\"result\":\"RECEIPTS_OBSERVED\",\"attempted\":30,\"unattempted\":0,\"expected\":30,\"selection_mapping_status\":\"MATCHES_EDITION_BUNDLE\",\"defects\":[]}",
+    "Verified reader seconds 348.8 => 349",
+    "Verified reader seconds 227.000001 => 227",
+    "aba5e46289ee4344bd3b35639782f294b49a5c884a9612632d73797042292f95  edition-bundle.json",
+    "568434bbfd577a77d0cce6052f34d942fae1abfe40bc06a1484838c1c0a23765  compiler-state.json",
+    "9432f3ef96c75cd5c6bad4ae15220f3ceb169ee5f9ae4928b7576f2164fd6738  editorial/in-practice.json",
+    "aefec4e8ca298ad37f5786f44c04c337e94890b77ff8cb35e9e84e0b47f86076  editorial/podcasts.json",
+    "31174cc7e20e3b523635cc62496dfde8da40e26f692ffefa129f78def0cac527  editorial/phase-one.json",
+    "73bf81ffc0eefcceca964f931c741707a4809997d6e7527078c5aa2b986332fa  editorial/percentage-evidence.json",
+    "17ddc8a62dbcc05f5d4a13225f2f225bd3dcb1815c4fdc36658d091e55c64580  trend-bound-draft.json"
+  ],
+  "initial_failure": "PRESEAL_VIDEO_FINAL_SELECTION_CHANGED: draft duration values were rounded; preserved exact request duration 348.8 and 227.000001 seconds and verified readerBundle displays measured rounded 349 and 227 seconds.",
+  "preflight": {
+    "policy_blob": "2795e0101ed29aed25777faf7238ce9f162c5baa",
+    "script_blob": "5db442a83dffce3386cf18e2e98d01975c7eabb2",
+    "result": "CONTINUE_EDITORIAL",
+    "output_sha256": "4f7df829783d864753f483b549e9d0dfba93f103d42b4c9dce8bb39fab014e9e",
+    "scope": "Fresh exact pinned pair; local feed probes unavailable, counts null."
+  },
+  "signed_video": {
+    "request_blob": "5d8e6ac9a4c48a6f84a9e720cc6132c44df8a6bd",
+    "receipt_blob": "b6adf0634b6f3b5860da618c109dce86ed57b2f4",
+    "workflow": 52710762879,
+    "result": "PASS",
+    "expires": "2026-12-30T12:21:37.500Z"
+  },
+  "source_review": {
+    "path": "shadow-runs/2026-12-30/editorial/monitor-0515-companion-complete.json",
+    "blob": "b9d29d7538749310bf6a22d3691717270d5ae58a",
+    "commit": "23a7430986a7b2ee0e1db2013ab506d1f01c56d0"
+  },
+  "entries": [
+    {
+      "path": "shadow-runs/2026-12-30/edition-bundle.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "994d09926fbe641da2980d8fd8d270625661ae48"
+    },
+    {
+      "path": "shadow-runs/2026-12-30/compiler-state.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "59826b86ace1497b304bc2f33e2ae1a74aff4624"
+    },
+    {
+      "path": "shadow-runs/2026-12-30/editorial/podcasts.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "22e8b7de40aa7abea9df8b518df9f83c4622b638"
+    },
+    {
+      "path": "shadow-runs/2026-12-30/editorial/in-practice.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2dda22e11af405ce4c7e290d529a3582f434bc79"
+    },
+    {
+      "path": "shadow-runs/2026-12-30/editorial/phase-one.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fb36675fef695b68702761f56e4701d337316bf3"
+    },
+    {
+      "path": "shadow-runs/2026-12-30/editorial/percentage-evidence.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b694bc12c01ca9562aaf98f2ecf203d3a0f06d39"
+    },
+    {
+      "path": "shadow-runs/2026-12-30/editorial/trend-search-coverage.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c22694cd097fa0565fe829fc9404c8dc74a3c448"
+    }
+  ],
+  "gate_scope": "Original full-text narration not cleared, remains disabled. Actual audio rendering/duration, external video recheck, capacity, staged reader and final images remain mandatory."
+}

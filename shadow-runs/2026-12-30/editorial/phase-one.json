@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-30",
+  "stories": {
+    "dab-story-compiler-2026-12-30-dec30-wait-for-tool-not-audio": {
+      "url": "https://vllm.ai/blog/2026-12-29-minicpm-o-5-5",
+      "book": "https://leanpub.com/reliablegenerativeai",
+      "podcast": "A silent tool call can arrive before speech, and its return still needs the correct request identity.",
+      "deepDive": "Trace two requests through a delayed return and a cancellation.",
+      "nextTask": "Add a cancellation after a call is issued. Ask a colleague to change the return order and trace which results the client may still accept.",
+      "expectedOutput": "A sequence diagram labeling the cancelled request, retained result and expected playback decision."
+    },
+    "dab-story-compiler-2026-12-30-dec30-file-proof-granularity": {
+      "url": "https://arxiv.org/html/2612.42665v1",
+      "book": "https://leanpub.com/reliable-context-engineering",
+      "podcast": "The answer may need a more detailed source even when the retrieved filename is correct.",
+      "deepDive": "Compare a summary-only answer with a traceable evidence escalation.",
+      "nextTask": "Create two versions of one sample document with different dates and change one quantity. Decide when previously saved observations must be invalidated.",
+      "expectedOutput": "A version-aware evidence checklist with the old claim, new claim and reinspection trigger."
+    },
+    "dab-story-compiler-2026-12-30-dec30-training-without-tool": {
+      "url": "https://arxiv.org/html/2612.45142v1",
+      "book": "https://leanpub.com/GenAILearn",
+      "podcast": "An apparently successful AI-assisted training session can conceal uncertainty about unaided capability.",
+      "deepDive": "Design separate assisted and unaided checks for a training session.",
+      "nextTask": "Design a one-week follow-up using a different example and a blind scoring rubric; specify what would lead you to keep or change the training.",
+      "expectedOutput": "Two anonymized task variants, three scoring criteria and an explicit review decision."
+    },
+    "dab-story-compiler-2026-12-30-dec30-telemetry-removal-proof": {
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "book": "https://leanpub.com/reliablegenerativeai",
+      "podcast": "A vendor saying collection ended does not independently establish that all historical records were deleted.",
+      "deepDive": "Build a scope-and-retention evidence checklist for a vendor change.",
+      "nextTask": "Compare a fictional vendor's shutdown notice, update release note and retention exception; write a status decision for each of the three.",
+      "expectedOutput": "A three-row verification matrix with status, missing evidence and responsible follow-up."
+    },
+    "dab-story-compiler-2026-12-30-dec30-draft-first-three-cases": {
+      "url": "https://silentvalet.com/blog/how-to-create-an-ai-agent/",
+      "book": "https://leanpub.com/genaipromptingguide",
+      "podcast": "A reusable skill can help route routine work without turning uncertainty into a false assignment.",
+      "deepDive": "Test a reusable no-code triage skill with three invented requests.",
+      "nextTask": "Give a colleague the saved two-label skill without sharing your conversation, then present a previously unseen mixed request and a clear request.",
+      "expectedOutput": "A handoff card with expected and observed classifications, reason and human escalation owner.",
+      "agentLead": "Facilities requests that fit two categories may be routed to the wrong team. Test two clear examples and one ambiguous request: two correct proposals and one human escalation are the acceptance targets.",
+      "limitation": "A generic vendor guide does not independently measure performance. Our classification and escalation example is original, based on the guide's explicit stop-and-ask principle, not the publisher's tested workflow.",
+      "technicalNote": "The guide describes saved instructions and test examples before automation. The facilities scenario is a new teaching example; the assistant may draft a label or defer to a person without sending messages."
+    },
+    "dab-story-compiler-2026-12-30-dec30-account-assignment-review": {
+      "url": "https://www.microsoft.com/en/customers/story/27918-henderson-brothers-microsoft-fabric",
+      "book": "https://leanpub.com/reliable-context-engineering",
+      "podcast": "The customer reports much faster account-planning preparation, while the human retains responsibility for assignment.",
+      "deepDive": "Compare a fictional account assignment shortlist with a manual baseline.",
+      "nextTask": "Remove the most qualified person's workload from a fictional roster; ask the agent for its confidence and what must be checked before assignment.",
+      "expectedOutput": "A revised shortlist marking unknown capacity, one unresolved item and the human decision.",
+      "agentLead": "Insurance service managers spent hours gathering information for new assignments. Microsoft reports prep time fell from three to four hours to minutes after a planning agent ranked representatives; managers still decide.",
+      "limitation": "Vendor/customer account, no independent audit, exact final time or sample size. A prior partner report on this deployment is acknowledged; this report adds a bounded quantified planning-time comparison.",
+      "technicalNote": "The customer account describes ranking based on account complexity, available capacity, expertise and business relationships. The agent retrieves approved data and proposes a shortlist; limited evidence should be checked before accepting any recommendation."
+    }
+  },
+  "editionTask": {
+    "ids": [
+      "dab-story-compiler-2026-12-30-dec30-file-proof-granularity",
+      "dab-story-compiler-2026-12-30-dec30-account-assignment-review"
+    ],
+    "text": "Apply FileMem's source-detail rule to the fictional insurance shortlist: choose the smallest reliable source view for each capacity claim and mark any recommendation that needs human evidence."
+  }
+}
