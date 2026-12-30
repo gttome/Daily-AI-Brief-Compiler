@@ -3,15 +3,28 @@
   "edition_date": "2026-12-30",
   "cycle_date": "2026-12-29",
   "execution_id": "image-dec30-53fc67b8-92bd-4d34-910a-bcc7beda2c06",
-  "status": "WAITING_FOR_READER",
-  "observed_at": "2026-12-30T06:16:55.830669Z",
+  "status": "DISPATCHED_INLINE",
+  "observed_at": "2026-12-30T11:58:08.872Z",
   "runtime": "ChatGPT Work/Codex; GitHub connector; Python 3",
   "protected_main": "423eb5864ac2a7c4a2329ebe0e82ceb81e83066d",
   "image_index_blob": "1614dfb88a45a6b23259563c0aaac4b427842078",
   "immutable_job": {
     "path": "site/image-jobs/2026-12-30/job.json",
-    "result": "ABSENT_HTTP_404",
-    "index_entry_present": false
+    "result": "EXACT_JOB_INDEX_AND_SEAL_VERIFIED",
+    "blob": "9c1632d350a69f90d46d088ad12fcf117b97a5ee",
+    "sha256": "9dcb713589faa6ef2cd5ac091dfd2d8627bac37c4697e5adb6b27f2a0f558ffd",
+    "staged_history": "9243a4d5141a9b4600a7eeb73129d6eead16cef5",
+    "source_commit": "c26cfeb50f18283ff26060c7febbe301866b0aa1",
+    "bundle_sha256": "aba5e46289ee4344bd3b35639782f294b49a5c884a9612632d73797042292f95",
+    "index_entry_present": true,
+    "story_ids": [
+      "dec30-wait-for-tool-not-audio",
+      "dec30-file-proof-granularity",
+      "dec30-training-without-tool",
+      "dec30-telemetry-removal-proof",
+      "dec30-draft-first-three-cases",
+      "dec30-account-assignment-review"
+    ]
   },
   "ownership": {
     "image_lease_claimed": false,
@@ -20,15 +33,21 @@
     "production_lease_until": "2026-12-30T06:00:10Z",
     "competing_writes": false
   },
-  "readiness_time": null,
+  "readiness_time": "2026-12-30T11:55:55.659Z",
   "generation_started_at": null,
   "generation_completed_at": null,
   "verification_time": null,
   "native_calls": 0,
   "accepted_images": 0,
-  "launch_event": null,
+  "launch_event": {
+    "status": "INLINE_RUN_RETURNED",
+    "requested_at": "2026-12-30T11:58:08.872Z",
+    "owner_requested_immediate": true,
+    "actual_background_worker": false,
+    "compiler_run": 52740402062
+  },
   "release_run_id": null,
-  "dispatches": 0,
+  "dispatches": 1,
   "merge_performed": false,
   "owner_intervention": {
     "this_image_invocation": false,
@@ -44,8 +63,8 @@
     "http": 404,
     "observed_at": "2026-12-30T06:16:55.830669Z"
   },
-  "blocker": "No sealed/staged Dec30 reader or immutable image job. Latest exact recovery record reports incomplete video substantive pool and no qualified third independent non-news publisher; mandatory preseal request and receipt absent. Image worker has no source-bound generation assignment.",
-  "next_action": "Existing editorial owner continues exact incomplete media review and protected staging. Existing image retry resumes same edition under native lease only after exact job/index/seal verification. Preserve accepted assets and all visual/release gates.",
+  "blocker": "Reader staged and verified in isolation; six premium images now eligible; inline worker must acquire native lease and complete independent reviews.",
+  "next_action": "Carry out returned inline image task under sole native lease; no duplicate dispatch, no activation before approved six.",
   "aar_path": "recovery/2026-12-30-image-aar.md",
   "cost": "UNKNOWN",
   "visual_contexts": 0,
@@ -70,5 +89,6 @@
         "target_edition": false
       }
     ]
-  }
+  },
+  "previous_status": "WAITING_FOR_READER"
 }
