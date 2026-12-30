@@ -2,13 +2,13 @@
   "schema_version": "daily-brief-recovery-v1",
   "edition_date": "2026-12-30",
   "cycle_date": "2026-12-29",
-  "observed_at": "2026-12-30T04:01:19Z",
+  "observed_at": "2026-12-30T05:01:22Z",
   "source_branch": "shadow/2026-12-30",
-  "source_head": "160aad389888491b74801cefbef1202480b13ab2",
+  "source_head": "5f4820f1d60ee5b8486a83df961f8291652fa9f3",
   "status": "BLOCKED_EDITORIAL_CONTINUATION",
   "stage": "EDITORIAL_CONTINUATION_BEFORE_LOCK",
-  "blocker": "Missing shadow-runs/2026-12-30/editorial/preseal-video-request.json. The preserved validator result is production_evidence:video_candidate_review_incomplete:1 for the exact second candidate. No independent eligible non-news third publisher established after same-edition review and additional discovery. Protected request and receipt absent; no sealed or staged job.",
-  "next_action": "Require a stable standalone candidate from a distinct eligible non-news publisher and completion of the still-open exact second review on an authorized route, or a qualified replacement. Keep allowed existing first candidate, no reopening or competing publication. Re-run preflight with the final review before lock.",
+  "blocker": "Protected video preseal request and signed receipt are absent at the exact current source head. The third independently qualified non-news publisher and complete six-program substantive reviews are missing. The original exact validator diagnostic is production_evidence:video_candidate_review_incomplete:1; Build N Earn is an additional provisional general candidate, not a protected pass. No immutable image job.",
+  "next_action": "Existing eligible owner under idle DEC17 lease: retain Build N Earn and StarkMind, qualify a current standalone original third independent publisher and complete the six-row substantive review, then validate and submit the protected request. The seven-day gate remains in effect; do not launch an image job before exact protected staging.",
   "public_reader_verified": false,
   "guard_media_continuation": {
     "artifact": "shadow-runs/2026-12-30/editorial/guard-media-recovery-review.json",
@@ -49,5 +49,17 @@
     "watchlist_new_qualified": 0,
     "image_worker": "WAITING_FOR_READER",
     "immutable_job_present": false
+  },
+  "guard_2255_continuation": {
+    "artifact": "shadow-runs/2026-12-30/editorial/guard-2255-media-review.json",
+    "artifact_blob": "11c3f1840230c6a74200c6c0c30ce80bdb759d60",
+    "aar_blob": "8dd93b8b445f31bf0a65f2fc4c18229582bc6a8f",
+    "protected_request_present": false,
+    "protected_receipt_present": false,
+    "reader_dec30_http": 404,
+    "image_job_present": false,
+    "live_dec29_source_matches": 3,
+    "watchlist_new": 0,
+    "provisional_material_comparator": true
   }
 }
