@@ -2,13 +2,13 @@
   "schema_version": "daily-brief-recovery-v1",
   "edition_date": "2026-12-30",
   "cycle_date": "2026-12-29",
-  "observed_at": "2026-12-30T12:29:00.451Z",
+  "observed_at": "2026-12-30T12:32:10.821Z",
   "source_branch": "shadow/2026-12-30",
   "source_head": "d78e5f929343b573ab875321dc3fe69a0530a67c",
   "status": "RECOVERY_CONTINUING",
-  "stage": "PROTECTED_IMAGE_PACKAGE_PR_PENDING",
-  "blocker": "Six native images fully approved and R2 read back; protected exact-head CI and final Sites activation/live verification pending.",
-  "next_action": "Inspect protected PR #656 CI exact head; merge only after passing required checks. Verify resulting workflow final actual selector and live six PNGs/24 contexts, private archive and AAR. No duplicate dispatch.",
+  "stage": "PROTECTED_IMAGE_RELEASE_RUNNING",
+  "blocker": "Protected PR merged, release run active; final Sites selector and 24 live visual reviews not yet verified.",
+  "next_action": "Observe push-triggered exact release run 52750443220; no duplicate dispatch. When final, verify selector, receipt and six images live; 24 visuals, rights, private vault, 45 feature AAR. Reconcile original run before action.",
   "public_reader_verified": false,
   "guard_media_continuation": {
     "artifact": "shadow-runs/2026-12-30/editorial/guard-media-recovery-review.json",
@@ -1193,6 +1193,52 @@
       "result": "Protected pure validators PASS; exact connector refs, compare, metadata/readback/source hash and signed-public bytes matched; full Git CLI unavailable due to Git transport certificate chain",
       "layout_changed_vs_preceding": 5
     },
-    "final_verified": false
+    "final_verified": false,
+    "ci_conclusion": "success",
+    "merge_commit": "caf9037a4fff6bfc98efae7e8b13587457b993f0",
+    "release_run_id": 52750443220,
+    "release_attempt": 1,
+    "release_launch_event": "push",
+    "release_status": "in_progress"
+  },
+  "dec21_preflight_current": {
+    "script_blob": "5db442a83dffce3386cf18e2e98d01975c7eabb2",
+    "policy_blob": "2795e0101ed29aed25777faf7238ce9f162c5baa",
+    "request_blob": "5d8e6ac9a4c48a6f84a9e720cc6132c44df8a6bd",
+    "receipt_blob": "b6adf0634b6f3b5860da618c109dce86ed57b2f4",
+    "exit": 0,
+    "result": "REFRESH_EVIDENCE",
+    "reason": "Exact pinned receipt exceeded diagnostic window; compiler subsequently successfully staged protected source and signed-out recheck; release workflow rechecks, no sealed selection reopened.",
+    "output_sha256": "ea804b3c9415e4d581db5c5013d66c259a1e56a721df5233f095571ccece3266",
+    "watchlist_drought": 3,
+    "scope": "pinned local replay; offline current feed lookups, exact actual current branch read directly"
+  },
+  "storage_reconciliation_current": {
+    "live_edition": "2026-12-29",
+    "history": "cae8c6cf26c4cbfba271d3a2b686f41183dc6afb",
+    "published_bytes": 815715929,
+    "distinct_objects": 1865,
+    "published_routes": 2404,
+    "new_grant_objects": 7,
+    "new_granted_bytes": 5251813,
+    "new_grant_commit": "8ab60d727b328855a92f2c73c1a52c145e6e1c9f",
+    "provider_capacity": "UNKNOWN",
+    "new_edition_map": "pending activation",
+    "legacy_pages_budget_overage_bytes": 51426213,
+    "legacy_pages_budget_note": "Historical limit, Sites-only production; no Pages deployment."
+  },
+  "rights_preflight_current": {
+    "version": 36,
+    "coverage": 22,
+    "completed": 2,
+    "partial": 20,
+    "new_live": false,
+    "no_write": true
+  },
+  "trial_control_current": {
+    "phase": "TRIAL",
+    "latest_due_streak": 0,
+    "owner_rescue": true,
+    "legacy_tasks_unchanged": true
   }
 }
