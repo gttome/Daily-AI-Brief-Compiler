@@ -1,0 +1,52 @@
+{
+  "schema_version": "image-worker-readiness-v1",
+  "edition_date": "2026-12-30",
+  "cycle_date": "2026-12-29",
+  "execution_id": "image-dec30-baf34ea6-a396-41ac-bf06-d40baea58ed8",
+  "status": "WAITING_FOR_READER",
+  "observed_at": "2026-12-30T03:20:39.725941Z",
+  "runtime": "ChatGPT Work/Codex; GitHub connector; Python 3",
+  "protected_main": "423eb5864ac2a7c4a2329ebe0e82ceb81e83066d",
+  "image_index_blob": "1614dfb88a45a6b23259563c0aaac4b427842078",
+  "immutable_job": {
+    "path": "site/image-jobs/2026-12-30/job.json",
+    "result": "ABSENT_HTTP_404",
+    "index_entry_present": false
+  },
+  "ownership": {
+    "image_lease_claimed": false,
+    "canonical_image_branch": "ABSENT_HTTP_404",
+    "production_owner_last_observed": "guard-dec30-1798599470000",
+    "production_lease_until": "2026-12-30T03:04:26.000Z",
+    "competing_writes": false
+  },
+  "readiness_time": null,
+  "generation_started_at": null,
+  "generation_completed_at": null,
+  "verification_time": null,
+  "native_calls": 0,
+  "accepted_images": 0,
+  "launch_event": null,
+  "release_run_id": null,
+  "dispatches": 0,
+  "merge_performed": false,
+  "owner_intervention": {
+    "this_image_invocation": false,
+    "earlier_edition_intervention": true,
+    "basis": "Existing production checkpoint explicitly records owner-requested immediate Dec30 recovery; not an unattended edition outcome."
+  },
+  "supplemental_test": {
+    "script_blob": "9b67aa1cf2c302613a005c0379f53ad91255142b",
+    "message_checks": "NOT_APPLICABLE_NO_PROPOSED_MERGE",
+    "release_check": "NOT_RUN_NO_APPROVED_MANIFEST_OR_RELEASE"
+  },
+  "public_dated_reader": {
+    "http": 404,
+    "observed_at": "2026-12-30T03:20:39.725941Z"
+  },
+  "blocker": "No sealed/staged Dec30 reader or immutable image job. Existing editorial checkpoint reports production_evidence:video_candidate_review_incomplete:1 and missing preseal-video-request.json.",
+  "next_action": "Existing editorial owner continues exact incomplete media review and protected staging. Existing image retry resumes same edition under native lease only after exact job/index/seal verification. Preserve accepted assets and all visual/release gates.",
+  "aar_path": "recovery/2026-12-30-image-aar.md",
+  "cost": "UNKNOWN",
+  "visual_contexts": 0
+}
