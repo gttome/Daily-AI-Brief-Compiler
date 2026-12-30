@@ -1,0 +1,75 @@
+{
+  "schema_version": "monitor-companion-partial-v1",
+  "edition_date": "2026-12-30",
+  "status": "ONE_PAIR_ORIGINAL_DRAFT_NOT_RENDERED",
+  "basis": {
+    "path": "shadow-runs/2026-12-30/editorial/monitor-0415-semantic-continuation.json",
+    "blob": "7c87c01ccc60eb1977626e7339f4d41d12c9bf8c",
+    "commit": "3c299384775ec6692c38b11b64f35ecadb3e17af"
+  },
+  "article_podcasts": {
+    "edition_date": "2026-12-30",
+    "articles": {
+      "dab-story-compiler-2026-12-30-dec30-wait-for-tool-not-audio": {
+        "url": "https://vllm.ai/blog/2026-12-29-minicpm-o-5-5",
+        "title": "Can your voice app handle a tool call before any audio?",
+        "dialogue": [
+          "H|Imagine that you are talking to a travel assistant. You ask it to check whether a fictional train leaves before a meeting. It goes quiet. What would make that silence a serious problem for the team building the service?",
+          "M|Silence is not proof that the assistant is idle. It might have requested a lookup while it continued listening. The recent vLLM implementation article describes MiniCPM-o five point five as a model that separates spoken output from tool events. A client needs to handle a completed call even if sound has not started.",
+          "H|So a microphone arriving at the server and a speaker playing a response are not the whole conversation?",
+          "M|Exactly. Draw three lanes on a whiteboard: incoming speech, tool requests and responses, and spoken replies. Put a fictitious request A in the middle lane at one moment. Give it a label. Put request B in the same lane a moment later with a different label. The application looks up the answers independently.",
+          "H|Suppose the second result comes back first. Could the assistant simply assume the first answer it receives belongs to the first question?",
+          "M|That would be the mistake we want to expose. Think of a library desk. A visitor asks about a book and a room reservation. The room response might come before the book response. A number without its request identity can become the answer to the wrong question. Keep the identity attached to each request, including when its result is delayed.",
+          "H|What does the source say about the quality of this particular model?",
+          "M|The implementation article reports a benchmark from OpenBMB. It assessed whether expected calls arrived at the right time, addressed the right tool, and contained sufficiently accurate arguments. About forty-three in a hundred expected action calls met those criteria; about thirty-seven in a hundred complete tasks met them. That is one reported benchmark, not the expected score for your product. We have not tested the model in this demonstration.",
+          "H|One concern is that a demonstration with a nice answer can hide a bad tool return. What should a release owner actually ask to see?",
+          "M|Ask for a record with the issued request, its identity, the time it arrived, and the returned result. Then ask the presenter to delay one response and let the other finish first. The story does not require purchasing graphics hardware or deploying the model. Use invented values and a small event diagram in a meeting.",
+          "H|What if a person changes their mind after asking the question?",
+          "M|Add a second exercise. Cancel request A while request B is still running. Decide in advance what should happen when the old result arrives. The article explains that a settled timed-out or cancelled call has a notification and a client should discard a late output for that call. In your design review, distinguish the decision to stop a cancelled action from the decision to stop speaking.",
+          "H|And if the team has not decided yet whether the assistant may carry out a particular action?",
+          "M|Then do not treat an accepted tool format as business permission. In this practice case both requests merely read imaginary information. A real application would still need to check authorization and context before using a tool. A fast response does not replace those controls.",
+          "H|What is the smallest outcome a listener could take back to work?",
+          "M|A team can make an acceptance sheet with three scenarios: a request while the speaker is silent, two results in reverse order, and a late result after cancellation. For each, name the expected result and the evidence that proves it was associated with the right request. Have the engineer and product owner sign the behavior, not the attractiveness of the demo.",
+          "H|That sounds like a test of the service, rather than a vote on whether a new model is impressive.",
+          "M|Yes. Read the original vLLM explanation for the event separation and the stated benchmark limits. Our fictional exercise tests the parts of a system your own team controls."
+        ]
+      }
+    }
+  },
+  "in_practice": {
+    "edition_date": "2026-12-30",
+    "articles": {
+      "dab-story-compiler-2026-12-30-dec30-wait-for-tool-not-audio": {
+        "url": "https://vllm.ai/blog/2026-12-29-minicpm-o-5-5",
+        "publisher": "vLLM",
+        "title": "Trace two calls and a cancellation",
+        "invitation": "Read the original from vLLM for the separation of speech and tool events. Would you like to hear In Practice?",
+        "description": "Trace two requests through a delayed return and a cancellation.",
+        "paragraphs": [
+          "Your team is reviewing a voice assistant that answers questions about a fictional railway timetable. No live service is connected. A manager asks two questions: when train A leaves, and when train B arrives. Write those questions on separate cards and label the request identities A and B.",
+          "Put a third card on the table for the audio player. The first request starts while the assistant has not spoken. Ask the developer to show where the completed lookup request would be recorded even if the audio card remains blank. The expected evidence is an event with the identity A, not an audio clip.",
+          "Now write two invented returns. The second lookup finishes first. Link the return marked B to the question about train B, and the later return marked A to train A. If either answer is attached to the wrong card, mark that case as failed rather than adjusting the wording of the spoken answer.",
+          "For the third case, the manager cancels request A before its return. Move that request to a cancelled column. Keep request B active. The return from the cancelled request arrives late. The team should explain how it recognizes the cancelled identity and prevents the old value from being used in the next reply.",
+          "The vLLM article documents the distinction between speech output and completed tool requests. Its model benchmark was evaluated under specified conditions, and it is not evidence that this railway example works. We are designing a separate acceptance check for the client.",
+          "For all three cases, record the request identity, time order, permitted result, and observable decision. A test passes only if every result is accounted for and a cancelled result stays out of the reply. Do not connect an external action or add a paid service for this exercise.",
+          "Ask a colleague to change the return order without telling the presenter. Compare the observed event notes with your expected outcome. Keep any disagreement open until the team can reproduce the sequence."
+        ]
+      }
+    }
+  },
+  "review": {
+    "story": "dab-story-compiler-2026-12-30-dec30-wait-for-tool-not-audio",
+    "source_scope": "Independent original educational dialogue and fictional read-only engineering exercise, benchmark approximations attributed, no original article narration.",
+    "podcast_words": 663,
+    "practice_words": 330,
+    "duration": null,
+    "actual_audio_rendered": false,
+    "full_handoff_validator": "NOT_RUN_INCOMPLETE_FIVE_PAIRS_REMAIN",
+    "phase_one_draft_validator": {
+      "exit": 0,
+      "output": "Phase One DRAFT shape passes ['audio', 'figures', 'leads', 'learning']",
+      "scope": "Isolated exact protected Phase One loader with actual six draft identities; final scripts and media not verified",
+      "blob": "1cec8ddd1dae629633a10da136f8c23a794bed48"
+    }
+  }
+}
