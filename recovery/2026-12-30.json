@@ -1459,10 +1459,18 @@
           "pr_validation": "SUCCESS",
           "main_source_blob": "6be586a74736521d7e50d40534adbd8597a240e4",
           "main_push_run": 52780569966,
-          "main_push_status": "in_progress at readback",
+          "main_push_status": "completed SUCCESS",
           "live_selector_unchanged": true,
           "scope": "Source correction only; no new activation, image job, archive write or change to live media. Current live actual overlap remains open.",
-          "next": "Use the existing eligible protected deployment or next normal unlocked edition; verify actual new CSS and DOM; no replay of verified image job, no custom selector edit, no duplicate dispatch."
+          "next": "Use the existing eligible protected deployment or next normal unlocked edition; verify actual new CSS and DOM; no replay of verified image job, no custom selector edit, no duplicate dispatch.",
+          "post_merge_live_recheck": {
+            "observed_at": "2026-12-30T15:28:29.942Z",
+            "http": 200,
+            "revision": "a84abe7ffd8f6e36e2c8d2ae7009948b41de1ff9",
+            "actual_live_css_blob": "d5d2708404f986a8856aad7596e67224a95be237",
+            "expected_corrected_main_css_blob": "6be586a74736521d7e50d40534adbd8597a240e4",
+            "result": "LIVE STILL OLD, no activation yet; source-only success not live repair."
+          }
         }
       },
       "retest": {
@@ -1480,6 +1488,28 @@
         "phone": "Not tested this invocation"
       },
       "added_editorial_minutes": "unknown"
-    }
+    },
+    "report_readback": [
+      {
+        "path": "recovery/2026-12-30-monitor-final.json",
+        "blob": "06886eb453a3d2e9c11a0647fa5288b09442b875",
+        "verified": true
+      },
+      {
+        "path": "daily/2026-12-29/combined.json",
+        "blob": "a4c696f49af44982902a9bd25d1fcb76dbea92bf",
+        "verified": true
+      },
+      {
+        "path": "recovery/2026-12-16.json",
+        "blob": "8c07cbd4cef80d413d1f81ad6e91a262d422a3c8",
+        "verified": true
+      },
+      {
+        "path": "daily/2026-12-15/combined.json",
+        "blob": "e474106ef064bd5f1b2cf771ba98d5b2ce6f4443",
+        "verified": true
+      }
+    ]
   }
 }
