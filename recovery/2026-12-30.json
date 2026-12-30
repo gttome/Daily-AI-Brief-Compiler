@@ -2,13 +2,13 @@
   "schema_version": "daily-brief-recovery-v1",
   "edition_date": "2026-12-30",
   "cycle_date": "2026-12-29",
-  "observed_at": "2026-12-30T08:22:19.649Z",
+  "observed_at": "2026-12-30T08:25:05Z",
   "source_branch": "shadow/2026-12-30",
   "source_head": "8b90c1c2f75d7ca06ffafcd04f5952658df681ff",
-  "status": "PROTECTED_VIDEO_REPLACEMENT_IN_PROGRESS",
-  "stage": "PRESEAL_VIDEO",
-  "blocker": "Replacement probe 2/3 PASS (Linkr and AWS); Penpot direct fragmented MP4 blocked with duration NaN/zero. Changed native publisher HLS watch-page request validated and submitted; awaiting matching protected receipt. No locked bundle, staged job, approved images, or public Dec30 reader.",
-  "next_action": "Read actual protected receipt for the exact changed HLS request, compare digest and all three archive/playback checks; do not rerun unchanged attempt. If PASS, immediately finish editorial, percentage evidence, Watchlist, podcast and companion handoffs, seal before expiry, stage and dispatch the existing native image worker. If BLOCKED, preserve passing Linkr/AWS and replace only failed route with a genuinely independent qualifying program. Fresh alternate discovery remains incomplete.",
+  "status": "PROTECTED_VIDEO_PASS_EDITORIAL_INCOMPLETE",
+  "stage": "UNLOCKED_EDITORIAL_COMPLETION",
+  "blocker": "Video preseal resolved; no final editorial package or eligible image job.",
+  "next_action": "Reuse three passing signed-out archive/playback checks, no additional video discovery; authoritative final bundle validation before 12:21:37Z. Resolve measured/dated nontechnical article evidence, full podcast scope and exact durations, Watchlist and the six companions before sealing; dispatch existing image worker only on eligible immutable job.",
   "public_reader_verified": false,
   "guard_media_continuation": {
     "artifact": "shadow-runs/2026-12-30/editorial/guard-media-recovery-review.json",
@@ -521,5 +521,102 @@
     "next": "Read actual protected receipt for the exact changed HLS request, compare digest and all three archive/playback checks; do not rerun unchanged attempt. If PASS, immediately finish editorial, percentage evidence, Watchlist, podcast and companion handoffs, seal before expiry, stage and dispatch the existing native image worker. If BLOCKED, preserve passing Linkr/AWS and replace only failed route with a genuinely independent qualifying program. Fresh alternate discovery remains incomplete.",
     "aar_blob": "48780d57496b6fe51388013880eaad3f766601e9",
     "checkpoint_blob": "fdc8ec9b39899b196eaa54406e9b4694059b325b"
-  }
+  },
+  "monitor_0215_actual_protected_video_pass": {
+    "request_blob": "5d8e6ac9a4c48a6f84a9e720cc6132c44df8a6bd",
+    "receipt_blob": "b6adf0634b6f3b5860da618c109dce86ed57b2f4",
+    "receipt_commit": "8b90c1c2f75d7ca06ffafcd04f5952658df681ff",
+    "request_sha256": "443639b10dcaecfb3602389aa9821f335c924d9ba215a122208f0713d812267b",
+    "request_source_head": "6a449a00a9bcd4630ef9a02d97dcaf1ce0f76d94",
+    "checked_at": "2026-12-30T08:21:37.500Z",
+    "workflow_id": 52710762879,
+    "job_id": 163132131282,
+    "workflow_conclusion": "success",
+    "result": "PASS",
+    "archive": {
+      "result": "CLEAR",
+      "history_commit": "fea6fda140a5fd621ef48667dc9df4f3b624cf8c",
+      "checked_editions": 104,
+      "archived_programs": 208,
+      "programs": [
+        {
+          "url": "https://peertube.kaleidos.net/w/d3909dca-3a99-4e58-9e27-3af80f665bec",
+          "matches": [],
+          "title": "Penpot 2.20: AI agents across your whole workspace",
+          "publisher": "kaleidos.net"
+        },
+        {
+          "url": "https://peertube.watch/videos/watch/454a6539-ea3d-4e27-b052-f499c491829b",
+          "matches": [],
+          "title": "Linkr with an AI assistant: from cohort to dashboard",
+          "publisher": "peertube.watch"
+        },
+        {
+          "url": "https://github.com/user-attachments/assets/27faaec4-77b4-4863-96e8-eb481f721b7a",
+          "matches": [],
+          "title": "LMA: an AI teammate in your meetings",
+          "publisher": "github"
+        }
+      ]
+    },
+    "checks": [
+      {
+        "index": 1,
+        "title": "Penpot 2.20: AI agents across your whole workspace",
+        "url": "https://peertube.kaleidos.net/w/d3909dca-3a99-4e58-9e27-3af80f665bec",
+        "result": "SIGNED_OUT_FULL_EPISODE_PLAYBACK_PASS",
+        "checked_at": "2026-12-30T08:21:37.340Z",
+        "signed_out": true,
+        "full_episode_watched": false,
+        "playback_verified": true,
+        "duration_matched_player_advanced": true,
+        "expected_seconds": 348.8,
+        "observed_duration_seconds": 348.7200000000001,
+        "playback_start_seconds": 5.30901,
+        "playback_end_seconds": 7.917737,
+        "ready_state": 4,
+        "player_status": "NOT_YOUTUBE",
+        "frame_host": "peertube.kaleidos.net"
+      },
+      {
+        "index": 2,
+        "title": "Linkr with an AI assistant: from cohort to dashboard",
+        "url": "https://peertube.watch/videos/watch/454a6539-ea3d-4e27-b052-f499c491829b",
+        "result": "SIGNED_OUT_FULL_EPISODE_PLAYBACK_PASS",
+        "checked_at": "2026-12-30T08:21:37.376Z",
+        "signed_out": true,
+        "full_episode_watched": false,
+        "playback_verified": true,
+        "duration_matched_player_advanced": true,
+        "expected_seconds": 227.000001,
+        "observed_duration_seconds": 227.00000100000003,
+        "playback_start_seconds": 2.446363,
+        "playback_end_seconds": 5.082111,
+        "ready_state": 4,
+        "player_status": "NOT_YOUTUBE",
+        "frame_host": "peertube.watch"
+      },
+      {
+        "index": 3,
+        "title": "LMA: an AI teammate in your meetings",
+        "url": "https://github.com/user-attachments/assets/27faaec4-77b4-4863-96e8-eb481f721b7a",
+        "result": "SIGNED_OUT_FULL_EPISODE_PLAYBACK_PASS",
+        "checked_at": "2026-12-30T08:21:36.414Z",
+        "signed_out": true,
+        "full_episode_watched": false,
+        "playback_verified": true,
+        "duration_matched_player_advanced": true,
+        "expected_seconds": 322.517,
+        "observed_duration_seconds": 322.517,
+        "playback_start_seconds": 6.790907,
+        "playback_end_seconds": 9.395972,
+        "ready_state": 4,
+        "player_status": "NOT_YOUTUBE",
+        "frame_host": "github-production-user-asset-6210df.s3.amazonaws.com"
+      }
+    ],
+    "lock_deadline": "2026-12-30T12:21:37.500Z",
+    "preflight_replay": "Attempted; execution safety reviewer blocked external feed contact. Previous actual preflight preserved; authoritative exact protected receipt directly reconciled. No bypass or repeated probe."
+  },
+  "aar_blob": "96bd4933aa9cb6af65049caa425f0d712f5029c0"
 }
