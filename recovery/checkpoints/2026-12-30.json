@@ -3,13 +3,13 @@
   "edition": "2026-12-30",
   "edition_date": "2026-12-30",
   "cycle": "2026-12-29",
-  "role": "Recovery Guard",
-  "owner": "guard-dec30-1798599470000",
-  "execution_id": "guard-dec30-1798599470000",
+  "role": "Monitor",
+  "owner": "monitor-dec30-1798600881000",
+  "execution_id": "monitor-dec30-1798600881000",
   "initial_execution_observed_at": "2026-12-30T01:19:15.550271Z",
-  "heartbeat": "2026-12-30T03:04:11.000Z",
+  "heartbeat": "2026-12-30T03:29:47Z",
   "protected_main": "423eb5864ac2a7c4a2329ebe0e82ceb81e83066d",
-  "shadow_sha": "8cc1a02033ee4917b24377e7d98633dfc3971644",
+  "shadow_sha": "8ca85b19513cb6a32389430f697da7fc883d1ed3",
   "runtime": "ChatGPT Work Mode; GitHub connector; Node 24.24.0; first-party task run metadata observed; billing unknown",
   "completed": {
     "trend_input_blob": "0edf9333661973c6f75df8d98ad34bef70ad49ea",
@@ -85,11 +85,11 @@
     "inclusionai_full_av_review": false,
     "continuation": {
       "path": "shadow-runs/2026-12-30/continuation.json",
-      "blob_sha": "710bdb328a28912d7f3d69709104f8b91a43f667"
+      "blob_sha": "3f7413190e40cb597ade018093f9c256fbe0f3da"
     },
     "aar": {
       "path": "recovery/2026-12-30-editorial-aar.md",
-      "blob_sha": "76af4397637efeed226fbdb339cdfb3065681ea7"
+      "blob_sha": "8bb73d719dd5e4c1e9c1f2be823ddde857692a04"
     },
     "preseal_local_diagnostic": {
       "result": "production_evidence:video_candidate_review_incomplete:1",
@@ -234,10 +234,35 @@
       "blob_sha": "e797de4dcdb641dda1e64b5e2eea371a6eae60a1",
       "aar_blob": "fbe3f4d665d9bc3389bae400f8457e51f296b649",
       "recovery_blob": "5397e18cf3b844e21a51e7950255f688536d149e"
+    },
+    "monitor_2115": {
+      "artifact": "shadow-runs/2026-12-30/editorial/monitor-2115-media-continuation.json",
+      "artifact_blob": "af22237430c6e2cdb039f68ea8f63f9a0bfdcce2",
+      "guard_artifact_blob": "e797de4dcdb641dda1e64b5e2eea371a6eae60a1",
+      "aar_blob": "8bb73d719dd5e4c1e9c1f2be823ddde857692a04",
+      "preflight_output_sha256": "1b1f2bf5b4ede0b384ab1ff27aff23f196b0adc7a98ac1fcef5637927e75d038",
+      "video_new_qualified": 0,
+      "ai_explored": {
+        "publisher_reported_seconds": 2655,
+        "decoded_apple_seconds": 2748.786756,
+        "advancement_seconds": [
+          0.056856,
+          3.116587
+        ],
+        "transcript_last_timestamp_seconds": 2643,
+        "archive_30_no_match": true,
+        "status": "PROVISIONAL_RUNTIME_AND_TRANSCRIPT_MISMATCH"
+      },
+      "image_worker": "WAITING_FOR_READER",
+      "image_job": false,
+      "private_archive_reconciled": true,
+      "publication": false,
+      "recovery_blob": "0c09043fcc9ebaa78db541e5e9a9e0cee4154b98"
     }
   },
   "pending_stage": "EDITORIAL_CONTINUATION_BEFORE_LOCK",
   "next_actions": [
+    "Resume new monitor checkpoint; resolve AI Explored RSS vs Apple difference and preserve prior guard/primary evidence; no repeat of disqualified programs.",
     "Require a stable standalone candidate from a distinct eligible non-news publisher and completion of the still-open exact second review on an authorized route, or a qualified replacement. Keep allowed existing first candidate, no reopening or competing publication. Re-run preflight with the final review before lock.",
     "Finish independent podcast, Watchlist, final story, evidence, rights, mappings and companion requirements; use existing protected staging only when actually eligible.",
     "Image handoff remains pending exact protected staged job and no active image writer."
@@ -246,15 +271,15 @@
     "run_id": null,
     "attempt": null
   },
-  "previous_heartbeat": "2026-12-30T02:14:25.197Z",
+  "previous_heartbeat": "2026-12-30T03:04:11.000Z",
   "owner_intervention": {
     "observed": true,
     "scope": "Owner requested immediate Dec30 recovery, inline Monitor run; publication not verified",
     "verified_unattended": false
   },
-  "previous_owner": "monitor-dec30-explicit-1798595571590",
+  "previous_owner": "guard-dec30-1798599470000",
   "handoff": {
-    "reason": "New unlocked podcast evidence and independent video discovery dispositions; protected video pool remains incomplete. Preserve current verified reader and resume from exact missing input.",
+    "reason": "Actual public playback and transcript evidence saved, new independent source dispositions; video pool remains incomplete, no protected request and no eligible image handoff. Resume without duplicating completed research.",
     "next_existing_role": "Monitor/Guard",
     "no_recursive_dispatch": true
   },
