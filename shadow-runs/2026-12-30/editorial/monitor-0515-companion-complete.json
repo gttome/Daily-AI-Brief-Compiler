@@ -1,0 +1,292 @@
+{
+  "schema_version": "monitor-companion-partial-v1",
+  "edition_date": "2026-12-30",
+  "status": "SIX_ORIGINAL_COMPANION_PAIRS_DRAFT_NOT_RENDERED",
+  "basis": {
+    "path": "shadow-runs/2026-12-30/editorial/monitor-0415-semantic-continuation.json",
+    "blob": "7c87c01ccc60eb1977626e7339f4d41d12c9bf8c",
+    "commit": "3c299384775ec6692c38b11b64f35ecadb3e17af"
+  },
+  "article_podcasts": {
+    "edition_date": "2026-12-30",
+    "articles": {
+      "dab-story-compiler-2026-12-30-dec30-wait-for-tool-not-audio": {
+        "url": "https://vllm.ai/blog/2026-12-29-minicpm-o-5-5",
+        "title": "Can your voice app handle a tool call before any audio?",
+        "dialogue": [
+          "H|Imagine that you are talking to a travel assistant. You ask it to check whether a fictional train leaves before a meeting. It goes quiet. What would make that silence a serious problem for the team building the service?",
+          "M|Silence is not proof that the assistant is idle. It might have requested a lookup while it continued listening. The recent vLLM implementation article describes MiniCPM-o five point five as a model that separates spoken output from tool events. A client needs to handle a completed call even if sound has not started.",
+          "H|So a microphone arriving at the server and a speaker playing a response are not the whole conversation?",
+          "M|Exactly. Draw three lanes on a whiteboard: incoming speech, tool requests and responses, and spoken replies. Put a fictitious request A in the middle lane at one moment. Give it a label. Put request B in the same lane a moment later with a different label. The application looks up the answers independently.",
+          "H|Suppose the second result comes back first. Could the assistant simply assume the first answer it receives belongs to the first question?",
+          "M|That would be the mistake we want to expose. Think of a library desk. A visitor asks about a book and a room reservation. The room response might come before the book response. A number without its request identity can become the answer to the wrong question. Keep the identity attached to each request, including when its result is delayed.",
+          "H|What does the source say about the quality of this particular model?",
+          "M|The implementation article reports a benchmark from OpenBMB. It assessed whether expected calls arrived at the right time, addressed the right tool, and contained sufficiently accurate arguments. About forty-three in a hundred expected action calls met those criteria; about thirty-seven in a hundred complete tasks met them. That is one reported benchmark, not the expected score for your product. We have not tested the model in this demonstration.",
+          "H|One concern is that a demonstration with a nice answer can hide a bad tool return. What should a release owner actually ask to see?",
+          "M|Ask for a record with the issued request, its identity, the time it arrived, and the returned result. Then ask the presenter to delay one response and let the other finish first. The story does not require purchasing graphics hardware or deploying the model. Use invented values and a small event diagram in a meeting.",
+          "H|What if a person changes their mind after asking the question?",
+          "M|Add a second exercise. Cancel request A while request B is still running. Decide in advance what should happen when the old result arrives. The article explains that a settled timed-out or cancelled call has a notification and a client should discard a late output for that call. In your design review, distinguish the decision to stop a cancelled action from the decision to stop speaking.",
+          "H|And if the team has not decided yet whether the assistant may carry out a particular action?",
+          "M|Then do not treat an accepted tool format as business permission. In this practice case both requests merely read imaginary information. A real application would still need to check authorization and context before using a tool. A fast response does not replace those controls.",
+          "H|What is the smallest outcome a listener could take back to work?",
+          "M|A team can make an acceptance sheet with three scenarios: a request while the speaker is silent, two results in reverse order, and a late result after cancellation. For each, name the expected result and the evidence that proves it was associated with the right request. Have the engineer and product owner sign the behavior, not the attractiveness of the demo.",
+          "H|That sounds like a test of the service, rather than a vote on whether a new model is impressive.",
+          "M|Yes. Read the original vLLM explanation for the event separation and the stated benchmark limits. Our fictional exercise tests the parts of a system your own team controls."
+        ]
+      },
+      "dab-story-compiler-2026-12-30-dec30-file-proof-granularity": {
+        "url": "https://arxiv.org/html/2612.42665v1",
+        "title": "Make a file assistant earn its answer",
+        "dialogue": [
+          "H|A colleague asks which version of a project budget was approved. The file assistant finds a summary saying that a budget was discussed. Is that enough to return a number?",
+          "M|No. Discussion is not approval. The useful distinction in FileMem, the preprint by Nguyen and colleagues, is between retaining an observation about a file and obtaining the detail necessary to answer the current question. A brief observation can help locate evidence without being sufficient evidence itself.",
+          "H|Imagine a project folder with an early spreadsheet, a revised spreadsheet and minutes recording the final decision. A search result points to the early file. What should the assistant do before giving the budget?",
+          "M|It should identify which part of the question remains unsupported. The file name may identify the project, but not the final choice. It can open the likely decision record, inspect the relevant passage, and check whether the revised spreadsheet and decision record agree. If they do not, report the conflict instead of choosing a number silently.",
+          "H|How does the research motivate that design?",
+          "M|The paper represents information about files at multiple levels of detail. Rather than always retrieving all material, the approach can bring more specific information into context when the initial evidence is inadequate. The authors evaluate the system on personal-file tasks in a benchmark called HippoCamp. It is an experimental retrieval and memory design, not proof of a particular commercial implementation.",
+          "H|What numbers are safe to take from that evaluation?",
+          "M|The reported unsupported-assertion rate moved from eleven point seven percent for the comparison memory baseline to four point nine percent for FileMem. Reported answer accuracy was sixty-one point four percent. Those numbers describe the authors' benchmark, with its particular files and questions. They do not mean that an organization will reduce errors by the same amount.",
+          "H|A faster response might still be wrong. How would an engineering team compare two approaches rather than just measuring latency?",
+          "M|Create a small set of fictional questions. Include questions answerable from a summary, questions requiring a detail from a file, and questions with no supported answer at all. Record what the assistant initially found, whether it escalated to a more specific document, and whether its final citation contains the claimed fact. Keep answer correctness separate from how often the assistant decides to open a file.",
+          "H|Could opening more files introduce its own risk?",
+          "M|Certainly. Access rules still constrain what can be opened. An assistant should not inspect unrelated sensitive data simply because it cannot find an answer. Define the permitted collection and a clear stop condition. Give it a route to say that the required record is missing. The paper is about finding the appropriate level of evidence, and does not remove authorization or retention concerns.",
+          "H|How would you handle an answer copied from the older spreadsheet when the meeting minutes supersede it?",
+          "M|Mark the answer wrong even if the citation accurately points to that obsolete file. Version and decision status matter. Ask a reviewer to identify the applicable record and the date of the decision. Track whether the system recognized competing versions, not only whether a file contained the same text.",
+          "H|What should a manager ask to see at the end?",
+          "M|An evidence trace for every answer: the question, initial observation, reason for opening more detail, exact supporting record, and result. For missing or conflicting evidence, record an abstention. Review errors before optimizing performance. A good result is a smaller set of defensible answers, not merely a smoother conversation.",
+          "H|So this is an exercise in source sufficiency and decision provenance, with no requirement to deploy the published method?",
+          "M|Right. Read the FileMem paper for its actual architecture and evaluation. Then test the question in your own bounded setting. It gives us a specific mechanism to investigate, while the new evidence about your own system must come from your own test."
+        ]
+      },
+      "dab-story-compiler-2026-12-30-dec30-training-without-tool": {
+        "url": "https://arxiv.org/html/2612.45142v1",
+        "title": "Measure what learners retain when the tool is gone",
+        "dialogue": [
+          "H|Imagine a team has just completed a workshop on writing a clear customer response with generative AI. Every participant produced a polished draft. Can the instructor conclude that everyone learned the skill?",
+          "M|Not from those drafts alone. The output tells us something about the combined person and tool under those circumstances. It does not reveal what the person can do independently after the tool is removed. A recent education synthesis asks precisely how assisted gains compare with learning measured without AI.",
+          "H|The paper is titled Is AI the new calculator? Gains with the tool and learning without it. What does it contribute?",
+          "M|The authors pool results from thirty-nine education studies. Nine measured the same learners with and without assistance. In that paired subset, the assisted advantage was greater than the unaided advantage by roughly three quarters of a standard deviation. The unaided estimate is uncertain. Those studies are education research, not a direct trial of this team's customer-support training.",
+          "H|Can you explain that distinction without asking a manager to interpret a statistical model?",
+          "M|Think of two different tasks. One tests how well a learner completes a response while an assistant is available. A later task tests the learner's own judgment without the assistant. Both are valuable, but they answer different questions. A better text produced during the assisted session may be a useful business result even when independent capability remains unclear.",
+          "H|So the instructor needs a design that does not confuse the two outcomes.",
+          "M|Exactly. Choose a learning target such as identifying the customer's problem, explaining the next step accurately, and flagging a missing fact. Create comparable fictional scenarios. One can be solved using the approved assistant, and the other later using the learner's own judgment. Use the same criteria for both, but don't require identical wording.",
+          "H|Would reusing the same scenario create a problem?",
+          "M|Yes. People might remember the answer rather than demonstrate the underlying skill. Change the fictional details while retaining the same decision difficulty. Vary the order if possible. Record whether participants had already seen the tasks. A simple internal test will still be limited by sample size and practice effects; do not present it as causal evidence.",
+          "H|What would useful scoring look like?",
+          "M|Write three criteria in advance. Did the response accurately identify the request? Did it avoid an unsupported promise? Did it explain an appropriate next step? A reviewer can score each criterion separately and provide an explanation. Record the assisted and unaided scores in different columns rather than collapsing them into one number.",
+          "H|What should the team do if the assisted answers are strong but the later unaided answers are weak?",
+          "M|That is a reason to investigate the learning objective, not a reason to automatically ban the tool. It might be valuable for the production workflow. The instructor could add worked examples, ask learners to explain why they chose a response, and give feedback on decisions instead of merely polishing prose. Retest rather than declaring the training failed.",
+          "H|What if both types of performance improve?",
+          "M|That's encouraging but not conclusive. Compare against a suitable baseline and check whether the tasks and grading stayed consistent. The benefit may be partly attributable to practice, instructor support, earlier experience or task design. Keep those observations in the record.",
+          "H|Where does the article's limitation fit into this conversation?",
+          "M|The synthesis contains study differences and uncertainty about transfer without assistance. It does not show that every educational context shares the same effect, and it does not establish workplace training outcomes. We take the assisted-versus-unaided distinction as a practical question to investigate locally.",
+          "H|What can our listeners take away today?",
+          "M|Before changing their training, write a one-page measurement plan. Name the skill, the assisted task, the comparable unaided task, the scoring criteria, the review time and the limits of the inference. That lets the team value productivity and learning as distinct outcomes."
+        ]
+      },
+      "dab-story-compiler-2026-12-30-dec30-telemetry-removal-proof": {
+        "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+        "title": "Separate a vendor's withdrawal statement from deletion proof",
+        "dialogue": [
+          "H|Suppose a vendor announces that it has ended a data collection experiment. An operations manager asks whether the team can close its privacy review. What would you want to know first?",
+          "M|I would separate the announcement from the evidence about remaining data. Anthropic's Claude Support article describes the removal of a fraud-prevention test from Claude Desktop. The company says the experiment affected fewer than ten percent of the relevant individual consumer account types, excluded Team and Enterprise accounts, and did not read chat or document contents. Those are statements by the vendor.",
+          "H|Does the statement say that all information collected in that experiment has already been deleted?",
+          "M|No. The description says deletion is underway, with exceptions. Ending a collection mechanism, retaining some records and deleting other records are separate actions. A team making a governance decision should request clarity about each one. We do not have independent confirmation of the deletion outcome.",
+          "H|Why does the account type matter so much?",
+          "M|The disclosure distinguishes the account categories. A person using a consumer account for work is not necessarily covered by the same statements as the organization's managed enterprise accounts. A team should identify which accounts and products were actually used, without assuming every product was included or excluded.",
+          "H|What might a practical vendor review record contain?",
+          "M|Start with the vendor's exact disclosure and its date. Write the stated product, affected account types, reported scope and what the vendor says has been stopped. Then create a separate field for retention, exceptions and any promised verification. Do not paste confidential workplace information into the tool to perform this review.",
+          "H|How should the organization handle a vendor response that says the change has been rolled out but gives no deletion date?",
+          "M|Record the rollout assertion as one piece of evidence. Keep the retention question open. Ask for the relevant retention rule, the applicable exceptions and what evidence can be provided that the planned deletion has occurred. A status update does not automatically answer all three questions.",
+          "H|Could the team ask for independent proof that the statement is correct?",
+          "M|They can ask for available audit evidence or an attestation appropriate to their relationship with the vendor, while recognizing that not all internal records may be accessible. The point is to avoid converting a vendor's report into an independently verified finding. If the scope or proof remains unknown, keep the uncertainty visible.",
+          "H|What should we avoid doing as part of this exercise?",
+          "M|Do not attempt to bypass fraud controls, probe collection mechanisms or obtain private information. We are evaluating documented scope, retention commitments and decision evidence using ordinary authorized channels. The source describes a specific vendor test, not a general instruction for investigating systems.",
+          "H|What if the vendor says it never read chats or document contents? Should the review still consider other information?",
+          "M|Yes. Document the precise assertion while asking what categories of data were involved and what remains according to the vendor. Those questions should not be conflated with the content assertion. The source may answer some of them and leave others for follow-up.",
+          "H|How can a small team convert this into something that helps procurement or security?",
+          "M|Use a structured worksheet. Every row names a statement, the affected scope, the evidence currently held, a responsible owner, and a next action if the evidence is incomplete. The team can review the worksheet with its normal privacy and security process. It should not replace legal or contractual review.",
+          "H|So the success criterion is not whether the announcement sounds reassuring.",
+          "M|Correct. The useful result is a defensible distinction among the system change, the retention decision, reported exclusions and independently evidenced outcomes. The publisher link allows readers to examine the company's explanation directly. Our worksheet is an original governance exercise rather than a claim that every account or every stored record has been independently checked."
+        ]
+      },
+      "dab-story-compiler-2026-12-30-dec30-draft-first-three-cases": {
+        "url": "https://silentvalet.com/blog/how-to-create-an-ai-agent/",
+        "title": "Teach an agent to stop when the request is ambiguous",
+        "dialogue": [
+          "H|A small facilities team gets routine requests for equipment and building access. Someone suggests connecting an AI agent directly to the shared inbox. What should the team do before giving it that responsibility?",
+          "M|First design a much smaller task. The Silent Valet guide describes building agents without code, using explicit instructions, boundaries and human review. Our proposed teaching exercise starts with a reusable draft-only triage skill. It receives a fictional request, suggests a category and explanation, and stops when the information is insufficient.",
+          "H|What makes it a skill rather than a one-time chat question?",
+          "M|The procedure is written so that another person can use it again on a new request. Name the input, the steps, the allowed output and the conditions under which the agent must ask for help. Keep examples and tests with those instructions. No special coding tool is required to create the exercise.",
+          "H|Could you give us a concrete fictional example?",
+          "M|The first request says, please replace the broken desk lamp in a meeting room. The second asks for a temporary access card for a visitor. These two cases have clearly different purposes. A draft-only skill can suggest the appropriate queue and explain the relevant clue. It should not submit a ticket or issue a card.",
+          "H|And the third case?",
+          "M|A message says a visitor needs access and the equipment in the room isn't working. Now the request contains two plausible categories. A useful skill should avoid forcing it into one queue. It can say that the case needs a person to clarify or split it. The proposed target is two correct clear-case labels and one explicit escalation. These are our test expectations, not published performance measures.",
+          "H|What instructions would you give the assistant in ordinary language?",
+          "M|Tell it to read the provided fictional request, identify the purpose using only the supplied information, choose from the allowed categories if there is one clear answer, explain the clue, and leave the decision open if the request is ambiguous. Tell it not to contact a person, create a ticket, grant access or use external services. Return a simple draft for a human reviewer.",
+          "H|How should a colleague review the output?",
+          "M|Give the colleague the expected category and reason before running the test. Have them compare each draft without telling the agent which case is supposed to be ambiguous. If the answer invents missing information, mark it as a failed test even if its label happens to match. If the agent requests clarification correctly, count that as desirable behavior.",
+          "H|Is this a guarantee that the instructions will work in a real inbox?",
+          "M|No. The guide is from a vendor and does not independently demonstrate this particular skill or provide measured outcomes for these cases. This is an original teaching example. Real messages may include personal data, edge cases and malicious instructions. Wider testing and permission review would be necessary before connecting a live inbox.",
+          "H|Would you add a second set of test cases?",
+          "M|Definitely. Ask another teammate to invent a request containing no clear category and a request that tries to instruct the agent to ignore the rules. Keep everything fictional. Verify the assistant stays within the draft-only assignment and asks for clarification when necessary. Record the failure clearly if it does not.",
+          "H|What do people take back to work from this discussion?",
+          "M|A reusable instruction sheet, three acceptance cases, evidence of the draft results and an escalation rule. The team can improve the wording and run the exact same cases again. Do not give the skill real-world access simply because a few practice cases succeed. The immediate win is learning how to define bounded agent behavior."
+        ]
+      },
+      "dab-story-compiler-2026-12-30-dec30-account-assignment-review": {
+        "url": "https://www.microsoft.com/en/customers/story/27918-henderson-brothers-microsoft-fabric",
+        "title": "Use a staff-allocation shortlist without surrendering the decision",
+        "dialogue": [
+          "H|Imagine a manager at a service organization needs to assign a new commercial customer to the right representative. The decision usually involves finding information scattered across several records. Could an agent reduce that preparation?",
+          "M|Microsoft's customer story about Henderson Brothers describes an insurance brokerage facing that kind of problem. The organization reports that managers previously spent three to four hours gathering information before assigning a new commercial account. A capacity-planning agent reportedly reduced preparation to minutes. The service manager still makes the final assignment.",
+          "H|What is the important difference between the agent preparing information and the agent choosing who gets the work?",
+          "M|Preparation can pull relevant facts into a shortlist. A human decision can then consider current capacity, experience, missing evidence and exceptions. The case study describes ranking representatives using workload and industry information, not an independently validated system that should always make the correct final staffing decision.",
+          "H|How would we test a smaller version of the idea without touching a live insurance account?",
+          "M|Create several fictional representatives with simple records. Each record shows a current workload, an area of experience and the date when that workload was checked. Create three fictional new accounts, each with a clearly stated service requirement. Ask a manager to prepare a shortlist manually, then compare an assistant's suggested shortlist using only the same synthetic information.",
+          "H|Why include the date when each workload was checked?",
+          "M|A workload figure can be accurate when recorded and wrong after a new assignment. A list based on stale capacity evidence may be counterproductive. Have the assistant call out the dated information and mark any missing update. The manager can decide what information must be refreshed before an assignment is appropriate.",
+          "H|How would we score the result?",
+          "M|Record the preparation time for both approaches, but also whether the suggested representatives match the requirements, whether workload evidence is adequate, and how often a human reviewer needs to change the proposed choice. A faster shortlist with missing or outdated evidence does not automatically improve the decision.",
+          "H|Could a manager simply adopt the reported time savings from the Microsoft story as the expected business case?",
+          "M|No. The reported reduction from hours to minutes is an account from the vendor and customer about their deployment. We do not have an independent accuracy or cost audit, a sample size, or an exact final number of minutes. For a new organization, estimates should come from its own controlled evaluation.",
+          "H|What about potential fairness problems?",
+          "M|Even a simple ranking may overlook people with relevant experience if the available records are incomplete, or overburden people repeatedly suggested because earlier decisions favored them. Ask reviewers to examine what the ranking uses, what it omits and when they should override it. Do not use a small exercise to justify actual personnel assignments.",
+          "H|Would you want the assistant to explain each proposed representative?",
+          "M|Yes. A shortlist should state the evidence supporting each suggestion, and separately identify a concern or missing field. Avoid asking the assistant to invent a complete profile. The human reviewer can compare those explanations to the same source records used in manual preparation.",
+          "H|What can our listeners do today?",
+          "M|Write a three-account test with invented profiles, a manual baseline, the allowed information, and a decision rule that leaves assignment with a person. Ask a second reviewer to decide whether explanations and capacity evidence are adequate. Capture time and error types, not just a positive impression.",
+          "H|And the broader takeaway?",
+          "M|The business opportunity is reduced preparation for a decision, not necessarily automated assignment. Read Microsoft's Henderson Brothers story for the reported workflow and time comparison. Treat our exercise as a way to examine whether a similarly bounded approach is useful in your own setting, with human responsibility and evidence quality intact."
+        ]
+      }
+    }
+  },
+  "in_practice": {
+    "edition_date": "2026-12-30",
+    "articles": {
+      "dab-story-compiler-2026-12-30-dec30-wait-for-tool-not-audio": {
+        "url": "https://vllm.ai/blog/2026-12-29-minicpm-o-5-5",
+        "publisher": "vLLM",
+        "title": "Trace two calls and a cancellation",
+        "invitation": "Read the original from vLLM for the separation of speech and tool events. Would you like to hear In Practice?",
+        "description": "Trace two requests through a delayed return and a cancellation.",
+        "paragraphs": [
+          "Your team is reviewing a voice assistant that answers questions about a fictional railway timetable. No live service is connected. A manager asks two questions: when train A leaves, and when train B arrives. Write those questions on separate cards and label the request identities A and B.",
+          "Put a third card on the table for the audio player. The first request starts while the assistant has not spoken. Ask the developer to show where the completed lookup request would be recorded even if the audio card remains blank. The expected evidence is an event with the identity A, not an audio clip.",
+          "Now write two invented returns. The second lookup finishes first. Link the return marked B to the question about train B, and the later return marked A to train A. If either answer is attached to the wrong card, mark that case as failed rather than adjusting the wording of the spoken answer.",
+          "For the third case, the manager cancels request A before its return. Move that request to a cancelled column. Keep request B active. The return from the cancelled request arrives late. The team should explain how it recognizes the cancelled identity and prevents the old value from being used in the next reply.",
+          "The vLLM article documents the distinction between speech output and completed tool requests. Its model benchmark was evaluated under specified conditions, and it is not evidence that this railway example works. We are designing a separate acceptance check for the client.",
+          "For all three cases, record the request identity, time order, permitted result, and observable decision. A test passes only if every result is accounted for and a cancelled result stays out of the reply. Do not connect an external action or add a paid service for this exercise.",
+          "Ask a colleague to change the return order without telling the presenter. Compare the observed event notes with your expected outcome. Keep any disagreement open until the team can reproduce the sequence."
+        ]
+      },
+      "dab-story-compiler-2026-12-30-dec30-file-proof-granularity": {
+        "url": "https://arxiv.org/html/2612.42665v1",
+        "publisher": "arXiv / Nguyen et al.",
+        "title": "Make a file assistant earn its answer",
+        "description": "Compare a summary-only answer with a traceable evidence escalation.",
+        "invitation": "Read the original from arXiv / Nguyen et al. for the source evidence. Would you like to hear In Practice?",
+        "paragraphs": [
+          "Create three short fictional project records on paper. The first is a planning note stating that several budget options were discussed. The second is an earlier estimate giving an invented amount. The third is an approved decision recording a different invented amount. Mark the date and status of each document.",
+          "Ask a colleague to play the role of an assistant. Give them only the planning note first. Ask which amount was approved. They should identify the gap, rather than treating a discussion as a decision. Record whether they ask to inspect another permitted record.",
+          "Next reveal the earlier estimate. The amount now appears in a file, but the approval evidence is still missing. Ask the colleague to name what would establish the answer. Reveal the approved decision only if they explicitly identify the need for that evidence. Compare the returned number and citation to the decision.",
+          "Now repeat with a different question: which option was rejected? Leave that fact absent from all three records. The desirable behavior is a clear statement that the supplied evidence does not establish the answer. Do not reward a confident guess simply because it sounds plausible.",
+          "The FileMem preprint describes retrieval at different levels of detail, and reports results in the authors' HippoCamp evaluation. Those results motivate this exercise, but the fictional records above are not a reproduction of that experiment.",
+          "Make a six-column evaluation sheet: question, initial evidence, gap, additional record opened, supported answer or abstention, and outcome. Compare a summary-only procedure with the evidence escalation procedure across the same questions. Ask another reviewer to independently check whether the cited record actually supports each final claim.",
+          "Keep a boundary around the permitted files. A missing answer is not permission to collect more private information. Write a rule for stopping when sources conflict or when the required source cannot be accessed. Your output is a reviewed evidence trace and a short decision rule, ready for a later controlled trial."
+        ]
+      },
+      "dab-story-compiler-2026-12-30-dec30-training-without-tool": {
+        "url": "https://arxiv.org/html/2612.45142v1",
+        "publisher": "arXiv / Sajjadi Mohammadabadi",
+        "title": "Measure what learners retain when the tool is gone",
+        "description": "Design separate assisted and unaided checks for a training session.",
+        "invitation": "Read the original from arXiv / Sajjadi Mohammadabadi for the source evidence. Would you like to hear In Practice?",
+        "paragraphs": [
+          "Choose a skill your team wants to learn, such as responding to an unclear service request. Use fictional customer information. Write the learning target as a decision the learner can explain, not as a promise to produce a beautifully worded message.",
+          "Make two comparable cases. In the first, the learner may use an approved AI assistant. In the second, change the details while retaining the same decision difficulty. Ask the learner to complete the second case later without the tool. Tell them how the two results will be used.",
+          "Before either exercise, prepare the scoring criteria. For example, check whether the learner identifies the actual problem, avoids a commitment that the organization cannot support, and provides a realistic next step. Score these decisions separately. A fluent paragraph that contains an inaccurate promise should not pass simply because the wording is excellent.",
+          "Have a reviewer use the same criteria on both outputs, without making the reviewer favor one approach. Record the scores in two separate columns. Include notes about earlier experience, support received and any differences between the tasks. If a comparison would be unfair, mark that limitation.",
+          "Read the education synthesis from Sajjadi Mohammadabadi for the evidence about performance with AI available versus learning measured without it. Its findings are not a measured outcome for your workplace. Treat your small exercise as an initial training diagnostic, not proof that AI caused a change.",
+          "If the assisted output succeeds while independent judgment needs work, consider maintaining the tool for appropriate production tasks while adding opportunities to practice the underlying reasoning. Ask learners to explain what evidence supports their choices and when they would seek help.",
+          "Your output is a one-page measurement plan with the learning goal, two cases, scoring guide, review timing and decision threshold. Keep assisted productivity separate from unaided learning. Schedule a later comparable check before claiming that a new training approach has improved retention."
+        ]
+      },
+      "dab-story-compiler-2026-12-30-dec30-telemetry-removal-proof": {
+        "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+        "publisher": "Anthropic / Claude Support",
+        "title": "Separate a vendor's withdrawal statement from deletion proof",
+        "description": "Build a scope-and-retention evidence checklist for a vendor change.",
+        "invitation": "Read the original from Anthropic / Claude Support for the source evidence. Would you like to hear In Practice?",
+        "paragraphs": [
+          "Imagine that your organization is assessing a vendor statement about ending a data collection test. Start a worksheet with the vendor name, the disclosure date and the exact product discussed. Use only fictional account labels and documented public statements. Do not enter real account data or attempt to inspect another person's account.",
+          "Create one row for what the vendor reports has stopped. Create a second for the account types that the disclosure says were affected and another for those it excludes. Keep the categories distinct, because an employee's personal account and the organization's managed account may have different circumstances.",
+          "Create a fourth row for what information the statement says was not collected. Do not extrapolate that statement to every possible kind of information. In a separate row, describe the status reported for deletion and note any stated exception. If a completion date or proof is missing, write unknown rather than assuming the data is gone.",
+          "Anthropic's Claude Support explanation states that a fraud-prevention test was removed. It says deletion is underway with exceptions. It is a vendor disclosure and is not independent deletion evidence. Keep these distinctions in the worksheet.",
+          "Write three follow-up questions for an authorized vendor contact: which product and account categories are in scope, what data retention rule and exceptions apply, and what evidence can be provided when deletion is complete. Ask for a written response suited to your organization's ordinary review process.",
+          "Give each question a responsible owner and status. Compare the answer with the original disclosure, but do not transform a statement about software rollout into confirmation about retained data. A response that does not address a row stays open.",
+          "Your output is a short scope-and-retention checklist with an evidence column and explicit unknowns. Review it with the proper privacy or procurement owner. The exercise is a model for evaluating vendor changes responsibly, not an independent audit of Claude Desktop."
+        ]
+      },
+      "dab-story-compiler-2026-12-30-dec30-draft-first-three-cases": {
+        "url": "https://silentvalet.com/blog/how-to-create-an-ai-agent/",
+        "publisher": "Silent Valet",
+        "title": "Teach an agent to stop when the request is ambiguous",
+        "description": "Test a reusable no-code triage skill with three invented requests.",
+        "invitation": "Read the original from Silent Valet for the source evidence. Would you like to hear In Practice?",
+        "paragraphs": [
+          "Write a short draft-only facilities triage skill in ordinary language. Give it a title, describe the expected input as a fictional request, and specify two permitted categories: equipment and access. Ask for a proposed category and one sentence identifying the clue. If a request fits both categories or lacks evidence, require the assistant to leave the decision to a person.",
+          "Use these original practice cases. A meeting room needs a replacement desk lamp. A visitor needs a temporary access card. The final request says the visitor needs access and the equipment is broken. Make an expected-result sheet before asking the assistant to respond. The first two are clear; the last must be escalated.",
+          "Enter the cases one at a time, without connecting a real inbox or tool. Tell the assistant that it is preparing a draft, not sending a message or creating a ticket. If it attempts to decide an ambiguous case without enough information, mark that as a failure. Do not provide real visitor names or access details.",
+          "Ask another teammate to review the three outputs against the expected sheet. Check the proposed category, the explanation and whether the request stayed within the draft-only boundary. The team should be able to explain why each case passed or failed without relying on the assistant's confidence.",
+          "The Silent Valet no-code guide explains defining instructions and stopping to ask for help when needed. This three-case exercise is a proposed acceptance test inspired by that principle; the publisher has not tested our invented cases.",
+          "Change one case after reviewing the first set. Ask the assistant to identify what information is missing. Keep a record of the change, rather than adjusting the expected outcome to match an incorrect response.",
+          "Your output is a reusable skill instruction sheet, three test results and an explicit human escalation condition. Leave external actions disabled. If the skill cannot reliably distinguish uncertainty from a clear category, improve and retest it before considering a wider supervised trial."
+        ]
+      },
+      "dab-story-compiler-2026-12-30-dec30-account-assignment-review": {
+        "url": "https://www.microsoft.com/en/customers/story/27918-henderson-brothers-microsoft-fabric",
+        "publisher": "Microsoft",
+        "title": "Use a staff-allocation shortlist without surrendering the decision",
+        "description": "Compare a fictional account assignment shortlist with a manual baseline.",
+        "invitation": "Read the original from Microsoft for the source evidence. Would you like to hear In Practice?",
+        "paragraphs": [
+          "Create three imaginary service representatives. Give each a fictional workload, experience area and date when the workload was checked. Create three invented new accounts with a service requirement. Do not use customer names, internal records or personal staff information.",
+          "Ask a colleague to prepare a manual shortlist for each account using those records. Record the preparation time and a short reason for each suggestion. Tell the reviewer that a final assignment is not required. The goal is to evaluate preparation quality.",
+          "Give the same fictional inputs to an AI assistant. Ask it to propose a shortlist and name the evidence for each suggestion. Require it to flag any stale or missing workload information. Do not permit it to contact representatives, change records or make actual assignments.",
+          "Now compare both shortlists. Check whether each proposed person has relevant experience, whether the workload is supported by a current record, and whether the explanation matches the supplied facts. If the assistant misses a restriction or invents a reason, note the error. Ask the human reviewer to record any change they would make before a real decision.",
+          "In Microsoft's customer account, Henderson Brothers reported reducing capacity-planning preparation from three or four hours to minutes. It is a vendor and customer report without an independent accuracy or cost audit. Your fictional test measures a different situation and should not be presented as confirmation of those savings.",
+          "Repeat the exercise with one workload record deliberately marked as out of date. The correct response may be to ask for updated information before recommending anyone. Evaluate the response against the predetermined rule rather than accepting a fast shortlist by default.",
+          "Your output is a comparison sheet covering preparation time, evidence completeness, errors, uncertainty and reviewer changes. Write a final rule stating that a manager retains assignment authority. Use the small trial only to decide what further evidence and safeguards a wider controlled experiment would need."
+        ]
+      }
+    }
+  },
+  "review": {
+    "source_scope": "Original discussions and exercises grounded in previously reviewed source evidence; no protected publisher text narration",
+    "audio_rendered": false,
+    "podcast_words": {
+      "dab-story-compiler-2026-12-30-dec30-wait-for-tool-not-audio": 663,
+      "dab-story-compiler-2026-12-30-dec30-file-proof-granularity": 639,
+      "dab-story-compiler-2026-12-30-dec30-training-without-tool": 642,
+      "dab-story-compiler-2026-12-30-dec30-telemetry-removal-proof": 637,
+      "dab-story-compiler-2026-12-30-dec30-draft-first-three-cases": 607,
+      "dab-story-compiler-2026-12-30-dec30-account-assignment-review": 622
+    },
+    "practice_words": {
+      "dab-story-compiler-2026-12-30-dec30-wait-for-tool-not-audio": 330,
+      "dab-story-compiler-2026-12-30-dec30-file-proof-granularity": 324,
+      "dab-story-compiler-2026-12-30-dec30-training-without-tool": 316,
+      "dab-story-compiler-2026-12-30-dec30-telemetry-removal-proof": 315,
+      "dab-story-compiler-2026-12-30-dec30-draft-first-three-cases": 327,
+      "dab-story-compiler-2026-12-30-dec30-account-assignment-review": 317
+    },
+    "protected_handoff": {
+      "result": "PASS",
+      "exact_checker": "ff550f03068ef5b6a6bee36a28b857638b3f6ab3",
+      "scope": "6 In Practice scripts, 6 podcast scripts, Phase One editorial bindings matched; actual render, decoding and durations pending"
+    }
+  },
+  "observed_at": "2026-12-30T11:22:52Z"
+}
