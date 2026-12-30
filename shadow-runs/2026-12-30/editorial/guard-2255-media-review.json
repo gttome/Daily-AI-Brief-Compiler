@@ -1,0 +1,153 @@
+{
+  "schema_version": "guard-media-continuation-v1",
+  "edition_date": "2026-12-30",
+  "cycle_date": "2026-12-29",
+  "observed_at": "2026-12-30T05:00:38Z",
+  "base_shadow_head": "51f7f191284943866ca427b5b19eed332f0394d7",
+  "protected_main": "423eb5864ac2a7c4a2329ebe0e82ceb81e83066d",
+  "status": "BLOCKED_BEFORE_PROTECTED_REQUEST",
+  "previous": {
+    "immediate_media_review_blob": "d243813c09f126e4af100f41b615986c6ad0f0f5",
+    "guard_2155_media_blob": "54b795d90ce629778eaef0caf3700b653bb8635f",
+    "top10_base_blob": "5180155c37599e618aa01ce41f39ad87e70b007a",
+    "pinned_trend_input_blob": "0edf9333661973c6f75df8d98ad34bef70ad49ea",
+    "top10_supplement_blob": "c735733a4e4307eaa728c84eb4b3e8c134c53967",
+    "top10_media_review_blob": "ceae32a7ad38aaaa29e6f274c7847d8099b86c3a",
+    "supplements_scope": "Target and base blob match. Reviewed as discovery evidence only; retained event exclusions, no transferred video pass."
+  },
+  "preflight": {
+    "policy": "recovery/video-policy.md",
+    "policy_git_blob": "e14f6db1759f1c0dc02132264211e25e506151d0",
+    "script": "recovery/dec21-preflight.mjs",
+    "script_git_blob": "baa097fe5bc09e19510a021c24a530696c0378fa",
+    "prior_live_watchlist": "68d53e0c3568523712db333edaf9d779155236da",
+    "startup": {
+      "exit": 0,
+      "sha256": "9fdc6072eae1b0e5a9d5b63367c990cedfb33992208d70fe4d298773928cfd0e",
+      "decision": "CHECK_BRANCH",
+      "prior_requests": 7,
+      "prior_programs": 14
+    },
+    "review": {
+      "exit": 0,
+      "sha256": "7bccd51fecf9a310474cce245a94f9dad707e55bc72ae88e90bc41e486bc8db2",
+      "drought": 3,
+      "active": 67,
+      "lock_attempted": false,
+      "actions": [
+        "Expand to two unused source families if no qualified new topic",
+        "Find independent native routes for both slots",
+        "Replenish non-news reserves"
+      ]
+    }
+  },
+  "first_missing": {
+    "path": "shadow-runs/2026-12-30/editorial/preseal-video-request.json",
+    "previous_exact_unsubmitted_diagnostic": "production_evidence:video_candidate_review_incomplete:1",
+    "status_after": "HTTP 404 at exact base. Need third current substantive distinct non-news publisher and validated completion of the six-candidate review ledger (or a valid substitute for the incomplete exact second program); no signed pass."
+  },
+  "retained": [
+    {
+      "publisher": "StarkMind",
+      "scope": "Prior full edited transcript and signed-out advancing sample preserved; not protected."
+    },
+    {
+      "publisher": "Build N Earn",
+      "url": "https://www.dailymotion.com/video/xc7sdgu",
+      "scope": "Prior complete platform transcript and signed-out 456.6-second program observation preserved; original publication/registered route, full-archive novelty and protected verification not passed."
+    }
+  ],
+  "new_video": [
+    {
+      "source": "https://www.tella.tv/help/integrations/auto-capture-get-started",
+      "also": "https://www.tella.tv/help/editing/edit-with-the-tella-agent",
+      "observed": "10 exact publisher iframe pages returned metadata; observed durations [50.7,10.6,12.599,16.55,12.7,6,8.497,13.7,11.167,16.7] seconds",
+      "scope": "HTML metadata, no playback or AV claim",
+      "disposition": "All <180s; neither page establishes original program recording dates."
+    },
+    {
+      "source": "https://api.media.ccc.de/public/conferences/40c3",
+      "observed": "187 conference catalogue records; no suitable standalone candidate within 180–1200s in returned catalogue. Same-day AI policy 1929s; small-model talk 2337s; data brokers 2522s; lightning blocks 6777 and 7020s.",
+      "scope": "Original conference API metadata; no playback or content credit.",
+      "disposition": "Do not cut or relabel conference blocks; original full relevant recordings outside reserve range."
+    },
+    {
+      "source": "https://tilvids.com/",
+      "also": "https://framatube.org/",
+      "third": "https://video.blender.org/",
+      "observed": "Four public PeerTube video queries for AI or artificial intelligence over December 23–29 and 180–600 seconds returned zero; no programme opened.",
+      "disposition": "No in-scope results from the searched hosts/parameters, not evidence about the entire federation."
+    },
+    {
+      "source": "https://github.com/tapilot-ai/tapilot/blob/main/README.md",
+      "observed": "Original maker attests ~78s English demo",
+      "disposition": "Below 180s; no playback."
+    },
+    {
+      "source": "https://github.com/mojomast/comfyrizz",
+      "observed": "Original maker attests 117s demo",
+      "disposition": "Below 180s; no playback."
+    },
+    {
+      "source": "https://discuss.ai.google.dev/t/i-let-gemini-draw-in-ms-paint-and-set-the-result-as-my-wallpaper-using-mcp/217720",
+      "observed": "Original author post timestamp Dec24; only exact iframe is YouTube 2wlM9zQ_J5M",
+      "disposition": "Route already retired; no repeated attempt."
+    },
+    {
+      "source": "https://devpost.com/software/academic-success-quiz-me",
+      "also": "https://devpost.com/software/expiry-claw",
+      "observed": "Original author descriptions report 103s and 51s respectively; other inspected Devpost pages exposed YouTube only.",
+      "disposition": "Short, or retired route; no playback."
+    },
+    {
+      "source": "https://www.bilibili.com/video/BV1RvkkzqEdH",
+      "also": "https://www.bilibili.com/video/BV1gTd6BKEz9/",
+      "observed": "Exact text route inaccessible; separate playlist lead redirected to different stale December 21 Photoshop program.",
+      "disposition": "No dates or durations established for the exact candidates; no playback claim."
+    }
+  ],
+  "watchlist": {
+    "expanded_families": [
+      "disability-led accessibility service organizations",
+      "independent higher-education journal field studies"
+    ],
+    "active": 67,
+    "new_eligible": 0,
+    "material_updates_committed": 0,
+    "leads": [
+      {
+        "url": "https://www.mdpi.com/2227-7102/17/1/47",
+        "date": "2026-12-28",
+        "scope": "Publisher methods §§2.3–2.4 and results §§3.4–3.5 with contrary search. Small unaided exam mean differences are not formal equivalence. Both class groups could use AI outside class. First support survey was after instruction started. Follow-up eight cases is explanatory; no measured delayed retention or transfer.",
+        "decision": "Provisional comparison for existing learning-transfer topic, not a new identity. No independent dataset, matched counter pair or Watchlist score minted."
+      },
+      {
+        "url": "https://www.accessliving.org/get-involved/job-openings/request-for-proposals-ai-for-independence-pilot-program-consultant/",
+        "date": "2026-12-18",
+        "decision": "Disability-led pilot solicitation only; no outcomes."
+      },
+      {
+        "url": "https://doi.org/10.1108/aiie-06-2025-0124",
+        "date": "2026-11-13",
+        "decision": "Dec28 press coverage does not change November original article date."
+      },
+      {
+        "url": "https://blog.google/company-news/outreach-and-initiatives/accessibility/natively-adaptive-interfaces-ai-accessibility/",
+        "date": "2026-02-05",
+        "decision": "Stale framework, no independent fresh outcome."
+      }
+    ]
+  },
+  "podcast": "Prior AI Explored original enclosure/runtime mismatch and provisional Latent Space evidence preserved; no final clearance or new scope claimed this invocation.",
+  "live": {
+    "date": "2026-12-29",
+    "revision": "cae8c6cf26c4cbfba271d3a2b686f41183dc6afb",
+    "selector_sequence": 32,
+    "archived_html_exact_matches": 3,
+    "dec30_http": 404,
+    "dec30_immutable_image_job": false,
+    "image_worker": "WAITING_FOR_READER",
+    "dec30_approved_live_images": 0
+  },
+  "next": "Existing eligible owner under idle DEC17 lease: retain Build N Earn and StarkMind, qualify a current standalone original third independent publisher and complete the six-row substantive review, then validate and submit the protected request. The seven-day gate remains in effect; do not launch an image job before exact protected staging."
+}
