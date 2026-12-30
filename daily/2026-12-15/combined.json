@@ -22822,6 +22822,74 @@
             "Full current responsive/browser accessibility and 200% zoom verification, physical phone, all 22 external link access limits, actual historical Phase One open issues."
           ],
           "added_editorial_minutes": "unknown"
+        },
+        "followup_sources_layout_20261230_0915CT": {
+          "status": "CONFIRMED_LIVE_DEFECT_PROTECTED_PR_PENDING",
+          "observed_at": "2026-12-30T15:22:24Z",
+          "recorded_at": "2026-12-30T15:24:34.132Z",
+          "edition": "2026-12-30",
+          "related_dec16_sources_closeout": true,
+          "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/sources/",
+          "revision": "a84abe7ffd8f6e36e2c8d2ae7009948b41de1ff9",
+          "sequence": 34,
+          "environment": "Actual cloud Chrome desktop viewport 1363×936 CSS px, DPR 1; read-only computed DOM and styles; not a real phone or zoom test.",
+          "expected": "No overlapping controls; all directory filter targets at least 44px and usable.",
+          "observed": {
+            "search": {
+              "x": 275,
+              "y": 4989.90625,
+              "width": 410.59375,
+              "height": 66.15625,
+              "right": 685.59375,
+              "boxSizing": "content-box"
+            },
+            "role": {
+              "x": 674,
+              "y": 5012.0625,
+              "width": 193.90625,
+              "height": 44,
+              "boxSizing": "border-box"
+            },
+            "qualification": {
+              "x": 879.09375,
+              "y": 5012.0625,
+              "width": 193.90625,
+              "height": 44,
+              "boxSizing": "border-box"
+            },
+            "overlap": {
+              "width": 11.59375,
+              "height": 44
+            },
+            "documentWidth": 1348,
+            "viewportWidth": 1363
+          },
+          "root_cause": "Theme input[type=search] sets content-box and outranks .srcx *; 100%-wide input adds padding/border. Live source grid aligns adjacent controls but actual boxes overlap.",
+          "repair": {
+            "scope": "Single declaration in site-content/sources-transparency.css existing scoped toolbar control rule; box-sizing:border-box; unchanged 44px minimum.",
+            "pr": "https://github.com/gttome/Daily-AI-Brief-Compiler/pull/657",
+            "head": "7682618931081c58f19a885a933e986c1d06f35f",
+            "source_blob": "6be586a74736521d7e50d40534adbd8597a240e4",
+            "ci_run": 52780016593,
+            "ci_status": "queued",
+            "source_readback": true,
+            "approved_asset_regeneration": false
+          },
+          "retest": {
+            "status": "OPEN",
+            "expected": "Current live production only after protected eligible activation; verify zero intersection, ≥44px, focus, search and filters, mobile widths and zoom; no direct selector edit.",
+            "next": "Wait on normal protected CI, merge only if exact-head green; check existing authorized Sites correction route or next unlocked edition, then verify deployed bytes and actual DOM. Do not rerun verified image job solely for CSS."
+          },
+          "totals": {
+            "targeted_tests": 1,
+            "pass": 0,
+            "fail": 1,
+            "blocked": 0,
+            "untested": 0,
+            "full_200_percent_zoom": "Not tested; no reliable browser scaling control",
+            "phone": "Not tested this invocation"
+          },
+          "added_editorial_minutes": "unknown"
         }
       },
       "private_drive_recovery": {
