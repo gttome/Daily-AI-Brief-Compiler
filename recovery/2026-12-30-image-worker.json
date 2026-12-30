@@ -2,9 +2,9 @@
   "schema_version": "image-worker-readiness-v1",
   "edition_date": "2026-12-30",
   "cycle_date": "2026-12-29",
-  "execution_id": "image-dec30-baf34ea6-a396-41ac-bf06-d40baea58ed8",
+  "execution_id": "image-dec30-53fc67b8-92bd-4d34-910a-bcc7beda2c06",
   "status": "WAITING_FOR_READER",
-  "observed_at": "2026-12-30T03:20:39.725941Z",
+  "observed_at": "2026-12-30T06:16:55.830669Z",
   "runtime": "ChatGPT Work/Codex; GitHub connector; Python 3",
   "protected_main": "423eb5864ac2a7c4a2329ebe0e82ceb81e83066d",
   "image_index_blob": "1614dfb88a45a6b23259563c0aaac4b427842078",
@@ -16,8 +16,8 @@
   "ownership": {
     "image_lease_claimed": false,
     "canonical_image_branch": "ABSENT_HTTP_404",
-    "production_owner_last_observed": "guard-dec30-1798599470000",
-    "production_lease_until": "2026-12-30T03:04:26.000Z",
+    "production_owner_last_observed": "guard-2355-1798609915000",
+    "production_lease_until": "2026-12-30T06:00:10Z",
     "competing_writes": false
   },
   "readiness_time": null,
@@ -42,11 +42,33 @@
   },
   "public_dated_reader": {
     "http": 404,
-    "observed_at": "2026-12-30T03:20:39.725941Z"
+    "observed_at": "2026-12-30T06:16:55.830669Z"
   },
-  "blocker": "No sealed/staged Dec30 reader or immutable image job. Existing editorial checkpoint reports production_evidence:video_candidate_review_incomplete:1 and missing preseal-video-request.json.",
+  "blocker": "No sealed/staged Dec30 reader or immutable image job. Latest exact recovery record reports incomplete video substantive pool and no qualified third independent non-news publisher; mandatory preseal request and receipt absent. Image worker has no source-bound generation assignment.",
   "next_action": "Existing editorial owner continues exact incomplete media review and protected staging. Existing image retry resumes same edition under native lease only after exact job/index/seal verification. Preserve accepted assets and all visual/release gates.",
   "aar_path": "recovery/2026-12-30-image-aar.md",
   "cost": "UNKNOWN",
-  "visual_contexts": 0
+  "visual_contexts": 0,
+  "previous_execution_id": "image-dec30-baf34ea6-a396-41ac-bf06-d40baea58ed8",
+  "current_recovery_blob": "062f4c7589572001f3d2db0590ff64935c1c4eb1",
+  "current_checkpoint_blob": "deec402e59ab152e1d9fd6063e109ef35f21f4b0",
+  "active_reader": {
+    "edition": "2026-12-29",
+    "history": "cae8c6cf26c4cbfba271d3a2b686f41183dc6afb",
+    "stage": "final"
+  },
+  "workflow_observation": {
+    "in_progress": 0,
+    "waiting": 0,
+    "pending": 0,
+    "queued": [
+      {
+        "run_id": 47899669745,
+        "event": "pull_request",
+        "name": "compiler-validation",
+        "branch": "sources/dec08-owid-jmir-ai",
+        "target_edition": false
+      }
+    ]
+  }
 }
