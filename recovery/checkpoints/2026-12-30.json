@@ -7,7 +7,7 @@
   "owner": "immediate-dec30-1798603665716",
   "execution_id": "immediate-dec30-1798603665716",
   "initial_execution_observed_at": "2026-12-30T01:19:15.550271Z",
-  "heartbeat": "2026-12-30T04:16:38.507Z",
+  "heartbeat": "2026-12-30T04:24:13.577Z",
   "protected_main": "423eb5864ac2a7c4a2329ebe0e82ceb81e83066d",
   "shadow_sha": "51f7f191284943866ca427b5b19eed332f0394d7",
   "runtime": "ChatGPT Work Mode; GitHub connector; Node preflight and signed-out public web observations; billing unknown",
@@ -89,7 +89,7 @@
     },
     "aar": {
       "path": "recovery/2026-12-30-editorial-aar.md",
-      "blob_sha": "2550f5444b5b8e3e45377aaf66bd2d2100c51519"
+      "blob_sha": "b7b9b98543a193a6cd3be9d7d70309effc7e9102"
     },
     "preseal_local_diagnostic": {
       "result": "production_evidence:video_candidate_review_incomplete:1",
@@ -178,7 +178,8 @@
       "home_http": 200,
       "home_revision": "cae8c6cf26c4cbfba271d3a2b686f41183dc6afb",
       "dated_dec30_http": 404,
-      "dec30_six_verified_images": 0
+      "dec30_six_verified_images": 0,
+      "observed_at": "2026-12-30T04:24:13.577Z"
     },
     "monitor_2015": {
       "preflight": {
@@ -328,18 +329,59 @@
       "protected_request": false,
       "protected_receipt": false,
       "verified_live_images": 0
+    },
+    "immediate_archive_check": {
+      "revision": "cae8c6cf26c4cbfba271d3a2b686f41183dc6afb",
+      "sha256": "f16ce83d602c143f5e84cfea16aa21c38ed163edc41c736e8eec78d41855eb86",
+      "total": 1220,
+      "videos": 208,
+      "podcasts": 209,
+      "matches": 0,
+      "scope": "Public title index; internal paths; not protected original URL archive audit"
+    },
+    "immediate_podcast_review": {
+      "publisher": "Latent Space",
+      "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+      "source_url": "https://latent.space/p/dailygram/",
+      "feed": "https://podcast.latent.space/eng.xml",
+      "guid": "01a2c1c0-c9e7-7d68-8ce3-961d751cd86e",
+      "published_at": "2026-12-29T21:57:06Z",
+      "feed_duration_sec": 4576,
+      "ffprobe_duration_sec": 4576.574694,
+      "player_duration_sec": 4576.540794,
+      "player_times": [
+        2.921469,
+        9.213513
+      ],
+      "browser_signed_out": false,
+      "unauthenticated_enclosure_http": 200,
+      "publisher_vtt_http": 429,
+      "timed_text_last_seconds": 4569,
+      "estimated_editorial_ai_fraction": 0.76123,
+      "scope": "Publisher timecoded agenda and sampled independent machine transcript, not full continuous listening or exact transcript-audio verification",
+      "status": "PROVISIONAL"
+    },
+    "current_protected_evidence": {
+      "request": "ABSENT_404",
+      "receipt": "ABSENT_404",
+      "shadow_sha": "51f7f191284943866ca427b5b19eed332f0394d7",
+      "push_workflow_runs": 0,
+      "image_worker_status": "WAITING_FOR_READER",
+      "image_worker_blob": "3e8e07e29b2f93a939728f79dc852f285884d97a",
+      "accepted_images": 0
     }
   },
   "pending_stage": "EDITORIAL_CONTINUATION_BEFORE_LOCK",
   "next_actions": [
-    "Preserve StarkMind and Build N Earn review. Check exact full archive/registry eligibility and qualify an independent third non-news publisher, then unchanged protected admission only with actual passing checks. Continue original podcast review; no image dispatch until an immutable staged job.",
-    "Do not retry blocked media routes. Before protected preseal dispatch run current preflight with review and verify lease, exact head and candidate evidence."
+    "Only under existing production lease: retain Build N Earn and StarkMind evidence, qualify third independent non-news publisher and six complete review records, perform exact protected preseal admission. Existing seven-day rule remains until explicit owner approval and protected policy-change tests and normal merge.",
+    "Complete and reconcile two podcasts, including Latent Space original enclosure and timed editorial classification; final lock and staging only after all gates pass. Exact staged image job required before dispatch. Verify all six approved image hashes and dated live reader before marking final.",
+    "Respect retired routes and access restrictions; no paid tools, no duplicate schedules or jobs; prior live remains available."
   ],
   "workflow": {
     "run_id": null,
     "attempt": null
   },
-  "previous_heartbeat": "2026-12-30T04:01:40Z",
+  "previous_heartbeat": "2026-12-30T04:16:38.507Z",
   "owner_intervention": {
     "observed": true,
     "scope": "User requested immediate Dec30 recovery; publication not verified",
@@ -347,11 +389,15 @@
   },
   "previous_owner": "guard-dec30-1798602853000",
   "handoff": {
-    "reason": "Active same-edition owner-requested recovery; checkpointed new executable playback/transcript evidence, protected release still incomplete.",
+    "reason": "Actual new Wix playback and transcript evidence, Latent Space provisional podcast, archive index check and remaining blockers recorded in readback-verified AAR. No approved change to strict seven-day rule, protected request or receipt. Release unchanged.",
     "next_existing_role": "Primary/Monitor/Guard",
     "no_recursive_dispatch": true
   },
   "blockers": [
     "Protected request absent; new general video working candidate recorded, but need full archive/eligibility checks and third independent non-news publisher, six complete review records; final podcasts/editorial not locked; immutable image job absent."
-  ]
+  ],
+  "policy_decision": {
+    "status": "PENDING_OWNER_APPROVAL",
+    "scope": "Proposed bounded 30-day fallback for non-news non-repeated educational videos only, after documented fresh-pool exhaustion; no changes made."
+  }
 }
