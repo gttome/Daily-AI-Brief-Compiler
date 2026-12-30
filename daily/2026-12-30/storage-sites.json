@@ -9,7 +9,7 @@
   "published_object_bytes": 873857322,
   "distinct_objects": 1992,
   "published_routes": 2569,
-  "daily_growth_bytes": 58141393.0,
+  "daily_growth_bytes": 58141393,
   "deduplicated_bytes": 50633513,
   "authorized_unreferenced_bytes": 78052536,
   "additional_bytes": {
@@ -19,6 +19,76 @@
   },
   "provider_capacity": null,
   "actual_bucket_bytes": null,
-  "drive_verification": "private monitor receipt required",
-  "checked": "2026-12-30T12:44:45.916421+00:00"
+  "drive_verification": "VERIFIED: owner-only private archive; current and predecessor marker, snapshot and 59 referenced pack sizes freshly reconciled; full previous protected restore retained.",
+  "checked": "2026-12-30T12:44:45.916421+00:00",
+  "monitor_verification": {
+    "storage": {
+      "observed_at": "2026-12-30T14:24:16.332Z",
+      "selector_commit": "ffc99439259372a872f838a71598088c09b7cf98",
+      "history": "a84abe7ffd8f6e36e2c8d2ae7009948b41de1ff9",
+      "sequence": 34,
+      "stage": "final",
+      "media_blob": "e978e62ad252910fcf54cd7abc371b652774fa28",
+      "media_sha256": "605c2aed52c41eab5e12cb8f6a91055dead5ba8b4f124f070d0e1adf4274b386",
+      "map_routes": 2569,
+      "distinct_objects": 1992,
+      "media_intake_head": "a2e50e27bfcd40227b0946c65d09c205db9ad48b",
+      "image_grant": {
+        "commit": "8ab60d727b328855a92f2c73c1a52c145e6e1c9f",
+        "entries": 7,
+        "bytes": 5251813,
+        "verification": "Previous monitor exact grant read; unchanged commit retained"
+      },
+      "post_image_grants": [
+        {
+          "blob": "40f6d5e31afca58217ddd958aacfe4637d6b02f7",
+          "total": 135,
+          "bytes": 49924760,
+          "referenced": 135,
+          "unreferenced": 0,
+          "unreferenced_bytes": 0
+        },
+        {
+          "blob": "67c2f58fdbb0edcaee1e8eeb849b4008d469b181",
+          "total": 38,
+          "bytes": 8185522,
+          "referenced": 38,
+          "unreferenced": 0,
+          "unreferenced_bytes": 0
+        }
+      ],
+      "latest_grants_all_referenced": true,
+      "authorized_unreferenced_bytes_last_measured": 78052536,
+      "full_grant_union_recount": "Not repeated: prior protected measurement preserved; latest intake head unchanged since verified prior monitor; exact two post-image grants reread and reconciled.",
+      "provider_capacity": null,
+      "actual_bucket_bytes": null,
+      "git_repository_kib_previous_monitor": 1752870,
+      "git_repository_kib_protected_measurement": 1757533,
+      "git_size_caveat": "Different observation times; no inference of unexpected Git bytes or reduction from metadata alone. Protected measurement listed no unexpected Git files.",
+      "all_new_binaries_R2": "Prior protected final activation and exact media-map/archive evidence; no new production write this invocation."
+    },
+    "vault": {
+      "observed_at": "2026-12-30T14:24:16.332Z",
+      "owner_only": true,
+      "folder_entries": 100,
+      "physical_pack_objects": 62,
+      "current_referenced_packs": 59,
+      "exact_pack_sizes_matched": 59,
+      "retained_previous_or_unreferenced_packs": 3,
+      "markers": 17,
+      "duplicate_names": 0,
+      "folder_bytes": 1783425763,
+      "paths": 6327,
+      "objects": 5466,
+      "external_aliases": 1992,
+      "current_pack_bytes": 1701401637,
+      "marker_sha256": "0051a5046be1e062fb637974bc0fdfaf9617ee7588c79085a346fb55c243928b",
+      "predecessor_snapshot_sha256": "a20ee29c0335b3625e84d3abb1ba98a0b4014bdbbd181be825fcb6309e9e97a4",
+      "snapshot_sha256": "0c785a5dabfb15d9f148784ffe955ccd456c7cc04c1eb8470f07e6d849985fa1",
+      "predecessor_receipt_verified": true,
+      "readback": "Downloaded current/predecessor marker and current snapshot; hashes match prior full readback and protected restore. Matched 59/59 manifest pack sizes. No new edition/correction, reused verified packs; no archive write.",
+      "gap_check": "Dec15–30 + Dec16 correction all 17 marker names; predecessor receipt and current snapshot linkage verified; additional historical versions not established."
+    }
+  },
+  "monitor_checked": "2026-12-30T14:24:16.332Z"
 }
