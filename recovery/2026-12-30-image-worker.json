@@ -3,10 +3,10 @@
   "edition_date": "2026-12-30",
   "cycle_date": "2026-12-29",
   "execution_id": "image-dec30-53fc67b8-92bd-4d34-910a-bcc7beda2c06",
-  "status": "DISPATCHED_INLINE",
-  "observed_at": "2026-12-30T11:58:08.872Z",
+  "status": "PREFLIGHT_PASS_LEASE_RELEASED",
+  "observed_at": "2026-12-30T12:08:38.503Z",
   "runtime": "ChatGPT Work/Codex; GitHub connector; Python 3",
-  "protected_main": "423eb5864ac2a7c4a2329ebe0e82ceb81e83066d",
+  "protected_main": "3c37320ff3aa2d010f08828e464ce10ac90cbe28",
   "image_index_blob": "1614dfb88a45a6b23259563c0aaac4b427842078",
   "immutable_job": {
     "path": "site/image-jobs/2026-12-30/job.json",
@@ -27,11 +27,14 @@
     ]
   },
   "ownership": {
-    "image_lease_claimed": false,
-    "canonical_image_branch": "ABSENT_HTTP_404",
+    "image_lease_claimed": true,
+    "canonical_image_branch": "image-package/2026-12-30-native-primary",
     "production_owner_last_observed": "guard-2355-1798609915000",
     "production_lease_until": "2026-12-30T06:00:10Z",
-    "competing_writes": false
+    "competing_writes": false,
+    "lease_status": "RELEASED",
+    "native_state_commit": "70b2d3f8a9c4910ed30cdd0db1cce839026997ab",
+    "native_state_blob": "befc2efdc6ca49ae550b124940129daad0f46ca1"
   },
   "readiness_time": "2026-12-30T11:55:55.659Z",
   "generation_started_at": null,
@@ -50,9 +53,9 @@
   "dispatches": 1,
   "merge_performed": false,
   "owner_intervention": {
-    "this_image_invocation": false,
+    "this_image_invocation": true,
     "earlier_edition_intervention": true,
-    "basis": "Existing production checkpoint explicitly records owner-requested immediate Dec30 recovery; not an unattended edition outcome."
+    "basis": "User requested immediate recovery; actual inline dispatch and source-bound planning executed, not unattended."
   },
   "supplemental_test": {
     "script_blob": "9b67aa1cf2c302613a005c0379f53ad91255142b",
@@ -61,10 +64,10 @@
   },
   "public_dated_reader": {
     "http": 404,
-    "observed_at": "2026-12-30T06:16:55.830669Z"
+    "observed_at": "2026-12-30T12:07:14Z"
   },
-  "blocker": "Reader staged and verified in isolation; six premium images now eligible; inline worker must acquire native lease and complete independent reviews.",
-  "next_action": "Carry out returned inline image task under sole native lease; no duplicate dispatch, no activation before approved six.",
+  "blocker": "Six native image candidates, exact byte and visual approvals, R2 grant, protected final Sites activation/live checks pending; no public Dec30 reader.",
+  "next_action": "Reacquire released native lease on the same canonical branch using expected head. Reuse exact six frozen specifications and route preflight; generate/review one image at a time, approve 6 + sheet before R2 hash grant; protected package PR/CI then actual final Sites commit/live six PNG hashes, media and 24 contexts. Complete private archive and AAR after verification. No repeat compiler or duplicate producer.",
   "aar_path": "recovery/2026-12-30-image-aar.md",
   "cost": "UNKNOWN",
   "visual_contexts": 0,
@@ -90,5 +93,34 @@
       }
     ]
   },
-  "previous_status": "WAITING_FOR_READER"
+  "previous_status": "WAITING_FOR_READER",
+  "preflight": {
+    "staged_history": "9243a4d5141a9b4600a7eeb73129d6eead16cef5",
+    "compiler_run_id": 52740402062,
+    "compiler_conclusion": "success",
+    "compiler_finished_at": "2026-12-30T11:55:55.659Z",
+    "immutable_job_blob": "9c1632d350a69f90d46d088ad12fcf117b97a5ee",
+    "job_sha256": "9dcb713589faa6ef2cd5ac091dfd2d8627bac37c4697e5adb6b27f2a0f558ffd",
+    "source_commit": "c26cfeb50f18283ff26060c7febbe301866b0aa1",
+    "bundle_sha256": "aba5e46289ee4344bd3b35639782f294b49a5c884a9612632d73797042292f95",
+    "inline_dispatch_at": "2026-12-30T11:58:08.872Z",
+    "actual_background_worker": false,
+    "dispatch_count": 1,
+    "image_branch": "image-package/2026-12-30-native-primary",
+    "native_state_commit": "70b2d3f8a9c4910ed30cdd0db1cce839026997ab",
+    "native_state_blob": "befc2efdc6ca49ae550b124940129daad0f46ca1",
+    "firstpass_commit": "60d43ce53f18414232c2fe61996e35aa37d2dd95",
+    "frozen_spec_sha256": "9a7db1d18977d274b37b28e596e3b640582ba638599a7669aef3edec410bedeb",
+    "firstpass": "SIX_FROZEN_SPECS_READY_FOR_GENERATION",
+    "route": "CAPABILITY_ROUTE_PROVEN",
+    "native_lease": "RELEASED",
+    "native_calls": 0,
+    "approved_images": 0,
+    "live_visual_contexts": 0,
+    "public_http": 404,
+    "public_observation_at": "2026-12-30T12:07:14Z",
+    "last_good": "2026-12-29",
+    "final_release_run": null,
+    "final_revision": null
+  }
 }
