@@ -1649,7 +1649,7 @@
     "report_status": "partial",
     "handoff_status": "RECEIVED_SNAPSHOT_BOUND",
     "search_status": "RECEIPTS_OBSERVED",
-    "source_commit": "ba7618971cc11fe6c83deaf381658a76254a4947",
+    "source_commit": "750e6f7f0d1f4825d7b6c3422e0d347e40ed922c",
     "report_sha256": "6318fdee881439fafcee643c84111d96a4c87ccb2b9ba7cf30ce6e5fe2d4e9f9"
   },
   "edition_improvement_evidence": {
@@ -1927,14 +1927,14 @@
       "schema_version": "daily-brief-recovery-v1",
       "edition_date": "2026-12-30",
       "cycle_date": "2026-12-29",
-      "observed_at": "2026-12-30T12:35:41.296Z",
+      "observed_at": "2026-12-30T13:04:46Z",
       "source_branch": "shadow/2026-12-30",
-      "source_head": "d78e5f929343b573ab875321dc3fe69a0530a67c",
-      "status": "RECOVERY_CONTINUING",
-      "stage": "LIVE_READER_IMAGES_STAGE_FINAL_PENDING",
-      "blocker": "Actual public reader, Top10 and six permanent stories HTTP 200; all six approved PNG hashes and pairings exact. Final selector, release receipt, protected live visual reviews and backup still pending.",
-      "next_action": "Continue active exact push run 52750443220; do not dispatch a new job. Inspect final revision, actual 24 screenshots and 14 routes, private archive, final 45-feature AAR, rights and completion notice. Images-stage link supplied to owner, not completion notice.",
-      "public_reader_verified": false,
+      "source_head": "c26cfeb50f18283ff26060c7febbe301866b0aa1",
+      "status": "PUBLIC_RELEASE_AND_VISUALS_VERIFIED_CLOSEOUT_OPEN",
+      "stage": "POST_RELEASE_CLOSEOUT",
+      "blocker": "Final private Drive archive/restore verification and combined reader-feature AAR still require evidence; no unresolved publication or image-placement defect observed in this check.",
+      "next_action": "Monitor verify newest private backup against this exact final revision and reconcile remaining 45-feature/combined AAR evidence; do not reopen the published edition or rerun images.",
+      "public_reader_verified": true,
       "guard_media_continuation": {
         "artifact": "shadow-runs/2026-12-30/editorial/guard-media-recovery-review.json",
         "artifact_blob": "e797de4dcdb641dda1e64b5e2eea371a6eae60a1",
@@ -3179,6 +3179,263 @@
         "release_receipt_http": 404,
         "final_verified": false,
         "evidence_path": "recovery/2026-12-30-live-images-stage.json"
+      },
+      "guard_final_visual_closeout": {
+        "observed_at": "2026-12-30T13:04:46Z",
+        "release_verified": true,
+        "live_final_revision": "a84abe7ffd8f6e36e2c8d2ae7009948b41de1ff9",
+        "live_selector_sequence": 34,
+        "live_image_count": 6,
+        "live_visual_review_count": 24,
+        "live_route_capture_review_count": 14,
+        "independent_http_exact_count": 30,
+        "visual_review_path": "recovery/2026-12-30-live-visual-review.json",
+        "protected_release_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/52750443220",
+        "public_release_verified_at": "2026-12-30T12:38:08.978Z",
+        "private_archive_verification": "MONITOR_READBACK_NOT_YET_VERIFIED_BY_GUARD",
+        "combined_aar_status": "OPEN_REMAINING_READER_FEATURE_AND_VAULT_CLOSEOUT",
+        "no_public_rework": true
+      },
+      "monitor_final_closeout": {
+        "at": "2026-12-30T13:36:22.489Z",
+        "revision": "a84abe7ffd8f6e36e2c8d2ae7009948b41de1ff9",
+        "public_verified": true,
+        "premium_images_verified": 6,
+        "visual_placements_passed": 24,
+        "archive_verified": true,
+        "archive_marker_sha256": "0051a5046be1e062fb637974bc0fdfaf9617ee7588c79085a346fb55c243928b",
+        "combined_report": "daily/2026-12-29/combined.json",
+        "combined_readback_blob": "bab371ce9c625407e35380c9fb3d791c497cef7c",
+        "storage_report": "daily/2026-12-29/storage-sites.json",
+        "evidence": "recovery/2026-12-30-monitor-final.json",
+        "remaining": [
+          "45-feature audit incomplete as itemized",
+          "Dec16 Phase One/Sources detailed closeout remains open per existing record",
+          "Dec24–26 autonomous audit did not prove three passes",
+          "Capacity/grant-union access gap",
+          "Rights report still partially assessed; no competing writer",
+          "Actual added editorial minutes and usage unknown"
+        ]
+      },
+      "monitor_0815_actual_recheck": {
+        "observed_at": "2026-12-30T14:24:16.332Z",
+        "revision": "a84abe7ffd8f6e36e2c8d2ae7009948b41de1ff9",
+        "selector_sequence": 34,
+        "result": "VERIFIED_PUBLICATION_UNCHANGED",
+        "preflight": {
+          "policy_blob": "2795e0101ed29aed25777faf7238ce9f162c5baa",
+          "script_blob": "5db442a83dffce3386cf18e2e98d01975c7eabb2",
+          "editorial_progress_blob": "6e8d002411c2c490d9effe5e4d52b86b4c443b9d",
+          "exit_code": 0,
+          "result": "REFRESH_EVIDENCE: previous evidence outside four-hour window; final protected receipt supersedes; no reopening.",
+          "output_sha256": "fec55fce913d03f21ea2307a5a6900b1643efb8c617f47bbda19abdcec4c6c1d",
+          "preseal_attempts": 3,
+          "failed": 2,
+          "watchlist": {
+            "new": 0,
+            "updated": 1,
+            "carried": 66,
+            "dropped": 0
+          },
+          "observed_at": "2026-12-30T14:24:16.332Z",
+          "script_execution": "Fresh exact protected preflight executed with prior Watchlist and pinned current video request/receipt, exit 0; older-than-four-hour REFRESH_EVIDENCE; already released with immutable verified final; no reopen."
+        },
+        "storage_ledger_blob": "ce4e846a35a9eba9daf413fac044f95b05f15cab",
+        "combined_aar_blob": "113da663ec40ff67a539e617b4b87585a9cc3226",
+        "monitor_supplement_blob": "46b8b2640352b31ada606eaf67ae86831e56c2ba",
+        "private_comparison": "Fallback readback verified, six partial rows, strict 0/6; no duplicate work",
+        "rights_receipt_blob": "0cc80443e883f4b64fc8f0ffe33509c842543d26",
+        "trial": "TRIAL, latest due 27–29 all FAIL, streak 0; Dec30 observed both backups; result due after 15:00 Central",
+        "vault": "Current and predecessor markers and snapshot freshly hashed, 59/59 pack sizes matched; no new correction and full prior archive receipt retained",
+        "sources_historical_open": true,
+        "actions": "Reporting-only corrections and readback; no production dispatch, new CI, added service cost, archive write, schedule edit or duplicate notification."
+      },
+      "monitor_0915_source_layout_recovery": {
+        "observed_at": "2026-12-30T15:24:34.132Z",
+        "edition": "2026-12-30",
+        "revision": "a84abe7ffd8f6e36e2c8d2ae7009948b41de1ff9",
+        "selector_sequence": 34,
+        "publication": "Current homepage, latest, dated permalink, archive index and Sources all HTTP200, exact 5/5 raw hashes and same revision; previous final six images and visual review retained.",
+        "preflight": {
+          "policy_blob": "2795e0101ed29aed25777faf7238ce9f162c5baa",
+          "editorial_progress_blob": "6e8d002411c2c490d9effe5e4d52b86b4c443b9d",
+          "script_blob": "5db442a83dffce3386cf18e2e98d01975c7eabb2",
+          "pinned_request_blob": "5d8e6ac9a4c48a6f84a9e720cc6132c44df8a6bd",
+          "pinned_receipt_blob": "b6adf0634b6f3b5860da618c109dce86ed57b2f4",
+          "exit_code": 0,
+          "result": "REFRESH_EVIDENCE (outside four-hour validity); already released, final protected proof supersedes and no reopening.",
+          "output_sha256": "fec55fce913d03f21ea2307a5a6900b1643efb8c617f47bbda19abdcec4c6c1d",
+          "same_as_prior": true
+        },
+        "storage": {
+          "canonical_ledger": "ce4e846a35a9eba9daf413fac044f95b05f15cab",
+          "published_objects": 1992,
+          "route_count": 2569,
+          "published_object_bytes": 873857322,
+          "media_intake_head": "a2e50e27bfcd40227b0946c65d09c205db9ad48b",
+          "grants_unchanged": true,
+          "capacity": null,
+          "actual_bucket_bytes": null,
+          "last_measured_authorized_unreferenced_bytes": 78052536
+        },
+        "vault": {
+          "owner_only": true,
+          "folder_entries": 100,
+          "folder_bytes": 1783425763,
+          "marker_count": 17,
+          "duplicate_names": 0,
+          "metadata_sha256_current_and_predecessor_and_snapshot_matches_cached_readback": true,
+          "current_packs": 59,
+          "matches": 59,
+          "stored_bytes": 1701401637,
+          "prior_snapshot_link": true,
+          "old_revision_link": true,
+          "current_snapshot_matches": true,
+          "paths": 6327,
+          "objects": 5466,
+          "aliases": 1992,
+          "scope": "Reused verified packs. Fresh folder metadata checksums, current and predecessor cached bytes rehashed, 59/59 sizes. No new final revision or missing markers. No archive write."
+        },
+        "rights": {
+          "version_readback": 37,
+          "dates": 23,
+          "complete": 2,
+          "partial": 21,
+          "dec30_rows": 6,
+          "strict": 0,
+          "private_fallback_readback_verified": true,
+          "no_new_delivery_or_actionable_evidence": true
+        },
+        "trial": {
+          "phase": "TRIAL",
+          "latest_due": [
+            "2026-12-27",
+            "2026-12-28",
+            "2026-12-29"
+          ],
+          "results": [
+            "FAIL",
+            "FAIL",
+            "FAIL"
+          ],
+          "streak": 0,
+          "backups_enabled": true,
+          "dec30_result_due_after": "15:00 Central",
+          "fallback_intervention": true
+        },
+        "sources_layout": {
+          "status": "PROTECTED_SOURCE_MERGED_LIVE_OPEN",
+          "observed_at": "2026-12-30T15:22:24Z",
+          "recorded_at": "2026-12-30T15:24:34.132Z",
+          "edition": "2026-12-30",
+          "related_dec16_sources_closeout": true,
+          "url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/sources/",
+          "revision": "a84abe7ffd8f6e36e2c8d2ae7009948b41de1ff9",
+          "sequence": 34,
+          "environment": "Actual cloud Chrome desktop viewport 1363×936 CSS px, DPR 1; read-only computed DOM and styles; not a real phone or zoom test.",
+          "expected": "No overlapping controls; all directory filter targets at least 44px and usable.",
+          "observed": {
+            "search": {
+              "x": 275,
+              "y": 4989.90625,
+              "width": 410.59375,
+              "height": 66.15625,
+              "right": 685.59375,
+              "boxSizing": "content-box"
+            },
+            "role": {
+              "x": 674,
+              "y": 5012.0625,
+              "width": 193.90625,
+              "height": 44,
+              "boxSizing": "border-box"
+            },
+            "qualification": {
+              "x": 879.09375,
+              "y": 5012.0625,
+              "width": 193.90625,
+              "height": 44,
+              "boxSizing": "border-box"
+            },
+            "overlap": {
+              "width": 11.59375,
+              "height": 44
+            },
+            "documentWidth": 1348,
+            "viewportWidth": 1363
+          },
+          "root_cause": "Theme input[type=search] sets content-box and outranks .srcx *; 100%-wide input adds padding/border. Live source grid aligns adjacent controls but actual boxes overlap.",
+          "repair": {
+            "scope": "Single declaration in site-content/sources-transparency.css existing scoped toolbar control rule; box-sizing:border-box; unchanged 44px minimum.",
+            "pr": "https://github.com/gttome/Daily-AI-Brief-Compiler/pull/657",
+            "head": "7682618931081c58f19a885a933e986c1d06f35f",
+            "source_blob": "6be586a74736521d7e50d40534adbd8597a240e4",
+            "ci_run": 52780016593,
+            "ci_status": "queued",
+            "source_readback": true,
+            "approved_asset_regeneration": false,
+            "final_state": {
+              "status": "PROTECTED_SOURCE_MERGED_LIVE_OPEN",
+              "observed_at": "2026-12-30T15:26:59.302Z",
+              "pr": "https://github.com/gttome/Daily-AI-Brief-Compiler/pull/657",
+              "source_commit": "93f6407d2811e579231f5b1a10e95e05683a0db2",
+              "pr_head": "7682618931081c58f19a885a933e986c1d06f35f",
+              "exact_head_protected_run": 52780016593,
+              "pr_validation": "SUCCESS",
+              "main_source_blob": "6be586a74736521d7e50d40534adbd8597a240e4",
+              "main_push_run": 52780569966,
+              "main_push_status": "completed SUCCESS",
+              "live_selector_unchanged": true,
+              "scope": "Source correction only; no new activation, image job, archive write or change to live media. Current live actual overlap remains open.",
+              "next": "Use the existing eligible protected deployment or next normal unlocked edition; verify actual new CSS and DOM; no replay of verified image job, no custom selector edit, no duplicate dispatch.",
+              "post_merge_live_recheck": {
+                "observed_at": "2026-12-30T15:28:29.942Z",
+                "http": 200,
+                "revision": "a84abe7ffd8f6e36e2c8d2ae7009948b41de1ff9",
+                "actual_live_css_blob": "d5d2708404f986a8856aad7596e67224a95be237",
+                "expected_corrected_main_css_blob": "6be586a74736521d7e50d40534adbd8597a240e4",
+                "result": "LIVE STILL OLD, no activation yet; source-only success not live repair."
+              }
+            }
+          },
+          "retest": {
+            "status": "OPEN",
+            "expected": "Current live production only after protected eligible activation; verify zero intersection, ≥44px, focus, search and filters, mobile widths and zoom; no direct selector edit.",
+            "next": "Wait on normal protected CI, merge only if exact-head green; check existing authorized Sites correction route or next unlocked edition, then verify deployed bytes and actual DOM. Do not rerun verified image job solely for CSS."
+          },
+          "totals": {
+            "targeted_tests": 1,
+            "pass": 0,
+            "fail": 1,
+            "blocked": 0,
+            "untested": 0,
+            "full_200_percent_zoom": "Not tested; no reliable browser scaling control",
+            "phone": "Not tested this invocation"
+          },
+          "added_editorial_minutes": "unknown"
+        },
+        "report_readback": [
+          {
+            "path": "recovery/2026-12-30-monitor-final.json",
+            "blob": "06886eb453a3d2e9c11a0647fa5288b09442b875",
+            "verified": true
+          },
+          {
+            "path": "daily/2026-12-29/combined.json",
+            "blob": "a4c696f49af44982902a9bd25d1fcb76dbea92bf",
+            "verified": true
+          },
+          {
+            "path": "recovery/2026-12-16.json",
+            "blob": "8c07cbd4cef80d413d1f81ad6e91a262d422a3c8",
+            "verified": true
+          },
+          {
+            "path": "daily/2026-12-15/combined.json",
+            "blob": "e474106ef064bd5f1b2cf771ba98d5b2ce6f4443",
+            "verified": true
+          }
+        ]
       }
     },
     "compiler_timing": {
