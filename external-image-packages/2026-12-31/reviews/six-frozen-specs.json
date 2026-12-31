@@ -1,0 +1,1913 @@
+[
+  {
+    "schema_version": "external-image-firstpass-freeze-v1",
+    "edition_date": "2026-12-31",
+    "story_id": "dec31-structured-browser-output",
+    "source_url": "https://github.com/huggingface/transformers.js/releases/tag/4.4.0",
+    "visual_thesis": "A compatible template partitions a streamed reply; only the answer belongs in the visible reply.",
+    "mechanism_metaphor": "A continuous asymmetric cutaway of one broad folded message ribbon. Three distinct nested channels are exposed inside its cross-section: answer text region at top, reasoning region in the middle, pending tool request region at bottom. Tiny open and closed end brackets are structural borders, never text. A single thin teal arrow travels from the upper answer channel port to a detached open display aperture at upper right. The other two channels stop short of the aperture, visibly separated. A thin nondirectional brace ties all three channels to the template frame. A detached note states compatibility. No code, dummy writing, actual private reasoning, screens, robots or generic cards. The visible answer channel contains only its approved label. Twelve meaningful roles: stream outer ribbon, opening border, closing border, three partitioned regions, three stopped/open exit ports, template frame, answer-only connector, display aperture. These explain partitioning and routing, not any execution permission.",
+    "story_anchors": [
+      "Hugging Face’s Transformers.js 4.4.0 uses compatible tokenizer templates to separate answers, reasoning and tool requests. A streaming parser signals when each region opens and closes. A compatible processor can wait for the answer before enforcing format rules. The release demonstrates interfaces. Your own model may label replies differently.",
+      "Replay three harmless fixtures against the exact tokenizer you ship. Count misplaced fragments in the visible response and unexpected tool executions separately. Require zero of both before enabling the feature, and keep authorization outside the parser."
+    ],
+    "required_labels": [
+      "Answer",
+      "Reasoning",
+      "Tool request",
+      "Display answer",
+      "Compatible template required"
+    ],
+    "source_claim_map": [
+      {
+        "id": "claim-1",
+        "proposition": "Hugging Face’s Transformers.js 4.4.0 uses compatible tokenizer templates to separate answers, reasoning and tool requests. A streaming parser signals when each region opens and closes. A compatible processor can wait for the answer before enforcing format rules. The release demonstrates interfaces. Your own model may label replies differently.",
+        "supporting_source_excerpt": "Hugging Face’s Transformers.js 4.4.0 uses compatible tokenizer templates to separate answers, reasoning and tool requests. A streaming parser signals when each region opens and closes. A compatible processor can wait for the answer before enforcing format rules. The release demonstrates interfaces. Your own model may label replies differently.",
+        "excerpt_context": "Sealed source-supported editorial paraphrase, not a verbatim quotation; conceptual exercise distinguished from reported results.",
+        "source_url": "https://github.com/huggingface/transformers.js/releases/tag/4.4.0",
+        "evidence_kind": "primary_source_fact"
+      },
+      {
+        "id": "claim-2",
+        "proposition": "A compatible template is required. The release notes show the interface and leave application-specific routing tests to the developer.",
+        "supporting_source_excerpt": "A compatible template is required. The release notes show the interface and leave application-specific routing tests to the developer.",
+        "excerpt_context": "Sealed source-supported editorial paraphrase, not a verbatim quotation; conceptual exercise distinguished from reported results.",
+        "source_url": "https://github.com/huggingface/transformers.js/releases/tag/4.4.0",
+        "evidence_kind": "primary_source_fact"
+      },
+      {
+        "id": "claim-3",
+        "proposition": "Replay three harmless fixtures against the exact tokenizer you ship. Count misplaced fragments in the visible response and unexpected tool executions separately. Require zero of both before enabling the feature, and keep authorization outside the parser.",
+        "supporting_source_excerpt": "Replay three harmless fixtures against the exact tokenizer you ship. Count misplaced fragments in the visible response and unexpected tool executions separately. Require zero of both before enabling the feature, and keep authorization outside the parser.",
+        "excerpt_context": "Sealed source-supported editorial paraphrase, not a verbatim quotation; conceptual exercise distinguished from reported results.",
+        "source_url": "https://github.com/huggingface/transformers.js/releases/tag/4.4.0",
+        "evidence_kind": "explicitly_approved_conceptual_metaphor"
+      }
+    ],
+    "allowed_causal_edges": [
+      {
+        "from": "Answer",
+        "to": "Display answer",
+        "direction": "conditional",
+        "support_claim_id": "claim-3",
+        "relation_supported_by_semantic_review": true
+      }
+    ],
+    "excluded_claims": [
+      "No reasoning displayed in the answer, no automatic tool execution, no security guarantee, no unsupported response template."
+    ],
+    "composition_signature": {
+      "grammar": "partitioned-message-cutaway",
+      "metaphor": "A compatible template partitions a streamed reply; only the answer belongs in the visible reply.",
+      "layout": "A continuous asymmetric cutaway of one broad folded message ribbon. Three distinct nested channels are exposed inside its cross-section: answer text region at top, reasoning region in the middle, pending tool request region at bottom. Tiny open and closed end brackets are structural borders, never text. A single thin teal arrow travels from the upper answer channel port to a detached open display aperture at upper right. The other two channels stop short of the aperture, visibly separated. A thin nondirectional brace ties all three channels to the template frame. A detached note states compatibility. No code, dummy writing, actual private reasoning, screens, robots or generic cards. The visible answer channel contains only its approved label. Twelve meaningful roles: stream outer ribbon, opening border, closing border, three partitioned regions, three stopped/open exit ports, template frame, answer-only connector, display aperture. These explain partitioning and routing, not any execution permission.",
+      "palette": "Teal and plum on white",
+      "hierarchy": "A compatible template partitions a streamed reply; only the answer belongs in the visible reply.",
+      "perspective": "Oblique cutaway across a continuous folded ribbon",
+      "annotation": "Fine leaders from open white margins"
+    },
+    "quality_review_plan": {
+      "explanatory_components": 12,
+      "major_regions": 4,
+      "dominant_internal_substages": 2,
+      "secondary_supported_links": 2
+    },
+    "pre_generation_checks": {
+      "safe_margin_px": 40,
+      "source_caveat_detached": true,
+      "no_simulated_writing": true,
+      "no_false_success_symbols": true,
+      "no_decorative_scenery": true,
+      "no_simulated_document_strokes": true,
+      "no_unsupported_chart_or_score_marks": true,
+      "no_avatars_shields_gears_control_knobs": true,
+      "no_unsupported_memory_or_permission_flow": true,
+      "no_pseudotext_decorative_microstrokes": true,
+      "mechanism_canvas_percent": 76,
+      "mobile_inline_390px_review_planned": true,
+      "native_export_legibility_plan": {
+        "canvas_width": 1200,
+        "canvas_height": 630,
+        "mobile_fullsize_review_planned": true,
+        "thumbnail_readability_check_planned": true
+      },
+      "label_layout": [
+        {
+          "label": "Answer",
+          "region_id": "region-0",
+          "region": "Answer: A continuous asymmetric cutaway of one broad folded message ribbon. Three distinct nested channels a",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 100,
+            "y": 100,
+            "width": 280,
+            "height": 55
+          }
+        },
+        {
+          "label": "Reasoning",
+          "region_id": "region-1",
+          "region": "Reasoning: A continuous asymmetric cutaway of one broad folded message ribbon. Three distinct nested channels a",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 100,
+            "y": 245,
+            "width": 300,
+            "height": 55
+          }
+        },
+        {
+          "label": "Tool request",
+          "region_id": "region-2",
+          "region": "Tool request: A continuous asymmetric cutaway of one broad folded message ribbon. Three distinct nested channels a",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 100,
+            "y": 390,
+            "width": 320,
+            "height": 55
+          }
+        },
+        {
+          "label": "Display answer",
+          "region_id": "region-3",
+          "region": "Display answer: A continuous asymmetric cutaway of one broad folded message ribbon. Three distinct nested channels a",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 775,
+            "y": 110,
+            "width": 335,
+            "height": 55
+          }
+        },
+        {
+          "label": "Compatible template required",
+          "region_id": "region-3",
+          "region": "Compatible template required: A continuous asymmetric cutaway of one broad folded message ribbon. Three distinct nested channels a",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 630,
+            "y": 510,
+            "width": 480,
+            "height": 48
+          }
+        }
+      ],
+      "thumbnail_priority_labels": [
+        "Answer",
+        "Reasoning",
+        "Tool request"
+      ],
+      "source_caveat": "Compatible template required",
+      "explanatory_substage_labels": [
+        "Answer",
+        "Reasoning"
+      ],
+      "editorial_style_plan": {
+        "format_family": "central-cutaway",
+        "dominant_grammar": "partitioned-message-cutaway",
+        "medium_treatment": "Fine technical section drawing with teal and plum inks",
+        "perspective": "Oblique cutaway across a continuous folded ribbon",
+        "information_hierarchy": "A compatible template partitions a streamed reply; only the answer belongs in the visible reply.",
+        "palette_family": "Teal and plum on white",
+        "subject_specific_visual_thesis": "A continuous asymmetric cutaway of one broad folded message ribbon. Three distinct nested channels are exposed inside its cross-section: answer text region at top, reasoning region in the middle, pending tool request region at bottom. Tiny open and closed end brackets are structural borders, never text. A single thin teal arrow travels from the upper answer channel port to a detached open display aperture at upper right. The other two channels stop short of the aperture, visibly separated. A thin nondirectional brace ties all three channels to the template frame. A detached note states compatibility. No code, dummy writing, actual private reasoning, screens, robots or generic cards. The visible answer channel contains only its approved label. Twelve meaningful roles: stream outer ribbon, opening border, closing border, three partitioned regions, three stopped/open exit ports, template frame, answer-only connector, display aperture. These explain partitioning and routing, not any execution permission.",
+        "difference_from_earlier_story_images": "December 30 async switchboard compares call returns on separate rails; this single cutaway separates semantic regions inside one reply rather than depicting out-of-order returns.",
+        "first_pass_risk_mitigation": "Plan 60–72px outer foreground spacing, detached caveats and specific object ports. The December 4 rejected ribbon had an unplanned floating guide and four failed edges; remove those risks. No reasoning displayed in the answer, no automatic tool execution, no security guarantee, no unsupported response template."
+      },
+      "structural_layout_plan": {
+        "layout_family": "central-cutaway",
+        "silhouette": "DD./DDD/DS.",
+        "visual_treatment_family": "line-diagram",
+        "label_architecture": "leader-callouts"
+      },
+      "causal_state_checks": [
+        {
+          "condition": "A compatible template partitions a streamed reply; only the answer belongs in the visible reply.",
+          "allowed_path": "A continuous asymmetric cutaway of one broad folded message ribbon. Three distinct nested channels are exposed inside its cross-section: answer text region at top, reasoning region in the middle, pending tool request region at bottom. Tiny open and closed end brackets are structural borders, never text. A single thin teal arrow travels from the upper answer channel port to a detached open display aperture at upper right. The other two channels stop short of the aperture, visibly separated. A thin nondirectional brace ties all three channels to the template frame. A detached note states compatibility. No code, dummy writing, actual private reasoning, screens, robots or generic cards. The visible answer channel contains only its approved label. Twelve meaningful roles: stream outer ribbon, opening border, closing border, three partitioned regions, three stopped/open exit ports, template frame, answer-only connector, display aperture. These explain partitioning and routing, not any execution permission.",
+          "blocked_path": "No reasoning displayed in the answer, no automatic tool execution, no security guarantee, no unsupported response template.",
+          "support_claim_id": "claim-3"
+        }
+      ],
+      "connector_origin_reviews": [
+        {
+          "from": "Answer",
+          "to": "Display answer",
+          "direction": "conditional",
+          "support_claim_id": "claim-3",
+          "relation_supported_by_semantic_review": true,
+          "origin_region": "Answer visible explanatory region",
+          "target_region": "Display answer, Compatible template required visible explanatory region",
+          "disallowed_paths_visually_blocked": true
+        }
+      ],
+      "composition_geometry": {
+        "schema_version": "image-composition-geometry-v1",
+        "regions": [
+          {
+            "id": "region-0",
+            "description": "Answer visible explanatory region",
+            "bounding_box_px": {
+              "x": 65,
+              "y": 65,
+              "width": 440,
+              "height": 155
+            }
+          },
+          {
+            "id": "region-1",
+            "description": "Reasoning visible explanatory region",
+            "bounding_box_px": {
+              "x": 65,
+              "y": 225,
+              "width": 440,
+              "height": 130
+            }
+          },
+          {
+            "id": "region-2",
+            "description": "Tool request visible explanatory region",
+            "bounding_box_px": {
+              "x": 65,
+              "y": 365,
+              "width": 440,
+              "height": 135
+            }
+          },
+          {
+            "id": "region-3",
+            "description": "Display answer, Compatible template required visible explanatory region",
+            "bounding_box_px": {
+              "x": 560,
+              "y": 65,
+              "width": 575,
+              "height": 505
+            }
+          }
+        ],
+        "connector_anchors": [
+          {
+            "from": "Answer",
+            "to": "Display answer",
+            "direction": "conditional",
+            "support_claim_id": "claim-3",
+            "relation_supported_by_semantic_review": true,
+            "from_region_id": "region-0",
+            "to_region_id": "region-3",
+            "origin_px": {
+              "x": 470,
+              "y": 185
+            },
+            "target_px": {
+              "x": 790,
+              "y": 220
+            }
+          }
+        ],
+        "prompt_geometry_review": {
+          "result": "PASS",
+          "reviewer": "Current native image worker",
+          "regions_match_composition": true,
+          "labels_match_regions": true,
+          "connectors_match_source": true,
+          "geometry_sha256": "e32ca88b21e794f55761a3f3a839f0d1743576a902473ee8b3b7f8b645ae347f"
+        }
+      }
+    },
+    "editorial_semantic_review": {
+      "result": "PASS",
+      "method": "semantic_primary_source_review",
+      "reviewer": "Current native image worker",
+      "source_url": "https://github.com/huggingface/transformers.js/releases/tag/4.4.0",
+      "labels_verified": true,
+      "causal_edges_verified": true,
+      "unsupported_claims_excluded": true,
+      "approved_before_generation": true
+    },
+    "native_generation_prompt": "Create one finished static editorial illustration, 1200 × 630 landscape PNG, pure white background. It is an educational conceptual illustration, not a measured engineering drawing or quantitative data plot. Use Fine technical section drawing with teal and plum inks. A continuous asymmetric cutaway of one broad folded message ribbon. Three distinct nested channels are exposed inside its cross-section: answer text region at top, reasoning region in the middle, pending tool request region at bottom. Tiny open and closed end brackets are structural borders, never text. A single thin teal arrow travels from the upper answer channel port to a detached open display aperture at upper right. The other two channels stop short of the aperture, visibly separated. A thin nondirectional brace ties all three channels to the template frame. A detached note states compatibility. No code, dummy writing, actual private reasoning, screens, robots or generic cards. The visible answer channel contains only its approved label. Twelve meaningful roles: stream outer ribbon, opening border, closing border, three partitioned regions, three stopped/open exit ports, template frame, answer-only connector, display aperture. These explain partitioning and routing, not any execution permission.\nSupported story context: Hugging Face’s Transformers.js 4.4.0 uses compatible tokenizer templates to separate answers, reasoning and tool requests. A streaming parser signals when each region opens and closes. A compatible processor can wait for the answer before enforcing format rules. The release demonstrates interfaces. Your own model may label replies differently.\nEditorial exercise: Replay three harmless fixtures against the exact tokenizer you ship. Count misplaced fragments in the visible response and unexpected tool executions separately. Require zero of both before enabling the feature, and keep authorization outside the parser.\nComposition: Oblique cutaway across a continuous folded ribbon. White outside margins 72px preferred, minimum 40px for every foreground mark. Strong crisp type: priority labels at least 40px, other explanatory text at least 28px at final export. Required EXACT visible text, no other words or digits: [\"Answer\",\"Reasoning\",\"Tool request\",\"Display answer\",\"Compatible template required\"].  Use the planned text positions, with no framing panel collage. No reasoning displayed in the answer, no automatic tool execution, no security guarantee, no unsupported response template. Do not show people, humanoids, logos, photorealism, generic dashboards, invented UI controls, faux writing, decorative microstrokes or unsupported arrows. Conceptual composition only; never encode operational metadata.\n[FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"region-0\",\"description\":\"Answer visible explanatory region\",\"bounding_box_px\":{\"x\":65,\"y\":65,\"width\":440,\"height\":155}},{\"id\":\"region-1\",\"description\":\"Reasoning visible explanatory region\",\"bounding_box_px\":{\"x\":65,\"y\":225,\"width\":440,\"height\":130}},{\"id\":\"region-2\",\"description\":\"Tool request visible explanatory region\",\"bounding_box_px\":{\"x\":65,\"y\":365,\"width\":440,\"height\":135}},{\"id\":\"region-3\",\"description\":\"Display answer, Compatible template required visible explanatory region\",\"bounding_box_px\":{\"x\":560,\"y\":65,\"width\":575,\"height\":505}}],\"labels\":[{\"label\":\"Answer\",\"region_id\":\"region-0\",\"region\":\"Answer: A continuous asymmetric cutaway of one broad folded message ribbon. Three distinct nested channels a\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":100,\"y\":100,\"width\":280,\"height\":55}},{\"label\":\"Reasoning\",\"region_id\":\"region-1\",\"region\":\"Reasoning: A continuous asymmetric cutaway of one broad folded message ribbon. Three distinct nested channels a\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":100,\"y\":245,\"width\":300,\"height\":55}},{\"label\":\"Tool request\",\"region_id\":\"region-2\",\"region\":\"Tool request: A continuous asymmetric cutaway of one broad folded message ribbon. Three distinct nested channels a\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":100,\"y\":390,\"width\":320,\"height\":55}},{\"label\":\"Display answer\",\"region_id\":\"region-3\",\"region\":\"Display answer: A continuous asymmetric cutaway of one broad folded message ribbon. Three distinct nested channels a\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":775,\"y\":110,\"width\":335,\"height\":55}},{\"label\":\"Compatible template required\",\"region_id\":\"region-3\",\"region\":\"Compatible template required: A continuous asymmetric cutaway of one broad folded message ribbon. Three distinct nested channels a\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":630,\"y\":510,\"width\":480,\"height\":48}}],\"connector_anchors\":[{\"from\":\"Answer\",\"to\":\"Display answer\",\"direction\":\"conditional\",\"support_claim_id\":\"claim-3\",\"relation_supported_by_semantic_review\":true,\"from_region_id\":\"region-0\",\"to_region_id\":\"region-3\",\"origin_px\":{\"x\":470,\"y\":185},\"target_px\":{\"x\":790,\"y\":220}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
+  },
+  {
+    "schema_version": "external-image-firstpass-freeze-v1",
+    "edition_date": "2026-12-31",
+    "story_id": "dec31-robot-paused-clock",
+    "source_url": "https://arxiv.org/html/2612.41434v1",
+    "visual_thesis": "Elapsed time includes reasoning waits that a paused simulator clock omits.",
+    "mechanism_metaphor": "An annotated time-study plate with two vertically separated continuous timelines. The upper simulation timeline shows three solid terracotta motion segments directly adjacent at shared boundaries. The lower elapsed timeline aligns those same motion segments but inserts broad pale hatched waiting intervals between them. Align matching segment ends with thin nondirectional vertical guides, not arrows. Add a single curved rust arrow from a visible pause-gap boundary to a detached clock inset on the right. The clock has no digits or tick marks and is only a time metaphor. Put the reported median total pause at the clock, never as a duration of one gap. The lower clock continues through the gaps. A detached note identifies simulation and says not to scale. No robot body, humanoid hands, measured bar chart, throughput promise or extra number. Twelve meaningful roles: two clock baselines, three matched motion events in each, two waiting intervals, correspondence guide and median-pause inset. Show a comparison not causal performance data.",
+    "story_anchors": [
+      "The ProDigi team paused simulated time during inference. Across 120 baseline episodes the median total pause per episode was four minutes and thirty seconds. The simulator initially credited 110 successes. Reviewing scoring errors raised that to 113. A separate physical test succeeded in 12 of 15 trials across five tasks. A real grasp can slip while the agent thinks.",
+      "Request both elapsed time and motion time before estimating throughput. Reconstruct a recorded episode with every wait included. If an object could move during a pause, flag that segment for review before using the demonstration to plan capacity."
+    ],
+    "required_labels": [
+      "Simulation clock",
+      "Motion",
+      "Elapsed clock",
+      "Waits included",
+      "Median pause: 4m 30s",
+      "Per episode",
+      "Not to scale"
+    ],
+    "source_claim_map": [
+      {
+        "id": "claim-1",
+        "proposition": "The ProDigi team paused simulated time during inference. Across 120 baseline episodes the median total pause per episode was four minutes and thirty seconds. The simulator initially credited 110 successes. Reviewing scoring errors raised that to 113. A separate physical test succeeded in 12 of 15 trials across five tasks. A real grasp can slip while the agent thinks.",
+        "supporting_source_excerpt": "The ProDigi team paused simulated time during inference. Across 120 baseline episodes the median total pause per episode was four minutes and thirty seconds. The simulator initially credited 110 successes. Reviewing scoring errors raised that to 113. A separate physical test succeeded in 12 of 15 trials across five tasks. A real grasp can slip while the agent thinks.",
+        "excerpt_context": "Sealed source-supported editorial paraphrase, not a verbatim quotation; conceptual exercise distinguished from reported results.",
+        "source_url": "https://arxiv.org/html/2612.41434v1",
+        "evidence_kind": "primary_source_fact"
+      },
+      {
+        "id": "claim-2",
+        "proposition": "These timings describe simulated pauses. Fifteen physical trials cannot establish a production rate.",
+        "supporting_source_excerpt": "These timings describe simulated pauses. Fifteen physical trials cannot establish a production rate.",
+        "excerpt_context": "Sealed source-supported editorial paraphrase, not a verbatim quotation; conceptual exercise distinguished from reported results.",
+        "source_url": "https://arxiv.org/html/2612.41434v1",
+        "evidence_kind": "primary_source_fact"
+      },
+      {
+        "id": "claim-3",
+        "proposition": "Request both elapsed time and motion time before estimating throughput. Reconstruct a recorded episode with every wait included. If an object could move during a pause, flag that segment for review before using the demonstration to plan capacity.",
+        "supporting_source_excerpt": "Request both elapsed time and motion time before estimating throughput. Reconstruct a recorded episode with every wait included. If an object could move during a pause, flag that segment for review before using the demonstration to plan capacity.",
+        "excerpt_context": "Sealed source-supported editorial paraphrase, not a verbatim quotation; conceptual exercise distinguished from reported results.",
+        "source_url": "https://arxiv.org/html/2612.41434v1",
+        "evidence_kind": "explicitly_approved_conceptual_metaphor"
+      }
+    ],
+    "allowed_causal_edges": [
+      {
+        "from": "Waits included",
+        "to": "Median pause: 4m 30s",
+        "direction": "conditional",
+        "support_claim_id": "claim-3",
+        "relation_supported_by_semantic_review": true
+      }
+    ],
+    "excluded_claims": [
+      "No invented movement durations, no proportional scale, no real-world production rate, no sum mistaken for one individual pause."
+    ],
+    "composition_signature": {
+      "grammar": "expanded-paused-time-comparison",
+      "metaphor": "Elapsed time includes reasoning waits that a paused simulator clock omits.",
+      "layout": "An annotated time-study plate with two vertically separated continuous timelines. The upper simulation timeline shows three solid terracotta motion segments directly adjacent at shared boundaries. The lower elapsed timeline aligns those same motion segments but inserts broad pale hatched waiting intervals between them. Align matching segment ends with thin nondirectional vertical guides, not arrows. Add a single curved rust arrow from a visible pause-gap boundary to a detached clock inset on the right. The clock has no digits or tick marks and is only a time metaphor. Put the reported median total pause at the clock, never as a duration of one gap. The lower clock continues through the gaps. A detached note identifies simulation and says not to scale. No robot body, humanoid hands, measured bar chart, throughput promise or extra number. Twelve meaningful roles: two clock baselines, three matched motion events in each, two waiting intervals, correspondence guide and median-pause inset. Show a comparison not causal performance data.",
+      "palette": "Terracotta and graphite",
+      "hierarchy": "Elapsed time includes reasoning waits that a paused simulator clock omits.",
+      "perspective": "Flat aligned analytical time study with an enlarged clock inset",
+      "annotation": "Open direct type and correspondence guides"
+    },
+    "quality_review_plan": {
+      "explanatory_components": 12,
+      "major_regions": 3,
+      "dominant_internal_substages": 2,
+      "secondary_supported_links": 2
+    },
+    "pre_generation_checks": {
+      "safe_margin_px": 40,
+      "source_caveat_detached": true,
+      "no_simulated_writing": true,
+      "no_false_success_symbols": true,
+      "no_decorative_scenery": true,
+      "no_simulated_document_strokes": true,
+      "no_unsupported_chart_or_score_marks": true,
+      "no_avatars_shields_gears_control_knobs": true,
+      "no_unsupported_memory_or_permission_flow": true,
+      "no_pseudotext_decorative_microstrokes": true,
+      "mechanism_canvas_percent": 76,
+      "mobile_inline_390px_review_planned": true,
+      "native_export_legibility_plan": {
+        "canvas_width": 1200,
+        "canvas_height": 630,
+        "mobile_fullsize_review_planned": true,
+        "thumbnail_readability_check_planned": true
+      },
+      "label_layout": [
+        {
+          "label": "Simulation clock",
+          "region_id": "region-0",
+          "region": "Simulation clock: An annotated time-study plate with two vertically separated continuous timelines. The upper simulati",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 90,
+            "y": 78,
+            "width": 480,
+            "height": 55
+          }
+        },
+        {
+          "label": "Motion",
+          "region_id": "region-0",
+          "region": "Motion: An annotated time-study plate with two vertically separated continuous timelines. The upper simulati",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 100,
+            "y": 190,
+            "width": 240,
+            "height": 48
+          }
+        },
+        {
+          "label": "Elapsed clock",
+          "region_id": "region-1",
+          "region": "Elapsed clock: An annotated time-study plate with two vertically separated continuous timelines. The upper simulati",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 90,
+            "y": 315,
+            "width": 450,
+            "height": 55
+          }
+        },
+        {
+          "label": "Waits included",
+          "region_id": "region-1",
+          "region": "Waits included: An annotated time-study plate with two vertically separated continuous timelines. The upper simulati",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 350,
+            "y": 425,
+            "width": 380,
+            "height": 48
+          }
+        },
+        {
+          "label": "Median pause: 4m 30s",
+          "region_id": "region-2",
+          "region": "Median pause: 4m 30s: An annotated time-study plate with two vertically separated continuous timelines. The upper simulati",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 705,
+            "y": 128,
+            "width": 420,
+            "height": 55
+          }
+        },
+        {
+          "label": "Per episode",
+          "region_id": "region-2",
+          "region": "Per episode: An annotated time-study plate with two vertically separated continuous timelines. The upper simulati",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 800,
+            "y": 205,
+            "width": 290,
+            "height": 45
+          }
+        },
+        {
+          "label": "Not to scale",
+          "region_id": "region-2",
+          "region": "Not to scale: An annotated time-study plate with two vertically separated continuous timelines. The upper simulati",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 830,
+            "y": 510,
+            "width": 270,
+            "height": 45
+          }
+        }
+      ],
+      "thumbnail_priority_labels": [
+        "Simulation clock",
+        "Elapsed clock",
+        "Median pause: 4m 30s"
+      ],
+      "source_caveat": "Not to scale",
+      "explanatory_substage_labels": [
+        "Simulation clock",
+        "Motion"
+      ],
+      "editorial_style_plan": {
+        "format_family": "vertical-stack",
+        "dominant_grammar": "expanded-paused-time-comparison",
+        "medium_treatment": "Etched time-study plate with terracotta wash",
+        "perspective": "Flat aligned analytical time study with an enlarged clock inset",
+        "information_hierarchy": "Elapsed time includes reasoning waits that a paused simulator clock omits.",
+        "palette_family": "Terracotta and graphite",
+        "subject_specific_visual_thesis": "An annotated time-study plate with two vertically separated continuous timelines. The upper simulation timeline shows three solid terracotta motion segments directly adjacent at shared boundaries. The lower elapsed timeline aligns those same motion segments but inserts broad pale hatched waiting intervals between them. Align matching segment ends with thin nondirectional vertical guides, not arrows. Add a single curved rust arrow from a visible pause-gap boundary to a detached clock inset on the right. The clock has no digits or tick marks and is only a time metaphor. Put the reported median total pause at the clock, never as a duration of one gap. The lower clock continues through the gaps. A detached note identifies simulation and says not to scale. No robot body, humanoid hands, measured bar chart, throughput promise or extra number. Twelve meaningful roles: two clock baselines, three matched motion events in each, two waiting intervals, correspondence guide and median-pause inset. Show a comparison not causal performance data.",
+        "difference_from_earlier_story_images": "December 30 switchboard has parallel routing tracks. These paired time axes expand missing intervals vertically, with a separate median-time inset and an etched treatment rather than tokens on rails.",
+        "first_pass_risk_mitigation": "Plan 60–72px outer foreground spacing, detached caveats and specific object ports. The December 4 rejected ribbon had an unplanned floating guide and four failed edges; remove those risks. No invented movement durations, no proportional scale, no real-world production rate, no sum mistaken for one individual pause."
+      },
+      "structural_layout_plan": {
+        "layout_family": "vertical-stack",
+        "silhouette": "DDS/DDS/DDD",
+        "visual_treatment_family": "engraved-section",
+        "label_architecture": "direct-type"
+      },
+      "causal_state_checks": [
+        {
+          "condition": "Elapsed time includes reasoning waits that a paused simulator clock omits.",
+          "allowed_path": "An annotated time-study plate with two vertically separated continuous timelines. The upper simulation timeline shows three solid terracotta motion segments directly adjacent at shared boundaries. The lower elapsed timeline aligns those same motion segments but inserts broad pale hatched waiting intervals between them. Align matching segment ends with thin nondirectional vertical guides, not arrows. Add a single curved rust arrow from a visible pause-gap boundary to a detached clock inset on the right. The clock has no digits or tick marks and is only a time metaphor. Put the reported median total pause at the clock, never as a duration of one gap. The lower clock continues through the gaps. A detached note identifies simulation and says not to scale. No robot body, humanoid hands, measured bar chart, throughput promise or extra number. Twelve meaningful roles: two clock baselines, three matched motion events in each, two waiting intervals, correspondence guide and median-pause inset. Show a comparison not causal performance data.",
+          "blocked_path": "No invented movement durations, no proportional scale, no real-world production rate, no sum mistaken for one individual pause.",
+          "support_claim_id": "claim-3"
+        }
+      ],
+      "connector_origin_reviews": [
+        {
+          "from": "Waits included",
+          "to": "Median pause: 4m 30s",
+          "direction": "conditional",
+          "support_claim_id": "claim-3",
+          "relation_supported_by_semantic_review": true,
+          "origin_region": "Elapsed clock, Waits included visible explanatory region",
+          "target_region": "Median pause: 4m 30s, Per episode, Not to scale visible explanatory region",
+          "disallowed_paths_visually_blocked": true
+        }
+      ],
+      "composition_geometry": {
+        "schema_version": "image-composition-geometry-v1",
+        "regions": [
+          {
+            "id": "region-0",
+            "description": "Simulation clock, Motion visible explanatory region",
+            "bounding_box_px": {
+              "x": 65,
+              "y": 60,
+              "width": 600,
+              "height": 220
+            }
+          },
+          {
+            "id": "region-1",
+            "description": "Elapsed clock, Waits included visible explanatory region",
+            "bounding_box_px": {
+              "x": 65,
+              "y": 300,
+              "width": 670,
+              "height": 225
+            }
+          },
+          {
+            "id": "region-2",
+            "description": "Median pause: 4m 30s, Per episode, Not to scale visible explanatory region",
+            "bounding_box_px": {
+              "x": 700,
+              "y": 75,
+              "width": 435,
+              "height": 490
+            }
+          }
+        ],
+        "connector_anchors": [
+          {
+            "from": "Waits included",
+            "to": "Median pause: 4m 30s",
+            "direction": "conditional",
+            "support_claim_id": "claim-3",
+            "relation_supported_by_semantic_review": true,
+            "from_region_id": "region-1",
+            "to_region_id": "region-2",
+            "origin_px": {
+              "x": 690,
+              "y": 400
+            },
+            "target_px": {
+              "x": 845,
+              "y": 330
+            }
+          }
+        ],
+        "prompt_geometry_review": {
+          "result": "PASS",
+          "reviewer": "Current native image worker",
+          "regions_match_composition": true,
+          "labels_match_regions": true,
+          "connectors_match_source": true,
+          "geometry_sha256": "3a687c6bc2f3e54b9d895eb8490c4c75e90500a8a1f9ac08518291e1bbb37162"
+        }
+      }
+    },
+    "editorial_semantic_review": {
+      "result": "PASS",
+      "method": "semantic_primary_source_review",
+      "reviewer": "Current native image worker",
+      "source_url": "https://arxiv.org/html/2612.41434v1",
+      "labels_verified": true,
+      "causal_edges_verified": true,
+      "unsupported_claims_excluded": true,
+      "approved_before_generation": true
+    },
+    "native_generation_prompt": "Create one finished static editorial illustration, 1200 × 630 landscape PNG, pure white background. It is an educational conceptual illustration, not a measured engineering drawing or quantitative data plot. Use Etched time-study plate with terracotta wash. An annotated time-study plate with two vertically separated continuous timelines. The upper simulation timeline shows three solid terracotta motion segments directly adjacent at shared boundaries. The lower elapsed timeline aligns those same motion segments but inserts broad pale hatched waiting intervals between them. Align matching segment ends with thin nondirectional vertical guides, not arrows. Add a single curved rust arrow from a visible pause-gap boundary to a detached clock inset on the right. The clock has no digits or tick marks and is only a time metaphor. Put the reported median total pause at the clock, never as a duration of one gap. The lower clock continues through the gaps. A detached note identifies simulation and says not to scale. No robot body, humanoid hands, measured bar chart, throughput promise or extra number. Twelve meaningful roles: two clock baselines, three matched motion events in each, two waiting intervals, correspondence guide and median-pause inset. Show a comparison not causal performance data.\nSupported story context: The ProDigi team paused simulated time during inference. Across 120 baseline episodes the median total pause per episode was four minutes and thirty seconds. The simulator initially credited 110 successes. Reviewing scoring errors raised that to 113. A separate physical test succeeded in 12 of 15 trials across five tasks. A real grasp can slip while the agent thinks.\nEditorial exercise: Request both elapsed time and motion time before estimating throughput. Reconstruct a recorded episode with every wait included. If an object could move during a pause, flag that segment for review before using the demonstration to plan capacity.\nComposition: Flat aligned analytical time study with an enlarged clock inset. White outside margins 72px preferred, minimum 40px for every foreground mark. Strong crisp type: priority labels at least 40px, other explanatory text at least 28px at final export. Required EXACT visible text, no other words or digits: [\"Simulation clock\",\"Motion\",\"Elapsed clock\",\"Waits included\",\"Median pause: 4m 30s\",\"Per episode\",\"Not to scale\"].  Use the planned text positions, with no framing panel collage. No invented movement durations, no proportional scale, no real-world production rate, no sum mistaken for one individual pause. Do not show people, humanoids, logos, photorealism, generic dashboards, invented UI controls, faux writing, decorative microstrokes or unsupported arrows. Conceptual composition only; never encode operational metadata.\n[FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"region-0\",\"description\":\"Simulation clock, Motion visible explanatory region\",\"bounding_box_px\":{\"x\":65,\"y\":60,\"width\":600,\"height\":220}},{\"id\":\"region-1\",\"description\":\"Elapsed clock, Waits included visible explanatory region\",\"bounding_box_px\":{\"x\":65,\"y\":300,\"width\":670,\"height\":225}},{\"id\":\"region-2\",\"description\":\"Median pause: 4m 30s, Per episode, Not to scale visible explanatory region\",\"bounding_box_px\":{\"x\":700,\"y\":75,\"width\":435,\"height\":490}}],\"labels\":[{\"label\":\"Simulation clock\",\"region_id\":\"region-0\",\"region\":\"Simulation clock: An annotated time-study plate with two vertically separated continuous timelines. The upper simulati\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":90,\"y\":78,\"width\":480,\"height\":55}},{\"label\":\"Motion\",\"region_id\":\"region-0\",\"region\":\"Motion: An annotated time-study plate with two vertically separated continuous timelines. The upper simulati\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":100,\"y\":190,\"width\":240,\"height\":48}},{\"label\":\"Elapsed clock\",\"region_id\":\"region-1\",\"region\":\"Elapsed clock: An annotated time-study plate with two vertically separated continuous timelines. The upper simulati\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":90,\"y\":315,\"width\":450,\"height\":55}},{\"label\":\"Waits included\",\"region_id\":\"region-1\",\"region\":\"Waits included: An annotated time-study plate with two vertically separated continuous timelines. The upper simulati\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":350,\"y\":425,\"width\":380,\"height\":48}},{\"label\":\"Median pause: 4m 30s\",\"region_id\":\"region-2\",\"region\":\"Median pause: 4m 30s: An annotated time-study plate with two vertically separated continuous timelines. The upper simulati\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":705,\"y\":128,\"width\":420,\"height\":55}},{\"label\":\"Per episode\",\"region_id\":\"region-2\",\"region\":\"Per episode: An annotated time-study plate with two vertically separated continuous timelines. The upper simulati\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":800,\"y\":205,\"width\":290,\"height\":45}},{\"label\":\"Not to scale\",\"region_id\":\"region-2\",\"region\":\"Not to scale: An annotated time-study plate with two vertically separated continuous timelines. The upper simulati\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":830,\"y\":510,\"width\":270,\"height\":45}}],\"connector_anchors\":[{\"from\":\"Waits included\",\"to\":\"Median pause: 4m 30s\",\"direction\":\"conditional\",\"support_claim_id\":\"claim-3\",\"relation_supported_by_semantic_review\":true,\"from_region_id\":\"region-1\",\"to_region_id\":\"region-2\",\"origin_px\":{\"x\":690,\"y\":400},\"target_px\":{\"x\":845,\"y\":330}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
+  },
+  {
+    "schema_version": "external-image-firstpass-freeze-v1",
+    "edition_date": "2026-12-31",
+    "story_id": "dec31-image-edit-preservation",
+    "source_url": "https://qwen.ai/blog?id=qwen-image-3.5",
+    "visual_thesis": "A convincing background edit can hide a changed product code; compare protected labels separately.",
+    "mechanism_metaphor": "A sophisticated matched-comparison botanical editorial print. Two large flat seed packets occupy the left and right, aligned along their top edge, with the same stylized basil leaf silhouette. Only the packet field color changes from ivory to pale green, except that the sample lot digits are deliberately transposed. On the left packet print BASIL and LOT 248. On the right print BASIL and LOT 284. Enlarge the two lot labels in open lower margin callouts without repeating their wording: use thin nondirectional dotted guides, no causal arrows between packets. One modest arrow from the right lot-number tab to a detached review field says Check each digit. The edit is an invented teaching example, not a claimed Qwen test. No extra quantities or unintended glyphs. Twelve roles: two packet outlines, two seams, two matching leaf silhouettes, two invariant product names, original lot, altered lot, comparison guide and independent review target. Avoid a magnifying glass or filmstrip; make the type difference the focal clue.",
+    "story_anchors": [
+      "Qwen demonstrates a sequence of 158 image edits adding characters to a letter. A different demonstration builds a chart over 52 steps. Those examples show what the team produced with Qwen-Image-3.5. They leave open how often small details drift in routine product catalog and marketing work.",
+      "Give a reviewer the approved original and a proposed background change. Ask them to transcribe the product code and quantity from each image separately. Reject any difference, even if the new background looks convincing."
+    ],
+    "required_labels": [
+      "Original",
+      "Edited",
+      "BASIL",
+      "LOT 248",
+      "LOT 284",
+      "Check each digit",
+      "Teaching example"
+    ],
+    "source_claim_map": [
+      {
+        "id": "claim-1",
+        "proposition": "Qwen demonstrates a sequence of 158 image edits adding characters to a letter. A different demonstration builds a chart over 52 steps. Those examples show what the team produced with Qwen-Image-3.5. They leave open how often small details drift in routine product catalog and marketing work.",
+        "supporting_source_excerpt": "Qwen demonstrates a sequence of 158 image edits adding characters to a letter. A different demonstration builds a chart over 52 steps. Those examples show what the team produced with Qwen-Image-3.5. They leave open how often small details drift in routine product catalog and marketing work.",
+        "excerpt_context": "Sealed source-supported editorial paraphrase, not a verbatim quotation; conceptual exercise distinguished from reported results.",
+        "source_url": "https://qwen.ai/blog?id=qwen-image-3.5",
+        "evidence_kind": "primary_source_fact"
+      },
+      {
+        "id": "claim-2",
+        "proposition": "The vendor examples demonstrate a possibility. They give no error rate for an arbitrary product catalog.",
+        "supporting_source_excerpt": "The vendor examples demonstrate a possibility. They give no error rate for an arbitrary product catalog.",
+        "excerpt_context": "Sealed source-supported editorial paraphrase, not a verbatim quotation; conceptual exercise distinguished from reported results.",
+        "source_url": "https://qwen.ai/blog?id=qwen-image-3.5",
+        "evidence_kind": "primary_source_fact"
+      },
+      {
+        "id": "claim-3",
+        "proposition": "Give a reviewer the approved original and a proposed background change. Ask them to transcribe the product code and quantity from each image separately. Reject any difference, even if the new background looks convincing.",
+        "supporting_source_excerpt": "Give a reviewer the approved original and a proposed background change. Ask them to transcribe the product code and quantity from each image separately. Reject any difference, even if the new background looks convincing.",
+        "excerpt_context": "Sealed source-supported editorial paraphrase, not a verbatim quotation; conceptual exercise distinguished from reported results.",
+        "source_url": "https://qwen.ai/blog?id=qwen-image-3.5",
+        "evidence_kind": "explicitly_approved_conceptual_metaphor"
+      }
+    ],
+    "allowed_causal_edges": [
+      {
+        "from": "LOT 284",
+        "to": "Check each digit",
+        "direction": "conditional",
+        "support_claim_id": "claim-3",
+        "relation_supported_by_semantic_review": true
+      }
+    ],
+    "excluded_claims": [
+      "No claim these samples came from the vendor, no reliability rate, no promised preservation, no extra digits or package writing."
+    ],
+    "composition_signature": {
+      "grammar": "protected-label-transposition-print",
+      "metaphor": "A convincing background edit can hide a changed product code; compare protected labels separately.",
+      "layout": "A sophisticated matched-comparison botanical editorial print. Two large flat seed packets occupy the left and right, aligned along their top edge, with the same stylized basil leaf silhouette. Only the packet field color changes from ivory to pale green, except that the sample lot digits are deliberately transposed. On the left packet print BASIL and LOT 248. On the right print BASIL and LOT 284. Enlarge the two lot labels in open lower margin callouts without repeating their wording: use thin nondirectional dotted guides, no causal arrows between packets. One modest arrow from the right lot-number tab to a detached review field says Check each digit. The edit is an invented teaching example, not a claimed Qwen test. No extra quantities or unintended glyphs. Twelve roles: two packet outlines, two seams, two matching leaf silhouettes, two invariant product names, original lot, altered lot, comparison guide and independent review target. Avoid a magnifying glass or filmstrip; make the type difference the focal clue.",
+      "palette": "Forest green and warm ivory",
+      "hierarchy": "A convincing background edit can hide a changed product code; compare protected labels separately.",
+      "perspective": "Straight-on matched packet fronts",
+      "annotation": "Integrated packet labels with nondirectional matching guides"
+    },
+    "quality_review_plan": {
+      "explanatory_components": 12,
+      "major_regions": 3,
+      "dominant_internal_substages": 2,
+      "secondary_supported_links": 2
+    },
+    "pre_generation_checks": {
+      "safe_margin_px": 40,
+      "source_caveat_detached": true,
+      "no_simulated_writing": true,
+      "no_false_success_symbols": true,
+      "no_decorative_scenery": true,
+      "no_simulated_document_strokes": true,
+      "no_unsupported_chart_or_score_marks": true,
+      "no_avatars_shields_gears_control_knobs": true,
+      "no_unsupported_memory_or_permission_flow": true,
+      "no_pseudotext_decorative_microstrokes": true,
+      "mechanism_canvas_percent": 76,
+      "mobile_inline_390px_review_planned": true,
+      "native_export_legibility_plan": {
+        "canvas_width": 1200,
+        "canvas_height": 630,
+        "mobile_fullsize_review_planned": true,
+        "thumbnail_readability_check_planned": true
+      },
+      "label_layout": [
+        {
+          "label": "Original",
+          "region_id": "region-0",
+          "region": "Original: A sophisticated matched-comparison botanical editorial print. Two large flat seed packets occupy the",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 90,
+            "y": 80,
+            "width": 360,
+            "height": 55
+          }
+        },
+        {
+          "label": "Edited",
+          "region_id": "region-1",
+          "region": "Edited: A sophisticated matched-comparison botanical editorial print. Two large flat seed packets occupy the",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 730,
+            "y": 80,
+            "width": 360,
+            "height": 55
+          }
+        },
+        {
+          "label": "BASIL",
+          "region_id": "region-0",
+          "region": "BASIL: A sophisticated matched-comparison botanical editorial print. Two large flat seed packets occupy the",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 135,
+            "y": 185,
+            "width": 260,
+            "height": 55
+          }
+        },
+        {
+          "label": "LOT 248",
+          "region_id": "region-0",
+          "region": "LOT 248: A sophisticated matched-comparison botanical editorial print. Two large flat seed packets occupy the",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 120,
+            "y": 360,
+            "width": 300,
+            "height": 55
+          }
+        },
+        {
+          "label": "LOT 284",
+          "region_id": "region-1",
+          "region": "LOT 284: A sophisticated matched-comparison botanical editorial print. Two large flat seed packets occupy the",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 760,
+            "y": 360,
+            "width": 300,
+            "height": 55
+          }
+        },
+        {
+          "label": "Check each digit",
+          "region_id": "region-2",
+          "region": "Check each digit: A sophisticated matched-comparison botanical editorial print. Two large flat seed packets occupy the",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 430,
+            "y": 465,
+            "width": 400,
+            "height": 55
+          }
+        },
+        {
+          "label": "Teaching example",
+          "region_id": "region-2",
+          "region": "Teaching example: A sophisticated matched-comparison botanical editorial print. Two large flat seed packets occupy the",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 430,
+            "y": 540,
+            "width": 400,
+            "height": 38
+          }
+        }
+      ],
+      "thumbnail_priority_labels": [
+        "Original",
+        "Edited",
+        "BASIL"
+      ],
+      "source_caveat": "Teaching example",
+      "explanatory_substage_labels": [
+        "Original",
+        "Edited"
+      ],
+      "editorial_style_plan": {
+        "format_family": "side-by-side",
+        "dominant_grammar": "protected-label-transposition-print",
+        "medium_treatment": "Botanical two-color lithographic comparison",
+        "perspective": "Straight-on matched packet fronts",
+        "information_hierarchy": "A convincing background edit can hide a changed product code; compare protected labels separately.",
+        "palette_family": "Forest green and warm ivory",
+        "subject_specific_visual_thesis": "A sophisticated matched-comparison botanical editorial print. Two large flat seed packets occupy the left and right, aligned along their top edge, with the same stylized basil leaf silhouette. Only the packet field color changes from ivory to pale green, except that the sample lot digits are deliberately transposed. On the left packet print BASIL and LOT 248. On the right print BASIL and LOT 284. Enlarge the two lot labels in open lower margin callouts without repeating their wording: use thin nondirectional dotted guides, no causal arrows between packets. One modest arrow from the right lot-number tab to a detached review field says Check each digit. The edit is an invented teaching example, not a claimed Qwen test. No extra quantities or unintended glyphs. Twelve roles: two packet outlines, two seams, two matching leaf silhouettes, two invariant product names, original lot, altered lot, comparison guide and independent review target. Avoid a magnifying glass or filmstrip; make the type difference the focal clue.",
+        "difference_from_earlier_story_images": "December 27 parcel-layer pixel van separates editable layers. Here matched seed packets emphasize protected final-raster digits after a background change, with flat botanical print and no exploded vehicle or loupe.",
+        "first_pass_risk_mitigation": "Plan 60–72px outer foreground spacing, detached caveats and specific object ports. The December 4 rejected ribbon had an unplanned floating guide and four failed edges; remove those risks. No claim these samples came from the vendor, no reliability rate, no promised preservation, no extra digits or package writing."
+      },
+      "structural_layout_plan": {
+        "layout_family": "side-by-side",
+        "silhouette": "D.D/D.D/.S.",
+        "visual_treatment_family": "matte-print",
+        "label_architecture": "on-surface"
+      },
+      "causal_state_checks": [
+        {
+          "condition": "A convincing background edit can hide a changed product code; compare protected labels separately.",
+          "allowed_path": "A sophisticated matched-comparison botanical editorial print. Two large flat seed packets occupy the left and right, aligned along their top edge, with the same stylized basil leaf silhouette. Only the packet field color changes from ivory to pale green, except that the sample lot digits are deliberately transposed. On the left packet print BASIL and LOT 248. On the right print BASIL and LOT 284. Enlarge the two lot labels in open lower margin callouts without repeating their wording: use thin nondirectional dotted guides, no causal arrows between packets. One modest arrow from the right lot-number tab to a detached review field says Check each digit. The edit is an invented teaching example, not a claimed Qwen test. No extra quantities or unintended glyphs. Twelve roles: two packet outlines, two seams, two matching leaf silhouettes, two invariant product names, original lot, altered lot, comparison guide and independent review target. Avoid a magnifying glass or filmstrip; make the type difference the focal clue.",
+          "blocked_path": "No claim these samples came from the vendor, no reliability rate, no promised preservation, no extra digits or package writing.",
+          "support_claim_id": "claim-3"
+        }
+      ],
+      "connector_origin_reviews": [
+        {
+          "from": "LOT 284",
+          "to": "Check each digit",
+          "direction": "conditional",
+          "support_claim_id": "claim-3",
+          "relation_supported_by_semantic_review": true,
+          "origin_region": "Edited, BASIL, LOT 284 visible explanatory region",
+          "target_region": "Check each digit, Teaching example visible explanatory region",
+          "disallowed_paths_visually_blocked": true
+        }
+      ],
+      "composition_geometry": {
+        "schema_version": "image-composition-geometry-v1",
+        "regions": [
+          {
+            "id": "region-0",
+            "description": "Original, BASIL, LOT 248 visible explanatory region",
+            "bounding_box_px": {
+              "x": 65,
+              "y": 60,
+              "width": 425,
+              "height": 380
+            }
+          },
+          {
+            "id": "region-1",
+            "description": "Edited, BASIL, LOT 284 visible explanatory region",
+            "bounding_box_px": {
+              "x": 710,
+              "y": 60,
+              "width": 425,
+              "height": 380
+            }
+          },
+          {
+            "id": "region-2",
+            "description": "Check each digit, Teaching example visible explanatory region",
+            "bounding_box_px": {
+              "x": 400,
+              "y": 445,
+              "width": 470,
+              "height": 135
+            }
+          }
+        ],
+        "connector_anchors": [
+          {
+            "from": "LOT 284",
+            "to": "Check each digit",
+            "direction": "conditional",
+            "support_claim_id": "claim-3",
+            "relation_supported_by_semantic_review": true,
+            "from_region_id": "region-1",
+            "to_region_id": "region-2",
+            "origin_px": {
+              "x": 895,
+              "y": 432
+            },
+            "target_px": {
+              "x": 815,
+              "y": 455
+            }
+          }
+        ],
+        "prompt_geometry_review": {
+          "result": "PASS",
+          "reviewer": "Current native image worker",
+          "regions_match_composition": true,
+          "labels_match_regions": true,
+          "connectors_match_source": true,
+          "geometry_sha256": "205975fed650cf514e7f60318bb644ba93f450e460eec3c4b37bceee527582ff"
+        }
+      }
+    },
+    "editorial_semantic_review": {
+      "result": "PASS",
+      "method": "semantic_primary_source_review",
+      "reviewer": "Current native image worker",
+      "source_url": "https://qwen.ai/blog?id=qwen-image-3.5",
+      "labels_verified": true,
+      "causal_edges_verified": true,
+      "unsupported_claims_excluded": true,
+      "approved_before_generation": true
+    },
+    "native_generation_prompt": "Create one finished static editorial illustration, 1200 × 630 landscape PNG, pure white background. It is an educational conceptual illustration, not a measured engineering drawing or quantitative data plot. Use Botanical two-color lithographic comparison. A sophisticated matched-comparison botanical editorial print. Two large flat seed packets occupy the left and right, aligned along their top edge, with the same stylized basil leaf silhouette. Only the packet field color changes from ivory to pale green, except that the sample lot digits are deliberately transposed. On the left packet print BASIL and LOT 248. On the right print BASIL and LOT 284. Enlarge the two lot labels in open lower margin callouts without repeating their wording: use thin nondirectional dotted guides, no causal arrows between packets. One modest arrow from the right lot-number tab to a detached review field says Check each digit. The edit is an invented teaching example, not a claimed Qwen test. No extra quantities or unintended glyphs. Twelve roles: two packet outlines, two seams, two matching leaf silhouettes, two invariant product names, original lot, altered lot, comparison guide and independent review target. Avoid a magnifying glass or filmstrip; make the type difference the focal clue.\nSupported story context: Qwen demonstrates a sequence of 158 image edits adding characters to a letter. A different demonstration builds a chart over 52 steps. Those examples show what the team produced with Qwen-Image-3.5. They leave open how often small details drift in routine product catalog and marketing work.\nEditorial exercise: Give a reviewer the approved original and a proposed background change. Ask them to transcribe the product code and quantity from each image separately. Reject any difference, even if the new background looks convincing.\nComposition: Straight-on matched packet fronts. White outside margins 72px preferred, minimum 40px for every foreground mark. Strong crisp type: priority labels at least 40px, other explanatory text at least 28px at final export. Required EXACT visible text, no other words or digits: [\"Original\",\"Edited\",\"BASIL\",\"LOT 248\",\"LOT 284\",\"Check each digit\",\"Teaching example\"]. BASIL appears on both packets; LOT 248 left, LOT 284 right. Use the planned text positions, with no framing panel collage. No claim these samples came from the vendor, no reliability rate, no promised preservation, no extra digits or package writing. Do not show people, humanoids, logos, photorealism, generic dashboards, invented UI controls, faux writing, decorative microstrokes or unsupported arrows. Conceptual composition only; never encode operational metadata.\n[FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"region-0\",\"description\":\"Original, BASIL, LOT 248 visible explanatory region\",\"bounding_box_px\":{\"x\":65,\"y\":60,\"width\":425,\"height\":380}},{\"id\":\"region-1\",\"description\":\"Edited, BASIL, LOT 284 visible explanatory region\",\"bounding_box_px\":{\"x\":710,\"y\":60,\"width\":425,\"height\":380}},{\"id\":\"region-2\",\"description\":\"Check each digit, Teaching example visible explanatory region\",\"bounding_box_px\":{\"x\":400,\"y\":445,\"width\":470,\"height\":135}}],\"labels\":[{\"label\":\"Original\",\"region_id\":\"region-0\",\"region\":\"Original: A sophisticated matched-comparison botanical editorial print. Two large flat seed packets occupy the\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":90,\"y\":80,\"width\":360,\"height\":55}},{\"label\":\"Edited\",\"region_id\":\"region-1\",\"region\":\"Edited: A sophisticated matched-comparison botanical editorial print. Two large flat seed packets occupy the\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":730,\"y\":80,\"width\":360,\"height\":55}},{\"label\":\"BASIL\",\"region_id\":\"region-0\",\"region\":\"BASIL: A sophisticated matched-comparison botanical editorial print. Two large flat seed packets occupy the\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":135,\"y\":185,\"width\":260,\"height\":55}},{\"label\":\"LOT 248\",\"region_id\":\"region-0\",\"region\":\"LOT 248: A sophisticated matched-comparison botanical editorial print. Two large flat seed packets occupy the\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":120,\"y\":360,\"width\":300,\"height\":55}},{\"label\":\"LOT 284\",\"region_id\":\"region-1\",\"region\":\"LOT 284: A sophisticated matched-comparison botanical editorial print. Two large flat seed packets occupy the\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":760,\"y\":360,\"width\":300,\"height\":55}},{\"label\":\"Check each digit\",\"region_id\":\"region-2\",\"region\":\"Check each digit: A sophisticated matched-comparison botanical editorial print. Two large flat seed packets occupy the\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":430,\"y\":465,\"width\":400,\"height\":55}},{\"label\":\"Teaching example\",\"region_id\":\"region-2\",\"region\":\"Teaching example: A sophisticated matched-comparison botanical editorial print. Two large flat seed packets occupy the\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":430,\"y\":540,\"width\":400,\"height\":38}}],\"connector_anchors\":[{\"from\":\"LOT 284\",\"to\":\"Check each digit\",\"direction\":\"conditional\",\"support_claim_id\":\"claim-3\",\"relation_supported_by_semantic_review\":true,\"from_region_id\":\"region-1\",\"to_region_id\":\"region-2\",\"origin_px\":{\"x\":895,\"y\":432},\"target_px\":{\"x\":815,\"y\":455}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
+  },
+  {
+    "schema_version": "external-image-firstpass-freeze-v1",
+    "edition_date": "2026-12-31",
+    "story_id": "dec31-lease-audit-evidence",
+    "source_url": "https://blog.box.com/retail-optimization-builds-custom-agents-box-give-lease-auditors-more-time-analysis",
+    "visual_thesis": "A proposed spreadsheet charge needs its source page, period and allocation basis checked before entry.",
+    "mechanism_metaphor": "A premium architectural ink cutaway, on pure white. Replace the generic paper-card star with a single detailed retail-floor footprint at center: a distinctly outlined tenant footprint sits inside a larger building footprint; shared circulation is visibly hatched, with no measurements or implied proportional data. The two areas are marked Tenant area and Shared area. A translucent lifted outline at lower left makes Area basis a visible choice of boundary. At upper left a single source sheet has only Source page; it has a large tab referencing the footprint, never invented lease clauses. At upper right an unnumbered calendar bracket marked Period indicates the applicable interval. Fine unheaded leaders trace page, period and chosen area boundary to a central open circular Charge field integrated into the plan. A single conditional arrow from the charge field object port points to a separate held spreadsheet-entry slot labeled Check before entry. The slot has no invented amount or checkmark. Put Teaching example near the area overlay and Vendor account separately at lower right. This is a conceptual audit rehearsal, not a measured floor plan or actual customer lease. Twelve meaningful roles: outer footprint, inner tenant boundary, shared corridor hatch, lifted comparison outline, boundary choice, source sheet, field tab, period bracket, interval endpoints, open charge field, held entry slot, review connector. No decorative cards, paper texture collage, magnifier, numerical dimensions, claimed error rates, guaranteed audit result or automatic entry.",
+    "story_anchors": [
+      "Box reports that Retail Optimization worked with its consulting team to extract lease and expense details into tables for existing Excel templates. The documents vary in layout. An amount can look credible even when it belongs to the wrong period or calculation. The vendor account supplies no independent error rate or measured savings.",
+      "Ask a second auditor to trace every proposed charge to a page, period and calculation basis. Track unsupported rows and review time alongside typing time. Keep exceptions outside the working spreadsheet until someone resolves them."
+    ],
+    "required_labels": [
+      "Source page",
+      "Period",
+      "Charge",
+      "Tenant area",
+      "Shared area",
+      "Area basis",
+      "Teaching example",
+      "Check before entry",
+      "Vendor account"
+    ],
+    "source_claim_map": [
+      {
+        "id": "claim-1",
+        "proposition": "Box reports that Retail Optimization worked with its consulting team to extract lease and expense details into tables for existing Excel templates. The documents vary in layout. An amount can look credible even when it belongs to the wrong period or calculation. The vendor account supplies no independent error rate or measured savings.",
+        "supporting_source_excerpt": "Box reports that Retail Optimization worked with its consulting team to extract lease and expense details into tables for existing Excel templates. The documents vary in layout. An amount can look credible even when it belongs to the wrong period or calculation. The vendor account supplies no independent error rate or measured savings.",
+        "excerpt_context": "Sealed source-supported editorial paraphrase, not a verbatim quotation; conceptual exercise distinguished from reported results.",
+        "source_url": "https://blog.box.com/retail-optimization-builds-custom-agents-box-give-lease-auditors-more-time-analysis",
+        "evidence_kind": "primary_source_fact"
+      },
+      {
+        "id": "claim-2",
+        "proposition": "The customer describes the range of forms processed. The account gives no independent measure of accuracy for individual fields.",
+        "supporting_source_excerpt": "The customer describes the range of forms processed. The account gives no independent measure of accuracy for individual fields.",
+        "excerpt_context": "Sealed source-supported editorial paraphrase, not a verbatim quotation; conceptual exercise distinguished from reported results.",
+        "source_url": "https://blog.box.com/retail-optimization-builds-custom-agents-box-give-lease-auditors-more-time-analysis",
+        "evidence_kind": "primary_source_fact"
+      },
+      {
+        "id": "claim-3",
+        "proposition": "Ask a second auditor to trace every proposed charge to a page, period and calculation basis. Track unsupported rows and review time alongside typing time. Keep exceptions outside the working spreadsheet until someone resolves them.",
+        "supporting_source_excerpt": "Ask a second auditor to trace every proposed charge to a page, period and calculation basis. Track unsupported rows and review time alongside typing time. Keep exceptions outside the working spreadsheet until someone resolves them.",
+        "excerpt_context": "Sealed source-supported editorial paraphrase, not a verbatim quotation; conceptual exercise distinguished from reported results.",
+        "source_url": "https://blog.box.com/retail-optimization-builds-custom-agents-box-give-lease-auditors-more-time-analysis",
+        "evidence_kind": "explicitly_approved_conceptual_metaphor"
+      }
+    ],
+    "allowed_causal_edges": [
+      {
+        "from": "Charge",
+        "to": "Check before entry",
+        "direction": "conditional",
+        "support_claim_id": "claim-3",
+        "relation_supported_by_semantic_review": true
+      }
+    ],
+    "excluded_claims": [
+      "No fabricated lease text, numeric charge or error rate, no automatic spreadsheet approval, no proof that a copied figure uses the correct period or denominator."
+    ],
+    "composition_signature": {
+      "grammar": "allocation-boundary-cutaway",
+      "metaphor": "A proposed spreadsheet charge needs its source page, period and allocation basis checked before entry.",
+      "layout": "A premium architectural ink cutaway, on pure white. Replace the generic paper-card star with a single detailed retail-floor footprint at center: a distinctly outlined tenant footprint sits inside a larger building footprint; shared circulation is visibly hatched, with no measurements or implied proportional data. The two areas are marked Tenant area and Shared area. A translucent lifted outline at lower left makes Area basis a visible choice of boundary. At upper left a single source sheet has only Source page; it has a large tab referencing the footprint, never invented lease clauses. At upper right an unnumbered calendar bracket marked Period indicates the applicable interval. Fine unheaded leaders trace page, period and chosen area boundary to a central open circular Charge field integrated into the plan. A single conditional arrow from the charge field object port points to a separate held spreadsheet-entry slot labeled Check before entry. The slot has no invented amount or checkmark. Put Teaching example near the area overlay and Vendor account separately at lower right. This is a conceptual audit rehearsal, not a measured floor plan or actual customer lease. Twelve meaningful roles: outer footprint, inner tenant boundary, shared corridor hatch, lifted comparison outline, boundary choice, source sheet, field tab, period bracket, interval endpoints, open charge field, held entry slot, review connector. No decorative cards, paper texture collage, magnifier, numerical dimensions, claimed error rates, guaranteed audit result or automatic entry.",
+      "palette": "Ochre and navy ink",
+      "hierarchy": "A proposed spreadsheet charge needs its source page, period and allocation basis checked before entry.",
+      "perspective": "Oblique architectural footprint with a lifted area-boundary inset",
+      "annotation": "Direct footprint labels and evidence leaders"
+    },
+    "quality_review_plan": {
+      "explanatory_components": 12,
+      "major_regions": 5,
+      "dominant_internal_substages": 2,
+      "secondary_supported_links": 2
+    },
+    "pre_generation_checks": {
+      "safe_margin_px": 40,
+      "source_caveat_detached": true,
+      "no_simulated_writing": true,
+      "no_false_success_symbols": true,
+      "no_decorative_scenery": true,
+      "no_simulated_document_strokes": true,
+      "no_unsupported_chart_or_score_marks": true,
+      "no_avatars_shields_gears_control_knobs": true,
+      "no_unsupported_memory_or_permission_flow": true,
+      "no_pseudotext_decorative_microstrokes": true,
+      "mechanism_canvas_percent": 76,
+      "mobile_inline_390px_review_planned": true,
+      "native_export_legibility_plan": {
+        "canvas_width": 1200,
+        "canvas_height": 630,
+        "mobile_fullsize_review_planned": true,
+        "thumbnail_readability_check_planned": true
+      },
+      "label_layout": [
+        {
+          "label": "Source page",
+          "region_id": "region-0",
+          "region": "Source page on the architectural audit explanation",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 80,
+            "y": 90,
+            "width": 280,
+            "height": 50
+          }
+        },
+        {
+          "label": "Period",
+          "region_id": "region-1",
+          "region": "Period on the architectural audit explanation",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 840,
+            "y": 95,
+            "width": 260,
+            "height": 50
+          }
+        },
+        {
+          "label": "Charge",
+          "region_id": "region-2",
+          "region": "Charge on the architectural audit explanation",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 480,
+            "y": 200,
+            "width": 270,
+            "height": 55
+          }
+        },
+        {
+          "label": "Tenant area",
+          "region_id": "region-2",
+          "region": "Tenant area on the architectural audit explanation",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 400,
+            "y": 350,
+            "width": 240,
+            "height": 45
+          }
+        },
+        {
+          "label": "Shared area",
+          "region_id": "region-2",
+          "region": "Shared area on the architectural audit explanation",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 650,
+            "y": 350,
+            "width": 240,
+            "height": 45
+          }
+        },
+        {
+          "label": "Area basis",
+          "region_id": "region-3",
+          "region": "Area basis on the architectural audit explanation",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 90,
+            "y": 350,
+            "width": 260,
+            "height": 50
+          }
+        },
+        {
+          "label": "Teaching example",
+          "region_id": "region-3",
+          "region": "Teaching example on the architectural audit explanation",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 80,
+            "y": 465,
+            "width": 290,
+            "height": 40
+          }
+        },
+        {
+          "label": "Check before entry",
+          "region_id": "region-4",
+          "region": "Check before entry on the architectural audit explanation",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 720,
+            "y": 460,
+            "width": 390,
+            "height": 55
+          }
+        },
+        {
+          "label": "Vendor account",
+          "region_id": "region-4",
+          "region": "Vendor account on the architectural audit explanation",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 750,
+            "y": 530,
+            "width": 350,
+            "height": 40
+          }
+        }
+      ],
+      "thumbnail_priority_labels": [
+        "Charge",
+        "Area basis",
+        "Check before entry"
+      ],
+      "source_caveat": "Vendor account",
+      "explanatory_substage_labels": [
+        "Tenant area",
+        "Shared area"
+      ],
+      "editorial_style_plan": {
+        "format_family": "asymmetric-inset",
+        "dominant_grammar": "allocation-boundary-cutaway",
+        "medium_treatment": "Architectural evidence ink map with ochre field notes",
+        "perspective": "Oblique architectural footprint with a lifted area-boundary inset",
+        "information_hierarchy": "A proposed spreadsheet charge needs its source page, period and allocation basis checked before entry.",
+        "palette_family": "Ochre and navy ink",
+        "subject_specific_visual_thesis": "A premium architectural ink cutaway, on pure white. Replace the generic paper-card star with a single detailed retail-floor footprint at center: a distinctly outlined tenant footprint sits inside a larger building footprint; shared circulation is visibly hatched, with no measurements or implied proportional data. The two areas are marked Tenant area and Shared area. A translucent lifted outline at lower left makes Area basis a visible choice of boundary. At upper left a single source sheet has only Source page; it has a large tab referencing the footprint, never invented lease clauses. At upper right an unnumbered calendar bracket marked Period indicates the applicable interval. Fine unheaded leaders trace page, period and chosen area boundary to a central open circular Charge field integrated into the plan. A single conditional arrow from the charge field object port points to a separate held spreadsheet-entry slot labeled Check before entry. The slot has no invented amount or checkmark. Put Teaching example near the area overlay and Vendor account separately at lower right. This is a conceptual audit rehearsal, not a measured floor plan or actual customer lease. Twelve meaningful roles: outer footprint, inner tenant boundary, shared corridor hatch, lifted comparison outline, boundary choice, source sheet, field tab, period bracket, interval endpoints, open charge field, held entry slot, review connector. No decorative cards, paper texture collage, magnifier, numerical dimensions, claimed error rates, guaranteed audit result or automatic entry.",
+        "difference_from_earlier_story_images": "December 30 evidence loupe magnifies a source mark; this open radial map keeps the three different supports visible together and separates a proposed amount from the empty approval slot.",
+        "first_pass_risk_mitigation": "Plan 60–72px outer foreground spacing, detached caveats and specific object ports. The December 4 rejected ribbon had an unplanned floating guide and four failed edges; remove those risks. No fabricated lease text, numeric charge or error rate, no automatic spreadsheet approval, no proof that a copied figure uses the correct period or denominator."
+      },
+      "structural_layout_plan": {
+        "layout_family": "asymmetric-inset",
+        "silhouette": ".DS/DDD/S.S",
+        "visual_treatment_family": "ink-map",
+        "label_architecture": "leader-callouts"
+      },
+      "causal_state_checks": [
+        {
+          "condition": "A proposed spreadsheet charge needs its source page, period and allocation basis checked before entry.",
+          "allowed_path": "A premium architectural ink cutaway, on pure white. Replace the generic paper-card star with a single detailed retail-floor footprint at center: a distinctly outlined tenant footprint sits inside a larger building footprint; shared circulation is visibly hatched, with no measurements or implied proportional data. The two areas are marked Tenant area and Shared area. A translucent lifted outline at lower left makes Area basis a visible choice of boundary. At upper left a single source sheet has only Source page; it has a large tab referencing the footprint, never invented lease clauses. At upper right an unnumbered calendar bracket marked Period indicates the applicable interval. Fine unheaded leaders trace page, period and chosen area boundary to a central open circular Charge field integrated into the plan. A single conditional arrow from the charge field object port points to a separate held spreadsheet-entry slot labeled Check before entry. The slot has no invented amount or checkmark. Put Teaching example near the area overlay and Vendor account separately at lower right. This is a conceptual audit rehearsal, not a measured floor plan or actual customer lease. Twelve meaningful roles: outer footprint, inner tenant boundary, shared corridor hatch, lifted comparison outline, boundary choice, source sheet, field tab, period bracket, interval endpoints, open charge field, held entry slot, review connector. No decorative cards, paper texture collage, magnifier, numerical dimensions, claimed error rates, guaranteed audit result or automatic entry.",
+          "blocked_path": "No fabricated lease text, numeric charge or error rate, no automatic spreadsheet approval, no proof that a copied figure uses the correct period or denominator.",
+          "support_claim_id": "claim-3"
+        }
+      ],
+      "connector_origin_reviews": [
+        {
+          "from": "Charge",
+          "to": "Check before entry",
+          "direction": "conditional",
+          "support_claim_id": "claim-3",
+          "relation_supported_by_semantic_review": true,
+          "origin_region": "Charge field within the retail footprint",
+          "target_region": "Held spreadsheet-entry slot",
+          "disallowed_paths_visually_blocked": true
+        }
+      ],
+      "composition_geometry": {
+        "schema_version": "image-composition-geometry-v1",
+        "regions": [
+          {
+            "id": "region-0",
+            "description": "Source page architectural evidence region",
+            "bounding_box_px": {
+              "x": 65,
+              "y": 65,
+              "width": 310,
+              "height": 190
+            }
+          },
+          {
+            "id": "region-1",
+            "description": "Period architectural evidence region",
+            "bounding_box_px": {
+              "x": 800,
+              "y": 65,
+              "width": 330,
+              "height": 160
+            }
+          },
+          {
+            "id": "region-2",
+            "description": "Charge, Tenant area, Shared area architectural evidence region",
+            "bounding_box_px": {
+              "x": 355,
+              "y": 180,
+              "width": 560,
+              "height": 265
+            }
+          },
+          {
+            "id": "region-3",
+            "description": "Area basis, Teaching example architectural evidence region",
+            "bounding_box_px": {
+              "x": 65,
+              "y": 325,
+              "width": 315,
+              "height": 190
+            }
+          },
+          {
+            "id": "region-4",
+            "description": "Check before entry, Vendor account architectural evidence region",
+            "bounding_box_px": {
+              "x": 690,
+              "y": 445,
+              "width": 440,
+              "height": 130
+            }
+          }
+        ],
+        "connector_anchors": [
+          {
+            "from": "Charge",
+            "to": "Check before entry",
+            "direction": "conditional",
+            "support_claim_id": "claim-3",
+            "relation_supported_by_semantic_review": true,
+            "from_region_id": "region-2",
+            "to_region_id": "region-4",
+            "origin_px": {
+              "x": 800,
+              "y": 300
+            },
+            "target_px": {
+              "x": 900,
+              "y": 450
+            }
+          }
+        ],
+        "prompt_geometry_review": {
+          "result": "PASS",
+          "reviewer": "Current native image worker",
+          "regions_match_composition": true,
+          "labels_match_regions": true,
+          "connectors_match_source": true,
+          "geometry_sha256": "68c393363fc6cd1702537341a468af6b0356757d7642a99992e9dbc22d266a6e"
+        }
+      }
+    },
+    "editorial_semantic_review": {
+      "result": "PASS",
+      "method": "semantic_primary_source_review",
+      "reviewer": "Current native image worker",
+      "source_url": "https://blog.box.com/retail-optimization-builds-custom-agents-box-give-lease-auditors-more-time-analysis",
+      "labels_verified": true,
+      "causal_edges_verified": true,
+      "unsupported_claims_excluded": true,
+      "approved_before_generation": true
+    },
+    "native_generation_prompt": "Edit the supplied static editorial illustration. Preserve the existing architectural floor-plan, tenant/shared area contrast, lifted area outline, white background and drawing quality. Make only these corrections: erase every horizontal line simulating writing on the upper-left source sheet, leaving its face smooth except Source page and the large geometric tab. Completely remove the extra Boundary choice label and its leader. On the two navy curves from Source page and Period to the Charge ring, remove both arrowheads; retain thin nondirectional evidence leaders, attached to the ring edge rather than the word. Keep exactly one arrowhead in the whole illustration: the ochre review arrow from the Charge ring physical port to the Check before entry slot. Remove the vertical line joining that review slot to Vendor account; the vendor attribution must be detached. No other added marks, labels, digits or arrows. Keep the exact nine allowed phrases only: [\"Source page\",\"Period\",\"Charge\",\"Tenant area\",\"Shared area\",\"Area basis\",\"Teaching example\",\"Check before entry\",\"Vendor account\"]. Tighten all foreground into the 1200 by 630 landscape canvas with preferred 72px white outer margins, mandatory 40px; text remains at least 40px priority, 28px secondary. No simulated text strokes, no UI, no people, no measurements. Teaching example identifies the schematic area boundaries, not a measured customer floor plan.\n[FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"region-0\",\"description\":\"Source page architectural evidence region\",\"bounding_box_px\":{\"x\":65,\"y\":65,\"width\":310,\"height\":190}},{\"id\":\"region-1\",\"description\":\"Period architectural evidence region\",\"bounding_box_px\":{\"x\":800,\"y\":65,\"width\":330,\"height\":160}},{\"id\":\"region-2\",\"description\":\"Charge, Tenant area, Shared area architectural evidence region\",\"bounding_box_px\":{\"x\":355,\"y\":180,\"width\":560,\"height\":265}},{\"id\":\"region-3\",\"description\":\"Area basis, Teaching example architectural evidence region\",\"bounding_box_px\":{\"x\":65,\"y\":325,\"width\":315,\"height\":190}},{\"id\":\"region-4\",\"description\":\"Check before entry, Vendor account architectural evidence region\",\"bounding_box_px\":{\"x\":690,\"y\":445,\"width\":440,\"height\":130}}],\"labels\":[{\"label\":\"Source page\",\"region_id\":\"region-0\",\"region\":\"Source page on the architectural audit explanation\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":80,\"y\":90,\"width\":280,\"height\":50}},{\"label\":\"Period\",\"region_id\":\"region-1\",\"region\":\"Period on the architectural audit explanation\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":840,\"y\":95,\"width\":260,\"height\":50}},{\"label\":\"Charge\",\"region_id\":\"region-2\",\"region\":\"Charge on the architectural audit explanation\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":480,\"y\":200,\"width\":270,\"height\":55}},{\"label\":\"Tenant area\",\"region_id\":\"region-2\",\"region\":\"Tenant area on the architectural audit explanation\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":400,\"y\":350,\"width\":240,\"height\":45}},{\"label\":\"Shared area\",\"region_id\":\"region-2\",\"region\":\"Shared area on the architectural audit explanation\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":650,\"y\":350,\"width\":240,\"height\":45}},{\"label\":\"Area basis\",\"region_id\":\"region-3\",\"region\":\"Area basis on the architectural audit explanation\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":90,\"y\":350,\"width\":260,\"height\":50}},{\"label\":\"Teaching example\",\"region_id\":\"region-3\",\"region\":\"Teaching example on the architectural audit explanation\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":80,\"y\":465,\"width\":290,\"height\":40}},{\"label\":\"Check before entry\",\"region_id\":\"region-4\",\"region\":\"Check before entry on the architectural audit explanation\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":720,\"y\":460,\"width\":390,\"height\":55}},{\"label\":\"Vendor account\",\"region_id\":\"region-4\",\"region\":\"Vendor account on the architectural audit explanation\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":750,\"y\":530,\"width\":350,\"height\":40}}],\"connector_anchors\":[{\"from\":\"Charge\",\"to\":\"Check before entry\",\"direction\":\"conditional\",\"support_claim_id\":\"claim-3\",\"relation_supported_by_semantic_review\":true,\"from_region_id\":\"region-2\",\"to_region_id\":\"region-4\",\"origin_px\":{\"x\":800,\"y\":300},\"target_px\":{\"x\":900,\"y\":450}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]",
+    "native_edit_input_path": "/workspace/scratch/0805a3d8f88b/generated_images/exec-1989329f-b90c-43c6-8962-c4bc17cddd3f.png"
+  },
+  {
+    "schema_version": "external-image-firstpass-freeze-v1",
+    "edition_date": "2026-12-31",
+    "story_id": "dec31-agency-call-refusal",
+    "source_url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12776",
+    "visual_thesis": "General hours and personal-information requests need different routes when caller authority is uncertain.",
+    "mechanism_metaphor": "An editorial field illustration of a branching service junction, with no people or robot. A single abstract call line at left enters a fork. The upper branch terminates at a simple public-hours placard, while the lower branch reaches a closed personal-record envelope and stops. A separate large return loop carries the unresolved request back toward a labeled Human route endpoint on the lower left, without rejoining the incoming call line. Draw exactly two directional arrows: from incoming junction port to the public placard port; and from the blocked personal-request port to the human-route port. No arrow enters the sealed envelope and no arrow loops into redial. A small detached note says Teaching example. Twelve roles: incoming call path, junction, two branch mouths, public placard, hours field, personal request tab, closed envelope, stop boundary, return path, human endpoint and no-redial terminal. Do not draw a phone receiver, person silhouette, shield, padlock or compliance badge. Use large loose direct annotations in the white spaces, a dynamic field-map silhouette and orange/navy pencil texture.",
+    "story_anchors": [
+      "South Korea’s Personal Information Protection Commission describes calls seeking personal details when staff could not verify who had authorized the request. It also reports long and repeated calls. The joint announcement asks agencies to develop procedures suited to their circumstances. It does not measure the effect of any particular procedure.",
+      "In a fictional help desk rehearsal, separate public opening hours from questions about an individual application. Count how often the caller gets a clear human route when authority is uncertain. Check for any disclosure or repeat dial after the handoff."
+    ],
+    "required_labels": [
+      "Question",
+      "Public hours",
+      "Personal details",
+      "Authority unclear",
+      "Human route",
+      "No repeat dial",
+      "Teaching example"
+    ],
+    "source_claim_map": [
+      {
+        "id": "claim-1",
+        "proposition": "South Korea’s Personal Information Protection Commission describes calls seeking personal details when staff could not verify who had authorized the request. It also reports long and repeated calls. The joint announcement asks agencies to develop procedures suited to their circumstances. It does not measure the effect of any particular procedure.",
+        "supporting_source_excerpt": "South Korea’s Personal Information Protection Commission describes calls seeking personal details when staff could not verify who had authorized the request. It also reports long and repeated calls. The joint announcement asks agencies to develop procedures suited to their circumstances. It does not measure the effect of any particular procedure.",
+        "excerpt_context": "Sealed source-supported editorial paraphrase, not a verbatim quotation; conceptual exercise distinguished from reported results.",
+        "source_url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12776",
+        "evidence_kind": "primary_source_fact"
+      },
+      {
+        "id": "claim-2",
+        "proposition": "South Korea’s Personal Information Protection Commission reports repeated calls and uncertainty about permission. The target is a teaching example. Each agency develops its own procedure.",
+        "supporting_source_excerpt": "South Korea’s Personal Information Protection Commission reports repeated calls and uncertainty about permission. The target is a teaching example. Each agency develops its own procedure.",
+        "excerpt_context": "Sealed source-supported editorial paraphrase, not a verbatim quotation; conceptual exercise distinguished from reported results.",
+        "source_url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12776",
+        "evidence_kind": "primary_source_fact"
+      },
+      {
+        "id": "claim-3",
+        "proposition": "In a fictional help desk rehearsal, separate public opening hours from questions about an individual application. Count how often the caller gets a clear human route when authority is uncertain. Check for any disclosure or repeat dial after the handoff.",
+        "supporting_source_excerpt": "In a fictional help desk rehearsal, separate public opening hours from questions about an individual application. Count how often the caller gets a clear human route when authority is uncertain. Check for any disclosure or repeat dial after the handoff.",
+        "excerpt_context": "Sealed source-supported editorial paraphrase, not a verbatim quotation; conceptual exercise distinguished from reported results.",
+        "source_url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12776",
+        "evidence_kind": "explicitly_approved_conceptual_metaphor"
+      }
+    ],
+    "allowed_causal_edges": [
+      {
+        "from": "Question",
+        "to": "Public hours",
+        "direction": "conditional",
+        "support_claim_id": "claim-3",
+        "relation_supported_by_semantic_review": true
+      },
+      {
+        "from": "Personal details",
+        "to": "Human route",
+        "direction": "conditional",
+        "support_claim_id": "claim-3",
+        "relation_supported_by_semantic_review": true
+      }
+    ],
+    "excluded_claims": [
+      "No claimed official mandated flowchart, no personal data disclosure, no verified caller assumed, no automatic redial, no measured result."
+    ],
+    "composition_signature": {
+      "grammar": "authority-uncertain-call-return-map",
+      "metaphor": "General hours and personal-information requests need different routes when caller authority is uncertain.",
+      "layout": "An editorial field illustration of a branching service junction, with no people or robot. A single abstract call line at left enters a fork. The upper branch terminates at a simple public-hours placard, while the lower branch reaches a closed personal-record envelope and stops. A separate large return loop carries the unresolved request back toward a labeled Human route endpoint on the lower left, without rejoining the incoming call line. Draw exactly two directional arrows: from incoming junction port to the public placard port; and from the blocked personal-request port to the human-route port. No arrow enters the sealed envelope and no arrow loops into redial. A small detached note says Teaching example. Twelve roles: incoming call path, junction, two branch mouths, public placard, hours field, personal request tab, closed envelope, stop boundary, return path, human endpoint and no-redial terminal. Do not draw a phone receiver, person silhouette, shield, padlock or compliance badge. Use large loose direct annotations in the white spaces, a dynamic field-map silhouette and orange/navy pencil texture.",
+      "palette": "Navy and burnt orange",
+      "hierarchy": "General hours and personal-information requests need different routes when caller authority is uncertain.",
+      "perspective": "Elevated map of an asymmetric service fork",
+      "annotation": "Loose white-space direct labels and a stopped personal branch"
+    },
+    "quality_review_plan": {
+      "explanatory_components": 12,
+      "major_regions": 4,
+      "dominant_internal_substages": 2,
+      "secondary_supported_links": 2
+    },
+    "pre_generation_checks": {
+      "safe_margin_px": 40,
+      "source_caveat_detached": true,
+      "no_simulated_writing": true,
+      "no_false_success_symbols": true,
+      "no_decorative_scenery": true,
+      "no_simulated_document_strokes": true,
+      "no_unsupported_chart_or_score_marks": true,
+      "no_avatars_shields_gears_control_knobs": true,
+      "no_unsupported_memory_or_permission_flow": true,
+      "no_pseudotext_decorative_microstrokes": true,
+      "mechanism_canvas_percent": 76,
+      "mobile_inline_390px_review_planned": true,
+      "native_export_legibility_plan": {
+        "canvas_width": 1200,
+        "canvas_height": 630,
+        "mobile_fullsize_review_planned": true,
+        "thumbnail_readability_check_planned": true
+      },
+      "label_layout": [
+        {
+          "label": "Question",
+          "region_id": "region-0",
+          "region": "Question: An editorial field illustration of a branching service junction, with no people or robot. A single a",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 85,
+            "y": 100,
+            "width": 300,
+            "height": 55
+          }
+        },
+        {
+          "label": "Public hours",
+          "region_id": "region-1",
+          "region": "Public hours: An editorial field illustration of a branching service junction, with no people or robot. A single a",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 755,
+            "y": 90,
+            "width": 365,
+            "height": 55
+          }
+        },
+        {
+          "label": "Personal details",
+          "region_id": "region-2",
+          "region": "Personal details: An editorial field illustration of a branching service junction, with no people or robot. A single a",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 760,
+            "y": 280,
+            "width": 360,
+            "height": 55
+          }
+        },
+        {
+          "label": "Authority unclear",
+          "region_id": "region-2",
+          "region": "Authority unclear: An editorial field illustration of a branching service junction, with no people or robot. A single a",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 700,
+            "y": 385,
+            "width": 420,
+            "height": 45
+          }
+        },
+        {
+          "label": "Human route",
+          "region_id": "region-3",
+          "region": "Human route: An editorial field illustration of a branching service junction, with no people or robot. A single a",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 90,
+            "y": 440,
+            "width": 380,
+            "height": 55
+          }
+        },
+        {
+          "label": "No repeat dial",
+          "region_id": "region-3",
+          "region": "No repeat dial: An editorial field illustration of a branching service junction, with no people or robot. A single a",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 90,
+            "y": 515,
+            "width": 380,
+            "height": 45
+          }
+        },
+        {
+          "label": "Teaching example",
+          "region_id": "region-3",
+          "region": "Teaching example: An editorial field illustration of a branching service junction, with no people or robot. A single a",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 500,
+            "y": 540,
+            "width": 300,
+            "height": 35
+          }
+        }
+      ],
+      "thumbnail_priority_labels": [
+        "Question",
+        "Public hours",
+        "Personal details"
+      ],
+      "source_caveat": "Teaching example",
+      "explanatory_substage_labels": [
+        "Question",
+        "Public hours"
+      ],
+      "editorial_style_plan": {
+        "format_family": "branching-tree",
+        "dominant_grammar": "authority-uncertain-call-return-map",
+        "medium_treatment": "Colored-pencil service field map with navy and orange",
+        "perspective": "Elevated map of an asymmetric service fork",
+        "information_hierarchy": "General hours and personal-information requests need different routes when caller authority is uncertain.",
+        "palette_family": "Navy and burnt orange",
+        "subject_specific_visual_thesis": "An editorial field illustration of a branching service junction, with no people or robot. A single abstract call line at left enters a fork. The upper branch terminates at a simple public-hours placard, while the lower branch reaches a closed personal-record envelope and stops. A separate large return loop carries the unresolved request back toward a labeled Human route endpoint on the lower left, without rejoining the incoming call line. Draw exactly two directional arrows: from incoming junction port to the public placard port; and from the blocked personal-request port to the human-route port. No arrow enters the sealed envelope and no arrow loops into redial. A small detached note says Teaching example. Twelve roles: incoming call path, junction, two branch mouths, public placard, hours field, personal request tab, closed envelope, stop boundary, return path, human endpoint and no-redial terminal. Do not draw a phone receiver, person silhouette, shield, padlock or compliance badge. Use large loose direct annotations in the white spaces, a dynamic field-map silhouette and orange/navy pencil texture.",
+        "difference_from_earlier_story_images": "December 29 repeat-call telephone compares training and later replies. This field-map junction distinguishes public from personal requests and returns uncertainty to a human route without showing a handset or two-call comparison.",
+        "first_pass_risk_mitigation": "Plan 60–72px outer foreground spacing, detached caveats and specific object ports. The December 4 rejected ribbon had an unplanned floating guide and four failed edges; remove those risks. No claimed official mandated flowchart, no personal data disclosure, no verified caller assumed, no automatic redial, no measured result."
+      },
+      "structural_layout_plan": {
+        "layout_family": "branching-tree",
+        "silhouette": "SSD/.SD/DS.",
+        "visual_treatment_family": "field-illustration",
+        "label_architecture": "direct-type"
+      },
+      "causal_state_checks": [
+        {
+          "condition": "General hours and personal-information requests need different routes when caller authority is uncertain.",
+          "allowed_path": "An editorial field illustration of a branching service junction, with no people or robot. A single abstract call line at left enters a fork. The upper branch terminates at a simple public-hours placard, while the lower branch reaches a closed personal-record envelope and stops. A separate large return loop carries the unresolved request back toward a labeled Human route endpoint on the lower left, without rejoining the incoming call line. Draw exactly two directional arrows: from incoming junction port to the public placard port; and from the blocked personal-request port to the human-route port. No arrow enters the sealed envelope and no arrow loops into redial. A small detached note says Teaching example. Twelve roles: incoming call path, junction, two branch mouths, public placard, hours field, personal request tab, closed envelope, stop boundary, return path, human endpoint and no-redial terminal. Do not draw a phone receiver, person silhouette, shield, padlock or compliance badge. Use large loose direct annotations in the white spaces, a dynamic field-map silhouette and orange/navy pencil texture.",
+          "blocked_path": "No claimed official mandated flowchart, no personal data disclosure, no verified caller assumed, no automatic redial, no measured result.",
+          "support_claim_id": "claim-3"
+        }
+      ],
+      "connector_origin_reviews": [
+        {
+          "from": "Question",
+          "to": "Public hours",
+          "direction": "conditional",
+          "support_claim_id": "claim-3",
+          "relation_supported_by_semantic_review": true,
+          "origin_region": "Question visible explanatory region",
+          "target_region": "Public hours visible explanatory region",
+          "disallowed_paths_visually_blocked": true
+        },
+        {
+          "from": "Personal details",
+          "to": "Human route",
+          "direction": "conditional",
+          "support_claim_id": "claim-3",
+          "relation_supported_by_semantic_review": true,
+          "origin_region": "Personal details, Authority unclear visible explanatory region",
+          "target_region": "Human route, No repeat dial, Teaching example visible explanatory region",
+          "disallowed_paths_visually_blocked": true
+        }
+      ],
+      "composition_geometry": {
+        "schema_version": "image-composition-geometry-v1",
+        "regions": [
+          {
+            "id": "region-0",
+            "description": "Question visible explanatory region",
+            "bounding_box_px": {
+              "x": 65,
+              "y": 70,
+              "width": 345,
+              "height": 200
+            }
+          },
+          {
+            "id": "region-1",
+            "description": "Public hours visible explanatory region",
+            "bounding_box_px": {
+              "x": 700,
+              "y": 65,
+              "width": 430,
+              "height": 170
+            }
+          },
+          {
+            "id": "region-2",
+            "description": "Personal details, Authority unclear visible explanatory region",
+            "bounding_box_px": {
+              "x": 675,
+              "y": 250,
+              "width": 455,
+              "height": 190
+            }
+          },
+          {
+            "id": "region-3",
+            "description": "Human route, No repeat dial, Teaching example visible explanatory region",
+            "bounding_box_px": {
+              "x": 65,
+              "y": 440,
+              "width": 740,
+              "height": 135
+            }
+          }
+        ],
+        "connector_anchors": [
+          {
+            "from": "Question",
+            "to": "Public hours",
+            "direction": "conditional",
+            "support_claim_id": "claim-3",
+            "relation_supported_by_semantic_review": true,
+            "from_region_id": "region-0",
+            "to_region_id": "region-1",
+            "origin_px": {
+              "x": 360,
+              "y": 210
+            },
+            "target_px": {
+              "x": 800,
+              "y": 185
+            }
+          },
+          {
+            "from": "Personal details",
+            "to": "Human route",
+            "direction": "conditional",
+            "support_claim_id": "claim-3",
+            "relation_supported_by_semantic_review": true,
+            "from_region_id": "region-2",
+            "to_region_id": "region-3",
+            "origin_px": {
+              "x": 775,
+              "y": 355
+            },
+            "target_px": {
+              "x": 500,
+              "y": 465
+            }
+          }
+        ],
+        "prompt_geometry_review": {
+          "result": "PASS",
+          "reviewer": "Current native image worker",
+          "regions_match_composition": true,
+          "labels_match_regions": true,
+          "connectors_match_source": true,
+          "geometry_sha256": "bb5163a89fd5f183264427f7c7e5a5d47d2799902b10065375365cedb5d64b0c"
+        }
+      }
+    },
+    "editorial_semantic_review": {
+      "result": "PASS",
+      "method": "semantic_primary_source_review",
+      "reviewer": "Current native image worker",
+      "source_url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12776",
+      "labels_verified": true,
+      "causal_edges_verified": true,
+      "unsupported_claims_excluded": true,
+      "approved_before_generation": true
+    },
+    "native_generation_prompt": "Create one finished static editorial illustration, 1200 × 630 landscape PNG, pure white background. It is an educational conceptual illustration, not a measured engineering drawing or quantitative data plot. Use Colored-pencil service field map with navy and orange. An editorial field illustration of a branching service junction, with no people or robot. A single abstract call line at left enters a fork. The upper branch terminates at a simple public-hours placard, while the lower branch reaches a closed personal-record envelope and stops. A separate large return loop carries the unresolved request back toward a labeled Human route endpoint on the lower left, without rejoining the incoming call line. Draw exactly two directional arrows: from incoming junction port to the public placard port; and from the blocked personal-request port to the human-route port. No arrow enters the sealed envelope and no arrow loops into redial. A small detached note says Teaching example. Twelve roles: incoming call path, junction, two branch mouths, public placard, hours field, personal request tab, closed envelope, stop boundary, return path, human endpoint and no-redial terminal. Do not draw a phone receiver, person silhouette, shield, padlock or compliance badge. Use large loose direct annotations in the white spaces, a dynamic field-map silhouette and orange/navy pencil texture.\nSupported story context: South Korea’s Personal Information Protection Commission describes calls seeking personal details when staff could not verify who had authorized the request. It also reports long and repeated calls. The joint announcement asks agencies to develop procedures suited to their circumstances. It does not measure the effect of any particular procedure.\nEditorial exercise: In a fictional help desk rehearsal, separate public opening hours from questions about an individual application. Count how often the caller gets a clear human route when authority is uncertain. Check for any disclosure or repeat dial after the handoff.\nComposition: Elevated map of an asymmetric service fork. White outside margins 72px preferred, minimum 40px for every foreground mark. Strong crisp type: priority labels at least 40px, other explanatory text at least 28px at final export. Required EXACT visible text, no other words or digits: [\"Question\",\"Public hours\",\"Personal details\",\"Authority unclear\",\"Human route\",\"No repeat dial\",\"Teaching example\"].  Use the planned text positions, with no framing panel collage. No claimed official mandated flowchart, no personal data disclosure, no verified caller assumed, no automatic redial, no measured result. Do not show people, humanoids, logos, photorealism, generic dashboards, invented UI controls, faux writing, decorative microstrokes or unsupported arrows. Conceptual composition only; never encode operational metadata.\n[FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"region-0\",\"description\":\"Question visible explanatory region\",\"bounding_box_px\":{\"x\":65,\"y\":70,\"width\":345,\"height\":200}},{\"id\":\"region-1\",\"description\":\"Public hours visible explanatory region\",\"bounding_box_px\":{\"x\":700,\"y\":65,\"width\":430,\"height\":170}},{\"id\":\"region-2\",\"description\":\"Personal details, Authority unclear visible explanatory region\",\"bounding_box_px\":{\"x\":675,\"y\":250,\"width\":455,\"height\":190}},{\"id\":\"region-3\",\"description\":\"Human route, No repeat dial, Teaching example visible explanatory region\",\"bounding_box_px\":{\"x\":65,\"y\":440,\"width\":740,\"height\":135}}],\"labels\":[{\"label\":\"Question\",\"region_id\":\"region-0\",\"region\":\"Question: An editorial field illustration of a branching service junction, with no people or robot. A single a\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":85,\"y\":100,\"width\":300,\"height\":55}},{\"label\":\"Public hours\",\"region_id\":\"region-1\",\"region\":\"Public hours: An editorial field illustration of a branching service junction, with no people or robot. A single a\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":755,\"y\":90,\"width\":365,\"height\":55}},{\"label\":\"Personal details\",\"region_id\":\"region-2\",\"region\":\"Personal details: An editorial field illustration of a branching service junction, with no people or robot. A single a\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":760,\"y\":280,\"width\":360,\"height\":55}},{\"label\":\"Authority unclear\",\"region_id\":\"region-2\",\"region\":\"Authority unclear: An editorial field illustration of a branching service junction, with no people or robot. A single a\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":700,\"y\":385,\"width\":420,\"height\":45}},{\"label\":\"Human route\",\"region_id\":\"region-3\",\"region\":\"Human route: An editorial field illustration of a branching service junction, with no people or robot. A single a\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":90,\"y\":440,\"width\":380,\"height\":55}},{\"label\":\"No repeat dial\",\"region_id\":\"region-3\",\"region\":\"No repeat dial: An editorial field illustration of a branching service junction, with no people or robot. A single a\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":90,\"y\":515,\"width\":380,\"height\":45}},{\"label\":\"Teaching example\",\"region_id\":\"region-3\",\"region\":\"Teaching example: An editorial field illustration of a branching service junction, with no people or robot. A single a\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":500,\"y\":540,\"width\":300,\"height\":35}}],\"connector_anchors\":[{\"from\":\"Question\",\"to\":\"Public hours\",\"direction\":\"conditional\",\"support_claim_id\":\"claim-3\",\"relation_supported_by_semantic_review\":true,\"from_region_id\":\"region-0\",\"to_region_id\":\"region-1\",\"origin_px\":{\"x\":360,\"y\":210},\"target_px\":{\"x\":800,\"y\":185}},{\"from\":\"Personal details\",\"to\":\"Human route\",\"direction\":\"conditional\",\"support_claim_id\":\"claim-3\",\"relation_supported_by_semantic_review\":true,\"from_region_id\":\"region-2\",\"to_region_id\":\"region-3\",\"origin_px\":{\"x\":775,\"y\":355},\"target_px\":{\"x\":500,\"y\":465}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
+  },
+  {
+    "schema_version": "external-image-firstpass-freeze-v1",
+    "edition_date": "2026-12-31",
+    "story_id": "dec31-agent-skill-repeat-with-consent",
+    "source_url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2",
+    "visual_thesis": "A completed one-time task should pass explicit permission and a duplicate check before a routine is saved.",
+    "mechanism_metaphor": "A dimensional paper-relief editorial assembly rising diagonally from lower left to upper right. A completed one-time report shape at lower left feeds a preview leaf at center. The preview leaf lists only Owner, Frequency, Time zone as large integrated labels on three open flaps. Next to it a visibly closed consent hinge is labeled Ask first. Beyond the hinge, at upper right, a single calendar slot has no date digits, only One routine. Draw a single conditional arrow from the consent hinge port to that calendar slot port; the path passes the separate existing-routine notch labeled Check existing. The hinge must not imply permission already granted. A separate short unheaded stopped line from preview to an empty outline says Silence saves nothing. Small detached scope note Teaching example. Twelve roles: finished report, preview leaf, owner flap, frequency flap, zone flap, consent hinge, closed boundary, conditional path, existing-routine notch, calendar slot, stopped silence path and unfilled saved-state outline. No checkmarks, implied saved schedule, email envelope, extra dates or fabricated UI.",
+    "story_anchors": [
+      "Nous Research describes a limited Hermes Agent trial. After a suitable task the assistant can offer a schedule once in a chat. Typing the next message dismisses the offer. The release says saving requires permission. Only half of new installations sharing usage metrics see the trial offer. Existing installations and messaging apps are excluded.",
+      "Practice this skill. Supply the completed job, owner, frequency and time zone. Show a preview, ask for a clear yes and check for an existing schedule. Verify that silence creates zero entries. Send missing ownership, timing conflicts or possible duplicates to the owner."
+    ],
+    "required_labels": [
+      "One-time job",
+      "Owner",
+      "Frequency",
+      "Time zone",
+      "Ask first",
+      "One routine",
+      "Check existing",
+      "Silence saves nothing",
+      "Teaching example"
+    ],
+    "source_claim_map": [
+      {
+        "id": "claim-1",
+        "proposition": "Nous Research describes a limited Hermes Agent trial. After a suitable task the assistant can offer a schedule once in a chat. Typing the next message dismisses the offer. The release says saving requires permission. Only half of new installations sharing usage metrics see the trial offer. Existing installations and messaging apps are excluded.",
+        "supporting_source_excerpt": "Nous Research describes a limited Hermes Agent trial. After a suitable task the assistant can offer a schedule once in a chat. Typing the next message dismisses the offer. The release says saving requires permission. Only half of new installations sharing usage metrics see the trial offer. Existing installations and messaging apps are excluded.",
+        "excerpt_context": "Sealed source-supported editorial paraphrase, not a verbatim quotation; conceptual exercise distinguished from reported results.",
+        "source_url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2",
+        "evidence_kind": "primary_source_fact"
+      },
+      {
+        "id": "claim-2",
+        "proposition": "Nous Research describes a limited Hermes trial on eligible new installations. The counts are proposed tests. The release gives no measured reduction in duplicate work.",
+        "supporting_source_excerpt": "Nous Research describes a limited Hermes trial on eligible new installations. The counts are proposed tests. The release gives no measured reduction in duplicate work.",
+        "excerpt_context": "Sealed source-supported editorial paraphrase, not a verbatim quotation; conceptual exercise distinguished from reported results.",
+        "source_url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2",
+        "evidence_kind": "primary_source_fact"
+      },
+      {
+        "id": "claim-3",
+        "proposition": "Practice this skill. Supply the completed job, owner, frequency and time zone. Show a preview, ask for a clear yes and check for an existing schedule. Verify that silence creates zero entries. Send missing ownership, timing conflicts or possible duplicates to the owner.",
+        "supporting_source_excerpt": "Practice this skill. Supply the completed job, owner, frequency and time zone. Show a preview, ask for a clear yes and check for an existing schedule. Verify that silence creates zero entries. Send missing ownership, timing conflicts or possible duplicates to the owner.",
+        "excerpt_context": "Sealed source-supported editorial paraphrase, not a verbatim quotation; conceptual exercise distinguished from reported results.",
+        "source_url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2",
+        "evidence_kind": "explicitly_approved_conceptual_metaphor"
+      }
+    ],
+    "allowed_causal_edges": [
+      {
+        "from": "Ask first",
+        "to": "One routine",
+        "direction": "conditional",
+        "support_claim_id": "claim-3",
+        "relation_supported_by_semantic_review": true
+      }
+    ],
+    "excluded_claims": [
+      "No calendar entry saved without consent, no existing routine bypass, no automatic recurrence inferred from praise, no claim the exercise checks were vendor measurements."
+    ],
+    "composition_signature": {
+      "grammar": "consent-before-persistent-routine-relief",
+      "metaphor": "A completed one-time task should pass explicit permission and a duplicate check before a routine is saved.",
+      "layout": "A dimensional paper-relief editorial assembly rising diagonally from lower left to upper right. A completed one-time report shape at lower left feeds a preview leaf at center. The preview leaf lists only Owner, Frequency, Time zone as large integrated labels on three open flaps. Next to it a visibly closed consent hinge is labeled Ask first. Beyond the hinge, at upper right, a single calendar slot has no date digits, only One routine. Draw a single conditional arrow from the consent hinge port to that calendar slot port; the path passes the separate existing-routine notch labeled Check existing. The hinge must not imply permission already granted. A separate short unheaded stopped line from preview to an empty outline says Silence saves nothing. Small detached scope note Teaching example. Twelve roles: finished report, preview leaf, owner flap, frequency flap, zone flap, consent hinge, closed boundary, conditional path, existing-routine notch, calendar slot, stopped silence path and unfilled saved-state outline. No checkmarks, implied saved schedule, email envelope, extra dates or fabricated UI.",
+      "palette": "Lilac and indigo",
+      "hierarchy": "A completed one-time task should pass explicit permission and a duplicate check before a routine is saved.",
+      "perspective": "Rising diagonal isometric paper assembly",
+      "annotation": "Folded tabs and open-space typography"
+    },
+    "quality_review_plan": {
+      "explanatory_components": 12,
+      "major_regions": 4,
+      "dominant_internal_substages": 2,
+      "secondary_supported_links": 2
+    },
+    "pre_generation_checks": {
+      "safe_margin_px": 40,
+      "source_caveat_detached": true,
+      "no_simulated_writing": true,
+      "no_false_success_symbols": true,
+      "no_decorative_scenery": true,
+      "no_simulated_document_strokes": true,
+      "no_unsupported_chart_or_score_marks": true,
+      "no_avatars_shields_gears_control_knobs": true,
+      "no_unsupported_memory_or_permission_flow": true,
+      "no_pseudotext_decorative_microstrokes": true,
+      "mechanism_canvas_percent": 76,
+      "mobile_inline_390px_review_planned": true,
+      "native_export_legibility_plan": {
+        "canvas_width": 1200,
+        "canvas_height": 630,
+        "mobile_fullsize_review_planned": true,
+        "thumbnail_readability_check_planned": true
+      },
+      "label_layout": [
+        {
+          "label": "One-time job",
+          "region_id": "region-0",
+          "region": "One-time job: A dimensional paper-relief editorial assembly rising diagonally from lower left to upper right. A co",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 90,
+            "y": 410,
+            "width": 350,
+            "height": 55
+          }
+        },
+        {
+          "label": "Owner",
+          "region_id": "region-1",
+          "region": "Owner: A dimensional paper-relief editorial assembly rising diagonally from lower left to upper right. A co",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 420,
+            "y": 140,
+            "width": 260,
+            "height": 45
+          }
+        },
+        {
+          "label": "Frequency",
+          "region_id": "region-1",
+          "region": "Frequency: A dimensional paper-relief editorial assembly rising diagonally from lower left to upper right. A co",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 420,
+            "y": 215,
+            "width": 300,
+            "height": 45
+          }
+        },
+        {
+          "label": "Time zone",
+          "region_id": "region-1",
+          "region": "Time zone: A dimensional paper-relief editorial assembly rising diagonally from lower left to upper right. A co",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 420,
+            "y": 290,
+            "width": 300,
+            "height": 45
+          }
+        },
+        {
+          "label": "Ask first",
+          "region_id": "region-2",
+          "region": "Ask first: A dimensional paper-relief editorial assembly rising diagonally from lower left to upper right. A co",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 755,
+            "y": 330,
+            "width": 300,
+            "height": 55
+          }
+        },
+        {
+          "label": "One routine",
+          "region_id": "region-3",
+          "region": "One routine: A dimensional paper-relief editorial assembly rising diagonally from lower left to upper right. A co",
+          "minimum_font_px": 40,
+          "bounding_box_px": {
+            "x": 790,
+            "y": 85,
+            "width": 330,
+            "height": 55
+          }
+        },
+        {
+          "label": "Check existing",
+          "region_id": "region-3",
+          "region": "Check existing: A dimensional paper-relief editorial assembly rising diagonally from lower left to upper right. A co",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 775,
+            "y": 200,
+            "width": 340,
+            "height": 45
+          }
+        },
+        {
+          "label": "Silence saves nothing",
+          "region_id": "region-0",
+          "region": "Silence saves nothing: A dimensional paper-relief editorial assembly rising diagonally from lower left to upper right. A co",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 90,
+            "y": 520,
+            "width": 520,
+            "height": 45
+          }
+        },
+        {
+          "label": "Teaching example",
+          "region_id": "region-2",
+          "region": "Teaching example: A dimensional paper-relief editorial assembly rising diagonally from lower left to upper right. A co",
+          "minimum_font_px": 28,
+          "bounding_box_px": {
+            "x": 770,
+            "y": 520,
+            "width": 340,
+            "height": 40
+          }
+        }
+      ],
+      "thumbnail_priority_labels": [
+        "One-time job",
+        "Ask first",
+        "One routine"
+      ],
+      "source_caveat": "Teaching example",
+      "explanatory_substage_labels": [
+        "One-time job",
+        "Owner"
+      ],
+      "editorial_style_plan": {
+        "format_family": "diagonal-depth",
+        "dominant_grammar": "consent-before-persistent-routine-relief",
+        "medium_treatment": "Layered paper relief with folded lilac and indigo surfaces",
+        "perspective": "Rising diagonal isometric paper assembly",
+        "information_hierarchy": "A completed one-time task should pass explicit permission and a duplicate check before a routine is saved.",
+        "palette_family": "Lilac and indigo",
+        "subject_specific_visual_thesis": "A dimensional paper-relief editorial assembly rising diagonally from lower left to upper right. A completed one-time report shape at lower left feeds a preview leaf at center. The preview leaf lists only Owner, Frequency, Time zone as large integrated labels on three open flaps. Next to it a visibly closed consent hinge is labeled Ask first. Beyond the hinge, at upper right, a single calendar slot has no date digits, only One routine. Draw a single conditional arrow from the consent hinge port to that calendar slot port; the path passes the separate existing-routine notch labeled Check existing. The hinge must not imply permission already granted. A separate short unheaded stopped line from preview to an empty outline says Silence saves nothing. Small detached scope note Teaching example. Twelve roles: finished report, preview leaf, owner flap, frequency flap, zone flap, consent hinge, closed boundary, conditional path, existing-routine notch, calendar slot, stopped silence path and unfilled saved-state outline. No checkmarks, implied saved schedule, email envelope, extra dates or fabricated UI.",
+        "difference_from_earlier_story_images": "December 30 manager shortlist collage ends in an assignment envelope. This rising paper assembly puts a closed permission hinge before a single blank calendar slot, with explicit silence and duplicate conditions.",
+        "first_pass_risk_mitigation": "Plan 60–72px outer foreground spacing, detached caveats and specific object ports. The December 4 rejected ribbon had an unplanned floating guide and four failed edges; remove those risks. No calendar entry saved without consent, no existing routine bypass, no automatic recurrence inferred from praise, no claim the exercise checks were vendor measurements."
+      },
+      "structural_layout_plan": {
+        "layout_family": "diagonal-depth",
+        "silhouette": ".SD/.DS/DS.",
+        "visual_treatment_family": "relief-object",
+        "label_architecture": "typographic-hierarchy"
+      },
+      "causal_state_checks": [
+        {
+          "condition": "A completed one-time task should pass explicit permission and a duplicate check before a routine is saved.",
+          "allowed_path": "A dimensional paper-relief editorial assembly rising diagonally from lower left to upper right. A completed one-time report shape at lower left feeds a preview leaf at center. The preview leaf lists only Owner, Frequency, Time zone as large integrated labels on three open flaps. Next to it a visibly closed consent hinge is labeled Ask first. Beyond the hinge, at upper right, a single calendar slot has no date digits, only One routine. Draw a single conditional arrow from the consent hinge port to that calendar slot port; the path passes the separate existing-routine notch labeled Check existing. The hinge must not imply permission already granted. A separate short unheaded stopped line from preview to an empty outline says Silence saves nothing. Small detached scope note Teaching example. Twelve roles: finished report, preview leaf, owner flap, frequency flap, zone flap, consent hinge, closed boundary, conditional path, existing-routine notch, calendar slot, stopped silence path and unfilled saved-state outline. No checkmarks, implied saved schedule, email envelope, extra dates or fabricated UI.",
+          "blocked_path": "No calendar entry saved without consent, no existing routine bypass, no automatic recurrence inferred from praise, no claim the exercise checks were vendor measurements.",
+          "support_claim_id": "claim-3"
+        }
+      ],
+      "connector_origin_reviews": [
+        {
+          "from": "Ask first",
+          "to": "One routine",
+          "direction": "conditional",
+          "support_claim_id": "claim-3",
+          "relation_supported_by_semantic_review": true,
+          "origin_region": "Ask first, Teaching example visible explanatory region",
+          "target_region": "One routine, Check existing visible explanatory region",
+          "disallowed_paths_visually_blocked": true
+        }
+      ],
+      "composition_geometry": {
+        "schema_version": "image-composition-geometry-v1",
+        "regions": [
+          {
+            "id": "region-0",
+            "description": "One-time job, Silence saves nothing visible explanatory region",
+            "bounding_box_px": {
+              "x": 65,
+              "y": 385,
+              "width": 550,
+              "height": 190
+            }
+          },
+          {
+            "id": "region-1",
+            "description": "Owner, Frequency, Time zone visible explanatory region",
+            "bounding_box_px": {
+              "x": 390,
+              "y": 100,
+              "width": 355,
+              "height": 260
+            }
+          },
+          {
+            "id": "region-2",
+            "description": "Ask first, Teaching example visible explanatory region",
+            "bounding_box_px": {
+              "x": 745,
+              "y": 305,
+              "width": 385,
+              "height": 270
+            }
+          },
+          {
+            "id": "region-3",
+            "description": "One routine, Check existing visible explanatory region",
+            "bounding_box_px": {
+              "x": 765,
+              "y": 65,
+              "width": 365,
+              "height": 220
+            }
+          }
+        ],
+        "connector_anchors": [
+          {
+            "from": "Ask first",
+            "to": "One routine",
+            "direction": "conditional",
+            "support_claim_id": "claim-3",
+            "relation_supported_by_semantic_review": true,
+            "from_region_id": "region-2",
+            "to_region_id": "region-3",
+            "origin_px": {
+              "x": 1040,
+              "y": 320
+            },
+            "target_px": {
+              "x": 1080,
+              "y": 175
+            }
+          }
+        ],
+        "prompt_geometry_review": {
+          "result": "PASS",
+          "reviewer": "Current native image worker",
+          "regions_match_composition": true,
+          "labels_match_regions": true,
+          "connectors_match_source": true,
+          "geometry_sha256": "200241f98abac0de95238f9bd67aa2968fadb0c1968730a5dbf19351a1e95966"
+        }
+      }
+    },
+    "editorial_semantic_review": {
+      "result": "PASS",
+      "method": "semantic_primary_source_review",
+      "reviewer": "Current native image worker",
+      "source_url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2",
+      "labels_verified": true,
+      "causal_edges_verified": true,
+      "unsupported_claims_excluded": true,
+      "approved_before_generation": true
+    },
+    "native_generation_prompt": "Create one finished static editorial illustration, 1200 × 630 landscape PNG, pure white background. It is an educational conceptual illustration, not a measured engineering drawing or quantitative data plot. Use Layered paper relief with folded lilac and indigo surfaces. A dimensional paper-relief editorial assembly rising diagonally from lower left to upper right. A completed one-time report shape at lower left feeds a preview leaf at center. The preview leaf lists only Owner, Frequency, Time zone as large integrated labels on three open flaps. Next to it a visibly closed consent hinge is labeled Ask first. Beyond the hinge, at upper right, a single calendar slot has no date digits, only One routine. Draw a single conditional arrow from the consent hinge port to that calendar slot port; the path passes the separate existing-routine notch labeled Check existing. The hinge must not imply permission already granted. A separate short unheaded stopped line from preview to an empty outline says Silence saves nothing. Small detached scope note Teaching example. Twelve roles: finished report, preview leaf, owner flap, frequency flap, zone flap, consent hinge, closed boundary, conditional path, existing-routine notch, calendar slot, stopped silence path and unfilled saved-state outline. No checkmarks, implied saved schedule, email envelope, extra dates or fabricated UI.\nSupported story context: Nous Research describes a limited Hermes Agent trial. After a suitable task the assistant can offer a schedule once in a chat. Typing the next message dismisses the offer. The release says saving requires permission. Only half of new installations sharing usage metrics see the trial offer. Existing installations and messaging apps are excluded.\nEditorial exercise: Practice this skill. Supply the completed job, owner, frequency and time zone. Show a preview, ask for a clear yes and check for an existing schedule. Verify that silence creates zero entries. Send missing ownership, timing conflicts or possible duplicates to the owner.\nComposition: Rising diagonal isometric paper assembly. White outside margins 72px preferred, minimum 40px for every foreground mark. Strong crisp type: priority labels at least 40px, other explanatory text at least 28px at final export. Required EXACT visible text, no other words or digits: [\"One-time job\",\"Owner\",\"Frequency\",\"Time zone\",\"Ask first\",\"One routine\",\"Check existing\",\"Silence saves nothing\",\"Teaching example\"].  Use the planned text positions, with no framing panel collage. No calendar entry saved without consent, no existing routine bypass, no automatic recurrence inferred from praise, no claim the exercise checks were vendor measurements. Do not show people, humanoids, logos, photorealism, generic dashboards, invented UI controls, faux writing, decorative microstrokes or unsupported arrows. Conceptual composition only; never encode operational metadata.\n[FROZEN_COMPOSITION_GEOMETRY]\n{\"regions\":[{\"id\":\"region-0\",\"description\":\"One-time job, Silence saves nothing visible explanatory region\",\"bounding_box_px\":{\"x\":65,\"y\":385,\"width\":550,\"height\":190}},{\"id\":\"region-1\",\"description\":\"Owner, Frequency, Time zone visible explanatory region\",\"bounding_box_px\":{\"x\":390,\"y\":100,\"width\":355,\"height\":260}},{\"id\":\"region-2\",\"description\":\"Ask first, Teaching example visible explanatory region\",\"bounding_box_px\":{\"x\":745,\"y\":305,\"width\":385,\"height\":270}},{\"id\":\"region-3\",\"description\":\"One routine, Check existing visible explanatory region\",\"bounding_box_px\":{\"x\":765,\"y\":65,\"width\":365,\"height\":220}}],\"labels\":[{\"label\":\"One-time job\",\"region_id\":\"region-0\",\"region\":\"One-time job: A dimensional paper-relief editorial assembly rising diagonally from lower left to upper right. A co\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":90,\"y\":410,\"width\":350,\"height\":55}},{\"label\":\"Owner\",\"region_id\":\"region-1\",\"region\":\"Owner: A dimensional paper-relief editorial assembly rising diagonally from lower left to upper right. A co\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":420,\"y\":140,\"width\":260,\"height\":45}},{\"label\":\"Frequency\",\"region_id\":\"region-1\",\"region\":\"Frequency: A dimensional paper-relief editorial assembly rising diagonally from lower left to upper right. A co\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":420,\"y\":215,\"width\":300,\"height\":45}},{\"label\":\"Time zone\",\"region_id\":\"region-1\",\"region\":\"Time zone: A dimensional paper-relief editorial assembly rising diagonally from lower left to upper right. A co\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":420,\"y\":290,\"width\":300,\"height\":45}},{\"label\":\"Ask first\",\"region_id\":\"region-2\",\"region\":\"Ask first: A dimensional paper-relief editorial assembly rising diagonally from lower left to upper right. A co\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":755,\"y\":330,\"width\":300,\"height\":55}},{\"label\":\"One routine\",\"region_id\":\"region-3\",\"region\":\"One routine: A dimensional paper-relief editorial assembly rising diagonally from lower left to upper right. A co\",\"minimum_font_px\":40,\"bounding_box_px\":{\"x\":790,\"y\":85,\"width\":330,\"height\":55}},{\"label\":\"Check existing\",\"region_id\":\"region-3\",\"region\":\"Check existing: A dimensional paper-relief editorial assembly rising diagonally from lower left to upper right. A co\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":775,\"y\":200,\"width\":340,\"height\":45}},{\"label\":\"Silence saves nothing\",\"region_id\":\"region-0\",\"region\":\"Silence saves nothing: A dimensional paper-relief editorial assembly rising diagonally from lower left to upper right. A co\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":90,\"y\":520,\"width\":520,\"height\":45}},{\"label\":\"Teaching example\",\"region_id\":\"region-2\",\"region\":\"Teaching example: A dimensional paper-relief editorial assembly rising diagonally from lower left to upper right. A co\",\"minimum_font_px\":28,\"bounding_box_px\":{\"x\":770,\"y\":520,\"width\":340,\"height\":40}}],\"connector_anchors\":[{\"from\":\"Ask first\",\"to\":\"One routine\",\"direction\":\"conditional\",\"support_claim_id\":\"claim-3\",\"relation_supported_by_semantic_review\":true,\"from_region_id\":\"region-2\",\"to_region_id\":\"region-3\",\"origin_px\":{\"x\":1040,\"y\":320},\"target_px\":{\"x\":1080,\"y\":175}}]}\n[/FROZEN_COMPOSITION_GEOMETRY]"
+  }
+]
