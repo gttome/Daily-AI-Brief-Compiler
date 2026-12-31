@@ -1,0 +1,380 @@
+{
+  "schema_version": "daily-compiler-source-timeout-retry-v1",
+  "edition_date": "2026-12-31",
+  "execution_id": "recovery-dec31-1798681392054",
+  "created_at": "2026-12-31T02:24:02.528Z",
+  "original_first_pass_attempts": 504,
+  "observed_retry_attempts": 16,
+  "second_attempt_timeout_ms": 8000,
+  "coverage_kind": "PUBLIC_HTTPS_ROUTE_ONLY_NOT_EDITORIAL_EVIDENCE",
+  "retries": [
+    {
+      "resource_id": "anthropic",
+      "first_attempt": {
+        "resource_id": "anthropic",
+        "status": "TIMED_OUT",
+        "attempted_at": "2026-12-31T02:18:15.826Z",
+        "method": "HEAD",
+        "http_status": null,
+        "final_url": "https://www.anthropic.com/engineering",
+        "elapsed_ms": 4010,
+        "error_code": "TIMEOUT"
+      },
+      "second_attempt": {
+        "resource_id": "anthropic",
+        "status": "ROUTE_REACHABLE",
+        "attempted_at": "2026-12-31T02:23:37.274Z",
+        "method": "HEAD",
+        "http_status": 200,
+        "final_url": "https://www.anthropic.com/engineering",
+        "elapsed_ms": 3508,
+        "error_code": null
+      }
+    },
+    {
+      "resource_id": "acl-anthology",
+      "first_attempt": {
+        "resource_id": "acl-anthology",
+        "status": "TIMED_OUT",
+        "attempted_at": "2026-12-31T02:18:15.797Z",
+        "method": "HEAD",
+        "http_status": null,
+        "final_url": "https://aclanthology.org/",
+        "elapsed_ms": 4001,
+        "error_code": "TIMEOUT"
+      },
+      "second_attempt": {
+        "resource_id": "acl-anthology",
+        "status": "ROUTE_REACHABLE",
+        "attempted_at": "2026-12-31T02:23:37.362Z",
+        "method": "HEAD",
+        "http_status": 200,
+        "final_url": "https://aclanthology.org/",
+        "elapsed_ms": 3596,
+        "error_code": null
+      }
+    },
+    {
+      "resource_id": "alphasignal",
+      "first_attempt": {
+        "resource_id": "alphasignal",
+        "status": "TIMED_OUT",
+        "attempted_at": "2026-12-31T02:18:15.823Z",
+        "method": "HEAD",
+        "http_status": null,
+        "final_url": "https://alphasignal.ai/",
+        "elapsed_ms": 4008,
+        "error_code": "TIMEOUT"
+      },
+      "second_attempt": {
+        "resource_id": "alphasignal",
+        "status": "ROUTE_REACHABLE",
+        "attempted_at": "2026-12-31T02:23:37.412Z",
+        "method": "HEAD",
+        "http_status": 200,
+        "final_url": "https://alphasignal.ai/",
+        "elapsed_ms": 3646,
+        "error_code": null
+      }
+    },
+    {
+      "resource_id": "anthropic-news",
+      "first_attempt": {
+        "resource_id": "anthropic-news",
+        "status": "TIMED_OUT",
+        "attempted_at": "2026-12-31T02:18:15.830Z",
+        "method": "HEAD",
+        "http_status": null,
+        "final_url": "https://www.anthropic.com/news",
+        "elapsed_ms": 4011,
+        "error_code": "TIMEOUT"
+      },
+      "second_attempt": {
+        "resource_id": "anthropic-news",
+        "status": "ROUTE_REACHABLE",
+        "attempted_at": "2026-12-31T02:23:40.975Z",
+        "method": "HEAD",
+        "http_status": 200,
+        "final_url": "https://www.anthropic.com/news",
+        "elapsed_ms": 3701,
+        "error_code": null
+      }
+    },
+    {
+      "resource_id": "article-databricks-ai-research",
+      "first_attempt": {
+        "resource_id": "article-databricks-ai-research",
+        "status": "TIMED_OUT",
+        "attempted_at": "2026-12-31T02:18:15.831Z",
+        "method": "HEAD",
+        "http_status": null,
+        "final_url": "https://www.databricks.com/blog/category/research/ai-research",
+        "elapsed_ms": 4010,
+        "error_code": "TIMEOUT"
+      },
+      "second_attempt": {
+        "resource_id": "article-databricks-ai-research",
+        "status": "ROUTE_REACHABLE",
+        "attempted_at": "2026-12-31T02:23:44.356Z",
+        "method": "HEAD",
+        "http_status": 200,
+        "final_url": "https://www.databricks.com/blog/tag/ai-research",
+        "elapsed_ms": 6994,
+        "error_code": null
+      }
+    },
+    {
+      "resource_id": "article-ibm-research-ai",
+      "first_attempt": {
+        "resource_id": "article-ibm-research-ai",
+        "status": "TIMED_OUT",
+        "attempted_at": "2026-12-31T02:18:15.834Z",
+        "method": "HEAD",
+        "http_status": null,
+        "final_url": "https://research.ibm.com/blog?tag=artificial-intelligence",
+        "elapsed_ms": 4012,
+        "error_code": "TIMEOUT"
+      },
+      "second_attempt": {
+        "resource_id": "article-ibm-research-ai",
+        "status": "HTTP_BLOCKED",
+        "attempted_at": "2026-12-31T02:23:45.118Z",
+        "method": "GET",
+        "http_status": 403,
+        "final_url": "https://research.ibm.com/blog?tag=artificial-intelligence",
+        "elapsed_ms": 7706,
+        "error_code": null
+      }
+    },
+    {
+      "resource_id": "article-nvidia-technical-ai",
+      "first_attempt": {
+        "resource_id": "article-nvidia-technical-ai",
+        "status": "TIMED_OUT",
+        "attempted_at": "2026-12-31T02:18:19.798Z",
+        "method": "HEAD",
+        "http_status": null,
+        "final_url": "https://developer.nvidia.com/blog/tag/machine-learning-and-artificial-intelligence/",
+        "elapsed_ms": 4001,
+        "error_code": "TIMEOUT"
+      },
+      "second_attempt": {
+        "resource_id": "article-nvidia-technical-ai",
+        "status": "ROUTE_REACHABLE",
+        "attempted_at": "2026-12-31T02:23:46.106Z",
+        "method": "HEAD",
+        "http_status": 200,
+        "final_url": "https://developer.nvidia.com/blog/tag/machine-learning-and-artificial-intelligence/",
+        "elapsed_ms": 5131,
+        "error_code": null
+      }
+    },
+    {
+      "resource_id": "bens-bites",
+      "first_attempt": {
+        "resource_id": "bens-bites",
+        "status": "TIMED_OUT",
+        "attempted_at": "2026-12-31T02:18:19.831Z",
+        "method": "HEAD",
+        "http_status": null,
+        "final_url": "https://www.bensbites.com/",
+        "elapsed_ms": 4000,
+        "error_code": "TIMEOUT"
+      },
+      "second_attempt": {
+        "resource_id": "bens-bites",
+        "status": "ROUTE_REACHABLE",
+        "attempted_at": "2026-12-31T02:23:47.355Z",
+        "method": "HEAD",
+        "http_status": 200,
+        "final_url": "https://www.bensbites.com/",
+        "elapsed_ms": 2999,
+        "error_code": null
+      }
+    },
+    {
+      "resource_id": "berkeley-bair",
+      "first_attempt": {
+        "resource_id": "berkeley-bair",
+        "status": "TIMED_OUT",
+        "attempted_at": "2026-12-31T02:18:19.834Z",
+        "method": "HEAD",
+        "http_status": null,
+        "final_url": "https://bair.berkeley.edu/blog/",
+        "elapsed_ms": 4000,
+        "error_code": "TIMEOUT"
+      },
+      "second_attempt": {
+        "resource_id": "berkeley-bair",
+        "status": "ROUTE_REACHABLE",
+        "attempted_at": "2026-12-31T02:23:48.671Z",
+        "method": "HEAD",
+        "http_status": 200,
+        "final_url": "https://bair.berkeley.edu/blog/",
+        "elapsed_ms": 3553,
+        "error_code": null
+      }
+    },
+    {
+      "resource_id": "deepmind",
+      "first_attempt": {
+        "resource_id": "deepmind",
+        "status": "TIMED_OUT",
+        "attempted_at": "2026-12-31T02:18:23.379Z",
+        "method": "HEAD",
+        "http_status": null,
+        "final_url": "https://deepmind.google/blog/",
+        "elapsed_ms": 4001,
+        "error_code": "TIMEOUT"
+      },
+      "second_attempt": {
+        "resource_id": "deepmind",
+        "status": "ROUTE_REACHABLE",
+        "attempted_at": "2026-12-31T02:23:50.068Z",
+        "method": "HEAD",
+        "http_status": 200,
+        "final_url": "https://deepmind.google/blog/",
+        "elapsed_ms": 3961,
+        "error_code": null
+      }
+    },
+    {
+      "resource_id": "github-generative-ai",
+      "first_attempt": {
+        "resource_id": "github-generative-ai",
+        "status": "TIMED_OUT",
+        "attempted_at": "2026-12-31T02:18:23.834Z",
+        "method": "HEAD",
+        "http_status": null,
+        "final_url": "https://github.com/topics/generative-ai",
+        "elapsed_ms": 4002,
+        "error_code": "TIMEOUT"
+      },
+      "second_attempt": {
+        "resource_id": "github-generative-ai",
+        "status": "ROUTE_REACHABLE",
+        "attempted_at": "2026-12-31T02:23:54.410Z",
+        "method": "HEAD",
+        "http_status": 200,
+        "final_url": "https://github.com/topics/generative-ai",
+        "elapsed_ms": 4342,
+        "error_code": null
+      }
+    },
+    {
+      "resource_id": "github-ai-agents",
+      "first_attempt": {
+        "resource_id": "github-ai-agents",
+        "status": "TIMED_OUT",
+        "attempted_at": "2026-12-31T02:18:23.800Z",
+        "method": "HEAD",
+        "http_status": null,
+        "final_url": "https://github.com/topics/ai-agents",
+        "elapsed_ms": 4001,
+        "error_code": "TIMEOUT"
+      },
+      "second_attempt": {
+        "resource_id": "github-ai-agents",
+        "status": "ROUTE_REACHABLE",
+        "attempted_at": "2026-12-31T02:23:54.416Z",
+        "method": "HEAD",
+        "http_status": 200,
+        "final_url": "https://github.com/topics/ai-agents",
+        "elapsed_ms": 5745,
+        "error_code": null
+      }
+    },
+    {
+      "resource_id": "explainx",
+      "first_attempt": {
+        "resource_id": "explainx",
+        "status": "TIMED_OUT",
+        "attempted_at": "2026-12-31T02:18:23.688Z",
+        "method": "HEAD",
+        "http_status": null,
+        "final_url": "https://explainx.ai/",
+        "elapsed_ms": 4000,
+        "error_code": "TIMEOUT"
+      },
+      "second_attempt": {
+        "resource_id": "explainx",
+        "status": "ROUTE_REACHABLE",
+        "attempted_at": "2026-12-31T02:23:55.242Z",
+        "method": "HEAD",
+        "http_status": 200,
+        "final_url": "https://explainx.ai/",
+        "elapsed_ms": 7887,
+        "error_code": null
+      }
+    },
+    {
+      "resource_id": "github-llm",
+      "first_attempt": {
+        "resource_id": "github-llm",
+        "status": "TIMED_OUT",
+        "attempted_at": "2026-12-31T02:18:23.835Z",
+        "method": "HEAD",
+        "http_status": null,
+        "final_url": "https://github.com/topics/llm",
+        "elapsed_ms": 4001,
+        "error_code": "TIMEOUT"
+      },
+      "second_attempt": {
+        "resource_id": "github-llm",
+        "status": "ROUTE_REACHABLE",
+        "attempted_at": "2026-12-31T02:23:59.534Z",
+        "method": "HEAD",
+        "http_status": 200,
+        "final_url": "https://github.com/topics/llm",
+        "elapsed_ms": 5124,
+        "error_code": null
+      }
+    },
+    {
+      "resource_id": "hacker-news-newest",
+      "first_attempt": {
+        "resource_id": "hacker-news-newest",
+        "status": "TIMED_OUT",
+        "attempted_at": "2026-12-31T02:18:27.689Z",
+        "method": "HEAD",
+        "http_status": null,
+        "final_url": "https://news.ycombinator.com/newest",
+        "elapsed_ms": 4001,
+        "error_code": "TIMEOUT"
+      },
+      "second_attempt": {
+        "resource_id": "hacker-news-newest",
+        "status": "ROUTE_REACHABLE",
+        "attempted_at": "2026-12-31T02:24:02.224Z",
+        "method": "GET",
+        "http_status": 200,
+        "final_url": "https://news.ycombinator.com/newest",
+        "elapsed_ms": 6982,
+        "error_code": null
+      }
+    },
+    {
+      "resource_id": "google-deepmind-blog",
+      "first_attempt": {
+        "resource_id": "google-deepmind-blog",
+        "status": "TIMED_OUT",
+        "attempted_at": "2026-12-31T02:18:27.509Z",
+        "method": "HEAD",
+        "http_status": null,
+        "final_url": "https://deepmind.google/discover/blog/",
+        "elapsed_ms": 4001,
+        "error_code": "TIMEOUT"
+      },
+      "second_attempt": {
+        "resource_id": "google-deepmind-blog",
+        "status": "TIMED_OUT",
+        "attempted_at": "2026-12-31T02:24:02.417Z",
+        "method": "HEAD",
+        "http_status": null,
+        "final_url": "https://deepmind.google/discover/blog/",
+        "elapsed_ms": 8001,
+        "error_code": "TIMEOUT"
+      }
+    }
+  ]
+}
