@@ -539,6 +539,51 @@
   },
   "command_outcomes": [
     {
+      "command": "node scripts/preflight-image-app-route.mjs",
+      "exit": 0,
+      "result": "CAPABILITY_ROUTE_PROVEN"
+    },
+    {
+      "command": "node scripts/preflight-image-firstpass.mjs",
+      "exit": 0,
+      "result": "SIX_FROZEN_SPECS_READY_FOR_GENERATION; original and both lease correction plans"
+    },
+    {
+      "command": "python3 -I continuity/objects.py upload 2026-12-31",
+      "exit": 0,
+      "result": "Seven exact approved objects uploaded and independently read back"
+    },
+    {
+      "command": "python3 -I objects.py hydrate 2026-12-31",
+      "exit": 0,
+      "result": "Seven PNGs restored into clean directory and byte-compared; all seven inspected"
+    },
+    {
+      "command": "render-image-aar.mjs initial reversed positional arguments",
+      "exit": 1,
+      "result": "Corrected to documented job, manifest, AAR argument order; rerender succeeded"
+    },
+    {
+      "command": "python3 verify_six.py --message initial path",
+      "exit": 2,
+      "result": "Supplemental script was in scratch parent; copied exact fetched script into checkout and reran both clean message checks"
+    },
+    {
+      "command": "python3 verify_six.py --message < pr-title.txt",
+      "exit": 0,
+      "stdout": "Message passed"
+    },
+    {
+      "command": "python3 verify_six.py --message < pr-body.txt",
+      "exit": 0,
+      "stdout": "Message passed"
+    },
+    {
+      "command": "node scripts/preflight-recurring-image-package.mjs 2026-12-30 .",
+      "exit": 0,
+      "result": "PRE_PR_PACKAGE_PASS at metadata stage 900a59c538aca2143b8aa065dfbcd35f4484f18d"
+    },
+    {
       "command": "python3 verify_six.py --message < pr-title.txt",
       "exit_code": 0,
       "outcome": "Message passed; checked separately immediately before package merge"
@@ -570,7 +615,7 @@
       "outcome": "Guessed top10.html returned 404; inspected actual reader link and corrected AAR to canonical trending-topics route. No publication action repeated."
     }
   ],
-  "post_release_test": "PENDING_RELEASE; exact approved manifest preserved",
+  "post_release_test": "PASS exit 0; exact approved manifest b54fa3e090d158a2566ac6a07ee5e3b6bc57d2da40de294c75fa3ce11af18296",
   "prior_feedback": {
     "path": "operations-reports/daily/2026-12-29/improvement-metrics.json",
     "edition_date": "2026-12-30",
