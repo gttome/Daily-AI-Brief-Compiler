@@ -15,3 +15,6 @@ Applied 30-day fallback after fresh failure. Dec 29 MacMost transcript continues
 
 ## 2026-12-31T01:46:20.359Z
 Commit lookup missed [run 52880787805](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/52880787805). Direct Actions lookup and job 163708711415 confirmed execution. Monitor updated and read back to require that secondary check. Workflow success with BLOCKED receipt. Archive CLEAR, AWS 313.247 and classifier 295.961 passed, Vimeo stayed paused at zero without metadata. Same video muted autoplay 3.087791→7.582891 / 186.68 public browser, validator passed. Retest submitted d02b5e5a1cdbea9fbb6381cb72720589ed93550e.
+
+## 2026-12-31T01:47:36.566Z
+[Protected run 52881142035](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/52881142035) passed 3/3 signed-out advancing duration checks on 2026-12-31T01:47:08.300Z, 105 editions CLEAR. Receipt dfc820ea793a65f1b936f969ccdf2e56b8c6799a matches exact request SHA256 51f22b97a5fe387fe39a65171368e83986f5c1c901e3898a4973498636a7e3f9. AWS 313.247 s, OpenAI/Deutsche Telekom 186.68 s, TheCircle 295.961 s. First attempt 1/3 failed paused Vimeo, corrected muted autoplay. Lock by 05:47:08 UTC or refresh protected evidence per contract. No release yet. Monitor correction and full details in [video supplement](2026-12-31-video-aar-supplement.md).
