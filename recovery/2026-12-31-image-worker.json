@@ -2,62 +2,56 @@
   "schema_version": "daily-brief-image-readiness-v1",
   "edition_date": "2026-12-31",
   "cycle_date": "2026-12-30",
-  "observed_at": "2026-12-31T04:15:15.405867Z",
-  "execution_id": "image-dec31-64abe321-a43d-4fc6-a061-65d9107233e2",
-  "status": "WAITING_FOR_READER",
-  "protected_main": "93f6407d2811e579231f5b1a10e95e05683a0db2",
-  "history_sha": "cb92ab2a8cf6ea775919afb4e8ae0744d14db46e",
+  "observed_at": "2026-12-31T04:57:20Z",
+  "execution_id": "image-dec31-20261231T042605Z-native-primary",
+  "status": "RELEASE_IN_PROGRESS",
+  "protected_main": "e52278dfe52615a95d486df0755e84561fecac03",
+  "history_sha": "7b57a9faa157011b2224678bc4d7cadea311f1fa",
   "source_head": "3768e06e9fbb02ff7c8473cfd5aa8c32f58cbe46",
   "index_blob": "85540491aee6393af643c557c243ac50e1ac9ae1",
-  "immutable_image_job": null,
+  "immutable_image_job": "7f42d289a9a139dcfa1c68c28186ed84e9b5abae861ac1ed7e141d4486f761ed",
   "production_lease_observation": {
     "owner": "monitor-20261231-031503-ct30-production",
     "until": "2026-12-31T03:32:30.000Z",
     "blob_sha": "ed2ea8aff14d8ce42689b04f5da20dac45b2d9be",
     "claimed": false
   },
-  "image_lease_claimed": false,
+  "image_lease_claimed": true,
   "readiness": {
-    "reader_staged": false,
-    "approved_manifest": null,
-    "ready_at": null,
-    "generation_started_at": null,
-    "verification_at": "2026-12-31T04:15:15.405867Z"
+    "reader_staged": true,
+    "ready_at": "2026-12-31T04:22:15.205Z",
+    "approved_manifest_sha256": "b54fa3e090d158a2566ac6a07ee5e3b6bc57d2da40de294c75fa3ce11af18296",
+    "generation_started_at": "2026-12-31T04:33:07Z",
+    "r2_verification_at": "2026-12-31T04:49:57.198Z"
   },
   "public_checks": {
     "homepage_http": 200,
     "revision": "a84abe7ffd8f6e36e2c8d2ae7009948b41de1ff9",
     "edition_http": 404
   },
-  "blocker": "Reader not yet staged. Existing protected compiler run 52894528542 attempt 1 job 163754377733 is in_progress at step 23, Build and verify the required edition reader for new editions. No immutable Dec 31 image job or exact approved manifest.",
-  "next_action": "Existing compiler retains stage ownership. On READER_STAGED and exact immutable job/index handoff, existing image role validates seal/bundle/history bindings and resumes under native fenced lease. Do not duplicate the active compiler.",
+  "blocker": null,
+  "next_action": "Observe unique protected external-image-only-replacement push run 52904796292. No duplicate dispatch. After release run exact approved-manifest verify_six.py, verify public propagation and inspect all 24 target contexts plus 14 route captures.",
   "aar": {
     "path": "recovery/2026-12-31-image-worker-aar.md",
-    "native_calls": 0,
+    "native_calls": 8,
+    "first_native_accepts": 5,
+    "native_rejections": 2,
+    "export_only_corrections": 6,
+    "first_export_margin_failures": 6,
     "owner_intervention_this_invocation": false,
     "edition_prior_owner_intervention": true,
     "usage": "UNKNOWN",
-    "actual_image_launch_event": null,
-    "external_image_run_id": null,
+    "actual_image_launch_event": "push",
+    "external_image_run_id": 52904796292,
     "dispatches": 0,
-    "merge_performed": false,
-    "command_outcomes": [
-      {
-        "command": "python3 verify_six.py --message",
-        "input": "proposed checkpoint title",
-        "exit": 0,
-        "stdout": "Message passed"
-      },
-      {
-        "command": "python3 verify_six.py --message",
-        "input": "proposed checkpoint body",
-        "exit": 0,
-        "stdout": "Message passed"
-      }
-    ],
-    "post_release_test": "NOT_RUN: no release or exact approved manifest exists for target edition",
-    "visual_checks": "NOT_RUN: no staged target artwork; all required saved-pixel and 24 live-context checks retained for eligible work.",
-    "intervention_status": "Production read-only; refreshed image readiness and AAR only. Active compiler preserved; no duplicate dispatch, merge, generation or upload."
+    "merge_performed": true,
+    "premerge_message_checks": {
+      "title": "Message passed",
+      "body": "Message passed"
+    },
+    "post_release_test": "PENDING_ACTIVE_RELEASE",
+    "visual_checks": "Six final 1200x630 and 320px PNGs, color/grayscale six-up and all 15 pairs inspected; seven exact R2 PNG readbacks inspected. Live 24-context and 14-route inspections pending release.",
+    "intervention_status": "Existing sole image lane recovered staged handoff, completed native art and protected merge. No user intervention or duplicate release dispatch."
   },
   "previous_observations": [
     {
@@ -121,6 +115,76 @@
         "visual_checks": "NOT_RUN: no staged target artwork; all required saved-pixel and 24 live-context checks retained for eligible work.",
         "intervention_status": "Read-only production inspection and image-lane reporting only; no production repair, dispatch, merge, generation or upload."
       }
+    },
+    {
+      "schema_version": "daily-brief-image-readiness-v1",
+      "edition_date": "2026-12-31",
+      "cycle_date": "2026-12-30",
+      "observed_at": "2026-12-31T04:15:15.405867Z",
+      "execution_id": "image-dec31-64abe321-a43d-4fc6-a061-65d9107233e2",
+      "status": "WAITING_FOR_READER",
+      "protected_main": "93f6407d2811e579231f5b1a10e95e05683a0db2",
+      "history_sha": "cb92ab2a8cf6ea775919afb4e8ae0744d14db46e",
+      "source_head": "3768e06e9fbb02ff7c8473cfd5aa8c32f58cbe46",
+      "index_blob": "85540491aee6393af643c557c243ac50e1ac9ae1",
+      "immutable_image_job": null,
+      "production_lease_observation": {
+        "owner": "monitor-20261231-031503-ct30-production",
+        "until": "2026-12-31T03:32:30.000Z",
+        "blob_sha": "ed2ea8aff14d8ce42689b04f5da20dac45b2d9be",
+        "claimed": false
+      },
+      "image_lease_claimed": false,
+      "readiness": {
+        "reader_staged": false,
+        "approved_manifest": null,
+        "ready_at": null,
+        "generation_started_at": null,
+        "verification_at": "2026-12-31T04:15:15.405867Z"
+      },
+      "public_checks": {
+        "homepage_http": 200,
+        "revision": "a84abe7ffd8f6e36e2c8d2ae7009948b41de1ff9",
+        "edition_http": 404
+      },
+      "blocker": "Reader not yet staged. Existing protected compiler run 52894528542 attempt 1 job 163754377733 is in_progress at step 23, Build and verify the required edition reader for new editions. No immutable Dec 31 image job or exact approved manifest.",
+      "next_action": "Existing compiler retains stage ownership. On READER_STAGED and exact immutable job/index handoff, existing image role validates seal/bundle/history bindings and resumes under native fenced lease. Do not duplicate the active compiler.",
+      "aar": {
+        "path": "recovery/2026-12-31-image-worker-aar.md",
+        "native_calls": 0,
+        "owner_intervention_this_invocation": false,
+        "edition_prior_owner_intervention": true,
+        "usage": "UNKNOWN",
+        "actual_image_launch_event": null,
+        "external_image_run_id": null,
+        "dispatches": 0,
+        "merge_performed": false,
+        "command_outcomes": [
+          {
+            "command": "python3 verify_six.py --message",
+            "input": "proposed checkpoint title",
+            "exit": 0,
+            "stdout": "Message passed"
+          },
+          {
+            "command": "python3 verify_six.py --message",
+            "input": "proposed checkpoint body",
+            "exit": 0,
+            "stdout": "Message passed"
+          }
+        ],
+        "post_release_test": "NOT_RUN: no release or exact approved manifest exists for target edition",
+        "visual_checks": "NOT_RUN: no staged target artwork; all required saved-pixel and 24 live-context checks retained for eligible work.",
+        "intervention_status": "Production read-only; refreshed image readiness and AAR only. Active compiler preserved; no duplicate dispatch, merge, generation or upload."
+      },
+      "active_compiler": {
+        "run_id": 52894528542,
+        "attempt": 1,
+        "job_id": 163754377733,
+        "status": "in_progress",
+        "step": 23,
+        "logs": "404 BlobNotFound; active job state available"
+      }
     }
   ],
   "active_compiler": {
@@ -130,5 +194,15 @@
     "status": "in_progress",
     "step": 23,
     "logs": "404 BlobNotFound; active job state available"
+  },
+  "package": {
+    "pr": 658,
+    "head": "bca19a8774f035d14339b578f52797daabab7695",
+    "merge": "e52278dfe52615a95d486df0755e84561fecac03",
+    "ci_run_id": 52904500360,
+    "ci_job_id": 163786944546,
+    "protected_prepr": "PRE_PR_PACKAGE_PASS",
+    "r2_objects": 7,
+    "r2_bytes": 8434473
   }
 }
