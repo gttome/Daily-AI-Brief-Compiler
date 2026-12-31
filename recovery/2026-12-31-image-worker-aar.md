@@ -40,3 +40,22 @@ PR #658 passed protected exact-head compiler-validation run 52904500360, job 163
 **Actual image launch event: push. Unique external-image-only-replacement run: 52904796292, attempt 1.** The run was observed in progress on the exact merge. No manual workflow dispatch or duplicate run was requested. Public homepage still served the preceding verified revision and the December 31 route remained 404 during initial release setup; this is not a publication claim. Final propagation, the exact approved-manifest supplemental command, 24 semantic context reviews and 14 route captures remain pending.
 
 The image invocation required no owner intervention. Earlier editorial owner intervention remains recorded. One ordering defect is preserved honestly: the independent source-bundle bytes/hash check happened after the first native render, matched exactly, and was completed before the second native call; it is not backdated. An initial reversed AAR-renderer argument order and a local supplemental-script path error were corrected and rerun successfully, without changing images.
+
+
+
+
+## Final commands and release event
+
+Actual launch: **push**, run **52904796292**, attempt 1, successful. Package PR #658; protected CI run 52904500360 at bca19a8774f035d14339b578f52797daabab7695; squash merge e52278dfe52615a95d486df0755e84561fecac03. No duplicate dispatch.
+
+- `python3 verify_six.py --message < pr-title.txt`: exit 0. Message passed; checked separately immediately before package merge.
+- `python3 verify_six.py --message < pr-body.txt`: exit 0. Message passed; checked separately immediately before package merge.
+- `python3 verify_six.py 2026-12-31 external-image-packages/2026-12-31/manifest.json`: exit 0. All six exact approved story IDs returned after successful release.
+- `R2 upload and clean hydrate`: exit 0. Seven exact binary readbacks.
+- `Protected exact-head package CI`: exit 0. PRE_PR_PACKAGE_PASS; run 52904500360.
+
+Unique invocation: image-dec31-20261231T042605Z-native-primary. Owner intervention this image invocation: none. Native lease released. Inspected 24/24 actual image contexts and 14/14 route viewport captures; full-scroll page inspection not claimed. Fine secondary type benefits from full-size viewing. Owner aesthetic acceptance and actual usage/cost unknown.
+
+Public propagation delayed the image-stage publisher from 04:57:30 to 05:02:45 UTC; final synchronization completed about 05:08. Immediately inspected active run and Sites logs. Existing bounded retries converged; no repeated release, dispatch or Site edit. Initial independent read saw 0/29 new objects, final checks passed. Root cause beyond propagation delay unproven. Prior Dec30 remained available.
+
+First-native accepts 5/6; eight native calls; two rejected lease drafts; all six first exports needed spacing-only margin fixes. No accepted regeneration. Original first-export mobile inspections remain unknown; final saved 320px pixels and all live targets inspected. Full bundle independent hash verification was late after first native call and passed before second; no timestamp backdating. Exact manifest b54fa3e090d158a2566ac6a07ee5e3b6bc57d2da40de294c75fa3ce11af18296 preserved.
