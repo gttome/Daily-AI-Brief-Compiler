@@ -2,9 +2,9 @@
   "schema_version": "daily-brief-image-readiness-v1",
   "edition_date": "2026-12-31",
   "cycle_date": "2026-12-30",
-  "observed_at": "2026-12-31T04:57:20Z",
+  "observed_at": "2026-12-31T05:13:46.796Z",
   "execution_id": "image-dec31-20261231T042605Z-native-primary",
-  "status": "RELEASE_IN_PROGRESS",
+  "status": "PUBLISHED_COMPLETE",
   "protected_main": "e52278dfe52615a95d486df0755e84561fecac03",
   "history_sha": "7b57a9faa157011b2224678bc4d7cadea311f1fa",
   "source_head": "3768e06e9fbb02ff7c8473cfd5aa8c32f58cbe46",
@@ -16,7 +16,7 @@
     "blob_sha": "ed2ea8aff14d8ce42689b04f5da20dac45b2d9be",
     "claimed": false
   },
-  "image_lease_claimed": true,
+  "image_lease_claimed": false,
   "readiness": {
     "reader_staged": true,
     "ready_at": "2026-12-31T04:22:15.205Z",
@@ -26,11 +26,12 @@
   },
   "public_checks": {
     "homepage_http": 200,
-    "revision": "a84abe7ffd8f6e36e2c8d2ae7009948b41de1ff9",
-    "edition_http": 404
+    "edition_http": 200,
+    "six_exact_live_hashes": true,
+    "dated_permanent_pairings": 12
   },
   "blocker": null,
-  "next_action": "Observe unique protected external-image-only-replacement push run 52904796292. No duplicate dispatch. After release run exact approved-manifest verify_six.py, verify public propagation and inspect all 24 target contexts plus 14 route captures.",
+  "next_action": "Verified complete; no regeneration or repeat release. Protected reporting closeout PR 659.",
   "aar": {
     "path": "recovery/2026-12-31-image-worker-aar.md",
     "native_calls": 8,
@@ -49,9 +50,10 @@
       "title": "Message passed",
       "body": "Message passed"
     },
-    "post_release_test": "PENDING_ACTIVE_RELEASE",
-    "visual_checks": "Six final 1200x630 and 320px PNGs, color/grayscale six-up and all 15 pairs inspected; seven exact R2 PNG readbacks inspected. Live 24-context and 14-route inspections pending release.",
-    "intervention_status": "Existing sole image lane recovered staged handoff, completed native art and protected merge. No user intervention or duplicate release dispatch."
+    "post_release_test": "PASS exit 0 with exact approved manifest",
+    "visual_checks": "24/24 actual target pixels and 14/14 route viewport captures inspected; all six live hashes match.",
+    "intervention_status": "Completed within sole native image lane; no owner intervention, duplicate dispatch or accepted-image regeneration.",
+    "closeout_pr": 659
   },
   "previous_observations": [
     {
@@ -191,9 +193,10 @@
     "run_id": 52894528542,
     "attempt": 1,
     "job_id": 163754377733,
-    "status": "in_progress",
+    "status": "completed",
     "step": 23,
-    "logs": "404 BlobNotFound; active job state available"
+    "logs": "404 BlobNotFound; active job state available",
+    "conclusion": "success"
   },
   "package": {
     "pr": 658,
@@ -204,5 +207,6 @@
     "protected_prepr": "PRE_PR_PACKAGE_PASS",
     "r2_objects": 7,
     "r2_bytes": 8434473
-  }
+  },
+  "image_lease_status": "RELEASED"
 }
