@@ -1,16 +1,14 @@
-**🟨 RELEASE PARTIAL**
-**TOP 10 PARTIAL** · **🟨 COMPILER UNVERIFIED** · **🟦 IMAGES 6/6 RELEASED** · **🟪 VISUAL QA 24/24 PASS**
+**🟩 RELEASE COMPLETE**
+**TOP 10 PARTIAL** · **🟩 COMPILER VERIFIED** · **🟦 IMAGES 6/6 RELEASED** · **🟪 VISUAL QA 24/24 PASS**
 
 # Daily AI Brief — Unified Production After-Action Report
 **Edition:** December 31, 2026 · **Production evening:** 2026-12-30 · **Timezone:** America/Chicago
 **Primary public reader:** [Open 2026-12-31 Brief](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-31/) · **Repository:** [Daily-AI-Brief-Compiler](https://github.com/gttome/Daily-AI-Brief-Compiler)
 
 > **IMPORTANT — VERIFIED PRODUCTION RESULT**
-> **Executive release result: PARTIAL.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **RECEIPTS_OBSERVED**. Compiler public status: **NOT VERIFIED**. Image release: **RELEASED_VERIFIED**. Direct 24-context visual quality: **24/24 PASS**. Autonomous completion: **FAIL_OWNER_RECOVERY**. Missing evidence must not be promoted to a success claim.
+> **Executive release result: COMPLETE.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **RECEIPTS_OBSERVED**. Compiler public status: **VERIFIED**. Image release: **RELEASED_VERIFIED**. Direct 24-context visual quality: **24/24 PASS**. Autonomous completion: **FAIL_OWNER_RECOVERY**. Missing evidence must not be promoted to a success claim.
 
 **🕒 Production stage durations:** **Top 10 38m 23s** · **Compiler final seal window 53m 01s** · **Premium Images 29m 56s** (evidence-bounded elapsed times; the start/end events differ).
-
-> **CLOSEOUT WARNING:** The exact image worker has not released its lease and recorded PUBLISHED_COMPLETE with the six accepted hashes.
 
 ## Evidence reconciliation
 
@@ -87,9 +85,15 @@ Generation attempts measure rework, not runtime or cost. Quality and publication
 
 ### Top 10 links to published items
 
-![Top 10 links to published items: not recorded](charts/top10-selection.svg)
+![Top 10 links to published items: recorded results](charts/top10-selection.svg)
 
-**Not recorded:** current-edition evidence is missing or inconsistent.
+**2 of 10 unique published items link to Top 10 topics.**
+
+| Format | Linked to Top 10 | Other items |
+|---|---:|---:|
+| Articles | 2 | 4 |
+| Videos | 0 | 2 |
+| Podcasts | 0 | 2 |
 
 No selection quota. Topic linkage does not establish better quality, popularity or causal improvement.
 
@@ -106,7 +110,7 @@ One edition at a time. Missing evidence is not zero. Trend claims require compar
 | Top 10 received by Compiler | **RECEIVED_SNAPSHOT_BOUND** | Exact report snapshot bytes; consumed commit separately corroborated: YES |
 | Top 10 guided article/video/podcast searches | **RECEIPTS_OBSERVED** | Actual source-search receipts and selected/rejected topic outcomes |
 | Top 10 stage duration | **38m 23s** | Same-cycle run receipt only; no runtime or usage estimate |
-| Editorial publication | **NOT VERIFIED** | State and public reader integrity receipt |
+| Editorial publication | **PASS** | State and public reader integrity receipt |
 | **Unattended autonomy (separate from publication)** | **FAIL_OWNER_RECOVERY** | Owner incident receipt takes precedence over unverified producer self-attestation |
 | Recorded protected publishing gate failures | **0** | Actual same-edition GitHub failure sidecar only; earlier unrecorded failures remain unknown |
 | Articles | **6** | Exactly 2 technical / 2 knowledge-worker / 2 agents required |
@@ -136,7 +140,7 @@ One edition at a time. Missing evidence is not zero. Trend claims require compar
 | Accepted premium PNGs | **6 / 6** | Exact package and public release hashes |
 | Native image generation attempts | **8** | Image worker AAR; no estimation |
 | Rejected candidates | **2** | Image worker AAR |
-| Final worker checkpoint reconciliation | **MISMATCH** | Oct25+ verifies exact generation count, per-story attempts, six accepted story/image/hash bindings and final release |
+| Final worker checkpoint reconciliation | **PASS** | Oct25+ verifies exact generation count, per-story attempts, six accepted story/image/hash bindings and final release |
 | Saved visual contexts | **24 / 24 PASS** | Dated/permanent desktop/mobile review |
 | Public SHA-256 checks | **45** | Image release receipt |
 | October 8 immutable history | **17 / 17** | Independent content-preservation checks |
@@ -158,7 +162,7 @@ flowchart TD
   F --> G["Pages release and 24 visual reviews"]
   classDef done fill:#dff6eb,color:#165c39,stroke:#168052,stroke-width:2px
   classDef uncertain fill:#fef3c7,color:#804c14,stroke:#d99412,stroke-width:2px
-  class A,B,C,D uncertain
+  class A,B,C,D done
   class E,F,G done
   class T uncertain
 ```
@@ -376,8 +380,8 @@ Live image hashes verified: 6 / 6. Contexts: 24 passed, 0 issue(s), 0 gap(s) out
 |---|:---:|
 | Canonical reader build | ✅ |
 | Reader parity | ✅ |
-| Public verification of dated edition | Not yet evidenced |
-| Final selector byte verification | NOT VERIFIED |
+| Public verification of dated edition | ✅ |
+| Final selector byte verification | 31/31 exact bytes at 37cea95ad6265d596b520a3137c9d5e3078ef785 |
 | Scope | Byte-level delivery evidence only; full live feature checks, source-directory interactions and private archive verification remain independently reported by the monitor. |
 | Previous editions preserved | ✅ |
 | Permanent story routes and feeds | ✅ |
@@ -565,8 +569,8 @@ No current-edition postpublication incident register was available; this is **NO
 | Observed editorial index retries | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-31/shadow-runs/2026-12-31/editorial/source-item-retries.json) |
 | Scientific paper selection review | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-31/shadow-runs/2026-12-31/editorial/scientific-paper-coverage.json) |
 | Published player playback receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-31/shadow-runs/2026-12-31/compiler/postpublish-video-playback.json) |
-| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/ccbe616a7cda20f843a5e824d42f3a88f398b63e/signals/ai-topic-top10/2026-12-30.json) |
-| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/ccbe616a7cda20f843a5e824d42f3a88f398b63e/signals/ai-topic-top10/2026-12-30.aar.json) |
+| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/69c0f570ad56ee19e911441664cf2eaedb9d15f6/signals/ai-topic-top10/2026-12-30.json) |
+| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/69c0f570ad56ee19e911441664cf2eaedb9d15f6/signals/ai-topic-top10/2026-12-30.aar.json) |
 | Compiler Top 10 input snapshot | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-31/shadow-runs/2026-12-31/editorial/trend-input.json) |
 | Top 10 article/video/podcast search coverage | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-31/shadow-runs/2026-12-31/editorial/trend-search-coverage.json) |
 
@@ -683,14 +687,14 @@ Pending: 0; overdue: 0; reviewed: 63. Implemented controls await measured result
 | 2026-12-28 | 90/481 (19%) | 5 | 7 | 2 | 6 |
 | 2026-12-29 | 209/481 (43%) | 6 | 6 | 0 | 2 |
 | 2026-12-30 | 16/481 (3%) | Not recorded | Not recorded | 0 | Not recorded |
-| 2026-12-31 | 13/481 (3%) | 5 | 8 | 0 | Not recorded |
+| 2026-12-31 | 13/481 (3%) | 5 | 8 | 0 | 2 |
 
 | Measure | Recorded editions | Window median |
 |---|---:|---:|
 | coverage percent | 7 | 5 |
 | first pass accepted | 6 | 5 |
 | image attempts | 6 | 7.5 |
-| top10 linked items | 5 | 3 |
+| top10 linked items | 6 | 2.5 |
 | publication failures | 7 | 0 |
 
 Recorded source-set identities are comparable in this window.

@@ -508,7 +508,7 @@ No current-edition postpublication incident register was available; this is **NO
 - Applied Generative AI for Knowledge Workers: 2 considered, 0 verified in 24 hours, 2 without precise original time.
 - Agents for Everyone: 2 considered, 0 verified in 24 hours, 2 without precise original time.
 - Uncategorized: 3 considered, 0 verified in 24 hours, 3 without precise original time.
-- Rolling article publisher-label counts (4 observed editions, up to seven): {"anthropic":4,"anthropic alignment science":1,"anthropic institute":1,"datacamp":1,"every":1,"google":2,"google deepmind":1,"google workspace":2,"hamel husain and antaripa saha":1,"langchain":2,"n8n":1,"national cancer institute cancer research data commons":1,"openai":1,"physical intelligence":1,"plotly":1,"salesforce":2,"thinking machines lab":1}.
+- Rolling article publisher-label counts (3 observed editions, up to seven): {"anthropic":4,"datacamp":1,"every":1,"google":2,"google workspace":2,"hamel husain and antaripa saha":1,"langchain":2,"n8n":1,"openai":1,"physical intelligence":1,"salesforce":1,"thinking machines lab":1}.
 - dec20-oversight-recall: Meta’s hardware guide gives memory limits. The OpenAI study adds a human comprehension measure that teams can reproduce in a review session.
 - dec20-model-fallback: A live video safety evaluation addresses a different routing problem. Anthropic explicitly distinguishes application fallback from the API choice.
 - dec20-assignment-boundary: The live video release describes new inputs. Every documents the effort to define an assignment and the repeated cost of supervising it.
@@ -569,8 +569,8 @@ No current-edition postpublication incident register was available; this is **NO
 | Independent Sites final byte verification and reporting recovery | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/recovery/2026-12-20.json) |
 | Observed editorial index retries | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-20/shadow-runs/2026-12-20/editorial/source-item-retries.json) |
 | Published player playback receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-20/shadow-runs/2026-12-20/compiler/postpublish-video-playback.json) |
-| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/ccbe616a7cda20f843a5e824d42f3a88f398b63e/signals/ai-topic-top10/2026-12-19.json) |
-| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/ccbe616a7cda20f843a5e824d42f3a88f398b63e/signals/ai-topic-top10/2026-12-19.aar.json) |
+| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/69c0f570ad56ee19e911441664cf2eaedb9d15f6/signals/ai-topic-top10/2026-12-19.json) |
+| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/69c0f570ad56ee19e911441664cf2eaedb9d15f6/signals/ai-topic-top10/2026-12-19.aar.json) |
 | Compiler Top 10 input snapshot | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-20/shadow-runs/2026-12-20/editorial/trend-input.json) |
 | Top 10 article/video/podcast search coverage | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-20/shadow-runs/2026-12-20/editorial/trend-search-coverage.json) |
 

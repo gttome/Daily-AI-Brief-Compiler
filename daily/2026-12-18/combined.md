@@ -486,7 +486,7 @@ No image-stage correction receipts were available for this cycle.
 - Applied Generative AI for Knowledge Workers: 2 considered, 0 verified in 24 hours, 2 without precise original time.
 - Agents for Everyone: 2 considered, 0 verified in 24 hours, 2 without precise original time.
 - Uncategorized: 5 considered, 0 verified in 24 hours, 5 without precise original time.
-- Rolling article publisher-label counts (3 observed editions, up to seven): {"anthropic":3,"anthropic alignment science":1,"anthropic institute":1,"datacamp":1,"google":2,"google deepmind":1,"hamel husain and antaripa saha":1,"langchain":1,"n8n":1,"national cancer institute cancer research data commons":1,"physical intelligence":1,"plotly":1,"salesforce":2,"thinking machines lab":1}.
+- Rolling article publisher-label counts (2 observed editions, up to seven): {"anthropic":3,"datacamp":1,"google":2,"hamel husain and antaripa saha":1,"langchain":1,"n8n":1,"physical intelligence":1,"salesforce":1,"thinking machines lab":1}.
 - dec19-score-audit: The newer Codex plug-in release explains one interface. The audit gives teams a way to separate a grading defect from a bad model response across many tasks.
 - dec19-spoken-draft: The newer live-model safety card studies model behavior on evaluation samples. Desktop dictation gives an office writer a specific way to compare promises before sending.
 - dec19-parallel-brief: The newer live-model safety card describes streaming safeguards. The parallel chart, page and model demonstration lets a project lead check consistency across multiple drafts.
@@ -547,8 +547,8 @@ No image-stage correction receipts were available for this cycle.
 | Independent Sites final byte verification and reporting recovery | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/recovery/2026-12-19.json) |
 | Observed editorial index retries | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-19/shadow-runs/2026-12-19/editorial/source-item-retries.json) |
 | Published player playback receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-19/shadow-runs/2026-12-19/compiler/postpublish-video-playback.json) |
-| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/ccbe616a7cda20f843a5e824d42f3a88f398b63e/signals/ai-topic-top10/2026-12-18.json) |
-| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/ccbe616a7cda20f843a5e824d42f3a88f398b63e/signals/ai-topic-top10/2026-12-18.aar.json) |
+| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/69c0f570ad56ee19e911441664cf2eaedb9d15f6/signals/ai-topic-top10/2026-12-18.json) |
+| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/69c0f570ad56ee19e911441664cf2eaedb9d15f6/signals/ai-topic-top10/2026-12-18.aar.json) |
 | Compiler Top 10 input snapshot | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-19/shadow-runs/2026-12-19/editorial/trend-input.json) |
 | Top 10 article/video/podcast search coverage | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-19/shadow-runs/2026-12-19/editorial/trend-search-coverage.json) |
 
