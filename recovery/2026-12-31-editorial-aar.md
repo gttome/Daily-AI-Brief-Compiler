@@ -177,3 +177,9 @@ The exact signal attempt completed successfully, including the required signed-o
 10. Add a final-commit guard that rejects readiness notices unless the selector, release receipt, live pages, and private marker all reference the same verified revision.
 
 Final status: **Dec 31 is published and independently verified live with six exact premium images; private archive readback is complete.**
+
+## Guard reporting reconciliation • 2026-12-31T05:57:13Z
+
+Independently fetched all 31 entries of final selector sequence 36 on Sites. Every response was HTTP 200, every X-Brief-Revision was `37cea95ad6265d596b520a3137c9d5e3078ef785`, and the bytes matched all pinned SHA-256 digests, including all six approved images, dated reader, latest, Top 10, six story routes, media map and release receipt. The [dated recovery receipt](2026-12-31.json) now supplies the existing structured final-reader proof. Public activation and saved images were not touched.
+
+Combined AAR was PARTIAL because the established Sites final-proof field was absent and the worker checkpoint uses generation_count instead of actual_generation_count and lacks accepted_images. The public release is unaffected. Reporting only: reconcile protected worker-state projection with the original 8 real calls, 2 rejects and 6 story/hash identities. Reconcile the existing combined report; do not re-run release or regenerate artwork. The existing 24-context semantic and 14-route reviews are preserved. No new image generation, workflow retry, paid work, or Drive writes. Actual provider capacity and usage remain unreported.
