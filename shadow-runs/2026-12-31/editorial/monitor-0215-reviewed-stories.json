@@ -1,0 +1,770 @@
+{
+  "edition_date": "2026-12-31",
+  "status": "PROVISIONAL_UNSEALED",
+  "stories": [
+    {
+      "id": "dec31-structured-browser-output",
+      "focus": "Technical AI Engineering",
+      "source": {
+        "url": "https://github.com/huggingface/transformers.js/releases/tag/4.4.0",
+        "publisher": "Hugging Face",
+        "title": "Transformers.js v4.4 — Structured chat responses, faster WebGPU inference, and new models",
+        "published_at": "2026-12-28T17:59:13Z",
+        "publication_precision": "timestamp",
+        "word_count_estimate": 1698,
+        "freshness_reason": "Microsoft’s December 30 MAI retrospective summarizes model capabilities and costs. Stack Overflow’s December 29 IBM interview concerns enterprise coding governance. Neither provides the tokenizer response boundaries, processor lifetime or partial message handling required for this engineering test.",
+        "scope": "Full substantive tagged notes. Distinct from Dec 30 audio timing and result matching. Test reply partitioning and schema scope here."
+      },
+      "headline": "What should a chat window display when a model requests a tool?",
+      "summary": "Hugging Face’s Transformers.js 4.4.0 uses compatible tokenizer templates to separate answers, reasoning and tool requests. A streaming parser signals when each region opens and closes. A compatible processor can wait for the answer before enforcing format rules. The release demonstrates interfaces. Your own model may label replies differently.",
+      "why_it_matters": "Replay three harmless fixtures against the exact tokenizer you ship. Count misplaced fragments in the visible response and unexpected tool executions separately. Require zero of both before enabling the feature, and keep authorization outside the parser.",
+      "review": "Full substantive tagged notes. Distinct from Dec 30 audio timing and result matching. Test reply partitioning and schema scope here.",
+      "lane": "technical_ai_engineering",
+      "coverage_labels": [
+        "Technical AI Engineering"
+      ],
+      "permanent_route": "/stories/2026-12-31/dec31-structured-browser-output/",
+      "agent_skills": false,
+      "topics": [
+        "Structured output",
+        "Streaming replies",
+        "Tool requests"
+      ],
+      "image_alt_intent": "Three message regions separate the displayed answer from a pending request and an internal test marker.",
+      "reading_time_minutes": 9,
+      "prior_reader_value_comparison": "Dec 30 vLLM covers delayed speech and tool result identity. Dec 29 FastAPI covers interface permissions. Here the failure is showing non-display fragments while a reply streams, tested against tokenizer region events.",
+      "top10_rank": null,
+      "topic_id": null,
+      "original_narration_rights": "Unconfirmed. No full text authorized for recording in this handoff."
+    },
+    {
+      "id": "dec31-robot-paused-clock",
+      "focus": "Technical AI Engineering",
+      "source": {
+        "url": "https://arxiv.org/html/2612.41434v1",
+        "publisher": "Proception AI",
+        "title": "ProDigi Towards Generalized Dexterous Manipulation with Agentic Policies",
+        "published_at": "2026-12-24T18:57:01Z",
+        "publication_precision": "timestamp",
+        "word_count_estimate": 4255,
+        "freshness_reason": "The Microsoft year review offers no comparable timing experiment. The Himalayan warning feature concerns early hazard detection, with no per-episode wait distribution or physical robot controls. ProDigi reports accumulated reasoning time, varied action horizons and physical limits in a single experiment. Use extended fallback explicitly.",
+        "scope": "Preprint v1 main report through conclusion, especially sections 3, 4 and 6. Appendices outside scope. Different from Dec 28 scoring audit. Focus on lost wall time. 168h fallback requires cutoff and alternatives review."
+      },
+      "headline": "How long did the simulator wait for the robot to think?",
+      "summary": "The ProDigi team paused simulated time during inference. Across 120 baseline episodes the median total pause per episode was four minutes and thirty seconds. The simulator initially credited 110 successes. Reviewing scoring errors raised that to 113. A separate physical test succeeded in 12 of 15 trials across five tasks. A real grasp can slip while the agent thinks.",
+      "why_it_matters": "Request both elapsed time and motion time before estimating throughput. Reconstruct a recorded episode with every wait included. If an object could move during a pause, flag that segment for review before using the demonstration to plan capacity.",
+      "review": "Preprint v1 main report through conclusion, especially sections 3, 4 and 6. Appendices outside scope. Different from Dec 28 scoring audit. Focus on lost wall time. 168h fallback requires cutoff and alternatives review.",
+      "lane": "technical_ai_engineering",
+      "coverage_labels": [
+        "Technical AI Engineering"
+      ],
+      "permanent_route": "/stories/2026-12-31/dec31-robot-paused-clock/",
+      "agent_skills": false,
+      "topics": [
+        "Robot control",
+        "Inference delays",
+        "Simulation"
+      ],
+      "image_alt_intent": "Two aligned timelines reveal long waits hidden between short robot movements.",
+      "reading_time_minutes": 22,
+      "prior_reader_value_comparison": "Dec 28 OpenMOSS compares successful valid simulator trials. Here reconstruct wall time under pauses and inspect loaded waits before making a throughput claim. Different experiment, hardware and decision.",
+      "top10_rank": null,
+      "topic_id": null,
+      "original_narration_rights": "Unconfirmed. No full text authorized for recording in this handoff."
+    },
+    {
+      "id": "dec31-image-edit-preservation",
+      "focus": "Applied Generative AI for Knowledge Workers",
+      "source": {
+        "url": "https://qwen.ai/blog?id=qwen-image-3.5",
+        "publisher": "Qwen",
+        "title": "Qwen-Image-3.5: From Generation to the 100th Edit",
+        "published_at": "2026-12-30T08:00:00Z",
+        "publication_precision": "timestamp",
+        "word_count_estimate": 1132,
+        "freshness_reason": "The newer Microsoft overview covers broad model progress. The Qwen letter and chart sequences allow designers to inspect cumulative changes step by step and devise a protected-field review of their own exports.",
+        "scope": "Complete English publisher post recovered through indexed rendering at original URL and publisher feed. Initial direct HTML was an app shell. Vendor examples only."
+      },
+      "headline": "Did the editor change the label along with the background?",
+      "summary": "Qwen demonstrates a sequence of 158 image edits adding characters to a letter. A different demonstration builds a chart over 52 steps. Those examples show what the team produced with Qwen-Image-3.5. They leave open how often small details drift in routine product catalog and marketing work.",
+      "why_it_matters": "Give a reviewer the approved original and a proposed background change. Ask them to transcribe the product code and quantity from each image separately. Reject any difference, even if the new background looks convincing.",
+      "review": "Complete English publisher post recovered through indexed rendering at original URL and publisher feed. Initial direct HTML was an app shell. Vendor examples only.",
+      "lane": "applied_generative_ai_knowledge_workers",
+      "coverage_labels": [
+        "Applied Generative AI for Knowledge Workers"
+      ],
+      "permanent_route": "/stories/2026-12-31/dec31-image-edit-preservation/",
+      "agent_skills": false,
+      "topics": [
+        "Image editing",
+        "Label accuracy",
+        "Design review"
+      ],
+      "image_alt_intent": "Two seed packets show the same name but two digits swap positions on the green version.",
+      "reading_time_minutes": 6,
+      "prior_reader_value_comparison": "Dec 27 Microsprite checked reversible icon layers. Here an independent reviewer blindly transcribes protected label details from flattened exports, catching reordered digits after generative revisions. Dec 29 clipping checked lost verbal conditions.",
+      "top10_rank": 1,
+      "topic_id": "qwen-image-35",
+      "original_narration_rights": "Unconfirmed. No full text authorized for recording in this handoff."
+    },
+    {
+      "id": "dec31-lease-audit-evidence",
+      "focus": "Applied Generative AI for Knowledge Workers",
+      "source": {
+        "url": "https://blog.box.com/retail-optimization-builds-custom-agents-box-give-lease-auditors-more-time-analysis",
+        "publisher": "Box",
+        "title": "Retail Optimization builds custom agents in Box to give lease auditors more time for analysis",
+        "published_at": "2026-12-28T23:57:38Z",
+        "publication_precision": "timestamp",
+        "word_count_estimate": 1172,
+        "freshness_reason": "The Microsoft retrospective is broader. The newer disaster-warning article focuses on environmental detection. Neither documents the transfer of tenant shares, denominators and charges to an existing spreadsheet for human reconciliation. Box describes those specific fields and workflow.",
+        "scope": "Joslyn McIntyre, Box customer story, complete article including proof of concept. Date confirmed by datePublished and visible date. Replaces excluded SlopBench v1 outside 168 hours."
+      },
+      "headline": "Which lease figures are ready for the spreadsheet?",
+      "summary": "Box reports that Retail Optimization worked with its consulting team to extract lease and expense details into tables for existing Excel templates. The documents vary in layout. An amount can look credible even when it belongs to the wrong period or calculation. The vendor account supplies no independent error rate or measured savings.",
+      "why_it_matters": "Ask a second auditor to trace every proposed charge to a page, period and calculation basis. Track unsupported rows and review time alongside typing time. Keep exceptions outside the working spreadsheet until someone resolves them.",
+      "review": "Joslyn McIntyre, Box customer story, complete article including proof of concept. Date confirmed by datePublished and visible date. Replaces excluded SlopBench v1 outside 168 hours.",
+      "lane": "applied_generative_ai_knowledge_workers",
+      "coverage_labels": [
+        "Applied Generative AI for Knowledge Workers"
+      ],
+      "permanent_route": "/stories/2026-12-31/dec31-lease-audit-evidence/",
+      "agent_skills": false,
+      "topics": [
+        "Lease auditing",
+        "Document extraction",
+        "Expense allocation"
+      ],
+      "image_alt_intent": "One maintenance expense splits into two calculations using different floor areas.",
+      "reading_time_minutes": 6,
+      "prior_reader_value_comparison": "Dec 26 procurement reconciled missing chiller units. Dec 24 form review checked omissions. Here every figure can be present and correct, yet the allocation basis changes the tenant charge. Recompute independently.",
+      "top10_rank": null,
+      "topic_id": null,
+      "original_narration_rights": "Unconfirmed. No full text authorized for recording in this handoff."
+    },
+    {
+      "id": "dec31-agency-call-refusal",
+      "focus": "Agents for Everyone",
+      "source": {
+        "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12776",
+        "publisher": "Personal Information Protection Commission",
+        "title": "공공분야 AI에이전트 전화상담 「긴급 가이드라인」 마련",
+        "published_at": "2026-12-30",
+        "publication_precision": "day",
+        "word_count_estimate": 167,
+        "freshness_reason": "The Korean announcement is dated December 30 with no trusted time of day. No strictly later relevant authority guidance was established. The Microsoft model overview lacks either a service-desk decision or a report of unverified callers.",
+        "scope": "Full Korean announcement body, date as printed locally. No claim from separate attachment. Educational scenario only."
+      },
+      "headline": "When should a phone agent hand the call back?",
+      "summary": "South Korea’s Personal Information Protection Commission describes calls seeking personal details when staff could not verify who had authorized the request. It also reports long and repeated calls. The joint announcement asks agencies to develop procedures suited to their circumstances. It does not measure the effect of any particular procedure.",
+      "why_it_matters": "In a fictional help desk rehearsal, separate public opening hours from questions about an individual application. Count how often the caller gets a clear human route when authority is uncertain. Check for any disclosure or repeat dial after the handoff.",
+      "review": "Full Korean announcement body, date as printed locally. No claim from separate attachment. Educational scenario only.",
+      "lane": "agents_non_technical_people",
+      "coverage_labels": [
+        "Agents for Everyone"
+      ],
+      "permanent_route": "/stories/2026-12-31/dec31-agency-call-refusal/",
+      "agent_skills": false,
+      "topics": [
+        "Phone agents",
+        "Caller authority",
+        "Service access"
+      ],
+      "image_alt_intent": "A help desk answers an hours question and returns an enrollment question to the person.",
+      "reading_time_minutes": 1,
+      "prior_reader_value_comparison": "Dec 26 customer follow-up honored a request for a call. Here a public desk already receiving calls has to distinguish authorization for personal information from general access and prevent automatic redial.",
+      "top10_rank": 6,
+      "topic_id": "korea-ai-agent-call-guidelines",
+      "original_narration_rights": "Unconfirmed. No full text authorized for recording in this handoff.",
+      "how_it_works": "An assistant can place a call on a person’s behalf. A service can separate general questions from requests tied to an individual and direct the latter to a person who can verify permission.",
+      "teaching_example": "An automated caller can tie up a desk while staff try to verify who sent it. In a practice call, aim for one handoff and zero personal details disclosed when authority is unclear.",
+      "limitations": "South Korea’s Personal Information Protection Commission reports repeated calls and uncertainty about permission. The target is a teaching example. Each agency develops its own procedure."
+    },
+    {
+      "id": "dec31-agent-skill-repeat-with-consent",
+      "focus": "Agents for Everyone",
+      "source": {
+        "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2",
+        "publisher": "Nous Research",
+        "title": "Hermes Agent v1.1.2",
+        "published_at": "2026-12-28T02:40:07Z",
+        "publication_precision": "timestamp",
+        "word_count_estimate": 515,
+        "freshness_reason": "The new Korean telephone guidance addresses delegated calls, and IBM’s developer interview addresses code governance. Neither describes a dismissed suggestion or the boundary between approval and a scheduled recurring task. The Hermes trial explicitly describes both.",
+        "scope": "Tagged release notes and API time, Dec 27 local Chicago, Dec 28 UTC. Trial behavior distinguished from proposed owner and duplicate checks."
+      },
+      "headline": "Agent Skill: Ask before turning a one-time job into a routine",
+      "summary": "Nous Research describes a limited Hermes Agent trial. After a suitable task the assistant can offer a schedule once in a chat. Typing the next message dismisses the offer. The release says saving requires permission. Only half of new installations sharing usage metrics see the trial offer. Existing installations and messaging apps are excluded.",
+      "why_it_matters": "Practice this skill. Supply the completed job, owner, frequency and time zone. Show a preview, ask for a clear yes and check for an existing schedule. Verify that silence creates zero entries. Send missing ownership, timing conflicts or possible duplicates to the owner.",
+      "review": "Tagged release notes and API time, Dec 27 local Chicago, Dec 28 UTC. Trial behavior distinguished from proposed owner and duplicate checks.",
+      "lane": "agents_non_technical_people",
+      "coverage_labels": [
+        "Agents for Everyone"
+      ],
+      "permanent_route": "/stories/2026-12-31/dec31-agent-skill-repeat-with-consent/",
+      "agent_skills": true,
+      "topics": [
+        "Agent Skills",
+        "Recurring work",
+        "Consent"
+      ],
+      "image_alt_intent": "A completed report reaches a permission card before a single weekly calendar entry.",
+      "reading_time_minutes": 3,
+      "prior_reader_value_comparison": "Dec 29 teaching a reusable recap covered transfer to a colleague, Dec 28 preserved earlier requirements and Dec 30 tested abstention. Here check opt-in and repeated approvals against an existing schedule before creating persistent work.",
+      "top10_rank": 8,
+      "topic_id": "hermes-agent-112",
+      "original_narration_rights": "Unconfirmed. No full text authorized for recording in this handoff.",
+      "agent_skills_evidence": "Practice this skill. Supply the completed job, owner, frequency and time zone. Show a preview, ask for a clear yes and check for an existing schedule. Verify that silence creates zero entries. Send missing ownership, timing conflicts or possible duplicates to the owner.",
+      "how_it_works": "A suggestion appears after a suitable completed task. The trial allows one offer per chat and dismisses it when you type again. Saving needs approval. Checking existing routines is an extra safeguard in this exercise.",
+      "teaching_example": "A one-time report can turn into unwanted weekly mail. Test whether the assistant creates zero schedules without permission and exactly one after an authorized request.",
+      "limitations": "Nous Research describes a limited Hermes trial on eligible new installations. The counts are proposed tests. The release gives no measured reduction in duplicate work."
+    }
+  ],
+  "pending": "Bind source retrieval times and actual full-read evidence, finish alternative permissions review, publisher/alias checks, videos and podcasts, Watchlist, image specs, producer receipt, final trend mapping and validators before lock.",
+  "editorial_provenance": {
+    "source_metadata": [
+      {
+        "story_id": "dec31-structured-browser-output",
+        "source_url": "https://github.com/huggingface/transformers.js/releases/tag/4.4.0",
+        "evidence_url": "https://github.com/huggingface/transformers.js/releases/tag/4.4.0",
+        "original_title": "Transformers.js v4.4 — Structured chat responses, faster WebGPU inference, and new models",
+        "original_date": "2026-12-28",
+        "date_precision": "timestamp",
+        "original_timestamp": "2026-12-28T17:59:13Z",
+        "observed_at": "2026-12-31T02:36:14Z"
+      },
+      {
+        "story_id": "dec31-robot-paused-clock",
+        "source_url": "https://arxiv.org/html/2612.41434v1",
+        "evidence_url": "https://arxiv.org/abs/2612.41434",
+        "original_title": "ProDigi Towards Generalized Dexterous Manipulation with Agentic Policies",
+        "original_date": "2026-12-24",
+        "date_precision": "timestamp",
+        "original_timestamp": "2026-12-24T18:57:01Z",
+        "observed_at": "2026-12-31T02:36:14Z"
+      },
+      {
+        "story_id": "dec31-image-edit-preservation",
+        "source_url": "https://qwen.ai/blog?id=qwen-image-3.5",
+        "evidence_url": "https://qwen.ai/blog?id=qwen-image-3.5",
+        "original_title": "Qwen-Image-3.5: From Generation to the 100th Edit",
+        "original_date": "2026-12-30",
+        "date_precision": "timestamp",
+        "original_timestamp": "2026-12-30T08:00:00Z",
+        "observed_at": "2026-12-31T02:36:14Z"
+      },
+      {
+        "story_id": "dec31-lease-audit-evidence",
+        "source_url": "https://blog.box.com/retail-optimization-builds-custom-agents-box-give-lease-auditors-more-time-analysis",
+        "evidence_url": "https://blog.box.com/retail-optimization-builds-custom-agents-box-give-lease-auditors-more-time-analysis",
+        "original_title": "Retail Optimization builds custom agents in Box to give lease auditors more time for analysis",
+        "original_date": "2026-12-28",
+        "date_precision": "timestamp",
+        "original_timestamp": "2026-12-28T23:57:38Z",
+        "observed_at": "2026-12-31T02:36:14Z"
+      },
+      {
+        "story_id": "dec31-agency-call-refusal",
+        "source_url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12776",
+        "evidence_url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12776",
+        "original_title": "공공분야 AI에이전트 전화상담 「긴급 가이드라인」 마련",
+        "original_date": "2026-12-30",
+        "date_precision": "day",
+        "observed_at": "2026-12-31T02:36:14Z"
+      },
+      {
+        "story_id": "dec31-agent-skill-repeat-with-consent",
+        "source_url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2",
+        "evidence_url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2",
+        "original_title": "Hermes Agent v1.1.2",
+        "original_date": "2026-12-28",
+        "date_precision": "timestamp",
+        "original_timestamp": "2026-12-28T02:40:07Z",
+        "observed_at": "2026-12-31T02:36:14Z"
+      }
+    ]
+  },
+  "archive_index_sha256": "d3cffc9e92617c30640ce8bfb0b2f108db8a2a8477c4e3740ad0d1362908692b",
+  "archive_scope": "Dec 24–30 titles and closest summaries plus 1230 indexed records searched by distinctive terms. Exact URL aliases and complete source rights still open.",
+  "trend_search_coverage_revision": {
+    "schema_version": "daily-ai-topic-top10-search-coverage-v1",
+    "cycle_date": "2026-12-30",
+    "edition_date": "2026-12-31",
+    "source_commit": "27c1f43c996dbad6d9d705ad5288c4af57f8297e",
+    "report_sha256": "de35218f5a0eb731969df8bffe55b320bf6fb6f2017ab46d5eac5a41b011c112",
+    "searches": [
+      {
+        "topic_id": "qwen-image-35",
+        "format": "article",
+        "query": "Qwen Image 3.5 image generation hundred edit rounds December 30 2026 original release research independent analysis article",
+        "outcome": "searched",
+        "attempted_at": "2026-12-31T01:15:51.169Z",
+        "source_urls": [
+          "https://qwen.ai/blog?id=qwen-image-3.5",
+          "https://www.nitter.cf/Alibaba_Qwen/status/2138184689110405281"
+        ],
+        "candidate_ids": [
+          "dec31-image-edit-preservation"
+        ],
+        "reason": "Indexed article or original written source results observed; source verification and selection remain separate, and no full read or selection is credited by this row."
+      },
+      {
+        "topic_id": "qwen-image-35",
+        "format": "video",
+        "query": "Qwen Image 3.5 image generation hundred edit rounds December 30 2026 original video demo interview YouTube",
+        "outcome": "searched",
+        "attempted_at": "2026-12-31T01:15:51.537Z",
+        "source_urls": [
+          "https://www.youtube.com/watch?v=b28Rto4ytmc",
+          "https://qwen.ai/blog?id=qwen-image-3.5",
+          "https://www.youtube.com/watch?v=7kE-64gBz9A"
+        ],
+        "candidate_ids": [],
+        "reason": "Lead: independent exact-topic demo b28Rto4ytmc; matching supplemental receipt says signed-out playback stalled, no full review or eligibility credited."
+      },
+      {
+        "topic_id": "qwen-image-35",
+        "format": "podcast",
+        "query": "Qwen Image 3.5 image generation hundred edit rounds December 30 2026 original podcast interview episode transcript",
+        "outcome": "not_found",
+        "attempted_at": "2026-12-31T01:15:52.098Z",
+        "source_urls": [
+          "https://qwen.ai/blog?id=qwen-image-3.5",
+          "https://www.nitter.cf/Alibaba_Qwen/status/2138184689110405281"
+        ],
+        "candidate_ids": [],
+        "reason": "No exact episode confirmed in returned indexed results; related sources were only discovery leads and are not credited as a read or listen."
+      },
+      {
+        "topic_id": "spacex-claude-distillation-report",
+        "format": "article",
+        "query": "SpaceX Anthropic Claude Grok distillation report December 30 2026 original release research independent analysis article",
+        "outcome": "searched",
+        "attempted_at": "2026-12-31T01:15:51.170Z",
+        "source_urls": [
+          "https://stockanalysis.com/news/spacex-trained-grok-anthropic-claude/",
+          "https://www.notebookcheck.net/SpaceX-lifted-Claude-to-train-Grok-until-Anthropic-caught-on.1492331.0.html",
+          "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/"
+        ],
+        "candidate_ids": [],
+        "reason": "Indexed article or original written source results observed; source verification and selection remain separate, and no full read or selection is credited by this row."
+      },
+      {
+        "topic_id": "spacex-claude-distillation-report",
+        "format": "video",
+        "query": "SpaceX Anthropic Claude Grok distillation report December 30 2026 original video demo interview YouTube",
+        "outcome": "searched",
+        "attempted_at": "2026-12-31T01:15:51.537Z",
+        "source_urls": [
+          "https://www.youtube.com/watch?v=rX4j2aLAH10",
+          "https://www.youtube.com/watch?v=0aMW3hU26V0",
+          "https://stockanalysis.com/news/spacex-trained-grok-anthropic-claude/",
+          "https://www.notebookcheck.net/SpaceX-lifted-Claude-to-train-Grok-until-Anthropic-caught-on.1492331.0.html"
+        ],
+        "candidate_ids": [],
+        "reason": "Two current videos surfaced with reporting claims; neither received original-program and advancing playback verification."
+      },
+      {
+        "topic_id": "spacex-claude-distillation-report",
+        "format": "podcast",
+        "query": "SpaceX Anthropic Claude Grok distillation report December 30 2026 original podcast interview episode transcript",
+        "outcome": "not_found",
+        "attempted_at": "2026-12-31T01:15:52.098Z",
+        "source_urls": [
+          "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/",
+          "https://www.tao.media/anthropic-cuts-off-spacex-and-tesla-access-after-detecting-illicit-model-distillation/",
+          "https://www.aol.com/articles/elon-musks-spacex-tesla-lost-171818000.html",
+          "https://www.businessinsider.com/tesla-anthropic-dispute-ai-agreement-elon-musk-spacex-nyt-report-2026-12"
+        ],
+        "candidate_ids": [],
+        "reason": "Returned Reuters and same-report summaries rather than a dated original show episode."
+      },
+      {
+        "topic_id": "heuristic-learning-code",
+        "format": "article",
+        "query": "Jiayi Weng Beating Neural Nets with Code heuristic learning December 24 30 2026 original release research independent analysis article",
+        "outcome": "searched",
+        "attempted_at": "2026-12-31T01:15:51.170Z",
+        "source_urls": [
+          "https://ai4s.fyi/commentary/jiayi-weng-beating-neural-nets-with-code",
+          "https://vuink.com/post/gevaxyr23897-d-dtvguho-d-dvb/beating-neural-nets",
+          "https://www.ai-club.cn/frontier-article/93049",
+          "https://rubric.hrih.si/editions/2026-12-27/7/"
+        ],
+        "candidate_ids": [],
+        "reason": "Indexed article or original written source results observed; source verification and selection remain separate, and no full read or selection is credited by this row."
+      },
+      {
+        "topic_id": "heuristic-learning-code",
+        "format": "video",
+        "query": "Jiayi Weng Beating Neural Nets with Code heuristic learning December 24 30 2026 original video demo interview YouTube",
+        "outcome": "not_found",
+        "attempted_at": "2026-12-31T01:15:51.537Z",
+        "source_urls": [
+          "https://vuink.com/post/gevaxyr23897-d-dtvguho-d-dvb/beating-neural-nets",
+          "https://nitter.gq/dotey"
+        ],
+        "candidate_ids": [],
+        "reason": "Found written essays and posts, not an exact program."
+      },
+      {
+        "topic_id": "heuristic-learning-code",
+        "format": "podcast",
+        "query": "Jiayi Weng Beating Neural Nets with Code heuristic learning December 24 30 2026 original podcast interview episode transcript",
+        "outcome": "not_found",
+        "attempted_at": "2026-12-31T01:15:52.098Z",
+        "source_urls": [
+          "https://vuink.com/post/gevaxyr23897-d-dtvguho-d-dvb/beating-neural-nets",
+          "https://www.ai-club.cn/frontier-article/93049",
+          "https://ai4s.fyi/commentary/jiayi-weng-beating-neural-nets-with-code",
+          "https://www.52nlp.cn/ainlp-ad7af59e82abfb12aaf6"
+        ],
+        "candidate_ids": [],
+        "reason": "No exact episode confirmed in returned indexed results; related sources were only discovery leads and are not credited as a read or listen."
+      },
+      {
+        "topic_id": "spotify-ai-listener-cohort",
+        "format": "article",
+        "query": "Soulless Music Spotify AI artist listener decline cohort December 30 2026 original release research independent analysis article",
+        "outcome": "searched",
+        "attempted_at": "2026-12-31T01:15:51.170Z",
+        "source_urls": [
+          "https://hn.today/s/ai-artist-crash-spotify-biggest-ai-acts-lost-68-of-their-listeners-in-6",
+          "https://mediagazer.com/?mod=article_inline",
+          "https://tldr.tech/story/04e334eb-8ae1-42c2-b2d4-1dc9a3d8fdba",
+          "https://aitechnews.digital/story/ai-artists-lose-66-of-their-spotify-listeners-in-six-months-study-17994ce4dd79/"
+        ],
+        "candidate_ids": [],
+        "reason": "Indexed article or original written source results observed; source verification and selection remain separate, and no full read or selection is credited by this row."
+      },
+      {
+        "topic_id": "spotify-ai-listener-cohort",
+        "format": "video",
+        "query": "Soulless Music Spotify AI artist listener decline cohort December 30 2026 original video demo interview YouTube",
+        "outcome": "not_found",
+        "attempted_at": "2026-12-31T01:15:51.537Z",
+        "source_urls": [
+          "https://hn.today/s/ai-artist-crash-spotify-biggest-ai-acts-lost-68-of-their-listeners-in-6",
+          "https://www.explainx.ai/blog/spotify-ai-artists-lost-two-thirds-listeners-june-december-2026-soulless-music-tracker-checked-december-2026",
+          "https://yavchn.com/story/hn/51113632",
+          "https://explainx.ai/blog/spotify-ai-artists-lost-two-thirds-listeners-june-december-2026-soulless-music-tracker-checked-december-2026"
+        ],
+        "candidate_ids": [],
+        "reason": "Returned text-only cohort reporting and discussion, not video; no music opened."
+      },
+      {
+        "topic_id": "spotify-ai-listener-cohort",
+        "format": "podcast",
+        "query": "Soulless Music Spotify AI artist listener decline cohort December 30 2026 original podcast interview episode transcript",
+        "outcome": "not_found",
+        "attempted_at": "2026-12-31T01:15:52.098Z",
+        "source_urls": [
+          "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+          "https://hn.today/s/ai-artist-crash-spotify-biggest-ai-acts-lost-68-of-their-listeners-in-6",
+          "https://www.explainx.ai/blog/spotify-ai-artists-lost-two-thirds-listeners-june-december-2026-soulless-music-tracker-checked-december-2026",
+          "https://readflow.org/article/614083/"
+        ],
+        "candidate_ids": [],
+        "reason": "No exact episode confirmed in returned indexed results; related sources were only discovery leads and are not credited as a read or listen."
+      },
+      {
+        "topic_id": "mitnc-license-revision",
+        "format": "article",
+        "query": "MITNC No Claude license December 30 2026 revised clause original release research independent analysis article",
+        "outcome": "searched",
+        "attempted_at": "2026-12-31T01:15:51.170Z",
+        "source_urls": [
+          "https://arxiv.org/abs/2612.40448",
+          "https://borowiecki.dev/pdf/2612.40448#page=1",
+          "https://shinsio.click/arxiv.org/abs/2612.40448v1",
+          "https://ibl.ai/blog/no-claude-license-mitnc-startlux-check-ai-dependencies"
+        ],
+        "candidate_ids": [],
+        "reason": "Indexed article or original written source results observed; source verification and selection remain separate, and no full read or selection is credited by this row."
+      },
+      {
+        "topic_id": "mitnc-license-revision",
+        "format": "video",
+        "query": "MITNC No Claude license December 30 2026 revised clause original video demo interview YouTube",
+        "outcome": "not_found",
+        "attempted_at": "2026-12-31T01:15:51.537Z",
+        "source_urls": [
+          "https://www.youtube.com/watch?v=eHfrlgCdv7Q",
+          "https://www.youtube.com/watch?v=gYWMfaHb2CA",
+          "https://datalicensingnews.com/news/mitnc-1-1-no-capture-license-conduct-based-ai-training-exclusion/",
+          "https://torchtree.com/en/post/mit-no-claude-license/"
+        ],
+        "candidate_ids": [],
+        "reason": "Video snippets are general or concern previous license terms, not the exact revision."
+      },
+      {
+        "topic_id": "mitnc-license-revision",
+        "format": "podcast",
+        "query": "MITNC No Claude license December 30 2026 revised clause original podcast interview episode transcript",
+        "outcome": "not_found",
+        "attempted_at": "2026-12-31T01:15:52.098Z",
+        "source_urls": [
+          "https://lets.openanthropic.com/mitnc-1-0",
+          "https://mitnc.net/origin",
+          "https://torchtree.com/en/post/mit-no-claude-license/",
+          "https://mitnc.net/explained"
+        ],
+        "candidate_ids": [],
+        "reason": "No exact episode confirmed in returned indexed results; related sources were only discovery leads and are not credited as a read or listen."
+      },
+      {
+        "topic_id": "korea-ai-agent-call-guidelines",
+        "format": "article",
+        "query": "South Korea public-sector AI agent telephone consultation guidelines December 30 2026 original release research independent analysis article",
+        "outcome": "searched",
+        "attempted_at": "2026-12-31T01:15:51.170Z",
+        "source_urls": [
+          "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12776",
+          "https://www.korea.net/Government/Briefing-Room/Press-Releases/view?articleId=2020527&insttCode=A260117&type=N",
+          "https://www.chosun.com/english/national-en/2026/12/29/DWIQYINTGNFWNOHDYACHTVDQGU/",
+          "https://www.ajupress.com/view/20261230120470836"
+        ],
+        "candidate_ids": [
+          "dec31-agency-call-refusal"
+        ],
+        "reason": "Indexed article or original written source results observed; source verification and selection remain separate, and no full read or selection is credited by this row."
+      },
+      {
+        "topic_id": "korea-ai-agent-call-guidelines",
+        "format": "video",
+        "query": "South Korea public-sector AI agent telephone consultation guidelines December 30 2026 original video demo interview YouTube",
+        "outcome": "rejected",
+        "attempted_at": "2026-12-31T01:15:51.537Z",
+        "source_urls": [
+          "https://www.youtube.com/watch?v=YRGROo7D7Ak",
+          "https://www.youtube.com/watch?v=5sMXpP3HfNY"
+        ],
+        "candidate_ids": [],
+        "reason": "Exact KBS clips YRGROo7D7Ak and 5sMXpP3HfNY; retained media evidence documents short routine news, no pass or allocation."
+      },
+      {
+        "topic_id": "korea-ai-agent-call-guidelines",
+        "format": "podcast",
+        "query": "South Korea public-sector AI agent telephone consultation guidelines December 30 2026 original podcast interview episode transcript",
+        "outcome": "not_found",
+        "attempted_at": "2026-12-31T01:15:52.098Z",
+        "source_urls": [
+          "https://www.youtube.com/watch?v=YRGROo7D7Ak",
+          "https://www.youtube.com/watch?v=5sMXpP3HfNY"
+        ],
+        "candidate_ids": [],
+        "reason": "No exact episode confirmed in returned indexed results; related sources were only discovery leads and are not credited as a read or listen."
+      },
+      {
+        "topic_id": "nejm-ai-peer-review",
+        "format": "article",
+        "query": "NEJM AI A New Standard for AI Augmented Peer Review Isaac Kohane December 23 30 2026 original release research independent analysis article",
+        "outcome": "searched",
+        "attempted_at": "2026-12-31T01:15:51.170Z",
+        "source_urls": [
+          "https://www.nejm.org/doi/full/10.1056/AIe2601578",
+          "https://www.lifescience.net/publications/2368977/a-new-standard-for-ai-augmented-peer-review-at-ine/",
+          "https://biomed.news/bims-skolko/latest"
+        ],
+        "candidate_ids": [],
+        "reason": "Indexed article or original written source results observed; source verification and selection remain separate, and no full read or selection is credited by this row."
+      },
+      {
+        "topic_id": "nejm-ai-peer-review",
+        "format": "video",
+        "query": "NEJM AI A New Standard for AI Augmented Peer Review Isaac Kohane December 23 30 2026 original video demo interview YouTube",
+        "outcome": "searched",
+        "attempted_at": "2026-12-31T01:15:51.537Z",
+        "source_urls": [
+          "https://www.nejm.org/doi/full/10.1056/AIe2601578",
+          "https://www.youtube.com/watch?v=IArr2NECrKw",
+          "https://www.youtube.com/watch?v=_I7_QIpQM_A",
+          "https://ppc.land/medical-journal-swaps-one-of-two-outside-reviewers-for-an-editor-using-ai/"
+        ],
+        "candidate_ids": [],
+        "reason": "Policy article and related AI peer-review video surfaced; exact Dec. 30 policy program not established."
+      },
+      {
+        "topic_id": "nejm-ai-peer-review",
+        "format": "podcast",
+        "query": "NEJM AI A New Standard for AI Augmented Peer Review Isaac Kohane December 23 30 2026 original podcast interview episode transcript",
+        "outcome": "not_found",
+        "attempted_at": "2026-12-31T01:15:52.098Z",
+        "source_urls": [
+          "https://www.nejm.org/doi/full/10.1056/AIe2601578",
+          "https://www.youtube.com/watch?v=0GWaucQHZJ4",
+          "https://podcasts.opennash.com/topics/nejm-ai/",
+          "https://ai-podcast.nejm.org/e/dr-zak-kohane-on-clinical-evidence-in-the-singularity/"
+        ],
+        "candidate_ids": [],
+        "reason": "No exact episode confirmed in returned indexed results; related sources were only discovery leads and are not credited as a read or listen."
+      },
+      {
+        "topic_id": "hermes-agent-112",
+        "format": "article",
+        "query": "Nous Hermes Agent v1.1.2 December 27 28 2026 repeat task scheduling file versions original release research independent analysis article",
+        "outcome": "searched",
+        "attempted_at": "2026-12-31T01:15:51.171Z",
+        "source_urls": [
+          "https://github.com/nousresearch/hermes-agent/releases",
+          "https://hermes-agent-lab.com/releases/v1-1-2/",
+          "https://newreleases.io/project/github/NousResearch/hermes-agent/release/v1.1.2",
+          "https://hermes-agent-archive.vercel.app/entry/release-v1-1-2"
+        ],
+        "candidate_ids": [],
+        "reason": "Indexed article or original written source results observed; source verification and selection remain separate, and no full read or selection is credited by this row."
+      },
+      {
+        "topic_id": "hermes-agent-112",
+        "format": "video",
+        "query": "Nous Hermes Agent v1.1.2 December 27 28 2026 repeat task scheduling file versions original video demo interview YouTube",
+        "outcome": "rejected",
+        "attempted_at": "2026-12-31T01:15:51.537Z",
+        "source_urls": [
+          "https://github.com/nousresearch/hermes-agent/releases",
+          "https://www.youtube.com/watch?v=NMn9ZlPze1c",
+          "https://hermes-agent-lab.com/releases/v1-1-2/",
+          "https://www.youtube.com/watch?v=ACYAtui7kh8"
+        ],
+        "candidate_ids": [],
+        "reason": "Exact-topic YouTube lead NMn9ZlPze1c and release material; promotional and no qualified playback credited."
+      },
+      {
+        "topic_id": "hermes-agent-112",
+        "format": "podcast",
+        "query": "Nous Hermes Agent v1.1.2 December 27 28 2026 repeat task scheduling file versions original podcast interview episode transcript",
+        "outcome": "not_found",
+        "attempted_at": "2026-12-31T01:15:52.098Z",
+        "source_urls": [
+          "https://github.com/nousresearch/hermes-agent/releases",
+          "https://hermes-agent-lab.com/releases/v1-1-2/",
+          "https://docs.cubence.com/en/news/2026-12-27/20261227-hermes-agent-scheduling-compression-fixes",
+          "https://howtousehermes.com/digest"
+        ],
+        "candidate_ids": [],
+        "reason": "No exact episode confirmed in returned indexed results; related sources were only discovery leads and are not credited as a read or listen."
+      },
+      {
+        "topic_id": "slopbench-human-revisions",
+        "format": "article",
+        "query": "SlopBench When Models Prefer What Humans Strongly Reject December 24 30 2026 original release research independent analysis article",
+        "outcome": "searched",
+        "attempted_at": "2026-12-31T01:15:51.171Z",
+        "source_urls": [
+          "https://arxiv.org/abs/2612.40127",
+          "https://borowiecki.dev/pdf/2612.40127#page=1",
+          "https://i10x.ai/news/ai-judges-revised-essays-human-readers-reject-slopbench-study",
+          "https://arxiv.cnoctave.top/abs/2612.40127"
+        ],
+        "candidate_ids": [],
+        "reason": "Indexed article or original written source results observed; source verification and selection remain separate, and no full read or selection is credited by this row."
+      },
+      {
+        "topic_id": "slopbench-human-revisions",
+        "format": "video",
+        "query": "SlopBench When Models Prefer What Humans Strongly Reject December 24 30 2026 original video demo interview YouTube",
+        "outcome": "not_found",
+        "attempted_at": "2026-12-31T01:15:51.537Z",
+        "source_urls": [
+          "https://arxiv.org/abs/2612.40127",
+          "https://borowiecki.dev/pdf/2612.40127#page=1",
+          "https://i10x.ai/news/ai-judges-revised-essays-human-readers-reject-slopbench-study"
+        ],
+        "candidate_ids": [],
+        "reason": "Returned original-paper and secondary text results, not an exact program."
+      },
+      {
+        "topic_id": "slopbench-human-revisions",
+        "format": "podcast",
+        "query": "SlopBench When Models Prefer What Humans Strongly Reject December 24 30 2026 original podcast interview episode transcript",
+        "outcome": "not_found",
+        "attempted_at": "2026-12-31T01:15:52.098Z",
+        "source_urls": [
+          "https://arxiv.org/abs/2612.40127",
+          "https://borowiecki.dev/pdf/2612.40127#page=1",
+          "https://i10x.ai/news/ai-judges-revised-essays-human-readers-reject-slopbench-study"
+        ],
+        "candidate_ids": [],
+        "reason": "No exact episode confirmed in returned indexed results; related sources were only discovery leads and are not credited as a read or listen."
+      },
+      {
+        "topic_id": "opendesign-mcp",
+        "format": "article",
+        "query": "OpenDesign MCP mishafyi 200000 UI components Show HN December 30 2026 original release research independent analysis article",
+        "outcome": "searched",
+        "attempted_at": "2026-12-31T01:15:51.171Z",
+        "source_urls": [
+          "https://www.npmjs.com/~mishafyi",
+          "https://www.npmjs.com/package/%40mishafyi/opendesign-mcp?activeTab=dependents",
+          "https://www.npmjs.com/package/%40mishafyi/opendesign-mcp"
+        ],
+        "candidate_ids": [],
+        "reason": "Indexed article or original written source results observed; source verification and selection remain separate, and no full read or selection is credited by this row."
+      },
+      {
+        "topic_id": "opendesign-mcp",
+        "format": "video",
+        "query": "OpenDesign MCP mishafyi 200000 UI components Show HN December 30 2026 original video demo interview YouTube",
+        "outcome": "not_found",
+        "attempted_at": "2026-12-31T01:15:51.537Z",
+        "source_urls": [
+          "https://www.npmjs.com/~mishafyi",
+          "https://everymcp.ai/servers/io.github.mishafyi/opendesign-mcp"
+        ],
+        "candidate_ids": [],
+        "reason": "Package/registry pages only; the exact program was not found."
+      },
+      {
+        "topic_id": "opendesign-mcp",
+        "format": "podcast",
+        "query": "OpenDesign MCP mishafyi 200000 UI components Show HN December 30 2026 original podcast interview episode transcript",
+        "outcome": "not_found",
+        "attempted_at": "2026-12-31T01:15:52.098Z",
+        "source_urls": [
+          "https://mcppedia.com/authors/mishafyi",
+          "https://www.npmjs.com/package/%40mishafyi/opendesign-mcp"
+        ],
+        "candidate_ids": [],
+        "reason": "No exact episode confirmed in returned indexed results; related sources were only discovery leads and are not credited as a read or listen."
+      }
+    ],
+    "selected_mappings": [
+      {
+        "topic_id": "qwen-image-35",
+        "format": "article",
+        "url": "https://qwen.ai/blog?id=qwen-image-3.5",
+        "item_id": "dec31-image-edit-preservation",
+        "reason": "Exact original encountered in the dated article search and reviewed in the primary draft. Provisional selection pending lock."
+      },
+      {
+        "topic_id": "korea-ai-agent-call-guidelines",
+        "format": "article",
+        "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12776",
+        "item_id": "dec31-agency-call-refusal",
+        "reason": "Exact original encountered in the dated article search and reviewed in the primary draft. Provisional selection pending lock."
+      }
+    ],
+    "same_event_observations": [
+      {
+        "topic_id": "hermes-agent-112",
+        "format": "article",
+        "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2",
+        "item_id": "dec31-agent-skill-repeat-with-consent",
+        "relationship": "discovery_unknown",
+        "reason": "Release listing encountered, exact tag URL researched separately. Same event, original search attribution unproven."
+      }
+    ]
+  },
+  "trend_dispositions": [
+    "Qwen protected labels: provisional direct article",
+    "SpaceX/Claude report: event reporting, no selected hands-on source",
+    "Heuristic learning: not among retained technical choices, no comparison claimed",
+    "Spotify cohort: no retained dated workplace procedure",
+    "License revision: no retained selection or rights conclusion",
+    "Phone agents: provisional direct article",
+    "Peer review: no retained article, no clinical inference",
+    "Hermes: provisional same event, listing versus tag",
+    "SlopBench: earlier than 168 hours",
+    "OpenDesign: not selected, package listing alone insufficient"
+  ]
+}
