@@ -3,10 +3,10 @@
   "edition_date": "2026-12-31",
   "cycle_date": "2026-12-30",
   "cycle": "2026-12-30",
-  "checked_at": "2026-12-31T01:47:48.946Z",
-  "role": "Recovery",
+  "checked_at": "2026-12-31T02:19:55Z",
+  "role": "Monitor",
   "execution_id": "recovery-dec31-1798681392054",
-  "owner": "recovery-dec31-1798681392054",
+  "owner": "monitor-20261231-021502-ct30-production",
   "shadow_sha": "dfc820ea793a65f1b936f969ccdf2e56b8c6799a",
   "protected_main": "93f6407d2811e579231f5b1a10e95e05683a0db2",
   "stage": "EDITORIAL_CONTINUATION_BEFORE_LOCK",
@@ -72,12 +72,12 @@
   ],
   "aar": "recovery/2026-12-31-editorial-aar.md",
   "next_actions": [
-    "CONTINUE_EDITORIAL. Use exact passing request and receipt. Complete six source records, two podcast timelines, Watchlist, companion scripts, semantic validation and seal before 05:47:08 UTC or refresh evidence. No repeat discovery for valid PASS."
+    "Source route and item checks started on protected main. Complete dated originals, podcast timeline and novelty, Watchlist, authoring and companion validation. Feed confirms Cognitive Revolution 7356s and Latent Space (Commure) 5202s. Video 3/3 PASS retained. Recheck at lock."
   ],
   "workflow_id": 52881142035,
   "workflow_attempt": 1,
   "schema_version": "production-checkpoint-v1",
-  "heartbeat": "2026-12-31T01:47:48.946Z",
+  "heartbeat": "2026-12-31T02:19:55Z",
   "completed_paths": [
     {
       "path": "shadow-runs/2026-12-31/editorial/trend-input.json",
@@ -102,9 +102,17 @@
     {
       "path": "shadow-runs/2026-12-31/editorial/primary-research-draft.json",
       "blob": "563308675cf1c1fbaf0751848169a786d9429c5a"
+    },
+    {
+      "path": "shadow-runs/2026-12-31/editorial/preseal-video-request.json",
+      "blob": "1bc324d6b4040f8df6d6b5b9c420048d7bba934f"
+    },
+    {
+      "path": "shadow-runs/2026-12-31/editorial/preseal-video-receipt.json",
+      "blob": "94b453f406b2ff6f3a955d62b32736ab7945a186"
     }
   ],
-  "writer_lease_until": "2026-12-31T02:02:34.341Z",
+  "writer_lease_until": "2026-12-31T02:31:59.000Z",
   "runtime": {
     "observed": "ChatGPT Work Mode (Codex managed cloud shell)",
     "local_node": "v24.24.0",
@@ -178,7 +186,7 @@
     "days_no_new": 4,
     "material_update_lead": "dab-topic-consumer-agent-task-permissions; verify Korean receiving-side controls, independent coverage versus Dec 18 Google grant/revocation."
   },
-  "next_action": "CONTINUE_EDITORIAL. Use exact passing request and receipt. Complete six source records, two podcast timelines, Watchlist, companion scripts, semantic validation and seal before 05:47:08 UTC or refresh evidence. No repeat discovery for valid PASS.",
+  "next_action": "Source route and item checks started on protected main. Complete dated originals, podcast timeline and novelty, Watchlist, authoring and companion validation. Feed confirms Cognitive Revolution 7356s and Latent Space (Commure) 5202s. Video 3/3 PASS retained. Recheck at lock.",
   "signed_preseal_receipt": {
     "schema_version": "daily-compiler-preseal-video-receipt-v1",
     "edition_date": "2026-12-31",
@@ -271,7 +279,7 @@
     ]
   },
   "maximum_remaining_authorized_window_until": "2026-12-31T01:35:31Z",
-  "precise_blocker": "Editorial package incomplete. Video playback passed.",
+  "precise_blocker": "Source route and item checks started on protected main. Complete dated originals, podcast timeline and novelty, Watchlist, authoring and companion validation. Feed confirms Cognitive Revolution 7356s and Latent Space (Commure) 5202s. Video 3/3 PASS retained. Recheck at lock.",
   "technical_verification": {
     "aws_decode_exit": 0,
     "aws_audio_and_video_decoded_to_seconds": 313.233333,
@@ -296,9 +304,9 @@
   "protected_video_request": "d02b5e5a1cdbea9fbb6381cb72720589ed93550e",
   "protected_video_receipt": "dfc820ea793a65f1b936f969ccdf2e56b8c6799a",
   "writer": {
-    "id": "primary-dec31-afe04635-b48c-8322-837d-647f6fb289fd",
-    "observed_until": "2026-12-31T01:45:11.641Z",
-    "release_intent": "CAS after the durable continuation and checkpoint; check current lease"
+    "id": "monitor-20261231-021502-ct30-production",
+    "observed_until": "2026-12-31T02:19:55Z",
+    "release_intent": false
   },
   "reader": {
     "latest_verified_edition": "2026-12-30",
@@ -328,5 +336,14 @@
   },
   "continuation_path": "shadow-runs/2026-12-31/continuation.json",
   "continuation_blob": "b148e503cb4a8bc06674035be67117a5bb2de2dc",
-  "video_aar": "recovery/2026-12-31-video-aar-supplement.md"
+  "video_aar": "recovery/2026-12-31-video-aar-supplement.md",
+  "monitor_preflight": {
+    "observed": "2026-12-31T02:16:27Z",
+    "action": "CONTINUE_EDITORIAL",
+    "run": 52881142035,
+    "attempt": 1,
+    "source_head": "d02b5e5a1cdbea9fbb6381cb72720589ed93550e",
+    "lock_by": "2026-12-31T05:47:08.300Z",
+    "sha256": "0750122f405e4c91e3daafc014eb82d1bc5156cb30b83a20361e427c9d74d629"
+  }
 }
