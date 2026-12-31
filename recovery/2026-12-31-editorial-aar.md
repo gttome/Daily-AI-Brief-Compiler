@@ -134,3 +134,46 @@ This check ran in ChatGPT Work Mode with Codex after owner escalation and a Guar
 ## Protected dispatch • 03:32:03 UTC
 
 The exact signal attempt completed successfully, including the required signed-out advancing video recheck and compiler dispatch. [Protected compiler attempt 1](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/52894528542/job/163754377733) appeared on protected main 93f6407d, initially queued. No repeat signal. This closes the editorial handoff only. Reader staging, final release and six approved live images remain unverified. Primary elapsed 23m01s. Guard and prior owner intervention preclude an unattended pass.
+
+
+## Final independent closeout • 2026-12-31T05:44:00Z
+
+### Live publication and image proof
+
+- The valid protected video receipt remains PASS (run 52881142035; receipt commit dfc820ea793a65f1b936f969ccdf2e56b8c6799a; request d02b5e5a1cdbea9fbb6381cb72720589ed93550e). No video rediscovery or duplicate dispatch was performed.
+- The final image release is **RELEASED_VERIFIED** at `shadow-pages-history/site/image-jobs/2026-12-31/release.json`, protected commit `e52278dfe52615a95d486df0755e84561fecac03`, exact-head CI `bca19a8774f035d14339b578f52797daabab7695`, action run 52904796292. It contains six unique 1200x630 PNGs, zero accepted-image regenerations, 45 independent HTTP/hash checks, and 24 placement contexts.
+- Independent live checks at the dated brief, homepage, latest page, all six permanent story pages, and six media URLs returned HTTP 200. The dated page rendered six story links and six image references; latest rendered December 31. Every live image byte count and SHA-256 matched the release receipt exactly:
+  - structured-browser-output — 558,381 bytes — `759267105de71c22604fa8122971c80f1e649aa82e45afe84f0cc308b04eb240`
+  - robot-paused-clock — 751,458 bytes — `e903d0dd13f2fea1713b6054b793d807dca9a9cc1ac3ffe23b1491e51aeaf81e`
+  - image-edit-preservation — 746,540 bytes — `b39529db3f2364db3674f6cbf50de5bbb3e23ed05b92123075c8ee8832498862`
+  - lease-audit-evidence — 608,175 bytes — `26c2c88bf67b656ae59a3e19b2c0e1d56d6b0b9e40d870c0c6965b2bc1964ad4`
+  - agency-call-refusal — 774,861 bytes — `1cd21f8e85d8ce2dc0a5ff4e14a6d32cf4453bfaaea240ce19eee5df19845782`
+  - agent-skill-repeat-with-consent — 684,121 bytes — `0d1e84cfb501eb81ea9697230995410cf224b41f87a7a4b9edfbacd100de18b6`
+- All six binaries were independently opened and visually inspected at their native 1200x630 pixels. The visible instructional cues matched their paired pages: answer boundary; paused simulation clock; 248-to-284 label edit; tenant/shared charge area; public-hours versus human routing; and ask-first routine. No missing, stale, duplicate, or placeholder pair was observed.
+- Current reader-live selector is sequence 36, stage final, history `37cea95ad6265d596b520a3137c9d5e3078ef785`; its active map includes the dated brief, latest, Top 10, six permanent stories, two video routes, two podcast routes, six image paths, and release receipt.
+
+### Private archive and storage closeout
+
+- The predecessor snapshot `snapshot-2026-12-30-0c785a5dabfb15d9f148784ffe955ccd456c7cc04c1eb8470f07e6d849985fa1.json.gz` was read back before the archive build. Protected `continuity/vault.py` logic was executed against the verified full history commit `33eb19fe44154b54ff602597476c58d123b6947d` and produced snapshot `snapshot-2026-12-31-5dd70193f6f93d1df354b3d690ac80fb0603444829e799abccb3c39ba517a70d.json.gz` (827,079 bytes). Both new content-addressed packs (26,064,359 and 33,092,820 bytes) and the snapshot were uploaded to the existing owner-only Drive folder, then downloaded and SHA-256 rechecked. Readback matched exactly; no duplicate filenames or failed checks occurred.
+- The private marker `Verified_2026-12-31_37cea95ad6265d59.json` was saved and read back after the pack/snapshot checks. Drive listing confirms the marker and snapshot are owner-only/not shared. Stored pack bytes are 1,760,558,816; capacity remains UNKNOWN. No paid overflow, host switch, Git/Release binary upload, deletion, or public Drive link was used.
+
+### Reconciled exceptions and limits
+
+- The shadow publication-health/compiler-state and image-worker after-action still contain older staging/package-review wording. Those records are stale relative to the signed release receipt, selector sequence 36, and independent live bytes; DEC17 precedence treats the verified release as authoritative. No regeneration or redeploy was performed.
+- Direct lookup of `shadow-runs/2026-12-31/continuation.json` returned not found; the checkpoint’s continuation blob and completed-path list were preserved. This is a reporting gap only; current live release, selector, image hashes, and private archive are verified.
+- Usage and provider capacity remain unknown; no assertion of spare paid capacity is made. The four-hour video lock was respected, and reporting was not used as a publication gate.
+
+### Ten ranked improvements for the next cycle
+
+1. Make the image-release receipt atomically update `worker-state.json`, after-action, release.json, and reader-live so stale package-review text cannot outlive a verified release.
+2. Emit `continuation.json` on every recovery checkpoint and validate its presence before the monitor’s final reconciliation.
+3. Add a single machine-readable six-image manifest with route, byte count, SHA-256, visual-review status, and permanent-story binding.
+4. Run the independent live-byte/hash verifier immediately after selector activation and attach its result to the release receipt.
+5. Add a protected archive marker transaction that records pack uploads, snapshot readback, predecessor hash, and capacity in one version-checked write.
+6. Keep shadow publication-health synchronized with image activation so `READER_STAGED` cannot remain after a final reader is live.
+7. Preserve a compact 45-check outcome matrix in the AAR with direct evidence links, environment, revision, and retest timestamps.
+8. Add a bounded retry/timeout policy for archive object downloads with resumable per-object checkpoints instead of opaque waits.
+9. Record mobile-width visual inspection as first-class evidence alongside native-pixel review, including the dense-label exception noted this cycle.
+10. Add a final-commit guard that rejects readiness notices unless the selector, release receipt, live pages, and private marker all reference the same verified revision.
+
+Final status: **Dec 31 is published and independently verified live with six exact premium images; private archive readback is complete.**
