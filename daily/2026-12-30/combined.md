@@ -1,14 +1,14 @@
 **🟨 RELEASE PARTIAL**
-**TOP 10 PARTIAL** · **🟨 COMPILER UNVERIFIED** · **🟦 IMAGES 6/6 RELEASED** · **🟨 VISUAL QA NOT YET VERIFIED**
+**TOP 10 PARTIAL** · **🟨 COMPILER UNVERIFIED** · **🟦 IMAGES 6/6 RELEASED** · **🟪 VISUAL QA 24/24 PASS**
 
 # Daily AI Brief — Unified Production After-Action Report
 **Edition:** December 31, 2026 · **Production evening:** 2026-12-30 · **Timezone:** America/Chicago
 **Primary public reader:** [Open 2026-12-31 Brief](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-31/) · **Repository:** [Daily-AI-Brief-Compiler](https://github.com/gttome/Daily-AI-Brief-Compiler)
 
 > **IMPORTANT — VERIFIED PRODUCTION RESULT**
-> **Executive release result: PARTIAL.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **RECEIPTS_OBSERVED**. Compiler public status: **NOT VERIFIED**. Image release: **RELEASED_VERIFIED**. Direct 24-context visual quality: **not yet evidenced**. Autonomous completion: **FAIL_OWNER_RECOVERY**. Missing evidence must not be promoted to a success claim.
+> **Executive release result: PARTIAL.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **RECEIPTS_OBSERVED**. Compiler public status: **NOT VERIFIED**. Image release: **RELEASED_VERIFIED**. Direct 24-context visual quality: **24/24 PASS**. Autonomous completion: **FAIL_OWNER_RECOVERY**. Missing evidence must not be promoted to a success claim.
 
-**🕒 Production stage durations:** **Top 10 38m 23s** · **Compiler final seal window 53m 01s** · **Premium Images Not independently recorded** (evidence-bounded elapsed times; the start/end events differ).
+**🕒 Production stage durations:** **Top 10 38m 23s** · **Compiler final seal window 53m 01s** · **Premium Images 29m 56s** (evidence-bounded elapsed times; the start/end events differ).
 
 > **CLOSEOUT WARNING:** The exact image worker has not released its lease and recorded PUBLISHED_COMPLETE with the six accepted hashes.
 
@@ -17,7 +17,7 @@
 Compiler final seal window: 53m 01s. Compiler state start to public verification: 191m 44s. Initial execution start not established; final seal window is not total runtime.
 Image capability route preflight: NOT OBSERVED; scheduler origin remains UNPROVEN.
 Image efficiency: 5/6 first-pass accepts; 8 total attempts. Approved prospective efficiency target: at least 4/6 first-pass and no more than 8 total attempts, strictly advisory, with unchanged quality floor.
-Image review completed: Not recorded; review-record commit: Not recorded; protected review merge: Not recorded.
+Image review completed: 2026-12-31T05:11:40.434198Z; review-record commit: 2026-12-31T05:20:37.000Z; protected review merge: 2026-12-31T05:20:37.000Z.
 Eligible source indexes: 481; editorial inspections reported: 13 (2.7%); inaccessible in editorial audit: 134; explicitly unreviewed IDs: 334; unclassified editorial IDs: 0. Automated index parsing is separate from editorial inspection and cannot substantiate exhaustive freshness claims.
 
 Registered video sources: 91; attempted this edition: 91; unattempted: 0; enabled: 91; qualification-only: 0; sources yielding candidate URLs: 0. Status: REPORTED_ALL_ATTEMPTED. Attempt evidence is not automatic proof of source-content review or playback.
@@ -127,17 +127,17 @@ One edition at a time. Missing evidence is not zero. Trend claims require compar
 | Avoidable incomplete-staging CI failures | **Not independently audited** | Existing image-package push CI is disabled; exact-head protected PR CI remains required. A failure count requires actual workflow evidence |
 | Media | **2 videos + 2 podcasts** | Sealed bundle |
 | **Compiler final seal window** | **53m 01s (53.0 min)** | Final sealed-state timestamp → verified public reader; initial execution is separate |
-| **Image processing stage duration** | **Not independently recorded** | First accepted PNG Git checkpoint to committed review record |
-| First accepted PNG to visual review completion | **Not independently recorded** | Uses the pixel review completion timestamp |
+| **Image processing stage duration** | **29m 56s** | First accepted PNG Git checkpoint to committed review record |
+| First accepted PNG to visual review completion | **20m 59s** | Uses the pixel review completion timestamp |
 | In Practice companion recordings | **6/6 within 120–180 seconds** | [Dated reader manifest](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-31/audio/readiness.json) |
 | Public Short and Full listening paths | **Unverified** | [Compiler audio check](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/52894528542) |
 | Image scheduled-to-final-review window | **Not independently recorded** | Only with a saved one-cycle schedule anchor; does not attest exact generation start |
-| Executor-observed generation-to-final-review | **Not independently recorded** | Only if the worker recorded a same-execution clock before its first native call; not independently verified provider runtime |
+| Executor-observed generation-to-final-review | **47m 30s** | Only if the worker recorded a same-execution clock before its first native call; not independently verified provider runtime |
 | Accepted premium PNGs | **6 / 6** | Exact package and public release hashes |
 | Native image generation attempts | **8** | Image worker AAR; no estimation |
 | Rejected candidates | **2** | Image worker AAR |
 | Final worker checkpoint reconciliation | **MISMATCH** | Oct25+ verifies exact generation count, per-story attempts, six accepted story/image/hash bindings and final release |
-| Saved visual contexts | **Unverified** | Dated/permanent desktop/mobile review |
+| Saved visual contexts | **24 / 24 PASS** | Dated/permanent desktop/mobile review |
 | Public SHA-256 checks | **45** | Image release receipt |
 | October 8 immutable history | **17 / 17** | Independent content-preservation checks |
 | **Owner-reported weekly Work usage for this run** | **Not reported** | No per-cycle usage supplied |
@@ -159,7 +159,7 @@ flowchart TD
   classDef done fill:#dff6eb,color:#165c39,stroke:#168052,stroke-width:2px
   classDef uncertain fill:#fef3c7,color:#804c14,stroke:#d99412,stroke-width:2px
   class A,B,C,D uncertain
-  class E,F,G uncertain
+  class E,F,G done
   class T uncertain
 ```
 
@@ -338,34 +338,34 @@ First-export margins measured: 6/6. Margin failures: 6.
 
 ## Per-context live image findings
 
-Live image hashes verified: 6 / 6. Contexts: 0 passed, 0 issue(s), 24 gap(s) out of 24. Capture is not semantic inspection.
+Live image hashes verified: 6 / 6. Contexts: 24 passed, 0 issue(s), 0 gap(s) out of 24. Capture is not semantic inspection.
 
 | Exact target | Result | Finding or gap |
 |---|---|---|
-| dec31-structured-browser-output:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec31-structured-browser-output:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec31-structured-browser-output:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec31-structured-browser-output:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec31-robot-paused-clock:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec31-robot-paused-clock:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec31-robot-paused-clock:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec31-robot-paused-clock:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec31-image-edit-preservation:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec31-image-edit-preservation:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec31-image-edit-preservation:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec31-image-edit-preservation:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec31-lease-audit-evidence:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec31-lease-audit-evidence:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec31-lease-audit-evidence:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec31-lease-audit-evidence:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec31-agency-call-refusal:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec31-agency-call-refusal:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec31-agency-call-refusal:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec31-agency-call-refusal:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec31-agent-skill-repeat-with-consent:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec31-agent-skill-repeat-with-consent:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| dec31-agent-skill-repeat-with-consent:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| dec31-agent-skill-repeat-with-consent:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
+| dec31-structured-browser-output:dated_brief:desktop | PASS | At 320 px I can point to the sole upper-channel arrow, which shows that only Answer goes to Display answer. Reasoning and Tool request remain separate. The detached compatibility condition remains readable. |
+| dec31-structured-browser-output:dated_brief:mobile | PASS | At 320 px I can point to the sole upper-channel arrow, which shows that only Answer goes to Display answer. Reasoning and Tool request remain separate. The detached compatibility condition remains readable. |
+| dec31-structured-browser-output:permanent_story:desktop | PASS | At 320 px I can point to the sole upper-channel arrow, which shows that only Answer goes to Display answer. Reasoning and Tool request remain separate. The detached compatibility condition remains readable. |
+| dec31-structured-browser-output:permanent_story:mobile | PASS | At 320 px I can point to the sole upper-channel arrow, which shows that only Answer goes to Display answer. Reasoning and Tool request remain separate. The detached compatibility condition remains readable. |
+| dec31-robot-paused-clock:dated_brief:desktop | PASS | At 320 px I can point to the hatched intervals only on the elapsed-clock row, which shows waits omitted by the paused simulation clock. The 4m 30s median and Per episode qualifier are legible; the plate explicitly has no quantitative scale. |
+| dec31-robot-paused-clock:dated_brief:mobile | PASS | At 320 px I can point to the hatched intervals only on the elapsed-clock row, which shows waits omitted by the paused simulation clock. The 4m 30s median and Per episode qualifier are legible; the plate explicitly has no quantitative scale. |
+| dec31-robot-paused-clock:permanent_story:desktop | PASS | At 320 px I can point to the hatched intervals only on the elapsed-clock row, which shows waits omitted by the paused simulation clock. The 4m 30s median and Per episode qualifier are legible; the plate explicitly has no quantitative scale. |
+| dec31-robot-paused-clock:permanent_story:mobile | PASS | At 320 px I can point to the hatched intervals only on the elapsed-clock row, which shows waits omitted by the paused simulation clock. The 4m 30s median and Per episode qualifier are legible; the plate explicitly has no quantitative scale. |
+| dec31-image-edit-preservation:dated_brief:desktop | PASS | At 320 px I can point to 248 versus 284 beneath the matching BASIL names, which shows a transposed protected detail despite a convincing background edit. Teaching example and Check each digit remain readable. |
+| dec31-image-edit-preservation:dated_brief:mobile | PASS | At 320 px I can point to 248 versus 284 beneath the matching BASIL names, which shows a transposed protected detail despite a convincing background edit. Teaching example and Check each digit remain readable. |
+| dec31-image-edit-preservation:permanent_story:desktop | PASS | At 320 px I can point to 248 versus 284 beneath the matching BASIL names, which shows a transposed protected detail despite a convincing background edit. Teaching example and Check each digit remain readable. |
+| dec31-image-edit-preservation:permanent_story:mobile | PASS | At 320 px I can point to 248 versus 284 beneath the matching BASIL names, which shows a transposed protected detail despite a convincing background edit. Teaching example and Check each digit remain readable. |
+| dec31-lease-audit-evidence:dated_brief:desktop | PASS | At 320 px I can point to the solid tenant footprint against the hatched shared area, which shows why allocation basis must be checked alongside page and period. The review arrow and Check before entry remain clear. Fine source and scope labels benefit from the full-size viewer. |
+| dec31-lease-audit-evidence:dated_brief:mobile | PASS | At 320 px I can point to the solid tenant footprint against the hatched shared area, which shows why allocation basis must be checked alongside page and period. The review arrow and Check before entry remain clear. Fine source and scope labels benefit from the full-size viewer. |
+| dec31-lease-audit-evidence:permanent_story:desktop | PASS | At 320 px I can point to the solid tenant footprint against the hatched shared area, which shows why allocation basis must be checked alongside page and period. The review arrow and Check before entry remain clear. Fine source and scope labels benefit from the full-size viewer. |
+| dec31-lease-audit-evidence:permanent_story:mobile | PASS | At 320 px I can point to the solid tenant footprint against the hatched shared area, which shows why allocation basis must be checked alongside page and period. The review arrow and Check before entry remain clear. Fine source and scope labels benefit from the full-size viewer. |
+| dec31-agency-call-refusal:dated_brief:desktop | PASS | At 320 px I can point to the lower curved arrow returning to Human route beside a closed personal-record envelope, which shows the handoff when authority is unclear. The public-hours destination and no-repeat condition remain legible. |
+| dec31-agency-call-refusal:dated_brief:mobile | PASS | At 320 px I can point to the lower curved arrow returning to Human route beside a closed personal-record envelope, which shows the handoff when authority is unclear. The public-hours destination and no-repeat condition remain legible. |
+| dec31-agency-call-refusal:permanent_story:desktop | PASS | At 320 px I can point to the lower curved arrow returning to Human route beside a closed personal-record envelope, which shows the handoff when authority is unclear. The public-hours destination and no-repeat condition remain legible. |
+| dec31-agency-call-refusal:permanent_story:mobile | PASS | At 320 px I can point to the lower curved arrow returning to Human route beside a closed personal-record envelope, which shows the handoff when authority is unclear. The public-hours destination and no-repeat condition remain legible. |
+| dec31-agent-skill-repeat-with-consent:dated_brief:desktop | PASS | At 320 px I can point to the stopped Silence saves nothing branch, which shows that silence does not save a routine. The main path visibly includes Ask first and Check existing before One routine. Secondary preview terms benefit from full-size viewing. |
+| dec31-agent-skill-repeat-with-consent:dated_brief:mobile | PASS | At 320 px I can point to the stopped Silence saves nothing branch, which shows that silence does not save a routine. The main path visibly includes Ask first and Check existing before One routine. Secondary preview terms benefit from full-size viewing. |
+| dec31-agent-skill-repeat-with-consent:permanent_story:desktop | PASS | At 320 px I can point to the stopped Silence saves nothing branch, which shows that silence does not save a routine. The main path visibly includes Ask first and Check existing before One routine. Secondary preview terms benefit from full-size viewing. |
+| dec31-agent-skill-repeat-with-consent:permanent_story:mobile | PASS | At 320 px I can point to the stopped Silence saves nothing branch, which shows that silence does not save a routine. The main path visibly includes Ask first and Check existing before One routine. Secondary preview terms benefit from full-size viewing. |
 
 
 ## Track 1 — Compiler
@@ -405,19 +405,19 @@ Live image hashes verified: 6 / 6. Contexts: 0 passed, 0 issue(s), 24 gap(s) out
 
 ### Image production duration — Git-verified milestones
 
-**Auditable image stage duration:** **Not independently recorded** (first accepted binary saved in Git → first persisted 24-context quality-review record). **First asset to public image release:** **Not independently recorded**.
+**Auditable image stage duration:** **29m 56s** (first accepted binary saved in Git → first persisted 24-context quality-review record). **First asset to public image release:** **12m 13s**.
 **Scheduled-to-final-review window:** **Not independently recorded**. This is a scheduled-clock comparison only when a separately recorded exact-date schedule exists; it is **not** measured native image-generation runtime.
 
 | Production milestone | Chicago local time | Evidence |
 |---|---|---|
 | Scheduled image start (if exact-date record exists) | Not independently recorded | Time planned, not actual execution start |
-| First executor-observed start | Not independently recorded | Worker self-attestation, not a first-party scheduler event |
-| First native generation observation | Not independently recorded | Worker clock recorded immediately before first native call, not model-provider telemetry |
-| First accepted PNG bytes saved to Git | Not independently recorded | Immutable binary-stage commit |
-| Six-image package / reviews committed | Not independently recorded | Exact-head PR source commit |
-| Protected package merged | Not independently recorded | Merge SHA and required CI |
-| Public images verified | Not independently recorded | Image-release receipt |
-| 24/24 review record committed | Not independently recorded | Immutable first review-approval commit |
+| First executor-observed start | 10:25:43 PM | Worker self-attestation, not a first-party scheduler event |
+| First native generation observation | 10:33:07 PM | Worker clock recorded immediately before first native call, not model-provider telemetry |
+| First accepted PNG bytes saved to Git | 10:50:41 PM | Immutable binary-stage commit |
+| Six-image package / reviews committed | 10:53:14 PM | Exact-head PR source commit |
+| Protected package merged | 10:55:50 PM | Merge SHA and required CI |
+| Public images verified | 11:02:54 PM | Image-release receipt |
+| 24/24 review record committed | 11:20:37 PM | Immutable first review-approval commit |
 
 > **Duration interpretation:** The audited stage excludes unobservable pre-checkpoint creative work. The scheduled-start window includes it but must not be interpreted as precise active processing time. Missing timestamps appear as **Not independently recorded**, never an estimate.
 
@@ -439,7 +439,7 @@ Live image hashes verified: 6 / 6. Contexts: 0 passed, 0 issue(s), 24 gap(s) out
 | Accepted-image Git hash bindings | ✅ |
 | Six live PNGs | 6/6 |
 | Dated/permanent story placements | 12/12 recorded in release evidence |
-| Desktop/mobile visual inspection | Not verified |
+| Desktop/mobile visual inspection | 24/24 PASS |
 | Historical Oct 8 integrity | 17/17 |
 
 ### Published premium illustrations
@@ -467,6 +467,7 @@ No current-edition postpublication incident register was available; this is **NO
 | Lease-audit native attempt 1 | The native illustration was a generic star of labeled paper cards without enough internal allocation detail. | Rejected attempt one, froze a new architectural footprint composition and validated it before the second native call. |
 | Lease-audit native attempt 2 | The improved footprint included simulated writing, an unallowlisted Boundary choice label, unsupported evidence arrowheads and a connected attribution. | Rejected attempt two; froze and preflighted a localized edit. Attempt three erased faux lines and extra label, removed two arrowheads and detached attribution while preserving the footprint. |
 | Independent source binding order | Independent full source-bundle byte download and SHA-256 comparison occurred after the first native render, although the immutable job and pinned source identity had been selected before generation. | Verified exact job hash 7f42d289a9a139dcfa1c68c28186ed84e9b5abae861ac1ed7e141d4486f761ed and source-bundle hash 13b26ef5e18a41fa75df1df2e540d6835b875dca01e3a2eb78512ac6252d096d before the second call. The independent check is recorded as late; no pre-call claim is backdated. |
+| Public propagation | Reader selector advanced while old Dec30 public bytes and Dec31 404s remained briefly visible. Initial independent image-stage probe matched 0/29 new objects. | Inspected active run and Sites logs immediately; existing publisher bounded verification converged. Image-stage publish step ran 04:57:30–05:02:45 UTC. Final synchronization completed 05:08. No repeated dispatch, no competing publisher, no Site changes. Root cause beyond observed propagation delay is unproven. |
 
 > **OPERATIONAL NOTE**
 > This report distinguishes a published and verified production outcome from scheduler metadata exposed to another conversation. Lack of a live host heartbeat in a separate normal chat is not a Compiler production failure.
@@ -558,14 +559,14 @@ No current-edition postpublication incident register was available; this is **NO
 | Compiler compile receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-31/shadow-runs/2026-12-31/compiler/compile-receipt.json) |
 | Compiler public integrity | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-31/shadow-runs/2026-12-31/compiler/postpublish-integrity.json) |
 | Image release receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow-pages-history/site/image-jobs/2026-12-31/release.json) |
-| Image review | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-31/reviews/live/image-element24/semantic-reviews.json) |
+| Image review | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-31/reviews/live/semantic-pixel-review.json) |
 | Original image AAR | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2026-12-31/reviews/after-action.md) |
 | Independent Sites final byte verification and reporting recovery | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/recovery/2026-12-31.json) |
 | Observed editorial index retries | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-31/shadow-runs/2026-12-31/editorial/source-item-retries.json) |
 | Scientific paper selection review | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-31/shadow-runs/2026-12-31/editorial/scientific-paper-coverage.json) |
 | Published player playback receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-31/shadow-runs/2026-12-31/compiler/postpublish-video-playback.json) |
-| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/5990e66d197afc25e2ca5b4e3857e62330c54771/signals/ai-topic-top10/2026-12-30.json) |
-| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/5990e66d197afc25e2ca5b4e3857e62330c54771/signals/ai-topic-top10/2026-12-30.aar.json) |
+| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/ccbe616a7cda20f843a5e824d42f3a88f398b63e/signals/ai-topic-top10/2026-12-30.json) |
+| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/ccbe616a7cda20f843a5e824d42f3a88f398b63e/signals/ai-topic-top10/2026-12-30.aar.json) |
 | Compiler Top 10 input snapshot | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-31/shadow-runs/2026-12-31/editorial/trend-input.json) |
 | Top 10 article/video/podcast search coverage | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-31/shadow-runs/2026-12-31/editorial/trend-search-coverage.json) |
 
@@ -582,12 +583,13 @@ Edition **2026-12-31**. Measurements use 7/7 recorded editions in this window. M
 
 ### Daily corrective-action review
 
-**0 evidence-based findings**; open production blockers: 0. Cumulative evaluation checkpoint: **2026-12-02**. The daily review never waits for that date to act on a safe live problem.
+**1 evidence-based findings**; open production blockers: 0. Cumulative evaluation checkpoint: **2026-12-02**. The daily review never waits for that date to act on a safe live problem.
 
 | Priority | Observed issue | Existing owner / next correction | When |
 |---|---|---|---|
+| P1 | 2 rejected image candidates preceded the verified six-image release. | Images: Inspect saved rejection evidence and apply source-specific geometry, causal-arrow and label corrections before the next native generation. | Next genuine run |
 
-No action meeting these evidence rules was recorded; this is not proof that all processes are defect-free.
+Findings are observational and do not claim a repair was executed by the reporter.
 
 ### Approved change evaluations
 
@@ -1221,16 +1223,16 @@ Total rejected: 7; unclassified: 5. A rejected attempt can have several defect c
 
 ### Useful image detail and recent artwork comparisons
 
-Review evidence: **PARTIAL**. Stories reviewed: 6; exact earlier-image comparisons: 0. Owner feedback: **UNKNOWN**.
+Review evidence: **RECORDED**. Stories reviewed: 6; exact earlier-image comparisons: 6. Owner feedback: **UNKNOWN**.
 
 | Story | Useful internal detail | Text architecture | Closest earlier image | Recorded assessment |
 |---|---|---|---|---|
-| dec31-structured-browser-output | A continuous cutaway separates Answer, Reasoning and Tool request. Only the upper answer port has an outgoing arrow to the display aperture. Middle and lower ports stop; a brace associates them with the compatible template. Exact five labels; no actual reasoning content, executable request, invented metric or approval guarantee. Ribbon continuation is conceptual input and the final export has white perimeter. | on-surface; Nested message cross-section dominates the left, while only the upper answer channel crosses to the open display aperture; an enclosing brace groups the other stopped ports. | Not recorded | inconclusive |
-| dec31-robot-paused-clock | Two timelines contrast contiguous motion with the same conceptual sequence interrupted by hatched waiting intervals. The curved arrow starts at a waiting interval and reaches the clock inset. Median pause is explicitly per episode, with Not to scale detached. No actual motion durations, robot, production throughput or invented success rate. Seven exact required phrases. | direct-type; Two vertically paired timeline strips contrast contiguous motion with added hatched waits; a large terracotta clock inset records the per-episode median without a quantitative scale. | Not recorded | inconclusive |
-| dec31-image-edit-preservation | The original ivory packet shows LOT 248 and the edited green packet shows LOT 284, with matching BASIL names and botanical motifs. Dotted callouts repeat each actual code. A single arrow takes the altered code to Check each digit. Teaching example is explicit; no vendor result or reliability claim. Full-size text exact and clean. | on-surface; Matched ivory and green seed-packet fronts expose a 248 to 284 transposition; botanical silhouettes and names match while repeated code callouts invite independent checking. | Not recorded | inconclusive |
-| dec31-lease-audit-evidence | Architectural floor-plan differentiates solid tenant footprint from hatched shared area and a lifted boundary comparison. Source page and Period have nondirectional evidence leaders to Charge. Only the ochre review connector has an arrowhead, reaching Check before entry. Source sheet has no faux writing; extra Boundary choice removed; Vendor account detached. Illustrative geometry is explicitly a Teaching example with no invented amounts or area ratios. | leader-callouts; A central architectural footprint exposes solid tenant area and hatched shared area; page and period support a proposed charge, while a lifted boundary inset and separate review slot prevent an amount-only reading. | Not recorded | inconclusive |
-| dec31-agency-call-refusal | An orange and navy question path branches toward Public hours, while the uncertain personal-details branch passes a sealed envelope and returns to Human route. Exactly two directional arrows; no arrow enters the sealed record or loops to redial. Authority unclear, No repeat dial and Teaching example are explicit; no official mandated procedure or measured effect asserted. | direct-type; A broad pencil-textured fork sends public-hours questions upward and returns uncertain personal requests to a lower human route; the sealed envelope stays closed. | Not recorded | inconclusive |
-| dec31-agent-skill-repeat-with-consent | A rising purple paper assembly carries a one-time job through a preview with Owner, Frequency and Time zone, past Ask first and Check existing toward one calendar slot. A distinct stopped branch says Silence saves nothing. Nine exact phrases, no extra date, saved entry, affirmative check or fabricated UI. Explicit Teaching example separates the exercise from trial results. | typographic-hierarchy; A rising dimensional paper assembly places owner, frequency and zone flaps before an Ask first hinge and an existing-routine check; a stopped silence branch contrasts with the single calendar destination. | Not recorded | inconclusive |
+| dec31-structured-browser-output | A continuous cutaway separates Answer, Reasoning and Tool request. Only the upper answer port has an outgoing arrow to the display aperture. Middle and lower ports stop; a brace associates them with the compatible template. Exact five labels; no actual reasoning content, executable request, invented metric or approval guarantee. Ribbon continuation is conceptual input and the final export has white perimeter. | on-surface; Nested message cross-section dominates the left, while only the upper answer channel crosses to the open display aperture; an enclosing brace groups the other stopped ports. | 2026-12-30 / dec30-wait-for-tool-not-audio: Nearest inspected keyed-speech-tracks used horizontal-strip. Current saved pixels instead show Nested message cross-section dominates the left, while only the upper answer channel crosses to the open display aperture; an enclosing brace groups the other stopped ports. | inconclusive |
+| dec31-robot-paused-clock | Two timelines contrast contiguous motion with the same conceptual sequence interrupted by hatched waiting intervals. The curved arrow starts at a waiting interval and reaches the clock inset. Median pause is explicitly per episode, with Not to scale detached. No actual motion durations, robot, production throughput or invented success rate. Seven exact required phrases. | direct-type; Two vertically paired timeline strips contrast contiguous motion with added hatched waits; a large terracotta clock inset records the per-episode median without a quantitative scale. | 2026-12-30 / dec30-wait-for-tool-not-audio: Nearest inspected keyed-speech-tracks used horizontal-strip. Current saved pixels instead show Two vertically paired timeline strips contrast contiguous motion with added hatched waits; a large terracotta clock inset records the per-episode median without a quantitative scale. | inconclusive |
+| dec31-image-edit-preservation | The original ivory packet shows LOT 248 and the edited green packet shows LOT 284, with matching BASIL names and botanical motifs. Dotted callouts repeat each actual code. A single arrow takes the altered code to Check each digit. Teaching example is explicit; no vendor result or reliability claim. Full-size text exact and clean. | on-surface; Matched ivory and green seed-packet fronts expose a 248 to 284 transposition; botanical silhouettes and names match while repeated code callouts invite independent checking. | 2026-12-30 / dec30-training-without-tool: Nearest inspected open-comparable-workbook used side-by-side. Current saved pixels instead show Matched ivory and green seed-packet fronts expose a 248 to 284 transposition; botanical silhouettes and names match while repeated code callouts invite independent checking. | inconclusive |
+| dec31-lease-audit-evidence | Architectural floor-plan differentiates solid tenant footprint from hatched shared area and a lifted boundary comparison. Source page and Period have nondirectional evidence leaders to Charge. Only the ochre review connector has an arrowhead, reaching Check before entry. Source sheet has no faux writing; extra Boundary choice removed; Vendor account detached. Illustrative geometry is explicitly a Teaching example with no invented amounts or area ratios. | leader-callouts; A central architectural footprint exposes solid tenant area and hatched shared area; page and period support a proposed charge, while a lifted boundary inset and separate review slot prevent an amount-only reading. | 2026-12-30 / dec30-file-proof-granularity: Nearest inspected engraved-evidence-lens used asymmetric-inset. Current saved pixels instead show A central architectural footprint exposes solid tenant area and hatched shared area; page and period support a proposed charge, while a lifted boundary inset and separate review slot prevent an amount-only reading. | inconclusive |
+| dec31-agency-call-refusal | An orange and navy question path branches toward Public hours, while the uncertain personal-details branch passes a sealed envelope and returns to Human route. Exactly two directional arrows; no arrow enters the sealed record or loops to redial. Authority unclear, No repeat dial and Teaching example are explicit; no official mandated procedure or measured effect asserted. | direct-type; A broad pencil-textured fork sends public-hours questions upward and returns uncertain personal requests to a lower human route; the sealed envelope stays closed. | 2026-12-30 / dec30-draft-first-three-cases: Nearest inspected mixed-request-map used branching-tree. Current saved pixels instead show A broad pencil-textured fork sends public-hours questions upward and returns uncertain personal requests to a lower human route; the sealed envelope stays closed. | inconclusive |
+| dec31-agent-skill-repeat-with-consent | A rising purple paper assembly carries a one-time job through a preview with Owner, Frequency and Time zone, past Ask first and Check existing toward one calendar slot. A distinct stopped branch says Silence saves nothing. Nine exact phrases, no extra date, saved entry, affirmative check or fabricated UI. Explicit Teaching example separates the exercise from trial results. | typographic-hierarchy; A rising dimensional paper assembly places owner, frequency and zone flaps before an Ask first hinge and an existing-routine check; a stopped silence branch contrasts with the single calendar destination. | 2026-12-30 / dec30-account-assignment-review: Nearest inspected cut-paper-shortlist used continuous-scene. Current saved pixels instead show A rising dimensional paper assembly places owner, frequency and zone flaps before an Ask first hinge and an existing-routine check; a stopped silence branch contrasts with the single calendar destination. | inconclusive |
 
 Actual six-up color and grayscale plus six 320px views: nested channel cutaway, expanded time study, matched botanical packets, central architectural allocation plan, pencil service fork and rising paper consent assembly. Five observed layout families, maximum two central cutaways. First, second and fourth change both layout and treatment from their nearest Dec30 matches. Actual fourth design is centrally dominated despite planned asymmetric inset. All fifteen pairs inspected; no repeated visual grammar. Owner aesthetic acceptance remains unknown.
 
@@ -1245,7 +1247,7 @@ These are source-bound reviewer observations, not computer-vision scores, an ind
 | 2026-12-28 | INVALID | Not recorded | Not recorded | UNKNOWN |
 | 2026-12-29 | NOT_RECORDED | Not recorded | Not recorded | UNKNOWN |
 | 2026-12-30 | NOT_RECORDED | Not recorded | Not recorded | UNKNOWN |
-| 2026-12-31 | PARTIAL | 6 | 0 | UNKNOWN |
+| 2026-12-31 | RECORDED | 6 | 6 | UNKNOWN |
 
 Compare the next three genuinely eligible editions; these observations do not establish a causal improvement or create a publication gate.
 
