@@ -2,13 +2,13 @@
   "schema_version": "daily-brief-recovery-v1",
   "edition_date": "2026-12-31",
   "cycle_date": "2026-12-30",
-  "observed_at": "2026-12-31T03:30:51Z",
+  "observed_at": "2026-12-31T03:32:23Z",
   "source_branch": "shadow/2026-12-31",
   "source_head": "3768e06e9fbb02ff7c8473cfd5aa8c32f58cbe46",
-  "status": "BUNDLE_READY_SIGNAL_IN_PROGRESS",
-  "stage": "BUNDLE_READY_SIGNAL_IN_PROGRESS",
+  "status": "PROTECTED_COMPILER_DISPATCHED",
+  "stage": "PROTECTED_COMPILER_DISPATCHED",
   "blocker": null,
-  "next_action": "Observe bundle-ready-signal 52894265037 attempt 1 job 163753535744 on 3768e06e. Verify compiler dispatch by run ID and digest. Never resignal while active. On READER_STAGED verify job, index and six IDs then request existing image worker once. No activation before six approvals. Verify final live revision, archive and AAR separately.",
+  "next_action": "Follow protected compiler 52894528542 attempt 1 job 163754377733, verify seal 3768e06e and bundle digest against READER_STAGED and job/index. Request only the existing image worker when eligible. Verify six live, final selector, independent backup and combined AAR.",
   "public_reader_verified": false,
   "monitor_0215_continuation": {
     "user_intervention": true,
@@ -23,7 +23,7 @@
     "paid_work": 0,
     "validation_scope": "Local preselection only. No selection lock, production build or live success."
   },
-  "aar_blob": "2c45846ad6e1aeec7b4d673c4f406f56bd6cd80c",
+  "aar_blob": "82b7efaf1949c656aeee000211e43778aebefc49",
   "guard_2055_editorial_continuation": {
     "observed_at": "2026-12-31T03:06:19Z",
     "source_head": "3101f1dc10f3a2012080c98c643460bff5d51e0e",
@@ -78,9 +78,12 @@
     "signal": 52894265037,
     "attempt": 1,
     "job": 163753535744,
-    "signal_status": "in_progress",
-    "conclusion": null,
+    "signal_status": "completed",
+    "conclusion": "success",
     "preseal": 52881142035,
-    "approved_images_verified": 0
+    "approved_images_verified": 0,
+    "compiler": 52894528542,
+    "compiler_attempt": 1,
+    "compiler_job": 163754377733
   }
 }
