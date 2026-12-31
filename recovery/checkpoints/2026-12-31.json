@@ -6,11 +6,11 @@
   "checked_at": "2026-12-31T02:39:23Z",
   "role": "Monitor",
   "execution_id": "recovery-dec31-1798681392054",
-  "owner": "monitor-20261231-021502-ct30-production",
-  "shadow_sha": "22168f170d3d528d09d34ea992e2e2e5107f10cf",
+  "owner": "guard-dec31-1798685904000",
+  "shadow_sha": "c50e64f0a7ccd01e1e3578228ba1918f27406ce2",
   "protected_main": "93f6407d2811e579231f5b1a10e95e05683a0db2",
   "stage": "EDITORIAL_CONTINUATION_BEFORE_LOCK",
-  "pending_stage": "CONTINUE_EDITORIAL",
+  "pending_stage": "PRESEAL_MEDIA_AND_WATCHLIST_BINDING",
   "publication": false,
   "selection_locked": false,
   "ranking": {
@@ -72,12 +72,12 @@
   ],
   "aar": "recovery/2026-12-31-editorial-aar.md",
   "next_actions": [
-    "CONTINUE_EDITORIAL from monitor-0215-companion-handoff.json. Bind true retrieval timestamps and source proof, compare remaining recent alternatives, finalize media roles and episode identity/coverage, Watchlist, trend_search_coverage_revision in monitor-0215-reviewed-stories.json, producer receipts and semantic bundle. Keep 12 matching scripts. Preflight and revalidate 3/3 signed receipt at lock before 05:47:08 UTC or refresh when required. No duplicate discovery or image dispatch before eligible stage."
+    "Source retrieval and publication metadata now verified in guard-2055-reviewed-stories.json. Finish distinct podcast coverage/playback, Watchlist, final editorial/producer bundle and protected validation. Keep 3/3 signed video PASS if checked within lock window."
   ],
   "workflow_id": 52881142035,
   "workflow_attempt": 1,
   "schema_version": "production-checkpoint-v1",
-  "heartbeat": "2026-12-31T02:39:23Z",
+  "heartbeat": "2026-12-31T03:03:16Z",
   "completed_paths": [
     {
       "path": "shadow-runs/2026-12-31/editorial/trend-input.json",
@@ -397,5 +397,24 @@
     "source_head": "d02b5e5a1cdbea9fbb6381cb72720589ed93550e",
     "lock_by": "2026-12-31T05:47:08.300Z",
     "sha256": "0750122f405e4c91e3daafc014eb82d1bc5156cb30b83a20361e427c9d74d629"
+  },
+  "heartbeat_at": "2026-12-31T03:03:16Z",
+  "heartbeat_utc": "2026-12-31T03:03:16Z",
+  "guard_2055_source_retrieval": {
+    "head": "c50e64f0a7ccd01e1e3578228ba1918f27406ce2",
+    "files": [
+      [
+        "guard-2055-reviewed-stories.json",
+        "d11103118146ead4a30279045813c181995aec8c"
+      ],
+      [
+        "guard-2055-source-retrieval.json",
+        "07716feb6b884b41212845349e42960a23bd4351"
+      ]
+    ],
+    "observed_at": "2026-12-31T03:03:16Z",
+    "source_records": 6,
+    "protected_video_receipt_preserved": true,
+    "status": "UNSEALED"
   }
 }
