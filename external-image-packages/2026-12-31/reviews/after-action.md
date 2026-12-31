@@ -1,6 +1,6 @@
 # 2026-12-31 premium image after-action report
 
-**Status: PACKAGE_REVIEWED_NOT_PUBLISHED**. This is image-lane status, not unattended certification of the editorial producer.
+**Status: PUBLISHED_COMPLETE**. This is image-lane status, not unattended certification of the editorial producer.
 
 | Metric | Observed result |
 |---|---|
@@ -11,9 +11,9 @@
 | First accepted binary commit | 900a59c538aca2143b8aa065dfbcd35f4484f18d |
 | Executor observed run start | 2026-12-31T04:25:43Z (self-attested, not scheduler telemetry) |
 | First native generation clock | 2026-12-31T04:33:07Z (observed before tool call) |
-| Public release | PENDING_PROTECTED_PR |
-| Public verified time | Not recorded |
-| Final saved-context review | SAVED_PNG_AND_SET_PASS_LIVE_PENDING; 0 targets |
+| Public release | RELEASED_VERIFIED |
+| Public verified time | 2026-12-31T05:11:40.434198Z |
+| Final saved-context review | PASS; 24 targets |
 | Weekly usage | UNKNOWN |
 
 ## First export and native effort
@@ -129,6 +129,7 @@ These are source-bound reviewer observations, not computer-vision scores, an ind
 | Lease-audit native attempt 1 | The native illustration was a generic star of labeled paper cards without enough internal allocation detail. | Rejected attempt one, froze a new architectural footprint composition and validated it before the second native call. |
 | Lease-audit native attempt 2 | The improved footprint included simulated writing, an unallowlisted Boundary choice label, unsupported evidence arrowheads and a connected attribution. | Rejected attempt two; froze and preflighted a localized edit. Attempt three erased faux lines and extra label, removed two arrowheads and detached attribution while preserving the footprint. |
 | Independent source binding order | Independent full source-bundle byte download and SHA-256 comparison occurred after the first native render, although the immutable job and pinned source identity had been selected before generation. | Verified exact job hash 7f42d289a9a139dcfa1c68c28186ed84e9b5abae861ac1ed7e141d4486f761ed and source-bundle hash 13b26ef5e18a41fa75df1df2e540d6835b875dca01e3a2eb78512ac6252d096d before the second call. The independent check is recorded as late; no pre-call claim is backdated. |
+| Public propagation | Reader selector advanced while old Dec30 public bytes and Dec31 404s remained briefly visible. Initial independent image-stage probe matched 0/29 new objects. | Inspected active run and Sites logs immediately; existing publisher bounded verification converged. Image-stage publish step ran 04:57:30–05:02:45 UTC. Final synchronization completed 05:08. No repeated dispatch, no competing publisher, no Site changes. Root cause beyond observed propagation delay is unproven. |
 
 ## Evidence and limitations
 
