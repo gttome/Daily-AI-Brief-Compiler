@@ -1,0 +1,694 @@
+{
+  "edition_date": "2026-12-31",
+  "status": "PROVISIONAL_UNSEALED",
+  "stories": [
+    {
+      "id": "dec31-structured-browser-output",
+      "focus": "Technical AI Engineering",
+      "source": {
+        "url": "https://github.com/huggingface/transformers.js/releases/tag/4.4.0",
+        "publisher": "Hugging Face",
+        "title": "Transformers.js v4.4 — Structured chat responses, faster WebGPU inference, and new models",
+        "published_at": "2026-12-28T17:59:13Z",
+        "publication_precision": "timestamp",
+        "word_count_estimate": 1698,
+        "freshness_reason": "Microsoft’s December 30 MAI retrospective summarizes model capabilities and costs. Stack Overflow’s December 29 IBM interview concerns enterprise coding governance. Neither provides the tokenizer response boundaries, processor lifetime or partial message handling required for this engineering test.",
+        "scope": "Full substantive tagged notes. Distinct from Dec 30 audio timing and result matching. Test reply partitioning and schema scope here.",
+        "read_evidence": {
+          "scope": "Full substantive Transformers.js release notes, code examples and compatibility caveats, excluding linked change requests.",
+          "method": "publisher_main_text",
+          "read_at": "2026-12-31T02:38:11Z",
+          "status": "verified",
+          "full_source_read": true
+        },
+        "full_source_read": true,
+        "time_basis": "retrieved_by_utc is an upper bound only from dated checks. Bind an observed retrieval time before sealing. read_at is the editorial review of stored evidence for this draft.",
+        "evidence": "Full substantive Transformers.js release notes, code examples and compatibility caveats, excluding linked change requests. Reading estimate uses 200 words per minute rounded up, including examples when present. Qwen reports six minutes.",
+        "retrieved_by_utc": "2026-12-31T02:23:28Z"
+      },
+      "headline": "What should a chat window display when a model requests a tool?",
+      "summary": "Hugging Face’s Transformers.js 4.4.0 uses compatible tokenizer templates to separate answers, reasoning and tool requests. A streaming parser signals when each region opens and closes. A compatible processor can wait for the answer before enforcing format rules. The release demonstrates interfaces. Your own model may label replies differently.",
+      "why_it_matters": "Replay three harmless fixtures against the exact tokenizer you ship. Count misplaced fragments in the visible response and unexpected tool executions separately. Require zero of both before enabling the feature, and keep authorization outside the parser.",
+      "review": "Full substantive tagged notes. Distinct from Dec 30 audio timing and result matching. Test reply partitioning and schema scope here.",
+      "lane": "technical_ai_engineering",
+      "coverage_labels": [
+        "Technical AI Engineering"
+      ],
+      "permanent_route": "/stories/2026-12-31/dec31-structured-browser-output/",
+      "agent_skills": false,
+      "topics": [
+        "Structured output",
+        "Streaming replies",
+        "Tool requests"
+      ],
+      "image_alt_intent": "Three message regions separate the displayed answer from a pending request and an internal test marker.",
+      "reading_time_minutes": 9,
+      "prior_reader_value_comparison": "Dec 30 vLLM covers delayed speech and tool result identity. Dec 29 FastAPI covers interface permissions. Here the failure is showing non-display fragments while a reply streams, tested against tokenizer region events.",
+      "top10_rank": null,
+      "topic_id": null,
+      "original_narration_rights": "Unconfirmed. No full text authorized for recording in this handoff.",
+      "limitations": "Full substantive tagged notes. Distinct from Dec 30 audio timing and result matching. Test reply partitioning and schema scope here.",
+      "reader_exercise": "Sketch a streaming reply that stops halfway through a tool argument. Decide which incomplete parts your interface may display when the user reconnects."
+    },
+    {
+      "id": "dec31-robot-paused-clock",
+      "focus": "Technical AI Engineering",
+      "source": {
+        "url": "https://arxiv.org/html/2612.41434v1",
+        "publisher": "Proception AI",
+        "title": "ProDigi Towards Generalized Dexterous Manipulation with Agentic Policies",
+        "published_at": "2026-12-24T18:57:01Z",
+        "publication_precision": "timestamp",
+        "word_count_estimate": 4255,
+        "freshness_reason": "The Microsoft year review offers no comparable timing experiment. The Himalayan warning feature concerns early hazard detection, with no per-episode wait distribution or physical robot controls. ProDigi reports accumulated reasoning time, varied action horizons and physical limits in a single experiment. Use extended fallback explicitly.",
+        "scope": "Preprint v1 main report through conclusion, especially sections 3, 4 and 6. Appendices outside scope. Different from Dec 28 scoring audit. Focus on lost wall time. 168h fallback requires cutoff and alternatives review.",
+        "read_evidence": {
+          "scope": "ProDigi main text through section seven, including setup, scoring, table comparisons and limits. References and ancillary appendices excluded.",
+          "method": "publisher_main_text",
+          "read_at": "2026-12-31T02:38:11Z",
+          "status": "verified",
+          "full_source_read": true
+        },
+        "full_source_read": true,
+        "time_basis": "retrieved_by_utc is an upper bound only from dated checks. Bind an observed retrieval time before sealing. read_at is the editorial review of stored evidence for this draft.",
+        "evidence": "ProDigi main text through section seven, including setup, scoring, table comparisons and limits. References and ancillary appendices excluded. Reading estimate uses 200 words per minute rounded up, including examples when present. Qwen reports six minutes.",
+        "retrieved_by_utc": "2026-12-31T02:23:28Z"
+      },
+      "headline": "How long did the simulator wait for the robot to think?",
+      "summary": "The ProDigi team paused simulated time during inference. Across 120 baseline episodes the median total pause per episode was four minutes and thirty seconds. The simulator initially credited 110 successes. Reviewing scoring errors raised that to 113. A separate physical test succeeded in 12 of 15 trials across five tasks. A real grasp can slip while the agent thinks.",
+      "why_it_matters": "Request both elapsed time and motion time before estimating throughput. Reconstruct a recorded episode with every wait included. If an object could move during a pause, flag that segment for review before using the demonstration to plan capacity.",
+      "review": "Preprint v1 main report through conclusion, especially sections 3, 4 and 6. Appendices outside scope. Different from Dec 28 scoring audit. Focus on lost wall time. 168h fallback requires cutoff and alternatives review.",
+      "lane": "technical_ai_engineering",
+      "coverage_labels": [
+        "Technical AI Engineering"
+      ],
+      "permanent_route": "/stories/2026-12-31/dec31-robot-paused-clock/",
+      "agent_skills": false,
+      "topics": [
+        "Robot control",
+        "Inference delays",
+        "Simulation"
+      ],
+      "image_alt_intent": "Two aligned timelines reveal long waits hidden between short robot movements.",
+      "reading_time_minutes": 22,
+      "prior_reader_value_comparison": "Dec 28 OpenMOSS compares successful valid simulator trials. Here reconstruct wall time under pauses and inspect loaded waits before making a throughput claim. Different experiment, hardware and decision.",
+      "top10_rank": null,
+      "topic_id": null,
+      "original_narration_rights": "Unconfirmed. No full text authorized for recording in this handoff.",
+      "limitations": "Preprint v1 main report through conclusion, especially sections 3, 4 and 6. Appendices outside scope. Different from Dec 28 scoring audit. Focus on lost wall time. 168h fallback requires cutoff and alternatives review.",
+      "reader_exercise": "Compare two fictional engineering proposals. One shortens each pause, the other reduces the number of pauses. Give an example where the second saves more total time."
+    },
+    {
+      "id": "dec31-image-edit-preservation",
+      "focus": "Applied Generative AI for Knowledge Workers",
+      "source": {
+        "url": "https://qwen.ai/blog?id=qwen-image-3.5",
+        "publisher": "Qwen",
+        "title": "Qwen-Image-3.5: From Generation to the 100th Edit",
+        "published_at": "2026-12-30T08:00:00Z",
+        "publication_precision": "timestamp",
+        "word_count_estimate": 1132,
+        "freshness_reason": "The newer Microsoft overview covers broad model progress. The Qwen letter and chart sequences allow designers to inspect cumulative changes step by step and devise a protected-field review of their own exports.",
+        "scope": "Complete English publisher post recovered through indexed rendering at original URL and publisher feed. Initial direct HTML was an app shell. Vendor examples only.",
+        "read_evidence": {
+          "scope": "Complete indexed English Qwen post including demonstrations through the citation. Initial direct HTML shell insufficient.",
+          "method": "publisher_main_text",
+          "read_at": "2026-12-31T02:38:11Z",
+          "status": "verified",
+          "full_source_read": true
+        },
+        "full_source_read": true,
+        "time_basis": "retrieved_by_utc is an upper bound only from dated checks. Bind an observed retrieval time before sealing. read_at is the editorial review of stored evidence for this draft.",
+        "evidence": "Complete indexed English Qwen post including demonstrations through the citation. Initial direct HTML shell insufficient. Reading estimate uses 200 words per minute rounded up, including examples when present. Qwen reports six minutes.",
+        "retrieved_by_utc": "2026-12-31T02:26:23Z"
+      },
+      "headline": "Did the editor change the label along with the background?",
+      "summary": "Qwen demonstrates a sequence of 158 image edits adding characters to a letter. A different demonstration builds a chart over 52 steps. Those examples show what the team produced with Qwen-Image-3.5. They leave open how often small details drift in routine product catalog and marketing work.",
+      "why_it_matters": "Give a reviewer the approved original and a proposed background change. Ask them to transcribe the product code and quantity from each image separately. Reject any difference, even if the new background looks convincing.",
+      "review": "Complete English publisher post recovered through indexed rendering at original URL and publisher feed. Initial direct HTML was an app shell. Vendor examples only.",
+      "lane": "applied_generative_ai_knowledge_workers",
+      "coverage_labels": [
+        "Applied Generative AI for Knowledge Workers"
+      ],
+      "permanent_route": "/stories/2026-12-31/dec31-image-edit-preservation/",
+      "agent_skills": false,
+      "topics": [
+        "Image editing",
+        "Label accuracy",
+        "Design review"
+      ],
+      "image_alt_intent": "Two seed packets show the same name but two digits swap positions on the green version.",
+      "reading_time_minutes": 6,
+      "prior_reader_value_comparison": "Dec 27 Microsprite checked reversible icon layers. Here an independent reviewer blindly transcribes protected label details from flattened exports, catching reordered digits after generative revisions. Dec 29 clipping checked lost verbal conditions.",
+      "top10_rank": 1,
+      "topic_id": "qwen-image-35",
+      "original_narration_rights": "Unconfirmed. No full text authorized for recording in this handoff.",
+      "limitations": "Complete English publisher post recovered through indexed rendering at original URL and publisher feed. Initial direct HTML was an app shell. Vendor examples only.",
+      "reader_exercise": "Draft a brief for adapting a square poster to a narrow banner. Mark which elements may move, which may shrink and which need approval."
+    },
+    {
+      "id": "dec31-lease-audit-evidence",
+      "focus": "Applied Generative AI for Knowledge Workers",
+      "source": {
+        "url": "https://blog.box.com/retail-optimization-builds-custom-agents-box-give-lease-auditors-more-time-analysis",
+        "publisher": "Box",
+        "title": "Retail Optimization builds custom agents in Box to give lease auditors more time for analysis",
+        "published_at": "2026-12-28T23:57:38Z",
+        "publication_precision": "timestamp",
+        "word_count_estimate": 1172,
+        "freshness_reason": "The Microsoft retrospective is broader. The newer disaster-warning article focuses on environmental detection. Neither documents the transfer of tenant shares, denominators and charges to an existing spreadsheet for human reconciliation. Box describes those specific fields and workflow.",
+        "scope": "Joslyn McIntyre, Box customer story, complete article including proof of concept. Date confirmed by datePublished and visible date. Replaces excluded SlopBench v1 outside 168 hours.",
+        "read_evidence": {
+          "scope": "Main Box customer story through closing discussion. Excludes navigation and related-product links.",
+          "method": "publisher_main_text",
+          "read_at": "2026-12-31T02:38:11Z",
+          "status": "verified",
+          "full_source_read": true
+        },
+        "full_source_read": true,
+        "time_basis": "retrieved_by_utc is an upper bound only from dated checks. Bind an observed retrieval time before sealing. read_at is the editorial review of stored evidence for this draft.",
+        "evidence": "Main Box customer story through closing discussion. Excludes navigation and related-product links. Reading estimate uses 200 words per minute rounded up, including examples when present. Qwen reports six minutes.",
+        "retrieved_by_utc": "2026-12-31T02:26:23Z"
+      },
+      "headline": "Which lease figures are ready for the spreadsheet?",
+      "summary": "Box reports that Retail Optimization worked with its consulting team to extract lease and expense details into tables for existing Excel templates. The documents vary in layout. An amount can look credible even when it belongs to the wrong period or calculation. The vendor account supplies no independent error rate or measured savings.",
+      "why_it_matters": "Ask a second auditor to trace every proposed charge to a page, period and calculation basis. Track unsupported rows and review time alongside typing time. Keep exceptions outside the working spreadsheet until someone resolves them.",
+      "review": "Joslyn McIntyre, Box customer story, complete article including proof of concept. Date confirmed by datePublished and visible date. Replaces excluded SlopBench v1 outside 168 hours.",
+      "lane": "applied_generative_ai_knowledge_workers",
+      "coverage_labels": [
+        "Applied Generative AI for Knowledge Workers"
+      ],
+      "permanent_route": "/stories/2026-12-31/dec31-lease-audit-evidence/",
+      "agent_skills": false,
+      "topics": [
+        "Lease auditing",
+        "Document extraction",
+        "Expense allocation"
+      ],
+      "image_alt_intent": "One maintenance expense splits into two calculations using different floor areas.",
+      "reading_time_minutes": 6,
+      "prior_reader_value_comparison": "Dec 26 procurement reconciled missing chiller units. Dec 24 form review checked omissions. Here every figure can be present and correct, yet the allocation basis changes the tenant charge. Recompute independently.",
+      "top10_rank": null,
+      "topic_id": null,
+      "original_narration_rights": "Unconfirmed. No full text authorized for recording in this handoff.",
+      "limitations": "Joslyn McIntyre, Box customer story, complete article including proof of concept. Date confirmed by datePublished and visible date. Replaces excluded SlopBench v1 outside 168 hours.",
+      "reader_exercise": "Write a note to the document owner when two versions of a lease disagree about a fee. Request only the evidence needed to resolve the difference."
+    },
+    {
+      "id": "dec31-agency-call-refusal",
+      "focus": "Agents for Everyone",
+      "source": {
+        "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12776",
+        "publisher": "Personal Information Protection Commission",
+        "title": "공공분야 AI에이전트 전화상담 「긴급 가이드라인」 마련",
+        "published_at": "2026-12-30",
+        "publication_precision": "day",
+        "word_count_estimate": 167,
+        "freshness_reason": "The Korean announcement is dated December 30 with no trusted time of day. No strictly later relevant authority guidance was established. The Microsoft model overview lacks either a service-desk decision or a report of unverified callers.",
+        "scope": "Full Korean announcement body, date as printed locally. No claim from separate attachment. Educational scenario only.",
+        "read_evidence": {
+          "scope": "Complete Korean agency announcement body only. Separate annex outside the selected text. No detailed procedure inferred from the annex.",
+          "method": "publisher_main_text",
+          "read_at": "2026-12-31T02:38:11Z",
+          "status": "verified",
+          "full_source_read": true
+        },
+        "full_source_read": true,
+        "time_basis": "retrieved_by_utc is an upper bound only from dated checks. Bind an observed retrieval time before sealing. read_at is the editorial review of stored evidence for this draft.",
+        "evidence": "Complete Korean agency announcement body only. Separate annex outside the selected text. No detailed procedure inferred from the annex. Reading estimate uses 200 words per minute rounded up, including examples when present. Qwen reports six minutes.",
+        "retrieved_by_utc": "2026-12-31T02:23:28Z"
+      },
+      "headline": "When should a phone agent hand the call back?",
+      "summary": "South Korea’s Personal Information Protection Commission describes calls seeking personal details when staff could not verify who had authorized the request. It also reports long and repeated calls. The joint announcement asks agencies to develop procedures suited to their circumstances. It does not measure the effect of any particular procedure.",
+      "why_it_matters": "In a fictional help desk rehearsal, separate public opening hours from questions about an individual application. Count how often the caller gets a clear human route when authority is uncertain. Check for any disclosure or repeat dial after the handoff.",
+      "review": "Full Korean announcement body, date as printed locally. No claim from separate attachment. Educational scenario only.",
+      "lane": "agents_non_technical_people",
+      "coverage_labels": [
+        "Agents for Everyone"
+      ],
+      "permanent_route": "/stories/2026-12-31/dec31-agency-call-refusal/",
+      "agent_skills": false,
+      "topics": [
+        "Phone agents",
+        "Caller authority",
+        "Service access"
+      ],
+      "image_alt_intent": "A help desk answers an hours question and returns an enrollment question to the person.",
+      "reading_time_minutes": 1,
+      "prior_reader_value_comparison": "Dec 26 customer follow-up honored a request for a call. Here a public desk already receiving calls has to distinguish authorization for personal information from general access and prevent automatic redial.",
+      "top10_rank": 6,
+      "topic_id": "korea-ai-agent-call-guidelines",
+      "original_narration_rights": "Unconfirmed. No full text authorized for recording in this handoff.",
+      "how_it_works": "An assistant can place a call on a person’s behalf. A service can separate general questions from requests tied to an individual and direct the latter to a person who can verify permission.",
+      "teaching_example": "An automated caller can tie up a desk while staff try to verify who sent it. In a practice call, aim for one handoff and zero personal details disclosed when authority is unclear.",
+      "limitations": "South Korea’s Personal Information Protection Commission reports repeated calls and uncertainty about permission. The target is a teaching example. Each agency develops its own procedure.",
+      "reader_exercise": "Draw a queue for one person and three calls from the same assistant. Decide how staff can recognize repeated requests without recording the entire conversation."
+    },
+    {
+      "id": "dec31-agent-skill-repeat-with-consent",
+      "focus": "Agents for Everyone",
+      "source": {
+        "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2",
+        "publisher": "Nous Research",
+        "title": "Hermes Agent v1.1.2",
+        "published_at": "2026-12-28T02:40:07Z",
+        "publication_precision": "timestamp",
+        "word_count_estimate": 515,
+        "freshness_reason": "The new Korean telephone guidance addresses delegated calls, and IBM’s developer interview addresses code governance. Neither describes a dismissed suggestion or the boundary between approval and a scheduled recurring task. The Hermes trial explicitly describes both.",
+        "scope": "Tagged release notes and API time, Dec 27 local Chicago, Dec 28 UTC. Trial behavior distinguished from proposed owner and duplicate checks.",
+        "read_evidence": {
+          "scope": "Complete Hermes release body, excluding linked diffs and separate documentation.",
+          "method": "publisher_main_text",
+          "read_at": "2026-12-31T02:38:11Z",
+          "status": "verified",
+          "full_source_read": true
+        },
+        "full_source_read": true,
+        "time_basis": "retrieved_by_utc is an upper bound only from dated checks. Bind an observed retrieval time before sealing. read_at is the editorial review of stored evidence for this draft.",
+        "evidence": "Complete Hermes release body, excluding linked diffs and separate documentation. Reading estimate uses 200 words per minute rounded up, including examples when present. Qwen reports six minutes.",
+        "retrieved_by_utc": "2026-12-31T02:23:28Z"
+      },
+      "headline": "Agent Skill: Ask before turning a one-time job into a routine",
+      "summary": "Nous Research describes a limited Hermes Agent trial. After a suitable task the assistant can offer a schedule once in a chat. Typing the next message dismisses the offer. The release says saving requires permission. Only half of new installations sharing usage metrics see the trial offer. Existing installations and messaging apps are excluded.",
+      "why_it_matters": "Practice this skill. Supply the completed job, owner, frequency and time zone. Show a preview, ask for a clear yes and check for an existing schedule. Verify that silence creates zero entries. Send missing ownership, timing conflicts or possible duplicates to the owner.",
+      "review": "Tagged release notes and API time, Dec 27 local Chicago, Dec 28 UTC. Trial behavior distinguished from proposed owner and duplicate checks.",
+      "lane": "agents_non_technical_people",
+      "coverage_labels": [
+        "Agents for Everyone"
+      ],
+      "permanent_route": "/stories/2026-12-31/dec31-agent-skill-repeat-with-consent/",
+      "agent_skills": true,
+      "topics": [
+        "Agent Skills",
+        "Recurring work",
+        "Consent"
+      ],
+      "image_alt_intent": "A completed report reaches a permission card before a single weekly calendar entry.",
+      "reading_time_minutes": 3,
+      "prior_reader_value_comparison": "Dec 29 teaching a reusable recap covered transfer to a colleague, Dec 28 preserved earlier requirements and Dec 30 tested abstention. Here check opt-in and repeated approvals against an existing schedule before creating persistent work.",
+      "top10_rank": 8,
+      "topic_id": "hermes-agent-112",
+      "original_narration_rights": "Unconfirmed. No full text authorized for recording in this handoff.",
+      "agent_skills_evidence": "Practice this skill. Supply the completed job, owner, frequency and time zone. Show a preview, ask for a clear yes and check for an existing schedule. Verify that silence creates zero entries. Send missing ownership, timing conflicts or possible duplicates to the owner.",
+      "how_it_works": "A suggestion appears after a suitable completed task. The trial allows one offer per chat and dismisses it when you type again. Saving needs approval. Checking existing routines is an extra safeguard in this exercise.",
+      "teaching_example": "A one-time report can turn into unwanted weekly mail. Test whether the assistant creates zero schedules without permission and exactly one after an authorized request.",
+      "limitations": "Nous Research describes a limited Hermes trial on eligible new installations. The counts are proposed tests. The release gives no measured reduction in duplicate work.",
+      "reader_exercise": "A colleague changes teams. Write a renewal notice for an approved routine that lists its purpose, current audience and the date it will stop unless renewed."
+    }
+  ],
+  "pending": "Read evidence limited to stated original main texts. Check metadata precision, protected fallback and media requirements, alternate eligible originals, topic roles, reader copy and final Watchlist before lock. No public narration or production readiness claimed.",
+  "editorial_provenance": {
+    "source_metadata": [
+      {
+        "story_id": "dec31-structured-browser-output",
+        "source_url": "https://github.com/huggingface/transformers.js/releases/tag/4.4.0",
+        "evidence_url": "https://github.com/huggingface/transformers.js/releases/tag/4.4.0",
+        "original_title": "Transformers.js v4.4 — Structured chat responses, faster WebGPU inference, and new models",
+        "original_date": "2026-12-28",
+        "date_precision": "timestamp",
+        "original_timestamp": "2026-12-28T17:59:13Z",
+        "observed_at": "2026-12-31T02:36:14Z"
+      },
+      {
+        "story_id": "dec31-robot-paused-clock",
+        "source_url": "https://arxiv.org/html/2612.41434v1",
+        "evidence_url": "https://arxiv.org/abs/2612.41434",
+        "original_title": "ProDigi Towards Generalized Dexterous Manipulation with Agentic Policies",
+        "original_date": "2026-12-24",
+        "date_precision": "timestamp",
+        "original_timestamp": "2026-12-24T18:57:01Z",
+        "observed_at": "2026-12-31T02:36:14Z"
+      },
+      {
+        "story_id": "dec31-image-edit-preservation",
+        "source_url": "https://qwen.ai/blog?id=qwen-image-3.5",
+        "evidence_url": "https://qwen.ai/blog?id=qwen-image-3.5",
+        "original_title": "Qwen-Image-3.5: From Generation to the 100th Edit",
+        "original_date": "2026-12-30",
+        "date_precision": "timestamp",
+        "original_timestamp": "2026-12-30T08:00:00Z",
+        "observed_at": "2026-12-31T02:36:14Z"
+      },
+      {
+        "story_id": "dec31-lease-audit-evidence",
+        "source_url": "https://blog.box.com/retail-optimization-builds-custom-agents-box-give-lease-auditors-more-time-analysis",
+        "evidence_url": "https://blog.box.com/retail-optimization-builds-custom-agents-box-give-lease-auditors-more-time-analysis",
+        "original_title": "Retail Optimization builds custom agents in Box to give lease auditors more time for analysis",
+        "original_date": "2026-12-28",
+        "date_precision": "timestamp",
+        "original_timestamp": "2026-12-28T23:57:38Z",
+        "observed_at": "2026-12-31T02:36:14Z"
+      },
+      {
+        "story_id": "dec31-agency-call-refusal",
+        "source_url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12776",
+        "evidence_url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12776",
+        "original_title": "공공분야 AI에이전트 전화상담 「긴급 가이드라인」 마련",
+        "original_date": "2026-12-30",
+        "date_precision": "day",
+        "observed_at": "2026-12-31T02:36:14Z"
+      },
+      {
+        "story_id": "dec31-agent-skill-repeat-with-consent",
+        "source_url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2",
+        "evidence_url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2",
+        "original_title": "Hermes Agent v1.1.2",
+        "original_date": "2026-12-28",
+        "date_precision": "timestamp",
+        "original_timestamp": "2026-12-28T02:40:07Z",
+        "observed_at": "2026-12-31T02:36:14Z"
+      }
+    ]
+  },
+  "archive_index_sha256": "d3cffc9e92617c30640ce8bfb0b2f108db8a2a8477c4e3740ad0d1362908692b",
+  "archive_scope": "Dec 24–30 titles and closest summaries plus 1230 indexed records searched by distinctive terms. Exact URL aliases and complete source rights still open.",
+  "trend_dispositions": [
+    "Qwen protected labels: provisional direct article",
+    "SpaceX/Claude report: event reporting, no selected hands-on source",
+    "Heuristic learning: not among retained technical choices, no comparison claimed",
+    "Spotify cohort: no retained dated workplace procedure",
+    "License revision: no retained selection or rights conclusion",
+    "Phone agents: provisional direct article",
+    "Peer review: no retained article, no clinical inference",
+    "Hermes: provisional same event, listing versus tag",
+    "SlopBench: earlier than 168 hours",
+    "OpenDesign: not selected, package listing alone insufficient"
+  ],
+  "book_mappings": [
+    {
+      "story_id": "dec31-structured-browser-output",
+      "book": "Reliable Generative AI",
+      "approved_url": "https://leanpub.com/reliablegenerativeai",
+      "concept_or_chapter": "Structured output",
+      "connection": "Replay three harmless fixtures against the exact tokenizer you ship. Count misplaced fragments in the visible response and unexpected tool executions separately. Require zero of both before enabling the feature, and keep authorization outside the parser.",
+      "what_to_study_next": "Sketch a streaming reply that stops halfway through a tool argument. Decide which incomplete parts your interface may display when the user reconnects."
+    },
+    {
+      "story_id": "dec31-robot-paused-clock",
+      "book": "Reliable Generative AI",
+      "approved_url": "https://leanpub.com/reliablegenerativeai",
+      "concept_or_chapter": "Robot control",
+      "connection": "Request both elapsed time and motion time before estimating throughput. Reconstruct a recorded episode with every wait included. If an object could move during a pause, flag that segment for review before using the demonstration to plan capacity.",
+      "what_to_study_next": "Compare two fictional engineering proposals. One shortens each pause, the other reduces the number of pauses. Give an example where the second saves more total time."
+    },
+    {
+      "story_id": "dec31-image-edit-preservation",
+      "book": "Generative AI Prompt Engineering Learning Ecosystem",
+      "approved_url": "https://leanpub.com/GenAILearn",
+      "concept_or_chapter": "Image editing",
+      "connection": "Give a reviewer the approved original and a proposed background change. Ask them to transcribe the product code and quantity from each image separately. Reject any difference, even if the new background looks convincing.",
+      "what_to_study_next": "Draft a brief for adapting a square poster to a narrow banner. Mark which elements may move, which may shrink and which need approval."
+    },
+    {
+      "story_id": "dec31-lease-audit-evidence",
+      "book": "Reliable Generative AI Context Engineering",
+      "approved_url": "https://leanpub.com/reliable-context-engineering",
+      "concept_or_chapter": "Lease auditing",
+      "connection": "Ask a second auditor to trace every proposed charge to a page, period and calculation basis. Track unsupported rows and review time alongside typing time. Keep exceptions outside the working spreadsheet until someone resolves them.",
+      "what_to_study_next": "Write a note to the document owner when two versions of a lease disagree about a fee. Request only the evidence needed to resolve the difference."
+    },
+    {
+      "story_id": "dec31-agency-call-refusal",
+      "book": "Reliable Generative AI Context Engineering",
+      "approved_url": "https://leanpub.com/reliable-context-engineering",
+      "concept_or_chapter": "Phone agents",
+      "connection": "In a fictional help desk rehearsal, separate public opening hours from questions about an individual application. Count how often the caller gets a clear human route when authority is uncertain. Check for any disclosure or repeat dial after the handoff.",
+      "what_to_study_next": "Draw a queue for one person and three calls from the same assistant. Decide how staff can recognize repeated requests without recording the entire conversation."
+    },
+    {
+      "story_id": "dec31-agent-skill-repeat-with-consent",
+      "book": "Reliable Generative AI",
+      "approved_url": "https://leanpub.com/reliablegenerativeai",
+      "concept_or_chapter": "Agent Skills",
+      "connection": "Practice this skill. Supply the completed job, owner, frequency and time zone. Show a preview, ask for a clear yes and check for an existing schedule. Verify that silence creates zero entries. Send missing ownership, timing conflicts or possible duplicates to the owner.",
+      "what_to_study_next": "A colleague changes teams. Write a renewal notice for an approved routine that lists its purpose, current audience and the date it will stop unless renewed."
+    }
+  ],
+  "podcasts": [
+    {
+      "source": "Latent Space",
+      "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+      "url": "https://latent.space/p/goodfire-2",
+      "original_date": "2026-12-26",
+      "published_at": "2026-12-26T23:44:20.000Z",
+      "duration_minutes": 81.96666666666667,
+      "focus": "Technical AI Engineering",
+      "summary": "Goodfire cofounder Daniel Balsam describes how a researcher can revisit an apparently mistaken warning. Starting from the same moment in a model’s run, the team samples several possible continuations and checks whether the model takes a shortcut. The interview gives the vendor’s account of this method. A warning alone cannot establish intent.",
+      "why_it_matters": "A model can finish a task correctly even when an earlier choice deserves review. Compare flagged and unflagged moments under similar conditions, then inspect the differences before changing your alert threshold.",
+      "additional_context": "Daniel Balsam discusses his team's interpretability research with Latent Space in a direct interview, including missed warnings and experiments on model behavior.",
+      "content_retrieved_at": "2026-12-31T02:22:27Z",
+      "verification": {
+        "identity_verified": true,
+        "duration_verified": true,
+        "content_reviewed": true,
+        "checked_at": "2026-12-31T02:22:27Z",
+        "runtime_source_url": "https://podcast.latent.space/feed.xml",
+        "episode_identifier": "01a2998b-bd11-7040-aaf7-4217ccff715f",
+        "episode_url": "https://latent.space/p/goodfire-2",
+        "duration_basis": "Publisher RSS itunes:duration 4918 seconds. Enclosure title confirmed in ID3. Ad variation possible.",
+        "content_review_basis": "Complete original timecoded agenda and accompanying account of the conversation, from opening to the last career discussion. RSS gives the endpoint. Count company background, financing and closing career discussion as other. Agenda-level estimate, without full listening.",
+        "playback_evidence": {
+          "checked_at": "2026-12-31T02:22:27Z",
+          "method": "Public MP3 range and FFmpeg audio-only decode. No interactive player claim.",
+          "result": "HTTP 206, matching ID3 title, decoded through 15.000 seconds. Decoder stopped intentionally. Publisher enclosure. Interactive test still needed."
+        }
+      },
+      "learning_objective": "Determine when an apparent false alarm merits a second look.",
+      "practical_action": "Use an offline, fictional task. Compare repeated outcomes for a flagged step and a matched control. Count observable shortcuts in each group.",
+      "selected_over": "The original technical interview provides a test procedure. The newer Commure interview had extensive business discussion and the voice episode mixes networking, product history and technical demonstrations. Neither was established to meet the AI threshold.",
+      "quality_review": {
+        "reviewer": "Production Monitor",
+        "reviewed_at": "2026-12-31T02:22:27Z",
+        "learning_objective": "A model can finish a task correctly even when an earlier choice deserves review. Compare flagged and unflagged moments under similar conditions, then inspect the differences before changing your alert threshold.",
+        "practical_action": "Use an offline, fictional task. Compare repeated outcomes for a flagged step and a matched control. Count observable shortcuts in each group.",
+        "selected_over_alternatives": "The original technical interview provides a test procedure. The newer Commure interview had extensive business discussion and the voice episode mixes networking, product history and technical demonstrations. Neither was established to meet the AI threshold.",
+        "content_evidence": {
+          "kind": "timecoded_agenda",
+          "url": "https://latent.space/p/goodfire-2",
+          "scope": "Complete original timecoded agenda and accompanying account of the conversation, from opening to the last career discussion. RSS gives the endpoint. Count company background, financing and closing career discussion as other. Agenda-level estimate, without full listening."
+        },
+        "promotional_risk": "medium",
+        "is_advertisement": false,
+        "promotional_assessment": "Goodfire has a financial interest in monitoring tools. Omit financing and product endorsements from the takeaway.",
+        "editorial_value_basis": "Goodfire cofounder Daniel Balsam describes how a researcher can revisit an apparently mistaken warning. Starting from the same moment in a model’s run, the team samples several possible continuations and checks whether the model takes a shortcut. The interview gives the vendor’s account of this method. A warning alone cannot establish intent. A model can finish a task correctly even when an earlier choice deserves review. Compare flagged and unflagged moments under similar conditions, then inspect the differences before changing your alert threshold.",
+        "editorial_form": "original_interview",
+        "editorial_form_rationale": "Daniel Balsam discusses his team's interpretability research with Latent Space in a direct interview, including missed warnings and experiments on model behavior.",
+        "editorial_segments": [
+          {
+            "start_seconds": 0,
+            "end_seconds": 430,
+            "kind": "other",
+            "topic": "Opening material, headlines, financing and company history"
+          },
+          {
+            "start_seconds": 430,
+            "end_seconds": 752,
+            "kind": "ai",
+            "topic": "Alignment defined through the behavior of a model facing a loophole"
+          },
+          {
+            "start_seconds": 752,
+            "end_seconds": 1165,
+            "kind": "ai",
+            "topic": "How to observe behavior changing as a model learns during post-training"
+          },
+          {
+            "start_seconds": 1165,
+            "end_seconds": 1684,
+            "kind": "ai",
+            "topic": "Reward hacking, agreement with bad advice and activation probes"
+          },
+          {
+            "start_seconds": 1684,
+            "end_seconds": 2450,
+            "kind": "ai",
+            "topic": "Representing learned behavior in code and separating model weights"
+          },
+          {
+            "start_seconds": 2450,
+            "end_seconds": 3051,
+            "kind": "ai",
+            "topic": "Finding a concept and testing explanations against unseen cases"
+          },
+          {
+            "start_seconds": 3051,
+            "end_seconds": 3580,
+            "kind": "ai",
+            "topic": "Interpretability predictions and where reasoning monitors miss behavior"
+          },
+          {
+            "start_seconds": 3580,
+            "end_seconds": 4320,
+            "kind": "ai",
+            "topic": "Looped transformers and the pace of frontier model development"
+          },
+          {
+            "start_seconds": 4320,
+            "end_seconds": 4918,
+            "kind": "other",
+            "topic": "Research funding, organizational discussion, career decisions and close"
+          }
+        ],
+        "estimated_editorial_ai_fraction": 0.7909719398129321
+      },
+      "written_reading_time_minutes": 1
+    },
+    {
+      "source": "The Cognitive Revolution",
+      "title": "AI:AM: Was 2026 the Last Normal Year? METR on Anthropic, an Agent Wedding, the New Math, a Token Tax",
+      "url": "https://www.cognitiverevolution.ai/ai-am-was-2026-the-last-normal-year-metr-on-anthropic-an-agent-wedding-the-new-math-a-token-tax/",
+      "original_date": "2026-12-30",
+      "published_at": "2026-12-30T16:48:19.000Z",
+      "duration_minutes": 122.6,
+      "focus": "Applied Generative AI for Knowledge Workers",
+      "summary": "Nathan Labenz and Prakash Narayanan examine what happens after an automated monitor flags unusual agent behavior. They discuss METR’s planted examples and the difficulty of checking a successor model with a related system. The show uses cloned narration in transitions and includes forecasts. The tests describe simulated incidents.",
+      "why_it_matters": "A warning can disappear before a person acts on it. Trace one harmless test alert through detection, routing and review. Record which step lost it and who will test the repair.",
+      "additional_context": "Nathan Labenz and Prakash Narayanan analyze monitoring tests and discuss human verification with invited guests. Hosts disclose cloned introductions and transitions plus a synthetic song.",
+      "content_retrieved_at": "2026-12-31T02:22:27Z",
+      "verification": {
+        "identity_verified": true,
+        "duration_verified": true,
+        "content_reviewed": true,
+        "checked_at": "2026-12-31T02:22:27Z",
+        "runtime_source_url": "https://feeds.megaphone.fm/RINTP3108857801",
+        "episode_identifier": "f4b4f82e-046e-11f2-b3a0-9b8159a7a702",
+        "episode_url": "https://www.cognitiverevolution.ai/ai-am-was-2026-the-last-normal-year-metr-on-anthropic-an-agent-wedding-the-new-math-a-token-tax/",
+        "duration_basis": "Publisher RSS itunes:duration 7356 seconds. Enclosure title confirmed in ID3. Ad variation possible.",
+        "content_review_basis": "Publisher's second chapter list with sponsor inserts, checked against the indexed timecoded transcript at multiple points, plus original notes. First list uses a shorter clock. RSS duration is used for final boundary. Identified breaks removed and uncertain parts charged to other. Editorial estimate only.",
+        "playback_evidence": {
+          "checked_at": "2026-12-31T02:22:27Z",
+          "method": "Public MP3 range and FFmpeg audio-only decode. No interactive player claim.",
+          "result": "HTTP 206, matching ID3 title, decoded through 15.000 seconds. Decoder stopped intentionally. Direct traffic.megaphone.fm/RINTP1873244543.mp3 after tracking redirect timeout. Earlier public Megaphone embed 2 to 6 seconds documented in video supplement."
+        }
+      },
+      "learning_objective": "Locate the first failed handoff in an AI monitoring process.",
+      "practical_action": "Draw a four-column sheet for a harmless simulated alert. Record what was detected, where it went, who reviewed it and what changed.",
+      "selected_over": "Examines how an alert reaches a reviewer across multiple stages. The interview with Goodfire focuses instead on testing an individual warning.",
+      "quality_review": {
+        "reviewer": "Production Monitor",
+        "reviewed_at": "2026-12-31T02:22:27Z",
+        "learning_objective": "A warning can disappear before a person acts on it. Trace one harmless test alert through detection, routing and review. Record which step lost it and who will test the repair.",
+        "practical_action": "Draw a four-column sheet for a harmless simulated alert. Record what was detected, where it went, who reviewed it and what changed.",
+        "selected_over_alternatives": "Examines how an alert reaches a reviewer across multiple stages. The interview with Goodfire focuses instead on testing an individual warning.",
+        "content_evidence": {
+          "kind": "timecoded_agenda",
+          "url": "https://www.cognitiverevolution.ai/ai-am-was-2026-the-last-normal-year-metr-on-anthropic-an-agent-wedding-the-new-math-a-token-tax/",
+          "scope": "Publisher's second chapter list with sponsor inserts, checked against the indexed timecoded transcript at multiple points, plus original notes. First list uses a shorter clock. RSS duration is used for final boundary. Identified breaks removed and uncertain parts charged to other. Editorial estimate only."
+        },
+        "promotional_risk": "medium",
+        "is_advertisement": false,
+        "promotional_assessment": "Named sponsors and synthetic presentation disclosed. Sponsor intervals excluded from editorial share.",
+        "editorial_value_basis": "Nathan Labenz and Prakash Narayanan examine what happens after an automated monitor flags unusual agent behavior. They discuss METR’s planted examples and the difficulty of checking a successor model with a related system. The show uses cloned narration in transitions and includes forecasts. The tests describe simulated incidents. A warning can disappear before a person acts on it. Trace one harmless test alert through detection, routing and review. Record which step lost it and who will test the repair.",
+        "editorial_form": "expert_analysis",
+        "editorial_form_rationale": "Nathan Labenz and Prakash Narayanan analyze monitoring tests and discuss human verification with invited guests. Hosts disclose cloned introductions and transitions plus a synthetic song.",
+        "editorial_segments": [
+          {
+            "start_seconds": 0,
+            "end_seconds": 224,
+            "kind": "other",
+            "topic": "Introduction to the program and show framing"
+          },
+          {
+            "start_seconds": 224,
+            "end_seconds": 332,
+            "kind": "advertisement",
+            "topic": "Mercury Command identified sponsorship break"
+          },
+          {
+            "start_seconds": 332,
+            "end_seconds": 707,
+            "kind": "ai",
+            "topic": "How planted traces test an AI deployment monitor and reviewer chain"
+          },
+          {
+            "start_seconds": 707,
+            "end_seconds": 957,
+            "kind": "ai",
+            "topic": "Shared behavior of successive models and limits on independent review"
+          },
+          {
+            "start_seconds": 957,
+            "end_seconds": 1067,
+            "kind": "advertisement",
+            "topic": "Claude and Deepgram sponsor messages"
+          },
+          {
+            "start_seconds": 1067,
+            "end_seconds": 1862,
+            "kind": "ai",
+            "topic": "Related models and issues with AI supervising its own successors"
+          },
+          {
+            "start_seconds": 1862,
+            "end_seconds": 1994,
+            "kind": "advertisement",
+            "topic": "SerpApi and Granola commercial break"
+          },
+          {
+            "start_seconds": 1994,
+            "end_seconds": 2548,
+            "kind": "ai",
+            "topic": "Unintended social activity among internal agents and tool permissions"
+          },
+          {
+            "start_seconds": 2548,
+            "end_seconds": 2865,
+            "kind": "other",
+            "topic": "Scorecard recap excluded from the AI estimate"
+          },
+          {
+            "start_seconds": 2865,
+            "end_seconds": 4090,
+            "kind": "ai",
+            "topic": "Year in AI and the changing availability of open model families"
+          },
+          {
+            "start_seconds": 4090,
+            "end_seconds": 5136,
+            "kind": "ai",
+            "topic": "Mathematical results produced with AI and the difficulty of human checking"
+          },
+          {
+            "start_seconds": 5136,
+            "end_seconds": 5420,
+            "kind": "other",
+            "topic": "General science and theory discussion conservatively excluded"
+          },
+          {
+            "start_seconds": 5420,
+            "end_seconds": 6241,
+            "kind": "ai",
+            "topic": "Predictions on AI governance, international competition and regulation"
+          },
+          {
+            "start_seconds": 6241,
+            "end_seconds": 7138,
+            "kind": "ai",
+            "topic": "Debate over AI rights, automation in biology, robotics, work and taxes"
+          },
+          {
+            "start_seconds": 7138,
+            "end_seconds": 7356,
+            "kind": "other",
+            "topic": "Closing remarks, song and residual time including feed timing variation"
+          }
+        ],
+        "estimated_editorial_ai_fraction": 0.8511276049100771
+      },
+      "written_reading_time_minutes": 1
+    }
+  ],
+  "media_topic_review_notes": [
+    "Goodfire interview studies counterfactual continuations at a flagged model step. AI:AM discusses the operational routing of METR synthetic incidents, a separate event and decision. Do not center the agent wedding, covered Dec 28. Close thematic overlap warrants review.",
+    "The Cognitive Revolution ran Dec 24 with a different episode, outside the prior three but inside the preferred seven. No Latent Space among Dec 24–30. Neither exact title repeated in the 1,230-entry index. Check program identifiers, aliases and publisher episode URLs before seal.",
+    "AWS meeting consent concerns opting into recording, distinct from the Hermes scheduling decision and a service desk checking authority. Telekom translation illustrates separation of speech translation from taking action. TheCircle classification reserve covers threshold choice rather than streaming output boundaries. Retain only candidates satisfying role and full-review checks."
+  ],
+  "local_validation": {
+    "basis": "Provisional 6 IDs, publisher URLs and revised copy. No real lock yet.",
+    "check_practice_handoff": "6 In Practice and 6 dialogues matched. Phase One leads, learning, audio and figures bindings enabled. Actual art, cue alignment and decoded durations are untested.",
+    "verifyClaims": "No numeric percentage triggers. Hermes half of eligible installs verified against release notes.",
+    "strict_trend_check": "30 attempted, 0 missing, MATCHES_EDITION_BUNDLE on provisional bindings only. Use trend_search_coverage_revision from monitor-0215-reviewed-stories.json, reassess before saving final coverage.",
+    "index": "481 exact eligible ids verified. 13 inspection rows from actual review of candidate outputs. Only one full dated Box article credited in this ledger. Other automated index hits excluded from numerator.",
+    "diversity": "5 machine publisher identities across six. GitHub counts as one for both releases."
+  }
+}
