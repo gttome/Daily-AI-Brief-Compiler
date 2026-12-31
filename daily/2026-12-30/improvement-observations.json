@@ -11,7 +11,8 @@
     "image-job.json": "7f42d289a9a139dcfa1c68c28186ed84e9b5abae861ac1ed7e141d4486f761ed",
     "image-manifest.json": "b54fa3e090d158a2566ac6a07ee5e3b6bc57d2da40de294c75fa3ce11af18296",
     "image-recurring-assignment.json": "8c66c3f9134b02e244508d582ea7d60e8248eddcfc2871c7c631294a80eb679e",
-    "image-timing.json": "045bd776f3e676680922c39363738d2aa4612a1f0aaa998219d8e3abee66f481",
+    "image-release.json": "293bec56b6e04717937d1fee88a558c337d0bc5a9abc153ff01e3ad7ef7a7ced",
+    "image-timing.json": "fd81e0a4ceceaeb2d6d36acddaf4b0c24a26275b2388dbe140efa64011722042",
     "image-worker-state.json": "07669781fc930a00736dc2dce30cbf0e5dfec206b6f7935607e359deb2ca6b46",
     "in-practice-playback.json": "7182b882ab555e4d416ecfdce7297bdf82af36abbe44f215ae589b76d18d64b2",
     "in-practice-status.json": "8ce57e69d835a35a126c0e419563abdce53d575557f4211ffe46cf363b5ce11c",
@@ -31,12 +32,12 @@
     "top10-after-action.json": "0e8da0cd81959fbfc03ea306eddda8c6363e723fac122550f6722b3675fe2082",
     "top10-baseline.json": "bcb0e6514cc428837f729b3590505394e8051610aa9cf8eaa8cd9544bcba2a37",
     "top10-outcome-baseline.json": "c17bf2b7b954838b40b9a8ea71ac49ebd1c7a87a802ba5909c2d5ae4b2cdc4bc",
-    "top10-previous-aar.json": "c4c2c40c96236c91b92d54aedf93c96f5a2de2b7a88584480a169a56b79ab339",
+    "top10-previous-aar.json": "d308df2023838c152998eb1e4020bc215ad2ed11cd0021a25764fc58047338ff",
     "top10-previous-report.json": "6318fdee881439fafcee643c84111d96a4c87ccb2b9ba7cf30ce6e5fe2d4e9f9",
-    "top10-report-source.json": "d7410752a5dd46e6dc43526a4c787baa84e60a93976d4d37f6f80b7d2e4874ab",
+    "top10-report-source.json": "c596ffa01226e6a4081c4b858cc772a8ed211e2411cae053afb4547750b368b5",
     "top10-report.json": "de35218f5a0eb731969df8bffe55b320bf6fb6f2017ab46d5eac5a41b011c112",
     "trend-consumed-report.json": "de35218f5a0eb731969df8bffe55b320bf6fb6f2017ab46d5eac5a41b011c112",
-    "trend-consumed-source.json": "a09d58ca1c240021ee0bfd135c2bbca331b1fafc0706490f2c91dee1d9cd13c9",
+    "trend-consumed-source.json": "137ea9bc70505402c1ecd5696e75b6f5b1920970e3626d66f45622aff91b44d8",
     "trend-consumed-verification.json": "9a5ccf3dc91403989cc07d04044f5127fe9ae3591ccd5f258fbf8bbc16f7487c",
     "trend-input.json": "7a843ab09e2c192b6de6115930f46bdda317258479bd888b92c258110140013d",
     "trend-search-coverage.json": "2f4915226256efb37017b989c4936852ffc9cd77a1d60ff8871f6320233fa2e7",
@@ -44,7 +45,7 @@
   },
   "production_state": {
     "compiler": "NOT_VERIFIED",
-    "premium_images": "RELEASE_NOT_VERIFIED",
+    "premium_images": "NOT_RECORDED",
     "top10_search": "RECEIPTS_OBSERVED",
     "autonomy": "FAIL_OWNER_RECOVERY"
   },
@@ -538,8 +539,8 @@
     "coverage_percent": 3,
     "coverage_numerator": 13,
     "coverage_denominator": 481,
-    "first_pass_accepted": null,
-    "image_attempts": null,
+    "first_pass_accepted": 5,
+    "image_attempts": 8,
     "top10_linked_items": null,
     "publication_failures": 0
   },
@@ -617,7 +618,30 @@
   ],
   "source_reviews": null,
   "source_review_missing_resource_ids": null,
-  "image_rejections": null,
+  "image_rejections": {
+    "total": 2,
+    "classified": [
+      {
+        "story_id": "dec31-lease-audit-evidence",
+        "attempt": 1,
+        "defect_codes": [
+          "LAYOUT"
+        ],
+        "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/image-package/2026-12-31-native-primary/external-image-packages/2026-12-31/reviews/dec31-lease-audit-evidence-attempt1-rejection.json"
+      },
+      {
+        "story_id": "dec31-lease-audit-evidence",
+        "attempt": 2,
+        "defect_codes": [
+          "PSEUDO_WRITING",
+          "UNALLOWLISTED_TEXT",
+          "CAUSAL_CONNECTOR"
+        ],
+        "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/image-package/2026-12-31-native-primary/external-image-packages/2026-12-31/reviews/dec31-lease-audit-evidence-attempt2-rejection.json"
+      }
+    ],
+    "unclassified": 0
+  },
   "resilience": {
     "status": "RECORDED",
     "reviewed_topics": 10,
