@@ -3,15 +3,15 @@
   "edition_date": "2026-12-31",
   "cycle_date": "2026-12-30",
   "cycle": "2026-12-30",
-  "checked_at": "2026-12-31T03:32:25Z",
+  "checked_at": "2026-12-31T05:09:51.274Z",
   "role": "Monitor",
   "execution_id": "recovery-dec31-1798681392054",
-  "owner": "monitor-20261231-031503-ct30-production",
+  "owner": "dec31-publication-verification-1798693758148",
   "shadow_sha": "3768e06e9fbb02ff7c8473cfd5aa8c32f58cbe46",
   "protected_main": "93f6407d2811e579231f5b1a10e95e05683a0db2",
-  "stage": "PROTECTED_COMPILER_DISPATCHED",
-  "pending_stage": "PROTECTED_COMPILER_DISPATCHED",
-  "publication": false,
+  "stage": "RELEASED_VERIFIED",
+  "pending_stage": "BACKUP_VERIFICATION",
+  "publication": true,
   "selection_locked": true,
   "ranking": {
     "commit": "27c1f43c996dbad6d9d705ad5288c4af57f8297e",
@@ -72,12 +72,12 @@
   ],
   "aar": "recovery/2026-12-31-editorial-aar.md",
   "next_actions": [
-    "Follow protected compiler 52894528542 attempt 1 job 163754377733, verify seal 3768e06e and bundle digest against READER_STAGED and job/index. Request only the existing image worker when eligible. Verify six live, final selector, independent backup and combined AAR."
+    "Monitor verifies private backup and reporting only. Do not redispatch this verified edition."
   ],
   "workflow_id": 52894528542,
   "workflow_attempt": 1,
   "schema_version": "production-checkpoint-v1",
-  "heartbeat": "2026-12-31T03:32:25Z",
+  "heartbeat": "2026-12-31T05:09:51.274Z",
   "completed_paths": [
     {
       "path": "shadow-runs/2026-12-31/editorial/trend-input.json",
@@ -204,7 +204,7 @@
       "blob": "88430edffef9191bc4bf3039093b253ef155bb09"
     }
   ],
-  "writer_lease_until": "2026-12-31T03:32:25Z",
+  "writer_lease_until": "2026-12-31T05:09:51.274Z",
   "runtime": {
     "observed": "ChatGPT Work Mode (Codex managed cloud shell)",
     "local_node": "v24.24.0",
@@ -278,7 +278,7 @@
     "days_no_new": 4,
     "material_update_lead": "dab-topic-consumer-agent-task-permissions; verify Korean receiving-side controls, independent coverage versus Dec 18 Google grant/revocation."
   },
-  "next_action": "Follow protected compiler 52894528542 attempt 1 job 163754377733, verify seal 3768e06e and bundle digest against READER_STAGED and job/index. Request only the existing image worker when eligible. Verify six live, final selector, independent backup and combined AAR.",
+  "next_action": "Monitor verifies private backup and reporting only. Do not redispatch this verified edition.",
   "signed_preseal_receipt": {
     "schema_version": "daily-compiler-preseal-video-receipt-v1",
     "edition_date": "2026-12-31",
@@ -371,14 +371,14 @@
     ]
   },
   "maximum_remaining_authorized_window_until": "2026-12-31T01:35:31Z",
-  "precise_blocker": "Follow protected compiler 52894528542 attempt 1 job 163754377733, verify seal 3768e06e and bundle digest against READER_STAGED and job/index. Request only the existing image worker when eligible. Verify six live, final selector, independent backup and combined AAR.",
+  "precise_blocker": null,
   "technical_verification": {
     "aws_decode_exit": 0,
     "aws_audio_and_video_decoded_to_seconds": 313.233333,
     "aws_video_frames": 9397,
     "scope": "full coded streams decoded, not continuous audiovisual editorial observation, not signed proof"
   },
-  "aar_blob": "82b7efaf1949c656aeee000211e43778aebefc49",
+  "aar_blob": "a4c1bc366f131ce5e45acd0e8e35b37d1ade0a42",
   "milestone_history": [
     "published Dec30 verified",
     "Dec31 startup preflight",
@@ -389,9 +389,11 @@
     "review preflight"
   ],
   "image": {
-    "status": "WAITING_FOR_READER",
-    "job": null,
-    "work": "Do not generate from unlocked draft. Once Monitor verifies staged shadow-pages-history revision plus immutable exact six IDs and job, request existing image worker once."
+    "status": "RELEASED_VERIFIED",
+    "job": "7f42d289a9a139dcfa1c68c28186ed84e9b5abae861ac1ed7e141d4486f761ed",
+    "run": 52904796292,
+    "verified": 6,
+    "contexts": 24
   },
   "protected_video_request": "d02b5e5a1cdbea9fbb6381cb72720589ed93550e",
   "protected_video_receipt": "dfc820ea793a65f1b936f969ccdf2e56b8c6799a",
@@ -401,11 +403,12 @@
     "release_intent": true
   },
   "reader": {
-    "latest_verified_edition": "2026-12-30",
-    "latest_verified_revision": "a84abe7ffd8f6e36e2c8d2ae7009948b41de1ff9",
-    "edition_reader_http": 404,
-    "edition_top10_http": 404,
-    "stage": "NOT_STAGED"
+    "latest_verified_edition": "2026-12-31",
+    "latest_verified_revision": "37cea95ad6265d596b520a3137c9d5e3078ef785",
+    "edition_reader_http": 200,
+    "edition_top10_http": 200,
+    "stage": "final",
+    "sequence": 36
   },
   "image_worker_handoff": {
     "status": "WAITING_FOR_READER",
@@ -438,8 +441,8 @@
     "lock_by": "2026-12-31T05:47:08.300Z",
     "sha256": "0750122f405e4c91e3daafc014eb82d1bc5156cb30b83a20361e427c9d74d629"
   },
-  "heartbeat_at": "2026-12-31T03:32:25Z",
-  "heartbeat_utc": "2026-12-31T03:32:25Z",
+  "heartbeat_at": "2026-12-31T05:09:51.274Z",
+  "heartbeat_utc": "2026-12-31T05:09:51.274Z",
   "guard_2055_source_retrieval": {
     "head": "c50e64f0a7ccd01e1e3578228ba1918f27406ce2",
     "files": [
@@ -528,5 +531,14 @@
     "compiler_attempt": 1,
     "compiler_job": 163754377733,
     "id": 52894528542
+  },
+  "final_publication_check": {
+    "at": "2026-12-31T05:09:51.274Z",
+    "run": 52904796292,
+    "result": "success",
+    "selector": "37cea95ad6265d596b520a3137c9d5e3078ef785",
+    "verified_html_json_xml": 25,
+    "verify_six_exit": 0,
+    "private_backup": "not assessed by this role"
   }
 }
