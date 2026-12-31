@@ -1,0 +1,149 @@
+{
+  "edition_date": "2026-12-31",
+  "articles": {
+    "dab-story-compiler-2026-12-31-dec31-structured-browser-output": {
+      "title": "What should a chat window display when a model requests a tool?",
+      "url": "https://github.com/huggingface/transformers.js/releases/tag/4.4.0",
+      "dialogue": [
+        "H|I have a peculiar customer support ticket. The customer says our chat window showed a little piece of computer code. By the time they took a screenshot, all they could see was a perfectly ordinary sentence about a delivery.",
+        "M|I would believe them enough to ask for a replay with fictional data. An application can receive a reply a few characters at a time. The screen can be wrong for a moment even if the message stored at the end looks fine.",
+        "H|What might that piece of code have been?",
+        "M|One possibility is a request to use a tool. Suppose the assistant wants the parcel service to look up a delivery. There can be a message intended for the customer, a request intended for the service, and other text produced during generation. They have different destinations.",
+        "H|Is this where the new Transformers J S release comes in?",
+        "M|Yes. Hugging Face describes a change in version four point four. For supported chat models, the software can use a response template supplied with the tokenizer. That template describes how to recognize the different parts of an assistant message.",
+        "H|I usually think of a tokenizer as the thing that turns words into numbers. What does it know about a parcel service?",
+        "M|It needs no knowledge of parcels. Different models mark the boundaries of their replies differently. The template helps the software interpret those markers. The application can then look for the answer in one field and requested tool calls in another. A separate field can hold reasoning when present.",
+        "H|So we can just display the answer field and close the ticket?",
+        "M|That is a sensible starting point for a complete message. Our customer saw something while the answer was arriving. The release also describes events that announce when a region opens, when pieces arrive and when it closes. We need to inspect how the interface responds to those events.",
+        "H|What about a team expecting every answer to arrive as a little form with named fields? Could it force the whole reply to fit one format?",
+        "M|It can constrain output, but the timing matters. With a compatible response template and matching settings, the processor can wait for the answer before applying its format rules. Without the right support the constraint can begin at the first token. The authors also tell developers to make a fresh processor for each call.",
+        "H|A form can be filled out correctly and still request something the customer never authorized.",
+        "M|Exactly. Recognizing a request to change a delivery address gives the application a chance to check permission. The request itself provides no evidence that permission exists. A display fix and an authorization test answer separate questions.",
+        "H|Which question would you put first when investigating the ticket?",
+        "M|I would capture the sequence of visible changes with simulated tool calls and a recognizable dummy marker. I want to know whether that marker ever reaches the customer’s screen. Then I would repeat the test with a different supported template and with an interrupted reply.",
+        "H|And when the support team asks what we learned?",
+        "M|Give them the exact model, template and application version tested, the first frame where a wrong fragment appeared, and the observed action count. That gives an engineer a specific defect to reproduce and gives the customer a much better answer than a screenshot of the finished message."
+      ]
+    },
+    "dab-story-compiler-2026-12-31-dec31-robot-paused-clock": {
+      "title": "How long did the simulator wait for the robot to think?",
+      "url": "https://arxiv.org/html/2612.41434v1",
+      "dialogue": [
+        "H|I watched a robot stack bowls this morning. Here is the question I wish I had asked before the video ended. How much time went by while absolutely nothing appeared to happen?",
+        "M|That turns out to be one of the most interesting measurements in the ProDigi paper from Proception AI. The researchers counted time that a simulation spent paused while an agent decided what to do.",
+        "H|Can we start with the movement itself? Stacking bowls looks like a single task to me.",
+        "M|It is a whole sequence of decisions. The agent gets images and joint measurements. In the baseline setup it plans about one second of motion at a time for fifty seven joints. After the movement it can observe the result and decide what comes next.",
+        "H|So a second of movement could have a fairly long planning meeting attached to it.",
+        "M|It could. Across one hundred and twenty baseline episodes, the median accumulated wait per episode was four minutes and thirty seconds. That figure combines the pauses within an episode. We do not know how long a particular decision took from that statistic.",
+        "H|Why let the simulation stop? That sounds awfully generous to a controller.",
+        "M|It lets researchers examine whether a plan can accomplish a task under controlled conditions. It also makes the result harder to translate to a room where gravity keeps working. A bowl can shift in the hand while the agent considers its next move.",
+        "H|Did they actually take the robot out of the simulator?",
+        "M|Yes. They tried five tasks with the physical robot, three trials each. Twelve of those fifteen trials succeeded. The bowl stack succeeded in all three recorded attempts. Sorting waste was one of the tasks with a miss.",
+        "H|That small breakdown is useful. I could easily have watched the best three clips and walked away with a very different impression.",
+        "M|There is a second wrinkle. The simulated benchmark gave credit for one hundred and ten tasks. Reviewing scoring errors brought the authors’ count to one hundred and thirteen. They describe utensils sticking above the rim and a placement that had registered without ending the task. The physical trials have their own count and much narrower scope.",
+        "H|Did they try giving the agent a longer movement to plan so it would need fewer decisions?",
+        "M|They did. With thirty two steps instead of fifteen, the median accumulated wait fell from four minutes thirty seconds to three minutes forty five. The longer version solved one fewer task. A longer movement also leaves a longer interval before a fresh look in that setup.",
+        "H|So if a team cares about speed, it has a trade to investigate. What would persuade you to try a longer plan?",
+        "M|First I would want a record of when contact becomes uncertain. A long uninterrupted reach across empty space and a long movement with a loose object pose different problems. I would separate those cases and compare the time saved with the opportunities lost to correct a slip.",
+        "H|What should a manager ask for at the next demonstration?",
+        "M|Ask to see a complete run with a clock in view. Include the time before motion, the gaps between attempts and the recovery from a miss. A task score tells you whether the robot reached a goal. A clock helps you decide whether the way it got there suits the work."
+      ]
+    },
+    "dab-story-compiler-2026-12-31-dec31-image-edit-preservation": {
+      "title": "Did the editor change the label along with the background?",
+      "url": "https://qwen.ai/blog?id=qwen-image-3.5",
+      "dialogue": [
+        "H|I would like to give you a tiny editing assignment. Here is a made up advertisement for a jar of honey. Change the kitchen behind it from a summer scene to a winter scene. How many things did I just ask you to do?",
+        "M|I heard one requested change and quite a few promises that you probably expect me to keep. The weight on the label, the shape of the jar, the position of the logo and the color of the honey all need to survive.",
+        "H|I never mentioned the weight. Why would the editor touch it?",
+        "M|A generated revision can redraw parts of an image. If the label is small, a change in one digit can be easy to overlook. That possibility makes a new demonstration from the Qwen team particularly interesting.",
+        "H|Is that the one where they keep adding letters to an image?",
+        "M|Yes. Their post on Qwen Image three point five includes a sequence of one hundred and fifty eight edits to build up a letter a character at a time. Each new instruction arrives after a lot of work that the next edit needs to preserve.",
+        "H|I find that more persuasive than a gallery of beautiful final pictures. I can follow what the authors asked for.",
+        "M|It is helpful for understanding what they attempted. They also show a chart coming together over fifty two steps. In each case the reader can inspect the progression. We still lack a failure rate for the kinds of labels a catalog team might use.",
+        "H|Let me push back. If the model can hold onto a whole letter over that many changes, our single background swap sounds pretty modest.",
+        "M|The text in their example and the print on a curved jar present different conditions. A reflection, a small typeface or the way the label wraps around an edge could matter. We would have to test those details before promising the same result.",
+        "H|What would that test look like if the designer only has an afternoon?",
+        "M|Choose a few approved sample images with different difficulties. Include large clear type, tiny digits and a logo that crosses a seam. Give each image the same background request. Decide which details need an exact match before anyone sees the results.",
+        "H|Who gets to judge? I worry that the designer will fall in love with the snowy window and forgive everything else.",
+        "M|Give one person the creative decision and another the factual check. A designer could score whether the new setting fits the campaign. A colleague could copy the visible quantities into a separate record, with an option for unreadable print. Keeping those judgments separate lets the team learn from both.",
+        "H|What if the new image looks fantastic, but one of the digits fails that check?",
+        "M|Keep the winter concept. Ask for a revision using the original approved product layer if the team has one. Check the exported image at the size a customer will actually see. A perfect master can still become unreadable in a thumbnail.",
+        "H|I like that distinction. The creative idea can survive even when the file has to go back.",
+        "M|Exactly. The useful question after a long editing demonstration is which details have to stay true in your own work. Put those details in the brief and give somebody responsibility for checking the final file."
+      ]
+    },
+    "dab-story-compiler-2026-12-31-dec31-lease-audit-evidence": {
+      "title": "Which lease figures are ready for the spreadsheet?",
+      "url": "https://blog.box.com/retail-optimization-builds-custom-agents-box-give-lease-auditors-more-time-analysis",
+      "dialogue": [
+        "H|There is a particular kind of spreadsheet error I find hard to catch. The amount is right, the date is right and the formula works. Somehow the answer still belongs to somebody else.",
+        "M|You might enjoy a lease audit. Imagine two tenants with similar names in the same shopping center. A perfectly copied amount can cause trouble if the person doing the review loses track of which space and which period it covers.",
+        "H|What prompted you to pick that example?",
+        "M|Box published a customer account about Retail Optimization, a firm that audits retail leases. Its staff work through leases and expense records and move details into existing spreadsheet templates. The interesting part is how much judgment hides inside what looks like typing.",
+        "H|What are they looking for in the documents?",
+        "M|Expense categories, amounts, administrative fees and the figures used to calculate each tenant’s share. A number can appear once as a building total and again as the basis for allocating a cost. The label next to it matters as much as the digits.",
+        "H|And I suppose every landlord has a favorite way of laying out a statement.",
+        "M|That is part of the challenge described by the customer. Some records arrive as scans, others as spreadsheets or word processing documents. Box says its consulting team worked with the firm on a custom agent to organize details into tables the auditors can copy into their templates.",
+        "H|The ability to handle different forms sounds impressive. How do we know how often the resulting rows are accurate?",
+        "M|We cannot get that answer from the reported range of forms the system can process. Think about a clerk who can open every file in the cabinet. You would still want to check whether the clerk classified each expense correctly. This is a customer account published by the supplier, with no independent field accuracy study.",
+        "H|Suppose I run a small audit team. Would it make sense to time the copying work before we decide whether to try something similar?",
+        "M|I would time it, and keep the clock running through verification. Say one person saves ten minutes entering the data but another spends fifteen minutes tracking down an unclear line. In that invented example the team loses five minutes. Separating those steps tells you where the extra work landed.",
+        "H|What would make the second person’s job easier?",
+        "M|A direct way back to the evidence. Give the reviewer the source document, the page, the applicable period and enough of the surrounding label to understand the amount. If the table combines figures from two pages, preserve both references. Ask the reviewer to reconstruct the calculation from those pages.",
+        "H|Could we start with the simple forms and expand once that works?",
+        "M|Certainly, provided the results say which forms were tested. I would keep some difficult examples aside for a later check. A changed layout, a missing attachment and a corrected statement are useful ways to discover whether the process surfaces uncertainty.",
+        "H|And your rule for putting a row into the working spreadsheet?",
+        "M|A reviewer should be able to explain what the amount means and why it belongs to that tenant for that period. When the explanation depends on a document nobody has, keep the question open. A tidy table is a useful starting point for that conversation."
+      ]
+    },
+    "dab-story-compiler-2026-12-31-dec31-agency-call-refusal": {
+      "title": "When should a phone agent hand the call back?",
+      "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12776",
+      "dialogue": [
+        "H|Have you ever asked somebody to make a call for you because the line is only open during your working hours?",
+        "M|I have, and the first thing I usually explain is what I need them to ask. I rarely think about what the person answering the phone will need to know about me.",
+        "H|Now imagine the caller is a software assistant. It sounds confident, it has your question and it has all afternoon to keep trying. What happens to the person at the other end?",
+        "M|South Korea’s Personal Information Protection Commission described that problem in a joint government announcement about calls to public agencies. Staff were getting requests involving personal information without a clear way to establish whether the person concerned had actually asked the assistant to call.",
+        "H|I can picture a perfectly ordinary question turning into that problem halfway through a conversation.",
+        "M|Give me an example.",
+        "H|A parent asks which days a recreation program meets. The desk gives the public schedule. Then the assistant asks which group the parent’s child is in. The same person answers both questions, but now the conversation concerns an individual child.",
+        "M|That is a useful fictional case. The desk worker has a reason to pause even if the first exchange went beautifully. The fact that an assistant knows a name tells the worker very little about what the person authorized.",
+        "H|Would it be easier for a busy desk to turn away every automated caller?",
+        "M|Easier to explain, perhaps. The announcement recognizes that people can benefit from these services. A blanket refusal would also eliminate useful calls about hours or available services. The guidance asks institutions to develop procedures that reflect their own circumstances.",
+        "H|There is another cost here. You mentioned the assistant having all afternoon. The people waiting behind it probably do not.",
+        "M|The commission also reported long and repeated calls. Imagine our assistant interprets the end of an unresolved call as a signal to try again. Each new call takes a little time away from another family, and the missing permission never appears.",
+        "H|What would make that less likely?",
+        "M|Give the person who answers a clear way to say that this question needs a different route. Then give the assistant a way to recognize that instruction and take it back to the person who asked. That is our proposed rehearsal for a service desk. We have no measured outcome for that design from the announcement.",
+        "H|How would you know whether the rehearsal went well?",
+        "M|Listen to the closing words of the call. Did the assistant tell the parent what to do next? Did the worker finish without disclosing personal details? Then check whether another call started automatically. The final question can reveal a problem that is invisible in a transcript of the first call.",
+        "H|So a helpful assistant could come back with the original question unanswered and still have done something useful.",
+        "M|Absolutely. It can save the person time by finding the right human route and explaining where its own authority ended. That also lets the desk worker get back to the queue. When you review a service like this, ask both sides of the call what a good ending sounds like."
+      ]
+    },
+    "dab-story-compiler-2026-12-31-dec31-agent-skill-repeat-with-consent": {
+      "title": "Agent Skill: Ask before turning a one-time job into a routine",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2",
+      "dialogue": [
+        "H|I told an assistant that the Friday report looked great. It asked if I wanted one every week. I was already thinking about something else. Should I have to remember to cancel anything?",
+        "M|In the scheduling experiment described by Nous Research, an offer needs permission before anything is saved. If you type your next message, the card disappears. You can carry on with the conversation.",
+        "H|That sounds almost too small to be an interesting product change.",
+        "M|Small choices can have a long life when they create recurring work. A report that takes a few minutes to check can keep arriving for months after the project ends. A person needs to know when a suggestion becomes a commitment.",
+        "H|Who actually gets to try this feature?",
+        "M|The release notes for Hermes Agent version one point one point two describe a limited trial. It covers half of new installations that share usage metrics. Existing installations and messaging apps are outside that trial. A person who cannot find the card may be looking in a place where it never appears.",
+        "H|And if I keep asking for similar reports in the same conversation, am I going to get a fresh sales pitch every time?",
+        "M|The notes describe at most one offer per chat after a task that might make sense to repeat. That limits interruption in the conversation. It leaves a separate question for anyone managing work across multiple chats.",
+        "H|Let me guess. I already scheduled the same report on Monday and forgot about it by Friday.",
+        "M|Exactly. Imagine two colleagues each decide to be helpful. They approve the same weekly inventory check in separate conversations. Both gave a clear yes. The team still ends up reviewing the same report twice.",
+        "H|So what can someone who has never built an agent do about that?",
+        "M|Teach a short routine in ordinary language. Call it preview before repeating. Start with the finished job and the person who owns it. Add the proposed frequency, local time and time zone. Ask the assistant to read the proposal back and check an approved list of existing routines before saving anything.",
+        "H|What happens if the assistant cannot see that list?",
+        "M|It should say the check is incomplete and ask the owner to review the proposal. It can still prepare a useful draft. If a matching routine exists, the next decision belongs to the owner. They can leave it alone or request a change.",
+        "H|I want to be careful about attribution. Are the people who wrote the release notes claiming that all those checks are built in?",
+        "M|No. The offer, its limited audience and the way it disappears come from the release notes. The ownership and duplicate checks are a skill we are proposing. We have no data from the announcement about how many unnecessary reports the trial prevented.",
+        "H|What is the quickest way to see whether our version of the skill works?",
+        "M|Start with a blank schedule and a fictional job. Try praise, silence and a change of subject. The sheet should stay blank. Give clear permission, then repeat it. You want one entry that the owner can recognize. If the assistant creates a second entry or cannot explain the first, you have found the next thing to fix."
+      ]
+    }
+  }
+}
