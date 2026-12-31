@@ -1,4 +1,22 @@
-# December 31 editorial AAR — open
+# December 31 editorial AAR — publication verified
+
+## Publication verified • 2026-12-31T05:09:40.908Z
+
+[December 31 brief](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-31/) · [Top 10](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2026-12-31/trending-topics/) · [Release receipt](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/image-jobs/2026-12-31/release.json) · [Detailed incident timeline](2026-12-31-video-aar-supplement.md) · [Image log](2026-12-31-image-worker-aar.md)
+
+Final sequence 36, revision `37cea95ad6265d596b520a3137c9d5e3078ef785`. [Image release 52904796292](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/52904796292) succeeded on push after [PR 658](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/658). Independent HTTPS checks matched all 25 listed HTML, JSON and XML objects by SHA-256 and revision, including the home page, dated edition, Top 10, six stories, both videos and both podcasts. Audio readiness lists 28 chapters. The public receipt says RELEASED_VERIFIED. Running `python verify_six.py 2026-12-31 manifest.json` against the protected approved package returned all six IDs, exit 0. Captures reviewed across 24 desktop/mobile placements on the dated brief and six permanent stories. All six 1200×630 PNGs matched exact bytes.
+
+| Story | Verified SHA-256 |
+|---|---|
+| dec31-structured-browser-output | 759267105de71c22604fa8122971c80f1e649aa82e45afe84f0cc308b04eb240 |
+| dec31-robot-paused-clock | e903d0dd13f2fea1713b6054b793d807dca9a9cc1ac3ffe23b1491e51aeaf81e |
+| dec31-image-edit-preservation | b39529db3f2364db3674f6cbf50de5bbb3e23ed05b92123075c8ee8832498862 |
+| dec31-lease-audit-evidence | 26c2c88bf67b656ae59a3e19b2c0e1d56d6b0b9e40d870c0c6965b2bc1964ad4 |
+| dec31-agency-call-refusal | 1cd21f8e85d8ce2dc0a5ff4e14a6d32cf4453bfaaea240ce19eee5df19845782 |
+| dec31-agent-skill-repeat-with-consent | 0d1e84cfb501eb81ea9697230995410cf224b41f87a7a4b9edfbacd100de18b6 |
+
+The monitor incorrectly reported a missing checkpoint. Its instructions now require cross-checking dated records, active ownership and actual workflow evidence. The resumed monitor completed the editorial handoff. The approved 30-day fallback, publisher media and muted Vimeo playback resolved video selection. [Protected playback](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/52881142035) passed all three candidates. The published pair displayed 5:13 and 3:07 on all three surfaces each. [Compiler](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/52894528542) passed. Two early image checks preceded staging. The image task reported failure after 30 minutes despite saved artwork and a valid PR. Checking actual merge and release evidence avoided a duplicate. The image worker recorded late independent source rehash after render one, exact match before render two. Preserve this ordering defect and perform that check before future generation. Allow checkpointed reporting to resume without replaying a successful deployment. Owner intervention occurred. Private backup verification and reporting closeout remain separate Monitor responsibilities. Earlier pending entries below are historical.
+
 2026-12-31T00:54:40.571Z • Owner requested immediate intervention before the scheduled primary run. Manual inline Primary, no new schedule. December 30 final sequence 34 remained live by selector and rendered homepage. No Dec 31 shadow branch, protected request, receipt, reader or image job found at entry. No release or unattended success claimed.
 
 ## P0 video qualification
