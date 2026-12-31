@@ -3,16 +3,16 @@
   "edition_date": "2026-12-31",
   "cycle_date": "2026-12-30",
   "cycle": "2026-12-30",
-  "checked_at": "2026-12-31T03:28:54Z",
+  "checked_at": "2026-12-31T03:30:53Z",
   "role": "Monitor",
   "execution_id": "recovery-dec31-1798681392054",
   "owner": "monitor-20261231-031503-ct30-production",
-  "shadow_sha": "e47ffdc2d6dd1b86908ab3c3b330ad01f2e55101",
+  "shadow_sha": "3768e06e9fbb02ff7c8473cfd5aa8c32f58cbe46",
   "protected_main": "93f6407d2811e579231f5b1a10e95e05683a0db2",
-  "stage": "EDITORIAL_CONTINUATION_BEFORE_LOCK",
-  "pending_stage": "FINAL_VALIDATION",
+  "stage": "BUNDLE_READY_SIGNAL_IN_PROGRESS",
+  "pending_stage": "BUNDLE_READY_SIGNAL_IN_PROGRESS",
   "publication": false,
-  "selection_locked": false,
+  "selection_locked": true,
   "ranking": {
     "commit": "27c1f43c996dbad6d9d705ad5288c4af57f8297e",
     "path": "signals/ai-topic-top10/2026-12-30.json",
@@ -72,12 +72,12 @@
   ],
   "aar": "recovery/2026-12-31-editorial-aar.md",
   "next_actions": [
-    "Archive verified across 133 dates, 809 articles and 421 media pages, plus 42 recent comparisons. All local candidate gates passed. Recheck ownership, lock final selection, repeat protected checks and signal once on the exact validated bytes."
+    "Observe bundle-ready-signal 52894265037 attempt 1 job 163753535744 on 3768e06e. Verify compiler dispatch by run ID and digest. Never resignal while active. On READER_STAGED verify job, index and six IDs then request existing image worker once. No activation before six approvals. Verify final live revision, archive and AAR separately."
   ],
-  "workflow_id": 52881142035,
+  "workflow_id": 52894265037,
   "workflow_attempt": 1,
   "schema_version": "production-checkpoint-v1",
-  "heartbeat": "2026-12-31T03:28:54Z",
+  "heartbeat": "2026-12-31T03:30:53Z",
   "completed_paths": [
     {
       "path": "shadow-runs/2026-12-31/editorial/trend-input.json",
@@ -190,9 +190,21 @@
     {
       "path": "shadow-runs/2026-12-31/editorial/monitor-0315-archive-review.json",
       "blob": "7e8aa3b89c3555ca5b15a933fb73b22f5c1a980c"
+    },
+    {
+      "path": "shadow-runs/2026-12-31/edition-bundle.json",
+      "blob": "0571c6e37128b99b124424200a25356a24e0744e"
+    },
+    {
+      "path": "shadow-runs/2026-12-31/compiler-state.json",
+      "blob": "7bee2e72d6fd9c2d50d72557d6a03e7800b30d93"
+    },
+    {
+      "path": "shadow-runs/2026-12-31/editorial/scientific-paper-coverage.json",
+      "blob": "88430edffef9191bc4bf3039093b253ef155bb09"
     }
   ],
-  "writer_lease_until": "2026-12-31T03:40:30.000Z",
+  "writer_lease_until": "2026-12-31T03:30:53Z",
   "runtime": {
     "observed": "ChatGPT Work Mode (Codex managed cloud shell)",
     "local_node": "v24.24.0",
@@ -266,7 +278,7 @@
     "days_no_new": 4,
     "material_update_lead": "dab-topic-consumer-agent-task-permissions; verify Korean receiving-side controls, independent coverage versus Dec 18 Google grant/revocation."
   },
-  "next_action": "Archive verified across 133 dates, 809 articles and 421 media pages, plus 42 recent comparisons. All local candidate gates passed. Recheck ownership, lock final selection, repeat protected checks and signal once on the exact validated bytes.",
+  "next_action": "Observe bundle-ready-signal 52894265037 attempt 1 job 163753535744 on 3768e06e. Verify compiler dispatch by run ID and digest. Never resignal while active. On READER_STAGED verify job, index and six IDs then request existing image worker once. No activation before six approvals. Verify final live revision, archive and AAR separately.",
   "signed_preseal_receipt": {
     "schema_version": "daily-compiler-preseal-video-receipt-v1",
     "edition_date": "2026-12-31",
@@ -359,14 +371,14 @@
     ]
   },
   "maximum_remaining_authorized_window_until": "2026-12-31T01:35:31Z",
-  "precise_blocker": "Archive verified across 133 dates, 809 articles and 421 media pages, plus 42 recent comparisons. All local candidate gates passed. Recheck ownership, lock final selection, repeat protected checks and signal once on the exact validated bytes.",
+  "precise_blocker": "Observe bundle-ready-signal 52894265037 attempt 1 job 163753535744 on 3768e06e. Verify compiler dispatch by run ID and digest. Never resignal while active. On READER_STAGED verify job, index and six IDs then request existing image worker once. No activation before six approvals. Verify final live revision, archive and AAR separately.",
   "technical_verification": {
     "aws_decode_exit": 0,
     "aws_audio_and_video_decoded_to_seconds": 313.233333,
     "aws_video_frames": 9397,
     "scope": "full coded streams decoded, not continuous audiovisual editorial observation, not signed proof"
   },
-  "aar_blob": "f4bc0b3ded125d8516f349d8283ef5384956ec11",
+  "aar_blob": "2c45846ad6e1aeec7b4d673c4f406f56bd6cd80c",
   "milestone_history": [
     "published Dec30 verified",
     "Dec31 startup preflight",
@@ -385,8 +397,8 @@
   "protected_video_receipt": "dfc820ea793a65f1b936f969ccdf2e56b8c6799a",
   "writer": {
     "id": "monitor-20261231-031503-ct30-production",
-    "observed_until": "2026-12-31T03:28:54Z",
-    "release_intent": false
+    "observed_until": "2026-12-31T03:30:53Z",
+    "release_intent": true
   },
   "reader": {
     "latest_verified_edition": "2026-12-30",
@@ -426,8 +438,8 @@
     "lock_by": "2026-12-31T05:47:08.300Z",
     "sha256": "0750122f405e4c91e3daafc014eb82d1bc5156cb30b83a20361e427c9d74d629"
   },
-  "heartbeat_at": "2026-12-31T03:06:19Z",
-  "heartbeat_utc": "2026-12-31T03:06:19Z",
+  "heartbeat_at": "2026-12-31T03:30:53Z",
+  "heartbeat_utc": "2026-12-31T03:30:53Z",
   "guard_2055_source_retrieval": {
     "head": "c50e64f0a7ccd01e1e3578228ba1918f27406ce2",
     "files": [
@@ -445,9 +457,7 @@
     "protected_video_receipt_preserved": true,
     "status": "UNSEALED"
   },
-  "blockers": [
-    "No canonical sealed edition-bundle.json or bundle-ready compile; first remaining gate is the four-program media-topic distinctness review. The two provisional podcast agendas overlap on exact events (METR/Anthropic reports and OpenAI EIM-1); distinct central contributions must be established in all six pair comparisons or one episode replaced. Then bind Watchlist, evidence, images-pending placeholders and producer receipt and validate. No immutable image job; December 31 not public."
-  ],
+  "blockers": [],
   "guard_2055_editorial_continuation": {
     "observed_at": "2026-12-31T03:06:19Z",
     "source_head": "3101f1dc10f3a2012080c98c643460bff5d51e0e",
@@ -502,5 +512,18 @@
     "lock_before": "2026-12-31T05:47:08Z",
     "pinned_at_entry": "3101f1dc10f3a2012080c98c643460bff5d51e0e",
     "preflight_sha256": "a21e6e6dc232a1c804c0eba560563b2d07769c3aa29fdf1fd55fb5bf5a342537"
+  },
+  "protected_handoff": {
+    "seal": "3768e06e9fbb02ff7c8473cfd5aa8c32f58cbe46",
+    "bundle_sha256": "13b26ef5e18a41fa75df1df2e540d6835b875dca01e3a2eb78512ac6252d096d",
+    "lock": "2026-12-31T03:29:13.871Z",
+    "signal": 52894265037,
+    "attempt": 1,
+    "job": 163753535744,
+    "signal_status": "in_progress",
+    "conclusion": null,
+    "preseal": 52881142035,
+    "approved_images_verified": 0,
+    "id": 52894265037
   }
 }
