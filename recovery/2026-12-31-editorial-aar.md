@@ -1,0 +1,10 @@
+# December 31 editorial AAR — open
+2026-12-31T00:54:40.571Z • Owner requested immediate intervention before the scheduled primary run. Manual inline Primary, no new schedule. December 30 final sequence 34 remained live by selector and rendered homepage. No Dec 31 shadow branch, protected request, receipt, reader or image job found at entry. No release or unattended success claimed.
+
+## P0 video qualification
+Read recovery/video-policy.md and dec21-preflight.mjs. Top 10 supplement records Node preflight and 30 queries, partial ranking. Monitor reported supplemental network check blocked. Manual cross-check of Dec 24–30 requests and 14 published video URLs completed. 12 of 14 were Nerra or TheCircle. No playback credit carried forward. Discovery failures from supplement: Agentic Pod ep133 stalled, Nerra ep273 MP4 404, Bloomberg event repeated, NVIDIA page lacked suitable player. Avoid retrying unchanged sources.
+
+Fresh public browser samples during 00:53–00:54 UTC, no login requested. These are preliminary observations only.
+- GM and Google Cloud's Blueprint for Hybrid Edge-Cloud AI https://thecircle.ai/media/podcast/technology/2026/gm-and-google-clouds-blueprint-for-hybrid-edge-cloud-ai-22b4516a.mp4 advanced 2.96 to 14.75 of 312.48 seconds. Dec 23 per earlier request. Check educational eligibility and rotation.
+- Meeting consent and compliance https://aws-samples.github.io/amazon-transcribe-live-meeting-assistant/demo-videos/#meeting-consent-and-compliance https://github.com/user-attachments/assets/f53fc582-c04d-4dc5-9330-dd2c5254f200 advanced 3.05 to 5.49 of 313.247 seconds. Verify first publication date, full content and archive. Exclude November 30 demos outside 30 days.
+Neither appears among the last 14 published URLs. Full archive and alias checks pending. Seek third publisher and fresh choices before invoking approved 8–30 day educational fallback. Preserve original dates and document fresh failures. Six substantive reviews and three independent eligible players needed for protected probe. No protected attempts yet, first pass time unknown. Final selections, lock, live playback, six image checks and release outcomes outstanding.
