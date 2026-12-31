@@ -1,0 +1,91 @@
+{
+  "edition_date": "2026-12-31",
+  "status": "PROVISIONAL_UNSEALED",
+  "stories": [
+    {
+      "id": "dec31-structured-browser-output",
+      "focus": "Technical AI Engineering",
+      "source": {
+        "url": "https://github.com/huggingface/transformers.js/releases/tag/4.4.0",
+        "publisher": "Hugging Face",
+        "published": "2026-12-28T17:59:13Z"
+      },
+      "headline": "What should a chat window display when a model requests a tool?",
+      "summary": "Transformers.js 4.4.0 can use a tokenizer’s response template to separate an answer, reasoning and requested tool calls. Hugging Face also describes a streaming parser that labels the opening, contents and end of each region. A compatible setup can delay format constraints until the answer begins. The release notes demonstrate interfaces and include no assurance that your model will label every reply correctly.",
+      "why_it_matters": "Replay three harmless fixtures against the exact tokenizer you ship. Count misplaced fragments in the visible response and unexpected tool executions separately. Require zero of both before enabling the feature, and keep authorization outside the parser.",
+      "review": "Full substantive tagged notes. Distinct from Dec 30 audio timing and result matching. Test reply partitioning and schema scope here.",
+      "agent_skill": false
+    },
+    {
+      "id": "dec31-robot-paused-clock",
+      "focus": "Technical AI Engineering",
+      "source": {
+        "url": "https://arxiv.org/html/2612.41434v1",
+        "publisher": "Proception AI",
+        "published": "2026-12-24T18:57:01Z"
+      },
+      "headline": "How long did the simulator wait for the robot to think?",
+      "summary": "The ProDigi team paused simulated time during inference. Across 120 baseline episodes the median total pause per episode was four minutes and thirty seconds. The simulator initially credited 110 successes. Reviewing scoring errors raised that to 113. A separate physical test succeeded in 12 of 15 trials across five tasks. A real grasp can slip while the agent thinks.",
+      "why_it_matters": "Request both elapsed time and motion time before estimating throughput. Reconstruct a recorded episode with every wait included. If an object could move during a pause, flag that segment for review before using the demonstration to plan capacity.",
+      "review": "Preprint v1 main report through conclusion, especially sections 3, 4 and 6. Appendices outside scope. Different from Dec 28 scoring audit. Focus on lost wall time. 168h fallback requires cutoff and alternatives review.",
+      "agent_skill": false
+    },
+    {
+      "id": "dec31-image-edit-preservation",
+      "focus": "Applied Generative AI",
+      "source": {
+        "url": "https://qwen.ai/blog?id=qwen-image-3.5",
+        "publisher": "Qwen",
+        "published": "2026-12-30T08:00:00Z"
+      },
+      "headline": "Did the editor change the label along with the background?",
+      "summary": "Qwen demonstrates a sequence of 158 image edits adding characters to a letter. A different demonstration builds a chart over 52 steps. Those examples show what the team produced with Qwen-Image-3.5. They leave open how often small details drift in ordinary marketing work.",
+      "why_it_matters": "Give a reviewer the approved original and a proposed background change. Ask them to transcribe the product code and quantity from each image separately. Reject any difference, even if the new background looks convincing.",
+      "review": "Complete English publisher post recovered through indexed rendering at original URL and publisher feed. Initial direct HTML was an app shell. Vendor examples only.",
+      "agent_skill": false
+    },
+    {
+      "id": "dec31-lease-audit-evidence",
+      "focus": "Applied Generative AI",
+      "source": {
+        "url": "https://blog.box.com/retail-optimization-builds-custom-agents-box-give-lease-auditors-more-time-analysis",
+        "publisher": "Box",
+        "published": "2026-12-28T23:57:38Z"
+      },
+      "headline": "Which lease figures are ready for the spreadsheet?",
+      "summary": "Box reports that Retail Optimization worked with its consulting team to extract lease and expense details into tables for existing Excel templates. The documents vary in layout. An amount can look credible even when it belongs to the wrong period or calculation. The vendor account supplies no independent error rate or measured savings.",
+      "why_it_matters": "Ask a second auditor to trace every proposed charge to a page, period and calculation basis. Track unsupported rows and review time alongside typing time. Keep exceptions outside the working spreadsheet until someone resolves them.",
+      "review": "Joslyn McIntyre, Box customer story, complete article including proof of concept. Date confirmed by datePublished and visible date. Replaces excluded SlopBench v1 outside 168 hours.",
+      "agent_skill": false
+    },
+    {
+      "id": "dec31-agency-call-refusal",
+      "focus": "Agents for Everyone",
+      "source": {
+        "url": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&mCode=C020010000&nttId=12776",
+        "publisher": "Personal Information Protection Commission",
+        "published": "2026-12-30"
+      },
+      "headline": "When should a phone agent hand the call back?",
+      "summary": "South Korea’s Personal Information Protection Commission describes calls seeking personal details when staff could not verify who had authorized the request. It also reports long and repeated calls. The joint announcement asks agencies to develop procedures suited to their circumstances. It does not measure the effect of any particular procedure.",
+      "why_it_matters": "In a fictional help desk rehearsal, separate public opening hours from questions about an individual application. Count how often the caller gets a clear human route when authority is uncertain. Check for any disclosure or repeat dial after the handoff.",
+      "review": "Full Korean announcement body, date as printed locally. No claim from separate attachment. Educational scenario only.",
+      "agent_skill": false
+    },
+    {
+      "id": "dec31-agent-skill-repeat-with-consent",
+      "focus": "Agents for Everyone",
+      "source": {
+        "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2",
+        "publisher": "Nous Research",
+        "published": "2026-12-28T02:40:07Z"
+      },
+      "headline": "Agent Skill: Ask before turning a one-time job into a routine",
+      "summary": "Nous Research describes a limited Hermes Agent trial. After a suitable task the assistant can offer a schedule once in a chat. Typing the next message dismisses the offer. The release says saving requires permission. Only half of new installations sharing usage metrics see the trial offer. Existing installations and messaging apps are excluded.",
+      "why_it_matters": "Try this reusable skill on paper. Supply the completed job, owner, frequency and time zone. Show a preview, ask for a clear yes and check for an existing schedule. Verify that silence creates zero entries. Send missing ownership, timing conflicts or possible duplicates to the owner.",
+      "review": "Tagged release notes and API time, Dec 27 local Chicago, Dec 28 UTC. Trial behavior distinguished from proposed owner and duplicate checks.",
+      "agent_skill": true
+    }
+  ],
+  "pending": "Bind to formal producer evidence, exact date and fallback, archive equivalents, rights review, semantic validation and final trend dispositions before lock. No public narration inferred."
+}
