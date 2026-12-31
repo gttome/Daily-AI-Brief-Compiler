@@ -3,14 +3,14 @@
   "edition_date": "2026-12-31",
   "cycle_date": "2026-12-30",
   "cycle": "2026-12-30",
-  "checked_at": "2026-12-31T05:09:51.274Z",
+  "checked_at": "2026-12-31T05:45:30Z",
   "role": "Monitor",
   "execution_id": "recovery-dec31-1798681392054",
   "owner": "dec31-publication-verification-1798693758148",
   "shadow_sha": "3768e06e9fbb02ff7c8473cfd5aa8c32f58cbe46",
   "protected_main": "93f6407d2811e579231f5b1a10e95e05683a0db2",
-  "stage": "RELEASED_VERIFIED",
-  "pending_stage": "BACKUP_VERIFICATION",
+  "stage": "FINAL_VERIFIED",
+  "pending_stage": "NONE",
   "publication": true,
   "selection_locked": true,
   "ranking": {
@@ -72,12 +72,12 @@
   ],
   "aar": "recovery/2026-12-31-editorial-aar.md",
   "next_actions": [
-    "Monitor verifies private backup and reporting only. Do not redispatch this verified edition."
+    "No redispatch. Continue normal monitoring for later editions."
   ],
   "workflow_id": 52894528542,
   "workflow_attempt": 1,
   "schema_version": "production-checkpoint-v1",
-  "heartbeat": "2026-12-31T05:09:51.274Z",
+  "heartbeat": "2026-12-31T05:45:30Z",
   "completed_paths": [
     {
       "path": "shadow-runs/2026-12-31/editorial/trend-input.json",
@@ -442,7 +442,7 @@
     "sha256": "0750122f405e4c91e3daafc014eb82d1bc5156cb30b83a20361e427c9d74d629"
   },
   "heartbeat_at": "2026-12-31T05:09:51.274Z",
-  "heartbeat_utc": "2026-12-31T05:09:51.274Z",
+  "heartbeat_utc": "2026-12-31T05:45:30Z",
   "guard_2055_source_retrieval": {
     "head": "c50e64f0a7ccd01e1e3578228ba1918f27406ce2",
     "files": [
@@ -533,12 +533,25 @@
     "id": 52894528542
   },
   "final_publication_check": {
-    "at": "2026-12-31T05:09:51.274Z",
+    "at": "2026-12-31T05:45:30Z",
     "run": 52904796292,
     "result": "success",
     "selector": "37cea95ad6265d596b520a3137c9d5e3078ef785",
     "verified_html_json_xml": 25,
     "verify_six_exit": 0,
-    "private_backup": "not assessed by this role"
+    "private_backup": "VERIFIED_READBACK",
+    "archive_snapshot_sha256": "5dd70193f6f93d1df354b3d690ac80fb0603444829e799abccb3c39ba517a70d"
+  },
+  "archive": {
+    "result": "VERIFIED_READBACK",
+    "history": "33eb19fe44154b54ff602597476c58d123b6947d",
+    "predecessor_snapshot": "snapshot-2026-12-30-0c785a5dabfb15d9f148784ffe955ccd456c7cc04c1eb8470f07e6d849985fa1.json.gz",
+    "snapshot": "snapshot-2026-12-31-5dd70193f6f93d1df354b3d690ac80fb0603444829e799abccb3c39ba517a70d.json.gz",
+    "snapshot_sha256": "5dd70193f6f93d1df354b3d690ac80fb0603444829e799abccb3c39ba517a70d",
+    "packs_uploaded": 2,
+    "packs_readback": true,
+    "snapshot_readback": true,
+    "private_marker": "Verified_2026-12-31_37cea95ad6265d59.json",
+    "failed_checks": []
   }
 }
