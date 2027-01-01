@@ -3,7 +3,7 @@
   "edition": "2027-01-01",
   "execution_id": "primary-jan01-early-1798760598657",
   "role": "Monitor",
-  "heartbeat_utc": "2027-01-01T01:41:17.261Z",
+  "heartbeat_utc": "2027-01-01T01:45:30.549Z",
   "shadow_sha": "05a7d444f6da41ed608fcdcc9c0b0244910718af",
   "completed_paths": [
     {
@@ -28,12 +28,12 @@
       "sha256": "bbb874a5624a29d39fb5e6823308dd2316db77e419c1b37fb05a1fe95c399a60"
     }
   ],
-  "pending_stage": "FINAL_RECEIPT_READBACK",
+  "pending_stage": "RELEASED_VERIFIED",
   "next_actions": [
-    "Sequence 37 public read passed after propagation. Home, latest, dated page and six permanent stories all returned matching image IDs. All 12 zoom tests passed at 320 and 1440 with full 1200 x 630 decoding and focus return. No horizontal overflow at 320/390/768/1440. Twelve audio tracks returned 206 for both initial and seek ranges. Retrieved 38 hash-verified captures from history 7b714263889205658f2a8ada7b8f2cb21897b357 and inspected 14 page views and 24 placements. Sequence 38 final status readback still propagating. Preserve existing release."
+    "No further publication. Preserve approved images and receipt."
   ],
   "owner_intervention": true,
-  "publication": false,
+  "publication": true,
   "workflow_id": 53069629982,
   "attempt": 1,
   "video_receipt": {
@@ -42,7 +42,7 @@
     "head": "7ba677e4a020fc789d0e0a393b6af9f6af9af72c",
     "lock_deadline_utc": "2027-01-01T03:54:27.883Z"
   },
-  "checked_at": "2027-01-01T01:41:17.261Z",
+  "checked_at": "2027-01-01T01:45:30.549Z",
   "continuation": "shadow-runs/2027-01-01/continuation.json",
   "owner": "jan1-editor-1798763928346",
   "writer_until": "2027-01-01T00:38:30Z",
@@ -71,14 +71,8 @@
     "active_watchlist": 67,
     "no_new_days": 5
   },
-  "exact_live_check": {
-    "edition": "2027-01-01",
-    "status": 404,
-    "staged_image_job": "NOT_FOUND"
-  },
-  "outstanding": [
-    "Protected compilation, reader, images, Sites verification and AAR"
-  ],
+  "exact_live_check": "31/31 final entries, 6/6 PNG digests, 12/12 bindings, 24/24 visual placements",
+  "outstanding": [],
   "new_working_evidence": [
     {
       "path": "shadow-runs/2027-01-01/editorial/primary-source-recovery.json",
@@ -118,15 +112,20 @@
   "canonical_lease_path": "recovery/leases/2027-01-01-production.json",
   "reader_staged": true,
   "publication_check": {
-    "current_edition_http": 404,
-    "prior_edition": "2026-12-31",
-    "prior_actual_bytes_verified": true
+    "result": "RELEASED_VERIFIED",
+    "revision": "0d2ff863dca53666a0e1eea886df5a74eb0cd77b",
+    "sequence": 38,
+    "verified_at": "2027-01-01T01:44:05.092801Z",
+    "entries": 31,
+    "images": 6,
+    "placements": 24,
+    "workflow_id": 53069629982
   },
   "continuation_blob": "97b788cf87d0f8d30326d3d3ee81185938d3a6d5",
-  "aar_blob": "8a69e03df77edec46361764d0a028586d3b1306a",
+  "aar_blob": "83ff352966ae1cb9dabbfa6d60bfd521a5502b68",
   "handoff_ready": true,
   "previous_monitor_observed_completed": "a53f6b70-0940-8325-bee5-d572d29eca9e",
-  "handoff_status": "BUNDLE_READY",
+  "handoff_status": "PUBLISHED_COMPLETE",
   "release_dispatch_requested": true,
   "monitor_first_action": "Resume priority 1 from exact current head; do not compete with another canonical owner; no images from an unlocked draft.",
   "released_by": "primary-jan01-914ea9bf-62c0-8320-a8c9-0fde69b9d2be",
@@ -134,5 +133,9 @@
   "selection_locked_at": "2027-01-01T00:43:54.195Z",
   "workflow_attempt": 1,
   "image_dispatch": "2027-01-01T01:19:08.436Z",
-  "history_sha": "ecfd633d61b92c23816386a17bd333fac22ceac6"
+  "history_sha": "ecfd633d61b92c23816386a17bd333fac22ceac6",
+  "image_package_pr": 661,
+  "image_merge": "398aa77831e177aceccabd86b9cad48c74d49982",
+  "reporting_pr": 662,
+  "verified_public_url": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2027-01-01/"
 }
