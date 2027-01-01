@@ -1501,9 +1501,9 @@
       "quality_floor_unchanged": true
     },
     "image_review": {
-      "semantic_review_completed_at": null,
-      "review_record_commit_at": null,
-      "review_merge_at": null
+      "semantic_review_completed_at": "2027-01-01T01:44:20.543716Z",
+      "review_record_commit_at": "2027-01-01T01:46:37.000Z",
+      "review_merge_at": "2027-01-01T01:46:37.000Z"
     },
     "usage_percent": null,
     "usage_caveat": "No inferred usage or cost; use independently provided usage evidence only."
@@ -1816,7 +1816,7 @@
       "limitation": "Actual distinct screen ledger; metadata not full review, overlapping release/coverage families not independent attention. No video playback completion or downstream selection credited."
     },
     "ranking_basis": "Fresh, distinct scope-eligible events with original evidence where accessible; three discovery-format scope checks and actual queries for each final rank. Kimi and GLM old events removed before freeze, Xcel and Pangram rebound; corrected Qwen original date to Dec30 and reran three formats; AnthroVLA manuscript not measurable as attention trend, replaced with new llama.cpp verified release and searched all three. Missing media or lack of attention disclosed; scientific reserves not ranked as trends. No excluded topic credited.",
-    "source_commit": "f8b590b0880b772924522656f4b55c51dc43fb17",
+    "source_commit": "aa2800e424f856f13b26a6c317091a292064d66e",
     "source_blob_sha": "115a7e7234d3fb1542a6e6f84708e85ddb31be5e",
     "report_sha256": "fe3306a08648febd4f493b356c97d5d0d894e82ebaa3c2581997d4372c56f5d0",
     "consumed_source_commit": "512583e9d4bd58308e58ed1049cfacc11cbda4f7",
@@ -2075,7 +2075,7 @@
       },
       "previous_cycle": "2026-12-30",
       "previous_report_sha256": "de35218f5a0eb731969df8bffe55b320bf6fb6f2017ab46d5eac5a41b011c112",
-      "previous_aar_sha256": "ea09eb40898c9c799e074dcb1fadfb1d78f34fe128237dbded6bf3108dc11d4f",
+      "previous_aar_sha256": "67ff96cc229be22a5253dc6cf69eb45e1f2450f470600ad6316bc0eeafe352a0",
       "input_delta_from_previous": {
         "topic_count": 0,
         "validation_resource_count": null,
@@ -2176,10 +2176,13 @@
   "latest_publication_health": "READER_STAGED",
   "provenance_warnings": [],
   "image_aar_warning": null,
-  "worker_closeout_verified": false,
+  "worker_closeout_verified": true,
   "worker_checkpoint_consistency": {
-    "result": "MISMATCH",
-    "reason": "worker_not_closed_for_exact_job"
+    "result": "PASS",
+    "accepted_images": 6,
+    "actual_generations": 7,
+    "content_changed": false,
+    "first_party_scheduler_attested": false
   },
   "watchlist_title_collisions": 0,
   "postpublication_incidents_recorded": null,
@@ -2197,11 +2200,11 @@
   "publication_and_visual_complete": false,
   "compiler_verified": false,
   "images_released": true,
-  "visual_24_pass": false,
+  "visual_24_pass": true,
   "image_count": 6,
   "work_usage_percent": null,
   "work_usage_source": null,
-  "generation_start_observed_at": null,
+  "generation_start_observed_at": "2027-01-01T01:20:33.902Z",
   "scheduler_start_attested": false,
   "scientific_paper_coverage": {
     "status": "PRODUCER_REPORTED_BUNDLE_MATCH",
@@ -2237,7 +2240,7 @@
     },
     {
       "title": "Image review",
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2027-01-01/reviews/live/image-element24/semantic-reviews.json"
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2027-01-01/reviews/live/semantic-pixel-review.json"
     },
     {
       "title": "Original image AAR",
@@ -2261,11 +2264,11 @@
     },
     {
       "title": "Top 10 ranked topic report",
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/f8b590b0880b772924522656f4b55c51dc43fb17/signals/ai-topic-top10/2026-12-31.json"
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/aa2800e424f856f13b26a6c317091a292064d66e/signals/ai-topic-top10/2026-12-31.json"
     },
     {
       "title": "Top 10 run after-action receipt",
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/f8b590b0880b772924522656f4b55c51dc43fb17/signals/ai-topic-top10/2026-12-31.aar.json"
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/aa2800e424f856f13b26a6c317091a292064d66e/signals/ai-topic-top10/2026-12-31.aar.json"
     },
     {
       "title": "Compiler Top 10 input snapshot",
@@ -2754,153 +2757,153 @@
     "expected_targets": 24,
     "live_hashes_verified": 6,
     "unavailable_target_id_count": 0,
-    "pass_count": 0,
+    "pass_count": 24,
     "issue_count": 0,
-    "gap_count": 24,
+    "gap_count": 0,
     "targets": [
       {
         "target_id": "jan01-skill-file-check:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Both indigo paths remain separate and the missing-file hold is readable beneath the found file.",
+        "capture_sha256": "a3de680f75b99d799ee98618788cf2984943abb39f9cc72d46865f5922b45ca5"
       },
       {
         "target_id": "jan01-skill-file-check:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Both indigo paths remain separate and the missing-file hold is readable beneath the found file.",
+        "capture_sha256": "88cf14ad9a9cdce731d5bb03fb42bb65723137c75fa8f25004df37133169c8bf"
       },
       {
         "target_id": "jan01-skill-file-check:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Both indigo paths remain separate and the missing-file hold is readable beneath the found file.",
+        "capture_sha256": "fcbd9a30f5844d4fb670905150d124ab59950acf563755a1e4bbd4ff0208c747"
       },
       {
         "target_id": "jan01-skill-file-check:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "Both indigo paths remain separate and the missing-file hold is readable beneath the found file.",
+        "capture_sha256": "a44e5ab84de311ec95b50e504a3d745e3842136c1cf844e05f92de322017fb1c"
       },
       {
         "target_id": "jan01-voice-change-of-mind:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The two fruit counts and the link from Latest to the form remain clear at 320 pixels.",
+        "capture_sha256": "b1ddc13c955439cef4b1a13df83769744958fa3052cd70360b5bfbc8b8cddcf9"
       },
       {
         "target_id": "jan01-voice-change-of-mind:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The two fruit counts and the link from Latest to the form remain clear at 320 pixels.",
+        "capture_sha256": "2aa3e400c364a27870ae226ff97be83b38636bbcb737c1eb89ac917ffb99375d"
       },
       {
         "target_id": "jan01-voice-change-of-mind:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The two fruit counts and the link from Latest to the form remain clear at 320 pixels.",
+        "capture_sha256": "981a1f6394daf8bbb1f849ad7f5406ff7a728cf25f4f2cd0c5498694601b2f06"
       },
       {
         "target_id": "jan01-voice-change-of-mind:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The two fruit counts and the link from Latest to the form remain clear at 320 pixels.",
+        "capture_sha256": "096cd230026ad3ef7ba7407ce6bc14eefac42810a9d1939b73bfc9da1a3b80f4"
       },
       {
         "target_id": "jan01-detector-review:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The central comparison and human review label stay clear of the cyan lens rim.",
+        "capture_sha256": "912e3f9b40290ebe759175803ec03ae9978119935076a6a8e51f70ba81429ea7"
       },
       {
         "target_id": "jan01-detector-review:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The central comparison and human review label stay clear of the cyan lens rim.",
+        "capture_sha256": "c938247100adbe2c656c3a8be5f9ce6ac6c03744a0fa191cf998e579c2c81b6e"
       },
       {
         "target_id": "jan01-detector-review:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The central comparison and human review label stay clear of the cyan lens rim.",
+        "capture_sha256": "dd5b36a0e71d34e1f0ac04219a49a2b36f8a44d765bde268cfe8787c617dc56d"
       },
       {
         "target_id": "jan01-detector-review:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The central comparison and human review label stay clear of the cyan lens rim.",
+        "capture_sha256": "6bb314c21408dbf51264e49f65e6deaa1525bbc0a6409ed5170117ee08e7feb5"
       },
       {
         "target_id": "jan01-planned-power:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The closed blue gate and the operating question remain distinct from the agreement at phone width.",
+        "capture_sha256": "4501f37c8517241158b8a9d35d35167118aebfe1ea5f8091e85678679ac0acc3"
       },
       {
         "target_id": "jan01-planned-power:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The closed blue gate and the operating question remain distinct from the agreement at phone width.",
+        "capture_sha256": "57d1bf7f85dc59f0e1f5b9737897c943b32c5a430ad0e74a97014be6bee5e431"
       },
       {
         "target_id": "jan01-planned-power:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The closed blue gate and the operating question remain distinct from the agreement at phone width.",
+        "capture_sha256": "4f293bb29942bd58f3143ba4e08456064421e560fa3ff01c575da1960e4b3a17"
       },
       {
         "target_id": "jan01-planned-power:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The closed blue gate and the operating question remain distinct from the agreement at phone width.",
+        "capture_sha256": "46a4227dc4aedbfdee41929bc3a288d7b251bd91a8636b113bfe23a0d70a0b9e"
       },
       {
         "target_id": "jan01-restart-cache:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The spool alone touches the arrow and the restart instruction remains visible under the watch.",
+        "capture_sha256": "9d9230e620add05f32afe0728c17c545d8fc83170d8dbe08baa1cebffbd366ef"
       },
       {
         "target_id": "jan01-restart-cache:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The spool alone touches the arrow and the restart instruction remains visible under the watch.",
+        "capture_sha256": "fb332a401b9f3a73337d3e4f548b8003264d355183d336ae2443b1ae8ef73d86"
       },
       {
         "target_id": "jan01-restart-cache:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The spool alone touches the arrow and the restart instruction remains visible under the watch.",
+        "capture_sha256": "c753d6d8a42aeb99f4f7f127c7be312745536044308f7b8767a4f986702e6ddc"
       },
       {
         "target_id": "jan01-restart-cache:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The spool alone touches the arrow and the restart instruction remains visible under the watch.",
+        "capture_sha256": "84787c8e750ba9b0a3722bef3fc1b04c892f5969271d0e7abc3ea5f98dbf1601"
       },
       {
         "target_id": "jan01-inference-mix:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The spacing contrast and fixed limit remain legible beside the hourglass.",
+        "capture_sha256": "cfa404c8ef54895e25c78526892930cd12add9cbb378e88b9626990f1bc856c0"
       },
       {
         "target_id": "jan01-inference-mix:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The spacing contrast and fixed limit remain legible beside the hourglass.",
+        "capture_sha256": "944a61ca00fcf1bc8376d8082d67c4f753e9585e67202b0901520cfc22b90c0b"
       },
       {
         "target_id": "jan01-inference-mix:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The spacing contrast and fixed limit remain legible beside the hourglass.",
+        "capture_sha256": "0c941db1aa09f592b43bc82088f2d50b11dba3ba5a0a00ca76656f496a6e4b66"
       },
       {
         "target_id": "jan01-inference-mix:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The spacing contrast and fixed limit remain legible beside the hourglass.",
+        "capture_sha256": "f75ff5d351e4530935215cc7215b1dfa50a3f403b4bb24d172b28155f4f4bbf7"
       }
     ]
   },
@@ -3028,7 +3031,7 @@
   },
   "status_dimensions": {
     "publication": "NOT_VERIFIED",
-    "images": "INCOMPLETE",
+    "images": "RELEASED_AND_24_CONTEXTS_VERIFIED",
     "top10": "RECEIPTS_OBSERVED",
     "system": "PARTIAL",
     "autonomy": "FAIL_OWNER_RECOVERY",
@@ -4642,7 +4645,7 @@
       "mode": "DAILY_EVIDENCE_LED_TRIAGE",
       "next_cumulative_review": "2026-12-02",
       "cumulative_review_due_today": false,
-      "finding_count": 1,
+      "finding_count": 2,
       "open_production_blockers": 0,
       "findings": [
         {
@@ -4653,6 +4656,15 @@
           "action": "Read original failed job logs, record real causes and move the relevant existing validation before the next readiness signal; do not replay the released edition.",
           "timing": "CURRENT_CYCLE_IF_OWNED",
           "kind": "RECURRENCE_PREVENTION"
+        },
+        {
+          "id": "PREMIUM_IMAGE_REWORK",
+          "priority": "P1",
+          "owner": "Images",
+          "observation": "1 rejected image candidates preceded the verified six-image release.",
+          "action": "Inspect saved rejection evidence and apply source-specific geometry, causal-arrow and label corrections before the next native generation.",
+          "timing": "NEXT_GENUINE_CYCLE",
+          "kind": "EFFICIENCY_LESSON"
         }
       ],
       "limitations": [
@@ -12082,9 +12094,9 @@
       }
     ],
     "image_editorial_quality": {
-      "status": "PARTIAL",
+      "status": "RECORDED",
       "reviewed_stories": 6,
-      "nearest_prior_comparisons": 0,
+      "nearest_prior_comparisons": 6,
       "reviewed_at": "2027-01-01T01:28:39.926Z",
       "reviewer": "Current native image worker",
       "reference_editions": [
@@ -12131,7 +12143,14 @@
               "support_claim_id": "claim-3"
             }
           ],
-          "nearest_prior": null
+          "nearest_prior": {
+            "edition_date": "2026-12-31",
+            "story_id": "dec31-agency-call-refusal",
+            "asset_sha256": "1cd21f8e85d8ce2dc0a5ff4e14a6d32cf4453bfaaea240ce19eee5df19845782",
+            "asset_ref": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/1cd21f8e85d8ce2dc0a5ff4e14a6d32cf4453bfaaea240ce19eee5df19845782.png",
+            "comparison_basis": "actual_saved_pixels",
+            "observed_difference": "Nearest inspected service-pencil-map used branching-tree. Current saved pixels instead show A copper library desk separates the upper saved skill and matching folder from the dashed missing file below. The lower arrow sends the unresolved name to its owner for review."
+          }
         },
         {
           "story_id": "jan01-voice-change-of-mind",
@@ -12163,7 +12182,14 @@
               "support_claim_id": "claim-3"
             }
           ],
-          "nearest_prior": null
+          "nearest_prior": {
+            "edition_date": "2026-12-31",
+            "story_id": "dec31-image-edit-preservation",
+            "asset_sha256": "b39529db3f2364db3674f6cbf50de5bbb3e23ed05b92123075c8ee8832498862",
+            "asset_ref": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/b39529db3f2364db3674f6cbf50de5bbb3e23ed05b92123075c8ee8832498862.png",
+            "comparison_basis": "actual_saved_pixels",
+            "observed_difference": "Nearest inspected botanical-label-print used side-by-side. Current saved pixels instead show Two painted baskets show two pears in the first order and one in the correction. Only the latest basket connects to the reminder to check the form."
+          }
         },
         {
           "story_id": "jan01-detector-review",
@@ -12195,7 +12221,14 @@
               "support_claim_id": "claim-3"
             }
           ],
-          "nearest_prior": null
+          "nearest_prior": {
+            "edition_date": "2026-12-31",
+            "story_id": "dec31-lease-audit-evidence",
+            "asset_sha256": "26c2c88bf67b656ae59a3e19b2c0e1d56d6b0b9e40d870c0c6965b2bc1964ad4",
+            "asset_ref": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/26c2c88bf67b656ae59a3e19b2c0e1d56d6b0b9e40d870c0c6965b2bc1964ad4.png",
+            "comparison_basis": "actual_saved_pixels",
+            "observed_difference": "Nearest inspected architectural-area-ink used central-cutaway. Current saved pixels instead show A faceted blue lens over a draft folder leads to human review. The separate amber lamp signals a changed verdict in a single reported case."
+          }
         },
         {
           "story_id": "jan01-planned-power",
@@ -12227,7 +12260,14 @@
               "support_claim_id": "claim-3"
             }
           ],
-          "nearest_prior": null
+          "nearest_prior": {
+            "edition_date": "2026-12-31",
+            "story_id": "dec31-agent-skill-repeat-with-consent",
+            "asset_sha256": "0d1e84cfb501eb81ea9697230995410cf224b41f87a7a4b9edfbacd100de18b6",
+            "asset_ref": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/0d1e84cfb501eb81ea9697230995410cf224b41f87a7a4b9edfbacd100de18b6.png",
+            "comparison_basis": "actual_saved_pixels",
+            "observed_difference": "Nearest inspected folded-consent-relief used diagonal-depth. Current saved pixels instead show A gold agreement block, planned pylon and closed approval gate climb toward an unlit substation. The operating question remains open and the filing shows no delivery."
+          }
         },
         {
           "story_id": "jan01-restart-cache",
@@ -12259,7 +12299,14 @@
               "support_claim_id": "claim-3"
             }
           ],
-          "nearest_prior": null
+          "nearest_prior": {
+            "edition_date": "2026-12-31",
+            "story_id": "dec31-structured-browser-output",
+            "asset_sha256": "759267105de71c22604fa8122971c80f1e649aa82e45afe84f0cc308b04eb240",
+            "asset_ref": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/759267105de71c22604fa8122971c80f1e649aa82e45afe84f0cc308b04eb240.png",
+            "comparison_basis": "actual_saved_pixels",
+            "observed_difference": "Nearest inspected message-section-ink used central-cutaway. Current saved pixels instead show A red prompt spool on the upper server shelf points to a stopwatch. Model experts and disk storage occupy separate shelves. Test first-token time after a restart."
+          }
         },
         {
           "story_id": "jan01-inference-mix",
@@ -12291,7 +12338,14 @@
               "support_claim_id": "claim-3"
             }
           ],
-          "nearest_prior": null
+          "nearest_prior": {
+            "edition_date": "2026-12-31",
+            "story_id": "dec31-robot-paused-clock",
+            "asset_sha256": "e903d0dd13f2fea1713b6054b793d807dca9a9cc1ac3ffe23b1491e51aeaf81e",
+            "asset_ref": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/e903d0dd13f2fea1713b6054b793d807dca9a9cc1ac3ffe23b1491e51aeaf81e.png",
+            "comparison_basis": "actual_saved_pixels",
+            "observed_difference": "Nearest inspected paused-time-etching used vertical-stack. Current saved pixels instead show Two rows of violet beads show regular spacing and a tight burst. The burst points to an hourglass for checking delay under the same limit."
+          }
         }
       ],
       "artistic_success_not_inferred": true,
@@ -12343,9 +12397,9 @@
       },
       {
         "edition_date": "2027-01-01",
-        "status": "PARTIAL",
+        "status": "RECORDED",
         "reviewed_stories": 6,
-        "nearest_prior_comparisons": 0,
+        "nearest_prior_comparisons": 6,
         "owner_feedback": "UNKNOWN"
       }
     ],

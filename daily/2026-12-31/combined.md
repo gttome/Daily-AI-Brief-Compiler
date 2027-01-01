@@ -1,23 +1,21 @@
 **🟨 RELEASE PARTIAL**
-**TOP 10 PARTIAL** · **🟨 COMPILER UNVERIFIED** · **🟦 IMAGES 6/6 RELEASED** · **🟨 VISUAL QA NOT YET VERIFIED**
+**TOP 10 PARTIAL** · **🟨 COMPILER UNVERIFIED** · **🟦 IMAGES 6/6 RELEASED** · **🟪 VISUAL QA 24/24 PASS**
 
 # Daily AI Brief — Unified Production After-Action Report
 **Edition:** January 1, 2027 · **Production evening:** 2026-12-31 · **Timezone:** America/Chicago
 **Primary public reader:** [Open 2027-01-01 Brief](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2027-01-01/) · **Repository:** [Daily-AI-Brief-Compiler](https://github.com/gttome/Daily-AI-Brief-Compiler)
 
 > **IMPORTANT — VERIFIED PRODUCTION RESULT**
-> **Executive release result: PARTIAL.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **RECEIPTS_OBSERVED**. Compiler public status: **NOT VERIFIED**. Image release: **RELEASED_VERIFIED**. Direct 24-context visual quality: **not yet evidenced**. Autonomous completion: **FAIL_OWNER_RECOVERY**. Missing evidence must not be promoted to a success claim.
+> **Executive release result: PARTIAL.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **RECEIPTS_OBSERVED**. Compiler public status: **NOT VERIFIED**. Image release: **RELEASED_VERIFIED**. Direct 24-context visual quality: **24/24 PASS**. Autonomous completion: **FAIL_OWNER_RECOVERY**. Missing evidence must not be promoted to a success claim.
 
-**🕒 Production stage durations:** **Top 10 30m 49s** · **Compiler final seal window 31m 30s** · **Premium Images Not independently recorded** (evidence-bounded elapsed times; the start/end events differ).
-
-> **CLOSEOUT WARNING:** The exact image worker has not released its lease and recorded PUBLISHED_COMPLETE with the six accepted hashes.
+**🕒 Production stage durations:** **Top 10 30m 49s** · **Compiler final seal window 31m 30s** · **Premium Images 18m 29s** (evidence-bounded elapsed times; the start/end events differ).
 
 ## Evidence reconciliation
 
 Compiler final seal window: 31m 30s. Compiler state start to public verification: 91m 07s. Initial execution start not established; final seal window is not total runtime.
 Image capability route preflight: NOT OBSERVED; scheduler origin remains UNPROVEN.
 Image efficiency: 5/6 first-pass accepts; 7 total attempts. Approved prospective efficiency target: at least 4/6 first-pass and no more than 8 total attempts, strictly advisory, with unchanged quality floor.
-Image review completed: Not recorded; review-record commit: Not recorded; protected review merge: Not recorded.
+Image review completed: 2027-01-01T01:44:20.543716Z; review-record commit: 2027-01-01T01:46:37.000Z; protected review merge: 2027-01-01T01:46:37.000Z.
 Eligible source indexes: 481; editorial inspections reported: 294 (61.1%); inaccessible in editorial audit: 142; explicitly unreviewed IDs: 45; unclassified editorial IDs: 0. Automated index parsing is separate from editorial inspection and cannot substantiate exhaustive freshness claims.
 
 Registered video sources: 91; attempted this edition: 91; unattempted: 0; enabled: 91; qualification-only: 0; sources yielding candidate URLs: 0. Status: REPORTED_ALL_ATTEMPTED. Attempt evidence is not automatic proof of source-content review or playback.
@@ -128,17 +126,17 @@ One edition at a time. Missing evidence is not zero. Trend claims require compar
 | Avoidable incomplete-staging CI failures | **Not independently audited** | Existing image-package push CI is disabled; exact-head protected PR CI remains required. A failure count requires actual workflow evidence |
 | Media | **2 videos + 2 podcasts** | Sealed bundle |
 | **Compiler final seal window** | **31m 30s (31.5 min)** | Final sealed-state timestamp → verified public reader; initial execution is separate |
-| **Image processing stage duration** | **Not independently recorded** | First accepted PNG Git checkpoint to committed review record |
-| First accepted PNG to visual review completion | **Not independently recorded** | Uses the pixel review completion timestamp |
+| **Image processing stage duration** | **18m 29s** | First accepted PNG Git checkpoint to committed review record |
+| First accepted PNG to visual review completion | **16m 13s** | Uses the pixel review completion timestamp |
 | In Practice companion recordings | **6/6 within 120–180 seconds** | [Dated reader manifest](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2027-01-01/audio/readiness.json) |
 | Public Short and Full listening paths | **Unverified** | [Compiler audio check](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/53064610939) |
 | Image scheduled-to-final-review window | **Not independently recorded** | Only with a saved one-cycle schedule anchor; does not attest exact generation start |
-| Executor-observed generation-to-final-review | **Not independently recorded** | Only if the worker recorded a same-execution clock before its first native call; not independently verified provider runtime |
+| Executor-observed generation-to-final-review | **26m 03s** | Only if the worker recorded a same-execution clock before its first native call; not independently verified provider runtime |
 | Accepted premium PNGs | **6 / 6** | Exact package and public release hashes |
 | Native image generation attempts | **7** | Image worker AAR; no estimation |
 | Rejected candidates | **1** | Image worker AAR |
-| Final worker checkpoint reconciliation | **MISMATCH** | Oct25+ verifies exact generation count, per-story attempts, six accepted story/image/hash bindings and final release |
-| Saved visual contexts | **Unverified** | Dated/permanent desktop/mobile review |
+| Final worker checkpoint reconciliation | **PASS** | Oct25+ verifies exact generation count, per-story attempts, six accepted story/image/hash bindings and final release |
+| Saved visual contexts | **24 / 24 PASS** | Dated/permanent desktop/mobile review |
 | Public SHA-256 checks | **45** | Image release receipt |
 | October 8 immutable history | **17 / 17** | Independent content-preservation checks |
 | **Owner-reported weekly Work usage for this run** | **Not reported** | No per-cycle usage supplied |
@@ -160,7 +158,7 @@ flowchart TD
   classDef done fill:#dff6eb,color:#165c39,stroke:#168052,stroke-width:2px
   classDef uncertain fill:#fef3c7,color:#804c14,stroke:#d99412,stroke-width:2px
   class A,B,C,D uncertain
-  class E,F,G uncertain
+  class E,F,G done
   class T uncertain
 ```
 
@@ -338,34 +336,34 @@ First-export margins measured: 6/6. Margin failures: 5.
 
 ## Per-context live image findings
 
-Live image hashes verified: 6 / 6. Contexts: 0 passed, 0 issue(s), 24 gap(s) out of 24. Capture is not semantic inspection.
+Live image hashes verified: 6 / 6. Contexts: 24 passed, 0 issue(s), 0 gap(s) out of 24. Capture is not semantic inspection.
 
 | Exact target | Result | Finding or gap |
 |---|---|---|
-| jan01-skill-file-check:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| jan01-skill-file-check:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| jan01-skill-file-check:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| jan01-skill-file-check:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| jan01-voice-change-of-mind:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| jan01-voice-change-of-mind:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| jan01-voice-change-of-mind:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| jan01-voice-change-of-mind:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| jan01-detector-review:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| jan01-detector-review:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| jan01-detector-review:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| jan01-detector-review:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| jan01-planned-power:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| jan01-planned-power:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| jan01-planned-power:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| jan01-planned-power:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| jan01-restart-cache:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| jan01-restart-cache:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| jan01-restart-cache:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| jan01-restart-cache:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| jan01-inference-mix:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| jan01-inference-mix:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| jan01-inference-mix:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| jan01-inference-mix:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
+| jan01-skill-file-check:dated_brief:desktop | PASS | Both indigo paths remain separate and the missing-file hold is readable beneath the found file. |
+| jan01-skill-file-check:dated_brief:mobile | PASS | Both indigo paths remain separate and the missing-file hold is readable beneath the found file. |
+| jan01-skill-file-check:permanent_story:desktop | PASS | Both indigo paths remain separate and the missing-file hold is readable beneath the found file. |
+| jan01-skill-file-check:permanent_story:mobile | PASS | Both indigo paths remain separate and the missing-file hold is readable beneath the found file. |
+| jan01-voice-change-of-mind:dated_brief:desktop | PASS | The two fruit counts and the link from Latest to the form remain clear at 320 pixels. |
+| jan01-voice-change-of-mind:dated_brief:mobile | PASS | The two fruit counts and the link from Latest to the form remain clear at 320 pixels. |
+| jan01-voice-change-of-mind:permanent_story:desktop | PASS | The two fruit counts and the link from Latest to the form remain clear at 320 pixels. |
+| jan01-voice-change-of-mind:permanent_story:mobile | PASS | The two fruit counts and the link from Latest to the form remain clear at 320 pixels. |
+| jan01-detector-review:dated_brief:desktop | PASS | The central comparison and human review label stay clear of the cyan lens rim. |
+| jan01-detector-review:dated_brief:mobile | PASS | The central comparison and human review label stay clear of the cyan lens rim. |
+| jan01-detector-review:permanent_story:desktop | PASS | The central comparison and human review label stay clear of the cyan lens rim. |
+| jan01-detector-review:permanent_story:mobile | PASS | The central comparison and human review label stay clear of the cyan lens rim. |
+| jan01-planned-power:dated_brief:desktop | PASS | The closed blue gate and the operating question remain distinct from the agreement at phone width. |
+| jan01-planned-power:dated_brief:mobile | PASS | The closed blue gate and the operating question remain distinct from the agreement at phone width. |
+| jan01-planned-power:permanent_story:desktop | PASS | The closed blue gate and the operating question remain distinct from the agreement at phone width. |
+| jan01-planned-power:permanent_story:mobile | PASS | The closed blue gate and the operating question remain distinct from the agreement at phone width. |
+| jan01-restart-cache:dated_brief:desktop | PASS | The spool alone touches the arrow and the restart instruction remains visible under the watch. |
+| jan01-restart-cache:dated_brief:mobile | PASS | The spool alone touches the arrow and the restart instruction remains visible under the watch. |
+| jan01-restart-cache:permanent_story:desktop | PASS | The spool alone touches the arrow and the restart instruction remains visible under the watch. |
+| jan01-restart-cache:permanent_story:mobile | PASS | The spool alone touches the arrow and the restart instruction remains visible under the watch. |
+| jan01-inference-mix:dated_brief:desktop | PASS | The spacing contrast and fixed limit remain legible beside the hourglass. |
+| jan01-inference-mix:dated_brief:mobile | PASS | The spacing contrast and fixed limit remain legible beside the hourglass. |
+| jan01-inference-mix:permanent_story:desktop | PASS | The spacing contrast and fixed limit remain legible beside the hourglass. |
+| jan01-inference-mix:permanent_story:mobile | PASS | The spacing contrast and fixed limit remain legible beside the hourglass. |
 
 
 ## Track 1 — Compiler
@@ -404,19 +402,19 @@ Live image hashes verified: 6 / 6. Contexts: 0 passed, 0 issue(s), 24 gap(s) out
 
 ### Image production duration — Git-verified milestones
 
-**Auditable image stage duration:** **Not independently recorded** (first accepted binary saved in Git → first persisted 24-context quality-review record). **First asset to public image release:** **Not independently recorded**.
+**Auditable image stage duration:** **18m 29s** (first accepted binary saved in Git → first persisted 24-context quality-review record). **First asset to public image release:** **9m 59s**.
 **Scheduled-to-final-review window:** **Not independently recorded**. This is a scheduled-clock comparison only when a separately recorded exact-date schedule exists; it is **not** measured native image-generation runtime.
 
 | Production milestone | Chicago local time | Evidence |
 |---|---|---|
 | Scheduled image start (if exact-date record exists) | Not independently recorded | Time planned, not actual execution start |
-| First executor-observed start | Not independently recorded | Worker self-attestation, not a first-party scheduler event |
-| First native generation observation | Not independently recorded | Worker clock recorded immediately before first native call, not model-provider telemetry |
-| First accepted PNG bytes saved to Git | Not independently recorded | Immutable binary-stage commit |
-| Six-image package / reviews committed | Not independently recorded | Exact-head PR source commit |
-| Protected package merged | Not independently recorded | Merge SHA and required CI |
-| Public images verified | Not independently recorded | Image-release receipt |
-| 24/24 review record committed | Not independently recorded | Immutable first review-approval commit |
+| First executor-observed start | 7:19:08 PM | Worker self-attestation, not a first-party scheduler event |
+| First native generation observation | 7:20:33 PM | Worker clock recorded immediately before first native call, not model-provider telemetry |
+| First accepted PNG bytes saved to Git | 7:28:08 PM | Immutable binary-stage commit |
+| Six-image package / reviews committed | 7:28:50 PM | Exact-head PR source commit |
+| Protected package merged | 7:31:32 PM | Merge SHA and required CI |
+| Public images verified | 7:38:06 PM | Image-release receipt |
+| 24/24 review record committed | 7:46:37 PM | Immutable first review-approval commit |
 
 > **Duration interpretation:** The audited stage excludes unobservable pre-checkpoint creative work. The scheduled-start window includes it but must not be interpreted as precise active processing time. Missing timestamps appear as **Not independently recorded**, never an estimate.
 
@@ -438,7 +436,7 @@ Live image hashes verified: 6 / 6. Contexts: 0 passed, 0 issue(s), 24 gap(s) out
 | Accepted-image Git hash bindings | ✅ |
 | Six live PNGs | 6/6 |
 | Dated/permanent story placements | 12/12 recorded in release evidence |
-| Desktop/mobile visual inspection | Not verified |
+| Desktop/mobile visual inspection | 24/24 PASS |
 | Historical Oct 8 integrity | 17/17 |
 
 ### Published premium illustrations
@@ -465,6 +463,7 @@ No current-edition postpublication incident register was available; this is **NO
 | Power filing | Parallel marks simulated writing on the agreement. | Reviewed and validated the revised solid block before generation. No approved artwork was regenerated. |
 | Export margins | Five first exports had insufficient white space. | Inset the same native artwork. The library desk needed a second spacing adjustment. |
 | Layout audit | Initial classification gave too much weight to the planned cutaway. | Compared actual silhouettes. The desk is a continuous scene, the file has an asymmetric warning inset, and the server and stopwatch sit side by side. |
+| Propagation | The dated page initially returned 404 after the selector advanced. Later the final release receipt did the same. | Preserved the active release and retried public GET requests until matching readback. |
 
 > **OPERATIONAL NOTE**
 > This report distinguishes a published and verified production outcome from scheduler metadata exposed to another conversation. Lack of a live host heartbeat in a separate normal chat is not a Compiler production failure.
@@ -556,14 +555,14 @@ No current-edition postpublication incident register was available; this is **NO
 | Compiler compile receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2027-01-01/shadow-runs/2027-01-01/compiler/compile-receipt.json) |
 | Compiler public integrity | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2027-01-01/shadow-runs/2027-01-01/compiler/postpublish-integrity.json) |
 | Image release receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow-pages-history/site/image-jobs/2027-01-01/release.json) |
-| Image review | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2027-01-01/reviews/live/image-element24/semantic-reviews.json) |
+| Image review | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2027-01-01/reviews/live/semantic-pixel-review.json) |
 | Original image AAR | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2027-01-01/reviews/after-action.md) |
 | Independent Sites final byte verification and reporting recovery | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/recovery/2027-01-01.json) |
 | Observed editorial index retries | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2027-01-01/shadow-runs/2027-01-01/editorial/source-item-retries.json) |
 | Scientific paper selection review | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2027-01-01/shadow-runs/2027-01-01/editorial/scientific-paper-coverage.json) |
 | Published player playback receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2027-01-01/shadow-runs/2027-01-01/compiler/postpublish-video-playback.json) |
-| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/f8b590b0880b772924522656f4b55c51dc43fb17/signals/ai-topic-top10/2026-12-31.json) |
-| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/f8b590b0880b772924522656f4b55c51dc43fb17/signals/ai-topic-top10/2026-12-31.aar.json) |
+| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/aa2800e424f856f13b26a6c317091a292064d66e/signals/ai-topic-top10/2026-12-31.json) |
+| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/aa2800e424f856f13b26a6c317091a292064d66e/signals/ai-topic-top10/2026-12-31.aar.json) |
 | Compiler Top 10 input snapshot | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2027-01-01/shadow-runs/2027-01-01/editorial/trend-input.json) |
 | Top 10 article/video/podcast search coverage | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2027-01-01/shadow-runs/2027-01-01/editorial/trend-search-coverage.json) |
 
@@ -580,11 +579,12 @@ Edition **2027-01-01**. Measurements use 7/7 recorded editions in this window. M
 
 ### Daily corrective-action review
 
-**1 evidence-based findings**; open production blockers: 0. Cumulative evaluation checkpoint: **2026-12-02**. The daily review never waits for that date to act on a safe live problem.
+**2 evidence-based findings**; open production blockers: 0. Cumulative evaluation checkpoint: **2026-12-02**. The daily review never waits for that date to act on a safe live problem.
 
 | Priority | Observed issue | Existing owner / next correction | When |
 |---|---|---|---|
 | P1 | 1 failed protected publication gates were recorded (1 unclassified causes). | Compiler / Recovery: Read original failed job logs, record real causes and move the relevant existing validation before the next readiness signal; do not replay the released edition. | Immediate, if ownership and gates allow |
+| P1 | 1 rejected image candidates preceded the verified six-image release. | Images: Inspect saved rejection evidence and apply source-specific geometry, causal-arrow and label corrections before the next native generation. | Next genuine run |
 
 Findings are observational and do not claim a repair was executed by the reporter.
 
@@ -1221,16 +1221,16 @@ Total rejected: 6; unclassified: 4. A rejected attempt can have several defect c
 
 ### Useful image detail and recent artwork comparisons
 
-Review evidence: **PARTIAL**. Stories reviewed: 6; exact earlier-image comparisons: 0. Owner feedback: **UNKNOWN**.
+Review evidence: **RECORDED**. Stories reviewed: 6; exact earlier-image comparisons: 6. Owner feedback: **UNKNOWN**.
 
 | Story | Useful internal detail | Text architecture | Closest earlier image | Recorded assessment |
 |---|---|---|---|---|
-| jan01-skill-file-check | A copper library desk separates the upper saved skill and matching folder from the dashed missing file below. The lower arrow sends the unresolved name to its owner for review. | on-surface; A copper library desk separates the upper saved skill and matching folder from the dashed missing file below. The lower arrow sends the unresolved name to its owner for review. | Not recorded | inconclusive |
-| jan01-voice-change-of-mind | Two painted baskets show two pears in the first order and one in the correction. Only the latest basket connects to the reminder to check the form. | on-surface; Two painted baskets show two pears in the first order and one in the correction. Only the latest basket connects to the reminder to check the form. | Not recorded | inconclusive |
-| jan01-detector-review | A faceted blue lens over a draft folder leads to human review. The separate amber lamp signals a changed verdict in a single reported case. | leader-callouts; A faceted blue lens over a draft folder leads to human review. The separate amber lamp signals a changed verdict in a single reported case. | Not recorded | inconclusive |
-| jan01-planned-power | A gold agreement block, planned pylon and closed approval gate climb toward an unlit substation. The operating question remains open and the filing shows no delivery. | typographic-hierarchy; A gold agreement block, planned pylon and closed approval gate climb toward an unlit substation. The operating question remains open and the filing shows no delivery. | Not recorded | inconclusive |
-| jan01-restart-cache | A red prompt spool on the upper server shelf points to a stopwatch. Model experts and disk storage occupy separate shelves. Test first-token time after a restart. | direct-type; A red prompt spool on the upper server shelf points to a stopwatch. Model experts and disk storage occupy separate shelves. Test first-token time after a restart. | Not recorded | inconclusive |
-| jan01-inference-mix | Two rows of violet beads show regular spacing and a tight burst. The burst points to an hourglass for checking delay under the same limit. | direct-type; Two rows of violet beads show regular spacing and a tight burst. The burst points to an hourglass for checking delay under the same limit. | Not recorded | inconclusive |
+| jan01-skill-file-check | A copper library desk separates the upper saved skill and matching folder from the dashed missing file below. The lower arrow sends the unresolved name to its owner for review. | on-surface; A copper library desk separates the upper saved skill and matching folder from the dashed missing file below. The lower arrow sends the unresolved name to its owner for review. | 2026-12-31 / dec31-agency-call-refusal: Nearest inspected service-pencil-map used branching-tree. Current saved pixels instead show A copper library desk separates the upper saved skill and matching folder from the dashed missing file below. The lower arrow sends the unresolved name to its owner for review. | inconclusive |
+| jan01-voice-change-of-mind | Two painted baskets show two pears in the first order and one in the correction. Only the latest basket connects to the reminder to check the form. | on-surface; Two painted baskets show two pears in the first order and one in the correction. Only the latest basket connects to the reminder to check the form. | 2026-12-31 / dec31-image-edit-preservation: Nearest inspected botanical-label-print used side-by-side. Current saved pixels instead show Two painted baskets show two pears in the first order and one in the correction. Only the latest basket connects to the reminder to check the form. | inconclusive |
+| jan01-detector-review | A faceted blue lens over a draft folder leads to human review. The separate amber lamp signals a changed verdict in a single reported case. | leader-callouts; A faceted blue lens over a draft folder leads to human review. The separate amber lamp signals a changed verdict in a single reported case. | 2026-12-31 / dec31-lease-audit-evidence: Nearest inspected architectural-area-ink used central-cutaway. Current saved pixels instead show A faceted blue lens over a draft folder leads to human review. The separate amber lamp signals a changed verdict in a single reported case. | inconclusive |
+| jan01-planned-power | A gold agreement block, planned pylon and closed approval gate climb toward an unlit substation. The operating question remains open and the filing shows no delivery. | typographic-hierarchy; A gold agreement block, planned pylon and closed approval gate climb toward an unlit substation. The operating question remains open and the filing shows no delivery. | 2026-12-31 / dec31-agent-skill-repeat-with-consent: Nearest inspected folded-consent-relief used diagonal-depth. Current saved pixels instead show A gold agreement block, planned pylon and closed approval gate climb toward an unlit substation. The operating question remains open and the filing shows no delivery. | inconclusive |
+| jan01-restart-cache | A red prompt spool on the upper server shelf points to a stopwatch. Model experts and disk storage occupy separate shelves. Test first-token time after a restart. | direct-type; A red prompt spool on the upper server shelf points to a stopwatch. Model experts and disk storage occupy separate shelves. Test first-token time after a restart. | 2026-12-31 / dec31-structured-browser-output: Nearest inspected message-section-ink used central-cutaway. Current saved pixels instead show A red prompt spool on the upper server shelf points to a stopwatch. Model experts and disk storage occupy separate shelves. Test first-token time after a restart. | inconclusive |
+| jan01-inference-mix | Two rows of violet beads show regular spacing and a tight burst. The burst points to an hourglass for checking delay under the same limit. | direct-type; Two rows of violet beads show regular spacing and a tight burst. The burst points to an hourglass for checking delay under the same limit. | 2026-12-31 / dec31-robot-paused-clock: Nearest inspected paused-time-etching used vertical-stack. Current saved pixels instead show Two rows of violet beads show regular spacing and a tight burst. The burst points to an hourglass for checking delay under the same limit. | inconclusive |
 
 Inspected six saved 1200 by 630 PNGs, phone previews, color and grayscale sheets and all fifteen pairs. The two views with horizontal rows differ in material and path, with opposed routes across one copper desk versus spaced horizontal beads and an hourglass. The lens occupies a single central mass while a separate watch faces the open rack. Basket comparison and ascending stone relief use independent silhouettes.
 
@@ -1245,7 +1245,7 @@ These are source-bound reviewer observations, not computer-vision scores, an ind
 | 2026-12-29 | NOT_RECORDED | Not recorded | Not recorded | UNKNOWN |
 | 2026-12-30 | NOT_RECORDED | Not recorded | Not recorded | UNKNOWN |
 | 2026-12-31 | RECORDED | 6 | 6 | UNKNOWN |
-| 2027-01-01 | PARTIAL | 6 | 0 | UNKNOWN |
+| 2027-01-01 | RECORDED | 6 | 6 | UNKNOWN |
 
 Compare the next three genuinely eligible editions; these observations do not establish a causal improvement or create a publication gate.
 
