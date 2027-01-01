@@ -14,3 +14,28 @@ Owner requested early recovery before 19:15 CT. Manual intervention counts again
 - 17:53 CT. Replaced only reserve with December 17 TheCircle classifier scoring lesson. Full transcript reviewed. Local sample 2.579 to 5.595 s. Recheck of all 212 programs clear. Both tutorials unchanged. Second request c6836331210442e8f9768b8e330048d7220e61c1 triggered run 53058248606. Await matching receipt. No public change.
 - 17:54:27 CT. PASS in run 53058248606. Receipt commit 7ba677e4a020fc789d0e0a393b6af9f6af9af72c. Request digest 420b538ee0e8988cdcdeb69f5f4cbc5cdd0529e7ff013c92eeb685452c8143d3. Three signed-out advancing players. eom.dev 4.366→7.019 of 271.033333 seconds. Mii beta 4.638→7.242 of 201.366667 seconds. TheCircle 7.325→9.932 of 295.961 seconds. One failure across six protected observations, one substitution. First passing pool about 12 minutes after the Nerra failures. A preflight remote-ref conflict was reconciled against the direct branch ref and GitHub connector. Both agreed on the dated receipt commit. Exact receiptAction returned CONTINUE_EDITORIAL. Keep the request durations. Confirm with verifyPresealReceipt at actual selection lock by 21:54:27 CT. Refresh only if required. No final public playback claimed.
 - 17:57–18:00 CT. Saved six unlocked candidates, three podcast leads, a 91-source video sweep and index-review at 2ef371664b0b44f4417943d06d1a7a7eb607858d. Index partition validator passed for 481 eligible sources (294 bounded inspections, 142 inaccessible, 45 unreviewed). An index response does not establish item eligibility. Exact-head preflight now returned CONTINUE_EDITORIAL, 3/3. Podcast notes, Watchlist work and action list persisted to shadow-runs/2027-01-01/continuation.json on operations-reports. Watchlist advisory calls for more non-news reserve depth. The previous edition remains active. Primary was manually advanced before 19:15 CT. Continue from current evidence. No locked bundle, image release, publication or final AAR yet.
+- 18:01 CT. Inline Monitor rechecked the protected receipt and current shadow head. CONTINUE_EDITORIAL confirmed on current request. Supplemental check of 21 routes (original pilot dates Dec 16–22) found 16 reachable indexes and five inaccessible routes. No dated-story credit from an index. Saved observations and provisional learning material for all six candidates, plus a paired exercise, in the continuation. Exact final companion IDs and eligibility checks remain open.
+
+### Supplemental route dispositions
+
+- trial-google — Index available, no dated promotion from this check
+- trial-notion — Index available, no dated promotion from this check
+- trial-wordpress — Index available, no dated promotion from this check
+- trial-langfuse — Index available, no dated promotion from this check
+- trial-openai — Index available, no dated promotion from this check
+- trial-openhands — Index available, no dated promotion from this check
+- trial-slack-salesforce — Index available, no dated promotion from this check
+- trial-n8n — Index available, no dated promotion from this check
+- trial-node-red — Index available, no dated promotion from this check
+- trial-ucl — HTTP Error 403: Forbidden
+- trial-fosdem — Index available, no dated promotion from this check
+- trial-langchain — Index available, no dated promotion from this check
+- trial-yale — Index available, no dated promotion from this check
+- trial-cgiar — HTTP Error 403: Forbidden
+- trial-cncf — Index available, no dated promotion from this check
+- trial-riken — HTTP Error 503: Service Unavailable
+- trial-teaching-in-higher-ed — HTTP Error 403: Forbidden
+- trial-data-engineering-podcast — HTTP Error 403: Forbidden
+- trial-bis — Index available, no dated promotion from this check
+- trial-beyond-the-prompt — Index available, no dated promotion from this check
+- trial-osworld — Index available, no dated promotion from this check
