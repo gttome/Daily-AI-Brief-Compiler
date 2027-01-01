@@ -25,8 +25,52 @@
       "id": "image-rework",
       "title": "Image attempts and rework",
       "description": "Accepted and rejected candidates for each final image.",
-      "status": "NOT_RECORDED",
-      "rows": null,
+      "status": "OBSERVED",
+      "rows": [
+        {
+          "id": "jan01-skill-file-check",
+          "label": "Check that a saved skill still has instructions",
+          "accepted": 1,
+          "rejected": 0
+        },
+        {
+          "id": "jan01-voice-change-of-mind",
+          "label": "Check what a voice assistant does after you change an order",
+          "accepted": 1,
+          "rejected": 0
+        },
+        {
+          "id": "jan01-detector-review",
+          "label": "Ask what evidence supports an AI-writing accusation",
+          "accepted": 1,
+          "rejected": 0
+        },
+        {
+          "id": "jan01-planned-power",
+          "label": "Keep announced data-center power separate from operational capacity",
+          "accepted": 1,
+          "rejected": 1
+        },
+        {
+          "id": "jan01-restart-cache",
+          "label": "Measure what survives an inference-server restart",
+          "accepted": 1,
+          "rejected": 0
+        },
+        {
+          "id": "jan01-inference-mix",
+          "label": "Benchmark serving with the traffic pattern you actually get",
+          "accepted": 1,
+          "rejected": 0
+        }
+      ],
+      "total_attempts": 7,
+      "first_pass_accepted": 5,
+      "target": {
+        "first_pass": 4,
+        "max_total_attempts": 8,
+        "window": "ongoing from November 17"
+      },
       "note": "Generation attempts measure rework, not runtime or cost. Quality and publication checks remain separate."
     },
     {
