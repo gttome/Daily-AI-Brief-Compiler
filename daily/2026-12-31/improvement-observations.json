@@ -1,0 +1,2486 @@
+{
+  "schema_version": "daily-aar-improvement-observations-v1",
+  "edition_date": "2027-01-01",
+  "cycle_date": "2026-12-31",
+  "evidence_hashes": {
+    "compile-receipt.json": "53e19af5f4bca02f39285f2bc2798e41ed2c495fbfeb5aefeb0763f02dcc4e19",
+    "compiler-state.json": "7151dd102b123c3c74598deb5f0e81be9484a64d6bb03b23594b978ee1284c1a",
+    "edition-bundle.json": "ef23107c7b67b5ee997fa32c2441cd6c8b17e9e10370ca4e59c1ee521a423426",
+    "image-after-action.json": "1e52d711bddbff097386f14ade9c2e0d2acdcdc0e53f22f9680a566876247442",
+    "image-job.json": "cf1e1e9d9fb396379d533f6229fad9ef5d7f82d3ac1dac98af2f571b751c1658",
+    "image-manifest.json": "712da5e383b8f34bd3ff695f3ac569c7705b00dd1995d2396c3f77ffa721ab16",
+    "image-recurring-assignment.json": "1414f7c389c7f437174668311934ea462da2e45f0022a890412d0c5c1d36037e",
+    "image-timing.json": "4718ad3dc8e402c649b3ec5f92f6520027a8fa8bf54d1898882cf89cc93c3bab",
+    "image-worker-state.json": "b0c010bf3c7898fa4da9ca447b5d3fe340f241c5e6348c874ee4b7cf7b7aa23c",
+    "in-practice-playback.json": "88556eac0354209e08d8c6db10ea6b6f15339870fa3448504eb245966ca80271",
+    "in-practice-status.json": "5c3a54df496c15b229e64a0bbe8d8a98e7f7df2d34721a2e570a8a7f3188fc56",
+    "pages-budget.json": "ab5d108696da3e32882635f1cbe94f9827a0bd5a7d5f192b27449716d61a9521",
+    "postpublish-integrity.json": "d04fe654e5d37ae946ba2f8d2f416ee98b75060bcbb8b7628b1e72690553c379",
+    "postpublish-video-playback.json": "1ea599d7157ed40799da5f13549e01644774dc578bcdd62f07a80b17e3b2521e",
+    "preseal-video-attempts.json": "1dee8a3b04fc0e86cc002d876434cac2eeb42304bdb6dea03388a473e2b0f9fe",
+    "publication-health.json": "b6ee139e688df5a2a7129eea53002f5c3d2555f1b233ae86d339c5c3aaa15ef8",
+    "published-watchlist.json": "d697c29a41ba60031ce93d7288ebcddc784f2d7ad6b4ee3e7ab349f74fafae62",
+    "reader-readiness.json": "6eb35b4ef1698e4eb4a10440b9198f6dd86d49b5abc1ade1f3358c7e24875bc3",
+    "recent-article-history.json": "23a4d3b1955c021e55ee3310e450a4803b71686a36a4f72e001c36a557f6fdc4",
+    "scientific-paper-coverage.json": "8a4c0f9a263ed22454fc453f8c510a7505fa6bddb0eb48477a5a5ffa14b30929",
+    "source-item-census.json": "9c53711d8526e4e9a67e2999cced89efd3679594f04539a86cb23d7bb02a7ad7",
+    "source-item-retries.json": "64e8fb958d7e912f958abef759a1bcc4ebb20444776bb46fac057efd5969acba",
+    "top10-after-action.json": "1949139745d753a31d43f7d2d61e18f0a624d7b5610a0d386f4c5e1904eedacf",
+    "top10-baseline.json": "bcb0e6514cc428837f729b3590505394e8051610aa9cf8eaa8cd9544bcba2a37",
+    "top10-outcome-baseline.json": "c17bf2b7b954838b40b9a8ea71ac49ebd1c7a87a802ba5909c2d5ae4b2cdc4bc",
+    "top10-previous-aar.json": "c8e2bc67ef2a72f67b05e28f921e4c763f64319dfe091824b0f0a47079aa1e74",
+    "top10-previous-report.json": "de35218f5a0eb731969df8bffe55b320bf6fb6f2017ab46d5eac5a41b011c112",
+    "top10-report-source.json": "ee6b85d16702d608a14a2ac249f13675f3e269d6963ccedfee24063d97fb227e",
+    "top10-report.json": "fe3306a08648febd4f493b356c97d5d0d894e82ebaa3c2581997d4372c56f5d0",
+    "trend-consumed-report.json": "fe3306a08648febd4f493b356c97d5d0d894e82ebaa3c2581997d4372c56f5d0",
+    "trend-consumed-source.json": "680d02c129e9f7573c5749655a1a90c50d2f966dbf5ee8416b0f396565795a5b",
+    "trend-consumed-verification.json": "4dc0d3a31d99affe62644ca590986ebef05451880e1f95f58911cb3f5ac5f294",
+    "trend-input.json": "43e9804af47851471efbe80cf1b36c74dd13dd9960dac4b0a71c19a14607ae85",
+    "trend-search-coverage.json": "eb444f55df828088f0847f4ecd9a35072beaa507d60c3d900029bcb756143fae",
+    "video-playback-failures.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  },
+  "production_state": {
+    "compiler": "NOT_VERIFIED",
+    "premium_images": "RELEASE_NOT_VERIFIED",
+    "top10_search": "RECEIPTS_OBSERVED",
+    "autonomy": "FAIL_OWNER_RECOVERY"
+  },
+  "registry_sha256": "ec95c1cc66952d07f76e09920c862253eb59f4fadc96f38522d12ce1479eb972",
+  "source_set_sha256": "50bf5d5c861238f898ad1f88fe0015c8e5aa13884bb8af009f5a291cb514dd81",
+  "eligible_resource_ids": [
+    "acl-anthology",
+    "anthropic",
+    "anthropic-news",
+    "article-databricks-ai-research",
+    "article-ibm-research-ai",
+    "article-nvidia-technical-ai",
+    "arxiv-cs-ai",
+    "arxiv-cs-cl",
+    "arxiv-cs-lg",
+    "berkeley-bair",
+    "deepseek-news",
+    "github-ai-agents",
+    "github-generative-ai",
+    "github-llm",
+    "github-trending",
+    "google-deepmind-blog",
+    "hacker-news-newest",
+    "hacker-news-show",
+    "hugging-face-daily-papers",
+    "hugging-face-datasets",
+    "hugging-face-models",
+    "hugging-face-spaces",
+    "iclr",
+    "icml",
+    "meta-ai-blog",
+    "mistral-news",
+    "mit-csail",
+    "neurips",
+    "openai-news",
+    "openreview",
+    "podcast-a16z-show",
+    "podcast-agora-briefing",
+    "podcast-ai-daily-brief",
+    "podcast-ai-for-humans",
+    "podcast-ai-future-work",
+    "podcast-ai-inside",
+    "podcast-artificial-intelligence-show",
+    "podcast-cognitive-revolution",
+    "podcast-data-exchange",
+    "podcast-everyday-ai",
+    "podcast-eye-on-ai",
+    "podcast-gradient-dissent",
+    "podcast-latent-space",
+    "podcast-no-priors",
+    "podcast-nvidia-ai",
+    "podcast-practical-ai",
+    "podcast-twiml",
+    "qwen-blog",
+    "reddit-localllama",
+    "reddit-machinelearning",
+    "specialized-discords",
+    "stanford-hai",
+    "the-batch",
+    "x-research-feeds",
+    "xai-news",
+    "youtube-anthropic",
+    "youtube-google-deepmind",
+    "youtube-openai",
+    "research-20261026-a01",
+    "research-20261026-a03",
+    "research-20261026-a04",
+    "research-20261026-a05",
+    "research-20261026-a06",
+    "research-20261026-a07",
+    "research-20261026-a08",
+    "research-20261026-a09",
+    "research-20261026-a10",
+    "research-20261026-a11",
+    "research-20261026-a12",
+    "research-20261026-a13",
+    "research-20261026-a14",
+    "research-20261026-v01",
+    "research-20261026-v02",
+    "research-20261026-v03",
+    "research-20261026-v04",
+    "research-20261026-v05",
+    "research-20261026-v06",
+    "research-20261026-v07",
+    "research-20261026-p01",
+    "research-20261026-p02",
+    "research-20261026-p03",
+    "research-20261026-p04",
+    "research-20261026-p05",
+    "research-20261026-p06",
+    "research-20261026-p07",
+    "deep-20261026-a01-google-research",
+    "deep-20261026-a02-microsoft-ai",
+    "deep-20261026-a03-nvidia-news",
+    "deep-20261026-p01-lex",
+    "deep-20261026-p02-data-skeptic",
+    "deep-20261026-v01-two-minute-papers",
+    "directory-935fbe5ba89ff5f91fc8c69b",
+    "directory-411bf5f837e28f35220736eb",
+    "directory-fd36049347d409f38c9f9a67",
+    "directory-3ccc18a956cae0b1e24b5968",
+    "directory-242c2a2fc81a43d41f199129",
+    "directory-30c771704ce20d310317aee8",
+    "directory-9ad7c274f2d56274bcd5ddcc",
+    "directory-581aeefb9198185f59bfc7df",
+    "directory-6e0e32e58ba2e488ad8c4c61",
+    "directory-3c29ebc2d9cbcc9f11312e28",
+    "directory-6fc2c16051b6c5876b5c143e",
+    "directory-cc8c40e66ad241091baabb53",
+    "directory-c511698feee38a8793924c12",
+    "directory-dbb55a0c7c63ce90174a69ac",
+    "directory-bb4f514f62ba0e0a08d6af6b",
+    "directory-e645db24d69ee7a0f21d8767",
+    "directory-85ee8e554a07476bacde4af4",
+    "directory-8b0eaafedc559312fb655fc6",
+    "directory-6bb864602986d830dee61c52",
+    "directory-207b781e953be997d6f84c93",
+    "directory-22bfce3172fd5a67ebfcdde4",
+    "directory-9daf9da90f479955fe3e7700",
+    "directory-c6b8a33e7fa162cc41136fa5",
+    "directory-dbdbb37cd61bd05d3daa5975",
+    "directory-c15ce5b4a9c1e9e23b12e5c5",
+    "directory-d7d6951e0913cca8d43e64dc",
+    "directory-86ca1c8904dd91903440c2a9",
+    "directory-8ff038a44faf8336fd28b74b",
+    "directory-a74f303f4b0c39344c1314cf",
+    "directory-9c0885bdb370f69c9262b88c",
+    "directory-9d99ff8f4466a1f65bfc4917",
+    "directory-64f0886a6793aa8858a4b62d",
+    "directory-055badde01b32d19771532e7",
+    "directory-a65ed82afa514bd8b255231d",
+    "directory-88944f584a55367d3844df62",
+    "directory-76ddf221aa9a485fd35e51d6",
+    "directory-8ec4fd458a38bc0447f4cded",
+    "directory-6ea6e283349c7b62ac1ced9d",
+    "directory-3c8435418a50bbe5096c415b",
+    "directory-f333686bf009f24fa95a8068",
+    "directory-a639b4426b7c8da8a060bd66",
+    "directory-e09ae3dc4358cf271491a3ac",
+    "directory-d6cf3f9fa167b8173a35228b",
+    "directory-ffef3b45859d4601fbc60c69",
+    "directory-8df3614a9972a25fc59475ed",
+    "directory-8f73fa03dd8761b82ed67771",
+    "directory-d4bdf42a0b23db56b0e5a7b1",
+    "directory-b51c54b09007109b0ed9dd27",
+    "directory-f771d4f56ad4dbaab6f21e0e",
+    "directory-985e561bc559a1cd2b93119f",
+    "directory-64b811560a52e317d4a76b1f",
+    "directory-5e90c3904ae9e6147f058897",
+    "directory-0be5c22bd2fbf2c24835cdf8",
+    "directory-2f92b46f1e169255a4c25763",
+    "directory-1c6f5db2559c3c226a112873",
+    "directory-b93e2368e85f0f95c066463e",
+    "directory-d5428d030dfff7d4639258e3",
+    "directory-79e16cd5beb5c662c4022a9f",
+    "directory-e7b100b6b999ac748e052327",
+    "directory-4c16d138c4a736e78a68127e",
+    "directory-ecf69ec2f036e803388f40ca",
+    "directory-db682c52794328eb69ebc377",
+    "directory-8263ca4c9f560c8d9c4df0de",
+    "directory-970506fbc577e6091a33c64d",
+    "directory-4852e367f74118ff2dc1eec9",
+    "directory-3834a0112c0e3a754320b557",
+    "directory-e2f33b502b264e51983a338a",
+    "directory-9f7087ce2c030a4b9da58499",
+    "directory-5c5d3d02a420135949164552",
+    "directory-48665d874f6008894d0d9385",
+    "directory-f8085f0f6e72cfbdfde3a0f8",
+    "directory-d1527db7c06b4e83370b7546",
+    "directory-06aa5423549ae7ab03534d6d",
+    "directory-b73c74c7240ac52cda5485c4",
+    "directory-7f3807ea3e16f9a7ad5c1e52",
+    "directory-54d90ff964a74ff98851ae11",
+    "directory-d8bbfa9efb621702f6eb9672",
+    "directory-89818f9d7e6b4cd85a2537d5",
+    "directory-0dffb60aadd4ba31b5c090dc",
+    "directory-c831ea242dd43dc46401a87a",
+    "directory-d2316acd033bdfbce6d25fa2",
+    "directory-3d9b47e80ca1f30e4b17fff2",
+    "universe-20261026-every-ai-editorial",
+    "video-20261120-computerphile",
+    "video-20261120-3blue1brown",
+    "video-20261120-statquest",
+    "video-20261120-ai-coffee-break",
+    "video-20261120-mit-csail-video",
+    "video-20261120-mit-embodied-intelligence",
+    "video-20261120-pytorch-foundation",
+    "video-20261120-full-stack-deep-learning",
+    "our-world-in-data-ai",
+    "jmir-ai",
+    "article-haystack-engineering-blog",
+    "article-vercel-labs-agent-skills-repository",
+    "article-pwc-ai-jobs-barometer",
+    "article-journalismai-case-studies",
+    "article-amazon-science-research-blog",
+    "article-dlr-artificial-intelligence-research-news",
+    "article-esa-lab-news",
+    "article-iowa-state-digital-ag-innovation-lab",
+    "article-uber-engineering-ai-blog",
+    "article-asana-ai-studio-workflows",
+    "article-microsoft-adoption-copilot-scenario-library",
+    "article-nielsen-norman-group-ai-topics",
+    "article-georgetown-cset-publications",
+    "article-pew-research-center-artificial-intelligence",
+    "article-rest-of-world-artificial-intelligence",
+    "article-digital-green-farmerchat-agricultural-ai",
+    "article-iit-madras-ai4bharat",
+    "article-plos-digital-health-research",
+    "article-stanford-digital-economy-lab-research",
+    "article-yale-insights-artificial-intelligence",
+    "video-microsoft-reactor-agent-workshops",
+    "video-boston-dynamics-videos-atlas-robotics",
+    "video-esri-ai-geospatial-videos",
+    "video-alan-turing-institute-turing-lectures-artificial-intelligence",
+    "video-infoq-ai-ml-data-engineering-presentations",
+    "video-stanford-cs25-transformers-united-recordings",
+    "video-uc-berkeley-simons-institute-videos",
+    "video-chaos-computer-club-media-ccc-de",
+    "video-machine-learning-and-systems-stanford-mlsys-seminars",
+    "podcast-future-of-agriculture",
+    "podcast-iot-for-all-podcast",
+    "podcast-purdue-commercial-agcast",
+    "podcast-augmented-ops-podcast-tulip",
+    "podcast-catalyst-with-shayle-kann-podcast",
+    "podcast-goldman-sachs-exchanges-podcast",
+    "podcast-the-robot-report-podcast",
+    "podcast-csis-the-ai-policy-podcast",
+    "podcast-harvard-data-science-review-hdsr-podcast",
+    "article-anthropic-skills-public-example-skills",
+    "article-camunda-process-orchestration-blog",
+    "article-dify-releases",
+    "article-dust-blog-ai-agents",
+    "article-flowise-releases",
+    "article-github-awesome-copilot-skills",
+    "article-hugging-face-skills-repository",
+    "article-hugging-face-smolagents-releases",
+    "article-langgraph-releases",
+    "article-microsoft-agent-framework-releases",
+    "article-microsoft-semantic-kernel-releases",
+    "article-microsoft-skills-agent-skills-repository",
+    "article-open-webui-releases",
+    "article-pydantic-ai-releases",
+    "article-rasa-conversational-ai-blog",
+    "article-red-hat-developer-ai-agents",
+    "article-forrester-ai-insights",
+    "article-gartner-artificial-intelligence-newsroom-survey",
+    "article-kpmg-ai-quarterly-pulse-survey",
+    "article-thoughtworks-technology-radar",
+    "article-adobe-research-news",
+    "article-associated-press-ai-in-journalism",
+    "article-agco-newsroom-precision-agriculture",
+    "article-airbnb-tech-blog-artificial-intelligence",
+    "article-airbus-newsroom-artificial-intelligence",
+    "article-amazon-operations-robotics-news",
+    "article-argonne-artificial-intelligence-news",
+    "article-bosch-research-artificial-intelligence",
+    "article-caterpillar-technology-newsroom",
+    "article-cloudinary-engineering-blog-generative-ai",
+    "article-fraunhofer-iais-press",
+    "article-ge-aerospace-newsroom",
+    "article-goldman-sachs-insights-artificial-intelligence",
+    "article-jpmorganchase-ai-research-publications",
+    "article-maersk-logistics-insights-artificial-intelligence",
+    "article-mercedes-benz-production-technology-news",
+    "article-national-laboratory-of-the-rockies-artificial-intelligence-research",
+    "article-purdue-digital-agriculture-news",
+    "article-rockwell-automation-blog",
+    "article-schneider-electric-industrial-automation-blog",
+    "article-shopify-engineering-machine-learning",
+    "article-siemens-digital-industries-blog",
+    "article-walmart-global-tech-engineering-blog",
+    "article-anthropic-financial-services-plugins-repository",
+    "article-grist-ai-spreadsheet-workflows-blog",
+    "article-make-community-ai-agents",
+    "article-agfundernews-agtech-artificial-intelligence",
+    "article-ai-incident-database-incident-reports",
+    "article-ai-now-institute-publications",
+    "article-algorithmwatch-stories",
+    "article-brookings-artificial-intelligence-and-emerging-technology-initiative",
+    "article-carbon-brief-artificial-intelligence-energy",
+    "article-carnegie-endowment-technology-and-international-affairs",
+    "article-cato-artificial-intelligence-policy",
+    "article-csis-wadhwani-ai-center",
+    "article-edsurge-artificial-intelligence",
+    "article-european-commission-jrc-digital-transformation-data-and-ai",
+    "article-ieee-spectrum-artificial-intelligence",
+    "article-ilo-generative-ai-and-jobs-research",
+    "article-oecd-ai-ai-wonk",
+    "article-scidev-net-artificial-intelligence",
+    "article-the-markup-artificial-intelligence-investigations",
+    "article-fundacion-sadosky-inteligencia-artificial-proyectos",
+    "article-idrc-artificial-intelligence-for-development-africa",
+    "article-partnership-on-ai-ai-and-media-integrity-case-studies",
+    "article-berkeley-center-for-long-term-cybersecurity-research",
+    "article-carnegie-mellon-computer-science-department-news",
+    "article-chicago-booth-review-artificial-intelligence",
+    "article-columbia-business-school-ai-insights",
+    "article-csiro-artificial-intelligence-news",
+    "article-ellis-news",
+    "article-epfl-artificial-intelligence-news",
+    "article-eth-ai-center-news",
+    "article-georgia-tech-college-of-computing-news",
+    "article-knowledge-at-wharton-artificial-intelligence",
+    "article-mbzuai-news",
+    "article-mila-news",
+    "article-mit-news-artificial-intelligence",
+    "article-oxford-internet-institute-ai-research-news",
+    "article-riken-center-for-advanced-intelligence-project",
+    "article-stanford-crfm-research-blog",
+    "article-the-journal-of-open-source-software-papers",
+    "article-university-of-toronto-schwartz-reisman-institute",
+    "article-university-of-washington-allen-school-news",
+    "article-ut-austin-texas-ai-news",
+    "article-federal-reserve-bank-of-san-francisco-economic-letter",
+    "article-federal-reserve-bank-of-st-louis-on-the-economy",
+    "article-u-s-bureau-of-labor-statistics-monthly-labor-review",
+    "article-salesforce-agentforce-developer-blog",
+    "article-accenture-technology-vision-high-tech-edition",
+    "article-bain-insights",
+    "article-deloitte-insights-artificial-intelligence",
+    "article-ey-ai-insights",
+    "article-bmw-group-production-newsroom",
+    "article-cgiar-digital-innovation-news",
+    "article-ge-vernova-energy-insights",
+    "article-honeywell-industrial-automation-insights",
+    "article-instacart-tech-blog-machine-learning",
+    "article-john-deere-technology-newsroom",
+    "article-mastercard-newsroom-artificial-intelligence",
+    "article-nasa-earthdata-earth-science-data-news",
+    "article-netflix-technology-blog-machine-learning",
+    "article-ornl-artificial-intelligence-news",
+    "article-pinterest-engineering-machine-learning",
+    "article-spacex-company-updates",
+    "article-thomson-reuters-labs",
+    "article-toyota-research-institute-news",
+    "article-coda-ai-templates-gallery",
+    "article-one-useful-thing-ethan-mollick",
+    "article-uipath-community-agentic-automation-tutorials",
+    "article-ada-lovelace-institute-research",
+    "article-aei-technology-policy-artificial-intelligence",
+    "article-council-on-foreign-relations-ai-coverage",
+    "article-chatham-house-artificial-intelligence",
+    "article-data-society-research",
+    "article-the-robot-report-robotics-news",
+    "article-cgspace-agricultural-research-repository-artificial-intelligence",
+    "article-cambridge-artificial-intelligence-research-news",
+    "article-dfki-news-artificial-intelligence",
+    "article-harvard-gazette-artificial-intelligence",
+    "article-inria-artificial-intelligence-news",
+    "article-nature-machine-intelligence-research-articles",
+    "article-npj-digital-medicine-research",
+    "video-freecodecamp-ai-agent-course-videos",
+    "video-the-royal-society-science-events",
+    "video-association-for-advancing-automation-webinars",
+    "video-oecd-oecd-ai-videos-events",
+    "video-wharton-human-ai-research-events-and-resources",
+    "video-world-bank-live-artificial-intelligence-events",
+    "video-mit-opencourseware-artificial-intelligence-lectures",
+    "video-datatalks-club-llm-zoomcamp-videos",
+    "video-ellis-machine-learning-seminar-recordings",
+    "video-nptel-iisc-bengaluru-technical-lectures",
+    "video-royal-institution-artificial-intelligence-lecture-videos",
+    "video-university-of-washington-allen-school-distinguished-lecture-videos",
+    "video-usenix-conference-videos-machine-learning-systems",
+    "video-microsoft-research-video-lectures-machine-learning",
+    "video-perimeter-institute-pirsa-recordings-machine-learning",
+    "video-royal-statistical-society-event-recordings",
+    "video-stanford-cs224n-nlp-with-deep-learning",
+    "video-institute-for-pure-and-applied-mathematics-videos",
+    "video-stanford-hci-seminar-recordings",
+    "video-ai-jason-agent-workflow-videos",
+    "video-assemblyai-tutorials-video",
+    "video-cole-medin-ai-agents-tutorials",
+    "video-langflow-agent-workflow-videos",
+    "video-matt-wolfe-ai-tools-videos",
+    "video-amazon-science-robotics-research-videos",
+    "video-ge-aerospace-inspection-artificial-intelligence-videos",
+    "video-itu-ai-for-good-videos",
+    "video-john-deere-official-technology-videos",
+    "video-salesforce-agentforce-videos",
+    "video-siemens-software-on-demand-industrial-ai-webinars",
+    "video-deep-learning-indaba-recorded-conference-sessions",
+    "video-computer-history-museum-ai-oral-histories",
+    "video-acm-techtalks-artificial-intelligence-videos",
+    "video-chi-sigchi-video-archive",
+    "video-goto-conferences-artificial-intelligence-talks",
+    "video-pydata-conference-videos",
+    "video-scipy-conference-proceedings-videos",
+    "video-stanford-cs336-language-modeling-from-scratch-lectures",
+    "video-vector-institute-machine-learning-youtube",
+    "video-ai-council-talks-data-council-archive",
+    "video-the-fields-institute-fields-video-archive",
+    "podcast-super-data-science-podcast",
+    "podcast-the-ai-fix-podcast",
+    "podcast-agtech-so-what",
+    "podcast-python-bytes-podcast",
+    "podcast-software-engineering-daily-machine-learning-podcast",
+    "podcast-talk-python-to-me-podcast",
+    "podcast-the-changelog",
+    "podcast-acquired-podcast",
+    "podcast-bain-dry-powder-podcast",
+    "podcast-chicago-booth-review-podcast",
+    "podcast-forrester-what-it-means-podcast",
+    "podcast-gartner-thinkcast-podcast",
+    "podcast-knowledge-at-wharton-podcast",
+    "podcast-pwc-take-on-tomorrow",
+    "podcast-the-energy-gang-podcast",
+    "podcast-the-manufacturing-happy-hour-podcast",
+    "podcast-the-mckinsey-podcast",
+    "podcast-the-so-what-from-bcg-podcast",
+    "podcast-tech-won-t-save-us-podcast-artificial-intelligence",
+    "podcast-your-undivided-attention-podcast-artificial-intelligence",
+    "podcast-ibm-mixture-of-experts",
+    "podcast-microsoft-research-podcast",
+    "podcast-pew-charitable-trusts-after-the-fact",
+    "podcast-berkeley-talks-podcast",
+    "podcast-big-brains-podcast-university-of-chicago",
+    "podcast-brookings-techtank-podcast",
+    "podcast-cfr-the-president-s-inbox-podcast",
+    "podcast-dataframed-podcast",
+    "podcast-quanta-the-joy-of-why-podcast",
+    "podcast-stanford-engineering-the-future-of-everything-podcast",
+    "podcast-the-stack-overflow-podcast",
+    "podcast-the-new-stack-podcast",
+    "podcast-thursdai",
+    "podcast-deloitte-ai360",
+    "podcast-odd-lots-podcast",
+    "podcast-chatham-house-independent-thinking-podcast",
+    "podcast-machine-learning-street-talk-podcast",
+    "podcast-mit-sloan-sloanies-talking-with-sloanies-podcast",
+    "podcast-nature-podcast",
+    "podcast-top-class-the-oecd-education-podcast",
+    "podcast-oxide-and-friends-podcast",
+    "podcast-science-magazine-podcast",
+    "podcast-the-infoq-podcast",
+    "article-latent-space",
+    "article-ainews",
+    "article-interconnects",
+    "article-lennys-newsletter",
+    "article-pragmatic-engineer",
+    "article-stratechery",
+    "article-semianalysis",
+    "article-not-boring",
+    "article-exponential-view",
+    "article-tldr-founders",
+    "article-tldr-tech",
+    "podcast-tbpn",
+    "podcast-pragmatic-engineer",
+    "podcast-y-combinator-startup",
+    "podcast-all-in",
+    "podcast-bg2pod",
+    "podcast-cheeky-pint",
+    "podcast-lennys-podcast",
+    "podcast-20vc",
+    "podcast-sourcery",
+    "podcast-this-week-in-startups",
+    "podcast-sources-alex-heath",
+    "podcast-sota-wives",
+    "podcast-european-technology-network",
+    "article-rundown-archive",
+    "article-tldr-ai-archive",
+    "article-superhuman-archive",
+    "article-neuron-archive",
+    "article-bens-bites-archive",
+    "article-import-ai-archive",
+    "article-apple-ml-research",
+    "article-cmu-school-news",
+    "article-mit-technology-review-ai",
+    "article-ai2-news",
+    "article-pai-reports",
+    "article-turing-institute-news",
+    "article-oecd-ai-publications",
+    "article-quantumblack-insights",
+    "article-lilian-weng",
+    "article-ahead-of-ai",
+    "article-chip-huyen",
+    "article-machine-learning-mastery",
+    "article-marktechpost",
+    "article-kdnuggets",
+    "article-the-decoder",
+    "article-axios-ai-plus",
+    "podcast-exponential-view",
+    "podcast-big-technology",
+    "video-lex-fridman",
+    "video-andrej-karpathy",
+    "video-ai-explained",
+    "video-matthew-berman"
+  ],
+  "invalid_evidence": [],
+  "metrics": {
+    "coverage_percent": 61,
+    "coverage_numerator": 294,
+    "coverage_denominator": 481,
+    "first_pass_accepted": null,
+    "image_attempts": null,
+    "top10_linked_items": null,
+    "publication_failures": 1
+  },
+  "failures": [
+    {
+      "status": "BLOCKED_PUBLICATION",
+      "stage": "READER_COMPATIBILITY",
+      "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/53064203059",
+      "observed_at": "2027-01-01T00:45:29.408Z",
+      "attempt": 1,
+      "root_cause": "UNCLASSIFIED",
+      "cause_evidence_ref": null,
+      "documented_delay_seconds": null
+    }
+  ],
+  "recovery": {
+    "status": "NOT_RECORDED",
+    "rows": []
+  },
+  "inspections": [
+    {
+      "resource_id": "podcast-a16z-show",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-ai-inside",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-cognitive-revolution",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-ai-future-work",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-artificial-intelligence-show",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-ai-daily-brief",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-ai-for-humans",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-agora-briefing",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-data-exchange",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-no-priors",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-gradient-dissent",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-everyday-ai",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-nvidia-ai",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-practical-ai",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-twiml",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "research-20261026-v06",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "research-20261026-p01",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "research-20261026-v07",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "research-20261026-v05",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "research-20261026-p02",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "deep-20261026-p02-data-skeptic",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "deep-20261026-p01-lex",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "research-20261026-p06",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "directory-89818f9d7e6b4cd85a2537d5",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "directory-d8bbfa9efb621702f6eb9672",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "video-20261120-3blue1brown",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "video-20261120-statquest",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "video-20261120-mit-embodied-intelligence",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "video-20261120-ai-coffee-break",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "video-microsoft-reactor-agent-workshops",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "video-infoq-ai-ml-data-engineering-presentations",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "video-uc-berkeley-simons-institute-videos",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "video-stanford-cs25-transformers-united-recordings",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "video-machine-learning-and-systems-stanford-mlsys-seminars",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-iot-for-all-podcast",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-future-of-agriculture",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "video-chaos-computer-club-media-ccc-de",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-harvard-data-science-review-hdsr-podcast",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-purdue-commercial-agcast",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-catalyst-with-shayle-kann-podcast",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-csis-the-ai-policy-podcast",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-goldman-sachs-exchanges-podcast",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-the-robot-report-podcast",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "video-the-royal-society-science-events",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "video-wharton-human-ai-research-events-and-resources",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "video-mit-opencourseware-artificial-intelligence-lectures",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "video-oecd-oecd-ai-videos-events",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "video-datatalks-club-llm-zoomcamp-videos",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "video-royal-institution-artificial-intelligence-lecture-videos",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "video-ellis-machine-learning-seminar-recordings",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "video-university-of-washington-allen-school-distinguished-lecture-videos",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "video-microsoft-research-video-lectures-machine-learning",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "video-usenix-conference-videos-machine-learning-systems",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "video-stanford-cs224n-nlp-with-deep-learning",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "video-stanford-hci-seminar-recordings",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "video-institute-for-pure-and-applied-mathematics-videos",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "video-salesforce-agentforce-videos",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "video-the-fields-institute-fields-video-archive",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-super-data-science-podcast",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "video-siemens-software-on-demand-industrial-ai-webinars",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "video-stanford-cs336-language-modeling-from-scratch-lectures",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-agtech-so-what",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "video-ai-council-talks-data-council-archive",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-python-bytes-podcast",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-talk-python-to-me-podcast",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-the-changelog",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-acquired-podcast",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-bain-dry-powder-podcast",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-the-ai-fix-podcast",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-chicago-booth-review-podcast",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-gartner-thinkcast-podcast",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-forrester-what-it-means-podcast",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-knowledge-at-wharton-podcast",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-pwc-take-on-tomorrow",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-the-energy-gang-podcast",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-the-so-what-from-bcg-podcast",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-the-manufacturing-happy-hour-podcast",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-the-mckinsey-podcast",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-tech-won-t-save-us-podcast-artificial-intelligence",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-big-brains-podcast-university-of-chicago",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-your-undivided-attention-podcast-artificial-intelligence",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-microsoft-research-podcast",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-pew-charitable-trusts-after-the-fact",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-berkeley-talks-podcast",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-brookings-techtank-podcast",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-cfr-the-president-s-inbox-podcast",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-the-new-stack-podcast",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-dataframed-podcast",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-stanford-engineering-the-future-of-everything-podcast",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-quanta-the-joy-of-why-podcast",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-ibm-mixture-of-experts",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-the-stack-overflow-podcast",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-deloitte-ai360",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-chatham-house-independent-thinking-podcast",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-odd-lots-podcast",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-mit-sloan-sloanies-talking-with-sloanies-podcast",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-machine-learning-street-talk-podcast",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-thursdai",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-tbpn",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-nature-podcast",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-science-magazine-podcast",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-oxide-and-friends-podcast",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-y-combinator-startup",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-cheeky-pint",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-lennys-podcast",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-top-class-the-oecd-education-podcast",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-all-in",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-pragmatic-engineer",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-bg2pod",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-the-infoq-podcast",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-this-week-in-startups",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-sources-alex-heath",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-big-technology",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-sourcery",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-european-technology-network",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-exponential-view",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "podcast-20vc",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "arxiv-cs-ai",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "acl-anthology",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-nvidia-technical-ai",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "arxiv-cs-lg",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "arxiv-cs-cl",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "berkeley-bair",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "github-generative-ai",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "github-llm",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "github-ai-agents",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "github-trending",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "hacker-news-newest",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "hacker-news-show",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "hugging-face-models",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "hugging-face-spaces",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "hugging-face-daily-papers",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "hugging-face-datasets",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "iclr",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "icml",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "meta-ai-blog",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "mistral-news",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "neurips",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "reddit-machinelearning",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "reddit-localllama",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "openreview",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "qwen-blog",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "stanford-hai",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "research-20261026-a04",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "research-20261026-a01",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "research-20261026-a03",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "research-20261026-a06",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "research-20261026-a05",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "research-20261026-a08",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "research-20261026-a09",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "research-20261026-a13",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "research-20261026-a14",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "research-20261026-a12",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "deep-20261026-a01-google-research",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "deep-20261026-a03-nvidia-news",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "directory-935fbe5ba89ff5f91fc8c69b",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "directory-30c771704ce20d310317aee8",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "directory-fd36049347d409f38c9f9a67",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "directory-3ccc18a956cae0b1e24b5968",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "directory-242c2a2fc81a43d41f199129",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "directory-411bf5f837e28f35220736eb",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "directory-6e0e32e58ba2e488ad8c4c61",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "directory-6fc2c16051b6c5876b5c143e",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "directory-c511698feee38a8793924c12",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "directory-3c29ebc2d9cbcc9f11312e28",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "directory-9ad7c274f2d56274bcd5ddcc",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "directory-e645db24d69ee7a0f21d8767",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "directory-8b0eaafedc559312fb655fc6",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "directory-bb4f514f62ba0e0a08d6af6b",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "directory-c6b8a33e7fa162cc41136fa5",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "directory-9c0885bdb370f69c9262b88c",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "directory-64f0886a6793aa8858a4b62d",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "directory-88944f584a55367d3844df62",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "directory-8ec4fd458a38bc0447f4cded",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "directory-6ea6e283349c7b62ac1ced9d",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "directory-a639b4426b7c8da8a060bd66",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "directory-f333686bf009f24fa95a8068",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "directory-3c8435418a50bbe5096c415b",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "directory-e09ae3dc4358cf271491a3ac",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "directory-ffef3b45859d4601fbc60c69",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "directory-d6cf3f9fa167b8173a35228b",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "directory-8df3614a9972a25fc59475ed",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "directory-8f73fa03dd8761b82ed67771",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "directory-d4bdf42a0b23db56b0e5a7b1",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "directory-985e561bc559a1cd2b93119f",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "directory-b51c54b09007109b0ed9dd27",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "directory-64b811560a52e317d4a76b1f",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "directory-0be5c22bd2fbf2c24835cdf8",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "directory-2f92b46f1e169255a4c25763",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-pwc-ai-jobs-barometer",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-haystack-engineering-blog",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-vercel-labs-agent-skills-repository",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-journalismai-case-studies",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-amazon-science-research-blog",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-dlr-artificial-intelligence-research-news",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-iowa-state-digital-ag-innovation-lab",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-esa-lab-news",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-uber-engineering-ai-blog",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-microsoft-adoption-copilot-scenario-library",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-georgetown-cset-publications",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-digital-green-farmerchat-agricultural-ai",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-rest-of-world-artificial-intelligence",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-pew-research-center-artificial-intelligence",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-asana-ai-studio-workflows",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-plos-digital-health-research",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-iit-madras-ai4bharat",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-stanford-digital-economy-lab-research",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-yale-insights-artificial-intelligence",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-hugging-face-skills-repository",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-anthropic-skills-public-example-skills",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-github-awesome-copilot-skills",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-hugging-face-smolagents-releases",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-camunda-process-orchestration-blog",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-flowise-releases",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-dify-releases",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-dust-blog-ai-agents",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-microsoft-skills-agent-skills-repository",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-langgraph-releases",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-microsoft-agent-framework-releases",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-open-webui-releases",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-pydantic-ai-releases",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-microsoft-semantic-kernel-releases",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-rasa-conversational-ai-blog",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-forrester-ai-insights",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-thoughtworks-technology-radar",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-kpmg-ai-quarterly-pulse-survey",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-adobe-research-news",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-associated-press-ai-in-journalism",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-airbnb-tech-blog-artificial-intelligence",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-airbus-newsroom-artificial-intelligence",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-amazon-operations-robotics-news",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-ge-aerospace-newsroom",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-fraunhofer-iais-press",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-bosch-research-artificial-intelligence",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-goldman-sachs-insights-artificial-intelligence",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-jpmorganchase-ai-research-publications",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-mercedes-benz-production-technology-news",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-purdue-digital-agriculture-news",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-schneider-electric-industrial-automation-blog",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-edsurge-artificial-intelligence",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-ieee-spectrum-artificial-intelligence",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-european-commission-jrc-digital-transformation-data-and-ai",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-oecd-ai-ai-wonk",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-the-markup-artificial-intelligence-investigations",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-fundacion-sadosky-inteligencia-artificial-proyectos",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-carnegie-mellon-computer-science-department-news",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-berkeley-center-for-long-term-cybersecurity-research",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-chicago-booth-review-artificial-intelligence",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-epfl-artificial-intelligence-news",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-ellis-news",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-georgia-tech-college-of-computing-news",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-mit-news-artificial-intelligence",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-knowledge-at-wharton-artificial-intelligence",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-mila-news",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-stanford-crfm-research-blog",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-the-journal-of-open-source-software-papers",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-oxford-internet-institute-ai-research-news",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-university-of-toronto-schwartz-reisman-institute",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-federal-reserve-bank-of-san-francisco-economic-letter",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-ut-austin-texas-ai-news",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-university-of-washington-allen-school-news",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-u-s-bureau-of-labor-statistics-monthly-labor-review",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-federal-reserve-bank-of-st-louis-on-the-economy",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-deloitte-insights-artificial-intelligence",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-salesforce-agentforce-developer-blog",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-ey-ai-insights",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-john-deere-technology-newsroom",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-bmw-group-production-newsroom",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-ge-vernova-energy-insights",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-honeywell-industrial-automation-insights",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-thomson-reuters-labs",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-coda-ai-templates-gallery",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-toyota-research-institute-news",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-uipath-community-agentic-automation-tutorials",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-cgspace-agricultural-research-repository-artificial-intelligence",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-cambridge-artificial-intelligence-research-news",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-harvard-gazette-artificial-intelligence",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-stratechery",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-inria-artificial-intelligence-news",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-tldr-founders",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-tldr-ai-archive",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-tldr-tech",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-rundown-archive",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-nature-machine-intelligence-research-articles",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-npj-digital-medicine-research",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-apple-ml-research",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-import-ai-archive",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-mit-technology-review-ai",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-ai2-news",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-lilian-weng",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-cmu-school-news",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-oecd-ai-publications",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-kdnuggets",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    },
+    {
+      "resource_id": "article-the-decoder",
+      "reviewed_at": "2026-12-31T23:57:02.840973+00:00",
+      "edition_date": "2027-01-01"
+    }
+  ],
+  "source_reviews": null,
+  "source_review_missing_resource_ids": null,
+  "image_rejections": null,
+  "resilience": {
+    "status": "PARTIAL",
+    "reviewed_topics": 8,
+    "weakened_topics": 4,
+    "topics": [
+      {
+        "topic_id": "desktop-privacy",
+        "status": "RECORDED_EDITORIAL_ASSESSMENT",
+        "attention_band": "limited",
+        "publisher_families": 3,
+        "weakened": false,
+        "removals": [
+          {
+            "family_id": "Hacker News",
+            "remaining_evidence_urls": [
+              "https://www.youtube.com/watch?v=xXNuvW3myM4",
+              "https://www.reddit.com/r/ChatGPT/comments/1yyafr8/is_this_for_real/"
+            ],
+            "attention_band": "limited",
+            "reason": "Removed entire family; remaining measured independent signals only; no article coverage substituted for engagement."
+          },
+          {
+            "family_id": "Independent video report",
+            "remaining_evidence_urls": [
+              "https://news.ycombinator.com/item?id=51133672",
+              "https://www.reddit.com/r/ChatGPT/comments/1yyafr8/is_this_for_real/"
+            ],
+            "attention_band": "limited",
+            "reason": "Removed entire family; remaining measured independent signals only; no article coverage substituted for engagement."
+          },
+          {
+            "family_id": "Reddit",
+            "remaining_evidence_urls": [
+              "https://news.ycombinator.com/item?id=51133672",
+              "https://www.youtube.com/watch?v=xXNuvW3myM4"
+            ],
+            "attention_band": "limited",
+            "reason": "Removed entire family; remaining measured independent signals only; no article coverage substituted for engagement."
+          }
+        ],
+        "reviewed_at": "2026-12-31T23:19:47.308387+00:00"
+      },
+      {
+        "topic_id": "river-1-base",
+        "status": "RECORDED_EDITORIAL_ASSESSMENT",
+        "attention_band": "limited",
+        "publisher_families": 3,
+        "weakened": false,
+        "removals": [
+          {
+            "family_id": "Hacker News",
+            "remaining_evidence_urls": [
+              "https://www.reddit.com/r/accelerate/comments/1yye8pe/a_4person_us_team_pretrained_a_266tparameter/",
+              "https://www.youtube.com/watch?v=qQSZ2KqcRow"
+            ],
+            "attention_band": "limited",
+            "reason": "Removed entire family; remaining measured independent signals only; no article coverage substituted for engagement."
+          },
+          {
+            "family_id": "Reddit",
+            "remaining_evidence_urls": [
+              "https://news.ycombinator.com/item?id=51136885",
+              "https://www.youtube.com/watch?v=qQSZ2KqcRow"
+            ],
+            "attention_band": "limited",
+            "reason": "Removed entire family; remaining measured independent signals only; no article coverage substituted for engagement."
+          },
+          {
+            "family_id": "Independent Japanese creator",
+            "remaining_evidence_urls": [
+              "https://news.ycombinator.com/item?id=51136885",
+              "https://www.reddit.com/r/accelerate/comments/1yye8pe/a_4person_us_team_pretrained_a_266tparameter/"
+            ],
+            "attention_band": "limited",
+            "reason": "Removed entire family; remaining measured independent signals only; no article coverage substituted for engagement."
+          }
+        ],
+        "reviewed_at": "2026-12-31T23:19:47.308471+00:00"
+      },
+      {
+        "topic_id": "claude-privacy-complaint",
+        "status": "RECORDED_EDITORIAL_ASSESSMENT",
+        "attention_band": "limited",
+        "publisher_families": 3,
+        "weakened": false,
+        "removals": [
+          {
+            "family_id": "Hacker News",
+            "remaining_evidence_urls": [
+              "https://www.reddit.com/r/singularity/comments/1yxr9hs/its_official_hall_attorneys_files_proposed_class/",
+              "https://www.youtube.com/watch?v=AE64O2jaRTc"
+            ],
+            "attention_band": "limited",
+            "reason": "Removed entire family; remaining measured independent signals only; no article coverage substituted for engagement."
+          },
+          {
+            "family_id": "Reddit",
+            "remaining_evidence_urls": [
+              "https://news.ycombinator.com/item?id=51129158",
+              "https://www.youtube.com/watch?v=AE64O2jaRTc"
+            ],
+            "attention_band": "limited",
+            "reason": "Removed entire family; remaining measured independent signals only; no article coverage substituted for engagement."
+          },
+          {
+            "family_id": "Independent video report",
+            "remaining_evidence_urls": [
+              "https://news.ycombinator.com/item?id=51129158",
+              "https://www.reddit.com/r/singularity/comments/1yxr9hs/its_official_hall_attorneys_files_proposed_class/"
+            ],
+            "attention_band": "limited",
+            "reason": "Removed entire family; remaining measured independent signals only; no article coverage substituted for engagement."
+          }
+        ],
+        "reviewed_at": "2026-12-31T23:19:47.308532+00:00"
+      },
+      {
+        "topic_id": "qwen-audio-4",
+        "status": "RECORDED_EDITORIAL_ASSESSMENT",
+        "attention_band": "limited",
+        "publisher_families": 2,
+        "weakened": false,
+        "removals": [
+          {
+            "family_id": "Solverealm",
+            "remaining_evidence_urls": [
+              "https://www.reddit.com/r/voiceaii/comments/1yy0mpg/alibaba_qwen_releases_qwenaudio4_live_asr_and_tts/"
+            ],
+            "attention_band": "limited",
+            "reason": "Removed entire family; remaining measured independent signals only; no article coverage substituted for engagement."
+          },
+          {
+            "family_id": "Reddit",
+            "remaining_evidence_urls": [
+              "https://www.youtube.com/watch?v=aGAp5CfcUE4"
+            ],
+            "attention_band": "limited",
+            "reason": "Removed entire family; remaining measured independent signals only; no article coverage substituted for engagement."
+          }
+        ],
+        "reviewed_at": "2026-12-31T23:19:47.308556+00:00"
+      },
+      {
+        "topic_id": "mac-local-inference",
+        "status": "RECORDED_EDITORIAL_ASSESSMENT",
+        "attention_band": "limited",
+        "publisher_families": 1,
+        "weakened": true,
+        "removals": [
+          {
+            "family_id": "Hacker News",
+            "remaining_evidence_urls": [],
+            "attention_band": "insufficient",
+            "reason": "Removed entire family; remaining measured independent signals only; no article coverage substituted for engagement."
+          }
+        ],
+        "reviewed_at": "2026-12-31T23:19:47.308609+00:00"
+      },
+      {
+        "topic_id": "xcel-power",
+        "status": "INVALID"
+      },
+      {
+        "topic_id": "gemini-flash-pricing",
+        "status": "RECORDED_EDITORIAL_ASSESSMENT",
+        "attention_band": "limited",
+        "publisher_families": 1,
+        "weakened": true,
+        "removals": [
+          {
+            "family_id": "Hacker News",
+            "remaining_evidence_urls": [],
+            "attention_band": "insufficient",
+            "reason": "Removed entire family; remaining measured independent signals only; no article coverage substituted for engagement."
+          }
+        ],
+        "reviewed_at": "2026-12-31T23:19:47.308674+00:00"
+      },
+      {
+        "topic_id": "pangram-word-flip",
+        "status": "RECORDED_EDITORIAL_ASSESSMENT",
+        "attention_band": "limited",
+        "publisher_families": 1,
+        "weakened": true,
+        "removals": [
+          {
+            "family_id": "Hacker News",
+            "remaining_evidence_urls": [],
+            "attention_band": "insufficient",
+            "reason": "Removed entire family; remaining measured independent signals only; no article coverage substituted for engagement."
+          }
+        ],
+        "reviewed_at": "2026-12-31T23:19:47.308710+00:00"
+      },
+      {
+        "topic_id": "llama-cpp-130",
+        "status": "RECORDED_EDITORIAL_ASSESSMENT",
+        "attention_band": "limited",
+        "publisher_families": 1,
+        "weakened": true,
+        "removals": [
+          {
+            "family_id": "AICoder",
+            "remaining_evidence_urls": [],
+            "attention_band": "insufficient",
+            "reason": "Removed entire family; remaining measured independent signals only; no article coverage substituted for engagement."
+          }
+        ],
+        "reviewed_at": "2026-12-31T23:19:47.308842+00:00"
+      },
+      {
+        "topic_id": "aws-hyperpod-inference",
+        "status": "INVALID"
+      }
+    ],
+    "interpretation": "A documented editorial sensitivity check, not a popularity score or proof of publisher independence."
+  },
+  "change_evaluations": [],
+  "video_publisher_families": {
+    "status": "NOT_RECORDED",
+    "families": [],
+    "original_programs": 0
+  },
+  "video_discovery": {
+    "status": "RECORDED",
+    "registered": 91,
+    "attempted": 91,
+    "candidate_sources": 0,
+    "candidate_yield_percent": 0,
+    "interpretation": "Candidate-bearing discovery routes; not proof of original-program playback or editorial qualification."
+  },
+  "owner_prompt_evidence": {
+    "status": "NOT_RECORDED",
+    "required": null
+  },
+  "image_editorial_quality": {
+    "status": "PARTIAL",
+    "reviewed_stories": 6,
+    "nearest_prior_comparisons": 0,
+    "reviewed_at": "2027-01-01T01:28:39.926Z",
+    "reviewer": "Current native image worker",
+    "reference_editions": [
+      "2026-12-31",
+      "2026-12-30",
+      "2026-12-29",
+      "2026-12-28",
+      "2026-12-27",
+      "2026-12-26",
+      "2026-12-25"
+    ],
+    "owner_feedback": "UNKNOWN",
+    "owner_feedback_evidence": null,
+    "set_observation": "Inspected six saved 1200 by 630 PNGs, phone previews, color and grayscale sheets and all fifteen pairs. The two views with horizontal rows differ in material and path, with opposed routes across one copper desk versus spaced horizontal beads and an hourglass. The lens occupies a single central mass while a separate watch faces the open rack. Basket comparison and ascending stone relief use independent silhouettes.",
+    "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/bc6c1254859dc7a39452839ccba2a4d77eeabb35/external-image-packages/2027-01-01/manifest.json",
+    "stories": [
+      {
+        "story_id": "jan01-skill-file-check",
+        "sha256": "9900c90c24a036649b8e81858af812676b016c6dd8b3f67ebb85bb09e586028e",
+        "fullsize_pixels_inspected": true,
+        "mobile_320_pixels_inspected": true,
+        "detail_observation": "A copper library desk separates the upper saved skill and matching folder from the dashed missing file below. The lower arrow sends the unresolved name to its owner for review.",
+        "text_architecture_observation": "on-surface; A copper library desk separates the upper saved skill and matching folder from the dashed missing file below. The lower arrow sends the unresolved name to its owner for review.",
+        "mobile_observation": "Both indigo paths remain separate and the missing-file hold is readable beneath the found file.",
+        "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/bc6c1254859dc7a39452839ccba2a4d77eeabb35/external-image-packages/2027-01-01/reviews/jan01-skill-file-check-review.json",
+        "assessment": "inconclusive",
+        "supported_substages": [
+          {
+            "description": "Saved skill is distinct from File found in the actual explanatory object.",
+            "support_claim_id": "claim-1"
+          },
+          {
+            "description": "Both indigo paths remain separate and the missing-file hold is readable beneath the found file.",
+            "support_claim_id": "claim-3"
+          }
+        ],
+        "secondary_relationships": [
+          {
+            "description": "This is one catalog review, not a security assessment or an independent guarantee that the replacements are safe.",
+            "support_claim_id": "claim-2"
+          },
+          {
+            "description": "Give the assistant a fictional list of saved routines and the current folder list. Have it mark each one present, renamed or unresolved. Require an exact instruction file before reuse, and send unclear matches to the owner without opening or installing anything.",
+            "support_claim_id": "claim-3"
+          }
+        ],
+        "nearest_prior": null
+      },
+      {
+        "story_id": "jan01-voice-change-of-mind",
+        "sha256": "ee57e6f23ee7ee95517d7fdcf62cff3e3a0cf12097b2df3b957f67ad1f4290ec",
+        "fullsize_pixels_inspected": true,
+        "mobile_320_pixels_inspected": true,
+        "detail_observation": "Two painted baskets show two pears in the first order and one in the correction. Only the latest basket connects to the reminder to check the form.",
+        "text_architecture_observation": "on-surface; Two painted baskets show two pears in the first order and one in the correction. Only the latest basket connects to the reminder to check the form.",
+        "mobile_observation": "The two fruit counts and the link from Latest to the form remain clear at 320 pixels.",
+        "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/bc6c1254859dc7a39452839ccba2a4d77eeabb35/external-image-packages/2027-01-01/reviews/jan01-voice-change-of-mind-review.json",
+        "assessment": "inconclusive",
+        "supported_substages": [
+          {
+            "description": "First order is distinct from Correction in the actual explanatory object.",
+            "support_claim_id": "claim-1"
+          },
+          {
+            "description": "The two fruit counts and the link from Latest to the form remain clear at 320 pixels.",
+            "support_claim_id": "claim-3"
+          }
+        ],
+        "secondary_relationships": [
+          {
+            "description": "The vendor describes the interface; it does not establish that a downstream application will discard an earlier action.",
+            "support_claim_id": "claim-2"
+          },
+          {
+            "description": "In a practice order, say two items, then change it to one while the assistant replies. Check the form and the confirmation separately. Repeat at different points and require a person to review any stale or contradictory result before submitting.",
+            "support_claim_id": "claim-3"
+          }
+        ],
+        "nearest_prior": null
+      },
+      {
+        "story_id": "jan01-detector-review",
+        "sha256": "27e622da4884684ad08377b54a62c5ceb76a6ef1f899cb304de458b43e5f6c4c",
+        "fullsize_pixels_inspected": true,
+        "mobile_320_pixels_inspected": true,
+        "detail_observation": "A faceted blue lens over a draft folder leads to human review. The separate amber lamp signals a changed verdict in a single reported case.",
+        "text_architecture_observation": "leader-callouts; A faceted blue lens over a draft folder leads to human review. The separate amber lamp signals a changed verdict in a single reported case.",
+        "mobile_observation": "The central comparison and human review label stay clear of the cyan lens rim.",
+        "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/bc6c1254859dc7a39452839ccba2a4d77eeabb35/external-image-packages/2027-01-01/reviews/jan01-detector-review-review.json",
+        "assessment": "inconclusive",
+        "supported_substages": [
+          {
+            "description": "Draft history is distinct from Verdict flips in the actual explanatory object.",
+            "support_claim_id": "claim-1"
+          },
+          {
+            "description": "The central comparison and human review label stay clear of the cyan lens rim.",
+            "support_claim_id": "claim-3"
+          }
+        ],
+        "secondary_relationships": [
+          {
+            "description": "The example raises a question about stability, but it cannot establish a false-positive rate or prove who wrote the text.",
+            "support_claim_id": "claim-2"
+          },
+          {
+            "description": "Before formal review, list the draft history, the author’s account and the policy that applies. Ask a reviewer to weigh those separately from the score. Record what would justify a follow-up without treating the detector as proof.",
+            "support_claim_id": "claim-3"
+          }
+        ],
+        "nearest_prior": null
+      },
+      {
+        "story_id": "jan01-planned-power",
+        "sha256": "72c201d16efd63e2c2f38607df3eea338ab1a104c5c809f1b028b52a86c7ab60",
+        "fullsize_pixels_inspected": true,
+        "mobile_320_pixels_inspected": true,
+        "detail_observation": "A gold agreement block, planned pylon and closed approval gate climb toward an unlit substation. The operating question remains open and the filing shows no delivery.",
+        "text_architecture_observation": "typographic-hierarchy; A gold agreement block, planned pylon and closed approval gate climb toward an unlit substation. The operating question remains open and the filing shows no delivery.",
+        "mobile_observation": "The closed blue gate and the operating question remain distinct from the agreement at phone width.",
+        "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/bc6c1254859dc7a39452839ccba2a4d77eeabb35/external-image-packages/2027-01-01/reviews/jan01-planned-power-review.json",
+        "assessment": "inconclusive",
+        "supported_substages": [
+          {
+            "description": "Agreement is distinct from Planned in the actual explanatory object.",
+            "support_claim_id": "claim-1"
+          },
+          {
+            "description": "The closed blue gate and the operating question remain distinct from the agreement at phone width.",
+            "support_claim_id": "claim-3"
+          }
+        ],
+        "secondary_relationships": [
+          {
+            "description": "That is a disclosed plan, not electricity already delivered.",
+            "support_claim_id": "claim-2"
+          },
+          {
+            "description": "Ask an assistant to label each capacity figure as proposed, approved or operating. Hand a reviewer the source sentence and filing date for each label. Keep projected supply out of an operating total until the record actually supports the change.",
+            "support_claim_id": "claim-3"
+          }
+        ],
+        "nearest_prior": null
+      },
+      {
+        "story_id": "jan01-restart-cache",
+        "sha256": "4e7a3226d93ec528ea9b0e57ab06f95e616fd71506a0bedc9c897a2d229080b2",
+        "fullsize_pixels_inspected": true,
+        "mobile_320_pixels_inspected": true,
+        "detail_observation": "A red prompt spool on the upper server shelf points to a stopwatch. Model experts and disk storage occupy separate shelves. Test first-token time after a restart.",
+        "text_architecture_observation": "direct-type; A red prompt spool on the upper server shelf points to a stopwatch. Model experts and disk storage occupy separate shelves. Test first-token time after a restart.",
+        "mobile_observation": "The spool alone touches the arrow and the restart instruction remains visible under the watch.",
+        "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/bc6c1254859dc7a39452839ccba2a4d77eeabb35/external-image-packages/2027-01-01/reviews/jan01-restart-cache-review.json",
+        "assessment": "inconclusive",
+        "supported_substages": [
+          {
+            "description": "Prompt cache is distinct from Model experts in the actual explanatory object.",
+            "support_claim_id": "claim-1"
+          },
+          {
+            "description": "The spool alone touches the arrow and the restart instruction remains visible under the watch.",
+            "support_claim_id": "claim-3"
+          }
+        ],
+        "secondary_relationships": [
+          {
+            "description": "A warm server result alone cannot tell you what survives a restart.",
+            "support_claim_id": "claim-2"
+          },
+          {
+            "description": "Run one fixed request before restart, immediately afterward and again with its prefix changed. Keep the model and request settings constant. Compare first-token time and disk activity, and choose whether the extra cache is worth retaining only after you see what changed.",
+            "support_claim_id": "claim-3"
+          }
+        ],
+        "nearest_prior": null
+      },
+      {
+        "story_id": "jan01-inference-mix",
+        "sha256": "268f32a64f46d71e0a4d912b9d96073fba1fd52f44bb547959c51672dd0b6316",
+        "fullsize_pixels_inspected": true,
+        "mobile_320_pixels_inspected": true,
+        "detail_observation": "Two rows of violet beads show regular spacing and a tight burst. The burst points to an hourglass for checking delay under the same limit.",
+        "text_architecture_observation": "direct-type; Two rows of violet beads show regular spacing and a tight burst. The burst points to an hourglass for checking delay under the same limit.",
+        "mobile_observation": "The spacing contrast and fixed limit remain legible beside the hourglass.",
+        "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/bc6c1254859dc7a39452839ccba2a4d77eeabb35/external-image-packages/2027-01-01/reviews/jan01-inference-mix-review.json",
+        "assessment": "inconclusive",
+        "supported_substages": [
+          {
+            "description": "Steady load is distinct from Even gaps in the actual explanatory object.",
+            "support_claim_id": "claim-1"
+          },
+          {
+            "description": "The spacing contrast and fixed limit remain legible beside the hourglass.",
+            "support_claim_id": "claim-3"
+          }
+        ],
+        "secondary_relationships": [
+          {
+            "description": "The comparison used one model and hardware setup, so the result is not a general performance rule.",
+            "support_claim_id": "claim-2"
+          },
+          {
+            "description": "Compare a steady request stream with a burst, keeping the model and output size fixed. Record throughput and the time slow requests take to start. Reject a configuration if it raises throughput but fails your predeclared delay limit.",
+            "support_claim_id": "claim-3"
+          }
+        ],
+        "nearest_prior": null
+      }
+    ],
+    "artistic_success_not_inferred": true,
+    "source_support_independently_verified": false,
+    "saved_pixel_findings": []
+  }
+}

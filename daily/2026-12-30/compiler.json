@@ -1608,7 +1608,7 @@
     "report_status": "partial",
     "handoff_status": "RECEIVED_SNAPSHOT_BOUND",
     "search_status": "RECEIPTS_OBSERVED",
-    "source_commit": "69c0f570ad56ee19e911441664cf2eaedb9d15f6",
+    "source_commit": "d47e1975f57815170a39ee4863561e021933b2a6",
     "report_sha256": "de35218f5a0eb731969df8bffe55b320bf6fb6f2017ab46d5eac5a41b011c112"
   },
   "edition_improvement_evidence": {
@@ -1886,13 +1886,13 @@
       "schema_version": "daily-brief-recovery-v1",
       "edition_date": "2026-12-31",
       "cycle_date": "2026-12-30",
-      "observed_at": "2026-12-31T05:57:13Z",
+      "observed_at": "2026-12-31T06:52:09Z",
       "source_branch": "shadow/2026-12-31",
       "source_head": "3768e06e9fbb02ff7c8473cfd5aa8c32f58cbe46",
-      "status": "PUBLISHED_VERIFIED_REPORTING_RECONCILIATION",
+      "status": "PUBLISHED_VERIFIED_REPORTING_COMPLETE",
       "stage": "FINAL_LIVE",
       "blocker": null,
-      "next_action": "Read back the existing reporting workflow's combined AAR for December 31. Do not re-run release or regenerate artwork.",
+      "next_action": "No open publication or combined report action. Keep advisory ranking limitations and trial documentation gaps visible; do not redispatch or reopen the edition.",
       "public_reader_verified": true,
       "monitor_0215_continuation": {
         "user_intervention": true,
@@ -2019,11 +2019,16 @@
         "reason": "Combined AAR was PARTIAL because the established Sites final-proof field was absent and the worker checkpoint uses generation_count instead of actual_generation_count and lacks accepted_images. The public release is unaffected.",
         "live_publication_run": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/52904796292",
         "report_run": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/52907811927",
-        "remaining": "Reporting only: reconcile protected worker-state projection with the original 8 real calls, 2 rejects and 6 story/hash identities. Reconcile the existing combined report; do not re-run release or regenerate artwork.",
+        "remaining": null,
         "protected_pr": 660,
         "reporting_merge": "0f43f43ca0a1b2387b6f49f8134087e289b88d17",
         "worker_checkpoint_validation": "PASS_EXACT_SOURCE_BINDINGS",
-        "combined_report_readback": "PENDING"
+        "combined_report_readback": "VERIFIED",
+        "combined_report_readback_at": "2026-12-31T06:52:09Z",
+        "combined_report_blob": "c2b4ce09e723ad97c8bfee345c46772d2a43c99e",
+        "combined_report_run": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/52912428253",
+        "live_routes_rechecked": 8,
+        "late_trial_receipt_present": false
       }
     },
     "compiler_timing": {
