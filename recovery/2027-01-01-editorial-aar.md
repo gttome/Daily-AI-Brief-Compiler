@@ -183,3 +183,5 @@ The machine-generated combined AAR was still PARTIAL for publication because the
 ### 2027-01-01T03:59:28Z — reporting-only recovery
 
 The dated Brief, Top 10 and all six image routes still match the approved final revision and hashes (8/8). The combined AAR still shows publication not verified because its last render predated the final proof receipt. [Protected reporting-only PR #663](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/663) adds the independently observed final selector and 31 byte checks to the existing image AAR note. No content, manifest, release, or Drive changes. The evening trial window has ended with no distinct Monitor ledger receipt. A completed Monitor check is recorded within that window, but the required dated trial proof is absent; do not backfill or count it toward retirement.
+
+[Reporting-only PR #663](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/663) passed the exact-head required check and merged as `beb0bdce57d1c64ffcb88a0be9f509c49fcf12d4`. The only changed artifact was the existing image AAR JSON. Live selector and approved six images remain unchanged. Combined-report readback is pending.
