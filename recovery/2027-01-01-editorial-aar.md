@@ -90,3 +90,6 @@ Run 53064610939 passed. READER_STAGED at 05a7d444f6da41ed608fcdcc9c0b0244910718a
 
 ### 2027-01-01T01:32:13.058Z — IMAGE_RELEASE
 Image worker accepted six distinct native PNGs after seven attempts. One corrected power diagram with revalidated plan, five margin fixes, no regeneration after acceptance. Reclassified layouts following saved pixel review. Verified seven exact R2 downloads totaling 6132181 bytes. Local preflight passed and message tests passed. PR 661 head db17db776793d2eafc513b5294468b899647a39a validation 53069324802 succeeded. Explicit squash merge 398aa77831e177aceccabd86b9cad48c74d49982 launched push release. No duplicate dispatch. Follow through selector and readback. Run 53069629982.
+
+### 2027-01-01T01:37:03.787Z — SITES_PROPAGATION
+Sequence 37 selector images revision 90ab6be76af27fe9d8f71370013dc1c824b14012 observed. Early home read remained on sequence 36 and January 1 returned temporary 404. Keep active workflow and recheck public routes, never infer public success from selector. Run 53069629982.
