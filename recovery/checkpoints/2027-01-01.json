@@ -3,8 +3,8 @@
   "edition": "2027-01-01",
   "execution_id": "primary-jan01-early-1798760598657",
   "role": "Monitor",
-  "heartbeat_utc": "2027-01-01T01:16:47.971Z",
-  "shadow_sha": "0e1311fba792600669429c74b4e1a6dac3b4d8b8",
+  "heartbeat_utc": "2027-01-01T01:19:16.110Z",
+  "shadow_sha": "05a7d444f6da41ed608fcdcc9c0b0244910718af",
   "completed_paths": [
     {
       "path": "signals/ai-topic-top10/2026-12-31.json",
@@ -28,9 +28,9 @@
       "sha256": "bbb874a5624a29d39fb5e6823308dd2316db77e419c1b37fb05a1fe95c399a60"
     }
   ],
-  "pending_stage": "READER_VERIFICATION",
+  "pending_stage": "IMAGE_GENERATION",
   "next_actions": [
-    "Audio build and MP3 checks completed. Isolated reader advanced to Top 10 verification. Follow history handoff before claiming images."
+    "Run inline image worker. Do not dispatch again."
   ],
   "owner_intervention": true,
   "publication": false,
@@ -116,7 +116,7 @@
   "manual_owner_advance": true,
   "selection_locked": true,
   "canonical_lease_path": "recovery/leases/2027-01-01-production.json",
-  "reader_staged": false,
+  "reader_staged": true,
   "publication_check": {
     "current_edition_http": 404,
     "prior_edition": "2026-12-31",
@@ -132,5 +132,7 @@
   "released_by": "primary-jan01-914ea9bf-62c0-8320-a8c9-0fde69b9d2be",
   "bundle_digest": "ef23107c7b67b5ee997fa32c2441cd6c8b17e9e10370ca4e59c1ee521a423426",
   "selection_locked_at": "2027-01-01T00:43:54.195Z",
-  "workflow_attempt": 1
+  "workflow_attempt": 1,
+  "image_dispatch": "2027-01-01T01:19:08.436Z",
+  "history_sha": "ecfd633d61b92c23816386a17bd333fac22ceac6"
 }
