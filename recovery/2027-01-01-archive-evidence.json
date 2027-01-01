@@ -1,0 +1,66 @@
+{
+  "schema": "independent-archive-evidence-v1",
+  "edition": "2027-01-01",
+  "status": "COMPLETE_ARCHIVE_VERIFIED",
+  "observed_at": "2027-01-01T22:34:00Z",
+  "vault_lease": "verified owner-only vault lease; single writer",
+  "predecessor": {
+    "edition": "2026-12-31",
+    "verified_marker": "Verified_2026-12-31_37cea95ad6265d59.json",
+    "history": "37cea95ad6265d596b520a3137c9d5e3078ef785",
+    "snapshot": "snapshot-2026-12-31-5dd70193f6f93d1df354b3d690ac80fb0603444829e799abccb3c39ba517a70d.json.gz",
+    "snapshot_sha256": "5dd70193f6f93d1df354b3d690ac80fb0603444829e799abccb3c39ba517a70d"
+  },
+  "public_revision": {
+    "history": "0d2ff863dca53666a0e1eea886df5a74eb0cd77b",
+    "selector": "1aaeb826707326bc99d7a88ed76eaddae15f02cc",
+    "sequence": 38,
+    "final_bindings": 31
+  },
+  "snapshot": {
+    "filename": "snapshot-2027-01-01-0da9e44875f9c65c216187d840547c9654179e2cfdc1c92c76bedf00dcfdde17.json.gz",
+    "sha256": "0da9e44875f9c65c216187d840547c9654179e2cfdc1c92c76bedf00dcfdde17",
+    "bytes": 856597,
+    "paths": 6691,
+    "objects": 5799,
+    "aliases": 2246,
+    "route_count_from_storage_sites": 2899
+  },
+  "packs": [
+    {
+      "filename": "pack-1c273627e16cf2f85202336eddbb25f3a2d13ee4704977c595a767b6a9e60825.zip",
+      "sha256": "1c273627e16cf2f85202336eddbb25f3a2d13ee4704977c595a767b6a9e60825",
+      "bytes": 32360654
+    },
+    {
+      "filename": "pack-8192b67e30e9595a5e286fba936be89a3d54363fb1973b684486aa5b50824931.zip",
+      "sha256": "8192b67e30e9595a5e286fba936be89a3d54363fb1973b684486aa5b50824931",
+      "bytes": 22710354
+    }
+  ],
+  "archive_totals": {
+    "new_pack_bytes": 55071008,
+    "total_stored_pack_bytes": 1815629824,
+    "new_objects": 166,
+    "new_paths": 182
+  },
+  "drive": {
+    "destination": "private owner-only archive folder",
+    "upload_status": "three new files uploaded",
+    "readback": "both packs and snapshot downloaded and SHA-256 matched exact local bytes",
+    "duplicate_check": "folder inventory had no Jan 1 marker or snapshot before upload; no duplicate Jan 1 archive existed"
+  },
+  "restore": {
+    "status": "PASS",
+    "command": "continuity/restore.py",
+    "restored_paths": 6691,
+    "missing_paths": 0,
+    "extra_paths": 0,
+    "object_and_pack_hashes": "PASS",
+    "predecessor_continuity": "PASS",
+    "output": "new empty local restore destination"
+  },
+  "failed_checks": [],
+  "public_release_unchanged": true,
+  "no_new_brief_or_deployment": true
+}
