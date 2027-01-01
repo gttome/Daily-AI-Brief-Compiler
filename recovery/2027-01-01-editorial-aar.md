@@ -75,3 +75,6 @@ Exact shadow 1b8ea419be339c13eb4fa34db56476feb1da1b17 digest e47e1bf84762b98a300
 ### 2027-01-01T00:47:15.830Z — recovery
 53064203059 job 164316173036 failed PREDEPLOY_WATCHLIST_BLOCKED Incomplete evidence. I supplied the reader history array instead of a single evidence object. Reproduced and repaired with original AIR Security URL and November 26 publication date. Added canonical prior Watchlist predeploy validation locally. All 85 passed. Preserved selection lock, stories and media. Retested freshness, audio, semantic and trend bindings.
 Shadow 0e1311fba792600669429c74b4e1a6dac3b4d8b8 digest ef23107c7b67b5ee997fa32c2441cd6c8b17e9e10370ca4e59c1ee521a423426 run 53064475148
+
+### 2027-01-01T00:51:02.104Z — READER_BUILD
+Protected signal 53064475148 passed signed-out video playback and dispatched main. Reader build passed Watchlist compatibility and parity. Follow active compiler through staging, then dispatch images once for the exact job. Seven prior R2 sheets rehashed and inspected for composition planning. Run 53064610939.
