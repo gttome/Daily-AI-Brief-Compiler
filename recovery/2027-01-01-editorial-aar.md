@@ -193,3 +193,12 @@ The dated Brief, Top 10 and all six image routes still match the approved final 
 ### 2027-01-01T06:54:54.000Z — overnight trial receipt readback
 
 The Monitor ran at 12:15 a.m. Central, within the overnight window. After the window closed, the exact dated trial receipt (`consolidation/v1/2027-01-01/late.json`) returned 404. This is missing evidence, not a missed Monitor run. No backfill, fallback intervention, or retirement credit; transition remains in TRIAL. The live Brief, Top 10 and all six approved images matched the final revision and expected bytes (8/8). No release, scheduling, or Drive action.
+
+
+### 2027-01-01T22:34:00Z — independent archive handoff recovery
+
+The separate owner-only archive obligation was missing for January 1; the public release and AAR were not replayed. I rechecked the exact December 31 predecessor marker and snapshot, confirmed the final public history revision `0d2ff863dca53666a0e1eea886df5a74eb0cd77b`, selector `1aaeb826707326bc99d7a88ed76eaddae15f02cc`, sequence 38 and 31/31 final bindings, and acquired the single vault lease before writing.
+
+Using the protected `continuity/vault.py` procedure, I resumed from the verified December 31 snapshot and built the January 1 snapshot `snapshot-2027-01-01-0da9e44875f9c65c216187d840547c9654179e2cfdc1c92c76bedf00dcfdde17.json.gz`. The snapshot SHA-256 is `0da9e44875f9c65c216187d840547c9654179e2cfdc1c92c76bedf00dcfdde17`; it contains 6,691 paths, 5,799 objects and 2,246 aliases. Two new deduplicated packs were created: `pack-1c273627e16cf2f85202336eddbb25f3a2d13ee4704977c595a767b6a9e60825.zip` (32,360,654 bytes) and `pack-8192b67e30e9595a5e286fba936be89a3d54363fb1973b684486aa5b50824931.zip` (22,710,354 bytes). Both pack SHA-256 values equal their filenames. New pack bytes: 55,071,008; total stored pack bytes after this edition: 1,815,629,824.
+
+All three files were uploaded to the existing private owner-only Drive archive, read back, and downloaded bytes matched the local SHA-256 values exactly. The new empty-destination restore completed with 6,691 paths, zero missing paths, zero extra paths, and passing object, pack and predecessor-continuity checks. The dated archive evidence is `recovery/2027-01-01-archive-evidence.json`. No Brief, selector, image, video, editorial, deployment or other automation was changed. The Jan 1 storage pilot remains unable to score this archive because it is read-only and separate from the Monitor's authorized vault write.
