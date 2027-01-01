@@ -1,4 +1,80 @@
-# January 1, 2027 editorial AAR — open
+# January 1, 2027 Daily Generative AI Brief — published and verified
+
+[Read the edition](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2027-01-01/) · [Top 10](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2027-01-01/trending-topics/) · [Public release receipt](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/image-jobs/2027-01-01/release.json) · [Release run](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/53069629982)
+
+The owner requested immediate publication. The prior handoff left editorial and podcast verification unfinished. The production monitor resumed from the saved evidence, completed verification and submitted the edition early. This was an owner-directed recovery. Do not count it as an unattended success.
+
+## Verified result
+
+- At 7:44 p.m. Central on December 31 the final public checks matched **31 of 31** entries against revision `0d2ff863dca53666a0e1eea886df5a74eb0cd77b`, sequence 38. The January 1 issue was accessible before the final status receipt propagated.
+- The release receipt and independent verify_six.py test confirmed all six distinct 1200 × 630 PNGs, their approved hashes, byte lengths and twelve story bindings. All 24 image placements passed. Fourteen page screenshots and the 24 image captures matched their stored hashes. Artifact 18374085395 was verified against the Actions ZIP digest.
+- All six original podcasts and six practice tracks returned 206 responses at two different offsets. Four seconds of non-silent audio decoded from each. The two featured external podcast reviews used sample playback plus timeline analysis. Neither is a full listening claim.
+- The two protected video selections used the approved 30-day window. The reader rechecked playback. Both selected videos passed. No further video replacement was required.
+- Top 10 coverage recorded 30 searches. AWS was the sole exact discovery mapping. Qwen, Pangram, Xcel and llama.cpp had separately reviewed original URLs. The search receipt lacks explicit editorial_outcomes for nonselected leads. Preserve the original record and add that field before the next lock.
+- One image required a second native generation. Five needed spacing adjustments. The 320-pixel view benefits from enlargement for finer labels. All twelve tested image dialogs decoded at original size and restored keyboard focus.
+- Public propagation produced temporary 404s first on the edition and later on the status receipt. Two first-pass revision reads also lagged. All 31 final reads matched. No second release or rollback was needed.
+
+## Prevention
+
+Validate the Watchlist against the actual previous reader before submitting a bundle. Carry one original evidence object per topic. Keep the published evidence history separate. Keep the early monitor attached through the protected workflow and verify the public receipt before closing. Keep image generation tied to the exact staged reader and require a final label check against each story.
+
+## Reader checks
+
+Recorded 2027-01-01T01:42:39.370194+00:00 against the January 1 release. Partial and unverified entries identify the limits of this run.
+
+| # | Feature | Result | Evidence |
+|---|---|---|---|
+| 1 | Six articles | Pass | Six dated source links, full permanent routes and paired artwork returned 200. Checked against the sealed story IDs. |
+| 2 | Technical AI Engineering | Pass | Restart cache isolation and peak-load experiments use different controls. |
+| 3 | Applied AI | Pass | Two practical reviews cover authorship disputes and proposed capacity. |
+| 4 | Agents for nontechnical readers | Pass | One saved-skill check and one voice-order correction. Both have non-programming exercises. |
+| 5 | Agent Skills | Pass | One saved-skill check and one voice-order correction. Both have non-programming exercises. |
+| 6 | Premium illustrations | Pass | Six unique approved PNG hashes, 12 story placements, desktop and mobile checks on all 24 views. Reviewed 14 additional page captures. |
+| 7 | Zoom and previews | Pass | All six dialogs opened at 320 and 1440. Original dimensions 1200 by 630. Escape returned focus. Six story pages have social image and structured metadata. |
+| 8 | Top 10 | Partial | Ten numbered ranks. Thirty discovery queries. One exact source mapping. Four separate same-event original sources. No claim of ten outbound navigation tests. |
+| 9 | Videos | Pass | Both signed-out videos passed protected admission and the reader recheck. Approved 30-day fallback. |
+| 10 | Podcast recommendations | Pass | Two publisher feeds checked. Timelines cleared 75 percent. Sample playback progressed in both. |
+| 11 | Emerging Watchlist | Pass | Reader validator passed all 85 records. Public January 1 data has 85 topics. Skill supply-chain entry retained with original evidence. |
+| 12 | Continue Learning | Partial | All six outputs, book destinations and closing exercise passed the source handoff. Six tasks and one closing prompt present live. Return paths untested. |
+| 13 | Sources | Partial | Sources returned 200. Editorial index dispositions documented. Individual outbound links not all retested. |
+| 14 | Takeaways and navigation | Partial | All six outputs, book destinations and closing exercise passed the source handoff. Six tasks and one closing prompt present live. Return paths untested. |
+| 15 | Home and latest | Pass | Home, latest and dated copies contained all six approved hashes and source links after propagation. |
+| 16 | Full and short narration | Partial | Full and short versions each show 28 chapters with six paired podcast and practice entries. No full listen-through. |
+| 17 | Read the Article | Partial | All six sources marked no approved text. No private original source recordings expected or tested. |
+| 18 | Encrypted audio | Partial | All six sources marked no approved text. No private original source recordings expected or tested. |
+| 19 | Article podcasts | Pass | Verified all six story script bindings. Twelve distinct audio files, each with four decoded seconds, initial and offset 206 reads, and recorded duration. |
+| 20 | In Practice | Pass | Verified all six story script bindings. Twelve distinct audio files, each with four decoded seconds, initial and offset 206 reads, and recorded duration. |
+| 21 | Choice menus | Unverified | No independent exercise of this feature in this release check. |
+| 22 | Voice answers | Partial | Browser control present. No live microphone or sustained highlighting exercise. |
+| 23 | Stop and Continue | Unverified | No independent exercise of this feature in this release check. |
+| 24 | Next and transitions | Unverified | No independent exercise of this feature in this release check. |
+| 25 | Article and Page | Unverified | No independent exercise of this feature in this release check. |
+| 26 | End Brief and End edition | Unverified | No independent exercise of this feature in this release check. |
+| 27 | Speed and chapter menu | Unverified | No independent exercise of this feature in this release check. |
+| 28 | Read Along | Partial | Browser control present. No live microphone or sustained highlighting exercise. |
+| 29 | Streaming and seeking | Partial | All twelve tracks returned distinct HTTP 206 ranges at offsets 0 and 32768. No mid-track UI seek test. |
+| 30 | Resume and preferences | Unverified | No independent exercise of this feature in this release check. |
+| 31 | Help and setup | Unverified | No independent exercise of this feature in this release check. |
+| 32 | Permanent URLs | Pass | Six dated source links, full permanent routes and paired artwork returned 200. Checked against the sealed story IDs. |
+| 33 | Archive search | Partial | Archive returned 200 with January 1. Search behavior not independently exercised. |
+| 34 | Feeds | Unverified | No independent exercise of this feature in this release check. |
+| 35 | Social sharing | Partial | All six permanent pages include Open Graph images. No external posts made. |
+| 36 | Calendar | Unverified | No independent exercise of this feature in this release check. |
+| 37 | Ratings and comments | Unverified | No independent exercise of this feature in this release check. |
+| 38 | Subscription | Unverified | No subscription submitted. End-to-end email signup unverified. |
+| 39 | Watchlist feedback | Unverified | No independent exercise of this feature in this release check. |
+| 40 | Analytics | Unverified | No independent exercise of this feature in this release check. |
+| 41 | Responsive layouts | Pass | No horizontal overflow at 320, 390, 768 or 1440 pixels. Use enlargement for the smallest secondary text. |
+| 42 | Accessibility | Partial | Zoom focus and image descriptions checked. Full accessibility conformance untested. |
+| 43 | Browser recovery | Unverified | No independent exercise of this feature in this release check. |
+| 44 | Historical readers | Partial | Prior dated reader accessible. Protected historical controls checked by the workflow. Prior audio not replayed. |
+| 45 | Automation and rollback | Partial | Owner-directed inline worker, exact PR validation and one push release. No rollback drill or backup restore exercise. |
+
+
+## Chronological record
+
+The entries below reflect what was known at each checkpoint. The final results above supersede interim status.
+
 Owner requested early recovery before 19:15 CT. Manual intervention counts against unattended streak. Production cycle Dec 31. December 31 remains active (history 37cea95ad6265d596b520a3137c9d5e3078ef785). January 1 route returned a temporary-unavailability page despite HTTP 200. No release claimed.
  
 ## P0 recurring video qualification
