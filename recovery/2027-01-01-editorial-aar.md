@@ -87,3 +87,6 @@ Audio build and MP3 checks completed. Isolated reader advanced to Top 10 verific
 
 ### 2027-01-01T01:19:08.436Z — staged reader
 Run 53064610939 passed. READER_STAGED at 05a7d444f6da41ed608fcdcc9c0b0244910718af, history ecfd633d61b92c23816386a17bd333fac22ceac6, signed bundle unchanged, six-job check passed cf1e1e9d9fb396379d533f6229fad9ef5d7f82d3ac1dac98af2f571b751c1658. Prior selector Dec 31. Dispatched existing image worker once early under owner instruction. Inline response. Scheduled provenance unproven.
+
+### 2027-01-01T01:32:13.058Z — IMAGE_RELEASE
+Image worker accepted six distinct native PNGs after seven attempts. One corrected power diagram with revalidated plan, five margin fixes, no regeneration after acceptance. Reclassified layouts following saved pixel review. Verified seven exact R2 downloads totaling 6132181 bytes. Local preflight passed and message tests passed. PR 661 head db17db776793d2eafc513b5294468b899647a39a validation 53069324802 succeeded. Explicit squash merge 398aa77831e177aceccabd86b9cad48c74d49982 launched push release. No duplicate dispatch. Follow through selector and readback. Run 53069629982.
