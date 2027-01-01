@@ -5,8 +5,8 @@
 | Dimension | Observed evidence |
 |---|---|
 | Execution | START_OBSERVED |
-| Result | PARTIAL |
-| Publication | PARTIAL |
+| Result | SUCCESS |
+| Publication | VERIFIED |
 | Scheduled runtime | UNPROVEN |
 | GitHub capability | UNPROVEN |
 | Started | 2026-12-31T23:47:06.455Z |
@@ -35,7 +35,7 @@
 
 ## Evidence and limitations
 
-- Complete protected public Compiler verification evidence is missing
+- No defect recorded in available edition-scoped evidence; this does not establish zero defects
 
 ### Daily improvement evidence
 
@@ -85,7 +85,7 @@
 ### Watchlist and recovery
 
 - Sealed Watchlist: 0 new / 0 updated / 1 carried / 0 dropped. Not recorded
-- Existing recovery receipt: not recorded.
+- Existing recovery receipt: recorded; inspect the edition-scoped recovery JSON for actual runner and outcome.
 
 ## Operational result
 

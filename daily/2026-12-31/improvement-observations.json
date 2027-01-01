@@ -6,7 +6,7 @@
     "compile-receipt.json": "53e19af5f4bca02f39285f2bc2798e41ed2c495fbfeb5aefeb0763f02dcc4e19",
     "compiler-state.json": "7151dd102b123c3c74598deb5f0e81be9484a64d6bb03b23594b978ee1284c1a",
     "edition-bundle.json": "ef23107c7b67b5ee997fa32c2441cd6c8b17e9e10370ca4e59c1ee521a423426",
-    "image-after-action.json": "e383d24ab28a1f4f0e9adf6dfcd7f54294d51dc5b10bc0d7af80969817ee0d11",
+    "image-after-action.json": "4a44159e8c363964f99af0416f1d30728586ec8ebd4dca72297754403191fa61",
     "image-context-reviews.json": "50f7dc4f685c185ef2f7f14b53201699fe0d8d64ea33b0010500b9eb4f452162",
     "image-job.json": "cf1e1e9d9fb396379d533f6229fad9ef5d7f82d3ac1dac98af2f571b751c1658",
     "image-manifest.json": "712da5e383b8f34bd3ff695f3ac569c7705b00dd1995d2396c3f77ffa721ab16",
@@ -24,25 +24,26 @@
     "published-watchlist.json": "d697c29a41ba60031ce93d7288ebcddc784f2d7ad6b4ee3e7ab349f74fafae62",
     "reader-readiness.json": "6eb35b4ef1698e4eb4a10440b9198f6dd86d49b5abc1ade1f3358c7e24875bc3",
     "recent-article-history.json": "23a4d3b1955c021e55ee3310e450a4803b71686a36a4f72e001c36a557f6fdc4",
+    "recovery-receipt.json": "24bfdd3b1eccc10ce7108298b185c00bdcaee16501e8a401e0603cb311c92dd9",
     "scientific-paper-coverage.json": "8a4c0f9a263ed22454fc453f8c510a7505fa6bddb0eb48477a5a5ffa14b30929",
     "source-item-census.json": "9c53711d8526e4e9a67e2999cced89efd3679594f04539a86cb23d7bb02a7ad7",
     "source-item-retries.json": "64e8fb958d7e912f958abef759a1bcc4ebb20444776bb46fac057efd5969acba",
     "top10-after-action.json": "1949139745d753a31d43f7d2d61e18f0a624d7b5610a0d386f4c5e1904eedacf",
     "top10-baseline.json": "bcb0e6514cc428837f729b3590505394e8051610aa9cf8eaa8cd9544bcba2a37",
     "top10-outcome-baseline.json": "c17bf2b7b954838b40b9a8ea71ac49ebd1c7a87a802ba5909c2d5ae4b2cdc4bc",
-    "top10-previous-aar.json": "67ff96cc229be22a5253dc6cf69eb45e1f2450f470600ad6316bc0eeafe352a0",
+    "top10-previous-aar.json": "489f7be225aad60364a80388505566813b1e14e81dc547d91a5d4c1f59c72c5d",
     "top10-previous-report.json": "de35218f5a0eb731969df8bffe55b320bf6fb6f2017ab46d5eac5a41b011c112",
-    "top10-report-source.json": "572061e99a3075f2d75faa4427c1c4e402ec45b94db4062fe56be5f8e4b69897",
+    "top10-report-source.json": "2b51b0747f877b8c7a61c5a983a1be3d946c71627a6ff8cc7465b065995bff9d",
     "top10-report.json": "fe3306a08648febd4f493b356c97d5d0d894e82ebaa3c2581997d4372c56f5d0",
     "trend-consumed-report.json": "fe3306a08648febd4f493b356c97d5d0d894e82ebaa3c2581997d4372c56f5d0",
-    "trend-consumed-source.json": "7abc11b03f878e1745e6ead2b88d73dc4c6832305f7701e337fde3d6d8eb27e8",
+    "trend-consumed-source.json": "f458faa2c6560eadecdda5a3f89c3daf8cd9c88b5932af39828b48fd426e9cf6",
     "trend-consumed-verification.json": "4dc0d3a31d99affe62644ca590986ebef05451880e1f95f58911cb3f5ac5f294",
     "trend-input.json": "43e9804af47851471efbe80cf1b36c74dd13dd9960dac4b0a71c19a14607ae85",
     "trend-search-coverage.json": "eb444f55df828088f0847f4ecd9a35072beaa507d60c3d900029bcb756143fae",
     "video-playback-failures.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
   },
   "production_state": {
-    "compiler": "NOT_VERIFIED",
+    "compiler": "VERIFIED",
     "premium_images": "RELEASE_AND_VISUAL_VERIFIED",
     "top10_search": "RECEIPTS_OBSERVED",
     "autonomy": "FAIL_OWNER_RECOVERY"
@@ -539,7 +540,7 @@
     "coverage_denominator": 481,
     "first_pass_accepted": 5,
     "image_attempts": 7,
-    "top10_linked_items": null,
+    "top10_linked_items": 1,
     "publication_failures": 1
   },
   "failures": [
@@ -2256,9 +2257,17 @@
   },
   "change_evaluations": [],
   "video_publisher_families": {
-    "status": "NOT_RECORDED",
-    "families": [],
-    "original_programs": 0
+    "status": "VERIFIED",
+    "families": [
+      "publisher-host:peertube.eom.dev",
+      "publisher-host:vid.hspoz.pl"
+    ],
+    "original_programs": 2,
+    "source_urls": [
+      "https://peertube.eom.dev/w/77da723e-1a9d-4c61-9a1b-acea06b154c2",
+      "https://vid.hspoz.pl/w/3915443f-3747-4eed-a32f-e11dcbe55755"
+    ],
+    "evidence": "validated_original_publisher_identity_in_selected_edition_bundle"
   },
   "video_discovery": {
     "status": "RECORDED",
