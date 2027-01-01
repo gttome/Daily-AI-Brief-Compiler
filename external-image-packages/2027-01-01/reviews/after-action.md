@@ -1,6 +1,6 @@
 # 2027-01-01 premium image after-action report
 
-**Status: PACKAGE_REVIEWED_NOT_PUBLISHED**. This is image-lane status, not unattended certification of the editorial producer.
+**Status: PUBLISHED_COMPLETE**. This is image-lane status, not unattended certification of the editorial producer.
 
 | Metric | Observed result |
 |---|---|
@@ -11,9 +11,9 @@
 | First accepted binary commit | bc6c1254859dc7a39452839ccba2a4d77eeabb35 |
 | Executor observed run start | 2027-01-01T01:19:08.436Z (self-attested, not scheduler telemetry) |
 | First native generation clock | 2027-01-01T01:20:33.902Z (observed before tool call) |
-| Public release | PENDING_PROTECTED_PR |
-| Public verified time | Not recorded |
-| Final saved-context review | SAVED_PNG_AND_SET_PASS_LIVE_PENDING; 0 targets |
+| Public release | RELEASED_VERIFIED |
+| Public verified time | 2027-01-01T01:44:20.543716Z |
+| Final saved-context review | PASS; 24 targets |
 | Weekly usage | UNKNOWN |
 
 ## First export and native effort
@@ -104,16 +104,16 @@ The validator checks evidence and counts, not the visual judgment or owner accep
 
 ### Useful image detail and recent artwork comparisons
 
-Review evidence: **PARTIAL**. Stories reviewed: 6; exact earlier-image comparisons: 0. Owner feedback: **UNKNOWN**.
+Review evidence: **RECORDED**. Stories reviewed: 6; exact earlier-image comparisons: 6. Owner feedback: **UNKNOWN**.
 
 | Story | Useful internal detail | Text architecture | Closest earlier image | Recorded assessment |
 |---|---|---|---|---|
-| jan01-skill-file-check | A copper library desk separates the upper saved skill and matching folder from the dashed missing file below. The lower arrow sends the unresolved name to its owner for review. | on-surface; A copper library desk separates the upper saved skill and matching folder from the dashed missing file below. The lower arrow sends the unresolved name to its owner for review. | Not recorded | inconclusive |
-| jan01-voice-change-of-mind | Two painted baskets show two pears in the first order and one in the correction. Only the latest basket connects to the reminder to check the form. | on-surface; Two painted baskets show two pears in the first order and one in the correction. Only the latest basket connects to the reminder to check the form. | Not recorded | inconclusive |
-| jan01-detector-review | A faceted blue lens over a draft folder leads to human review. The separate amber lamp signals a changed verdict in a single reported case. | leader-callouts; A faceted blue lens over a draft folder leads to human review. The separate amber lamp signals a changed verdict in a single reported case. | Not recorded | inconclusive |
-| jan01-planned-power | A gold agreement block, planned pylon and closed approval gate climb toward an unlit substation. The operating question remains open and the filing shows no delivery. | typographic-hierarchy; A gold agreement block, planned pylon and closed approval gate climb toward an unlit substation. The operating question remains open and the filing shows no delivery. | Not recorded | inconclusive |
-| jan01-restart-cache | A red prompt spool on the upper server shelf points to a stopwatch. Model experts and disk storage occupy separate shelves. Test first-token time after a restart. | direct-type; A red prompt spool on the upper server shelf points to a stopwatch. Model experts and disk storage occupy separate shelves. Test first-token time after a restart. | Not recorded | inconclusive |
-| jan01-inference-mix | Two rows of violet beads show regular spacing and a tight burst. The burst points to an hourglass for checking delay under the same limit. | direct-type; Two rows of violet beads show regular spacing and a tight burst. The burst points to an hourglass for checking delay under the same limit. | Not recorded | inconclusive |
+| jan01-skill-file-check | A copper library desk separates the upper saved skill and matching folder from the dashed missing file below. The lower arrow sends the unresolved name to its owner for review. | on-surface; A copper library desk separates the upper saved skill and matching folder from the dashed missing file below. The lower arrow sends the unresolved name to its owner for review. | 2026-12-31 / dec31-agency-call-refusal: Nearest inspected service-pencil-map used branching-tree. Current saved pixels instead show A copper library desk separates the upper saved skill and matching folder from the dashed missing file below. The lower arrow sends the unresolved name to its owner for review. | inconclusive |
+| jan01-voice-change-of-mind | Two painted baskets show two pears in the first order and one in the correction. Only the latest basket connects to the reminder to check the form. | on-surface; Two painted baskets show two pears in the first order and one in the correction. Only the latest basket connects to the reminder to check the form. | 2026-12-31 / dec31-image-edit-preservation: Nearest inspected botanical-label-print used side-by-side. Current saved pixels instead show Two painted baskets show two pears in the first order and one in the correction. Only the latest basket connects to the reminder to check the form. | inconclusive |
+| jan01-detector-review | A faceted blue lens over a draft folder leads to human review. The separate amber lamp signals a changed verdict in a single reported case. | leader-callouts; A faceted blue lens over a draft folder leads to human review. The separate amber lamp signals a changed verdict in a single reported case. | 2026-12-31 / dec31-lease-audit-evidence: Nearest inspected architectural-area-ink used central-cutaway. Current saved pixels instead show A faceted blue lens over a draft folder leads to human review. The separate amber lamp signals a changed verdict in a single reported case. | inconclusive |
+| jan01-planned-power | A gold agreement block, planned pylon and closed approval gate climb toward an unlit substation. The operating question remains open and the filing shows no delivery. | typographic-hierarchy; A gold agreement block, planned pylon and closed approval gate climb toward an unlit substation. The operating question remains open and the filing shows no delivery. | 2026-12-31 / dec31-agent-skill-repeat-with-consent: Nearest inspected folded-consent-relief used diagonal-depth. Current saved pixels instead show A gold agreement block, planned pylon and closed approval gate climb toward an unlit substation. The operating question remains open and the filing shows no delivery. | inconclusive |
+| jan01-restart-cache | A red prompt spool on the upper server shelf points to a stopwatch. Model experts and disk storage occupy separate shelves. Test first-token time after a restart. | direct-type; A red prompt spool on the upper server shelf points to a stopwatch. Model experts and disk storage occupy separate shelves. Test first-token time after a restart. | 2026-12-31 / dec31-structured-browser-output: Nearest inspected message-section-ink used central-cutaway. Current saved pixels instead show A red prompt spool on the upper server shelf points to a stopwatch. Model experts and disk storage occupy separate shelves. Test first-token time after a restart. | inconclusive |
+| jan01-inference-mix | Two rows of violet beads show regular spacing and a tight burst. The burst points to an hourglass for checking delay under the same limit. | direct-type; Two rows of violet beads show regular spacing and a tight burst. The burst points to an hourglass for checking delay under the same limit. | 2026-12-31 / dec31-robot-paused-clock: Nearest inspected paused-time-etching used vertical-stack. Current saved pixels instead show Two rows of violet beads show regular spacing and a tight burst. The burst points to an hourglass for checking delay under the same limit. | inconclusive |
 
 Inspected six saved 1200 by 630 PNGs, phone previews, color and grayscale sheets and all fifteen pairs. The two views with horizontal rows differ in material and path, with opposed routes across one copper desk versus spaced horizontal beads and an hourglass. The lens occupies a single central mass while a separate watch faces the open rack. Basket comparison and ascending stone relief use independent silhouettes.
 
@@ -128,6 +128,7 @@ These are source-bound reviewer observations, not computer-vision scores, an ind
 | Power filing | Parallel marks simulated writing on the agreement. | Reviewed and validated the revised solid block before generation. No approved artwork was regenerated. |
 | Export margins | Five first exports had insufficient white space. | Inset the same native artwork. The library desk needed a second spacing adjustment. |
 | Layout audit | Initial classification gave too much weight to the planned cutaway. | Compared actual silhouettes. The desk is a continuous scene, the file has an asymmetric warning inset, and the server and stopwatch sit side by side. |
+| Propagation | The dated page initially returned 404 after the selector advanced. Later the final release receipt did the same. | Preserved the active release and retried public GET requests until matching readback. |
 
 ## Evidence and limitations
 
@@ -139,4 +140,60 @@ Visual review path: Not recorded. Real pixel inspection is required; neither wor
 
 Owner requested immediate release. Existing worker invoked inline. Timeline records actual execution times. Reader build 53064610939. Published status requires independent verification.
 
+Owner requested immediate release. The first stop left the editorial package incomplete. The protected reader rejected the Watchlist evidence shape on the first dispatch. Corrected the one binding and reran all checks.
+
+Full live review at 2027-01-01T01:44:20.543716Z. Complete public routes and audio range receipts are recorded with the operations report.
+
 Owner personal artwork acceptance is not inferred. Preserve all accepted PNG bytes, prior receipts and existing recurrence. Unknown usage never blocks publication.
+
+## Reader checks
+
+Recorded 2027-01-01T01:42:39.370194+00:00 against the January 1 release. Partial and unverified entries identify the limits of this run.
+
+| # | Feature | Result | Evidence |
+|---|---|---|---|
+| 1 | Six articles | Pass | Six dated source links, full permanent routes and paired artwork returned 200. Checked against the sealed story IDs. |
+| 2 | Technical AI Engineering | Pass | Restart cache isolation and peak-load experiments use different controls. |
+| 3 | Applied AI | Pass | Two practical reviews cover authorship disputes and proposed capacity. |
+| 4 | Agents for nontechnical readers | Pass | One saved-skill check and one voice-order correction. Both have non-programming exercises. |
+| 5 | Agent Skills | Pass | One saved-skill check and one voice-order correction. Both have non-programming exercises. |
+| 6 | Premium illustrations | Pass | Six unique approved PNG hashes, 12 story placements, desktop and mobile checks on all 24 views. Reviewed 14 additional page captures. |
+| 7 | Zoom and previews | Pass | All six dialogs opened at 320 and 1440. Original dimensions 1200 by 630. Escape returned focus. Six story pages have social image and structured metadata. |
+| 8 | Top 10 | Partial | Ten numbered ranks. Thirty discovery queries. One exact source mapping. Four separate same-event original sources. No claim of ten outbound navigation tests. |
+| 9 | Videos | Pass | Both signed-out videos passed protected admission and the reader recheck. Approved 30-day fallback. |
+| 10 | Podcast recommendations | Pass | Two publisher feeds checked. Timelines cleared 75 percent. Sample playback progressed in both. |
+| 11 | Emerging Watchlist | Pass | Reader validator passed all 85 records. Public January 1 data has 85 topics. Skill supply-chain entry retained with original evidence. |
+| 12 | Continue Learning | Partial | All six outputs, book destinations and closing exercise passed the source handoff. Six tasks and one closing prompt present live. Return paths untested. |
+| 13 | Sources | Partial | Sources returned 200. Editorial index dispositions documented. Individual outbound links not all retested. |
+| 14 | Takeaways and navigation | Partial | All six outputs, book destinations and closing exercise passed the source handoff. Six tasks and one closing prompt present live. Return paths untested. |
+| 15 | Home and latest | Pass | Home, latest and dated copies contained all six approved hashes and source links after propagation. |
+| 16 | Full and short narration | Partial | Full and short versions each show 28 chapters with six paired podcast and practice entries. No full listen-through. |
+| 17 | Read the Article | Partial | All six sources marked no approved text. No private original source recordings expected or tested. |
+| 18 | Encrypted audio | Partial | All six sources marked no approved text. No private original source recordings expected or tested. |
+| 19 | Article podcasts | Pass | Verified all six story script bindings. Twelve distinct audio files, each with four decoded seconds, initial and offset 206 reads, and recorded duration. |
+| 20 | In Practice | Pass | Verified all six story script bindings. Twelve distinct audio files, each with four decoded seconds, initial and offset 206 reads, and recorded duration. |
+| 21 | Choice menus | Unverified | No independent exercise of this feature in this release check. |
+| 22 | Voice answers | Partial | Browser control present. No live microphone or sustained highlighting exercise. |
+| 23 | Stop and Continue | Unverified | No independent exercise of this feature in this release check. |
+| 24 | Next and transitions | Unverified | No independent exercise of this feature in this release check. |
+| 25 | Article and Page | Unverified | No independent exercise of this feature in this release check. |
+| 26 | End Brief and End edition | Unverified | No independent exercise of this feature in this release check. |
+| 27 | Speed and chapter menu | Unverified | No independent exercise of this feature in this release check. |
+| 28 | Read Along | Partial | Browser control present. No live microphone or sustained highlighting exercise. |
+| 29 | Streaming and seeking | Partial | All twelve tracks returned distinct HTTP 206 ranges at offsets 0 and 32768. No mid-track UI seek test. |
+| 30 | Resume and preferences | Unverified | No independent exercise of this feature in this release check. |
+| 31 | Help and setup | Unverified | No independent exercise of this feature in this release check. |
+| 32 | Permanent URLs | Pass | Six dated source links, full permanent routes and paired artwork returned 200. Checked against the sealed story IDs. |
+| 33 | Archive search | Partial | Archive returned 200 with January 1. Search behavior not independently exercised. |
+| 34 | Feeds | Unverified | No independent exercise of this feature in this release check. |
+| 35 | Social sharing | Partial | All six permanent pages include Open Graph images. No external posts made. |
+| 36 | Calendar | Unverified | No independent exercise of this feature in this release check. |
+| 37 | Ratings and comments | Unverified | No independent exercise of this feature in this release check. |
+| 38 | Subscription | Unverified | No subscription submitted. End-to-end email signup unverified. |
+| 39 | Watchlist feedback | Unverified | No independent exercise of this feature in this release check. |
+| 40 | Analytics | Unverified | No independent exercise of this feature in this release check. |
+| 41 | Responsive layouts | Pass | No horizontal overflow at 320, 390, 768 or 1440 pixels. Use enlargement for the smallest secondary text. |
+| 42 | Accessibility | Partial | Zoom focus and image descriptions checked. Full accessibility conformance untested. |
+| 43 | Browser recovery | Unverified | No independent exercise of this feature in this release check. |
+| 44 | Historical readers | Partial | Prior dated reader accessible. Protected historical controls checked by the workflow. Prior audio not replayed. |
+| 45 | Automation and rollback | Partial | Owner-directed inline worker, exact PR validation and one push release. No rollback drill or backup restore exercise. |

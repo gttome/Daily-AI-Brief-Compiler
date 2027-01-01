@@ -4,7 +4,7 @@
   "job_sha256": "cf1e1e9d9fb396379d533f6229fad9ef5d7f82d3ac1dac98af2f571b751c1658",
   "original_source_commit_sha": "05a7d444f6da41ed608fcdcc9c0b0244910718af",
   "original_bundle_sha256": "ef23107c7b67b5ee997fa32c2441cd6c8b17e9e10370ca4e59c1ee521a423426",
-  "status": "PACKAGE_REVIEWED_NOT_PUBLISHED",
+  "status": "PUBLISHED_COMPLETE",
   "human_readable_path": "external-image-packages/2027-01-01/reviews/after-action.md",
   "production": {
     "actual_generation_count": 7,
@@ -161,6 +161,11 @@
       "phase": "Layout audit",
       "issue": "Initial classification gave too much weight to the planned cutaway.",
       "correction": "Compared actual silhouettes. The desk is a continuous scene, the file has an asymmetric warning inset, and the server and stopwatch sit side by side."
+    },
+    {
+      "phase": "Propagation",
+      "issue": "The dated page initially returned 404 after the selector advanced. Later the final release receipt did the same.",
+      "correction": "Preserved the active release and retried public GET requests until matching readback."
     }
   ],
   "usage": {
@@ -169,17 +174,26 @@
     "basis": "UNKNOWN; no paid API, metered service or additional job requested."
   },
   "publication": {
-    "result": "PENDING_PROTECTED_PR",
-    "verified_at": null,
+    "result": "RELEASED_VERIFIED",
+    "verified_at": "2027-01-01T01:44:20.543716Z",
     "expected_history": "ecfd633d61b92c23816386a17bd333fac22ceac6",
-    "actual_launch_event": null,
-    "external_image_run_id": null,
-    "duplicate_dispatch": false
+    "actual_launch_event": "push",
+    "external_image_run_id": 53069629982,
+    "duplicate_dispatch": false,
+    "external_image_run_attempt": 1,
+    "package_pr": 661,
+    "protected_ci_run_id": 53069324802,
+    "protected_ci_head": "db17db776793d2eafc513b5294468b899647a39a",
+    "merge_sha": "398aa77831e177aceccabd86b9cad48c74d49982"
   },
   "visual_review": {
-    "result": "SAVED_PNG_AND_SET_PASS_LIVE_PENDING",
-    "reviewed_targets": 0,
-    "required_live_contexts": 24
+    "result": "PASS",
+    "reviewed_targets": 24,
+    "required_live_contexts": 24,
+    "reviewed_route_captures": 14,
+    "live_hashes": 6,
+    "dated_permanent_pairings": 12,
+    "semantic_review_path": "external-image-packages/2027-01-01/reviews/live/semantic-pixel-review.json"
   },
   "owner_intervention": {
     "this_image_invocation": true,
@@ -292,7 +306,14 @@
             "support_claim_id": "claim-3"
           }
         ],
-        "nearest_prior": null
+        "nearest_prior": {
+          "edition_date": "2026-12-31",
+          "story_id": "dec31-agency-call-refusal",
+          "asset_sha256": "1cd21f8e85d8ce2dc0a5ff4e14a6d32cf4453bfaaea240ce19eee5df19845782",
+          "asset_ref": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/1cd21f8e85d8ce2dc0a5ff4e14a6d32cf4453bfaaea240ce19eee5df19845782.png",
+          "comparison_basis": "actual_saved_pixels",
+          "observed_difference": "Nearest inspected service-pencil-map used branching-tree. Current saved pixels instead show A copper library desk separates the upper saved skill and matching folder from the dashed missing file below. The lower arrow sends the unresolved name to its owner for review."
+        }
       },
       {
         "story_id": "jan01-voice-change-of-mind",
@@ -324,7 +345,14 @@
             "support_claim_id": "claim-3"
           }
         ],
-        "nearest_prior": null
+        "nearest_prior": {
+          "edition_date": "2026-12-31",
+          "story_id": "dec31-image-edit-preservation",
+          "asset_sha256": "b39529db3f2364db3674f6cbf50de5bbb3e23ed05b92123075c8ee8832498862",
+          "asset_ref": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/b39529db3f2364db3674f6cbf50de5bbb3e23ed05b92123075c8ee8832498862.png",
+          "comparison_basis": "actual_saved_pixels",
+          "observed_difference": "Nearest inspected botanical-label-print used side-by-side. Current saved pixels instead show Two painted baskets show two pears in the first order and one in the correction. Only the latest basket connects to the reminder to check the form."
+        }
       },
       {
         "story_id": "jan01-detector-review",
@@ -352,11 +380,18 @@
             "support_claim_id": "claim-2"
           },
           {
-            "description": "Before formal review, list the draft history, the author’s account and the policy that applies. Ask a reviewer to weigh those separately from the score. Record what would justify a follow-up without treating the detector as proof.",
+            "description": "Before formal review, list the draft history, the author\u2019s account and the policy that applies. Ask a reviewer to weigh those separately from the score. Record what would justify a follow-up without treating the detector as proof.",
             "support_claim_id": "claim-3"
           }
         ],
-        "nearest_prior": null
+        "nearest_prior": {
+          "edition_date": "2026-12-31",
+          "story_id": "dec31-lease-audit-evidence",
+          "asset_sha256": "26c2c88bf67b656ae59a3e19b2c0e1d56d6b0b9e40d870c0c6965b2bc1964ad4",
+          "asset_ref": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/26c2c88bf67b656ae59a3e19b2c0e1d56d6b0b9e40d870c0c6965b2bc1964ad4.png",
+          "comparison_basis": "actual_saved_pixels",
+          "observed_difference": "Nearest inspected architectural-area-ink used central-cutaway. Current saved pixels instead show A faceted blue lens over a draft folder leads to human review. The separate amber lamp signals a changed verdict in a single reported case."
+        }
       },
       {
         "story_id": "jan01-planned-power",
@@ -388,7 +423,14 @@
             "support_claim_id": "claim-3"
           }
         ],
-        "nearest_prior": null
+        "nearest_prior": {
+          "edition_date": "2026-12-31",
+          "story_id": "dec31-agent-skill-repeat-with-consent",
+          "asset_sha256": "0d1e84cfb501eb81ea9697230995410cf224b41f87a7a4b9edfbacd100de18b6",
+          "asset_ref": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/0d1e84cfb501eb81ea9697230995410cf224b41f87a7a4b9edfbacd100de18b6.png",
+          "comparison_basis": "actual_saved_pixels",
+          "observed_difference": "Nearest inspected folded-consent-relief used diagonal-depth. Current saved pixels instead show A gold agreement block, planned pylon and closed approval gate climb toward an unlit substation. The operating question remains open and the filing shows no delivery."
+        }
       },
       {
         "story_id": "jan01-restart-cache",
@@ -420,7 +462,14 @@
             "support_claim_id": "claim-3"
           }
         ],
-        "nearest_prior": null
+        "nearest_prior": {
+          "edition_date": "2026-12-31",
+          "story_id": "dec31-structured-browser-output",
+          "asset_sha256": "759267105de71c22604fa8122971c80f1e649aa82e45afe84f0cc308b04eb240",
+          "asset_ref": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/759267105de71c22604fa8122971c80f1e649aa82e45afe84f0cc308b04eb240.png",
+          "comparison_basis": "actual_saved_pixels",
+          "observed_difference": "Nearest inspected message-section-ink used central-cutaway. Current saved pixels instead show A red prompt spool on the upper server shelf points to a stopwatch. Model experts and disk storage occupy separate shelves. Test first-token time after a restart."
+        }
       },
       {
         "story_id": "jan01-inference-mix",
@@ -452,7 +501,14 @@
             "support_claim_id": "claim-3"
           }
         ],
-        "nearest_prior": null
+        "nearest_prior": {
+          "edition_date": "2026-12-31",
+          "story_id": "dec31-robot-paused-clock",
+          "asset_sha256": "e903d0dd13f2fea1713b6054b793d807dca9a9cc1ac3ffe23b1491e51aeaf81e",
+          "asset_ref": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/e903d0dd13f2fea1713b6054b793d807dca9a9cc1ac3ffe23b1491e51aeaf81e.png",
+          "comparison_basis": "actual_saved_pixels",
+          "observed_difference": "Nearest inspected paused-time-etching used vertical-stack. Current saved pixels instead show Two rows of violet beads show regular spacing and a tight burst. The burst points to an hourglass for checking delay under the same limit."
+        }
       }
     ]
   },
@@ -491,9 +547,24 @@
       "command": "PR title and body tested separately",
       "exit": 0,
       "result": "PASS"
+    },
+    {
+      "command": "python3 verify_six.py 2027-01-01 approved manifest",
+      "exit": 0,
+      "result": "RELEASED_VERIFIED. Six exact SHA-256 matches, lengths, PNG dimensions and twelve pairings."
     }
   ],
   "notes": [
-    "Owner requested immediate release. Existing worker invoked inline. Timeline records actual execution times. Reader build 53064610939. Published status requires independent verification."
-  ]
+    "Owner requested immediate release. Existing worker invoked inline. Timeline records actual execution times. Reader build 53064610939. Published status requires independent verification.",
+    "Owner requested immediate release. The first stop left the editorial package incomplete. The protected reader rejected the Watchlist evidence shape on the first dispatch. Corrected the one binding and reran all checks.",
+    "Full live review at 2027-01-01T01:44:20.543716Z. Complete public routes and audio range receipts are recorded with the operations report."
+  ],
+  "feedback_outcomes": {
+    "first_pass_accepts_previous": 5,
+    "first_pass_accepts_current": 5,
+    "native_calls_previous": 8,
+    "native_calls_current": 7,
+    "validated_correction_calls": 1,
+    "total_correction_calls": 1
+  }
 }
