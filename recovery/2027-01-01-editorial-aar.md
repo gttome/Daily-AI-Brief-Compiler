@@ -93,3 +93,6 @@ Image worker accepted six distinct native PNGs after seven attempts. One correct
 
 ### 2027-01-01T01:37:03.787Z — SITES_PROPAGATION
 Sequence 37 selector images revision 90ab6be76af27fe9d8f71370013dc1c824b14012 observed. Early home read remained on sequence 36 and January 1 returned temporary 404. Keep active workflow and recheck public routes, never infer public success from selector. Run 53069629982.
+
+### 2027-01-01T01:41:17.261Z — FINAL_RECEIPT_READBACK
+Sequence 37 public read passed after propagation. Home, latest, dated page and six permanent stories all returned matching image IDs. All 12 zoom tests passed at 320 and 1440 with full 1200 x 630 decoding and focus return. No horizontal overflow at 320/390/768/1440. Twelve audio tracks returned 206 for both initial and seek ranges. Retrieved 38 hash-verified captures from history 7b714263889205658f2a8ada7b8f2cb21897b357 and inspected 14 page views and 24 placements. Sequence 38 final status readback still propagating. Preserve existing release. Run 53069629982.
