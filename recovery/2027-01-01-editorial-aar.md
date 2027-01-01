@@ -189,3 +189,7 @@ The dated Brief, Top 10 and all six image routes still match the approved final 
 ### 2027-01-01T04:02:55Z — combined AAR readback
 
 [Generated combined AAR](../daily/2026-12-31/combined.md) now reads `COMPLETE` and publication `VERIFIED`, with 31/31 pinned byte checks, six images, 24 visual contexts and a passing worker-state reconciliation. [Existing report run 53085670267](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/53085670267) succeeded. The live selector was unchanged; no release replay, image regeneration, or Drive write. The independent trial documentation gap does not affect the public release.
+
+### 2027-01-01T06:54:54.000Z — overnight trial receipt readback
+
+The Monitor ran at 12:15 a.m. Central, within the overnight window. After the window closed, the exact dated trial receipt (`consolidation/v1/2027-01-01/late.json`) returned 404. This is missing evidence, not a missed Monitor run. No backfill, fallback intervention, or retirement credit; transition remains in TRIAL. The live Brief, Top 10 and all six approved images matched the final revision and expected bytes (8/8). No release, scheduling, or Drive action.
