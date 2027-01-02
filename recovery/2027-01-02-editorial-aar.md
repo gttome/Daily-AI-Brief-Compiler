@@ -160,7 +160,11 @@ The public Jan 2 release was already `RELEASED_VERIFIED`; no reader, selector, i
 - Jan 2 target: full public history `eac9e485e4af6a898afb10bce2a96326d5ddf679`, selector `75bd84fc8f6ab256a242a739df62aa8a9259347e`, sequence 40, all 31 final bytes already verified.
 - Protected vault build produced 65 packs, 5,965 objects and 6,873 routes. All 63 predecessor packs were reused unchanged; exactly two new packs were added: `03e1087678b96c101f72611e613f3f4722f4b7fb6b7568aa81fd1cefbcad8a7f` (32,122,098 bytes) and `685810fc710cd0c30b3d3fa1e3a8dd31c9f97e7eba6fec59da6360666ca0ea06` (23,951,350 bytes).
 - New packs were uploaded once to the owner-only Drive folder and read back with exact sizes and SHA-256. The snapshot was uploaded last as `snapshot-2027-01-02-61383800cea052ad24f9ed45e9cf76699523f5105a3730a7278391dfecb0b56e.json.gz` (885,173 bytes), read back with the same SHA-256, and validated as `brief-vault-1`, revision `eac9e485...`, 6,873 paths, 5,965 objects and 65 packs.
-- The Jan 2 marker `Verified_2027-01-02_75bd84fc8f6ab256.json` was uploaded once and read back byte-for-byte (1,707 bytes) at [owner-only Drive](https://drive.google.com/drive/folders/10WS8aXm4YhUYkJ3osWx3ej_9hQ6y-XDJ). Jan 2 archive evidence is now durable; the Drive inventory had no Jan 2 archive files before this closeout.
+- The Jan 2 marker `Verified_2027-01-02_75bd84fc8f6ab256.json` was uploaded once and read back byte-for-byte (1,707 bytes) at the owner-only archive. Jan 2 archive evidence is now durable; the Drive inventory had no Jan 2 archive files before this closeout.
 - Restore evidence is conservative: the verified Jan 1 marker records the complete 6,691-path restore with zero missing/extra paths; the Jan 2 two-pack delta restored 166 new paths with object and Git-blob hashes verified. No claim of a second full predecessor restore is made, and no public restore/release replay occurred.
 
 Archive result: **COMPLETE / VERIFIED**. The vault lease was released after durable marker readback. The remaining non-blocking note is the previously recorded pages-budget forecast risk; no archive or publication blocker remains.
+
+### 2027-01-02T13:00:29.000Z — public AAR privacy correction
+
+Removed the direct private archive folder link from the current report. Preserved the Monitor's archive-verification results and all public release evidence. No Drive writes or sharing changes. The Brief, Top 10, and six approved images independently matched the final revision and expected SHA-256 values (8/8); the release was not changed.
