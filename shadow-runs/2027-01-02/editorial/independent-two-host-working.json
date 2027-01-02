@@ -1,0 +1,126 @@
+{
+  "edition_date": "2027-01-02",
+  "status": "WORKING_ONLY_NO_RENDERING_OR_FINAL_SELECTION",
+  "articles": {
+    "jan02-arcee-model-cost": {
+      "title": "Compare two models on the job you actually run",
+      "url": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
+      "dialogue": [
+        "H|What would you ask for first if a colleague showed you a model card that said only a few billion parameters were active?",
+        "M|I would ask what problem the number was meant to answer. A sparse model can have a large set of stored weights and choose to use only part of that set for a token. That number tells you something about the architecture. It does not tell you whether all the model files must fit on disk, how the runtime places them, or how fast a particular server responds.",
+        "H|Does that mean the active number is mostly marketing?",
+        "M|No. It can be useful if you understand what it counts. The problem is comparing it with a different measure as if both were the same. Arcee's write-up introduces two sparse models and describes repeated computation. When work is repeated, an active-count label isn't a direct tally of everything the hardware does for each output token. We need a separate measurement for that.",
+        "H|Let's put that into a decision someone could make on Friday afternoon. Our fictional team has one modest server and two deployments. One answers questions from a library catalog and the other recaps a large batch of catalog notes overnight. Is there any reason we might choose different builds?",
+        "M|Yes. The catalog needs someone to see a response quickly, even if many readers arrive together. The overnight process might prefer a higher count of completed documents by morning. Loading into memory, time to first token, and total output under concurrency answer different questions. A choice that is sensible for the batch could make the interactive queue frustrating.",
+        "H|Suppose both builds fit, but one model actually loads more data than the other. Do we stop there?",
+        "M|I'd put that in the record together with what was in memory after loading. Then measure the first response and steady output with the same prompt set. Set limits for how long generation can run. If the toy library has a burst of requests, create a separate scenario for that burst. Do not change the quantization or serving version in one arm without documenting it.",
+        "H|What about quality? It's tempting to let every response count as a win as long as it arrived.",
+        "M|Make a small set of approved answers for the fictional catalog. Accept a completion only when it gives a correct, useful answer under the same rules. You may find that a fast model produces more sentences but fewer usable results. That doesn't make the timings wrong. It makes the definition of success more important.",
+        "H|The source is the company introducing the models. What should the reader class as evidence, and what remains open?",
+        "M|The release and its model designs are the reported event. The tests are the publisher's. They don't tell us how a different deployment will behave. A teammate should be able to see which measured facts come from the article and which observations come from their own test. One table shouldn't silently mix the two.",
+        "H|So what should we take into a review meeting?",
+        "M|Bring the workload description and three observed numbers: memory after loading, time to first token and usable completed responses per interval. Include the hardware and software versions. If you cannot reproduce the rows or explain a difference, schedule a small test before promising the model is cheaper."
+      ]
+    },
+    "jan02-vllm-queue-affinity": {
+      "title": "Make a queue chart, not another cache chart",
+      "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
+      "dialogue": [
+        "H|Why do agent requests sometimes queue even when a system is getting good reuse?",
+        "M|An agent tends to request a model, do work somewhere else, and then come back with more context. In vLLM Router's example, the later requests can reuse work from earlier turns. But the place that has the reusable work can still be the busiest place in the cluster. The model doesn't make a queue disappear just because it remembers part of a request.",
+        "H|It's like going back to the same clerk who handled our first request. They know the file. But if the clerk is working through six people, the total wait could still be long.",
+        "M|Exactly. Staying put can reduce processing work, and moving can reduce waiting. The best route depends on how much work actually carries over. A scheduler needs to know both where that work sits and how much room is left on each server. Raw cache hit rate can't answer either question by itself.",
+        "H|What was measured in the article rather than inferred?",
+        "M|The vLLM Router team describes replaying AgentX on a cluster and comparing a shipping build with an experimental one. In one colocated setup, both showed about the same high cache hit rate. Time to first token improved on average, while output throughput barely changed. Some waiting moved between the gateway and engine, so compare the stated total, not just one queue.",
+        "H|Can we tell someone to apply the scheduling setup to any system that serves agents?",
+        "M|No. The results depend on what the trace contained, how many sessions ran together, and how prefill and generation shared hardware. A lab replay is useful, but an interactive deployment could have different session lengths, tools and bursts. The claim should stop at what was measured.",
+        "H|What would a careful operator do without touching the production server?",
+        "M|Replay a harmless trace in a controlled environment. Keep the same arrival times and response lengths. Track queue time, first-token delay and throughput as separate columns. Include sessions that stay busy and sessions that leave for longer tool calls. If you compare affinity to another policy, make sure both receive exactly the same sequence.",
+        "H|Suppose the average gets better, but the few most patient users get worse. Is that a win?",
+        "M|Not until you decide which delay matters. Look at the spread and at the sessions that wait the longest. A four-second improvement for typical requests may not justify a very long delay for returning sessions with large contexts. An average helps summarize the chart; it doesn't replace a performance promise the team has made.",
+        "H|What should the person listening write down after this?",
+        "M|A simple rule for the next test and a fallback if it fails. For example, keep the previous worker unless the cost of waiting exceeds the work we can avoid there. Don't guess at that crossover. Use observed input lengths, queue times and delay for affected requests before deciding whether to change a route."
+      ]
+    },
+    "jan02-huang-context": {
+      "title": "Change the context, keep the question",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "dialogue": [
+        "H|I asked an assistant what a fictional company's visitor policy was. It answered one way when I gave it the handbook paragraph, and another way when I pasted meeting notes. Which result should I trust?",
+        "M|Neither just because it sounded fluent. The model uses the surrounding text to predict and generate responses. A different piece of context can steer the answer. The question you care about is whether it used the right piece of context, and whether that piece was authoritative in the first place.",
+        "H|Jonathan Huang's visual guide starts from tiny examples. Why is a toy example useful to someone who writes policies?",
+        "M|It removes distractions. You can see how one earlier detail changes the candidates for the next token. The guide then works up to how a transformer carries context forward. The lesson isn't that you should run a spreadsheet of probabilities before sending a memo. It's that a small difference upstream can explain a large difference in the draft.",
+        "H|Make this practical for a busy team. What would a clean test look like?",
+        "M|Use a fictional travel approval rule. In one prompt, say a team manager can approve a request if it meets the stated criteria. In the other, change only the approval role to the planning lead. Ask the same one-line question both times. The model should reflect the changed role without adding conditions or inventing a second signer.",
+        "H|If it gives a different answer, can I pronounce the newer prompt better?",
+        "M|Check whether that one fact changed and whether the rest stayed supported. A reply could successfully name the new approver and also invent a reimbursement cap. Good performance on the requested change and a new mistake can coexist. Use a short scoring card to capture both.",
+        "H|What if there are two legitimate documents with different dates?",
+        "M|Give the assistant both documents with their dates and ask it to identify the conflict. In your mock test, specify which type of document takes precedence. If the real policy doesn't give that priority, let a person resolve it. Asking the model to choose confidently won't create authority it wasn't given.",
+        "H|And what doesn't the source establish?",
+        "M|The guide is an educational model of how prediction and context work. It is not an experiment measuring compliance or factual accuracy across tools. It can motivate a better test, but the result you get from your own prompts depends on the task, the model, settings and the inputs you actually used.",
+        "H|Give me the one-minute version to pass to a colleague.",
+        "M|Change one input at a time. Keep the question and output format fixed. Write down which part of the answer ought to move. Then check the resulting claim against its real source. If you see a change you didn't ask for, label it before the assistant's draft travels any further."
+      ]
+    },
+    "jan02-banyan-source-card": {
+      "title": "Find the right table, then check the number",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "dialogue": [
+        "H|If I ask for a transit number and my assistant gives me an official-looking table name, why shouldn't I put the answer on a slide?",
+        "M|Because discovery and verification are different jobs. A catalog helps you find a promising publisher, table or measure. It does not establish a value. The person using the number needs to see the period, geography and unit on the original table and decide whether it answers the question that was asked.",
+        "H|That's the distinction in Hugging Face's Banyan write-up?",
+        "M|Yes. Banyan surfaces descriptions of potential public data sources and points the assistant back to original publishers. That is valuable when the table is hard to locate or the column names don't look like the language in the question. It does not mean the catalog's first match is the right statistic.",
+        "H|Let's make up a harmless example. A planning group wants to compare attendance at two libraries.",
+        "M|Start by tightening the question. Are we counting visits, unique borrowers or event attendees? Are both branches covered by the same reporting period? One library could count visitors through a gate. The other might count registered program participants. Neither number is inherently wrong. Comparing them without reconciling the definitions would be.",
+        "H|How do we ask an assistant for something that helps instead of an answer that sounds sure?",
+        "M|Request a source card. Give it fields for the original publisher, table or series, measure definition, dates, geography and unit. Give it a way to say not found. Ask it to show the location of the value, separate any calculation, and leave a field blank if it can't verify what goes there. Keep permissions read-only.",
+        "H|The publisher says it measured savings. How seriously should we take that?",
+        "M|Treat them as evidence about the authors' evaluation. It used a small set of public-data questions and repeated runs, not a random sample of every research assignment. The publishing team describes what improved under its setup. You can check its methods and decide whether to test the workflow without assuming the same time or cost changes.",
+        "H|Would an independent reviewer need access to the model account?",
+        "M|Not for the basic check. Give a reviewer the source card and the public table, without the assistant's wording. If they can locate the same cell and explain the units, the result is more traceable. If they cannot find the cell, report a research gap, even if the answer seems plausible.",
+        "H|What's the final decision for someone about to publish a number?",
+        "M|Look at each value as a small chain of evidence: select the right measure, obtain it from the original publisher, and check that it applies to the sentence around it. A fast discovery step is helpful only if the rest of the chain survives review."
+      ]
+    },
+    "jan02-forescape-approval": {
+      "title": "Preview the consequence before you approve",
+      "url": "https://arxiv.org/html/2612.50913v1",
+      "dialogue": [
+        "H|An assistant is asking me to approve a change to a fictional community event. It gives one choice and a green button. What am I actually missing?",
+        "M|You have authority but you may lack a clear view of what follows. If you change the time, will volunteers still be able to pick up the keys? Is the venue accessible at that hour? Could you notify everyone before the change takes effect? An approval screen by itself doesn't tell you any of those things.",
+        "H|He and colleagues asked whether previews could make those decisions more informed. What did their study look like?",
+        "M|The team used simulated customer-support workflows. Participants could compare candidate actions before committing. The study compared screens showing actions alone with screens that previewed likely consequences in different ways. The authors found better overall decisions with foresight in that setting. The design asked real people to decide, but the downstream situations were simulated.",
+        "H|What's the practical lesson without overreading the result?",
+        "M|Show a person what is likely to change if they choose each option. Include the constraints that could make an option unacceptable. It helps to distinguish a prediction from a verified fact. The people approving the work should still decide what matters and should be able to reject or pause the proposed action.",
+        "H|Let's try the fictional event. The early slot is cheapest, the late slot has enough seats, and the current slot has a working access plan. What goes in the decision record?",
+        "M|Place options next to each other. For each one, list the immediate effect, one consequence for other people, and something that might need checking. Highlight requirements, such as accessible entry or a deadline, separately from preferences, such as convenience. If we can't confirm a requirement, the record should say who will check it before anyone proceeds.",
+        "H|Does adding more choices always help? A long comparison might slow down a busy organization.",
+        "M|The study also gives a reason to care about the effort of decisions. Don't ask people to inspect twelve details on every routine click. Make scrutiny proportional to stakes. Start with high-impact changes, expose the consequences that can alter the decision, and find out whether people can make the right call without wading through decoration.",
+        "H|How do we prevent a preview from sounding like a prediction that is guaranteed?",
+        "M|Label the source of each consequence. A checked booking rule is different from a likely attendance estimate. Let a reviewer see assumptions and ask a question. Give them a no-action option or a way to postpone the commitment. A clean interface should make it easier to stop when evidence isn't sufficient.",
+        "H|So the useful question isn't simply, did a person click yes?",
+        "M|Right. Ask whether that person could see a plausible better alternative and the constraint that separated it from the recommendation. Use that question in a safe rehearsal before you let an assistant change a real service."
+      ]
+    },
+    "jan02-simon-reviewable-guide": {
+      "title": "Turn a demo into a guide people can check",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "dialogue": [
+        "H|A colleague made a five-minute demo. We want written instructions for new team members. Is this a task we should give an assistant?",
+        "M|It can be part of one. Simon Willison's retrospective describes using coding agents to assist editing and build annotated transcripts. A guide is useful when the text points back to a moment people can inspect, and the people who own the recording can approve it before it leaves the team.",
+        "H|What is the minimal version of this as a reusable agent skill?",
+        "M|Start with inputs, a short procedure, a check and an escalation rule. The inputs are a recording you have permission to use, matching timestamped captions and a short statement of who the guide is for. The output is an editable guide with timestamps, not a published page. The assistant is not given an action that posts or sends the result.",
+        "H|Why not ask it to transcribe the entire file and trust the result if the words look right?",
+        "M|A caption can preserve the exact words and still miss something important on screen. A person saying that they selected a column might not say which column, whether it was already highlighted, or what the following view looked like. The draft should connect critical steps to timestamps and point out cases where neither the caption nor the frame supports the instruction.",
+        "H|Give me one detail you would want the skill to check every time.",
+        "M|Ask a second person to try a step using the draft and a mock copy, before showing them the recording. Record where they stop. Then use the timestamp to decide whether the guide needs another image or a more precise verb. A useful skill makes repeated errors easier to see and correct.",
+        "H|What if there is a real client name in the video or a colleague didn't approve public use?",
+        "M|Stop and ask the named owner. Choose a recording you are allowed to use, and don't add access to a folder simply to find a ready substitute. You can develop the skill on fictional materials. A good instruction makes this kind of stop part of the normal workflow, not an unexpected exception.",
+        "H|Willison's project is an interesting example. Does it give us a reliable time-saving estimate?",
+        "M|No. It's a first-person account of a series of demonstrations, not a controlled comparison of staff time across teams. Take the workflow idea and test it with your own conditions. Keep an unchanged original, verify two or three steps in a mock environment, and include the review time in your estimate.",
+        "H|If I have ten minutes this week, where do I begin?",
+        "M|Choose a small, permission-cleared clip. Make the skill produce one reviewable page with anchored timestamps and open questions. Give it to one person to try. The goal is for a colleague to follow and verify the guide, not for the assistant to make the most convincing summary."
+      ]
+    }
+  }
+}

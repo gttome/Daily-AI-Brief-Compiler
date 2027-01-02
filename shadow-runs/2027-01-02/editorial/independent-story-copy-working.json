@@ -1,0 +1,90 @@
+{
+  "edition_date":"2027-01-02",
+  "status":"WORKING_COPY_NOT_LOCKED",
+  "scope":"Six candidate-bound draft stories. This file does not attest article-read completion, narration rights, final selection, rendered audio, publication, or image work. Rebind IDs and exact source URLs only at the authorized final lock.",
+  "stories":[
+    {
+      "id":"jan02-simon-reviewable-guide","focus":"Agents for Everyone","agent_skills":true,
+      "headline":"Turn a recording you own into a guide you can check",
+      "source":{"url":"https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/","title":"Datasette video advent calendar retrospective","publisher":"Simon Willison","published_at":"2026-12-29","publication_precision":"day"},
+      "summary":"Simon Willison describes using timestamped captions and selected frames to turn his Datasette videos into guides readers could follow. The recording anchored each draft, and he still reviewed the result before sharing it. His retrospective shows how one person worked through a series; it does not measure whether the workflow saves time for other teams.",
+      "why_it_matters":"Try it with a recording you made. Have the agent match every instruction to a moment in the video and flag unclear steps. Open the draft yourself and follow the instructions once. Keep any step you cannot confirm out of the guide.",
+      "limitations":"One creator's retrospective, with no independent comparison of time saved or instructions missed.",
+      "topics":["Agent Skills","Caption checks","Guide review"],
+      "image_alt_intent":"Storyboard showing a timestamped caption, a matching frame, and a draft instruction waiting for review.",
+      "audience_fit":{"requires_programming":false,"prerequisite_level":"none","intended_user":"Anyone documenting a workflow they recorded themselves","usable_outcome":"A checked guide with unresolved captions explicitly flagged."},
+      "agent_skills_evidence":"Accept a recording the user owns and its timestamped captions. Preserve both. Draft a guide with a short reason and timestamp for each step, a list of ambiguous lines, and selected frames only when sharing is permitted. Stop for a human test and approval, without publishing.",
+      "how_it_works":"Use the recording as the source of truth; a caption is a draft interpretation that might have transcribed a product or control name incorrectly.",
+      "teaching_example":"A caption turns a menu name into a similar-sounding word. The agent points to the frame, marks the draft line uncertain, and leaves the original files unchanged.",
+      "original_narration_rights":"Unconfirmed for original text and recording; original Brief copy only.",
+      "topic_id":null
+    },
+    {
+      "id":"jan02-forescape-approval","focus":"Agents for Everyone","agent_skills":false,
+      "headline":"Ask what happens next before you approve an agent’s action",
+      "source":{"url":"https://arxiv.org/html/2612.50913v1","title":"Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents","publisher":"National University of Singapore researchers via arXiv","published_at":"2026-12-31T17:06:29Z","publication_precision":"timestamp"},
+      "summary":"The researchers compared five interfaces in which people decided whether to approve actions proposed by an AI agent. Participants in the preprint worked on simulated customer support tasks. Some previews helped people spot what could go wrong, but inspecting more information also took effort. The study does not show that previews make real transactions safe.",
+      "why_it_matters":"For a low-stakes task, ask the agent to name what changes after approval and show one alternative. Check both against an actual deadline or policy. If the comparison depends on something you cannot verify, keep the action pending and decide yourself.",
+      "limitations":"Simulated support tasks and an online participant pool; no measurement from real transactions or long-term deployment.",
+      "topics":["Action previews","Approval decisions","Human oversight"],
+      "image_alt_intent":"Two proposed service actions branch toward different deadlines, with a reader deciding before approving either.",
+      "audience_fit":{"requires_programming":false,"prerequisite_level":"none","intended_user":"People approving a scheduling or service action proposed by an assistant","usable_outcome":"A short comparison of two options against a confirmed requirement."},
+      "original_narration_rights":"Exact preprint page indicates CC BY 4.0. Confirm version, attributed authors, license notice and any third-party exceptions before preparing a rights-dependent original-text recording. Not rendered or counted.",
+      "topic_id":null
+    },
+    {
+      "id":"jan02-huang-context","focus":"Applied Generative AI for Knowledge Workers","agent_skills":false,
+      "headline":"See how earlier words change a model’s next guess",
+      "source":{"url":"https://www.jonathanlhuang.com/llms/","title":"How LLMs work","publisher":"Jonathan Huang","published_at":"2026-12-29","publication_precision":"day"},
+      "summary":"Jonathan Huang’s visual guide shows how a language model uses earlier text to guess what comes next. A small change to the setup can make another continuation seem more likely. The pictures explain the idea without requiring code. Their example probabilities are illustrative: a fluent answer or a larger probability is not proof of a fact.",
+      "why_it_matters":"Give a model the same incomplete sentence with two different lead-ins. Note where the continuations diverge, and check one factual assertion in each against a trusted source. When the assignment requires a fact, specify what evidence the model must cite.",
+      "limitations":"Teaching examples illustrate parts of an architecture; no measured probabilities or learning outcomes are established by the guide.",
+      "topics":["Context effects","Next-token prediction","Fact checking"],
+      "image_alt_intent":"Two short text contexts lead to different next-word choices; a separate evidence card checks the factual answer.",
+      "original_narration_rights":"Unconfirmed. Do not reproduce the interactive guide or its figures as source narration.",
+      "topic_id":"huang-visual-llm-guide"
+    },
+    {
+      "id":"jan02-banyan-source-card","focus":"Applied Generative AI for Knowledge Workers","agent_skills":false,
+      "headline":"Make an AI research assistant show where each number came from",
+      "source":{"url":"https://huggingface.co/blog/agentic-resource-discovery","title":"Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data","publisher":"Hugging Face","published_at":"2026-12-31","publication_precision":"day"},
+      "summary":"Hugging Face introduces a way for agents to find and query public data sources instead of stitching together search snippets. Its Banyan demonstration measures results across 18 questions. That narrow publisher-run comparison says something about the test, not whether a number is right for your report or whether the agent may use a source.",
+      "why_it_matters":"Give the assistant one question with a place, period, and unit. Ask it to point to the original table and show the exact row behind its answer. Verify the row and denominator yourself before the number goes into a slide.",
+      "limitations":"The 18-question benchmark is publisher-run; independent publications describing it did not reproduce the results.",
+      "topics":["Public data","Provenance","Source verification"],
+      "image_alt_intent":"A short research answer points to one row of a public table with its geography, dates, and unit labeled.",
+      "original_narration_rights":"Unconfirmed for the complete publisher text. Original Brief copy only.",
+      "topic_id":"ard-1-banyan"
+    },
+    {
+      "id":"jan02-arcee-model-cost","focus":"Technical AI Engineering","agent_skills":false,
+      "headline":"Measure what an efficient model costs to serve on your hardware",
+      "source":{"url":"https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base","title":"Neo-Flash & Neo-Lite: Looped, Ultra-Sparse MoEs","publisher":"Arcee AI","published_at":"2027-01-01T17:00:00Z","publication_precision":"timestamp"},
+      "summary":"Arcee describes base checkpoints that activate a subset of their stored weights while repeating part of the model’s computation. Active weights, total weights and repeated computation are different quantities. The publisher’s comparisons help explain the architecture but do not establish memory use, serving speed or cost on hardware it did not test.",
+      "why_it_matters":"Compare two checkpoints on a fixed batch and prompt set. Record memory, time to first token and generation time separately. Keep the serving budget and task-quality threshold the same so a lower active-parameter figure cannot hide a slower first response.",
+      "limitations":"First-party model benchmarks; neither base checkpoint is necessarily an appropriate instruction-following endpoint without additional evaluation.",
+      "topics":["Sparse models","Serving cost","Memory measurement"],
+      "image_alt_intent":"Three separate gauges distinguish stored weights, activated weights, and repeated compute for one model.",
+      "original_narration_rights":"An open-weight license is not permission to reproduce the complete publisher blog; original Brief copy only until terms are checked.",
+      "topic_id":"arcee-neo-base"
+    },
+    {
+      "id":"jan02-vllm-queue-affinity","focus":"Technical AI Engineering","agent_skills":false,
+      "headline":"Test when a busy worker is worth keeping for a follow-up",
+      "source":{"url":"https://vllm-project.github.io/2026/12/28/vllm-router-agent-aware-scheduling.html","title":"From Requests to Programs: Agent-Aware Scheduling in vLLM-Router","publisher":"vLLM-Router team","published_at":"2026-12-28","publication_precision":"day"},
+      "summary":"The vLLM-Router team evaluated routing that can steer an agent’s follow-up requests toward cached work without sending everything to a busy worker. Its benchmark replay found that some first responses arrived sooner, while output throughput barely changed in one comparison. The result depends on the replay, hardware and balance between queueing and cache reuse.",
+      "why_it_matters":"Replay the same multi-turn workload under both routing policies. Keep request order and hardware fixed. Compare queue time and first-token latency alongside cache hits and total throughput. A router can improve an early wait without increasing the work the cluster completes.",
+      "limitations":"Experimental publisher replay, not a general speedup or a result from the reader's production workload.",
+      "topics":["Agent routing","Cache reuse","Queue latency"],
+      "image_alt_intent":"An agent’s repeat requests can go to a worker with a warm cache or to a shorter queue on another worker.",
+      "original_narration_rights":"Unconfirmed for article text and figures; original Brief copy only.",
+      "topic_id":"vllm-router-agent-scheduling"
+    }
+  ],
+  "mapping_review": [
+    {"topic_id":"huang-visual-llm-guide","rank":3,"relationship":"origination to reconcile","notes":"Rank-3 exact article query returned Hacker News trackers and secondary coverage. Independently inspected the exact guide, confirmed its Dec 29 original date, and bound Hacker News item 51120884 through direct publisher URL. Do not count as direct rank sourcing unless the search chain and final URL are explicitly saved; use same-event observation if independent."},
+    {"topic_id":"arcee-neo-base","rank":7,"relationship":"eligible provisional exact match","notes":"Actual rank-7 article query returned the exact publisher blog. Reconcile candidate ID against final bundle and retain actual discovery record."},
+    {"topic_id":"ard-1-banyan","rank":8,"relationship":"eligible provisional exact match","notes":"Actual rank-8 article query returned the exact publisher article. Reconcile candidate ID against final bundle and retain actual discovery record."},
+    {"topic_id":"vllm-router-agent-scheduling","rank":10,"relationship":"eligible provisional canonical match","notes":"Actual rank-10 query returned GitHub Pages publisher URL, which served HTTP 200 and names itself canonical. The alternate vllm.ai URL is the same post; rebind working companions to whichever exact URL is finally selected. Never count both."}
+  ]
+}

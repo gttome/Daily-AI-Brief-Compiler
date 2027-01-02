@@ -1,0 +1,80 @@
+{
+  "edition": "2027-01-02",
+  "cycle": "2027-01-01",
+  "kind": "Primary read-only working continuation; not the remote production checkpoint",
+  "observed_at_utc": "2027-01-02T01:21:31Z",
+  "owner_early_release_requested": true,
+  "protected_main": "beb0bdce57d1c64ffcb88a0be9f509c49fcf12d4",
+  "observed_shadow": "c672c290e4291fe45db3801476b34a5e19c90caf",
+  "observed_operations_head": "a35e3114ea488c676b935d8371fd656192c7094c",
+  "lease": {
+    "owner": "monitor-jan02-1798849398796",
+    "blob": "00dc62c69f8eddf2a7ee65b034dfbdc0c5383a61",
+    "until_utc": "2027-01-02T01:40:00.000Z"
+  },
+  "previous_monitor_run": {
+    "id": "64baba79-5c88-8326-a138-fc0ade7c7a69",
+    "status": "failed",
+    "completed_at_utc": "2027-01-02T01:16:24.103360Z"
+  },
+  "current_monitor_run": {
+    "id": "f533a229-d0cc-8331-842b-9f058acb4cb1",
+    "status": "completed",
+    "started_at_utc": "2027-01-02T01:18:27.401361Z",
+    "completed_at_utc": "2027-01-02T01:21:46.106568Z"
+  },
+  "stage": "CONTINUE_EDITORIAL",
+  "preserved": {
+    "top10_checks": 30,
+    "top10_blob": "674017b258bf5e7be9efca3c7657aecd23c25860",
+    "protected_video_pass_run": 53223519773,
+    "protected_video_receipt_blob": "3cbc6d685ad5845cfad95c1763de28e2d356510b",
+    "locked": false,
+    "staged": false,
+    "published": false,
+    "image_dispatch": false
+  },
+  "eligible_uncommitted_work": [
+    "independent-companions-working.json",
+    "independent-editorial-evidence-working.json",
+    "independent-featured-podcast-review-working.json",
+    "independent-prelock-review-working.json",
+    "independent-story-copy-working.json",
+    "independent-two-host-working.json",
+    "independent-video-evidence-working.json",
+    "independent-watchlist-disposition-working.json"
+  ],
+  "podcast_recheck": {
+    "archive_index_blob": "913d151d05b304b862d342df663a726124e1bdb7",
+    "indexed_records": 1250,
+    "podcast_records": 215,
+    "exact_candidate_title_matches": 0,
+    "three_edition_cooldown_clear_for_both": true,
+    "strategy_episode_rss_guid": "e0a351ab-f186-40e5-b88c-094a2f06a41d",
+    "strategy_episode_runtime_rss_seconds": 3754,
+    "strategy_episode_runtime_probe_seconds": 3754.004898,
+    "strategy_native_range_decode_samples_seconds": [
+      135,
+      1080,
+      2110,
+      3520
+    ],
+    "strategy_browser_interactive_playback": "not passed; cloud browser disallowed direct enclosure navigation",
+    "full_listening": false
+  },
+  "next_action": "Once a new exact-head/lease/run reconciliation confirms no competing owner after prior lease expiry, claim by exact SHA, persist the working artifacts and production continuation, release using the current own blob, then request Monitor once under DEC17 if still needed. Monitor resumes final mandatory gates; native image dispatch only once a reader is independently verified staged.",
+  "resume_prepared_at_utc": "2027-01-02T01:38:11Z",
+  "primary_run_id": "bd6fbec3-6788-832e-8501-e62ffbff5f20",
+  "live_check": {
+    "jan02_status": 404,
+    "jan01_status": 200,
+    "jan01_revision": "0d2ff863dca53666a0e1eea886df5a74eb0cd77b"
+  },
+  "validator_check": {
+    "semantic_entrypoint": "ENOENT current-remote-edition-bundle.json",
+    "strict_trend": "30/30 zero defects; final mappings pending",
+    "video_preflight": "CONTINUE_EDITORIAL three signed exact slots",
+    "watchlist_preflight": "8 dated leads; outside breadth and second non-news reserve advisories",
+    "podcast_content": "2/2 timeline and AI share checks pass; playback and archive-ID final not attested"
+  }
+}
