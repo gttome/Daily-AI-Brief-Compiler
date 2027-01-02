@@ -1,0 +1,286 @@
+{
+  "edition_date": "2027-01-02",
+  "reviewed_at": "2027-01-02T01:46:59.002Z",
+  "scope": "Full main article prose read in publisher HTML. No claim of reviewing every diagram, supplemental file, cited source, or independent experiment. Original Brief narration only. Pending final bundle validation.",
+  "stories": [
+    {
+      "id": "jan02-simon-reviewable-guide",
+      "focus": "Agents for Everyone",
+      "agent_skills": true,
+      "headline": "Turn a recording you own into a guide you can check",
+      "source": {
+        "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+        "title": "Datasette video advent calendar retrospective",
+        "publisher": "Simon Willison",
+        "published_at": "2026-12-29",
+        "publication_precision": "day",
+        "scope": "Read all retrospective prose from the 25-day project and ten launches through capture, AI edits, private preview, caption corrections, interactive transcript, lost recording recovery, viewer counts and next steps. Verified linked Skill file. Personal process, no transferable productivity estimate.",
+        "word_count_estimate": 2290,
+        "freshness_reason": "The newer Forescape study tests simulated consequences. Willison instead publishes a reusable procedure for turning captions into instructions with links to the relevant frames.",
+        "read_evidence": {
+          "scope": "Read all retrospective prose from the 25-day project and ten launches through capture, AI edits, private preview, caption corrections, interactive transcript, lost recording recovery, viewer counts and next steps. Verified linked Skill file. Personal process, no transferable productivity estimate.",
+          "method": "publisher_main_text",
+          "read_at": "2027-01-02T01:46:59.002Z",
+          "status": "verified",
+          "full_source_read": true
+        },
+        "full_source_read": true,
+        "evidence": "Read all retrospective prose from the 25-day project and ten launches through capture, AI edits, private preview, caption corrections, interactive transcript, lost recording recovery, viewer counts and next steps. Verified linked Skill file. Personal process, no transferable productivity estimate.",
+        "retrieved_at": "2027-01-02T00:21:06.259Z"
+      },
+      "summary": "Simon Willison describes using timestamped captions and selected frames to turn his Datasette videos into guides readers could follow. The recording anchored each draft, and he still reviewed the result before sharing it. His retrospective shows how one person worked through a series; it does not measure whether the workflow saves time for other teams.",
+      "why_it_matters": "Try it with a recording you made. Have the agent match every instruction to a moment in the video and flag unclear steps. Open the draft yourself and follow the instructions once. Keep any step you cannot confirm out of the guide.",
+      "limitations": "One creator's retrospective, with no independent comparison of time saved or instructions missed.",
+      "topics": [
+        "Agent Skills",
+        "Caption checks",
+        "Guide review"
+      ],
+      "image_alt_intent": "Storyboard showing a timestamped caption, a matching frame, and a draft instruction waiting for review.",
+      "audience_fit": {
+        "requires_programming": false,
+        "prerequisite_level": "none",
+        "intended_user": "Anyone documenting a workflow they recorded themselves",
+        "usable_outcome": "A checked guide with unresolved captions explicitly flagged."
+      },
+      "agent_skills_evidence": "Accept a recording the user owns and its timestamped captions. Preserve both. Draft a guide with a short reason and timestamp for each step, a list of ambiguous lines, and selected frames only when sharing is permitted. Stop for a human test and approval, without publishing.",
+      "how_it_works": "Use the recording as the source of truth; a caption is a draft interpretation that might have transcribed a product or control name incorrectly.",
+      "teaching_example": "A caption turns a menu name into a similar-sounding word. The agent points to the frame, marks the draft line uncertain, and leaves the original files unchanged.",
+      "original_narration_rights": "Unconfirmed for original text and recording; original Brief copy only.",
+      "topic_id": null,
+      "lane": "agents_for_everyone",
+      "coverage_labels": [
+        "Agents for Everyone"
+      ],
+      "permanent_route": "/stories/2027-01-02/jan02-simon-reviewable-guide/",
+      "reader_exercise": "Test a draft instruction against a timestamp in your own recording.",
+      "reading_time_minutes": 12
+    },
+    {
+      "id": "jan02-forescape-approval",
+      "focus": "Agents for Everyone",
+      "agent_skills": false,
+      "headline": "Ask what happens next before you approve an agent’s action",
+      "source": {
+        "url": "https://arxiv.org/html/2612.50913v1",
+        "title": "Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents",
+        "publisher": "National University of Singapore researchers via arXiv",
+        "published_at": "2026-12-31T17:06:29Z",
+        "publication_precision": "timestamp",
+        "scope": "Read the original preprint main text from abstract through sections 1–7 and declaration, excluding bibliography and supplementary appendices. Five interfaces, six constructed support tasks and 281 participants. Five-step simulations could omit delayed consequences. Reported effort and improvements do not establish safety in real transactions.",
+        "word_count_estimate": 12498,
+        "freshness_reason": "Arcee describes model architecture. Forescape examines what a human reviewer can learn by comparing the downstream effects of choices before approval.",
+        "read_evidence": {
+          "scope": "Read the original preprint main text from abstract through sections 1–7 and declaration, excluding bibliography and supplementary appendices. Five interfaces, six constructed support tasks and 281 participants. Five-step simulations could omit delayed consequences. Reported effort and improvements do not establish safety in real transactions.",
+          "method": "publisher_main_text",
+          "read_at": "2027-01-02T01:46:59.002Z",
+          "status": "verified",
+          "full_source_read": true
+        },
+        "full_source_read": true,
+        "evidence": "Read the original preprint main text from abstract through sections 1–7 and declaration, excluding bibliography and supplementary appendices. Five interfaces, six constructed support tasks and 281 participants. Five-step simulations could omit delayed consequences. Reported effort and improvements do not establish safety in real transactions.",
+        "retrieved_at": "2027-01-02T00:21:05.607Z"
+      },
+      "summary": "The researchers compared five interfaces in which people decided whether to approve actions proposed by an AI agent. Participants in the preprint worked on simulated customer support tasks. Some previews helped people spot what could go wrong, but inspecting more information also took effort. The study does not show that previews make real transactions safe.",
+      "why_it_matters": "For a low-stakes task, ask the agent to name what changes after approval and show one alternative. Check both against an actual deadline or policy. If the comparison depends on something you cannot verify, keep the action pending and decide yourself.",
+      "limitations": "Simulated support tasks and an online participant pool; no measurement from real transactions or long-term deployment.",
+      "topics": [
+        "Action previews",
+        "Approval decisions",
+        "Human oversight"
+      ],
+      "image_alt_intent": "Two proposed service actions branch toward different deadlines, with a reader deciding before approving either.",
+      "audience_fit": {
+        "requires_programming": false,
+        "prerequisite_level": "none",
+        "intended_user": "People approving a scheduling or service action proposed by an assistant",
+        "usable_outcome": "A short comparison of two options against a confirmed requirement."
+      },
+      "original_narration_rights": "Exact preprint page indicates CC BY 4.0. Confirm version, attributed authors, license notice and any third-party exceptions before preparing a rights-dependent original-text recording. Not rendered or counted.",
+      "topic_id": null,
+      "lane": "agents_for_everyone",
+      "coverage_labels": [
+        "Agents for Everyone"
+      ],
+      "permanent_route": "/stories/2027-01-02/jan02-forescape-approval/",
+      "reader_exercise": "Compare two possible commitments and record the consequence each would have for a later deadline.",
+      "reading_time_minutes": 63
+    },
+    {
+      "id": "jan02-huang-context",
+      "focus": "Applied Generative AI for Knowledge Workers",
+      "agent_skills": false,
+      "headline": "See how earlier words change a model’s next guess",
+      "source": {
+        "url": "https://www.jonathanlhuang.com/llms/",
+        "title": "How LLMs work",
+        "publisher": "Jonathan Huang",
+        "published_at": "2026-12-29",
+        "publication_precision": "day",
+        "scope": "Read the full guide from bigram tables through token IDs, embeddings, masking, attention, positional rotation, MLP, next-token selection and caveats. Educational numbers are invented. No probabilities used as empirical claims.",
+        "word_count_estimate": 4585,
+        "freshness_reason": "The newer Banyan release covers dataset search. Huang lets a reader change the preceding words and examine what a model predicts next without a data service.",
+        "read_evidence": {
+          "scope": "Read the full guide from bigram tables through token IDs, embeddings, masking, attention, positional rotation, MLP, next-token selection and caveats. Educational numbers are invented. No probabilities used as empirical claims.",
+          "method": "publisher_main_text",
+          "read_at": "2027-01-02T01:46:59.002Z",
+          "status": "verified",
+          "full_source_read": true
+        },
+        "full_source_read": true,
+        "evidence": "Read the full guide from bigram tables through token IDs, embeddings, masking, attention, positional rotation, MLP, next-token selection and caveats. Educational numbers are invented. No probabilities used as empirical claims.",
+        "retrieved_at": "2027-01-02T00:21:05.895Z"
+      },
+      "summary": "Jonathan Huang’s visual guide shows how a language model uses earlier text to guess what comes next. A small change to the setup can make another continuation seem more likely. The pictures explain the idea without requiring code. Their example probabilities are illustrative: a fluent answer or a larger probability is not proof of a fact.",
+      "why_it_matters": "Give a model the same incomplete sentence with two different lead-ins. Note where the continuations diverge, and check one factual assertion in each against a trusted source. When the assignment requires a fact, specify what evidence the model must cite.",
+      "limitations": "Teaching examples illustrate parts of an architecture; no measured probabilities or learning outcomes are established by the guide.",
+      "topics": [
+        "Context effects",
+        "Next-token prediction",
+        "Fact checking"
+      ],
+      "image_alt_intent": "Two short text contexts lead to different next-word choices; a separate evidence card checks the factual answer.",
+      "original_narration_rights": "Unconfirmed. Do not reproduce the interactive guide or its figures as source narration.",
+      "topic_id": "huang-visual-llm-guide",
+      "lane": "applied_generative_ai_for_knowledge_workers",
+      "coverage_labels": [
+        "Applied Generative AI for Knowledge Workers"
+      ],
+      "permanent_route": "/stories/2027-01-02/jan02-huang-context/",
+      "reader_exercise": "Change only the opening clause of a prompt and check each continuation against the same source.",
+      "reading_time_minutes": 23
+    },
+    {
+      "id": "jan02-banyan-source-card",
+      "focus": "Applied Generative AI for Knowledge Workers",
+      "agent_skills": false,
+      "headline": "Make an AI research assistant show where each number came from",
+      "source": {
+        "url": "https://huggingface.co/blog/agentic-resource-discovery",
+        "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+        "publisher": "Hugging Face",
+        "published_at": "2026-12-31",
+        "publication_precision": "day",
+        "scope": "Read publisher main text through the ARD protocol, Apple and Spain example, 18-question comparison, local files, federation, access controls, catalog scope and setup. No replication of publisher benchmarks or access to private catalogs.",
+        "word_count_estimate": 1240,
+        "freshness_reason": "The later Arcee release focuses on model internals. Banyan shows a researcher how to identify a dataset and inspect its source before citing a result.",
+        "read_evidence": {
+          "scope": "Read publisher main text through the ARD protocol, Apple and Spain example, 18-question comparison, local files, federation, access controls, catalog scope and setup. No replication of publisher benchmarks or access to private catalogs.",
+          "method": "publisher_main_text",
+          "read_at": "2027-01-02T01:46:59.002Z",
+          "status": "verified",
+          "full_source_read": true
+        },
+        "full_source_read": true,
+        "evidence": "Read publisher main text through the ARD protocol, Apple and Spain example, 18-question comparison, local files, federation, access controls, catalog scope and setup. No replication of publisher benchmarks or access to private catalogs.",
+        "retrieved_at": "2027-01-02T00:21:06.067Z"
+      },
+      "summary": "Hugging Face introduces a way for agents to find and query public data sources instead of stitching together search snippets. Its Banyan demonstration measures results across 18 questions. That narrow publisher-run comparison says something about the test, not whether a number is right for your report or whether the agent may use a source.",
+      "why_it_matters": "Give the assistant one question with a place, period, and unit. Ask it to point to the original table and show the exact row behind its answer. Verify the row and denominator yourself before the number goes into a slide.",
+      "limitations": "The 18-question benchmark is publisher-run; independent publications describing it did not reproduce the results.",
+      "topics": [
+        "Public data",
+        "Provenance",
+        "Source verification"
+      ],
+      "image_alt_intent": "A short research answer points to one row of a public table with its geography, dates, and unit labeled.",
+      "original_narration_rights": "Unconfirmed for the complete publisher text. Original Brief copy only.",
+      "topic_id": "ard-1-banyan",
+      "lane": "applied_generative_ai_for_knowledge_workers",
+      "coverage_labels": [
+        "Applied Generative AI for Knowledge Workers"
+      ],
+      "permanent_route": "/stories/2027-01-02/jan02-banyan-source-card/",
+      "reader_exercise": "Write a source card for one report figure and check its unit, period and publisher.",
+      "reading_time_minutes": 7
+    },
+    {
+      "id": "jan02-arcee-model-cost",
+      "focus": "Technical AI Engineering",
+      "agent_skills": false,
+      "headline": "Measure what an efficient model costs to serve on your hardware",
+      "source": {
+        "url": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
+        "title": "Neo-Flash & Neo-Lite: Looped, Ultra-Sparse MoEs",
+        "publisher": "Arcee AI",
+        "published_at": "2027-01-01T17:00:00Z",
+        "publication_precision": "timestamp",
+        "scope": "Read release and appendix including sparse experts, looping schedules, synthetic data, reliability, evaluation weighting and compute estimates. Repeated passes refer to Flash. Do not infer serving cost from per-pass activity.",
+        "word_count_estimate": 2650,
+        "freshness_reason": "The Arcee announcement gives a specific example of sparse model routing and distinguishes stored parameters from active weights. The Raschka review covers a wider year of model design.",
+        "read_evidence": {
+          "scope": "Read release and appendix including sparse experts, looping schedules, synthetic data, reliability, evaluation weighting and compute estimates. Repeated passes refer to Flash. Do not infer serving cost from per-pass activity.",
+          "method": "publisher_main_text",
+          "read_at": "2027-01-02T01:46:59.002Z",
+          "status": "verified",
+          "full_source_read": true
+        },
+        "full_source_read": true,
+        "evidence": "Read release and appendix including sparse experts, looping schedules, synthetic data, reliability, evaluation weighting and compute estimates. Repeated passes refer to Flash. Do not infer serving cost from per-pass activity.",
+        "retrieved_at": "2027-01-02T00:21:06.643Z"
+      },
+      "summary": "Arcee’s two new base models use only some of their stored weights for each token. Neo-Flash also runs its middle layers three times. A team sizing a server needs to distinguish storage from repeated computation. The release cannot tell you what your own deployment will cost.",
+      "why_it_matters": "Compare two checkpoints on a fixed batch and prompt set. Record memory, time to first token and generation time separately. Keep the serving budget and task-quality threshold the same so a lower active-parameter figure cannot hide a slower first response.",
+      "limitations": "First-party model benchmarks; neither base checkpoint is necessarily an appropriate instruction-following endpoint without additional evaluation.",
+      "topics": [
+        "Sparse models",
+        "Serving cost",
+        "Memory measurement"
+      ],
+      "image_alt_intent": "Three separate gauges distinguish stored weights, activated weights, and repeated compute for one model.",
+      "original_narration_rights": "An open-weight license is not permission to reproduce the complete publisher blog; original Brief copy only until terms are checked.",
+      "topic_id": "arcee-neo-base",
+      "lane": "technical_ai_engineering",
+      "coverage_labels": [
+        "Technical AI Engineering"
+      ],
+      "permanent_route": "/stories/2027-01-02/jan02-arcee-model-cost/",
+      "reader_exercise": "Separate storage, active weights and repeated work in a comparison of two models.",
+      "reading_time_minutes": 14
+    },
+    {
+      "id": "jan02-vllm-queue-affinity",
+      "focus": "Technical AI Engineering",
+      "agent_skills": false,
+      "headline": "Test when a busy worker is worth keeping for a follow-up",
+      "source": {
+        "url": "https://vllm-project.github.io/2026/12/28/vllm-router-agent-aware-scheduling.html",
+        "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
+        "publisher": "vLLM-Router team",
+        "published_at": "2026-12-28",
+        "publication_precision": "day",
+        "scope": "Read full publisher article via vllm.ai, verified canonical GitHub Pages title and date. Checked scheduling, headroom, prefix reuse, TTL, colocated and split results, setup guidance and limitations. A single replay per configuration cannot isolate scheduler effects.",
+        "word_count_estimate": 5336,
+        "freshness_reason": "Arcee explains routing inside a model. The vLLM authors instead follow repeated calls across workers and examine where waiting for a warm cache costs more than it saves.",
+        "read_evidence": {
+          "scope": "Read full publisher article via vllm.ai, verified canonical GitHub Pages title and date. Checked scheduling, headroom, prefix reuse, TTL, colocated and split results, setup guidance and limitations. A single replay per configuration cannot isolate scheduler effects.",
+          "method": "publisher_main_text",
+          "read_at": "2027-01-02T01:46:59.002Z",
+          "status": "verified",
+          "full_source_read": true
+        },
+        "full_source_read": true,
+        "evidence": "Read full publisher article via vllm.ai, verified canonical GitHub Pages title and date. Checked scheduling, headroom, prefix reuse, TTL, colocated and split results, setup guidance and limitations. A single replay per configuration cannot isolate scheduler effects.",
+        "retrieved_at": "2027-01-02T01:44:22.398Z"
+      },
+      "summary": "The vLLM-Router team evaluated routing that can steer an agent’s follow-up requests toward cached work without sending everything to a busy worker. Its benchmark replay found that some first responses arrived sooner, while output throughput barely changed in one comparison. The result depends on the replay, hardware and balance between queueing and cache reuse.",
+      "why_it_matters": "Replay the same multi-turn workload under both routing policies. Keep request order and hardware fixed. Compare queue time and first-token latency alongside cache hits and total throughput. A router can improve an early wait without increasing the work the cluster completes.",
+      "limitations": "Experimental publisher replay, not a general speedup or a result from the reader's production workload.",
+      "topics": [
+        "Agent routing",
+        "Cache reuse",
+        "Queue latency"
+      ],
+      "image_alt_intent": "An agent’s repeat requests can go to a worker with a warm cache or to a shorter queue on another worker.",
+      "original_narration_rights": "Unconfirmed for article text and figures; original Brief copy only.",
+      "topic_id": "vllm-router-agent-scheduling",
+      "lane": "technical_ai_engineering",
+      "coverage_labels": [
+        "Technical AI Engineering"
+      ],
+      "permanent_route": "/stories/2027-01-02/jan02-vllm-queue-affinity/",
+      "reader_exercise": "Compare time to first token with total completion time at fixed concurrency.",
+      "reading_time_minutes": 27
+    }
+  ]
+}
