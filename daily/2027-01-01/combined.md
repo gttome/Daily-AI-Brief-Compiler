@@ -1,23 +1,21 @@
 **🟨 RELEASE PARTIAL**
-**TOP 10 PARTIAL** · **🟨 COMPILER UNVERIFIED** · **🟦 IMAGES 6/6 RELEASED** · **🟨 VISUAL QA NOT YET VERIFIED**
+**TOP 10 PARTIAL** · **🟨 COMPILER UNVERIFIED** · **🟦 IMAGES 6/6 RELEASED** · **🟪 VISUAL QA 24/24 PASS**
 
 # Daily AI Brief — Unified Production After-Action Report
 **Edition:** January 2, 2027 · **Production evening:** 2027-01-01 · **Timezone:** America/Chicago
 **Primary public reader:** [Open 2027-01-02 Brief](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2027-01-02/) · **Repository:** [Daily-AI-Brief-Compiler](https://github.com/gttome/Daily-AI-Brief-Compiler)
 
 > **IMPORTANT — VERIFIED PRODUCTION RESULT**
-> **Executive release result: PARTIAL.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **RECEIPTS_OBSERVED**. Compiler public status: **NOT VERIFIED**. Image release: **RELEASED_VERIFIED**. Direct 24-context visual quality: **not yet evidenced**. Autonomous completion: **FAIL_OWNER_RECOVERY**. Missing evidence must not be promoted to a success claim.
+> **Executive release result: PARTIAL.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **RECEIPTS_OBSERVED**. Compiler public status: **NOT VERIFIED**. Image release: **RELEASED_VERIFIED**. Direct 24-context visual quality: **24/24 PASS**. Autonomous completion: **FAIL_OWNER_RECOVERY**. Missing evidence must not be promoted to a success claim.
 
 **🕒 Production stage durations:** **Top 10 Not recorded** · **Compiler final seal window 28m 27s** · **Premium Images Not independently recorded** (evidence-bounded elapsed times; the start/end events differ).
-
-> **CLOSEOUT WARNING:** The exact image worker has not released its lease and recorded PUBLISHED_COMPLETE with the six accepted hashes.
 
 ## Evidence reconciliation
 
 Compiler final seal window: 28m 27s. Compiler state start to public verification: 171m 18s. Initial execution start not established; final seal window is not total runtime.
 Image capability route preflight: NOT OBSERVED; scheduler origin remains UNPROVEN.
 Image efficiency: 2/6 first-pass accepts; 12 total attempts. Approved prospective efficiency target: at least 4/6 first-pass and no more than 8 total attempts, strictly advisory, with unchanged quality floor.
-Image review completed: Not recorded; review-record commit: Not recorded; protected review merge: Not recorded.
+Image review completed: 2027-01-02T03:30:35.744902Z; review-record commit: 2027-01-02T03:37:58.000Z; protected review merge: 2027-01-02T03:37:58.000Z.
 Eligible source indexes: 481; editorial inspections reported: 91 (18.9%); inaccessible in editorial audit: 0; explicitly unreviewed IDs: 390; unclassified editorial IDs: 0. Automated index parsing is separate from editorial inspection and cannot substantiate exhaustive freshness claims.
 
 Registered video sources: 91; attempted this edition: 91; unattempted: 0; enabled: 91; qualification-only: 0; sources yielding candidate URLs: 91. Status: REPORTED_ALL_ATTEMPTED. Attempt evidence is not automatic proof of source-content review or playback.
@@ -244,8 +242,8 @@ One edition at a time. Missing evidence is not zero. Trend claims require compar
 | Accepted premium PNGs | **6 / 6** | Exact package and public release hashes |
 | Native image generation attempts | **12** | Image worker AAR; no estimation |
 | Rejected candidates | **6** | Image worker AAR |
-| Final worker checkpoint reconciliation | **MISMATCH** | Oct25+ verifies exact generation count, per-story attempts, six accepted story/image/hash bindings and final release |
-| Saved visual contexts | **Unverified** | Dated/permanent desktop/mobile review |
+| Final worker checkpoint reconciliation | **PASS** | Oct25+ verifies exact generation count, per-story attempts, six accepted story/image/hash bindings and final release |
+| Saved visual contexts | **24 / 24 PASS** | Dated/permanent desktop/mobile review |
 | Public SHA-256 checks | **45** | Image release receipt |
 | October 8 immutable history | **17 / 17** | Independent content-preservation checks |
 | **Owner-reported weekly Work usage for this run** | **Not reported** | No per-cycle usage supplied |
@@ -267,7 +265,7 @@ flowchart TD
   classDef done fill:#dff6eb,color:#165c39,stroke:#168052,stroke-width:2px
   classDef uncertain fill:#fef3c7,color:#804c14,stroke:#d99412,stroke-width:2px
   class A,B,C,D uncertain
-  class E,F,G uncertain
+  class E,F,G done
   class T uncertain
 ```
 
@@ -410,47 +408,47 @@ Report, source-readback and search receipts are separate observations. Snapshot 
 ## First export and native effort
 
 First-native accepts: 2/6 (target ≥4). Native calls: 12 (target ≤8). Rejections: 6. Export-only re-exports: Unknown. Work usage: Unknown.
-First-export margins measured: 0/6. Margin failures: Unknown.
+First-export margins measured: 4/6. Margin failures: Unknown.
 
 | Story | First-export inset L/T/R/B px | 320 px check | Export-only re-exports | Evidence |
 |---|---|---|---:|---|
 | jan02-simon-reviewable-guide | Unknown | UNKNOWN | Unknown | Unknown |
 | jan02-forescape-approval | Unknown | UNKNOWN | Unknown | Unknown |
-| jan02-huang-context | Unknown | UNKNOWN | Unknown | Unknown |
-| jan02-banyan-source-card | Unknown | UNKNOWN | Unknown | Unknown |
-| jan02-arcee-model-cost | Unknown | UNKNOWN | Unknown | Unknown |
-| jan02-vllm-queue-affinity | Unknown | UNKNOWN | Unknown | Unknown |
+| jan02-huang-context | 55/97/55/28 | ISSUE | 1 | a1201a3a4ff5 · external-image-packages/2027-01-02/reviews/jan02-huang-context-export.json |
+| jan02-banyan-source-card | 55/65/51/35 | ISSUE | 1 | 611ccf7c0629 · external-image-packages/2027-01-02/reviews/jan02-banyan-source-card-export.json |
+| jan02-arcee-model-cost | 54/28/56/30 | ISSUE | 1 | 47ed6e457cd3 · external-image-packages/2027-01-02/reviews/jan02-arcee-model-cost-export.json |
+| jan02-vllm-queue-affinity | 64/72/47/45 | PASS | 0 | 325483c23618 · external-image-packages/2027-01-02/reviews/jan02-vllm-queue-affinity-export.json |
 
 ## Per-context live image findings
 
-Live image hashes verified: 6 / 6. Contexts: 0 passed, 0 issue(s), 24 gap(s) out of 24. Capture is not semantic inspection.
+Live image hashes verified: 6 / 6. Contexts: 24 passed, 0 issue(s), 0 gap(s) out of 24. Capture is not semantic inspection.
 
 | Exact target | Result | Finding or gap |
 |---|---|---|
-| jan02-simon-reviewable-guide:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| jan02-simon-reviewable-guide:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| jan02-simon-reviewable-guide:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| jan02-simon-reviewable-guide:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| jan02-forescape-approval:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| jan02-forescape-approval:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| jan02-forescape-approval:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| jan02-forescape-approval:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| jan02-huang-context:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| jan02-huang-context:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| jan02-huang-context:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| jan02-huang-context:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| jan02-banyan-source-card:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| jan02-banyan-source-card:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| jan02-banyan-source-card:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| jan02-banyan-source-card:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| jan02-arcee-model-cost:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| jan02-arcee-model-cost:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| jan02-arcee-model-cost:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| jan02-arcee-model-cost:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
-| jan02-vllm-queue-affinity:dated_brief:desktop | GAP | No semantic receipt bound to this release workflow. |
-| jan02-vllm-queue-affinity:dated_brief:mobile | GAP | No semantic receipt bound to this release workflow. |
-| jan02-vllm-queue-affinity:permanent_story:desktop | GAP | No semantic receipt bound to this release workflow. |
-| jan02-vllm-queue-affinity:permanent_story:mobile | GAP | No semantic receipt bound to this release workflow. |
+| jan02-simon-reviewable-guide:dated_brief:desktop | PASS | The selected orange-bordered diamond on the film matches the diamond on the guide. The caption gap and the notched unclear step remain visible; the red guide ends at the draft, with the review reminder below. The desktop diagram and its labels are complete and unobscured. |
+| jan02-simon-reviewable-guide:dated_brief:mobile | PASS | The selected orange-bordered diamond on the film matches the diamond on the guide. The caption gap and the notched unclear step remain visible; the red guide ends at the draft, with the review reminder below. At the 320 px viewport the main relationship is recognizable; fine secondary labels may benefit from the visible full-size viewer. |
+| jan02-simon-reviewable-guide:permanent_story:desktop | PASS | The selected orange-bordered diamond on the film matches the diamond on the guide. The caption gap and the notched unclear step remain visible; the red guide ends at the draft, with the review reminder below. The desktop diagram and its labels are complete and unobscured. |
+| jan02-simon-reviewable-guide:permanent_story:mobile | PASS | The selected orange-bordered diamond on the film matches the diamond on the guide. The caption gap and the notched unclear step remain visible; the red guide ends at the draft, with the review reminder below. At the 320 px viewport the main relationship is recognizable; fine secondary labels may benefit from the visible full-size viewer. |
+| jan02-forescape-approval:dated_brief:desktop | PASS | The upper orange arrival marker lies beyond the dashed bag-drop cutoff, while the lower olive marker lies before it. Both departure labels, the comparison brace and the simulated-task limitation remain visible. The desktop diagram and its labels are complete and unobscured. |
+| jan02-forescape-approval:dated_brief:mobile | PASS | The upper orange arrival marker lies beyond the dashed bag-drop cutoff, while the lower olive marker lies before it. Both departure labels, the comparison brace and the simulated-task limitation remain visible. At the 320 px viewport the main relationship is recognizable; fine secondary labels may benefit from the visible full-size viewer. |
+| jan02-forescape-approval:permanent_story:desktop | PASS | The upper orange arrival marker lies beyond the dashed bag-drop cutoff, while the lower olive marker lies before it. Both departure labels, the comparison brace and the simulated-task limitation remain visible. The desktop diagram and its labels are complete and unobscured. |
+| jan02-forescape-approval:permanent_story:mobile | PASS | The upper orange arrival marker lies beyond the dashed bag-drop cutoff, while the lower olive marker lies before it. Both departure labels, the comparison brace and the simulated-task limitation remain visible. At the 320 px viewport the main relationship is recognizable; fine secondary labels may benefit from the visible full-size viewer. |
+| jan02-huang-context:dated_brief:desktop | PASS | The blue France input leads through the layered attention object to Paris, and the coral Germany input leads to Berlin. The separate factual-check reminder is visible below the shared assembly. The desktop diagram and its labels are complete and unobscured. |
+| jan02-huang-context:dated_brief:mobile | PASS | The blue France input leads through the layered attention object to Paris, and the coral Germany input leads to Berlin. The separate factual-check reminder is visible below the shared assembly. At the 320 px viewport the main relationship is recognizable; fine secondary labels may benefit from the visible full-size viewer. |
+| jan02-huang-context:permanent_story:desktop | PASS | The blue France input leads through the layered attention object to Paris, and the coral Germany input leads to Berlin. The separate factual-check reminder is visible below the shared assembly. The desktop diagram and its labels are complete and unobscured. |
+| jan02-huang-context:permanent_story:mobile | PASS | The blue France input leads through the layered attention object to Paris, and the coral Germany input leads to Berlin. The separate factual-check reminder is visible below the shared assembly. At the 320 px viewport the main relationship is recognizable; fine secondary labels may benefit from the visible full-size viewer. |
+| jan02-banyan-source-card:dated_brief:desktop | PASS | The R&D expenditure heading identifies the variable on the left. Spain, 2023, percent of GDP and World Bank identify the request; the highlighted original row and lower check repeat Spain, 2023 and 1.49%. The desktop diagram and its labels are complete and unobscured. |
+| jan02-banyan-source-card:dated_brief:mobile | PASS | The R&D expenditure heading identifies the variable on the left. Spain, 2023, percent of GDP and World Bank identify the request; the highlighted original row and lower check repeat Spain, 2023 and 1.49%. At the 320 px viewport the main relationship is recognizable; fine secondary labels may benefit from the visible full-size viewer. |
+| jan02-banyan-source-card:permanent_story:desktop | PASS | The R&D expenditure heading identifies the variable on the left. Spain, 2023, percent of GDP and World Bank identify the request; the highlighted original row and lower check repeat Spain, 2023 and 1.49%. The desktop diagram and its labels are complete and unobscured. |
+| jan02-banyan-source-card:permanent_story:mobile | PASS | The R&D expenditure heading identifies the variable on the left. Spain, 2023, percent of GDP and World Bank identify the request; the highlighted original row and lower check repeat Spain, 2023 and 1.49%. At the 320 px viewport the main relationship is recognizable; fine secondary labels may benefit from the visible full-size viewer. |
+| jan02-arcee-model-cost:dated_brief:desktop | PASS | The yellow active subset is visibly smaller than the stored-weight bank. Three red passes wrap the same central reused layers, with separate memory and latency measurement brackets on the right. The desktop diagram and its labels are complete and unobscured. |
+| jan02-arcee-model-cost:dated_brief:mobile | PASS | The yellow active subset is visibly smaller than the stored-weight bank. Three red passes wrap the same central reused layers, with separate memory and latency measurement brackets on the right. At the 320 px viewport the main relationship is recognizable; fine secondary labels may benefit from the visible full-size viewer. |
+| jan02-arcee-model-cost:permanent_story:desktop | PASS | The yellow active subset is visibly smaller than the stored-weight bank. Three red passes wrap the same central reused layers, with separate memory and latency measurement brackets on the right. The desktop diagram and its labels are complete and unobscured. |
+| jan02-arcee-model-cost:permanent_story:mobile | PASS | The yellow active subset is visibly smaller than the stored-weight bank. Three red passes wrap the same central reused layers, with separate memory and latency measurement brackets on the right. At the 320 px viewport the main relationship is recognizable; fine secondary labels may benefit from the visible full-size viewer. |
+| jan02-vllm-queue-affinity:dated_brief:desktop | PASS | The follow-up forks into a warm-cache long queue and a shorter queue with a dashed missing prefix. The comparison brace spans both workers, and the one-replay limitation remains separate below. The desktop diagram and its labels are complete and unobscured. |
+| jan02-vllm-queue-affinity:dated_brief:mobile | PASS | The follow-up forks into a warm-cache long queue and a shorter queue with a dashed missing prefix. The comparison brace spans both workers, and the one-replay limitation remains separate below. At the 320 px viewport the main relationship is recognizable; fine secondary labels may benefit from the visible full-size viewer. |
+| jan02-vllm-queue-affinity:permanent_story:desktop | PASS | The follow-up forks into a warm-cache long queue and a shorter queue with a dashed missing prefix. The comparison brace spans both workers, and the one-replay limitation remains separate below. The desktop diagram and its labels are complete and unobscured. |
+| jan02-vllm-queue-affinity:permanent_story:mobile | PASS | The follow-up forks into a warm-cache long queue and a shorter queue with a dashed missing prefix. The comparison brace spans both workers, and the one-replay limitation remains separate below. At the 320 px viewport the main relationship is recognizable; fine secondary labels may benefit from the visible full-size viewer. |
 
 
 ## Track 1 — Compiler
@@ -523,7 +521,7 @@ Live image hashes verified: 6 / 6. Contexts: 0 passed, 0 issue(s), 24 gap(s) out
 | Accepted-image Git hash bindings | ✅ |
 | Six live PNGs | 6/6 |
 | Dated/permanent story placements | 12/12 recorded in release evidence |
-| Desktop/mobile visual inspection | Not verified |
+| Desktop/mobile visual inspection | 24/24 PASS |
 | Historical Oct 8 integrity | 17/17 |
 
 ### Published premium illustrations
@@ -573,7 +571,7 @@ No current-edition postpublication incident register was available; this is **NO
 - Runs: last failure https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/53232354856; verified Not recorded.
 - Usage: Compiler Not recorded; Top 10 Not recorded. Image usage and component outcomes are reported in their existing lanes.
 - Final staged Pages budget: OVER_BUDGET · 1018101122 of 970000000 bytes.
-- Saved-pixel image detail / comparison evidence: NOT_RECORDED.
+- Saved-pixel image detail / comparison evidence: RECORDED_CHECK_VALIDATED_IMAGE_SECTION.
 - Largest audio assets: briefs/2027-01-02/audio/115ccb0420c9d34f5906ace9.mp3 (7937132 bytes), briefs/2026-12-15/audio/d50428d91f74036384f7e8aa.mp3 (7924460 bytes), briefs/2026-12-13/audio/89c0609fa748e75711c6558d.mp3 (6108284 bytes), briefs/2026-12-10/audio/mazda-podcast/podcast.mp3 (6049062 bytes), briefs/2026-12-14/audio/ab8d7047f2b5457a183e0688.mp3 (6005324 bytes), briefs/2026-12-11/audio/50532e3a876ae116c60929c7.mp3 (5978540 bytes), briefs/2026-12-10/audio/674f53c646788af1f8ced84a.mp3 (5852252 bytes), briefs/2026-12-12/audio/15b0ecf518b0bf1a7b9582f7.mp3 (5845484 bytes)
 
 ### Article candidate yield and publisher rotation
@@ -637,12 +635,12 @@ No current-edition postpublication incident register was available; this is **NO
 | Compiler compile receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2027-01-02/shadow-runs/2027-01-02/compiler/compile-receipt.json) |
 | Compiler public integrity | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2027-01-02/shadow-runs/2027-01-02/compiler/postpublish-integrity.json) |
 | Image release receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow-pages-history/site/image-jobs/2027-01-02/release.json) |
-| Image review | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2027-01-02/reviews/live/image-element24/semantic-reviews.json) |
+| Image review | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2027-01-02/reviews/live/semantic-pixel-review.json) |
 | Original image AAR | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2027-01-02/reviews/after-action.md) |
 | Independent Sites final byte verification and reporting recovery | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/recovery/2027-01-02.json) |
 | Observed editorial index retries | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2027-01-02/shadow-runs/2027-01-02/editorial/source-item-retries.json) |
 | Published player playback receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2027-01-02/shadow-runs/2027-01-02/compiler/postpublish-video-playback.json) |
-| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/cc7f5ca77067a63ebab4d75af41d10e457b9593b/signals/ai-topic-top10/2027-01-01.json) |
+| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/420b83ee2d0818e52ff945448ac567bdd5f5ab5d/signals/ai-topic-top10/2027-01-01.json) |
 | Compiler Top 10 input snapshot | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2027-01-02/shadow-runs/2027-01-02/editorial/trend-input.json) |
 | Top 10 article/video/podcast search coverage | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2027-01-02/shadow-runs/2027-01-02/editorial/trend-search-coverage.json) |
 
@@ -659,11 +657,12 @@ Edition **2027-01-02**. Measurements use 7/7 recorded editions in this window. M
 
 ### Daily corrective-action review
 
-**1 evidence-based findings**; open production blockers: 0. Cumulative evaluation checkpoint: **2026-12-02**. The daily review never waits for that date to act on a safe live problem.
+**2 evidence-based findings**; open production blockers: 0. Cumulative evaluation checkpoint: **2026-12-02**. The daily review never waits for that date to act on a safe live problem.
 
 | Priority | Observed issue | Existing owner / next correction | When |
 |---|---|---|---|
 | P1 | 2 failed protected publication gates were recorded (1 unclassified causes). | Compiler / Recovery: Read original failed job logs, record real causes and move the relevant existing validation before the next readiness signal; do not replay the released edition. | Immediate, if ownership and gates allow |
+| P1 | 6 rejected image candidates preceded the verified six-image release. | Images: Inspect saved rejection evidence and apply source-specific geometry, causal-arrow and label corrections before the next native generation. | Next genuine run |
 
 Findings are observational and do not claim a repair was executed by the reporter.
 
@@ -1301,10 +1300,18 @@ Total rejected: 10; unclassified: 8. A rejected attempt can have several defect 
 
 ### Useful image detail and recent artwork comparisons
 
-Review evidence: **NOT_RECORDED**. Stories reviewed: Not recorded; exact earlier-image comparisons: Not recorded. Owner feedback: **UNKNOWN**.
+Review evidence: **RECORDED**. Stories reviewed: 6; exact earlier-image comparisons: 6. Owner feedback: **UNKNOWN**.
 
 | Story | Useful internal detail | Text architecture | Closest earlier image | Recorded assessment |
 |---|---|---|---|---|
+| jan02-simon-reviewable-guide | The selected orange-bordered diamond on the film matches the diamond on the guide. The caption gap and the notched unclear step remain visible; the red guide ends at the draft, with the review reminder below. | Observed on-surface labels carry source-specific detail inside the illustrated objects and leave the surrounding white field open. | 2027-01-01 / jan01-skill-file-check: The earlier copper-desk-render uses continuous-scene. Current inspected pixels show An outlined diamond in the selected vermilion film frame reappears on the draft guide. A caption gap and a notched unclear step remain visibly unresolved before sharing. | inconclusive |
+| jan02-forescape-approval | The upper orange arrival marker lies beyond the dashed bag-drop cutoff, while the lower olive marker lies before it. Both departure labels, the comparison brace and the simulated-task limitation remain visible. | Observed typographic-hierarchy labels carry source-specific detail inside the illustrated objects and leave the surrounding white field open. | 2027-01-01 / jan01-planned-power: The earlier substation-stone-relief uses diagonal-depth. Current inspected pixels show The simulated 10:00 departure ends beyond the bag-drop cutoff; the 08:35 alternative ends before it. The deadline and comparison brace are visible before approval. | inconclusive |
+| jan02-huang-context | The blue France input leads through the layered attention object to Paris, and the coral Germany input leads to Berlin. The separate factual-check reminder is visible below the shared assembly. | Observed on-surface labels carry source-specific detail inside the illustrated objects and leave the surrounding white field open. | 2027-01-01 / jan01-restart-cache: The earlier cache-technical-hatching uses side-by-side. Current inspected pixels show Two country-specific capital questions enter a shared layered attention assembly and leave toward Paris and Berlin. A separate factual-check reminder prevents a correctness guarantee. | inconclusive |
+| jan02-banyan-source-card | The R&amp;D expenditure heading identifies the variable on the left. Spain, 2023, percent of GDP and World Bank identify the request; the highlighted original row and lower check repeat Spain, 2023 and 1.49%. | Observed typographic-hierarchy labels carry source-specific detail inside the illustrated objects and leave the surrounding white field open. | 2027-01-01 / jan01-detector-review: The earlier faceted-lens-ink uses asymmetric-inset. Current inspected pixels show The R&amp;D variable names Spain, 2023, percent of GDP and World Bank. The highlighted 1.49% row is enlarged so its place and period can be checked. | inconclusive |
+| jan02-arcee-model-cost | The yellow active subset is visibly smaller than the stored-weight bank. Three red passes wrap the same central reused layers, with separate memory and latency measurement brackets on the right. | Observed leader-callouts labels carry source-specific detail inside the illustrated objects and leave the surrounding white field open. | 2027-01-01 / jan01-restart-cache: The earlier cache-technical-hatching uses side-by-side. Current inspected pixels show A selected active subset is distinguished from the larger stored-weight bank. A single ribbon traverses reused layers three times; memory and latency remain separate measurements. | inconclusive |
+| jan02-vllm-queue-affinity | The follow-up forks into a warm-cache long queue and a shorter queue with a dashed missing prefix. The comparison brace spans both workers, and the one-replay limitation remains separate below. | Observed direct-type labels carry source-specific detail inside the illustrated objects and leave the surrounding white field open. | 2027-01-01 / jan01-inference-mix: The earlier arrival-stipple-engraving uses vertical-stack. Current inspected pixels show The upper worker has a solid warm-prefix block and a longer queue. The lower worker has a dashed prefix gap and a shorter queue; the brace asks the reader to compare both. | inconclusive |
+
+Inspected full-size and phone PNGs, color and grayscale six-up and all fifteen pairs. Five observed layout families, largest repeat two. Gouache film tracing, ink travel mapping, paper-layer relief, source-record typography, engraved looping layers and worker line diagram remain visibly distinct. These observations do not establish improved reader outcomes or owner artistic acceptance.
 
 These are source-bound reviewer observations, not computer-vision scores, an independent source audit or owner artwork approval. Missing evidence remains unknown. See the original image AAR for exact PNG hashes, source-claim references, mobile notes and prior-image links.
 
@@ -1317,7 +1324,7 @@ These are source-bound reviewer observations, not computer-vision scores, an ind
 | 2026-12-30 | NOT_RECORDED | Not recorded | Not recorded | UNKNOWN |
 | 2026-12-31 | RECORDED | 6 | 6 | UNKNOWN |
 | 2027-01-01 | RECORDED | 6 | 6 | UNKNOWN |
-| 2027-01-02 | NOT_RECORDED | Not recorded | Not recorded | UNKNOWN |
+| 2027-01-02 | RECORDED | 6 | 6 | UNKNOWN |
 
 Compare the next three genuinely eligible editions; these observations do not establish a causal improvement or create a publication gate.
 

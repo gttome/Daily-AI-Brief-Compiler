@@ -1688,9 +1688,9 @@
       "quality_floor_unchanged": true
     },
     "image_review": {
-      "semantic_review_completed_at": null,
-      "review_record_commit_at": null,
-      "review_merge_at": null
+      "semantic_review_completed_at": "2027-01-02T03:30:35.744902Z",
+      "review_record_commit_at": "2027-01-02T03:37:58.000Z",
+      "review_merge_at": "2027-01-02T03:37:58.000Z"
     },
     "usage_percent": null,
     "usage_caveat": "No inferred usage or cost; use independently provided usage evidence only."
@@ -1993,7 +1993,7 @@
       "limitation": "Conservative counted ledger: actual HN title metadata after scope filter plus retained evidence; not all search results/index routes credited. No complete AV, publisher-transcript or velocity credit. Downstream pending."
     },
     "ranking_basis": "Freshness and named event identity, independently attributed attention when available, direct original verification, three-format eligibility checked and 30 canonical producer searches. Lower ranks explicitly thin; fallback and one carryover noted.",
-    "source_commit": "cc7f5ca77067a63ebab4d75af41d10e457b9593b",
+    "source_commit": "420b83ee2d0818e52ff945448ac567bdd5f5ab5d",
     "source_blob_sha": "674017b258bf5e7be9efca3c7657aecd23c25860",
     "report_sha256": "7b6a6eff6488aab49fca2b004991ecb84b5dea7ea54fa3ffdb15cd3b98c46820",
     "consumed_source_commit": "e2a35eaaa32febd6a69581bc5d887b2c99c4718f",
@@ -2226,7 +2226,7 @@
       },
       "previous_cycle": "2026-12-31",
       "previous_report_sha256": "fe3306a08648febd4f493b356c97d5d0d894e82ebaa3c2581997d4372c56f5d0",
-      "previous_aar_sha256": "62f50dd0e06a0eeb56332c3b660c52b584677a623cea1aa845e0832ba78f6225",
+      "previous_aar_sha256": "072b7e04a7fc3e05e84640ad221e26d6c5dc57f9288ca5bd053b7557d6d1cfc0",
       "input_delta_from_previous": {
         "topic_count": 0,
         "validation_resource_count": null,
@@ -2327,10 +2327,13 @@
   "latest_publication_health": "READER_STAGED",
   "provenance_warnings": [],
   "image_aar_warning": null,
-  "worker_closeout_verified": false,
+  "worker_closeout_verified": true,
   "worker_checkpoint_consistency": {
-    "result": "MISMATCH",
-    "reason": "worker_not_closed_for_exact_job"
+    "result": "PASS",
+    "accepted_images": 6,
+    "actual_generations": 12,
+    "content_changed": false,
+    "first_party_scheduler_attested": false
   },
   "watchlist_title_collisions": 0,
   "postpublication_incidents_recorded": null,
@@ -2348,7 +2351,7 @@
   "publication_and_visual_complete": false,
   "compiler_verified": false,
   "images_released": true,
-  "visual_24_pass": false,
+  "visual_24_pass": true,
   "image_count": 6,
   "work_usage_percent": null,
   "work_usage_source": null,
@@ -2388,7 +2391,7 @@
     },
     {
       "title": "Image review",
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2027-01-02/reviews/live/image-element24/semantic-reviews.json"
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2027-01-02/reviews/live/semantic-pixel-review.json"
     },
     {
       "title": "Original image AAR",
@@ -2408,7 +2411,7 @@
     },
     {
       "title": "Top 10 ranked topic report",
-      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/cc7f5ca77067a63ebab4d75af41d10e457b9593b/signals/ai-topic-top10/2027-01-01.json"
+      "url": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/420b83ee2d0818e52ff945448ac567bdd5f5ab5d/signals/ai-topic-top10/2027-01-01.json"
     },
     {
       "title": "Compiler Top 10 input snapshot",
@@ -2782,7 +2785,7 @@
       "last_failed_run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/53232354856",
       "verified_run_url": null
     },
-    "image_saved_pixel_detail_status": "NOT_RECORDED",
+    "image_saved_pixel_detail_status": "RECORDED_CHECK_VALIDATED_IMAGE_SECTION",
     "usage": {
       "compiler_percent": null,
       "top10_percent": null
@@ -2799,7 +2802,7 @@
     "first_native_accepts": 2,
     "native_calls": 12,
     "rejected_native_candidates": 6,
-    "first_export_margins_measured": 0,
+    "first_export_margins_measured": 4,
     "first_export_margin_failures": null,
     "export_only_reexports": null,
     "advisory_targets": {
@@ -2826,35 +2829,55 @@
       },
       {
         "story_id": "jan02-huang-context",
-        "first_export_sha256": null,
-        "insets_px": null,
-        "mobile_320": "UNKNOWN",
-        "export_only_reexports": null,
-        "evidence_path": null
+        "first_export_sha256": "a1201a3a4ff53a1ef2932a60a82500b5ab8560d4786b318801a898062be514ab",
+        "insets_px": {
+          "left": 55,
+          "top": 97,
+          "right": 55,
+          "bottom": 28
+        },
+        "mobile_320": "ISSUE",
+        "export_only_reexports": 1,
+        "evidence_path": "external-image-packages/2027-01-02/reviews/jan02-huang-context-export.json"
       },
       {
         "story_id": "jan02-banyan-source-card",
-        "first_export_sha256": null,
-        "insets_px": null,
-        "mobile_320": "UNKNOWN",
-        "export_only_reexports": null,
-        "evidence_path": null
+        "first_export_sha256": "611ccf7c06299b94f08701b45b54fee5ac061102fe4bdad5e8c4f2bdd35bae97",
+        "insets_px": {
+          "left": 55,
+          "top": 65,
+          "right": 51,
+          "bottom": 35
+        },
+        "mobile_320": "ISSUE",
+        "export_only_reexports": 1,
+        "evidence_path": "external-image-packages/2027-01-02/reviews/jan02-banyan-source-card-export.json"
       },
       {
         "story_id": "jan02-arcee-model-cost",
-        "first_export_sha256": null,
-        "insets_px": null,
-        "mobile_320": "UNKNOWN",
-        "export_only_reexports": null,
-        "evidence_path": null
+        "first_export_sha256": "47ed6e457cd3f6db579b5a59760831b6f6bc9cfd18eee026a9b653650954c8a9",
+        "insets_px": {
+          "left": 54,
+          "top": 28,
+          "right": 56,
+          "bottom": 30
+        },
+        "mobile_320": "ISSUE",
+        "export_only_reexports": 1,
+        "evidence_path": "external-image-packages/2027-01-02/reviews/jan02-arcee-model-cost-export.json"
       },
       {
         "story_id": "jan02-vllm-queue-affinity",
-        "first_export_sha256": null,
-        "insets_px": null,
-        "mobile_320": "UNKNOWN",
-        "export_only_reexports": null,
-        "evidence_path": null
+        "first_export_sha256": "325483c23618aed2ba58e1199ca7e8b11a4d45b0ce2e1057e2bb4194f506a319",
+        "insets_px": {
+          "left": 64,
+          "top": 72,
+          "right": 47,
+          "bottom": 45
+        },
+        "mobile_320": "PASS",
+        "export_only_reexports": 0,
+        "evidence_path": "external-image-packages/2027-01-02/reviews/jan02-vllm-queue-affinity-export.json"
       }
     ]
   },
@@ -2862,153 +2885,153 @@
     "expected_targets": 24,
     "live_hashes_verified": 6,
     "unavailable_target_id_count": 0,
-    "pass_count": 0,
+    "pass_count": 24,
     "issue_count": 0,
-    "gap_count": 24,
+    "gap_count": 0,
     "targets": [
       {
         "target_id": "jan02-simon-reviewable-guide:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The selected orange-bordered diamond on the film matches the diamond on the guide. The caption gap and the notched unclear step remain visible; the red guide ends at the draft, with the review reminder below. The desktop diagram and its labels are complete and unobscured.",
+        "capture_sha256": "1503b30771419d05742856669d3a737b063bed32d1cf35971f4b629d118ff221"
       },
       {
         "target_id": "jan02-simon-reviewable-guide:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The selected orange-bordered diamond on the film matches the diamond on the guide. The caption gap and the notched unclear step remain visible; the red guide ends at the draft, with the review reminder below. At the 320 px viewport the main relationship is recognizable; fine secondary labels may benefit from the visible full-size viewer.",
+        "capture_sha256": "7e60857a03560cd957d5839a3889bea9cd7d52b117cf72bc603514bd34c9ee19"
       },
       {
         "target_id": "jan02-simon-reviewable-guide:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The selected orange-bordered diamond on the film matches the diamond on the guide. The caption gap and the notched unclear step remain visible; the red guide ends at the draft, with the review reminder below. The desktop diagram and its labels are complete and unobscured.",
+        "capture_sha256": "f25cda9352a6d576b4c029636944e4ca6ea811f21a562cadf67aac88fa12e8cb"
       },
       {
         "target_id": "jan02-simon-reviewable-guide:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The selected orange-bordered diamond on the film matches the diamond on the guide. The caption gap and the notched unclear step remain visible; the red guide ends at the draft, with the review reminder below. At the 320 px viewport the main relationship is recognizable; fine secondary labels may benefit from the visible full-size viewer.",
+        "capture_sha256": "2827012357c84c8c0260612eebcfb7d38a223a0db700c0d456f134a71e62e6fd"
       },
       {
         "target_id": "jan02-forescape-approval:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The upper orange arrival marker lies beyond the dashed bag-drop cutoff, while the lower olive marker lies before it. Both departure labels, the comparison brace and the simulated-task limitation remain visible. The desktop diagram and its labels are complete and unobscured.",
+        "capture_sha256": "fa926b9404e573c49f7ec5bd51e7ec19d4902824da9c2e5dd3e2e02f94ba61dd"
       },
       {
         "target_id": "jan02-forescape-approval:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The upper orange arrival marker lies beyond the dashed bag-drop cutoff, while the lower olive marker lies before it. Both departure labels, the comparison brace and the simulated-task limitation remain visible. At the 320 px viewport the main relationship is recognizable; fine secondary labels may benefit from the visible full-size viewer.",
+        "capture_sha256": "1d954069075c4b2dc32b0c23a459e6e4eef86f9916880cfa1ab0404a30423e90"
       },
       {
         "target_id": "jan02-forescape-approval:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The upper orange arrival marker lies beyond the dashed bag-drop cutoff, while the lower olive marker lies before it. Both departure labels, the comparison brace and the simulated-task limitation remain visible. The desktop diagram and its labels are complete and unobscured.",
+        "capture_sha256": "53dceb10837e08ffe5ea09b1aa8d7ee5e1a4901c3c957e988b7b11b5c8f2b131"
       },
       {
         "target_id": "jan02-forescape-approval:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The upper orange arrival marker lies beyond the dashed bag-drop cutoff, while the lower olive marker lies before it. Both departure labels, the comparison brace and the simulated-task limitation remain visible. At the 320 px viewport the main relationship is recognizable; fine secondary labels may benefit from the visible full-size viewer.",
+        "capture_sha256": "3f05748d64ee278bdc5698863d85e6b437ffec1ca18ebba7aae88b796e76f36b"
       },
       {
         "target_id": "jan02-huang-context:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The blue France input leads through the layered attention object to Paris, and the coral Germany input leads to Berlin. The separate factual-check reminder is visible below the shared assembly. The desktop diagram and its labels are complete and unobscured.",
+        "capture_sha256": "55e2a762b743239de856479cf0217daa4c373e8b6e9a0b4fef968d58d68845a3"
       },
       {
         "target_id": "jan02-huang-context:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The blue France input leads through the layered attention object to Paris, and the coral Germany input leads to Berlin. The separate factual-check reminder is visible below the shared assembly. At the 320 px viewport the main relationship is recognizable; fine secondary labels may benefit from the visible full-size viewer.",
+        "capture_sha256": "18bd72c1bab79b05df3b4edf247a188f005a688623497fbf71e53fc5873fd223"
       },
       {
         "target_id": "jan02-huang-context:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The blue France input leads through the layered attention object to Paris, and the coral Germany input leads to Berlin. The separate factual-check reminder is visible below the shared assembly. The desktop diagram and its labels are complete and unobscured.",
+        "capture_sha256": "319bec622331d060e0d327ebba280d95cfffd5199625b36d8deea8f92b5d4ffe"
       },
       {
         "target_id": "jan02-huang-context:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The blue France input leads through the layered attention object to Paris, and the coral Germany input leads to Berlin. The separate factual-check reminder is visible below the shared assembly. At the 320 px viewport the main relationship is recognizable; fine secondary labels may benefit from the visible full-size viewer.",
+        "capture_sha256": "e55ee644e3f51e0d7e6515c3c9ab42ef997e6b9ac0232e80fa9e154f59fd23c9"
       },
       {
         "target_id": "jan02-banyan-source-card:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The R&D expenditure heading identifies the variable on the left. Spain, 2023, percent of GDP and World Bank identify the request; the highlighted original row and lower check repeat Spain, 2023 and 1.49%. The desktop diagram and its labels are complete and unobscured.",
+        "capture_sha256": "954c28233950ae426ca9578cb98940aefc027bc41e2886041541d1fe4b826288"
       },
       {
         "target_id": "jan02-banyan-source-card:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The R&D expenditure heading identifies the variable on the left. Spain, 2023, percent of GDP and World Bank identify the request; the highlighted original row and lower check repeat Spain, 2023 and 1.49%. At the 320 px viewport the main relationship is recognizable; fine secondary labels may benefit from the visible full-size viewer.",
+        "capture_sha256": "d0da4a4016c16e83cfcedbf74f53cb4bd9fd6289cf9436f8686cbec258355f1a"
       },
       {
         "target_id": "jan02-banyan-source-card:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The R&D expenditure heading identifies the variable on the left. Spain, 2023, percent of GDP and World Bank identify the request; the highlighted original row and lower check repeat Spain, 2023 and 1.49%. The desktop diagram and its labels are complete and unobscured.",
+        "capture_sha256": "7bc05ab1e83775b81bd15058772fc7e328db5086a3a61ae0511ad1f709a7b974"
       },
       {
         "target_id": "jan02-banyan-source-card:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The R&D expenditure heading identifies the variable on the left. Spain, 2023, percent of GDP and World Bank identify the request; the highlighted original row and lower check repeat Spain, 2023 and 1.49%. At the 320 px viewport the main relationship is recognizable; fine secondary labels may benefit from the visible full-size viewer.",
+        "capture_sha256": "8f73016b9a94797f73fcdae2efbf75fac969e694ea440b6527a75b4b597cfadf"
       },
       {
         "target_id": "jan02-arcee-model-cost:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The yellow active subset is visibly smaller than the stored-weight bank. Three red passes wrap the same central reused layers, with separate memory and latency measurement brackets on the right. The desktop diagram and its labels are complete and unobscured.",
+        "capture_sha256": "6ca6a92f69866892eadd231ae894bfe8e6a235e322d6b087582e5d4740f52272"
       },
       {
         "target_id": "jan02-arcee-model-cost:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The yellow active subset is visibly smaller than the stored-weight bank. Three red passes wrap the same central reused layers, with separate memory and latency measurement brackets on the right. At the 320 px viewport the main relationship is recognizable; fine secondary labels may benefit from the visible full-size viewer.",
+        "capture_sha256": "3e3106a7175d3db93d151b399f2bdbca432fa93f7c0d1a5073d6d12369f6b76e"
       },
       {
         "target_id": "jan02-arcee-model-cost:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The yellow active subset is visibly smaller than the stored-weight bank. Three red passes wrap the same central reused layers, with separate memory and latency measurement brackets on the right. The desktop diagram and its labels are complete and unobscured.",
+        "capture_sha256": "5a68f40b1a2cdfbeb486eeae87ff7cf5e727422290be550e9d428a5a104548a3"
       },
       {
         "target_id": "jan02-arcee-model-cost:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The yellow active subset is visibly smaller than the stored-weight bank. Three red passes wrap the same central reused layers, with separate memory and latency measurement brackets on the right. At the 320 px viewport the main relationship is recognizable; fine secondary labels may benefit from the visible full-size viewer.",
+        "capture_sha256": "22121f4ff625266240a6b0312716af618f911e0d45d3b9b775ad774d23faa4b3"
       },
       {
         "target_id": "jan02-vllm-queue-affinity:dated_brief:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The follow-up forks into a warm-cache long queue and a shorter queue with a dashed missing prefix. The comparison brace spans both workers, and the one-replay limitation remains separate below. The desktop diagram and its labels are complete and unobscured.",
+        "capture_sha256": "ad362b4afeb3934ea624dfb553bc5f15a2a6b2b410d346de7beb8d8ab20a58ac"
       },
       {
         "target_id": "jan02-vllm-queue-affinity:dated_brief:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The follow-up forks into a warm-cache long queue and a shorter queue with a dashed missing prefix. The comparison brace spans both workers, and the one-replay limitation remains separate below. At the 320 px viewport the main relationship is recognizable; fine secondary labels may benefit from the visible full-size viewer.",
+        "capture_sha256": "eb1c5a50b5f9a6055c210386afddd13c1cb138d302a588a5cb5de40664f91e3b"
       },
       {
         "target_id": "jan02-vllm-queue-affinity:permanent_story:desktop",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The follow-up forks into a warm-cache long queue and a shorter queue with a dashed missing prefix. The comparison brace spans both workers, and the one-replay limitation remains separate below. The desktop diagram and its labels are complete and unobscured.",
+        "capture_sha256": "ff0f32066b704a557f2f8fc883319618ad93c7309546fd804cbaabad3de1c662"
       },
       {
         "target_id": "jan02-vllm-queue-affinity:permanent_story:mobile",
-        "result": "GAP",
-        "finding": "No semantic receipt bound to this release workflow.",
-        "capture_sha256": null
+        "result": "PASS",
+        "finding": "The follow-up forks into a warm-cache long queue and a shorter queue with a dashed missing prefix. The comparison brace spans both workers, and the one-replay limitation remains separate below. At the 320 px viewport the main relationship is recognizable; fine secondary labels may benefit from the visible full-size viewer.",
+        "capture_sha256": "cef9b8231008dc27b1bebbaa4bee14204b081075e0aa74caa048bee7b58305e6"
       }
     ]
   },
@@ -3143,7 +3166,7 @@
   },
   "status_dimensions": {
     "publication": "NOT_VERIFIED",
-    "images": "INCOMPLETE",
+    "images": "RELEASED_AND_24_CONTEXTS_VERIFIED",
     "top10": "RECEIPTS_OBSERVED",
     "system": "PARTIAL",
     "autonomy": "FAIL_OWNER_RECOVERY",
@@ -4757,7 +4780,7 @@
       "mode": "DAILY_EVIDENCE_LED_TRIAGE",
       "next_cumulative_review": "2026-12-02",
       "cumulative_review_due_today": false,
-      "finding_count": 1,
+      "finding_count": 2,
       "open_production_blockers": 0,
       "findings": [
         {
@@ -4768,6 +4791,15 @@
           "action": "Read original failed job logs, record real causes and move the relevant existing validation before the next readiness signal; do not replay the released edition.",
           "timing": "CURRENT_CYCLE_IF_OWNED",
           "kind": "RECURRENCE_PREVENTION"
+        },
+        {
+          "id": "PREMIUM_IMAGE_REWORK",
+          "priority": "P1",
+          "owner": "Images",
+          "observation": "6 rejected image candidates preceded the verified six-image release.",
+          "action": "Inspect saved rejection evidence and apply source-specific geometry, causal-arrow and label corrections before the next native generation.",
+          "timing": "NEXT_GENUINE_CYCLE",
+          "kind": "EFFICIENCY_LESSON"
         }
       ],
       "limitations": [
@@ -12211,12 +12243,262 @@
       }
     ],
     "image_editorial_quality": {
-      "status": "NOT_RECORDED",
-      "reviewed_stories": null,
-      "nearest_prior_comparisons": null,
+      "status": "RECORDED",
+      "reviewed_stories": 6,
+      "nearest_prior_comparisons": 6,
+      "reviewed_at": "2027-01-02T03:30:35.744902Z",
+      "reviewer": "Current native image worker",
+      "reference_editions": [
+        "2027-01-01",
+        "2026-12-31",
+        "2026-12-30",
+        "2026-12-29",
+        "2026-12-28",
+        "2026-12-27",
+        "2026-12-26"
+      ],
       "owner_feedback": "UNKNOWN",
-      "stories": [],
+      "owner_feedback_evidence": null,
+      "set_observation": "Inspected full-size and phone PNGs, color and grayscale six-up and all fifteen pairs. Five observed layout families, largest repeat two. Gouache film tracing, ink travel mapping, paper-layer relief, source-record typography, engraved looping layers and worker line diagram remain visibly distinct. These observations do not establish improved reader outcomes or owner artistic acceptance.",
+      "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2027-01-02/manifest.json",
+      "stories": [
+        {
+          "story_id": "jan02-simon-reviewable-guide",
+          "sha256": "5a27f4564484246d1ee4b1482f047242ab11c2beee02be6d71e0e28f0f3a4783",
+          "fullsize_pixels_inspected": true,
+          "mobile_320_pixels_inspected": true,
+          "assessment": "inconclusive",
+          "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2027-01-02/reviews/jan02-simon-reviewable-guide-review.json",
+          "detail_observation": "The selected orange-bordered diamond on the film matches the diamond on the guide. The caption gap and the notched unclear step remain visible; the red guide ends at the draft, with the review reminder below.",
+          "text_architecture_observation": "Observed on-surface labels carry source-specific detail inside the illustrated objects and leave the surrounding white field open.",
+          "mobile_observation": "At 320 px I can point to the repeated diamond and the notched unclear step, which show source tracing and unresolved review.",
+          "supported_substages": [
+            {
+              "description": "Simon Willison describes using timestamped captions and selected frames to turn his Datasette videos into guides readers could follow. The recording anchored each draft, and he still reviewed the result before sharing it. His retrospective shows how one person worked through a series; it does not measure whether the workflow saves time for other teams.",
+              "support_claim_id": "claim-1"
+            },
+            {
+              "description": "Try it with a recording you made. Have the agent match every instruction to a moment in the video and flag unclear steps. Open the draft yourself and follow the instructions once. Keep any step you cannot confirm out of the guide.",
+              "support_claim_id": "claim-3"
+            }
+          ],
+          "secondary_relationships": [
+            {
+              "description": "One creator's retrospective, with no independent comparison of time saved or instructions missed.",
+              "support_claim_id": "claim-2"
+            },
+            {
+              "description": "The selected orange-bordered diamond on the film matches the diamond on the guide. The caption gap and the notched unclear step remain visible; the red guide ends at the draft, with the review reminder below.",
+              "support_claim_id": "claim-1"
+            }
+          ],
+          "nearest_prior": {
+            "edition_date": "2027-01-01",
+            "story_id": "jan01-skill-file-check",
+            "asset_sha256": "9900c90c24a036649b8e81858af812676b016c6dd8b3f67ebb85bb09e586028e",
+            "asset_ref": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/9900c90c24a036649b8e81858af812676b016c6dd8b3f67ebb85bb09e586028e.png",
+            "comparison_basis": "actual_saved_pixels",
+            "observed_difference": "The earlier copper-desk-render uses continuous-scene. Current inspected pixels show An outlined diamond in the selected vermilion film frame reappears on the draft guide. A caption gap and a notched unclear step remain visibly unresolved before sharing."
+          }
+        },
+        {
+          "story_id": "jan02-forescape-approval",
+          "sha256": "8f76835511a9fd500aa26de4407c478835865db42bca4dcbecc54706083bfcac",
+          "fullsize_pixels_inspected": true,
+          "mobile_320_pixels_inspected": true,
+          "assessment": "inconclusive",
+          "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2027-01-02/reviews/jan02-forescape-approval-review.json",
+          "detail_observation": "The upper orange arrival marker lies beyond the dashed bag-drop cutoff, while the lower olive marker lies before it. Both departure labels, the comparison brace and the simulated-task limitation remain visible.",
+          "text_architecture_observation": "Observed typographic-hierarchy labels carry source-specific detail inside the illustrated objects and leave the surrounding white field open.",
+          "mobile_observation": "At 320 px I can point to the two arrival markers on opposite sides of the cutoff, which shows why the earlier alternative differs.",
+          "supported_substages": [
+            {
+              "description": "The researchers compared five interfaces in which people decided whether to approve actions proposed by an AI agent. Participants in the preprint worked on simulated customer support tasks. Some previews helped people spot what could go wrong, but inspecting more information also took effort. The study does not show that previews make real transactions safe.",
+              "support_claim_id": "claim-1"
+            },
+            {
+              "description": "For a low-stakes task, ask the agent to name what changes after approval and show one alternative. Check both against an actual deadline or policy. If the comparison depends on something you cannot verify, keep the action pending and decide yourself.",
+              "support_claim_id": "claim-3"
+            }
+          ],
+          "secondary_relationships": [
+            {
+              "description": "Simulated support tasks and an online participant pool; no measurement from real transactions or long-term deployment.",
+              "support_claim_id": "claim-2"
+            },
+            {
+              "description": "The upper orange arrival marker lies beyond the dashed bag-drop cutoff, while the lower olive marker lies before it. Both departure labels, the comparison brace and the simulated-task limitation remain visible.",
+              "support_claim_id": "claim-4"
+            }
+          ],
+          "nearest_prior": {
+            "edition_date": "2027-01-01",
+            "story_id": "jan01-planned-power",
+            "asset_sha256": "72c201d16efd63e2c2f38607df3eea338ab1a104c5c809f1b028b52a86c7ab60",
+            "asset_ref": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/72c201d16efd63e2c2f38607df3eea338ab1a104c5c809f1b028b52a86c7ab60.png",
+            "comparison_basis": "actual_saved_pixels",
+            "observed_difference": "The earlier substation-stone-relief uses diagonal-depth. Current inspected pixels show The simulated 10:00 departure ends beyond the bag-drop cutoff; the 08:35 alternative ends before it. The deadline and comparison brace are visible before approval."
+          }
+        },
+        {
+          "story_id": "jan02-huang-context",
+          "sha256": "d4a304d098eca80f49af8f1ee78172a041abaf1f7954d87212d0c1260dac2e2f",
+          "fullsize_pixels_inspected": true,
+          "mobile_320_pixels_inspected": true,
+          "assessment": "inconclusive",
+          "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2027-01-02/reviews/jan02-huang-context-review.json",
+          "detail_observation": "The blue France input leads through the layered attention object to Paris, and the coral Germany input leads to Berlin. The separate factual-check reminder is visible below the shared assembly.",
+          "text_architecture_observation": "Observed on-surface labels carry source-specific detail inside the illustrated objects and leave the surrounding white field open.",
+          "mobile_observation": "At 320 px I can point to the France/Paris and Germany/Berlin paths, which show how preceding context changes a continuation.",
+          "supported_substages": [
+            {
+              "description": "Jonathan Huang’s visual guide shows how a language model uses earlier text to guess what comes next. A small change to the setup can make another continuation seem more likely. The pictures explain the idea without requiring code. Their example probabilities are illustrative: a fluent answer or a larger probability is not proof of a fact.",
+              "support_claim_id": "claim-1"
+            },
+            {
+              "description": "Give a model the same incomplete sentence with two different lead-ins. Note where the continuations diverge, and check one factual assertion in each against a trusted source. When the assignment requires a fact, specify what evidence the model must cite.",
+              "support_claim_id": "claim-3"
+            }
+          ],
+          "secondary_relationships": [
+            {
+              "description": "Teaching examples illustrate parts of an architecture; no measured probabilities or learning outcomes are established by the guide.",
+              "support_claim_id": "claim-2"
+            },
+            {
+              "description": "The blue France input leads through the layered attention object to Paris, and the coral Germany input leads to Berlin. The separate factual-check reminder is visible below the shared assembly.",
+              "support_claim_id": "claim-1"
+            }
+          ],
+          "nearest_prior": {
+            "edition_date": "2027-01-01",
+            "story_id": "jan01-restart-cache",
+            "asset_sha256": "4e7a3226d93ec528ea9b0e57ab06f95e616fd71506a0bedc9c897a2d229080b2",
+            "asset_ref": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/4e7a3226d93ec528ea9b0e57ab06f95e616fd71506a0bedc9c897a2d229080b2.png",
+            "comparison_basis": "actual_saved_pixels",
+            "observed_difference": "The earlier cache-technical-hatching uses side-by-side. Current inspected pixels show Two country-specific capital questions enter a shared layered attention assembly and leave toward Paris and Berlin. A separate factual-check reminder prevents a correctness guarantee."
+          }
+        },
+        {
+          "story_id": "jan02-banyan-source-card",
+          "sha256": "0ab410f9a6f991b4047c6b850655737ba5e145efc7e488df2835b9a60675b5f8",
+          "fullsize_pixels_inspected": true,
+          "mobile_320_pixels_inspected": true,
+          "assessment": "inconclusive",
+          "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2027-01-02/reviews/jan02-banyan-source-card-review.json",
+          "detail_observation": "The R&D expenditure heading identifies the variable on the left. Spain, 2023, percent of GDP and World Bank identify the request; the highlighted original row and lower check repeat Spain, 2023 and 1.49%.",
+          "text_architecture_observation": "Observed typographic-hierarchy labels carry source-specific detail inside the illustrated objects and leave the surrounding white field open.",
+          "mobile_observation": "At 320 px I can point to Spain, 2023 and 1.49% in the highlighted row, which shows a checkable source binding. Fine publisher text benefits from enlargement.",
+          "supported_substages": [
+            {
+              "description": "Hugging Face introduces a way for agents to find and query public data sources instead of stitching together search snippets. Its Banyan demonstration measures results across 18 questions. That narrow publisher-run comparison says something about the test, not whether a number is right for your report or whether the agent may use a source.",
+              "support_claim_id": "claim-1"
+            },
+            {
+              "description": "Give the assistant one question with a place, period, and unit. Ask it to point to the original table and show the exact row behind its answer. Verify the row and denominator yourself before the number goes into a slide.",
+              "support_claim_id": "claim-3"
+            }
+          ],
+          "secondary_relationships": [
+            {
+              "description": "The 18-question benchmark is publisher-run; independent publications describing it did not reproduce the results.",
+              "support_claim_id": "claim-2"
+            },
+            {
+              "description": "The R&D expenditure heading identifies the variable on the left. Spain, 2023, percent of GDP and World Bank identify the request; the highlighted original row and lower check repeat Spain, 2023 and 1.49%.",
+              "support_claim_id": "claim-4"
+            }
+          ],
+          "nearest_prior": {
+            "edition_date": "2027-01-01",
+            "story_id": "jan01-detector-review",
+            "asset_sha256": "27e622da4884684ad08377b54a62c5ceb76a6ef1f899cb304de458b43e5f6c4c",
+            "asset_ref": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/27e622da4884684ad08377b54a62c5ceb76a6ef1f899cb304de458b43e5f6c4c.png",
+            "comparison_basis": "actual_saved_pixels",
+            "observed_difference": "The earlier faceted-lens-ink uses asymmetric-inset. Current inspected pixels show The R&D variable names Spain, 2023, percent of GDP and World Bank. The highlighted 1.49% row is enlarged so its place and period can be checked."
+          }
+        },
+        {
+          "story_id": "jan02-arcee-model-cost",
+          "sha256": "b8a03a2aaa2aebc03d5de8e52ee9654a110e46e875958aaeed2ec998ce762667",
+          "fullsize_pixels_inspected": true,
+          "mobile_320_pixels_inspected": true,
+          "assessment": "inconclusive",
+          "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2027-01-02/reviews/jan02-arcee-model-cost-review.json",
+          "detail_observation": "The yellow active subset is visibly smaller than the stored-weight bank. Three red passes wrap the same central reused layers, with separate memory and latency measurement brackets on the right.",
+          "text_architecture_observation": "Observed leader-callouts labels carry source-specific detail inside the illustrated objects and leave the surrounding white field open.",
+          "mobile_observation": "At 320 px I can point to the selected subset and the three-loop ribbon, which distinguish stored weights from repeated work.",
+          "supported_substages": [
+            {
+              "description": "Arcee’s two new base models use only some of their stored weights for each token. Neo-Flash also runs its middle layers three times. A team sizing a server needs to distinguish storage from repeated computation. The release cannot tell you what your own deployment will cost.",
+              "support_claim_id": "claim-1"
+            },
+            {
+              "description": "Compare two checkpoints on a fixed batch and prompt set. Record memory, time to first token and generation time separately. Keep the serving budget and task-quality threshold the same so a lower active-parameter figure cannot hide a slower first response.",
+              "support_claim_id": "claim-3"
+            }
+          ],
+          "secondary_relationships": [
+            {
+              "description": "First-party model benchmarks; neither base checkpoint is necessarily an appropriate instruction-following endpoint without additional evaluation.",
+              "support_claim_id": "claim-2"
+            },
+            {
+              "description": "The yellow active subset is visibly smaller than the stored-weight bank. Three red passes wrap the same central reused layers, with separate memory and latency measurement brackets on the right.",
+              "support_claim_id": "claim-1"
+            }
+          ],
+          "nearest_prior": {
+            "edition_date": "2027-01-01",
+            "story_id": "jan01-restart-cache",
+            "asset_sha256": "4e7a3226d93ec528ea9b0e57ab06f95e616fd71506a0bedc9c897a2d229080b2",
+            "asset_ref": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/4e7a3226d93ec528ea9b0e57ab06f95e616fd71506a0bedc9c897a2d229080b2.png",
+            "comparison_basis": "actual_saved_pixels",
+            "observed_difference": "The earlier cache-technical-hatching uses side-by-side. Current inspected pixels show A selected active subset is distinguished from the larger stored-weight bank. A single ribbon traverses reused layers three times; memory and latency remain separate measurements."
+          }
+        },
+        {
+          "story_id": "jan02-vllm-queue-affinity",
+          "sha256": "325483c23618aed2ba58e1199ca7e8b11a4d45b0ce2e1057e2bb4194f506a319",
+          "fullsize_pixels_inspected": true,
+          "mobile_320_pixels_inspected": true,
+          "assessment": "inconclusive",
+          "evidence_ref": "https://github.com/gttome/Daily-AI-Brief-Compiler/blob/main/external-image-packages/2027-01-02/reviews/jan02-vllm-queue-affinity-review.json",
+          "detail_observation": "The follow-up forks into a warm-cache long queue and a shorter queue with a dashed missing prefix. The comparison brace spans both workers, and the one-replay limitation remains separate below.",
+          "text_architecture_observation": "Observed direct-type labels carry source-specific detail inside the illustrated objects and leave the surrounding white field open.",
+          "mobile_observation": "At 320 px I can point to the solid upper prefix and dashed lower gap, which show the cache-versus-queue tradeoff.",
+          "supported_substages": [
+            {
+              "description": "The vLLM-Router team evaluated routing that can steer an agent’s follow-up requests toward cached work without sending everything to a busy worker. Its benchmark replay found that some first responses arrived sooner, while output throughput barely changed in one comparison. The result depends on the replay, hardware and balance between queueing and cache reuse.",
+              "support_claim_id": "claim-1"
+            },
+            {
+              "description": "Replay the same multi-turn workload under both routing policies. Keep request order and hardware fixed. Compare queue time and first-token latency alongside cache hits and total throughput. A router can improve an early wait without increasing the work the cluster completes.",
+              "support_claim_id": "claim-3"
+            }
+          ],
+          "secondary_relationships": [
+            {
+              "description": "Experimental publisher replay, not a general speedup or a result from the reader's production workload.",
+              "support_claim_id": "claim-2"
+            },
+            {
+              "description": "The follow-up forks into a warm-cache long queue and a shorter queue with a dashed missing prefix. The comparison brace spans both workers, and the one-replay limitation remains separate below.",
+              "support_claim_id": "claim-1"
+            }
+          ],
+          "nearest_prior": {
+            "edition_date": "2027-01-01",
+            "story_id": "jan01-inference-mix",
+            "asset_sha256": "268f32a64f46d71e0a4d912b9d96073fba1fd52f44bb547959c51672dd0b6316",
+            "asset_ref": "https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/media/268f32a64f46d71e0a4d912b9d96073fba1fd52f44bb547959c51672dd0b6316.png",
+            "comparison_basis": "actual_saved_pixels",
+            "observed_difference": "The earlier arrival-stipple-engraving uses vertical-stack. Current inspected pixels show The upper worker has a solid warm-prefix block and a longer queue. The lower worker has a dashed prefix gap and a shorter queue; the brace asks the reader to compare both."
+          }
+        }
+      ],
       "artistic_success_not_inferred": true,
+      "source_support_independently_verified": false,
       "saved_pixel_findings": []
     },
     "image_editorial_history": [
@@ -12264,9 +12546,9 @@
       },
       {
         "edition_date": "2027-01-02",
-        "status": "NOT_RECORDED",
-        "reviewed_stories": null,
-        "nearest_prior_comparisons": null,
+        "status": "RECORDED",
+        "reviewed_stories": 6,
+        "nearest_prior_comparisons": 6,
         "owner_feedback": "UNKNOWN"
       }
     ],
