@@ -79,3 +79,7 @@ First missing protected input remains edition-bundle.json. The semantic entry po
 ## January 2 UTC 01:43 • Podcast archive and source verification
 
 Both December 30 candidates, The AI Daily Brief and Agentic Pod, matched publisher feeds. Checked all 215 podcast pages in 112 dated folders against Git tree 0d2ff863dca53666a0e1eea886df5a74eb0cd77b. No title, URL or episode identifier match. Neither show matched the six programs across Dec 30, Dec 31 or Jan 1. Agentic Pod RSS GUID is agenticpod-ep137-qwen-code-swarm. Runtime measured 338.051 seconds, with non-silent samples at 8, 162 and 314 seconds. Full listening is not claimed. Evidence saved at df70322e61084daaa6bcc78ae77320cb62c4532c. Confirmed article dates on all six source pages, the paper's CC BY 4.0 notice and Simon Willison’s linked skill blob a56db0697d12882f61a2dfe00e49911fca9f603f. No source republication assumed.
+
+## January 2 UTC 01:45 • Preselection checks
+
+At 8b8309e55db8dffeb35a74be5326d9cdd8dcccc0, all six original metadata rows matched the working story IDs. The discovery check passed for eight candidates across eight domains. The registry partition includes 91 bounded public searches and 390 unreviewed entries. No full reads inferred. Three older stories have dated comparisons, and two have documented searches with no eligible newer same-lane alternative identified. The Arcee date field is day precision for the comparison check. Its full original time is retained separately. The standalone preselection test used the current time as an upper bound only. No selection lock created.
