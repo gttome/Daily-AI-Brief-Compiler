@@ -25,8 +25,52 @@
       "id": "image-rework",
       "title": "Image attempts and rework",
       "description": "Accepted and rejected candidates for each final image.",
-      "status": "NOT_RECORDED",
-      "rows": null,
+      "status": "OBSERVED",
+      "rows": [
+        {
+          "id": "jan02-simon-reviewable-guide",
+          "label": "Turn a recording you own into a guide you can check",
+          "accepted": 1,
+          "rejected": 1
+        },
+        {
+          "id": "jan02-forescape-approval",
+          "label": "Ask what happens next before you approve an agent’s action",
+          "accepted": 1,
+          "rejected": 2
+        },
+        {
+          "id": "jan02-huang-context",
+          "label": "See how earlier words change a model’s next guess",
+          "accepted": 1,
+          "rejected": 1
+        },
+        {
+          "id": "jan02-banyan-source-card",
+          "label": "Make an AI research assistant show where each number came from",
+          "accepted": 1,
+          "rejected": 2
+        },
+        {
+          "id": "jan02-arcee-model-cost",
+          "label": "Measure what an efficient model costs to serve on your hardware",
+          "accepted": 1,
+          "rejected": 0
+        },
+        {
+          "id": "jan02-vllm-queue-affinity",
+          "label": "Test when a busy worker is worth keeping for a follow-up",
+          "accepted": 1,
+          "rejected": 0
+        }
+      ],
+      "total_attempts": 12,
+      "first_pass_accepted": 2,
+      "target": {
+        "first_pass": 4,
+        "max_total_attempts": 8,
+        "window": "ongoing from November 17"
+      },
       "note": "Generation attempts measure rework, not runtime or cost. Quality and publication checks remain separate."
     },
     {
