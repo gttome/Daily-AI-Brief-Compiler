@@ -498,7 +498,7 @@ No current-edition postpublication incident register was available; this is **NO
 - Applied Generative AI for Knowledge Workers: 2 considered, 2 verified in 24 hours, 0 without precise original time.
 - Agents for Everyone: 2 considered, 1 verified in 24 hours, 1 without precise original time.
 - Uncategorized: 2 considered, 0 verified in 24 hours, 2 without precise original time.
-- Rolling article publisher-label counts (5 observed editions, up to seven): {"airia":1,"anthropic":4,"atlassian":1,"datacamp":1,"every":1,"google":2,"google workspace":3,"grant thornton":1,"hamel husain and antaripa saha":1,"hop-on":1,"langchain":2,"microsoft clarity":1,"n8n":1,"openai":3,"physical intelligence":1,"salesforce":3,"sebastian raschka":1,"thinking machines lab":1,"viberrr":1}.
+- Rolling article publisher-label counts (4 observed editions, up to seven): {"airia":1,"anthropic":3,"atlassian":1,"every":1,"google":1,"google workspace":3,"grant thornton":1,"hamel husain and antaripa saha":1,"hop-on":1,"langchain":1,"microsoft clarity":1,"openai":3,"salesforce":3,"sebastian raschka":1,"thinking machines lab":1,"viberrr":1}.
 - dec22-selective-sensors: December 21 research, 72-hour fallback by date precision. Unlike a general product announcement, the study compares sensor configurations on the same events. The SAP annual review lacks a controlled comparison or exception log.
 - dec22-override-review: December 20, 72-hour fallback. The first-party incident chronology documents a missed escalation that newer product announcements cannot establish. The SAP annual review lacks a controlled comparison or exception log.
 - dec22-routing-skill: December 16 extended seven-day fallback. The newer agent identity announcement explains permissions but gives no procedure for routing ambiguous work from a shared inbox. The SAP annual review lacks a controlled comparison or exception log.
@@ -556,8 +556,8 @@ No current-edition postpublication incident register was available; this is **NO
 | Independent Sites final byte verification and reporting recovery | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/recovery/2026-12-22.json) |
 | Observed editorial index retries | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-22/shadow-runs/2026-12-22/editorial/source-item-retries.json) |
 | Published player playback receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-22/shadow-runs/2026-12-22/compiler/postpublish-video-playback.json) |
-| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/07fd8a0561f51ee8b9b7d68f55d4a219acfa8f93/signals/ai-topic-top10/2026-12-21.json) |
-| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/07fd8a0561f51ee8b9b7d68f55d4a219acfa8f93/signals/ai-topic-top10/2026-12-21.aar.json) |
+| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c2d111c5357dfe5d88935df586ecba89c3216efd/signals/ai-topic-top10/2026-12-21.json) |
+| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c2d111c5357dfe5d88935df586ecba89c3216efd/signals/ai-topic-top10/2026-12-21.aar.json) |
 | Compiler Top 10 input snapshot | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-22/shadow-runs/2026-12-22/editorial/trend-input.json) |
 | Top 10 article/video/podcast search coverage | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-22/shadow-runs/2026-12-22/editorial/trend-search-coverage.json) |
 

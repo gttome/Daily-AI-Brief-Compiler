@@ -53,7 +53,7 @@
 - Applied Generative AI for Knowledge Workers: 2 considered, 0 verified in 24 hours, 2 without precise original time.
 - Agents for Everyone: 2 considered, 0 verified in 24 hours, 2 without precise original time.
 - Uncategorized: 4 considered, 0 verified in 24 hours, 4 without precise original time.
-- Rolling article publisher-label counts (4 observed editions, up to seven): {"anthropic":4,"datacamp":1,"every":1,"google":2,"google workspace":3,"hamel husain and antaripa saha":1,"langchain":2,"microsoft clarity":1,"n8n":1,"openai":2,"physical intelligence":1,"salesforce":2,"sebastian raschka":1,"thinking machines lab":1,"viberrr":1}.
+- Rolling article publisher-label counts (3 observed editions, up to seven): {"anthropic":3,"every":1,"google":1,"google workspace":3,"hamel husain and antaripa saha":1,"langchain":1,"microsoft clarity":1,"openai":2,"salesforce":2,"sebastian raschka":1,"thinking machines lab":1,"viberrr":1}.
 - dec21-kernel-ceiling: December 18 original, extended seven-day window. The two vendor tests separate a component ceiling from an optimized baseline. The newer voice episode cannot answer the fidelity question.
 - dec21-memory-window: December 18 original, 72-hour fallback against 12:00 UTC on December 21. The author isolates reserved memory with a fixed prompt. The newer voice discussion addresses response timing, and prior Mistral launch coverage lacked this local measurement.
 - dec21-proposal-scope: December 18 original, extended seven-day window. This separate Workspace rollout supplies a concrete procurement task and access constraints beyond earlier model cost coverage. The voice episode has no written bid comparison.

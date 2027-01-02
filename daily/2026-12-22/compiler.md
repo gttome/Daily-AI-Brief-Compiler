@@ -53,7 +53,7 @@
 - Applied Generative AI for Knowledge Workers: 2 considered, 0 verified in 24 hours, 2 without precise original time.
 - Agents for Everyone: 2 considered, 0 verified in 24 hours, 2 without precise original time.
 - Uncategorized: 2 considered, 0 verified in 24 hours, 2 without precise original time.
-- Rolling article publisher-label counts (6 observed editions, up to seven): {"airia":1,"anthropic":4,"atlassian":1,"box":1,"databricks":1,"datacamp":1,"every":1,"google":2,"google workspace":3,"grant thornton":1,"hamel husain and antaripa saha":1,"hop-on":1,"langchain":3,"microsoft clarity":1,"mistral":1,"n8n":1,"openai":4,"physical intelligence":1,"salesforce":3,"sebastian raschka":1,"thinking machines lab":1,"viberrr":1,"workato":1}.
+- Rolling article publisher-label counts (5 observed editions, up to seven): {"airia":1,"anthropic":3,"atlassian":1,"box":1,"databricks":1,"every":1,"google":1,"google workspace":3,"grant thornton":1,"hamel husain and antaripa saha":1,"hop-on":1,"langchain":2,"microsoft clarity":1,"mistral":1,"openai":4,"salesforce":3,"sebastian raschka":1,"thinking machines lab":1,"viberrr":1,"workato":1}.
 - dec23-forecast-words: 72-hour fallback because the publisher specifies a date without a time. December 22 dated product update. The transcript-to-audio check addresses the strength of a spoken commitment.
 - dec23-return-mileage: December 21, 72-hour fallback. The newer earnings-call update covers spoken estimates. This comparison exposes an omitted rule through two independently calculated budgets.
 - dec23-refund-promises: December 21, 72-hour fallback. The newer coding tutorial requires developer tools. This panel explains a customer-facing financial commitment in plain language.

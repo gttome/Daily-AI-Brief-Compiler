@@ -495,7 +495,7 @@ No current-edition postpublication incident register was available; this is **NO
 - Applied Generative AI for Knowledge Workers: 2 considered, 0 verified in 24 hours, 2 without precise original time.
 - Agents for Everyone: 2 considered, 0 verified in 24 hours, 2 without precise original time.
 - Uncategorized: 2 considered, 0 verified in 24 hours, 2 without precise original time.
-- Rolling article publisher-label counts (6 observed editions, up to seven): {"airia":1,"anthropic":4,"atlassian":1,"box":1,"databricks":1,"datacamp":1,"every":1,"google":2,"google workspace":3,"grant thornton":1,"hamel husain and antaripa saha":1,"hop-on":1,"langchain":3,"microsoft clarity":1,"mistral":1,"n8n":1,"openai":4,"physical intelligence":1,"salesforce":3,"sebastian raschka":1,"thinking machines lab":1,"viberrr":1,"workato":1}.
+- Rolling article publisher-label counts (5 observed editions, up to seven): {"airia":1,"anthropic":3,"atlassian":1,"box":1,"databricks":1,"every":1,"google":1,"google workspace":3,"grant thornton":1,"hamel husain and antaripa saha":1,"hop-on":1,"langchain":2,"microsoft clarity":1,"mistral":1,"openai":4,"salesforce":3,"sebastian raschka":1,"thinking machines lab":1,"viberrr":1,"workato":1}.
 - dec23-forecast-words: 72-hour fallback because the publisher specifies a date without a time. December 22 dated product update. The transcript-to-audio check addresses the strength of a spoken commitment.
 - dec23-return-mileage: December 21, 72-hour fallback. The newer earnings-call update covers spoken estimates. This comparison exposes an omitted rule through two independently calculated budgets.
 - dec23-refund-promises: December 21, 72-hour fallback. The newer coding tutorial requires developer tools. This panel explains a customer-facing financial commitment in plain language.
@@ -554,8 +554,8 @@ No current-edition postpublication incident register was available; this is **NO
 | Independent Sites final byte verification and reporting recovery | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/recovery/2026-12-23.json) |
 | Observed editorial index retries | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-23/shadow-runs/2026-12-23/editorial/source-item-retries.json) |
 | Published player playback receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-23/shadow-runs/2026-12-23/compiler/postpublish-video-playback.json) |
-| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/07fd8a0561f51ee8b9b7d68f55d4a219acfa8f93/signals/ai-topic-top10/2026-12-22.json) |
-| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/07fd8a0561f51ee8b9b7d68f55d4a219acfa8f93/signals/ai-topic-top10/2026-12-22.aar.json) |
+| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c2d111c5357dfe5d88935df586ecba89c3216efd/signals/ai-topic-top10/2026-12-22.json) |
+| Top 10 run after-action receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c2d111c5357dfe5d88935df586ecba89c3216efd/signals/ai-topic-top10/2026-12-22.aar.json) |
 | Compiler Top 10 input snapshot | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-23/shadow-runs/2026-12-23/editorial/trend-input.json) |
 | Top 10 article/video/podcast search coverage | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2026-12-23/shadow-runs/2026-12-23/editorial/trend-search-coverage.json) |
 

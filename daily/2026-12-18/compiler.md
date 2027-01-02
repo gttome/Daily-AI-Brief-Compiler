@@ -53,7 +53,7 @@
 - Applied Generative AI for Knowledge Workers: 2 considered, 0 verified in 24 hours, 2 without precise original time.
 - Agents for Everyone: 2 considered, 0 verified in 24 hours, 2 without precise original time.
 - Uncategorized: 5 considered, 0 verified in 24 hours, 5 without precise original time.
-- Rolling article publisher-label counts (2 observed editions, up to seven): {"anthropic":3,"datacamp":1,"google":2,"hamel husain and antaripa saha":1,"langchain":1,"n8n":1,"physical intelligence":1,"salesforce":1,"thinking machines lab":1}.
+- Rolling article publisher-label counts (1 observed editions, up to seven): {"anthropic":2,"google":1,"hamel husain and antaripa saha":1,"salesforce":1,"thinking machines lab":1}.
 - dec19-score-audit: The newer Codex plug-in release explains one interface. The audit gives teams a way to separate a grading defect from a bad model response across many tasks.
 - dec19-spoken-draft: The newer live-model safety card studies model behavior on evaluation samples. Desktop dictation gives an office writer a specific way to compare promises before sending.
 - dec19-parallel-brief: The newer live-model safety card describes streaming safeguards. The parallel chart, page and model demonstration lets a project lead check consistency across multiple drafts.
