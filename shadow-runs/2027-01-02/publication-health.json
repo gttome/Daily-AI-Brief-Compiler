@@ -1,8 +1,8 @@
 {
   "schema_version": "daily-compiler-publication-health-v1",
   "edition_date": "2027-01-02",
-  "status": "BLOCKED_PUBLICATION",
-  "observed_at": "2027-01-02T01:58:28.895Z",
+  "status": "READER_STAGED",
+  "observed_at": "2027-01-02T02:19:58.087Z",
   "events": [
     {
       "status": "BLOCKED_PUBLICATION",
@@ -22,19 +22,16 @@
         "duration_seconds": 109.1,
         "source_head": "3c3861c36fc19fe77825df9c975df1153b511aac"
       }
+    },
+    {
+      "status": "READER_STAGED",
+      "stage": "ISOLATED_READER",
+      "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/53233027679",
+      "observed_at": "2027-01-02T02:19:58.087Z",
+      "attempt": 1
     }
   ],
-  "outstanding_blocker": {
-    "stage": "READER_COMPATIBILITY",
-    "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/53232354856",
-    "reader_failure": {
-      "code": "PRACTICE_DURATION_OUT_OF_RANGE",
-      "duration_seconds": 109.1,
-      "source_head": "3c3861c36fc19fe77825df9c975df1153b511aac"
-    },
-    "first_observed_at": "2027-01-02T01:58:28.895Z",
-    "next_action": "Read the exact failed job; check original source dates, fallback comparisons, reader and Watchlist schema. Correct only the observed cause and rerun the existing gate."
-  },
+  "outstanding_blocker": null,
   "last_recorded_blocker": {
     "status": "BLOCKED_PUBLICATION",
     "stage": "READER_COMPATIBILITY",
