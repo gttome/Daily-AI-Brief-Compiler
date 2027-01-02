@@ -55,3 +55,10 @@ This is a media-gate pass only. Selection remains unlocked, reader staging is fa
 ### Current owner and next action
 
 Lease `recovery/leases/2027-01-02-production.json` remains owned by `monitor-jan02-1798849398796` and was version-checked/refreshed through 01:18 UTC because the existing Primary recovery run remains active. Checkpoint `recovery/checkpoints/2027-01-02.json` now records the exact PASS and current head, with pending stage `CONTINUE_EDITORIAL`. Next mandatory work is final source/rights/Watchlist and podcast review, pre-lock coverage review, 2/2/2 selection lock with exactly one Agent Skills story, reader build and verification, then READER_STAGED handoff to the existing image worker. No image dispatch, public activation, duplicate workflow, paid service or schedule change occurred.
+
+
+## 2027-01-02 01:16 UTC — continuation boundary
+
+The existing monitor continuation `64baba79-5c88-8326-a138-fc0ade7c7a69` ended after its 30-minute execution budget without a new shadow commit. The exact branch head remained `c672c290e4291fe45db3801476b34a5e19c90caf`; compiler state remained `RESEARCH`, `selection_locked=false`, `reader_staged=false`, `image_job=false`, and `publication=false`. This timeout is recorded as an execution boundary, not a success or a reason to replay the protected video probe.
+
+The preceding Primary pass completed six reader exercises and six two-host scripts, but did not create a signed selection lock, bundle, reader build or staged handoff. Remaining mandatory checks are final source/rights/Watchlist evidence, two podcast archive/rotation checks, pre-lock coverage review, 2/2/2 selection lock with exactly one Agent Skills story, reader build and protected verification, READER_STAGED handoff, sole image-worker dispatch, six-image QA, live exact-revision verification and final AAR/archive closeout. The active Jan2 lease remains with the monitor through its recorded expiry; no duplicate writer, image job, public activation or paid dependency was started.
