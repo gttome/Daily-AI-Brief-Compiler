@@ -3,8 +3,8 @@
   "edition": "2027-01-02",
   "execution_id": "jan02-resume-1798848996782",
   "role": "Primary",
-  "heartbeat_utc": "2027-01-02T01:45:46.707Z",
-  "shadow_sha": "8b8309e55db8dffeb35a74be5326d9cdd8dcccc0",
+  "heartbeat_utc": "2027-01-02T01:54:09.764Z",
+  "shadow_sha": "3c3861c36fc19fe77825df9c975df1153b511aac",
   "completed_paths": [
     {
       "path": "shadow-runs/2027-01-02/editorial/trend-input.json",
@@ -14,10 +14,6 @@
       "path": "signals/ai-topic-top10/2027-01-01.json",
       "blob": "674017b258bf5e7be9efca3c7657aecd23c25860",
       "sha256": "7b6a6eff6488aab49fca2b004991ecb84b5dea7ea54fa3ffdb15cd3b98c46820"
-    },
-    {
-      "path": "shadow-runs/2027-01-02/editorial/trend-search-coverage.json",
-      "blob": "afd108c3c290b3a7ac595b89209dfbfcb55cb670"
     },
     {
       "path": "shadow-runs/2027-01-02/editorial/video-source-sweep-working.json",
@@ -34,10 +30,6 @@
     {
       "path": "shadow-runs/2027-01-02/editorial/primary-shortlist-working.json",
       "blob": "22b382e1436b6eefa28eabefa5c691bd2d04e824"
-    },
-    {
-      "path": "shadow-runs/2027-01-02/compiler-state.json",
-      "blob": "bceafb5c512256dcfa6ebc444af3ef17ee960bd7"
     },
     {
       "path": "shadow-runs/2027-01-02/editorial/preseal-video-request.json",
@@ -98,12 +90,39 @@
     {
       "path": "shadow-runs/2027-01-02/editorial/podcast-archive-and-feed-review.json",
       "blob": "69b616fcf8c92ea913de5be66f94badf0704f0a4"
+    },
+    {
+      "path": "shadow-runs/2027-01-02/editorial/story-source-read-review.json",
+      "blob": "e6a124f21a5e3ee8d7f9372384ca317bd99aa193"
+    },
+    {
+      "path": "shadow-runs/2027-01-02/edition-bundle.json",
+      "blob": "a91e16181820e6d70cb33a0b8291901bde109357"
+    },
+    {
+      "path": "shadow-runs/2027-01-02/compiler-state.json",
+      "blob": "3a290e7da8a97ed025d864d4cf6e2f9e67bfd0ef"
+    },
+    {
+      "path": "shadow-runs/2027-01-02/editorial/trend-search-coverage.json",
+      "blob": "cdaf0bec14e04e38de96177423959a961b979627"
+    },
+    {
+      "path": "shadow-runs/2027-01-02/editorial/podcasts.json",
+      "blob": "b87b0f2578fb03c067b5086b43285ca6b7505d2d"
+    },
+    {
+      "path": "shadow-runs/2027-01-02/editorial/phase-one.json",
+      "blob": "abdd74312857280955b353dfc085752e2d26c39b"
+    },
+    {
+      "path": "shadow-runs/2027-01-02/editorial/in-practice.json",
+      "blob": "df91b5af662a43775bfdd3e57175beda550023ee"
     }
   ],
-  "pending_stage": "CONTINUE_EDITORIAL",
+  "pending_stage": "BUNDLE_READY",
   "next_actions": [
-    "Merge article-discovery-and-metadata.json source_discovery_audit and source_metadata into the six exact independent-story-copy-working.json IDs. Validation passed for metadata, comparisons and discovery. Full reads are separate. Use podcast-archive-and-feed-review.json, both RSS IDs and rotation checks clear.",
-    "Verify full-source reading, Watchlist, topical fairness and exact media age. Assemble edition bundle, run full validator and stage reader. Dispatch sole image worker on verified READER_STAGED."
+    "Check signal 53232236407 and protected reader staging before image dispatch."
   ],
   "owner_intervention": true,
   "publication": false,
@@ -140,7 +159,7 @@
   "actual_publication": false,
   "protected_video_request_created": true,
   "note": "Owner early publish override scoped to Jan2. Protected video PASS is valid; monitor continuation hit execution budget before selection lock. No release claim.",
-  "workflow_id": 53223519773,
+  "workflow_id": 53232236407,
   "workflow_attempt": 1,
   "production_invocation_id": "bd6fbec3-6788-832e-8501-e62ffbff5f20",
   "scheduled_for_utc": "2027-01-02T01:15:00Z",
@@ -153,5 +172,6 @@
     "state": "WAITING_FOR_VERIFIED_READER",
     "dispatch": false,
     "next_action": "When exact READER_STAGED job exists verify six IDs, current revision and absence of a valid dispatch."
-  }
+  },
+  "attempt": 1
 }
