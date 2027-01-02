@@ -28,3 +28,30 @@ The owner again requested immediate release and approved the 8–30 day educatio
 ## January 2 UTC 00:21 • Archive rejection
 
 Run 53221926681 failed six-candidate validation because only three were included. I restored six. Run 53222110343 was cancelled by a second replacement (ffd0bbf3). Its run 53222155623 identified both AWS and OpenAI as archived repeats before playback. These are archive failures, not player failures. Removed both. Revision 9b5db8a05f103ebbec6aa5c68373a54f86c54b37 restores the untested StarkMind interview with Brooks and TheCircle and all six reviews. Do not supersede this request while checking. All six shortlisted original article pages fetched successfully, pending full editorial review.
+
+
+## 2027-01-02 00:54 UTC — protected media handoff and recovery continuation
+
+Owner requested immediate Jan 2 publication for the Chicago Jan 1 cycle. The Jan 1 Top 10 signal remains independently pinned to edition 2027-01-02 (blob `674017b258bf5e7be9efca3c7657aecd23c25860`, SHA-256 `7b6a6eff6488aab49fca2b004991ecb84b5dea7ea54fa3ffdb15cd3b98c46820`). Exact trend coverage remains 30/30. The prior Primary handoff was stale at `VERIFY_PROTECTED_VIDEO_RECEIPT`; the monitor refreshed the production lease and checkpoint under the existing single-writer ownership.
+
+### Required preflight and video policy
+
+- Protected main `docs/automation/DEC17.md` and `DELIVERY_CUTOVER.md` were read before recovery.
+- `recovery/editorial-progress.md`, `recovery/video-policy.md`, and `recovery/dec21-preflight.mjs` were read from operations-reports.
+- `dec21-preflight.mjs 2027-01-02 jan01-watchlist.json` executed locally. The preflight reported 67 active Watchlist topics, a six-day discovery drought, and required expansion to two unused source families if no qualified new topic emerged. It also required exact-head and receipt recheck. A review-file invocation was rejected as wrong-edition evidence; no invalid review was credited. The prior-only run returned discovery-only educational leads; none were treated as a playback or selection pass.
+- The video policy's immediate route-rotation rule was applied. Robotics Compact, StarkMind and Rick Hightower publisher routes returned protected HTTP 403; AWS/OpenAI alternatives were rejected as archive repeats; IBM YouTube was rejected because signed-out advancing HTML5 playback was unavailable. No unchanged failing route was retried.
+- The owner-supplied Drive Memory candidate was retained as discovery-only fallback evidence. It was not substituted or credited because the current exact request had already obtained a protected pass and no protected Drive Memory receipt exists.
+
+### Exact protected result
+
+At current shadow head `c672c290e4291fe45db3801476b34a5e19c90caf`, the exact request blob is `ec394f865533839fff0062d0326dcf4cae462c4f` with request SHA-256 `dc7763cae3ef616a12f350cb9f45515021f19a030f7471dfac0eec1e33a6ae47`. Existing Actions page and direct job inspection identified run **53223519773**, completed SUCCESS. Signed receipt blob `3cbc6d685ad5845cfad95c1763de28e2d356510b` reports **PASS**, archive **CLEAR** (107 editions / 214 archived programs), and signed-out advancing playback with duration matches for all three distinct programs:
+
+1. Xerj / vid.hspoz.pl — expected 311s, observed 311.190333s.
+2. Richard Brooks — expected 333.45s, observed 333.45s.
+3. TheCircle.ai — expected 295.961s, observed 295.961s.
+
+This is a media-gate pass only. Selection remains unlocked, reader staging is false, image job is false, publication is false, and no Jan 2 live claim is made.
+
+### Current owner and next action
+
+Lease `recovery/leases/2027-01-02-production.json` remains owned by `monitor-jan02-1798849398796` and was version-checked/refreshed through 01:18 UTC because the existing Primary recovery run remains active. Checkpoint `recovery/checkpoints/2027-01-02.json` now records the exact PASS and current head, with pending stage `CONTINUE_EDITORIAL`. Next mandatory work is final source/rights/Watchlist and podcast review, pre-lock coverage review, 2/2/2 selection lock with exactly one Agent Skills story, reader build and verification, then READER_STAGED handoff to the existing image worker. No image dispatch, public activation, duplicate workflow, paid service or schedule change occurred.
