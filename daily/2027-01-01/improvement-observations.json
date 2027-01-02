@@ -6,7 +6,7 @@
     "compile-receipt.json": "0934a0fdf71d8f89fa0daff534876911e9bc4dfd3b1f2231d9d783570e1e7450",
     "compiler-state.json": "caa04c6e1d286aa4b258f7d363a150009e08455aca55f3de6e767185e6984458",
     "edition-bundle.json": "748560a61674c58f379d9ac2bf74780c84375b5d57e4966509bca5eacfc26299",
-    "image-after-action.json": "058cd997b50b973076e42d696c20642d7a625f3c0121ff33ebac84a042ab529e",
+    "image-after-action.json": "c02083bb504b51403e6d3d3e39a992a5d6991e9baba19652873b570e661c3704",
     "image-context-reviews.json": "1640f86ee35bf3a6711e86882cad7b6efa26e3dd64e2582fc8e72c23ba8f659a",
     "image-job.json": "94b6caca4d173d4e34468e2e5051d18bfd28c690d032f730f28c4c61c073d891",
     "image-manifest.json": "6a2c41dfb2a7ffedcb5f83f0edd447b412dc73e34c47af3a651e186e1f3b646f",
@@ -24,23 +24,24 @@
     "published-watchlist.json": "a4132cfb71d1d8628f39b5448b2e2a0ebb65a5cab4ea0f603bcf07b872b4cf8b",
     "reader-readiness.json": "8c7ae49d808a27f4967af66fdbc58bce2a6150b6cf3fae91a704d71e56a420f2",
     "recent-article-history.json": "eab9135dca372a500545ca5f6e5ad63a6d33e55f10e3362a814cdf2c5ef6b84c",
+    "recovery-receipt.json": "c7d09d8906bd3fe41f5b1276b06755b245b5a15fcf1e2819b888c82a30132610",
     "source-item-census.json": "41a76cb22ba812e6c12c5dd0c2fe72c221c96e88ff61e144a34aa6ebb2fd24ae",
     "source-item-retries.json": "a64f067dcac2214f0219e7f7242409f23fdbca0463d686e99be6c0a36ca8f8cf",
     "top10-baseline.json": "bcb0e6514cc428837f729b3590505394e8051610aa9cf8eaa8cd9544bcba2a37",
     "top10-outcome-baseline.json": "c17bf2b7b954838b40b9a8ea71ac49ebd1c7a87a802ba5909c2d5ae4b2cdc4bc",
-    "top10-previous-aar.json": "072b7e04a7fc3e05e84640ad221e26d6c5dc57f9288ca5bd053b7557d6d1cfc0",
+    "top10-previous-aar.json": "4017f283d0cd5e3e1f9ce414a4923716b7599a2800fb63bdd413fdc1b74cfcff",
     "top10-previous-report.json": "fe3306a08648febd4f493b356c97d5d0d894e82ebaa3c2581997d4372c56f5d0",
-    "top10-report-source.json": "c065d7c82034d33608abc2dc5684582e6ce19888e14fb8eeedc798405571a7a6",
+    "top10-report-source.json": "81f0d1e5d6d0e85ccf6e4508e7b3a32b3a88c60f4ab713237dc5843c935df0d0",
     "top10-report.json": "7b6a6eff6488aab49fca2b004991ecb84b5dea7ea54fa3ffdb15cd3b98c46820",
     "trend-consumed-report.json": "7b6a6eff6488aab49fca2b004991ecb84b5dea7ea54fa3ffdb15cd3b98c46820",
-    "trend-consumed-source.json": "ca7b1845942035bf19dd1803a60c6ad976c8bd7cbefc71edd4a3cdbb6c0bac14",
+    "trend-consumed-source.json": "c0dac15ef5b771456a46263e45f3e7fba07b8752a509a44fc0dd37cf4ed4ee72",
     "trend-consumed-verification.json": "a1c85ccdb43e19860958dd0bcad373b5437f75058f2f8887defbd3866db8a816",
     "trend-input.json": "6e0313564f683d333c503e2dc610ac144b70f37309de00a494ad79e74b4d8b9e",
     "trend-search-coverage.json": "4491284fa06125eec20cbde49af6264d7bdfb7fe5420a684db0afd84ff5efc8c",
     "video-playback-failures.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
   },
   "production_state": {
-    "compiler": "NOT_VERIFIED",
+    "compiler": "VERIFIED",
     "premium_images": "RELEASE_AND_VISUAL_VERIFIED",
     "top10_search": "RECEIPTS_OBSERVED",
     "autonomy": "FAIL_OWNER_RECOVERY"
@@ -537,7 +538,7 @@
     "coverage_denominator": 481,
     "first_pass_accepted": 2,
     "image_attempts": 12,
-    "top10_linked_items": null,
+    "top10_linked_items": 3,
     "publication_failures": 2
   },
   "failures": [
@@ -1101,9 +1102,17 @@
     }
   ],
   "video_publisher_families": {
-    "status": "NOT_RECORDED",
-    "families": [],
-    "original_programs": 0
+    "status": "VERIFIED",
+    "families": [
+      "publisher-host:vid.hspoz.pl",
+      "publisher-host:richard-brooks.com"
+    ],
+    "original_programs": 2,
+    "source_urls": [
+      "https://vid.hspoz.pl/static/web-videos/504d626e-55ce-4a46-8d94-6d0c64c1d95a-0.mp4",
+      "https://richard-brooks.com/essays/presssend/humans-press-send.mp4"
+    ],
+    "evidence": "validated_original_publisher_identity_in_selected_edition_bundle"
   },
   "video_discovery": {
     "status": "RECORDED",

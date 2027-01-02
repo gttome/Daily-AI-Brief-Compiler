@@ -1,12 +1,12 @@
-**🟨 RELEASE PARTIAL**
-**TOP 10 PARTIAL** · **🟨 COMPILER UNVERIFIED** · **🟦 IMAGES 6/6 RELEASED** · **🟪 VISUAL QA 24/24 PASS**
+**🟩 RELEASE COMPLETE**
+**TOP 10 PARTIAL** · **🟩 COMPILER VERIFIED** · **🟦 IMAGES 6/6 RELEASED** · **🟪 VISUAL QA 24/24 PASS**
 
 # Daily AI Brief — Unified Production After-Action Report
 **Edition:** January 2, 2027 · **Production evening:** 2027-01-01 · **Timezone:** America/Chicago
 **Primary public reader:** [Open 2027-01-02 Brief](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2027-01-02/) · **Repository:** [Daily-AI-Brief-Compiler](https://github.com/gttome/Daily-AI-Brief-Compiler)
 
 > **IMPORTANT — VERIFIED PRODUCTION RESULT**
-> **Executive release result: PARTIAL.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **RECEIPTS_OBSERVED**. Compiler public status: **NOT VERIFIED**. Image release: **RELEASED_VERIFIED**. Direct 24-context visual quality: **24/24 PASS**. Autonomous completion: **FAIL_OWNER_RECOVERY**. Missing evidence must not be promoted to a success claim.
+> **Executive release result: COMPLETE.** This is the single management-facing report covering Top 10 topic discovery, the editorial Compiler, published Brief and premium-image run. **Entire-system evidence: PARTIAL.** Top 10 report: **partial**; Compiler handoff: **RECEIVED_SNAPSHOT_BOUND**; guided searches: **RECEIPTS_OBSERVED**. Compiler public status: **VERIFIED**. Image release: **RELEASED_VERIFIED**. Direct 24-context visual quality: **24/24 PASS**. Autonomous completion: **FAIL_OWNER_RECOVERY**. Missing evidence must not be promoted to a success claim.
 
 **🕒 Production stage durations:** **Top 10 Not recorded** · **Compiler final seal window 28m 27s** · **Premium Images Not independently recorded** (evidence-bounded elapsed times; the start/end events differ).
 
@@ -193,9 +193,15 @@ Generation attempts measure rework, not runtime or cost. Quality and publication
 
 ### Top 10 links to published items
 
-![Top 10 links to published items: not recorded](charts/top10-selection.svg)
+![Top 10 links to published items: recorded results](charts/top10-selection.svg)
 
-**Not recorded:** current-edition evidence is missing or inconsistent.
+**3 of 10 unique published items link to Top 10 topics.**
+
+| Format | Linked to Top 10 | Other items |
+|---|---:|---:|
+| Articles | 3 | 3 |
+| Videos | 0 | 2 |
+| Podcasts | 0 | 2 |
 
 No selection quota. Topic linkage does not establish better quality, popularity or causal improvement.
 
@@ -212,7 +218,7 @@ One edition at a time. Missing evidence is not zero. Trend claims require compar
 | Top 10 received by Compiler | **RECEIVED_SNAPSHOT_BOUND** | Exact report snapshot bytes; consumed commit separately corroborated: YES |
 | Top 10 guided article/video/podcast searches | **RECEIPTS_OBSERVED** | Actual source-search receipts and selected/rejected topic outcomes |
 | Top 10 stage duration | **Not recorded** | Same-cycle run receipt only; no runtime or usage estimate |
-| Editorial publication | **NOT VERIFIED** | State and public reader integrity receipt |
+| Editorial publication | **PASS** | State and public reader integrity receipt |
 | **Unattended autonomy (separate from publication)** | **FAIL_OWNER_RECOVERY** | Owner incident receipt takes precedence over unverified producer self-attestation |
 | Recorded protected publishing gate failures | **2** | Actual same-edition GitHub failure sidecar only; earlier unrecorded failures remain unknown |
 | Articles | **6** | Exactly 2 technical / 2 knowledge-worker / 2 agents required |
@@ -264,7 +270,7 @@ flowchart TD
   F --> G["Pages release and 24 visual reviews"]
   classDef done fill:#dff6eb,color:#165c39,stroke:#168052,stroke-width:2px
   classDef uncertain fill:#fef3c7,color:#804c14,stroke:#d99412,stroke-width:2px
-  class A,B,C,D uncertain
+  class A,B,C,D done
   class E,F,G done
   class T uncertain
 ```
@@ -459,8 +465,8 @@ Live image hashes verified: 6 / 6. Contexts: 24 passed, 0 issue(s), 0 gap(s) out
 |---|:---:|
 | Canonical reader build | ✅ |
 | Reader parity | ✅ |
-| Public verification of dated edition | Not yet evidenced |
-| Final selector byte verification | NOT VERIFIED |
+| Public verification of dated edition | ✅ |
+| Final selector byte verification | 31/31 exact bytes at eac9e485e4af6a898afb10bce2a96326d5ddf679 |
 | Scope | Byte-level delivery evidence only; full live feature checks, source-directory interactions and private archive verification remain independently reported by the monitor. |
 | Previous editions preserved | ✅ |
 | Permanent story routes and feeds | ✅ |
@@ -545,6 +551,7 @@ No current-edition postpublication incident register was available; this is **NO
 | Stage | Verified issue | Corrective action |
 |---|---|---|
 | Native saved-pixel review | Six candidates required correction: scenery, generic consequences, missing capital context and incomplete source-record identity. | Each changed prompt was frozen and preflighted before its native correction; exact final byte bindings are preserved. |
+| Unified reporting convergence | The expected dated recovery receipt path was absent even though real final-selector verification was present in image and independent monitor evidence. | Preserved original evidence and wrote a correctly attributed final-selector reporting receipt; the existing proof validator passed without changing its checks or the public reader. |
 
 > **OPERATIONAL NOTE**
 > This report distinguishes a published and verified production outcome from scheduler metadata exposed to another conversation. Lack of a live host heartbeat in a separate normal chat is not a Compiler production failure.
@@ -611,7 +618,7 @@ No current-edition postpublication incident register was available; this is **NO
 ### Watchlist and recovery
 
 - Sealed Watchlist: 1 new / 0 updated / 0 carried / 0 dropped. Not recorded
-- Existing recovery receipt: not recorded.
+- Existing recovery receipt: recorded; inspect the edition-scoped recovery JSON for actual runner and outcome.
 
 ## Next-edition operating handoff
 
@@ -640,7 +647,7 @@ No current-edition postpublication incident register was available; this is **NO
 | Independent Sites final byte verification and reporting recovery | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/operations-reports/recovery/2027-01-02.json) |
 | Observed editorial index retries | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2027-01-02/shadow-runs/2027-01-02/editorial/source-item-retries.json) |
 | Published player playback receipt | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2027-01-02/shadow-runs/2027-01-02/compiler/postpublish-video-playback.json) |
-| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/420b83ee2d0818e52ff945448ac567bdd5f5ab5d/signals/ai-topic-top10/2027-01-01.json) |
+| Top 10 ranked topic report | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/c434b330f0a3f2900ebb012a7b35b088f6f3c4dd/signals/ai-topic-top10/2027-01-01.json) |
 | Compiler Top 10 input snapshot | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2027-01-02/shadow-runs/2027-01-02/editorial/trend-input.json) |
 | Top 10 article/video/podcast search coverage | [Open receipt](https://github.com/gttome/Daily-AI-Brief-Compiler/blob/shadow/2027-01-02/shadow-runs/2027-01-02/editorial/trend-search-coverage.json) |
 
@@ -661,7 +668,7 @@ Edition **2027-01-02**. Measurements use 7/7 recorded editions in this window. M
 
 | Priority | Observed issue | Existing owner / next correction | When |
 |---|---|---|---|
-| P1 | 2 failed protected publication gates were recorded (1 unclassified causes). | Compiler / Recovery: Read original failed job logs, record real causes and move the relevant existing validation before the next readiness signal; do not replay the released edition. | Immediate, if ownership and gates allow |
+| P1 | 2 failed protected publication gates were recorded (1 unclassified causes). | Compiler / Recovery: Read original failed job logs, record real causes and move the relevant existing validation before the next readiness signal; do not replay the released edition. | Next genuine run |
 | P1 | 6 rejected image candidates preceded the verified six-image release. | Images: Inspect saved rejection evidence and apply source-specific geometry, causal-arrow and label corrections before the next native generation. | Next genuine run |
 
 Findings are observational and do not claim a repair was executed by the reporter.
@@ -758,14 +765,14 @@ Pending: 0; overdue: 0; reviewed: 63. Implemented controls await measured result
 | 2026-12-30 | 16/481 (3%) | Not recorded | Not recorded | 0 | Not recorded |
 | 2026-12-31 | 13/481 (3%) | 5 | 8 | 0 | 2 |
 | 2027-01-01 | 294/481 (61%) | 5 | 7 | 1 | 1 |
-| 2027-01-02 | 91/481 (19%) | 2 | 12 | 2 | Not recorded |
+| 2027-01-02 | 91/481 (19%) | 2 | 12 | 2 | 3 |
 
 | Measure | Recorded editions | Window median |
 |---|---:|---:|
 | coverage percent | 7 | 19 |
 | first pass accepted | 6 | 5 |
 | image attempts | 6 | 7 |
-| top10 linked items | 5 | 2 |
+| top10 linked items | 6 | 2.5 |
 | publication failures | 7 | 1 |
 
 Recorded source-set identities are comparable in this window.
@@ -1330,7 +1337,7 @@ Compare the next three genuinely eligible editions; these observations do not es
 
 ### Video publisher diversity and candidate qualification
 
-Seven-edition measurement: **INCOMPLETE**. Publisher families: **4**; largest family's slots: **3**; HHI: **0.3125**; prospective variety target: **NOT_EVALUABLE**.
+Seven-edition measurement: **INCOMPLETE**. Publisher families: **5**; largest family's slots: **3**; HHI: **0.24**; prospective variety target: **NOT_EVALUABLE**.
 
 Apple Developer and PBS share: unreported until all seven editions have verified publisher identities.
 
@@ -1338,8 +1345,9 @@ Apple Developer and PBS share: unreported until all seven editions have verified
 |---|---:|
 | publisher-host:audio.nerranetwork.com | 3 |
 | publisher-host:peertube.eom.dev | 1 |
+| publisher-host:richard-brooks.com | 1 |
 | publisher-host:thecircle.ai | 3 |
-| publisher-host:vid.hspoz.pl | 1 |
+| publisher-host:vid.hspoz.pl | 2 |
 
 | Edition | Sources attempted | Candidate-bearing routes | Qualified/played from routes |
 |---|---:|---:|---|
