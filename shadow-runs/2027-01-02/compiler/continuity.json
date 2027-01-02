@@ -1,0 +1,57 @@
+{
+  "edition_date": "2027-01-02",
+  "execution_id": "primary-jan02-early-1798846159668",
+  "attempts": [
+    {
+      "run": "53232354856",
+      "attempt": "1",
+      "digest": "748560a61674c58f379d9ac2bf74780c84375b5d57e4966509bca5eacfc26299",
+      "verified": false,
+      "observed_at": "2027-01-02T01:58:29.275Z",
+      "stage": "READER_COMPATIBILITY",
+      "optional": null,
+      "preflight": {
+        "issues": [],
+        "advisory": true
+      }
+    }
+  ],
+  "incidents": [
+    {
+      "stage": "PRESEAL_VIDEO",
+      "run": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/53221926681",
+      "attempt": 1,
+      "observed_at": "2027-01-02T00:19:45.256Z",
+      "occurrence": 1,
+      "reason": null,
+      "publication_recovered_at": null,
+      "seconds_to_reader": null
+    },
+    {
+      "stage": "READER_COMPATIBILITY",
+      "run": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/53232354856",
+      "attempt": 1,
+      "observed_at": "2027-01-02T01:58:28.895Z",
+      "occurrence": 1,
+      "reason": null,
+      "publication_recovered_at": null,
+      "seconds_to_reader": null
+    }
+  ],
+  "priorities": [
+    {
+      "stage": "PRESEAL_VIDEO",
+      "count": 1,
+      "prevention": "Check signed-out advancing playback before lock",
+      "recovery": "Review the next distinct qualified reserve and preserve other selections",
+      "evidence": "preseal-video-receipt.json"
+    },
+    {
+      "stage": "READER_COMPATIBILITY",
+      "count": 1,
+      "prevention": "Run compatibility against the current prior Watchlist",
+      "recovery": "Repair the exact field and repeat parity checks",
+      "evidence": "built-reader-verification.json"
+    }
+  ]
+}
