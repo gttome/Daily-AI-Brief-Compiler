@@ -128,3 +128,12 @@ Local Chromium failed to load directly and the local retry crashed. Used the act
 - six-up-contact-sheet.png · 4258787 bytes · da05fc30af730aee83b02bba2c3359ed950f8292cd6f915bb91e3df48624aea7
 
 Follow-up for the next cycle: keep edition targeting current, release dispatch ownership promptly, check native ownership independently and measure practice recordings before final submission.
+
+
+## 2027-01-02T03:45Z — direct signed-out live recheck
+
+The protected release receipt reported `RELEASED_VERIFIED`; I independently reopened the public Jan 2 edition and its six media routes in the signed-out browser after the earlier transient sixth-image response. The dated page rendered **January 2, 2027**, six articles, two videos, two podcasts, Watchlist (1 new / 67 carried), and the Top 10 link. All six image routes resolved as 1200×630 images and were visually reviewed; the vLLM route initially returned the site's temporary-unavailable page, then loaded successfully on immediate recheck and was visually confirmed. This transient was not treated as a pass until the retry succeeded. No content, selector, lease, schedule, or worker ownership was changed.
+
+The live release remains tied to image-only run [53241148895](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/53241148895), protected package [PR #664](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/664), release receipt blob `518a2f1dd916505e6ab549f9388d6190ba52db96`, bundle SHA-256 `748560a61674c58f379d9ac2bf74780c84375b5d57e4966509bca5eacfc26299`, and six published SHA-256 image objects already recorded above. The direct live edition is https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2027-01-02/.
+
+Remaining non-blocking notes: the protected pages-budget report retains a -48,101,122-byte forecast risk, and platform billing remains unknown. No unattended-operation claim is made; the owner-requested early intervention is recorded.
