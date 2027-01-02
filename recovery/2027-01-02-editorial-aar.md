@@ -89,3 +89,6 @@ Reviewed six main texts and corrected Neo-Flash vs Neo-Lite. Verified both podca
 
 ### 01:55 UTC • Protected validation passed
 [Signal 53232236407](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/53232236407) passed full archive, reader compatibility, practice, podcast, capacity and signed-out playback checks. [Compiler 53232354856](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/53232354856) started on protected main beb0bdce57d1c64ffcb88a0be9f509c49fcf12d4. Jan 1 retained pending final activation.
+
+### 01:59 UTC • Audio recovery and worker correction
+Compiler 53232354856 failed READER_COMPATIBILITY at the first synthesized practice track (109.1 seconds, required 120–180). Added a distinct worked test to each of the six similarly sized scripts, passed script bindings and resubmitted only in-practice.json at fbdd5ef0a04b9fb0e93f5a0f7de6a749a8ff9848, run 53232828953. Preserved original selection, digest and video receipts. Found existing image task scoped to Jan 1 only. Corrected its two edition references to Jan 2 and read back identical remaining instructions and active schedule. No image dispatch yet.
