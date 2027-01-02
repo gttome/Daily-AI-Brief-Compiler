@@ -3,8 +3,8 @@
   "edition": "2027-01-02",
   "execution_id": "jan02-resume-1798848996782",
   "role": "Primary",
-  "heartbeat_utc": "2027-01-02T01:59:56.401Z",
-  "shadow_sha": "fbdd5ef0a04b9fb0e93f5a0f7de6a749a8ff9848",
+  "heartbeat_utc": "2027-01-02T02:22:47.910563Z",
+  "shadow_sha": "734dd39cc7e9b44ea23c25d38d410ebd535ddc54",
   "completed_paths": [
     {
       "path": "shadow-runs/2027-01-02/editorial/trend-input.json",
@@ -120,16 +120,18 @@
       "blob": "bbda4f0794cef10688f1decdb00bbebd592eb09b"
     }
   ],
-  "pending_stage": "BUNDLE_READY",
+  "pending_stage": "IMAGE_WORKER_RUNNING",
   "next_actions": [
-    "Check revised practice duration in protected compiler after 53232828953."
+    "Monitor existing image worker run 4cb08115-dfec-8326-99e2-7e302b62d817.",
+    "Verify six approved hashes, 24 visual reviews, R2/site live bytes and exact public revision.",
+    "Finalize recovery AAR and archive only after live verification."
   ],
   "owner_intervention": true,
   "publication": false,
-  "owner": "jan02-resume-1798848996782",
+  "owner": "monitor-jan02-b91b57da0b8083319ad41a266faceb55",
   "observed_runtime": "ChatGPT Work Mode managed Codex with connected GitHub tools",
   "billing": "UNKNOWN",
-  "selection_locked": false,
+  "selection_locked": true,
   "protected_main": "beb0bdce57d1c64ffcb88a0be9f509c49fcf12d4",
   "canonical_lease_path": "recovery/leases/2027-01-02-production.json",
   "progress": {
@@ -137,9 +139,9 @@
     "source_specific_video_searches_completed": 91,
     "public_players_observed_advancing": 7,
     "video_protected_receipt": true,
-    "selection_locked": false,
-    "reader_staged": false,
-    "image_job": false,
+    "selection_locked": true,
+    "reader_staged": true,
+    "image_job": true,
     "publication": false,
     "featured_podcast_candidates_with_timeline_and_audio_decode": 2,
     "proposed_story_slots": 6,
@@ -169,9 +171,15 @@
   "release_blocker": "Unsealed editorial bundle. No dated staged job and no live revision.",
   "handoff_to": "Daily AI Brief — End-to-End Production Monitor",
   "image_handoff": {
-    "state": "WAITING_FOR_VERIFIED_READER",
-    "dispatch": false,
-    "next_action": "When exact READER_STAGED job exists verify six IDs, current revision and absence of a valid dispatch."
+    "state": "PUBLISHED_PENDING",
+    "dispatch": true,
+    "dispatch_requested_at": "2027-01-02T02:22:40.026515Z",
+    "image_task_id": "6ad6310597b0819096a8d0f1b46bffc9",
+    "image_run_id": "4cb08115-dfec-8326-99e2-7e302b62d817",
+    "source_commit_sha": "ad3ed9cf5ef9ded72b09392bc0261a75996bda72",
+    "job_path": "site/image-jobs/2027-01-02/job.json",
+    "job_sha": "e411fdca94c300ec544d63d2ccf4b0c17111f6b6",
+    "bundle_sha256": "748560a61674c58f379d9ac2bf74780c84375b5d57e4966509bca5eacfc26299"
   },
   "attempt": 1
 }
