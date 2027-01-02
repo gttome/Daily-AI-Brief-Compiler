@@ -146,3 +146,7 @@ After the trial window closed, the exact dated Monitor receipt (`consolidation/v
 ## 2027-01-02T04:15Z — continuity and private archive reconciliation
 
 The Jan 2 public release remains `RELEASED_VERIFIED`; the signed-out page still shows January 2, six articles, two videos, two podcasts, the Top 10 and Watchlist. No release or image work was replayed. The separate Jan 1 archive handoff is now reconciled independently: the owner-only Drive inventory contains the Jan 1 marker, snapshot and packs; the marker records selector sequence 38, full public history `0d2ff863dca53666a0e1eea886df5a74eb0cd77b`, 63 verified packs, 5,799 objects, 6,691 routes, zero failed checks, exact pack/snapshot readback, and an empty-destination restore with zero missing or extra paths. The Jan 1 vault lease is released after verified marker closeout. No Drive write was made in this check.
+
+### 2027-01-02T06:58:45.000Z — overnight trial receipt readback
+
+The Monitor completed a run within the overnight window (12:15–12:16 a.m. Central). After the window closed, the exact dated trial receipt (`consolidation/v1/2027-01-02/late.json`) returned 404. The missing receipt is an evidence gap, not a missed Monitor run. Do not backfill it or count it toward retirement. The live Brief, Top 10, and all six approved images independently matched the final revision and expected SHA-256 values (8/8). No fallback intervention, release replay, scheduling change, or Drive write.
