@@ -56,6 +56,11 @@
       "phase": "Native saved-pixel review",
       "issue": "Six candidates required correction: scenery, generic consequences, missing capital context and incomplete source-record identity.",
       "correction": "Each changed prompt was frozen and preflighted before its native correction; exact final byte bindings are preserved."
+    },
+    {
+      "phase": "Unified reporting convergence",
+      "issue": "The expected dated recovery receipt path was absent even though real final-selector verification was present in image and independent monitor evidence.",
+      "correction": "Preserved original evidence and wrote a correctly attributed final-selector reporting receipt; the existing proof validator passed without changing its checks or the public reader."
     }
   ],
   "usage": {
@@ -332,7 +337,7 @@
         "mobile_observation": "At 320 px I can point to the France/Paris and Germany/Berlin paths, which show how preceding context changes a continuation.",
         "supported_substages": [
           {
-            "description": "Jonathan Huang\u2019s visual guide shows how a language model uses earlier text to guess what comes next. A small change to the setup can make another continuation seem more likely. The pictures explain the idea without requiring code. Their example probabilities are illustrative: a fluent answer or a larger probability is not proof of a fact.",
+            "description": "Jonathan Huang’s visual guide shows how a language model uses earlier text to guess what comes next. A small change to the setup can make another continuation seem more likely. The pictures explain the idea without requiring code. Their example probabilities are illustrative: a fluent answer or a larger probability is not proof of a fact.",
             "support_claim_id": "claim-1"
           },
           {
@@ -410,7 +415,7 @@
         "mobile_observation": "At 320 px I can point to the selected subset and the three-loop ribbon, which distinguish stored weights from repeated work.",
         "supported_substages": [
           {
-            "description": "Arcee\u2019s two new base models use only some of their stored weights for each token. Neo-Flash also runs its middle layers three times. A team sizing a server needs to distinguish storage from repeated computation. The release cannot tell you what your own deployment will cost.",
+            "description": "Arcee’s two new base models use only some of their stored weights for each token. Neo-Flash also runs its middle layers three times. A team sizing a server needs to distinguish storage from repeated computation. The release cannot tell you what your own deployment will cost.",
             "support_claim_id": "claim-1"
           },
           {
@@ -449,7 +454,7 @@
         "mobile_observation": "At 320 px I can point to the solid upper prefix and dashed lower gap, which show the cache-versus-queue tradeoff.",
         "supported_substages": [
           {
-            "description": "The vLLM-Router team evaluated routing that can steer an agent\u2019s follow-up requests toward cached work without sending everything to a busy worker. Its benchmark replay found that some first responses arrived sooner, while output throughput barely changed in one comparison. The result depends on the replay, hardware and balance between queueing and cache reuse.",
+            "description": "The vLLM-Router team evaluated routing that can steer an agent’s follow-up requests toward cached work without sending everything to a busy worker. Its benchmark replay found that some first responses arrived sooner, while output throughput barely changed in one comparison. The result depends on the replay, hardware and balance between queueing and cache reuse.",
             "support_claim_id": "claim-1"
           },
           {
@@ -614,5 +619,23 @@
       "result": "PASS 38/38 capture hashes, plus 24/24 original RGB pixel proofs",
       "exit_code": 0
     }
-  ]
+  ],
+  "semantic_review_commit": {
+    "sha": "fbd103ad0be8710961f830dc195daf3e3c52181a",
+    "committed_at": "2027-01-02T03:35:54Z",
+    "merge_sha": "da0cbb10adf2983dd68d4e610a1472d1dc3ad0ab",
+    "merged_at": "2027-01-02T03:37:58Z",
+    "protected_pr": 665
+  },
+  "reporting_recovery": {
+    "detected": "Unified AAR after PR665 showed images and 24-context review verified but lacked the expected dated final-selector recovery receipt.",
+    "actual_change": "Created operations-reports/recovery/2027-01-02.json from actual 31-entry byte checks and current selector identity; source-attributed independent monitor confirmation separately. No monitor lease or public object changed.",
+    "receipt_commit": "ae723e461e7de88119b3cc71a4517659c61a987d",
+    "proof_test": "sitesCompilerPublicationProof returned exact final selector, sequence40,31/31",
+    "prior_reconciliation_run": 53243125757,
+    "prior_result": "PARTIAL: compiler false, images true, visual true, worker true; reporter had frozen inputs before new receipt.",
+    "next_action": "Existing daily-operations-report will refresh after this final reporting-only AAR correction.",
+    "publication_changes": 0,
+    "accepted_image_regenerations": 0
+  }
 }
