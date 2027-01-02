@@ -3,7 +3,7 @@
   "edition": "2027-01-02",
   "execution_id": "jan02-resume-1798848996782",
   "role": "Primary",
-  "heartbeat_utc": "2027-01-02T02:22:47.910563Z",
+  "heartbeat_utc": "2027-01-02T02:24:42.589250Z",
   "shadow_sha": "734dd39cc7e9b44ea23c25d38d410ebd535ddc54",
   "completed_paths": [
     {
@@ -120,11 +120,11 @@
       "blob": "bbda4f0794cef10688f1decdb00bbebd592eb09b"
     }
   ],
-  "pending_stage": "IMAGE_WORKER_RUNNING",
+  "pending_stage": "IMAGE_HANDOFF_BLOCKED_ACTIVE_LEASE",
   "next_actions": [
-    "Monitor existing image worker run 4cb08115-dfec-8326-99e2-7e302b62d817.",
-    "Verify six approved hashes, 24 visual reviews, R2/site live bytes and exact public revision.",
-    "Finalize recovery AAR and archive only after live verification."
+    "Do not re-signal or duplicate the healthy image-worker run.",
+    "Recheck production lease expiry and actual owner; only resume image handoff after the existing owner is released or completes.",
+    "Verify six image hashes, visual reviews, R2/site live bytes and exact public revision before publication claim."
   ],
   "owner_intervention": true,
   "publication": false,
@@ -171,7 +171,7 @@
   "release_blocker": "Unsealed editorial bundle. No dated staged job and no live revision.",
   "handoff_to": "Daily AI Brief — End-to-End Production Monitor",
   "image_handoff": {
-    "state": "PUBLISHED_PENDING",
+    "state": "DISPATCHED_NO_ACTION_ACTIVE_PRODUCTION_LEASE",
     "dispatch": true,
     "dispatch_requested_at": "2027-01-02T02:22:40.026515Z",
     "image_task_id": "6ad6310597b0819096a8d0f1b46bffc9",
@@ -179,7 +179,10 @@
     "source_commit_sha": "ad3ed9cf5ef9ded72b09392bc0261a75996bda72",
     "job_path": "site/image-jobs/2027-01-02/job.json",
     "job_sha": "e411fdca94c300ec544d63d2ccf4b0c17111f6b6",
-    "bundle_sha256": "748560a61674c58f379d9ac2bf74780c84375b5d57e4966509bca5eacfc26299"
+    "bundle_sha256": "748560a61674c58f379d9ac2bf74780c84375b5d57e4966509bca5eacfc26299",
+    "worker_run_id": "4cb08115-dfec-8326-99e2-7e302b62d817",
+    "worker_completed_at": "2027-01-02T02:24:42.589250Z",
+    "worker_outcome": "No generation/upload/release; worker preserved existing Jan2 production ownership"
   },
   "attempt": 1
 }
