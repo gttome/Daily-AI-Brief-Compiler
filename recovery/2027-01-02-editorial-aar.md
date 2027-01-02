@@ -137,3 +137,7 @@ The protected release receipt reported `RELEASED_VERIFIED`; I independently reop
 The live release remains tied to image-only run [53241148895](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/53241148895), protected package [PR #664](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/664), release receipt blob `518a2f1dd916505e6ab549f9388d6190ba52db96`, bundle SHA-256 `748560a61674c58f379d9ac2bf74780c84375b5d57e4966509bca5eacfc26299`, and six published SHA-256 image objects already recorded above. The direct live edition is https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2027-01-02/.
 
 Remaining non-blocking notes: the protected pages-budget report retains a -48,101,122-byte forecast risk, and platform billing remains unknown. No unattended-operation claim is made; the owner-requested early intervention is recorded.
+
+### 2027-01-02T03:56:28.000Z — evening trial receipt readback
+
+After the trial window closed, the exact dated Monitor receipt (`consolidation/v1/2027-01-02/evening.json`) returned 404. A Monitor invocation was observed in progress within the window, and the Monitor later reported a completed live verification. The missing dated receipt is an evidence gap, not proof that the Monitor did not run. Do not backfill it or count the date toward retirement. Independently rechecked the live Brief, Top 10, and all six approved images against the final selector: 8/8 revision and SHA-256 matches. No fallback, release replay, image regeneration, scheduling change, or Drive write in this check.
