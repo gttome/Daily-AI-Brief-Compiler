@@ -110,3 +110,21 @@ Monitor failed and its lease expired. Image run 4cb08115-dfec-8326-99e2-7e302b62
 
 ### 03:18 UTC • Independent recovery verification
 Revised signal 53232828953 and compiler 53233027679 passed. The first isolated public check still saw 404 before activation. Reader source ad3ed9cf5ef9ded72b09392bc0261a75996bda72 matches the original sealed bundle. Image automation 6adcdce6-d2c8-8330-b438-bb09312602ef acquired independent ownership. Its task status later reported failed, but the canonical branch continued to advance. Twelve candidates yielded six retained images. Downloaded and compared all six 1200×630 PNGs and the 1200×945 sheet directly from the media route. All seven SHA-256 values matched. Inspected the six-up sheet, hydrated a clean checkout and independently obtained PRE_PR_PACKAGE_PASS on PR #664 head 72c713989319be8a3746305517de6672868bd2ad. CI 53240896062 pending. No new generation or second submission.
+
+## January 2 • PUBLISHED_COMPLETE • 2027-01-02T03:32:41.531Z
+
+[Live edition](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/briefs/2027-01-02/) · [Public release receipt](https://brief-continuity.gtome.chatgpt.site/Daily-AI-Brief-Compiler/image-jobs/2027-01-02/release.json) · [Package #664](https://github.com/gttome/Daily-AI-Brief-Compiler/pull/664) · [Release](https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/53241148895)
+
+Owner requested immediate recovery. The approved 30-day fallback passed protected playback. Revised practice tracks ran 135.957, 135.488, 134.165, 135.147, 140.565 and 136.149 seconds. Compiler validation 53240896062 succeeded. Protected merge f8efda4c29b6b383ffff24d8c5a6338bbe180b95 triggered push run 53241148895, successful. Final reader sequence 40, revision eac9e485e4af6a898afb10bce2a96326d5ddf679. During sequence 39 the receipt returned 404. Rechecked after final synchronization without republishing. Public receipt RELEASED_VERIFIED. Supplemental verify_six.py returned six matching IDs and exact 1200×630 PNG bytes, approval hashes and page bindings. All 31 final selector entries matched revision and SHA-256, including latest, Sources, ranking and feeds. All 119 edition audio range probes returned 206 and 128 requested bytes.
+
+Local Chromium failed to load directly and the local retry crashed. Used the actual protected workflow browser evidence instead. Retrieved and digest-checked 38 captures from storage and visually inspected their contact sheets. Fourteen browser views show the edition and six distinct story headings on desktop and mobile. All 24 diagram placements at 1440 and 320 pixels show the intended art on both dated and permanent pages with no missing or clipped diagrams. Small source-table and flight labels benefit from the visible enlargement control. Confirmed matching questions for the guide frame, arrival cutoff, country paths, highlighted row, Neo-Flash loops and queue comparison. Twelve native attempts yielded six retained images. No transport redraw. No claim of unattended operation.
+
+- jan02-simon-reviewable-guide.png · 821032 bytes · 5a27f4564484246d1ee4b1482f047242ab11c2beee02be6d71e0e28f0f3a4783
+- jan02-forescape-approval.png · 537960 bytes · 8f76835511a9fd500aa26de4407c478835865db42bca4dcbecc54706083bfcac
+- jan02-huang-context.png · 657160 bytes · d4a304d098eca80f49af8f1ee78172a041abaf1f7954d87212d0c1260dac2e2f
+- jan02-banyan-source-card.png · 594549 bytes · 0ab410f9a6f991b4047c6b850655737ba5e145efc7e488df2835b9a60675b5f8
+- jan02-arcee-model-cost.png · 942673 bytes · b8a03a2aaa2aebc03d5de8e52ee9654a110e46e875958aaeed2ec998ce762667
+- jan02-vllm-queue-affinity.png · 453346 bytes · 325483c23618aed2ba58e1199ca7e8b11a4d45b0ce2e1057e2bb4194f506a319
+- six-up-contact-sheet.png · 4258787 bytes · da05fc30af730aee83b02bba2c3359ed950f8292cd6f915bb91e3df48624aea7
+
+Follow-up for the next cycle: keep edition targeting current, release dispatch ownership promptly, check native ownership independently and measure practice recordings before final submission.
