@@ -1,10 +1,10 @@
 {
   "cycle": "2027-01-01",
   "edition": "2027-01-02",
-  "execution_id": "primary-jan02-early-1798846159668",
-  "role": "Primary",
-  "heartbeat_utc": "2027-01-01T23:51:59.723Z",
-  "shadow_sha": "fd23e0cc482a1ac607627d85f5775bf05b779466",
+  "execution_id": "recovery-jan02-1798848410649",
+  "role": "Recovery",
+  "heartbeat_utc": "2027-01-02T00:15:49.346Z",
+  "shadow_sha": "13a35d4b23df30c65b071d321876433dc8df6de2",
   "completed_paths": [
     {
       "path": "shadow-runs/2027-01-02/editorial/trend-input.json",
@@ -34,17 +34,25 @@
     {
       "path": "shadow-runs/2027-01-02/editorial/primary-shortlist-working.json",
       "blob": "22b382e1436b6eefa28eabefa5c691bd2d04e824"
+    },
+    {
+      "path": "shadow-runs/2027-01-02/compiler-state.json",
+      "blob": "bceafb5c512256dcfa6ebc444af3ef17ee960bd7"
+    },
+    {
+      "path": "shadow-runs/2027-01-02/editorial/preseal-video-request.json",
+      "blob": "826275562682af3169ff86e43716777d920a59dc",
+      "sha256": "e64938f318aaa21c9996398fb801e7f38a95dbe648931d0ac687dfcaa8af8877"
     }
   ],
-  "pending_stage": "PROTECTED_VIDEO_REVIEW_AND_REQUEST",
+  "pending_stage": "PROTECTED_VIDEO_PENDING_AND_EDITORIAL",
   "next_actions": [
-    "Claim fresh production lease and read immutable working evidence without replaying successful probes. Complete full content review, novelty, exact archive/rotation, freshness and protected six-video candidate request (including independent reserve) using the original source URLs in the working files. Current candidates Robotics Compact native HLS (535.67 s), Circle classifiers (295.96 s), Mii/Xerj (311.15 s) all advanced signed out; three are not an eligibility pass. Robotics has publisher English VTT, Circle original transcript, Mii full source video requires complete content review. Continue real independent candidate search. Do not retry known broken Nerra inferred 404 MP4 routes.",
-    "Finish eight actual source reviews, all archive and rights checks, trend/watchlist outcomes, lock 2/2/2 + exactly one Skill; confirm two featured podcast candidates' archive/rotation and primary timeline. Create reader/companion scripts and audio, protected validations, stage reader; dispatch image worker once immediately after READER_STAGED.",
-    "Publish only after six verified premium images and protected reader selector checks. Do not replace Jan1 release prematurely. Write final AAR and archive receipts."
+    "Protected run 53221543224 owns preseal receipt; do not mutate shadow or re-signal while active. Verify exact matching receipt at new remote head; replace failed slot only if genuine changed route, preserve passing programs. Brooks is new educational 333.45s, Robotics native HLS fresh, Circle independent reserve only. Exact six reviews passed presealCandidates locally.",
+    "Continue outstanding independent article full source/reuse/novelty, trend search disposition, Watchlist, selection, original reader companion handoffs and podcast verification; prepare offline while workflow owns branch."
   ],
   "owner_intervention": true,
   "publication": false,
-  "owner": "primary-jan02-early-1798846159668",
+  "owner": "recovery-jan02-1798848410649",
   "observed_runtime": "ChatGPT Work Mode managed Codex with connected GitHub tools",
   "billing": "UNKNOWN",
   "selection_locked": false,
@@ -53,7 +61,7 @@
   "progress": {
     "top10_searches_completed": 30,
     "source_specific_video_searches_completed": 91,
-    "public_players_observed_advancing": 3,
+    "public_players_observed_advancing": 7,
     "video_protected_receipt": false,
     "selection_locked": false,
     "reader_staged": false,
@@ -61,10 +69,14 @@
     "publication": false,
     "featured_podcast_candidates_with_timeline_and_audio_decode": 2,
     "proposed_story_slots": 6,
-    "premium_images": 0
+    "premium_images": 0,
+    "six_substantive_reviews": true,
+    "protected_video_request_created": true
   },
   "handoff_required": true,
   "actual_publication": false,
   "protected_video_request_created": false,
-  "note": "Owner early publish override scoped to Jan2. Actual candidate observations retained; no simulated passes. Working files not compiler gates."
+  "note": "Owner early publish override scoped to Jan2. Actual candidate observations retained; no simulated passes. Working files not compiler gates.",
+  "workflow_id": 53221543224,
+  "workflow_attempt": 1
 }
