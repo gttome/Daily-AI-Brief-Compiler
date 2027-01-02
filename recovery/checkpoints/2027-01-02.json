@@ -1,10 +1,10 @@
 {
   "cycle": "2027-01-01",
   "edition": "2027-01-02",
-  "execution_id": "monitor-jan02-1798849398796",
-  "role": "Monitor",
-  "heartbeat_utc": "2027-01-02T01:16:24.103Z",
-  "shadow_sha": "c672c290e4291fe45db3801476b34a5e19c90caf",
+  "execution_id": "primary-jan02-bd6fbec3-6788-832e-8501-e62ffbff5f20",
+  "role": "Primary",
+  "heartbeat_utc": "2027-01-02T01:40:17Z",
+  "shadow_sha": "0fb5bf482db944e1cea83e9e82216de07a1c3589",
   "completed_paths": [
     {
       "path": "shadow-runs/2027-01-02/editorial/trend-input.json",
@@ -54,17 +54,53 @@
       "result": "PASS",
       "workflow_id": 53223519773,
       "run_url": "https://github.com/gttome/Daily-AI-Brief-Compiler/actions/runs/53223519773"
+    },
+    {
+      "path": "shadow-runs/2027-01-02/editorial/independent-companions-working.json",
+      "blob": "38cd6996383e473a1aadd0a6ab3761c048213ce4"
+    },
+    {
+      "path": "shadow-runs/2027-01-02/editorial/independent-continuation-1915.json",
+      "blob": "e3cca84d7f9d92d8d29daff1ea1f2d17aca1b662"
+    },
+    {
+      "path": "shadow-runs/2027-01-02/editorial/independent-editorial-evidence-working.json",
+      "blob": "cc7ad962ad05dbdfe1885458786b033b261c97b4"
+    },
+    {
+      "path": "shadow-runs/2027-01-02/editorial/independent-featured-podcast-review-working.json",
+      "blob": "b345d7627e498ad825dccbb9a10d84c6bfbe7a97"
+    },
+    {
+      "path": "shadow-runs/2027-01-02/editorial/independent-prelock-review-working.json",
+      "blob": "a9f23c71139900081485b983e8ecc53352cf78b3"
+    },
+    {
+      "path": "shadow-runs/2027-01-02/editorial/independent-story-copy-working.json",
+      "blob": "a334835465206f98d2299881be42b2433238992b"
+    },
+    {
+      "path": "shadow-runs/2027-01-02/editorial/independent-two-host-working.json",
+      "blob": "5225655ab5872018041f7272445a5f05f4db4abf"
+    },
+    {
+      "path": "shadow-runs/2027-01-02/editorial/independent-video-evidence-working.json",
+      "blob": "e2afaaf77f31ce9268af21281ee50335dafe9804"
+    },
+    {
+      "path": "shadow-runs/2027-01-02/editorial/independent-watchlist-disposition-working.json",
+      "blob": "539dfbfe075d12e2de666cdff82a193e20b45cfb"
     }
   ],
   "pending_stage": "CONTINUE_EDITORIAL",
   "next_actions": [
-    "Monitor continuation run 64baba79-5c88-8326-a138-fc0ade7c7a69 exhausted its 30-minute execution budget at 01:16:24Z without a new shadow commit; do not infer a pass from the timeout.",
-    "Resume from current exact protected PASS and existing editorial drafts. Outstanding mandatory artifacts are final source/rights/Watchlist checks, podcast archive/rotation checks, selection lock, reader build, READER_STAGED handoff, images and live verification.",
-    "Do not dispatch the image worker until a signed READER_STAGED revision exists; do not publish or replace Jan1."
+    "Use independent-story-copy-working.json, companions/two-host IDs, source evidence, flagged Xerj promotion, both prepared podcast reviews, and the working Watchlist rubric in the current shadow commit. Preserve the exact previous signed PASS; remove or replace a slot only on an actual content or protected failure.",
+    "Complete candidate-bound source metadata, full-read and freshness comparisons, final archive and exact podcast playback eligibility, Watchlist evidence, 30/30 bundle mappings and pre-lock review. Then validate exact 2/2/2 edition-bundle.json, compiler-state digest and original reader/audio handoffs; run the existing authorized compiler.",
+    "Once a verified READER_STAGED exact revision exists, check worker ownership and prior dispatch marker and invoke the existing native image worker once immediately for this edition. Require six approved image hashes and verify exact live revision and bytes before final AAR/private archive completion."
   ],
   "owner_intervention": true,
   "publication": false,
-  "owner": "monitor-jan02-1798849398796",
+  "owner": "primary-jan02-bd6fbec3-6788-832e-8501-e62ffbff5f20",
   "observed_runtime": "ChatGPT Work Mode managed Codex with connected GitHub tools",
   "billing": "UNKNOWN",
   "selection_locked": false,
@@ -83,12 +119,30 @@
     "proposed_story_slots": 6,
     "premium_images": 0,
     "six_substantive_reviews": true,
-    "protected_video_request_created": true
+    "protected_video_request_created": true,
+    "preflight_review_local": true,
+    "prepared_copy": 6,
+    "working_practice_scripts": 6,
+    "working_two_host_dialogues": 6,
+    "featured_podcast_timing_checks_passed": 2,
+    "watchlist_working_proposal": 1
   },
   "handoff_required": true,
   "actual_publication": false,
   "protected_video_request_created": true,
   "note": "Owner early publish override scoped to Jan2. Protected video PASS is valid; monitor continuation hit execution budget before selection lock. No release claim.",
   "workflow_id": 53223519773,
-  "workflow_attempt": 1
+  "workflow_attempt": 1,
+  "production_invocation_id": "bd6fbec3-6788-832e-8501-e62ffbff5f20",
+  "scheduled_for_utc": "2027-01-02T01:15:00Z",
+  "started_at_utc": "2027-01-02T01:16:16.329839Z",
+  "last_monitor_run": "f533a229-d0cc-8331-842b-9f058acb4cb1",
+  "first_missing_artifact": "shadow-runs/2027-01-02/edition-bundle.json",
+  "release_blocker": "Unsealed editorial bundle. No dated staged job and no live revision.",
+  "handoff_to": "Daily AI Brief — End-to-End Production Monitor",
+  "image_handoff": {
+    "state": "WAITING_FOR_VERIFIED_READER",
+    "dispatch": false,
+    "next_action": "When exact READER_STAGED job exists verify six IDs, current revision and absence of a valid dispatch."
+  }
 }
